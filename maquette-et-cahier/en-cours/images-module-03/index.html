@@ -1,0 +1,1333 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Module 3 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 3 · paramètres fiscaux, régime de TVA, taux par territoire</h1>
+  <p class="chapeau">99 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (396 images, au facteur 2) : 51 écrans nouveaux, 32 ajouts aux écrans existants et 16 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q3.1 à Q3.9) et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N3.1">N3.1 · La fenêtre « Régime de TVA »</a></li>
+    <li><a href="#sec-N3.2">N3.2 · Le rythme de la CA3</a></li>
+    <li><a href="#sec-N3.3">N3.3 · L’option pour les débits</a></li>
+    <li><a href="#sec-N3.4">N3.4 · Les motifs d’exonération</a></li>
+    <li><a href="#sec-N3.5">N3.5 · La franchise en base</a></li>
+    <li><a href="#sec-N3.6">N3.6 · La TGCA de Saint-Martin</a></li>
+    <li><a href="#sec-N3.7">N3.7 · L’historique des réglages fiscaux</a></li>
+    <li><a href="#sec-N3.8">N3.8 · La fin de l’exercice en cours</a></li>
+    <li><a href="#sec-N3.9">N3.9 · La veille et les mises à jour</a></li>
+    <li><a href="#sec-N3.10">N3.10 · L’assujetti unique</a></li>
+    <li><a href="#sec-N3.11">N3.11 · Les documents à vérifier</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E3.1">E3.1 · Paramètres fiscaux (société)</a></li>
+    <li><a href="#sec-E3.3">E3.3 · La société d’un établissement</a></li>
+    <li><a href="#sec-E3.4">E3.4 · Veille du cabinet</a></li>
+    <li><a href="#sec-E3.5">E3.5 · Menus</a></li>
+    <li><a href="#sec-E3.6">E3.6 · Nouveau produit</a></li>
+    <li><a href="#sec-E3.8">E3.8 · Tableaux de bord</a></li>
+    <li><a href="#sec-E3.10">E3.10 · TVA de la société</a></li>
+    <li><a href="#sec-E3.11">E3.11 · Dossier d’un client lié</a></li>
+    <li><a href="#sec-E3.12">E3.12 · Déclarations du cabinet</a></li>
+    <li><a href="#sec-E3.13">E3.13 · Échéancier et « À traiter » du cabinet</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F3.1">F3.1 · F3.1</a></li>
+    <li><a href="#sec-F3.2">F3.2 · F3.2</a></li>
+    <li><a href="#sec-F3.3">F3.3 · F3.3</a></li>
+    <li><a href="#sec-F3.5">F3.5 · F3.5</a></li>
+    <li><a href="#sec-F3.6">F3.6 · F3.6</a></li>
+    <li><a href="#sec-F3.7">F3.7 · F3.7</a></li>
+    <li><a href="#sec-F3.8">F3.8 · F3.8</a></li>
+    <li><a href="#sec-F3.10">F3.10 · F3.10</a></li>
+    <li><a href="#sec-F3.11">F3.11 · F3.11</a></li>
+    <li><a href="#sec-F3.12">F3.12 · F3.12</a></li>
+    <li><a href="#sec-F3.13">F3.13 · F3.13</a></li>
+    <li><a href="#sec-F3.14">F3.14 · F3.14</a></li>
+    <li><a href="#sec-F3.15">F3.15 · F3.15</a></li>
+  </ul>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans de la partie 3 qui n’existent pas dans la maquette (N3.1 à N3.11), dessinés dans le style des modules 1 et 2.</p>
+  <h3 id="sec-N3.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.1 · La fenêtre « Régime de TVA » — Ouverte depuis « Changer » : cinq cartes, date d’effet, motif, pièce, et tous ses refus.</h3>
+  <section class="ecran" id="N3.1-regime-de-tva">
+    <div class="ecran__tete"><h3>Régime de TVA · premier choix, réel normal</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva</span></div>
+    <p>La fenêtre « Régime de TVA » depuis « Changer » : cinq cartes, le rythme de la CA3 au réel normal, la date d’effet, le motif du changement, la pièce. <a href="N3.1-regime-de-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-clair-1280.webp" alt="Régime de TVA · premier choix, réel normal, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-sombre-1280.webp" alt="Régime de TVA · premier choix, réel normal, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-clair-390.webp" alt="Régime de TVA · premier choix, réel normal, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-sombre-390.webp" alt="Régime de TVA · premier choix, réel normal, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-franchise">
+    <div class="ecran__tete"><h3>Régime de TVA · franchise en base</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-franchise</span></div>
+    <p>La franchise en base : la case obligatoire de certification des plafonds, le lien vers la page de la franchise, la mention des ventes. <a href="N3.1-regime-de-tva-franchise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-franchise-clair-1280.webp" alt="Régime de TVA · franchise en base, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-franchise-sombre-1280.webp" alt="Régime de TVA · franchise en base, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-franchise-clair-390.webp" alt="Régime de TVA · franchise en base, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-franchise-sombre-390.webp" alt="Régime de TVA · franchise en base, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-simplifie-agricole">
+    <div class="ecran__tete"><h3>Régime de TVA · régime simplifié agricole</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-simplifie-agricole</span></div>
+    <p>Le régime simplifié agricole : la note « une déclaration par an et des acomptes ». <a href="N3.1-regime-de-tva-simplifie-agricole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-simplifie-agricole-clair-1280.webp" alt="Régime de TVA · régime simplifié agricole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-simplifie-agricole-sombre-1280.webp" alt="Régime de TVA · régime simplifié agricole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-simplifie-agricole-clair-390.webp" alt="Régime de TVA · régime simplifié agricole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-simplifie-agricole-sombre-390.webp" alt="Régime de TVA · régime simplifié agricole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-remboursement-forfaitaire">
+    <div class="ecran__tete"><h3>Régime de TVA · remboursement forfaitaire agricole</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-remboursement-forfaitaire</span></div>
+    <p>Le remboursement forfaitaire agricole : l’avertissement de l’article L. 255-16 du CIBS, en alerte orange. <a href="N3.1-regime-de-tva-remboursement-forfaitaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-remboursement-forfaitaire-clair-1280.webp" alt="Régime de TVA · remboursement forfaitaire agricole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-remboursement-forfaitaire-sombre-1280.webp" alt="Régime de TVA · remboursement forfaitaire agricole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-remboursement-forfaitaire-clair-390.webp" alt="Régime de TVA · remboursement forfaitaire agricole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-remboursement-forfaitaire-sombre-390.webp" alt="Régime de TVA · remboursement forfaitaire agricole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-activite-exoneree-sans-motif">
+    <div class="ecran__tete"><h3>Régime de TVA · activité exonérée, aucun motif déclaré</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-activite-exoneree-sans-motif</span></div>
+    <p>L’activité exonérée sans motif déclaré : « Déclarez d’abord au moins un motif d’exonération. » et le bouton « Motifs d’exonération ». <a href="N3.1-regime-de-tva-activite-exoneree-sans-motif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sans-motif-clair-1280.webp" alt="Régime de TVA · activité exonérée, aucun motif déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sans-motif-sombre-1280.webp" alt="Régime de TVA · activité exonérée, aucun motif déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sans-motif-clair-390.webp" alt="Régime de TVA · activité exonérée, aucun motif déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sans-motif-sombre-390.webp" alt="Régime de TVA · activité exonérée, aucun motif déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-activite-exoneree">
+    <div class="ecran__tete"><h3>Régime de TVA · activité exonérée, un motif déclaré</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-activite-exoneree</span></div>
+    <p>L’activité exonérée avec un motif déclaré : le motif en vigueur et la bulle des achats de services à l’étranger. <a href="N3.1-regime-de-tva-activite-exoneree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-clair-1280.webp" alt="Régime de TVA · activité exonérée, un motif déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sombre-1280.webp" alt="Régime de TVA · activité exonérée, un motif déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-clair-390.webp" alt="Régime de TVA · activité exonérée, un motif déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-activite-exoneree-sombre-390.webp" alt="Régime de TVA · activité exonérée, un motif déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-refus-date">
+    <div class="ecran__tete"><h3>Régime de TVA · date refusée (document émis, déclaration déposée)</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-refus-date</span></div>
+    <p>Les deux refus de la date d’effet (D1) : la date toucherait un document déjà émis ; elle toucherait une déclaration déjà déposée. <a href="N3.1-regime-de-tva-refus-date.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-clair-1280.webp" alt="Régime de TVA · date refusée (document émis, déclaration déposée), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-sombre-1280.webp" alt="Régime de TVA · date refusée (document émis, déclaration déposée), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-clair-390.webp" alt="Régime de TVA · date refusée (document émis, déclaration déposée), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-sombre-390.webp" alt="Régime de TVA · date refusée (document émis, déclaration déposée), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-refus-date-documents">
+    <div class="ecran__tete"><h3>Régime de TVA · date refusée : document déjà émis</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-refus-date-documents</span></div>
+    <p>Le refus de D1 quand la date toucherait un document déjà émis. <a href="N3.1-regime-de-tva-refus-date-documents.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-documents-clair-1280.webp" alt="Régime de TVA · date refusée : document déjà émis, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-documents-sombre-1280.webp" alt="Régime de TVA · date refusée : document déjà émis, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-documents-clair-390.webp" alt="Régime de TVA · date refusée : document déjà émis, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-refus-date-documents-sombre-390.webp" alt="Régime de TVA · date refusée : document déjà émis, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-option-pour-la-tva">
+    <div class="ecran__tete"><h3>Régime de TVA · de la franchise au réel normal, par option</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-option-pour-la-tva</span></div>
+    <p>Une société en franchise qui opte pour payer la TVA : effet le premier jour du mois de la déclaration, engagement jusqu’au 31/12/2028 (D4). <a href="N3.1-regime-de-tva-option-pour-la-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-option-pour-la-tva-clair-1280.webp" alt="Régime de TVA · de la franchise au réel normal, par option, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-option-pour-la-tva-sombre-1280.webp" alt="Régime de TVA · de la franchise au réel normal, par option, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-option-pour-la-tva-clair-390.webp" alt="Régime de TVA · de la franchise au réel normal, par option, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-option-pour-la-tva-sombre-390.webp" alt="Régime de TVA · de la franchise au réel normal, par option, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-retour-franchise-refuse">
+    <div class="ecran__tete"><h3>Régime de TVA · retour à la franchise refusé</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-retour-franchise-refuse</span></div>
+    <p>Le retour à la franchise refusé pendant l’engagement de l’option pour payer la TVA (D4). <a href="N3.1-regime-de-tva-retour-franchise-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-retour-franchise-refuse-clair-1280.webp" alt="Régime de TVA · retour à la franchise refusé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-retour-franchise-refuse-sombre-1280.webp" alt="Régime de TVA · retour à la franchise refusé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-retour-franchise-refuse-clair-390.webp" alt="Régime de TVA · retour à la franchise refusé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-retour-franchise-refuse-sombre-390.webp" alt="Régime de TVA · retour à la franchise refusé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-deja-prevu">
+    <div class="ecran__tete"><h3>Régime de TVA · un changement est déjà prévu</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-deja-prevu</span></div>
+    <p>Un réglage « À venir » existe déjà : la fenêtre le dit et renvoie à l’historique pour le corriger. <a href="N3.1-regime-de-tva-deja-prevu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-deja-prevu-clair-1280.webp" alt="Régime de TVA · un changement est déjà prévu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-deja-prevu-sombre-1280.webp" alt="Régime de TVA · un changement est déjà prévu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-deja-prevu-clair-390.webp" alt="Régime de TVA · un changement est déjà prévu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-deja-prevu-sombre-390.webp" alt="Régime de TVA · un changement est déjà prévu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.1-regime-de-tva-concurrence">
+    <div class="ecran__tete"><h3>Régime de TVA · réglage changé par une autre personne</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.1-regime-de-tva-concurrence</span></div>
+    <p>Deux personnes changent le même réglage en même temps : la seconde reçoit « Ce réglage vient d’être changé par une autre personne : rechargez la page. » <a href="N3.1-regime-de-tva-concurrence.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-concurrence-clair-1280.webp" alt="Régime de TVA · réglage changé par une autre personne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-concurrence-sombre-1280.webp" alt="Régime de TVA · réglage changé par une autre personne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-concurrence-clair-390.webp" alt="Régime de TVA · réglage changé par une autre personne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.1-regime-de-tva-concurrence-sombre-390.webp" alt="Régime de TVA · réglage changé par une autre personne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.2 · Le rythme de la CA3 — Option pour le mensuel, passage d’office, retour au trimestriel.</h3>
+  <section class="ecran" id="N3.2-rythme-de-la-ca3-option-mensuel">
+    <div class="ecran__tete"><h3>Rythme de la CA3 · option pour le mensuel</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.2-rythme-de-la-ca3-option-mensuel</span></div>
+    <p>La fenêtre « Rythme de la CA3 » : les deux pastilles, le motif, la date d’effet (premier jour du trimestre civil qui suit), le jour habituel de dépôt et la puce d’e-reporting. <a href="N3.2-rythme-de-la-ca3-option-mensuel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-option-mensuel-clair-1280.webp" alt="Rythme de la CA3 · option pour le mensuel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-option-mensuel-sombre-1280.webp" alt="Rythme de la CA3 · option pour le mensuel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-option-mensuel-clair-390.webp" alt="Rythme de la CA3 · option pour le mensuel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-option-mensuel-sombre-390.webp" alt="Rythme de la CA3 · option pour le mensuel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.2-rythme-de-la-ca3-passage-d-office">
+    <div class="ecran__tete"><h3>Rythme de la CA3 · passage d’office au mensuel (depuis « À faire »)</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.2-rythme-de-la-ca3-passage-d-office</span></div>
+    <p>Le seuil de la déclaration trimestrielle franchi : la fenêtre s’ouvre depuis la carte de l’« À faire », origine et mois remplis ; le bouton est « Passer au mensuel ». <a href="N3.2-rythme-de-la-ca3-passage-d-office.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-passage-d-office-clair-1280.webp" alt="Rythme de la CA3 · passage d’office au mensuel (depuis « À faire »), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-passage-d-office-sombre-1280.webp" alt="Rythme de la CA3 · passage d’office au mensuel (depuis « À faire »), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-passage-d-office-clair-390.webp" alt="Rythme de la CA3 · passage d’office au mensuel (depuis « À faire »), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-passage-d-office-sombre-390.webp" alt="Rythme de la CA3 · passage d’office au mensuel (depuis « À faire »), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.2-rythme-de-la-ca3-retour-trimestriel">
+    <div class="ecran__tete"><h3>Rythme de la CA3 · retour au trimestriel</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.2-rythme-de-la-ca3-retour-trimestriel</span></div>
+    <p>Le retour au trimestriel, proposé au 1er janvier quand les ventes de l’année dernière sont restées sous 1 000 000 €. <a href="N3.2-rythme-de-la-ca3-retour-trimestriel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-retour-trimestriel-clair-1280.webp" alt="Rythme de la CA3 · retour au trimestriel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-retour-trimestriel-sombre-1280.webp" alt="Rythme de la CA3 · retour au trimestriel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-retour-trimestriel-clair-390.webp" alt="Rythme de la CA3 · retour au trimestriel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-retour-trimestriel-sombre-390.webp" alt="Rythme de la CA3 · retour au trimestriel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.2-rythme-de-la-ca3-refus-date">
+    <div class="ecran__tete"><h3>Rythme de la CA3 · date refusée</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.2-rythme-de-la-ca3-refus-date</span></div>
+    <p>Le refus de D1 : l’option pour le mensuel ne prend effet qu’au premier jour d’un trimestre civil. <a href="N3.2-rythme-de-la-ca3-refus-date.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-refus-date-clair-1280.webp" alt="Rythme de la CA3 · date refusée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-refus-date-sombre-1280.webp" alt="Rythme de la CA3 · date refusée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-refus-date-clair-390.webp" alt="Rythme de la CA3 · date refusée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.2-rythme-de-la-ca3-refus-date-sombre-390.webp" alt="Rythme de la CA3 · date refusée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.3 · L’option pour les débits — Opter, renoncer, et la date refusée.</h3>
+  <section class="ecran" id="N3.3-option-pour-les-debits-opter">
+    <div class="ecran__tete"><h3>Option pour les débits · opter</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.3-option-pour-les-debits-opter</span></div>
+    <p>La fenêtre ouverte par l’interrupteur de 106 : la conséquence en une ligne, la mention imprimée, la date d’effet (premier jour du mois qui suit). <a href="N3.3-option-pour-les-debits-opter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-opter-clair-1280.webp" alt="Option pour les débits · opter, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-opter-sombre-1280.webp" alt="Option pour les débits · opter, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-opter-clair-390.webp" alt="Option pour les débits · opter, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-opter-sombre-390.webp" alt="Option pour les débits · opter, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.3-option-pour-les-debits-renoncer">
+    <div class="ecran__tete"><h3>Option pour les débits · renoncer</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.3-option-pour-les-debits-renoncer</span></div>
+    <p>La renonciation à l’option, expresse et datée. <a href="N3.3-option-pour-les-debits-renoncer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-renoncer-clair-1280.webp" alt="Option pour les débits · renoncer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-renoncer-sombre-1280.webp" alt="Option pour les débits · renoncer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-renoncer-clair-390.webp" alt="Option pour les débits · renoncer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-renoncer-sombre-390.webp" alt="Option pour les débits · renoncer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.3-option-pour-les-debits-refus">
+    <div class="ecran__tete"><h3>Option pour les débits · date refusée</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.3-option-pour-les-debits-refus</span></div>
+    <p>Le refus de D1 : l’option prend effet le premier jour d’un mois. <a href="N3.3-option-pour-les-debits-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-refus-clair-1280.webp" alt="Option pour les débits · date refusée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-refus-sombre-1280.webp" alt="Option pour les débits · date refusée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-refus-clair-390.webp" alt="Option pour les débits · date refusée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.3-option-pour-les-debits-refus-sombre-390.webp" alt="Option pour les débits · date refusée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.4 · Les motifs d’exonération — La liste, la société mixte, le retrait refusé.</h3>
+  <section class="ecran" id="N3.4-motifs-d-exoneration">
+    <div class="ecran__tete"><h3>Motifs d’exonération · vos motifs et ajout</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.4-motifs-d-exoneration</span></div>
+    <p>La liste des motifs déclarés (mention, « Depuis le … », « Retirer » dans le menu « ⋯ ») et l’ajout d’un motif du référentiel, chacun avec sa bulle « qui y a droit ». <a href="N3.4-motifs-d-exoneration.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-clair-1280.webp" alt="Motifs d’exonération · vos motifs et ajout, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-sombre-1280.webp" alt="Motifs d’exonération · vos motifs et ajout, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-clair-390.webp" alt="Motifs d’exonération · vos motifs et ajout, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-sombre-390.webp" alt="Motifs d’exonération · vos motifs et ajout, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.4-motifs-d-exoneration-societe-mixte">
+    <div class="ecran__tete"><h3>Motifs d’exonération · société mixte</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.4-motifs-d-exoneration-societe-mixte</span></div>
+    <p>Au réel normal avec un motif déclaré : la puce « Société mixte », achats déduits selon un prorata, et le lien vers la page TVA pour qui la voit. <a href="N3.4-motifs-d-exoneration-societe-mixte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-societe-mixte-clair-1280.webp" alt="Motifs d’exonération · société mixte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-societe-mixte-sombre-1280.webp" alt="Motifs d’exonération · société mixte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-societe-mixte-clair-390.webp" alt="Motifs d’exonération · société mixte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-societe-mixte-sombre-390.webp" alt="Motifs d’exonération · société mixte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.4-motifs-d-exoneration-vide">
+    <div class="ecran__tete"><h3>Motifs d’exonération · aucun motif</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.4-motifs-d-exoneration-vide</span></div>
+    <p>Aucun motif déclaré : la liste le dit et le référentiel est ouvert à l’ajout. <a href="N3.4-motifs-d-exoneration-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-vide-clair-1280.webp" alt="Motifs d’exonération · aucun motif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-vide-sombre-1280.webp" alt="Motifs d’exonération · aucun motif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-vide-clair-390.webp" alt="Motifs d’exonération · aucun motif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-vide-sombre-390.webp" alt="Motifs d’exonération · aucun motif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.4-motifs-d-exoneration-retrait-refuse">
+    <div class="ecran__tete"><h3>Motifs d’exonération · retrait refusé (document émis)</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.4-motifs-d-exoneration-retrait-refuse</span></div>
+    <p>Le retrait d’un motif refusé tant qu’un document émis le porte : « retirez-le à partir du lendemain ». <a href="N3.4-motifs-d-exoneration-retrait-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-retrait-refuse-clair-1280.webp" alt="Motifs d’exonération · retrait refusé (document émis), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-retrait-refuse-sombre-1280.webp" alt="Motifs d’exonération · retrait refusé (document émis), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-retrait-refuse-clair-390.webp" alt="Motifs d’exonération · retrait refusé (document émis), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-retrait-refuse-sombre-390.webp" alt="Motifs d’exonération · retrait refusé (document émis), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.4-motifs-d-exoneration-dernier-motif">
+    <div class="ecran__tete"><h3>Motifs d’exonération · dernier motif d’une activité exonérée</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.4-motifs-d-exoneration-dernier-motif</span></div>
+    <p>Le dernier motif d’une société en activité exonérée ne se retire pas : le régime en demande au moins un. <a href="N3.4-motifs-d-exoneration-dernier-motif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-dernier-motif-clair-1280.webp" alt="Motifs d’exonération · dernier motif d’une activité exonérée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-dernier-motif-sombre-1280.webp" alt="Motifs d’exonération · dernier motif d’une activité exonérée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-dernier-motif-clair-390.webp" alt="Motifs d’exonération · dernier motif d’une activité exonérée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.4-motifs-d-exoneration-dernier-motif-sombre-390.webp" alt="Motifs d’exonération · dernier motif d’une activité exonérée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.5 · La franchise en base — La page de la franchise : plafonds, année de début, profession, certification, signalement d’un dépassement.</h3>
+  <section class="ecran" id="N3.5-franchise-en-base">
+    <div class="ecran__tete"><h3>Franchise en base · société en franchise</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base</span></div>
+    <p>La page « Franchise en base » : deux cartes à jauge (toutes les ventes, les services) avec cette année et l’année dernière, ce que les bulles disent compter, les déclarations datées et les trois gestes. <a href="N3.5-franchise-en-base.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-clair-1280.webp" alt="Franchise en base · société en franchise, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-sombre-1280.webp" alt="Franchise en base · société en franchise, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-clair-390.webp" alt="Franchise en base · société en franchise, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-sombre-390.webp" alt="Franchise en base · société en franchise, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-annee-de-debut">
+    <div class="ecran__tete"><h3>Franchise en base · année de début, plafonds proratisés</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-annee-de-debut</span></div>
+    <p>L’année du début d’activité (01/07/2027) : chaque plafond est proratisé à 184 jours sur 365, avec la puce « Proratisé : 184 jours ». <a href="N3.5-franchise-en-base-annee-de-debut.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-annee-de-debut-clair-1280.webp" alt="Franchise en base · année de début, plafonds proratisés, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-annee-de-debut-sombre-1280.webp" alt="Franchise en base · année de début, plafonds proratisés, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-annee-de-debut-clair-390.webp" alt="Franchise en base · année de début, plafonds proratisés, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-annee-de-debut-sombre-390.webp" alt="Franchise en base · année de début, plafonds proratisés, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-profession">
+    <div class="ecran__tete"><h3>Franchise en base · avocat, auteur ou artiste-interprète</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-profession</span></div>
+    <p>Pour un avocat, un auteur ou un artiste-interprète : les plafonds de L. 233-10 (50 000 € et 55 000 € pour le métier, 35 000 € et 38 500 € pour le reste). <a href="N3.5-franchise-en-base-profession.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-profession-clair-1280.webp" alt="Franchise en base · avocat, auteur ou artiste-interprète, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-profession-sombre-1280.webp" alt="Franchise en base · avocat, auteur ou artiste-interprète, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-profession-clair-390.webp" alt="Franchise en base · avocat, auteur ou artiste-interprète, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-profession-sombre-390.webp" alt="Franchise en base · avocat, auteur ou artiste-interprète, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-finie">
+    <div class="ecran__tete"><h3>Franchise en base · franchise finie</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-finie</span></div>
+    <p>La franchise a pris fin : le bandeau « La franchise a pris fin le … », les cumuls qui l’expliquent et le bouton « Choisir le régime de TVA » (N3.1). <a href="N3.5-franchise-en-base-finie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-finie-clair-1280.webp" alt="Franchise en base · franchise finie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-finie-sombre-1280.webp" alt="Franchise en base · franchise finie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-finie-clair-390.webp" alt="Franchise en base · franchise finie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-finie-sombre-390.webp" alt="Franchise en base · franchise finie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-jamais">
+    <div class="ecran__tete"><h3>Franchise en base · société jamais en franchise</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-jamais</span></div>
+    <p>Une société qui n’a jamais été en franchise : « Votre société n’est pas en franchise en base. » et l’historique seul. <a href="N3.5-franchise-en-base-jamais.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-jamais-clair-1280.webp" alt="Franchise en base · société jamais en franchise, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-jamais-sombre-1280.webp" alt="Franchise en base · société jamais en franchise, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-jamais-clair-390.webp" alt="Franchise en base · société jamais en franchise, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-jamais-sombre-390.webp" alt="Franchise en base · société jamais en franchise, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-hors-territoire">
+    <div class="ecran__tete"><h3>Franchise en base · aucun établissement dans un territoire de la TVA</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-hors-territoire</span></div>
+    <p>Aucun établissement dans un territoire de la TVA : la franchise ne concerne pas la société. <a href="N3.5-franchise-en-base-hors-territoire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-hors-territoire-clair-1280.webp" alt="Franchise en base · aucun établissement dans un territoire de la TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-hors-territoire-sombre-1280.webp" alt="Franchise en base · aucun établissement dans un territoire de la TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-hors-territoire-clair-390.webp" alt="Franchise en base · aucun établissement dans un territoire de la TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-hors-territoire-sombre-390.webp" alt="Franchise en base · aucun établissement dans un territoire de la TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-certifier">
+    <div class="ecran__tete"><h3>Franchise en base · certifier mes ventes faites ailleurs</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-certifier</span></div>
+    <p>La case datée de la certification, en ajout seul, inscrite au journal d’audit. <a href="N3.5-franchise-en-base-certifier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-certifier-clair-1280.webp" alt="Franchise en base · certifier mes ventes faites ailleurs, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-certifier-sombre-1280.webp" alt="Franchise en base · certifier mes ventes faites ailleurs, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-certifier-clair-390.webp" alt="Franchise en base · certifier mes ventes faites ailleurs, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-certifier-sombre-390.webp" alt="Franchise en base · certifier mes ventes faites ailleurs, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-signaler-annee-en-cours">
+    <div class="ecran__tete"><h3>Franchise en base · signaler un dépassement de l’année en cours</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-signaler-annee-en-cours</span></div>
+    <p>Premier choix de la fenêtre « Signaler un dépassement » : un plafond de l’année en cours dépassé à une date passée (D3). <a href="N3.5-franchise-en-base-signaler-annee-en-cours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-en-cours-clair-1280.webp" alt="Franchise en base · signaler un dépassement de l’année en cours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-en-cours-sombre-1280.webp" alt="Franchise en base · signaler un dépassement de l’année en cours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-en-cours-clair-390.webp" alt="Franchise en base · signaler un dépassement de l’année en cours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-en-cours-sombre-390.webp" alt="Franchise en base · signaler un dépassement de l’année en cours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-signaler-annee-precedente">
+    <div class="ecran__tete"><h3>Franchise en base · signaler un dépassement de l’année précédente</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-signaler-annee-precedente</span></div>
+    <p>Second choix : l’année qui vient de finir au-delà du plafond de l’année précédente ; la franchise cesse le 1er janvier de l’année en cours. <a href="N3.5-franchise-en-base-signaler-annee-precedente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-precedente-clair-1280.webp" alt="Franchise en base · signaler un dépassement de l’année précédente, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-precedente-sombre-1280.webp" alt="Franchise en base · signaler un dépassement de l’année précédente, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-precedente-clair-390.webp" alt="Franchise en base · signaler un dépassement de l’année précédente, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-signaler-annee-precedente-sombre-390.webp" alt="Franchise en base · signaler un dépassement de l’année précédente, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.5-franchise-en-base-ma-profession">
+    <div class="ecran__tete"><h3>Franchise en base · ma profession</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.5-franchise-en-base-ma-profession</span></div>
+    <p>La profession de L. 233-10 : avocat, auteur d’œuvres de l’esprit ou artiste-interprète, qui change les plafonds. <a href="N3.5-franchise-en-base-ma-profession.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-ma-profession-clair-1280.webp" alt="Franchise en base · ma profession, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-ma-profession-sombre-1280.webp" alt="Franchise en base · ma profession, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-ma-profession-clair-390.webp" alt="Franchise en base · ma profession, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.5-franchise-en-base-ma-profession-sombre-390.webp" alt="Franchise en base · ma profession, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.6 · La TGCA de Saint-Martin — Les trois réglages et le changement d’exigibilité.</h3>
+  <section class="ecran" id="N3.6-tgca-de-saint-martin">
+    <div class="ecran__tete"><h3>TGCA de Saint-Martin · trois réglages</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.6-tgca-de-saint-martin</span></div>
+    <p>La fenêtre « TGCA de Saint-Martin » : numéro d’identification, exigibilité (à l’encaissement ou d’après les débits) et état (mensuel ou trimestriel), chacun avec sa valeur, « Depuis le … » et « Changer ». <a href="N3.6-tgca-de-saint-martin.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-clair-1280.webp" alt="TGCA de Saint-Martin · trois réglages, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-sombre-1280.webp" alt="TGCA de Saint-Martin · trois réglages, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-clair-390.webp" alt="TGCA de Saint-Martin · trois réglages, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-sombre-390.webp" alt="TGCA de Saint-Martin · trois réglages, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.6-tgca-de-saint-martin-changer">
+    <div class="ecran__tete"><h3>TGCA de Saint-Martin · changer l’exigibilité</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.6-tgca-de-saint-martin-changer</span></div>
+    <p>Le changement d’une ligne : l’exigibilité d’après les débits, sur option, à partir du premier jour du mois qui suit, avec « Enregistrer » de la ligne. <a href="N3.6-tgca-de-saint-martin-changer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-changer-clair-1280.webp" alt="TGCA de Saint-Martin · changer l’exigibilité, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-changer-sombre-1280.webp" alt="TGCA de Saint-Martin · changer l’exigibilité, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-changer-clair-390.webp" alt="TGCA de Saint-Martin · changer l’exigibilité, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.6-tgca-de-saint-martin-changer-sombre-390.webp" alt="TGCA de Saint-Martin · changer l’exigibilité, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.7 · L’historique des réglages fiscaux — La frise, la correction d’une saisie, ses refus.</h3>
+  <section class="ecran" id="N3.7-historique-des-reglages-fiscaux">
+    <div class="ecran__tete"><h3>Historique des réglages fiscaux · frise des réglages</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.7-historique-des-reglages-fiscaux</span></div>
+    <p>La page « Historique » : filtres en pastilles (affichage seul), une frise par réglage (valeur, « Depuis le … », puce En vigueur, À venir ou Annulée, origine, auteur, pièce, motif d’une annulation) et « Corriger » dans le menu « ⋯ » des lignes qui peuvent l’être. <a href="N3.7-historique-des-reglages-fiscaux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-clair-1280.webp" alt="Historique des réglages fiscaux · frise des réglages, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-sombre-1280.webp" alt="Historique des réglages fiscaux · frise des réglages, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-clair-390.webp" alt="Historique des réglages fiscaux · frise des réglages, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-sombre-390.webp" alt="Historique des réglages fiscaux · frise des réglages, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.7-historique-des-reglages-fiscaux-vide">
+    <div class="ecran__tete"><h3>Historique des réglages fiscaux · aucun réglage</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.7-historique-des-reglages-fiscaux-vide</span></div>
+    <p>Aucune ligne : « Aucun réglage fiscal enregistré pour l’instant. » <a href="N3.7-historique-des-reglages-fiscaux-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-vide-clair-1280.webp" alt="Historique des réglages fiscaux · aucun réglage, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-vide-sombre-1280.webp" alt="Historique des réglages fiscaux · aucun réglage, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-vide-clair-390.webp" alt="Historique des réglages fiscaux · aucun réglage, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-vide-sombre-390.webp" alt="Historique des réglages fiscaux · aucun réglage, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.7-historique-des-reglages-fiscaux-corriger">
+    <div class="ecran__tete"><h3>Historique des réglages fiscaux · corriger une saisie</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.7-historique-des-reglages-fiscaux-corriger</span></div>
+    <p>La fenêtre « Corriger une saisie » : la ligne rappelée, le motif obligatoire et « Annuler cette saisie ». <a href="N3.7-historique-des-reglages-fiscaux-corriger.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-corriger-clair-1280.webp" alt="Historique des réglages fiscaux · corriger une saisie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-corriger-sombre-1280.webp" alt="Historique des réglages fiscaux · corriger une saisie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-corriger-clair-390.webp" alt="Historique des réglages fiscaux · corriger une saisie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-corriger-sombre-390.webp" alt="Historique des réglages fiscaux · corriger une saisie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.7-historique-des-reglages-fiscaux-refus">
+    <div class="ecran__tete"><h3>Historique des réglages fiscaux · correction refusée</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.7-historique-des-reglages-fiscaux-refus</span></div>
+    <p>Le refus de D2 : le réglage a déjà servi à des documents émis, il ne s’annule plus ; seul un nouveau réglage, daté, corrige pour l’avenir. <a href="N3.7-historique-des-reglages-fiscaux-refus.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-refus-clair-1280.webp" alt="Historique des réglages fiscaux · correction refusée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-refus-sombre-1280.webp" alt="Historique des réglages fiscaux · correction refusée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-refus-clair-390.webp" alt="Historique des réglages fiscaux · correction refusée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.7-historique-des-reglages-fiscaux-refus-sombre-390.webp" alt="Historique des réglages fiscaux · correction refusée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.8 · La fin de l’exercice en cours — La date à confirmer, le premier exercice, les quatre dates.</h3>
+  <section class="ecran" id="N3.8-fin-de-l-exercice-en-cours">
+    <div class="ecran__tete"><h3>Fin de l’exercice en cours · confirmer la date</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.8-fin-de-l-exercice-en-cours</span></div>
+    <p>La date de fin de l’exercice en cours, proposée à partir du mois de fin d’exercice, à confirmer d’un geste. <a href="N3.8-fin-de-l-exercice-en-cours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-clair-1280.webp" alt="Fin de l’exercice en cours · confirmer la date, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-sombre-1280.webp" alt="Fin de l’exercice en cours · confirmer la date, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-clair-390.webp" alt="Fin de l’exercice en cours · confirmer la date, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-sombre-390.webp" alt="Fin de l’exercice en cours · confirmer la date, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.8-fin-de-l-exercice-en-cours-premier-exercice">
+    <div class="ecran__tete"><h3>Fin de l’exercice en cours · premier exercice trop long</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.8-fin-de-l-exercice-en-cours-premier-exercice</span></div>
+    <p>Premier exercice : l’avertissement, sans refus, au-delà du 31 décembre de l’année qui suit la création. <a href="N3.8-fin-de-l-exercice-en-cours-premier-exercice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-premier-exercice-clair-1280.webp" alt="Fin de l’exercice en cours · premier exercice trop long, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-premier-exercice-sombre-1280.webp" alt="Fin de l’exercice en cours · premier exercice trop long, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-premier-exercice-clair-390.webp" alt="Fin de l’exercice en cours · premier exercice trop long, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-premier-exercice-sombre-390.webp" alt="Fin de l’exercice en cours · premier exercice trop long, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.8-fin-de-l-exercice-en-cours-quatre-dates">
+    <div class="ecran__tete"><h3>Fin de l’exercice en cours · exercice ouvert en 2026, les quatre dates</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.8-fin-de-l-exercice-en-cours-quatre-dates</span></div>
+    <p>Exercice ouvert en 2026 et clos en 2027 : après l’enregistrement, le message des quatre dates de « Fin du régime simplifié ». <a href="N3.8-fin-de-l-exercice-en-cours-quatre-dates.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-quatre-dates-clair-1280.webp" alt="Fin de l’exercice en cours · exercice ouvert en 2026, les quatre dates, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-quatre-dates-sombre-1280.webp" alt="Fin de l’exercice en cours · exercice ouvert en 2026, les quatre dates, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-quatre-dates-clair-390.webp" alt="Fin de l’exercice en cours · exercice ouvert en 2026, les quatre dates, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.8-fin-de-l-exercice-en-cours-quatre-dates-sombre-390.webp" alt="Fin de l’exercice en cours · exercice ouvert en 2026, les quatre dates, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.9 · La veille et les mises à jour — Version à venir, taux, journal des versions, loi publiée après sa date d’effet.</h3>
+  <section class="ecran" id="N3.9-veille-et-mises-a-jour">
+    <div class="ecran__tete"><h3>Veille et mises à jour · version à venir, taux, journal des versions</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.9-veille-et-mises-a-jour</span></div>
+    <p>La veille de la société : la version à venir avec l’ancienne et la nouvelle valeur, ce qui vaut pour la société, le journal des versions (en vigueur, rétroactive, annulée). <a href="N3.9-veille-et-mises-a-jour.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-clair-1280.webp" alt="Veille et mises à jour · version à venir, taux, journal des versions, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sombre-1280.webp" alt="Veille et mises à jour · version à venir, taux, journal des versions, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-clair-390.webp" alt="Veille et mises à jour · version à venir, taux, journal des versions, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sombre-390.webp" alt="Veille et mises à jour · version à venir, taux, journal des versions, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.9-veille-et-mises-a-jour-sans-version-a-venir">
+    <div class="ecran__tete"><h3>Veille et mises à jour · aucune version à venir</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.9-veille-et-mises-a-jour-sans-version-a-venir</span></div>
+    <p>Sans version programmée : la carte « À venir » dit « Aucune version à venir. » <a href="N3.9-veille-et-mises-a-jour-sans-version-a-venir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sans-version-a-venir-clair-1280.webp" alt="Veille et mises à jour · aucune version à venir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sans-version-a-venir-sombre-1280.webp" alt="Veille et mises à jour · aucune version à venir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sans-version-a-venir-clair-390.webp" alt="Veille et mises à jour · aucune version à venir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-sans-version-a-venir-sombre-390.webp" alt="Veille et mises à jour · aucune version à venir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.9-veille-et-mises-a-jour-loi-retroactive">
+    <div class="ecran__tete"><h3>Veille et mises à jour · loi publiée après sa date d’effet</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.9-veille-et-mises-a-jour-loi-retroactive</span></div>
+    <p>Une loi qui rétroagit : la carte « À faire » lie à la liste des documents à vérifier (N3.11), rien n’est recalculé. <a href="N3.9-veille-et-mises-a-jour-loi-retroactive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-loi-retroactive-clair-1280.webp" alt="Veille et mises à jour · loi publiée après sa date d’effet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-loi-retroactive-sombre-1280.webp" alt="Veille et mises à jour · loi publiée après sa date d’effet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-loi-retroactive-clair-390.webp" alt="Veille et mises à jour · loi publiée après sa date d’effet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.9-veille-et-mises-a-jour-loi-retroactive-sombre-390.webp" alt="Veille et mises à jour · loi publiée après sa date d’effet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.10 · L’assujetti unique — Entrée et sortie.</h3>
+  <section class="ecran" id="N3.10-assujetti-unique-entree">
+    <div class="ecran__tete"><h3>Assujetti unique · entrée</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.10-assujetti-unique-entree</span></div>
+    <p>La fenêtre ouverte par l’interrupteur de 106 : la date d’entrée (1er janvier proposé), la conséquence en alerte, la case « Date fixée par le service des impôts ». <a href="N3.10-assujetti-unique-entree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-entree-clair-1280.webp" alt="Assujetti unique · entrée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-entree-sombre-1280.webp" alt="Assujetti unique · entrée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-entree-clair-390.webp" alt="Assujetti unique · entrée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-entree-sombre-390.webp" alt="Assujetti unique · entrée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.10-assujetti-unique-sortie">
+    <div class="ecran__tete"><h3>Assujetti unique · sortie</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.10-assujetti-unique-sortie</span></div>
+    <p>La sortie d’un assujetti unique, datée : les ventes reprennent à cette date. <a href="N3.10-assujetti-unique-sortie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-sortie-clair-1280.webp" alt="Assujetti unique · sortie, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-sortie-sombre-1280.webp" alt="Assujetti unique · sortie, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-sortie-clair-390.webp" alt="Assujetti unique · sortie, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.10-assujetti-unique-sortie-sombre-390.webp" alt="Assujetti unique · sortie, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N3.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N3.11 · Les documents à vérifier — Franchise perdue, loi rétroactive, assujetti unique saisi en retard.</h3>
+  <section class="ecran" id="N3.11-documents-a-verifier-franchise">
+    <div class="ecran__tete"><h3>Documents à vérifier · franchise perdue</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.11-documents-a-verifier-franchise</span></div>
+    <p>La raison en tête (fin de la franchise le 18/11/2027), la liste des documents émis en franchise depuis, la bulle « Rien n’a été recalculé », « C’est vérifié ». <a href="N3.11-documents-a-verifier-franchise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-franchise-clair-1280.webp" alt="Documents à vérifier · franchise perdue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-franchise-sombre-1280.webp" alt="Documents à vérifier · franchise perdue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-franchise-clair-390.webp" alt="Documents à vérifier · franchise perdue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-franchise-sombre-390.webp" alt="Documents à vérifier · franchise perdue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.11-documents-a-verifier-loi-retroactive">
+    <div class="ecran__tete"><h3>Documents à vérifier · loi publiée après sa date d’effet</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.11-documents-a-verifier-loi-retroactive</span></div>
+    <p>La raison : une loi publiée après sa date d’effet ; les documents émis avant sa publication portent l’ancienne valeur. <a href="N3.11-documents-a-verifier-loi-retroactive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-loi-retroactive-clair-1280.webp" alt="Documents à vérifier · loi publiée après sa date d’effet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-loi-retroactive-sombre-1280.webp" alt="Documents à vérifier · loi publiée après sa date d’effet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-loi-retroactive-clair-390.webp" alt="Documents à vérifier · loi publiée après sa date d’effet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-loi-retroactive-sombre-390.webp" alt="Documents à vérifier · loi publiée après sa date d’effet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N3.11-documents-a-verifier-assujetti-unique">
+    <div class="ecran__tete"><h3>Documents à vérifier · entrée dans un assujetti unique saisie en retard</h3><span class="etiquette">Nouveau</span><span class="fichier">N3.11-documents-a-verifier-assujetti-unique</span></div>
+    <p>Une entrée dans un assujetti unique saisie en retard : les documents émis depuis la date d’entrée sont listés. <a href="N3.11-documents-a-verifier-assujetti-unique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-assujetti-unique-clair-1280.webp" alt="Documents à vérifier · entrée dans un assujetti unique saisie en retard, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-assujetti-unique-sombre-1280.webp" alt="Documents à vérifier · entrée dans un assujetti unique saisie en retard, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-assujetti-unique-clair-390.webp" alt="Documents à vérifier · entrée dans un assujetti unique saisie en retard, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N3.11-documents-a-verifier-assujetti-unique-sombre-390.webp" alt="Documents à vérifier · entrée dans un assujetti unique saisie en retard, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la fonction qui manquait est ajoutée, entourée d’un liseré en tirets et marquée « Ajout ».</p>
+  <h3 id="sec-E3.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.1 · Paramètres fiscaux (société) — Ajouts à l’écran existant : dates, rythme, liens, fin d’exercice, Saint-Martin, micro-entrepreneur, et les états de la page.</h3>
+  <section class="ecran" id="E3.1-parametres-fiscaux-ajouts">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · dates, rythme, liens et fin d’exercice</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-ajouts</span></div>
+    <p>Ce qui s’ajoute à « Paramètres fiscaux de la société » : « Depuis le … » et « À venir : … » sous le régime, le rythme de la CA3 dans un champ à part, l’option pour les débits et l’assujetti unique datés, les liens vers les motifs, la franchise et l’historique, et la fin de l’exercice en cours. <a href="E3.1-parametres-fiscaux-ajouts.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-ajouts-clair-1280.webp" alt="Paramètres fiscaux · dates, rythme, liens et fin d’exercice, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-ajouts-sombre-1280.webp" alt="Paramètres fiscaux · dates, rythme, liens et fin d’exercice, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-ajouts-clair-390.webp" alt="Paramètres fiscaux · dates, rythme, liens et fin d’exercice, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-ajouts-sombre-390.webp" alt="Paramètres fiscaux · dates, rythme, liens et fin d’exercice, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · Saint-Martin et société mixte</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-saint-martin-et-societe-mixte</span></div>
+    <p>Pour une société qui a un établissement à Saint-Martin et fait des ventes taxées et exonérées : le lien « TGCA de Saint-Martin » et le lien « Prorata de déduction ». <a href="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte-clair-1280.webp" alt="Paramètres fiscaux · Saint-Martin et société mixte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte-sombre-1280.webp" alt="Paramètres fiscaux · Saint-Martin et société mixte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte-clair-390.webp" alt="Paramètres fiscaux · Saint-Martin et société mixte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-saint-martin-et-societe-mixte-sombre-390.webp" alt="Paramètres fiscaux · Saint-Martin et société mixte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-micro-entrepreneur">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · case « Micro-entrepreneur »</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-micro-entrepreneur</span></div>
+    <p>La case datée « Micro-entrepreneur », proposée à une entreprise individuelle, qui ouvre le livre des recettes et le registre des achats. <a href="E3.1-parametres-fiscaux-micro-entrepreneur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-micro-entrepreneur-clair-1280.webp" alt="Paramètres fiscaux · case « Micro-entrepreneur », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-micro-entrepreneur-sombre-1280.webp" alt="Paramètres fiscaux · case « Micro-entrepreneur », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-micro-entrepreneur-clair-390.webp" alt="Paramètres fiscaux · case « Micro-entrepreneur », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-micro-entrepreneur-sombre-390.webp" alt="Paramètres fiscaux · case « Micro-entrepreneur », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-regime-non-choisi">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · régime pas encore choisi</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-regime-non-choisi</span></div>
+    <p>Le régime pas encore choisi : la liste vide et la carte de l’« À faire » « Choisir le régime de TVA de la société ». <a href="E3.1-parametres-fiscaux-regime-non-choisi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-regime-non-choisi-clair-1280.webp" alt="Paramètres fiscaux · régime pas encore choisi, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-regime-non-choisi-sombre-1280.webp" alt="Paramètres fiscaux · régime pas encore choisi, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-regime-non-choisi-clair-390.webp" alt="Paramètres fiscaux · régime pas encore choisi, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-regime-non-choisi-sombre-390.webp" alt="Paramètres fiscaux · régime pas encore choisi, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-hors-territoire-tva">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · aucun établissement dans un territoire de la TVA</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-hors-territoire-tva</span></div>
+    <p>Une société sans établissement dans un territoire de la TVA : pas de régime à choisir, ses factures portent la mention de l’article L. 211-7 du CIBS. <a href="E3.1-parametres-fiscaux-hors-territoire-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-hors-territoire-tva-clair-1280.webp" alt="Paramètres fiscaux · aucun établissement dans un territoire de la TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-hors-territoire-tva-sombre-1280.webp" alt="Paramètres fiscaux · aucun établissement dans un territoire de la TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-hors-territoire-tva-clair-390.webp" alt="Paramètres fiscaux · aucun établissement dans un territoire de la TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-hors-territoire-tva-sombre-390.webp" alt="Paramètres fiscaux · aucun établissement dans un territoire de la TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-societe-non-validee">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · société pas encore validée</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-societe-non-validee</span></div>
+    <p>Avant la validation de la société : les réglages se font dès maintenant, les ventes attendent. <a href="E3.1-parametres-fiscaux-societe-non-validee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-societe-non-validee-clair-1280.webp" alt="Paramètres fiscaux · société pas encore validée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-societe-non-validee-sombre-1280.webp" alt="Paramètres fiscaux · société pas encore validée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-societe-non-validee-clair-390.webp" alt="Paramètres fiscaux · société pas encore validée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-societe-non-validee-sombre-390.webp" alt="Paramètres fiscaux · société pas encore validée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-lecture-seule">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-lecture-seule</span></div>
+    <p>Société suspendue, administrateur sans l’autorisation « Paramètres de la société » ou expert-comptable déclaré : tout se lit, aucun « Changer ». <a href="E3.1-parametres-fiscaux-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-lecture-seule-clair-1280.webp" alt="Paramètres fiscaux · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-lecture-seule-sombre-1280.webp" alt="Paramètres fiscaux · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-lecture-seule-clair-390.webp" alt="Paramètres fiscaux · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-lecture-seule-sombre-390.webp" alt="Paramètres fiscaux · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-page-fermee">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · page non ouverte au compte</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-page-fermee</span></div>
+    <p>Un responsable ou un administrateur d’une sélection d’établissements : « Cette page n’est pas ouverte à votre compte. » <a href="E3.1-parametres-fiscaux-page-fermee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-page-fermee-clair-1280.webp" alt="Paramètres fiscaux · page non ouverte au compte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-page-fermee-sombre-1280.webp" alt="Paramètres fiscaux · page non ouverte au compte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-page-fermee-clair-390.webp" alt="Paramètres fiscaux · page non ouverte au compte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-page-fermee-sombre-390.webp" alt="Paramètres fiscaux · page non ouverte au compte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-exercice-2026-simplifie">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-exercice-2026-simplifie</span></div>
+    <p>Une société dont l’exercice ouvert en 2026 se clôt en 2027 : elle reste au régime simplifié jusqu’à cette clôture, avec le message des quatre dates. <a href="E3.1-parametres-fiscaux-exercice-2026-simplifie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-exercice-2026-simplifie-clair-1280.webp" alt="Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-exercice-2026-simplifie-sombre-1280.webp" alt="Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-exercice-2026-simplifie-clair-390.webp" alt="Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-exercice-2026-simplifie-sombre-390.webp" alt="Paramètres fiscaux · exercice ouvert en 2026, régime simplifié jusqu’à la clôture, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.1-parametres-fiscaux-activite-exoneree">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · activité exonérée</h3><span class="etiquette">Ajout</span><span class="fichier">E3.1-parametres-fiscaux-activite-exoneree</span></div>
+    <p>Au régime « Activité exonérée » : le motif déclaré, la mention des achats de services à l’étranger et le bouton « Motifs d’exonération » ; pas de rythme de la CA3. <a href="E3.1-parametres-fiscaux-activite-exoneree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-activite-exoneree-clair-1280.webp" alt="Paramètres fiscaux · activité exonérée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-activite-exoneree-sombre-1280.webp" alt="Paramètres fiscaux · activité exonérée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-activite-exoneree-clair-390.webp" alt="Paramètres fiscaux · activité exonérée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.1-parametres-fiscaux-activite-exoneree-sombre-390.webp" alt="Paramètres fiscaux · activité exonérée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.3 · La société d’un établissement — Régime daté, option pour les débits, type et code d’activité, numéro TGCA, mention de la Guyane.</h3>
+  <section class="ecran" id="E3.3-la-societe-depuis-debits-type-et-activite">
+    <div class="ecran__tete"><h3>La société (établissement) · régime daté, option pour les débits, type et code d’activité</h3><span class="etiquette">Ajout</span><span class="fichier">E3.3-la-societe-depuis-debits-type-et-activite</span></div>
+    <p>Ce qui s’ajoute dans « La société » d’un établissement d’un territoire de la TVA : « Depuis le … » sous le régime, l’option pour les débits dont ses factures impriment la mention, le type de la société et, à part, le code d’activité de l’établissement avec ses activités cochées. <a href="E3.3-la-societe-depuis-debits-type-et-activite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.3-la-societe-depuis-debits-type-et-activite-clair-1280.webp" alt="La société (établissement) · régime daté, option pour les débits, type et code d’activité, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-depuis-debits-type-et-activite-sombre-1280.webp" alt="La société (établissement) · régime daté, option pour les débits, type et code d’activité, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.3-la-societe-depuis-debits-type-et-activite-clair-390.webp" alt="La société (établissement) · régime daté, option pour les débits, type et code d’activité, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-depuis-debits-type-et-activite-sombre-390.webp" alt="La société (établissement) · régime daté, option pour les débits, type et code d’activité, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.3-la-societe-saint-martin-tgca">
+    <div class="ecran__tete"><h3>La société (établissement de Saint-Martin) · numéro TGCA</h3><span class="etiquette">Ajout</span><span class="fichier">E3.3-la-societe-saint-martin-tgca</span></div>
+    <p>Dans un établissement de Saint-Martin seulement : le numéro d’identification TGCA de la société. <a href="E3.3-la-societe-saint-martin-tgca.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.3-la-societe-saint-martin-tgca-clair-1280.webp" alt="La société (établissement de Saint-Martin) · numéro TGCA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-saint-martin-tgca-sombre-1280.webp" alt="La société (établissement de Saint-Martin) · numéro TGCA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.3-la-societe-saint-martin-tgca-clair-390.webp" alt="La société (établissement de Saint-Martin) · numéro TGCA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-saint-martin-tgca-sombre-390.webp" alt="La société (établissement de Saint-Martin) · numéro TGCA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.3-la-societe-guyane-sans-regime">
+    <div class="ecran__tete"><h3>La société (établissement de Guyane) · mention L. 211-7, sans régime</h3><span class="etiquette">Ajout</span><span class="fichier">E3.3-la-societe-guyane-sans-regime</span></div>
+    <p>Un établissement de Guyane, de Mayotte, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon : la seule mention « TVA non applicable, article L. 211-7 du CIBS », sans régime. <a href="E3.3-la-societe-guyane-sans-regime.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.3-la-societe-guyane-sans-regime-clair-1280.webp" alt="La société (établissement de Guyane) · mention L. 211-7, sans régime, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-guyane-sans-regime-sombre-1280.webp" alt="La société (établissement de Guyane) · mention L. 211-7, sans régime, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.3-la-societe-guyane-sans-regime-clair-390.webp" alt="La société (établissement de Guyane) · mention L. 211-7, sans régime, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.3-la-societe-guyane-sans-regime-sombre-390.webp" alt="La société (établissement de Guyane) · mention L. 211-7, sans régime, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.4 · Veille du cabinet — Ajouts à la veille de l’espace du cabinet.</h3>
+  <section class="ecran" id="E3.4-veille-du-cabinet-versions">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive</h3><span class="etiquette">Ajout</span><span class="fichier">E3.4-veille-du-cabinet-versions</span></div>
+    <p>Pour chaque version du journal : « Publiée le … » et « En vigueur le … », la puce « En vigueur », « À venir » ou « Annulée », la phrase de la loi qui rétroagit avec le lien vers les documents à vérifier, et l’annonce de la version programmée. <a href="E3.4-veille-du-cabinet-versions.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-versions-clair-1280.webp" alt="Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-versions-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-versions-clair-390.webp" alt="Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-versions-sombre-390.webp" alt="Veille et mises à jour (cabinet) · publiée le, en vigueur le, À venir, Annulée, rétroactive, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.4-veille-du-cabinet-aucune-version-a-venir">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · aucune version à venir</h3><span class="etiquette">Ajout</span><span class="fichier">E3.4-veille-du-cabinet-aucune-version-a-venir</span></div>
+    <p>L’état « Aucune version à venir » à la place de l’annonce. <a href="E3.4-veille-du-cabinet-aucune-version-a-venir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-aucune-version-a-venir-clair-1280.webp" alt="Veille et mises à jour (cabinet) · aucune version à venir, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-aucune-version-a-venir-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · aucune version à venir, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-aucune-version-a-venir-clair-390.webp" alt="Veille et mises à jour (cabinet) · aucune version à venir, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.4-veille-du-cabinet-aucune-version-a-venir-sombre-390.webp" alt="Veille et mises à jour (cabinet) · aucune version à venir, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.5 · Menus — La ligne « version des règles » dans les menus de la société et du cabinet.</h3>
+  <section class="ecran" id="E3.5-menu-de-la-societe-version-des-regles">
+    <div class="ecran__tete"><h3>Menu de l’espace de la société · version des règles</h3><span class="etiquette">Ajout</span><span class="fichier">E3.5-menu-de-la-societe-version-des-regles</span></div>
+    <p>En bas du menu de l’espace de la société : « Règles fiscales 2027.4 » et le lien « Veille et mises à jour » (N3.9). Rien de tel dans le panneau d’un établissement. <a href="E3.5-menu-de-la-societe-version-des-regles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.5-menu-de-la-societe-version-des-regles-clair-1280.webp" alt="Menu de l’espace de la société · version des règles, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.5-menu-de-la-societe-version-des-regles-sombre-1280.webp" alt="Menu de l’espace de la société · version des règles, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.5-menu-de-la-societe-version-des-regles-clair-390.webp" alt="Menu de l’espace de la société · version des règles, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.5-menu-de-la-societe-version-des-regles-sombre-390.webp" alt="Menu de l’espace de la société · version des règles, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.5-menu-du-cabinet-version-des-regles">
+    <div class="ecran__tete"><h3>Menu de l’espace du cabinet · version des règles</h3><span class="etiquette">Ajout</span><span class="fichier">E3.5-menu-du-cabinet-version-des-regles</span></div>
+    <p>En bas du menu de l’espace du cabinet : « Règles fiscales 2027.4 » avec le lien vers « Veille et mises à jour ». <a href="E3.5-menu-du-cabinet-version-des-regles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.5-menu-du-cabinet-version-des-regles-clair-1280.webp" alt="Menu de l’espace du cabinet · version des règles, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.5-menu-du-cabinet-version-des-regles-sombre-1280.webp" alt="Menu de l’espace du cabinet · version des règles, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.5-menu-du-cabinet-version-des-regles-clair-390.webp" alt="Menu de l’espace du cabinet · version des règles, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.5-menu-du-cabinet-version-des-regles-sombre-390.webp" alt="Menu de l’espace du cabinet · version des règles, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.6 · Nouveau produit — Taux par territoire (Corse, Saint-Martin, Guyane, société sans TVA, taux à une date).</h3>
+  <section class="ecran" id="E3.6-taux-corse">
+    <div class="ecran__tete"><h3>Nouveau produit · taux d’un établissement de Corse</h3><span class="etiquette">Ajout</span><span class="fichier">E3.6-taux-corse</span></div>
+    <p>Dans un établissement de Corse : 20 %, 13 %, 10 %, 5,5 %, 2,1 %, 0,9 % et 0 %. <a href="E3.6-taux-corse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.6-taux-corse-clair-1280.webp" alt="Nouveau produit · taux d’un établissement de Corse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-corse-sombre-1280.webp" alt="Nouveau produit · taux d’un établissement de Corse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.6-taux-corse-clair-390.webp" alt="Nouveau produit · taux d’un établissement de Corse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-corse-sombre-390.webp" alt="Nouveau produit · taux d’un établissement de Corse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.6-taux-saint-martin">
+    <div class="ecran__tete"><h3>Nouveau produit · taux d’un établissement de Saint-Martin</h3><span class="etiquette">Ajout</span><span class="fichier">E3.6-taux-saint-martin</span></div>
+    <p>Dans un établissement de Saint-Martin : les taux de la TGCA, 4 % par défaut, 2 % pour des travaux de logements abordables. <a href="E3.6-taux-saint-martin.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.6-taux-saint-martin-clair-1280.webp" alt="Nouveau produit · taux d’un établissement de Saint-Martin, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-saint-martin-sombre-1280.webp" alt="Nouveau produit · taux d’un établissement de Saint-Martin, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.6-taux-saint-martin-clair-390.webp" alt="Nouveau produit · taux d’un établissement de Saint-Martin, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-saint-martin-sombre-390.webp" alt="Nouveau produit · taux d’un établissement de Saint-Martin, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.6-taux-guyane-sans-champ">
+    <div class="ecran__tete"><h3>Nouveau produit · établissement de Guyane, aucun champ de taux</h3><span class="etiquette">Ajout</span><span class="fichier">E3.6-taux-guyane-sans-champ</span></div>
+    <p>Dans un établissement de Guyane, de Mayotte, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon : aucun champ de taux, la mention L. 211-7. <a href="E3.6-taux-guyane-sans-champ.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.6-taux-guyane-sans-champ-clair-1280.webp" alt="Nouveau produit · établissement de Guyane, aucun champ de taux, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-guyane-sans-champ-sombre-1280.webp" alt="Nouveau produit · établissement de Guyane, aucun champ de taux, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.6-taux-guyane-sans-champ-clair-390.webp" alt="Nouveau produit · établissement de Guyane, aucun champ de taux, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-guyane-sans-champ-sombre-390.webp" alt="Nouveau produit · établissement de Guyane, aucun champ de taux, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.6-taux-societe-sans-tva">
+    <div class="ecran__tete"><h3>Nouveau produit · société sans TVA</h3><span class="etiquette">Ajout</span><span class="fichier">E3.6-taux-societe-sans-tva</span></div>
+    <p>Société en franchise, au remboursement forfaitaire agricole ou en activité exonérée : aucun champ de taux ; ce que la fiche garde. <a href="E3.6-taux-societe-sans-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.6-taux-societe-sans-tva-clair-1280.webp" alt="Nouveau produit · société sans TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-societe-sans-tva-sombre-1280.webp" alt="Nouveau produit · société sans TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.6-taux-societe-sans-tva-clair-390.webp" alt="Nouveau produit · société sans TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-societe-sans-tva-sombre-390.webp" alt="Nouveau produit · société sans TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.6-taux-a-une-date">
+    <div class="ecran__tete"><h3>Nouveau produit · taux qui change à une date publiée</h3><span class="etiquette">Ajout</span><span class="fichier">E3.6-taux-a-une-date</span></div>
+    <p>La puce « 10 % jusqu’au 31/12/… » : la liste est datée et se met à jour d’elle-même. <a href="E3.6-taux-a-une-date.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.6-taux-a-une-date-clair-1280.webp" alt="Nouveau produit · taux qui change à une date publiée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-a-une-date-sombre-1280.webp" alt="Nouveau produit · taux qui change à une date publiée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.6-taux-a-une-date-clair-390.webp" alt="Nouveau produit · taux qui change à une date publiée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.6-taux-a-une-date-sombre-390.webp" alt="Nouveau produit · taux qui change à une date publiée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.8 · Tableaux de bord — Cartes « À faire » de la société ; régime non choisi dans un établissement.</h3>
+  <section class="ecran" id="E3.8-a-faire-regimes-et-exercice">
+    <div class="ecran__tete"><h3>Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme</h3><span class="etiquette">Ajout</span><span class="fichier">E3.8-a-faire-regimes-et-exercice</span></div>
+    <p>Les cartes de la partie 3 dans l’« À faire » : choisir le régime de TVA, saisir le numéro TGCA, confirmer la fin de l’exercice, passer au mensuel. <a href="E3.8-a-faire-regimes-et-exercice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.8-a-faire-regimes-et-exercice-clair-1280.webp" alt="Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-a-faire-regimes-et-exercice-sombre-1280.webp" alt="Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.8-a-faire-regimes-et-exercice-clair-390.webp" alt="Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-a-faire-regimes-et-exercice-sombre-390.webp" alt="Tableau de bord de la société · cartes « À faire » du régime, de la TGCA, de l’exercice et du rythme, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.8-a-faire-franchise-documents-et-versions">
+    <div class="ecran__tete"><h3>Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions</h3><span class="etiquette">Ajout</span><span class="fichier">E3.8-a-faire-franchise-documents-et-versions</span></div>
+    <p>Les cartes de la franchise (Pour information, Urgent), des documents à vérifier (D3, D6) et de la version annoncée (Q3.6), pour qui voit la TVA de la société. <a href="E3.8-a-faire-franchise-documents-et-versions.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.8-a-faire-franchise-documents-et-versions-clair-1280.webp" alt="Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-a-faire-franchise-documents-et-versions-sombre-1280.webp" alt="Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.8-a-faire-franchise-documents-et-versions-clair-390.webp" alt="Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-a-faire-franchise-documents-et-versions-sombre-390.webp" alt="Tableau de bord de la société · cartes « À faire » de la franchise, des documents à vérifier et des versions, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.8-tableau-de-bord-etablissement-regime-non-choisi">
+    <div class="ecran__tete"><h3>Tableau de bord d’un établissement · régime de TVA pas encore choisi</h3><span class="etiquette">Ajout</span><span class="fichier">E3.8-tableau-de-bord-etablissement-regime-non-choisi</span></div>
+    <p>Dans un établissement d’un territoire de la TVA, quand le régime n’est pas encore choisi : la carte « Choisir le régime de TVA de la société ». Jamais dans un établissement hors de ces territoires. <a href="E3.8-tableau-de-bord-etablissement-regime-non-choisi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.8-tableau-de-bord-etablissement-regime-non-choisi-clair-1280.webp" alt="Tableau de bord d’un établissement · régime de TVA pas encore choisi, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-tableau-de-bord-etablissement-regime-non-choisi-sombre-1280.webp" alt="Tableau de bord d’un établissement · régime de TVA pas encore choisi, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.8-tableau-de-bord-etablissement-regime-non-choisi-clair-390.webp" alt="Tableau de bord d’un établissement · régime de TVA pas encore choisi, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.8-tableau-de-bord-etablissement-regime-non-choisi-sombre-390.webp" alt="Tableau de bord d’un établissement · régime de TVA pas encore choisi, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.10 · TVA de la société — Société sans TVA, régime simplifié jusqu’à la clôture, jour de dépôt non saisi.</h3>
+  <section class="ecran" id="E3.10-tva-societe-sans-tva">
+    <div class="ecran__tete"><h3>TVA de la société · société sans TVA</h3><span class="etiquette">Ajout</span><span class="fichier">E3.10-tva-societe-sans-tva</span></div>
+    <p>Franchise en base, remboursement forfaitaire agricole, activité exonérée ou aucun établissement dans un territoire de la TVA : aucune TVA ne s’affiche, ni carte, ni tableau, ni zéro. <a href="E3.10-tva-societe-sans-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-sans-tva-clair-1280.webp" alt="TVA de la société · société sans TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-sans-tva-sombre-1280.webp" alt="TVA de la société · société sans TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-sans-tva-clair-390.webp" alt="TVA de la société · société sans TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-sans-tva-sombre-390.webp" alt="TVA de la société · société sans TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.10-tva-societe-simplifie-jusqu-a-la-cloture">
+    <div class="ecran__tete"><h3>TVA de la société · régime simplifié jusqu’à la clôture</h3><span class="etiquette">Ajout</span><span class="fichier">E3.10-tva-societe-simplifie-jusqu-a-la-cloture</span></div>
+    <p>Société restée au régime simplifié jusqu’à la clôture de son exercice ouvert en 2026 : la TVA de chaque mois à titre d’information, sans déclaration, et le message des quatre dates. <a href="E3.10-tva-societe-simplifie-jusqu-a-la-cloture.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-simplifie-jusqu-a-la-cloture-clair-1280.webp" alt="TVA de la société · régime simplifié jusqu’à la clôture, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-simplifie-jusqu-a-la-cloture-sombre-1280.webp" alt="TVA de la société · régime simplifié jusqu’à la clôture, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-simplifie-jusqu-a-la-cloture-clair-390.webp" alt="TVA de la société · régime simplifié jusqu’à la clôture, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-simplifie-jusqu-a-la-cloture-sombre-390.webp" alt="TVA de la société · régime simplifié jusqu’à la clôture, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.10-tva-societe-jour-de-depot-non-saisi">
+    <div class="ecran__tete"><h3>TVA de la société · jour de dépôt non saisi, règles appliquées</h3><span class="etiquette">Ajout</span><span class="fichier">E3.10-tva-societe-jour-de-depot-non-saisi</span></div>
+    <p>Sans jour de dépôt saisi : « à la date de votre espace professionnel sur impots.gouv.fr » ; dans « Règles appliquées » : le rythme avec « depuis le … », l’option pour les débits et la version des règles. <a href="E3.10-tva-societe-jour-de-depot-non-saisi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-jour-de-depot-non-saisi-clair-1280.webp" alt="TVA de la société · jour de dépôt non saisi, règles appliquées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-jour-de-depot-non-saisi-sombre-1280.webp" alt="TVA de la société · jour de dépôt non saisi, règles appliquées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.10-tva-societe-jour-de-depot-non-saisi-clair-390.webp" alt="TVA de la société · jour de dépôt non saisi, règles appliquées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.10-tva-societe-jour-de-depot-non-saisi-sombre-390.webp" alt="TVA de la société · jour de dépôt non saisi, règles appliquées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.11 · Dossier d’un client lié — Réglages fiscaux de la société dans la fiche du dossier.</h3>
+  <section class="ecran" id="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe">
+    <div class="ecran__tete"><h3>Dossier d’un client lié · fiche, réglages fiscaux de la société</h3><span class="etiquette">Ajout</span><span class="fichier">E3.11-dossier-fiche-fiscalite-reglages-de-la-societe</span></div>
+    <p>Dans le cadre « Fiscalité » de la fiche d’un dossier lié : le régime de TVA tel que la société le règle, l’option pour les débits, les motifs, le numéro TGCA et la fin de l’exercice en cours, lus sur la société, sans copie. <a href="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-clair-1280.webp" alt="Dossier d’un client lié · fiche, réglages fiscaux de la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-sombre-1280.webp" alt="Dossier d’un client lié · fiche, réglages fiscaux de la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-clair-390.webp" alt="Dossier d’un client lié · fiche, réglages fiscaux de la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.11-dossier-fiche-fiscalite-reglages-de-la-societe-sombre-390.webp" alt="Dossier d’un client lié · fiche, réglages fiscaux de la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.12 · Déclarations du cabinet — Société restée au régime simplifié jusqu’à la clôture.</h3>
+  <section class="ecran" id="E3.12-declarations-cabinet-exercice-2026">
+    <div class="ecran__tete"><h3>Déclarations du cabinet · société restée au régime simplifié jusqu’à la clôture</h3><span class="etiquette">Ajout</span><span class="fichier">E3.12-declarations-cabinet-exercice-2026</span></div>
+    <p>Pour une société dont l’exercice ouvert en 2026 se clôt en 2027, le texte « En clair » dit les quatre dates à la place de « le régime simplifié n’existe plus ». <a href="E3.12-declarations-cabinet-exercice-2026.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.12-declarations-cabinet-exercice-2026-clair-1280.webp" alt="Déclarations du cabinet · société restée au régime simplifié jusqu’à la clôture, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.12-declarations-cabinet-exercice-2026-sombre-1280.webp" alt="Déclarations du cabinet · société restée au régime simplifié jusqu’à la clôture, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.12-declarations-cabinet-exercice-2026-clair-390.webp" alt="Déclarations du cabinet · société restée au régime simplifié jusqu’à la clôture, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.12-declarations-cabinet-exercice-2026-sombre-390.webp" alt="Déclarations du cabinet · société restée au régime simplifié jusqu’à la clôture, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E3.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E3.13 · Échéancier et « À traiter » du cabinet — Jour de dépôt non saisi ; changement de réglage fiscal d’un client.</h3>
+  <section class="ecran" id="E3.13-echeancier-sans-jour-de-depot">
+    <div class="ecran__tete"><h3>Échéancier du cabinet · société sans jour de dépôt saisi</h3><span class="etiquette">Ajout</span><span class="fichier">E3.13-echeancier-sans-jour-de-depot</span></div>
+    <p>Une société sans jour de dépôt saisi : la ligne de sa CA3 dit « à la date de votre espace professionnel sur impots.gouv.fr ». <a href="E3.13-echeancier-sans-jour-de-depot.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.13-echeancier-sans-jour-de-depot-clair-1280.webp" alt="Échéancier du cabinet · société sans jour de dépôt saisi, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.13-echeancier-sans-jour-de-depot-sombre-1280.webp" alt="Échéancier du cabinet · société sans jour de dépôt saisi, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.13-echeancier-sans-jour-de-depot-clair-390.webp" alt="Échéancier du cabinet · société sans jour de dépôt saisi, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.13-echeancier-sans-jour-de-depot-sombre-390.webp" alt="Échéancier du cabinet · société sans jour de dépôt saisi, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E3.13-a-traiter-changement-de-reglage-fiscal">
+    <div class="ecran__tete"><h3>À traiter du cabinet · changement de réglage fiscal d’un client</h3><span class="etiquette">Ajout</span><span class="fichier">E3.13-a-traiter-changement-de-reglage-fiscal</span></div>
+    <p>L’entrée « Pour information » prévenant l’équipe du dossier d’un changement de régime de TVA. <a href="E3.13-a-traiter-changement-de-reglage-fiscal.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E3.13-a-traiter-changement-de-reglage-fiscal-clair-1280.webp" alt="À traiter du cabinet · changement de réglage fiscal d’un client, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.13-a-traiter-changement-de-reglage-fiscal-sombre-1280.webp" alt="À traiter du cabinet · changement de réglage fiscal d’un client, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E3.13-a-traiter-changement-de-reglage-fiscal-clair-390.webp" alt="À traiter du cabinet · changement de réglage fiscal d’un client, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E3.13-a-traiter-changement-de-reglage-fiscal-sombre-390.webp" alt="À traiter du cabinet · changement de réglage fiscal d’un client, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Page existante gardée telle quelle ; seule la partie à corriger est encadrée, et une phrase dit ce qui change.</p>
+  <h3 id="sec-F3.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.1</h3>
+  <section class="ecran" id="F3.1-parametres-fiscaux-cinq-regimes-et-rythme">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · cinq régimes, rythme à part</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.1-parametres-fiscaux-cinq-regimes-et-rythme</span></div>
+    <p>Aujourd’hui : « Réel normal, déclaration mensuelle (CA3) ; Réel normal, déclaration trimestrielle (CA3) ; Franchise en base de TVA ». Proposé : « les cinq régimes, le rythme de la CA3 dans un second champ de même aspect ». La liste mêle régime et rythme et n’offre que trois choix. <a href="F3.1-parametres-fiscaux-cinq-regimes-et-rythme.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.1-parametres-fiscaux-cinq-regimes-et-rythme-clair-1280.webp" alt="Paramètres fiscaux · cinq régimes, rythme à part, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.1-parametres-fiscaux-cinq-regimes-et-rythme-sombre-1280.webp" alt="Paramètres fiscaux · cinq régimes, rythme à part, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.1-parametres-fiscaux-cinq-regimes-et-rythme-clair-390.webp" alt="Paramètres fiscaux · cinq régimes, rythme à part, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.1-parametres-fiscaux-cinq-regimes-et-rythme-sombre-390.webp" alt="Paramètres fiscaux · cinq régimes, rythme à part, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.2</h3>
+  <section class="ecran" id="F3.2-parametres-fiscaux-mentions-du-cibs">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.2-parametres-fiscaux-mentions-du-cibs</span></div>
+    <p>Aujourd’hui : « En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ». Proposé : « En franchise, aucune TVA sur vos ventes, qui portent la mention « TVA non applicable, article L. 233-3 du CIBS » (ancien art. 293 B du CGI) ». De même, « groupe TVA, art. 256 C du CGI » devient « article L. 234-2 du CIBS (ancien art. 256 C du CGI) » ; le CIBS seul après le 30/06/2028. <a href="F3.2-parametres-fiscaux-mentions-du-cibs.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.2-parametres-fiscaux-mentions-du-cibs-clair-1280.webp" alt="Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.2-parametres-fiscaux-mentions-du-cibs-sombre-1280.webp" alt="Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.2-parametres-fiscaux-mentions-du-cibs-clair-390.webp" alt="Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.2-parametres-fiscaux-mentions-du-cibs-sombre-390.webp" alt="Paramètres fiscaux · mention de la franchise et assujetti unique, avec le CIBS, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.3</h3>
+  <section class="ecran" id="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · le régime est exigé avant la première vente d’un territoire de la TVA</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente</span></div>
+    <p>Aujourd’hui : « Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté ». Proposé : « Exigé avant la première vente d’un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ». <a href="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente-clair-1280.webp" alt="Paramètres fiscaux · le régime est exigé avant la première vente d’un territoire de la TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente-sombre-1280.webp" alt="Paramètres fiscaux · le régime est exigé avant la première vente d’un territoire de la TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente-clair-390.webp" alt="Paramètres fiscaux · le régime est exigé avant la première vente d’un territoire de la TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente-sombre-390.webp" alt="Paramètres fiscaux · le régime est exigé avant la première vente d’un territoire de la TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.5</h3>
+  <section class="ecran" id="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee</span></div>
+    <p>Aujourd’hui, « Enregistrer » remplace la valeur sur place, et les interrupteurs de l’option pour les débits et de l’assujetti unique aussi. Proposé : le bouton garde sa place et son aspect et ouvre la fenêtre datée de chaque réglage changé (N3.1, N3.2, N3.3, N3.10) : rien ne s’écrit sans date d’effet. <a href="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee-clair-1280.webp" alt="Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee-sombre-1280.webp" alt="Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee-clair-390.webp" alt="Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee-sombre-390.webp" alt="Paramètres fiscaux · « Enregistrer » et les interrupteurs ouvrent la fenêtre datée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.6</h3>
+  <section class="ecran" id="F3.6-la-societe-lecture-seule-et-administrateur-autorise">
+    <div class="ecran__tete"><h3>La société · qui change les réglages</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.6-la-societe-lecture-seule-et-administrateur-autorise</span></div>
+    <p>Aujourd’hui : « En lecture seule : seul le propriétaire de la société les change. ». Proposé : « En lecture seule : le propriétaire de la société, ou un administrateur qu’il y autorise, les change. ». <a href="F3.6-la-societe-lecture-seule-et-administrateur-autorise.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.6-la-societe-lecture-seule-et-administrateur-autorise-clair-1280.webp" alt="La société · qui change les réglages, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.6-la-societe-lecture-seule-et-administrateur-autorise-sombre-1280.webp" alt="La société · qui change les réglages, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.6-la-societe-lecture-seule-et-administrateur-autorise-clair-390.webp" alt="La société · qui change les réglages, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.6-la-societe-lecture-seule-et-administrateur-autorise-sombre-390.webp" alt="La société · qui change les réglages, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.7</h3>
+  <section class="ecran" id="F3.7-la-societe-type-de-societe">
+    <div class="ecran__tete"><h3>La société · le type de la société, pas un texte libre</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.7-la-societe-type-de-societe</span></div>
+    <p>Aujourd’hui : « Type d’activité : Vente au détail et réparation de téléphones ». Proposé : « Type de société : Entreprise ». Le code d’activité de l’établissement s’affiche à part (voir E3.3). <a href="F3.7-la-societe-type-de-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.7-la-societe-type-de-societe-clair-1280.webp" alt="La société · le type de la société, pas un texte libre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.7-la-societe-type-de-societe-sombre-1280.webp" alt="La société · le type de la société, pas un texte libre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.7-la-societe-type-de-societe-clair-390.webp" alt="La société · le type de la société, pas un texte libre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.7-la-societe-type-de-societe-sombre-390.webp" alt="La société · le type de la société, pas un texte libre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.8</h3>
+  <section class="ecran" id="F3.8-la-societe-regime-hors-territoire-de-la-tva">
+    <div class="ecran__tete"><h3>La société · le régime ne s’affiche pas hors des territoires de la TVA</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.8-la-societe-regime-hors-territoire-de-la-tva</span></div>
+    <p>Aujourd’hui, le régime de TVA s’affiche dans tout établissement, même hors des territoires de la TVA, où il révèle que la société a un établissement dans l’un d’eux (cette image montre un établissement fictif de Cayenne). Proposé : le champ ne s’affiche que dans un établissement d’un territoire de la TVA (voir E3.3). <a href="F3.8-la-societe-regime-hors-territoire-de-la-tva.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.8-la-societe-regime-hors-territoire-de-la-tva-clair-1280.webp" alt="La société · le régime ne s’affiche pas hors des territoires de la TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.8-la-societe-regime-hors-territoire-de-la-tva-sombre-1280.webp" alt="La société · le régime ne s’affiche pas hors des territoires de la TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.8-la-societe-regime-hors-territoire-de-la-tva-clair-390.webp" alt="La société · le régime ne s’affiche pas hors des territoires de la TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.8-la-societe-regime-hors-territoire-de-la-tva-sombre-390.webp" alt="La société · le régime ne s’affiche pas hors des territoires de la TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.10</h3>
+  <section class="ecran" id="F3.10-veille-du-cabinet-validation-par-l-editeur">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · validation par l’éditeur</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.10-veille-du-cabinet-validation-par-l-editeur</span></div>
+    <p>Aujourd’hui : « après validation par l’équipe de veille ». Proposé : « après validation par l’éditeur de PILIQI ». Aucune règle ne crée d’« équipe de veille ». <a href="F3.10-veille-du-cabinet-validation-par-l-editeur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.10-veille-du-cabinet-validation-par-l-editeur-clair-1280.webp" alt="Veille et mises à jour (cabinet) · validation par l’éditeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.10-veille-du-cabinet-validation-par-l-editeur-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · validation par l’éditeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.10-veille-du-cabinet-validation-par-l-editeur-clair-390.webp" alt="Veille et mises à jour (cabinet) · validation par l’éditeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.10-veille-du-cabinet-validation-par-l-editeur-sombre-390.webp" alt="Veille et mises à jour (cabinet) · validation par l’éditeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.11</h3>
+  <section class="ecran" id="F3.11-veille-du-cabinet-dossiers-concernes">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.11-veille-du-cabinet-dossiers-concernes</span></div>
+    <p>Aujourd’hui, la colonne « Dossiers concernés » nomme des clients à tout membre du cabinet. Proposé : les seuls dossiers où le membre a un rôle (tous pour le propriétaire du cabinet), sinon « Aucun de vos dossiers » ; cette image montre un membre qui n’a un rôle que dans le dossier Lebrun Mobile. <a href="F3.11-veille-du-cabinet-dossiers-concernes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.11-veille-du-cabinet-dossiers-concernes-clair-1280.webp" alt="Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.11-veille-du-cabinet-dossiers-concernes-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.11-veille-du-cabinet-dossiers-concernes-clair-390.webp" alt="Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.11-veille-du-cabinet-dossiers-concernes-sombre-390.webp" alt="Veille et mises à jour (cabinet) · dossiers concernés, ceux où le membre a un rôle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.12</h3>
+  <section class="ecran" id="F3.12-veille-du-cabinet-rien-ne-se-recalcule">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · rien d’enregistré ne se recalcule</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.12-veille-du-cabinet-rien-ne-se-recalcule</span></div>
+    <p>Aujourd’hui : « Les calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes. ». Proposé : « Chaque changement s’applique de lui-même, à sa date, aux opérations à venir ; rien de ce qui est enregistré ne se recalcule. ». Le sous-titre « chaque changement de loi met à jour les calculs […] de tous les dossiers » se corrige de même. <a href="F3.12-veille-du-cabinet-rien-ne-se-recalcule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.12-veille-du-cabinet-rien-ne-se-recalcule-clair-1280.webp" alt="Veille et mises à jour (cabinet) · rien d’enregistré ne se recalcule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.12-veille-du-cabinet-rien-ne-se-recalcule-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · rien d’enregistré ne se recalcule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.12-veille-du-cabinet-rien-ne-se-recalcule-clair-390.webp" alt="Veille et mises à jour (cabinet) · rien d’enregistré ne se recalcule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.12-veille-du-cabinet-rien-ne-se-recalcule-sombre-390.webp" alt="Veille et mises à jour (cabinet) · rien d’enregistré ne se recalcule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.13</h3>
+  <section class="ecran" id="F3.13-veille-du-cabinet-taux-des-dom">
+    <div class="ecran__tete"><h3>Veille et mises à jour (cabinet) · les quatre taux des départements d’outre-mer</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.13-veille-du-cabinet-taux-des-dom</span></div>
+    <p>Aujourd’hui : « 8,5 % et 2,1 % (CIBS, art. L. 213-151) ». Proposé : « 8,5 %, 2,1 %, 1,75 % et 1,05 % ». L’article se relit au lot qui code la liste. <a href="F3.13-veille-du-cabinet-taux-des-dom.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.13-veille-du-cabinet-taux-des-dom-clair-1280.webp" alt="Veille et mises à jour (cabinet) · les quatre taux des départements d’outre-mer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.13-veille-du-cabinet-taux-des-dom-sombre-1280.webp" alt="Veille et mises à jour (cabinet) · les quatre taux des départements d’outre-mer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.13-veille-du-cabinet-taux-des-dom-clair-390.webp" alt="Veille et mises à jour (cabinet) · les quatre taux des départements d’outre-mer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.13-veille-du-cabinet-taux-des-dom-sombre-390.webp" alt="Veille et mises à jour (cabinet) · les quatre taux des départements d’outre-mer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.14" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.14</h3>
+  <section class="ecran" id="F3.14-nouveau-produit-taux-des-dom">
+    <div class="ecran__tete"><h3>Nouveau produit · liste des taux d’un établissement d’outre-mer</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.14-nouveau-produit-taux-des-dom</span></div>
+    <p>Aujourd’hui, outre-mer, la liste des taux n’a pas 1,75 % (8,5 %, 2,1 %, 1,05 %, 0 %). Proposé : la liste datée du territoire de l’établissement : 8,5 % par défaut, 2,1 %, 1,75 %, 1,05 % et 0 %. En Corse et dans les territoires sans TVA, la liste reprend de même celle du territoire (voir E3.6). <a href="F3.14-nouveau-produit-taux-des-dom.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.14-nouveau-produit-taux-des-dom-clair-1280.webp" alt="Nouveau produit · liste des taux d’un établissement d’outre-mer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.14-nouveau-produit-taux-des-dom-sombre-1280.webp" alt="Nouveau produit · liste des taux d’un établissement d’outre-mer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.14-nouveau-produit-taux-des-dom-clair-390.webp" alt="Nouveau produit · liste des taux d’un établissement d’outre-mer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.14-nouveau-produit-taux-des-dom-sombre-390.webp" alt="Nouveau produit · liste des taux d’un établissement d’outre-mer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F3.15" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F3.15</h3>
+  <section class="ecran" id="F3.15-tva-de-la-societe-echeance-vers-le">
+    <div class="ecran__tete"><h3>TVA de la société · « échéance vers le … »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.15-tva-de-la-societe-echeance-vers-le</span></div>
+    <p>Aujourd’hui : « échéance le mercredi 19 janvier 2028 ». Proposé : « échéance vers le 19 janvier 2028 ». La date limite change chaque mois ; la bulle dit : « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. » <a href="F3.15-tva-de-la-societe-echeance-vers-le.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.15-tva-de-la-societe-echeance-vers-le-clair-1280.webp" alt="TVA de la société · « échéance vers le … », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-tva-de-la-societe-echeance-vers-le-sombre-1280.webp" alt="TVA de la société · « échéance vers le … », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.15-tva-de-la-societe-echeance-vers-le-clair-390.webp" alt="TVA de la société · « échéance vers le … », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-tva-de-la-societe-echeance-vers-le-sombre-390.webp" alt="TVA de la société · « échéance vers le … », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F3.15-dossier-fiche-echeance-vers-le">
+    <div class="ecran__tete"><h3>Dossier d’un client lié · fiche, « échéance vers le … »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.15-dossier-fiche-echeance-vers-le</span></div>
+    <p>Aujourd’hui : « CA3 mensuelle · échéance le 24 du mois ». Proposé : « CA3 mensuelle · échéance vers le 24 du mois ». avec la bulle de D9 ; sans jour saisi, « à la date de votre espace professionnel sur impots.gouv.fr ». <a href="F3.15-dossier-fiche-echeance-vers-le.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.15-dossier-fiche-echeance-vers-le-clair-1280.webp" alt="Dossier d’un client lié · fiche, « échéance vers le … », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-dossier-fiche-echeance-vers-le-sombre-1280.webp" alt="Dossier d’un client lié · fiche, « échéance vers le … », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.15-dossier-fiche-echeance-vers-le-clair-390.webp" alt="Dossier d’un client lié · fiche, « échéance vers le … », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-dossier-fiche-echeance-vers-le-sombre-390.webp" alt="Dossier d’un client lié · fiche, « échéance vers le … », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F3.15-echeancier-vers-le">
+    <div class="ecran__tete"><h3>Échéancier du cabinet · « vers le … » pour la CA3</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.15-echeancier-vers-le</span></div>
+    <p>Aujourd’hui : « 21 déc. · TVA de novembre (CA3) ». Proposé : « vers le 21 déc. · TVA de novembre (CA3) ». La même correction vaut pour 075, 082, 083, 088, 098, les synthèses 111 à 184 et 216 (« Préparer la TVA de novembre (échéance vers le 21/12) »). <a href="F3.15-echeancier-vers-le.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.15-echeancier-vers-le-clair-1280.webp" alt="Échéancier du cabinet · « vers le … » pour la CA3, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-echeancier-vers-le-sombre-1280.webp" alt="Échéancier du cabinet · « vers le … » pour la CA3, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.15-echeancier-vers-le-clair-390.webp" alt="Échéancier du cabinet · « vers le … » pour la CA3, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-echeancier-vers-le-sombre-390.webp" alt="Échéancier du cabinet · « vers le … » pour la CA3, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F3.15-a-traiter-echeance-vers-le">
+    <div class="ecran__tete"><h3>À traiter du cabinet · « échéance vers le … »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F3.15-a-traiter-echeance-vers-le</span></div>
+    <p>Aujourd’hui : « Préparer la TVA de novembre (échéance 21/12) ». Proposé : « Préparer la TVA de novembre (échéance vers le 21/12) ». <a href="F3.15-a-traiter-echeance-vers-le.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F3.15-a-traiter-echeance-vers-le-clair-1280.webp" alt="À traiter du cabinet · « échéance vers le … », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-a-traiter-echeance-vers-le-sombre-1280.webp" alt="À traiter du cabinet · « échéance vers le … », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F3.15-a-traiter-echeance-vers-le-clair-390.webp" alt="À traiter du cabinet · « échéance vers le … », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F3.15-a-traiter-echeance-vers-le-sombre-390.webp" alt="À traiter du cabinet · « échéance vers le … », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,218 @@
+/* ==================================================================
+   PILIQI · module 3 · ce que les feuilles de la maquette, module-1.css et module-2.css n'ont pas
+   Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles.
+   Feuille écrite à la main, chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css) et module-2.css.
+   Sections : 1 annotation et marques · 2 liserés « Ajout » et « Correction proposée » · 3 coque · 4 fenêtres et confirmation
+              5 régimes et dates · 6 franchise : plafonds · 7 historique · 8 veille et versions · 9 « À faire » et documents
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 1. annotation de maquette (hors de l'interface, ne se code pas) */
+.annotation{margin:0;padding:12px 24px 14px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 -2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+.marque{display:inline-block;padding:0 9px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor;white-space:nowrap}
+@media (max-width:640px){.annotation{padding:12px 16px 14px}}
+
+/* ------------------------------------------------------------------ 2. liserés posés sur les écrans de la maquette */
+/* « Ajout » : ce qui s'ajoute à un écran existant. Le liseré et l'étiquette ne font pas partie de l'écran. */
+.ajout{position:relative;border-radius:12px;outline:2px dashed var(--m1-accent-trait);outline-offset:6px}
+.ajout::before{content:attr(data-etiquette);position:absolute;z-index:3;top:-22px;left:2px;padding:0 9px;border-radius:999px;background:var(--m1-accent-trait);color:var(--sf);font:700 11.5px/18px Inter,system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap}
+body[data-sp="soc"] .ajout::before{color:#fff}
+:root[data-theme="dark"] .ajout::before{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ajout::before{color:#0b1120}}
+.ajout{margin-top:26px}
+.ajout--inline{display:inline-block;margin-top:0}
+.ajout--sans-marge{margin-top:0}
+/* « Correction proposée » : ce qui est faux sur l'écran existant. La boîte de l'élément ne change pas. */
+.correction{position:relative;border-radius:8px;outline:2px solid var(--m1-att-point);outline-offset:4px}
+.correction::after{content:attr(data-etiquette);position:absolute;z-index:3;top:-24px;left:0;padding:0 9px;border-radius:999px;background:var(--m1-att-point);color:#1F1300;font:700 11.5px/18px Inter,system-ui,sans-serif;letter-spacing:.02em;white-space:nowrap}
+
+/* ------------------------------------------------------------------ 3. coque : ligne de la version des règles en bas du menu */
+.ni--version{margin-top:14px;border-top:1px solid var(--m1-trait);border-radius:0 0 10px 10px;padding-top:14px}
+.ni--version .nl{display:grid;gap:1px;text-align:left}
+.ni__petit{display:block;font-size:12px;line-height:16px;font-weight:500;color:var(--tx3)}
+
+/* ------------------------------------------------------------------ 4. fenêtres et confirmation */
+.fenetre--large{width:min(760px,100%)}
+.fenetre__corps{display:grid;gap:18px;padding:4px 24px 22px}
+.confirmation{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2)}
+.confirmation>.i{width:22px;height:22px;flex:none;margin-top:30px;color:var(--m1-accent-texte)}
+.confirmation__corps{flex:1;min-width:0}
+.confirmation .champ__saisie--chiffres{max-width:220px}
+.bloc{display:grid;gap:10px}
+.bloc__titre{margin:0;display:flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:650;color:var(--tx)}
+.bloc__titre .i{width:18px;height:18px;color:var(--m1-accent-texte)}
+.reglage-ligne{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2)}
+.reglage-ligne__textes{display:grid;gap:2px;min-width:0}
+.reglage-ligne__nom{font-size:14.5px;line-height:21px;font-weight:600;color:var(--tx)}
+.reglage-ligne__detail{font-size:13.5px;line-height:20px;color:var(--tx2)}
+.mention{margin:0;padding:10px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);font-size:14px;line-height:21px;color:var(--tx)}
+.mention small{display:block;font-size:12.5px;line-height:18px;color:var(--tx2)}
+.mention q,.mention em{font-style:normal;font-weight:600}
+.texte-simple{margin:0;font-size:14.5px;line-height:22px;color:var(--tx2)}
+
+/* ------------------------------------------------------------------ 5. régimes, rythme, dates d'effet */
+.regimes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.regimes .choix:last-child:nth-child(odd){grid-column:1/-1}
+.regimes .choix{grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center}
+.regimes .choix__marque{margin-top:0}
+.regimes .choix__a-droite{align-self:start}
+@media (max-width:640px){.regimes{grid-template-columns:minmax(0,1fr)}.regimes .choix:last-child:nth-child(odd){grid-column:auto}}
+.pastilles-choix{display:flex;flex-wrap:wrap;gap:10px}
+.pastilles-choix .choix{padding:10px 18px}
+.deux-champs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+@media (max-width:640px){.deux-champs{grid-template-columns:minmax(0,1fr)}}
+.lignes-choix{display:grid;gap:8px}
+.lignes-choix .choix{padding:11px 14px}
+.etat-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.etat-ligne b{font-weight:650;color:var(--tx)}
+.date-proposee{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--tx)}
+.puce-bulle{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}
+
+/* ------------------------------------------------------------------ 6. franchise en base : plafonds */
+.plafonds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media (max-width:760px){.plafonds{grid-template-columns:minmax(0,1fr)}}
+.plafond{display:grid;gap:14px;padding:20px;border-radius:var(--m1-rayon);background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.plafond__tete{display:flex;align-items:center;gap:12px}
+.plafond__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--m1-accent-fond);color:var(--m1-accent-texte);flex:none}
+.plafond__icone .i{width:22px;height:22px}
+.plafond__titre{margin:0;display:flex;align-items:center;gap:6px;font-size:16px;line-height:22px;font-weight:650;color:var(--tx)}
+.plafond__sous{margin:0;font-size:13px;line-height:18px;color:var(--tx2)}
+.plafond__annee{display:grid;gap:7px}
+.plafond__ligne{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.plafond__libelle{font-size:13.5px;line-height:20px;color:var(--tx2)}
+.plafond__valeur{font-size:22px;line-height:28px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
+.plafond__valeur small{font-size:13.5px;font-weight:500;color:var(--tx2)}
+.plafond__jauge{display:block;height:10px;border-radius:999px;background:var(--m1-fond-gris);overflow:hidden}
+.plafond__jauge>span{display:block;height:100%;border-radius:999px;background:var(--m1-accent-trait)}
+.plafond__jauge--haut>span{background:var(--m1-att-point)}
+.plafond__marques{display:flex;flex-wrap:wrap;gap:8px}
+.declarations{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.declaration{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:14px 16px;border-radius:14px;background:var(--sf);box-shadow:var(--m1-ombre)}
+.declaration__icone{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--m1-fond-gris);color:var(--tx2)}
+.declaration__icone .i{width:20px;height:20px}
+.declaration__nom{display:block;font-size:14.5px;line-height:21px;font-weight:600;color:var(--tx)}
+.declaration__detail{display:block;font-size:13px;line-height:19px;color:var(--tx2)}
+@media (max-width:640px){.declaration{grid-template-columns:40px minmax(0,1fr)}.declaration>:last-child{grid-column:2}}
+.vide-carte{display:grid;justify-items:center;gap:10px;padding:34px 20px;text-align:center;border-radius:var(--m1-rayon);background:var(--sf);box-shadow:var(--m1-ombre)}
+.vide-carte .i{width:34px;height:34px;color:var(--tx3)}
+.vide-carte p{margin:0;max-width:52ch;font-size:15px;line-height:23px;color:var(--tx2)}
+.vide-carte b{color:var(--tx)}
+
+/* ------------------------------------------------------------------ 7. historique des réglages */
+.histo{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.histo__ligne{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:0 14px;align-items:start;padding:16px 18px;border-radius:var(--m1-rayon);background:var(--sf);box-shadow:var(--m1-ombre);min-width:0}
+.histo__ligne--annulee{background:var(--m1-fond-doux)}
+.histo__ligne--annulee .histo__valeur{text-decoration:line-through;color:var(--tx2)}
+.histo__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.histo__icone .i{width:22px;height:22px}
+.histo__icone--venir{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.histo__icone--annulee{background:var(--m1-neu-fond);color:var(--m1-neu-texte)}
+.histo__corps{display:grid;gap:3px;min-width:0}
+.histo__reglage{margin:0;font-size:12.5px;line-height:16px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--tx2)}
+.histo__valeur{margin:0;font-size:16px;line-height:22px;font-weight:650;color:var(--tx)}
+.histo__meta{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.histo__annulation{margin:6px 0 0;padding:8px 12px;border-radius:10px;background:var(--m1-neu-fond);color:var(--m1-neu-texte);font-size:13.5px;line-height:20px}
+.histo__droite{display:flex;align-items:center;gap:8px}
+@media (max-width:640px){.histo__ligne{grid-template-columns:44px minmax(0,1fr)}.histo__droite{grid-column:2;margin-top:8px}}
+.filtres-reglages{display:flex;flex-wrap:wrap;gap:8px}
+
+/* ------------------------------------------------------------------ 8. veille et versions des règles */
+.version-tete{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.versions{display:grid;gap:0;margin:0;padding:0;list-style:none}
+.version{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:4px 16px;align-items:start;padding:16px 0;border-top:1px solid var(--m1-trait)}
+.version:first-child{border-top:0;padding-top:4px}
+.version__num{margin:0;font-size:16px;line-height:22px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
+.version__dates{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.version__titre{margin:0;font-size:14.5px;line-height:21px;font-weight:600;color:var(--tx)}
+.version__textes{margin:2px 0 0;padding:0 0 0 18px;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.version--annulee .version__titre{text-decoration:line-through;color:var(--tx2)}
+@media (max-width:640px){.version{grid-template-columns:minmax(0,1fr)}}
+.changements{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.changement{display:grid;grid-template-columns:minmax(0,1fr);gap:6px 16px;align-items:center;padding:12px 14px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2)}
+.changement__nom{font-size:14px;line-height:20px;font-weight:600;color:var(--tx)}
+.changement__texte{display:block;font-size:12.5px;line-height:18px;font-weight:400;color:var(--tx2)}
+.changement__valeurs{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px;line-height:20px;font-variant-numeric:tabular-nums}
+.changement__avant{color:var(--tx2);text-decoration:line-through}
+.changement__apres{font-weight:700;color:var(--m1-accent-texte)}
+.changement__valeurs .i{width:16px;height:16px;color:var(--tx3)}
+@media (max-width:640px){.changement{grid-template-columns:minmax(0,1fr)}}
+.table-taux{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
+.table-taux th{padding:8px 10px;text-align:left;font-size:12.5px;line-height:16px;font-weight:700;color:var(--tx2);border-bottom:1px solid var(--m1-trait)}
+.table-taux td{padding:10px;border-bottom:1px solid var(--m1-trait);color:var(--tx);vertical-align:top}
+.table-taux td.num,.table-taux th.num{text-align:right;font-variant-numeric:tabular-nums}
+.table-taux-cadre{overflow-x:auto}
+
+/* ------------------------------------------------------------------ 9. « À faire », documents à vérifier */
+.carte-afaire{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:0 14px;align-items:start;padding:16px 18px;border-radius:var(--m1-rayon);background:var(--sf);box-shadow:var(--m1-ombre)}
+.carte-afaire__icone{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.carte-afaire__icone--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.carte-afaire__icone--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.carte-afaire__icone .i{width:22px;height:22px}
+.carte-afaire__corps{display:grid;gap:4px;min-width:0}
+.carte-afaire__tete{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.carte-afaire__texte{margin:0;font-size:14.5px;line-height:22px;color:var(--tx)}
+.carte-afaire__precision{margin:0;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.carte-afaire__actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+@media (max-width:640px){.carte-afaire{grid-template-columns:44px minmax(0,1fr)}.carte-afaire__actions{grid-column:1/-1;margin-top:12px}}
+.liste-docs{display:grid;gap:0;margin:0;padding:0;list-style:none;border-radius:14px;box-shadow:inset 0 0 0 1px var(--ring2);overflow:hidden}
+.liste-docs li{display:grid;grid-template-columns:minmax(0,1.1fr) 88px minmax(0,1fr) minmax(0,1fr) auto;gap:6px 14px;align-items:center;padding:11px 14px;font-size:14px;line-height:20px;border-top:1px solid var(--m1-trait)}
+.liste-docs li:first-child{border-top:0}
+.liste-docs__tete{background:var(--m1-fond-doux);font-size:12.5px!important;font-weight:700;color:var(--tx2)}
+.liste-docs .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+@media (max-width:640px){.liste-docs li{grid-template-columns:minmax(0,1fr) auto}.liste-docs__tete{display:none}.liste-docs li>:nth-child(2),.liste-docs li>:nth-child(3),.liste-docs li>:nth-child(4){grid-column:1/-1;color:var(--tx2)}}
+
+/* Fenêtre plus haute que la page figée derrière elle : la page, le voile et la fenêtre partagent la même cellule, la page grandit avec la fenêtre. */
+#app:has(>.voile--centre){display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
+#app:has(>.voile--centre)>.top{grid-area:1/1}
+#app:has(>.voile--centre)>.shell{grid-area:2/1}
+#app:has(>.voile--centre)>.voile--centre{grid-area:1/1/3/2;position:relative;top:auto;left:auto;right:auto;min-height:0}
+
+/* Pièce jointe facultative */
+.piece{display:flex;align-items:center;flex-wrap:wrap;gap:12px;padding:12px 14px;border:1px dashed var(--m1-trait);border-radius:12px}
+.piece>svg{flex:none;margin-top:2px}
+.piece__texte{display:grid;gap:2px;min-width:0;flex:1 1 220px}
+.piece .bouton{flex:none}
+.piece__nom{font-weight:600}
+.piece__detail{font-size:.875rem;color:var(--tx2)}
+.piece+.btn,.piece+button{justify-self:start}
+
+/* Marques de l'annotation */
+.marque--nouveau{color:var(--m1-accent-texte)}
+.marque--ajout{color:var(--m1-inf-texte)}
+.marque--correction{color:var(--m1-att-texte)}
+.champ__saisie--date{max-width:220px;font-variant-numeric:tabular-nums}
+.deux-champs .champ__saisie--date{max-width:none}
+/* Bulle « i » : trait lisible aussi en sombre, sur le fond de la fenêtre */
+:root[data-theme="dark"] .bulle-i__bouton{box-shadow:inset 0 0 0 1.5px var(--tx2)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bulle-i__bouton{box-shadow:inset 0 0 0 1.5px var(--tx2)}}
+.reglage-ligne__nom .bulle-i{margin-left:6px;vertical-align:middle}
+.filtres-reglages{margin:0}
+.histo__piece{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;line-height:20px;color:var(--m1-accent-texte)}
+.liste-simple{margin:0;padding:0 0 0 20px;display:grid;gap:6px;font-size:14.5px;line-height:22px;color:var(--tx)}
+.fi-liens{display:flex;flex-wrap:wrap;gap:8px}
+.fi-il>.ajout{margin-top:24px}
+.fi-fld .fi-btn{align-self:flex-start;width:auto}
+/* Menu montré en entier quand sa dernière ligne (version des règles) est l'ajout à voir */
+#side:has(.ni--version){height:auto!important;max-height:none!important;overflow:visible!important}
+.liste-cartes{display:grid;gap:12px}
+.etat-liste{margin:0;padding:0 0 0 20px;display:grid;gap:6px;font-size:14.5px;line-height:22px;color:var(--tx)}
+/* Étiquette « Correction proposée » : à cheval sur le trait, pour ne jamais couvrir le texte qui précède */
+.correction::after{top:-10px;left:auto;right:12px}
+/* Bouton qui annule une saisie */
+.bouton--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte);box-shadow:inset 0 0 0 1.5px var(--m1-dan-point)}
+.bouton--danger:hover{box-shadow:inset 0 0 0 2px var(--m1-dan-texte)}
+/* Astérisque « obligatoire » lisible en sombre dans les parties encadrées */
+:root[data-theme="dark"] .correction sup{color:#fca5a5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .correction sup{color:#fca5a5}}
+/* Étiquette d'un bouton encadré : elle part du bord gauche pour ne jamais sortir de l'écran */
+.fi-btn.correction::after{left:0;right:auto}
+/* Cadre d'une seule ligne : l'étiquette passe au-dessus du texte */
+.correction.correction--ligne::after{top:-26px;left:0;right:auto}
+.ajout--bas{margin-top:30px}
+/* Étiquette entièrement au-dessus du texte encadré : le bas de l'étiquette touche le haut de la boîte */
+.correction::after{top:-14px}
+.correction.correction--ligne::after{top:-14px}
+.correction.correction--ligne{margin-top:14px}

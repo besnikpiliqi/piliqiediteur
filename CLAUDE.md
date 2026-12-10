@@ -44,6 +44,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Documents de vente : mentions, PDF, devis, date de la livraison ou de la prestation | `documents-de-vente.md` |
 | Prix et TVA des ventes : calcul, taux, remises, barème et seuil de revente à perte, éco-contribution et copie privée | `prix-et-tva.md` |
 | Prix et TVA des achats : montants de la facture du fournisseur, escompte, TVA non récupérable, TVA de l'avoir fournisseur | `prix-et-tva-des-achats.md` |
+| Hébergement (taxe de séjour, son état et son reversement, hébergements), réservation non honorée, chantiers (situations, retenue de garantie, avenants, réception, opposition, mention de certification, attestation d'assurance décennale), location (dépôts de garantie, moyen de transport) | `hebergement-chantiers-location.md` |
 | Territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) et ventes hors de France | `territoires-et-ventes-hors-de-france.md` |
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
@@ -74,8 +75,8 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, jamais de magasins (`societe-et-etablissements.md`).
 - Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
 - Une facture émise ne change plus jamais et se corrige par un avoir ; rien n'est remboursé ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
-- Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`).
-- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
+- Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
+- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
 - Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
 - Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`).
 - Aucune opération commerciale réelle avant la validation de la société, ni avant le choix du régime de TVA là où il se choisit (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md`).

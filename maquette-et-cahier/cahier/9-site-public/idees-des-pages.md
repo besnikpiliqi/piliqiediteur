@@ -1,623 +1,708 @@
 # Site public de PILIQI : les idées des pages, à accepter une à une
 
-Ce fichier liste les idées des pages de présentation du site public de PILIQI, avant que leurs images se dessinent (décision de l'éditeur du 09/12/2026, `nouveau-piliqi.md`).
-Chaque idée a son numéro, de 1 à 155, jamais deux fois le même ; rien ne va sur une page sans votre oui.
-Répondez par numéros, par exemple : « oui 1 à 12, non 13, 21 : b ».
+Le but : que le site de PILIQI soit la présentation la plus claire et la plus convaincante pour une société qui choisit son logiciel, en prenant le meilleur des sites lus dans les deux études (`etude-des-sites-gestion.md`, `etude-des-sites-caisse-et-metiers.md`), sans en copier ni en nommer aucun. Le site ne promet que ce que PILIQI fait à sa mise en production, et chaque phrase s'appuie sur une règle de l'éditeur, citée mot pour mot.
 
-## Comment lire
+## Comment répondre
 
-- **Contenu** : une phrase prête pour la page. Sa source est dessous : le fichier de `.claude/rules/` et la phrase de la règle, citée telle quelle.
-- **Forme** : comment la page se présente. Ces idées restent courtes : un passage suivant reprendra la forme d'après les études des sites existants (`etude-des-sites-gestion.md`, `etude-des-sites-caisse-et-metiers.md`).
-- **Question** : un choix qui vous revient. L'option recommandée vient en premier, avec sa raison.
-- **conditionnelle (Qn)** : l'idée ne s'écrit que si vous retenez l'option a de la question Qn de l'étude de la partie 2 (`etudes/partie-02.md`).
-- Le site ne promet que ce que PILIQI fait à sa mise en production (étape 15). Aucune certification, aucun label, aucun chiffre de clients, aucun témoignage, aucun nom de marque, aucune comparaison avec un concurrent nommé.
+- Chaque idée a son numéro, de 1 à 140, jamais deux fois le même ; rien ne va sur une page sans votre oui.
+- Répondez par numéros, par exemple : « oui 1 à 12, non 13, 21 : b ».
 - Les pages légales (mentions légales, politique de confidentialité, conditions générales, cookies et traceurs) sont dans `pages-legales.md` : ce fichier ne les reprend pas.
-- Mots : « société » pour l'entreprise cliente, « établissement » pour chacun de ses SIRET, jamais « magasin ».
+- Le fichier `idees-des-pages.json`, à côté, porte les mêmes idées, mot pour mot, pour la page où vous répondez.
 
-## Les pages proposées
+## Les trois sortes d'idées
 
-| Page | Son but |
-| --- | --- |
-| Accueil | Dire en un écran ce qu'est PILIQI et pour qui, puis mener à la démonstration ou à l'inscription. |
-| Commencer | Expliquer l'inscription, le courrier recommandé et ce qu'on fait avant la validation : c'est la première crainte d'un client qui hésite. |
-| Ce que fait PILIQI | Montrer, besoin par besoin, ce que fait le logiciel, en dix sections. |
-| Pour qui | Montrer à chaque sorte d'entreprise ce que PILIQI fait pour son métier, et ce qu'il ne fait pas. |
-| Cabinets d'expertise comptable | Montrer au cabinet son espace, le lien avec ses clients et sa production. |
-| Abonnements | Dire ce que compte et ce que coûte l'abonnement. |
-| Sécurité et conformité | Dire où sont les données, comment elles sont protégées, gardées et rendues. |
-| Aide et contact | Dire comment joindre l'éditeur et répondre aux cas les plus fréquents. |
-| Démonstration | Faire essayer PILIQI sans inscription. |
+- **Contenu** : une phrase prête pour la page. Dessous, « Source : » donne le fichier de `.claude/rules/` et la phrase de la règle, citée telle quelle. Aucune promesse sans règle.
+- **Forme** : comment la page ou la section se présente (ordre, titres, écran de la maquette à montrer, ce qui rassure), tirée de ce qui marche le mieux sur les sites lus.
+- **Question** : un choix qui vous revient. L'option recommandée vient en premier, avec sa raison après les deux-points.
+- **Contenu, conditionnelle (Qn de la partie 2)** : la phrase ne s'écrit que si vous retenez l'option a de la question Qn de `etudes/partie-02.md` ; sa source cite cette option.
+- Mots : « société » pour l'entreprise cliente, « établissement » pour chacun de ses SIRET, jamais « magasin » ; « cabinet d'expertise comptable ».
 
-« Commencer » est la seule page ajoutée à la liste demandée (voir l'idée 20).
+## Le plan du site
 
-## 1. Accueil (idées 1 à 8)
+1. **Accueil** (idées 7 à 13). But : dire en un écran ce qu'est PILIQI et pour qui, puis mener à la démonstration ou à l'inscription. À retenir : « Tout ce qu'il faut pour vendre et tenir mes comptes, dans chacun de mes établissements, la loi suivie pour moi. »
+2. **Ce que fait PILIQI** (idées 14 à 44). But : montrer, geste par geste (vendre, encaisser, acheter, déclarer, garder), ce que fait le logiciel, et ce qu'il ne fait pas. À retenir : « Il tient tout mon quotidien, et il me dit franchement ce qu'il ne fait pas. »
+3. **Facture électronique** (idées 45 à 55). But : dire simplement ce que la loi demande déjà et ce que PILIQI fait pour chaque établissement. À retenir : « Je reçois déjà mes factures électroniques, par une plateforme agréée, sans rien faire de plus. »
+4. **Caisse sécurisée** (idées 56 à 62). But : expliquer ce que fait la caisse chaque jour, chaque mois et chaque exercice, et ce qu'est l'attestation de l'éditeur. À retenir : « Ma caisse est sécurisée dans chaque établissement, et je sais ce qui le prouve. »
+5. **Pour votre activité** (idées 63 à 89). But : parler à chaque métier avec ses mots et ses obligations, et lui dire ses limites. À retenir : « PILIQI connaît mon métier, et je sais avant de m'inscrire ce qu'il ne fait pas. »
+6. **Cabinets d'expertise comptable** (idées 90 à 97). But : montrer au cabinet son espace, le lien avec ses clients et sa production. À retenir : « Je travaille avec mes clients sans entrer dans leurs établissements, et ils gardent la main. »
+7. **Sécurité et données** (idées 98 à 111). But : dire où sont les données, qui y accède, combien de temps elles se gardent et comment partir. À retenir : « Mes données sont protégées, gardées dix ans, et je peux partir avec tout. »
+8. **Abonnements** (idées 112 à 119). But : dire ce que compte et ce que coûte l'abonnement, sans rien de caché. À retenir : « Je sais ce que je paie, par établissement, et ce qui est compris. »
+9. **Commencer** (idées 120 à 131). But : expliquer l'inscription, le courrier recommandé et ce qu'on fait en l'attendant. À retenir : « Mon SIREN est protégé, et je prépare tout pendant que le courrier arrive. »
+10. **Aide et contact** (idées 132 à 135). But : dire comment joindre l'éditeur et répondre aux questions posées avant l'inscription. À retenir : « Je sais à qui écrire, et j'ai mes réponses avant de m'inscrire. »
+11. **Démonstration** (idées 136 à 140). But : faire essayer PILIQI sans rien demander. À retenir : « J'ai vu de mes yeux, sans laisser ni nom ni adresse. »
 
-**1. Contenu.** « PILIQI réunit la caisse, les devis et les factures, les achats et le stock, la TVA et la comptabilité de votre société, pour chacun de ses établissements. »
-- Source : `societe-et-etablissements.md` (« Toute société, quel que soit son métier, fait tout dans ses établissements (vendre, facturer, encaisser, acheter, suivre son stock s'il en a), selon les activités que chacun coche. ») ; `comptabilite.md` (« PILIQI tient toute la comptabilité générale de chaque société, même sans cabinet lié »).
+Les idées 1 à 6 valent pour tout le site : menu, bouton principal, preuves, ton.
 
-**2. Contenu.** « Pour toutes les entreprises de France : commerce, artisanat, bâtiment, restauration, hôtellerie, professions libérales, services, agriculture, associations assujetties, et pour les cabinets d'expertise comptable. »
-- Source : `inscription-et-verification.md` (« toute entreprise de France (commerce, artisanat, bâtiment, hôtellerie, restauration, professions libérales, services, agriculture, associations assujetties) »).
+## Les arguments qui font la différence
 
-**3. Contenu.** « Chaque établissement coche ses activités, et PILIQI lui ouvre ce que la loi demande en plus : revente d'articles, objets d'occasion, restauration, hébergement, chantiers, location. »
+D'après les deux études, ce que PILIQI fait et que les autres sites ne disent pas, ou disent mal. Chacun est une idée numérotée, sur sa règle ; l'accueil les met en avant (idée 13).
+
+1. La facture électronique dite justement : reçue depuis le 1er septembre 2026, par une plateforme agréée, à l'adresse de chaque établissement, l'e-reporting montré en français, aucune facture déposée deux fois : idées 46, 47, 48, 50, 51.
+2. La caisse sécurisée expliquée, sans jamais laisser croire à un certificat : idées 57, 58, 59, 60, 61.
+3. Plusieurs établissements, chacun isolé, tous suivis depuis l'espace de la société : idées 40, 41, 42.
+4. Chaque métier avec ses mots et sa loi : livre de police, taxe de séjour, situations et retenue de garantie, deux taux en restauration, dépôts de garantie : idées 68, 73, 74, 76, 78, 80.
+5. La Corse et huit territoires d'outre-mer, chacun avec ses taux, son heure et ses taxes : idées 9, 88, 89.
+6. Une démonstration ouverte sans formulaire, qui n'envoie rien : idées 2, 136.
+7. Un SIREN protégé par le courrier recommandé : idées 123, 124.
+8. L'expert-comptable qui travaille sans entrer dans vos établissements, vous gardant la main : idées 32, 93.
+9. Partir sans rien perdre : export complet en 30 jours, attestation de départ, dix ans de conservation consultables : idées 110, 111.
+10. Où sont les données et qui y accède, dit avec ses chiffres : idées 99, 103, 109.
+11. Ce que PILIQI ne fait pas, dit franchement, avant l'inscription : idées 43, 44, 64, 128.
+12. Des calculs justes une fois pour toutes, la loi suivie à sa date, rien de compté deux fois après une coupure : idées 12, 18, 23.
+
+## Tout le site (idées 1 à 6)
+
+### Plan, menu et boutons
+
+**1. Forme.** Les onze pages du plan ci-dessus. En haut de chaque page, un menu de cinq entrées : « Ce que fait PILIQI », « Pour votre activité », « Facture électronique », « Caisse sécurisée », « Abonnements » ; à droite, le lien « Cabinets d'expertise comptable », « Se connecter » et les deux boutons de l'idée 2. En pied de page : « Sécurité et données », « Commencer », « Aide et contact », « Démonstration » et les quatre pages légales.
+
+**2. Question.** Le bouton principal, le même en haut, au milieu et en bas de chaque page.
+- a. (recommandée) « Essayer la démonstration », avec « Inscrire ma société » à côté, moins visible : la démonstration ne demande ni nom ni adresse e-mail, et c'est la meilleure preuve tant que PILIQI n'a pas de clients.
+- b. « Inscrire ma société », avec « Essayer la démonstration » à côté, moins visible.
+
+### Preuves et ton
+
+**3. Forme.** Des preuves que l'on vérifie soi-même, jamais un badge : sous chaque argument, l'article de loi en petit ; un exemple au centime tiré des règles ; l'image d'un vrai écran de la maquette ; un lien vers la démonstration. Ni chiffre de clients, ni avis, ni note, ni témoignage, ni compteur animé, ni superlatif.
+
+**4. Forme.** Chaque section part du souci de la société et dit une seule chose, en deux phrases au plus, avec les mots du métier ; chaque sigle s'explique la première fois (CA3, FEC, TGCA, e-reporting) ; dix sections au plus par page ; chaque page porte sa date de mise à jour et se relit à chaque mise en production et à chaque échéance légale.
+
+**5. Question.** Les preuves, une fois les premiers clients venus.
+- a. (recommandée) Garder les seules preuves vérifiables (idée 3), sans chiffre de clients, avis ni témoignage : la consigne du site est « aucun chiffre de clients », et une preuve que chacun vérifie rassure sans rien promettre.
+- b. Les ajouter une fois réels, chacun daté et sourcé (nombre de sociétés et d'établissements, avis avec le lien vers leur page d'origine, témoignages signés avec l'accord écrit de leur auteur) : il vous faudrait alors lever vous-même cette consigne.
+
+**6. Question.** Nommer des marques : applications d'authentification, moyens de paiement en ligne, hébergeur.
+- a. (recommandée) Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque » ; l'hébergeur n'est nommé que dans les mentions légales, où la loi l'exige : les noms changent avec les produits, et citer une marque engage aussi la marque.
+- b. Oui, avec l'accord écrit de chaque marque.
+
+## 1. Accueil (idées 7 à 13)
+
+### Haut de page
+
+**7. Question.** La phrase d'accroche, en titre de l'accueil.
+- a. (recommandée) « Vendre, facturer, encaisser et tenir ses comptes, dans chacun de ses établissements. » : elle dit ce que fait PILIQI et ce qui le distingue, sans superlatif.
+- b. « Toute votre gestion, établissement par établissement. »
+- c. Une phrase que vous proposez.
+
+**8. Contenu.** « PILIQI réunit caisse, factures, achats et stock, TVA et comptabilité, pour chacun de vos établissements, en ligne, sur ordinateur comme sur téléphone, sans rien à installer. »
+- Source : `societe-et-etablissements.md` (« Toute société, quel que soit son métier, fait tout dans ses établissements (vendre, facturer, encaisser, acheter, suivre son stock s'il en a), selon les activités que chacun coche. ») ; `comptabilite.md` (« PILIQI tient toute la comptabilité générale de chaque société, même sans cabinet lié ») ; `ecrans.md` (« L'application de PILIQI est le site ouvert sur un téléphone, sans application à installer »).
+
+**9. Contenu.** « Pour toute entreprise de France, en métropole, en Corse et dans huit territoires d'outre-mer : commerce, artisanat, bâtiment, restauration, hôtellerie, professions libérales, services, agriculture, associations assujetties et cabinets d'expertise comptable. »
+- Source : `inscription-et-verification.md` (« toute entreprise de France (commerce, artisanat, bâtiment, hôtellerie, restauration, professions libérales, services, agriculture, associations assujetties) ») ; `societe-et-etablissements.md` (« Les territoires de la TVA sont la métropole, Corse comprise, la Guadeloupe, la Martinique et La Réunion ») et (« Guyane et Mayotte entrent dans PILIQI ») et (« Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI »).
+
+### Pour votre activité
+
+**10. Contenu.** « Chaque établissement coche ses activités, et PILIQI lui ouvre ce que la loi demande en plus : revente d'articles, objets d'occasion, restauration, hébergement, chantiers, location. »
 - Source : `societe-et-etablissements.md` (« six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus »).
 
-**4. Contenu.** « Dès la connexion, votre tableau de bord réunit ce qui reste à faire : ce que vous faites vous-même, ce que votre équipe doit faire, chaque ligne menant d'un clic aux documents. »
+### Chaque jour
+
+**11. Contenu.** « Dès la connexion, votre tableau de bord réunit ce qui reste à faire : ce que vous faites vous-même, ce que votre équipe doit faire, chaque ligne menant d'un clic aux documents. »
 - Source : `tableau-de-bord.md` (« réunit, calculé à chaque affichage, tout ce qui reste en attente ») et (« mène d'un clic à la fiche quand il n'y a qu'un document »).
 
-**5. Contenu.** « Sur ordinateur comme sur téléphone, PILIQI s'ouvre dans le navigateur, sans application à installer. »
-- Source : `ecrans.md` (« L'application de PILIQI est le site ouvert sur un téléphone, sans application à installer »).
+**12. Contenu.** « PILIQI suit la loi en vigueur : chaque taux change de lui-même à la date d'effet d'une loi publiée, et le logiciel affiche la version des règles fiscales qu'il suit. »
+- Source : `prix-et-tva.md` (« La liste est datée et se met à jour d'elle-même à la date d'effet de chaque loi publiée. ») ; `ecrans.md` (« La version des règles fiscales s'affiche en bas du menu »).
 
-**6. Contenu.** « PILIQI suit la loi en vigueur : les taux de TVA changent d'eux-mêmes à la date d'effet d'une loi publiée. »
-- Source : `prix-et-tva.md` (« La liste est datée et se met à jour d'elle-même à la date d'effet de chaque loi publiée. ») et (« Une loi à venir déjà publiée s'applique d'elle-même à sa date »).
+### La page
 
-**7. Forme.** Haut de page : la phrase 1, puis deux boutons, « Essayer la démonstration » et « Inscrire ma société ». Puis les six activités (idée 3) en tuiles qui mènent à « Pour qui », quatre cartes vers « Ce que fait PILIQI » (caisse sécurisée, facture électronique, TVA, plusieurs établissements) et une carte vers la page des cabinets. Image : l'écran 001 « Tableau de bord · établissement MTR ».
+**13. Forme.** Dix sections, dans cet ordre : 1. l'accroche (idée 7), les idées 8 et 9, les deux boutons et l'écran 001 « Tableau de bord » ; 2. « Ce que vous faites avec PILIQI » : les cinq verbes de la page « Ce que fait PILIQI », une ligne chacun, et l'idée 11 ; 3. « Pour votre activité » : l'idée 10 en six tuiles, plus les services et l'outre-mer, chacune vers sa page ; 4. « Facture électronique » : l'idée 46 ; 5. « Caisse sécurisée » : les idées 57 et 61 ; 6. « Plusieurs établissements » : les idées 40 et 41 ; 7. « Votre expert-comptable » : l'idée 32 ; 8. « Confiance » : les idées 124, 99, 110, 111 et 12 ; 9. « Abonnements » : l'idée 112 et le prix, une fois décidé ; 10. l'appel final, avec les deux boutons.
 
-**8. Question.** La phrase d'accroche, au-dessus de la phrase 1.
-- a. (recommandée) « Vendre, facturer, encaisser et tenir ses comptes, dans chacun de ses établissements. »
-- b. « Votre caisse, vos factures et votre TVA, à jour de la loi. »
-- c. Une phrase que vous proposez.
-- Pourquoi : aucune règle ne donne d'accroche ; a ne dit que ce que fait PILIQI, sans superlatif ; b promet une conformité plus large que ce que le site peut tenir mot pour mot.
+## 2. Ce que fait PILIQI (idées 14 à 44)
 
-## 2. Commencer (idées 9 à 20)
+### La page
 
-**9. Contenu.** « Pour inscrire votre société, il suffit de son SIREN, de son type (entreprise ou cabinet d'expertise comptable), de votre adresse e-mail et d'un mot de passe. »
-- Source : `inscription-et-verification.md` (« Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus. »).
+**14. Question.** Une page ou plusieurs ?
+- a. (recommandée) Une seule page, avec un sommaire de sept sections (Vendre ; Encaisser ; Acheter ; Déclarer ; Garder ; L'équipe ; Plusieurs établissements), puis « Ce que PILIQI ne fait pas » ; la facture électronique et la caisse sécurisée ont leur page, ici une carte chacune : on compare d'un coup d'œil, et chaque section reste courte.
+- b. Une page par section.
 
-**10. Contenu.** « PILIQI lit votre société au répertoire Sirene de l'INSEE et vous montre ses établissements actifs : vous cochez ceux que vous gérez dans PILIQI. »
-- Source : `societe-et-etablissements.md` (« PILIQI montre la liste des établissements actifs du SIREN (nom, adresse, code d'activité) ; le propriétaire coche ceux qu'il gère dans PILIQI »).
+**15. Forme.** Une image d'un vrai écran par section : 067 « Créer Facture » (Vendre) ; 004 « Caisse » (Encaisser) ; 018 « Factures d'achat » et 026 « Prix de vente » (Acheter) ; 081 « TVA » (Déclarer ; la comptabilité, à dessiner, ses écrans n'étant pas encore dans la maquette) ; 014 « Télécharger les documents » (Garder) ; 023 « Équipe de l'établissement », image acceptée `B-equipe` ; 105 « Établissements », image acceptée `A-etablissements`. Les deux cartes montrent 012 « E-reporting » et 013 « Caisse sécurisée ».
 
-**11. Contenu.** « Votre SIREN n'appartient qu'à votre société dans PILIQI. »
-- Source : `inscription-et-verification.md` (« un SIREN n'appartient qu'à une seule société dans tout PILIQI »).
+### Vendre
 
-**12. Contenu, conditionnelle (Q11).** « Quand vous inscrivez vous-même votre société, un courrier recommandé part au nom de son représentant légal, à l'adresse officielle du siège ; le code qu'il porte, saisi dans PILIQI, valide votre société. »
-- Source : `inscription-et-verification.md` (« une lettre recommandée avec avis de réception au nom du représentant légal ») et (« Saisir le code valide la société qui s'inscrit elle-même »).
+**16. Contenu.** « Votre client reçoit son devis par un lien, le lit en entier et l'accepte en tapant son nom et en cochant « Bon pour accord » ; un particulier reçoit avec lui son droit de rétractation et le formulaire. »
+- Source : `documents-de-vente.md` (« Il l'accepte en tapant son nom et en cochant ») et (« donnent son droit de rétractation de quatorze jours et le formulaire type »).
 
-**13. Contenu.** « Pendant que le courrier arrive, vous préparez déjà votre société : établissements et leurs activités, équipe, catalogue et, pour la revente d'articles, achats. »
-- Source : `inscription-et-verification.md` (« La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché »).
-
-**14. Contenu.** « Rien de réel ne part avant la validation : ni ticket, ni facture, ni e-mail à un client. »
-- Source : `inscription-et-verification.md` (« Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission) »).
-
-**15. Contenu.** « Le courrier n'arrive pas ? Un nouveau courrier se demande 15 jours après le premier ; ensuite, l'éditeur traite votre cas sur pièces. »
-- Source : `inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier ») et (« l'éditeur traite le cas à la main, sur pièces déposées dans l'application »).
-
-**16. Contenu.** « Votre cabinet d'expertise comptable est sur PILIQI ? Il peut vous inviter : votre société naît alors validée, sans courrier. »
-- Source : `comptes-et-equipe.md` (« s'inscrit par le lien de son invitation, valable 7 jours, et naît validée, sans courrier »).
-
-**17. Contenu.** « Vous démarrez avec votre stock : l'inventaire d'ouverture le reprend avec son coût, et vos objets d'occasion avec leur numéro de l'ancien livre de police. »
-- Source : `achats-et-stock.md` (« Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un produit suivi en stock de l'établissement ») et (« avec son prix d'achat et son numéro dans l'ancien livre de police »).
-
-**18. Contenu.** « Vous arrivez avec un crédit de TVA ? Indiquez celui d'une de vos déclarations déposées : PILIQI en part pour reporter votre crédit. »
-- Source : `charges-et-tva.md` (« La société indique le crédit de TVA de l'une de ses déclarations déposées ») et (« sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui »).
-
-**19. Forme.** Les étapes en trois images acceptées du module 2 : `A2-inscription-siren`, `L1-lien-etablissements`, `V2-verification-attente`.
-
-**20. Question.** « Commencer » : une page à part, ou une section de l'accueil ?
-- a. (recommandée) Une page à part, ouverte par le bouton « Inscrire ma société ».
-- b. Une section de l'accueil.
-- Pourquoi : le courrier recommandé et l'attente avant la validation surprennent ; une page qui les explique avant l'inscription évite un abandon en route.
-
-## 3. Ce que fait PILIQI (idées 21 à 73)
-
-**21. Question.** Une page ou dix ?
-- a. (recommandée) Une seule page, avec un sommaire et dix sections : vendre et encaisser ; facturer ; caisse sécurisée et clôtures ; achats et stock ; TVA et déclarations ; facture électronique et e-reporting ; équipe et droits ; plusieurs établissements ; comptabilité ; téléchargements et archivage.
-- b. Dix pages, une par besoin.
-- Pourquoi : un client compare d'un coup d'œil, et chaque section reste courte ; b donne dix pages minces.
-
-**22. Forme.** Une image par section, prise dans la maquette : 004 « Caisse · établissement MTR » ; 067 « Créer Facture · établissement MTR » ; 013 « Caisse sécurisée · établissement MTR » ; 018 « Factures d'achat · établissement MTR » ; 081 « TVA » ; 012 « E-reporting · établissement MTR » ; 023 « Équipe de l'établissement · établissement MTR » (image acceptée `B-equipe`) ; 105 « Établissements » (image acceptée `A-etablissements`) ; pour la comptabilité, une image à dessiner, ses écrans n'étant pas encore dans la maquette ; 014 « Télécharger les documents · établissement MTR ».
-
-### Vendre et encaisser
-
-**23. Contenu.** « La caisse encaisse en un geste, en un ou plusieurs modes : espèces, carte bancaire, chèque, virement, titre-restaurant, chèque-vacances ; seule la part en espèces rend la monnaie. »
-- Source : `paiements-et-avoirs.md` (« espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances ; le prélèvement n'est pas proposé à la caisse ») et (« seule la part en espèces rend la monnaie »).
-
-**24. Contenu.** « Un produit se trouve par son nom, sa référence ou son code-barres scanné ; le choisir de nouveau augmente sa quantité, sans doubler la ligne. »
-- Source : `catalogue.md` (« Un produit se cherche aussi par son code-barres scanné. ») ; `documents-de-vente.md` (« augmente la quantité de sa ligne, qui garde sa place »).
-
-**25. Contenu.** « Un ticket payé devient une facture en un geste, sans rien changer à ses lignes, quand le client la demande. »
-- Source : `documents-de-vente.md` (« Un ticket entièrement payé, retrouvé par son numéro, se transforme en facture d'un seul geste, où l'on ne saisit que le client, sans rien changer à ses lignes »).
-
-**26. Contenu.** « Un retour donne un avoir, imputé d'office sur ce que le client doit encore, ou un bon d'avoir à utiliser sur une prochaine vente ; PILIQI ne rembourse pas. »
-- Source : `paiements-et-avoirs.md` (« Rien n'est jamais remboursé : un retour donne un crédit, imputé automatiquement d'abord sur ce qui reste dû des factures qu'il corrige ») et (« Un avoir fait au client comptoir sert de bon d'avoir »).
-
-**27. Contenu.** « Votre client paie une facture à distance, par un lien, par carte ou depuis sa banque : l'argent va directement sur le compte de votre établissement chez votre prestataire de paiement. »
-- Source : `paiements-et-avoirs.md` (« l'argent va directement à l'établissement, jamais à l'éditeur ; le lien ne propose que le restant dû et cesse quand la facture est soldée »).
-
-**28. Contenu.** « Un paiement en ligne s'enregistre de lui-même dès que le prestataire le confirme, et la facture est payée aussitôt. »
-- Source : `paiements-et-avoirs.md` (« PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confirme ») et (« la facture est payée aussitôt »).
-
-### Facturer
-
-**29. Contenu.** « Vos factures portent d'elles-mêmes les mentions de la loi : identité complète de la société, mention de TVA et son article, et, pour un professionnel, pénalités de retard et indemnité de 40 €. »
-- Source : `documents-de-vente.md` (« Elle exige l'identité légale complète de la société ») et (« pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte ») et (« Les mentions qui citent un fondement de TVA citent le CIBS »).
-
-**30. Contenu.** « Une facture émise ne change plus jamais : une erreur se corrige par un avoir. »
-- Source : `documents-de-vente.md` (« une facture émise ne change plus jamais et se corrige par un avoir »).
-
-**31. Contenu.** « Votre client reçoit son devis par un lien : il le lit en entier, l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse ; vous en êtes prévenu. »
-- Source : `documents-de-vente.md` (« Il l'accepte en tapant son nom et en cochant ») et (« Sa réponse est enregistrée une seule fois, avec ses traces, et l'établissement en est prévenu. »).
-
-**32. Contenu.** « Un devis accepté devient une facture en un geste ; un acompte reçu a sa facture d'acompte, et la facture finale le déduit. »
+**17. Contenu.** « Un devis accepté devient une facture en un geste ; un acompte reçu a sa facture d'acompte, et la facture finale le déduit. »
 - Source : `documents-de-vente.md` (« Un devis accepté se transforme en facture, une seule fois ») et (« puis déduit chacun de ses acomptes »).
 
-**33. Contenu.** « Les factures impayées se relancent d'elles-mêmes, chacune à son délai ; un particulier n'est relancé que si vous le choisissez, et jamais avec des pénalités. »
+**18. Contenu.** « Vos factures portent d'elles-mêmes les mentions de la loi et se calculent une seule fois, ligne par ligne ; une facture émise ne change plus jamais : une erreur se corrige par un avoir. »
+- Source : `documents-de-vente.md` (« Elle exige l'identité légale complète de la société ») et (« Les mentions qui citent un fondement de TVA citent le CIBS ») et (« une facture émise ne change plus jamais et se corrige par un avoir ») ; `prix-et-tva.md` (« se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne »).
+
+**19. Contenu.** « Les factures impayées se relancent d'elles-mêmes, chacune à son délai ; un particulier n'est relancé que si vous le choisissez, et jamais avec des pénalités. »
 - Source : `emails-audit-fichiers.md` (« Les relances partent dans l'ordre, chacune pas avant son délai ») et (« une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 € ») ; `catalogue.md` (« Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche »).
 
-### Caisse sécurisée et clôtures
+### Encaisser
 
-**34. Contenu.** « Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi l'en dispense. »
-- Source : `caisse-et-clotures.md` (« Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi l'en dispense »).
+**20. Contenu.** « La caisse trouve un produit par son nom ou son code-barres scanné et encaisse en un ou plusieurs modes : espèces, carte, chèque, virement, titre-restaurant, chèque-vacances. »
+- Source : `catalogue.md` (« Un produit se cherche aussi par son code-barres scanné. ») ; `paiements-et-avoirs.md` (« espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances ; le prélèvement n'est pas proposé à la caisse ») et (« seule la part en espèces rend la monnaie »).
 
-**35. Contenu.** « Chaque jour a son ticket Z, numéroté et signé, même à zéro ; une journée qu'on oublie de clôturer se clôt d'elle-même après minuit. »
-- Source : `caisse-et-clotures.md` (« Un ticket Z est produit chaque jour du calendrier ») et (« Sans clôture manuelle, la clôture automatique le fait, passé son minuit ») et (« Tout son contenu, séquences comprises, est signé au journal des événements »).
+**21. Contenu.** « Un ticket payé devient une facture en un geste, sans rien changer à ses lignes ; un retour donne un avoir, imputé sur ce que le client doit encore, ou un bon d'avoir pour une prochaine vente. »
+- Source : `documents-de-vente.md` (« Un ticket entièrement payé, retrouvé par son numéro, se transforme en facture d'un seul geste, où l'on ne saisit que le client, sans rien changer à ses lignes ») ; `paiements-et-avoirs.md` (« Rien n'est jamais remboursé : un retour donne un crédit, imputé automatiquement d'abord sur ce qui reste dû des factures qu'il corrige ») et (« Un avoir fait au client comptoir sert de bon d'avoir »).
 
-**36. Contenu.** « Chaque mois et chaque exercice ont leur clôture signée ; l'exercice clos donne une archive signée, gardée dix ans. »
-- Source : `caisse-et-clotures.md` (« Chaque mois et chaque exercice de l'établissement ont une clôture signée ») et (« l'exercice clos donne une archive signée, conservée dix ans »).
+**22. Contenu.** « Votre client paie une facture à distance, par un lien, par carte ou depuis sa banque : l'argent va directement sur votre compte chez votre prestataire de paiement, et la facture est payée aussitôt. »
+- Source : `paiements-et-avoirs.md` (« l'argent va directement à l'établissement, jamais à l'éditeur ; le lien ne propose que le restant dû et cesse quand la facture est soldée ») et (« PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confirme ») et (« la facture est payée aussitôt »).
 
-**37. Contenu.** « Chaque établissement reçoit l'attestation individuelle de l'éditeur, conforme au modèle de l'administration. »
-- Source : `caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration »).
+**23. Contenu.** « Une coupure au mauvais moment ? Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois. »
+- Source : `paiements-et-avoirs.md` (« chaque émission, vente à la caisse, émission de devis ») et (« paiement, contre-passation ») et (« clôture du jour ») et (« Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon »).
 
-### Achats et stock
+**24. Question.** Vendre quand internet coupe : aucune règle ne prévoit une caisse sans connexion.
+- a. (recommandée) Le site n'en promet rien et dit seulement ce qui est vrai (idée 23), dans l'aide et dans la question fréquente : c'est l'objection la plus fréquente des commerçants, et une promesse vague décevrait.
+- b. Décider d'abord une caisse qui vend sans connexion (règle et écrans), puis l'écrire sur le site.
 
-**38. Contenu.** « Le stock naît de vos factures d'achat validées ou de votre inventaire d'ouverture, puis bouge à chaque vente, retour ou avoir fournisseur : chaque mouvement désigne son document. »
-- Source : `achats-et-stock.md` (« Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme, tenue par la base : chaque mouvement désigne le document de son établissement qui le justifie »).
+**25. Question.** Imprimante de tickets, tiroir-caisse, afficheur client : seule la douchette est dans les règles, et le PDF d'un ticket est une page A4.
+- a. (recommandée) Écrire d'abord une règle sur le ticket imprimé sur papier thermique et le tiroir-caisse, puis le dire sur le site ; d'ici là, le site ne parle d'aucun matériel : un commerçant demande ce qu'il peut brancher avant de s'inscrire.
+- b. Ne rien prévoir : le site dit que PILIQI imprime ses documents en PDF.
 
-**39. Contenu.** « Chaque facture d'achat garde la pièce de votre fournisseur, avec sa date ; une pièce manque ? Votre « À faire » le rappelle. »
-- Source : `achats-et-stock.md` (« porte la pièce du fournisseur (PDF ou photo), jointe à la saisie ») et (« pièce du fournisseur manquante »).
+### Acheter
 
-**40. Contenu.** « Le prix de vente se calcule depuis le coût d'achat et votre barème, et peut s'arrondir : prix en 9, euro rond ou multiple de 5 €. »
+**26. Contenu.** « Le stock naît de vos factures d'achat validées, chacune avec la pièce de votre fournisseur (PDF ou photo), ou de votre inventaire d'ouverture, puis bouge à chaque vente ou retour : chaque mouvement désigne son document. »
+- Source : `societe-et-etablissements.md` (« produits suivis en stock, nés d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police ») ; `achats-et-stock.md` (« porte la pièce du fournisseur (PDF ou photo), jointe à la saisie ») et (« Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme, tenue par la base : chaque mouvement désigne le document de son établissement qui le justifie »).
+
+**27. Contenu.** « Le prix de vente se calcule depuis le coût d'achat et votre barème, et peut s'arrondir : prix en 9, euro rond ou multiple de 5 €. »
 - Source : `prix-et-tva.md` (« le prix d'achat au dix-millième plus le bénéfice ») et (« un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche »).
 
-**41. Contenu.** « Une vente au-delà du stock est refusée, sauf pour qui vous autorisez à vendre sans stock : il est averti, une alerte part, et le manque reste visible jusqu'à sa régularisation. »
-- Source : `achats-et-stock.md` (« Une vente d'un produit suivi en stock au-delà de son stock disponible est refusée, sauf pour une personne autorisée ») et (« une alerte de stock part, et la quantité négative reste visible jusqu'à sa régularisation »).
+### Déclarer
 
-**42. Contenu.** « Une facture de marchandises reçue par la plateforme agréée s'importe en brouillon de facture d'achat : vous vérifiez, puis vous validez l'entrée en stock. »
-- Source : `facture-electronique.md` (« s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle »).
+**28. Contenu.** « PILIQI compte la TVA de chaque mois d'après la loi, les biens au mois de leur livraison, les services au mois de leur encaissement, et l'affiche en estimation jusqu'à votre déclaration. »
+- Source : `tva-exigible-et-regimes.md` (« une livraison de biens au mois de sa date de livraison ») et (« une prestation de services, restauration sur place comprise, au mois de chacun de ses encaissements ») et (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée, un écart entre les deux s'affichant »).
 
-### TVA et déclarations
-
-**43. Contenu.** « PILIQI compte la TVA de chaque mois d'après la loi : les biens au mois de leur livraison, les services au mois de leur encaissement, ou de leur facture si vous avez opté pour les débits. »
-- Source : `tva-exigible-et-regimes.md` (« une livraison de biens au mois de sa date de livraison ») et (« une prestation de services, restauration sur place comprise, au mois de chacun de ses encaissements »).
-
-**44. Contenu.** « Votre TVA à payer s'affiche en estimation, période par période ; une période déclarée reprend le montant de sa déclaration, avec l'écart entre les deux. »
-- Source : `tva-exigible-et-regimes.md` (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée, un écart entre les deux s'affichant »).
-
-**45. Contenu.** « Déposez vos charges avec leur pièce : PILIQI propose la TVA déductible selon la loi (véhicules, carburant, cadeaux) et dit pourquoi ; votre comptable la valide, ou vous-même sans comptable. »
+**29. Contenu.** « Déposez vos charges avec leur pièce : PILIQI propose la TVA déductible selon la loi (véhicules, carburant, cadeaux) et dit pourquoi ; votre comptable la valide, ou vous-même sans comptable. »
 - Source : `charges-et-tva.md` (« donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi ») et (« Le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société »).
 
-**46. Contenu.** « Avec votre cabinet lié, la déclaration de TVA (CA3) se prépare dans PILIQI : vous donnez votre accord, le cabinet la télétransmet, et l'accusé de la DGFiP revient dans votre espace. »
-- Source : `charges-et-tva.md` (« Le cabinet lié prépare la CA3 de la société dans le dossier de ce client ») et (« le chef de mission la télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces »).
+**30. Contenu.** « La déclaration de TVA (CA3) : avec votre cabinet lié, elle se prépare dans PILIQI et part après votre accord ; sans cabinet, vous la déposez vous-même et la notez dans PILIQI, qui reprend votre crédit de TVA. »
+- Source : `charges-et-tva.md` (« Le cabinet lié prépare la CA3 de la société dans le dossier de ce client ») et (« le chef de mission la télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces ») et (« CA3 notée : une société sans cabinet lié ») et (« La période est alors déclarée, et sa ligne 27 ancre la chaîne du crédit. »).
 
-**47. Contenu.** « Sans cabinet lié, vous déposez votre CA3 vous-même et la notez dans PILIQI, qui en reprend le crédit à reporter. »
-- Source : `charges-et-tva.md` (« CA3 notée : une société sans cabinet lié ») et (« La période est alors déclarée, et sa ligne 27 ancre la chaîne du crédit. »).
+**31. Contenu.** « Réel normal (CA3 mensuelle ou trimestrielle), franchise en base, régimes agricoles, activité exonérée : PILIQI suit votre régime avec sa date d'effet ; il ne propose pas le régime simplifié d'imposition, supprimé au 1er janvier 2027. »
+- Source : `societe-et-etablissements.md` (« réel normal, avec son rythme de CA3, mensuel ou trimestriel ») ; `tva-exigible-et-regimes.md` (« Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent avec une date d'effet ») et (« PILIQI n'offre pas le régime simplifié d'imposition, supprimé au 01/01/2027 »).
 
-**48. Contenu.** « Réel normal, mensuel ou trimestriel, franchise en base, régime simplifié agricole, remboursement forfaitaire agricole ou activité exonérée : PILIQI suit le régime que vous choisissez, avec sa date d'effet. »
-- Source : `societe-et-etablissements.md` (« réel normal, avec son rythme de CA3, mensuel ou trimestriel ») ; `tva-exigible-et-regimes.md` (« Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent avec une date d'effet »).
+**32. Contenu.** « Votre expert-comptable lit les pièces que vous lui ouvrez, case par case, sans jamais entrer dans vos établissements ; vous pouvez mettre fin au lien quand vous voulez. »
+- Source : `cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« Le propriétaire du client coche et décoche à son gré chacune des huit cases ») et (« Le propriétaire du client ou celui du cabinet met fin au lien quand il veut »).
 
-**49. Contenu.** « Franchise en base : PILIQI suit vos plafonds sur les ventes faites dans PILIQI, vous prévient quand celui de l'année précédente est atteint, et refuse en franchise la vente qui dépasserait celui de l'année. »
-- Source : `societe-et-etablissements.md` (« PILIQI tient pour la société, en centimes HT, par année civile, deux cumuls des ventes ») et (« La vente qui ferait dépasser un plafond de l'année en cours ») et (« PILIQI ne voit pas les ventes faites hors de PILIQI »).
+**33. Contenu.** « PILIQI tient toute votre comptabilité générale, même sans cabinet : écritures générées depuis chaque document, lettrage, rapprochement bancaire, grand livre, balance, immobilisations, clôture, comptes annuels, liasse fiscale et fichier des écritures comptables (FEC). »
+- Source : `comptabilite.md` (« plan de comptes, journaux par établissement, écritures générées depuis chaque document et écritures saisies ») et (« lettrage, rapprochement bancaire, grand livre, balance, immobilisations et amortissements ») et (« clôture et réouverture de l'exercice, comptes annuels et liasse fiscale ») et (« fichier des écritures comptables (FEC) conforme et son contrôle »).
 
-**50. Contenu.** « Le régime simplifié d'imposition disparaît le 1er janvier 2027 : PILIQI ne le propose pas, et vous dit quand commence votre première CA3. »
-- Source : `tva-exigible-et-regimes.md` (« PILIQI n'offre pas le régime simplifié d'imposition, supprimé au 01/01/2027 ») et (« pour savoir si elle est concernée et quand commence sa première CA3 »).
+**34. Contenu.** « Vous choisissez, exercice par exercice : comptabilité tenue dans PILIQI, par votre cabinet lié, ou hors de PILIQI par votre expert-comptable. »
+- Source : `comptabilite.md` (« Le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice »).
 
-### Facture électronique et e-reporting
+**35. Question.** Le rapprochement bancaire : que dire de la banque ?
+- a. (recommandée) Écrire « rapprochement bancaire » seul, sans dire comment les opérations de la banque arrivent, tant que l'agrégateur bancaire n'est pas accepté : `outillage.md` le soumet à votre accord, et « un service non accepté reste hors de PILIQI ».
+- b. Écrire « vos comptes bancaires synchronisés », une fois l'agrégateur accepté.
 
-**51. Contenu.** « Depuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques : PILIQI les reçoit pour vous, à l'adresse de chacun de vos établissements. »
-- Source : `facture-electronique.md` (« reçoit ses factures électroniques depuis le 01/09/2026 ») et (« PILIQI les reçoit pour elle par SUPER PDP, à l'adresse de réception de chaque établissement »).
+### Garder
 
-**52. Contenu.** « PILIQI émet et reçoit vos factures électroniques par une plateforme agréée : le propriétaire de la société la connecte une seule fois, pour tous ses établissements. »
-- Source : `facture-electronique.md` (« chaque société a une seule connexion, faite par son propriétaire »).
+**36. Contenu.** « Choisissez une période et des types de documents : PILIQI vous les donne en PDF dans un ZIP, ou en récapitulatif CSV, pièces de vos fournisseurs comprises. »
+- Source : `emails-audit-fichiers.md` (« qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV ») et (« Les originaux des pièces reçues entrent dans le téléchargement »).
 
-**53. Contenu.** « Une facture reçue va d'elle-même au bon établissement quand son destinataire est certain ; sinon, elle attend dans une liste « À attribuer ». »
-- Source : `facture-electronique.md` (« elle est attribuée automatiquement à l'établissement que désignent avec certitude son SIRET destinataire »).
+### L'équipe
 
-**54. Contenu.** « Vos ventes aux particuliers sont déclarées chaque jour depuis la clôture, suivies jusqu'à l'accusé de réception, et la clôture vous montre en français ce qu'elle déclare. »
-- Source : `facture-electronique.md` (« Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception ») ; `caisse-et-clotures.md` (« Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée »).
+**37. Contenu.** « Chaque personne a son compte et ses droits, cochés un par un, dans les établissements que vous choisissez ; un vendeur ne voit que ses ventes, sauf si vous lui ouvrez celles de l'équipe. »
+- Source : `comptes-et-equipe.md` (« il choisit l'accès de chacun à tous les établissements, présents et futurs, ou à une sélection d'établissements, et coche ses autorisations ») ; `tableau-de-bord.md` (« Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation »).
 
-**55. Contenu.** « Les encaissements de vos services et vos ventes à des professionnels établis hors de France entrent aussi dans l'e-reporting, d'après vos documents. »
-- Source : `facture-electronique.md` (« se déclarent dans l'e-reporting des paiements, agrégés par jour d'encaissement ») et (« E-reporting des opérations internationales entre professionnels »).
+**38. Contenu.** « Vos vendeurs n'ont pas besoin d'adresse e-mail : ils se connectent avec leur identifiant de 8 chiffres, et leur premier mot de passe, remis en main propre, ne sert que sur un poste reconnu de l'établissement. »
+- Source : `comptes-et-equipe.md` (« a un identifiant de 8 chiffres tiré au hasard par PILIQI ») et (« L'adresse e-mail de tout autre compte est facultative ») et (« remis en main propre par qui l'a créé, jamais envoyé par e-mail ») et (« il n'ouvre ce compte que depuis un poste de l'établissement reconnu par le propriétaire ou un responsable »).
 
-**56. Question.** Nommer SUPER PDP sur le site ?
-- a. (recommandée) Non : le site dit « une plateforme agréée » ; le nom se lit dans l'application et dans les conditions générales.
-- b. Oui, avec l'accord écrit de SUPER PDP.
-- Pourquoi : le site ne nomme aucune marque ; citer un partenaire engage aussi le partenaire.
-
-### Équipe et droits
-
-**57. Contenu.** « Chaque personne a son compte et ses droits : administrateurs, responsables d'établissement, vendeurs, observateurs ; vous cochez ce que chacun peut faire, et dans quels établissements. »
-- Source : `comptes-et-equipe.md` (« il choisit l'accès de chacun à tous les établissements, présents et futurs, ou à une sélection d'établissements, et coche ses autorisations ») et (« Pour eux, le rôle n'est qu'un modèle qui précoche des autorisations. »).
-
-**58. Contenu.** « Vos vendeurs n'ont pas besoin d'adresse e-mail : ils se connectent avec leur identifiant de 8 chiffres et leur mot de passe. »
-- Source : `comptes-et-equipe.md` (« seulement avec leur identifiant et leur mot de passe ») et (« L'adresse e-mail de tout autre compte est facultative »).
-
-**59. Contenu.** « Leur premier mot de passe, remis en main propre, ne sert que sur un poste reconnu de l'établissement, jusqu'à ce qu'ils choisissent le leur. »
-- Source : `comptes-et-equipe.md` (« remis en main propre par qui l'a créé, jamais envoyé par e-mail ») et (« il n'ouvre ce compte que depuis un poste de l'établissement reconnu par le propriétaire ou un responsable »).
-
-**60. Contenu.** « Un vendeur ne voit que ses ventes, sauf si vous lui ouvrez celles de toute l'équipe ; ses ventes comptent à son nom au tableau de bord. »
-- Source : `tableau-de-bord.md` (« Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation ») ; `comptes-et-equipe.md` (« ses ventes sont à son nom, comme celles de tout vendeur »).
-
-**61. Contenu.** « Propriétaire, vous supervisez tous vos établissements ; vous ne vendez que là où vous cochez « Je vends moi-même ici ». »
-- Source : `comptes-et-equipe.md` (« il supervise et contrôle la société et chacun de ses établissements ») et (« ne vend que dans les établissements où il a coché »).
-
-**62. Contenu.** « Un départ ? Suspendre ou retirer un compte le déconnecte aussitôt, partout, et son historique reste. »
-- Source : `comptes-et-equipe.md` (« la suspension ou le retrait d'un compte ferme aussitôt toutes ses sessions ») et (« L'historique garde le nom de chaque personne tel qu'il était au moment de chaque opération. »).
+**39. Question.** Plusieurs vendeurs sur un même poste de caisse : le changement rapide de vendeur (code court) n'est pas dans les règles.
+- a. (recommandée) L'étudier avec la caisse et l'écrire dans une règle avant d'en parler sur le site : au comptoir, chaque vendeur doit encaisser à son nom sans tout retaper.
+- b. Ne rien prévoir : chaque vendeur se connecte avec son identifiant et son mot de passe.
 
 ### Plusieurs établissements
 
-**63. Contenu.** « Chaque établissement a sa caisse, son stock, ses ventes, ses clients, ses produits, son équipe et ses réglages ; vos fournisseurs sont ceux de la société, proposés dans chacun. »
-- Source : `societe-et-etablissements.md` (« Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe ») et (« les fournisseurs sont ceux de la société »).
+**40. Contenu.** « Chaque établissement a sa caisse, son stock, ses clients, ses produits, son équipe et sa numérotation, avec son code dans chaque numéro (FAC-LYON1-2026-000001) ; vos fournisseurs sont ceux de la société. »
+- Source : `societe-et-etablissements.md` (« Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe ») et (« inséré dans tous ses numéros (FAC-LYON1-2026-000001) ») et (« les fournisseurs sont ceux de la société »).
 
-**64. Contenu.** « Chaque établissement a sa numérotation, avec son code dans chaque numéro (FAC-LYON1-2026-000001). »
-- Source : `societe-et-etablissements.md` (« inséré dans tous ses numéros (FAC-LYON1-2026-000001) »).
-
-**65. Contenu.** « Un établissement ne voit rien des autres : un compte n'y trouve que les données de son établissement, jamais celles d'un autre. »
+**41. Contenu.** « Un établissement ne voit rien des autres : un compte n'y trouve que les données de son établissement, jamais celles d'un autre. »
 - Source : `isolation-et-lectures.md` (« aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre établissements ») ; `ecrans.md` (« la même page dans les deux cas »).
 
-**66. Contenu.** « Dans l'espace de la société, le propriétaire et les administrateurs voient les chiffres de chaque établissement et ce qui y reste à faire, et réunissent sur une page les caisses de chacun. »
-- Source : `tableau-de-bord.md` (« voient ces totaux établissement par établissement, sans nom de client, et ce qui reste à faire dans chaque établissement ») ; `caisse-et-clotures.md` (« réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée »).
+**42. Contenu.** « Propriétaire ou administrateur, vous suivez vos établissements depuis l'espace de la société : leurs chiffres, ce qui y reste à faire, leurs caisses ; le propriétaire ne vend que là où il coche « Je vends moi-même ici ». »
+- Source : `tableau-de-bord.md` (« voient ces totaux établissement par établissement, sans nom de client, et ce qui reste à faire dans chaque établissement ») ; `caisse-et-clotures.md` (« réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée ») ; `comptes-et-equipe.md` (« ne vend que dans les établissements où il a coché »).
 
-**67. Contenu.** « Vous déménagez dans le même territoire ? Le nouveau SIRET garde l'établissement et tout son historique. »
-- Source : `societe-et-etablissements.md` (« Un changement de SIRET (déménagement) se fait par la société, contrôlé au répertoire Sirene, prend effet le jour même, garde le même établissement et son historique ») et (« Un déménagement qui change le territoire de l'établissement »).
+### Ce que PILIQI ne fait pas
 
-### Comptabilité
+**43. Contenu.** « PILIQI ne pilote pas votre terminal de paiement, ne rembourse jamais (un retour donne un avoir), ne vend ni carte cadeau ni bon d'achat et ne transfère pas de marchandises d'un établissement à l'autre. »
+- Source : `paiements-et-avoirs.md` (« PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir reste un mode noté ») et (« Rien n'est jamais remboursé ») ; `catalogue.md` (« PILIQI ne vend ni carte cadeau ni bon d'achat ») ; `societe-et-etablissements.md` (« aucun transfert de marchandises entre établissements »).
 
-**68. Contenu.** « PILIQI tient toute votre comptabilité générale, même sans cabinet : écritures générées depuis chaque document, journaux par établissement, lettrage, rapprochement bancaire, grand livre, balance, immobilisations, clôture de l'exercice, comptes annuels et liasse fiscale. »
-- Source : `comptabilite.md` (« plan de comptes, journaux par établissement, écritures générées depuis chaque document et écritures saisies ») et (« clôture et réouverture de l'exercice, comptes annuels et liasse fiscale »).
+**44. Contenu.** « Il ne remplace ni votre logiciel de feuilles de soins SESAM-Vitale ni votre taximètre, et ne calcule pas l'octroi de mer ; chaque limite connue de votre activité vous est dite à l'inscription ou à la création de l'établissement. »
+- Source : `societe-et-etablissements.md` (« Limites connues, dites à l'inscription ou à la création de l'établissement ») et (« dans le logiciel agréé SESAM-Vitale, que PILIQI ne remplace pas ») et (« taximètre : le taxi garde son taximètre et son imprimante ») et (« octroi de mer en Guyane et à Mayotte »).
 
-**69. Contenu.** « Votre fichier des écritures comptables (FEC) se produit et se contrôle dans PILIQI. »
-- Source : `comptabilite.md` (« fichier des écritures comptables (FEC) conforme et son contrôle ») et (« Le FEC de la société se produit et se télécharge par le propriétaire »).
+## 3. Facture électronique (idées 45 à 55)
 
-**70. Contenu.** « Vous choisissez, exercice par exercice : comptabilité tenue dans PILIQI, par votre cabinet lié, ou hors de PILIQI par votre expert-comptable. »
-- Source : `comptabilite.md` (« Le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice »).
+### La page
 
-**71. Question.** Le rapprochement bancaire : que dire de la banque ?
-- a. (recommandée) Écrire « rapprochement bancaire » seul, sans dire comment les opérations de la banque arrivent, tant que l'agrégateur bancaire n'est pas accepté.
-- b. Écrire « vos comptes bancaires synchronisés », une fois l'agrégateur accepté.
-- Pourquoi : `outillage.md` soumet l'agrégateur bancaire à votre accord, « un service non accepté reste hors de PILIQI ».
+**45. Forme.** La page en quatre temps : ce que la loi demande déjà ; ce que fait PILIQI ; ce que vous faites vous-même ; les mots expliqués en une ligne chacun (plateforme agréée, Factur-X, e-reporting). « Suis-je concerné ? » en une question qui répond dans la page, sans appel au serveur (un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?). Un lien vers la liste officielle des plateformes agréées sur impots.gouv.fr, où chacun vérifie le nom donné dans les conditions générales (idée 53). Image : 012 « E-reporting ». Aucun montant d'amende.
 
-### Téléchargements et archivage
+### Ce que la loi demande déjà
 
-**72. Contenu.** « Choisissez une période et des types de documents : PILIQI vous les donne en PDF dans un ZIP, ou en récapitulatif CSV, pièces de vos fournisseurs comprises. »
-- Source : `emails-audit-fichiers.md` (« qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV ») et (« Les originaux des pièces reçues entrent dans le téléchargement »).
+**46. Contenu.** « Depuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques : PILIQI les reçoit pour vous, à l'adresse de chacun de vos établissements. »
+- Source : `facture-electronique.md` (« reçoit ses factures électroniques depuis le 01/09/2026 ») et (« PILIQI les reçoit pour elle par SUPER PDP, à l'adresse de réception de chaque établissement »).
 
-**73. Contenu.** « Une facture papier se photographie avec le téléphone : PILIQI la range dans un PDF, sans retoucher l'image, avec son empreinte et sa date de réception. »
-- Source : `emails-audit-fichiers.md` (« Une photo de facture papier est aussi rangée dans un PDF, sans aucun traitement de l'image ») ; `ecrans.md` (« une photo se prend par le champ de fichier du navigateur »).
+### Ce que fait PILIQI
 
-La conservation de dix ans et le départ sont dans « Sécurité et conformité » (idées 143 et 144).
+**47. Contenu.** « PILIQI émet et reçoit vos factures électroniques par une plateforme agréée : le propriétaire de la société la connecte une seule fois, pour tous ses établissements. »
+- Source : `facture-electronique.md` (« émet et reçoit par SUPER PDP ») et (« chaque société a une seule connexion, faite par son propriétaire »).
 
-## 4. Pour qui (idées 74 à 103)
+**48. Contenu.** « Une facture reçue va d'elle-même au bon établissement quand son destinataire est certain ; sinon, elle attend dans la liste « À attribuer », et le propriétaire en est prévenu. »
+- Source : `facture-electronique.md` (« elle est attribuée automatiquement à l'établissement que désignent avec certitude son SIRET destinataire ») et (« seule une facture dont le destinataire exact est incertain ou dont les informations se contredisent entre dans la liste ») et (« dont le propriétaire et les administrateurs autorisés sont alertés »).
 
-**74. Forme.** Une section par sorte d'entreprise, dans l'ordre ci-dessous, avec deux à quatre points propres à son métier ; ce qui vaut pour tous renvoie à « Ce que fait PILIQI ». Une carte finale mène à la page des cabinets. Les sections : commerce ; artisanat et bâtiment ; restauration ; hébergement ; location ; objets d'occasion ; professions libérales et services ; micro-entrepreneurs ; agriculture ; associations ; Corse et outre-mer.
+**49. Contenu.** « Une facture de marchandises reçue par la plateforme agréée s'importe en brouillon de facture d'achat : vous vérifiez, puis vous validez l'entrée en stock. »
+- Source : `facture-electronique.md` (« s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle »).
 
-**75. Question.** Dire sur « Pour qui » ce que PILIQI ne fait pas pour un métier ?
-- a. (recommandée) Oui : une ligne grise dans la section du métier (soins, taxi, tabac, hôtel, Guyane et Mayotte, ventes à distance), reprise des limites que PILIQI dit déjà à l'inscription (liste en fin de fichier).
-- b. Non : seulement à l'inscription, comme aujourd'hui.
-- Pourquoi : `societe-et-etablissements.md` fait dire ces limites à l'inscription ; les dire avant évite une inscription déçue.
+**50. Contenu.** « Une transmission coupée par une panne reprend d'elle-même, sans jamais déposer deux fois la même facture. »
+- Source : `facture-electronique.md` (« Une transmission interrompue par une panne se reprend d'elle-même, sous la même référence de dépôt, sans jamais déposer deux fois la même facture. »).
+
+**51. Contenu.** « L'e-reporting part de lui-même : ventes aux particuliers à chaque clôture du jour, encaissements de vos services, ventes à des professionnels établis hors de France ; la clôture vous montre en français ce qu'elle déclare. »
+- Source : `facture-electronique.md` (« Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception ») et (« se déclarent dans l'e-reporting des paiements, agrégés par jour d'encaissement ») et (« E-reporting des opérations internationales entre professionnels ») ; `caisse-et-clotures.md` (« Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée »).
+
+### Ce que vous faites vous-même
+
+**52. Contenu.** « Une facture à un client public ne passe pas par la plateforme : PILIQI vous dit de la déposer sur Chorus Pro. »
+- Source : `facture-electronique.md` (« Les factures aux clients publics et aux professionnels non assujettis restent hors plateforme, avec un message. ») et (« le message d'une facture à un client public dit de la déposer sur Chorus Pro »).
+
+### Questions
+
+**53. Question.** Nommer sur le site la plateforme agréée de PILIQI (SUPER PDP) ?
+- a. (recommandée) Non : « une plateforme agréée », sans nom ; son nom se lit dans l'application et dans les conditions générales, et le lien vers la liste officielle (idée 45) permet de le vérifier : le site ne nomme aucune marque, et citer un partenaire engage aussi le partenaire.
+- b. Oui, avec l'accord écrit de la plateforme : « PILIQI émet et reçoit vos factures par SUPER PDP, plateforme agréée ».
+
+**54. Question.** Le label officiel « Solution compatible – Facturation électronique » de la DGFiP, pour un logiciel raccordé à une plateforme agréée.
+- a. (recommandée) Le demander, et ne l'afficher qu'une fois obtenu, avec son lien officiel : c'est le seul signe officiel à la portée de PILIQI, et chacun peut le vérifier.
+- b. Ne pas le demander : le site s'en passe.
+
+**55. Question.** Deux faits officiels lus sur impots.gouv.fr, qu'aucune règle ne porte encore : les PME, TPE et micro-entreprises émettent leurs factures électroniques au plus tard le 1er septembre 2027 ; un PDF simple envoyé par e-mail n'est pas une facture électronique.
+- a. (recommandée) Les relire sur impots.gouv.fr et Légifrance, les écrire dans `facture-electronique.md`, puis les dire sur la page : une société veut savoir quand elle devra émettre, et les meilleurs sites le disent en deux lignes.
+- b. Ne dire que la réception, déjà dans les règles.
+
+## 4. Caisse sécurisée (idées 56 à 62)
+
+### La page
+
+**56. Forme.** La page dit dans l'ordre : ce que fait la caisse chaque jour, chaque mois et chaque exercice ; ce que vous gardez, et combien de temps ; l'attestation de l'éditeur, montrée en exemple « Démonstration — sans valeur » ; l'article de loi en petit (art. L. 216-40 du CIBS). Jamais « certifiée », ni norme, ni logo ; à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, jamais « la loi l'impose ». Image : 013 « Caisse sécurisée ».
+
+### Ce que fait la caisse
+
+**57. Contenu.** « Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l'exige pas. »
+- Source : `caisse-et-clotures.md` (« Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas »).
+
+**58. Contenu.** « Chaque jour a son ticket Z, numéroté et signé, même à zéro ; une journée qu'on oublie de clôturer se clôt d'elle-même après minuit. »
+- Source : `caisse-et-clotures.md` (« Un ticket Z est produit chaque jour du calendrier ») et (« Sans clôture manuelle, la clôture automatique le fait, passé son minuit ») et (« Tout son contenu, séquences comprises, est signé au journal des événements »).
+
+**59. Contenu.** « Chaque mois et chaque exercice ont leur clôture signée ; l'exercice clos donne une archive signée, gardée dix ans. »
+- Source : `caisse-et-clotures.md` (« Chaque mois et chaque exercice de l'établissement ont une clôture signée ») et (« l'exercice clos donne une archive signée, conservée dix ans »).
+
+**60. Contenu.** « Les grands totaux de chaque établissement ne reviennent jamais à zéro, et chaque ligne retirée ou prix baissé avant la validation s'inscrit au journal des événements. »
+- Source : `caisse-et-clotures.md` (« Grands totaux perpétuels de l'établissement, en centimes, depuis sa première vente, jamais remis à zéro ») et (« S'inscrivent : l'abandon d'une vente, chaque ligne retirée, chaque baisse du prix d'une ligne avant validation »).
+
+### L'attestation
+
+**61. Contenu.** « Chaque établissement reçoit son attestation individuelle de l'éditeur, conforme au modèle de l'administration ; PILIQI n'ayant pas de certificat d'un organisme accrédité, c'est elle qui prouve votre caisse, comme la loi le permet. »
+- Source : `caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration ») et (« faute de certificat d'un organisme accrédité ») et (« pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI »).
+
+### Question
+
+**62. Question.** Dire sur le site qui la loi dispense de la caisse sécurisée ?
+- a. (recommandée) Non : le site dit seulement que tout établissement l'a, même quand la loi ne l'exige pas ; la liste de `caisse-et-clotures.md` est en cours de vérification (la page d'impots.gouv.fr lue le 09/12/2026 ne cite pas la tolérance pour les ventes payées toutes par un établissement de crédit), et une dispense mal dite exposerait une société à une amende.
+- b. Oui, une fois la liste vérifiée au BOFiP et dans la loi, et confirmée dans la règle.
+
+## 5. Pour votre activité (idées 63 à 89)
+
+### La page
+
+**63. Question.** Une page par métier, ou une seule page à sections ?
+- a. (recommandée) Une page par métier, menée depuis l'accueil par une ligne « Vous êtes… » : chaque page répond alors à la question propre à son métier, comme sur les sites qui convainquent le mieux.
+- b. Une seule page, une section par métier : plus courte à tenir, mais la question de chaque métier s'y perd.
+
+**64. Forme.** Le même ordre sur chaque page : un titre qui nomme le métier et son souci ; trois arguments, chacun avec un exemple au centime et la loi en petit ; une image réelle d'un écran ; une ligne grise « Ce que PILIQI ne fait pas pour vous », reprise des limites connues des règles ; la question la plus fréquente du métier et sa réponse honnête ; les deux boutons. Métiers dans l'ordre des sections ci-dessous. Écrans à dessiner d'abord : restauration, hébergement, chantiers, location.
+
+**65. Question.** Le bouton « Essayer la démonstration » d'une page de métier.
+- a. (recommandée) Il ouvre la démonstration sur un établissement de ce métier, qu'elle a pour chaque activité : la visiteuse ou le visiteur voit tout de suite ses propres gestes.
+- b. Il ouvre la démonstration sur son accueil.
 
 ### Commerce
 
-**76. Contenu.** « Vos clients voyageurs achètent en détaxe : vous notez le numéro du bordereau, puis la date de son visa, et PILIQI régularise la TVA. »
+**66. Contenu.** « Vos clients voyageurs achètent en détaxe : vous notez le numéro du bordereau, puis la date de son visa, et PILIQI régularise la TVA. »
 - Source : `territoires-et-ventes-hors-de-france.md` (« Le ticket reste à la TVA française ; on note le n° du bordereau. ») et (« La TVA n'est régularisée qu'après le visa »).
 
-**77. Contenu.** « Vous expédiez hors de France : PILIQI applique l'exonération et sa mention, garde les références de vos preuves de transport et vous rappelle celles qui manquent. »
-- Source : `territoires-et-ventes-hors-de-france.md` (« Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées. ») ; `documents-de-vente.md` (« export vers un territoire tiers »).
-
-**78. Contenu.** « Ventes à distance à des particuliers de l'Union : PILIQI suit le seuil de 10 000 € de la société, vous prévient à 8 000 € et refuse la vente qui le dépasserait. »
-- Source : `territoires-et-ventes-hors-de-france.md` (« PILIQI prévient à 8 000 € sur l'année en cours et refuse, avec un message clair, la vente qui ferait dépasser 10 000 € »).
+**67. Contenu.** « Vous vendez hors de France : PILIQI applique l'exonération et sa mention, note vos preuves de transport et rappelle celles qui manquent ; pour vos ventes à distance dans l'Union, il vous prévient à 8 000 € sur l'année et refuse la vente qui ferait dépasser 10 000 €. »
+- Source : `territoires-et-ventes-hors-de-france.md` (« Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées. ») et (« PILIQI prévient à 8 000 € sur l'année en cours et refuse, avec un message clair, la vente qui ferait dépasser 10 000 € ») ; `documents-de-vente.md` (« export vers un territoire tiers »).
 
 ### Artisanat et bâtiment
 
-**79. Contenu.** « Un chantier réunit le client, l'adresse et le devis accepté ; ses factures de situation portent l'avancement de chaque ligne, les acomptes déduits et la retenue de garantie. »
-- Source : `documents-de-vente.md` (« Un chantier réunit un client, une adresse et un devis accepté ») et (« porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit »).
+**68. Contenu.** « Un chantier réunit le client, l'adresse et le devis accepté ; chaque situation facture l'avancement, acomptes déduits, avec sa retenue de garantie (situation à 60 % d'un devis de 20 000,00 € : 12 000,00 €, retenue 600,00 €, net 11 400,00 €). »
+- Source : `documents-de-vente.md` (« Un chantier réunit un client, une adresse et un devis accepté ») et (« porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ») ; `prix-et-tva.md` (« un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 € »).
 
-**80. Contenu.** « Travaux dans un logement : le taux réduit ou intermédiaire ne s'ouvre qu'avec la mention par laquelle votre client certifie les conditions, d'après le modèle du BOFiP, acceptée avec le devis. »
+**69. Contenu.** « Travaux dans un logement : le taux réduit ou intermédiaire ne s'ouvre qu'avec la mention par laquelle votre client atteste les conditions, d'après le modèle du BOFiP, acceptée avec le devis. »
 - Source : `documents-de-vente.md` (« s'imprime mot pour mot d'après le modèle publié au BOFiP à la date du devis ») ; `prix-et-tva.md` (« elle seule ouvre le taux intermédiaire ou réduit du territoire »).
 
-**81. Contenu.** « Sous-traitance de travaux : votre facture porte « Autoliquidation », sans TVA. »
-- Source : `documents-de-vente.md` (« sous-traitance de travaux de construction en autoliquidation, dans un établissement »).
+**70. Contenu.** « Sous-traitance de travaux : votre facture porte « Autoliquidation », sans TVA ; votre assurance professionnelle s'imprime sur vos devis et factures, et aucun devis de chantier ne part sans elle. »
+- Source : `documents-de-vente.md` (« sous-traitance de travaux de construction en autoliquidation, dans un établissement ») et (« où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle »).
 
-**82. Contenu.** « Votre assurance professionnelle s'imprime sur vos devis et vos factures ; pour un chantier, aucun devis ne part sans elle. »
-- Source : `documents-de-vente.md` (« où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle »).
+**71. Contenu.** « Boulanger, traiteur, ébéniste : vos articles fabriqués se vendent à leur prix, sans stock à tenir ; sur les marchés ou chez vos clients, vos ventes sont celles de votre établissement. »
+- Source : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ») et (« il n'a jamais de stock ») ; `societe-et-etablissements.md` (« Un commerçant ambulant, un artisan qui travaille chez ses clients ou un consultant à domicile a pour établissement celui du répertoire »).
 
-**83. Contenu.** « Boulanger, traiteur, ébéniste : vos articles fabriqués se vendent à leur prix, sans stock à tenir. »
-- Source : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ») et (« il n'a jamais de stock »).
-
-**84. Contenu.** « Vous travaillez chez vos clients ou sur les marchés ? Vos ventes sont celles de votre établissement, souvent votre domicile. »
-- Source : `societe-et-etablissements.md` (« Un commerçant ambulant, un artisan qui travaille chez ses clients ou un consultant à domicile a pour établissement celui du répertoire »).
+**72. Question.** Bâtiment : bibliothèque d'ouvrages et de prix, métré, planning des équipes ; aucune règle ne les prévoit.
+- a. (recommandée) La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un artisan les cherche, et le silence le décevrait après son inscription.
+- b. Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.
 
 ### Restauration
 
-**85. Contenu.** « Chaque vente est « Sur place » ou « À emporter », et chaque article garde ses deux taux, que PILIQI propose selon votre territoire. »
-- Source : `prix-et-tva.md` (« Chaque article y a deux taux, que PILIQI propose dans la liste du territoire »).
+**73. Contenu.** « Chaque vente est « Sur place » ou « À emporter », chaque article garde ses deux taux, proposés selon votre territoire, et la caisse prend titres-restaurant et chèques-vacances, en vous avertissant au-delà du plafond journalier des titres-restaurant. »
+- Source : `prix-et-tva.md` (« Chaque article y a deux taux, que PILIQI propose dans la liste du territoire ») ; `caisse-et-clotures.md` (« Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement ») et (« au-delà du plafond journalier d'utilisation des titres-restaurant ») et (« la caisse avertit sans bloquer »).
 
-**86. Contenu.** « Un menu à prix unique se partage entre ses taux d'après les prix à la carte de ses composants, selon la méthode du BOFiP. »
-- Source : `catalogue.md` (« un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte ») ; `prix-et-tva.md` (« BOI-TVA-LIQ-30-20-10-20 »).
+**74. Contenu.** « Un menu à prix unique se partage entre ses taux d'après les prix à la carte, selon la méthode du BOFiP : un menu de 25,00 € sur place donne 19,23 € à 10 % et 5,77 € à 20 %. »
+- Source : `catalogue.md` (« un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte ») ; `prix-et-tva.md` (« BOI-TVA-LIQ-30-20-10-20 ») et (« menu de 25,00 € sur place, plat à 20,00 € à 10 % et vin à 6,00 € à 20 % : 19,23 € à 10 %, TVA 1,75 €, et 5,77 € à 20 %, TVA 0,96 € »).
+
+**75. Question.** Restauration : plan de salle, envoi en cuisine, commande à table, réservation, vente à emporter en ligne ; aucune règle ne les prévoit.
+- a. (recommandée) La page vise d'abord le comptoir, la vente à emporter, le traiteur et le café, et dit en une ligne grise que PILIQI ne fait pas ces fonctions tant que vous n'en décidez pas autrement : un restaurant à service à table les attend, et les taire le décevrait.
+- b. Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.
 
 ### Hébergement
 
-**87. Contenu.** « Chaque ticket ou facture d'hébergement porte sa ligne « Taxe de séjour », calculée nuit par nuit, sans les personnes exonérées ; PILIQI établit l'état de chaque période et suit son reversement. »
-- Source : `prix-et-tva.md` (« chaque ticket ou facture d'hébergement porte une ligne ») et (« × les personnes non exonérées de cette nuit ») et (« PILIQI établit l'état de chaque période, avec ce que demande le code général des collectivités territoriales (R. 2333-51), et suit son reversement au comptable public »).
+**76. Contenu.** « Chaque séjour porte sa ligne « Taxe de séjour », calculée nuit par nuit sans les personnes exonérées (deux adultes et un enfant, trois nuits à 0,99 € par adulte : 5,94 €) ; PILIQI établit l'état de chaque période et suit son reversement. »
+- Source : `prix-et-tva.md` (« chaque ticket ou facture d'hébergement porte une ligne ») et (« × les personnes non exonérées de cette nuit ») et (« deux adultes et un enfant, trois nuits à 80,00 € TTC ») et (« taxe de séjour 2 × 3 × 0,99 € = 5,94 € ») et (« PILIQI établit l'état de chaque période, avec ce que demande le code général des collectivités territoriales (R. 2333-51), et suit son reversement au comptable public »).
 
-**88. Contenu.** « Les nuitées prennent le taux de l'hébergement de votre territoire ; petit-déjeuner et repas suivent la restauration. »
-- Source : `prix-et-tva.md` (« la nuitée d'un établissement ») et (« Le petit-déjeuner et les repas suivent la restauration »).
+**77. Question.** Hébergement : réservations, planning des chambres, lien avec les plateformes de réservation ; aucune règle ne les prévoit.
+- a. (recommandée) La page dit que PILIQI facture et encaisse le séjour, sans être un logiciel de réservation, tant que vous n'en décidez pas autrement : un hôtelier doit le savoir avant de s'inscrire.
+- b. Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.
 
 ### Location
 
-**89. Contenu.** « Vos contrats de location à durée et vos dépôts de garantie, reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA. »
-- Source : `societe-et-etablissements.md` (« contrats de location à durée, dépôts de garantie reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA »).
+**78. Contenu.** « PILIQI suit vos contrats de location à durée ; vos dépôts de garantie restent hors chiffre d'affaires et hors TVA : un dépôt de 500,00 € règle un loyer impayé de 120,00 € TTC (TVA 20,00 €), garde 80,00 € d'indemnité sans TVA pour une rayure, et 300,00 € sont rendus. »
+- Source : `societe-et-etablissements.md` (« contrats de location à durée, dépôts de garantie reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA ») ; `prix-et-tva.md` (« dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,00 € exigible ce jour-là), 80,00 € d'indemnité sans TVA, 300,00 € rendus. ») ; `paiements-et-avoirs.md` (« pour un dommage au bien loué, une indemnité hors du champ de la TVA, avec son reçu d'indemnité numéroté »).
 
-**90. Contenu.** « Un dépôt gardé pour un dommage donne un reçu d'indemnité, sans TVA ; gardé pour un loyer impayé, il règle la facture. »
-- Source : `paiements-et-avoirs.md` (« pour un dommage au bien loué, une indemnité hors du champ de la TVA, avec son reçu d'indemnité numéroté ») et (« pour régler une facture restée due du même client »).
+**79. Question.** Location : calendrier des disponibilités, réservation en ligne, empreinte de carte ; aucune règle ne les prévoit, et PILIQI ne pilote aucun terminal de paiement.
+- a. (recommandée) La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un loueur les cherche d'abord.
+- b. Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.
 
 ### Objets d'occasion
 
-**91. Contenu.** « Votre livre de police est tenu dans PILIQI : chaque rachat s'inscrit le jour même, avec l'identité du vendeur et sa pièce, et chaque objet reçoit son numéro, sans trou. »
-- Source : `achats-et-stock.md` (« il s'inscrit le jour même, au moment où il a lieu ») et (« chaque objet reçoit un numéro d'ordre, reporté sur l'objet, à la suite des précédents, sans trou »).
+**80. Contenu.** « Votre livre de police est tenu dans PILIQI : chaque rachat s'inscrit le jour même, avec son bon de rachat signé, et chaque objet reçoit son numéro, sans trou. »
+- Source : `achats-et-stock.md` (« il s'inscrit le jour même, au moment où il a lieu ») et (« La facture que crée le livre de police a pour pièce le bon de rachat signé ») et (« chaque objet reçoit un numéro d'ordre, reporté sur l'objet, à la suite des précédents, sans trou »).
 
-**92. Contenu.** « PILIQI note la pièce d'identité du vendeur sans jamais en garder de copie ni de photo. »
-- Source : `achats-et-stock.md` (« PILIQI ne demande ni ne garde aucune copie ni photo de la pièce d'identité »).
+**81. Contenu.** « Les garde-fous de la loi : IMEI contrôlé et unique en stock, pas d'espèces pour un rachat au-delà de 1 000 €, jamais pour des métaux ; la pièce d'identité du vendeur est notée, jamais copiée. »
+- Source : `achats-et-stock.md` (« un IMEI compte 15 chiffres avec une clé de contrôle (Luhn) exacte, et n'appartient qu'à un seul objet encore en stock ») et (« dépasse 1 000,00 € ne se paie pas en espèces ») et (« Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces ») et (« PILIQI ne demande ni ne garde aucune copie ni photo de la pièce d'identité »).
 
-**93. Contenu.** « La TVA sur la marge se calcule objet par objet, et aucun document de votre client ne la montre. »
-- Source : `prix-et-tva.md` (« Base, objet par objet ») ; `documents-de-vente.md` (« Aucun document que voit le client (ticket, facture, avoir, devis »).
-
-**94. Contenu.** « PILIQI refuse le paiement en espèces d'un rachat au-delà de 1 000 €, et toujours pour les métaux. »
-- Source : `achats-et-stock.md` (« dépasse 1 000,00 € ne se paie pas en espèces ») et (« Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces »).
+**82. Contenu.** « La TVA sur la marge se calcule objet par objet, et aucun document de votre client ne la montre : en métropole, acheté 120,00 € et vendu 180,00 €, un objet porte 10,00 € de TVA. »
+- Source : `prix-et-tva.md` (« Base, objet par objet ») et (« acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 € ») ; `documents-de-vente.md` (« Aucun document que voit le client (ticket, facture, avoir, devis »).
 
 ### Professions libérales et services
 
-**95. Contenu.** « Franchise en base : PILIQI applique aussi les plafonds propres aux avocats, aux auteurs et aux artistes-interprètes. »
-- Source : `societe-et-etablissements.md` (« pour un avocat, un auteur ou un artiste-interprète, déclaré dans les réglages fiscaux »).
-
-**96. Contenu.** « Soins, enseignement : chaque ligne exonérée porte son motif et l'article de loi qui la fonde. »
-- Source : `prix-et-tva.md` (« une ligne peut être exonérée, avec son motif choisi dans une liste datée qui cite l'article du CIBS, imprimé sur le document ») et (« soins à finalité thérapeutique des professions de santé »).
+**83. Contenu.** « Soins, enseignement : chaque ligne exonérée porte son motif et l'article de loi qui la fonde ; les frais avancés pour votre client se refacturent en débours, sans TVA. »
+- Source : `prix-et-tva.md` (« une ligne peut être exonérée, avec son motif choisi dans une liste datée qui cite l'article du CIBS, imprimé sur le document ») et (« soins à finalité thérapeutique des professions de santé ») et (« Les lignes de débours et de taxe de séjour ne sont pas des ventes : sans TVA ni remise »).
 
 ### Micro-entrepreneurs
 
-**97. Contenu.** « Micro-entrepreneur : PILIQI tient de lui-même votre livre des recettes et, si vous vendez des marchandises ou de l'hébergement, votre registre des achats. »
-- Source : `emails-audit-fichiers.md` (« Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes »).
+**84. Contenu.** « Micro-entrepreneur : PILIQI tient de lui-même votre livre des recettes et, si vous vendez des marchandises ou de l'hébergement, votre registre des achats. »
+- Source : `emails-audit-fichiers.md` (« Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes ») et (« s'il vend des marchandises ou de l'hébergement, son registre des achats »).
+
+**85. Contenu.** « Franchise en base : PILIQI suit vos plafonds sur vos ventes faites dans PILIQI, réduits la première année (début le 1er juillet 2027 : 93 500 € deviennent 47 134,25 €), et refuse en franchise la vente qui dépasserait celui de l'année. »
+- Source : `societe-et-etablissements.md` (« PILIQI tient pour la société, en centimes HT, par année civile, deux cumuls des ventes ») et (« début le 01/07/2027, 184 jours sur 365 : 93 500 € deviennent 47 134,25 € ») et (« La vente qui ferait dépasser un plafond de l'année en cours ») et (« PILIQI ne voit pas les ventes faites hors de PILIQI »).
 
 ### Agriculture
 
-**98. Contenu.** « Régime simplifié agricole, ou remboursement forfaitaire agricole : PILIQI vous donne la liste des encaissements qui sert à demander vous-même votre remboursement. »
+**86. Contenu.** « Régime simplifié agricole, ou remboursement forfaitaire agricole : PILIQI vous donne la liste des encaissements qui sert à demander vous-même votre remboursement. »
 - Source : `tva-exigible-et-regimes.md` (« base de la compensation forfaitaire ») ; `societe-et-etablissements.md` (« base de la compensation forfaitaire qu'il demande lui-même »).
 
 ### Associations
 
-**99. Contenu.** « Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene. »
+**87. Contenu.** « Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene. »
 - Source : `societe-et-etablissements.md` (« Toutes les formes s'inscrivent de la même façon ») ; `inscription-et-verification.md` (« Une association que le registre national des entreprises ne connaît pas reçoit ce courrier au nom de son représentant, à l'adresse lue au répertoire Sirene. »).
 
 ### Corse et outre-mer
 
-**100. Contenu.** « Corse, Guadeloupe, Martinique, La Réunion : PILIQI propose les taux de votre territoire, et chaque établissement suit son heure locale ; une vente faite à 20 h en Martinique est du jour même. »
+**88. Contenu.** « Corse, Guadeloupe, Martinique, La Réunion : PILIQI propose les taux de votre territoire, et chaque établissement suit son heure locale ; une vente faite à 20 h en Martinique est du jour même. »
 - Source : `prix-et-tva.md` (« 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion) ») ; `caisse-et-clotures.md` (« une vente faite à 20 h en Martinique est du jour même »).
 
-**101. Contenu.** « Guyane et Mayotte : PILIQI vend sans TVA, avec la mention de la loi ; il ne calcule pas l'octroi de mer. »
-- Source : `territoires-et-ventes-hors-de-france.md` (« un établissement de ces territoires vend sans aucune ligne de TVA ») et (« l'octroi de mer n'est pas calculé »).
+**89. Contenu.** « Guyane et Mayotte : ventes sans TVA, octroi de mer non calculé ; Saint-Martin : la TGCA sur chaque ligne et son état préparé ; Saint-Barthélemy et Saint-Pierre-et-Miquelon : la taxe de séjour de 5 % et son état. »
+- Source : `territoires-et-ventes-hors-de-france.md` (« un établissement de ces territoires vend sans aucune ligne de TVA ») et (« l'octroi de mer n'est pas calculé ») et (« chaque ligne porte la taxe générale sur le chiffre d'affaires ») et (« Document de travail, en PDF et en Excel, jamais transmis ») et (« PILIQI établit l'état de chaque mois (nuitées, prix des nuitées, taxe) ») ; `societe-et-etablissements.md` (« Saint-Barthélemy et Saint-Pierre-et-Miquelon une taxe de séjour de 5 % »).
 
-**102. Contenu.** « Saint-Martin : la TGCA se calcule sur chaque ligne, avec ses motifs d'exonération, et PILIQI prépare l'état de la TGCA, que vous déposez vous-même. »
-- Source : `territoires-et-ventes-hors-de-france.md` (« chaque ligne porte la taxe générale sur le chiffre d'affaires ») et (« Document de travail, en PDF et en Excel, jamais transmis »).
+## 6. Cabinets d'expertise comptable (idées 90 à 97)
 
-**103. Contenu.** « Saint-Barthélemy et Saint-Pierre-et-Miquelon : pas de taxe sur les ventes ; la taxe de séjour de 5 % de vos hébergements se calcule, et PILIQI établit son état et suit son reversement. »
-- Source : `territoires-et-ventes-hors-de-france.md` (« Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes. ») et (« PILIQI établit l'état de chaque mois (nuitées, prix des nuitées, taxe) »).
+### La page
 
-## 5. Cabinets d'expertise comptable (idées 104 à 117)
+**90. Forme.** Une entrée à part, en haut de chaque page, comme les meilleurs sites séparent le parcours des comptables. La page suit la journée du cabinet : son espace, les pièces de ses clients, sa production ; puis « Ce que votre client voit, ce qu'il décide », qui reprend l'idée 32. Images : 110 « Bonjour Claire » et 170 « Troc Multimédia · Synthèse ».
 
-**104. Contenu.** « Votre cabinet a son espace : vos dossiers, liés à PILIQI ou non, leur production, votre équipe, vos invitations et vos liens. »
-- Source : `cabinets.md` (« L'espace du cabinet est un panneau à lui ») et (« ses dossiers, liés ou non, avec leur production »).
+### Votre espace
 
-**105. Contenu.** « Invitez un client par son SIREN : vous choisissez les établissements qu'il gérera dans PILIQI et leurs activités ; il n'a plus qu'à choisir son mot de passe. »
+**91. Contenu.** « Votre cabinet, vérifié au tableau de l'Ordre avant tout lien avec un client, a son espace : vos dossiers, liés à PILIQI ou non, leur production, votre équipe, vos invitations ; la double authentification y est obligatoire pour tous. »
+- Source : `cabinets.md` (« L'espace du cabinet est un panneau à lui ») et (« ses dossiers, liés ou non, avec leur production ») et (« Son inscription au tableau de l'Ordre des experts-comptables est vérifiée ») et (« il n'invite, ne lie ni ne lit aucun client ») ; `comptes-et-equipe.md` (« obligatoire pour tout compte d'un cabinet »).
+
+**92. Contenu.** « Invitez un client par son SIREN : vous choisissez les établissements qu'il gérera dans PILIQI et leurs activités ; il n'a plus qu'à choisir son mot de passe. »
 - Source : `cabinets.md` (« ceux que la société gérera dans PILIQI (au moins un) et leurs activités ») et (« ne choisit que son mot de passe »).
-- Que la société invitée naisse validée, sans courrier, est l'idée 16 : cette page y renvoie sans le redire.
 
-**106. Contenu.** « Vous lisez les pièces de vos clients liés (ventes, paiements, avoirs, clôtures de caisse, achats, charges) selon les cases qu'ils cochent, sans jamais entrer dans leurs établissements. »
-- Source : `cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« selon les huit cases que le client coche »).
+### Vos clients
 
-**107. Contenu.** « Chaque pièce est « À traiter », « Question » ou « Traitée » ; votre question arrive au client dans PILIQI, avec ses relances. »
-- Source : `cabinets.md` (« chaque pièce y est ») et (« tout compte de la société cliente qui voit la pièce visée, prévenu et relancé »).
+**93. Contenu.** « Vous lisez les pièces de vos clients liés selon les cases qu'ils cochent, sans jamais entrer dans leurs établissements ; chaque pièce est « À traiter », « Question » ou « Traitée », et votre question arrive au client dans PILIQI. »
+- Source : `cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« selon les huit cases que le client coche ») et (« chaque pièce y est ») et (« tout compte de la société cliente qui voit la pièce visée, prévenu et relancé »).
 
-**108. Contenu.** « Votre production se fait dans le dossier : écritures, rapprochements, révision, livrables, FEC ; votre client la lit en lecture seule. »
-- Source : `cabinets.md` (« La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée du cabinet ») et (« le client lié la lit en lecture seule »).
+### Votre production
 
-**109. Contenu.** « La CA3 de votre client se télétransmet au titre du mandat de votre signataire. »
-- Source : `charges-et-tva.md` (« elle se télétransmet après cet accord, au titre du mandat du signataire »).
-- Le parcours de la CA3 (préparation, accord du client, accusé de la DGFiP) est l'idée 46 : cette page y renvoie sans le redire.
+**94. Contenu.** « Votre production se fait dans le dossier (écritures, rapprochements, révision, livrables, FEC), que votre client lit en lecture seule ; sa CA3 se télétransmet après son accord, au titre du mandat de votre signataire. »
+- Source : `cabinets.md` (« La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée du cabinet ») et (« le client lié la lit en lecture seule ») ; `charges-et-tva.md` (« elle se télétransmet après cet accord, au titre du mandat du signataire »).
 
-**110. Contenu.** « Les rôles d'un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste. »
-- Source : `cabinets.md` (« Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation ») et (« gestionnaire de paie et juriste »).
+**95. Contenu.** « Les rôles d'un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur, assistant, consultation, paie, juridique ; le signataire, dont la qualité est vérifiée, signe seul pour le cabinet la lettre de mission et les attestations. »
+- Source : `cabinets.md` (« Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation ») et (« gestionnaire de paie et juriste ») et (« Il signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations ») et (« dont la qualité d'expert-comptable inscrit ou de salarié autorisé est vérifiée et en cours »).
 
-**111. Contenu.** « Seul un expert-comptable inscrit à l'Ordre, dont la qualité est vérifiée, signe la lettre de mission, les attestations et les rapports. »
-- Source : `cabinets.md` (« Il signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations ») et (« dont la qualité d'expert-comptable inscrit ou de salarié autorisé est vérifiée et en cours »).
+**96. Contenu.** « Dans chaque dossier aussi : la vigilance anti-blanchiment, que votre client ne voit jamais, la paie et la DSN, et le juridique (actes, formalités, approbation des comptes). »
+- Source : `cabinets.md` (« Il tient la vigilance anti-blanchiment du dossier : identification du client et de son bénéficiaire effectif, niveau de risque ») et (« Le client ne la voit jamais ») et (« gestionnaire de paie : la paie, la DSN et les données des salariés du dossier ») et (« juriste : le juridique du dossier (actes, formalités, registres, approbation des comptes) »).
 
-**112. Contenu.** « La vigilance anti-blanchiment de chaque dossier : identification du client et de son bénéficiaire effectif, niveau de risque, décision ; votre client ne la voit jamais. »
-- Source : `cabinets.md` (« Il tient la vigilance anti-blanchiment du dossier : identification du client et de son bénéficiaire effectif, niveau de risque ») et (« Le client ne la voit jamais »).
-
-**113. Contenu.** « La paie et la DSN, et le juridique (actes, formalités, registres, approbation des comptes) se tiennent aussi dans le dossier. »
-- Source : `cabinets.md` (« gestionnaire de paie : la paie, la DSN et les données des salariés du dossier ») et (« juriste : le juridique du dossier (actes, formalités, registres, approbation des comptes) »).
-
-**114. Contenu.** « Vos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la lettre de mission. »
+**97. Contenu.** « Vos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la lettre de mission. »
 - Source : `cabinets.md` (« y facture ses honoraires avec le même moteur que toute vente de PILIQI ») et (« La fiche client de son établissement se crée depuis la lettre de mission du dossier »).
 
-**115. Contenu.** « Le cabinet s'inscrit comme toute société ; son inscription à l'Ordre est vérifiée avant tout lien avec un client, et la double authentification est obligatoire pour tous ses comptes. »
-- Source : `cabinets.md` (« Son inscription au tableau de l'Ordre des experts-comptables est vérifiée ») et (« il n'invite, ne lie ni ne lit aucun client ») ; `comptes-et-equipe.md` (« obligatoire pour tout compte d'un cabinet »).
+## 7. Sécurité et données (idées 98 à 111)
 
-**116. Contenu.** « Votre client garde la main : il choisit les cases, les établissements et les partages qu'il vous ouvre, et peut mettre fin au lien quand il veut. »
-- Source : `cabinets.md` (« Le propriétaire du client coche et décoche à son gré chacune des huit cases ») et (« Le propriétaire du client ou celui du cabinet met fin au lien quand il veut »).
+### La page
 
-**117. Contenu.** « Un client vous a déclaré avant votre arrivée sur PILIQI ? Le jour où votre cabinet est vérifié, le lien naît de lui-même et vous reprenez le dossier complet. »
-- Source : `cabinets.md` (« la déclaration devient d'elle-même son lien avec la société, sans demande ni réponse ») et (« Le cabinet reprend ainsi le dossier complet de son client »).
+**98. Forme.** Quatre blocs, chacun avec sa promesse puis sa preuve : où sont vos données ; qui y accède ; combien de temps elles se gardent ; comment partir. Seul le pays exact attend le choix de l'hébergeur (idée 100) ; les pages légales sont à un clic.
 
-## 6. Abonnements (idées 118 à 125)
+### Où sont vos données
 
-Les règles ne fixent ni prix ni formule : cette page est surtout faite de questions.
+**99. Contenu.** « Vos données et leurs sauvegardes sont hébergées en France ou dans l'Union européenne, chiffrées en transit (TLS 1.2 au moins) et au repos (AES-256) ; les sauvegardes sont sur un second site, et leur restauration se teste chaque trimestre. »
+- Source : `outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes ») et (« TLS 1.2 au moins en transit, AES-256 au repos ») et (« sauvegardes chiffrées sur un second site ») et (« test de restauration chaque trimestre »).
 
-**118. Contenu.** « L'abonnement compte vos établissements. »
-- Source : `societe-et-etablissements.md` (« L'abonnement (étape 12) compte les établissements de toute société, cabinet d'expertise comptable compris. »).
-
-**119. Contenu.** « PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui. »
-- Source : `paiements-et-avoirs.md` (« L'établissement paie les frais du prestataire sur son propre compte chez lui ; PILIQI ne prend rien sur les paiements »).
-
-**120. Question.** Prix et formules (montants à fixer par vous).
-- a. (recommandée) Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi ; les prix affichés HT, le TTC dessous.
-- b. Deux ou trois formules, chacune avec ses fonctions.
-- c. Un prix par société, plus un prix par établissement.
-- Pourquoi : la règle compte les établissements ; avec un seul prix, chaque fonction que montre le site est comprise, sans « selon la formule ». La feuille de route (étape 12) parle pourtant de « plans, limites, fonctionnalités par plan » : c'est à trancher.
-
-**121. Question.** Un essai gratuit ?
-- a. (recommandée) Pas d'essai : la démonstration en tient lieu, et la société n'est facturée qu'à partir de sa validation.
-- b. Un premier mois offert après la validation.
-- Pourquoi : avant la validation, aucune vente réelle n'est possible (`inscription-et-verification.md`), un essai n'y montrerait rien de plus que la démonstration. « Facturée à partir de la validation » n'est écrit que dans la feuille de route (étape 12) : la phrase n'ira sur le site qu'une fois la règle écrite.
-
-**122. Question.** Dire qu'un établissement fermé n'est plus facturé ?
-- a. (recommandée) Oui, une fois la règle écrite à l'étape 12 : « Un établissement fermé n'est plus compté ; il l'est de nouveau à sa réouverture. »
-- b. Non.
-- Pourquoi : un saisonnier ou un commerçant qui ferme un établissement se le demande ; aujourd'hui, seule la feuille de route le dit.
-
-**123. Question.** Les frais de la plateforme agréée.
-- a. (recommandée) Compris dans le prix de l'établissement.
-- b. Refacturés à part, au coût.
-- Pourquoi : aucune règle ne dit qui les paie, et un client qui hésite le demande.
-
-**124. Question.** L'engagement.
-- a. (recommandée) Sans engagement, au mois, résiliable à tout moment ; le départ suit l'idée 144 (export complet en 30 jours).
-- b. Un engagement d'un an, avec une remise.
-- Pourquoi : aucune règle ne fixe la durée ; a rassure, et la réversibilité est déjà décidée (`outillage.md`).
-
-**125. Question.** Les cabinets et leurs clients.
-- a. (recommandée) Le cabinet paie ses propres établissements comme toute société ; chaque client paie les siens.
-- b. Le cabinet paie l'abonnement des clients qu'il invite.
-- c. Un prix réduit pour les clients invités par un cabinet.
-- Pourquoi : `cabinets.md` renvoie ce choix à l'étape 12 ; a est la règle de toute société.
-
-## 7. Sécurité et conformité (idées 126 à 144)
-
-**126. Contenu.** « Vos données et leurs sauvegardes sont hébergées en France ou dans l'Union européenne. »
-- Source : `outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes »).
-
-**127. Question.** Le lieu de l'hébergement.
-- a. (recommandée) Dire le pays exact une fois l'hébergeur choisi ; son nom ne va que dans les mentions légales, où la loi l'exige.
+**100. Question.** Le lieu de l'hébergement.
+- a. (recommandée) Dire le pays exact une fois l'hébergeur choisi : un pays rassure plus que « en France ou dans l'Union européenne », et « en France » seul serait aujourd'hui une promesse que les règles ne tiennent pas.
 - b. Garder « en France ou dans l'Union européenne ».
-- Pourquoi : l'hébergeur n'est pas encore choisi (`outillage.md`) ; « en France » seul serait une promesse que les règles ne tiennent pas.
 
-**128. Contenu.** « Vos données sont chiffrées pendant leur transport (TLS 1.2 au moins) et sur nos serveurs (AES-256). »
-- Source : `outillage.md` (« TLS 1.2 au moins en transit, AES-256 au repos »).
+**101. Question.** Publier les délais de reprise après une panne : une heure de données perdues au plus, reprise en quatre heures au plus ?
+- a. (recommandée) Oui, une fois l'hébergeur choisi et ces deux chiffres écrits aussi comme engagement dans les conditions générales : aucun site lu ne les donne, c'est une preuve rare.
+- b. Non : ils restent des objectifs de l'hébergement, hors du site.
 
-**129. Contenu.** « Les sauvegardes sont chiffrées et gardées sur un second site, et leur restauration se teste chaque trimestre. »
-- Source : `outillage.md` (« sauvegardes chiffrées sur un second site ») et (« test de restauration chaque trimestre »).
+**102. Question.** Une page publique de l'état du service (disponibilité, incidents) ?
+- a. (recommandée) Oui, une fois l'hébergeur choisi, et servie sans aucun site tiers qui ne serait pas accepté : elle prouve chaque jour ce que le site promet.
+- b. Non.
 
-**130. Question.** Publier les délais de reprise : au plus une heure de données perdues, reprise en 4 heures au plus ?
-- a. (recommandée) Non sur le site, tant qu'ils ne sont pas aussi écrits comme engagement dans les conditions générales.
-- b. Oui.
-- Pourquoi : publiés, ces deux chiffres deviennent un engagement de service ; les règles les donnent comme objectifs de l'hébergement (`outillage.md`).
+### Qui y accède
 
-**131. Contenu.** « Chaque société est isolée des autres : rien n'est jamais copié d'une société à une autre. »
-- Source : `isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») et (« ni copié d'une société à une autre »).
+**103. Contenu.** « Chaque société est isolée des autres, et l'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé. »
+- Source : `isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») ; `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).
 
-**132. Contenu.** « L'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé. »
-- Source : `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).
+**104. Contenu.** « La double authentification se met en service avec l'application de votre choix et dix codes de secours, et se redemande toujours pour l'accord sur une déclaration de TVA, le lien avec un cabinet ou une signature. »
+- Source : `comptes-et-equipe.md` (« Double authentification : par une application d'authentification ») et (« avec dix codes de secours à usage unique ») et (« le code se redemande toujours là où la double authentification est exigée pour un geste (signature, accord sur une déclaration de TVA, lien avec un cabinet) »).
 
-**133. Contenu.** « La double authentification se met en service avec l'application d'authentification de votre choix, et vous donne dix codes de secours. »
-- Source : `comptes-et-equipe.md` (« Double authentification : par une application d'authentification ») et (« avec dix codes de secours à usage unique »).
+**105. Contenu, conditionnelle (Q1 de la partie 2).** « La double authentification est obligatoire pour le propriétaire et les administrateurs. »
+- Source : `etudes/partie-02.md`, Q1, option a (« obligatoire pour le propriétaire et pour tout administrateur, proposée aux autres comptes »).
 
-**134. Contenu.** « Elle est toujours redemandée pour les gestes sensibles : l'accord sur une déclaration de TVA, le lien avec un cabinet, une signature. »
-- Source : `comptes-et-equipe.md` (« le code se redemande toujours là où la double authentification est exigée pour un geste (signature, accord sur une déclaration de TVA, lien avec un cabinet) »).
+**106. Contenu.** « À chaque connexion, vous voyez la date de la précédente ; un compte suspendu ou retiré est déconnecté aussitôt, partout, et son historique reste. »
+- Source : `comptes-et-equipe.md` (« À chaque connexion, la personne voit la date de sa connexion précédente. ») et (« la suspension ou le retrait d'un compte ferme aussitôt toutes ses sessions ») et (« L'historique garde le nom de chaque personne tel qu'il était au moment de chaque opération. »).
 
-**135. Contenu, conditionnelle (Q1).** « La double authentification est obligatoire pour le propriétaire et les administrateurs. »
-- Source : Q1 de l'étude de la partie 2 (option a) ; aujourd'hui `comptes-et-equipe.md` la dit « proposée à tout compte d'une société », et la feuille de route (étape 15) la prévoit pour eux.
+**107. Contenu, conditionnelle (Q3 de la partie 2).** « Votre profil montre les appareils connectés à votre compte et vos dernières connexions ; un clic déconnecte tous les autres appareils. »
+- Source : `etudes/partie-02.md`, Q3, option a (« Elle montre les appareils connectés, chacun avec ») et (« Elle montre aussi les 20 dernières connexions »).
 
-**136. Question.** Nommer des marques dans les textes : les applications d'authentification (la phrase déjà prête de `pages-de-presentation.md` en cite quatre) et les moyens de paiement en ligne (`paiements-et-avoirs.md` en cite trois) ?
-- a. (recommandée) Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque ».
-- b. Oui, avec l'accord de chaque marque.
-- Pourquoi : le site ne nomme aucune marque ; les noms changent avec les produits et le prestataire.
+**108. Contenu, conditionnelle (Q4 de la partie 2).** « Une connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail. »
+- Source : `etudes/partie-02.md`, Q4, option a (« connexion depuis un appareil jamais vu (hors postes reconnus) »).
 
-**137. Contenu.** « Après des essais de connexion manqués, PILIQI fait patienter, sans jamais bloquer votre compte pour de bon. »
-- Source : `comptes-et-equipe.md` (« Les essais de connexion manqués font attendre, jamais bloquer pour de bon »).
+**109. Contenu.** « Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, et prévient l'éditeur au moindre écart. »
+- Source : `emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. ») ; `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).
 
-**138. Contenu, conditionnelle (Q3).** « Votre profil montre les appareils connectés à votre compte et vos dernières connexions ; un clic déconnecte tous les autres appareils. »
-- Source : Q3 de l'étude de la partie 2 (option a) ; phrase reprise de `9-site-public/pages-de-presentation.md` ; aucune règle de `.claude/rules/` ne la porte encore.
+### Combien de temps
 
-**139. Contenu, conditionnelle (Q4).** « Une connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail. »
-- Source : Q4 de l'étude de la partie 2 (option a) ; phrase reprise de `9-site-public/pages-de-presentation.md` ; aucune règle de `.claude/rules/` ne la porte encore.
+**110. Contenu.** « Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée garde la consultation et les téléchargements. »
+- Source : `caisse-et-clotures.md` (« Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation ») ; `societe-et-etablissements.md` (« lecture seule (consultation et téléchargements) ») et (« Une société résiliée ou révoquée montre à ses comptes la même lecture seule qu'une société suspendue »).
 
-**140. Contenu.** « Les opérations importantes s'inscrivent à un journal d'audit, en ajout seul, chaîné et protégé contre toute modification, que seul le propriétaire consulte. »
-- Source : `emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. »).
+### Comment partir
 
-**141. Contenu.** « Chaque fichier reçu passe un antivirus, au dépôt et au téléchargement ; un PDF qui cache un programme est refusé. »
-- Source : `emails-audit-fichiers.md` (« Chaque fichier passe un antivirus ») et (« au dépôt et de nouveau au téléchargement ») et (« Un PDF qui contient du JavaScript, un lancement de programme »).
-
-**142. Contenu.** « Chaque nuit, PILIQI vérifie que chaque total correspond à ses documents et que chaque stock correspond à son grand livre ; au moindre écart, l'éditeur est prévenu. »
-- Source : `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).
-
-**143. Contenu.** « Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement ; chaque pièce reçue, telle quelle, avec son empreinte et l'instant de sa réception. »
-- Source : `caisse-et-clotures.md` (« Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation ») ; `emails-audit-fichiers.md` (« Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception (UTC), pendant 10 ans »).
-
-**144. Contenu.** « Vous partez ? PILIQI vous livre l'export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu'à quand. »
+**111. Contenu.** « Vous partez ? PILIQI vous livre l'export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu'à quand. »
 - Source : `outillage.md` (« PILIQI livre l'export complet dans les 30 jours, avec les archives signées de la caisse de chaque établissement ») et (« puis une attestation de départ qui dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand »).
 
-## 8. Aide et contact (idées 145 à 149)
+## 8. Abonnements (idées 112 à 119)
 
-**145. Contenu.** « Une question, un accès perdu, une société inscrite sans vous : écrivez à l'éditeur, à l'adresse de cette page ; vos droits sur vos données s'y exercent aussi, par écrit ou par courrier, avec une réponse dans le mois. »
+### Ce qui est déjà fixé
+
+**112. Contenu.** « L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui. »
+- Source : `societe-et-etablissements.md` (« L'abonnement (étape 12) compte les établissements de toute société, cabinet d'expertise comptable compris. ») ; `paiements-et-avoirs.md` (« L'établissement paie les frais du prestataire sur son propre compte chez lui ; PILIQI ne prend rien sur les paiements »).
+
+### La page
+
+**113. Forme.** Une fois les prix décidés (idée 114) : chaque prix HT et TTC, par établissement et par mois, avec ce qui est compris à côté ; un exemple chiffré (« une société de trois établissements paie… ») et un calculateur qui ne change que l'affichage, sans appel au serveur ; la même phrase de prix sur chaque page ; jamais de prix « dès » qui cache un engagement, de quota caché, de compte à rebours ni de prix en dollars.
+
+### Questions
+
+**114. Question.** Prix et formules (montants à fixer par vous).
+- a. (recommandée) Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi : la règle compte les établissements, et chaque fonction que montre le site est alors comprise, sans « selon la formule ».
+- b. Deux ou trois formules, chacune avec ses fonctions, comme la feuille de route le prévoit (« plans, limites, fonctionnalités par plan »).
+- c. Un prix par société, plus un prix par établissement.
+
+**115. Question.** Un essai gratuit ?
+- a. (recommandée) Pas d'essai : la démonstration en tient lieu, et la société n'est facturée qu'à partir de sa validation, une fois la règle écrite à l'étape 12 : avant la validation, rien de réel n'est possible, et un essai n'y montrerait rien de plus que la démonstration.
+- b. Un premier mois offert après la validation.
+
+**116. Question.** Dire qu'un établissement fermé n'est plus facturé ?
+- a. (recommandée) Oui, une fois la règle écrite à l'étape 12 : « Un établissement fermé n'est plus compté ; il l'est de nouveau à sa réouverture. » : un saisonnier se le demande avant de s'inscrire.
+- b. Non.
+
+**117. Question.** Ce qui est compris dans le prix : la plateforme agréée, le courrier recommandé de vérification, la caisse sécurisée et son attestation, l'export complet au départ.
+- a. (recommandée) Tout compris, dit en clair sous les prix, avec « aucun frais de départ » : un client qui hésite demande d'abord ce qui s'ajoute.
+- b. La plateforme agréée et le courrier refacturés à part, au coût, chiffrés sur la page.
+
+**118. Question.** L'engagement.
+- a. (recommandée) Sans engagement, au mois, résiliable à tout moment, le départ suivant l'idée 111 : la réversibilité est déjà décidée, et un engagement que le prix affiché ne dit pas est une erreur relevée sur plusieurs sites lus.
+- b. Un engagement d'un an, avec sa remise dite à côté du prix.
+
+**119. Question.** Les cabinets et leurs clients.
+- a. (recommandée) Le cabinet paie ses propres établissements comme toute société, et chaque client paie les siens : c'est la règle de toute société, la plus simple à lire.
+- b. Le cabinet paie l'abonnement des clients qu'il invite (la feuille de route parle de « facturation des clients qu'il invite »).
+- c. Un prix réduit pour les clients invités par un cabinet.
+
+## 9. Commencer (idées 120 à 131)
+
+### La page
+
+**120. Question.** « Commencer » : une page à part, ou une section de l'accueil ?
+- a. (recommandée) Une page à part, ouverte par « Inscrire ma société » : le courrier recommandé et l'attente avant la validation surprennent, et une page qui les explique avant l'inscription évite un abandon en route.
+- b. Une section de l'accueil.
+
+**121. Forme.** Trois étapes numérotées, chacune avec son image acceptée du module 2 : 1. le SIREN (`A2-inscription-siren`) ; 2. les établissements (`L1-lien-etablissements`) ; 3. le courrier et son code (`V2-verification-attente`) ; puis « Pendant que le courrier arrive », « Passer à PILIQI » et « Qui ne peut pas s'inscrire ».
+
+### S'inscrire
+
+**122. Contenu.** « Pour inscrire votre société, il suffit de son SIREN, de son type, de votre adresse e-mail et d'un mot de passe : PILIQI la lit au répertoire Sirene de l'INSEE, et vous cochez ceux de ses établissements actifs que vous gérez. »
+- Source : `inscription-et-verification.md` (« Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus. ») ; `societe-et-etablissements.md` (« PILIQI montre la liste des établissements actifs du SIREN (nom, adresse, code d'activité) ; le propriétaire coche ceux qu'il gère dans PILIQI »).
+
+**123. Contenu, conditionnelle (Q11 de la partie 2).** « Quand vous inscrivez vous-même votre société, un courrier recommandé part au nom de son représentant légal, à l'adresse officielle du siège ; le code qu'il porte, saisi dans PILIQI, valide votre société. »
+- Source : `inscription-et-verification.md` (« une lettre recommandée avec avis de réception au nom du représentant légal ») et (« Saisir le code valide la société qui s'inscrit elle-même ») ; `etudes/partie-02.md`, Q11, option a (« toujours l'adresse officielle du siège »).
+
+**124. Contenu.** « Votre SIREN n'appartient qu'à votre société dans PILIQI ; une société inscrite sans vous ? Le courrier dit comment le signaler, et l'éditeur, par sa procédure, révoque celle qui a pris votre SIREN. »
+- Source : `inscription-et-verification.md` (« un SIREN n'appartient qu'à une seule société dans tout PILIQI ») et (« comment signaler une inscription qu'il n'a pas demandée ») et (« un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN »).
+
+**125. Contenu.** « Pendant que le courrier arrive, vous préparez tout (établissements et activités, équipe, catalogue) ; rien de réel ne part avant la validation : ni ticket, ni facture, ni e-mail à un client. »
+- Source : `inscription-et-verification.md` (« La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché ») et (« Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission) »).
+
+**126. Contenu.** « Le courrier n'arrive pas ? Un nouveau courrier se demande 15 jours après le premier ; ensuite, l'éditeur traite votre cas sur pièces. »
+- Source : `inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier ») et (« l'éditeur traite le cas à la main, sur pièces déposées dans l'application »).
+
+**127. Contenu.** « Votre cabinet d'expertise comptable est sur PILIQI ? Il peut vous inviter : votre société naît alors validée, sans courrier. »
+- Source : `comptes-et-equipe.md` (« s'inscrit par le lien de son invitation, valable 7 jours, et naît validée, sans courrier »).
+
+**128. Contenu.** « PILIQI n'accepte ni une commune ou un établissement public administratif, ni un assujetti unique à la TVA, ni une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna, qui n'a pas de SIREN. »
+- Source : `inscription-et-verification.md` (« commune, établissement public administratif ») et (« un assujetti unique à la TVA ») ; `societe-et-etablissements.md` (« Les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, qui n'ont pas de SIREN, ne s'inscrivent pas. »).
+
+### Passer à PILIQI
+
+**129. Contenu.** « Vous démarrez avec votre stock : l'inventaire d'ouverture le reprend avec son coût, et vos objets d'occasion avec leur numéro de l'ancien livre de police. »
+- Source : `achats-et-stock.md` (« Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un produit suivi en stock de l'établissement ») et (« avec son prix d'achat et son numéro dans l'ancien livre de police »).
+
+**130. Contenu.** « Vous arrivez avec un crédit de TVA ? Indiquez celui d'une de vos déclarations déposées : PILIQI en part pour reporter votre crédit. »
+- Source : `charges-et-tva.md` (« La société indique le crédit de TVA de l'une de ses déclarations déposées ») et (« sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui »).
+
+**131. Question.** Ce qu'une société reprend de son ancien logiciel.
+- a. (recommandée) Le site ne promet que ce que les règles tiennent (stock, ancien livre de police, crédit de TVA) et dit que les factures déjà émises restent dans l'ancien logiciel, à conserver ; l'import d'un catalogue et des clients depuis un fichier s'écrit d'abord dans une règle : c'est la première crainte de qui change de logiciel.
+- b. Une reprise des données faite par l'éditeur, à son prix, décidée et écrite d'abord.
+
+## 10. Aide et contact (idées 132 à 135)
+
+### La page
+
+**132. Contenu.** « Une question, un accès perdu, une société inscrite sans vous : écrivez à l'éditeur, à l'adresse de cette page ; vos droits sur vos données s'y exercent aussi, par écrit ou par courrier, avec une réponse dans le mois. »
 - Source : `comptes-et-equipe.md` (« ou par courrier à l'éditeur, avec une réponse dans le mois ») ; `inscription-et-verification.md` (« comment signaler une inscription qu'il n'a pas demandée »).
 
-**146. Contenu.** « Propriétaire, vous n'avez plus accès à votre adresse ni à votre double authentification ? L'éditeur vous rend l'accès par un courrier recommandé au siège. »
+**133. Contenu.** « Propriétaire, vous n'avez plus accès à votre adresse ni à votre double authentification ? L'éditeur vous rend l'accès par un courrier recommandé au siège. »
 - Source : `comptes-et-equipe.md` (« le propriétaire par la procédure de récupération de l'éditeur, par courrier recommandé au siège »).
 
-**147. Contenu.** « Dans PILIQI, la version des règles fiscales suivies s'affiche en bas du menu, avec un lien vers la page « Veille et mises à jour ». »
-- Source : `ecrans.md` (« La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers »).
-
-**148. Question.** Comment joindre l'éditeur ?
-- a. (recommandée) Une adresse e-mail et l'adresse postale, sans formulaire (écran N13 de l'étude de la partie 2).
-- b. Ajouter un téléphone et ses horaires.
+**134. Question.** Comment joindre l'éditeur, et quand ?
+- a. (recommandée) Une adresse e-mail et l'adresse postale, sans formulaire (écran N13 de l'étude de la partie 2), avec un délai de réponse que vous tiendrez vraiment, le même sur toutes les pages : les sites lus qui promettent une aide sans horaires, ou deux horaires différents, perdent la confiance.
+- b. Ajouter un téléphone et ses horaires, le soir et le samedi compris.
 - c. Ajouter un formulaire.
-- Pourquoi : un formulaire ajoute une table et une page qui reçoit des données ; le téléphone engage une permanence que les règles ne prévoient pas.
 
-**149. Question.** Les questions fréquentes de la page.
-- a. (recommandée) Les quatre cas de N13 (accès du propriétaire perdu, société inscrite sans vous, courrier qui n'arrive pas, droits sur les données), plus trois renvois : facture électronique, caisse sécurisée, départ.
+**135. Question.** Les questions fréquentes de la page.
+- a. (recommandée) Les quatre cas de N13 (accès du propriétaire perdu, société inscrite sans vous, courrier qui n'arrive pas, droits sur les données), plus les objections lues sur les autres sites (facture électronique, caisse sécurisée, internet qui coupe, prix, départ), chaque réponse reprenant une idée acceptée, sans rien de plus : ce sont les questions posées avant l'inscription.
 - b. Les quatre cas de N13 seulement.
-- Pourquoi : ces trois sujets sont ceux qu'un client pose avant de s'inscrire ; chaque réponse renvoie à sa section sans rien répéter.
 
-## 9. Démonstration (idées 150 à 155)
+## 11. Démonstration (idées 136 à 140)
 
-**150. Contenu.** « Essayez PILIQI sans inscription, sans compte et sans formulaire : un simple lien ouvre la démonstration. »
-- Source : `demonstration.md` (« Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire »).
+### La page
 
-**151. Contenu.** « Changez de regard : propriétaire, administrateur, responsable, vendeur, cabinet ; chacun n'y voit que ce que son rôle voit dans PILIQI. »
+**136. Contenu.** « Essayez PILIQI sans inscription, sans compte et sans formulaire : rien de ce que vous tapez ne quitte votre navigateur, et aucun traceur ne vous suit. »
+- Source : `demonstration.md` (« Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire ») et (« après le chargement de la page, rien ne part vers un serveur ») et (« aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site »).
+
+**137. Contenu.** « Changez de regard : propriétaire, administrateur, responsable, vendeur, cabinet ; chacun n'y voit que ce que son rôle voit dans PILIQI. »
 - Source : `demonstration.md` (« chaque compte du sélecteur n'y voit que ce que son rôle voit dans le logiciel »).
 
-**152. Contenu.** « Ses sociétés et ses personnes sont fictives, ses montants et ses mentions justes ; chaque document porte « Démonstration — sans valeur ». »
-- Source : `demonstration.md` (« ses montants, mentions, numéros et documents, fixes, sont justes ») et (« Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte »).
+**138. Contenu.** « Ses sociétés et ses personnes sont fictives, ses montants et ses mentions justes, et elle montre ce que PILIQI fait en production, ni plus ni moins ; chaque document porte « Démonstration — sans valeur ». »
+- Source : `demonstration.md` (« ses montants, mentions, numéros et documents, fixes, sont justes ») et (« Elle ne montre que ce que PILIQI fait en production ») et (« Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte »).
 
-**153. Contenu.** « Rien de ce que vous tapez ne quitte votre navigateur : ni envoi, ni traceur, ni mesure d'audience. »
-- Source : `demonstration.md` (« après le chargement de la page, rien ne part vers un serveur ») et (« aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site »).
+**139. Forme.** Le bouton « Essayer la démonstration » de chaque page ouvre la démonstration sur son propre domaine, avec son « Parcours guidé » ; cette page dit en trois lignes ce qu'on y trouve et ce qu'elle n'envoie pas.
 
-**154. Contenu.** « La démonstration montre ce que PILIQI fait aujourd'hui, ni plus ni moins : elle change à chaque mise en production. »
-- Source : `demonstration.md` (« Elle ne montre que ce que PILIQI fait en production ») et (« se remplace à chaque mise en production »).
-
-**155. Forme.** Un bouton « Ouvrir la démonstration » en haut de chaque page du site ; il ouvre la démonstration sur son propre domaine, avec son « Parcours guidé ».
+**140. Question.** Une vidéo de trois minutes, tournée dans la démonstration ?
+- a. (recommandée) Pas à la mise en ligne : la démonstration ouverte montre plus qu'une vidéo, qui se périme à chaque mise en production et devrait être servie par le site lui-même, sans aucun site tiers.
+- b. Oui, trois minutes au plus, servie par le site lui-même et refaite à chaque mise en production.
 
 ## Ce que le site ne dit pas exprès
 
-Ce qu'un visiteur pourrait croire, mais que PILIQI ne fait pas d'après ses règles. Aucune page ne le laisse entendre.
+Ce qu'un visiteur pourrait croire, mais que PILIQI ne fait pas d'après ses règles, ou que le site ne dit pas tant que vous n'avez pas décidé. Aucune page ne le laisse entendre.
 
-- **« Caisse certifiée », NF 525, label ou certificat.** PILIQI dit « caisse sécurisée », avec l'attestation individuelle de l'éditeur (`caisse-et-clotures.md`). Il ne dit jamais que la loi impose la caisse sécurisée à Saint-Martin, à Saint-Barthélemy ni à Saint-Pierre-et-Miquelon.
-- **« PILIQI, plateforme agréée ».** PILIQI passe par une plateforme agréée, ne signe rien et ne dépose rien au portail public de facturation (`facture-electronique.md`). Aucune date d'obligation d'émission n'est donnée : les règles ne tiennent que la réception depuis le 01/09/2026.
-- **Une facture à un client public déposée par PILIQI.** Elle reste hors plateforme ; la société la dépose sur Chorus Pro (`facture-electronique.md`).
+### La loi et les labels
+
+- **« Caisse certifiée », NF 525, label ou certificat.** PILIQI dit « caisse sécurisée », avec l'attestation individuelle de l'éditeur (`caisse-et-clotures.md`). Il ne dit jamais que la loi impose la caisse sécurisée à Saint-Martin, à Saint-Barthélemy ni à Saint-Pierre-et-Miquelon, ni qui la loi en dispense (idée 62).
+- **« PILIQI, plateforme agréée », « PDP », « agréé ».** PILIQI passe par une plateforme agréée, ne signe rien et ne dépose rien au portail public de facturation (`facture-electronique.md`). Le label de la DGFiP ne s'affiche qu'une fois obtenu (idée 54).
+- **Dates d'émission, « un PDF simple n'est pas une facture électronique », libre choix de la plateforme, montant des amendes.** Aucune règle ne les porte : rien avant la décision de l'idée 55. Le site ne dit que la réception, depuis le 01/09/2026.
 - **« PILIQI déclare votre TVA » pour une société seule.** Sans cabinet lié, la société dépose sa CA3 hors de PILIQI et la note ; aucune CA12 (`charges-et-tva.md`, `tva-exigible-et-regimes.md`). L'état de la TGCA et les déclarations des collectivités se préparent sans se transmettre (`territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`).
-- **Octroi de mer** en Guyane et à Mayotte : ni calculé ni imprimé (`societe-et-etablissements.md`).
 - **Guichet unique OSS** des ventes à distance au-delà de 10 000 € : la vente est refusée ; un lot après l'étape 14 le codera (`territoires-et-ventes-hors-de-france.md`).
-- **Feuilles de soins électroniques et tiers payant** : dans le logiciel agréé SESAM-Vitale ; PILIQI rapproche seulement les recettes de l'Assurance maladie (`societe-et-etablissements.md`).
-- **Taximètre** : le taxi garde son taximètre et son imprimante (`societe-et-etablissements.md`).
+- **Bordereau de détaxe émis par PILIQI** : non, la société le fait hors de PILIQI et y note son numéro (`territoires-et-ventes-hors-de-france.md`).
+- **TVA des services achetés à l'étranger** par une société dont toutes les opérations sont exonérées : PILIQI ne la déclare pas (`societe-et-etablissements.md`). **Option et secteurs distincts du prorata** : non gérés (`charges-et-tva.md`).
+
+### Les métiers et les territoires
+
+- **Octroi de mer** en Guyane et à Mayotte : ni calculé ni imprimé ; **feuilles de soins électroniques et tiers payant** : dans le logiciel SESAM-Vitale, PILIQI rapprochant seulement les recettes de l'Assurance maladie ; **taximètre** : le taxi garde le sien (`societe-et-etablissements.md`). Le site le dit franchement (idée 44).
 - **Tabac, jeux d'argent, presse, timbres, titres de transport** à prix fixé par un tiers : à étudier ; un débit de tabac utilise PILIQI pour ses autres ventes (`societe-et-etablissements.md`).
 - **Fiche individuelle de police** des clients étrangers d'un hôtel : hors de PILIQI. **Discothèques et billetterie** : leurs règles propres ne sont pas tenues (`societe-et-etablissements.md`).
 - **Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon** : ni droits de douane ou de quai, ni vente livrée droits acquittés, ni service électronique vendu à un particulier d'un territoire de la TVA (`societe-et-etablissements.md`). À Saint-Martin, le PDF n'est pas l'original de la facture (`documents-de-vente.md`).
-- **TVA des services achetés à l'étranger** par une société dont toutes les opérations sont exonérées : PILIQI ne la déclare pas (`societe-et-etablissements.md`). **Option et secteurs distincts du prorata** : non gérés (`charges-et-tva.md`).
-- **Bordereau de détaxe émis par PILIQI** : non, la société le fait hors de PILIQI et y note son numéro (`territoires-et-ventes-hors-de-france.md`).
-- **Terminal de paiement piloté par la caisse** : non, la carte au comptoir reste un mode noté (`paiements-et-avoirs.md`). Aucune règle ne parle d'imprimante de tickets, de tiroir-caisse, de balance ni d'un mode hors connexion : le site n'en parle pas.
+- **Plan de salle, envoi en cuisine, commande à table, réservation de tables, planning des chambres, lien avec les plateformes de réservation, calendrier de location, bibliothèque d'ouvrages, métré, planning des équipes** : aucune règle ; rien avant vos réponses aux idées 75, 77, 79 et 72.
+- **Dépôt-vente, registre des objets, globalisation de la marge** : ils se construisent avec la partie 7 de la base de données (`achats-et-stock.md`, `prix-et-tva.md`) ; le site n'en parle pas avant.
+- **Cotisations, dons et reçus fiscaux d'une association** : aucune règle.
+- **Paie et DSN pour une société sans cabinet** : ce sont des missions du cabinet (`cabinets.md`).
+- **Une société membre d'un assujetti unique** ne peut rien vendre (`societe-et-etablissements.md`).
+
+### La caisse et les ventes
+
+- **Terminal de paiement piloté par la caisse** : non, la carte au comptoir reste un mode noté (`paiements-et-avoirs.md`). **Imprimante de tickets, tiroir-caisse, afficheur, balance** : aucune règle (idée 25).
+- **Vente sans connexion** : aucune règle ; jamais « hors ligne », « fonctionne sans internet » ni « rien ne se perd » ; le site dit seulement qu'une demande renvoyée ne compte jamais deux fois (idées 23 et 24).
+- **Changement rapide de vendeur par un code court** : aucune règle (idée 39).
 - **Application à installer** : non, c'est le site, sur téléphone aussi (`ecrans.md`).
 - **Cartes cadeaux, bons d'achat** : jamais ; le seul bon est le bon d'avoir d'un retour (`catalogue.md`). **Remboursement** : jamais, un retour donne un avoir (`paiements-et-avoirs.md`). Aucune règle ne parle de fidélité.
 - **Transfert de marchandises entre établissements** : aucun (`societe-et-etablissements.md`).
 - **Boutique en ligne** : PILIQI n'est pas un site marchand ; une boutique en ligne enregistre ses ventes comme tout établissement (`territoires-et-ventes-hors-de-france.md`).
-- **Synchronisation bancaire, lecture automatique des pièces (OCR), signature électronique, connexion unique (SSO), API publique, réception d'e-mails** : services soumis un par un à l'éditeur, absents tant qu'ils ne sont pas acceptés (`outillage.md`, `emails-audit-fichiers.md`).
-- **Paie et DSN pour une société sans cabinet** : ce sont des missions du cabinet (`cabinets.md`).
-- **Qui ne s'inscrit pas** : commune et établissement public administratif, assujetti unique, entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna (`inscription-et-verification.md`, `societe-et-etablissements.md`). Une société membre d'un assujetti unique ne peut rien vendre (`societe-et-etablissements.md`).
-- **« Hébergé en France »** tout court, tant que l'hébergeur n'est pas choisi ; **valeur probante, coffre-fort numérique, norme d'archivage** : les règles n'en donnent aucune (`outillage.md`, `caisse-et-clotures.md`).
+
+### Les services, les données et la sécurité
+
+- **Synchronisation bancaire, lecture automatique des pièces, signature électronique, connexion unique, interface de programmation publique, réception d'e-mails** : services soumis un par un à l'éditeur, absents tant qu'ils ne sont pas acceptés (`outillage.md`, `emails-audit-fichiers.md`).
+- **Import d'un catalogue ou de clients depuis un fichier, reprise des factures de l'ancien logiciel** : aucune règle (idée 131).
+- **« Hébergé en France »** tout court, tant que l'hébergeur n'est pas choisi ; **délais de reprise après une panne** avant la décision de l'idée 101 ; **valeur probante, coffre-fort numérique, norme d'archivage** : les règles n'en donnent aucune (`outillage.md`, `caisse-et-clotures.md`).
 - **Audit de sécurité et test d'intrusion** : l'audit de l'étape 15 est interne, son rapport privé ; le test d'intrusion n'a lieu que si l'éditeur le commande (feuille de route) : le site n'en parle pas. **Accessibilité** : « vise le niveau AA », jamais « conforme » (`ecrans.md`).
+
+### Les prix et la présentation
+
+- **Société non validée jamais facturée, établissement fermé non compté** : seule la feuille de route le dit (étape 12) ; rien avant la règle (idées 115 et 116).
+- **« Sans engagement », « gratuit », « essai », « illimité », « 7/7 », horaires d'aide** : rien avant vos réponses aux idées 118, 115 et 134.
+- **Nombre de clients, avis, notes, témoignages, comparaison avec un autre logiciel, « n° 1 », « le meilleur »** : jamais, sauf, pour des chiffres et des avis réels, si vous levez vous-même la consigne (idées 3 et 5) ; jamais de comparaison ni de superlatif. **Marques** (applications d'authentification, moyens de paiement, hébergeur hors des mentions légales) : jamais (idée 6). **« Fait en France »** : aucune règle.
+- **Vidéo** : pas à la mise en ligne, sauf décision contraire (idée 140).
+
+## Ce qui a changé depuis la première liste
+
+La première liste comptait 155 idées sur neuf pages (Accueil, Commencer, Ce que fait PILIQI, Pour qui, Cabinets d'expertise comptable, Abonnements, Sécurité et conformité, Aide et contact, Démonstration). Celle-ci en compte 140 sur onze pages, plus les idées de tout le site : la facture électronique et la caisse sécurisée ont leur page, « Pour qui » devient « Pour votre activité », « Sécurité et conformité » devient « Sécurité et données », et « Commencer » passe après les abonnements. Ci-dessous, « 12 → 30 » veut dire : l'ancienne idée 12 est devenue l'idée 30 ; « 1 et 5 → 9 » : deux anciennes idées réunies en une.
+
+- **Tout le site** : gardées 7 → 2, 136 → 6 ; ajoutées 1, 3, 4, 5.
+- **Accueil** : gardées 8 → 7, 2 → 9, 3 → 10, 4 → 11, 7 → 13 ; réunies 1 et 5 → 8 ; 6 et 147 → 12.
+- **Ce que fait PILIQI** : gardées 21 → 14, 22 → 15, 31 → 16, 32 → 17, 33 → 19, 40 → 27, 45 → 29, 70 → 34, 71 → 35, 72 → 36, 65 → 41 ; réunies 29 et 30 → 18 ; 23 et 24 → 20 ; 25 et 26 → 21 ; 27 et 28 → 22 ; 38 et 39 et 73 → 26 ; 43 et 44 → 28 ; 46 et 47 → 30 ; 48 et 50 → 31 ; 106 et 116 → 32 ; 68 et 69 → 33 ; 57 et 60 → 37 ; 58 et 59 → 38 ; 63 et 64 → 40 ; 61 et 66 → 42 ; ajoutées 23, 24, 25, 39, 43, 44.
+- **Facture électronique** : gardées 51 → 46, 52 → 47, 53 → 48, 42 → 49, 56 → 53 ; réunies 54 et 55 → 51 ; ajoutées 45, 50, 52, 54, 55.
+- **Caisse sécurisée** : gardées 34 → 57, 35 → 58, 36 → 59, 37 → 61 ; ajoutées 56, 60, 62.
+- **Pour votre activité** : gardées 74 → 63, 76 → 66, 79 → 68, 80 → 69, 85 → 73, 86 → 74, 87 → 76, 91 → 80, 93 → 82, 96 → 83, 97 → 84, 49 → 85, 98 → 86, 99 → 87, 100 → 88 ; réunies 74 et 75 → 64 ; 77 et 78 → 67 ; 81 et 82 → 70 ; 83 et 84 → 71 ; 89 et 90 → 78 ; 92 et 94 → 81 ; 101 et 102 et 103 → 89 ; ajoutées 65, 72, 75, 77, 79.
+- **Cabinets d'expertise comptable** : gardées 105 → 92, 114 → 97 ; réunies 104 et 115 → 91 ; 106 et 107 → 93 ; 108 et 109 → 94 ; 110 et 111 → 95 ; 112 et 113 → 96 ; ajoutées 90.
+- **Sécurité et données** : gardées 127 → 100, 130 → 101, 135 → 105, 62 → 106, 138 → 107, 139 → 108, 143 → 110, 144 → 111 ; réunies 126 et 128 et 129 → 99 ; 131 et 132 → 103 ; 133 et 134 → 104 ; 140 et 142 → 109 ; ajoutées 98, 102.
+- **Abonnements** : gardées 120 → 114, 121 → 115, 122 → 116, 123 → 117, 124 → 118, 125 → 119 ; réunies 118 et 119 → 112 ; ajoutées 113.
+- **Commencer** : gardées 20 → 120, 19 → 121, 12 → 123, 11 → 124, 15 → 126, 16 → 127, 17 → 129, 18 → 130 ; réunies 9 et 10 → 122 ; 13 et 14 → 125 ; ajoutées 128, 131.
+- **Aide et contact** : gardées 145 → 132, 146 → 133, 148 → 134, 149 → 135.
+- **Démonstration** : gardées 151 → 137, 155 → 139 ; réunies 150 et 153 → 136 ; 152 et 154 → 138 ; ajoutées 140.
+
+Les idées ajoutées viennent des deux études (arguments que les autres sites ne disent pas, questions Q1 à Q11 de l'étude de la caisse et des métiers, recommandations qui demandent votre choix) ou de règles que la première liste ne citait pas ; deux phrases de « Ce que le site ne dit pas exprès » deviennent des idées : la facture à un client public (idée 52) et qui ne peut pas s'inscrire (idée 128).
+
+Changements de forme et de recommandation : chaque question porte sa raison dans son option recommandée. La question du nom de la plateforme agréée (idée 53) garde sa recommandation et va avec le lien vers la liste officielle (idée 45), où ce nom se vérifie. La question des délais de reprise (idée 101) recommande maintenant de les publier, une fois écrits comme engagement dans les conditions générales, puisque aucun site lu ne les donne. L'ancienne question 75 (dire à chaque métier ce que PILIQI ne fait pas) entre dans la forme 64 : refuser cette forme revient à son ancienne option b. La page « Ce que fait PILIQI » passe de dix sections à sept, la facture électronique et la caisse sécurisée ayant leur page (idée 14). La question des frais de la plateforme devient « ce qui est compris dans le prix » (idée 117), et celle des questions fréquentes ajoute les objections lues sur les autres sites (idée 135).
+
+Retirées, pour garder la liste courte et ne laisser que ce qui aide une société à choisir :
+
+- 41, vente au-delà du stock : un réglage de l'équipe, qui s'explique dans l'application, pas un motif de choix.
+- 67, déménagement d'un établissement : cas rare au moment de choisir un logiciel.
+- 88, taux des nuitées et des repas : détail ; l'idée 76 porte l'argument de l'hébergement.
+- 95, plafonds de franchise des avocats, des auteurs et des artistes-interprètes : trop particulier ; l'idée 85 suffit.
+- 117, client déclaré avant l'arrivée de son cabinet : cas rare ; la page des cabinets en dit assez.
+- 137, essais de connexion manqués : va de soi, trop technique pour choisir.
+- 141, antivirus des fichiers reçus : va de soi, trop technique pour choisir.
+
+Allégée : l'ancienne 143 perd sa seconde moitié (pièce reçue gardée octet pour octet, avec son empreinte), trop technique pour la page ; la conservation de dix ans reste (idée 110).

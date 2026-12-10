@@ -106,6 +106,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Les espèces : un rachat ou un lot dont le prix total (pour un professionnel, le TTC de sa facture d'achat) dépasse 1 000,00 € ne se paie pas en espèces, même en partie, quel que soit le nombre de ses inscriptions ou de ses règlements, qui s'additionnent ; 1 000,00 € tout rond reste permis.
     - Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces, seulement par chèque barré ou par virement à un compte au nom du vendeur.
     - Le règlement d'un déposant suit le même plafond.
+    - Le même plafond vaut aussi pour ce que l'établissement reçoit d'une vente, porté à 10 000,00 € pour le client déclaré sans domicile fiscal en France (voir « Paiements et avoirs, demandes répétées », « Espèces ») (décision de Claude du 10/12/2026).
   - La facture d'un particulier : son rachat crée sa facture d'achat, validée, « Créée par le livre de police », avec une ligne par objet (référence = numéro de l'objet, description, prix payé), sans TVA déductible ; elle ne se modifie ni ne se retourne.
   - Le lot d'un professionnel :
     - sa facture d'achat, saisie et validée d'abord, porte une ligne « Lot d'occasion » : une description, le HT, la TVA et le TTC écrits sur la facture, jamais recalculés, sans nombre d'objets, sans produit ni stock, et la TVA de sa facture : aucune, sous le régime de la marge, ou facturée ;

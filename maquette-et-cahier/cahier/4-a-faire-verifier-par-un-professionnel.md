@@ -516,6 +516,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, à compléter par :** « Un chèque remis à la signature et encaissé après sept jours est-il une contrepartie interdite ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D5 de `etudes/partie-07.md`). »
 
+**Complément du 10/12/2026 (étude de la partie 8).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un acompte gardé par un établissement « Hébergement » ou « Restauration » parce que le client n'est pas venu ou a annulé hors délai se déduit d'une facture de nature « Réservation non honorée », au taux de la prestation réservée, sans taxe de séjour ; un acompte en trop donne un avoir d'acompte (R77). La part d'un dépôt de garantie qui dépasse les risques couverts se reçoit comme un acompte du contrat de location (R81). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-BASE-10-10-50 (version du 11/12/2024), § 260, § 300 et § 310 : lus le 10/12/2026. »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question des arrhes d'un établissement « Hébergement » ou « Restauration » : la somme gardée par un hôtel pour une réservation non honorée est la contrepartie d'une prestation d'hébergement (BOI-TVA-BASE-10-10-50, § 260 ; CE, 09/10/2024) ; les arrhes gardées sont une indemnité (§ 310), mais PILIQI n'en reçoit pas. Le restaurant suit-il la même règle que l'hôtel ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 8, repère D4 de `etudes/partie-08.md`). »
+
 ## S21 · Rachat sans pièce d'identité
 
 **Question.** Un établissement peut-il enregistrer un rachat à un particulier sans pièce d'identité, la compléter après, ou garder une copie de la pièce ?
@@ -938,6 +945,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, pension en Corse, taxe de séjour proportionnelle et taxes additionnelles ; second contrôle : taxe de séjour proportionnelle nuit par nuit, plafond de L. 2333-30, source de la pension). Maquette à mettre à jour (« Taxe de séjour » : tarifs et taux, taxes additionnelles, collecte par jour, calcul nuit par nuit, états et reversements ; la nuitée dans « Créer Facture »). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 8).**
+
+- **Ce que PILIQI fait, nouveaux points :** « La personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles se proposent par département d'après un référentiel du site, chaque tarif se contrôle au barème de son année, chaque hébergement a sa nature et sa catégorie, et une formule à prix unique ne se taxe que sur sa part d'hébergement (R74). L'état reprend ce que liste CGCT, L. 2333-34, III, la taxe d'un séjour comptant dans la période de son document ; le reversement se note ; un départ sans paiement se signale au maire (R75). Un meublé de tourisme porte son numéro de déclaration (R76). La fiche de police reste hors de PILIQI ; la limite connue nomme les hôteliers, les villages et maisons familiales de vacances, les résidences et villages résidentiels de tourisme, les loueurs de meublés de tourisme et de chambres d'hôtes et les terrains de camping (CESEDA, R. 814-1). Les règles de la taxe de séjour et des documents d'un hébergement sont réunies dans `hebergement-chantiers-location.md` (« Hébergement »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGCT lu le 10/12/2026 (codes.droit.org, édition du 29/11/2026) : R. 2333-51, cité pour le contenu de l'état, a été abrogé par le décret n° 2019-1062 du 16/10/2019 (lu à travers un commentaire publié ; le décret n'a pas été lu au Journal officiel) ; le contenu de la déclaration est à L. 2333-34, III ; la taxe est perçue avant le départ, même quand le paiement est différé (L. 2333-33). Barèmes applicables pour 2026 et pour 2027 (collectivites-locales.gouv.fr). CESEDA, R. 814-1 à R. 814-3 : lus le 10/12/2026 (édition du 21/11/2026) ; les fiches se gardent six mois. CGI, 261 D, 4° : lu le 10/12/2026 (R76). »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la troisième question : le contenu de l'état est celui de L. 2333-34, III ; la citation de R. 2333-51 dans la règle de l'éditeur lui est soumise (C3 de `etudes/partie-08.md`). » ; « Une nuitée d'un logement meublé qui n'offre pas trois des quatre prestations est exonérée (CGI, 261 D, 4°) : le point 1 est soumis à l'éditeur (C7 de `etudes/partie-08.md` ; R76). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 8, repères D1, D2 et D3 de `etudes/partie-08.md`). »
+
 ## D6 · Bâtiment : situations, retenue de garantie, autoliquidation, taux des travaux, assurance
 
 **Question.** Que demande un établissement de bâtiment, au-delà de ce qu'ont tous les établissements ?
@@ -979,6 +993,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les lignes A2, 20 et E2 sont-elles bien celles de la notice de 2027 ?
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : taux de la Corse et des départements d'outre-mer, case « Travaux dans un logement », avoir d'une situation, acomptes d'un chantier, lignes de la CA3, texte de la certification). Maquette à mettre à jour (« Chantiers » : liste, fiche, situations, retenues à encaisser, avoir d'une situation ; « Nouvelle situation » ; « Créer Facture » 067 et « Créer Devis » 066 : autoliquidation, retenue de garantie, mention de certification, assurance obligatoire ; fiche du service : case « Travaux dans un logement »). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 8).**
+
+- **Ce que PILIQI fait, nouveaux points :** « La mention de certification est le modèle du BOFiP en vigueur à la date du document, deux mentions pour deux taux ; un acompte d'un devis certifié prend le taux réduit ; une certification donnée ensuite de bonne foi se régularise par un avoir et une nouvelle facture (R78) ; les cas sans certification (moins de 1 000 € TTC, urgence, attestation annuelle d'un opérateur) sont proposés à l'éditeur (C2). L'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (R79). Avenants, réception, opposition, caution et consignation suivent R80. Les règles des chantiers sont réunies dans `hebergement-chantiers-location.md` (« Chantiers »). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-LETTRE-000280 et BOI-TVA-LIQ-30-20-90-40 (versions du 09/09/2026) : lus le 10/12/2026. Code des assurances, L. 241-1, L. 241-2, L. 243-2, A. 243-2 et A. 243-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/08/2026). Loi n° 71-584 du 16/07/1971, art. 1 à 3 : lus dans le texte définitif adopté le 30/06/1971 (senat.fr) ; le maître de l'ouvrage consigne la retenue, sauf caution, et les sommes consignées sont versées à l'entrepreneur un an après la réception, sauf opposition motivée notifiée à la caution ou au consignataire. Fiche 390-13 de la Caisse des dépôts. »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la deuxième question : l'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (code des assurances, L. 243-2) ; les mentions restent sur tout document d'un établissement « Chantiers ». » ; « Le point 3 fait encaisser la retenue un an après la réception « sauf caution bancaire ou consignation » ; la loi libère aussi la somme consignée un an après la réception, par le consignataire : la lecture retenue (une retenue consignée s'encaisse à son échéance, avec le payeur « Consignataire ») est-elle juste ? »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 8, repères D5, D6 et D7 de `etudes/partie-08.md`). »
 
 ## D7 · Ventes exonérées : santé, enseignement, location de logement, organismes sans but lucratif
 
@@ -1854,6 +1875,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Des frais de remise en état chiffrés sur devis et retenus sur le dépôt sont-ils une indemnité ou une prestation taxable ?
 
 **État.** Décision prise le 08/12/2026 (relecture de la TVA ; la loi change sur ce point la décision de l'éditeur du 08/12/2026). Maquette à mettre à jour (« Location » : dépôt gardé avec son motif, reçu d'indemnité, paiement du mode « Dépôt de garantie »). Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 8).**
+
+- **Ce que PILIQI fait, nouveaux points :** « La part d'un versement qui dépasse les risques couverts n'est pas un dépôt : elle se reçoit comme un acompte du contrat, taxable dès son encaissement ; une empreinte de carte ne s'enregistre pas (R81). Les règles des dépôts de garantie sont réunies dans `hebergement-chantiers-location.md` (« Location »). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-BASE-10-10-10 (publié le 11/05/2022), § 20 et § 30 : lus le 10/12/2026 ; les loueurs comprennent les dépôts dans leur base au moment où se réalise le risque qu'ils couvrent, « non-paiement des loyers à leur terme, remise en état des biens loués » (CE, 30/09/1981, n° 17343) ; exemple du § 30 : le dépôt gardé pour la remise en état d'un véhicule devient imposable, réputé TTC. BOI-TVA-BASE-10-10-50 (version du 11/12/2024) : lu le 10/12/2026 ; les sommes perçues par le bailleur pour libérer le preneur de son obligation de remise en état sont la contrepartie d'un service (§ 260) ; seules les véritables indemnités (§ 300) et l'indemnité qui paie la perte du bien à sa valeur vénale (§ 340) restent hors de la base. L'étude citait le § 186 et les § 245 à § 249 : ce sont les § 260 et § 340. »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la seconde question : la doctrine tient pour imposable la part gardée pour une remise en état ; la contradiction avec la décision est soumise à l'éditeur (C1 de `etudes/partie-08.md`). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 8, repère D8 de `etudes/partie-08.md`) ; contradiction C1 soumise à l'éditeur. »
 
 ## R2 · Détaxe : régularisation au visa
 
@@ -4470,6 +4498,329 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D11 de `etudes/partie-07.md`), corrigée le même jour à la lecture de 289 B pour le mois de rattachement. Règles écrites le 10/12/2026. Maquette à dessiner (N7.9). Réponse d'un professionnel : en attente.
 
+## R74 · Taxe de séjour au réel : qui la paie, taxes additionnelles, barème, nature de l'hébergement
+
+**Question.** Qui la taxe de séjour vise-t-elle, quelles taxes additionnelles s'y ajoutent, et comment PILIQI s'assure-t-il que le tarif saisi est applicable ?
+
+**Décision de Claude.**
+- La personne domiciliée dans la commune n'est pas assujettie : son motif se note au séjour et l'état la compte à part.
+- PILIQI propose les taxes additionnelles du département de chaque hébergement, d'après un référentiel du site, et l'établissement confirme chacune avec sa date de début.
+- Chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature, dans la liste fermée des dix natures, et sa catégorie.
+- La taxe proportionnelle d'une formule à prix unique se calcule sur sa seule part d'hébergement.
+
+**Pourquoi**
+
+- La taxe de séjour est établie sur les personnes qui ne sont pas domiciliées dans la commune (CGCT, L. 2333-29) : la personne domiciliée est hors du champ de la taxe ; ce n'est pas une exonération de L. 2333-31.
+- L. 2333-28-1 liste les taxes additionnelles, toutes calculées sur la part communale : 10 % départementale ou de la métropole de Lyon, instituée par délibération (L. 3333-1) ; en Île-de-France, 15 % (L. 2531-17) et 200 % (L. 2531-18) ; 34 % dans les Bouches-du-Rhône, le Var et les Alpes-Maritimes (L. 4332-4), dans les départements de L. 4332-5, et dans l'Hérault, l'Aude et les Pyrénées-Orientales (L. 4332-6). La règle n'en citait que deux.
+- L. 2333-30 : le tarif se fixe pour chaque nature et chaque catégorie, dans un barème revalorisé chaque 1er janvier ; un tarif adopté qui ne correspond plus au barème revalorisé est remplacé par la valeur du barème immédiatement inférieure ou supérieure ; le tarif d'une catégorie n'excède pas celui d'une catégorie supérieure de même nature ; un hébergement en attente de classement ou sans classement paie 1 % à 5 % du coût par personne de la nuitée, dans la limite du tarif le plus élevé adopté par la collectivité.
+- R. 2333-44 fixe dix natures d'hébergement, la dixième étant les hébergements en attente de classement ou sans classement ; R. 2333-46 : le tarif s'entend hors taxes additionnelles.
+- Le coût de la nuitée est le prix hors taxe de la prestation d'hébergement (guide pratique de la DGCL, fiche 6) : le petit-déjeuner d'une formule n'en fait pas partie.
+
+**Ce que PILIQI fait**
+
+1. Au séjour, le motif « Domicilié dans la commune » s'ajoute à ceux de L. 2333-31 ; l'état compte ces personnes à part, comme « non assujetties ».
+2. Taxes additionnelles : un référentiel du site les tient par département, avec leur pourcentage et leurs dates ; PILIQI propose celles du département de chaque hébergement ; l'établissement confirme chacune avec sa date de début, la départementale seulement là où elle est instituée. Chacune se calcule sur la part communale plafonnée, arrondie par personne et par nuit (règle existante).
+3. Barème : chaque tarif se compare au barème de son année, tenu au même référentiel ; hors de ses limites, PILIQI avertit (« Le plafond 2027 de cette catégorie est de 1,70 € : la loi applique ce plafond. »), propose la limite et garde la confirmation ; il refuse un tarif plus haut que celui d'une catégorie supérieure de même nature ; un taux d'hébergement non classé hors de 1 % à 5 % est refusé, aussi par la base.
+4. Chaque hébergement porte son adresse, sa nature (liste fermée de R. 2333-44) et sa catégorie (étoiles, « non classé » ou « en attente de classement ») ; le tarif suit l'une et l'autre ; un établissement « Hébergement » en a au moins un ; un hébergement qui porte un séjour ne change plus de nature ni de catégorie : un nouvel hébergement le remplace.
+5. Une formule à prix unique (chambre et petit-déjeuner, demi-pension) garde ses composants et leur prix TTC à la carte, comme un menu ; sa part d'hébergement = arrondi(HT enregistré de la ligne × prix à la carte de l'hébergement ÷ somme des prix à la carte de ses composants) ; en Corse, c'est le HT de sa ligne d'hébergement (pension partagée, règle existante) ; la TVA ne change pas.
+6. Barème 2027 chargé au référentiel : palaces 0,70 € à 4,90 € ; 5 étoiles 0,70 € à 3,60 € ; 4 étoiles 0,70 € à 2,60 € ; 3 étoiles 0,50 € à 1,70 € ; 2 étoiles et villages de vacances 4 et 5 étoiles 0,30 € à 1,00 € ; 1 étoile, villages de vacances 1 à 3 étoiles, chambres d'hôtes et auberges collectives 0,20 € à 0,80 € ; campings 3 à 5 étoiles et aires de camping-cars 0,20 € à 0,60 € ; campings 1 et 2 étoiles et ports de plaisance 0,20 €.
+7. Exemples : hébergement non classé à 5 %, quatre personnes, nuitée de 150,00 € HT : 1,88 € par personne ; dans un département d'Île-de-France qui a institué la taxe départementale : 0,19 €, 0,28 € et 3,76 €, soit 6,11 € par personne et par nuit. Formule de 120,00 € TTC à 10 % (chambre à 100,00 €, petit-déjeuner à 20,00 € à la carte), une nuit, deux personnes, 5 % : part d'hébergement 90,91 € HT, 2,27 € par personne.
+8. Les référentiels du site (barème, taxes additionnelles, modèles des mentions de certification) sont des tables communes, en lecture seule pour tous, tenues par l'éditeur, en ajout seul, datées, jamais une donnée d'une société ; une valeur qui sert se copie et se fige sur la donnée de l'établissement (M8.41).
+9. Règles : `hebergement-chantiers-location.md` (« Hébergement » : « Taxe de séjour au réel », « Hébergements »), `catalogue.md` (formule à prix unique), `outillage.md` (« Référentiels du site »), `isolation-et-lectures.md` (référentiels du site).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGCT, L. 2333-28-1, L. 2333-29, L. 2333-30, L. 2333-31, L. 2531-17, L. 2531-18, L. 3333-1, L. 4332-4 à L. 4332-6, R. 2333-43, R. 2333-44, R. 2333-46 : lus le 10/12/2026 (codes.droit.org, édition du 29/11/2026). L. 2333-29 en vigueur (loi n° 2019-1479) ne parle plus de résidence ni de taxe d'habitation : l'étude en citait une rédaction ancienne.
+- Dates de début des taxes additionnelles de 34 % : 01/01/2023 pour L. 4332-4, 01/01/2024 pour L. 4332-5 et L. 4332-6, lues dans des documents publiés par des collectivités ; les lois qui les créent n'ont pas été lues au Journal officiel.
+- Barèmes applicables pour 2026 et pour 2027 (collectivites-locales.gouv.fr) : lus le 10/12/2026, mêmes limites.
+- Guide pratique de la taxe de séjour de la DGCL, fiche 6 (juin 2026) : coût de la nuitée hors taxe.
+- Décisions de Claude : le partage de la base d'une formule au prorata des prix à la carte, l'avertissement au barème et le motif « Domicilié dans la commune ».
+
+**Questions au professionnel**
+
+- Le partage de la base d'une formule au prorata des prix à la carte de ses composants est-il juste ?
+- Un tarif voté hors du barème de l'année : PILIQI avertit et propose la limite sans refuser ; faut-il appliquer d'office la valeur du barème ?
+- Un établissement dont les hébergements sont dans plusieurs communes tient-il ses tarifs, ses taxes additionnelles et son état par commune (L. 2333-34, III : « pour chaque hébergement loué sur le territoire de la collectivité territoriale concernée ») ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D1 de `etudes/partie-08.md`), corrigée le même jour à la lecture de L. 2333-29 en vigueur. Règles écrites le 10/12/2026 ; le tarif reste saisi par l'établissement, le catalogue des tarifs de la DGFiP attendant la réponse de l'éditeur à Q8.7. Maquette à dessiner (N8.1, N8.2). Réponse d'un professionnel : en attente.
+
+## R75 · État de la taxe de séjour et reversement
+
+**Question.** Que contient l'état de la taxe de séjour, à quelle période compte la taxe d'un séjour, et comment se suivent le reversement, la taxe collectée par une plateforme et le départ d'un client sans paiement ?
+
+**Décision de Claude.**
+- L'état reprend, pour chaque hébergement et chaque perception, ce que liste L. 2333-34, III.
+- La taxe d'un séjour compte dans la période de la date du document qui la porte, un avoir dans la sienne ; un état établi ne change plus.
+- Les périodes et les dates de reversement sont celles de la délibération ; le reversement se note.
+- Une taxe collectée par une plateforme reste hors du montant à reverser par l'établissement.
+- Un départ sans paiement se signale au maire sous huit jours, avec la demande d'exonération adressée au juge.
+
+**Pourquoi**
+
+- La taxe est perçue avant le départ, même quand le paiement du loyer est différé (CGCT, L. 2333-33) : la date du document émis au départ est celle de la perception.
+- L. 2333-34, I : l'hébergeur verse la taxe aux dates fixées par la délibération ; une plateforme intermédiaire de paiement pour des loueurs non professionnels verse au plus tard le 30 juin et le 31 décembre ; II : pour un loueur professionnel, une plateforme ne collecte que si elle y a été habilitée ; III : à chaque reversement, l'hébergeur déclare, pour chaque hébergement loué sur le territoire de la collectivité et pour chaque perception, la date du début du séjour, la date de la perception, l'adresse de l'hébergement, le nombre de personnes, le nombre de nuitées, le prix de chaque nuitée d'un hébergement non classé, le montant collecté, le détail de chaque taxe additionnelle, le numéro d'enregistrement de L. 324-1-1 du code du tourisme et les motifs d'exonération.
+- L. 2333-34-1 : amende de 750 € à 12 500 € pour une déclaration non produite à temps, 150 € par omission ou inexactitude ; de 750 € à 2 500 € pour une taxe non perçue ou non reversée. L. 2333-38 : intérêt de retard de 0,20 % par mois.
+- L. 2333-35 : après un départ furtif, l'hébergeur ne dégage sa responsabilité que s'il avise le maire sous huit jours et dépose entre ses mains une demande en exonération adressée au juge du tribunal judiciaire ; sinon, la taxe est due par lui.
+- R. 2333-51, que cite la règle, a été abrogé par le décret n° 2019-1062 du 16/10/2019 : le contenu de la déclaration est à L. 2333-34, III (C3).
+- Rien d'enregistré ne se recalcule : un avoir corrige dans sa propre période.
+
+**Ce que PILIQI fait**
+
+1. Les périodes de perception et les dates de reversement de la délibération se saisissent dans les réglages de la taxe de séjour (N8.1).
+2. L'état d'une période liste, pour chaque hébergement et chaque perception : date du début du séjour, date de la perception, adresse de l'hébergement, personnes, nuitées, prix de chaque nuitée d'un hébergement non classé, montant collecté, détail de chaque taxe additionnelle, numéro de déclaration du meublé, motifs d'exonération ; puis ses totaux par taxe. Il se télécharge en PDF et en tableur et se garde dix ans.
+3. La taxe d'un séjour compte dans la période de la date du ticket ou de la facture qui la porte ; un avoir compte dans la sienne, en négatif ; un état établi ne change plus, et un document émis après lui entre dans l'état suivant. À Saint-Barthélemy, le mois de l'arrivée (règle existante).
+4. « Noter le reversement » : montant, date, référence et bénéficiaire (commune ou intercommunalité) ; après la date de la délibération, l'aide rappelle l'intérêt de retard de 0,20 % par mois, saisi à part.
+5. Case du séjour « Taxe collectée par la plateforme », avec le nom de la plateforme : aucune ligne « Taxe de séjour » sur le document ; l'état liste ces séjours à part, hors du montant à reverser ; pour un loueur professionnel, l'aide rappelle que la plateforme doit avoir été habilitée.
+6. « Signaler un départ sans paiement », sur la fiche du document, prépare l'avis au maire et la demande d'exonération adressée au juge du tribunal judiciaire, à déposer entre les mains du maire sous huit jours, avec la copie du document ; la fiche dit « Signalez ce départ au maire avant le JJ/MM (CGCT, L. 2333-35). » ; l'état garde le séjour avec « Départ sans paiement signalé le … ».
+7. L'établissement d'un état et la note d'un reversement portent chacun leur jeton de demande répétée ; un signalement se fait une fois par séjour. L'« À faire » dit « État de la taxe de séjour à établir avant le JJ/MM. », puis, sans reversement noté après sa date, « Reversement en retard depuis le JJ/MM : un intérêt de 0,20 % par mois s'ajoute (CGCT, L. 2333-38). »
+8. Règles : `hebergement-chantiers-location.md` (« État de la taxe de séjour et reversement »), `emails-audit-fichiers.md` (état en PDF et en tableur, gardé dix ans), `tableau-de-bord.md` (« À faire »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGCT, L. 2333-33, L. 2333-34, L. 2333-34-1, L. 2333-35, L. 2333-38 : lus le 10/12/2026 (codes.droit.org, édition du 29/11/2026). L. 2333-33 tranche la question de l'étude sur un séjour payé plus tard. L. 2333-35 demande, en plus de l'avis au maire, une demande en exonération adressée au juge du tribunal judiciaire, que l'étude ne citait pas.
+- Abrogation de R. 2333-51 par le décret n° 2019-1062 du 16/10/2019, art. 2 : lue à travers un commentaire publié en ligne ; le décret n'a pas été lu au Journal officiel (Légifrance refuse la lecture automatique) ; l'édition du CGCT du 29/11/2026 n'a pas cet article.
+- Code du tourisme, L. 324-1-1 : lu le 10/12/2026 (édition du 21/11/2026).
+
+**Questions au professionnel**
+
+- Un départ sans paiement signalé dans le délai : la taxe de ce séjour sort-elle du montant à reverser avant la décision du juge ?
+- La date de la perception est-elle bien celle du document émis au départ, même pour un séjour facturé à une entreprise et payé plus tard ?
+- Les hébergements d'un établissement situés dans plusieurs communes donnent-ils un état par collectivité ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D2 de `etudes/partie-08.md`), corrigée le même jour à la lecture de L. 2333-33 et de L. 2333-35. Règles écrites le 10/12/2026 ; la citation de R. 2333-51 dans la règle de l'éditeur reste en place, son remplacement par L. 2333-34, III attendant la décision de l'éditeur sur C3. Maquette à dessiner (N8.1). Réponse d'un professionnel : en attente.
+
+## R76 · Location meublée, chambre d'hôtes et meublé de tourisme
+
+**Question.** Une nuitée d'un meublé de tourisme ou d'une chambre d'hôtes est-elle toujours au taux de l'hébergement, et que doit porter le document d'un meublé ?
+
+**Décision de Claude.**
+- Proposé à l'éditeur (C7) : une nuitée n'est au taux de l'hébergement que dans le secteur hôtelier, pour trente nuitées au plus avec au moins trois des quatre prestations (petit-déjeuner, nettoyage régulier des locaux, linge de maison, réception de la clientèle), ou dans un logement meublé d'un autre secteur qui offre au moins trois de ces prestations ; sinon elle est exonérée, avec son motif.
+- La taxe de séjour est due dans les deux cas.
+- Chaque meublé de tourisme porte son numéro de déclaration, imprimé sur le document et sur l'état.
+
+**Pourquoi**
+
+- CGI, 261 D, 4° : la location de logements meublés est exonérée, sauf l'hébergement du secteur hôtelier ou d'un secteur à fonction similaire offert pour trente nuitées au plus, avec un local meublé et au moins trois des quatre prestations (b), et la location d'un logement meublé d'un autre secteur assortie d'au moins trois de ces prestations (b bis) ; 279, a : ces prestations sont au taux intermédiaire. L'étude ne citait pas la limite de trente nuitées du b.
+- La taxe de séjour vise toutes les natures de R. 2333-44, meublés et chambres d'hôtes compris, quelle que soit la TVA.
+- Code du tourisme, L. 324-1-1 : tout meublé de tourisme se déclare et reçoit un numéro ; une résidence principale ne se loue en meublé de tourisme que cent vingt jours par an, ou moins, jusqu'à quatre-vingt-dix, si la commune l'a décidé (IV) ; L. 324-2 : toute offre de location saisonnière porte ce numéro ; CGCT, L. 2333-34, III : l'état le reprend.
+
+**Ce que PILIQI fait**
+
+1. Les quatre cases des prestations sur chaque hébergement, le taux de l'hébergement pour un hôtel ou un hébergement qui en coche au moins trois, et sinon la ligne exonérée avec le motif « location d'un logement, hors hébergement » déclaré par la société (D7), ne sont pas écrits : la règle de l'éditeur met toute nuitée d'un établissement « Hébergement » au taux de l'hébergement du territoire (contradiction C7 de `etudes/partie-08.md`, soumise à l'éditeur). La limite de trente nuitées du secteur hôtelier s'ajoute à cette proposition.
+2. La nuitée d'un meublé de tourisme ou d'une chambre d'hôtes porte la taxe de séjour comme toute nuitée.
+3. Un meublé de tourisme porte son numéro de déclaration, sans format imposé : sans lui, PILIQI avertit sans refuser (« Ce meublé n'a pas de numéro de déclaration : la loi l'exige sur toute offre (code du tourisme, L. 324-2). ») ; le numéro s'imprime sur le ticket, la facture et l'état, qui signale un meublé sans numéro.
+4. L'aide rappelle qu'une résidence principale ne se loue en meublé de tourisme que cent vingt jours par an, ou moins, jusqu'à quatre-vingt-dix, si la commune l'a décidé ; PILIQI ne le suit pas.
+5. Le numéro d'enregistrement à 13 chiffres de l'établissement, à Saint-Barthélemy, reste une règle de l'établissement ; le numéro d'un meublé est porté par son hébergement (C4 de `etudes/partie-08.md`, pour le plan de la base).
+6. Règles : `hebergement-chantiers-location.md` (« Hébergements », « Documents d'un hébergement »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, 261 D, 4° et 279, a : lus le 10/12/2026 (codes.droit.org, édition du 21/11/2026). Les numéros du CIBS (L. 231-21 et L. 231-23 selon D5 et D7) n'ont pas été relus : l'édition du CIBS lue (10/10/2026) n'a pas encore son livre de la TVA.
+- Code du tourisme, L. 324-1-1 et L. 324-2 : lus le 10/12/2026 (édition du 21/11/2026) ; la limite de quatre-vingt-dix jours vient de la loi n° 2024-1039.
+- CGCT, L. 2333-34 et R. 2333-44 : lus le 10/12/2026.
+
+**Questions au professionnel**
+
+- Les quatre prestations se cochent-elles sur l'hébergement, ou sur chaque séjour ?
+- Un séjour de plus de trente nuitées dans un hôtel qui offre trois des quatre prestations est-il exonéré ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D3 de `etudes/partie-08.md`), complétée le même jour à la lecture de 261 D, 4°, b (trente nuitées). Règles écrites le 10/12/2026 pour le numéro de déclaration, la taxe de séjour et l'aide ; le taux ou l'exonération selon les prestations attend la décision de l'éditeur sur C7. Maquette à dessiner (N8.1). Réponse d'un professionnel : en attente.
+
+## R77 · Réservation non honorée et annulation tardive
+
+**Question.** Un hôtel ou un restaurant garde une somme parce que le client n'est pas venu ou a annulé hors délai : est-ce une indemnité hors du champ de la TVA, et quel document l'établit ?
+
+**Décision de Claude.**
+- C'est le prix de la prestation réservée : PILIQI l'émet en facture de nature « Réservation non honorée », au taux de l'hébergement ou de la restauration sur place, sans taxe de séjour.
+- PILIQI ne reçoit pas d'arrhes.
+
+**Pourquoi**
+
+- BOI-TVA-BASE-10-10-50, § 260 : les sommes prélevées par un hôtelier sur des clients qui ne se présentent pas sans avoir annulé dans les délais sont la contrepartie d'une prestation d'hébergement, qui consiste à garantir la réservation et la mise à disposition de la chambre, même sans usage (CE, 09/10/2024, n° 472257 et n° 489947, lus à travers le BOFiP) ; il en va de même du prix de capacités réservées non utilisées et non remboursables, même pour une fraction du prix, payé d'avance ou après l'annulation, que le client renonce avant la période ou ne se présente pas.
+- § 300 et § 310 : seules les véritables indemnités, dont les arrhes de l'article 1590 du code civil gardées par le prestataire, restent hors de la base ; or PILIQI fait de tout versement d'avance d'un particulier un acompte, jamais des arrhes (complément de S20, étude de la partie 6).
+- Aucune taxe de séjour sans séjour ; aucune rétractation pour un hébergement ou une restauration à une date déterminée (code de la consommation, L. 221-28, 12°, d'après l'étude de la partie 7).
+
+**Ce que PILIQI fait**
+
+1. « Facturer la réservation non honorée », depuis un devis, un acompte ou sans eux, émet une facture de nature « Réservation non honorée » : une ligne par prestation réservée, au prix que garde l'établissement, au plus celui de la réservation, au taux de l'hébergement ou de la restauration « Sur place » du territoire ; elle imprime « Réservation du … au … non honorée ».
+2. Ses acomptes s'y déduisent comme sur toute facture finale ; un acompte en trop donne un avoir d'acompte (S20). Le remboursement d'un acompte au client attend la réponse de l'éditeur à Q6.1 de `etudes/partie-06.md` et n'est pas écrit.
+3. Aucune ligne « Taxe de séjour », aucun séjour à l'état.
+4. L'aide des acomptes dit que PILIQI ne reçoit pas d'arrhes.
+5. L'émission porte le jeton de demande répétée de toute émission.
+6. Règles : `hebergement-chantiers-location.md` (« Réservation non honorée »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-BASE-10-10-50 (version du 11/12/2024), § 240 à § 340 : lu le 10/12/2026. Les arrhes sont au § 310, non au § 300 comme le disait l'étude ; l'exemple du § 260 nomme les chambres d'hôtel, les visites, les voyages et les activités, pas les restaurants.
+- Code de la consommation, L. 221-28, 12° : lu par l'étude de la partie 7.
+- Complément de S20 (étude de la partie 6).
+
+**Questions au professionnel**
+
+- Le restaurant qui garde le prix d'une réservation non honorée suit-il la même règle que l'hôtel ?
+- Une facture de nature « Réservation non honorée », au taux de la prestation réservée, convient-elle ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D4 de `etudes/partie-08.md`), corrigée le même jour à la lecture du BOFiP (paragraphe des arrhes). Règles écrites le 10/12/2026, hors le remboursement d'un acompte (Q6.1 de l'étude de la partie 6). Maquette à mettre à jour (067 : nature « Réservation non honorée »). Réponse d'un professionnel : en attente.
+
+## R78 · Mention de certification des travaux dans un logement
+
+**Question.** Quel texte PILIQI imprime-t-il pour que le client certifie les conditions des taux de 10 % et 5,5 %, et quand peut-il s'en passer ?
+
+**Décision de Claude.**
+- PILIQI imprime le modèle du BOFiP en vigueur à la date du document, choisi d'après le document (devis ou facture) et le taux ; deux mentions quand les deux taux s'y trouvent.
+- Proposé à l'éditeur (C2) : le taux réduit sans certification pour la réparation ou l'entretien de moins de 1 000 € TTC, pour les travaux d'urgence, avec la mention du prestataire, et pour un client qui a remis son attestation annuelle d'opérateur.
+
+**Pourquoi**
+
+- CGI, 279-0 bis, 3 et 278-0 bis A, IV : le preneur certifie les conditions sur le devis ou la facture.
+- BOI-LETTRE-000280 : les modèles sont des illustrations, une autre rédaction vaut si elle porte tous les éléments (§ 1) ; § 10 à § 40, les quatre modèles ; § 50, l'attestation annuelle d'un opérateur.
+- BOI-TVA-LIQ-30-20-90-40 : § 70, taux réduit dès l'acompte d'un devis certifié ; § 90, réparation et entretien d'un montant inférieur à 1 000 € TTC ; § 100, certification détenue au plus tard au fait générateur ou à la facturation ; § 105, attestation annuelle d'un opérateur ; § 120, part de chaque taux distincte ; § 130, sans certification, le taux normal ; § 170, mention du prestataire pour des travaux d'urgence, et § 180, sa présomption ; § 230, certification oubliée de bonne foi ; § 20, le taux de 10 % ne vaut pas pour un sous-traitant.
+- Les modèles citent l'article 257 du CGI, que le CIBS remplace au 01/01/2027 : le texte imprimé suit la version publiée à la date du document.
+
+**Ce que PILIQI fait**
+
+1. Textes, mot pour mot, au référentiel du site, avec leur référence et leur date :
+   - devis, 10 % (§ 10) : « Je soussigné(e)............................ certifie, que les travaux réalisés concernent des locaux à usage d'habitation achevés depuis plus de deux ans et qu'ils n'auront pas pour effet, sur une période de deux ans au plus, de concourir à la production d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 du CGI, ni d'entraîner une augmentation de la surface de plancher des locaux existants supérieure à 10 %. » ;
+   - devis, 5,5 % (§ 20) : « Je soussigné(e)........................... (Nom, prénoms) certifie, en qualité de preneur de la prestation, que les travaux réalisés concernent des locaux à usage d'habitation achevés depuis plus de deux ans, qu'ils n'auront pas pour effet, sur une période de deux ans au plus, de concourir à la production d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 du CGI, ni d'entraîner une augmentation de la surface de plancher des locaux existants supérieure à 10 % et qu'ils ont la nature de travaux de rénovation énergétique. » ;
+   - facture, 10 % (§ 30) : « Par le règlement de la présente facture, le client certifie, en qualité de preneur de la prestation, que les travaux réalisés concernent des locaux à usage d'habitation achevés depuis plus de deux ans, qu'ils n'ont pas eu pour effet, sur une période de deux ans au plus, de concourir à la production d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 du CGI, ni d'entraîner une augmentation de la surface de plancher des locaux existants supérieure à 10 %. » ;
+   - facture, 5,5 % (§ 40) : « Par le règlement de la présente facture, le client certifie, en qualité de preneur de la prestation, que les travaux réalisés concernent des locaux à usage d'habitation achevés depuis plus de deux ans, qu'ils n'ont pas eu pour effet, sur une période de deux ans au plus, de concourir à la production d'un immeuble neuf au sens du 2° du 2 du I de l'article 257 du CGI, ni d'entraîner une augmentation de la surface de plancher des locaux existants supérieure à 10 % et qu'ils ont la nature de travaux de rénovation énergétique. »
+2. Sur un devis, la mention porte le nom tapé par le client à l'acceptation en ligne, ou une ligne à remplir pour un devis signé sur papier ; la facture née de ce devis imprime « Certification du client portée sur le devis n° … accepté le … ».
+3. Une facture sans devis certifié imprime le modèle de la facture.
+4. Les deux taux sur un document : deux mentions, ses lignes rangées par taux, la part de chaque taux distincte (§ 120).
+5. Un acompte d'un devis qui porte la certification prend le taux réduit (§ 70).
+6. Une facture émise au taux normal faute de certification se corrige, quand le client certifie ensuite de bonne foi, par un avoir et une nouvelle facture au taux réduit qui porte la certification (§ 230).
+7. Une facture de sous-traitance autoliquidée ne porte ni taux ni mention ; l'aide dit que le taux de 10 % ne vaut pas pour un sous-traitant (§ 20).
+8. Ne sont pas écrits : la réparation ou l'entretien de moins de 1 000,00 € TTC sans certification (§ 90), avec le nom et l'adresse du client et de l'immeuble, la nature des travaux et « Immeuble achevé depuis plus de deux ans » ; la case « Travaux d'urgence » et la mention du prestataire (§ 170), au taux de 10 % seulement ; l'attestation annuelle d'un opérateur gardée sur la fiche du client (§ 105). La règle de l'éditeur ne propose ni n'accepte ces taux sans la mention (contradiction C2 de `etudes/partie-08.md`, soumise à l'éditeur).
+9. Règles : `hebergement-chantiers-location.md` (« Mention de certification »), `outillage.md` (« Référentiels du site »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-LETTRE-000280 (version du 09/09/2026) : lu en entier le 10/12/2026 ; les quatre modèles sont recopiés mot pour mot.
+- BOI-TVA-LIQ-30-20-90-40 (version du 09/09/2026) : lu le 10/12/2026. La mention des travaux d'urgence est au § 170, non au § 178, et la sous-traitance au § 20, non au § 10, comme le disait l'étude. Le § 105 admet encore, pour un devis antérieur au 31/12/2026, l'ancienne attestation simplifiée ; une remarque du § 80 admet les formulaires 1300-SD et 1301-SD comme certification s'ils portent tous ses éléments.
+- CGI, 278-0 bis A et 279-0 bis : lus le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+
+**Questions au professionnel**
+
+- Le seuil de 1 000 € s'apprécie-t-il sur les seuls travaux de réparation et d'entretien du document ?
+- Après le 01/01/2027, le modèle qui cite l'article 257 du CGI vaut-il jusqu'à la publication d'un modèle qui cite le CIBS ?
+- Un formulaire 1300-SD ou 1301-SD remis par le client tient-il lieu de mention dans PILIQI ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D5 de `etudes/partie-08.md`), corrigée le même jour à la lecture du BOFiP (§ 170, § 20). Règles écrites le 10/12/2026, hors les cas sans certification (moins de 1 000 € TTC, urgence, attestation annuelle), qui attendent la décision de l'éditeur sur C2. Maquette à mettre à jour (066, 067, fiche du client). Réponse d'un professionnel : en attente.
+
+## R79 · Attestation d'assurance décennale jointe aux devis et aux factures
+
+**Question.** Les mentions d'assurance suffisent-elles sur le devis et la facture d'un professionnel du bâtiment ?
+
+**Décision de Claude.**
+- Non : la société dépose ses attestations d'assurance, et chaque établissement « Chantiers » désigne celles qui le couvrent.
+- Chaque devis et chaque facture qui porte des travaux soumis à l'assurance décennale joint l'attestation en vigueur : à l'émission pour un devis, à l'ouverture du chantier pour une situation, à la date de la prestation pour une autre facture.
+- Sans elle, ces documents ne s'émettent ni ne s'envoient.
+
+**Pourquoi**
+
+- Code des assurances, L. 243-2 : les justifications des obligations de L. 241-1 et L. 241-2 prennent la forme d'attestations d'assurance, jointes aux devis et factures des professionnels assurés, sur un modèle fixé par arrêté.
+- L. 241-1 : l'assurance décennale couvre les travaux de bâtiment et se justifie à l'ouverture de tout chantier.
+- A. 243-2 et A. 243-3 : l'attestation est délivrée par l'assureur et porte des mentions minimales ; la garantie couvre les travaux dont le chantier a été ouvert pendant sa période de validité.
+- Tout travail d'un établissement « Chantiers » n'est pas soumis à la décennale : la règle existante, qui exige les mentions d'assurance sur tout devis et toute facture de cet établissement, reste ; l'attestation ne se joint qu'aux travaux soumis.
+
+**Ce que PILIQI fait**
+
+1. « Attestations d'assurance » dans l'espace de la société (N8.10) : assureur, numéro du contrat, période de validité, activités couvertes, couverture géographique, PDF ; chaque établissement « Chantiers » désigne celles qui le couvrent.
+2. Les attestations sont des données de la société ; le lien entre une attestation et un établissement porte les clés composées (societe_id, attestation_id) et (societe_id, etablissement_id) ; le panneau d'un établissement ne montre que l'attestation qui le couvre, désignée par son uuid, jamais la liste ni le nombre des établissements qu'elle couvre.
+3. La fiche d'un service d'un établissement « Chantiers » porte la case « Travaux soumis à l'assurance décennale », cochée d'office, recopiée sur la ligne.
+4. Le PDF d'un devis ou d'une facture qui en porte une ligne s'achève par l'attestation ; l'e-mail qui l'envoie la joint ; la facture électronique la porte en pièce jointe, format relu au lot qui la code.
+5. Sans attestation en vigueur à la date voulue : « Déposez l'attestation d'assurance décennale en vigueur au JJ/MM/AAAA : la loi impose de la joindre à ce document (code des assurances, L. 243-2). »
+6. L'« À faire » de l'établissement dit « L'attestation d'assurance de l'établissement finit le JJ/MM. » dans les 30 jours qui précèdent sa fin, sans rien dire des autres établissements ; celui de l'espace de la société, à qui peut déposer une attestation, « Votre attestation d'assurance finit le JJ/MM : déposez la suivante. ».
+7. L'attestation est un fichier reçu, contrôlé et gardé comme tel ; son dépôt est protégé par l'unicité de l'empreinte de son fichier dans la société.
+8. Règles : `hebergement-chantiers-location.md` (« Attestation d'assurance décennale »), `isolation-et-lectures.md` (données de la société), `catalogue.md` (case du service), `emails-audit-fichiers.md` (fichiers reçus), `tableau-de-bord.md` (« À faire »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code des assurances, L. 241-1, L. 241-2, L. 243-2, A. 243-2 et A. 243-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/08/2026). L'étude n'avait pas lu le modèle de l'attestation : A. 243-3 rattache la garantie à l'ouverture du chantier, ce qui fonde l'attestation jointe à une situation.
+
+**Questions au professionnel**
+
+- L'attestation jointe à une facture autre qu'une situation est-elle celle de la date de la prestation, ou celle de l'ouverture du chantier ?
+- Les mentions d'assurance de tout devis d'un établissement « Chantiers » restent-elles utiles quand l'attestation est jointe ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D6 de `etudes/partie-08.md`), complétée le même jour à la lecture de A. 243-2 et A. 243-3. Règles écrites le 10/12/2026. Maquette à dessiner (N8.10) et à mettre à jour (100, 066, 067, 071). Réponse d'un professionnel : en attente.
+
+## R80 · Chantier : avenants, réception, opposition, caution et consignation
+
+**Question.** Comment se facturent les travaux ajoutés en cours de chantier, et qu'est-ce qui fixe ou suspend l'échéance de la retenue de garantie ?
+
+**Décision de Claude.**
+- Un avenant ou des travaux supplémentaires sont un devis rattaché au chantier, accepté, facturé par ses situations.
+- La réception se note avec ou sans réserves et fixe l'échéance de la retenue.
+- Une opposition motivée, notifiée avant l'échéance, suspend la retenue jusqu'à sa levée.
+- Une retenue consignée se paie par le consignataire ; une retenue remplacée par une caution ne se déduit pas.
+
+**Pourquoi**
+
+- Loi n° 71-584 du 16/07/1971, art. 1 : les acomptes d'un marché de travaux privés peuvent être amputés d'une retenue de 5 % au plus, qui garantit l'exécution des travaux pour satisfaire aux réserves faites à la réception ; le maître de l'ouvrage doit consigner une somme égale entre les mains d'un consignataire ; la retenue n'est pas pratiquée si l'entrepreneur fournit, pour le même montant, la caution d'un établissement financier.
+- Art. 2 : un an après la réception, avec ou sans réserves, la caution est libérée ou les sommes consignées sont versées à l'entrepreneur, sauf si le maître de l'ouvrage a notifié à la caution ou au consignataire, par lettre recommandée, son opposition motivée par l'inexécution des obligations de l'entrepreneur ; l'opposition abusive se paie de dommages-intérêts. Art. 3 : ces règles sont d'ordre public.
+- Un contrat ne se modifie que d'un commun accord (code civil, 1193, lu par l'étude de la partie 7) ; au-delà de 1 500 €, l'accord d'un particulier se prouve par écrit (1359).
+- Le lot L32 attend une règle sur les avenants.
+
+**Ce que PILIQI fait**
+
+1. « Ajouter un avenant » sur la fiche du chantier crée un devis rattaché au chantier ; accepté, ses lignes rejoignent la grille des situations, et la retenue de garantie s'applique à ses situations ; le devis initial ne change jamais.
+2. « Noter la réception » : date, avec ou sans réserves, réserves en clair, procès-verbal en fichier ; l'échéance de la retenue est le même jour de l'année suivante, le 28 février pour une réception du 29 février ; « Réserves levées le … » se note sans changer l'échéance.
+3. « Noter une opposition » : date de sa notification, avant l'échéance, motif (inexécution des obligations de l'entreprise), lettre en fichier ; la retenue n'est plus « à encaisser » et reste hors des factures en retard ; « Lever l'opposition » la rend due le jour même, ou à son échéance si elle n'est pas passée.
+4. Retenue remplacée par une caution bancaire : rien n'est déduit ; la facture imprime « Retenue de garantie remplacée par une caution bancaire », avec la banque et sa référence.
+5. Retenue consignée : la facture imprime « Retenue de garantie consignée auprès de … » ; son encaissement se note avec le payeur « Consignataire ».
+6. La note d'une opposition et sa levée portent chacune leur jeton de demande répétée, une seule opposition étant ouverte à la fois ; une réception, une levée des réserves, une caution ou une consignation par chantier : ces gestes sont protégés par cette unicité. L'« À faire » dit « Retenue de garantie échue : à encaisser. », jamais avant l'échéance ni sous une opposition notée.
+7. Règles : `hebergement-chantiers-location.md` (« Avenant, réception et opposition »), `paiements-et-avoirs.md` (retenue sous opposition, payeur « Consignataire », « Demandes répétées »), `tableau-de-bord.md` (« À faire »), `emails-audit-fichiers.md` (procès-verbal et lettre d'opposition, fichiers reçus).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Loi n° 71-584 du 16/07/1971, art. 1 à 3 : lus le 10/12/2026 dans le texte définitif adopté le 30/06/1971 (senat.fr) ; la version consolidée n'a pas été lue (Légifrance refuse la lecture automatique). La fiche 390-13 de la Caisse des dépôts, lue le 10/12/2026, dit de même.
+- Code de procédure civile, art. 641 et 642 : lus le 10/12/2026 (codes.droit.org) ; un délai en années expire le jour de la dernière année qui porte le même quantième, à défaut le dernier jour du mois, à vingt-quatre heures, et celui qui expirerait un samedi, un dimanche ou un jour férié est prorogé au premier jour ouvrable. Suivre l'art. 641 pour la retenue, sans la prorogation de l'art. 642, est une lecture de Claude, par analogie.
+
+**Questions au professionnel**
+
+- L'échéance d'un an tombe-t-elle le même jour de l'année suivante, ou le lendemain, et se proroge-t-elle au premier jour ouvrable comme un délai de procédure ?
+- La loi veut que le maître de l'ouvrage consigne la retenue, sauf caution ; PILIQI suit d'office une retenue gardée par le client et payée par lui à l'échéance : faut-il avertir l'entreprise quand la retenue n'est pas consignée ?
+- L'opposition est notifiée à la caution ou au consignataire, non à l'entreprise : la date à noter est-elle celle de la notification ou celle où l'entreprise l'apprend ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D7 de `etudes/partie-08.md`), complétée le même jour à la lecture de la loi n° 71-584. Règles écrites le 10/12/2026. Maquette à dessiner (N8.4, N8.6). Réponse d'un professionnel : en attente.
+
+## R81 · Location : dépôt excessif, empreinte de carte, location d'un moyen de transport
+
+**Question.** Tout versement appelé « dépôt de garantie » reste-t-il hors de la TVA, une empreinte de carte est-elle un dépôt, et où se taxe la location d'un moyen de transport ?
+
+**Décision de Claude.**
+- La part d'un versement qui dépasse les risques couverts n'est pas un dépôt : PILIQI la reçoit comme un acompte du contrat, taxable dès son encaissement.
+- Une empreinte de carte n'est jamais un dépôt.
+- La location d'un moyen de transport de plus de trente jours (quatre-vingt-dix pour un bateau) à un client établi hors de France, et la location avec option d'achat d'un véhicule, sont refusées, en limites connues.
+
+**Pourquoi**
+
+- BOI-TVA-BASE-10-10-10, § 20 : un dépôt n'est hors de la TVA que s'il est intégralement destiné à prémunir le loueur contre les aléas normaux du contrat ; l'excédent est soumis à la TVA dès l'encaissement ; § 30 : la tolérance de 15 % de la location avec option d'achat d'un véhicule.
+- Une empreinte de carte n'encaisse rien : seul un débit réel est un encaissement.
+- CGI, 259 A, 1°, a : la location de courte durée d'un moyen de transport (trente jours au plus, quatre-vingt-dix pour un moyen de transport maritime) se taxe en France quand il y est mis à la disposition du preneur, quel que soit le client ; au-delà, le lieu dépend du client : en France pour un non-assujetti qui y est établi ou domicilié (b), le bateau de plaisance à part (c) ; pour un assujetti, la règle générale (CGI, 259).
+
+**Ce que PILIQI fait**
+
+1. « Recevoir un dépôt » propose le dépôt prévu au contrat et une part « taxable dès l'encaissement », nulle d'office ; cette part est un acompte du contrat (S20), avec sa TVA ; un dépôt plus grand que le prix TTC du contrat avertit sans refuser : « Ce dépôt dépasse le prix de la location : la part excédentaire est taxable dès l'encaissement. »
+2. Une empreinte de carte ne s'enregistre pas ; l'aide le dit ; seul un débit réel se note, comme dépôt reçu ou comme paiement.
+3. Le contrat porte la case « Moyen de transport » et sa durée ; plus de trente jours (quatre-vingt-dix pour un bateau) avec un client établi hors de France : refusé ; la location avec option d'achat d'un véhicule n'est pas gérée ; les deux s'ajoutent aux limites connues.
+4. La part taxable d'un dépôt porte le jeton de demande répétée de son paiement.
+5. La part gardée pour une remise en état reste une indemnité selon R1 : la doctrine la tient pour taxable (contradiction C1 de `etudes/partie-08.md`, soumise à l'éditeur ; complément de R1).
+6. Règles : `hebergement-chantiers-location.md` (« Dépôt, empreinte et moyen de transport »), `paiements-et-avoirs.md` (« Dépôts de garantie », « Demandes répétées »), `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-BASE-10-10-10 (publié le 11/05/2022), § 20 et § 30 : lus le 10/12/2026.
+- CGI, 259 A, 1° : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026) ; il tranche la question de l'étude sur le lieu de la location longue. CGI, 259 : non relu.
+
+**Questions au professionnel**
+
+- L'avertissement au-delà du prix TTC du contrat est-il le bon repère d'un dépôt excessif ?
+- Un moyen de transport loué plus de trente jours à un client établi hors de France : le refus suffit-il, ou faut-il le facturer sans TVA française ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D8 de `etudes/partie-08.md`), complétée le même jour à la lecture de 259 A, 1°. Règles écrites le 10/12/2026. Maquette à dessiner (N8.8, N8.9). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -4503,7 +4854,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
@@ -4514,8 +4865,8 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
-| D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md`, `hebergement-chantiers-location.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
+| D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md`, `hebergement-chantiers-location.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
 | D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
@@ -4540,7 +4891,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md`, `hebergement-chantiers-location.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -4613,3 +4964,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R71 | Preuves d'exonération | Liste fermée par nature, une seule preuve de remplacement pour l'export ; déclaration de l'acquéreur au plus tard le 10 du mois qui suit, modèle prérempli ; état gardé à côté de la facture ; DAE en limite connue | `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
 | R72 | Détaxe | Bordereau de plusieurs tickets sur trois jours ; avertissement à 100 € TTC ou moins ; visa au plus tard le dernier jour du troisième mois | `territoires-et-ventes-hors-de-france.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; circulaire non lue ; réponse en attente |
 | R73 | Ventes dans l'Union | Liste mensuelle par numéro de TVA du client, au mois d'exigibilité, avoirs compris, téléchargeable, jamais déposée ; lecture permise à qui voit la TVA de la société ; EMEBI en limite connue | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md`, `isolation-et-lectures.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; date de dépôt à confirmer ; réponse en attente |
+| R74 | Taxe de séjour : qui la paie, taxes additionnelles, barème, nature | Domiciliés non assujettis ; taxes additionnelles du référentiel proposées par département et confirmées ; contrôle au barème de l'année ; dix natures ; part d'hébergement d'une formule | `hebergement-chantiers-location.md`, `catalogue.md`, `outillage.md`, `isolation-et-lectures.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; dates des taxes de 34 % à relire ; maquette à dessiner ; réponse en attente |
+| R75 | État de la taxe de séjour et reversement | Contenu de L. 2333-34, III ; période du document émis ; avoir dans sa période ; dates de la délibération ; plateforme hors du montant ; départ sans paiement signalé au maire avec la demande au juge | `hebergement-chantiers-location.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors la citation de R. 2333-51 (C3, à l'éditeur) ; maquette à dessiner ; réponse en attente |
+| R76 | Location meublée, chambre d'hôtes, meublé de tourisme | Taux de l'hébergement avec trois des quatre prestations (trente nuitées au plus à l'hôtel), sinon exonérée ; taxe de séjour due ; numéro de déclaration | `hebergement-chantiers-location.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors le taux selon les prestations (C7, à l'éditeur) ; maquette à dessiner ; réponse en attente |
+| R77 | Réservation non honorée | Prix de la prestation réservée, facture « Réservation non honorée » au taux de la prestation, sans taxe de séjour ; aucune arrhe | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le remboursement (Q6.1) ; restaurant à confirmer ; réponse en attente |
+| R78 | Mention de certification des travaux | Modèles du BOFiP datés, au référentiel ; deux mentions pour deux taux ; acompte au taux réduit ; correction de bonne foi ; cas sans certification proposés | `hebergement-chantiers-location.md`, `outillage.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors les cas sans certification (C2, à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
+| R79 | Attestation d'assurance décennale jointe | Attestations déposées par la société, désignées par établissement ; jointes aux devis et factures des travaux soumis ; refus sans attestation en vigueur | `hebergement-chantiers-location.md`, `isolation-et-lectures.md`, `catalogue.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
+| R80 | Chantier : avenants, réception, opposition | Avenant = devis rattaché ; réception avec ou sans réserves, échéance un an après ; opposition qui suspend ; caution, consignation | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; décompte d'un an à confirmer ; maquette à dessiner ; réponse en attente |
+| R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |

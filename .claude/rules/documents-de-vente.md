@@ -15,7 +15,13 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
   - Le client (nom, adresse, identifiants) et son type sont figés à l'émission.
+    - À l'émission d'une facture ou d'un avoir sur facture, un client sans nom, voie, code postal (facultatif pour un client établi hors de France) et ville est refusé : « Ajoutez l'adresse du client sur sa fiche : une facture la porte toujours. » ; le brouillon reste (art. 242 nonies A, I, 1° de l'annexe II au CGI) (décision de Claude du 10/12/2026).
+    - Le document reprend de la fiche l'adresse de livraison et l'adresse de facturation, modifiables jusqu'à l'émission ; le PDF les imprime sous le bloc du client, chacune seulement quand elle diffère de son adresse (art. 242 nonies A, I, 7° bis de l'annexe II au CGI ; code de commerce, L. 441-9) (décision de Claude du 10/12/2026).
+    - Le champ facultatif « Votre référence (n° de commande) » s'imprime et se transmet dans la facture électronique (code de commerce, L. 441-9) (décision de Claude du 10/12/2026).
+    - Le statut du client, ses adresses et la référence se figent de même à l'émission (décision de Claude du 10/12/2026).
   - Échéance = date d'émission + délai du client, sinon délai de l'établissement (30 jours, réglable).
+    - Délai « fin de mois » : date d'émission + délai, puis le dernier jour de ce mois ; l'autre calcul admis (fin du mois d'émission + 45 jours) n'est pas proposé (décision de Claude du 10/12/2026).
+    - Le délai de l'établissement va de 0 à 60 jours, avec la case « Fin de mois », qui le limite à 45 jours, comme celui d'un client professionnel (code de commerce, L. 441-10 ; voir « Clients, produits, fournisseurs ») (décision de Claude du 10/12/2026).
   - Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un brouillon se modifie, et se supprime en entier d'un seul geste.
   - Date de la livraison ou de la prestation :
     - Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
@@ -25,6 +31,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Facture à un professionnel :
     - Elle exige l'identité légale complète de la société : raison sociale, forme juridique, SIREN, immatriculation (RCS, RM ou mention de dispense), adresse du siège ou, pour un entrepreneur individuel, de l'entreprise, n° de TVA hors franchise et hors de Saint-Martin, de Saint-Barthélemy et de Saint-Pierre-et-Miquelon, et capital social pour toute société commerciale (SARL, EURL, SAS, SASU, SA, SCA, SE, SNC, SCS et leurs variantes), ainsi que le SIRET et l'adresse de l'établissement. Les tickets restent possibles.
     - Elle porte les mentions réglables : pénalités de 3 fois le taux d'intérêt légal, indemnité forfaitaire de 40 €, pas d'escompte.
+    - Facture à une entité publique (statut de la fiche du client) (décision de Claude du 10/12/2026) :
+      - Elle porte le SIRET de l'entité et, quand l'entité les a communiqués, le « N° d'engagement, de bon de commande ou référence du contrat » et le code du service chargé du paiement, repris de la fiche et modifiables jusqu'à l'émission ; vides, l'émission avertit sans bloquer : « L'acheteur public vous a-t-il donné un n° d'engagement ou un code service ? Sa plateforme peut refuser une facture qui ne les porte pas. » (code de la commande publique, D. 2192-2, 4° et 5°) (décision de Claude du 10/12/2026).
+      - Elle imprime toujours la date de la livraison ou de la prestation, même quand c'est le jour de l'émission (D. 2192-2, 6°) (décision de Claude du 10/12/2026).
+      - PILIQI propose pour délai 30 jours (R. 2192-10), 50 jours pour un établissement public de santé et 60 jours pour une entreprise publique (R. 2192-11) (décision de Claude du 10/12/2026).
+      - Sa relance ne parle ni de pénalités ni de l'indemnité forfaitaire (décision de Claude du 10/12/2026).
   - Identité imprimée :
     - L'assurance professionnelle de la société (assureur ou garant avec son adresse, n° de contrat, couverture géographique) est facultative, sauf dans un établissement « Chantiers », où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle ; renseignée, elle s'imprime dans le pied des devis et des factures, tickets et avoirs compris, et se fige à l'émission.
     - Le capital social est imprimé quand il est renseigné, avec la mention « à capital variable » le cas échéant.
@@ -60,6 +71,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - établissement hors des territoires de la TVA (Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon), sur chaque document, à Saint-Martin à côté des lignes de TGCA : « TVA non applicable, article L. 211-7 du CIBS » ;
       - prestation à un professionnel établi dans un territoire de la TVA, depuis un établissement de ces trois collectivités dont la société a son siège hors des territoires de la TVA : « Autoliquidation », sans TVA (voir « Territoires et ventes hors de France ») ;
       - sous-traitance de travaux de construction en autoliquidation, dans un établissement « Chantiers » : « Autoliquidation » (art. 242 nonies A de l'annexe II au CGI), sans TVA.
+      - prestation à un particulier établi hors de l'Union : « TVA non applicable, lieu de la prestation hors de France », l'article du CIBS qui reprend l'art. 259 B du CGI se relisant avant le lot qui la code (décision de Claude du 10/12/2026).
     - Les règles de forme et de mentions des factures restent au CGI et à son annexe II tant que la partie réglementaire du CIBS n'est pas publiée : les aides qui en parlent citent encore l'annexe II.
     - Le code de commerce, mentions de L. 441-9 comprises, vaut aussi à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon : seules les mentions propres à la TVA y changent.
     - Les aides et les messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul.

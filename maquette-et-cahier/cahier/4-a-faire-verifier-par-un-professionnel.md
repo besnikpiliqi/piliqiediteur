@@ -5722,7 +5722,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Import du FEC de l'exercice précédent (soldes des classes 1 à 5, par compte et par compte auxiliaire), d'une balance, ou saisie ; contrôle d'équilibre ; le résultat précédent en `12` jusqu'à son affectation.
-2. Validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journal `AN`, en premiers numéros, `PieceRef` « Bilan d'ouverture » ; aucune écriture de l'exercice ne se valide avant.
+2. Validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journal `AN`, en premiers numéros, `PieceRef` « Bilan d'ouverture » ; aucune écriture saisie de l'exercice ne se valide avant, les écritures générées naissant validées comme toujours, et ses à-nouveaux viennent en premiers dans le FEC.
 3. Les comptes de tiers gardent leurs auxiliaires ; une société dont le premier exercice est tenu dans PILIQI n'a pas de bilan d'ouverture.
 4. Règles : `comptabilite.md` (« Bilan d'ouverture »), `paiements-et-avoirs.md` (« Demandes répétées »).
 

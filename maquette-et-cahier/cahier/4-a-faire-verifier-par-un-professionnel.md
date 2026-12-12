@@ -122,6 +122,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : colonnes du modèle M6-b). Maquette à mettre à jour (elle compte aujourd'hui les frais de remise en état dans la marge ; colonnes de M6-b). Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveaux points :**
+  - « Une ligne sur la marge n'est jamais une vente à distance ni une livraison intracommunautaire : vendue dans un autre pays de l'Union, elle reste une vente en France sur sa marge, hors du cumul des ventes à distance et du guichet unique ; exportée, elle est exonérée avec ses preuves ; la détaxe ne s'y propose pas (R112). »
+  - « Son chiffre d'affaires hors taxe est son TTC moins la TVA de sa marge, gardé sur la ligne ; il sert aux totaux, à la marge brute, au compte de produit et au seuil du rythme de la CA3, et l'objet compte pour son prix entier dans les plafonds de la franchise (R114). »
+  - « La copie privée d'un objet reste dans le TTC, donc dans la marge (R115). »
+  - « L'objet acheté pour sa matière et l'objet rénové ou transformé ne se vendent jamais sur la marge (R110, R111). »
+- **Règles, à compléter par :** « `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), `tva-exigible-et-regimes.md` (« Rythme de la CA3 ») ; la partie de `achats-et-stock.md` sur le livre de police et les objets d'occasion passe le 12/12/2026 dans `livre-de-police-et-occasion.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-SECT-90-60 (version du 14/05/2025), § 10 et 30 ; BOI-TVA-SECT-90-70 (version du 14/05/2025), § 1 ; BOI-TVA-SECT-90-10 (version du 20/03/2024), § 15 à 95 ; BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 360 ; BOI-TVA-DECLA-40-10-10 (version du 01/07/2026), § 250 : lus en entier le 12/12/2026. »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). »
+
 ## S11 · Départ d'un cabinet ou d'une société : restitution et conservation
 
 **Question.** Quand une société ou un cabinet quitte PILIQI, que doit rendre PILIQI, que garde-t-il, et qu'efface-t-il ?
@@ -590,6 +601,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (retirer la copie de la pièce, le bouton « Copie de la pièce » appliqué à la version 31, et le geste « Compléter la pièce d'identité » après le rachat). Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveau point :** « À un particulier, et pour un dépôt au déposant, un mineur non émancipé ne vend qu'avec le consentement exprès de son père, de sa mère ou de son tuteur, présent et identifié par sa pièce (R105). L'inscription d'une personne morale avec son représentant et la pièce de celui-ci, et d'un entrepreneur individuel avec sa propre pièce (R104), attend la décision de l'éditeur. »
+- **Règles, à compléter par :** « `livre-de-police-et-occasion.md` (« Le rachat »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code pénal, R. 321-3, 1° et 2°, et R. 635-4 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). La maquette garde encore la copie de la pièce et le complément d'une pièce oubliée (F12.2, F12.3). »
+
 ## S22 · Effacer l'identité du vendeur au bout de dix ans
 
 **Question.** Quand l'identité du vendeur s'efface-t-elle de la ligne du livre de police, et que reste-t-il ?
@@ -626,6 +644,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveau point :** « L'identité de la personne qui consent pour un vendeur mineur, et celle du représentant d'une personne morale quand la ligne en porte un, s'effacent avec celle de la personne qui vend, par la même fonction ; la tâche planifiée qui efface travaille établissement par établissement, filtrée explicitement par établissement ; l'identité a sa propre empreinte, effacée avec elle, et la chaîne des empreintes ne couvre que ce qui reste (R105, R108). Les consultations du livre s'effacent un an après chacune (R108). »
+- **Règles, à compléter par :** « `livre-de-police-et-occasion.md` (« Le livre », et l'effacement de l'identité du vendeur), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Ce sur quoi repose la décision, à compléter par :** « R. 321-6-1 dit, mot pour mot : « La durée de conservation des données est de dix ans à compter de leur enregistrement dans le traitement » (codes.droit.org, édition à jour du 26/08/2026, lu le 12/12/2026). La règle compte dix ans depuis la clôture de l'exercice de l'inscription, ce qui garde l'identité jusqu'à un exercice de plus : elle reste telle quelle, et l'écart est soumis à l'éditeur. »
+- **Questions au professionnel, nouvelle question :** « R. 321-6-1 fixe-t-il une durée minimale, ou une durée au-delà de laquelle l'identité doit s'effacer, le bon signé restant pièce de la facture d'achat ? »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12) ; l'écart avec R. 321-6-1 est soumis à l'éditeur. La maquette dit « dix ans après son inscription » (F12.8). »
+
 ## S23 · Dépôt-vente
 
 **Question.** Comment PILIQI traite-t-il un objet reçu en dépôt-vente, à l'entrée, à la vente et quand il est invendu ?
@@ -661,6 +687,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - L'objet en dépôt doit-il rester hors de la valeur du stock de l'établissement ?
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
+
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le dépôt se reçoit par une inscription de nature « Dépôt », avec l'estimation et le contrat de dépôt signé ; sa vente crée la facture d'achat « Créée par le dépôt-vente » de la somme due, prix d'achat de l'objet ; « Régler le déposant », « Prolonger » et « Rendre l'objet » sont des gestes de la ligne du dépôt, chacun en ajout seul, avec son jeton (R116). »
+- **Règles, à compléter par :** « `livre-de-police-et-occasion.md` (« Le dépôt-vente »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le dépôt-vente ; `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées ») ; `developpement.md` (« Vitesse »). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-SECT-90-20-20 (version du 14/05/2025), lu en entier le 12/12/2026 : la marge de l'intermédiaire, « la différence entre le montant total facturé à l'acheteur par l'intermédiaire et le montant net payé ou à payer par cet intermédiaire à son commettant », est au § 200, et non au § 160, qui traite de la répartition des recettes par taux ; l'intermédiaire qui agit en son nom propre est réputé avoir acquis et livré le bien (§ 10 et 200). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). 078 et 081 vendent encore à la commission (F12.12, F10.11 de l'étude de la partie 10). »
 
 ## S24 · Partage du prix d'un lot entre ses objets
 
@@ -735,6 +768,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Code monétaire et financier, L. 112-6, L. 112-7 et D. 112-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/11/2026) ; BOI-CF-CPF-30-30 (version publiée le 15/05/2019), § 40 et § 70 : lu le 10/12/2026. Règlement (UE) 2024/1624, art. 80 : lu le 10/12/2026 (EUR-Lex) ; à partir du 10/07/2027, un commerçant ne reçoit pas plus de 10 000 € en espèces, en une fois ou en plusieurs opérations qui semblent liées, un plafond national plus bas restant valable : le plafond de 15 000 € de D. 112-3, 3°, ne vaudra plus pour un commerçant. »
 - **Questions au professionnel, à compléter par :** « Le règlement (UE) 2024/1624 fait-il bien tomber, à partir du 10/07/2027, le plafond de 15 000 € de D. 112-3 pour un créancier mentionné à L. 561-2 ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 6). »
+
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveaux points :** « Le plafond s'apprécie sur le prix du rachat, reprise comprise ; une reprise n'est jamais un paiement en espèces (R106). Un objet « Achat pour la matière » fait payer le rachat entier par chèque barré ou par virement à un compte au nom de la personne qui vend (R110). Le règlement en espèces d'un déposant suit le même plafond (R116). »
+- **Règles, à compléter par :** « `livre-de-police-et-occasion.md` (« Les espèces », « Le rachat »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Ce sur quoi repose la décision, à compléter par :** « CMF, L. 112-6, I : « Lorsqu'un professionnel achète des métaux à un particulier ou à un autre professionnel, le paiement est effectué par chèque barré ou par virement à un compte ouvert au nom du vendeur » ; relu mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 20/11/2026). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). La maquette ne cumule pas encore les inscriptions d'un lot (F12.5). »
 
 ## S26 · Garder l'original d'une pièce reçue
 
@@ -1175,6 +1215,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « La page « Ventes à distance dans l'Union » de l'espace de la société (N7.8 de l'étude de la partie 7) montre, à qui y voit la TVA de la société, le cumul de l'année précédente et de l'année en cours, la case datée du propriétaire et son historique, dans la lecture déjà permise par `isolation-et-lectures.md` ; elle lit une table de totaux par mois, jamais les documents. »
 - **Questions au professionnel, à compléter par :** « Une vente à distance compte-t-elle au seuil à la date de sa facture, ou à celle de la livraison ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7). »
+
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveau point :** « Une ligne sur la marge ne prend jamais la nature « Vente à distance dans l'Union » et n'entre pas dans le cumul (R112). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-SECT-90-60 (version du 14/05/2025), § 10 et 30 : lus en entier le 12/12/2026. »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). »
 
 ## D11 · Guyane, Mayotte et collectivités d'outre-mer
 
@@ -3912,6 +3958,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D7 de `etudes/partie-05.md`). Règles à écrire. Maquette à mettre à jour (E5.2, E5.3, N5.1). Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 12).**
+
+- **Ce que PILIQI fait, nouveau point :** « Sur une ligne sur la marge, la copie privée reste dans le TTC et dans la marge, sans HT ni taux propres ; la fiche d'un objet d'occasion la porte, vide par défaut, jamais proposée d'office, et PILIQI ne dit pas qui en est redevable (R115). »
+- **Règles, à compléter par :** « `catalogue.md` (« Clients, produits, fournisseurs ») et `prix-et-tva.md` (« Calcul d'une vente »), pour l'objet d'occasion. »
+- **Ce sur quoi repose la décision, à compléter par :** « Décision n° 23 du 12/01/2023 de la commission prévue à l'article L. 311-5 du CPI (JO du 26/01/2023), lue en entier le 12/12/2026 : téléphones reconditionnés de 0,30 € à 8,40 € ; elle remplace la décision n° 22 du 01/06/2021, annulée par le Conseil d'État le 19/12/2022 (n° 455319) avec effet au 01/02/2023. CPI, L. 311-4 et L. 311-8, II bis : lus le 12/12/2026 (codes.droit.org, édition à jour du 28/11/2026). »
+- **Questions au professionnel, nouvelle question :** « Une décision plus récente que la n° 23 a-t-elle changé le barème des appareils reconditionnés ? »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 12). »
+
 ## R57 · Payer une vente en espèces : plafond, client non résident, espèces jamais refusées
 
 **Question.** Jusqu'à quel montant une vente se paie-t-elle en espèces, et un établissement peut-il retirer un moyen de paiement de sa caisse ?
@@ -5797,6 +5851,553 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D10 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 pour les livres ; la clôture, les comptes annuels, la liasse et le FEC d'un micro-entrepreneur laissés à l'éditeur. Maquette à mettre à jour (N11.13). Réponse d'un professionnel : en attente.
 
+## R104 · Personne morale, entrepreneur individuel et mesure de protection au livre de police
+
+**Question.** Que porte la ligne du livre quand l'objet est vendu par une société, une association ou un entrepreneur individuel, et quand l'objet est protégé au titre du code du patrimoine ?
+
+**Décision de Claude.**
+- Toute ligne dit la qualité de la personne qui vend : « Particulier », « Entrepreneur individuel » ou « Société, association ou autre personne morale ».
+- Une personne morale s'inscrit avec sa dénomination, son siège et son représentant présent, identifié par sa pièce ; sans cette pièce, l'inscription est refusée, même avec la facture. Un entrepreneur individuel s'inscrit avec sa propre identité et sa pièce.
+- La mesure de protection de l'objet s'inscrit quand la personne qui vend la fait connaître.
+- Les deux premiers points vont contre la règle de l'éditeur « un rachat à un professionnel s'inscrit sur sa facture d'achat » (C1 de l'étude) : ils ne sont pas écrits dans les règles et attendent sa décision.
+
+**Pourquoi**
+
+- Le registre porte, pour une personne morale, « la dénomination et le siège de celle-ci ainsi que les nom, prénoms, qualité et domicile du représentant de la personne morale qui a effectué l'opération pour son compte, avec les références de la pièce d'identité produite » (code pénal, R. 321-3, 2°).
+- Pour toute personne qui vend, « les nom, prénoms, qualité et domicile », et la pièce « produite par la personne physique qui a réalisé la vente » (R. 321-3, 1°) : un entrepreneur individuel est une personne physique.
+- Il porte aussi, « le cas échéant, l'indication de la mesure de protection de l'objet mobilier en application des dispositions du code du patrimoine, lorsqu'il en est donné connaissance au revendeur d'objets mobiliers » (R. 321-5, 2°).
+- La DGE vise les objets « acquis auprès de professionnels (entreprises ou personnes) ».
+- La règle ne demande rien de cela à un professionnel, et la maquette dit que sa facture « remplace la pièce d'identité et le bon de rachat ».
+
+**Ce que PILIQI fait**
+
+1. Le champ facultatif « Mesure de protection (code du patrimoine) » note celle dont la personne qui vend donne connaissance ; rempli, il s'imprime sur la ligne, la fiche de l'objet et la présentation du livre.
+2. L'identité du représentant d'une personne morale, quand la ligne en porte un, s'efface avec celle de la personne qui vend (S22) ; la dénomination et le siège restent, n'étant pas des données personnelles.
+3. Si l'éditeur l'accepte : « Nouveau rachat » fait choisir la qualité de la personne qui vend ; un entrepreneur individuel donne, en plus de sa facture, son nom, ses prénoms, son domicile et sa pièce ; une personne morale, sa dénomination et son siège, lus sur la fiche du fournisseur, et son représentant présent (nom, prénoms, qualité, domicile, nature, numéro, date et autorité de sa pièce), sans quoi : « Le représentant de la société qui vend doit produire sa pièce d'identité : le livre de police l'exige (code pénal, R. 321-3, 2°). » ; un lot inscrit en plusieurs fois porte, à chaque inscription, le représentant présent ce jour-là ; la facture reste la pièce du prix.
+4. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-3 et R. 321-5 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026 ; l'étude citait l'édition du 20/11/2026).
+- DGE, « Démarrer la vente de biens d'occasion », foire aux questions de décembre 2025 : lue le 12/12/2026.
+
+**Questions au professionnel**
+
+- Un lot expédié par une entreprise, sans représentant présent : la pièce à relever est-elle celle du signataire de la facture, communiquée par l'entreprise, ou l'achat se fait-il seulement en présence d'un représentant ?
+- La qualité d'un particulier se réduit-elle à « particulier », ou faut-il sa profession ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D1 de `etudes/partie-12.md`). Règles écrites le 12/12/2026 pour la mesure de protection seulement ; la qualité de la personne qui vend, le représentant d'une personne morale et l'identité de l'entrepreneur individuel attendent l'éditeur (C1 de l'étude). Maquette à mettre à jour (E12.1). Réponse d'un professionnel : en attente.
+
+## R105 · Vendeur mineur
+
+**Question.** Que fait PILIQI quand la personne qui vend un objet, ou qui le dépose, est mineure ?
+
+**Décision de Claude.**
+- À un particulier, et pour un dépôt au déposant, la case « La personne qui vend est majeure, ou mineure émancipée » est obligatoire et jamais cochée d'avance.
+- Décochée, l'inscription exige le consentement exprès du père, de la mère ou du tuteur, présent, identifié par sa pièce, qui signe aussi le bon ; sinon elle est refusée.
+
+**Pourquoi**
+
+- « Le fait, par une personne mentionnée à l'article R. 321-1, de recevoir, à titre gratuit ou onéreux, un objet mobilier d'un mineur non émancipé sans le consentement exprès des père, mère ou tuteur est puni de l'amende prévue pour les contraventions de la 5e classe » (code pénal, R. 635-4).
+- La date de naissance n'est pas une mention du registre (R. 321-3) : la demander ajouterait une donnée personnelle que la loi n'exige pas.
+
+**Ce que PILIQI fait**
+
+1. La case se remplit à chaque inscription d'un particulier ou d'un dépôt.
+2. Décochée : le consentement du père, de la mère ou du tuteur (nom, prénoms, qualité, nature, numéro, date et autorité de la pièce) ; le bon porte aussi sa signature.
+3. Sans consentement : « Un objet ne s'achète à un mineur qu'avec le consentement exprès de son père, de sa mère ou de son tuteur (code pénal, R. 635-4). »
+4. L'identité de la personne qui consent s'efface avec celle de la personne qui vend, par la même fonction (S22).
+5. Règles : `livre-de-police-et-occasion.md` (« Le rachat », et l'effacement de l'identité du vendeur), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-3 et R. 635-4 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+
+**Questions au professionnel**
+
+- Un consentement écrit et signé, sans la présence du parent ou du tuteur, suffit-il ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D2 de `etudes/partie-12.md`). Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+## R106 · Échange, reprise et acquisition gratuite
+
+**Question.** Comment le livre inscrit-il un objet reçu en échange, en reprise sur une vente ou gratuitement, et comment la reprise se règle-t-elle ?
+
+**Décision de Claude.**
+- Chaque inscription dit la nature de l'opération : « Achat », par défaut, « Reprise sur une vente », « Échange », « Don » ou « Dépôt » (R116) ; hors achat et reprise, l'estimation de la valeur vénale de chaque objet ou du lot est obligatoire.
+- La reprise s'inscrit le jour même, à son prix de reprise convenu, qui est aussi son estimation et le prix d'achat de l'objet ; elle règle la vente par un paiement de mode « Reprise », qui désigne sa ligne du livre.
+- Un don, ou un échange dont la contrepartie n'est pas une vente de PILIQI, a un prix de 0 €, prix d'achat de l'objet.
+
+**Pourquoi**
+
+- Le registre porte « le prix d'achat et le mode de règlement de chaque objet ou lot d'objets ou, en cas d'échange, d'acquisition à titre gratuit ou de dépôt en vue de la vente, une estimation de la valeur vénale de chaque objet ou lot d'objets » (code pénal, R. 321-5, 1°) ; R. 321-3, 1° vise la personne qui a « apporté à l'échange ».
+- La base de la marge est la différence entre le prix de vente et le prix d'achat de chaque objet (BOI-TVA-SECT-90-20-20, § 110) ; sans document qui justifie le prix d'achat, la vente se taxe en principe sur le prix total (§ 140) : le prix de reprise, inscrit au livre et sur la facture d'achat créée par le livre, en est la pièce.
+- La DGE note que la contrepartie d'un rachat « peut prendre des formes diverses : argent, bon d'achat, chèque ou carte cadeaux ».
+- La reprise d'un ancien appareil sur la vente d'un nouveau est courante en téléphonie ; sans mode, l'établissement la saisirait en remise, ce qui changerait la base de la vente.
+
+**Ce que PILIQI fait**
+
+1. Une estimation manquante est refusée : « Indiquez une estimation de la valeur de l'objet : la loi l'exige pour un échange, un don ou un dépôt. »
+2. Reprise : l'objet s'inscrit comme un achat à un particulier (identité, pièce, objet, bon signé), son prix étant le prix de reprise, que porte la facture d'achat créée par le livre ; son mode de règlement est « Reprise ».
+3. La vente, à la caisse ou en facture, se règle en mode « Reprise » : au plus le montant de la reprise, sur un seul document de l'établissement, le jour de la reprise ou dans les sept jours qui suivent ; un second emploi est refusé : « Cette reprise a déjà réglé une vente. »
+4. La vente garde sa base entière : la reprise est un paiement, jamais une remise ; un avoir sur la vente laisse la reprise acquise, et son crédit se rend comme celui de tout avoir.
+5. Une reprise plus forte que la vente laisse le reste à payer à la personne par un autre mode, sous le plafond des espèces du rachat, apprécié reprise comprise (S25).
+6. La caisse, sa clôture, la TVA exigible des services et l'e-reporting des paiements comptent la « Reprise » comme un mode sans espèces.
+7. Règles : `livre-de-police-et-occasion.md` (« Le rachat », « Les espèces »), `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées »), `caisse-et-clotures.md` (« Clôture du jour »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-3 et R. 321-5 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+- BOFiP, BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 110 et 140 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé).
+- DGE, foire aux questions de décembre 2025 : lue le 12/12/2026.
+- Le délai de sept jours est un choix de PILIQI, que la loi ne fixe pas.
+
+**Questions au professionnel**
+
+- La reprise est-elle bien un paiement de la vente, sa base restant entière, et non une remise ?
+- Le prix de reprise convenu vaut-il prix d'achat pour la marge, ou faut-il l'estimation de la valeur vénale ?
+- Comment la reprise se transmet-elle dans l'e-reporting des paiements d'un service ?
+- À quels comptes la reprise s'écrit-elle, entre la facture d'achat créée par le livre et la vente qu'elle règle ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D3 de `etudes/partie-12.md`). Règles écrites le 12/12/2026, hors les comptes de la reprise (question). Réponse d'un professionnel : en attente.
+
+## R107 · Numéro d'ordre apparent sur l'objet
+
+**Question.** Comment le numéro d'ordre figure-t-il sur l'objet ?
+
+**Décision de Claude.**
+- Chaque objet inscrit a une étiquette, imprimable depuis sa ligne ou sa fiche, à l'inscription et à tout moment, qui ne porte que le numéro d'ordre, son code-barres, l'établissement et la date d'inscription.
+
+**Pourquoi**
+
+- « Chaque objet exposé à la vente ou détenu en stock est affecté d'un numéro d'ordre » ; « le numéro d'ordre est porté sur le registre et figure de manière apparente sur chaque objet ou lot d'objets » (code pénal, R. 321-4).
+- L'omettre est puni de l'amende des contraventions de la 3e classe (R. 633-2).
+- La règle disait « reporté sur l'objet » sans dire comment.
+
+**Ce que PILIQI fait**
+
+1. Après l'inscription, PILIQI propose d'imprimer les étiquettes ; chaque ligne et la fiche de l'objet les réimpriment.
+2. L'étiquette ne porte ni l'identité de la personne qui vend, ni un prix.
+3. Elle s'imprime dans le navigateur, depuis ce que l'écran a déjà lu, sans appeler le serveur ; elle n'écrit rien et ne porte pas de jeton.
+4. Son code-barres retrouve l'objet à la caisse.
+5. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-4 et R. 633-2 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+
+**Questions au professionnel**
+
+- Aucune de droit.
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D4 de `etudes/partie-12.md`). Règles écrites le 12/12/2026. Maquette à mettre à jour (E12.1, dont le format de l'étiquette). Sans question de droit.
+
+## R108 · Le livre de police tenu dans PILIQI : intégrité, consultations et présentation
+
+**Question.** Que doit garantir le livre de police tenu dans PILIQI pour dispenser du registre coté et paraphé, et comment se présente-t-il aux autorités ?
+
+**Décision de Claude.**
+- Chaque ligne, objet, mention, pièce de correction, dépôt, règlement d'un déposant et restitution porte l'empreinte de son contenu et de l'empreinte précédente du même livre ; l'identité d'une personne inscrite a sa propre empreinte, effacée avec elle, pour que la chaîne survive à l'effacement (S22) ; la chaîne se vérifie à chaque présentation.
+- Chaque consultation du livre s'inscrit à son journal des consultations, gardé un an.
+- « Présenter le livre » donne le PDF de la période, avec sa page de garde et la chaîne vérifiée ; qui présente le livre attend la décision de l'éditeur (Q12.2 de l'étude).
+
+**Pourquoi**
+
+- « La tenue du registre au moyen d'un traitement automatisé de données à caractère personnel dispense de la tenue d'un registre physique coté et paraphé » ; « le traitement automatisé garantit l'intégrité, l'intangibilité et la sécurité des données enregistrées » (code pénal, R. 321-6-1).
+- Les modalités de ce traitement et ses obligations techniques sont fixées par un arrêté conjoint du ministre de l'intérieur et du ministre de la culture (R. 321-8) ; ne pas tenir le registre dans les conditions de cet arrêté est puni de l'amende des contraventions de la 3e classe (R. 633-3).
+- Refuser « de présenter ce registre à l'autorité compétente » est puni de six mois d'emprisonnement et de 30 000 euros d'amende (321-8) ; ne pas présenter le récépissé de la déclaration, de l'amende des contraventions de la 3e classe (R. 633-1).
+- D'après la fiche F39552 de service-public.fr, le traitement automatisé est « conforme à la norme ISO 14641-1 », et « chaque consultation du registre dématérialisé doit être enregistrée avec les informations suivantes : identifiant du consultant, date, heure et objet de la consultation. Ces informations doivent être conservées pendant 1 an. »
+- Les règles inscrivaient au journal d'audit les inscriptions, mentions, ouvertures et clôtures, jamais une lecture.
+
+**Ce que PILIQI fait**
+
+1. La base refuse toute modification d'une ligne inscrite (règle) ; chaque enregistrement du livre porte son empreinte chaînée, et l'effacement de l'identité ne rompt pas la chaîne.
+2. Chaque consultation (la page du livre, une ligne, la fiche d'un rachat ou d'un dépôt, une recherche, un téléchargement, une présentation) inscrit le compte, la date, l'heure, l'objet (la ligne par son uuid, la recherche faite, la période présentée) et le poste.
+3. Le journal des consultations se lit par le propriétaire, les administrateurs de tous les établissements et le responsable de l'établissement, se présente avec le livre et s'efface un an après chaque inscription.
+4. « Présenter le livre » : PDF de la période choisie ; page de garde (société, établissement et son adresse à chaque période, déclaration préalable et son récépissé, ancien livre papier, date et heure, « Chaîne des empreintes vérifiée le JJ/MM/AAAA à HH:MM : intacte. » ou la rupture trouvée, qui prévient aussi l'éditeur), puis chaque ligne avec ses objets, ses mentions et ses pièces de correction ; le PDF se garde avec son empreinte ; la présentation porte son jeton et s'inscrit au journal d'audit et au journal des consultations.
+5. Le livre se lit et se présente encore, sans rien inscrire, dans une société suspendue ou résiliée, un établissement fermé ou cédé et un livre clos.
+6. Les consultations et les présentations portent l'`etablissement_id` du livre, se visent par des clés composées et se désignent par leur uuid.
+7. Règles : `livre-de-police-et-occasion.md` (« Le livre », « Les clés »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Journal d'audit »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, 321-8, R. 321-6-1, R. 321-8, R. 633-1 et R. 633-3 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+- Service-public.fr, fiche F39552 (vérifiée le 24/04/2026) : lue le 12/12/2026 ; l'étude l'avait lue en résumé.
+- Arrêté du 15/05/2020 (JORF n° 128 du 27/05/2020, NOR MICB1932177A), pris pour R. 321-8 : non lu, Légifrance refusant la lecture automatique (réponse 403) ; à confirmer.
+- Norme ISO 14641-1 : non lue ; à confirmer.
+
+**Questions au professionnel**
+
+- L'arrêté du 15/05/2020 impose-t-il la norme ISO 14641-1, ou une certification, que PILIQI doit obtenir ?
+- Le journal des consultations vise-t-il toute lecture par l'équipe, ou seulement les accès extérieurs ?
+- Sa durée d'un an est-elle bien celle de l'arrêté ?
+- Une identité qui a sa propre empreinte, effacée avec elle, laisse-t-elle le registre intangible au sens de R. 321-6-1 ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D5 de `etudes/partie-12.md`), à confirmer sur le texte de l'arrêté du 15/05/2020. Règles écrites le 12/12/2026, hors qui lit les identités et qui présente le livre, laissés à l'éditeur (Q12.2 de l'étude). Maquette à mettre à jour (E12.1). Réponse d'un professionnel : en attente.
+
+## R109 · Déménagement d'un établissement qui tient un livre de police
+
+**Question.** Que rappelle PILIQI quand un établissement qui tient un livre change de lieu, ou quand un livre s'ouvre dans un autre établissement de la société ?
+
+**Décision de Claude.**
+- Au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de l'espace de la société demande la déclaration au commissariat de police ou, à défaut, à la mairie, aux lieux que fixe R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+- À l'ouverture d'un livre dans un établissement qui n'est pas le premier de la société à en tenir un, PILIQI rappelle de vérifier la déclaration préalable.
+
+**Pourquoi**
+
+- « En cas de changement du lieu de l'établissement principal, les personnes mentionnées à l'article R. 321-1 sont tenues de faire une déclaration au commissariat de police, ou, à défaut, à la mairie tant du lieu qu'elles quittent que de celui où elles vont s'établir. Le déplacement d'un établissement secondaire doit également faire l'objet d'une déclaration au commissariat de police ou, à défaut, à la mairie du lieu de l'établissement principal. Il est remis un récépissé de ces déclarations » (code pénal, R. 321-2).
+- Omettre ces déclarations est puni de l'amende des contraventions de la 5e classe (R. 635-3).
+- Un changement de SIRET garde l'établissement et son historique (`societe-et-etablissements.md`) : le livre continue.
+- La DGE demande, pour l'établissement principal comme pour un établissement secondaire, la déclaration au lieu quitté et au nouveau lieu : PILIQI suit le code pénal et pose la question.
+
+**Ce que PILIQI fait**
+
+1. L'« À faire » de l'espace de la société dit au propriétaire et aux administrateurs de tous les établissements : « Établissement [nom] déplacé : déclarez ce changement au commissariat de police ou, à défaut, à la mairie (code pénal, R. 321-2). », avec les lieux qu'il quitte et où il va pour l'établissement principal, celui de l'établissement principal pour un autre ; il n'y lit que le nom de l'établissement.
+2. « Déclaration faite le … » se note avec son récépissé, pièce du livre contrôlée comme les autres, par qui saisit le récépissé de la préfecture ; elle s'affiche dans l'en-tête du livre, porte son jeton et s'inscrit au journal d'audit.
+3. La présentation du livre montre l'adresse de l'établissement à chaque période (R108).
+4. À l'ouverture d'un livre dans un autre établissement : « Vérifiez que la déclaration préalable de la société couvre aussi cet établissement. »
+5. Règles : `livre-de-police-et-occasion.md` (« Le livre »), `societe-et-etablissements.md` (changement de SIRET), `isolation-et-lectures.md` (« Société »), `emails-audit-fichiers.md` (« Fichiers reçus »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-1, R. 321-2 et R. 635-3 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+- DGE, foire aux questions de décembre 2025, « Que faire en cas de changement de lieu de votre activité ? » : lue le 12/12/2026.
+
+**Questions au professionnel**
+
+- Le déplacement d'un établissement secondaire se déclare-t-il au lieu de l'établissement principal, comme le dit R. 321-2, ou aux lieux quitté et nouveau, comme le dit la DGE ?
+- Un nouvel établissement secondaire demande-t-il une nouvelle déclaration préalable, ou seulement une déclaration au commissariat ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D6 de `etudes/partie-12.md`). Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+## R110 · Objet acheté pour sa matière
+
+**Question.** Comment PILIQI inscrit, paie et revend un objet acheté pour son métal ?
+
+**Décision de Claude.**
+- Chaque objet porte la case « Achat pour la matière », avec la matière, le poids et le titre.
+- Cochée, le rachat entier se paie par chèque barré ou par virement à un compte au nom de la personne qui vend.
+- L'objet ne se revend jamais sur la marge : il reste un produit d'occasion, au régime général d'office et pour toujours ; un bijou qui garde sa fonction reste un bien d'occasion.
+- « Achats de métaux de l'année » se télécharge depuis le livre ; le registre des métaux précieux reste hors de PILIQI (R118).
+
+**Pourquoi**
+
+- Les biens d'occasion sont « autres que des métaux précieux ou des pierres précieuses » (BOI-TVA-SECT-90-10, § 5) ; des biens usagés qui « ne sont plus aptes à remplir leur fonctionnalité initiale et n'ont conservé que les fonctionnalités inhérentes à ces métaux et à ces pierres » n'en sont pas, et les débris récupérés pour être fondus sont des matières de récupération (§ 95, qui cite l'arrêt de la CJUE du 11/07/2018, C-154/17).
+- « Lorsqu'un professionnel achète des métaux à un particulier ou à un autre professionnel, le paiement est effectué par chèque barré ou par virement à un compte ouvert au nom du vendeur. Le non-respect de cette obligation est puni par une contravention de cinquième classe » (CMF, L. 112-6, I).
+- Les achats au détail de métaux se déclarent chaque année, avec l'identité des vendeurs (BOI-CF-CPF-30-30, § 65, d'après l'étude).
+- Qui détient de l'or, de l'argent ou du platine pour l'exercice de sa profession se déclare à la douane (C. com., L. 834-1, 7°) et tient un registre de ses achats, ventes, réceptions et livraisons (L. 834-6) ; l'article 537 du CGI, que citait l'étude, est abrogé par l'ordonnance n° 2023-1210 du 20/12/2023, qui en reprend l'obligation au code de commerce.
+- Les règles font de tout objet inscrit au livre un produit d'occasion ; l'étude en sortait l'objet acheté pour sa matière : PILIQI le garde produit d'occasion, que la case passe au régime général.
+
+**Ce que PILIQI fait**
+
+1. La matière se choisit (or, argent, platine, autre métal précieux, métaux ferreux et non ferreux) ; le poids en grammes, à deux décimales, est obligatoire ; le titre en millièmes est facultatif.
+2. Cochée, les espèces disparaissent du rachat entier et le titulaire du compte du virement se saisit : « Un achat pour la matière ne se paie jamais en espèces : choisissez le chèque barré ou le virement. »
+3. L'objet se vend avec la TVA sur le prix total.
+4. « Achats de métaux de l'année » (pour chaque personne qui vend : identité, adresse, cumul de l'année, poids et matière) se télécharge en CSV et en PDF par qui lit l'identité des personnes qui vendent ; PILIQI ne dépose rien.
+5. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-SECT-90-10 (version du 20/03/2024), § 5 à 95 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé).
+- Code monétaire et financier, L. 112-6 : lu mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 20/11/2026).
+- Code de commerce, L. 834-1 et L. 834-6 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 29/11/2026).
+- BOFiP, BOI-CF-CPF-30-30 (version du 15/05/2019), § 65 : non relu ; à confirmer.
+
+**Questions au professionnel**
+
+- La revente d'or « matière » ou de débris à un affineur suit-elle le régime des matières de récupération, avec autoliquidation (BOI-TVA-SECT-90-10, § 95) ?
+- Un revendeur d'objets d'occasion qui achète des bijoux en or « détient-il de l'or, de l'argent ou du platine pour l'exercice de sa profession » (C. com., L. 834-1, 7°), et son livre de police peut-il servir de registre de L. 834-6 ?
+- La déclaration annuelle des achats de métaux s'étend-elle aux métaux précieux ?
+- Un objet acheté pour sa matière reste-t-il au régime général même s'il est revendu en l'état ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D7 de `etudes/partie-12.md`), l'article 537 du CGI remplacé par le code de commerce à la lecture des sources. Règles écrites le 12/12/2026 ; l'objet reste un produit d'occasion au régime général, lecture de la règle à confirmer par l'éditeur. Réponse d'un professionnel : en attente.
+
+## R111 · Bien rénové ou transformé, bien neuf jamais utilisé
+
+**Question.** Un objet remis à neuf, transformé, ou neuf jamais utilisé reste-t-il un bien d'occasion vendu sur la marge ?
+
+**Décision de Claude.**
+- Non pour un bien rénové ou transformé : la case « Rénové ou transformé : n'est plus un bien d'occasion », sur la fiche de l'objet, le passe au régime général.
+- Un objet inscrit à l'état « Neuf, jamais utilisé » fait avertir, sans rien changer.
+
+**Pourquoi**
+
+- La réparation restitue « les caractéristiques initiales de l'objet à l'état neuf » ; « les opérations qui se traduisent soit par une véritable rénovation du bien usagé, soit par une transformation par rapport au bien initial avant usage, font perdre à ce dernier la qualification de bien d'occasion » (BOI-TVA-SECT-90-10, § 20) ; il y a rénovation « lorsque la valeur hors taxe des éléments neufs ou d'occasion utilisés pour la remise en état est supérieure à la valeur du bien usagé, augmentée du coût hors taxe de l'opération » (§ 40).
+- « Un bien qu'une entreprise s'est approprié à l'état neuf et revend sans l'avoir effectivement utilisé ne peut être considéré comme étant d'occasion » (§ 15).
+- Les frais de remise en état restent hors de la base de la marge (S10) ; ils ne disent pas, seuls, si le bien a été rénové.
+
+**Ce que PILIQI fait**
+
+1. La case est décochée par défaut ; cochée, avec un motif, elle passe l'objet au régime général, s'inscrit au journal d'audit et ne se décoche plus après une vente ; protégée par son état, elle ne porte pas de jeton.
+2. Sa bulle reprend le critère du § 40 sans le calculer.
+3. L'état « Neuf, jamais utilisé » fait dire : « Un bien neuf jamais utilisé n'est pas un bien d'occasion : vérifiez son régime avec votre comptable. »
+4. Règles : `livre-de-police-et-occasion.md` (« Le produit d'occasion »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-SECT-90-10 (version du 20/03/2024), § 15 à 40 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé).
+
+**Questions au professionnel**
+
+- Un téléphone reconditionné (écran, batterie et coque changés) est-il réparé ou rénové au sens du § 40 ?
+- Un objet neuf jamais utilisé, acheté à un particulier, peut-il se revendre sur la marge ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D8 de `etudes/partie-12.md`). Règles écrites le 12/12/2026 ; l'objet rénové reste un produit d'occasion au régime général, lecture de la règle à confirmer par l'éditeur. Réponse d'un professionnel : en attente.
+
+## R112 · Vente hors de France d'un objet sur la marge
+
+**Question.** Comment se vend un objet sur la marge expédié dans un autre pays de l'Union, hors de l'Union ou vers un autre territoire français ?
+
+**Décision de Claude.**
+- Une ligne sur la marge n'est jamais une vente à distance ni une livraison intracommunautaire : vendue à un particulier ou à un professionnel d'un autre pays de l'Union, elle reste une vente en France, taxée sur sa marge au taux du territoire de l'établissement, hors du cumul des ventes à distance et du guichet unique (OSS).
+- Exportée, ou livrée vers un autre territoire français, elle est exonérée avec les mêmes preuves ; sa ligne de la CA3 attend le professionnel.
+- La détaxe ne se propose pas sur une ligne sur la marge.
+- Cochée « TVA sur le prix total », elle suit les natures de toute vente.
+
+**Pourquoi**
+
+- Les livraisons de biens d'occasion à des particuliers d'un autre État membre, bien que qualifiées de ventes à distance, « ne sont pas soumises aux dispositions particulières de taxation dans l'État membre d'arrivée » (BOI-TVA-SECT-90-60, § 10) ; quelle que soit la qualité de l'acquéreur, la livraison « supporte la TVA, au taux applicable en France, sur la marge bénéficiaire comme pour les opérations internes » (§ 30).
+- Les exportations de biens d'occasion sont exonérées ; « cette exonération porte sur la marge ou sur le prix total selon le régime appliqué au bien », justifiée par l'exemplaire de la déclaration d'exportation visé par la douane (BOI-TVA-SECT-90-70, § 1).
+- Le revendeur peut, opération par opération, appliquer le régime général, en France, vers un autre État membre ou hors de l'Union (BOI-TVA-SECT-90-20-20, § 360).
+- Les règles de la vente à distance (D10) et le cahier 5 · L45 (OSS) n'excluaient pas les lignes sur la marge.
+
+**Ce que PILIQI fait**
+
+1. Sur une ligne sur la marge, les natures « Vente à distance dans l'Union » et « Livraison intracommunautaire » ne se proposent pas, et la ligne n'entre ni dans le cumul des ventes à distance ni dans l'OSS.
+2. « Export » et « Livraison vers un autre territoire français » restent possibles, avec les mêmes preuves ; la TVA de la marge est nulle.
+3. Un bordereau de détaxe ne se propose pas : « La détaxe ne s'applique pas à une ligne sur la marge dans PILIQI : cochez « TVA sur le prix total » pour la proposer. »
+4. Règles : `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-SECT-90-60 (version du 14/05/2025), § 10 à 60 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé).
+- BOFiP, BOI-TVA-SECT-90-70 (version du 14/05/2025), § 1 : lu en entier le 12/12/2026 ; l'étude ne l'avait vu que dans des extraits de recherche.
+- BOFiP, BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 360 : lu le 12/12/2026.
+
+**Questions au professionnel**
+
+- Sur quelle ligne de la CA3 va un objet sur la marge exporté : le prix entier en E1, ou la marge en E1 et le reste en E2 ?
+- La détaxe d'un voyageur s'applique-t-elle à un bien vendu sur la marge ?
+- La vente sur la marge à un professionnel de l'Union, taxée en France, entre-t-elle dans l'e-reporting des opérations internationales ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D9 de `etudes/partie-12.md`). Règles écrites le 12/12/2026, hors la ligne de la CA3 de l'export, qui attend le professionnel. Le cahier 5 · L45 garde l'OSS sans en exclure les lignes sur la marge (C4 de l'étude, à l'éditeur). Réponse d'un professionnel : en attente.
+
+## R113 · Lot acheté sur la marge à un revendeur, de France ou d'un autre pays de l'Union
+
+**Question.** Comment PILIQI sait-il qu'un lot facturé sans TVA par un professionnel se revend sur la marge, en particulier quand le fournisseur est établi dans un autre pays de l'Union ?
+
+**Décision de Claude.**
+- La ligne « Lot d'occasion » sans TVA porte son motif, obligatoire : « Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ».
+- Le premier exige que la facture porte la mention du régime de la marge.
+- D'un fournisseur établi dans un autre pays de l'Union, un lot sans ce motif est une acquisition intracommunautaire, dont les objets se revendent au régime général.
+
+**Pourquoi**
+
+- L'achat à un assujetti-revendeur d'un autre État membre qui a soumis sa livraison au régime de la marge « ne constitue pas une acquisition intracommunautaire » (BOI-TVA-SECT-90-60, § 50) ; la mention de ce régime « doit obligatoirement figurer sur la facture » et, faute de preuve, l'acheteur « sera présumé avoir effectué une acquisition intracommunautaire » (§ 60).
+- En France, la facture d'un revendeur sous le régime de la marge porte la référence à la disposition qui le fonde (§ 40 ; S10).
+- La téléphonie reconditionnée achète souvent ainsi.
+
+**Ce que PILIQI fait**
+
+1. Le motif se choisit à la validation de la facture d'achat ; le premier demande la case « La facture porte la mention du régime de la marge », sans laquelle : « Sans la mention du régime de la marge sur sa facture, ce lot n'ouvre pas la marge : demandez une facture rectifiée au fournisseur. »
+2. Un fournisseur d'un autre pays de l'Union sans ce motif : la facture suit les achats hors de France, TVA autoliquidée, objets au régime général.
+3. Le motif et la case s'impriment sur la fiche de la facture.
+4. Règles : `livre-de-police-et-occasion.md` (« Le lot d'un professionnel »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-SECT-90-60 (version du 14/05/2025), § 40 à 60 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé).
+
+**Questions au professionnel**
+
+- Un fournisseur d'un autre pays de l'Union en franchise de son pays ouvre-t-il la marge en France ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D10 de `etudes/partie-12.md`). Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+## R114 · Chiffre d'affaires et comptes d'une ligne sur la marge
+
+**Question.** Quel montant d'une ligne sur la marge est son chiffre d'affaires, pour les totaux, le tableau de bord, la comptabilité et les seuils ?
+
+**Décision de Claude.**
+- Le chiffre d'affaires hors taxe d'une ligne sur la marge est son TTC moins la TVA de sa marge, soit le HT de sa marge plus sa part hors marge, en centimes, gardé sur la ligne à son enregistrement et rendu à l'identique par un avoir.
+- Il sert aux totaux des ventes, à la marge brute, au compte de produit et au seuil du rythme de la CA3 ; dans les plafonds de la franchise en base, l'objet compte pour son prix entier ; jamais pour la seule marge.
+
+**Pourquoi**
+
+- La ligne garde sa marge, sa TVA, son HT et sa part hors marge (S10) ; la CA3 met le HT de la marge en A1 et la part hors marge en E2 : leur somme est le TTC moins la TVA de la marge.
+- Pour les plafonds de la franchise, « il convient de retenir le chiffre d'affaires total réalisé (montant total des sommes reçues des clients) et non la seule marge bénéficiaire » (BOI-TVA-DECLA-40-10-10, § 250).
+- Les totaux du jour comptent un HT et un coût de sortie : pour une ligne sur la marge, le HT de la marge seul retirerait deux fois le prix d'achat.
+
+**Ce que PILIQI fait**
+
+1. `totaux_ventes_jour` compte ce chiffre d'affaires comme HT et le prix d'achat de l'objet comme coût de sortie ; `totaux_ventes_taux_jour`, nature `marge`, compte par taux le TTC, la base, la TVA, le HT de la marge, la part hors marge et le nombre d'objets vendus.
+2. La marge brute est ce chiffre d'affaires moins le prix d'achat de l'objet, négative quand la marge l'est.
+3. En comptabilité, le chiffre d'affaires va au compte de sa nature et la TVA de la marge sur la subdivision de `44571` de son territoire et de son taux ; la facture d'achat créée par le livre ou le dépôt-vente va en `607`, sans TVA déductible.
+4. Le seuil du rythme de la CA3 compte ce chiffre d'affaires ; les plafonds de la franchise en base, le prix entier de l'objet.
+5. Règles : `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `tableau-de-bord.md` (« Graphiques du tableau de bord »), `comptabilite.md` (« Écritures générées »), `developpement.md` (« Vitesse »), `tva-exigible-et-regimes.md` (« Rythme de la CA3 »), `societe-et-etablissements.md` (« Plafonds de la franchise en base »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-DECLA-40-10-10 (version du 01/07/2026), § 250 : lu le 12/12/2026 ; l'étude ne l'avait pas lu et posait la question au professionnel.
+- Règles citées, relues le 12/12/2026.
+
+**Questions au professionnel**
+
+- Le seuil du rythme de la CA3 d'un assujetti-revendeur se compte-t-il, comme les plafonds de la franchise, sur le chiffre d'affaires total plutôt que sur la marge, et ce chiffre d'affaires s'entend-il hors de la TVA de la marge ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D11 de `etudes/partie-12.md`), la question des plafonds de la franchise tranchée par le § 250. Règles écrites le 12/12/2026 ; le seuil du rythme de la CA3, lu comme le chiffre d'affaires de la ligne, est une lecture à confirmer. Réponse d'un professionnel : en attente.
+
+## R115 · Copie privée d'un objet d'occasion
+
+**Question.** La fiche et la vente d'un objet d'occasion portent-elles la rémunération pour copie privée, et comment sur une ligne sur la marge ?
+
+**Décision de Claude.**
+- La fiche d'un objet d'occasion porte, comme tout produit, la copie privée, vide par défaut, jamais proposée d'office ; PILIQI ne dit pas qui en est redevable.
+- Sur une ligne sur la marge, la copie privée reste dans le TTC, donc dans la marge, sans HT ni taux propres.
+
+**Pourquoi**
+
+- La rémunération « est versée par le fabricant, l'importateur ou la personne qui réalise des acquisitions intracommunautaires […] lors de la mise en circulation en France de ces supports » ; pour un appareil d'occasion remis en circulation après des tests, elle est « spécifique et différenciée » ; elle « n'est pas due » pour un appareil reconditionné par une personne morale de l'économie sociale et solidaire (CPI, L. 311-4).
+- La décision n° 23 du 12/01/2023 de la commission de la copie privée fixe le barème des téléphones reconditionnés de 0,30 € (jusqu'à 135 Mo) à 8,40 € (au-delà de 64 Go) ; elle remplace la décision n° 22 du 01/06/2021, que citait l'étude, annulée par le Conseil d'État le 19/12/2022 (n° 455319) avec effet au 01/02/2023.
+- Elle n'est pas due non plus pour un support exporté ou livré dans un autre pays de l'Union (CPI, L. 311-8, II bis).
+- Une ligne sur la marge n'a ni HT ni taux affichés, et sa TVA se calcule sur sa marge.
+
+**Ce que PILIQI fait**
+
+1. Sa bulle : « Le barème des téléphones et tablettes reconditionnés est plus bas que celui des appareils neufs. Votre fournisseur ou votre comptable vous dit si vous la devez. »
+2. Sur une ligne sur la marge, le montant reste dans le TTC et entre dans la marge ; il s'imprime « dont » comme sur toute ligne (R56).
+3. Règles : `catalogue.md` (« Clients, produits, fournisseurs »), `prix-et-tva.md` (« Calcul d'une vente »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la propriété intellectuelle, L. 311-4 et L. 311-8 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 28/11/2026) ; l'étude les avait lus en résumé.
+- Décision n° 23 du 12/01/2023 (JO du 26/01/2023, texte 24), en vigueur le 01/02/2023 : lue en entier le 12/12/2026 ; elle rappelle l'annulation de la décision n° 22.
+- Rejet du recours contre la décision n° 23 (Conseil d'État, 09/02/2024, n° 472346) et révision du barème engagée en 2026 : vus seulement dans des résultats de recherche le 12/12/2026 ; à confirmer.
+
+**Questions au professionnel**
+
+- Une décision plus récente que la n° 23 a-t-elle changé le barème des appareils reconditionnés ?
+- Le revendeur qui rachète un téléphone en France, le teste et le remet en vente, est-il redevable ?
+- Sur une ligne exportée ou livrée dans un autre pays de l'Union, la copie privée doit-elle disparaître (CPI, L. 311-8, II bis) ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D12 de `etudes/partie-12.md`), la décision n° 22 remplacée par la n° 23 à la lecture des sources. Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+## R116 · Dépôt-vente : contrat, vente, règlement du déposant, restitution
+
+**Question.** Comment un dépôt se reçoit, se vend, se règle et se rend ?
+
+**Décision de Claude.**
+- Le dépôt s'inscrit au livre par une inscription de nature « Dépôt », avec l'estimation de la valeur vénale et un contrat de dépôt signé.
+- À la vente, PILIQI crée la facture d'achat « Créée par le dépôt-vente », au nom du déposant, sans TVA, de la somme due, qui est le prix d'achat de l'objet et son coût de sortie.
+- Le règlement du déposant, la prolongation et la restitution sont des gestes de la ligne du dépôt, chacun en ajout seul.
+- L'étude faisait aussi entrer l'objet au stock à la vente ; la règle de l'éditeur l'y fait entrer à la réception, sur son contrat : la facture du dépôt-vente ne fait aucune autre entrée.
+
+**Pourquoi**
+
+- Le registre inscrit la personne qui a « remis en dépôt en vue de la vente », avec une estimation de la valeur vénale (code pénal, R. 321-3, 1° ; R. 321-5, 1°).
+- L'intermédiaire qui agit en son nom propre est réputé avoir personnellement acquis et livré le bien (BOI-TVA-SECT-90-20-20, § 10 et 200) ; sa marge est « la différence entre le montant total facturé à l'acheteur par l'intermédiaire et le montant net payé ou à payer par cet intermédiaire à son commettant » (§ 200) ; S23 citait le § 160.
+- Les règles posaient la vente au nom de l'établissement sur la marge, la somme due connue à la vente, l'objet hors de la valeur du stock, le document de restitution et le plafond des espèces du règlement ; elles ne disaient ni le contrat, ni la pièce d'achat, ni le règlement, ni l'invendu.
+
+**Ce que PILIQI fait**
+
+1. Le contrat : prix de vente convenu TTC ; prix minimum facultatif, jusqu'où l'établissement peut baisser le prix ; somme nette due au déposant, en montant ou en pourcentage du prix de vente, calculée une fois à la vente, arrondie au centime le plus proche ; durée et date de fin ; à la fin, « Rendre l'objet », par défaut, « Baisser le prix de [x] % » ou « L'objet revient à l'établissement », acquisition gratuite avec son estimation (R106) ; prérempli, signé par le déposant, joint à la ligne.
+2. Le produit d'occasion « en dépôt », à stock 1, a pour prix de vente le prix convenu.
+3. Un avoir sur la vente remet l'objet en stock : en dépôt tant que le déposant n'est pas réglé, un avoir fournisseur « Créé par le dépôt-vente » annulant la somme due ; à l'établissement, au coût de la somme réglée, quand il l'est.
+4. « Régler le déposant » : montant (la somme due par défaut, jamais plus), mode, date et référence ; c'est le paiement de la facture d'achat du dépôt, que PILIQI note sans faire aucune opération de banque ; en espèces, il sort de la caisse ouverte de qui le note, compté à part par la clôture du jour, sous le plafond du rachat ; une erreur se corrige par une contre-passation liée.
+5. « Prolonger » ajoute une mention datée (nouvelle date de fin, nouveau prix) ; « Rendre l'objet » fait le document de restitution, dans sa propre série par établissement et par année, continue et sans trou, signé du déposant, avec une mention datée sur la ligne et la sortie du stock.
+6. L'« À faire » de l'établissement dit, à la date de fin : « Dépôt n° [numéro d'ordre] arrivé à échéance : rendez l'objet, prolongez le dépôt ou appliquez le contrat. », et après la vente, jusqu'au règlement : « Dépôt n° [numéro d'ordre] vendu le JJ/MM : [montant] € à régler au déposant. »
+7. Chaque geste se fait dans l'établissement du dépôt, porte son jeton et s'inscrit au journal d'audit ; la facture d'achat et l'avoir fournisseur du dépôt-vente naissent sous le jeton de la vente ou de l'avoir qui les fait.
+8. `totaux_depots_jour` compte, par établissement et par jour, les objets reçus, vendus, rendus et en dépôt, leur estimation, la somme due et la somme réglée.
+9. Règles : `livre-de-police-et-occasion.md` (« Le dépôt-vente »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées »), `caisse-et-clotures.md` (« Clôture du jour »), `comptabilite.md` (« Écritures générées »), `developpement.md` (« Vitesse »), `emails-audit-fichiers.md` (« Fichiers reçus »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, R. 321-3 et R. 321-5 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+- BOFiP, BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 10, 140 et 200 : lus en entier le 12/12/2026 (l'étude les avait lus en résumé et citait le § 20).
+- CGI, art. 256, V et 266 : non lus, cités par le BOFiP ; à confirmer.
+
+**Questions au professionnel**
+
+- Des frais de garde retenus sur la somme due sont-ils une prestation taxable au taux normal, à facturer à part au déposant ?
+- L'objet qui revient à l'établissement à la fin du contrat est-il une acquisition gratuite (prix d'achat nul) ?
+- À quel compte la somme due au déposant s'écrit-elle jusqu'à son règlement : celui du fournisseur de sa facture d'achat, ou un compte de tiers à part ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D13 de `etudes/partie-12.md`). Règles écrites le 12/12/2026, hors le compte du déposant (question) et qui fait chaque geste d'un dépôt (laissé à l'éditeur) ; l'entrée au stock suit la règle de l'éditeur. Cahier 2 à compléter (M12.44, M12.45). Maquette à mettre à jour (E12.1, E12.4). Réponse d'un professionnel : en attente.
+
+## R117 · Globalisation de la marge : réglage, période, relevé
+
+**Question.** Comment se fait le relevé de la marge globale décidé par la règle ?
+
+**Décision de Claude.**
+- Le réglage « Globalisation de la marge » se tient dans les réglages fiscaux de la société, en ajout seul, un par date d'effet, et vaut pour tous ses objets sur la marge.
+- La période du relevé est celle de la CA3 de la société ; le relevé compte, par taux du bien neuf, les ventes TTC sur la marge de tous ses établissements situés dans un territoire de la TVA, les prix d'achat des objets entrés sur la marge dans la période et l'excédent reporté.
+- La valeur d'achat d'un objet exporté, ou vendu « TVA sur le prix total », se retire des achats ; un excédent ne donne jamais de restitution.
+- Le calcul de la régularisation du stock, la sortie de la globalisation et l'e-reporting des ventes globalisées se relisent au lot qui les code.
+
+**Pourquoi**
+
+- Le revendeur peut déterminer sa base globalement « pour tout ou partie de leurs transactions » (BOI-TVA-SECT-90-20-20, § 240 et 250) ; « le système de la globalisation est purement facultatif ; il s'exerce sans option préalable » (§ 260).
+- La base se détermine pour chacune des périodes d'imposition de l'article 287 du CGI (§ 280 à 310).
+- Le négociant qui exporte « doit soustraire du montant de ses achats la valeur d'achat des objets qu'il a exportés », mais pas pour une vente dans l'Union dont la marge est imposable en France (§ 340) ; il fait de même pour les objets taxés selon le régime général (§ 370).
+- Le régime de la marge « ne fait naître, au profit des assujettis-revendeurs, aucun droit à restitution » (§ 330).
+- La régularisation annuelle tient compte de la valeur du stock au début et à la fin de chaque année civile ; une baisse de cette valeur « s'ajoute aux achats de l'année suivante » (§ 320).
+
+**Ce que PILIQI fait**
+
+1. Le réglage se change par le propriétaire ou l'administrateur qui modifie les réglages fiscaux, au premier jour d'une période, et s'inscrit au journal d'audit ; il est protégé par son unicité (un par date d'effet).
+2. PILIQI n'offre pas de globaliser une partie seulement des ventes, que la loi permet.
+3. Le relevé, numéroté pour la société, se calcule une fois quand la période finit et ne change plus ; un par société et par période.
+4. Les achats de la période se lisent dans `totaux_achats_jour`, par taux du bien neuf.
+5. Le relevé ne se voit que par qui voit la TVA de la société ; la CA3 de sa période le reprend comme une vente sur la marge.
+6. Règles : `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `isolation-et-lectures.md` (« Société »), `developpement.md` (« Vitesse »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 240 à 370 : lus en entier le 12/12/2026 ; l'étude les avait lus en résumé.
+
+**Questions au professionnel**
+
+- Comment se calcule la régularisation du stock au 31 décembre, et à la sortie de la globalisation ?
+- La régularisation se fait-elle dans le relevé de décembre, comme le dit la règle de l'éditeur, ou dans les achats de l'année suivante, comme le dit le § 320 ?
+- Comment la marge globale se transmet-elle par jour dans l'e-reporting ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D14 de `etudes/partie-12.md`), à relire au lot qui la code. Règles écrites le 12/12/2026 ; la règle de l'éditeur « le relevé de décembre comprend la régularisation annuelle du stock » reste telle quelle, l'écart avec le § 320 lui étant soumis. Réponse d'un professionnel : en attente.
+
+## R118 · Limites connues d'un établissement « Objets d'occasion »
+
+**Question.** Que PILIQI ne fait-il pas pour un revendeur d'objets d'occasion, et comment le dit-il ?
+
+**Décision de Claude.**
+- À la case « Objets d'occasion » et dans l'aide du livre, PILIQI dit ses limites : registre des métaux précieux, or d'investissement et revente d'or à un affineur, vigilance contre le blanchiment, véhicules d'occasion, armes, registre d'une manifestation, vérification d'un IMEI déclaré volé, certificat d'une œuvre d'art.
+- Une vente de 10 000 € ou plus d'un tel établissement fait avertir, sans bloquer.
+
+**Pourquoi**
+
+- Qui détient de l'or, de l'argent ou du platine pour l'exercice de sa profession se déclare à la douane et tient un registre de ses achats, ventes, réceptions et livraisons, qui porte l'identité des parties d'une transaction d'or d'investissement de 15 000 € ou plus (C. com., L. 834-1, 7°, et L. 834-6) ; l'étude citait l'article 537 du CGI, abrogé.
+- La lutte contre le blanchiment vise, au-delà de 10 000 €, les négociants d'œuvres d'art et d'antiquités, le commerce de l'horlogerie, de la bijouterie, de la joaillerie ou de l'orfèvrerie, et le commerce habituel des métaux ou des pierres précieuses (CMF, L. 561-2, 10°, 11° et 11° bis) : tout revendeur d'occasion n'y est pas soumis, d'où un avertissement qui invite à vérifier.
+- L'organisateur d'une manifestation en vue de la vente ou de l'échange d'objets tient son propre registre (code pénal, 321-7).
+- Aucun fichier des IMEI volés n'est ouvert au public.
+
+**Ce que PILIQI fait**
+
+1. La liste s'affiche à la case « Objets d'occasion » et dans l'aide du livre ; PILIQI garde l'identité relevée au livre et les documents, sans rien évaluer ni déclarer.
+2. Une vente de 10 000 € ou plus fait dire : « Vente de 10 000 € ou plus : vérifiez vos obligations contre le blanchiment (code monétaire et financier, L. 561-2). »
+3. Règles : `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 834-1 et L. 834-6 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 29/11/2026).
+- Code monétaire et financier, L. 561-2 : lu mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 20/11/2026) ; l'étude ne l'avait pas lu.
+- Code pénal, 321-7 : lu le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026).
+- Décret n° 81-255 du 03/03/1981 (certificat d'une œuvre d'art) : non lu ; à confirmer.
+
+**Questions au professionnel**
+
+- Le seuil de 10 000 € vaut-il pour tous les revendeurs d'occasion, ou seulement pour l'art, les antiquités, la bijouterie et les métaux précieux ?
+- Un revendeur d'occasion qui achète des bijoux en or est-il tenu au registre de L. 834-6 ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D15 de `etudes/partie-12.md`), le message adouci à la lecture de L. 561-2 et l'article 537 du CGI remplacé par le code de commerce. Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -5820,7 +6421,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
 | S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -5831,11 +6432,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) ; complétée le 10/12/2026 (partie 9) |
-| S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
-| S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
+| S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
+| S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
+| S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
 | S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
-| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
+| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 12/12/2026 (partie 12) |
 | S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
@@ -5846,7 +6447,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
-| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
+| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) ; complétée le 12/12/2026 (partie 12) |
 | D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 9) |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
@@ -5922,7 +6523,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026 ; avoir sans retour soumis à l'éditeur (C12 de l'étude) ; règles et maquette à mettre à jour ; réponse en attente |
 | R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; plan L19 corrigé ; réponse en attente |
 | R55 | Facture d'achat en double | Refus dans l'établissement par la base sur le numéro sans la casse ; avertissement sur un numéro qui lui ressemble ; doublons entre établissements et avec une charge dans l'« À faire » de la société | `achats-et-stock.md`, `charges-et-tva.md`, `tableau-de-bord.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
-| R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | `catalogue.md`, `prix-et-tva.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | `catalogue.md`, `prix-et-tva.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
 | R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | `caisse-et-clotures.md`, `documents-de-vente.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; arrêté n° 83-50/A lu en sources secondaires ; règles et maquette à mettre à jour ; réponse en attente |
 | R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | `catalogue.md`, `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
@@ -5970,3 +6571,18 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
 | R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
 | R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif ; clôture, comptes annuels, liasse et FEC laissés à l'éditeur | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
+| R104 | Personne morale, entrepreneur individuel, mesure de protection | Qualité de la personne qui vend ; représentant d'une personne morale et sa pièce ; identité de l'entrepreneur individuel ; mesure de protection facultative | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites pour la mesure de protection seulement, le reste soumis à l'éditeur (C1 de l'étude) ; maquette à mettre à jour ; réponse en attente |
+| R105 | Vendeur mineur | Case obligatoire, jamais cochée d'avance ; consentement exprès du parent ou du tuteur, présent et identifié ; refus sinon ; vaut aussi pour un dépôt | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R106 | Échange, reprise, don | Nature de l'opération ; estimation hors achat et reprise ; reprise au prix convenu, mode « Reprise » qui règle une vente dans les sept jours ; don et échange à 0 € | `livre-de-police-et-occasion.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites hors les comptes de la reprise (question) ; réponse en attente |
+| R107 | Numéro d'ordre apparent | Étiquette imprimée dans le navigateur, sans identité ni prix, son code-barres lu à la caisse | `livre-de-police-et-occasion.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; sans question de droit |
+| R108 | Registre tenu dans PILIQI : intégrité, consultations, présentation | Empreintes chaînées, celle de l'identité à part ; consultations journalisées, gardées un an ; « Présenter le livre » avec la chaîne vérifiée | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites hors qui lit les identités et qui présente le livre (Q12.2, à l'éditeur) ; arrêté du 15/05/2020 à lire ; réponse en attente |
+| R109 | Déménagement | « À faire » de la déclaration de R. 321-2 ; « Déclaration faite le … » et son récépissé ; rappel à l'ouverture d'un livre dans un autre établissement | `livre-de-police-et-occasion.md`, `societe-et-etablissements.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites ; écart avec la page de la DGE posé au professionnel ; réponse en attente |
+| R110 | Achat pour la matière | Matière, poids, titre ; chèque barré ou virement au nom de la personne qui vend ; jamais sur la marge ; achats de métaux de l'année téléchargés | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `societe-et-etablissements.md` | Décision prise le 12/12/2026 ; règles écrites, l'objet restant un produit d'occasion au régime général (lecture à confirmer par l'éditeur) ; réponse en attente |
+| R111 | Bien rénové, bien neuf | Case « Rénové ou transformé » qui passe l'objet au régime général ; avertissement sur « Neuf, jamais utilisé » | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites, lecture du régime général à confirmer par l'éditeur ; réponse en attente |
+| R112 | Vente hors de France sur la marge | Ni vente à distance ni livraison intracommunautaire ; hors cumul et hors OSS ; export exonéré avec ses preuves ; pas de détaxe | `territoires-et-ventes-hors-de-france.md`, `prix-et-tva.md` | Décision prise le 12/12/2026 ; règles écrites hors la ligne de la CA3 de l'export (réponse du professionnel) ; C4 de l'étude à l'éditeur ; réponse en attente |
+| R113 | Lot sur la marge d'un revendeur | Motif de l'absence de TVA ; mention de la marge exigée ; sinon acquisition intracommunautaire pour un fournisseur de l'Union | `livre-de-police-et-occasion.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R114 | Chiffre d'affaires d'une ligne sur la marge | TTC moins la TVA de la marge, gardé ; totaux, marge brute, comptes ; prix entier dans la franchise ; chiffre d'affaires dans le seuil du rythme de la CA3 | `prix-et-tva.md`, `tableau-de-bord.md`, `comptabilite.md`, `developpement.md`, `tva-exigible-et-regimes.md`, `societe-et-etablissements.md` | Décision prise le 12/12/2026 ; règles écrites ; seuil du rythme de la CA3 à confirmer ; réponse en attente |
+| R115 | Copie privée d'un objet d'occasion | Champ permis, vide par défaut ; dans le TTC et la marge ; redevable non dit ; barème de la décision n° 23 | `catalogue.md`, `prix-et-tva.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R116 | Dépôt-vente | Contrat ; facture d'achat de la somme due à la vente, sans autre entrée au stock ; avoir ; règlement noté ; prolongation ; restitution numérotée ; échéance | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `comptabilite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites hors le compte du déposant (question) et qui fait chaque geste (à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
+| R117 | Globalisation | Réglage de toute la société ; période de la CA3 ; relevé par taux ; achats retirés à l'export et au régime général ; aucune restitution ; régularisation et sortie à relire | `prix-et-tva.md`, `isolation-et-lectures.md`, `developpement.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites ; place de la régularisation soumise à l'éditeur (§ 320) ; à relire au lot ; réponse en attente |
+| R118 | Limites connues de l'occasion | Registre des métaux précieux, or, blanchiment, véhicules, armes, manifestation, IMEI volés, certificat d'art ; avertissement à 10 000 € | `societe-et-etablissements.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |

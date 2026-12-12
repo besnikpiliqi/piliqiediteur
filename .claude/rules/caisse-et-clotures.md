@@ -44,7 +44,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
       - les factures aux professionnels et leurs avoirs, à titre d'information ;
       - à part, hors des montants par taux et de leur net, les débours, la taxe de séjour collectée (au réel, ou de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon), les dépôts de garantie reçus, rendus et gardés, et les indemnités ;
       - les encaissements par mode de paiement, contre-passations déduites, modes « Dépôt de garantie » et « Paiement en ligne » compris, chaque paiement comptant dans une seule clôture : celle du jour où il est enregistré, ou la suivante s'il l'est après la clôture de ce jour, sa date de réception ne fixant que le mois de sa TVA (voir « Paiements et avoirs, demandes répétées ») ;
-      - le crédit d'avoir utilisé et les remboursements de détaxe, chacun à part des encaissements ;
+      - le crédit d'avoir utilisé, les remboursements aux clients par mode (voir « Paiements et avoirs, demandes répétées », « Retours et remboursements ») et les remboursements de détaxe, chacun à part des encaissements ;
       - les grands totaux perpétuels de l'établissement (voir ci-dessous) après le dernier document qu'elle compte.
     - Ventes et encaissements diffèrent quand un client garde un crédit d'avoir, verse un acompte ou paie plus tard.
     - L'avoir d'annulation et la facture d'un ticket transformé en facture entrent dans la clôture du jour du geste, le ticket restant dans celle de sa journée ; l'imputation de l'avoir sur la facture compte en crédit d'avoir utilisé, jamais en encaissement (décision de Claude).
@@ -59,7 +59,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - acomptes ; débours ; taxe de séjour ;
     - dépôts de garantie reçus, rendus et gardés ; indemnités ;
     - encaissements par mode, contre-passations déduites ;
-    - crédits d'avoir utilisés ; remboursements de détaxe.
+    - crédits d'avoir utilisés ; remboursements aux clients, par mode ; remboursements de détaxe.
   - Ticket Z :
     - Un ticket Z s'écrit en une seule fois, numéroté, et ne se modifie ni ne se supprime.
     - Tout son contenu, séquences comprises, est signé au journal des événements ; la dernière journée close, la clôture précédente et ce que compte une clôture se lisent au registre signé.

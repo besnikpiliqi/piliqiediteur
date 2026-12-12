@@ -1,0 +1,1287 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 10 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 10 · charges, notes de frais, TVA de la société et banque</h1>
+  <p class="chapeau">95 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (380 images, au facteur 2, plus 22 images de départ) : 37 écrans nouveaux, 43 ajouts aux écrans existants et 13 corrections proposées et 2 pages de contradiction. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q10.1 à Q10.4), les images de départ et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N10.1">N10.1 · Noter une CA3</a></li>
+    <li><a href="#sec-N10.2">N10.2 · Remboursement du crédit de TVA</a></li>
+    <li><a href="#sec-N10.3">N10.3 · Prorata de déduction</a></li>
+    <li><a href="#sec-N10.4">N10.4 · Mes notes de frais</a></li>
+    <li><a href="#sec-N10.5">N10.5 · Banque de la société</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E10.1">E10.1 · Charges de la société</a></li>
+    <li><a href="#sec-E10.2">E10.2 · Charges de l’établissement</a></li>
+    <li><a href="#sec-E10.3">E10.3 · TVA de la société et paramètres fiscaux</a></li>
+    <li><a href="#sec-E10.4">E10.4 · Trésorerie</a></li>
+    <li><a href="#sec-E10.5">E10.5 · Impôts et taxes</a></li>
+    <li><a href="#sec-E10.6">E10.6 · Achats et dépenses</a></li>
+    <li><a href="#sec-E10.7">E10.7 · Banque (espace du cabinet)</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F10.1">F10.1 · TVA · lignes de la CA3</a></li>
+    <li><a href="#sec-F10.2">F10.2 · TVA · d’où vient la déclaration</a></li>
+    <li><a href="#sec-F10.3">F10.3 · TVA et Trésorerie · estimation</a></li>
+    <li><a href="#sec-F10.4">F10.4 · TVA · ligne 26 et ligne 27</a></li>
+    <li><a href="#sec-F10.5">F10.5 · Charges · phrase du remboursement</a></li>
+    <li><a href="#sec-F10.6">F10.6 · Banque · d’où vient le solde</a></li>
+    <li><a href="#sec-F10.7">F10.7 · Banque · une page de la société</a></li>
+    <li><a href="#sec-F10.8">F10.8 · Ajouter une charge · taux</a></li>
+    <li><a href="#sec-F10.9">F10.9 · Ajouter une charge · nature de la ligne</a></li>
+    <li><a href="#sec-F10.10">F10.10 · TVA · règles appliquées</a></li>
+    <li><a href="#sec-F10.12">F10.12 · Impôts et taxes · quatrième acompte</a></li>
+    <li><a href="#sec-F10.13">F10.13 · Ajouter une charge · autoliquidation</a></li>
+    <li class="sommaire__groupe">Contradictions</li>
+    <li><a href="#sec-C10.2">C10.2 · Saint-Martin · HT et taxe de la pièce</a></li>
+    <li><a href="#sec-C10.3">C10.3 · Avoirs en B5 et en ligne 21</a></li>
+  </ul>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans de la partie 10 qui n’existent pas dans la maquette (N10.1 à N10.5), dessinés dans le style des modules 1 à 3 ; N10.5 et les pages qui en dépendent sont dessinés avec le choix a de Q10.2.</p>
+  <h3 id="sec-N10.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N10.1 · Noter une CA3 — La CA3 de la société sans cabinet lié, notée après son dépôt : TVA à payer, crédit, seuil de remboursement, refus, nouvelle note.</h3>
+  <section class="ecran" id="N10.1-noter-une-ca3-tva-due">
+    <div class="ecran__tete"><h3>Noter une CA3 · TVA à payer</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-tva-due</span></div>
+    <p>La fenêtre « Noter une CA3 » depuis la page TVA d’une société sans cabinet lié : la période (finie, sans CA3 déposée ni copiée), l’estimation de PILIQI à côté pour comparer, la TVA nette due de la ligne 28 (10 942 € pour novembre 2027), la date de dépôt et l’accusé de réception de la DGFiP en pièce jointe ; la double authentification confirme. <a href="N10.1-noter-une-ca3-tva-due.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-tva-due-clair-1280.webp" alt="Noter une CA3 · TVA à payer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-tva-due-sombre-1280.webp" alt="Noter une CA3 · TVA à payer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-tva-due-clair-390.webp" alt="Noter une CA3 · TVA à payer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-tva-due-sombre-390.webp" alt="Noter une CA3 · TVA à payer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-credit">
+    <div class="ecran__tete"><h3>Noter une CA3 · crédit et remboursement demandé</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-credit</span></div>
+    <p>Septembre 2027 est un mois de crédit : le crédit (ligne 25, 3 906 €), le remboursement demandé (ligne 26, 1 800 €) et le crédit à reporter (ligne 27, 2 106 €) se saisissent en euros entiers ; la TVA nette due reste vide. <a href="N10.1-noter-une-ca3-credit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-credit-clair-1280.webp" alt="Noter une CA3 · crédit et remboursement demandé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-credit-sombre-1280.webp" alt="Noter une CA3 · crédit et remboursement demandé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-credit-clair-390.webp" alt="Noter une CA3 · crédit et remboursement demandé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-credit-sombre-390.webp" alt="Noter une CA3 · crédit et remboursement demandé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-sous-le-seuil">
+    <div class="ecran__tete"><h3>Noter une CA3 · remboursement sous le seuil</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-sous-le-seuil</span></div>
+    <p>Une ligne 26 sous son seuil (500 € pour un mois de janvier à novembre) : la note s’enregistre, avec l’avertissement ; la demande pourra être refusée en la forme. Le refus à la préparation ne concerne que la CA3 que prépare le cabinet lié (non dessiné ici). <a href="N10.1-noter-une-ca3-sous-le-seuil.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-sous-le-seuil-clair-1280.webp" alt="Noter une CA3 · remboursement sous le seuil, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-sous-le-seuil-sombre-1280.webp" alt="Noter une CA3 · remboursement sous le seuil, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-sous-le-seuil-clair-390.webp" alt="Noter une CA3 · remboursement sous le seuil, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-sous-le-seuil-sombre-390.webp" alt="Noter une CA3 · remboursement sous le seuil, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-refus-due-et-credit">
+    <div class="ecran__tete"><h3>Noter une CA3 · TVA à payer et crédit saisis ensemble</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-refus-due-et-credit</span></div>
+    <p>Une déclaration a soit une TVA à payer, soit un crédit : le refus se montre sous les deux champs, en alerte claire. <a href="N10.1-noter-une-ca3-refus-due-et-credit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-due-et-credit-clair-1280.webp" alt="Noter une CA3 · TVA à payer et crédit saisis ensemble, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-due-et-credit-sombre-1280.webp" alt="Noter une CA3 · TVA à payer et crédit saisis ensemble, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-due-et-credit-clair-390.webp" alt="Noter une CA3 · TVA à payer et crédit saisis ensemble, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-due-et-credit-sombre-390.webp" alt="Noter une CA3 · TVA à payer et crédit saisis ensemble, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-refus-26-27">
+    <div class="ecran__tete"><h3>Noter une CA3 · remboursement et crédit à reporter</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-refus-26-27</span></div>
+    <p>Les lignes 26 et 27 dont la somme n’égale pas la ligne 25 : le refus dit que le remboursement demandé et le crédit à reporter font ensemble le crédit de la déclaration. <a href="N10.1-noter-une-ca3-refus-26-27.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-26-27-clair-1280.webp" alt="Noter une CA3 · remboursement et crédit à reporter, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-26-27-sombre-1280.webp" alt="Noter une CA3 · remboursement et crédit à reporter, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-26-27-clair-390.webp" alt="Noter une CA3 · remboursement et crédit à reporter, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-26-27-sombre-390.webp" alt="Noter une CA3 · remboursement et crédit à reporter, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-refus-date">
+    <div class="ecran__tete"><h3>Noter une CA3 · date de dépôt avant la fin de la période</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-refus-date</span></div>
+    <p>Une date de dépôt avant la fin de la période : « Une CA3 se dépose après la fin de sa période. » <a href="N10.1-noter-une-ca3-refus-date.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-date-clair-1280.webp" alt="Noter une CA3 · date de dépôt avant la fin de la période, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-date-sombre-1280.webp" alt="Noter une CA3 · date de dépôt avant la fin de la période, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-date-clair-390.webp" alt="Noter une CA3 · date de dépôt avant la fin de la période, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-refus-date-sombre-390.webp" alt="Noter une CA3 · date de dépôt avant la fin de la période, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.1-noter-une-ca3-nouvelle-note">
+    <div class="ecran__tete"><h3>Noter une CA3 · nouvelle note d’une période déjà notée</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.1-noter-une-ca3-nouvelle-note</span></div>
+    <p>Une période déjà notée (août 2027) se choisit pour une nouvelle note, avec un motif obligatoire : la dernière note vaut, l’ancienne reste dans l’historique. <a href="N10.1-noter-une-ca3-nouvelle-note.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-nouvelle-note-clair-1280.webp" alt="Noter une CA3 · nouvelle note d’une période déjà notée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-nouvelle-note-sombre-1280.webp" alt="Noter une CA3 · nouvelle note d’une période déjà notée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-nouvelle-note-clair-390.webp" alt="Noter une CA3 · nouvelle note d’une période déjà notée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.1-noter-une-ca3-nouvelle-note-sombre-390.webp" alt="Noter une CA3 · nouvelle note d’une période déjà notée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N10.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N10.2 · Remboursement du crédit de TVA — La demande (ligne 26), sa décision notée et ses parts, le seuil, la société suspendue, le crédit de l’année en janvier.</h3>
+  <section class="ecran" id="N10.2-remboursement-demande">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · demande en cours</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-remboursement-demande</span></div>
+    <p>La fiche s’ouvre depuis la ligne 26 de la page TVA : la période, le montant de la ligne 26 (1 800 €), la CA3 qui la porte, le formulaire n° 3519 joint, l’état « Demandé » ; « Noter la décision » quand l’administration a répondu. L’historique montre les demandes annulées, barrées. <a href="N10.2-remboursement-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-remboursement-demande-clair-1280.webp" alt="Remboursement du crédit de TVA · demande en cours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-remboursement-demande-sombre-1280.webp" alt="Remboursement du crédit de TVA · demande en cours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-remboursement-demande-clair-390.webp" alt="Remboursement du crédit de TVA · demande en cours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-remboursement-demande-sombre-390.webp" alt="Remboursement du crédit de TVA · demande en cours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-remboursement-sous-le-seuil">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · demande sous le seuil</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-remboursement-sous-le-seuil</span></div>
+    <p>Une demande de 500 € sur une CA3 déjà notée garde sa ligne 26, avec l’avertissement du seuil : elle peut être refusée en la forme, et sa part refusée revient alors au crédit à reporter. <a href="N10.2-remboursement-sous-le-seuil.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-remboursement-sous-le-seuil-clair-1280.webp" alt="Remboursement du crédit de TVA · demande sous le seuil, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-remboursement-sous-le-seuil-sombre-1280.webp" alt="Remboursement du crédit de TVA · demande sous le seuil, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-remboursement-sous-le-seuil-clair-390.webp" alt="Remboursement du crédit de TVA · demande sous le seuil, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-remboursement-sous-le-seuil-sombre-390.webp" alt="Remboursement du crédit de TVA · demande sous le seuil, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-aucune-demande">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · aucune demande</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-aucune-demande</span></div>
+    <p>Sans demande, la page le dit : le crédit se reporte de lui-même d’une déclaration à l’autre. <a href="N10.2-aucune-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-aucune-demande-clair-1280.webp" alt="Remboursement du crédit de TVA · aucune demande, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-aucune-demande-sombre-1280.webp" alt="Remboursement du crédit de TVA · aucune demande, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-aucune-demande-clair-390.webp" alt="Remboursement du crédit de TVA · aucune demande, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-aucune-demande-sombre-390.webp" alt="Remboursement du crédit de TVA · aucune demande, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-decision-notee">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · décision notée</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-decision-notee</span></div>
+    <p>La décision de l’administration notée : sa date, sa pièce et ses quatre parts en centimes (versée 1 200 €, imputée sur une dette fiscale 200 €, refusée en la forme 400 €, refusée au fond 0 €) ; la part refusée en la forme revient au crédit, sur la ligne 22 de la CA3 de novembre 2027. <a href="N10.2-decision-notee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-decision-notee-clair-1280.webp" alt="Remboursement du crédit de TVA · décision notée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-decision-notee-sombre-1280.webp" alt="Remboursement du crédit de TVA · décision notée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-decision-notee-clair-390.webp" alt="Remboursement du crédit de TVA · décision notée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-decision-notee-sombre-390.webp" alt="Remboursement du crédit de TVA · décision notée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-fenetre-noter-la-decision">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · noter la décision</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-fenetre-noter-la-decision</span></div>
+    <p>La fenêtre « Noter la décision » : la date, la pièce, les quatre parts en centimes dont la somme égale la demande de 1 800,00 €, et la période qui reprend la part refusée en la forme (novembre 2027, pas encore déclarée) ; la double authentification confirme. <a href="N10.2-fenetre-noter-la-decision.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-fenetre-noter-la-decision-clair-1280.webp" alt="Remboursement du crédit de TVA · noter la décision, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-noter-la-decision-sombre-1280.webp" alt="Remboursement du crédit de TVA · noter la décision, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-fenetre-noter-la-decision-clair-390.webp" alt="Remboursement du crédit de TVA · noter la décision, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-noter-la-decision-sombre-390.webp" alt="Remboursement du crédit de TVA · noter la décision, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-fenetre-parts-differentes">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · parts différentes de la demande</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-fenetre-parts-differentes</span></div>
+    <p>Des parts dont la somme (1 700,00 €) n’égale pas la demande (1 800,00 €) : « Les parts de la décision font ensemble le montant demandé. » <a href="N10.2-fenetre-parts-differentes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-fenetre-parts-differentes-clair-1280.webp" alt="Remboursement du crédit de TVA · parts différentes de la demande, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-parts-differentes-sombre-1280.webp" alt="Remboursement du crédit de TVA · parts différentes de la demande, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-fenetre-parts-differentes-clair-390.webp" alt="Remboursement du crédit de TVA · parts différentes de la demande, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-parts-differentes-sombre-390.webp" alt="Remboursement du crédit de TVA · parts différentes de la demande, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-fenetre-periode-sans-la-part">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · période qui ne reprend pas la part refusée</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-fenetre-periode-sans-la-part</span></div>
+    <p>Une période déjà déclarée (octobre 2027) dont la ligne 27 ne comprend pas la part refusée en la forme : « Cette déclaration ne reprend pas la part refusée : choisissez la période qui la reprend. » <a href="N10.2-fenetre-periode-sans-la-part.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-fenetre-periode-sans-la-part-clair-1280.webp" alt="Remboursement du crédit de TVA · période qui ne reprend pas la part refusée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-periode-sans-la-part-sombre-1280.webp" alt="Remboursement du crédit de TVA · période qui ne reprend pas la part refusée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-fenetre-periode-sans-la-part-clair-390.webp" alt="Remboursement du crédit de TVA · période qui ne reprend pas la part refusée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-fenetre-periode-sans-la-part-sombre-390.webp" alt="Remboursement du crédit de TVA · période qui ne reprend pas la part refusée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-societe-suspendue">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · société suspendue</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-societe-suspendue</span></div>
+    <p>Une société suspendue lit la fiche et ne note plus rien : ni décision, ni nouvelle note ; la bannière le dit. <a href="N10.2-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-societe-suspendue-clair-1280.webp" alt="Remboursement du crédit de TVA · société suspendue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-societe-suspendue-sombre-1280.webp" alt="Remboursement du crédit de TVA · société suspendue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-societe-suspendue-clair-390.webp" alt="Remboursement du crédit de TVA · société suspendue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-societe-suspendue-sombre-390.webp" alt="Remboursement du crédit de TVA · société suspendue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.2-janvier-credit-de-l-annee">
+    <div class="ecran__tete"><h3>Remboursement du crédit de TVA · janvier, crédit de l’année</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.2-janvier-credit-de-l-annee</span></div>
+    <p>En janvier, une société dont le crédit de l’année est d’au moins 150 € le lit sur la page : elle peut en demander le remboursement sur la déclaration de décembre (ou du quatrième trimestre), déposée en janvier. Exemple daté du 10/01/2028, crédit de 2027 de 4 280 €. <a href="N10.2-janvier-credit-de-l-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.2-janvier-credit-de-l-annee-clair-1280.webp" alt="Remboursement du crédit de TVA · janvier, crédit de l’année, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-janvier-credit-de-l-annee-sombre-1280.webp" alt="Remboursement du crédit de TVA · janvier, crédit de l’année, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.2-janvier-credit-de-l-annee-clair-390.webp" alt="Remboursement du crédit de TVA · janvier, crédit de l’année, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.2-janvier-credit-de-l-annee-sombre-390.webp" alt="Remboursement du crédit de TVA · janvier, crédit de l’année, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N10.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N10.3 · Prorata de déduction — La carte du prorata d’une société mixte : en cours, définitif à confirmer, régularisation, première année, immobilisations (Q10.1).</h3>
+  <section class="ecran" id="N10.3-prorata-en-cours">
+    <div class="ecran__tete"><h3>Prorata de déduction · année en cours</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-prorata-en-cours</span></div>
+    <p>Sur la page TVA d’une société mixte (une location de locaux nus exonérée), la carte « Prorata de déduction » : celui de l’année en cours (92 %, le définitif de 2026 confirmé), avec ses deux sommes en euros et son pourcentage arrondi par excès au centième (0,9175 donne 92 %). <a href="N10.3-prorata-en-cours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-prorata-en-cours-clair-1280.webp" alt="Prorata de déduction · année en cours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-en-cours-sombre-1280.webp" alt="Prorata de déduction · année en cours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-prorata-en-cours-clair-390.webp" alt="Prorata de déduction · année en cours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-en-cours-sombre-390.webp" alt="Prorata de déduction · année en cours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-prorata-definitif-a-confirmer">
+    <div class="ecran__tete"><h3>Prorata de déduction · définitif de l’année finie à confirmer</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-prorata-definitif-a-confirmer</span></div>
+    <p>Du 1er janvier au 25 avril, le prorata définitif de 2027 (93 %, de 1 258 340,00 € sur 1 367 000,00 €) attend sa confirmation ; ses régularisations, une ligne par ligne mixte (TVA déjà déduite à 92 %, TVA au prorata définitif, écart), totalisent 3,29 € à déduire en plus : ligne 21 de la CA3 (3 €). Exemple daté du 15/01/2028, où la carte ne montre que l’année finie. <a href="N10.3-prorata-definitif-a-confirmer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-prorata-definitif-a-confirmer-clair-1280.webp" alt="Prorata de déduction · définitif de l’année finie à confirmer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-definitif-a-confirmer-sombre-1280.webp" alt="Prorata de déduction · définitif de l’année finie à confirmer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-prorata-definitif-a-confirmer-clair-390.webp" alt="Prorata de déduction · définitif de l’année finie à confirmer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-definitif-a-confirmer-sombre-390.webp" alt="Prorata de déduction · définitif de l’année finie à confirmer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-prorata-regularisation-en-baisse">
+    <div class="ecran__tete"><h3>Prorata de déduction · régularisation en baisse</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-prorata-regularisation-en-baisse</span></div>
+    <p>Si le prorata définitif de 2027 était de 91 % (celui en vigueur étant de 92 %), les écarts seraient négatifs : − 3,29 € au total, à rendre en ligne 15 de la CA3 (3 €). <a href="N10.3-prorata-regularisation-en-baisse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-prorata-regularisation-en-baisse-clair-1280.webp" alt="Prorata de déduction · régularisation en baisse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-regularisation-en-baisse-sombre-1280.webp" alt="Prorata de déduction · régularisation en baisse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-prorata-regularisation-en-baisse-clair-390.webp" alt="Prorata de déduction · régularisation en baisse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-regularisation-en-baisse-sombre-390.webp" alt="Prorata de déduction · régularisation en baisse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-prorata-premiere-annee">
+    <div class="ecran__tete"><h3>Prorata de déduction · première année sans prévisionnel</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-prorata-premiere-annee</span></div>
+    <p>Une première année sans prévisionnel : aucune ligne mixte ne se valide avant lui ; le message et le bouton « Saisir le prévisionnel » sont sur la carte (exemple d’une société dont c’est la première année). <a href="N10.3-prorata-premiere-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-prorata-premiere-annee-clair-1280.webp" alt="Prorata de déduction · première année sans prévisionnel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-premiere-annee-sombre-1280.webp" alt="Prorata de déduction · première année sans prévisionnel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-prorata-premiere-annee-clair-390.webp" alt="Prorata de déduction · première année sans prévisionnel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-prorata-premiere-annee-sombre-390.webp" alt="Prorata de déduction · première année sans prévisionnel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-fenetre-previsionnel">
+    <div class="ecran__tete"><h3>Prorata de déduction · saisir le prévisionnel</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-fenetre-previsionnel</span></div>
+    <p>La fenêtre « Saisir le prévisionnel » : les deux sommes prévues de l’année (PILIQI propose celles des ventes de l’année en cours), le pourcentage qui en résulte (60 %) et l’effet sur une ligne mixte ; double authentification. <a href="N10.3-fenetre-previsionnel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-fenetre-previsionnel-clair-1280.webp" alt="Prorata de déduction · saisir le prévisionnel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-fenetre-previsionnel-sombre-1280.webp" alt="Prorata de déduction · saisir le prévisionnel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-fenetre-previsionnel-clair-390.webp" alt="Prorata de déduction · saisir le prévisionnel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-fenetre-previsionnel-sombre-390.webp" alt="Prorata de déduction · saisir le prévisionnel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-fenetre-corriger-avec-un-motif">
+    <div class="ecran__tete"><h3>Prorata de déduction · corriger avec un motif</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-fenetre-corriger-avec-un-motif</span></div>
+    <p>Corriger le prorata définitif avec un motif obligatoire : une société tenue à l’option de L. 223-15 ou aux secteurs distincts, que PILIQI ne gère pas, ou qui retire une opération exclue du calcul, corrige ici (93 % devient 94 %). <a href="N10.3-fenetre-corriger-avec-un-motif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-fenetre-corriger-avec-un-motif-clair-1280.webp" alt="Prorata de déduction · corriger avec un motif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-fenetre-corriger-avec-un-motif-sombre-1280.webp" alt="Prorata de déduction · corriger avec un motif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-fenetre-corriger-avec-un-motif-clair-390.webp" alt="Prorata de déduction · corriger avec un motif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-fenetre-corriger-avec-un-motif-sombre-390.webp" alt="Prorata de déduction · corriger avec un motif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.3-immobilisations">
+    <div class="ecran__tete"><h3>Prorata de déduction · immobilisations des années précédentes</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.3-immobilisations</span></div>
+    <p>Dans une société mixte, chaque charge cochée « Immobilisation » se liste sur la carte du prorata : sa TVA déduite et « Régularisation annuelle à faire par votre comptable jusqu’en [année] » (cinq ans, vingt pour un immeuble) ; PILIQI ne calcule pas cette régularisation. <a href="N10.3-immobilisations.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.3-immobilisations-clair-1280.webp" alt="Prorata de déduction · immobilisations des années précédentes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-immobilisations-sombre-1280.webp" alt="Prorata de déduction · immobilisations des années précédentes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.3-immobilisations-clair-390.webp" alt="Prorata de déduction · immobilisations des années précédentes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.3-immobilisations-sombre-390.webp" alt="Prorata de déduction · immobilisations des années précédentes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N10.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N10.4 · Mes notes de frais — La liste d’un vendeur : déposer, pièce déjà déposée, remplacer la pièce, lecture seule.</h3>
+  <section class="ecran" id="N10.4-mes-notes-de-frais">
+    <div class="ecran__tete"><h3>Mes notes de frais · liste d’un vendeur</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-mes-notes-de-frais</span></div>
+    <p>À la place des charges de l’établissement (002), le vendeur à qui « Charges : déposer mes notes de frais » est cochée voit ses notes seules : date, objet, montant TTC, pièce et la puce « Déposée » ou « Renvoyée », avec le mot de qui l’a renvoyée ; ni TVA, ni validation, rien des autres. Le menu est celui de ses autorisations. <a href="N10.4-mes-notes-de-frais.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-mes-notes-de-frais-clair-1280.webp" alt="Mes notes de frais · liste d’un vendeur, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-mes-notes-de-frais-sombre-1280.webp" alt="Mes notes de frais · liste d’un vendeur, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-mes-notes-de-frais-clair-390.webp" alt="Mes notes de frais · liste d’un vendeur, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-mes-notes-de-frais-sombre-390.webp" alt="Mes notes de frais · liste d’un vendeur, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.4-aucune-note">
+    <div class="ecran__tete"><h3>Mes notes de frais · aucune note</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-aucune-note</span></div>
+    <p>Sans note déposée, la page dit où vont les notes : à la société, pour être remboursées et validées. <a href="N10.4-aucune-note.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-aucune-note-clair-1280.webp" alt="Mes notes de frais · aucune note, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-aucune-note-sombre-1280.webp" alt="Mes notes de frais · aucune note, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-aucune-note-clair-390.webp" alt="Mes notes de frais · aucune note, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-aucune-note-sombre-390.webp" alt="Mes notes de frais · aucune note, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.4-deposer-une-note">
+    <div class="ecran__tete"><h3>Mes notes de frais · déposer une note</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-deposer-une-note</span></div>
+    <p>Le dépôt d’une note : la photo ou le PDF de la pièce, la date, l’objet et le montant TTC ; la note naît « à valider » dans les charges de l’établissement. <a href="N10.4-deposer-une-note.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-deposer-une-note-clair-1280.webp" alt="Mes notes de frais · déposer une note, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-deposer-une-note-sombre-1280.webp" alt="Mes notes de frais · déposer une note, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-deposer-une-note-clair-390.webp" alt="Mes notes de frais · déposer une note, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-deposer-une-note-sombre-390.webp" alt="Mes notes de frais · déposer une note, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.4-piece-deja-deposee">
+    <div class="ecran__tete"><h3>Mes notes de frais · pièce déjà déposée</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-piece-deja-deposee</span></div>
+    <p>La même pièce parmi les notes de ce vendeur (même empreinte, comparée à ses seules notes pour ne rien révéler d’autre) : « Cette pièce est déjà déposée. » <a href="N10.4-piece-deja-deposee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-piece-deja-deposee-clair-1280.webp" alt="Mes notes de frais · pièce déjà déposée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-piece-deja-deposee-sombre-1280.webp" alt="Mes notes de frais · pièce déjà déposée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-piece-deja-deposee-clair-390.webp" alt="Mes notes de frais · pièce déjà déposée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-piece-deja-deposee-sombre-390.webp" alt="Mes notes de frais · pièce déjà déposée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.4-remplacer-la-piece">
+    <div class="ecran__tete"><h3>Mes notes de frais · remplacer la pièce d’une note renvoyée</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-remplacer-la-piece</span></div>
+    <p>Sur une note renvoyée, « Remplacer la pièce » : la note revient « à valider » quand la pièce est remplacée. <a href="N10.4-remplacer-la-piece.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-remplacer-la-piece-clair-1280.webp" alt="Mes notes de frais · remplacer la pièce d’une note renvoyée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-remplacer-la-piece-sombre-1280.webp" alt="Mes notes de frais · remplacer la pièce d’une note renvoyée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-remplacer-la-piece-clair-390.webp" alt="Mes notes de frais · remplacer la pièce d’une note renvoyée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-remplacer-la-piece-sombre-390.webp" alt="Mes notes de frais · remplacer la pièce d’une note renvoyée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.4-lecture-seule">
+    <div class="ecran__tete"><h3>Mes notes de frais · société suspendue</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.4-lecture-seule</span></div>
+    <p>Une société suspendue (ou un établissement fermé) : la liste est en lecture seule, sans dépôt ni remplacement. <a href="N10.4-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.4-lecture-seule-clair-1280.webp" alt="Mes notes de frais · société suspendue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-lecture-seule-sombre-1280.webp" alt="Mes notes de frais · société suspendue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.4-lecture-seule-clair-390.webp" alt="Mes notes de frais · société suspendue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.4-lecture-seule-sombre-390.webp" alt="Mes notes de frais · société suspendue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N10.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N10.5 · Banque de la société — Comptes, relevés importés et opérations sous « Finances » ; import, refus, partage avec le cabinet (Q10.2).</h3>
+  <section class="ecran" id="N10.5-banque-comptes-et-operations">
+    <div class="ecran__tete"><h3>Banque de la société · comptes, relevés et opérations</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-banque-comptes-et-operations</span></div>
+    <p>Sous un nouveau groupe « Finances » de l’espace de la société (jamais dans un établissement) : les comptes (banque, IBAN masqué, solde au dernier relevé et sa date, puce « Partagé avec le cabinet · lecture seule »), les relevés importés (période, format, nombre d’opérations, importé par, le) et les opérations (date, libellé, montant, puce « Importée », filtres en pastilles). Le rapprochement d’une opération avec un document est de la partie 11 : il n’est pas dessiné ici. <a href="N10.5-banque-comptes-et-operations.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-banque-comptes-et-operations-clair-1280.webp" alt="Banque de la société · comptes, relevés et opérations, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-comptes-et-operations-sombre-1280.webp" alt="Banque de la société · comptes, relevés et opérations, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-banque-comptes-et-operations-clair-390.webp" alt="Banque de la société · comptes, relevés et opérations, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-comptes-et-operations-sombre-390.webp" alt="Banque de la société · comptes, relevés et opérations, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-banque-sans-cabinet">
+    <div class="ecran__tete"><h3>Banque de la société · société sans cabinet lié</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-banque-sans-cabinet</span></div>
+    <p>Sans cabinet lié, la banque n’a ni puce de partage ni opération « en cours au cabinet » : les comptes, les relevés et les opérations sont ceux de la société, qui importe ses relevés ; « Partager avec mon cabinet » apparaît quand un cabinet est lié et que la banque n’est pas encore partagée. <a href="N10.5-banque-sans-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-banque-sans-cabinet-clair-1280.webp" alt="Banque de la société · société sans cabinet lié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-sans-cabinet-sombre-1280.webp" alt="Banque de la société · société sans cabinet lié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-banque-sans-cabinet-clair-390.webp" alt="Banque de la société · société sans cabinet lié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-sans-cabinet-sombre-390.webp" alt="Banque de la société · société sans cabinet lié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-banque-aucun-releve">
+    <div class="ecran__tete"><h3>Banque de la société · aucun relevé</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-banque-aucun-releve</span></div>
+    <p>Sans relevé, la page invite à en importer un : CAMT.053, OFX, CFONB 120 ou CSV. <a href="N10.5-banque-aucun-releve.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-banque-aucun-releve-clair-1280.webp" alt="Banque de la société · aucun relevé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-aucun-releve-sombre-1280.webp" alt="Banque de la société · aucun relevé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-banque-aucun-releve-clair-390.webp" alt="Banque de la société · aucun relevé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-banque-aucun-releve-sombre-390.webp" alt="Banque de la société · aucun relevé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-importer-un-releve">
+    <div class="ecran__tete"><h3>Banque de la société · importer un relevé</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-importer-un-releve</span></div>
+    <p>La fenêtre « Importer un relevé » : le compte, le fichier (CAMT.053, OFX, CFONB 120 ou CSV), les contrôles (antivirus, empreinte) et la double authentification ; réservée au propriétaire ou à l’administrateur de tous les établissements. <a href="N10.5-importer-un-releve.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-importer-un-releve-clair-1280.webp" alt="Banque de la société · importer un relevé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-importer-un-releve-sombre-1280.webp" alt="Banque de la société · importer un relevé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-importer-un-releve-clair-390.webp" alt="Banque de la société · importer un relevé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-importer-un-releve-sombre-390.webp" alt="Banque de la société · importer un relevé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-releve-deja-importe">
+    <div class="ecran__tete"><h3>Banque de la société · relevé déjà importé</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-releve-deja-importe</span></div>
+    <p>Le même relevé déposé deux fois : « Ce relevé est déjà importé. » <a href="N10.5-releve-deja-importe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-releve-deja-importe-clair-1280.webp" alt="Banque de la société · relevé déjà importé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-releve-deja-importe-sombre-1280.webp" alt="Banque de la société · relevé déjà importé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-releve-deja-importe-clair-390.webp" alt="Banque de la société · relevé déjà importé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-releve-deja-importe-sombre-390.webp" alt="Banque de la société · relevé déjà importé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-fichier-illisible">
+    <div class="ecran__tete"><h3>Banque de la société · fichier illisible</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-fichier-illisible</span></div>
+    <p>Un fichier qui n’est pas un relevé lisible : « Ce fichier n’est pas un relevé lisible (CAMT.053, OFX, CFONB 120 ou CSV). » <a href="N10.5-fichier-illisible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-fichier-illisible-clair-1280.webp" alt="Banque de la société · fichier illisible, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-fichier-illisible-sombre-1280.webp" alt="Banque de la société · fichier illisible, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-fichier-illisible-clair-390.webp" alt="Banque de la société · fichier illisible, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-fichier-illisible-sombre-390.webp" alt="Banque de la société · fichier illisible, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-operations-ecartees">
+    <div class="ecran__tete"><h3>Banque de la société · opérations déjà importées écartées</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-operations-ecartees</span></div>
+    <p>Un relevé qui en chevauche un autre : les opérations déjà présentes sont écartées par leur référence de la banque, et la page dit combien. <a href="N10.5-operations-ecartees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-operations-ecartees-clair-1280.webp" alt="Banque de la société · opérations déjà importées écartées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-operations-ecartees-sombre-1280.webp" alt="Banque de la société · opérations déjà importées écartées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-operations-ecartees-clair-390.webp" alt="Banque de la société · opérations déjà importées écartées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-operations-ecartees-sombre-390.webp" alt="Banque de la société · opérations déjà importées écartées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N10.5-partager-avec-mon-cabinet">
+    <div class="ecran__tete"><h3>Banque de la société · partager avec mon cabinet</h3><span class="etiquette">Nouveau</span><span class="fichier">N10.5-partager-avec-mon-cabinet</span></div>
+    <p>Le propriétaire partage la banque en lecture seule avec son cabinet lié : le cabinet lit les relevés importés par la société, rien d’autre ; double authentification. <a href="N10.5-partager-avec-mon-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N10.5-partager-avec-mon-cabinet-clair-1280.webp" alt="Banque de la société · partager avec mon cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-partager-avec-mon-cabinet-sombre-1280.webp" alt="Banque de la société · partager avec mon cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N10.5-partager-avec-mon-cabinet-clair-390.webp" alt="Banque de la société · partager avec mon cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N10.5-partager-avec-mon-cabinet-sombre-390.webp" alt="Banque de la société · partager avec mon cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Page existante figée telle que la maquette la rend ; seule la fonction qui manquait est ajoutée, entourée d’un liseré en tirets et marquée « Ajout ».</p>
+  <h3 id="sec-E10.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.1 · Charges de la société — La fenêtre « Ajouter une charge » (autoliquidation en quatre cas, débits, nature de la ligne, immobilisation), les totaux, « La TVA du mois », « Reprendre ce mois-ci », l’avoir fournisseur.</h3>
+  <section class="ecran" id="E10.1-ajouter-une-charge-service-hors-de-france">
+    <div class="ecran__tete"><h3>Ajouter une charge · service d’un prestataire établi hors de France</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-service-hors-de-france</span></div>
+    <p>La fenêtre « Ajouter une charge » garde son aspect ; la case « Fournisseur établi hors de France » devient la liste « Autoliquidation » à quatre cas (ici « Service d’un prestataire établi hors de France » : un logiciel de 1 000,00 € HT d’un prestataire irlandais, 200,00 € de TVA, ligne A3 de la CA3, 20 € ligne 08 et ligne 20), avec « Fournisseur qui a opté pour les débits », et sur chaque ligne la case « Immobilisation ». <a href="E10.1-ajouter-une-charge-service-hors-de-france.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-service-hors-de-france-clair-1280.webp" alt="Ajouter une charge · service d’un prestataire établi hors de France, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-service-hors-de-france-sombre-1280.webp" alt="Ajouter une charge · service d’un prestataire établi hors de France, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-service-hors-de-france-clair-390.webp" alt="Ajouter une charge · service d’un prestataire établi hors de France, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-service-hors-de-france-sombre-390.webp" alt="Ajouter une charge · service d’un prestataire établi hors de France, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-bien-union">
+    <div class="ecran__tete"><h3>Ajouter une charge · bien expédié d’un autre pays de l’Union</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-bien-union</span></div>
+    <p>Le cas « Bien expédié d’un autre pays de l’Union » (acquisition intracommunautaire) demande la date de la livraison, qui fixe le mois de TVA ; la base va en B2 et la taxe en ligne 17 de la CA3. <a href="E10.1-ajouter-une-charge-bien-union.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-bien-union-clair-1280.webp" alt="Ajouter une charge · bien expédié d’un autre pays de l’Union, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-bien-union-sombre-1280.webp" alt="Ajouter une charge · bien expédié d’un autre pays de l’Union, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-bien-union-clair-390.webp" alt="Ajouter une charge · bien expédié d’un autre pays de l’Union, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-bien-union-sombre-390.webp" alt="Ajouter une charge · bien expédié d’un autre pays de l’Union, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-article-283">
+    <div class="ecran__tete"><h3>Ajouter une charge · fournisseur non établi en France</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-article-283</span></div>
+    <p>Le cas « Bien ou service situé en France, fournisseur non établi en France » (article 283, 1, deuxième alinéa) : la base va en B4 et la taxe sur la ligne de son taux ; le mois suit la règle des biens et des services. <a href="E10.1-ajouter-une-charge-article-283.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-article-283-clair-1280.webp" alt="Ajouter une charge · fournisseur non établi en France, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-article-283-sombre-1280.webp" alt="Ajouter une charge · fournisseur non établi en France, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-article-283-clair-390.webp" alt="Ajouter une charge · fournisseur non établi en France, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-article-283-sombre-390.webp" alt="Ajouter une charge · fournisseur non établi en France, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-sous-traitance">
+    <div class="ecran__tete"><h3>Ajouter une charge · sous-traitance de travaux</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-sous-traitance</span></div>
+    <p>Le cas « Sous-traitance de travaux (la pièce porte « Autoliquidation ») » : la base va en ligne A2, la taxe sur la ligne de son taux, la TVA déductible en ligne 20. <a href="E10.1-ajouter-une-charge-sous-traitance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-sous-traitance-clair-1280.webp" alt="Ajouter une charge · sous-traitance de travaux, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-sous-traitance-sombre-1280.webp" alt="Ajouter une charge · sous-traitance de travaux, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-sous-traitance-clair-390.webp" alt="Ajouter une charge · sous-traitance de travaux, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-sous-traitance-sombre-390.webp" alt="Ajouter une charge · sous-traitance de travaux, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-debits-et-immobilisation">
+    <div class="ecran__tete"><h3>Ajouter une charge · option pour les débits et immobilisation</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-debits-et-immobilisation</span></div>
+    <p>Un service dont la pièce porte « Option pour le paiement de la taxe d’après les débits » : la case « Fournisseur qui a opté pour les débits » est cochée, le mois de TVA est celui de la pièce sans « à confirmer au paiement » ; une imprimante professionnelle de 1 800,00 € HT est cochée « Immobilisation » : sa TVA déductible va en ligne 19. <a href="E10.1-ajouter-une-charge-debits-et-immobilisation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-debits-et-immobilisation-clair-1280.webp" alt="Ajouter une charge · option pour les débits et immobilisation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-debits-et-immobilisation-sombre-1280.webp" alt="Ajouter une charge · option pour les débits et immobilisation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-debits-et-immobilisation-clair-390.webp" alt="Ajouter une charge · option pour les débits et immobilisation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-debits-et-immobilisation-sombre-390.webp" alt="Ajouter une charge · option pour les débits et immobilisation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-carburant">
+    <div class="ecran__tete"><h3>Ajouter une charge · carburant, quatre choix</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-carburant</span></div>
+    <p>Le carburant se range par ligne parmi quatre choix : gazole ou essence 80 %, GPL ou gaz naturel 50 %, carburéacteur 0 %, électricité de recharge 100 %. Ici deux lignes d’une même pièce : du gazole (21,00 € TTC, TVA de 3,50 €, 2,80 € déductibles) et une recharge électrique (30,00 € TTC, TVA de 5,00 €, 5,00 € déductibles). <a href="E10.1-ajouter-une-charge-carburant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-carburant-clair-1280.webp" alt="Ajouter une charge · carburant, quatre choix, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-carburant-sombre-1280.webp" alt="Ajouter une charge · carburant, quatre choix, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-carburant-clair-390.webp" alt="Ajouter une charge · carburant, quatre choix, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-carburant-sombre-390.webp" alt="Ajouter une charge · carburant, quatre choix, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-cadeau">
+    <div class="ecran__tete"><h3>Ajouter une charge · cadeau et seuil de 73 € TTC</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-cadeau</span></div>
+    <p>Un cadeau : le bénéficiaire se saisit, le seuil de 73 € TTC se cumule par bénéficiaire et par année. Le troisième cadeau de 30,00 € TTC à la même cliente porte son cumul à 90,00 € : sa TVA n’est pas déductible, et la TVA déjà déduite des deux premiers est collectée sur leur valeur d’achat HT (ligne A2 de la CA3). <a href="E10.1-ajouter-une-charge-cadeau.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-cadeau-clair-1280.webp" alt="Ajouter une charge · cadeau et seuil de 73 € TTC, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-cadeau-sombre-1280.webp" alt="Ajouter une charge · cadeau et seuil de 73 € TTC, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-cadeau-clair-390.webp" alt="Ajouter une charge · cadeau et seuil de 73 € TTC, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-cadeau-sombre-390.webp" alt="Ajouter une charge · cadeau et seuil de 73 € TTC, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-ligne-mixte">
+    <div class="ecran__tete"><h3>Ajouter une charge · ligne mixte d’une société mixte</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-ligne-mixte</span></div>
+    <p>Dans une société mixte (une location de locaux nus exonérée), une ligne qui sert aux ventes taxées et aux ventes exonérées est « Mixte » : sa TVA déductible est celle de sa nature × le prorata de la société (92 % en 2027, celui de 2026), avec une phrase grise qui le dit. Électricité de 240,00 € TTC à 20 % : TVA de 40,00 €, 36,80 € déduits. <a href="E10.1-ajouter-une-charge-ligne-mixte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-ligne-mixte-clair-1280.webp" alt="Ajouter une charge · ligne mixte d’une société mixte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-ligne-mixte-sombre-1280.webp" alt="Ajouter une charge · ligne mixte d’une société mixte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-ligne-mixte-clair-390.webp" alt="Ajouter une charge · ligne mixte d’une société mixte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-ligne-mixte-sombre-390.webp" alt="Ajouter une charge · ligne mixte d’une société mixte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-hotel-en-deplacement">
+    <div class="ecran__tete"><h3>Ajouter une charge · hôtel d’un salarié en déplacement</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-hotel-en-deplacement</span></div>
+    <p>L’hôtel d’un salarié en déplacement est un logement fourni sans contrepartie : 0 % de TVA déductible. Une facture qui loge aussi un client déduit la part des tiers, au nombre des personnes portées sur la facture (ici 1 salarié et 1 client sur 2 personnes : la moitié de la TVA). <a href="E10.1-ajouter-une-charge-hotel-en-deplacement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-hotel-en-deplacement-clair-1280.webp" alt="Ajouter une charge · hôtel d’un salarié en déplacement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-hotel-en-deplacement-sombre-1280.webp" alt="Ajouter une charge · hôtel d’un salarié en déplacement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-hotel-en-deplacement-clair-390.webp" alt="Ajouter une charge · hôtel d’un salarié en déplacement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-hotel-en-deplacement-sombre-390.webp" alt="Ajouter une charge · hôtel d’un salarié en déplacement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-entete-et-tva-du-mois">
+    <div class="ecran__tete"><h3>Charges de la société · en-tête et « La TVA du mois »</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-entete-et-tva-du-mois</span></div>
+    <p>En tête de la page « Charges », la part non récupérable de l’année s’ajoute aux totaux (le « dont 1 pièce sans chiffres » y est déjà). Sous « La TVA du mois », un lien mène à la carte « Prorata de déduction » de la société mixte (N10.3) ; les chiffres de novembre sont ceux d’une seule estimation, la même que sur les pages TVA et Trésorerie (acquisitions et charges autoliquidées comprises). <a href="E10.1-charges-entete-et-tva-du-mois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-entete-et-tva-du-mois-clair-1280.webp" alt="Charges de la société · en-tête et « La TVA du mois », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-entete-et-tva-du-mois-sombre-1280.webp" alt="Charges de la société · en-tête et « La TVA du mois », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-entete-et-tva-du-mois-clair-390.webp" alt="Charges de la société · en-tête et « La TVA du mois », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-entete-et-tva-du-mois-sombre-390.webp" alt="Charges de la société · en-tête et « La TVA du mois », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-tva-du-mois-remboursement-demande">
+    <div class="ecran__tete"><h3>Charges de la société · « La TVA du mois » de septembre et le remboursement demandé</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-tva-du-mois-remboursement-demande</span></div>
+    <p>Septembre 2027 est un mois de crédit (3 906 €) : la colonne « dont remboursement demandé » s’ajoute au tableau du report (1 800 € demandés sur la ligne 26 de la CA3), le crédit à reporter est de 2 106 €. La phrase « Sans les remboursements… » ne figure plus (F10.5). <a href="E10.1-charges-tva-du-mois-remboursement-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-tva-du-mois-remboursement-demande-clair-1280.webp" alt="Charges de la société · « La TVA du mois » de septembre et le remboursement demandé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-tva-du-mois-remboursement-demande-sombre-1280.webp" alt="Charges de la société · « La TVA du mois » de septembre et le remboursement demandé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-tva-du-mois-remboursement-demande-clair-390.webp" alt="Charges de la société · « La TVA du mois » de septembre et le remboursement demandé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-tva-du-mois-remboursement-demande-sombre-390.webp" alt="Charges de la société · « La TVA du mois » de septembre et le remboursement demandé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-menu-reprendre-et-avoir">
+    <div class="ecran__tete"><h3>Charges de la société · menu « ⋯ » d’une charge validée</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-menu-reprendre-et-avoir</span></div>
+    <p>Le menu « ⋯ » d’une charge validée : « Ajouter un avoir » (l’avoir d’un fournisseur se dépose comme une charge et se montre sous elle) et « Reprendre ce mois-ci » (une nouvelle charge à valider, avec le type, le fournisseur, l’établissement et les lignes de l’ancienne, sans pièce ni numéro) ; « Corriger » existait déjà. <a href="E10.1-charges-menu-reprendre-et-avoir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-menu-reprendre-et-avoir-clair-1280.webp" alt="Charges de la société · menu « ⋯ » d’une charge validée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-menu-reprendre-et-avoir-sombre-1280.webp" alt="Charges de la société · menu « ⋯ » d’une charge validée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-menu-reprendre-et-avoir-clair-390.webp" alt="Charges de la société · menu « ⋯ » d’une charge validée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-menu-reprendre-et-avoir-sombre-390.webp" alt="Charges de la société · menu « ⋯ » d’une charge validée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-avoir-fournisseur">
+    <div class="ecran__tete"><h3>Charges de la société · l’avoir d’un fournisseur sous sa charge</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-avoir-fournisseur</span></div>
+    <p>L’avoir d’un fournisseur (ici 60,00 € TTC sur l’électricité de Montreuil, 10,00 € de TVA) se montre sous sa charge, en moins, avec la TVA qu’il rend ; sur la CA3 il va en ligne 15, au mois de la note, jamais en moins sur la ligne 20. <a href="E10.1-charges-avoir-fournisseur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-avoir-fournisseur-clair-1280.webp" alt="Charges de la société · l’avoir d’un fournisseur sous sa charge, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-avoir-fournisseur-sombre-1280.webp" alt="Charges de la société · l’avoir d’un fournisseur sous sa charge, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-avoir-fournisseur-clair-390.webp" alt="Charges de la société · l’avoir d’un fournisseur sous sa charge, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-avoir-fournisseur-sombre-390.webp" alt="Charges de la société · l’avoir d’un fournisseur sous sa charge, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-societe-suspendue">
+    <div class="ecran__tete"><h3>Charges de la société · société suspendue</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-societe-suspendue</span></div>
+    <p>Une société suspendue ne fait plus que consulter ses charges : plus de « Ajouter une charge », ni de gestes sur les lignes ; une bannière le dit, et la page TVA dit que la société déclare sa TVA elle-même hors de PILIQI. <a href="E10.1-charges-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-societe-suspendue-clair-1280.webp" alt="Charges de la société · société suspendue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-societe-suspendue-sombre-1280.webp" alt="Charges de la société · société suspendue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-societe-suspendue-clair-390.webp" alt="Charges de la société · société suspendue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-societe-suspendue-sombre-390.webp" alt="Charges de la société · société suspendue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-franchise-ou-forfait-agricole">
+    <div class="ecran__tete"><h3>Charges de la société · franchise en base ou remboursement forfaitaire agricole</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-franchise-ou-forfait-agricole</span></div>
+    <p>Au remboursement forfaitaire agricole (comme en franchise en base ou en activité exonérée), aucune charge n’a de TVA déductible : elle garde les montants de sa pièce, leur TVA restant dans son coût ; la page ne montre aucune TVA du mois, et une phrase grise le dit. <a href="E10.1-charges-franchise-ou-forfait-agricole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-franchise-ou-forfait-agricole-clair-1280.webp" alt="Charges de la société · franchise en base ou remboursement forfaitaire agricole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-franchise-ou-forfait-agricole-sombre-1280.webp" alt="Charges de la société · franchise en base ou remboursement forfaitaire agricole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-franchise-ou-forfait-agricole-clair-390.webp" alt="Charges de la société · franchise en base ou remboursement forfaitaire agricole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-franchise-ou-forfait-agricole-sombre-390.webp" alt="Charges de la société · franchise en base ou remboursement forfaitaire agricole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-charges-societe-mixte-sans-prorata">
+    <div class="ecran__tete"><h3>Charges de la société · société mixte sans prorata prévisionnel</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-charges-societe-mixte-sans-prorata</span></div>
+    <p>Une société mixte (une location de locaux nus exonérée) qui n’a pas encore de prorata prévisionnel ne peut pas valider une ligne mixte ; la page le dit et mène à la carte « Prorata de déduction » (N10.3). <a href="E10.1-charges-societe-mixte-sans-prorata.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-charges-societe-mixte-sans-prorata-clair-1280.webp" alt="Charges de la société · société mixte sans prorata prévisionnel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-societe-mixte-sans-prorata-sombre-1280.webp" alt="Charges de la société · société mixte sans prorata prévisionnel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-charges-societe-mixte-sans-prorata-clair-390.webp" alt="Charges de la société · société mixte sans prorata prévisionnel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-charges-societe-mixte-sans-prorata-sombre-390.webp" alt="Charges de la société · société mixte sans prorata prévisionnel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.1-ajouter-une-charge-saint-martin">
+    <div class="ecran__tete"><h3>Ajouter une charge · établissement de Saint-Martin</h3><span class="etiquette">Ajout</span><span class="fichier">E10.1-ajouter-une-charge-saint-martin</span></div>
+    <p>Hors des territoires de la TVA (ici Saint-Martin), la ligne ne propose que « Sans TVA » : la taxe qu’écrit la pièce entre dans le montant de la charge, jamais dans une TVA déductible, sans autoliquidation ; les champs d’autoliquidation et des débits ne s’y proposent pas. <a href="E10.1-ajouter-une-charge-saint-martin.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-saint-martin-clair-1280.webp" alt="Ajouter une charge · établissement de Saint-Martin, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-saint-martin-sombre-1280.webp" alt="Ajouter une charge · établissement de Saint-Martin, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-saint-martin-clair-390.webp" alt="Ajouter une charge · établissement de Saint-Martin, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.1-ajouter-une-charge-saint-martin-sombre-390.webp" alt="Ajouter une charge · établissement de Saint-Martin, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.2 · Charges de l’établissement — La ligne mixte vue par un responsable, l’établissement fermé, la fenêtre d’ajout.</h3>
+  <section class="ecran" id="E10.2-charges-etablissement-ligne-mixte">
+    <div class="ecran__tete"><h3>Charges de l’établissement · ligne mixte vue par un responsable</h3><span class="etiquette">Ajout</span><span class="fichier">E10.2-charges-etablissement-ligne-mixte</span></div>
+    <p>Pour un compte qui ne voit pas la TVA de la société (ici le responsable de Montreuil), une ligne mixte montre sa TVA sans part déductible : « TVA déductible fixée par la société », et les totaux qui la comptent le disent. Le vendeur à qui « Charges : déposer mes notes de frais » est cochée voit N10.4 à la place de cette page. <a href="E10.2-charges-etablissement-ligne-mixte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ligne-mixte-clair-1280.webp" alt="Charges de l’établissement · ligne mixte vue par un responsable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ligne-mixte-sombre-1280.webp" alt="Charges de l’établissement · ligne mixte vue par un responsable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ligne-mixte-clair-390.webp" alt="Charges de l’établissement · ligne mixte vue par un responsable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ligne-mixte-sombre-390.webp" alt="Charges de l’établissement · ligne mixte vue par un responsable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.2-charges-etablissement-ferme">
+    <div class="ecran__tete"><h3>Charges de l’établissement · établissement fermé</h3><span class="etiquette">Ajout</span><span class="fichier">E10.2-charges-etablissement-ferme</span></div>
+    <p>Un établissement fermé ou cédé reste en lecture seule pour ses charges : « Les charges de cet établissement se déposent désormais dans l’espace de la société. » Les lignes n’ont plus de geste. <a href="E10.2-charges-etablissement-ferme.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ferme-clair-1280.webp" alt="Charges de l’établissement · établissement fermé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ferme-sombre-1280.webp" alt="Charges de l’établissement · établissement fermé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ferme-clair-390.webp" alt="Charges de l’établissement · établissement fermé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-charges-etablissement-ferme-sombre-390.webp" alt="Charges de l’établissement · établissement fermé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.2-ajouter-une-charge-etablissement">
+    <div class="ecran__tete"><h3>Charges de l’établissement · ajouter une charge</h3><span class="etiquette">Ajout</span><span class="fichier">E10.2-ajouter-une-charge-etablissement</span></div>
+    <p>Dans l’établissement, la fenêtre « Ajouter une charge » a les champs de E10.1 (autoliquidation en quatre cas, débits, nature de la ligne), sans la part déductible d’une ligne mixte, que seule la société fixe. Ici un service d’un prestataire hors de France. <a href="E10.2-ajouter-une-charge-etablissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.2-ajouter-une-charge-etablissement-clair-1280.webp" alt="Charges de l’établissement · ajouter une charge, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-ajouter-une-charge-etablissement-sombre-1280.webp" alt="Charges de l’établissement · ajouter une charge, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.2-ajouter-une-charge-etablissement-clair-390.webp" alt="Charges de l’établissement · ajouter une charge, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.2-ajouter-une-charge-etablissement-sombre-390.webp" alt="Charges de l’établissement · ajouter une charge, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.3 · TVA de la société et paramètres fiscaux — Les lignes de la CA3, la régularisation et le retard, la société sans cabinet lié, la CA3 copiée, les régimes agricoles, les « À faire » de la société, le choix d’un régime sans TVA.</h3>
+  <section class="ecran" id="E10.3-tva-lignes-de-la-ca3">
+    <div class="ecran__tete"><h3>TVA de la société · les lignes de la CA3 que PILIQI remplit</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-lignes-de-la-ca3</span></div>
+    <p>Le tableau de la CA3 de novembre 2027 (cabinet lié) porte les lignes de D1 dès qu’elles ont un montant, chacune avec ce qu’elle veut dire : A1, A2 (cession et cadeaux), A3, B2, B4, E2, 08 avec la taxe enregistrée et la base × 20 % côte à côte, 17, 16, 20, 23, TD, 28 et 32, en euros entiers (F10.1) ; une ligne sans montant ne s’affiche pas. La ligne 19 reste vide (Q10.1), la ligne 29 aussi, ce que dit une phrase grise. <a href="E10.3-tva-lignes-de-la-ca3.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-lignes-de-la-ca3-clair-1280.webp" alt="TVA de la société · les lignes de la CA3 que PILIQI remplit, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-lignes-de-la-ca3-sombre-1280.webp" alt="TVA de la société · les lignes de la CA3 que PILIQI remplit, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-lignes-de-la-ca3-clair-390.webp" alt="TVA de la société · les lignes de la CA3 que PILIQI remplit, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-lignes-de-la-ca3-sombre-390.webp" alt="TVA de la société · les lignes de la CA3 que PILIQI remplit, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-regularisation-et-retard">
+    <div class="ecran__tete"><h3>TVA de la société · régularisation, cadre de correspondance et retard</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-regularisation-et-retard</span></div>
+    <p>Un virement de 1 200,00 € TTC reçu le 28/10 et saisi le 20/11, après le dépôt de la CA3 d’octobre, ajoute 200 € de TVA due en ligne 5B de la CA3 de novembre ; l’extourne d’une charge d’octobre corrigée rend 100 € en ligne 15. Sous le tableau, le texte du cadre de correspondance de chaque montant, que le comptable relit, et le message du retard avec l’intérêt de 0,20 % par mois. <a href="E10.3-tva-regularisation-et-retard.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-regularisation-et-retard-clair-1280.webp" alt="TVA de la société · régularisation, cadre de correspondance et retard, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-regularisation-et-retard-sombre-1280.webp" alt="TVA de la société · régularisation, cadre de correspondance et retard, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-regularisation-et-retard-clair-390.webp" alt="TVA de la société · régularisation, cadre de correspondance et retard, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-regularisation-et-retard-sombre-390.webp" alt="TVA de la société · régularisation, cadre de correspondance et retard, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-sans-cabinet">
+    <div class="ecran__tete"><h3>TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-sans-cabinet</span></div>
+    <p>Une société sans cabinet lié ne prépare pas la CA3 dans PILIQI : elle voit son estimation, son crédit et la chaîne du report, déclare hors de PILIQI, puis note chaque CA3 avec « Noter une CA3 » (N10.1) à la place du circuit en six étapes ; la liste des déclarations montre la date de dépôt et l’origine (notée). <a href="E10.3-tva-sans-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-sans-cabinet-clair-1280.webp" alt="TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-sans-cabinet-sombre-1280.webp" alt="TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-sans-cabinet-clair-390.webp" alt="TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-sans-cabinet-sombre-390.webp" alt="TVA de la société · sans cabinet lié : estimation, report du crédit et CA3 notées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-copiee-du-cabinet">
+    <div class="ecran__tete"><h3>TVA de la société · CA3 copiée du cabinet</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-copiee-du-cabinet</span></div>
+    <p>À l’accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle : la liste des déclarations montre sa date de dépôt et son origine, « Copiée du cabinet » ; ce n’est pas un geste du cabinet, et la copie reste à la fin du lien. <a href="E10.3-tva-copiee-du-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-copiee-du-cabinet-clair-1280.webp" alt="TVA de la société · CA3 copiée du cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-copiee-du-cabinet-sombre-1280.webp" alt="TVA de la société · CA3 copiée du cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-copiee-du-cabinet-clair-390.webp" alt="TVA de la société · CA3 copiée du cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-copiee-du-cabinet-sombre-390.webp" alt="TVA de la société · CA3 copiée du cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-societe-suspendue">
+    <div class="ecran__tete"><h3>TVA de la société · société suspendue</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-societe-suspendue</span></div>
+    <p>Une société suspendue lit sa page TVA et ne fait plus aucun geste : aucune CA3 ne se prépare, ne s’accepte, ne se télétransmet ni ne se note ; la page dit que la société déclare sa TVA elle-même hors de PILIQI. <a href="E10.3-tva-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-societe-suspendue-clair-1280.webp" alt="TVA de la société · société suspendue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-societe-suspendue-sombre-1280.webp" alt="TVA de la société · société suspendue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-societe-suspendue-clair-390.webp" alt="TVA de la société · société suspendue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-societe-suspendue-sombre-390.webp" alt="TVA de la société · société suspendue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-ecart-avec-la-note">
+    <div class="ecran__tete"><h3>TVA de la société · écart entre l’estimation et une CA3 notée</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-ecart-avec-la-note</span></div>
+    <p>La note s’enregistre, et l’écart entre la chaîne calculée et la CA3 notée s’affiche sur la page : ici la CA3 de septembre notée porte un crédit de 3 906 €, l’estimation de PILIQI en calcule 3 900 € (une charge de 6 € de TVA validée depuis). <a href="E10.3-tva-ecart-avec-la-note.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-ecart-avec-la-note-clair-1280.webp" alt="TVA de la société · écart entre l’estimation et une CA3 notée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-ecart-avec-la-note-sombre-1280.webp" alt="TVA de la société · écart entre l’estimation et une CA3 notée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-ecart-avec-la-note-clair-390.webp" alt="TVA de la société · écart entre l’estimation et une CA3 notée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-ecart-avec-la-note-sombre-390.webp" alt="TVA de la société · écart entre l’estimation et une CA3 notée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-ligne-19-immobilisations">
+    <div class="ecran__tete"><h3>TVA de la société · ligne 19 des immobilisations</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-ligne-19-immobilisations</span></div>
+    <p>Selon Q10.1 a, la TVA déductible des charges cochées « Immobilisation » va en ligne 19 de la CA3 (ici l’imprimante de 360,00 €) et elle sort de la ligne 20 ; le comptable le vérifie à la validation. Sans cette décision, la ligne 19 reste vide et tout va en ligne 20. <a href="E10.3-tva-ligne-19-immobilisations.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-ligne-19-immobilisations-clair-1280.webp" alt="TVA de la société · ligne 19 des immobilisations, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-ligne-19-immobilisations-sombre-1280.webp" alt="TVA de la société · ligne 19 des immobilisations, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-ligne-19-immobilisations-clair-390.webp" alt="TVA de la société · ligne 19 des immobilisations, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-ligne-19-immobilisations-sombre-390.webp" alt="TVA de la société · ligne 19 des immobilisations, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-remboursement-forfaitaire-agricole">
+    <div class="ecran__tete"><h3>TVA de la société · remboursement forfaitaire agricole</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-remboursement-forfaitaire-agricole</span></div>
+    <p>Au remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, sans TVA facturée), la page TVA ne montre aucune TVA : elle liste les encaissements des livraisons de biens à des assujettis de tous les établissements, base de la compensation forfaitaire que l’exploitant demande lui-même ; l’exemple est une autre société que Mobile Express. <a href="E10.3-tva-remboursement-forfaitaire-agricole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-remboursement-forfaitaire-agricole-clair-1280.webp" alt="TVA de la société · remboursement forfaitaire agricole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-remboursement-forfaitaire-agricole-sombre-1280.webp" alt="TVA de la société · remboursement forfaitaire agricole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-remboursement-forfaitaire-agricole-clair-390.webp" alt="TVA de la société · remboursement forfaitaire agricole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-remboursement-forfaitaire-agricole-sombre-390.webp" alt="TVA de la société · remboursement forfaitaire agricole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-tva-simplifie-agricole">
+    <div class="ecran__tete"><h3>TVA de la société · régime simplifié agricole</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-tva-simplifie-agricole</span></div>
+    <p>Au régime simplifié agricole, la déclaration est annuelle : la page montre la déclaration de l’année (à déposer à la date de votre espace professionnel) et la TVA de chaque mois, que PILIQI estime depuis les documents ; l’exemple est une autre société que Mobile Express. <a href="E10.3-tva-simplifie-agricole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-tva-simplifie-agricole-clair-1280.webp" alt="TVA de la société · régime simplifié agricole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-simplifie-agricole-sombre-1280.webp" alt="TVA de la société · régime simplifié agricole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-tva-simplifie-agricole-clair-390.webp" alt="TVA de la société · régime simplifié agricole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-tva-simplifie-agricole-sombre-390.webp" alt="TVA de la société · régime simplifié agricole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-a-faire-ca3-non-deposee">
+    <div class="ecran__tete"><h3>« À faire » de la société · CA3 pas encore déposée, avec majoration</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-a-faire-ca3-non-deposee</span></div>
+    <p>Quand la société a saisi son jour habituel de dépôt (le 19) et qu’aucune CA3 d’octobre n’est déposée, notée ni copiée, et que l’estimation est une TVA à payer, l’« À faire » du propriétaire le dit, avec la majoration de 10 % et l’intérêt de 0,20 % par mois (CGI, art. 1727 et 1728) ; PILIQI n’en calcule aucun. Jamais sans jour saisi, ni pour une période déposée, notée ou copiée. <a href="E10.3-a-faire-ca3-non-deposee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-non-deposee-clair-1280.webp" alt="« À faire » de la société · CA3 pas encore déposée, avec majoration, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-non-deposee-sombre-1280.webp" alt="« À faire » de la société · CA3 pas encore déposée, avec majoration, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-non-deposee-clair-390.webp" alt="« À faire » de la société · CA3 pas encore déposée, avec majoration, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-non-deposee-sombre-390.webp" alt="« À faire » de la société · CA3 pas encore déposée, avec majoration, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-a-faire-ca3-sans-majoration">
+    <div class="ecran__tete"><h3>« À faire » de la société · CA3 pas encore déposée, estimation en crédit</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-a-faire-ca3-sans-majoration</span></div>
+    <p>Quand l’estimation de la période est un crédit ou nulle (septembre 2027 : crédit de 3 906 €), l’« À faire » ne parle d’aucune majoration : « CA3 de septembre 2027 pas encore déposée. » Même condition d’un jour habituel de dépôt saisi. <a href="E10.3-a-faire-ca3-sans-majoration.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-sans-majoration-clair-1280.webp" alt="« À faire » de la société · CA3 pas encore déposée, estimation en crédit, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-sans-majoration-sombre-1280.webp" alt="« À faire » de la société · CA3 pas encore déposée, estimation en crédit, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-sans-majoration-clair-390.webp" alt="« À faire » de la société · CA3 pas encore déposée, estimation en crédit, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-ca3-sans-majoration-sombre-390.webp" alt="« À faire » de la société · CA3 pas encore déposée, estimation en crédit, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-a-faire-janvier">
+    <div class="ecran__tete"><h3>« À faire » de la société · janvier : crédit de l’année et prorata à confirmer</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-a-faire-janvier</span></div>
+    <p>En janvier, l’« À faire » du propriétaire et du comptable dit que le crédit de TVA de l’année (au moins 150 €) peut être demandé en remboursement sur la déclaration de décembre, déposée en janvier ; une société mixte y a aussi le prorata définitif à confirmer avant le 25 avril. Exemple daté du 15/01/2028. <a href="E10.3-a-faire-janvier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-a-faire-janvier-clair-1280.webp" alt="« À faire » de la société · janvier : crédit de l’année et prorata à confirmer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-janvier-sombre-1280.webp" alt="« À faire » de la société · janvier : crédit de l’année et prorata à confirmer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-a-faire-janvier-clair-390.webp" alt="« À faire » de la société · janvier : crédit de l’année et prorata à confirmer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-a-faire-janvier-sombre-390.webp" alt="« À faire » de la société · janvier : crédit de l’année et prorata à confirmer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.3-regime-sans-tva-fenetre">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · choix d’un régime sans TVA</h3><span class="etiquette">Ajout</span><span class="fichier">E10.3-regime-sans-tva-fenetre</span></div>
+    <p>Au choix d’un régime sans TVA (franchise en base, remboursement forfaitaire agricole, activité exonérée), la fenêtre du choix dit, sans montant, que le crédit de TVA qui reste peut être remboursé en entier, sur demande au service des impôts (CGI, ann. II, art. 242-0 G) ; la page TVA, vide sous ces régimes, n’en dit rien. <a href="E10.3-regime-sans-tva-fenetre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.3-regime-sans-tva-fenetre-clair-1280.webp" alt="Paramètres fiscaux · choix d’un régime sans TVA, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-regime-sans-tva-fenetre-sombre-1280.webp" alt="Paramètres fiscaux · choix d’un régime sans TVA, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.3-regime-sans-tva-fenetre-clair-390.webp" alt="Paramètres fiscaux · choix d’un régime sans TVA, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.3-regime-sans-tva-fenetre-sombre-390.webp" alt="Paramètres fiscaux · choix d’un régime sans TVA, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.4 · Trésorerie — Ce que PILIQI tient : banque, caisses, TVA estimée, échéances connues (Q10.3).</h3>
+  <section class="ecran" id="E10.4-tresorerie">
+    <div class="ecran__tete"><h3>Trésorerie · ce que PILIQI tient</h3><span class="etiquette">Ajout</span><span class="fichier">E10.4-tresorerie</span></div>
+    <p>Selon Q10.3 a, « Trésorerie » ne garde que ce que PILIQI tient : le solde de la banque au dernier relevé (N10.5), les espèces des caisses, les factures à encaisser et les fournisseurs à payer des établissements de la portée, la TVA estimée (la même estimation que la page TVA) et les échéances connues (CA3) ; plus de salaires ni de recharges, qui venaient de la comptabilité du cabinet. <a href="E10.4-tresorerie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.4-tresorerie-clair-1280.webp" alt="Trésorerie · ce que PILIQI tient, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sombre-1280.webp" alt="Trésorerie · ce que PILIQI tient, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.4-tresorerie-clair-390.webp" alt="Trésorerie · ce que PILIQI tient, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sombre-390.webp" alt="Trésorerie · ce que PILIQI tient, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.4-tresorerie-sans-releve">
+    <div class="ecran__tete"><h3>Trésorerie · société sans relevé importé</h3><span class="etiquette">Ajout</span><span class="fichier">E10.4-tresorerie-sans-releve</span></div>
+    <p>Sans cabinet lié ni relevé importé, la tuile « Banque » n’a pas de solde et invite à importer un relevé ; le texte « Les montants viennent de la comptabilité tenue par le cabinet » ne figure plus (il ne vaut qu’avec « Tenue par mon cabinet »). <a href="E10.4-tresorerie-sans-releve.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sans-releve-clair-1280.webp" alt="Trésorerie · société sans relevé importé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sans-releve-sombre-1280.webp" alt="Trésorerie · société sans relevé importé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sans-releve-clair-390.webp" alt="Trésorerie · société sans relevé importé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.4-tresorerie-sans-releve-sombre-390.webp" alt="Trésorerie · société sans relevé importé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.5 · Impôts et taxes — Les échéances notées par la société ou remises par le cabinet lié (Q10.3).</h3>
+  <section class="ecran" id="E10.5-impots-et-taxes">
+    <div class="ecran__tete"><h3>Impôts et taxes · les échéances que PILIQI tient</h3><span class="etiquette">Ajout</span><span class="fichier">E10.5-impots-et-taxes</span></div>
+    <p>Selon Q10.3 a, « Impôts et taxes » ne montre que les échéances que PILIQI tient (la CA3), que la société note (ici la CFE, avec sa pièce) ou que le cabinet lié remet ; l’estimation de l’impôt sur les sociétés quitte la page, et le quatrième acompte n’a plus qu’un seul montant. <a href="E10.5-impots-et-taxes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-clair-1280.webp" alt="Impôts et taxes · les échéances que PILIQI tient, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-sombre-1280.webp" alt="Impôts et taxes · les échéances que PILIQI tient, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-clair-390.webp" alt="Impôts et taxes · les échéances que PILIQI tient, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-sombre-390.webp" alt="Impôts et taxes · les échéances que PILIQI tient, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.5-impots-et-taxes-cabinet">
+    <div class="ecran__tete"><h3>Impôts et taxes · échéance remise par le cabinet lié</h3><span class="etiquette">Ajout</span><span class="fichier">E10.5-impots-et-taxes-cabinet</span></div>
+    <p>Avec un cabinet lié, une échéance remise par lui (acompte d’impôt sur les sociétés n°4, 2 850 €) s’ajoute à la CA3 ; la société n’y voit que titre, date, montant et pièce. <a href="E10.5-impots-et-taxes-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-cabinet-clair-1280.webp" alt="Impôts et taxes · échéance remise par le cabinet lié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-cabinet-sombre-1280.webp" alt="Impôts et taxes · échéance remise par le cabinet lié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-cabinet-clair-390.webp" alt="Impôts et taxes · échéance remise par le cabinet lié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-impots-et-taxes-cabinet-sombre-390.webp" alt="Impôts et taxes · échéance remise par le cabinet lié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.5-noter-une-echeance">
+    <div class="ecran__tete"><h3>Impôts et taxes · noter une échéance</h3><span class="etiquette">Ajout</span><span class="fichier">E10.5-noter-une-echeance</span></div>
+    <p>La société note une échéance qu’elle connaît : le titre, la date, le montant (facultatif) et la pièce ; elle s’ajoute à la liste. <a href="E10.5-noter-une-echeance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.5-noter-une-echeance-clair-1280.webp" alt="Impôts et taxes · noter une échéance, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-noter-une-echeance-sombre-1280.webp" alt="Impôts et taxes · noter une échéance, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.5-noter-une-echeance-clair-390.webp" alt="Impôts et taxes · noter une échéance, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.5-noter-une-echeance-sombre-390.webp" alt="Impôts et taxes · noter une échéance, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.6 · Achats et dépenses — Les charges avec leur état, les notes de frais et les avoirs fournisseur.</h3>
+  <section class="ecran" id="E10.6-achats-et-depenses-charges">
+    <div class="ecran__tete"><h3>Achats et dépenses · les charges avec leur état</h3><span class="etiquette">Ajout</span><span class="fichier">E10.6-achats-et-depenses-charges</span></div>
+    <p>La liste « Achats et dépenses » montre aussi les charges de la page « Charges » (des établissements de la portée et de « Toute la société » pour qui les voit), avec leur état (« À valider », « Renvoyée », « Validée par … »), l’origine « Note de frais » et les avoirs fournisseur ; chaque ligne mène à sa charge. <a href="E10.6-achats-et-depenses-charges.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-charges-clair-1280.webp" alt="Achats et dépenses · les charges avec leur état, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-charges-sombre-1280.webp" alt="Achats et dépenses · les charges avec leur état, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-charges-clair-390.webp" alt="Achats et dépenses · les charges avec leur état, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-charges-sombre-390.webp" alt="Achats et dépenses · les charges avec leur état, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.6-achats-et-depenses-sans-cabinet">
+    <div class="ecran__tete"><h3>Achats et dépenses · société sans cabinet lié</h3><span class="etiquette">Ajout</span><span class="fichier">E10.6-achats-et-depenses-sans-cabinet</span></div>
+    <p>Sans cabinet lié, la colonne « Au cabinet », qui lit la comptabilité du cabinet, laisse place à l’état de la charge (« À valider », « Renvoyée », « Validée par … »). <a href="E10.6-achats-et-depenses-sans-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-sans-cabinet-clair-1280.webp" alt="Achats et dépenses · société sans cabinet lié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-sans-cabinet-sombre-1280.webp" alt="Achats et dépenses · société sans cabinet lié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-sans-cabinet-clair-390.webp" alt="Achats et dépenses · société sans cabinet lié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.6-achats-et-depenses-sans-cabinet-sombre-390.webp" alt="Achats et dépenses · société sans cabinet lié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E10.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E10.7 · Banque (espace du cabinet) — Plusieurs comptes, banque non partagée, aucun relevé.</h3>
+  <section class="ecran" id="E10.7-banque-du-cabinet-plusieurs-comptes">
+    <div class="ecran__tete"><h3>Banque (espace du cabinet) · plusieurs comptes</h3><span class="etiquette">Ajout</span><span class="fichier">E10.7-banque-du-cabinet-plusieurs-comptes</span></div>
+    <p>L’écran « Banque » de l’espace du cabinet, tel que la maquette le rend, avec un second compte partagé en lecture seule : chaque compte a sa ligne (nom, IBAN masqué, solde, puce du partage). L’écran est celui du cabinet : la banque de la société est N10.5 ; le rapprochement est de la partie 11. <a href="E10.7-banque-du-cabinet-plusieurs-comptes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-plusieurs-comptes-clair-1280.webp" alt="Banque (espace du cabinet) · plusieurs comptes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-plusieurs-comptes-sombre-1280.webp" alt="Banque (espace du cabinet) · plusieurs comptes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-plusieurs-comptes-clair-390.webp" alt="Banque (espace du cabinet) · plusieurs comptes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-plusieurs-comptes-sombre-390.webp" alt="Banque (espace du cabinet) · plusieurs comptes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.7-banque-du-cabinet-non-partagee">
+    <div class="ecran__tete"><h3>Banque (espace du cabinet) · banque non partagée</h3><span class="etiquette">Ajout</span><span class="fichier">E10.7-banque-du-cabinet-non-partagee</span></div>
+    <p>Quand la société n’a pas partagé sa banque, le cabinet n’en lit rien : la page le dit, sans compte ni opération. <a href="E10.7-banque-du-cabinet-non-partagee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-non-partagee-clair-1280.webp" alt="Banque (espace du cabinet) · banque non partagée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-non-partagee-sombre-1280.webp" alt="Banque (espace du cabinet) · banque non partagée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-non-partagee-clair-390.webp" alt="Banque (espace du cabinet) · banque non partagée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-non-partagee-sombre-390.webp" alt="Banque (espace du cabinet) · banque non partagée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E10.7-banque-du-cabinet-aucun-releve">
+    <div class="ecran__tete"><h3>Banque (espace du cabinet) · aucun relevé importé</h3><span class="etiquette">Ajout</span><span class="fichier">E10.7-banque-du-cabinet-aucun-releve</span></div>
+    <p>Banque partagée, mais aucun relevé importé par la société : pas de solde ni d’opération, et la page le dit. <a href="E10.7-banque-du-cabinet-aucun-releve.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-aucun-releve-clair-1280.webp" alt="Banque (espace du cabinet) · aucun relevé importé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-aucun-releve-sombre-1280.webp" alt="Banque (espace du cabinet) · aucun relevé importé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-aucun-releve-clair-390.webp" alt="Banque (espace du cabinet) · aucun relevé importé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E10.7-banque-du-cabinet-aucun-releve-sombre-390.webp" alt="Banque (espace du cabinet) · aucun relevé importé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Page existante figée ; seule la partie à corriger est encadrée et marquée « Correction proposée », et la bande dit ce qui change.</p>
+  <h3 id="sec-F10.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.1 · TVA · lignes de la CA3 — Les lignes en euros entiers.</h3>
+  <section class="ecran" id="F10.1-tva-lignes-de-la-ca3-en-euros">
+    <div class="ecran__tete"><h3>TVA de la société · lignes de la CA3 en euros</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.1-tva-lignes-de-la-ca3-en-euros</span></div>
+    <p>Les lignes de la CA3 de novembre 2027 sont en centimes (83 096,93 €, 16 619,37 €, 5 356,80 €), alors que la liste « Déclarations de TVA 2027 » est en euros ; la notice de la CA3 est en euros entiers. <a href="F10.1-tva-lignes-de-la-ca3-en-euros.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.1-tva-lignes-de-la-ca3-en-euros-clair-1280.webp" alt="TVA de la société · lignes de la CA3 en euros, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.1-tva-lignes-de-la-ca3-en-euros-sombre-1280.webp" alt="TVA de la société · lignes de la CA3 en euros, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.1-tva-lignes-de-la-ca3-en-euros-clair-390.webp" alt="TVA de la société · lignes de la CA3 en euros, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.1-tva-lignes-de-la-ca3-en-euros-sombre-390.webp" alt="TVA de la société · lignes de la CA3 en euros, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.2 · TVA · d’où vient la déclaration — Un texte qui ne dit plus « depuis la comptabilité ».</h3>
+  <section class="ecran" id="F10.2-tva-declaration-calculee-depuis-vos-pieces">
+    <div class="ecran__tete"><h3>TVA de la société · d’où vient la déclaration</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.2-tva-declaration-calculee-depuis-vos-pieces</span></div>
+    <p>La page dit que la CA3 est « calculée en direct depuis la comptabilité » et que « le cabinet la prépare à partir de la comptabilité », sous une carte « Selon la comptabilité », et pose « chiffre d’affaires déclaré = chiffre d’affaires comptabilisé, à chaque période » ; la CA3 vient d’une seule fonction, qui lit les ventes, les achats et les charges de PILIQI. <a href="F10.2-tva-declaration-calculee-depuis-vos-pieces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.2-tva-declaration-calculee-depuis-vos-pieces-clair-1280.webp" alt="TVA de la société · d’où vient la déclaration, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.2-tva-declaration-calculee-depuis-vos-pieces-sombre-1280.webp" alt="TVA de la société · d’où vient la déclaration, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.2-tva-declaration-calculee-depuis-vos-pieces-clair-390.webp" alt="TVA de la société · d’où vient la déclaration, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.2-tva-declaration-calculee-depuis-vos-pieces-sombre-390.webp" alt="TVA de la société · d’où vient la déclaration, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.3 · TVA et Trésorerie · estimation — Une seule estimation de la TVA de novembre.</h3>
+  <section class="ecran" id="F10.3-tva-estimation-unique">
+    <div class="ecran__tete"><h3>TVA de la société · une seule estimation</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.3-tva-estimation-unique</span></div>
+    <p>La carte « Avec les pièces en attente » (16 309,03 €, « 12 pièces pas encore validées ») ne dit pas la même chose que la page « Charges », où l’estimation de novembre est de 11 242,73 € (avec 19,84 € de TVA de charges à valider) ; la page « Charges » est la référence (TvaDeLaPeriode, seule fonction pour tous les écrans). <a href="F10.3-tva-estimation-unique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.3-tva-estimation-unique-clair-1280.webp" alt="TVA de la société · une seule estimation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.3-tva-estimation-unique-sombre-1280.webp" alt="TVA de la société · une seule estimation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.3-tva-estimation-unique-clair-390.webp" alt="TVA de la société · une seule estimation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.3-tva-estimation-unique-sombre-390.webp" alt="TVA de la société · une seule estimation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F10.3-tresorerie-estimation-unique">
+    <div class="ecran__tete"><h3>Trésorerie · une seule estimation</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.3-tresorerie-estimation-unique</span></div>
+    <p>La carte « À encaisser et à payer » et l’échéance de la CA3 donnent 16 309,03 € et 16 309 € pour la TVA de novembre, et le total des sorties en reprend la somme (30 809 €) ; l’estimation de la page « Charges » est de 11 242,73 €. <a href="F10.3-tresorerie-estimation-unique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.3-tresorerie-estimation-unique-clair-1280.webp" alt="Trésorerie · une seule estimation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.3-tresorerie-estimation-unique-sombre-1280.webp" alt="Trésorerie · une seule estimation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.3-tresorerie-estimation-unique-clair-390.webp" alt="Trésorerie · une seule estimation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.3-tresorerie-estimation-unique-sombre-390.webp" alt="Trésorerie · une seule estimation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.4 · TVA · ligne 26 et ligne 27 — Le remboursement demandé a sa ligne et son lien.</h3>
+  <section class="ecran" id="F10.4-tva-ligne-26-remboursement-demande">
+    <div class="ecran__tete"><h3>TVA de la société · ligne 26 et ligne 27</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.4-tva-ligne-26-remboursement-demande</span></div>
+    <p>Quand la CA3 a un crédit, la ligne 27 dit « Reporté sur la déclaration suivante, ou remboursé sur demande » et la ligne 26 n’existe pas : le remboursement est promis sans écran ni seuil. Exemple : le crédit de 3 906 € de septembre 2027, dont 1 800 € demandés en remboursement. <a href="F10.4-tva-ligne-26-remboursement-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.4-tva-ligne-26-remboursement-demande-clair-1280.webp" alt="TVA de la société · ligne 26 et ligne 27, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.4-tva-ligne-26-remboursement-demande-sombre-1280.webp" alt="TVA de la société · ligne 26 et ligne 27, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.4-tva-ligne-26-remboursement-demande-clair-390.webp" alt="TVA de la société · ligne 26 et ligne 27, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.4-tva-ligne-26-remboursement-demande-sombre-390.webp" alt="TVA de la société · ligne 26 et ligne 27, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.5 · Charges · phrase du remboursement — La phrase sous « La TVA du mois ».</h3>
+  <section class="ecran" id="F10.5-charges-sans-les-remboursements">
+    <div class="ecran__tete"><h3>Charges de la société · phrase sous « La TVA du mois »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.5-charges-sans-les-remboursements</span></div>
+    <p>Sous le tableau du report, la phrase renvoie les remboursements de crédit à « l’état de TVA », alors qu’une demande se fait sur la CA3, à la ligne 26. <a href="F10.5-charges-sans-les-remboursements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.5-charges-sans-les-remboursements-clair-1280.webp" alt="Charges de la société · phrase sous « La TVA du mois », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.5-charges-sans-les-remboursements-sombre-1280.webp" alt="Charges de la société · phrase sous « La TVA du mois », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.5-charges-sans-les-remboursements-clair-390.webp" alt="Charges de la société · phrase sous « La TVA du mois », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.5-charges-sans-les-remboursements-sombre-390.webp" alt="Charges de la société · phrase sous « La TVA du mois », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.6 · Banque · d’où vient le solde — Relevés importés, plus de « synchronisé chaque jour » (écran de l’espace du cabinet).</h3>
+  <section class="ecran" id="F10.6-banque-releves-importes">
+    <div class="ecran__tete"><h3>Banque · d’où viennent le solde et les opérations</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.6-banque-releves-importes</span></div>
+    <p>La page « Banque » dit « Votre compte professionnel, synchronisé chaque jour. » et « Solde au 03/12/2027 » : aucun service ne synchronise la banque, la société en importe les relevés. L’écran est celui de l’espace du cabinet, dessiné tel qu’il est. <a href="F10.6-banque-releves-importes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.6-banque-releves-importes-clair-1280.webp" alt="Banque · d’où viennent le solde et les opérations, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.6-banque-releves-importes-sombre-1280.webp" alt="Banque · d’où viennent le solde et les opérations, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.6-banque-releves-importes-clair-390.webp" alt="Banque · d’où viennent le solde et les opérations, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.6-banque-releves-importes-sombre-390.webp" alt="Banque · d’où viennent le solde et les opérations, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.7 · Banque · une page de la société — « Banque » sous « Finances » (écran de l’espace du cabinet).</h3>
+  <section class="ecran" id="F10.7-banque-sous-mon-cabinet">
+    <div class="ecran__tete"><h3>Banque · une page de la société, pas du cabinet</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.7-banque-sous-mon-cabinet</span></div>
+    <p>La page « Banque » est rangée sous « Mon cabinet » avec « Rapprochée par le cabinet » et « En cours au cabinet » pour toute opération : la banque est à la société, cabinet lié ou non. L’écran est celui de l’espace du cabinet, dessiné tel qu’il est. <a href="F10.7-banque-sous-mon-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.7-banque-sous-mon-cabinet-clair-1280.webp" alt="Banque · une page de la société, pas du cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.7-banque-sous-mon-cabinet-sombre-1280.webp" alt="Banque · une page de la société, pas du cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.7-banque-sous-mon-cabinet-clair-390.webp" alt="Banque · une page de la société, pas du cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.7-banque-sous-mon-cabinet-sombre-390.webp" alt="Banque · une page de la société, pas du cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.8 · Ajouter une charge · taux — La liste des taux du territoire de l’établissement.</h3>
+  <section class="ecran" id="F10.8-ajouter-une-charge-taux">
+    <div class="ecran__tete"><h3>Ajouter une charge · les taux de TVA de la ligne</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.8-ajouter-une-charge-taux</span></div>
+    <p>Les taux d’une charge sont ceux de la métropole continentale, avec 8,5 % : ni 13 % ni 0,9 % (Corse), ni 1,75 % ni 1,05 % (Guadeloupe, Martinique, La Réunion), et « 0 % » est confondu avec « sans TVA ». <a href="F10.8-ajouter-une-charge-taux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.8-ajouter-une-charge-taux-clair-1280.webp" alt="Ajouter une charge · les taux de TVA de la ligne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.8-ajouter-une-charge-taux-sombre-1280.webp" alt="Ajouter une charge · les taux de TVA de la ligne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.8-ajouter-une-charge-taux-clair-390.webp" alt="Ajouter une charge · les taux de TVA de la ligne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.8-ajouter-une-charge-taux-sombre-390.webp" alt="Ajouter une charge · les taux de TVA de la ligne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.9 · Ajouter une charge · nature de la ligne — Cadeau, carburant en quatre choix, nature par ligne.</h3>
+  <section class="ecran" id="F10.9-ajouter-une-charge-nature-de-la-ligne">
+    <div class="ecran__tete"><h3>Ajouter une charge · nature de la ligne</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.9-ajouter-une-charge-nature-de-la-ligne</span></div>
+    <p>La nature d’une charge suit le type de toute la pièce : un cadeau n’est jamais déductible (« à corriger par le comptable si c’est le cas »), le carburant est à 80 % ou 100 % seulement, et le véhicule de tourisme, l’hébergement et le transport de personnes sont à 0 € sans leurs exceptions. <a href="F10.9-ajouter-une-charge-nature-de-la-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.9-ajouter-une-charge-nature-de-la-ligne-clair-1280.webp" alt="Ajouter une charge · nature de la ligne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.9-ajouter-une-charge-nature-de-la-ligne-sombre-1280.webp" alt="Ajouter une charge · nature de la ligne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.9-ajouter-une-charge-nature-de-la-ligne-clair-390.webp" alt="Ajouter une charge · nature de la ligne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.9-ajouter-une-charge-nature-de-la-ligne-sombre-390.webp" alt="Ajouter une charge · nature de la ligne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.10 · TVA · règles appliquées — Les quatre carburants et le logement fourni.</h3>
+  <section class="ecran" id="F10.10-tva-regles-appliquees">
+    <div class="ecran__tete"><h3>TVA de la société · règles appliquées</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.10-tva-regles-appliquees</span></div>
+    <p>La carte « Règles appliquées » ne dit du carburant que « Gazole et essence des véhicules de tourisme : 80 % » et range « Logement ou hôtel des dirigeants et du personnel » en non récupérable. <a href="F10.10-tva-regles-appliquees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.10-tva-regles-appliquees-clair-1280.webp" alt="TVA de la société · règles appliquées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.10-tva-regles-appliquees-sombre-1280.webp" alt="TVA de la société · règles appliquées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.10-tva-regles-appliquees-clair-390.webp" alt="TVA de la société · règles appliquées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.10-tva-regles-appliquees-sombre-390.webp" alt="TVA de la société · règles appliquées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.12 · Impôts et taxes · quatrième acompte — Un seul montant, la carte d’estimation quitte la page (Q10.3).</h3>
+  <section class="ecran" id="F10.12-impots-et-taxes-quatrieme-acompte">
+    <div class="ecran__tete"><h3>Impôts et taxes · le quatrième acompte</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.12-impots-et-taxes-quatrieme-acompte</span></div>
+    <p>Selon l’étude, la page « Impôts et taxes » donne au quatrième acompte d’impôt sur les sociétés un montant sur sa carte d’estimation et un autre dans les échéances. Dans la maquette telle qu’elle est dessinée, les deux montants valent 2 850 € ; l’écart de l’étude (800 € et 3 470 €) n’est pas reproduit, mais la carte d’estimation reste une seconde source du même acompte. <a href="F10.12-impots-et-taxes-quatrieme-acompte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.12-impots-et-taxes-quatrieme-acompte-clair-1280.webp" alt="Impôts et taxes · le quatrième acompte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.12-impots-et-taxes-quatrieme-acompte-sombre-1280.webp" alt="Impôts et taxes · le quatrième acompte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.12-impots-et-taxes-quatrieme-acompte-clair-390.webp" alt="Impôts et taxes · le quatrième acompte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.12-impots-et-taxes-quatrieme-acompte-sombre-390.webp" alt="Impôts et taxes · le quatrième acompte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F10.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F10.13 · Ajouter une charge · autoliquidation — L’aide de l’autoliquidation.</h3>
+  <section class="ecran" id="F10.13-ajouter-une-charge-autoliquidation">
+    <div class="ecran__tete"><h3>Ajouter une charge · aide de l’autoliquidation</h3><span class="etiquette">Correction proposée</span><span class="fichier">F10.13-ajouter-une-charge-autoliquidation</span></div>
+    <p>L’aide dit que la TVA d’une ligne autoliquidée « est à la fois due et déductible, sans effet sur la TVA à payer » ; la règle la déduit selon sa nature, et seule sa part non déductible pèse sur la TVA à payer (un cadeau ou un véhicule de tourisme autoliquidé n’est pas déduit en entier). <a href="F10.13-ajouter-une-charge-autoliquidation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F10.13-ajouter-une-charge-autoliquidation-clair-1280.webp" alt="Ajouter une charge · aide de l’autoliquidation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.13-ajouter-une-charge-autoliquidation-sombre-1280.webp" alt="Ajouter une charge · aide de l’autoliquidation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F10.13-ajouter-une-charge-autoliquidation-clair-390.webp" alt="Ajouter une charge · aide de l’autoliquidation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F10.13-ajouter-une-charge-autoliquidation-sombre-390.webp" alt="Ajouter une charge · aide de l’autoliquidation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Contradictions</h2>
+  <p class="groupe__chapeau">Pages dessinées avec la proposition a de l’étude : elles vont contre une règle de l’éditeur et n’existent que si l’éditeur l’accepte (C10.2, C10.3). Les contradictions C1, C4 et C5 n’ont pas de page.</p>
+  <h3 id="sec-C10.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C10.2 · Saint-Martin · HT et taxe de la pièce — Proposition a de C2 : la charge garde le HT et la taxe de sa pièce pour l’état de la TGCA ; elle va contre la règle de la charge « sans TVA ».</h3>
+  <section class="ecran" id="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece">
+    <div class="ecran__tete"><h3>Ajouter une charge · Saint-Martin, HT et taxe de la pièce</h3><span class="etiquette">Contradiction</span><span class="fichier">C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece</span></div>
+    <p>La fenêtre « Ajouter une charge » d’un établissement de Saint-Martin garde, avec son montant « sans TVA », le HT et la taxe de sa pièce (500,00 € et 20,00 €), que l’état de la TGCA reprend (achats et charges de fournisseurs établis hors de Saint-Martin, art. 263, 5, b). <a href="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-clair-1280.webp" alt="Ajouter une charge · Saint-Martin, HT et taxe de la pièce, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-sombre-1280.webp" alt="Ajouter une charge · Saint-Martin, HT et taxe de la pièce, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-clair-390.webp" alt="Ajouter une charge · Saint-Martin, HT et taxe de la pièce, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-sombre-390.webp" alt="Ajouter une charge · Saint-Martin, HT et taxe de la pièce, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-C10.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C10.3 · Avoirs en B5 et en ligne 21 — Proposition a de C3 : la CA3 porte les ventes brutes et les avoirs en B5 et en ligne 21 ; elle va contre la règle des ventes nettes des avoirs.</h3>
+  <section class="ecran" id="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21">
+    <div class="ecran__tete"><h3>TVA de la société · avoirs en B5 et en ligne 21</h3><span class="etiquette">Contradiction</span><span class="fichier">C10.3-tva-ca3-avoirs-en-b5-et-ligne-21</span></div>
+    <p>La CA3 de novembre 2027 avec un avoir de 600,00 € HT (TVA 120,00 €) sur une vente du mois : les lignes A1 et 08 portent les ventes brutes (83 697 € et 17 643 €), la base de l’avoir est en B5 et sa TVA en ligne 21 ; la TVA à payer reste 11 342 €, comme avec les lignes nettes des avoirs. <a href="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-clair-1280.webp" alt="TVA de la société · avoirs en B5 et en ligne 21, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-sombre-1280.webp" alt="TVA de la société · avoirs en B5 et en ligne 21, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-clair-390.webp" alt="TVA de la société · avoirs en B5 et en ligne 21, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-sombre-390.webp" alt="TVA de la société · avoirs en B5 et en ligne 21, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<section class="departs">
+  <h2>Images de départ</h2>
+  <p class="groupe__chapeau">Les écrans existants tels que la maquette actuelle les rend, avant tout ajout ni correction : mode clair, à 1&nbsp;280 et à 390&nbsp;px, sans bande d’annotation.</p>
+  <div class="depart" id="depart-E10.1-charges-de-la-societe"><h3>Charges de la société <a href="depart-E10.1-charges-de-la-societe.html">Ouvrir la page</a> <span class="fichier">depart-E10.1-charges-de-la-societe</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.1-charges-de-la-societe-clair-1280.webp" alt="Charges de la société, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.1-charges-de-la-societe-clair-390.webp" alt="Charges de la société, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.1-ajouter-une-charge"><h3>Ajouter une charge <a href="depart-E10.1-ajouter-une-charge.html">Ouvrir la page</a> <span class="fichier">depart-E10.1-ajouter-une-charge</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.1-ajouter-une-charge-clair-1280.webp" alt="Ajouter une charge, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.1-ajouter-une-charge-clair-390.webp" alt="Ajouter une charge, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.2-charges-de-l-etablissement"><h3>Charges de l’établissement <a href="depart-E10.2-charges-de-l-etablissement.html">Ouvrir la page</a> <span class="fichier">depart-E10.2-charges-de-l-etablissement</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.2-charges-de-l-etablissement-clair-1280.webp" alt="Charges de l’établissement, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.2-charges-de-l-etablissement-clair-390.webp" alt="Charges de l’établissement, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.2-ajouter-une-charge"><h3>Ajouter une charge de l’établissement <a href="depart-E10.2-ajouter-une-charge.html">Ouvrir la page</a> <span class="fichier">depart-E10.2-ajouter-une-charge</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.2-ajouter-une-charge-clair-1280.webp" alt="Ajouter une charge de l’établissement, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.2-ajouter-une-charge-clair-390.webp" alt="Ajouter une charge de l’établissement, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.3-tva-de-la-societe"><h3>TVA de la société <a href="depart-E10.3-tva-de-la-societe.html">Ouvrir la page</a> <span class="fichier">depart-E10.3-tva-de-la-societe</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.3-tva-de-la-societe-clair-1280.webp" alt="TVA de la société, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.3-tva-de-la-societe-clair-390.webp" alt="TVA de la société, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.3-tableau-de-bord-de-la-societe"><h3>Tableau de bord de la société <a href="depart-E10.3-tableau-de-bord-de-la-societe.html">Ouvrir la page</a> <span class="fichier">depart-E10.3-tableau-de-bord-de-la-societe</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.3-tableau-de-bord-de-la-societe-clair-1280.webp" alt="Tableau de bord de la société, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.3-tableau-de-bord-de-la-societe-clair-390.webp" alt="Tableau de bord de la société, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.3-parametres-fiscaux"><h3>Paramètres fiscaux de la société <a href="depart-E10.3-parametres-fiscaux.html">Ouvrir la page</a> <span class="fichier">depart-E10.3-parametres-fiscaux</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.3-parametres-fiscaux-clair-1280.webp" alt="Paramètres fiscaux de la société, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.3-parametres-fiscaux-clair-390.webp" alt="Paramètres fiscaux de la société, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.4-tresorerie"><h3>Trésorerie <a href="depart-E10.4-tresorerie.html">Ouvrir la page</a> <span class="fichier">depart-E10.4-tresorerie</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.4-tresorerie-clair-1280.webp" alt="Trésorerie, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.4-tresorerie-clair-390.webp" alt="Trésorerie, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.5-impots-et-taxes"><h3>Impôts et taxes <a href="depart-E10.5-impots-et-taxes.html">Ouvrir la page</a> <span class="fichier">depart-E10.5-impots-et-taxes</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.5-impots-et-taxes-clair-1280.webp" alt="Impôts et taxes, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.5-impots-et-taxes-clair-390.webp" alt="Impôts et taxes, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.6-achats-et-depenses"><h3>Achats et dépenses <a href="depart-E10.6-achats-et-depenses.html">Ouvrir la page</a> <span class="fichier">depart-E10.6-achats-et-depenses</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.6-achats-et-depenses-clair-1280.webp" alt="Achats et dépenses, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.6-achats-et-depenses-clair-390.webp" alt="Achats et dépenses, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E10.7-banque"><h3>Banque <a href="depart-E10.7-banque.html">Ouvrir la page</a> <span class="fichier">depart-E10.7-banque</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E10.7-banque-clair-1280.webp" alt="Banque, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E10.7-banque-clair-390.webp" alt="Banque, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+</section>
+</main>
+</body>
+</html>

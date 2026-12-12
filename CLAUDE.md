@@ -49,6 +49,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
+| Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
 | Comptabilité de la société : comptabilité générale, écritures, journaux, clôture, comptes annuels, FEC | `comptabilite.md` |
 | Charges, prorata, report et crédit de TVA, CA3 | `charges-et-tva.md` |
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
@@ -78,7 +79,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
 - Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
 - Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
-- Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`).
+- Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`, `livre-de-police-et-occasion.md`).
 - Aucune opération commerciale réelle avant la validation de la société, ni avant le choix du régime de TVA là où il se choisit (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md`).
 - Le calendrier d'un établissement est celui de son territoire ; ticket Z, conservation de 10 ans et effacements : `caisse-et-clotures.md`.
 - Chaque émission, vente à la caisse, émission de devis et autre geste de la liste de `paiements-et-avoirs.md` porte un jeton unique, lié au contenu de la demande.

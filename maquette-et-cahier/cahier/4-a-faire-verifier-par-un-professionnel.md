@@ -523,6 +523,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, à compléter par :** « Réponse lue à la question des arrhes d'un établissement « Hébergement » ou « Restauration » : la somme gardée par un hôtel pour une réservation non honorée est la contrepartie d'une prestation d'hébergement (BOI-TVA-BASE-10-10-50, § 260 ; CE, 09/10/2024) ; les arrhes gardées sont une indemnité (§ 310), mais PILIQI n'en reçoit pas. Le restaurant suit-il la même règle que l'hôtel ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 8, repère D4 de `etudes/partie-08.md`). »
 
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Ce que PILIQI fait, nouveau point :** « Facture d'acompte de type 386 ; facture finale qui impute un acompte de type 380, en cadre B4, S4 ou M4, jamais de type 386, 500 ou 503 ; avoir d'une facture d'acompte de type 503. Dans l'e-reporting des ventes aux particuliers, l'acompte d'un bien entre dans les transactions du jour de son encaissement et la vente finale n'en déclare que le reste : la régularisation n'a pas de code propre dans le flux agrégé (R88). »
+- **Ce sur quoi repose la décision, à compléter par :** « Spécifications externes, version 3.2 du 30/04/2026, annexe 7 (version 1.9 : G1.01, G1.02, G1.60), lue le 10/12/2026, et § 3.7.3 et § 3.7.5, lus le 10/12/2026 : les opérations avec des non-assujettis se transmettent par le bloc de données de transaction (10.3), « qu'elles aient fait l'objet d'une facture (F9) ou non ». »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question « Où va l'acompte d'un bien vendu à un particulier dans l'e-reporting ? » : dans les transactions du jour de son encaissement, la vente finale nette des acomptes (R88). »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9, repère D7 de `etudes/partie-09.md`). »
+
 ## S21 · Rachat sans pièce d'identité
 
 **Question.** Un établissement peut-il enregistrer un rachat à un particulier sans pièce d'identité, la compléter après, ou garder une copie de la pièce ?
@@ -809,6 +816,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Tableau « Données de facture à transmettre à l'administration » (impots.gouv.fr, mise à jour d'août 2026, lu le 09/12/2026) : SIREN et pays du client, catégorie de l'opération et option pour les débits attendus à compter du 01/09/2026 ; adresse de livraison « si différente de l'adresse du client », majorations de prix et désignation des lignes à compter du 01/09/2027. Ce calendrier est celui des données transmises ; la mention sur la facture reste due depuis le 01/09/2026 (CGI, annexe II, art. 242 nonies A, I, 1°, 7° bis, 8° bis et 11° bis, dans sa rédaction issue du décret n° 2024-1195 du 21/12/2024, les mentions nouvelles ayant été créées par le décret n° 2022-1299 ; lu le 10/12/2026, codes.droit.org, édition du 09/12/2026). »
 - **Ce que PILIQI fait, à compléter par :** « L'adresse de livraison, l'adresse de facturation et le n° de bon de commande se saisissent sur la fiche et le document dès maintenant (R41). »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4). »
+
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le rythme de l'e-reporting suit le régime de TVA daté (R82) : un franchisé transmet tous les deux mois, entre le 25 et le 30 du mois qui suit le bimestre, ses transactions comme ses paiements ; la date de l'obligation d'émettre suit la taille déclarée (R83). La date où une grande entreprise ou une ETI commence son e-reporting attend la décision de l'éditeur (contradiction C2 de `etudes/partie-09.md`). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, annexe II, art. 242 nonies O et P (décret n° 2026-677 du 27/07/2026) et annexe IV, art. 41 septies M et P (arrêté du 27/07/2026), lus le 10/12/2026 (codes.droit.org) ; impots.gouv.fr, « À partir de quand suis-je concerné ? », lu le 10/12/2026 : émission et transmission des données de transaction et de paiement au 01/09/2026 pour les grandes entreprises et les ETI, au 01/09/2027 pour les PME et les microentreprises. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9, repères D1 et D2 de `etudes/partie-09.md`). »
 
 ## D3 · Régimes de TVA : ce que PILIQI propose
 
@@ -1260,6 +1273,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « Une expédition hors de Saint-Martin se prouve par deux documents de la liste fermée : « Document de transport », puis « Document de débarquement ou d'importation à destination » ; une livraison vers un autre territoire français, par les preuves de l'export : une preuve de sortie, ou une seule preuve de remplacement (R71). »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 7, repère D9 de `etudes/partie-07.md`). »
 
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « impots.gouv.fr, FAQ « J'approfondis la facturation électronique » (version du 01/09/2026), lue le 10/12/2026 : 2.6 et 2.8, les opérations d'un fournisseur de métropole avec un client de Guyane, de Mayotte ou d'une collectivité entrent dans son e-reporting ; 2.7 et 2.9, une entreprise établie en Guyane, à Mayotte ou dans une collectivité n'est pas concernée par la facture électronique, sauf l'e-reporting de CGI, 290, II, pour une opération située en France soumise à la TVA dont elle est redevable, qui lui fait choisir une plateforme agréée. CGI, 290, II, lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026) : « pour lesquelles ils sont redevables de la taxe sur la valeur ajoutée ». »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question de la revérification : la lecture de la règle est confirmée ; les opérations de 290, II sont celles que les limites connues de ces territoires excluent déjà (bien livré droits acquittés dans un territoire de la TVA, service électronique à un particulier d'un territoire de la TVA) ; un établissement de ces territoires qui en ferait une devrait transmettre hors de PILIQI. Reste à confirmer auprès de SUPER PDP qu'une société sans établissement dans un territoire de la TVA peut garder une adresse de réception sans être destinataire obligé. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9). »
+
 ## D12 · Micro-entrepreneurs : livre des recettes et registre des achats
 
 **Question.** Comment PILIQI aide-t-il un micro-entrepreneur à tenir ses livres obligatoires ?
@@ -1327,6 +1346,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les EPIC et les régies peuvent-ils tenir leur comptabilité dans PILIQI ?
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Ce que PILIQI fait, nouveau point :** « La taille se déclare dans les paramètres fiscaux de la société (grande entreprise ou ETI ; PME ou microentreprise), appréciée au 01/01/2025 sur le dernier exercice clos avant cette date, à défaut sur le premier exercice clos après ; elle fixe la date de l'obligation d'émettre, et le menu ne se montre plus après le 01/09/2027 (R83). La date de l'e-reporting qui en découlerait attend la décision de l'éditeur (contradiction C2 de `etudes/partie-09.md`). »
+- **Ce sur quoi repose la décision, à compléter par :** « impots.gouv.fr, FAQ « J'approfondis la facturation électronique » (version du 01/09/2026), 1.1, lue le 10/12/2026 ; l'article 51 de la loi n° 2008-776 et le décret n° 2008-1354 y sont cités, non relus. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9, repère D2 de `etudes/partie-09.md`). »
 
 ## D14 · Codes d'activité : la NAF 2025 au 01/01/2027
 
@@ -2184,6 +2209,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (règles G1). Maquette à mettre à jour (« Transformer en facture » sur la fiche d'un ticket et à la caisse). Réponse d'un professionnel : en attente.
 
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question de la date du statut « encaissée » : il porte la date d'encaissement effectif (CGI, annexe II, art. 242 nonies P, I, 3°, lu le 10/12/2026) ; pour l'étude de la partie 9 (D5), c'est celle du paiement du ticket ; la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (`facture-electronique.md`, « Encaissement des services ») : PILIQI garde la règle, et le conflit est soumis à l'éditeur (R86). Le cadre de facturation B7 ou S7 (« Dépôt d'une facture de bien ayant fait l'objet d'un e-reporting (TVA déjà collectée) », de même pour une prestation, annexe 7, G1.02) offre une autre voie que l'avoir d'annulation du ticket : le choix est soumis à l'éditeur (Q9.3 de `etudes/partie-09.md`), avec C2 de l'étude de la partie 6. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9, repère D5 de `etudes/partie-09.md`). »
+
 ## R11 · Preuve d'une livraison intracommunautaire
 
 **Question.** Quand une livraison à un client professionnel d'un autre État membre est-elle prouvée, et que peut vérifier PILIQI ?
@@ -2306,6 +2336,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « Un client établi à Monaco, facturé avec la TVA française, reçoit sa facture en PDF, et ses données entrent dans l'e-reporting : livraisons de biens vers Monaco, prestations à un preneur assujetti qui y est établi ou à un non assujetti qui y a son domicile (CGI, art. 290, I, 4°, a, lu le 10/12/2026, codes.droit.org, édition du 21/11/2026). L'étude en faisait une question, sur la foi d'un cabinet de conseil : le texte y répond. »
 - **Questions au professionnel, à compléter par :** « Sous quelle forme, et dans quel sens, les données d'une opération avec un client établi à Monaco entrent-elles dans l'e-reporting ? » ; « Une facture à une entité publique peut-elle partir par SUPER PDP vers Chorus Pro, l'annuaire de la facturation électronique reprenant celui des entités publiques ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 4). »
+
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le client ou le fournisseur sans SIREN est désigné par l'identifiant de l'annexe IV, art. 41 septies K (n° de TVA de l'Union, sinon code pays et seize premiers caractères de la dénomination) ; le rythme des transmissions internationales suit celui des transactions (R82, R87). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, 290, I, 1°, 3° et 4°, lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026) ; annexe II, 242 nonies M, II et annexe IV, 41 septies K, lus le 10/12/2026. Les articles L. 216-36, L. 216-47 et L. 216-48 du CIBS restent cités d'après la lecture du 09/12/2026 : l'édition du CIBS du 10/10/2026 n'a pas encore le livre de la TVA. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9). »
 
 ## R14 · Avoir d'un fournisseur sur une charge
 
@@ -3284,6 +3320,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un professionnel non assujetti sans SIREN (petite association) doit-il pouvoir être facturé ? Le point est soumis à l'éditeur.
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D2 de `etudes/partie-04.md`), complétée le même jour par la lecture du code de la commande publique et de l'art. 290 A du CGI. Règles à compléter. Maquette à mettre à jour (E4.2, E4.4, E4.10). Case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur. Réponse d'un professionnel : en attente.
+
+**Complément du 10/12/2026 (étude de la partie 9).**
+
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question « Une facture à une entité publique peut-elle partir par la plateforme du vendeur vers Chorus Pro grâce à l'annuaire ? » : oui, c'est même « la cible du dispositif » ; le dépôt direct sur Chorus Pro reste permis, et « Cette seconde modalité a vocation à être provisoire » (FAQ « Je découvre », 11.1, lue le 10/12/2026). Réponse lue à la question des données de transaction : la facture à une entité publique est dans la facture électronique ; ses données réglementaires (F1) partent par la plateforme d'émission, SUPER PDP, ou Chorus Pro pour un fournisseur qui y reste raccordé (spécifications externes, § 2.3.7) ; l'e-reporting ne porte que les opérations internationales entre professionnels et les ventes aux non-assujettis (§ 2.3.8), lus le 10/12/2026. Le choix du circuit est soumis à l'éditeur (Q9.2 de `etudes/partie-09.md`), la règle gardant ces factures hors de la plateforme. Le code de la commande publique n'a pas été relu. »
+- **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 9). »
 
 ## R43 · VIES : qui vérifie, quand, ce qui se garde, ce qui se refuse
 
@@ -4821,6 +4862,332 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D8 de `etudes/partie-08.md`), complétée le même jour à la lecture de 259 A, 1°. Règles écrites le 10/12/2026. Maquette à dessiner (N8.8, N8.9). Réponse d'un professionnel : en attente.
 
+## R82 · E-reporting : période, rythme et échéances selon le régime, total du SIREN
+
+**Question.** À quel rythme, pour quelle période et avant quelle date les ventes aux particuliers et les encaissements de services se transmettent-ils, et qui voit le total d'une société qui a plusieurs établissements ?
+
+**Décision de Claude.**
+- La clôture du jour de chaque établissement reste la source : chaque journée close se dépose à SUPER PDP, qui reçoit aussi le régime de TVA daté de la société.
+- Les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime en vigueur au premier jour de la période ; le régime simplifié d'imposition compte jusqu'à la clôture de l'exercice ouvert en 2026.
+- La période, son total, son état et le motif d'un rejet ne se lisent que dans l'espace de la société ; un établissement ne montre que ses journées, « Déposée » puis « Transmise ».
+- Une journée close après la transmission de sa période fait rectifier toute la période.
+- Proposé à l'éditeur (C2) : l'e-reporting d'une grande entreprise ou d'une ETI dû depuis le 01/09/2026.
+
+**Pourquoi**
+
+- CGI, annexe II, 242 nonies O : trois transmissions par mois au réel normal mensuel, une par mois au réel normal trimestriel et aux régimes simplifiés, une par bimestre civil en franchise en base et au remboursement forfaitaire agricole ; aucune sans transaction ; « le nombre et la fréquence des transmissions s'apprécient au niveau de chacune des plateformes agréées choisies par l'assujetti ».
+- Annexe IV, 41 septies M : transactions dans les dix jours qui suivent le 10, le 20 et le dernier jour du mois au réel normal mensuel, dans les dix jours qui suivent le mois au réel normal trimestriel, entre le 25 et le 30 du mois qui suit le mois (régimes simplifiés) ou le bimestre (franchise, forfait agricole).
+- Annexe II, 242 nonies P, III et annexe IV, 41 septies P : paiements une fois par mois, dans les dix jours qui suivent le mois au réel normal, entre le 25 et le 30 du mois suivant aux régimes simplifiés ; une fois par bimestre civil en franchise et au forfait.
+- Annexe IV, 41 septies L, II et 41 septies O, II : les ventes et les paiements des non-assujettis sont globalisés par jour.
+- Spécifications externes, § 3.7 : données agrégées par SIREN et par période ; une transmission rectificative (RE) « annule et remplace l'ensemble des données agrégées » de la période ; statuts 300 « Déposée » et 301 « Rejetée ».
+- Un total du SIREN, un rejet ou son motif montrés dans un établissement révéleraient les ventes d'un autre établissement.
+
+**Ce que PILIQI fait**
+
+1. La clôture du jour fige, par catégorie (TLB1, TPS1, TNT1, TMA1) et par taux, la base HT et la TVA des ventes aux particuliers et aux professionnels non assujettis, et, par taux, les encaissements de services ; rien pour un jour sans opération ; chaque journée close se dépose à SUPER PDP, une journée manquée dès sa clôture (règles existantes).
+2. Périodes et échéances, selon le régime en vigueur au premier jour de la période :
+   - réel normal mensuel : transactions par décade (du 1er au 10, du 11 au 20, du 21 à la fin du mois), dans les dix jours qui suivent sa fin ; paiements par mois, dans les dix jours qui suivent sa fin ;
+   - réel normal trimestriel : transactions et paiements par mois, dans les dix jours qui suivent sa fin ;
+   - régime simplifié agricole, et régime simplifié d'imposition d'une société qui y reste jusqu'à la clôture de son exercice ouvert en 2026, jusqu'à cette clôture : par mois, entre le 25 et le 30 du mois qui suit ;
+   - franchise en base et remboursement forfaitaire agricole : par bimestre civil (janvier et février, mars et avril…), entre le 25 et le 30 du mois qui suit ;
+   - en février, l'échéance du 30 est le dernier jour du mois ; une activité exonérée de TVA n'a pas de période.
+3. Un changement de régime en cours de période se relit sur le bac à sable de SUPER PDP avant d'être codé.
+4. Total du SIREN : la période, son total, son échéance, son état (300, 301) et le motif d'un rejet ne se lisent que dans l'espace de la société, par qui y voit la TVA de la société, l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements ; un établissement ne montre que ses journées, « Déposée », puis « Transmise » quand leur période est acceptée, jamais un total du SIREN, un rejet ni son motif. L'étude faisait passer la journée à « À corriger » au rejet de sa période : ce rejet peut venir d'un autre établissement, et la règle ne l'écrit pas.
+5. Une journée close ou rattrapée après la transmission de sa période, ou une régularisation qui change une journée transmise, fait transmettre une rectification (RE) de toute la période du SIREN, qui relit les totaux figés de chaque jour sans rien recalculer ; les journées déjà « Transmise » le restent.
+6. Qui forme la transmission du SIREN depuis les journées déposées, SUPER PDP ou PILIQI, se relit sur le bac à sable ; quand c'est PILIQI, la tâche qui la forme lit les totaux du jour de tous les établissements de la société depuis le contexte de la société, filtrée par elle (lecture écrite dans `isolation-et-lectures.md`).
+7. Trois jours avant l'échéance d'une période non acceptée, l'« À faire » de l'espace de la société le dit à qui y voit la TVA de la société, en rouge dès le lendemain de l'échéance, avec le rappel de la sanction (R83). La rectification demandée dans l'espace de la société porte son jeton de demande répétée ; la transmission par la tâche planifiée est protégée par l'unicité de son numéro de transmission par société et par période.
+8. Ne sont pas écrits : la date où une grande entreprise ou une ETI commence son e-reporting ; impots.gouv.fr la met au 01/09/2026, avec son émission, quand la feuille de route et cahier/5 · L41 mettent tout l'e-reporting au 01/09/2027 (contradiction C2 de `etudes/partie-09.md`, soumise à l'éditeur).
+9. Règles : `facture-electronique.md` (« Rythme et échéances », « Total du SIREN »), `tva-exigible-et-regimes.md` (« Régime de TVA daté »), `isolation-et-lectures.md` (« Société »), `tableau-de-bord.md` (« Facture électronique »), `paiements-et-avoirs.md` (« Demandes répétées »), `emails-audit-fichiers.md` (« Journal d'audit »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe II, 242 nonies M, O et P (décret n° 2026-677 du 27/07/2026) et annexe IV, 41 septies L, M, O et P (arrêté du 27/07/2026) : lus le 10/12/2026 (codes.droit.org).
+- impots.gouv.fr, « Fréquences et délais de transmission des données de transaction et de paiement (e-reporting) », mis à jour en août 2026 : lu le 10/12/2026 ; mêmes rythmes et délais ; son renvoi « sauf mois de février » porte sur l'échéance de la deuxième décade du réel normal mensuel (« 30 du mois ») ; pour la fenêtre du 25 au 30, le dernier jour de février est une lecture de Claude, la date la plus tôt ; un autre renvoi rattache le réel normal trimestriel aux « entreprises qui paient moins de 4 000 € de TVA par an », quand la règle du rythme de la CA3 (`tva-exigible-et-regimes.md`, « Rythme de la CA3 ») le fixe d'après un chiffre d'affaires de 1 000 000 € : l'e-reporting suit le rythme que la société a dans PILIQI.
+- BOI-TVA-DECLA-20-30-50-30 (version du 30/09/2026), § 50 à § 100 : lu le 10/12/2026 ; § 80, aucune transmission sans opération ; § 90, dix jours après la fin de la période ; § 100, « entre le 25 et la fin du mois suivant », là où l'arrêté dit « entre le 25 et le 30 » : PILIQI retient le 30, la date la plus tôt. Le BOFiP ne dit rien du changement de régime ni de la rectification.
+- Spécifications externes, version 3.2 du 30/04/2026, § 3.7 et son tableau 13 : lus le 10/12/2026 ; le tableau 13 met l'échéance des régimes simplifiés au dernier jour du mois suivant.
+
+**Questions au professionnel**
+
+- Dans un mois de 31 jours, l'échéance des régimes simplifiés et de la franchise est-elle le 30 (arrêté, tableau des fréquences) ou le 31 (BOFiP, § 100 ; spécifications, tableau 13) ?
+- En février, l'échéance de la deuxième décade (dix jours après le 20) tombe-t-elle en mars, ou le dernier jour de février, comme le laisse penser le renvoi « sauf mois de février » du tableau des fréquences ?
+- Un changement de régime en cours de période coupe-t-il la période la veille de sa date d'effet ?
+- Une société restée au régime simplifié d'imposition jusqu'à la clôture d'un exercice décalé transmet-elle bien chaque mois jusqu'à cette clôture ?
+- Une journée close après la transmission de sa période se corrige-t-elle par une rectification de toute la période, ou dans la période suivante ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D1 de `etudes/partie-09.md`), complétée le même jour à la lecture du tableau des fréquences, du BOFiP et des spécifications. Règles écrites le 10/12/2026, hors la date de début de l'e-reporting d'une grande entreprise ou d'une ETI (C2, à l'éditeur). Maquette à dessiner (N9.6) et à mettre à jour (E9.1, E9.2). À vérifier sur le bac à sable : qui forme la transmission du SIREN, la rectification, le changement de régime. Réponse d'un professionnel : en attente.
+
+## R83 · Date de l'obligation d'émettre, connexion tardive, sanctions
+
+**Question.** Depuis quand une société doit-elle émettre ses factures par une plateforme agréée, que lui dit PILIQI quand elle n'y est pas connectée, et quelles sanctions encourt-elle ?
+
+**Décision de Claude.**
+- La société déclare sa taille, grande entreprise ou ETI, ou PME ou microentreprise, appréciée au 01/01/2025 ; elle fixe la date de son obligation d'émettre, le 01/09/2026 ou le 01/09/2027 ; une PME peut l'anticiper.
+- Une société validée, tenue d'émettre et non connectée, le lit dans l'« À faire » de l'espace de la société.
+- L'aide de la connexion dit les sanctions ; PILIQI ne calcule aucune amende.
+- Proposé à l'éditeur : l'e-reporting à la même date que l'émission (C2) ; à la connexion, la transmission des factures et des périodes depuis la date de l'obligation, rien avant (C3).
+
+**Pourquoi**
+
+- CGI, 289 bis : facture électronique entre assujettis établis en France, par une plateforme agréée ; 290 et 290 A : données de transaction et de paiement.
+- impots.gouv.fr, « À partir de quand suis-je concerné ? » : réception pour toutes les entreprises au 01/09/2026 ; émission et transmission des données de transaction et de paiement au 01/09/2026 pour les grandes entreprises et les ETI, au 01/09/2027 pour les PME et les microentreprises.
+- FAQ « J'approfondis », 1.1 : la taille suit l'article 51 de la loi n° 2008-776 et le décret n° 2008-1354 ; « La taille de l'entreprise s'apprécie au 1er janvier 2025, sur la base du dernier exercice clos avant cette date ou, en l'absence d'un tel exercice, sur celle du premier exercice clos à compter de cette date » ; l'entreprise est l'unité légale, le SIREN.
+- FAQ « Je découvre », 1.3 : une PME peut anticiper l'émission, sans avancer son e-reporting ; « Le calendrier du e-reporting est le même que celui de la facturation électronique ».
+- CGI, 1737, III : 50 € par facture qui n'est pas émise sous forme électronique, au plus 15 000 € par année civile ; 1737, IV bis : pour la réception, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois ; 1788 D : 500 € par transmission manquée de données de transaction (I) et autant de données de paiement (II), chacune au plus 15 000 € par année civile ; 1737, V et 1788 D, V : aucune amende pour la première infraction de l'année et des trois années précédentes, réparée d'elle-même ou dans les trente jours d'une première demande.
+
+**Ce que PILIQI fait**
+
+1. Les réglages fiscaux d'une société qui a un établissement dans un territoire de la TVA portent la taille de l'entreprise, menu sans valeur par défaut, et la date où elle anticipe l'émission, datées, en ajout seul, inscrites au journal d'audit ; après le 01/09/2027, où toute société est tenue d'émettre, le menu ne se montre plus.
+2. L'émission par la plateforme est obligatoire depuis le 01/09/2026 pour une grande entreprise ou une ETI, depuis le 01/09/2027 pour une PME ou une microentreprise, ou depuis la date d'anticipation.
+3. Tant qu'une société validée, tenue d'émettre, n'est pas connectée, l'« À faire » de l'espace de la société dit au propriétaire : « Votre société doit émettre ses factures par une plateforme agréée depuis le JJ/MM/AAAA : connectez-la. »
+4. L'aide de la connexion dit les sanctions et l'exception de la première infraction réparée, sans calcul d'amende.
+5. La taille et la date d'anticipation sont protégées par leur unicité (une valeur par date d'effet).
+6. Ne sont pas écrits :
+   - la date où une grande entreprise ou une ETI commence son e-reporting, le 01/09/2026 (contradiction C2 de `etudes/partie-09.md`, soumise à l'éditeur) ;
+   - le rattrapage, à la connexion, des périodes d'e-reporting depuis la date de l'obligation, que la règle exclut (« sans rattrapage des clôtures antérieures » ; contradiction C3 de la même étude, soumise à l'éditeur) ;
+   - la limite du bouton qui transmet les factures émises avant la connexion à celles émises depuis la date de l'obligation : la règle de l'éditeur ne met aucune limite à ce bouton (contradiction relevée à l'écriture des règles, le 10/12/2026, soumise à l'éditeur) ;
+   - le sort d'une facture à une entreprise assujettie quand la société, tenue d'émettre, n'est pas connectée (Q9.1 de la même étude) et la catégorie lue au répertoire Sirene proposée pour la taille (Q9.6), questions à l'éditeur.
+7. Règles : `facture-electronique.md` (« Émission obligatoire »), `societe-et-etablissements.md` (« Identité et réglages communs »), `tableau-de-bord.md` (« Facture électronique »), `emails-audit-fichiers.md` (« Journal d'audit »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 289 bis, 290, 290 A, 1737 et 1788 D : lus le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- impots.gouv.fr, « À partir de quand suis-je concerné ? » : lu le 10/12/2026 ; il confirme que l'e-reporting d'une grande entreprise ou d'une ETI est dû depuis le 01/09/2026, ce qui fonde C2.
+- impots.gouv.fr, FAQ « J'approfondis la facturation électronique » (version du 01/09/2026), 1.1, et FAQ « Je découvre la facturation électronique » (version du 01/09/2026), 1.3 : lues le 10/12/2026. La loi n° 2008-776, art. 51, et le décret n° 2008-1354 y sont cités, non relus.
+- Spécifications externes, version 3.2 du 30/04/2026, § 2.3.5 : lu par l'étude le 10/12/2026.
+
+**Questions au professionnel**
+
+- La taille déclarée par la société suffit-elle, ou PILIQI doit-il la contrôler ?
+- Une société créée après le 01/01/2025, qui n'a pas encore clos d'exercice, quelle taille déclare-t-elle ?
+- Une PME qui a anticipé l'émission peut-elle y renoncer avant le 01/09/2027 ?
+- Une société qui se connecte après sa date d'obligation doit-elle transmettre les périodes d'e-reporting déjà échues ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D2 de `etudes/partie-09.md`), complétée le même jour à la lecture d'impots.gouv.fr. Règles écrites le 10/12/2026, hors la date de l'e-reporting d'une grande entreprise ou d'une ETI (C2) et le rattrapage à la connexion (C3, et la limite du bouton), à l'éditeur ; Q9.1 et Q9.6 attendent l'éditeur. Maquette à dessiner (N9.1, N9.8) et à mettre à jour (E9.9). Réponse d'un professionnel : en attente.
+
+## R84 · Connexion, accord formel, adresses de l'annuaire, déconnexion
+
+**Question.** Qui signe l'accord formel qui fait de SUPER PDP la plateforme de réception de la société, quelles adresses l'annuaire reçoit-il, et que devient la société qui se déconnecte ?
+
+**Décision de Claude.**
+- Le propriétaire connecte la société ; l'accord formel se signe chez SUPER PDP, par le représentant légal ou une personne qui a son mandat, ce que PILIQI dit avant ; PILIQI garde le numéro, la date, le signataire et le périmètre de l'accord.
+- L'annuaire reçoit l'adresse SIREN de la société et l'adresse SIREN_SIRET de chaque établissement, avec ses codes de routage ; une facture adressée au seul SIREN va à « À attribuer ».
+- La déconnexion, au propriétaire seul, arrête tout envoi par PILIQI sans effacer aucune trace.
+
+**Pourquoi**
+
+- CGI, annexe II, 242 nonies E bis : la plateforme du destinataire doit disposer de son accord formel pour actualiser l'annuaire ; l'accord est daté et signé par l'assujetti ou son mandataire, numéroté et conservé par la plateforme, trois ans après sa fin.
+- Annexe IV, 41 septies A bis : l'accord porte l'identité du destinataire et des plateformes, sa date d'effet et le périmètre des adresses (SIREN ; SIREN_SIRET ; SIREN_SIRET_CODEROUTAGE ; SIREN_SUFFIXE) ; « 6° Le document est daté et signé par le représentant légal de l'assujetti » ; son numéro réunit le SIREN de l'entreprise, celui de la plateforme, la date et un numéro d'ordre.
+- Annexe II, 242 nonies F : la plateforme vérifie l'identité de l'utilisateur et sa qualité de représentant légal, de mandataire ou de délégataire, avec deux facteurs.
+- Annexe II, 242 nonies E ter et E quater : changement de plateforme à tout moment ; l'ancienne maintient un an le service des statuts.
+- FAQ « Je découvre », 2.1 : chaque entreprise signe un accord formel avec la ou les plateformes qu'elle choisit.
+
+**Ce que PILIQI fait**
+
+1. Connexion : par le propriétaire seul, mot de passe redemandé ; avant de partir chez SUPER PDP, PILIQI dit que l'accord s'y signe par le représentant légal ou par une personne qui a son mandat, et nomme le représentant légal lu au registre national des entreprises quand il le tient.
+2. PILIQI garde ce que SUPER PDP rend de l'accord (numéro, date, nom et qualité du signataire, périmètre), jamais une pièce d'identité ni le document signé ; tant que SUPER PDP n'a pas l'accord, la connexion est « En attente de l'accord formel » et rien ne se reçoit ni ne s'émet par elle.
+3. Adresses : l'adresse SIREN de la société, l'adresse SIREN_SIRET de chaque établissement et ses codes de routage ; une facture adressée au seul SIREN, ou à un code de routage inconnu, va à « À attribuer » ; PILIQI ne crée pas d'adresse à suffixe, limite connue que dit l'aide. L'étude limitait l'adresse SIREN_SIRET aux établissements d'un territoire de la TVA ; la règle de l'éditeur en donne une à chaque établissement, qui reçoit ses factures où qu'il soit, et la règle écrite la garde ainsi.
+4. Un établissement fermé temporairement garde son adresse ; celle d'un établissement cédé, ou dont le SIRET est fermé au répertoire Sirene, se retire le jour de la cession ou de cette lecture ; un changement de SIRET retire l'ancienne adresse et inscrit la nouvelle le même jour ; chaque changement s'inscrit au journal des événements de l'établissement.
+5. Déconnexion : par le propriétaire seul, le nom de la société retapé et le mot de passe redemandé, après un message qui rappelle que l'émission et la réception par une plateforme agréée restent obligatoires ; PILIQI n'émet plus rien par elle ; fichiers, rapports, statuts et accusés se gardent dix ans ; les statuts que SUPER PDP maintient un an se lisent tant que son jeton d'accès le permet.
+6. Reprendre l'accord formel est aussi réservé au propriétaire ; la connexion, la reprise de l'accord et la déconnexion sont protégées par leur unicité (une connexion par société) et s'inscrivent au journal d'audit.
+7. Avant la validation de la société, la connexion se prépare sans que rien ne se transmette, ce que la page dit.
+8. Règles : `facture-electronique.md` (« Connexion et accord formel »), `comptes-et-equipe.md` (« Gestes réservés au propriétaire »), `paiements-et-avoirs.md` (« Demandes répétées »), `emails-audit-fichiers.md` (« Journal d'audit »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe II, 242 nonies E, E bis, E ter, E quater, F et H (décret n° 2026-677 du 27/07/2026) et annexe IV, 41 septies A bis (arrêté du 27/07/2026) : lus le 10/12/2026 (codes.droit.org).
+- impots.gouv.fr, FAQ « Je découvre la facturation électronique » (version du 01/09/2026), 2.1 et 2.2 : lues le 10/12/2026.
+
+**Questions au professionnel**
+
+- Le représentant légal lu au registre national des entreprises suffit-il à dire qui signe l'accord, ou faut-il demander la qualité du signataire ?
+- L'accord formel d'une société doit-il couvrir l'adresse d'un établissement situé hors des territoires de la TVA, qui reçoit ses factures ?
+- Après une déconnexion, PILIQI doit-il encore lire les statuts que l'ancienne plateforme maintient un an ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D3 de `etudes/partie-09.md`), corrigée le même jour : une adresse SIREN_SIRET pour chaque établissement, comme le veut la règle de l'éditeur. Règles écrites le 10/12/2026. Maquette à dessiner (N9.1, N9.2). À vérifier sur le bac à sable : ce que SUPER PDP rend de l'accord formel, la lecture des statuts après la déconnexion. Réponse d'un professionnel : en attente.
+
+## R85 · Cycle de vie : statuts, facture rejetée ou refusée, refus d'une facture reçue
+
+**Question.** Quels statuts PILIQI suit-il et envoie-t-il, que fait-il d'une facture émise que la plateforme rejette ou que le client refuse, et comment la société refuse-t-elle une facture reçue ?
+
+**Décision de Claude.**
+- PILIQI suit les quatre statuts obligatoires (200, 210, 212, 213) et montre les statuts facultatifs reçus.
+- Une facture refusée pour une erreur de routage se retransmet sans aucun changement ; un rejet par le portail public dû à la plateforme se corrige par elle.
+- Un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas ; une contestation la met « En litige ».
+- Proposé à l'éditeur (C1) : une facture rejetée (213), ou refusée par le client pour un autre motif que l'erreur de routage, s'annule par un avoir interne, jamais transmis, puis une nouvelle facture.
+
+**Pourquoi**
+
+- CGI, annexe IV, 41 septies G : statuts « Dépôt », « Rejet », « Refus » et « Encaissée », transmis à l'administration et à la plateforme de l'autre partie.
+- Spécifications externes, § 3.6.4 : 200 « Déposée », 210 « Refusée », 212 « Encaissée » et 213 « Rejetée » obligatoires ; 201 à 209 et 211 facultatifs, dont 205 « Approuvée » et 207 « En litige » ; « Dans les cas des statuts « Refusée » ou « Rejetée », le fournisseur doit procéder à une annulation comptable (avoir interne). Cette opération ne doit pas générer de flux de données réglementaires (F1) au PPF. »
+- Spécifications externes, § 3.6.9 : un rejet des données réglementaires par le portail public (251) dû à leur constitution depuis une facture conforme se corrige par la plateforme, sous le même numéro.
+- Annexe 7, tableau des motifs de refus : ROUTAGE_ERR, « la facture peut-être transmise à nouveau (Sans aucun changement sur les données de la facture) » ; aucun autre motif n'a cette voie.
+- FAQ « Je découvre », 3.2 : le refus est motivé et définitif.
+
+**Ce que PILIQI fait**
+
+1. Chaque document transmis montre son état : « En préparation », « Refusée par la conversion », « Déposée » (200), « Rejetée » (213), « Refusée par le client » (210), « En litige » (207), « Approuvée » (205), « Encaissée partiellement » ou « Encaissée » (212), « Non transmise : incident technique » ; tout statut facultatif reçu s'affiche.
+2. Refus ROUTAGE_ERR : « Retransmettre », une fois l'annuaire corrigé par le client ; la même facture repart sans aucun changement.
+3. Rejet 251 dû à la plateforme : elle régénère et redépose les données sous le même numéro ; PILIQI le montre.
+4. Facture reçue : « Refuser » demande un motif de la liste officielle et un texte facultatif, envoie le statut 210 et ne se reprend pas ; « Contester » envoie le statut 207, que le fournisseur peut lever ; l'attribution ne propose que les établissements de la portée de la personne, désignés par leur uuid.
+5. Chaque attribution, refus, contestation et retransmission porte son jeton de demande répétée, relit sa cible dans l'établissement ou la société active avant d'écrire, et s'inscrit au journal des événements de l'établissement et au journal d'audit de la société.
+6. L'« À faire » de l'établissement montre chaque facture rejetée, refusée par le client ou non transmise ; celui de l'espace de la société, leur seul nombre pour chaque établissement de la portée de la personne, sans nom de client ni numéro (lecture écrite dans `isolation-et-lectures.md`).
+7. Ne sont pas écrits :
+   - l'avoir interne non transmis, puis la nouvelle facture, d'une facture rejetée (213) ou refusée par le client pour un autre motif que ROUTAGE_ERR : la règle de l'éditeur redépose une facture rejetée sous le même numéro quand seules les données de transmission sont à corriger (contradiction C1 de `etudes/partie-09.md`, soumise à l'éditeur) ; si l'éditeur l'accepte, « Annuler et refaire » portera le jeton de demande répétée de l'émission ;
+   - le point 2 de l'étude, qui ne garderait le redépôt sous le même numéro que pour un rapport de validation en erreur avant tout dépôt : il restreindrait la règle de l'éditeur, qui reste telle quelle jusqu'à sa décision sur C1 ;
+   - les statuts facultatifs que PILIQI envoie pour une facture reçue, au-delà de « Refusée » (210) et « En litige » (207) (Q9.4 de la même étude, question à l'éditeur).
+8. Règles : `facture-electronique.md` (« Cycle de vie », « Attribution d'une facture reçue », « Isolation »), `paiements-et-avoirs.md` (« Demandes répétées »), `tableau-de-bord.md` (« Facture électronique »), `isolation-et-lectures.md` (« Société »), `emails-audit-fichiers.md` (« Journal d'audit »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe IV, 41 septies G et H (arrêté du 27/07/2026) : lus le 10/12/2026 (codes.droit.org, édition du 01/12/2026).
+- Spécifications externes, version 3.2 du 30/04/2026, § 3.6.4 à § 3.6.10, et annexe 7 (version 1.9), tableau des motifs de refus : lus le 10/12/2026 ; la phrase de l'avoir interne et le tableau des statuts sont recopiés mot pour mot.
+- impots.gouv.fr, FAQ « Je découvre la facturation électronique » (version du 01/09/2026), 3.2 : lue par l'étude le 10/12/2026.
+- Norme AFNOR XP Z12-012 (cycle de vie) : non lue (payante).
+
+**Questions au professionnel**
+
+- L'avoir interne d'une facture rejetée ou refusée, sans flux de données au portail public, entre-t-il dans la TVA et dans la suite des avoirs ?
+- Un rapport de validation en erreur avant tout dépôt produit-il un statut 213, ce qui changerait la voie du redépôt ?
+- Quels statuts facultatifs une entreprise doit-elle pouvoir envoyer pour une facture reçue ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D4 de `etudes/partie-09.md`). Règles écrites le 10/12/2026, hors l'avoir interne d'une facture rejetée ou refusée (C1, à l'éditeur) et les statuts facultatifs envoyés (Q9.4). Maquette à dessiner (N9.4, N9.7) et à mettre à jour (E9.3). À vérifier sur le bac à sable : si un rapport de validation en erreur produit un statut 213. Réponse d'un professionnel : en attente.
+
+## R86 · Données de paiement : statut « Encaissée » et paiements des ventes aux particuliers
+
+**Question.** Que portent les données de paiement des services, à quelle date, et comment partent-elles pour une facture électronique et pour les ventes aux particuliers ?
+
+**Décision de Claude.**
+- Chaque encaissement de services, hors option pour les débits et hors autoliquidation, part avec sa date d'encaissement effectif, la date de réception du paiement, et son montant par taux, tiré de la répartition des encaissements.
+- Sur une facture électronique, par le statut 212 « Encaissée » ; pour les ventes aux particuliers, agrégé par jour et par taux dans le flux de la période (R82).
+- L'effet d'une contre-passation sur le statut « Encaissée » se relit sur le bac à sable avant d'être codé.
+- Proposé à l'éditeur : le ticket d'un client professionnel transformé en facture déclare l'encaissement à la date du paiement du ticket ; une entité publique dont la facture passe par la plateforme déclare ses encaissements par le statut « Encaissée » (Q9.2).
+
+**Pourquoi**
+
+- CGI, 290 A : données de paiement des opérations dont la TVA est exigible à l'encaissement, hors celles dont le client est redevable ; II : y compris la commande publique.
+- Annexe II, 242 nonies P, I : numéro d'identification, période ou date de la facture, « La date d'encaissement effectif », « Le montant encaissé en euros, par taux d'imposition de la taxe sur la valeur ajoutée », numéro de la facture.
+- Annexe IV, 41 septies O : paiements des non-assujettis globalisés par jour (II) ; sur une facture électronique, par le statut « encaissée », et, à défaut de pouvoir le mettre à jour sur la période, agrégés dans le flux (III).
+- Annexe 7, G7.45 : un statut « Encaissée » dont le montant n'est pas réparti par taux est rejeté (REJ_ENCAISSEMENT) ; annexe 6, TT-96 à TT-99 : date, taux et montant de chaque paiement.
+- La date de réception du paiement fixe déjà le mois de sa TVA (`paiements-et-avoirs.md`) : l'e-reporting et la déclaration de TVA disent la même date.
+
+**Ce que PILIQI fait**
+
+1. Facture électronique d'un service, hors option pour les débits et hors autoliquidation : à chaque paiement, le statut 212 « Encaissée » porte la date de réception du paiement, son montant par taux, tiré de la répartition des encaissements, et le numéro de la facture.
+2. Ventes aux particuliers : les encaissements de services du jour, une ligne par taux, dans le flux des paiements de la période (règle existante, R82).
+3. Acompte d'un service reçu avant la facture : dans les paiements du jour de sa réception (règle existante, S20).
+4. Contre-passation d'un paiement déjà déclaré : son effet sur le statut « Encaissée » se relit sur le bac à sable de SUPER PDP avant d'être codé.
+5. La date de valeur bancaire que proposait l'étude pour un paiement rapproché de la banque n'est pas reprise : PILIQI déclare la date de réception, comme pour la TVA.
+6. Ne sont pas écrits :
+   - la date du paiement du ticket comme date d'encaissement d'un ticket transformé en facture : la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (`facture-electronique.md`, « Encaissement des services » ; R10) (contradiction relevée à l'écriture des règles, le 10/12/2026, soumise à l'éditeur) ;
+   - l'entité publique dont la facture passerait par la plateforme : la règle de l'éditeur garde ses factures hors de la plateforme (Q9.2 de `etudes/partie-09.md`, question à l'éditeur).
+7. Règles : `facture-electronique.md` (« Encaissement des services »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 290 A : lu le 10/12/2026 (codes.droit.org, édition du 21/11/2026).
+- CGI, annexe II, 242 nonies P (édition du 29/07/2026) et annexe IV, 41 septies O et P (édition du 01/12/2026) : lus le 10/12/2026.
+- Spécifications externes, version 3.2 du 30/04/2026, annexe 6 (version 1.10 : TT-96 à TT-99) et annexe 7 (version 1.9 : G7.45) : lues le 10/12/2026.
+
+**Questions au professionnel**
+
+- La date d'encaissement effectif est-elle la date de réception du paiement que garde PILIQI, ou la date de valeur de la banque ?
+- Comment se déclare la contre-passation d'un paiement déjà transmis par le statut « Encaissée » ?
+- Pour un ticket d'un client professionnel transformé en facture, l'encaissement se déclare-t-il à la date du paiement du ticket ou à celle du geste ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D5 de `etudes/partie-09.md`), corrigée le même jour : la date de réception du paiement, non la date de valeur. Règles écrites le 10/12/2026, hors la date d'encaissement d'un ticket transformé (contradiction à l'éditeur) et l'entité publique (Q9.2). Maquette à corriger (F9.2). À vérifier sur le bac à sable : la contre-passation. Réponse d'un professionnel : en attente.
+
+## R87 · Codes de la facture électronique et de l'e-reporting
+
+**Question.** Quels codes PILIQI envoie-t-il pour les cas que la règle laisse « à relire dans les spécifications externes » ?
+
+**Décision de Claude.**
+- Les codes de la facture électronique et de l'e-reporting sont des référentiels du site, datés, qui relient chaque nature, motif et document de PILIQI à son code officiel.
+- Types 380, 384, 386, 381 et 503 ; catégories TLB1, TPS1, TNT1 et TMA1 ; VATEX-FR-AE pour la sous-traitance autoliquidée, VATEX-FR-CGI261… pour une ligne exonérée par un motif de 261 à 261 E, VATEX-FR-CNWVAT sur un avoir d'escompte ; l'identifiant de 41 septies K pour un client ou un fournisseur sans SIREN.
+- Un cas sans code reste non transmis, avec son message (règle existante).
+- Proposé à l'éditeur : l'exportation vendue à un particulier en TLB1 ; la franchise en base sans n° de TVA en Z.
+
+**Pourquoi**
+
+- Annexe 7, G1.68 : TLB1, livraisons de biens soumises à la TVA ; TPS1, prestations de services soumises à la TVA ; TNT1, opérations non soumises à la TVA en France, dont celles de 258 A, I, 1° et de 259 B ; TMA1, régime de la marge ; G1.57 : en TMA1, le HT est celui de la marge.
+- Annexe 7, G1.01 : types autorisés 380, 384, 386, 381 et 503, avec leurs variantes auto-facturées ou affacturées ; G1.31 et G1.32 : la facture rectificative porte une référence à la facture rectifiée et sa date, le profil complet l'exigeant.
+- Annexe 7, référentiel VATEX : VATEX-FR-AE « Exempt based on 2 of article 283 », pour une facture en France seulement ; VATEX-FR-CGI261-1 à VATEX-FR-CGI261E-2 ; VATEX-FR-CNWVAT, seulement sur un avoir (G6.21).
+- Annexe 7, G2.32 : une facture qui ne porte que des codes O, ou que des codes E d'un motif de 261 à 261 E, est rejetée.
+- Annexe 7, G1.47 et G1.102 : le code E exige le n° de TVA du vendeur ; une entreprise en franchise sans n° de TVA peut utiliser Z.
+- Annexe IV, 41 septies K, 2° : identifiants d'un assujetti sans SIREN ; 41 septies D : données exigées au 01/09/2026 et au 01/09/2027.
+
+**Ce que PILIQI fait**
+
+1. Types : facture 380, facture de situation comprise ; facture d'acompte 386 ; facture rectificative 384, avec le numéro de la facture rectifiée et, quand le profil complet l'exige, sa date ; avoir 381 ; avoir d'une facture d'acompte 503 ; aucun autre ; VATEX-FR-CNWVAT sur un avoir seulement.
+2. Catégories : chaque ligne selon sa nature (règle existante, « Fiche d'une clôture ») ; la prestation de 259 B à un particulier établi hors de l'Union en TNT1 ; une ligne sur la marge en TMA1, avec le HT de sa marge.
+3. Sous-traitance de travaux autoliquidée : VATEX-FR-AE, son emploi pour le 2 nonies de l'article 283 du CGI confirmé par un professionnel avant d'être codé ; le cadre S5, dépôt d'une facture par un sous-traitant payé directement, n'est pas géré.
+4. Facture qui mêle des lignes exonérées par un motif de 261 à 261 E à d'autres lignes : ces lignes en E avec le code VATEX-FR-CGI261… de leur motif ; une facture toute exonérée se remet en PDF (règle existante), la plateforme la rejetant (G2.32).
+5. Client ou fournisseur sans SIREN : son n° de TVA de l'Union, ou, établi hors de l'Union, le code de son pays (ISO 3166) et les seize premiers caractères de sa dénomination, ou un autre identifiant de 41 septies K.
+6. Une table relie chaque donnée de 41 septies D à sa colonne dans PILIQI, avec la date où elle devient exigée ; un test vérifie qu'aucune donnée exigée n'est vide dans une facture émise après cette date.
+7. Débours et taxe de séjour hors de la base de la TVA : leur codage reste à relire avant d'être codé (règle existante).
+8. Ne sont pas écrits :
+   - l'exportation vendue à un particulier en TLB1, livraison soumise à la TVA et exonérée : la règle de l'éditeur (`caisse-et-clotures.md`, « Fiche d'une clôture ») range un export vers un territoire tiers à un particulier parmi les opérations non soumises à la TVA en France, soit TNT1 (contradiction relevée à l'écriture des règles, le 10/12/2026, soumise à l'éditeur) ;
+   - la vente en franchise en base en Z au taux 0 quand la société n'a pas de n° de TVA : la règle de l'éditeur la met en E avec VATEX-FR-FRANCHISE (`facture-electronique.md`, « Une vente à 0 % ») (contradiction relevée à l'écriture des règles, le 10/12/2026, soumise à l'éditeur) ;
+   - la vente à distance de biens dans l'Union au-delà du seuil en TNT1 : sans objet, PILIQI ne faisant pas ces ventes (guichet unique OSS, limite connue).
+9. Règles : `facture-electronique.md` (« Codes de la facture électronique », « Une vente à 0 % », « Hors du dispositif », ligne sur la marge), `outillage.md` (« Référentiels du site »), `territoires-et-ventes-hors-de-france.md` (« Prestation à un particulier établi hors de l'Union »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Spécifications externes, version 3.2 du 30/04/2026, annexe 7 (version 1.9 : G1.01, G1.31, G1.32, G1.47, G1.57, G1.68, G1.102, G2.32, G6.21, référentiel VATEX) et annexe 1 : lues le 10/12/2026.
+- CGI, annexe II, 242 nonies M (édition du 29/07/2026) et annexe IV, 41 septies D et K (édition du 01/12/2026) : lus le 10/12/2026.
+- CGI, art. 283, 2 nonies : non relu ; CIBS au 01/01/2027 : non relu.
+
+**Questions au professionnel**
+
+- VATEX-FR-AE couvre-t-il l'autoliquidation de la sous-traitance de travaux de construction (CGI, 283, 2 nonies, puis CIBS) ?
+- L'exportation vendue à un particulier va-t-elle en TLB1 ou en TNT1 ?
+- Une entreprise en franchise en base sans n° de TVA porte-t-elle le code Z ou le code E ?
+- Comment se codent les débours et la taxe de séjour sur une facture électronique ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D6 de `etudes/partie-09.md`). Règles écrites le 10/12/2026, hors l'exportation à un particulier en TLB1 et la franchise en Z (contradictions à l'éditeur). Maquette à corriger (F9.3). À confirmer : VATEX-FR-AE pour 283, 2 nonies ; débours et taxe de séjour. Réponse d'un professionnel : en attente.
+
+## R88 · Acomptes, situations, retenue de garantie et autoliquidation dans la facture électronique
+
+**Question.** Comment se codent une facture d'acompte, la facture qui l'impute, une facture de situation, sa retenue de garantie et l'attestation d'assurance jointe ?
+
+**Décision de Claude.**
+- Facture d'acompte de type 386 ; facture finale qui impute un acompte de type 380, en cadre B4, S4 ou M4 ; avoir d'une facture d'acompte de type 503.
+- Facture de situation de type 380, transmise avec son TTC entier ; sa retenue de garantie, son taux, son échéance et son numéro s'écrivent dans sa note tant que leur codage n'est pas fixé.
+- L'attestation d'assurance se joint à la facture électronique ; si SUPER PDP refuse la pièce jointe, ses références s'écrivent dans la note.
+- Ce codage se vérifie sur le bac à sable et dans la norme XP Z12-014 avant le lot qui le code.
+
+**Pourquoi**
+
+- Annexe 7, G1.01 : facture d'acompte 386 (500 auto-facturée) ; avoir d'une facture d'acompte 503 ; aucun type propre à une situation.
+- Annexe 7, G1.02 : cadres B1, S1, M1 (dépôt d'une facture), B4, S4, M4 (facture définitive après acompte), S5 (dépôt par un sous-traitant), B7, S7 (facture ayant fait l'objet d'un e-reporting).
+- Annexe 7, G1.60 : en cadre B4, S4 ou M4, le type n'est ni 386, ni 500, ni 503.
+- Annexe 1 : aucune donnée propre à une retenue de garantie n'y a été trouvée.
+- Annexe IV, 41 septies D : la date de l'acompte versé, si elle diffère de la date d'émission, est exigée dès le 01/09/2026.
+
+**Ce que PILIQI fait**
+
+1. Facture d'acompte : type 386, cadre B1, S1 ou M1 selon ses lignes, avec la date de versement de l'acompte (règle existante).
+2. Facture finale qui impute des acomptes : type 380, cadre B4, S4 ou M4 ; les acomptes imputés comptent dans le montant déjà payé.
+3. Avoir d'une facture d'acompte : type 503 ; avoir d'une autre facture : 381.
+4. Ventes aux particuliers : l'acompte d'un bien entre dans les transactions du jour de son encaissement, celui d'un service dans les paiements ; la vente finale ne déclare que le reste (règle existante) : la régularisation n'a pas de code propre dans le flux agrégé.
+5. Facture de situation : type 380, cadre B1, S1 ou M1 selon ses lignes, ou B4, S4 ou M4 quand elle impute un acompte, transmise avec son TTC entier ; sa retenue de garantie, son taux, son échéance et son numéro de situation s'écrivent dans sa note et ses conditions de paiement ; elle ne se remet jamais en PDF à la place de la facture électronique.
+6. Attestation d'assurance décennale (R79) : en pièce jointe ; si SUPER PDP la refuse, l'assureur, le numéro du contrat et la période de validité s'écrivent dans la note.
+7. Sous-traitance de travaux autoliquidée : VATEX-FR-AE (R87) ; le cadre S5 vise le paiement direct d'un sous-traitant, que PILIQI ne gère pas.
+8. Règles : `facture-electronique.md` (« Acomptes », « Codes de la facture électronique »), `hebergement-chantiers-location.md` (« Facture électronique d'une situation », « Attestation d'assurance décennale »). L'étude visait `prix-et-tva.md` ; la règle est écrite dans le fichier des chantiers.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Spécifications externes, version 3.2 du 30/04/2026, annexe 7 (version 1.9 : G1.01, G1.02, G1.60) et annexe 1 : lues le 10/12/2026.
+- CGI, annexe IV, 41 septies D : lu le 10/12/2026 (codes.droit.org, édition du 01/12/2026).
+- Norme AFNOR XP Z12-014 (cas d'usage) : non lue (payante).
+
+**Questions au professionnel**
+
+- Comment se code la retenue de garantie d'une facture de situation ?
+- Le numéro de situation a-t-il une donnée propre dans la facture électronique ?
+- La plateforme accepte-t-elle l'attestation d'assurance en pièce jointe de la facture électronique ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D7 de `etudes/partie-09.md`). Règles écrites le 10/12/2026. À vérifier : situation, retenue, numéro de situation et attestation jointe (bac à sable, XP Z12-014). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -4854,7 +5221,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) ; complétée le 10/12/2026 (partie 9) |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
@@ -4862,7 +5229,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
 | S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
-| D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
+| D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
 | D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md`, `hebergement-chantiers-location.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
@@ -4871,9 +5238,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
 | D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
-| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 9) |
 | D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente |
+| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | `catalogue.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -4900,10 +5267,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | `achats-et-stock.md`, `prix-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -4932,7 +5299,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
 | R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente |
+| R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
@@ -4972,3 +5339,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R79 | Attestation d'assurance décennale jointe | Attestations déposées par la société, désignées par établissement ; jointes aux devis et factures des travaux soumis ; refus sans attestation en vigueur | `hebergement-chantiers-location.md`, `isolation-et-lectures.md`, `catalogue.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
 | R80 | Chantier : avenants, réception, opposition | Avenant = devis rattaché ; réception avec ou sans réserves, échéance un an après ; opposition qui suspend ; caution, consignation | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; décompte d'un an à confirmer ; maquette à dessiner ; réponse en attente |
 | R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
+| R82 | E-reporting : période, rythme, échéances, total du SIREN | Clôture du jour source ; périodes du SIREN selon le régime daté (décade, mois, bimestre) ; échéances de 41 septies M et P ; total du SIREN dans l'espace de la société seulement ; rectification de toute la période | `facture-electronique.md`, `tva-exigible-et-regimes.md`, `isolation-et-lectures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting d'une grande entreprise ou d'une ETI (C2, à l'éditeur) ; bac à sable ; maquette à dessiner ; réponse en attente |
+| R83 | Date de l'obligation d'émettre, connexion tardive, sanctions | Taille déclarée ; émission au 01/09/2026 ou au 01/09/2027 ; anticipation ; « À faire » ; sanctions dites, sans calcul | `facture-electronique.md`, `societe-et-etablissements.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting (C2) et le rattrapage à la connexion (C3), à l'éditeur ; Q9.1 et Q9.6 à l'éditeur ; maquette à dessiner ; réponse en attente |
+| R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | `facture-electronique.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; bac à sable ; maquette à dessiner ; réponse en attente |
+| R85 | Cycle de vie, rejet, refus | Statuts obligatoires suivis, facultatifs montrés ; ROUTAGE_ERR retransmise sans changement ; rejet 251 corrigé par la plateforme ; refus motivé et définitif, contestation | `facture-electronique.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; règles écrites hors l'avoir interne (C1, à l'éditeur) et les statuts facultatifs envoyés (Q9.4) ; maquette à dessiner ; réponse en attente |
+| R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) et l'entité publique (Q9.2) ; réponse en attente |
+| R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
+| R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Décision prise le 10/12/2026 ; règles écrites ; XP Z12-014 non lue ; réponse en attente |

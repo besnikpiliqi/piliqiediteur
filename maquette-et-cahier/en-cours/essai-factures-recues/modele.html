@@ -86,12 +86,14 @@ span.gris{display:block}
     </ol>
   </details>
   <details>
-    <summary>4 points que les règles ne tranchent pas (propositions de Claude)</summary>
+    <summary>6 points que les règles ne tranchent pas (propositions de Claude)</summary>
     <ul>
       <li><b class="marque marque--contradiction">À trancher</b> « Importer en charge » : une facture de frais devient d’un geste une charge « à valider ». La règle écrite dit aujourd’hui qu’elle reste une facture reçue, comptabilisée à l’étape 5 ; les écrans de la partie 9 montrent ce geste.</li>
       <li><b class="marque marque--contradiction">À trancher</b> Une facture de frais contestée ne s’importe pas en charge tant qu’elle reste contestée.</li>
       <li><b class="marque marque--contradiction">À trancher</b> Une facture refusée après son import en charge : sa charge ne se valide jamais, comme le brouillon d’achat d’une facture refusée.</li>
       <li><b class="marque marque--contradiction">À trancher</b> « Rattacher à une facture d’achat », pour la facture d’un transporteur, et seulement à un brouillon : son HT entre dans le coût du stock.</li>
+      <li><b class="marque marque--contradiction">À trancher</b> Cadeaux : quand le cumul d’un bénéficiaire dépasse 73,00 € TTC, aucun cadeau de la charge en cours pour lui n’a de TVA déductible, et seuls les cadeaux déjà validés reçoivent la TVA collectée.</li>
+      <li><b class="marque marque--contradiction">À vérifier</b> La fenêtre « Refuser » offre toute la liste de l’annexe 7. Les motifs permis pour un refus (statut 210), et non pour un litige (207), sont à vérifier dans la norme XP Z12-012 avant le code.</li>
     </ul>
   </details>
   <div class="essai__boutons">
@@ -260,23 +262,27 @@ span.gris{display:block}
 
   /* ---------- calcul d'une charge ---------- */
   function calculer(ch) {
-    const cumul = {}; const vus = {}; const regul = []; const regule = {};
-    const res = ch.lignes.map((l, i) => {
+    /* Cumul de l'année par bénéficiaire : les cadeaux déjà validés (CADEAUX_ANT) puis toutes les lignes de cette charge.
+       Au-delà du seuil, aucune ligne de cette charge pour ce bénéficiaire n'a de TVA déductible, et seuls les cadeaux
+       déjà validés dont la TVA a été déduite reçoivent la TVA collectée (lecture proposée par Claude). */
+    const total = {};
+    ch.lignes.forEach(l => {
+      if (l.nd !== 'cadeau' || !l.benef) return;
+      if (!(l.benef in total)) total[l.benef] = (CADEAUX_ANT[l.benef] || []).reduce((s, g) => s + g.ttc, 0);
+      total[l.benef] += l.ht + l.tva;
+    });
+    const regul = [];
+    Object.keys(total).forEach(b => {
+      if (total[b] <= SEUIL_CADEAU) return;
+      let c = 0;
+      (CADEAUX_ANT[b] || []).forEach(g => { c += g.ttc; if (c <= SEUIL_CADEAU) regul.push({ benef: b, lib: g.lib + ' du ' + dFr(g.d), ht: g.ht, taux: g.taux, tva: tvaDe(g.ht, g.taux) }); });
+    });
+    const res = ch.lignes.map(l => {
       if (l.nd !== 'cadeau') { const n = NATURES[l.nd]; return { ded: pctDe(l.tva, n.pct), phrase: n.phrase }; }
       if (!l.benef) return { ded: 0, phrase: 'Indiquez le bénéficiaire : la TVA d’un cadeau se déduit selon son cumul de l’année.', manque: true };
-      const b = l.benef;
-      if (!(b in cumul)) {
-        cumul[b] = 0; vus[b] = [];
-        (CADEAUX_ANT[b] || []).forEach(g => { cumul[b] += g.ttc; if (cumul[b] <= SEUIL_CADEAU) vus[b].push({ lib: g.lib + ' du ' + dFr(g.d), ht: g.ht, taux: g.taux }); });
-      }
-      const ttc = l.ht + l.tva;
-      cumul[b] += ttc;
-      if (cumul[b] <= SEUIL_CADEAU) {
-        vus[b].push({ lib: 'Ligne ' + (i + 1) + ' de cette charge', ht: l.ht, taux: l.taux });
-        return { ded: l.tva, phrase: 'Cadeaux 2027 pour ' + b + ' : ' + eur(cumul[b]) + ' TTC, pas plus que le seuil de 73,00 € : toute la TVA se déduit.' };
-      }
-      if (!regule[b]) { regule[b] = true; vus[b].forEach(g => regul.push({ benef: b, lib: g.lib, ht: g.ht, taux: g.taux, tva: tvaDe(g.ht, g.taux) })); }
-      return { ded: 0, phrase: 'Cadeaux 2027 pour ' + b + ' : ' + eur(cumul[b]) + ' TTC, au-delà du seuil de 73,00 € : cette ligne n’a pas de TVA déductible.' };
+      const t = total[l.benef];
+      if (t <= SEUIL_CADEAU) return { ded: l.tva, phrase: 'Cadeaux 2027 pour ' + l.benef + ' : ' + eur(t) + ' TTC, pas plus que le seuil de 73,00 € : toute la TVA se déduit.' };
+      return { ded: 0, phrase: 'Cadeaux 2027 pour ' + l.benef + ' : ' + eur(t) + ' TTC, au-delà du seuil de 73,00 € : aucun cadeau de cette charge pour ce bénéficiaire n’a de TVA déductible.' };
     });
     return { lignes: res, regul, ded: res.reduce((s, x) => s + x.ded, 0) };
   }
@@ -481,7 +487,7 @@ span.gris{display:block}
       return '<tr>' + td(ent[0].t, '<b>' + esc(l.lib) + '</b>' + benef) + td('Taux', fmtTaux(l.taux), true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', '<span class="nombre">' + eur(l.tva) + '</span>', true) + td('Nature', nat) + td('TVA déductible', '<b class="nombre">' + eur(k.lignes[i].ded) + '</b><span class="gris">' + esc(k.lignes[i].phrase) + '</span>', true) + '</tr>';
     }).concat(c.horsTva.map(h => '<tr>' + td(ent[0].t, '<b>' + esc(h.lib) + '</b>') + td('Taux', 'sans TVA', true) + td('HT', '<span class="nombre">' + eur(h.mt) + '</span>', true) + td('TVA', '—', true) + td('Nature', '<span class="gris">Somme hors TVA</span>') + td('TVA déductible', '—', true) + '</tr>'));
     const nonRec = t.tva - k.ded;
-    const regul = k.regul.length ? carte('warn', 'Régularisation sur la déclaration en cours', table([{ t: 'Cadeau déjà déduit' }, { t: 'Bénéficiaire' }, { t: 'HT', n: 1 }, { t: 'TVA collectée', n: 1 }], k.regul.map(g => '<tr>' + td('Cadeau déjà déduit', esc(g.lib)) + td('Bénéficiaire', esc(g.benef)) + td('HT', '<span class="nombre">' + eur(g.ht) + '</span>', true) + td('TVA collectée', '<span class="nombre">' + eur(g.tva) + '</span>', true) + '</tr>')) + '<p class="gris">Le cumul de l’année dépasse le seuil : chaque cadeau du même cumul dont la TVA était déjà déduite reçoit une TVA collectée au taux du bien sur sa valeur d’achat HT ; rien ne se reverse.</p>') : '';
+    const regul = k.regul.length ? carte('warn', 'Régularisation sur la déclaration en cours', table([{ t: 'Cadeau déjà déduit' }, { t: 'Bénéficiaire' }, { t: 'HT', n: 1 }, { t: 'TVA collectée', n: 1 }], k.regul.map(g => '<tr>' + td('Cadeau déjà déduit', esc(g.lib)) + td('Bénéficiaire', esc(g.benef)) + td('HT', '<span class="nombre">' + eur(g.ht) + '</span>', true) + td('TVA collectée', '<span class="nombre">' + eur(g.tva) + '</span>', true) + '</tr>')) + '<p class="gris">Le cumul de l’année dépasse le seuil : chaque cadeau déjà validé du même cumul, dont la TVA était déduite, reçoit une TVA collectée au taux du bien sur sa valeur d’achat HT ; rien ne se reverse. <span class="propo">Proposition</span></p>') : '';
     const typeSel = modifiable ? '<select class="select-petit" id="ch-type" data-chg="type" aria-label="Type de charge">' + opts(c.type, TYPES.map(x => [x, x])) + '</select>' : esc(c.type);
     const paiement = modifiable ? '<input class="select-petit" type="date" id="ch-paiement" data-chg="paiement" value="' + esc(c.datePaiement) + '" min="2027-01-01" max="2028-12-31">' : (c.datePaiement ? dFr(c.datePaiement) : '—');
     return page(fil([{ t: 'Charges de l’établissement', act: 'charges' }, { t: c.num }]) + '<h1>Charge · ' + esc(c.type) + '</h1>', '',
@@ -541,7 +547,7 @@ span.gris{display:block}
     fenetre('x', 'Refuser la facture', F[r.f].nom + ' · ' + r.num,
       alerte('danger', 'Un refus est définitif : le fournisseur devra émettre un avoir.') +
       '<div class="lectures">' + lecture('Facture', esc(r.num) + ' · ' + esc(F[r.f].nom)) + lecture('TTC', eur(t.ttc)) + '</div>' +
-      '<div class="champ"><label class="champ__libelle" for="fe-motif">Motif du refus</label><select class="champ__saisie champ__saisie--liste" id="fe-motif" aria-describedby="fe-motif-aide"><option value="">Choisir un motif</option>' + MOTIFS.map(m => '<option value="' + m[0] + '">' + esc(m[1]) + ' (' + m[0] + ')</option>').join('') + '</select><p class="champ__aide" id="fe-motif-aide">Les motifs sont ceux de la liste officielle des motifs de refus (annexe 7 des spécifications externes).</p></div>' +
+      '<div class="champ"><label class="champ__libelle" for="fe-motif">Motif du refus</label><select class="champ__saisie champ__saisie--liste" id="fe-motif" aria-describedby="fe-motif-aide"><option value="">Choisir un motif</option>' + MOTIFS.map(m => '<option value="' + m[0] + '">' + esc(m[1]) + ' (' + m[0] + ')</option>').join('') + '</select><p class="champ__aide" id="fe-motif-aide">Liste de l’annexe 7 des spécifications externes. Les motifs permis pour un refus restent à vérifier dans la norme XP Z12-012.</p></div>' +
       '<div class="champ"><label class="champ__libelle" for="fe-texte">Précision facultative</label><textarea class="champ__saisie" id="fe-texte" rows="3" maxlength="500"></textarea></div>' + champCode,
       '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--danger" data-act="confirmer-refus" data-id="' + r.id + '">' + ic('x') + 'Refuser la facture</button>');
   }

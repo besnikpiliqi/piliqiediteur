@@ -48,11 +48,12 @@ const fs = require('fs');
   await pg.click('button[data-act="confirmer-charge"]');
   log('cadeaux totaux:', await txt('.totaux-charge'));
   log('régul:', await txt('.carte:has-text("Régularisation")'));
-  await pg.selectOption('#bn-1', 'Agence Horizon');
   await pg.selectOption('#bn-2', 'Agence Horizon');
+  await pg.selectOption('#bn-3', 'Agence Horizon');
   log('cadeaux totaux 3x Horizon:', await txt('.totaux-charge'));
   log('régul 2:', await txt('.carte:has-text("Régularisation")'));
   await pg.screenshot({ path: 'cap-1280-cadeaux.png', fullPage: true });
+  log('lignes cadeaux:', (await pg.locator('.carte:has-text("Lignes") tbody tr').allInnerTexts()).map(x => x.replace(/\s+/g,' ').slice(0,160)).join(' || '));
   // 4. gazole
   await pg.click('#side .ni:has-text("Factures d’achat")');
   await pg.click('.tab[data-id="recues"]');

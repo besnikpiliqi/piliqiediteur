@@ -95,6 +95,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - À la résiliation de la société : clôtures journalière, mensuelle et de l'exercice et archive signées finales, automatiques.
   - Conservation et effacements :
     - Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation, hors les effacements ci-dessous.
+      - La comptabilité de la société (écritures, journaux et grand livre édités, balances, FEC produits et leur description, documentation, travaux d'inventaire, comptes annuels arrêtés, liasses préparées, bilans d'ouverture et leurs fichiers) se garde de même dix ans, à compter de la clôture de l'exercice qu'elle concerne ou, pour un document établi après elle, du jour où il l'est (C. com., L. 123-22 ; LPF, L. 102 B) ; elle entre dans l'export complet de la société qui part (voir « Outillage »), et seul l'effacement qui suit cet export la touche (décision de Claude du 12/12/2026).
     - Seules s'effacent, à leur échéance :
       - les traces techniques (adresse IP et navigateur, après 1 an) ;
       - les copies de pièces de la vérification (dès la décision) ;

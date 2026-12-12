@@ -1067,6 +1067,7 @@ Seules les contradictions entre deux textes sont ici ; un écran qui contredit u
 - `cabinets.md` : le cabinet lit le rachat « avec son bon de rachat signé » et ne voit pas « le numéro ou la copie de la pièce d'identité du vendeur ».
 - Le bon signé et numérisé, pièce de la facture que lit le cabinet, lui montre le numéro que la règle lui cache.
 - Proposition : le bon prérempli n'imprime que la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] », comme le PDF du bon que porte le ZIP (`pdfDuBonDeRachat`) ; le numéro reste au livre seul.
+- **Tranché par l'éditeur le 12/12/2026** : le bon de rachat n'imprime jamais le numéro d'une pièce d'identité, qui reste au seul livre de police (règle écrite dans `livre-de-police-et-occasion.md`).
 
 **C3 · Le cahier 1 et les règles**
 

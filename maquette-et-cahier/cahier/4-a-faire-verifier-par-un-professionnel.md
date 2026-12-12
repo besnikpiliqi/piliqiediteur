@@ -5188,6 +5188,49 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D7 de `etudes/partie-09.md`). Règles écrites le 10/12/2026. À vérifier : situation, retenue, numéro de situation et attestation jointe (bac à sable, XP Z12-014). Réponse d'un professionnel : en attente.
 
+## R89 · Remboursement d'un avoir
+
+**Question.** Quand un avoir rend une somme déjà payée, comment le client la retrouve-t-il, et que note PILIQI ?
+
+**Décision de l'éditeur (12/12/2026).**
+- À l'avoir, le vendeur coche comment il rend la somme : « Avoir » (un crédit, comme avant) ou « Remboursement », avec le mode qu'il choisit (espèces, carte bancaire, chèque, virement, paiement en ligne).
+- PILIQI ne fait aucune opération de banque : la société rend l'argent à son client hors de PILIQI ; PILIQI note le remboursement et son mode, et le comptable le rapproche de la banque.
+
+**Décision de Claude.**
+- Le crédit s'impute toujours d'abord sur ce qui reste dû du document corrigé ; seul le reste se rend en avoir ou en remboursement.
+- Le remboursement se note dans le geste de l'avoir ou plus tard, depuis le crédit qui reste ou un bon d'avoir, jamais au-delà de ce crédit ; il porte sa date, son mode, son montant et sa référence ; c'est une opération signée et chaînée de la caisse sécurisée, avec son jeton, comptée par mode dans la clôture du jour et dans un grand total, à part des encaissements.
+- En espèces, il sort de la caisse ouverte de qui le note et il est refusé au-delà de 1 000,00 €.
+- La TVA de services du crédit rendu se minore le jour du remboursement, à proportion de ce qui est remboursé, et l'e-reporting des paiements déduit ce jour-là la part de service annulée.
+- Un avoir imprime le remboursement noté à son émission ; un remboursement noté ensuite donne un reçu de remboursement, série « RR ».
+- Rétractation et résolution pour défaut de conformité : le remboursement par le mode du paiement d'origine est proposé ; un avoir ou un autre mode demande la case « Accord exprès du client pour un autre moyen » ; l'« À faire » rappelle le délai de quatorze jours.
+
+**Pourquoi**
+
+- Code de la consommation, L. 221-24 : après une rétractation, le professionnel rembourse toutes les sommes versées au plus tard quatorze jours après avoir été informé de la décision, par le même moyen de paiement, sauf accord exprès du consommateur pour un autre.
+- L. 217-16 et L. 217-17 : la résolution de la vente pour défaut de conformité oblige à rembourser le prix, dans les quatorze jours qui suivent la réception du bien rendu, par le même moyen de paiement sauf accord exprès (étude de la partie 6, M6.7).
+- Code monétaire et financier, L. 112-6 et D. 112-3 : le paiement d'une dette en espèces par un professionnel est limité à 1 000 € ; le remboursement est une dette de la société envers son client.
+- CIBS L. 214-6, deuxième alinéa : la TVA exigible d'une prestation diminue quand la contrepartie est rendue.
+
+**Ce que PILIQI fait**
+
+1. Avoir : les deux cases « Avoir » et « Remboursement » pour la part qui ne s'impute pas sur le document corrigé ; « Remboursement » demande le mode, la date et la référence.
+2. Fiche du client et bon d'avoir : « Rembourser » le crédit qui reste.
+3. Caisse : remboursements par mode dans le relevé, la clôture du jour et les grands totaux ; espèces sorties de la caisse ouverte.
+4. TVA et e-reporting : minoration au jour du remboursement.
+5. Règles : `paiements-et-avoirs.md` (« Retours et remboursements », « Paiement en ligne », « Demandes répétées »), `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` (série « RR », impression, rétractation), `prix-et-tva.md` (avoir d'acompte), `CLAUDE.md`.
+6. Maquette : N6.9, E6.4 et E6.10 de la partie 6 sont à redessiner d'après cette décision (le geste n'est plus limité aux cas de la loi ni à une liste de motifs).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, L. 221-24, L. 217-16 et L. 217-17 ; code monétaire et financier, L. 112-6 et D. 112-3 ; CIBS L. 214-6 : textes relus par l'étude de la partie 6 et les règles de la partie 6.
+
+**Questions au professionnel**
+
+- Le plafond de 1 000 € des espèces s'applique-t-il bien au remboursement d'un client particulier ?
+- Faut-il un reçu numéroté pour un remboursement noté après l'avoir, ou la fiche de l'avoir suffit-elle ?
+
+**État.** Décision de l'éditeur du 12/12/2026, complétée par Claude. Règles écrites le 12/12/2026. Remplace l'option a de Q6.1 (partie 6) et lève la contradiction C1 de la partie 6. Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -5346,3 +5389,4 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) et l'entité publique (Q9.2) ; réponse en attente |
 | R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
 | R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Décision prise le 10/12/2026 ; règles écrites ; XP Z12-014 non lue ; réponse en attente |
+| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` |

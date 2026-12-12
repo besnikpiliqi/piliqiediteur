@@ -63,9 +63,9 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 - Vient de : identité à fournir par l'éditeur.
 
 **ML4 · L'hébergeur**
-- Phrase : « PILIQI est hébergé par [dénomination de l'hébergeur], [adresse], [numéro de téléphone], en [France, ou pays de l'Union européenne]. »
+- Phrase : « PILIQI est hébergé en France par Scaleway SAS, société par actions simplifiée, 8 rue de la Ville-l'Évêque, 75008 Paris, RCS Paris 433 115 904, [numéro de téléphone]. »
 - Source : loi n° 2004-575, art. 1-1 [S6].
-- Vient de : `outillage.md` (« hébergement en France ou dans l'Union européenne… le choix de l'hébergeur, payant, se soumet à l'éditeur »).
+- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) »). Dénomination, forme, siège et immatriculation lus le 12/12/2026 dans les mentions légales de Scaleway (https://www.scaleway.com/fr/mentions-legales/, par un moteur de recherche : la page refuse la lecture automatique) ; le numéro de téléphone se relit sur cette page avant la mise en ligne, et toute l'identité avec lui.
 
 **ML5 · Les autres pages**
 - Phrase : « Les conditions générales d'utilisation, la politique de confidentialité et la page « Cookies et traceurs » s'ouvrent depuis le pied de chaque page. »
@@ -129,7 +129,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 
 **PC6 · Qui reçoit les données**
 - Phrase : « Vos données ne sont ni vendues ni louées. Les reçoivent, chacun pour sa part :
-  - l'hébergeur de PILIQI, [dénomination] ;
+  - l'hébergeur de PILIQI, Scaleway SAS, en France ;
   - [dénomination du prestataire d'envoi des e-mails], qui achemine les e-mails de PILIQI ;
   - La Poste, qui imprime, achemine et remet le courrier recommandé (nom et adresse du destinataire, contenu du courrier) ;
   - l'INSEE et l'INPI, que PILIQI interroge avec le SIREN saisi. »
@@ -137,9 +137,9 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 - Vient de : `inscription-et-verification.md` (« Chaque fournisseur externe… est derrière une interface »), `outillage.md` (hébergeur et services extérieurs soumis à l'éditeur).
 
 **PC7 · Où sont les données**
-- Phrase : « PILIQI et ses sauvegardes sont hébergés en France ou dans un autre pays de l'Union européenne. [Prestataire d'envoi des e-mails : son pays ; s'il est hors de l'Union européenne, les garanties qui encadrent le transfert et le moyen d'en obtenir une copie.] »
+- Phrase : « PILIQI et ses sauvegardes sont hébergés en France, chez Scaleway. [Prestataire d'envoi des e-mails : son pays ; s'il est hors de l'Union européenne, les garanties qui encadrent le transfert et le moyen d'en obtenir une copie.] »
 - Source : RGPD, art. 13, § 1, f [S1].
-- Vient de : `outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes »).
+- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) »).
 
 **PC8 · Ce qui est obligatoire**
 - Phrase : « Pour inscrire votre société, il faut :

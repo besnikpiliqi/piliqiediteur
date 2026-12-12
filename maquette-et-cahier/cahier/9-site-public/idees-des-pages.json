@@ -1,1785 +1,1774 @@
 [
- {
-  "n": 1,
-  "page": "Tout le site",
-  "section": "Plan, menu et boutons",
-  "type": "Forme",
-  "texte": "Les onze pages du plan ci-dessus. En haut de chaque page, un menu de cinq entrées : « Ce que fait PILIQI », « Pour votre activité », « Facture électronique », « Caisse sécurisée », « Abonnements » ; à droite, le lien « Cabinets d'expertise comptable », « Se connecter » et les deux boutons de l'idée 2. En pied de page : « Sécurité et données », « Commencer », « Aide et contact », « Démonstration » et les quatre pages légales.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 2,
-  "page": "Tout le site",
-  "section": "Plan, menu et boutons",
-  "type": "Question",
-  "texte": "Le bouton principal, le même en haut, au milieu et en bas de chaque page.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "« Essayer la démonstration », avec « Inscrire ma société » à côté, moins visible : la démonstration ne demande ni nom ni adresse e-mail, et c'est la meilleure preuve tant que PILIQI n'a pas de clients.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "« Inscrire ma société », avec « Essayer la démonstration » à côté, moins visible.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 3,
-  "page": "Tout le site",
-  "section": "Preuves et ton",
-  "type": "Forme",
-  "texte": "Des preuves que l'on vérifie soi-même, jamais un badge : sous chaque argument, l'article de loi en petit ; un exemple au centime tiré des règles ; l'image d'un vrai écran de la maquette ; un lien vers la démonstration. Ni chiffre de clients, ni avis, ni note, ni témoignage, ni compteur animé, ni superlatif.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 4,
-  "page": "Tout le site",
-  "section": "Preuves et ton",
-  "type": "Forme",
-  "texte": "Chaque section part du souci de la société et dit une seule chose, en deux phrases au plus, avec les mots du métier ; chaque sigle s'explique la première fois (CA3, FEC, TGCA, e-reporting) ; dix sections au plus par page ; chaque page porte sa date de mise à jour et se relit à chaque mise en production et à chaque échéance légale.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 5,
-  "page": "Tout le site",
-  "section": "Preuves et ton",
-  "type": "Question",
-  "texte": "Les preuves, une fois les premiers clients venus.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Garder les seules preuves vérifiables (idée 3), sans chiffre de clients, avis ni témoignage : la consigne du site est « aucun chiffre de clients », et une preuve que chacun vérifie rassure sans rien promettre.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les ajouter une fois réels, chacun daté et sourcé (nombre de sociétés et d'établissements, avis avec le lien vers leur page d'origine, témoignages signés avec l'accord écrit de leur auteur) : il vous faudrait alors lever vous-même cette consigne.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 6,
-  "page": "Tout le site",
-  "section": "Preuves et ton",
-  "type": "Question",
-  "texte": "Nommer des marques : applications d'authentification, moyens de paiement en ligne, hébergeur.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque » ; l'hébergeur n'est nommé que dans les mentions légales, où la loi l'exige : les noms changent avec les produits, et citer une marque engage aussi la marque.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Oui, avec l'accord écrit de chaque marque.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 7,
-  "page": "Accueil",
-  "section": "Haut de page",
-  "type": "Question",
-  "texte": "La phrase d'accroche, en titre de l'accueil.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "« Vendre, facturer, encaisser et tenir ses comptes, dans chacun de ses établissements. » : elle dit ce que fait PILIQI et ce qui le distingue, sans superlatif.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "« Toute votre gestion, établissement par établissement. »",
-    "recommandee": false
-   },
-   {
-    "lettre": "c",
-    "texte": "Une phrase que vous proposez.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 8,
-  "page": "Accueil",
-  "section": "Haut de page",
-  "type": "Contenu",
-  "texte": "PILIQI réunit caisse, factures, achats et stock, TVA et comptabilité, pour chacun de vos établissements, en ligne, sur ordinateur comme sur téléphone, sans rien à installer.",
-  "source": "`societe-et-etablissements.md` (« Toute société, quel que soit son métier, fait tout dans ses établissements (vendre, facturer, encaisser, acheter, suivre son stock s'il en a), selon les activités que chacun coche. ») ; `comptabilite.md` (« PILIQI tient toute la comptabilité générale de chaque société, même sans cabinet lié ») ; `ecrans.md` (« L'application de PILIQI est le site ouvert sur un téléphone, sans application à installer »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 9,
-  "page": "Accueil",
-  "section": "Haut de page",
-  "type": "Contenu",
-  "texte": "Pour toute entreprise de France, en métropole, en Corse et dans huit territoires d'outre-mer : commerce, artisanat, bâtiment, restauration, hôtellerie, professions libérales, services, agriculture, associations assujetties et cabinets d'expertise comptable.",
-  "source": "`inscription-et-verification.md` (« toute entreprise de France (commerce, artisanat, bâtiment, hôtellerie, restauration, professions libérales, services, agriculture, associations assujetties) ») ; `societe-et-etablissements.md` (« Les territoires de la TVA sont la métropole, Corse comprise, la Guadeloupe, la Martinique et La Réunion ») et (« Guyane et Mayotte entrent dans PILIQI ») et (« Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 10,
-  "page": "Accueil",
-  "section": "Pour votre activité",
-  "type": "Contenu",
-  "texte": "Chaque établissement coche ses activités, et PILIQI lui ouvre ce que la loi demande en plus : revente d'articles, objets d'occasion, restauration, hébergement, chantiers, location.",
-  "source": "`societe-et-etablissements.md` (« six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 11,
-  "page": "Accueil",
-  "section": "Chaque jour",
-  "type": "Contenu",
-  "texte": "Dès la connexion, votre tableau de bord réunit ce qui reste à faire : ce que vous faites vous-même, ce que votre équipe doit faire, chaque ligne menant d'un clic aux documents.",
-  "source": "`tableau-de-bord.md` (« réunit, calculé à chaque affichage, tout ce qui reste en attente ») et (« mène d'un clic à la fiche quand il n'y a qu'un document »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 12,
-  "page": "Accueil",
-  "section": "Chaque jour",
-  "type": "Contenu",
-  "texte": "PILIQI suit la loi en vigueur : chaque taux change de lui-même à la date d'effet d'une loi publiée, et le logiciel affiche la version des règles fiscales qu'il suit.",
-  "source": "`prix-et-tva.md` (« La liste est datée et se met à jour d'elle-même à la date d'effet de chaque loi publiée. ») ; `ecrans.md` (« La version des règles fiscales s'affiche en bas du menu »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 13,
-  "page": "Accueil",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Dix sections, dans cet ordre : 1. l'accroche (idée 7), les idées 8 et 9, les deux boutons et l'écran 001 « Tableau de bord » ; 2. « Ce que vous faites avec PILIQI » : les cinq verbes de la page « Ce que fait PILIQI », une ligne chacun, et l'idée 11 ; 3. « Pour votre activité » : l'idée 10 en six tuiles, plus les services et l'outre-mer, chacune vers sa page ; 4. « Facture électronique » : l'idée 46 ; 5. « Caisse sécurisée » : les idées 57 et 61 ; 6. « Plusieurs établissements » : les idées 40 et 41 ; 7. « Votre expert-comptable » : l'idée 32 ; 8. « Confiance » : les idées 124, 99, 110, 111 et 12 ; 9. « Abonnements » : l'idée 112 et le prix, une fois décidé ; 10. l'appel final, avec les deux boutons.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 14,
-  "page": "Ce que fait PILIQI",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Une page ou plusieurs ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Une seule page, avec un sommaire de sept sections (Vendre ; Encaisser ; Acheter ; Déclarer ; Garder ; L'équipe ; Plusieurs établissements), puis « Ce que PILIQI ne fait pas » ; la facture électronique et la caisse sécurisée ont leur page, ici une carte chacune : on compare d'un coup d'œil, et chaque section reste courte.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Une page par section.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 15,
-  "page": "Ce que fait PILIQI",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Une image d'un vrai écran par section : 067 « Créer Facture » (Vendre) ; 004 « Caisse » (Encaisser) ; 018 « Factures d'achat » et 026 « Prix de vente » (Acheter) ; 081 « TVA » (Déclarer ; la comptabilité, à dessiner, ses écrans n'étant pas encore dans la maquette) ; 014 « Télécharger les documents » (Garder) ; 023 « Équipe de l'établissement », image acceptée `B-equipe` ; 105 « Établissements », image acceptée `A-etablissements`. Les deux cartes montrent 012 « E-reporting » et 013 « Caisse sécurisée ».",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 16,
-  "page": "Ce que fait PILIQI",
-  "section": "Vendre",
-  "type": "Contenu",
-  "texte": "Votre client reçoit son devis par un lien, le lit en entier et l'accepte en tapant son nom et en cochant « Bon pour accord » ; un particulier reçoit avec lui son droit de rétractation et le formulaire.",
-  "source": "`documents-de-vente.md` (« Il l'accepte en tapant son nom et en cochant ») et (« donnent son droit de rétractation de quatorze jours et le formulaire type »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 17,
-  "page": "Ce que fait PILIQI",
-  "section": "Vendre",
-  "type": "Contenu",
-  "texte": "Un devis accepté devient une facture en un geste ; un acompte reçu a sa facture d'acompte, et la facture finale le déduit.",
-  "source": "`documents-de-vente.md` (« Un devis accepté se transforme en facture, une seule fois ») et (« puis déduit chacun de ses acomptes »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 18,
-  "page": "Ce que fait PILIQI",
-  "section": "Vendre",
-  "type": "Contenu",
-  "texte": "Vos factures portent d'elles-mêmes les mentions de la loi et se calculent une seule fois, ligne par ligne ; une facture émise ne change plus jamais : une erreur se corrige par un avoir.",
-  "source": "`documents-de-vente.md` (« Elle exige l'identité légale complète de la société ») et (« Les mentions qui citent un fondement de TVA citent le CIBS ») et (« une facture émise ne change plus jamais et se corrige par un avoir ») ; `prix-et-tva.md` (« se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 19,
-  "page": "Ce que fait PILIQI",
-  "section": "Vendre",
-  "type": "Contenu",
-  "texte": "Les factures impayées se relancent d'elles-mêmes, chacune à son délai ; un particulier n'est relancé que si vous le choisissez, et jamais avec des pénalités.",
-  "source": "`emails-audit-fichiers.md` (« Les relances partent dans l'ordre, chacune pas avant son délai ») et (« une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 € ») ; `catalogue.md` (« Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 20,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Contenu",
-  "texte": "La caisse trouve un produit par son nom ou son code-barres scanné et encaisse en un ou plusieurs modes : espèces, carte, chèque, virement, titre-restaurant, chèque-vacances.",
-  "source": "`catalogue.md` (« Un produit se cherche aussi par son code-barres scanné. ») ; `paiements-et-avoirs.md` (« espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances ; le prélèvement n'est pas proposé à la caisse ») et (« seule la part en espèces rend la monnaie »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 21,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Contenu",
-  "texte": "Un ticket payé devient une facture en un geste, sans rien changer à ses lignes ; un retour donne un avoir, imputé sur ce que le client doit encore, ou un bon d'avoir pour une prochaine vente.",
-  "source": "`documents-de-vente.md` (« Un ticket entièrement payé, retrouvé par son numéro, se transforme en facture d'un seul geste, où l'on ne saisit que le client, sans rien changer à ses lignes ») ; `paiements-et-avoirs.md` (« Rien n'est jamais remboursé : un retour donne un crédit, imputé automatiquement d'abord sur ce qui reste dû des factures qu'il corrige ») et (« Un avoir fait au client comptoir sert de bon d'avoir »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 22,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Contenu",
-  "texte": "Votre client paie une facture à distance, par un lien, par carte ou depuis sa banque : l'argent va directement sur votre compte chez votre prestataire de paiement, et la facture est payée aussitôt.",
-  "source": "`paiements-et-avoirs.md` (« l'argent va directement à l'établissement, jamais à l'éditeur ; le lien ne propose que le restant dû et cesse quand la facture est soldée ») et (« PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confirme ») et (« la facture est payée aussitôt »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 23,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Contenu",
-  "texte": "Une coupure au mauvais moment ? Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois.",
-  "source": "`paiements-et-avoirs.md` (« chaque émission, vente à la caisse, émission de devis ») et (« paiement, contre-passation ») et (« clôture du jour ») et (« Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 24,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Question",
-  "texte": "Vendre quand internet coupe : aucune règle ne prévoit une caisse sans connexion.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Le site n'en promet rien et dit seulement ce qui est vrai (idée 23), dans l'aide et dans la question fréquente : c'est l'objection la plus fréquente des commerçants, et une promesse vague décevrait.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Décider d'abord une caisse qui vend sans connexion (règle et écrans), puis l'écrire sur le site.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 25,
-  "page": "Ce que fait PILIQI",
-  "section": "Encaisser",
-  "type": "Question",
-  "texte": "Imprimante de tickets, tiroir-caisse, afficheur client : seule la douchette est dans les règles, et le PDF d'un ticket est une page A4.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Écrire d'abord une règle sur le ticket imprimé sur papier thermique et le tiroir-caisse, puis le dire sur le site ; d'ici là, le site ne parle d'aucun matériel : un commerçant demande ce qu'il peut brancher avant de s'inscrire.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Ne rien prévoir : le site dit que PILIQI imprime ses documents en PDF.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 26,
-  "page": "Ce que fait PILIQI",
-  "section": "Acheter",
-  "type": "Contenu",
-  "texte": "Le stock naît de vos factures d'achat validées, chacune avec la pièce de votre fournisseur (PDF ou photo), ou de votre inventaire d'ouverture, puis bouge à chaque vente ou retour : chaque mouvement désigne son document.",
-  "source": "`societe-et-etablissements.md` (« produits suivis en stock, nés d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police ») ; `achats-et-stock.md` (« porte la pièce du fournisseur (PDF ou photo), jointe à la saisie ») et (« Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme, tenue par la base : chaque mouvement désigne le document de son établissement qui le justifie »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 27,
-  "page": "Ce que fait PILIQI",
-  "section": "Acheter",
-  "type": "Contenu",
-  "texte": "Le prix de vente se calcule depuis le coût d'achat et votre barème, et peut s'arrondir : prix en 9, euro rond ou multiple de 5 €.",
-  "source": "`prix-et-tva.md` (« le prix d'achat au dix-millième plus le bénéfice ») et (« un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 28,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "PILIQI compte la TVA de chaque mois d'après la loi, les biens au mois de leur livraison, les services au mois de leur encaissement, et l'affiche en estimation jusqu'à votre déclaration.",
-  "source": "`tva-exigible-et-regimes.md` (« une livraison de biens au mois de sa date de livraison ») et (« une prestation de services, restauration sur place comprise, au mois de chacun de ses encaissements ») et (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée, un écart entre les deux s'affichant »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 29,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "Déposez vos charges avec leur pièce : PILIQI propose la TVA déductible selon la loi (véhicules, carburant, cadeaux) et dit pourquoi ; votre comptable la valide, ou vous-même sans comptable.",
-  "source": "`charges-et-tva.md` (« donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi ») et (« Le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 30,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "La déclaration de TVA (CA3) : avec votre cabinet lié, elle se prépare dans PILIQI et part après votre accord ; sans cabinet, vous la déposez vous-même et la notez dans PILIQI, qui reprend votre crédit de TVA.",
-  "source": "`charges-et-tva.md` (« Le cabinet lié prépare la CA3 de la société dans le dossier de ce client ») et (« le chef de mission la télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces ») et (« CA3 notée : une société sans cabinet lié ») et (« La période est alors déclarée, et sa ligne 27 ancre la chaîne du crédit. »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 31,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "Réel normal (CA3 mensuelle ou trimestrielle), franchise en base, régimes agricoles, activité exonérée : PILIQI suit votre régime avec sa date d'effet ; il ne propose pas le régime simplifié d'imposition, supprimé au 1er janvier 2027.",
-  "source": "`societe-et-etablissements.md` (« réel normal, avec son rythme de CA3, mensuel ou trimestriel ») ; `tva-exigible-et-regimes.md` (« Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent avec une date d'effet ») et (« PILIQI n'offre pas le régime simplifié d'imposition, supprimé au 01/01/2027 »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 32,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "Votre expert-comptable lit les pièces que vous lui ouvrez, case par case, sans jamais entrer dans vos établissements ; vous pouvez mettre fin au lien quand vous voulez.",
-  "source": "`cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« Le propriétaire du client coche et décoche à son gré chacune des huit cases ») et (« Le propriétaire du client ou celui du cabinet met fin au lien quand il veut »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 33,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "PILIQI tient toute votre comptabilité générale, même sans cabinet : écritures générées depuis chaque document, lettrage, rapprochement bancaire, grand livre, balance, immobilisations, clôture, comptes annuels, liasse fiscale et fichier des écritures comptables (FEC).",
-  "source": "`comptabilite.md` (« plan de comptes, journaux par établissement, écritures générées depuis chaque document et écritures saisies ») et (« lettrage, rapprochement bancaire, grand livre, balance, immobilisations et amortissements ») et (« clôture et réouverture de l'exercice, comptes annuels et liasse fiscale ») et (« fichier des écritures comptables (FEC) conforme et son contrôle »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 34,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Contenu",
-  "texte": "Vous choisissez, exercice par exercice : comptabilité tenue dans PILIQI, par votre cabinet lié, ou hors de PILIQI par votre expert-comptable.",
-  "source": "`comptabilite.md` (« Le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 35,
-  "page": "Ce que fait PILIQI",
-  "section": "Déclarer",
-  "type": "Question",
-  "texte": "Le rapprochement bancaire : que dire de la banque ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Écrire « rapprochement bancaire » seul, sans dire comment les opérations de la banque arrivent, tant que l'agrégateur bancaire n'est pas accepté : `outillage.md` le soumet à votre accord, et « un service non accepté reste hors de PILIQI ».",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Écrire « vos comptes bancaires synchronisés », une fois l'agrégateur accepté.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 36,
-  "page": "Ce que fait PILIQI",
-  "section": "Garder",
-  "type": "Contenu",
-  "texte": "Choisissez une période et des types de documents : PILIQI vous les donne en PDF dans un ZIP, ou en récapitulatif CSV, pièces de vos fournisseurs comprises.",
-  "source": "`emails-audit-fichiers.md` (« qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV ») et (« Les originaux des pièces reçues entrent dans le téléchargement »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 37,
-  "page": "Ce que fait PILIQI",
-  "section": "L'équipe",
-  "type": "Contenu",
-  "texte": "Chaque personne a son compte et ses droits, cochés un par un, dans les établissements que vous choisissez ; un vendeur ne voit que ses ventes, sauf si vous lui ouvrez celles de l'équipe.",
-  "source": "`comptes-et-equipe.md` (« il choisit l'accès de chacun à tous les établissements, présents et futurs, ou à une sélection d'établissements, et coche ses autorisations ») ; `tableau-de-bord.md` (« Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 38,
-  "page": "Ce que fait PILIQI",
-  "section": "L'équipe",
-  "type": "Contenu",
-  "texte": "Vos vendeurs n'ont pas besoin d'adresse e-mail : ils se connectent avec leur identifiant de 8 chiffres, et leur premier mot de passe, remis en main propre, ne sert que sur un poste reconnu de l'établissement.",
-  "source": "`comptes-et-equipe.md` (« a un identifiant de 8 chiffres tiré au hasard par PILIQI ») et (« L'adresse e-mail de tout autre compte est facultative ») et (« remis en main propre par qui l'a créé, jamais envoyé par e-mail ») et (« il n'ouvre ce compte que depuis un poste de l'établissement reconnu par le propriétaire ou un responsable »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 39,
-  "page": "Ce que fait PILIQI",
-  "section": "L'équipe",
-  "type": "Question",
-  "texte": "Plusieurs vendeurs sur un même poste de caisse : le changement rapide de vendeur (code court) n'est pas dans les règles.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "L'étudier avec la caisse et l'écrire dans une règle avant d'en parler sur le site : au comptoir, chaque vendeur doit encaisser à son nom sans tout retaper.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Ne rien prévoir : chaque vendeur se connecte avec son identifiant et son mot de passe.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 40,
-  "page": "Ce que fait PILIQI",
-  "section": "Plusieurs établissements",
-  "type": "Contenu",
-  "texte": "Chaque établissement a sa caisse, son stock, ses clients, ses produits, son équipe et sa numérotation, avec son code dans chaque numéro (FAC-LYON1-2026-000001) ; vos fournisseurs sont ceux de la société.",
-  "source": "`societe-et-etablissements.md` (« Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe ») et (« inséré dans tous ses numéros (FAC-LYON1-2026-000001) ») et (« les fournisseurs sont ceux de la société »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 41,
-  "page": "Ce que fait PILIQI",
-  "section": "Plusieurs établissements",
-  "type": "Contenu",
-  "texte": "Un établissement ne voit rien des autres : un compte n'y trouve que les données de son établissement, jamais celles d'un autre.",
-  "source": "`isolation-et-lectures.md` (« aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre établissements ») ; `ecrans.md` (« la même page dans les deux cas »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 42,
-  "page": "Ce que fait PILIQI",
-  "section": "Plusieurs établissements",
-  "type": "Contenu",
-  "texte": "Propriétaire ou administrateur, vous suivez vos établissements depuis l'espace de la société : leurs chiffres, ce qui y reste à faire, leurs caisses ; le propriétaire ne vend que là où il coche « Je vends moi-même ici ».",
-  "source": "`tableau-de-bord.md` (« voient ces totaux établissement par établissement, sans nom de client, et ce qui reste à faire dans chaque établissement ») ; `caisse-et-clotures.md` (« réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée ») ; `comptes-et-equipe.md` (« ne vend que dans les établissements où il a coché »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 43,
-  "page": "Ce que fait PILIQI",
-  "section": "Ce que PILIQI ne fait pas",
-  "type": "Contenu",
-  "texte": "PILIQI ne pilote pas votre terminal de paiement, ne rembourse jamais (un retour donne un avoir), ne vend ni carte cadeau ni bon d'achat et ne transfère pas de marchandises d'un établissement à l'autre.",
-  "source": "`paiements-et-avoirs.md` (« PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir reste un mode noté ») et (« Rien n'est jamais remboursé ») ; `catalogue.md` (« PILIQI ne vend ni carte cadeau ni bon d'achat ») ; `societe-et-etablissements.md` (« aucun transfert de marchandises entre établissements »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 44,
-  "page": "Ce que fait PILIQI",
-  "section": "Ce que PILIQI ne fait pas",
-  "type": "Contenu",
-  "texte": "Il ne remplace ni votre logiciel de feuilles de soins SESAM-Vitale ni votre taximètre, et ne calcule pas l'octroi de mer ; chaque limite connue de votre activité vous est dite à l'inscription ou à la création de l'établissement.",
-  "source": "`societe-et-etablissements.md` (« Limites connues, dites à l'inscription ou à la création de l'établissement ») et (« dans le logiciel agréé SESAM-Vitale, que PILIQI ne remplace pas ») et (« taximètre : le taxi garde son taximètre et son imprimante ») et (« octroi de mer en Guyane et à Mayotte »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 45,
-  "page": "Facture électronique",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "La page en quatre temps : ce que la loi demande déjà ; ce que fait PILIQI ; ce que vous faites vous-même ; les mots expliqués en une ligne chacun (plateforme agréée, Factur-X, e-reporting). « Suis-je concerné ? » en une question qui répond dans la page, sans appel au serveur (un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?). Un lien vers la liste officielle des plateformes agréées sur impots.gouv.fr, où chacun vérifie le nom donné dans les conditions générales (idée 53). Image : 012 « E-reporting ». Aucun montant d'amende.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 46,
-  "page": "Facture électronique",
-  "section": "Ce que la loi demande déjà",
-  "type": "Contenu",
-  "texte": "Depuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques : PILIQI les reçoit pour vous, à l'adresse de chacun de vos établissements.",
-  "source": "`facture-electronique.md` (« reçoit ses factures électroniques depuis le 01/09/2026 ») et (« PILIQI les reçoit pour elle par SUPER PDP, à l'adresse de réception de chaque établissement »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 47,
-  "page": "Facture électronique",
-  "section": "Ce que fait PILIQI",
-  "type": "Contenu",
-  "texte": "PILIQI émet et reçoit vos factures électroniques par une plateforme agréée : le propriétaire de la société la connecte une seule fois, pour tous ses établissements.",
-  "source": "`facture-electronique.md` (« émet et reçoit par SUPER PDP ») et (« chaque société a une seule connexion, faite par son propriétaire »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 48,
-  "page": "Facture électronique",
-  "section": "Ce que fait PILIQI",
-  "type": "Contenu",
-  "texte": "Une facture reçue va d'elle-même au bon établissement quand son destinataire est certain ; sinon, elle attend dans la liste « À attribuer », et le propriétaire en est prévenu.",
-  "source": "`facture-electronique.md` (« elle est attribuée automatiquement à l'établissement que désignent avec certitude son SIRET destinataire ») et (« seule une facture dont le destinataire exact est incertain ou dont les informations se contredisent entre dans la liste ») et (« dont le propriétaire et les administrateurs autorisés sont alertés »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 49,
-  "page": "Facture électronique",
-  "section": "Ce que fait PILIQI",
-  "type": "Contenu",
-  "texte": "Une facture de marchandises reçue par la plateforme agréée s'importe en brouillon de facture d'achat : vous vérifiez, puis vous validez l'entrée en stock.",
-  "source": "`facture-electronique.md` (« s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 50,
-  "page": "Facture électronique",
-  "section": "Ce que fait PILIQI",
-  "type": "Contenu",
-  "texte": "Une transmission coupée par une panne reprend d'elle-même, sans jamais déposer deux fois la même facture.",
-  "source": "`facture-electronique.md` (« Une transmission interrompue par une panne se reprend d'elle-même, sous la même référence de dépôt, sans jamais déposer deux fois la même facture. »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 51,
-  "page": "Facture électronique",
-  "section": "Ce que fait PILIQI",
-  "type": "Contenu",
-  "texte": "L'e-reporting part de lui-même : ventes aux particuliers à chaque clôture du jour, encaissements de vos services, ventes à des professionnels établis hors de France ; la clôture vous montre en français ce qu'elle déclare.",
-  "source": "`facture-electronique.md` (« Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception ») et (« se déclarent dans l'e-reporting des paiements, agrégés par jour d'encaissement ») et (« E-reporting des opérations internationales entre professionnels ») ; `caisse-et-clotures.md` (« Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 52,
-  "page": "Facture électronique",
-  "section": "Ce que vous faites vous-même",
-  "type": "Contenu",
-  "texte": "Une facture à un client public ne passe pas par la plateforme : PILIQI vous dit de la déposer sur Chorus Pro.",
-  "source": "`facture-electronique.md` (« Les factures aux clients publics et aux professionnels non assujettis restent hors plateforme, avec un message. ») et (« le message d'une facture à un client public dit de la déposer sur Chorus Pro »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 53,
-  "page": "Facture électronique",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Nommer sur le site la plateforme agréée de PILIQI (SUPER PDP) ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Non : « une plateforme agréée », sans nom ; son nom se lit dans l'application et dans les conditions générales, et le lien vers la liste officielle (idée 45) permet de le vérifier : le site ne nomme aucune marque, et citer un partenaire engage aussi le partenaire.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Oui, avec l'accord écrit de la plateforme : « PILIQI émet et reçoit vos factures par SUPER PDP, plateforme agréée ».",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 54,
-  "page": "Facture électronique",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Le label officiel « Solution compatible – Facturation électronique » de la DGFiP, pour un logiciel raccordé à une plateforme agréée.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Le demander, et ne l'afficher qu'une fois obtenu, avec son lien officiel : c'est le seul signe officiel à la portée de PILIQI, et chacun peut le vérifier.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Ne pas le demander : le site s'en passe.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 55,
-  "page": "Facture électronique",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Deux faits officiels lus sur impots.gouv.fr, qu'aucune règle ne porte encore : les PME, TPE et micro-entreprises émettent leurs factures électroniques au plus tard le 1er septembre 2027 ; un PDF simple envoyé par e-mail n'est pas une facture électronique.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Les relire sur impots.gouv.fr et Légifrance, les écrire dans `facture-electronique.md`, puis les dire sur la page : une société veut savoir quand elle devra émettre, et les meilleurs sites le disent en deux lignes.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Ne dire que la réception, déjà dans les règles.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 56,
-  "page": "Caisse sécurisée",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "La page dit dans l'ordre : ce que fait la caisse chaque jour, chaque mois et chaque exercice ; ce que vous gardez, et combien de temps ; l'attestation de l'éditeur, montrée en exemple « Démonstration — sans valeur » ; l'article de loi en petit (art. L. 216-40 du CIBS). Jamais « certifiée », ni norme, ni logo ; à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, jamais « la loi l'impose ». Image : 013 « Caisse sécurisée ».",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 57,
-  "page": "Caisse sécurisée",
-  "section": "Ce que fait la caisse",
-  "type": "Contenu",
-  "texte": "Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l'exige pas.",
-  "source": "`caisse-et-clotures.md` (« Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 58,
-  "page": "Caisse sécurisée",
-  "section": "Ce que fait la caisse",
-  "type": "Contenu",
-  "texte": "Chaque jour a son ticket Z, numéroté et signé, même à zéro ; une journée qu'on oublie de clôturer se clôt d'elle-même après minuit.",
-  "source": "`caisse-et-clotures.md` (« Un ticket Z est produit chaque jour du calendrier ») et (« Sans clôture manuelle, la clôture automatique le fait, passé son minuit ») et (« Tout son contenu, séquences comprises, est signé au journal des événements »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 59,
-  "page": "Caisse sécurisée",
-  "section": "Ce que fait la caisse",
-  "type": "Contenu",
-  "texte": "Chaque mois et chaque exercice ont leur clôture signée ; l'exercice clos donne une archive signée, gardée dix ans.",
-  "source": "`caisse-et-clotures.md` (« Chaque mois et chaque exercice de l'établissement ont une clôture signée ») et (« l'exercice clos donne une archive signée, conservée dix ans »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 60,
-  "page": "Caisse sécurisée",
-  "section": "Ce que fait la caisse",
-  "type": "Contenu",
-  "texte": "Les grands totaux de chaque établissement ne reviennent jamais à zéro, et chaque ligne retirée ou prix baissé avant la validation s'inscrit au journal des événements.",
-  "source": "`caisse-et-clotures.md` (« Grands totaux perpétuels de l'établissement, en centimes, depuis sa première vente, jamais remis à zéro ») et (« S'inscrivent : l'abandon d'une vente, chaque ligne retirée, chaque baisse du prix d'une ligne avant validation »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 61,
-  "page": "Caisse sécurisée",
-  "section": "L'attestation",
-  "type": "Contenu",
-  "texte": "Chaque établissement reçoit son attestation individuelle de l'éditeur, conforme au modèle de l'administration ; PILIQI n'ayant pas de certificat d'un organisme accrédité, c'est elle qui prouve votre caisse, comme la loi le permet.",
-  "source": "`caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration ») et (« faute de certificat d'un organisme accrédité ») et (« pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 62,
-  "page": "Caisse sécurisée",
-  "section": "Question",
-  "type": "Question",
-  "texte": "Dire sur le site qui la loi dispense de la caisse sécurisée ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Non : le site dit seulement que tout établissement l'a, même quand la loi ne l'exige pas ; la liste de `caisse-et-clotures.md` est en cours de vérification (la page d'impots.gouv.fr lue le 09/12/2026 ne cite pas la tolérance pour les ventes payées toutes par un établissement de crédit), et une dispense mal dite exposerait une société à une amende.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Oui, une fois la liste vérifiée au BOFiP et dans la loi, et confirmée dans la règle.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 63,
-  "page": "Pour votre activité",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Une page par métier, ou une seule page à sections ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Une page par métier, menée depuis l'accueil par une ligne « Vous êtes… » : chaque page répond alors à la question propre à son métier, comme sur les sites qui convainquent le mieux.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Une seule page, une section par métier : plus courte à tenir, mais la question de chaque métier s'y perd.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 64,
-  "page": "Pour votre activité",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Le même ordre sur chaque page : un titre qui nomme le métier et son souci ; trois arguments, chacun avec un exemple au centime et la loi en petit ; une image réelle d'un écran ; une ligne grise « Ce que PILIQI ne fait pas pour vous », reprise des limites connues des règles ; la question la plus fréquente du métier et sa réponse honnête ; les deux boutons. Métiers dans l'ordre des sections ci-dessous. Écrans à dessiner d'abord : restauration, hébergement, chantiers, location.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 65,
-  "page": "Pour votre activité",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Le bouton « Essayer la démonstration » d'une page de métier.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Il ouvre la démonstration sur un établissement de ce métier, qu'elle a pour chaque activité : la visiteuse ou le visiteur voit tout de suite ses propres gestes.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Il ouvre la démonstration sur son accueil.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 66,
-  "page": "Pour votre activité",
-  "section": "Commerce",
-  "type": "Contenu",
-  "texte": "Vos clients voyageurs achètent en détaxe : vous notez le numéro du bordereau, puis la date de son visa, et PILIQI régularise la TVA.",
-  "source": "`territoires-et-ventes-hors-de-france.md` (« Le ticket reste à la TVA française ; on note le n° du bordereau. ») et (« La TVA n'est régularisée qu'après le visa »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 67,
-  "page": "Pour votre activité",
-  "section": "Commerce",
-  "type": "Contenu",
-  "texte": "Vous vendez hors de France : PILIQI applique l'exonération et sa mention, note vos preuves de transport et rappelle celles qui manquent ; pour vos ventes à distance dans l'Union, il vous prévient à 8 000 € sur l'année et refuse la vente qui ferait dépasser 10 000 €.",
-  "source": "`territoires-et-ventes-hors-de-france.md` (« Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées. ») et (« PILIQI prévient à 8 000 € sur l'année en cours et refuse, avec un message clair, la vente qui ferait dépasser 10 000 € ») ; `documents-de-vente.md` (« export vers un territoire tiers »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 68,
-  "page": "Pour votre activité",
-  "section": "Artisanat et bâtiment",
-  "type": "Contenu",
-  "texte": "Un chantier réunit le client, l'adresse et le devis accepté ; chaque situation facture l'avancement, acomptes déduits, avec sa retenue de garantie (situation à 60 % d'un devis de 20 000,00 € : 12 000,00 €, retenue 600,00 €, net 11 400,00 €).",
-  "source": "`documents-de-vente.md` (« Un chantier réunit un client, une adresse et un devis accepté ») et (« porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ») ; `prix-et-tva.md` (« un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 € »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 69,
-  "page": "Pour votre activité",
-  "section": "Artisanat et bâtiment",
-  "type": "Contenu",
-  "texte": "Travaux dans un logement : le taux réduit ou intermédiaire ne s'ouvre qu'avec la mention par laquelle votre client atteste les conditions, d'après le modèle du BOFiP, acceptée avec le devis.",
-  "source": "`documents-de-vente.md` (« s'imprime mot pour mot d'après le modèle publié au BOFiP à la date du devis ») ; `prix-et-tva.md` (« elle seule ouvre le taux intermédiaire ou réduit du territoire »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 70,
-  "page": "Pour votre activité",
-  "section": "Artisanat et bâtiment",
-  "type": "Contenu",
-  "texte": "Sous-traitance de travaux : votre facture porte « Autoliquidation », sans TVA ; votre assurance professionnelle s'imprime sur vos devis et factures, et aucun devis de chantier ne part sans elle.",
-  "source": "`documents-de-vente.md` (« sous-traitance de travaux de construction en autoliquidation, dans un établissement ») et (« où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 71,
-  "page": "Pour votre activité",
-  "section": "Artisanat et bâtiment",
-  "type": "Contenu",
-  "texte": "Boulanger, traiteur, ébéniste : vos articles fabriqués se vendent à leur prix, sans stock à tenir ; sur les marchés ou chez vos clients, vos ventes sont celles de votre établissement.",
-  "source": "`catalogue.md` (« Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ») et (« il n'a jamais de stock ») ; `societe-et-etablissements.md` (« Un commerçant ambulant, un artisan qui travaille chez ses clients ou un consultant à domicile a pour établissement celui du répertoire »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 72,
-  "page": "Pour votre activité",
-  "section": "Artisanat et bâtiment",
-  "type": "Question",
-  "texte": "Bâtiment : bibliothèque d'ouvrages et de prix, métré, planning des équipes ; aucune règle ne les prévoit.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un artisan les cherche, et le silence le décevrait après son inscription.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 73,
-  "page": "Pour votre activité",
-  "section": "Restauration",
-  "type": "Contenu",
-  "texte": "Chaque vente est « Sur place » ou « À emporter », chaque article garde ses deux taux, proposés selon votre territoire, et la caisse prend titres-restaurant et chèques-vacances, en vous avertissant au-delà du plafond journalier des titres-restaurant.",
-  "source": "`prix-et-tva.md` (« Chaque article y a deux taux, que PILIQI propose dans la liste du territoire ») ; `caisse-et-clotures.md` (« Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement ») et (« au-delà du plafond journalier d'utilisation des titres-restaurant ») et (« la caisse avertit sans bloquer »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 74,
-  "page": "Pour votre activité",
-  "section": "Restauration",
-  "type": "Contenu",
-  "texte": "Un menu à prix unique se partage entre ses taux d'après les prix à la carte, selon la méthode du BOFiP : un menu de 25,00 € sur place donne 19,23 € à 10 % et 5,77 € à 20 %.",
-  "source": "`catalogue.md` (« un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte ») ; `prix-et-tva.md` (« BOI-TVA-LIQ-30-20-10-20 ») et (« menu de 25,00 € sur place, plat à 20,00 € à 10 % et vin à 6,00 € à 20 % : 19,23 € à 10 %, TVA 1,75 €, et 5,77 € à 20 %, TVA 0,96 € »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 75,
-  "page": "Pour votre activité",
-  "section": "Restauration",
-  "type": "Question",
-  "texte": "Restauration : plan de salle, envoi en cuisine, commande à table, réservation, vente à emporter en ligne ; aucune règle ne les prévoit.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "La page vise d'abord le comptoir, la vente à emporter, le traiteur et le café, et dit en une ligne grise que PILIQI ne fait pas ces fonctions tant que vous n'en décidez pas autrement : un restaurant à service à table les attend, et les taire le décevrait.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 76,
-  "page": "Pour votre activité",
-  "section": "Hébergement",
-  "type": "Contenu",
-  "texte": "Chaque séjour porte sa ligne « Taxe de séjour », calculée nuit par nuit sans les personnes exonérées (deux adultes et un enfant, trois nuits à 0,99 € par adulte : 5,94 €) ; PILIQI établit l'état de chaque période et suit son reversement.",
-  "source": "`prix-et-tva.md` (« chaque ticket ou facture d'hébergement porte une ligne ») et (« × les personnes non exonérées de cette nuit ») et (« deux adultes et un enfant, trois nuits à 80,00 € TTC ») et (« taxe de séjour 2 × 3 × 0,99 € = 5,94 € ») et (« PILIQI établit l'état de chaque période, avec ce que demande le code général des collectivités territoriales (R. 2333-51), et suit son reversement au comptable public »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 77,
-  "page": "Pour votre activité",
-  "section": "Hébergement",
-  "type": "Question",
-  "texte": "Hébergement : réservations, planning des chambres, lien avec les plateformes de réservation ; aucune règle ne les prévoit.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "La page dit que PILIQI facture et encaisse le séjour, sans être un logiciel de réservation, tant que vous n'en décidez pas autrement : un hôtelier doit le savoir avant de s'inscrire.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 78,
-  "page": "Pour votre activité",
-  "section": "Location",
-  "type": "Contenu",
-  "texte": "PILIQI suit vos contrats de location à durée ; vos dépôts de garantie restent hors chiffre d'affaires et hors TVA : un dépôt de 500,00 € règle un loyer impayé de 120,00 € TTC (TVA 20,00 €), garde 80,00 € d'indemnité sans TVA pour une rayure, et 300,00 € sont rendus.",
-  "source": "`societe-et-etablissements.md` (« contrats de location à durée, dépôts de garantie reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA ») ; `prix-et-tva.md` (« dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,00 € exigible ce jour-là), 80,00 € d'indemnité sans TVA, 300,00 € rendus. ») ; `paiements-et-avoirs.md` (« pour un dommage au bien loué, une indemnité hors du champ de la TVA, avec son reçu d'indemnité numéroté »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 79,
-  "page": "Pour votre activité",
-  "section": "Location",
-  "type": "Question",
-  "texte": "Location : calendrier des disponibilités, réservation en ligne, empreinte de carte ; aucune règle ne les prévoit, et PILIQI ne pilote aucun terminal de paiement.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un loueur les cherche d'abord.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 80,
-  "page": "Pour votre activité",
-  "section": "Objets d'occasion",
-  "type": "Contenu",
-  "texte": "Votre livre de police est tenu dans PILIQI : chaque rachat s'inscrit le jour même, avec son bon de rachat signé, et chaque objet reçoit son numéro, sans trou.",
-  "source": "`achats-et-stock.md` (« il s'inscrit le jour même, au moment où il a lieu ») et (« La facture que crée le livre de police a pour pièce le bon de rachat signé ») et (« chaque objet reçoit un numéro d'ordre, reporté sur l'objet, à la suite des précédents, sans trou »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 81,
-  "page": "Pour votre activité",
-  "section": "Objets d'occasion",
-  "type": "Contenu",
-  "texte": "Les garde-fous de la loi : IMEI contrôlé et unique en stock, pas d'espèces pour un rachat au-delà de 1 000 €, jamais pour des métaux ; la pièce d'identité du vendeur est notée, jamais copiée.",
-  "source": "`achats-et-stock.md` (« un IMEI compte 15 chiffres avec une clé de contrôle (Luhn) exacte, et n'appartient qu'à un seul objet encore en stock ») et (« dépasse 1 000,00 € ne se paie pas en espèces ») et (« Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces ») et (« PILIQI ne demande ni ne garde aucune copie ni photo de la pièce d'identité »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 82,
-  "page": "Pour votre activité",
-  "section": "Objets d'occasion",
-  "type": "Contenu",
-  "texte": "La TVA sur la marge se calcule objet par objet, et aucun document de votre client ne la montre : en métropole, acheté 120,00 € et vendu 180,00 €, un objet porte 10,00 € de TVA.",
-  "source": "`prix-et-tva.md` (« Base, objet par objet ») et (« acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 € ») ; `documents-de-vente.md` (« Aucun document que voit le client (ticket, facture, avoir, devis »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 83,
-  "page": "Pour votre activité",
-  "section": "Professions libérales et services",
-  "type": "Contenu",
-  "texte": "Soins, enseignement : chaque ligne exonérée porte son motif et l'article de loi qui la fonde ; les frais avancés pour votre client se refacturent en débours, sans TVA.",
-  "source": "`prix-et-tva.md` (« une ligne peut être exonérée, avec son motif choisi dans une liste datée qui cite l'article du CIBS, imprimé sur le document ») et (« soins à finalité thérapeutique des professions de santé ») et (« Les lignes de débours et de taxe de séjour ne sont pas des ventes : sans TVA ni remise »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 84,
-  "page": "Pour votre activité",
-  "section": "Micro-entrepreneurs",
-  "type": "Contenu",
-  "texte": "Micro-entrepreneur : PILIQI tient de lui-même votre livre des recettes et, si vous vendez des marchandises ou de l'hébergement, votre registre des achats.",
-  "source": "`emails-audit-fichiers.md` (« Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes ») et (« s'il vend des marchandises ou de l'hébergement, son registre des achats »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 85,
-  "page": "Pour votre activité",
-  "section": "Micro-entrepreneurs",
-  "type": "Contenu",
-  "texte": "Franchise en base : PILIQI suit vos plafonds sur vos ventes faites dans PILIQI, réduits la première année (début le 1er juillet 2027 : 93 500 € deviennent 47 134,25 €), et refuse en franchise la vente qui dépasserait celui de l'année.",
-  "source": "`societe-et-etablissements.md` (« PILIQI tient pour la société, en centimes HT, par année civile, deux cumuls des ventes ») et (« début le 01/07/2027, 184 jours sur 365 : 93 500 € deviennent 47 134,25 € ») et (« La vente qui ferait dépasser un plafond de l'année en cours ») et (« PILIQI ne voit pas les ventes faites hors de PILIQI »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 86,
-  "page": "Pour votre activité",
-  "section": "Agriculture",
-  "type": "Contenu",
-  "texte": "Régime simplifié agricole, ou remboursement forfaitaire agricole : PILIQI vous donne la liste des encaissements qui sert à demander vous-même votre remboursement.",
-  "source": "`tva-exigible-et-regimes.md` (« base de la compensation forfaitaire ») ; `societe-et-etablissements.md` (« base de la compensation forfaitaire qu'il demande lui-même »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 87,
-  "page": "Pour votre activité",
-  "section": "Associations",
-  "type": "Contenu",
-  "texte": "Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene.",
-  "source": "`societe-et-etablissements.md` (« Toutes les formes s'inscrivent de la même façon ») ; `inscription-et-verification.md` (« Une association que le registre national des entreprises ne connaît pas reçoit ce courrier au nom de son représentant, à l'adresse lue au répertoire Sirene. »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 88,
-  "page": "Pour votre activité",
-  "section": "Corse et outre-mer",
-  "type": "Contenu",
-  "texte": "Corse, Guadeloupe, Martinique, La Réunion : PILIQI propose les taux de votre territoire, et chaque établissement suit son heure locale ; une vente faite à 20 h en Martinique est du jour même.",
-  "source": "`prix-et-tva.md` (« 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion) ») ; `caisse-et-clotures.md` (« une vente faite à 20 h en Martinique est du jour même »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 89,
-  "page": "Pour votre activité",
-  "section": "Corse et outre-mer",
-  "type": "Contenu",
-  "texte": "Guyane et Mayotte : ventes sans TVA, octroi de mer non calculé ; Saint-Martin : la TGCA sur chaque ligne et son état préparé ; Saint-Barthélemy et Saint-Pierre-et-Miquelon : la taxe de séjour de 5 % et son état.",
-  "source": "`territoires-et-ventes-hors-de-france.md` (« un établissement de ces territoires vend sans aucune ligne de TVA ») et (« l'octroi de mer n'est pas calculé ») et (« chaque ligne porte la taxe générale sur le chiffre d'affaires ») et (« Document de travail, en PDF et en Excel, jamais transmis ») et (« PILIQI établit l'état de chaque mois (nuitées, prix des nuitées, taxe) ») ; `societe-et-etablissements.md` (« Saint-Barthélemy et Saint-Pierre-et-Miquelon une taxe de séjour de 5 % »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 90,
-  "page": "Cabinets d'expertise comptable",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Une entrée à part, en haut de chaque page, comme les meilleurs sites séparent le parcours des comptables. La page suit la journée du cabinet : son espace, les pièces de ses clients, sa production ; puis « Ce que votre client voit, ce qu'il décide », qui reprend l'idée 32. Images : 110 « Bonjour Claire » et 170 « Troc Multimédia · Synthèse ».",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 91,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre espace",
-  "type": "Contenu",
-  "texte": "Votre cabinet, vérifié au tableau de l'Ordre avant tout lien avec un client, a son espace : vos dossiers, liés à PILIQI ou non, leur production, votre équipe, vos invitations ; la double authentification y est obligatoire pour tous.",
-  "source": "`cabinets.md` (« L'espace du cabinet est un panneau à lui ») et (« ses dossiers, liés ou non, avec leur production ») et (« Son inscription au tableau de l'Ordre des experts-comptables est vérifiée ») et (« il n'invite, ne lie ni ne lit aucun client ») ; `comptes-et-equipe.md` (« obligatoire pour tout compte d'un cabinet »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 92,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre espace",
-  "type": "Contenu",
-  "texte": "Invitez un client par son SIREN : vous choisissez les établissements qu'il gérera dans PILIQI et leurs activités ; il n'a plus qu'à choisir son mot de passe.",
-  "source": "`cabinets.md` (« ceux que la société gérera dans PILIQI (au moins un) et leurs activités ») et (« ne choisit que son mot de passe »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 93,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Vos clients",
-  "type": "Contenu",
-  "texte": "Vous lisez les pièces de vos clients liés selon les cases qu'ils cochent, sans jamais entrer dans leurs établissements ; chaque pièce est « À traiter », « Question » ou « Traitée », et votre question arrive au client dans PILIQI.",
-  "source": "`cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« selon les huit cases que le client coche ») et (« chaque pièce y est ») et (« tout compte de la société cliente qui voit la pièce visée, prévenu et relancé »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 94,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre production",
-  "type": "Contenu",
-  "texte": "Votre production se fait dans le dossier (écritures, rapprochements, révision, livrables, FEC), que votre client lit en lecture seule ; sa CA3 se télétransmet après son accord, au titre du mandat de votre signataire.",
-  "source": "`cabinets.md` (« La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée du cabinet ») et (« le client lié la lit en lecture seule ») ; `charges-et-tva.md` (« elle se télétransmet après cet accord, au titre du mandat du signataire »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 95,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre production",
-  "type": "Contenu",
-  "texte": "Les rôles d'un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur, assistant, consultation, paie, juridique ; le signataire, dont la qualité est vérifiée, signe seul pour le cabinet la lettre de mission et les attestations.",
-  "source": "`cabinets.md` (« Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation ») et (« gestionnaire de paie et juriste ») et (« Il signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations ») et (« dont la qualité d'expert-comptable inscrit ou de salarié autorisé est vérifiée et en cours »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 96,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre production",
-  "type": "Contenu",
-  "texte": "Dans chaque dossier aussi : la vigilance anti-blanchiment, que votre client ne voit jamais, la paie et la DSN, et le juridique (actes, formalités, approbation des comptes).",
-  "source": "`cabinets.md` (« Il tient la vigilance anti-blanchiment du dossier : identification du client et de son bénéficiaire effectif, niveau de risque ») et (« Le client ne la voit jamais ») et (« gestionnaire de paie : la paie, la DSN et les données des salariés du dossier ») et (« juriste : le juridique du dossier (actes, formalités, registres, approbation des comptes) »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 97,
-  "page": "Cabinets d'expertise comptable",
-  "section": "Votre production",
-  "type": "Contenu",
-  "texte": "Vos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la lettre de mission.",
-  "source": "`cabinets.md` (« y facture ses honoraires avec le même moteur que toute vente de PILIQI ») et (« La fiche client de son établissement se crée depuis la lettre de mission du dossier »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 98,
-  "page": "Sécurité et données",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Quatre blocs, chacun avec sa promesse puis sa preuve : où sont vos données ; qui y accède ; combien de temps elles se gardent ; comment partir. Seul le pays exact attend le choix de l'hébergeur (idée 100) ; les pages légales sont à un clic.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 99,
-  "page": "Sécurité et données",
-  "section": "Où sont vos données",
-  "type": "Contenu",
-  "texte": "Vos données et leurs sauvegardes sont hébergées en France ou dans l'Union européenne, chiffrées en transit (TLS 1.2 au moins) et au repos (AES-256) ; les sauvegardes sont sur un second site, et leur restauration se teste chaque trimestre.",
-  "source": "`outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes ») et (« TLS 1.2 au moins en transit, AES-256 au repos ») et (« sauvegardes chiffrées sur un second site ») et (« test de restauration chaque trimestre »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 100,
-  "page": "Sécurité et données",
-  "section": "Où sont vos données",
-  "type": "Question",
-  "texte": "Le lieu de l'hébergement.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Dire le pays exact une fois l'hébergeur choisi : un pays rassure plus que « en France ou dans l'Union européenne », et « en France » seul serait aujourd'hui une promesse que les règles ne tiennent pas.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Garder « en France ou dans l'Union européenne ».",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 101,
-  "page": "Sécurité et données",
-  "section": "Où sont vos données",
-  "type": "Question",
-  "texte": "Publier les délais de reprise après une panne : une heure de données perdues au plus, reprise en quatre heures au plus ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Oui, une fois l'hébergeur choisi et ces deux chiffres écrits aussi comme engagement dans les conditions générales : aucun site lu ne les donne, c'est une preuve rare.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Non : ils restent des objectifs de l'hébergement, hors du site.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 102,
-  "page": "Sécurité et données",
-  "section": "Où sont vos données",
-  "type": "Question",
-  "texte": "Une page publique de l'état du service (disponibilité, incidents) ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Oui, une fois l'hébergeur choisi, et servie sans aucun site tiers qui ne serait pas accepté : elle prouve chaque jour ce que le site promet.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Non.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 103,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "Chaque société est isolée des autres, et l'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé.",
-  "source": "`isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») ; `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 104,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "La double authentification se met en service avec l'application de votre choix et dix codes de secours, et se redemande toujours pour l'accord sur une déclaration de TVA, le lien avec un cabinet ou une signature.",
-  "source": "`comptes-et-equipe.md` (« Double authentification : par une application d'authentification ») et (« avec dix codes de secours à usage unique ») et (« le code se redemande toujours là où la double authentification est exigée pour un geste (signature, accord sur une déclaration de TVA, lien avec un cabinet) »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 105,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "La double authentification est obligatoire pour le propriétaire et les administrateurs.",
-  "source": "`etudes/partie-02.md`, Q1, option a (« obligatoire pour le propriétaire et pour tout administrateur, proposée aux autres comptes »).",
-  "conditionnelle": "Q1 de la partie 2",
-  "options": []
- },
- {
-  "n": 106,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "À chaque connexion, vous voyez la date de la précédente ; un compte suspendu ou retiré est déconnecté aussitôt, partout, et son historique reste.",
-  "source": "`comptes-et-equipe.md` (« À chaque connexion, la personne voit la date de sa connexion précédente. ») et (« la suspension ou le retrait d'un compte ferme aussitôt toutes ses sessions ») et (« L'historique garde le nom de chaque personne tel qu'il était au moment de chaque opération. »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 107,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "Votre profil montre les appareils connectés à votre compte et vos dernières connexions ; un clic déconnecte tous les autres appareils.",
-  "source": "`etudes/partie-02.md`, Q3, option a (« Elle montre les appareils connectés, chacun avec ») et (« Elle montre aussi les 20 dernières connexions »).",
-  "conditionnelle": "Q3 de la partie 2",
-  "options": []
- },
- {
-  "n": 108,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "Une connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail.",
-  "source": "`etudes/partie-02.md`, Q4, option a (« connexion depuis un appareil jamais vu (hors postes reconnus) »).",
-  "conditionnelle": "Q4 de la partie 2",
-  "options": []
- },
- {
-  "n": 109,
-  "page": "Sécurité et données",
-  "section": "Qui y accède",
-  "type": "Contenu",
-  "texte": "Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, et prévient l'éditeur au moindre écart.",
-  "source": "`emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. ») ; `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 110,
-  "page": "Sécurité et données",
-  "section": "Combien de temps",
-  "type": "Contenu",
-  "texte": "Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée garde la consultation et les téléchargements.",
-  "source": "`caisse-et-clotures.md` (« Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation ») ; `societe-et-etablissements.md` (« lecture seule (consultation et téléchargements) ») et (« Une société résiliée ou révoquée montre à ses comptes la même lecture seule qu'une société suspendue »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 111,
-  "page": "Sécurité et données",
-  "section": "Comment partir",
-  "type": "Contenu",
-  "texte": "Vous partez ? PILIQI vous livre l'export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu'à quand.",
-  "source": "`outillage.md` (« PILIQI livre l'export complet dans les 30 jours, avec les archives signées de la caisse de chaque établissement ») et (« puis une attestation de départ qui dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 112,
-  "page": "Abonnements",
-  "section": "Ce qui est déjà fixé",
-  "type": "Contenu",
-  "texte": "L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui.",
-  "source": "`societe-et-etablissements.md` (« L'abonnement (étape 12) compte les établissements de toute société, cabinet d'expertise comptable compris. ») ; `paiements-et-avoirs.md` (« L'établissement paie les frais du prestataire sur son propre compte chez lui ; PILIQI ne prend rien sur les paiements »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 113,
-  "page": "Abonnements",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Une fois les prix décidés (idée 114) : chaque prix HT et TTC, par établissement et par mois, avec ce qui est compris à côté ; un exemple chiffré (« une société de trois établissements paie… ») et un calculateur qui ne change que l'affichage, sans appel au serveur ; la même phrase de prix sur chaque page ; jamais de prix « dès » qui cache un engagement, de quota caché, de compte à rebours ni de prix en dollars.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 114,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Prix et formules (montants à fixer par vous).",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi : la règle compte les établissements, et chaque fonction que montre le site est alors comprise, sans « selon la formule ».",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Deux ou trois formules, chacune avec ses fonctions, comme la feuille de route le prévoit (« plans, limites, fonctionnalités par plan »).",
-    "recommandee": false
-   },
-   {
-    "lettre": "c",
-    "texte": "Un prix par société, plus un prix par établissement.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 115,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Un essai gratuit ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Pas d'essai : la démonstration en tient lieu, et la société n'est facturée qu'à partir de sa validation, une fois la règle écrite à l'étape 12 : avant la validation, rien de réel n'est possible, et un essai n'y montrerait rien de plus que la démonstration.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Un premier mois offert après la validation.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 116,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Dire qu'un établissement fermé n'est plus facturé ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Oui, une fois la règle écrite à l'étape 12 : « Un établissement fermé n'est plus compté ; il l'est de nouveau à sa réouverture. » : un saisonnier se le demande avant de s'inscrire.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Non.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 117,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Ce qui est compris dans le prix : la plateforme agréée, le courrier recommandé de vérification, la caisse sécurisée et son attestation, l'export complet au départ.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Tout compris, dit en clair sous les prix, avec « aucun frais de départ » : un client qui hésite demande d'abord ce qui s'ajoute.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "La plateforme agréée et le courrier refacturés à part, au coût, chiffrés sur la page.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 118,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "L'engagement.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Sans engagement, au mois, résiliable à tout moment, le départ suivant l'idée 111 : la réversibilité est déjà décidée, et un engagement que le prix affiché ne dit pas est une erreur relevée sur plusieurs sites lus.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Un engagement d'un an, avec sa remise dite à côté du prix.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 119,
-  "page": "Abonnements",
-  "section": "Questions",
-  "type": "Question",
-  "texte": "Les cabinets et leurs clients.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Le cabinet paie ses propres établissements comme toute société, et chaque client paie les siens : c'est la règle de toute société, la plus simple à lire.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Le cabinet paie l'abonnement des clients qu'il invite (la feuille de route parle de « facturation des clients qu'il invite »).",
-    "recommandee": false
-   },
-   {
-    "lettre": "c",
-    "texte": "Un prix réduit pour les clients invités par un cabinet.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 120,
-  "page": "Commencer",
-  "section": "La page",
-  "type": "Question",
-  "texte": "« Commencer » : une page à part, ou une section de l'accueil ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Une page à part, ouverte par « Inscrire ma société » : le courrier recommandé et l'attente avant la validation surprennent, et une page qui les explique avant l'inscription évite un abandon en route.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Une section de l'accueil.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 121,
-  "page": "Commencer",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Trois étapes numérotées, chacune avec son image acceptée du module 2 : 1. le SIREN (`A2-inscription-siren`) ; 2. les établissements (`L1-lien-etablissements`) ; 3. le courrier et son code (`V2-verification-attente`) ; puis « Pendant que le courrier arrive », « Passer à PILIQI » et « Qui ne peut pas s'inscrire ».",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 122,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Pour inscrire votre société, il suffit de son SIREN, de son type, de votre adresse e-mail et d'un mot de passe : PILIQI la lit au répertoire Sirene de l'INSEE, et vous cochez ceux de ses établissements actifs que vous gérez.",
-  "source": "`inscription-et-verification.md` (« Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus. ») ; `societe-et-etablissements.md` (« PILIQI montre la liste des établissements actifs du SIREN (nom, adresse, code d'activité) ; le propriétaire coche ceux qu'il gère dans PILIQI »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 123,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Quand vous inscrivez vous-même votre société, un courrier recommandé part au nom de son représentant légal, à l'adresse officielle du siège ; le code qu'il porte, saisi dans PILIQI, valide votre société.",
-  "source": "`inscription-et-verification.md` (« une lettre recommandée avec avis de réception au nom du représentant légal ») et (« Saisir le code valide la société qui s'inscrit elle-même ») ; `etudes/partie-02.md`, Q11, option a (« toujours l'adresse officielle du siège »).",
-  "conditionnelle": "Q11 de la partie 2",
-  "options": []
- },
- {
-  "n": 124,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Votre SIREN n'appartient qu'à votre société dans PILIQI ; une société inscrite sans vous ? Le courrier dit comment le signaler, et l'éditeur, par sa procédure, révoque celle qui a pris votre SIREN.",
-  "source": "`inscription-et-verification.md` (« un SIREN n'appartient qu'à une seule société dans tout PILIQI ») et (« comment signaler une inscription qu'il n'a pas demandée ») et (« un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 125,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Pendant que le courrier arrive, vous préparez tout (établissements et activités, équipe, catalogue) ; rien de réel ne part avant la validation : ni ticket, ni facture, ni e-mail à un client.",
-  "source": "`inscription-et-verification.md` (« La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché ») et (« Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission) »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 126,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Le courrier n'arrive pas ? Un nouveau courrier se demande 15 jours après le premier ; ensuite, l'éditeur traite votre cas sur pièces.",
-  "source": "`inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier ») et (« l'éditeur traite le cas à la main, sur pièces déposées dans l'application »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 127,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "Votre cabinet d'expertise comptable est sur PILIQI ? Il peut vous inviter : votre société naît alors validée, sans courrier.",
-  "source": "`comptes-et-equipe.md` (« s'inscrit par le lien de son invitation, valable 7 jours, et naît validée, sans courrier »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 128,
-  "page": "Commencer",
-  "section": "S'inscrire",
-  "type": "Contenu",
-  "texte": "PILIQI n'accepte ni une commune ou un établissement public administratif, ni un assujetti unique à la TVA, ni une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna, qui n'a pas de SIREN.",
-  "source": "`inscription-et-verification.md` (« commune, établissement public administratif ») et (« un assujetti unique à la TVA ») ; `societe-et-etablissements.md` (« Les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, qui n'ont pas de SIREN, ne s'inscrivent pas. »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 129,
-  "page": "Commencer",
-  "section": "Passer à PILIQI",
-  "type": "Contenu",
-  "texte": "Vous démarrez avec votre stock : l'inventaire d'ouverture le reprend avec son coût, et vos objets d'occasion avec leur numéro de l'ancien livre de police.",
-  "source": "`achats-et-stock.md` (« Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un produit suivi en stock de l'établissement ») et (« avec son prix d'achat et son numéro dans l'ancien livre de police »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 130,
-  "page": "Commencer",
-  "section": "Passer à PILIQI",
-  "type": "Contenu",
-  "texte": "Vous arrivez avec un crédit de TVA ? Indiquez celui d'une de vos déclarations déposées : PILIQI en part pour reporter votre crédit.",
-  "source": "`charges-et-tva.md` (« La société indique le crédit de TVA de l'une de ses déclarations déposées ») et (« sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 131,
-  "page": "Commencer",
-  "section": "Passer à PILIQI",
-  "type": "Question",
-  "texte": "Ce qu'une société reprend de son ancien logiciel.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Le site ne promet que ce que les règles tiennent (stock, ancien livre de police, crédit de TVA) et dit que les factures déjà émises restent dans l'ancien logiciel, à conserver ; l'import d'un catalogue et des clients depuis un fichier s'écrit d'abord dans une règle : c'est la première crainte de qui change de logiciel.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Une reprise des données faite par l'éditeur, à son prix, décidée et écrite d'abord.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 132,
-  "page": "Aide et contact",
-  "section": "La page",
-  "type": "Contenu",
-  "texte": "Une question, un accès perdu, une société inscrite sans vous : écrivez à l'éditeur, à l'adresse de cette page ; vos droits sur vos données s'y exercent aussi, par écrit ou par courrier, avec une réponse dans le mois.",
-  "source": "`comptes-et-equipe.md` (« ou par courrier à l'éditeur, avec une réponse dans le mois ») ; `inscription-et-verification.md` (« comment signaler une inscription qu'il n'a pas demandée »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 133,
-  "page": "Aide et contact",
-  "section": "La page",
-  "type": "Contenu",
-  "texte": "Propriétaire, vous n'avez plus accès à votre adresse ni à votre double authentification ? L'éditeur vous rend l'accès par un courrier recommandé au siège.",
-  "source": "`comptes-et-equipe.md` (« le propriétaire par la procédure de récupération de l'éditeur, par courrier recommandé au siège »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 134,
-  "page": "Aide et contact",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Comment joindre l'éditeur, et quand ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Une adresse e-mail et l'adresse postale, sans formulaire (écran N13 de l'étude de la partie 2), avec un délai de réponse que vous tiendrez vraiment, le même sur toutes les pages : les sites lus qui promettent une aide sans horaires, ou deux horaires différents, perdent la confiance.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Ajouter un téléphone et ses horaires, le soir et le samedi compris.",
-    "recommandee": false
-   },
-   {
-    "lettre": "c",
-    "texte": "Ajouter un formulaire.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 135,
-  "page": "Aide et contact",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Les questions fréquentes de la page.",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Les quatre cas de N13 (accès du propriétaire perdu, société inscrite sans vous, courrier qui n'arrive pas, droits sur les données), plus les objections lues sur les autres sites (facture électronique, caisse sécurisée, internet qui coupe, prix, départ), chaque réponse reprenant une idée acceptée, sans rien de plus : ce sont les questions posées avant l'inscription.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Les quatre cas de N13 seulement.",
-    "recommandee": false
-   }
-  ]
- },
- {
-  "n": 136,
-  "page": "Démonstration",
-  "section": "La page",
-  "type": "Contenu",
-  "texte": "Essayez PILIQI sans inscription, sans compte et sans formulaire : rien de ce que vous tapez ne quitte votre navigateur, et aucun traceur ne vous suit.",
-  "source": "`demonstration.md` (« Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire ») et (« après le chargement de la page, rien ne part vers un serveur ») et (« aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 137,
-  "page": "Démonstration",
-  "section": "La page",
-  "type": "Contenu",
-  "texte": "Changez de regard : propriétaire, administrateur, responsable, vendeur, cabinet ; chacun n'y voit que ce que son rôle voit dans PILIQI.",
-  "source": "`demonstration.md` (« chaque compte du sélecteur n'y voit que ce que son rôle voit dans le logiciel »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 138,
-  "page": "Démonstration",
-  "section": "La page",
-  "type": "Contenu",
-  "texte": "Ses sociétés et ses personnes sont fictives, ses montants et ses mentions justes, et elle montre ce que PILIQI fait en production, ni plus ni moins ; chaque document porte « Démonstration — sans valeur ».",
-  "source": "`demonstration.md` (« ses montants, mentions, numéros et documents, fixes, sont justes ») et (« Elle ne montre que ce que PILIQI fait en production ») et (« Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte »).",
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 139,
-  "page": "Démonstration",
-  "section": "La page",
-  "type": "Forme",
-  "texte": "Le bouton « Essayer la démonstration » de chaque page ouvre la démonstration sur son propre domaine, avec son « Parcours guidé » ; cette page dit en trois lignes ce qu'on y trouve et ce qu'elle n'envoie pas.",
-  "source": null,
-  "conditionnelle": null,
-  "options": []
- },
- {
-  "n": 140,
-  "page": "Démonstration",
-  "section": "La page",
-  "type": "Question",
-  "texte": "Une vidéo de trois minutes, tournée dans la démonstration ?",
-  "source": null,
-  "conditionnelle": null,
-  "options": [
-   {
-    "lettre": "a",
-    "texte": "Pas à la mise en ligne : la démonstration ouverte montre plus qu'une vidéo, qui se périme à chaque mise en production et devrait être servie par le site lui-même, sans aucun site tiers.",
-    "recommandee": true
-   },
-   {
-    "lettre": "b",
-    "texte": "Oui, trois minutes au plus, servie par le site lui-même et refaite à chaque mise en production.",
-    "recommandee": false
-   }
-  ]
- }
+  {
+    "n": 1,
+    "page": "Tout le site",
+    "section": "Plan, menu et boutons",
+    "type": "Forme",
+    "texte": "Les onze pages du plan ci-dessus. En haut de chaque page, un menu de cinq entrées : « Ce que fait PILIQI », « Pour votre activité », « Facture électronique », « Caisse sécurisée », « Abonnements » ; à droite, le lien « Cabinets d'expertise comptable », « Se connecter » et les deux boutons de l'idée 2. En pied de page : « Sécurité et données », « Commencer », « Aide et contact », « Démonstration » et les quatre pages légales.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 2,
+    "page": "Tout le site",
+    "section": "Plan, menu et boutons",
+    "type": "Question",
+    "texte": "Le bouton principal, le même en haut, au milieu et en bas de chaque page.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "« Essayer la démonstration », avec « Inscrire ma société » à côté, moins visible : la démonstration ne demande ni nom ni adresse e-mail, et c'est la meilleure preuve tant que PILIQI n'a pas de clients.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "« Inscrire ma société », avec « Essayer la démonstration » à côté, moins visible.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "page": "Tout le site",
+    "section": "Preuves et ton",
+    "type": "Forme",
+    "texte": "Des preuves que l'on vérifie soi-même, jamais un badge : sous chaque argument, l'article de loi en petit ; un exemple au centime tiré des règles ; l'image d'un vrai écran de la maquette ; un lien vers la démonstration. Ni chiffre de clients, ni avis, ni note, ni témoignage, ni compteur animé, ni superlatif.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 4,
+    "page": "Tout le site",
+    "section": "Preuves et ton",
+    "type": "Forme",
+    "texte": "Chaque section part du souci de la société et dit une seule chose, en deux phrases au plus, avec les mots du métier ; chaque sigle s'explique la première fois (CA3, FEC, TGCA, e-reporting) ; dix sections au plus par page ; chaque page porte sa date de mise à jour et se relit à chaque mise en production et à chaque échéance légale.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 5,
+    "page": "Tout le site",
+    "section": "Preuves et ton",
+    "type": "Question",
+    "texte": "Les preuves, une fois les premiers clients venus.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Garder les seules preuves vérifiables (idée 3), sans chiffre de clients, avis ni témoignage : la consigne du site est « aucun chiffre de clients », et une preuve que chacun vérifie rassure sans rien promettre.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les ajouter une fois réels, chacun daté et sourcé (nombre de sociétés et d'établissements, avis avec le lien vers leur page d'origine, témoignages signés avec l'accord écrit de leur auteur) : il vous faudrait alors lever vous-même cette consigne.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "page": "Tout le site",
+    "section": "Preuves et ton",
+    "type": "Question",
+    "texte": "Nommer des marques : applications d'authentification, moyens de paiement en ligne. L'hébergeur, lui, se nomme : Scaleway (décision de l'éditeur du 12/12/2026, idées 99 et 100).",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque » : les noms changent avec les produits, et citer une marque engage aussi la marque.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Oui, avec l'accord écrit de chaque marque.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "page": "Accueil",
+    "section": "Haut de page",
+    "type": "Question",
+    "texte": "La phrase d'accroche, en titre de l'accueil.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "« Vendre, facturer, encaisser et tenir ses comptes, dans chacun de ses établissements. » : elle dit ce que fait PILIQI et ce qui le distingue, sans superlatif.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "« Toute votre gestion, établissement par établissement. »",
+        "recommandee": false
+      },
+      {
+        "lettre": "c",
+        "texte": "Une phrase que vous proposez.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "page": "Accueil",
+    "section": "Haut de page",
+    "type": "Contenu",
+    "texte": "PILIQI réunit caisse, factures, achats et stock, TVA et comptabilité, pour chacun de vos établissements, en ligne, sur ordinateur comme sur téléphone, sans rien à installer.",
+    "source": "`societe-et-etablissements.md` (« Toute société, quel que soit son métier, fait tout dans ses établissements (vendre, facturer, encaisser, acheter, suivre son stock s'il en a), selon les activités que chacun coche. ») ; `comptabilite.md` (« PILIQI tient toute la comptabilité générale de chaque société, même sans cabinet lié ») ; `ecrans.md` (« L'application de PILIQI est le site ouvert sur un téléphone, sans application à installer »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 9,
+    "page": "Accueil",
+    "section": "Haut de page",
+    "type": "Contenu",
+    "texte": "Pour toute entreprise de France, en métropole, en Corse et dans huit territoires d'outre-mer : commerce, artisanat, bâtiment, restauration, hôtellerie, professions libérales, services, agriculture, associations assujetties et cabinets d'expertise comptable.",
+    "source": "`inscription-et-verification.md` (« toute entreprise de France (commerce, artisanat, bâtiment, hôtellerie, restauration, professions libérales, services, agriculture, associations assujetties) ») ; `societe-et-etablissements.md` (« Les territoires de la TVA sont la métropole, Corse comprise, la Guadeloupe, la Martinique et La Réunion ») et (« Guyane et Mayotte entrent dans PILIQI ») et (« Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 10,
+    "page": "Accueil",
+    "section": "Pour votre activité",
+    "type": "Contenu",
+    "texte": "Chaque établissement coche ses activités, et PILIQI lui ouvre ce que la loi demande en plus : revente d'articles, objets d'occasion, restauration, hébergement, chantiers, location.",
+    "source": "`societe-et-etablissements.md` (« six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 11,
+    "page": "Accueil",
+    "section": "Chaque jour",
+    "type": "Contenu",
+    "texte": "Dès la connexion, votre tableau de bord réunit ce qui reste à faire : ce que vous faites vous-même, ce que votre équipe doit faire, chaque ligne menant d'un clic aux documents.",
+    "source": "`tableau-de-bord.md` (« réunit, calculé à chaque affichage, tout ce qui reste en attente ») et (« mène d'un clic à la fiche quand il n'y a qu'un document »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 12,
+    "page": "Accueil",
+    "section": "Chaque jour",
+    "type": "Contenu",
+    "texte": "PILIQI suit la loi en vigueur : chaque taux change de lui-même à la date d'effet d'une loi publiée, et le logiciel affiche la version des règles fiscales qu'il suit.",
+    "source": "`prix-et-tva.md` (« La liste est datée et se met à jour d'elle-même à la date d'effet de chaque loi publiée. ») ; `ecrans.md` (« La version des règles fiscales s'affiche en bas du menu »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 13,
+    "page": "Accueil",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Dix sections, dans cet ordre : 1. l'accroche (idée 7), les idées 8 et 9, les deux boutons et l'écran 001 « Tableau de bord » ; 2. « Ce que vous faites avec PILIQI » : les cinq verbes de la page « Ce que fait PILIQI », une ligne chacun, et l'idée 11 ; 3. « Pour votre activité » : l'idée 10 en six tuiles, plus les services et l'outre-mer, chacune vers sa page ; 4. « Facture électronique » : l'idée 46 ; 5. « Caisse sécurisée » : les idées 57 et 61 ; 6. « Plusieurs établissements » : les idées 40 et 41 ; 7. « Votre expert-comptable » : l'idée 32 ; 8. « Confiance » : les idées 124, 99, 110, 111 et 12 ; 9. « Abonnements » : l'idée 112 et le prix, une fois décidé ; 10. l'appel final, avec les deux boutons.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 14,
+    "page": "Ce que fait PILIQI",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Une page ou plusieurs ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Une seule page, avec un sommaire de sept sections (Vendre ; Encaisser ; Acheter ; Déclarer ; Garder ; L'équipe ; Plusieurs établissements), puis « Ce que PILIQI ne fait pas » ; la facture électronique et la caisse sécurisée ont leur page, ici une carte chacune : on compare d'un coup d'œil, et chaque section reste courte.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Une page par section.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "page": "Ce que fait PILIQI",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Une image d'un vrai écran par section : 067 « Créer Facture » (Vendre) ; 004 « Caisse » (Encaisser) ; 018 « Factures d'achat » et 026 « Prix de vente » (Acheter) ; 081 « TVA » (Déclarer ; la comptabilité, à dessiner, ses écrans n'étant pas encore dans la maquette) ; 014 « Télécharger les documents » (Garder) ; 023 « Équipe de l'établissement », image acceptée `B-equipe` ; 105 « Établissements », image acceptée `A-etablissements`. Les deux cartes montrent 012 « E-reporting » et 013 « Caisse sécurisée ».",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 16,
+    "page": "Ce que fait PILIQI",
+    "section": "Vendre",
+    "type": "Contenu",
+    "texte": "Votre client reçoit son devis par un lien, le lit en entier et l'accepte en tapant son nom et en cochant « Bon pour accord » ; un particulier reçoit avec lui son droit de rétractation et le formulaire.",
+    "source": "`documents-de-vente.md` (« Il l'accepte en tapant son nom et en cochant ») et (« donnent son droit de rétractation de quatorze jours et le formulaire type »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 17,
+    "page": "Ce que fait PILIQI",
+    "section": "Vendre",
+    "type": "Contenu",
+    "texte": "Un devis accepté devient une facture en un geste ; un acompte reçu a sa facture d'acompte, et la facture finale le déduit.",
+    "source": "`documents-de-vente.md` (« Un devis accepté se transforme en facture, une seule fois ») et (« puis déduit chacun de ses acomptes »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 18,
+    "page": "Ce que fait PILIQI",
+    "section": "Vendre",
+    "type": "Contenu",
+    "texte": "Vos factures portent d'elles-mêmes les mentions de la loi et se calculent une seule fois, ligne par ligne ; une facture émise ne change plus jamais : une erreur se corrige par un avoir.",
+    "source": "`documents-de-vente.md` (« Elle exige l'identité légale complète de la société ») et (« Les mentions qui citent un fondement de TVA citent le CIBS ») et (« une facture émise ne change plus jamais et se corrige par un avoir ») ; `prix-et-tva.md` (« se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 19,
+    "page": "Ce que fait PILIQI",
+    "section": "Vendre",
+    "type": "Contenu",
+    "texte": "Les factures impayées se relancent d'elles-mêmes, chacune à son délai ; un particulier n'est relancé que si vous le choisissez, et jamais avec des pénalités.",
+    "source": "`emails-audit-fichiers.md` (« Les relances partent dans l'ordre, chacune pas avant son délai ») et (« une relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 € ») ; `catalogue.md` (« Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 20,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Contenu",
+    "texte": "La caisse trouve un produit par son nom ou son code-barres scanné et encaisse en un ou plusieurs modes : espèces, carte, chèque, virement, titre-restaurant, chèque-vacances.",
+    "source": "`catalogue.md` (« Un produit se cherche aussi par son code-barres scanné. ») ; `paiements-et-avoirs.md` (« espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances ; le prélèvement n'est pas proposé à la caisse ») et (« seule la part en espèces rend la monnaie »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 21,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Contenu",
+    "texte": "Un ticket payé devient une facture en un geste, sans rien changer à ses lignes ; un retour donne un avoir, imputé sur ce que le client doit encore, ou un bon d'avoir pour une prochaine vente.",
+    "source": "`documents-de-vente.md` (« Un ticket entièrement payé, retrouvé par son numéro, se transforme en facture d'un seul geste, où l'on ne saisit que le client, sans rien changer à ses lignes ») ; `paiements-et-avoirs.md` (« Rien n'est jamais remboursé : un retour donne un crédit, imputé automatiquement d'abord sur ce qui reste dû des factures qu'il corrige ») et (« Un avoir fait au client comptoir sert de bon d'avoir »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 22,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Contenu",
+    "texte": "Votre client paie une facture à distance, par un lien, par carte ou depuis sa banque : l'argent va directement sur votre compte chez votre prestataire de paiement, et la facture est payée aussitôt.",
+    "source": "`paiements-et-avoirs.md` (« l'argent va directement à l'établissement, jamais à l'éditeur ; le lien ne propose que le restant dû et cesse quand la facture est soldée ») et (« PILIQI enregistre seul le paiement en ligne, dès que le prestataire de paiement le confirme ») et (« la facture est payée aussitôt »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 23,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Contenu",
+    "texte": "Une coupure au mauvais moment ? Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois.",
+    "source": "`paiements-et-avoirs.md` (« chaque émission, vente à la caisse, émission de devis ») et (« paiement, contre-passation ») et (« clôture du jour ») et (« Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré, sans doublon »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 24,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Question",
+    "texte": "Vendre quand internet coupe : aucune règle ne prévoit une caisse sans connexion.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Le site n'en promet rien et dit seulement ce qui est vrai (idée 23), dans l'aide et dans la question fréquente : c'est l'objection la plus fréquente des commerçants, et une promesse vague décevrait.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Décider d'abord une caisse qui vend sans connexion (règle et écrans), puis l'écrire sur le site.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 25,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Question",
+    "texte": "Imprimante de tickets, tiroir-caisse, afficheur client : seule la douchette est dans les règles, et le PDF d'un ticket est une page A4.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Écrire d'abord une règle sur le ticket imprimé sur papier thermique et le tiroir-caisse, puis le dire sur le site ; d'ici là, le site ne parle d'aucun matériel : un commerçant demande ce qu'il peut brancher avant de s'inscrire.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Ne rien prévoir : le site dit que PILIQI imprime ses documents en PDF.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 26,
+    "page": "Ce que fait PILIQI",
+    "section": "Acheter",
+    "type": "Contenu",
+    "texte": "Le stock naît de vos factures d'achat validées, chacune avec la pièce de votre fournisseur (PDF ou photo), ou de votre inventaire d'ouverture, puis bouge à chaque vente ou retour : chaque mouvement désigne son document.",
+    "source": "`societe-et-etablissements.md` (« produits suivis en stock, nés d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police ») ; `achats-et-stock.md` (« porte la pièce du fournisseur (PDF ou photo), jointe à la saisie ») et (« Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme, tenue par la base : chaque mouvement désigne le document de son établissement qui le justifie »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 27,
+    "page": "Ce que fait PILIQI",
+    "section": "Acheter",
+    "type": "Contenu",
+    "texte": "Le prix de vente se calcule depuis le coût d'achat et votre barème, et peut s'arrondir : prix en 9, euro rond ou multiple de 5 €.",
+    "source": "`prix-et-tva.md` (« le prix d'achat au dix-millième plus le bénéfice ») et (« un prix en 9 (la dizaine d'euros la plus proche, moins 1 €), l'euro le plus proche ou le multiple de 5 € le plus proche »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 28,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "PILIQI compte la TVA de chaque mois d'après la loi, les biens au mois de leur livraison, les services au mois de leur encaissement, et l'affiche en estimation jusqu'à votre déclaration.",
+    "source": "`tva-exigible-et-regimes.md` (« une livraison de biens au mois de sa date de livraison ») et (« une prestation de services, restauration sur place comprise, au mois de chacun de ses encaissements ») et (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée, un écart entre les deux s'affichant »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 29,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "Déposez vos charges avec leur pièce : PILIQI propose la TVA déductible selon la loi (véhicules, carburant, cadeaux) et dit pourquoi ; votre comptable la valide, ou vous-même sans comptable.",
+    "source": "`charges-et-tva.md` (« donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi ») et (« Le propriétaire ne valide que quand aucun comptable ne valide les charges de sa société »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 30,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "La déclaration de TVA (CA3) : avec votre cabinet lié, elle se prépare dans PILIQI et part après votre accord ; sans cabinet, vous la déposez vous-même et la notez dans PILIQI, qui reprend votre crédit de TVA.",
+    "source": "`charges-et-tva.md` (« Le cabinet lié prépare la CA3 de la société dans le dossier de ce client ») et (« le chef de mission la télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces ») et (« CA3 notée : une société sans cabinet lié ») et (« La période est alors déclarée, et sa ligne 27 ancre la chaîne du crédit. »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 31,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "Réel normal (CA3 mensuelle ou trimestrielle), franchise en base, régimes agricoles, activité exonérée : PILIQI suit votre régime avec sa date d'effet ; il ne propose pas le régime simplifié d'imposition, supprimé au 1er janvier 2027.",
+    "source": "`societe-et-etablissements.md` (« réel normal, avec son rythme de CA3, mensuel ou trimestriel ») ; `tva-exigible-et-regimes.md` (« Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent avec une date d'effet ») et (« PILIQI n'offre pas le régime simplifié d'imposition, supprimé au 01/01/2027 »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 32,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "Votre expert-comptable lit les pièces que vous lui ouvrez, case par case, sans jamais entrer dans vos établissements ; vous pouvez mettre fin au lien quand vous voulez.",
+    "source": "`cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« Le propriétaire du client coche et décoche à son gré chacune des huit cases ») et (« Le propriétaire du client ou celui du cabinet met fin au lien quand il veut »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 33,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "PILIQI tient toute votre comptabilité générale, même sans cabinet : écritures générées depuis chaque document, lettrage, rapprochement bancaire, grand livre, balance, immobilisations, clôture, comptes annuels, liasse fiscale et fichier des écritures comptables (FEC).",
+    "source": "`comptabilite.md` (« plan de comptes, journaux par établissement, écritures générées depuis chaque document et écritures saisies ») et (« lettrage, rapprochement bancaire, grand livre, balance, immobilisations et amortissements ») et (« clôture et réouverture de l'exercice, comptes annuels et liasse fiscale ») et (« fichier des écritures comptables (FEC) conforme et son contrôle »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 34,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Contenu",
+    "texte": "Vous choisissez, exercice par exercice : comptabilité tenue dans PILIQI, par votre cabinet lié, ou hors de PILIQI par votre expert-comptable.",
+    "source": "`comptabilite.md` (« Le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 35,
+    "page": "Ce que fait PILIQI",
+    "section": "Déclarer",
+    "type": "Question",
+    "texte": "Le rapprochement bancaire : que dire de la banque ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Écrire « rapprochement bancaire » seul, sans dire comment les opérations de la banque arrivent, tant que l'agrégateur bancaire n'est pas accepté : `outillage.md` le soumet à votre accord, et « un service non accepté reste hors de PILIQI ».",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Écrire « vos comptes bancaires synchronisés », une fois l'agrégateur accepté.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 36,
+    "page": "Ce que fait PILIQI",
+    "section": "Garder",
+    "type": "Contenu",
+    "texte": "Choisissez une période et des types de documents : PILIQI vous les donne en PDF dans un ZIP, ou en récapitulatif CSV, pièces de vos fournisseurs comprises.",
+    "source": "`emails-audit-fichiers.md` (« qu'on télécharge en PDF dans un ZIP ou en récapitulatif CSV ») et (« Les originaux des pièces reçues entrent dans le téléchargement »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 37,
+    "page": "Ce que fait PILIQI",
+    "section": "L'équipe",
+    "type": "Contenu",
+    "texte": "Chaque personne a son compte et ses droits, cochés un par un, dans les établissements que vous choisissez ; un vendeur ne voit que ses ventes, sauf si vous lui ouvrez celles de l'équipe.",
+    "source": "`comptes-et-equipe.md` (« il choisit l'accès de chacun à tous les établissements, présents et futurs, ou à une sélection d'établissements, et coche ses autorisations ») ; `tableau-de-bord.md` (« Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 38,
+    "page": "Ce que fait PILIQI",
+    "section": "L'équipe",
+    "type": "Contenu",
+    "texte": "Vos vendeurs n'ont pas besoin d'adresse e-mail : ils se connectent avec leur identifiant de 8 chiffres, et leur premier mot de passe, remis en main propre, ne sert que sur un poste reconnu de l'établissement.",
+    "source": "`comptes-et-equipe.md` (« a un identifiant de 8 chiffres tiré au hasard par PILIQI ») et (« L'adresse e-mail de tout autre compte est facultative ») et (« remis en main propre par qui l'a créé, jamais envoyé par e-mail ») et (« il n'ouvre ce compte que depuis un poste de l'établissement reconnu par le propriétaire ou un responsable »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 39,
+    "page": "Ce que fait PILIQI",
+    "section": "L'équipe",
+    "type": "Question",
+    "texte": "Plusieurs vendeurs sur un même poste de caisse : le changement rapide de vendeur (code court) n'est pas dans les règles.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "L'étudier avec la caisse et l'écrire dans une règle avant d'en parler sur le site : au comptoir, chaque vendeur doit encaisser à son nom sans tout retaper.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Ne rien prévoir : chaque vendeur se connecte avec son identifiant et son mot de passe.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 40,
+    "page": "Ce que fait PILIQI",
+    "section": "Plusieurs établissements",
+    "type": "Contenu",
+    "texte": "Chaque établissement a sa caisse, son stock, ses clients, ses produits, son équipe et sa numérotation, avec son code dans chaque numéro (FAC-LYON1-2026-000001) ; vos fournisseurs sont ceux de la société.",
+    "source": "`societe-et-etablissements.md` (« Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe ») et (« inséré dans tous ses numéros (FAC-LYON1-2026-000001) ») et (« les fournisseurs sont ceux de la société »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 41,
+    "page": "Ce que fait PILIQI",
+    "section": "Plusieurs établissements",
+    "type": "Contenu",
+    "texte": "Un établissement ne voit rien des autres : un compte n'y trouve que les données de son établissement, jamais celles d'un autre.",
+    "source": "`isolation-et-lectures.md` (« aucun client, produit, service, document, stock, caisse ni réglage local n'est jamais partagé ni mélangé entre établissements ») ; `ecrans.md` (« la même page dans les deux cas »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 42,
+    "page": "Ce que fait PILIQI",
+    "section": "Plusieurs établissements",
+    "type": "Contenu",
+    "texte": "Propriétaire ou administrateur, vous suivez vos établissements depuis l'espace de la société : leurs chiffres, ce qui y reste à faire, leurs caisses ; le propriétaire ne vend que là où il coche « Je vends moi-même ici ».",
+    "source": "`tableau-de-bord.md` (« voient ces totaux établissement par établissement, sans nom de client, et ce qui reste à faire dans chaque établissement ») ; `caisse-et-clotures.md` (« réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée ») ; `comptes-et-equipe.md` (« ne vend que dans les établissements où il a coché »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 43,
+    "page": "Ce que fait PILIQI",
+    "section": "Ce que PILIQI ne fait pas",
+    "type": "Contenu",
+    "texte": "PILIQI ne pilote pas votre terminal de paiement, ne rembourse jamais (un retour donne un avoir), ne vend ni carte cadeau ni bon d'achat et ne transfère pas de marchandises d'un établissement à l'autre.",
+    "source": "`paiements-et-avoirs.md` (« PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir reste un mode noté ») et (« Rien n'est jamais remboursé ») ; `catalogue.md` (« PILIQI ne vend ni carte cadeau ni bon d'achat ») ; `societe-et-etablissements.md` (« aucun transfert de marchandises entre établissements »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 44,
+    "page": "Ce que fait PILIQI",
+    "section": "Ce que PILIQI ne fait pas",
+    "type": "Contenu",
+    "texte": "Il ne remplace ni votre logiciel de feuilles de soins SESAM-Vitale ni votre taximètre, et ne calcule pas l'octroi de mer ; chaque limite connue de votre activité vous est dite à l'inscription ou à la création de l'établissement.",
+    "source": "`societe-et-etablissements.md` (« Limites connues, dites à l'inscription ou à la création de l'établissement ») et (« dans le logiciel agréé SESAM-Vitale, que PILIQI ne remplace pas ») et (« taximètre : le taxi garde son taximètre et son imprimante ») et (« octroi de mer en Guyane et à Mayotte »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 45,
+    "page": "Facture électronique",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "La page en quatre temps : ce que la loi demande déjà ; ce que fait PILIQI ; ce que vous faites vous-même ; les mots expliqués en une ligne chacun (plateforme agréée, Factur-X, e-reporting). « Suis-je concerné ? » en une question qui répond dans la page, sans appel au serveur (un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?). Un lien vers la liste officielle des plateformes agréées sur impots.gouv.fr, où chacun vérifie le nom donné dans les conditions générales (idée 53). Image : 012 « E-reporting ». Aucun montant d'amende.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 46,
+    "page": "Facture électronique",
+    "section": "Ce que la loi demande déjà",
+    "type": "Contenu",
+    "texte": "Depuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques : PILIQI les reçoit pour vous, à l'adresse de chacun de vos établissements.",
+    "source": "`facture-electronique.md` (« reçoit ses factures électroniques depuis le 01/09/2026 ») et (« PILIQI les reçoit pour elle par SUPER PDP, à l'adresse de réception de chaque établissement »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 47,
+    "page": "Facture électronique",
+    "section": "Ce que fait PILIQI",
+    "type": "Contenu",
+    "texte": "PILIQI émet et reçoit vos factures électroniques par une plateforme agréée : le propriétaire de la société la connecte une seule fois, pour tous ses établissements.",
+    "source": "`facture-electronique.md` (« émet et reçoit par SUPER PDP ») et (« chaque société a une seule connexion, faite par son propriétaire »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 48,
+    "page": "Facture électronique",
+    "section": "Ce que fait PILIQI",
+    "type": "Contenu",
+    "texte": "Une facture reçue va d'elle-même au bon établissement quand son destinataire est certain ; sinon, elle attend dans la liste « À attribuer », et le propriétaire en est prévenu.",
+    "source": "`facture-electronique.md` (« elle est attribuée automatiquement à l'établissement que désignent avec certitude son SIRET destinataire ») et (« seule une facture dont le destinataire exact est incertain ou dont les informations se contredisent entre dans la liste ») et (« dont le propriétaire et les administrateurs autorisés sont alertés »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 49,
+    "page": "Facture électronique",
+    "section": "Ce que fait PILIQI",
+    "type": "Contenu",
+    "texte": "Une facture de marchandises reçue par la plateforme agréée s'importe en brouillon de facture d'achat : vous vérifiez, puis vous validez l'entrée en stock.",
+    "source": "`facture-electronique.md` (« s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 50,
+    "page": "Facture électronique",
+    "section": "Ce que fait PILIQI",
+    "type": "Contenu",
+    "texte": "Une transmission coupée par une panne reprend d'elle-même, sans jamais déposer deux fois la même facture.",
+    "source": "`facture-electronique.md` (« Une transmission interrompue par une panne se reprend d'elle-même, sous la même référence de dépôt, sans jamais déposer deux fois la même facture. »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 51,
+    "page": "Facture électronique",
+    "section": "Ce que fait PILIQI",
+    "type": "Contenu",
+    "texte": "L'e-reporting part de lui-même : ventes aux particuliers à chaque clôture du jour, encaissements de vos services, ventes à des professionnels établis hors de France ; la clôture vous montre en français ce qu'elle déclare.",
+    "source": "`facture-electronique.md` (« Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception ») et (« se déclarent dans l'e-reporting des paiements, agrégés par jour d'encaissement ») et (« E-reporting des opérations internationales entre professionnels ») ; `caisse-et-clotures.md` (« Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 52,
+    "page": "Facture électronique",
+    "section": "Ce que vous faites vous-même",
+    "type": "Contenu",
+    "texte": "Une facture à un client public ne passe pas par la plateforme : PILIQI vous dit de la déposer sur Chorus Pro.",
+    "source": "`facture-electronique.md` (« Les factures aux clients publics et aux professionnels non assujettis restent hors plateforme, avec un message. ») et (« le message d'une facture à un client public dit de la déposer sur Chorus Pro »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 53,
+    "page": "Facture électronique",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Nommer sur le site la plateforme agréée de PILIQI (SUPER PDP) ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Non : « une plateforme agréée », sans nom ; son nom se lit dans l'application et dans les conditions générales, et le lien vers la liste officielle (idée 45) permet de le vérifier : le site ne nomme aucune marque, et citer un partenaire engage aussi le partenaire.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Oui, avec l'accord écrit de la plateforme : « PILIQI émet et reçoit vos factures par SUPER PDP, plateforme agréée ».",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 54,
+    "page": "Facture électronique",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Le label officiel « Solution compatible – Facturation électronique » de la DGFiP, pour un logiciel raccordé à une plateforme agréée.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Le demander, et ne l'afficher qu'une fois obtenu, avec son lien officiel : c'est le seul signe officiel à la portée de PILIQI, et chacun peut le vérifier.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Ne pas le demander : le site s'en passe.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 55,
+    "page": "Facture électronique",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Deux faits officiels lus sur impots.gouv.fr, qu'aucune règle ne porte encore : les PME, TPE et micro-entreprises émettent leurs factures électroniques au plus tard le 1er septembre 2027 ; un PDF simple envoyé par e-mail n'est pas une facture électronique.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Les relire sur impots.gouv.fr et Légifrance, les écrire dans `facture-electronique.md`, puis les dire sur la page : une société veut savoir quand elle devra émettre, et les meilleurs sites le disent en deux lignes.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Ne dire que la réception, déjà dans les règles.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 56,
+    "page": "Caisse sécurisée",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "La page dit dans l'ordre : ce que fait la caisse chaque jour, chaque mois et chaque exercice ; ce que vous gardez, et combien de temps ; l'attestation de l'éditeur, montrée en exemple « Démonstration — sans valeur » ; l'article de loi en petit (art. L. 216-40 du CIBS). Jamais « certifiée », ni norme, ni logo ; à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, jamais « la loi l'impose ». Image : 013 « Caisse sécurisée ».",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 57,
+    "page": "Caisse sécurisée",
+    "section": "Ce que fait la caisse",
+    "type": "Contenu",
+    "texte": "Tout établissement a sa caisse sécurisée, avec ses clôtures et son ticket Z, même quand la loi ne l'exige pas.",
+    "source": "`caisse-et-clotures.md` (« Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z, même quand la loi ne l'exige pas »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 58,
+    "page": "Caisse sécurisée",
+    "section": "Ce que fait la caisse",
+    "type": "Contenu",
+    "texte": "Chaque jour a son ticket Z, numéroté et signé, même à zéro ; une journée qu'on oublie de clôturer se clôt d'elle-même après minuit.",
+    "source": "`caisse-et-clotures.md` (« Un ticket Z est produit chaque jour du calendrier ») et (« Sans clôture manuelle, la clôture automatique le fait, passé son minuit ») et (« Tout son contenu, séquences comprises, est signé au journal des événements »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 59,
+    "page": "Caisse sécurisée",
+    "section": "Ce que fait la caisse",
+    "type": "Contenu",
+    "texte": "Chaque mois et chaque exercice ont leur clôture signée ; l'exercice clos donne une archive signée, gardée dix ans.",
+    "source": "`caisse-et-clotures.md` (« Chaque mois et chaque exercice de l'établissement ont une clôture signée ») et (« l'exercice clos donne une archive signée, conservée dix ans »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 60,
+    "page": "Caisse sécurisée",
+    "section": "Ce que fait la caisse",
+    "type": "Contenu",
+    "texte": "Les grands totaux de chaque établissement ne reviennent jamais à zéro, et chaque ligne retirée ou prix baissé avant la validation s'inscrit au journal des événements.",
+    "source": "`caisse-et-clotures.md` (« Grands totaux perpétuels de l'établissement, en centimes, depuis sa première vente, jamais remis à zéro ») et (« S'inscrivent : l'abandon d'une vente, chaque ligne retirée, chaque baisse du prix d'une ligne avant validation »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 61,
+    "page": "Caisse sécurisée",
+    "section": "L'attestation",
+    "type": "Contenu",
+    "texte": "Chaque établissement reçoit son attestation individuelle de l'éditeur, conforme au modèle de l'administration ; PILIQI n'ayant pas de certificat d'un organisme accrédité, c'est elle qui prouve votre caisse, comme la loi le permet.",
+    "source": "`caisse-et-clotures.md` (« Une attestation de l'éditeur par établissement ») et (« C'est une attestation individuelle, conforme au modèle de l'administration ») et (« faute de certificat d'un organisme accrédité ») et (« pour la preuve par l'attestation, les art. 286, I, 3° bis et 1770 duodecies du CGI »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 62,
+    "page": "Caisse sécurisée",
+    "section": "Question",
+    "type": "Question",
+    "texte": "Dire sur le site qui la loi dispense de la caisse sécurisée ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Non : le site dit seulement que tout établissement l'a, même quand la loi ne l'exige pas ; la liste de `caisse-et-clotures.md` est en cours de vérification (la page d'impots.gouv.fr lue le 09/12/2026 ne cite pas la tolérance pour les ventes payées toutes par un établissement de crédit), et une dispense mal dite exposerait une société à une amende.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Oui, une fois la liste vérifiée au BOFiP et dans la loi, et confirmée dans la règle.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 63,
+    "page": "Pour votre activité",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Une page par métier, ou une seule page à sections ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Une page par métier, menée depuis l'accueil par une ligne « Vous êtes… » : chaque page répond alors à la question propre à son métier, comme sur les sites qui convainquent le mieux.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Une seule page, une section par métier : plus courte à tenir, mais la question de chaque métier s'y perd.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 64,
+    "page": "Pour votre activité",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Le même ordre sur chaque page : un titre qui nomme le métier et son souci ; trois arguments, chacun avec un exemple au centime et la loi en petit ; une image réelle d'un écran ; une ligne grise « Ce que PILIQI ne fait pas pour vous », reprise des limites connues des règles ; la question la plus fréquente du métier et sa réponse honnête ; les deux boutons. Métiers dans l'ordre des sections ci-dessous. Écrans à dessiner d'abord : restauration, hébergement, chantiers, location.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 65,
+    "page": "Pour votre activité",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Le bouton « Essayer la démonstration » d'une page de métier.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Il ouvre la démonstration sur un établissement de ce métier, qu'elle a pour chaque activité : la visiteuse ou le visiteur voit tout de suite ses propres gestes.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Il ouvre la démonstration sur son accueil.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 66,
+    "page": "Pour votre activité",
+    "section": "Commerce",
+    "type": "Contenu",
+    "texte": "Vos clients voyageurs achètent en détaxe : vous notez le numéro du bordereau, puis la date de son visa, et PILIQI régularise la TVA.",
+    "source": "`territoires-et-ventes-hors-de-france.md` (« Le ticket reste à la TVA française ; on note le n° du bordereau. ») et (« La TVA n'est régularisée qu'après le visa »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 67,
+    "page": "Pour votre activité",
+    "section": "Commerce",
+    "type": "Contenu",
+    "texte": "Vous vendez hors de France : PILIQI applique l'exonération et sa mention, note vos preuves de transport et rappelle celles qui manquent ; pour vos ventes à distance dans l'Union, il vous prévient à 8 000 € sur l'année et refuse la vente qui ferait dépasser 10 000 €.",
+    "source": "`territoires-et-ventes-hors-de-france.md` (« Les références des preuves d'export et de livraison sont enregistrées sur la facture, et celles qui manquent sont rappelées. ») et (« PILIQI prévient à 8 000 € sur l'année en cours et refuse, avec un message clair, la vente qui ferait dépasser 10 000 € ») ; `documents-de-vente.md` (« export vers un territoire tiers »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 68,
+    "page": "Pour votre activité",
+    "section": "Artisanat et bâtiment",
+    "type": "Contenu",
+    "texte": "Un chantier réunit le client, l'adresse et le devis accepté ; chaque situation facture l'avancement, acomptes déduits, avec sa retenue de garantie (situation à 60 % d'un devis de 20 000,00 € : 12 000,00 €, retenue 600,00 €, net 11 400,00 €).",
+    "source": "`documents-de-vente.md` (« Un chantier réunit un client, une adresse et un devis accepté ») et (« porte son numéro de situation et l'avancement de chacune de ses lignes, et les acomptes qu'elle déduit ») ; `prix-et-tva.md` (« un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 € »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 69,
+    "page": "Pour votre activité",
+    "section": "Artisanat et bâtiment",
+    "type": "Contenu",
+    "texte": "Travaux dans un logement : le taux réduit ou intermédiaire ne s'ouvre qu'avec la mention par laquelle votre client atteste les conditions, d'après le modèle du BOFiP, acceptée avec le devis.",
+    "source": "`documents-de-vente.md` (« s'imprime mot pour mot d'après le modèle publié au BOFiP à la date du devis ») ; `prix-et-tva.md` (« elle seule ouvre le taux intermédiaire ou réduit du territoire »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 70,
+    "page": "Pour votre activité",
+    "section": "Artisanat et bâtiment",
+    "type": "Contenu",
+    "texte": "Sous-traitance de travaux : votre facture porte « Autoliquidation », sans TVA ; votre assurance professionnelle s'imprime sur vos devis et factures, et aucun devis de chantier ne part sans elle.",
+    "source": "`documents-de-vente.md` (« sous-traitance de travaux de construction en autoliquidation, dans un établissement ») et (« où aucun devis ne s'envoie ni aucune facture ne s'émet sans elle »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 71,
+    "page": "Pour votre activité",
+    "section": "Artisanat et bâtiment",
+    "type": "Contenu",
+    "texte": "Boulanger, traiteur, ébéniste : vos articles fabriqués se vendent à leur prix, sans stock à tenir ; sur les marchés ou chez vos clients, vos ventes sont celles de votre établissement.",
+    "source": "`catalogue.md` (« Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légumes ») et (« il n'a jamais de stock ») ; `societe-et-etablissements.md` (« Un commerçant ambulant, un artisan qui travaille chez ses clients ou un consultant à domicile a pour établissement celui du répertoire »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 72,
+    "page": "Pour votre activité",
+    "section": "Artisanat et bâtiment",
+    "type": "Question",
+    "texte": "Bâtiment : bibliothèque d'ouvrages et de prix, métré, planning des équipes ; aucune règle ne les prévoit.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un artisan les cherche, et le silence le décevrait après son inscription.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 73,
+    "page": "Pour votre activité",
+    "section": "Restauration",
+    "type": "Contenu",
+    "texte": "Chaque vente est « Sur place » ou « À emporter », chaque article garde ses deux taux, proposés selon votre territoire, et la caisse prend titres-restaurant et chèques-vacances, en vous avertissant au-delà du plafond journalier des titres-restaurant.",
+    "source": "`prix-et-tva.md` (« Chaque article y a deux taux, que PILIQI propose dans la liste du territoire ») ; `caisse-et-clotures.md` (« Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement ») et (« au-delà du plafond journalier d'utilisation des titres-restaurant ») et (« la caisse avertit sans bloquer »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 74,
+    "page": "Pour votre activité",
+    "section": "Restauration",
+    "type": "Contenu",
+    "texte": "Un menu à prix unique se partage entre ses taux d'après les prix à la carte, selon la méthode du BOFiP : un menu de 25,00 € sur place donne 19,23 € à 10 % et 5,77 € à 20 %.",
+    "source": "`catalogue.md` (« un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte ») ; `prix-et-tva.md` (« BOI-TVA-LIQ-30-20-10-20 ») et (« menu de 25,00 € sur place, plat à 20,00 € à 10 % et vin à 6,00 € à 20 % : 19,23 € à 10 %, TVA 1,75 €, et 5,77 € à 20 %, TVA 0,96 € »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 75,
+    "page": "Pour votre activité",
+    "section": "Restauration",
+    "type": "Question",
+    "texte": "Restauration : plan de salle, envoi en cuisine, commande à table, réservation, vente à emporter en ligne ; aucune règle ne les prévoit.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "La page vise d'abord le comptoir, la vente à emporter, le traiteur et le café, et dit en une ligne grise que PILIQI ne fait pas ces fonctions tant que vous n'en décidez pas autrement : un restaurant à service à table les attend, et les taire le décevrait.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 76,
+    "page": "Pour votre activité",
+    "section": "Hébergement",
+    "type": "Contenu",
+    "texte": "Chaque séjour porte sa ligne « Taxe de séjour », calculée nuit par nuit sans les personnes exonérées (deux adultes et un enfant, trois nuits à 0,99 € par adulte : 5,94 €) ; PILIQI établit l'état de chaque période et suit son reversement.",
+    "source": "`prix-et-tva.md` (« chaque ticket ou facture d'hébergement porte une ligne ») et (« × les personnes non exonérées de cette nuit ») et (« deux adultes et un enfant, trois nuits à 80,00 € TTC ») et (« taxe de séjour 2 × 3 × 0,99 € = 5,94 € ») et (« PILIQI établit l'état de chaque période, avec ce que demande le code général des collectivités territoriales (R. 2333-51), et suit son reversement au comptable public »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 77,
+    "page": "Pour votre activité",
+    "section": "Hébergement",
+    "type": "Question",
+    "texte": "Hébergement : réservations, planning des chambres, lien avec les plateformes de réservation ; aucune règle ne les prévoit.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "La page dit que PILIQI facture et encaisse le séjour, sans être un logiciel de réservation, tant que vous n'en décidez pas autrement : un hôtelier doit le savoir avant de s'inscrire.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 78,
+    "page": "Pour votre activité",
+    "section": "Location",
+    "type": "Contenu",
+    "texte": "PILIQI suit vos contrats de location à durée ; vos dépôts de garantie restent hors chiffre d'affaires et hors TVA : un dépôt de 500,00 € règle un loyer impayé de 120,00 € TTC (TVA 20,00 €), garde 80,00 € d'indemnité sans TVA pour une rayure, et 300,00 € sont rendus.",
+    "source": "`societe-et-etablissements.md` (« contrats de location à durée, dépôts de garantie reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA ») ; `prix-et-tva.md` (« dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,00 € exigible ce jour-là), 80,00 € d'indemnité sans TVA, 300,00 € rendus. ») ; `paiements-et-avoirs.md` (« pour un dommage au bien loué, une indemnité hors du champ de la TVA, avec son reçu d'indemnité numéroté »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 79,
+    "page": "Pour votre activité",
+    "section": "Location",
+    "type": "Question",
+    "texte": "Location : calendrier des disponibilités, réservation en ligne, empreinte de carte ; aucune règle ne les prévoit, et PILIQI ne pilote aucun terminal de paiement.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "La page dit en une ligne grise que PILIQI ne les fait pas, tant que vous n'en décidez pas autrement : un loueur les cherche d'abord.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les ajouter à PILIQI (règles et écrans d'abord) ; la page attend.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 80,
+    "page": "Pour votre activité",
+    "section": "Objets d'occasion",
+    "type": "Contenu",
+    "texte": "Votre livre de police est tenu dans PILIQI : chaque rachat s'inscrit le jour même, avec son bon de rachat signé, et chaque objet reçoit son numéro, sans trou.",
+    "source": "`achats-et-stock.md` (« il s'inscrit le jour même, au moment où il a lieu ») et (« La facture que crée le livre de police a pour pièce le bon de rachat signé ») et (« chaque objet reçoit un numéro d'ordre, reporté sur l'objet, à la suite des précédents, sans trou »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 81,
+    "page": "Pour votre activité",
+    "section": "Objets d'occasion",
+    "type": "Contenu",
+    "texte": "Les garde-fous de la loi : IMEI contrôlé et unique en stock, pas d'espèces pour un rachat au-delà de 1 000 €, jamais pour des métaux ; la pièce d'identité du vendeur est notée, jamais copiée.",
+    "source": "`achats-et-stock.md` (« un IMEI compte 15 chiffres avec une clé de contrôle (Luhn) exacte, et n'appartient qu'à un seul objet encore en stock ») et (« dépasse 1 000,00 € ne se paie pas en espèces ») et (« Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces ») et (« PILIQI ne demande ni ne garde aucune copie ni photo de la pièce d'identité »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 82,
+    "page": "Pour votre activité",
+    "section": "Objets d'occasion",
+    "type": "Contenu",
+    "texte": "La TVA sur la marge se calcule objet par objet, et aucun document de votre client ne la montre : en métropole, acheté 120,00 € et vendu 180,00 €, un objet porte 10,00 € de TVA.",
+    "source": "`prix-et-tva.md` (« Base, objet par objet ») et (« acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 € ») ; `documents-de-vente.md` (« Aucun document que voit le client (ticket, facture, avoir, devis »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 83,
+    "page": "Pour votre activité",
+    "section": "Professions libérales et services",
+    "type": "Contenu",
+    "texte": "Soins, enseignement : chaque ligne exonérée porte son motif et l'article de loi qui la fonde ; les frais avancés pour votre client se refacturent en débours, sans TVA.",
+    "source": "`prix-et-tva.md` (« une ligne peut être exonérée, avec son motif choisi dans une liste datée qui cite l'article du CIBS, imprimé sur le document ») et (« soins à finalité thérapeutique des professions de santé ») et (« Les lignes de débours et de taxe de séjour ne sont pas des ventes : sans TVA ni remise »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 84,
+    "page": "Pour votre activité",
+    "section": "Micro-entrepreneurs",
+    "type": "Contenu",
+    "texte": "Micro-entrepreneur : PILIQI tient de lui-même votre livre des recettes et, si vous vendez des marchandises ou de l'hébergement, votre registre des achats.",
+    "source": "`emails-audit-fichiers.md` (« Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes ») et (« s'il vend des marchandises ou de l'hébergement, son registre des achats »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 85,
+    "page": "Pour votre activité",
+    "section": "Micro-entrepreneurs",
+    "type": "Contenu",
+    "texte": "Franchise en base : PILIQI suit vos plafonds sur vos ventes faites dans PILIQI, réduits la première année (début le 1er juillet 2027 : 93 500 € deviennent 47 134,25 €), et refuse en franchise la vente qui dépasserait celui de l'année.",
+    "source": "`societe-et-etablissements.md` (« PILIQI tient pour la société, en centimes HT, par année civile, deux cumuls des ventes ») et (« début le 01/07/2027, 184 jours sur 365 : 93 500 € deviennent 47 134,25 € ») et (« La vente qui ferait dépasser un plafond de l'année en cours ») et (« PILIQI ne voit pas les ventes faites hors de PILIQI »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 86,
+    "page": "Pour votre activité",
+    "section": "Agriculture",
+    "type": "Contenu",
+    "texte": "Régime simplifié agricole, ou remboursement forfaitaire agricole : PILIQI vous donne la liste des encaissements qui sert à demander vous-même votre remboursement.",
+    "source": "`tva-exigible-et-regimes.md` (« base de la compensation forfaitaire ») ; `societe-et-etablissements.md` (« base de la compensation forfaitaire qu'il demande lui-même »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 87,
+    "page": "Pour votre activité",
+    "section": "Associations",
+    "type": "Contenu",
+    "texte": "Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene.",
+    "source": "`societe-et-etablissements.md` (« Toutes les formes s'inscrivent de la même façon ») ; `inscription-et-verification.md` (« Une association que le registre national des entreprises ne connaît pas reçoit ce courrier au nom de son représentant, à l'adresse lue au répertoire Sirene. »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 88,
+    "page": "Pour votre activité",
+    "section": "Corse et outre-mer",
+    "type": "Contenu",
+    "texte": "Corse, Guadeloupe, Martinique, La Réunion : PILIQI propose les taux de votre territoire, et chaque établissement suit son heure locale ; une vente faite à 20 h en Martinique est du jour même.",
+    "source": "`prix-et-tva.md` (« 20 % par défaut (8,5 % pour un établissement dont le territoire est la Guadeloupe, la Martinique ou La Réunion) ») ; `caisse-et-clotures.md` (« une vente faite à 20 h en Martinique est du jour même »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 89,
+    "page": "Pour votre activité",
+    "section": "Corse et outre-mer",
+    "type": "Contenu",
+    "texte": "Guyane et Mayotte : ventes sans TVA, octroi de mer non calculé ; Saint-Martin : la TGCA sur chaque ligne et son état préparé ; Saint-Barthélemy et Saint-Pierre-et-Miquelon : la taxe de séjour de 5 % et son état.",
+    "source": "`territoires-et-ventes-hors-de-france.md` (« un établissement de ces territoires vend sans aucune ligne de TVA ») et (« l'octroi de mer n'est pas calculé ») et (« chaque ligne porte la taxe générale sur le chiffre d'affaires ») et (« Document de travail, en PDF et en Excel, jamais transmis ») et (« PILIQI établit l'état de chaque mois (nuitées, prix des nuitées, taxe) ») ; `societe-et-etablissements.md` (« Saint-Barthélemy et Saint-Pierre-et-Miquelon une taxe de séjour de 5 % »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 90,
+    "page": "Cabinets d'expertise comptable",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Une entrée à part, en haut de chaque page, comme les meilleurs sites séparent le parcours des comptables. La page suit la journée du cabinet : son espace, les pièces de ses clients, sa production ; puis « Ce que votre client voit, ce qu'il décide », qui reprend l'idée 32. Images : 110 « Bonjour Claire » et 170 « Troc Multimédia · Synthèse ».",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 91,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre espace",
+    "type": "Contenu",
+    "texte": "Votre cabinet, vérifié au tableau de l'Ordre avant tout lien avec un client, a son espace : vos dossiers, liés à PILIQI ou non, leur production, votre équipe, vos invitations ; la double authentification y est obligatoire pour tous.",
+    "source": "`cabinets.md` (« L'espace du cabinet est un panneau à lui ») et (« ses dossiers, liés ou non, avec leur production ») et (« Son inscription au tableau de l'Ordre des experts-comptables est vérifiée ») et (« il n'invite, ne lie ni ne lit aucun client ») ; `comptes-et-equipe.md` (« obligatoire pour tout compte d'un cabinet »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 92,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre espace",
+    "type": "Contenu",
+    "texte": "Invitez un client par son SIREN : vous choisissez les établissements qu'il gérera dans PILIQI et leurs activités ; il n'a plus qu'à choisir son mot de passe.",
+    "source": "`cabinets.md` (« ceux que la société gérera dans PILIQI (au moins un) et leurs activités ») et (« ne choisit que son mot de passe »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 93,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Vos clients",
+    "type": "Contenu",
+    "texte": "Vous lisez les pièces de vos clients liés selon les cases qu'ils cochent, sans jamais entrer dans leurs établissements ; chaque pièce est « À traiter », « Question » ou « Traitée », et votre question arrive au client dans PILIQI.",
+    "source": "`cabinets.md` (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client ») et (« selon les huit cases que le client coche ») et (« chaque pièce y est ») et (« tout compte de la société cliente qui voit la pièce visée, prévenu et relancé »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 94,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre production",
+    "type": "Contenu",
+    "texte": "Votre production se fait dans le dossier (écritures, rapprochements, révision, livrables, FEC), que votre client lit en lecture seule ; sa CA3 se télétransmet après son accord, au titre du mandat de votre signataire.",
+    "source": "`cabinets.md` (« La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée du cabinet ») et (« le client lié la lit en lecture seule ») ; `charges-et-tva.md` (« elle se télétransmet après cet accord, au titre du mandat du signataire »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 95,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre production",
+    "type": "Contenu",
+    "texte": "Les rôles d'un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur, assistant, consultation, paie, juridique ; le signataire, dont la qualité est vérifiée, signe seul pour le cabinet la lettre de mission et les attestations.",
+    "source": "`cabinets.md` (« Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation ») et (« gestionnaire de paie et juriste ») et (« Il signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations ») et (« dont la qualité d'expert-comptable inscrit ou de salarié autorisé est vérifiée et en cours »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 96,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre production",
+    "type": "Contenu",
+    "texte": "Dans chaque dossier aussi : la vigilance anti-blanchiment, que votre client ne voit jamais, la paie et la DSN, et le juridique (actes, formalités, approbation des comptes).",
+    "source": "`cabinets.md` (« Il tient la vigilance anti-blanchiment du dossier : identification du client et de son bénéficiaire effectif, niveau de risque ») et (« Le client ne la voit jamais ») et (« gestionnaire de paie : la paie, la DSN et les données des salariés du dossier ») et (« juriste : le juridique du dossier (actes, formalités, registres, approbation des comptes) »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 97,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Votre production",
+    "type": "Contenu",
+    "texte": "Vos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la lettre de mission.",
+    "source": "`cabinets.md` (« y facture ses honoraires avec le même moteur que toute vente de PILIQI ») et (« La fiche client de son établissement se crée depuis la lettre de mission du dossier »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 98,
+    "page": "Sécurité et données",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Quatre blocs, chacun avec sa promesse puis sa preuve : où sont vos données ; qui y accède ; combien de temps elles se gardent ; comment partir. Les pages légales sont à un clic.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 99,
+    "page": "Sécurité et données",
+    "section": "Où sont vos données",
+    "type": "Contenu",
+    "texte": "Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway, chiffrées en transit (TLS 1.2 au moins) et au repos (AES-256) ; les sauvegardes sont dans un autre centre de données que vos données, et leur restauration se teste chaque trimestre.",
+    "source": "`outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) ») et (« TLS 1.2 au moins en transit, AES-256 au repos ») et (« les sauvegardes chiffrées dans une autre zone de disponibilité de cette région que celle des données, donc dans un autre centre de données ») et (« test de restauration chaque trimestre »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 100,
+    "page": "Sécurité et données",
+    "section": "Où sont vos données",
+    "type": "Forme",
+    "texte": "Sur l'accueil aussi, sous la phrase d'accroche, une ligne « Vos données sont hébergées en France, chez Scaleway. », avec un lien vers cette page : l'éditeur veut le dire pour rassurer les sociétés (décision du 12/12/2026).",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 101,
+    "page": "Sécurité et données",
+    "section": "Où sont vos données",
+    "type": "Question",
+    "texte": "Publier les délais de reprise après une panne : une heure de données perdues au plus, reprise en quatre heures au plus ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Oui, ces deux chiffres écrits aussi comme engagement dans les conditions générales : aucun site lu ne les donne, c'est une preuve rare.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Non : ils restent des objectifs de l'hébergement, hors du site.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 102,
+    "page": "Sécurité et données",
+    "section": "Où sont vos données",
+    "type": "Question",
+    "texte": "Une page publique de l'état du service (disponibilité, incidents) ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Oui, servie sans aucun site tiers qui ne serait pas accepté : elle prouve chaque jour ce que le site promet.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Non.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 103,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "Chaque société est isolée des autres, et l'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé.",
+    "source": "`isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») ; `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 104,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "La double authentification se met en service avec l'application de votre choix et dix codes de secours, et se redemande toujours pour l'accord sur une déclaration de TVA, le lien avec un cabinet ou une signature.",
+    "source": "`comptes-et-equipe.md` (« Double authentification : par une application d'authentification ») et (« avec dix codes de secours à usage unique ») et (« le code se redemande toujours là où la double authentification est exigée pour un geste (signature, accord sur une déclaration de TVA, lien avec un cabinet) »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 105,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "La double authentification est obligatoire pour le propriétaire et les administrateurs.",
+    "source": "`etudes/partie-02.md`, Q1, option a (« obligatoire pour le propriétaire et pour tout administrateur, proposée aux autres comptes »).",
+    "conditionnelle": "Q1 de la partie 2",
+    "options": []
+  },
+  {
+    "n": 106,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "À chaque connexion, vous voyez la date de la précédente ; un compte suspendu ou retiré est déconnecté aussitôt, partout, et son historique reste.",
+    "source": "`comptes-et-equipe.md` (« À chaque connexion, la personne voit la date de sa connexion précédente. ») et (« la suspension ou le retrait d'un compte ferme aussitôt toutes ses sessions ») et (« L'historique garde le nom de chaque personne tel qu'il était au moment de chaque opération. »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 107,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "Votre profil montre les appareils connectés à votre compte et vos dernières connexions ; un clic déconnecte tous les autres appareils.",
+    "source": "`etudes/partie-02.md`, Q3, option a (« Elle montre les appareils connectés, chacun avec ») et (« Elle montre aussi les 20 dernières connexions »).",
+    "conditionnelle": "Q3 de la partie 2",
+    "options": []
+  },
+  {
+    "n": 108,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "Une connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail.",
+    "source": "`etudes/partie-02.md`, Q4, option a (« connexion depuis un appareil jamais vu (hors postes reconnus) »).",
+    "conditionnelle": "Q4 de la partie 2",
+    "options": []
+  },
+  {
+    "n": 109,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, et prévient l'éditeur au moindre écart.",
+    "source": "`emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. ») ; `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 110,
+    "page": "Sécurité et données",
+    "section": "Combien de temps",
+    "type": "Contenu",
+    "texte": "Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée garde la consultation et les téléchargements.",
+    "source": "`caisse-et-clotures.md` (« Les documents, registres, journaux des événements et le journal d'audit des opérations se conservent 10 ans, sans aucune purge, même après la résiliation ») ; `societe-et-etablissements.md` (« lecture seule (consultation et téléchargements) ») et (« Une société résiliée ou révoquée montre à ses comptes la même lecture seule qu'une société suspendue »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 111,
+    "page": "Sécurité et données",
+    "section": "Comment partir",
+    "type": "Contenu",
+    "texte": "Vous partez ? PILIQI vous livre l'export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu'à quand.",
+    "source": "`outillage.md` (« PILIQI livre l'export complet dans les 30 jours, avec les archives signées de la caisse de chaque établissement ») et (« puis une attestation de départ qui dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 112,
+    "page": "Abonnements",
+    "section": "Ce qui est déjà fixé",
+    "type": "Contenu",
+    "texte": "L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui.",
+    "source": "`societe-et-etablissements.md` (« L'abonnement (étape 12) compte les établissements de toute société, cabinet d'expertise comptable compris. ») ; `paiements-et-avoirs.md` (« L'établissement paie les frais du prestataire sur son propre compte chez lui ; PILIQI ne prend rien sur les paiements »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 113,
+    "page": "Abonnements",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Une fois les prix décidés (idée 114) : chaque prix HT et TTC, par établissement et par mois, avec ce qui est compris à côté ; un exemple chiffré (« une société de trois établissements paie… ») et un calculateur qui ne change que l'affichage, sans appel au serveur ; la même phrase de prix sur chaque page ; jamais de prix « dès » qui cache un engagement, de quota caché, de compte à rebours ni de prix en dollars.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 114,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Prix et formules (montants à fixer par vous).",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi : la règle compte les établissements, et chaque fonction que montre le site est alors comprise, sans « selon la formule ».",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Deux ou trois formules, chacune avec ses fonctions, comme la feuille de route le prévoit (« plans, limites, fonctionnalités par plan »).",
+        "recommandee": false
+      },
+      {
+        "lettre": "c",
+        "texte": "Un prix par société, plus un prix par établissement.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 115,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Un essai gratuit ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Pas d'essai : la démonstration en tient lieu, et la société n'est facturée qu'à partir de sa validation, une fois la règle écrite à l'étape 12 : avant la validation, rien de réel n'est possible, et un essai n'y montrerait rien de plus que la démonstration.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Un premier mois offert après la validation.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 116,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Dire qu'un établissement fermé n'est plus facturé ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Oui, une fois la règle écrite à l'étape 12 : « Un établissement fermé n'est plus compté ; il l'est de nouveau à sa réouverture. » : un saisonnier se le demande avant de s'inscrire.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Non.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 117,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Ce qui est compris dans le prix : la plateforme agréée, le courrier recommandé de vérification, la caisse sécurisée et son attestation, l'export complet au départ.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Tout compris, dit en clair sous les prix, avec « aucun frais de départ » : un client qui hésite demande d'abord ce qui s'ajoute.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "La plateforme agréée et le courrier refacturés à part, au coût, chiffrés sur la page.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 118,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "L'engagement.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Sans engagement, au mois, résiliable à tout moment, le départ suivant l'idée 111 : la réversibilité est déjà décidée, et un engagement que le prix affiché ne dit pas est une erreur relevée sur plusieurs sites lus.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Un engagement d'un an, avec sa remise dite à côté du prix.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 119,
+    "page": "Abonnements",
+    "section": "Questions",
+    "type": "Question",
+    "texte": "Les cabinets et leurs clients.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Le cabinet paie ses propres établissements comme toute société, et chaque client paie les siens : c'est la règle de toute société, la plus simple à lire.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Le cabinet paie l'abonnement des clients qu'il invite (la feuille de route parle de « facturation des clients qu'il invite »).",
+        "recommandee": false
+      },
+      {
+        "lettre": "c",
+        "texte": "Un prix réduit pour les clients invités par un cabinet.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 120,
+    "page": "Commencer",
+    "section": "La page",
+    "type": "Question",
+    "texte": "« Commencer » : une page à part, ou une section de l'accueil ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Une page à part, ouverte par « Inscrire ma société » : le courrier recommandé et l'attente avant la validation surprennent, et une page qui les explique avant l'inscription évite un abandon en route.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Une section de l'accueil.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 121,
+    "page": "Commencer",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Trois étapes numérotées, chacune avec son image acceptée du module 2 : 1. le SIREN (`A2-inscription-siren`) ; 2. les établissements (`L1-lien-etablissements`) ; 3. le courrier et son code (`V2-verification-attente`) ; puis « Pendant que le courrier arrive », « Passer à PILIQI » et « Qui ne peut pas s'inscrire ».",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 122,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Pour inscrire votre société, il suffit de son SIREN, de son type, de votre adresse e-mail et d'un mot de passe : PILIQI la lit au répertoire Sirene de l'INSEE, et vous cochez ceux de ses établissements actifs que vous gérez.",
+    "source": "`inscription-et-verification.md` (« Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus. ») ; `societe-et-etablissements.md` (« PILIQI montre la liste des établissements actifs du SIREN (nom, adresse, code d'activité) ; le propriétaire coche ceux qu'il gère dans PILIQI »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 123,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Quand vous inscrivez vous-même votre société, un courrier recommandé part au nom de son représentant légal, à l'adresse officielle du siège ; le code qu'il porte, saisi dans PILIQI, valide votre société.",
+    "source": "`inscription-et-verification.md` (« une lettre recommandée avec avis de réception au nom du représentant légal ») et (« Saisir le code valide la société qui s'inscrit elle-même ») ; `etudes/partie-02.md`, Q11, option a (« toujours l'adresse officielle du siège »).",
+    "conditionnelle": "Q11 de la partie 2",
+    "options": []
+  },
+  {
+    "n": 124,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Votre SIREN n'appartient qu'à votre société dans PILIQI ; une société inscrite sans vous ? Le courrier dit comment le signaler, et l'éditeur, par sa procédure, révoque celle qui a pris votre SIREN.",
+    "source": "`inscription-et-verification.md` (« un SIREN n'appartient qu'à une seule société dans tout PILIQI ») et (« comment signaler une inscription qu'il n'a pas demandée ») et (« un titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 125,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Pendant que le courrier arrive, vous préparez tout (établissements et activités, équipe, catalogue) ; rien de réel ne part avant la validation : ni ticket, ni facture, ni e-mail à un client.",
+    "source": "`inscription-et-verification.md` (« La société se configure (identité, établissements et leurs activités, équipe, catalogue et, dans un établissement qui a coché ») et (« Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir, paiement, devis numéroté, PDF d'un document, e-mail à un client, transmission) »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 126,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Le courrier n'arrive pas ? Un nouveau courrier se demande 15 jours après le premier ; ensuite, l'éditeur traite votre cas sur pièces.",
+    "source": "`inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé, au plus tôt 15 jours après le premier ») et (« l'éditeur traite le cas à la main, sur pièces déposées dans l'application »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 127,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "Votre cabinet d'expertise comptable est sur PILIQI ? Il peut vous inviter : votre société naît alors validée, sans courrier.",
+    "source": "`comptes-et-equipe.md` (« s'inscrit par le lien de son invitation, valable 7 jours, et naît validée, sans courrier »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 128,
+    "page": "Commencer",
+    "section": "S'inscrire",
+    "type": "Contenu",
+    "texte": "PILIQI n'accepte ni une commune ou un établissement public administratif, ni un assujetti unique à la TVA, ni une entreprise de Nouvelle-Calédonie, de Polynésie française ou de Wallis-et-Futuna, qui n'a pas de SIREN.",
+    "source": "`inscription-et-verification.md` (« commune, établissement public administratif ») et (« un assujetti unique à la TVA ») ; `societe-et-etablissements.md` (« Les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, qui n'ont pas de SIREN, ne s'inscrivent pas. »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 129,
+    "page": "Commencer",
+    "section": "Passer à PILIQI",
+    "type": "Contenu",
+    "texte": "Vous démarrez avec votre stock : l'inventaire d'ouverture le reprend avec son coût, et vos objets d'occasion avec leur numéro de l'ancien livre de police.",
+    "source": "`achats-et-stock.md` (« Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un produit suivi en stock de l'établissement ») et (« avec son prix d'achat et son numéro dans l'ancien livre de police »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 130,
+    "page": "Commencer",
+    "section": "Passer à PILIQI",
+    "type": "Contenu",
+    "texte": "Vous arrivez avec un crédit de TVA ? Indiquez celui d'une de vos déclarations déposées : PILIQI en part pour reporter votre crédit.",
+    "source": "`charges-et-tva.md` (« La société indique le crédit de TVA de l'une de ses déclarations déposées ») et (« sa période prend ce crédit pour crédit à reporter, et chaque période suivante part de lui »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 131,
+    "page": "Commencer",
+    "section": "Passer à PILIQI",
+    "type": "Question",
+    "texte": "Ce qu'une société reprend de son ancien logiciel.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Le site ne promet que ce que les règles tiennent (stock, ancien livre de police, crédit de TVA) et dit que les factures déjà émises restent dans l'ancien logiciel, à conserver ; l'import d'un catalogue et des clients depuis un fichier s'écrit d'abord dans une règle : c'est la première crainte de qui change de logiciel.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Une reprise des données faite par l'éditeur, à son prix, décidée et écrite d'abord.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 132,
+    "page": "Aide et contact",
+    "section": "La page",
+    "type": "Contenu",
+    "texte": "Une question, un accès perdu, une société inscrite sans vous : écrivez à l'éditeur, à l'adresse de cette page ; vos droits sur vos données s'y exercent aussi, par écrit ou par courrier, avec une réponse dans le mois.",
+    "source": "`comptes-et-equipe.md` (« ou par courrier à l'éditeur, avec une réponse dans le mois ») ; `inscription-et-verification.md` (« comment signaler une inscription qu'il n'a pas demandée »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 133,
+    "page": "Aide et contact",
+    "section": "La page",
+    "type": "Contenu",
+    "texte": "Propriétaire, vous n'avez plus accès à votre adresse ni à votre double authentification ? L'éditeur vous rend l'accès par un courrier recommandé au siège.",
+    "source": "`comptes-et-equipe.md` (« le propriétaire par la procédure de récupération de l'éditeur, par courrier recommandé au siège »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 134,
+    "page": "Aide et contact",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Comment joindre l'éditeur, et quand ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Une adresse e-mail et l'adresse postale, sans formulaire (écran N13 de l'étude de la partie 2), avec un délai de réponse que vous tiendrez vraiment, le même sur toutes les pages : les sites lus qui promettent une aide sans horaires, ou deux horaires différents, perdent la confiance.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Ajouter un téléphone et ses horaires, le soir et le samedi compris.",
+        "recommandee": false
+      },
+      {
+        "lettre": "c",
+        "texte": "Ajouter un formulaire.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 135,
+    "page": "Aide et contact",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Les questions fréquentes de la page.",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Les quatre cas de N13 (accès du propriétaire perdu, société inscrite sans vous, courrier qui n'arrive pas, droits sur les données), plus les objections lues sur les autres sites (facture électronique, caisse sécurisée, internet qui coupe, prix, départ), chaque réponse reprenant une idée acceptée, sans rien de plus : ce sont les questions posées avant l'inscription.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Les quatre cas de N13 seulement.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 136,
+    "page": "Démonstration",
+    "section": "La page",
+    "type": "Contenu",
+    "texte": "Essayez PILIQI sans inscription, sans compte et sans formulaire : rien de ce que vous tapez ne quitte votre navigateur, et aucun traceur ne vous suit.",
+    "source": "`demonstration.md` (« Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire ») et (« après le chargement de la page, rien ne part vers un serveur ») et (« aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 137,
+    "page": "Démonstration",
+    "section": "La page",
+    "type": "Contenu",
+    "texte": "Changez de regard : propriétaire, administrateur, responsable, vendeur, cabinet ; chacun n'y voit que ce que son rôle voit dans PILIQI.",
+    "source": "`demonstration.md` (« chaque compte du sélecteur n'y voit que ce que son rôle voit dans le logiciel »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 138,
+    "page": "Démonstration",
+    "section": "La page",
+    "type": "Contenu",
+    "texte": "Ses sociétés et ses personnes sont fictives, ses montants et ses mentions justes, et elle montre ce que PILIQI fait en production, ni plus ni moins ; chaque document porte « Démonstration — sans valeur ».",
+    "source": "`demonstration.md` (« ses montants, mentions, numéros et documents, fixes, sont justes ») et (« Elle ne montre que ce que PILIQI fait en production ») et (« Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 139,
+    "page": "Démonstration",
+    "section": "La page",
+    "type": "Forme",
+    "texte": "Le bouton « Essayer la démonstration » de chaque page ouvre la démonstration sur son propre domaine, avec son « Parcours guidé » ; cette page dit en trois lignes ce qu'on y trouve et ce qu'elle n'envoie pas.",
+    "source": null,
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 140,
+    "page": "Démonstration",
+    "section": "La page",
+    "type": "Question",
+    "texte": "Une vidéo de trois minutes, tournée dans la démonstration ?",
+    "source": null,
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Pas à la mise en ligne : la démonstration ouverte montre plus qu'une vidéo, qui se périme à chaque mise en production et devrait être servie par le site lui-même, sans aucun site tiers.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Oui, trois minutes au plus, servie par le site lui-même et refaite à chaque mise en production.",
+        "recommandee": false
+      }
+    ]
+  }
 ]

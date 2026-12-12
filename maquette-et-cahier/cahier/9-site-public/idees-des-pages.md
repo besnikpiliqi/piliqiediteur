@@ -70,8 +70,8 @@ D'après les deux études, ce que PILIQI fait et que les autres sites ne disent 
 - a. (recommandée) Garder les seules preuves vérifiables (idée 3), sans chiffre de clients, avis ni témoignage : la consigne du site est « aucun chiffre de clients », et une preuve que chacun vérifie rassure sans rien promettre.
 - b. Les ajouter une fois réels, chacun daté et sourcé (nombre de sociétés et d'établissements, avis avec le lien vers leur page d'origine, témoignages signés avec l'accord écrit de leur auteur) : il vous faudrait alors lever vous-même cette consigne.
 
-**6. Question.** Nommer des marques : applications d'authentification, moyens de paiement en ligne, hébergeur.
-- a. (recommandée) Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque » ; l'hébergeur n'est nommé que dans les mentions légales, où la loi l'exige : les noms changent avec les produits, et citer une marque engage aussi la marque.
+**6. Question.** Nommer des marques : applications d'authentification, moyens de paiement en ligne. L'hébergeur, lui, se nomme : Scaleway (décision de l'éditeur du 12/12/2026, idées 99 et 100).
+- a. (recommandée) Non : « l'application d'authentification de votre choix », « par carte ou depuis sa banque » : les noms changent avec les produits, et citer une marque engage aussi la marque.
 - b. Oui, avec l'accord écrit de chaque marque.
 
 ## 1. Accueil (idées 7 à 13)
@@ -450,23 +450,21 @@ D'après les deux études, ce que PILIQI fait et que les autres sites ne disent 
 
 ### La page
 
-**98. Forme.** Quatre blocs, chacun avec sa promesse puis sa preuve : où sont vos données ; qui y accède ; combien de temps elles se gardent ; comment partir. Seul le pays exact attend le choix de l'hébergeur (idée 100) ; les pages légales sont à un clic.
+**98. Forme.** Quatre blocs, chacun avec sa promesse puis sa preuve : où sont vos données ; qui y accède ; combien de temps elles se gardent ; comment partir. Les pages légales sont à un clic.
 
 ### Où sont vos données
 
-**99. Contenu.** « Vos données et leurs sauvegardes sont hébergées en France ou dans l'Union européenne, chiffrées en transit (TLS 1.2 au moins) et au repos (AES-256) ; les sauvegardes sont sur un second site, et leur restauration se teste chaque trimestre. »
-- Source : `outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes ») et (« TLS 1.2 au moins en transit, AES-256 au repos ») et (« sauvegardes chiffrées sur un second site ») et (« test de restauration chaque trimestre »).
+**99. Contenu.** « Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway, chiffrées en transit (TLS 1.2 au moins) et au repos (AES-256) ; les sauvegardes sont dans un autre centre de données que vos données, et leur restauration se teste chaque trimestre. »
+- Source : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) ») et (« TLS 1.2 au moins en transit, AES-256 au repos ») et (« les sauvegardes chiffrées dans une autre zone de disponibilité de cette région que celle des données, donc dans un autre centre de données ») et (« test de restauration chaque trimestre »).
 
-**100. Question.** Le lieu de l'hébergement.
-- a. (recommandée) Dire le pays exact une fois l'hébergeur choisi : un pays rassure plus que « en France ou dans l'Union européenne », et « en France » seul serait aujourd'hui une promesse que les règles ne tiennent pas.
-- b. Garder « en France ou dans l'Union européenne ».
+**100. Forme.** Sur l'accueil aussi, sous la phrase d'accroche, une ligne « Vos données sont hébergées en France, chez Scaleway. », avec un lien vers cette page : l'éditeur veut le dire pour rassurer les sociétés (décision du 12/12/2026).
 
 **101. Question.** Publier les délais de reprise après une panne : une heure de données perdues au plus, reprise en quatre heures au plus ?
-- a. (recommandée) Oui, une fois l'hébergeur choisi et ces deux chiffres écrits aussi comme engagement dans les conditions générales : aucun site lu ne les donne, c'est une preuve rare.
+- a. (recommandée) Oui, ces deux chiffres écrits aussi comme engagement dans les conditions générales : aucun site lu ne les donne, c'est une preuve rare.
 - b. Non : ils restent des objectifs de l'hébergement, hors du site.
 
 **102. Question.** Une page publique de l'état du service (disponibilité, incidents) ?
-- a. (recommandée) Oui, une fois l'hébergeur choisi, et servie sans aucun site tiers qui ne serait pas accepté : elle prouve chaque jour ce que le site promet.
+- a. (recommandée) Oui, servie sans aucun site tiers qui ne serait pas accepté : elle prouve chaque jour ce que le site promet.
 - b. Non.
 
 ### Qui y accède

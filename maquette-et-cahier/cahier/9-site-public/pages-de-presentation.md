@@ -60,8 +60,8 @@ Chaque phrase est prête pour la page. Elle ne dit que ce que les règles tienne
 
 - « La propriété de votre société se transmet à un administrateur, qui l'accepte ou la refuse ; si elle est refusée, rien ne change et vous en êtes prévenu. »
   - Règle : `comptes-et-equipe.md` (« Transmission de la propriété »).
-- « PILIQI et ses sauvegardes sont hébergés en France ou dans l'Union européenne. »
-  - Règle : `outillage.md` (« hébergement en France ou dans l'Union européenne, pour les données comme pour les sauvegardes »).
+- « Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway. »
+  - Règle : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) ») et (« Le site public le dit pour rassurer les sociétés »). La phrase va sur la page « Sécurité et données » et sur l'accueil (idées 99 et 100 de `idees-des-pages.md`).
 
 **Conditionnelles**
 

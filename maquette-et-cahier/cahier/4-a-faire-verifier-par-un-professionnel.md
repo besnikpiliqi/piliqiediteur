@@ -417,6 +417,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : nature par ligne). Maquette à mettre à jour (nature choisie ligne par ligne). Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 10).**
+
+- **Ce que PILIQI fait, nouveaux points :**
+  - « La TVA collectée sur les cadeaux déjà déduits se déclare comme une livraison assimilée à une livraison à titre onéreux : sa base en ligne A2 de la CA3, sa taxe sur la ligne de son taux (R90). »
+  - « La nuit d'hôtel d'un dirigeant ou d'un salarié en déplacement est un logement du personnel : 0 € ; une facture d'hébergement qui loge aussi des tiers (clients, fournisseurs) déduit la part des tiers, au nombre des personnes, leur identité et leur qualité portées sur la facture. »
+- **Règles, à compléter par :** « `charges-et-tva.md` (« Déclaration de TVA (CA3) »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Notice n° 50449#29, ligne A2 (« autres livraisons à soi-même ou prestations de services à soi-même imposables en vertu des articles 257-I-3-1° et 257-II du CGI ») et CGI, art. 257, II, 1° (édition du 21/11/2026) ; CGI, ann. IV, art. 28-00 A : 73 € TTC « par objet et par an pour un même bénéficiaire » (édition du 01/12/2026) ; BOI-TVA-DED-30-30-50 (version du 26/03/2013), § 90 et § 100 : le montant s'apprécie toutes taxes comprises et, quand la distribution se renouvelle, la valeur des objets donnés ne doit pas l'excéder « au cours de l'année pour un même bénéficiaire », frais de distribution (emballage, port) compris ; BOI-TVA-DED-30-30-10 (version du 04/03/2013), § 1 : les dépenses de logement ou d'hébergement des dirigeants et des salariés « n'ouvrent pas droit à déduction », celles des tiers oui, au prorata du nombre de personnes, l'identité et la qualité des bénéficiaires portées sur la facture ; CGI, art. 298, 4, 1° (édition du 21/11/2026) : 20 % non déductibles pour le gazole et l'essence, 50 % pour le GPL et le gaz naturel, carburéacteurs exclus ; tous lus le 12/12/2026. Le cumul par bénéficiaire et par an, lu en résumé le 10/12/2026, est confirmé par le BOFiP. »
+- **Questions au professionnel, à compléter par :** « Le BOFiP cumule les objets donnés au même bénéficiaire dans l'année, sans parler de nature d'article : le cumul « par nature d'article » de la règle est-il juste, ou faut-il cumuler tous les cadeaux d'un bénéficiaire ? Les frais d'emballage et de port d'un cadeau entrent-ils dans sa valeur, comme le dit le § 100 (PILIQI cumule le TTC de la ligne) ? La nuit d'hôtel d'un salarié en déplacement relève-t-elle bien de l'exclusion du logement du personnel, comme le BOFiP le laisse lire ? »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10) ; la nuit d'hôtel, écrite dans les règles le 12/12/2026, est à garder ou à refuser par l'éditeur. »
+
 ## S19 · TVA des prestations de services : exigible à l'encaissement
 
 **Question.** À quel moment la TVA d'une prestation de services devient-elle exigible, et comment PILIQI la répartit-il sur chaque encaissement ?
@@ -461,6 +471,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un montant d'une période déjà déclarée se reporte-t-il bien sur la déclaration en cours, et sur quelle ligne de la CA3 ?
 
 **État.** Décision prise, complétée le 08/12/2026 (relecture de la TVA : répartition cumulée, minoration à la restitution, livraison au mois de sa livraison, date de réception ; second contrôle : tout montant d'une période déjà déclarée sur la déclaration en cours, décision de Claude, achat au mois de sa facture). Maquette à mettre à jour (répartition des encaissements, date de réception, montant d'une période déclarée reporté avec son message sur la page TVA). Réponse d'un professionnel : en attente.
+
+**Complément du 12/12/2026 (étude de la partie 10).**
+
+- **Ce que PILIQI fait, nouveaux points :**
+  - « Une charge de services dont la pièce porte « Option pour le paiement de la taxe d'après les débits » se coche « Fournisseur qui a opté pour les débits » : son mois de TVA proposé est celui de la pièce, sans « à confirmer au paiement ». »
+  - « Retard (point 8) : la CA3 en cours reprend une TVA due en ligne 5B et une TVA déductible en ligne 21, celle-ci sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle du dépôt de la déclaration de sa période ; la page TVA montre le texte du cadre réservé à la correspondance, et le message nomme la ligne et l'intérêt de retard de 0,20 % par mois (R91, R93). »
+- **Règles, à compléter par :** « `charges-et-tva.md` (« Propositions, que le comptable corrige toujours »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, art. 271, I, 2 (« Le droit à déduction prend naissance lorsque la taxe déductible devient exigible chez le redevable ») (édition du 21/11/2026) ; ann. II, art. 242 nonies A, I, 11° bis, et 208, I (édition du 29/07/2026) ; notice n° 50449#29, lignes 5B et 21 ; tous lus le 12/12/2026. L'article du CIBS qui reprend 271, I, 2 dès le 01/01/2027 n'a pas été relu. »
+- **Questions au professionnel, à compléter par :** « Réponse lue à la question « sur quelle ligne de la CA3 ? » : une TVA due en ligne 5B, « insuffisances de déclaration », avec la mention du cadre de correspondance ; une TVA déductible en ligne 21, « taxe dont la déduction a été omise » (notice n° 50449#29). Reste à confirmer qu'un montant tardif est bien une insuffisance de déclaration (R91). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10). »
 
 ## S20 · Acomptes reçus avant la facture
 
@@ -2381,6 +2401,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `achats-et-stock.md` (avoir fournisseur), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période »). »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 5). »
 
+**Complément du 12/12/2026 (étude de la partie 10).**
+
+- **Ce que PILIQI fait, nouveau point :** « Sur la CA3, la TVA rendue par l'avoir d'un fournisseur va en ligne 15, au mois de la note, jamais en moins sur la ligne 20 (R91). »
+- **Règles, à compléter par :** « `charges-et-tva.md` (« Déclaration de TVA (CA3) »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Notice n° 50449#29, ligne 15 : « réception de factures d'avoirs des fournisseurs » (lue le 12/12/2026). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10). »
+
 ## R15 · Détaxe : avoir sur un ticket qui porte un bordereau
 
 **Question.** Un voyageur rend un article d'un ticket dont le bordereau de détaxe est noté. Que deviennent le bordereau et la TVA ?
@@ -2523,6 +2550,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Sources.** Notice 3310-CA3, ligne 22 (« Le montant du crédit dont le remboursement a été refusé pour des motifs d'irrecevabilité de la demande en la forme pourra être reporté sur la déclaration suivant la décision de rejet. ») ; CGI, ann. II, art. 242-0 E ; impots.gouv.fr, « Quelles sont les suites d'une demande de remboursement de crédit de TVA ? ».
 
 **À faire confirmer.** Le compte 6352 (« Taxes sur le chiffre d'affaires non récupérables », PCG 2026) pour la part refusée au fond : aucun texte ne le dit pour ce cas. Le choix, par la société, de la période qui reprend la part refusée en la forme quand sa décision est notée après le dépôt de la déclaration suivante.
+
+**Complément du 12/12/2026 (étude de la partie 10).**
+
+- **Réponse écrite dans les règles, à compléter par :** « Au réel normal, une demande porte sur au moins 760 € au titre d'un mois de janvier à novembre ou d'un des trois premiers trimestres, au moins 150 € au titre de décembre ou du quatrième trimestre. La CA3 que prépare le cabinet lié refuse une ligne 26 sous ce seuil ; une CA3 déjà déposée, notée ou copiée garde la sienne, avec un avertissement, sa demande pouvant être refusée en la forme, comme le dit déjà la règle (« seuil non atteint compris »). Le crédit demandé ne s'impute plus. Une seule demande non annulée par période : une demande annulée ne bloque pas la suivante. Au choix d'un régime sans TVA, la fenêtre du choix dit, sans montant, que le crédit qui reste peut être remboursé en entier, sur demande au service des impôts ; la page TVA, vide sous ces régimes, n'en dit rien. » (`charges-et-tva.md`, « Report du crédit de TVA »)
+- **Sources, à compléter par :** « CGI, ann. II, art. 242-0 A, 242-0 C (I, 1, et II), 242-0 E et 242-0 G (édition du 29/07/2026, codes.droit.org) ; notice n° 50449#29, lignes 22 et 26 ; lus le 12/12/2026. impots.gouv.fr, « Comment faire ma demande de remboursement de crédit de TVA ? », modifiée le 15/10/2026, lue en résumé le 10/12/2026 (formulaire n° 3519 ; seuil de 760 € dès 2027 pour les anciennes entreprises au régime simplifié). »
+- **À faire confirmer, à compléter par :** « Le délai pour demander un crédit non demandé en janvier (réclamation jusqu'au 31 décembre de la deuxième année, selon des résumés ; livre des procédures fiscales non relu) ; la liste des factures jointe à une première demande ; l'avertissement, au lieu d'un refus, pour une CA3 déjà déposée dont la ligne 26 est sous le seuil ; le message de l'article 242-0 G montré au choix d'un régime sans TVA, que l'étude mettait sur la page TVA, vide sous ces régimes ; la fin d'activité, que l'étude citait aussi, n'a pas d'écran dans PILIQI. »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10). »
 
 ## R22 · Date de création de l'entreprise et bornes de la dernière CA12 (décision de Claude, 09/12/2026)
 
@@ -4016,6 +4050,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 6, repère D4 de `etudes/partie-06.md`). Règles à compléter. Maquette à mettre à jour (E6.3, E6.5, E6.11). Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 10).**
+
+- **Ce que PILIQI fait, nouveau point, proposé et non écrit dans les règles (contradiction C3 de `etudes/partie-10.md`, soumise à l'éditeur) :** « La contre-passation d'un chèque impayé rend sa TVA de services sur la CA3 en ligne 21, hors du « dont régularisation sur de la TVA collectée », que la notice réserve aux ventes impayées, résiliées ou annulées et aux réductions de prix ; sa base va en B5 (R91). D'ici la décision de l'éditeur, la règle actuelle vaut : la TVA diminue au mois du rejet, sur la ligne de son taux, ou sur la déclaration en cours quand ce mois est déclaré. »
+- **Ce sur quoi repose la décision, à compléter par :** « Notice n° 50449#29, ligne 21 : « la taxe acquittée par les entreprises soumises au paiement de la TVA d'après les encaissements et correspondant à des chèques non provisionnés », puis : « La TVA, acquittée au titre des opérations énoncées aux deux derniers tirets, doit être individualisée à la rubrique « (dont régularisation sur de la TVA collectée…) » » (lue le 12/12/2026). L'étude mettait ce chèque au « dont » : la notice ne l'y met pas. »
+- **Questions au professionnel, à compléter par :** « La base d'un chèque impayé va-t-elle en B5, ou seulement sa TVA en ligne 21 ? »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10) ; le point de la CA3 attend la décision de l'éditeur sur C3. »
+
 ## R61 · Titres-restaurant : dimanches et jours fériés, produits admis, réforme en cours
 
 **Question.** Que contrôle la caisse quand un client paie en titres-restaurant, et comment PILIQI suit-il les changements annoncés ?
@@ -5231,6 +5272,155 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision de l'éditeur du 12/12/2026, complétée par Claude. Règles écrites le 12/12/2026. Remplace l'option a de Q6.1 (partie 6) et lève la contradiction C1 de la partie 6. Réponse d'un professionnel : en attente.
 
+## R90 · Lignes de la CA3 que PILIQI remplit
+
+**Question.** Sur quelle ligne de la déclaration n° 3310-CA3 PILIQI porte-t-il chaque montant qu'il connaît, et que fait-il des lignes qu'il ne connaît pas ?
+
+**Décision de Claude.**
+- Chaque montant enregistré va sur la ligne que lui donne la notice en vigueur, rangée dans une table datée, relue à chaque notice.
+- PILIQI ne remplit que les lignes qu'il peut justifier par ses pièces ; les autres restent vides, ce que dit l'aide.
+- La ligne 19 (immobilisations) attend la décision de l'éditeur sur les charges immobilisées (Q10.1 de `etudes/partie-10.md`).
+
+**Pourquoi**
+
+- La règle ne rangeait que les ventes par taux, la marge, les débours et la sous-traitance ; une TVA autoliquidée que la CA3 ne mentionne pas coûte une amende de 5 % de la somme déductible (CGI, art. 1788 A, 4).
+- La notice de 2026 sépare le cadre A (opérations taxées et non taxées), la taxe due, la taxe déductible et le résultat ; chaque base taxée de A1 à B4 entre aussi dans la ligne de son taux ; les importations ont leurs lignes I1 à I6 ; les lignes 17 et 18 sont des « dont ».
+- La ligne TD n'est pas une ligne d'accise : c'est la TVA due, 16 − 23 quand elle est positive ou nulle, et la ligne 28 en est la TVA nette, TD − X5 ; l'étude la rangeait à tort parmi les lignes vides.
+
+**Ce que PILIQI fait**
+
+1. Cadre A, opérations taxées : A1, le HT des ventes taxables, marge comprise, hors cession d'un bien d'investissement ; A2, la cession d'un bien d'investissement (case de la ligne de vente), la charge de sous-traitance autoliquidée (règle existante) et la valeur d'achat HT d'un cadeau dont la TVA déjà déduite est collectée, sa taxe allant sur la ligne de son taux (CGI, art. 257, II, 1°) ; A3, la charge d'un service d'un prestataire non établi en France ; A4, les importations ; B2, les acquisitions intracommunautaires, achats et charges ; B4, les biens et les services de l'article 283, 1, deuxième alinéa (R92).
+2. Cadre A, opérations non taxées : E1, les exportations, ventes vers un département d'outre-mer et détaxes visées comprises ; E2, les lignes exonérées par un motif, la part hors marge, les services rendus à un preneur établi hors de France et la vente du sous-traitant ; F2, les livraisons intracommunautaires ; E3 reste vide, PILIQI refusant la vente à distance au-delà du seuil.
+3. Taxe due : chaque base de A1 à B4, hors importations, aussi sur la ligne de son taux ; les importations sur la ligne I de leur taux ; 13, un montant à un taux qui n'est plus en vigueur ; 15, la TVA à rendre d'un avoir fournisseur, d'une extourne d'une charge d'une période déclarée et d'une régularisation du prorata en baisse ; 5B, une TVA due en retard et l'excédent de la taxe enregistrée sur la base × le taux (R91) ; 17, dont la taxe de B2 ; 18, dont la taxe des opérations vers Monaco ; 16, le total.
+4. Taxe déductible : 20, celle des achats et des charges qui ne sont pas des immobilisations ; 19, selon la décision de l'éditeur ; 21, une régularisation du prorata en hausse et une déduction en retard (R91) ; 22, la ligne 27 de la déclaration précédente (règle existante) ; 22A, le prorata de l'année d'une société mixte ; 23, le total ; 24, dont la TVA déductible des importations, comprise en 19 ou 20 (ligne « dont » du formulaire).
+5. Résultat : 25 = 23 − 16 s'il est positif ; 26, la demande de remboursement ; 27 = 25 − 26 ; TD = 16 − 23 s'il est positif ou nul ; 28 = TD, PILIQI ne connaissant aucun crédit d'accise ; 29 reste vide, PILIQI ne calculant aucune taxe assimilée de l'annexe 3310 A, ce que dit une phrase grise ; 32 = 28 tant que la société n'y ajoute rien.
+6. Restent vides, ce que dit l'aide : les lignes des produits pétroliers, de l'énergie (B3, F3), de l'accise sur les énergies (X1 à X5, Y1 à Y6, Z1 à Z5) et d'un groupe (AA, AB) ; la société qui en relève les remplit elle-même.
+7. Règles : `charges-et-tva.md` (« Déclaration de TVA (CA3) », « Fenêtre « Ajouter une charge » »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Notice n° 3310-NOT-CA3-SD, n° 50449#29, millésime 2026 (impots.gouv.fr, fichier 3310-ca3-sd_5426.pdf), lue le 12/12/2026 : lignes A1 à A5, B1 à B5, E1 à E6, F1 à F9, 08 à 13, I1 à I6, 15 à 29, 2C, 5B, 22A, TD, 32, AA, AB, Y5, Y6. La notice de 2027 n'était pas publiée le 12/12/2026.
+- CGI, art. 257, II, 1°, et 1788 A, 4 (édition du 21/11/2026, codes.droit.org), lus le 12/12/2026.
+
+**Questions au professionnel**
+
+- Une société redevable de taxes assimilées (annexe 3310 A) ou de l'accise sur les énergies, dont la CA3 est préparée et télétransmise par le cabinet lié dans PILIQI : comment le cabinet y ajoute-t-il ces lignes ?
+- La valeur d'achat HT d'un cadeau dont la TVA déjà déduite est collectée va-t-elle bien en A2 ?
+- Un service encaissé après un changement de taux va-t-il en ligne 13 ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 10, repère D1 de `etudes/partie-10.md`), complétée le 12/12/2026 à la relecture de la notice (lignes TD, 28 et 32). Règles écrites le 12/12/2026, hors la ligne 19 (Q10.1, à l'éditeur). Maquette à mettre à jour (E10.3). Réponse d'un professionnel : en attente.
+
+## R91 · Avoirs, contre-passations, avoirs fournisseur et retards sur la CA3
+
+**Question.** Où vont, sur la CA3, la TVA rendue à un client, la TVA déduite à rendre et un montant arrivé après le dépôt de sa période ?
+
+**Décision de Claude.**
+- Jamais un montant négatif sur une ligne : chaque correction va sur la ligne de régularisation que la notice lui donne, avec, pour une ligne 5B ou une extourne en ligne 15, le texte du cadre réservé à la correspondance.
+- L'avoir d'un fournisseur, l'extourne d'une charge d'une période déclarée et la régularisation du prorata en baisse vont en ligne 15 ; la régularisation du prorata en hausse, en ligne 21.
+- Un retard : une TVA due en ligne 5B ; une TVA déductible en ligne 21, dans le délai de l'article 208 de l'annexe II ; le message du retard nomme la ligne.
+- Proposé à l'éditeur, non écrit (contradiction C3 de `etudes/partie-10.md`) : un avoir consenti à un client, une contre-passation et l'utilisation ou le remboursement d'un crédit laissé au client vont en base en B5 (ou F8) et en TVA en ligne 21, au lieu d'en moins sur la ligne de leur taux.
+
+**Pourquoi**
+
+- La notice range les avoirs consentis aux clients en B5 (opérations taxées) ou F8 (non taxées), qui « ne doit pas conduire à modifier les montants figurant aux autres lignes du cadre A », sans « montants négatifs », et leur TVA en ligne 21, au « dont régularisation sur de la TVA collectée ».
+- La ligne 15 reçoit le reversement de la TVA déduite à la « réception de factures d'avoirs des fournisseurs », à la variation du pourcentage de déduction et pour les « déductions opérées à tort », ces dernières avec la mention du cadre de correspondance ; la ligne 21, le complément de déduction d'une variation du pourcentage et la taxe dont la déduction a été omise.
+- CGI, ann. II, art. 208, I : la déduction omise peut figurer, par une inscription distincte, sur les déclarations déposées avant le 31 décembre de la deuxième année qui suit celle de l'omission.
+- La ligne 5B ajoute « les insuffisances de déclaration » ; la ligne 2C impute les excédents ; pour l'une et l'autre, le cadre de correspondance dit la nature de l'erreur, la déclaration concernée et le calcul.
+- La ligne 21 met au « dont » seulement les ventes impayées, résiliées ou annulées et les réductions de prix ; la taxe d'un chèque non provisionné va en ligne 21, hors du « dont » (l'étude la mettait au « dont », voir R60).
+
+**Ce que PILIQI fait**
+
+1. Les montants se gardent par événement, avec leur mois d'origine ; la CA3 les additionne par ligne.
+2. Ligne 15 : la TVA à rendre d'un avoir fournisseur, au mois de sa note, d'une extourne d'une charge corrigée dont la période est déclarée, et d'une régularisation du prorata en baisse ; ligne 21 : une régularisation du prorata en hausse.
+3. Retard (`tva-exigible-et-regimes.md`, « Retard ») : une TVA due en ligne 5B ; une TVA déductible en ligne 21, sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle du dépôt de la déclaration de sa période, au-delà nulle part, ce que dit le message.
+4. Pour chaque montant en ligne 5B, et chaque extourne en ligne 15 d'une charge d'une période déclarée, la page TVA montre le texte du cadre réservé à la correspondance : « Régularisation de [mois] : [nature], [montant] €, déclaration de [période]. » ; le message du retard nomme la ligne.
+5. L'excédent de la taxe enregistrée sur la base × le taux (« Sommes à ajouter », règle existante) va en ligne 5B.
+6. Non écrits, en attente de la décision de l'éditeur sur C3 : les avoirs consentis aux clients, les contre-passations, l'utilisation et le remboursement d'un crédit laissé au client en B5 ou F8 et en ligne 21 ; la ligne d'une minoration de la TVA collectée arrivée en retard (2C ou 21) ; le refus de tout montant négatif qui en découle sur les lignes de taux. D'ici là, les lignes de taux restent nettes des avoirs, comme le dit la règle.
+7. Règles : `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `tva-exigible-et-regimes.md` (« Retard »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Notice n° 50449#29, lue le 12/12/2026 : lignes B5, F8, 15, 5B, 21, 2C et leur NOTA.
+- CGI, ann. II, art. 208 (édition du 29/07/2026, codes.droit.org), lu le 12/12/2026.
+- Exemple de `tva-exigible-et-regimes.md` (virement du 28/02 saisi le 20/03) : 200 € en ligne 5B de mars, avec le texte du cadre de correspondance.
+
+**Questions au professionnel**
+
+- Un avoir consenti dans le mois même de sa vente peut-il se compenser sur la ligne du taux, ou va-t-il toujours en B5 et en ligne 21 ?
+- Un montant de TVA due arrivé après le dépôt (un virement reçu avant le dépôt, saisi après) est-il bien une « insuffisance de déclaration » de la ligne 5B, avec la mention du cadre de correspondance ?
+- L'excédent de la taxe enregistrée sur la base × le taux va-t-il bien en ligne 5B, et demande-t-il une mention au cadre de correspondance ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 10, repère D2 de `etudes/partie-10.md`), complétée le 12/12/2026 à la relecture de la notice et de l'article 208. Règles écrites le 12/12/2026 pour les lignes 15, 21 et 5B, le délai de la déduction omise et le cadre de correspondance ; les avoirs, contre-passations et crédits des clients attendent la décision de l'éditeur sur C3. Maquette à mettre à jour (E10.3). Réponse d'un professionnel : en attente.
+
+## R92 · Nature de l'autoliquidation d'une charge
+
+**Question.** Quand une charge est autoliquidée, de quel cas relève-t-elle, et qu'est-ce que cela change ?
+
+**Décision de Claude.**
+- La charge autoliquidée choisit son cas dans une liste fermée de quatre : service d'un prestataire établi hors de France, bien expédié d'un autre pays de l'Union, bien ou service situé en France d'un fournisseur non établi en France, sous-traitance de travaux.
+- Un bien expédié d'un autre pays de l'Union est une acquisition intracommunautaire, avec le mois de TVA d'un achat de marchandises.
+
+**Pourquoi**
+
+- Chaque cas a ses lignes de la CA3 : A3 pour un service d'un prestataire non établi en France (CGI, art. 259, 1°, et 283, 2) ; B4 pour un bien ou un service de l'article 283, 1, deuxième alinéa ; B2 et 17 pour une acquisition intracommunautaire ; A2 pour la sous-traitance de travaux (283, 2 nonies).
+- La TVA d'une acquisition est exigible au plus tard le 15 du mois qui suit le fait générateur, ou à la date de la facture quand elle est établie avant (notice, ligne B2, NOTA ; règle des achats).
+- Une TVA autoliquidée que la CA3 ne mentionne pas coûte une amende de 5 % de la somme déductible (CGI, art. 1788 A, 4).
+
+**Ce que PILIQI fait**
+
+1. « Autoliquidation » se choisit sur la charge parmi : « Service d'un prestataire établi hors de France », « Bien expédié d'un autre pays de l'Union », « Bien ou service situé en France, fournisseur non établi en France » et « Sous-traitance de travaux (la pièce porte « Autoliquidation ») ».
+2. Le mois de TVA proposé : pour un bien de l'Union, celui d'une acquisition intracommunautaire, comme pour un achat de marchandises ; pour les autres cas, la règle des biens et des services.
+3. La TVA se calcule sur le HT de chaque taux et se déduit selon la nature de la ligne (règle existante) ; les lignes de la CA3 suivent R90.
+4. L'e-reporting suit `facture-electronique.md`, qui fait entrer dans le sens « in » une acquisition intracommunautaire et tout service acheté à un fournisseur non établi en France dont la TVA est autoliquidée ; l'étude en excluait les services de B4, ce que la règle ne fait pas : non écrit, soumis à l'éditeur.
+5. En franchise en base, au remboursement forfaitaire agricole et en activité exonérée, la phrase grise existante dit de déclarer soi-même (règle existante).
+6. Règles : `charges-et-tva.md` (« Fenêtre « Ajouter une charge » », « Propositions, que le comptable corrige toujours », « Déclaration de TVA (CA3) »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Notice n° 50449#29, lignes A2, A3, B2 et son NOTA, B4 et 17, lue le 12/12/2026.
+- CGI, art. 283 (1, deuxième alinéa ; 2 ; 2 nonies) et 1788 A, 4 (édition du 21/11/2026, codes.droit.org), lus le 12/12/2026 ; art. 269, 2, d, cité par la règle des achats, non relu.
+
+**Questions au professionnel**
+
+- Un service situé en France par une règle particulière (immeuble, transport, événement), rendu par un prestataire non établi, va-t-il bien en B4 plutôt qu'en A3 ?
+- Un bien situé en France vendu par un fournisseur non établi (283, 1) entre-t-il dans l'e-reporting « in » ?
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 10, repère D3 de `etudes/partie-10.md`). Règles écrites le 12/12/2026, hors l'e-reporting des cas de B4 (écart avec `facture-electronique.md`, à l'éditeur). Maquette à mettre à jour (E10.1). Réponse d'un professionnel : en attente.
+
+## R93 · Retard de dépôt ou de paiement de la CA3 : ce que PILIQI dit
+
+**Question.** Que dit PILIQI quand une CA3 n'est pas déposée à son échéance, ou qu'un montant d'une période déjà déclarée arrive ?
+
+**Décision de Claude.**
+- PILIQI dit l'intérêt de retard et les majorations que la loi prévoit, sans jamais les calculer ni les mettre dans une CA3, une estimation ou une carte.
+- Le rappel ne vient qu'après le jour habituel de dépôt que la société a saisi, et ne parle de majoration et d'intérêt que pour une TVA à payer.
+
+**Pourquoi**
+
+- Intérêt de retard de 0,20 % par mois, compté du premier jour du mois qui suit celui où l'impôt devait être acquitté jusqu'au dernier jour du mois du paiement, arrêté au mois du dépôt quand la majoration de l'article 1728 s'applique (CGI, art. 1727, III et IV, 1 et 3).
+- Majoration de 10 % pour un dépôt tardif sans mise en demeure ou dans les trente jours d'une mise en demeure, de 40 % au-delà de ces trente jours, de 80 % pour une activité occulte (art. 1728, 1) ; l'étude mettait 40 % dès la mise en demeure.
+- Majoration de 5 % pour un paiement tardif, qui ne s'applique pas quand le dépôt tardif s'accompagne du paiement de tous les droits (art. 1731, 1 et 2).
+- Ces sommes portent sur les droits dus, et l'échéance propre à la société n'est connue que par le jour qu'elle saisit (`charges-et-tva.md`, « Échéance ») : PILIQI ne peut pas les calculer juste.
+- Le texte du rappel de l'étude est adouci : le jour saisi n'est qu'approché, et une société sans cabinet lié peut avoir déposé sans l'avoir encore notée.
+
+**Ce que PILIQI fait**
+
+1. Au réel normal, pour chaque période qui suit la dernière CA3 déposée, notée ou copiée, ou la déclaration de départ du crédit de TVA (sans elles, depuis l'arrivée de la société), une fois passé le jour habituel de dépôt saisi du mois qui la suit, l'« À faire » de l'espace de la société dit à qui y voit la TVA de la société : « CA3 de [période] : aucun dépôt n'est encore enregistré dans PILIQI. », suivi, quand l'estimation d'une période entière est une TVA à payer, de « Un dépôt après l'échéance peut entraîner une majoration de 10 % et un intérêt de retard de 0,20 % par mois (CGI, art. 1727 et 1728). »
+2. Sans jour saisi, rien ; jamais pour une société en lecture seule ou membre d'un assujetti unique, ni pour une période sans déclaration ; jamais dans un établissement.
+3. Le message du retard d'un montant, sur la page TVA, ajoute pour une TVA due : « Un intérêt de retard de 0,20 % par mois peut être dû (CGI, art. 1727). »
+4. Aucun intérêt ni aucune majoration ne se calcule, ne se note, ni n'entre dans une CA3, une estimation ou une carte.
+5. Règles : `tableau-de-bord.md` (« À faire » de l'espace de la société), `charges-et-tva.md` (« Échéance »), `tva-exigible-et-regimes.md` (« Retard »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 1727, 1728 et 1731 (édition du 21/11/2026, codes.droit.org), lus le 12/12/2026.
+
+**Questions au professionnel**
+
+- Aucune question de droit : le texte des deux messages se relit avec le professionnel.
+
+**État.** Décision prise le 10/12/2026 (étude de complétude de la partie 10, repère D4 de `etudes/partie-10.md`), complétée le 12/12/2026 à la relecture de l'article 1728 et du texte du rappel. Règles écrites le 12/12/2026. Maquette à mettre à jour (E10.3). Réponse d'un professionnel : en attente (sans question de droit).
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -5262,8 +5452,8 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
 | S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
 | S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
+| S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) ; complétée le 10/12/2026 (partie 9) |
 | S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface le lendemain du dixième anniversaire de la clôture de l'exercice de l'inscription ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
@@ -5314,14 +5504,14 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | `achats-et-stock.md`, `prix-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
-| R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -5360,7 +5550,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | `caisse-et-clotures.md`, `documents-de-vente.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; arrêté n° 83-50/A lu en sources secondaires ; règles et maquette à mettre à jour ; réponse en attente |
 | R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | `catalogue.md`, `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente |
+| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; réforme à relire ; réponse en attente |
 | R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R63 | Numéroter et émettre un devis | Numéro et date à la première émission, par e-mail ou « Émettre » ; numéro gardé ; brouillon « sans valeur d'offre » ; devis émis traité comme envoyé | `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
@@ -5389,4 +5579,8 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) et l'entité publique (Q9.2) ; réponse en attente |
 | R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
 | R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Décision prise le 10/12/2026 ; règles écrites ; XP Z12-014 non lue ; réponse en attente |
-| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` |
+| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` | Décision de l'éditeur du 12/12/2026, complétée par Claude ; règles écrites le 12/12/2026 ; réponse en attente |
+| R90 | Lignes de la CA3 que PILIQI remplit | Chaque montant sur la ligne de la notice en vigueur (cadre A, 08 à 32, TD), table datée relue à chaque notice ; lignes vides dites ; ligne 19 en attente | `charges-et-tva.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites hors la ligne 19 (Q10.1, à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
+| R91 | Avoirs, contre-passations, avoirs fournisseur et retards sur la CA3 | Avoir fournisseur, extourne et prorata en baisse en 15, prorata en hausse en 21 ; retards en 5B et en 21 (délai de l'art. 208), texte du cadre de correspondance ; avoirs et contre-passations des clients en B5, F8 et 21 proposés | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites hors les avoirs et contre-passations des clients (C3, à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
+| R92 | Nature de l'autoliquidation d'une charge | Quatre cas (A3, B2 et 17, B4, A2) ; un bien de l'Union est une acquisition intracommunautaire | `charges-et-tva.md` | Décision prise le 10/12/2026 ; règles écrites hors l'e-reporting des cas de B4 (à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
+| R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | `tableau-de-bord.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; sans question de droit |

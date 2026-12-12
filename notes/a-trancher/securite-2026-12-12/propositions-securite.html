@@ -1,0 +1,625 @@
+<title>Sécurité de la base</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : une note de décision que l'éditeur lit et coche, proposition par proposition
+   IDEA l'enceinte d'un coffre : plusieurs murs, chacun arrête ce que le précédent a laissé passer
+   PICTURE les trois barrières de l'isolation, deux en place et la troisième proposée, avec ce que chacune arrête
+   COLOUR fond blanc, encre bleu-noir, vert PILIQI pour « en place » et « oui », brique pour « je refuse » et « non », ambre pour « proposé »
+   TYPE Inter partout, 700 pour les titres, 400 pour le texte
+   LAYOUT ordinateur : titre et chiffres en deux colonnes, les trois barrières sur toute la largeur, puis les cartes ; téléphone : tout empilé, barrières l'une sous l'autre */
+:root{
+  --fond:#FFFFFF;--fond2:#F3F5F3;--encre:#14202B;--encre2:#4A5563;--trait:#D6DCD8;
+  --vert:#0A6B4B;--vert-f:#E1F2E9;--rouge:#B42318;--rouge-f:#FCEBE8;--ambre:#8A4B00;--ambre-f:#FFF1D6;
+  --bande:#0E3B2C;--bande-t:#F1F7F3;--bande-t2:#B9D3C6;--mur:#1C5A43;--mur-p:#3A3115;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#0D1311;--fond2:#141C19;--encre:#ECF1EE;--encre2:#A7B4AD;--trait:#2A3631;
+  --vert:#5FD3A1;--vert-f:#123629;--rouge:#FF8A7A;--rouge-f:#3A1713;--ambre:#F5C46B;--ambre-f:#3A2C0E;
+  --bande:#0A2A1F;--bande-t:#ECF5F0;--bande-t2:#9FC2B1;--mur:#16493A;--mur-p:#3A2C0E;
+}}
+:root[data-theme="dark"]{
+  --fond:#0D1311;--fond2:#141C19;--encre:#ECF1EE;--encre2:#A7B4AD;--trait:#2A3631;
+  --vert:#5FD3A1;--vert-f:#123629;--rouge:#FF8A7A;--rouge-f:#3A1713;--ambre:#F5C46B;--ambre-f:#3A2C0E;
+  --bande:#0A2A1F;--bande-t:#ECF5F0;--bande-t2:#9FC2B1;--mur:#16493A;--mur-p:#3A2C0E;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%;font-feature-settings:"calt" 0;font-variant-ligatures:none}
+.enveloppe{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--vert);outline-offset:2px}
+code{font:14px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--fond2);border:1px solid var(--trait);border-radius:5px;padding:0 4px;overflow-wrap:anywhere}
+
+.tete{background:var(--bande);color:var(--bande-t);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 40px);padding-bottom:30px}
+.tete__haut{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.tete h1{margin:0 0 10px;font-size:46px;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+.tete__intro{margin:0;color:var(--bande-t2);max-width:62ch}
+.tete__intro b{color:var(--bande-t)}
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.chiffre{border-top:2px solid var(--bande-t2);padding-top:8px;min-width:0}
+.chiffre b{display:block;font-size:34px;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.chiffre span{font-size:13px;color:var(--bande-t2)}
+.chiffre--oui{border-color:#5FD3A1}.chiffre--non{border-color:#FF8A7A}
+
+.murs{margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;position:relative}
+.mur{border-radius:14px;padding:16px 16px 14px;background:var(--mur);border:1px solid rgba(255,255,255,.14);min-width:0;position:relative}
+.mur--propose{background:var(--mur-p);border:2px dashed #F5C46B}
+.mur__num{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bande-t);color:var(--bande);font-weight:700;font-size:14px;margin-right:8px}
+.mur--propose .mur__num{background:#F5C46B;color:#2A1E00}
+.mur h2{display:flex;align-items:center;margin:0 0 6px;font-size:18px;line-height:1.25}
+.mur p{margin:0;color:var(--bande-t2);font-size:14px}
+.mur p b{color:var(--bande-t)}
+.mur__etat{display:inline-block;margin-top:10px;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;background:#5FD3A1;color:#06281B}
+.mur--propose .mur__etat{background:#F5C46B;color:#2A1E00}
+.mur__brique{display:grid;grid-template-columns:repeat(8,1fr);gap:3px;margin-bottom:12px}
+.mur__brique i{height:9px;border-radius:2px;background:rgba(255,255,255,.22)}
+.mur__brique i:nth-child(odd){background:rgba(255,255,255,.32)}
+.mur--propose .mur__brique i{background:rgba(245,196,107,.35)}
+.legende-murs{margin:12px 0 0;font-size:13px;color:var(--bande-t2)}
+
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--fond);border-bottom:1px solid var(--trait)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--fond);z-index:21}
+.nav__ligne{display:flex;align-items:center;gap:12px;min-height:52px}
+.nav__liens{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1}
+.nav__liens::-webkit-scrollbar{display:none}
+.nav__liens a{flex:none;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--encre);font-size:14px;font-weight:600;white-space:nowrap}
+.nav__liens a:hover{background:var(--fond2)}
+.nav__liens a.est-oui{color:var(--vert)}.nav__liens a.est-non{color:var(--rouge)}
+.statut{flex:none;font-size:13px;color:var(--encre2);display:flex;align-items:center;gap:6px;max-width:44%}
+.statut::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--encre2);flex:none}
+.statut[data-etat="ok"]::before{background:var(--vert)}
+.statut[data-etat="erreur"]::before{background:var(--rouge)}
+.statut[data-etat="local"]::before{background:var(--ambre)}
+
+.emploi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-block:28px 6px}
+.emploi p{margin:0;font-size:15px;color:var(--encre2)}
+.emploi b{color:var(--encre);display:block;font-size:16px;margin-bottom:2px}
+
+.carte{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;border:1px solid var(--trait);border-radius:16px;padding:22px 24px;margin:22px 0;scroll-margin-top:72px}
+.carte.est-oui{border-color:var(--vert);box-shadow:inset 4px 0 0 var(--vert)}
+.carte.est-non{border-color:var(--rouge);box-shadow:inset 4px 0 0 var(--rouge)}
+.carte h2{margin:0 0 4px;font-size:26px;line-height:1.15;letter-spacing:-.01em}
+.carte h2 small{display:block;font-size:14px;font-weight:600;color:var(--encre2);letter-spacing:0;margin-bottom:4px}
+.deux-mots{margin:6px 0 14px;font-size:17px}
+.carte h3{margin:16px 0 6px;font-size:15px;text-transform:none;letter-spacing:0;display:flex;align-items:center;gap:8px}
+.carte ol,.carte ul{margin:0;padding-left:22px}
+.carte li{margin:4px 0}
+.carte p{margin:6px 0}
+.pastille{display:inline-block;padding:1px 9px;border-radius:999px;font-size:12px;font-weight:700;line-height:20px;white-space:nowrap}
+.p-deja{background:var(--vert-f);color:var(--vert)}
+.p-propose{background:var(--ambre-f);color:var(--ambre)}
+.p-refus{background:var(--rouge-f);color:var(--rouge)}
+.marge{border-left:1px solid var(--trait);padding-left:22px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.marge__titre{font-size:13px;color:var(--encre2);margin:0}
+.choix{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.choix button{border:1.5px solid var(--trait);background:var(--fond);border-radius:10px;padding:10px 8px;font-weight:700;cursor:pointer;min-height:46px}
+.choix button[data-r="oui"][aria-pressed="true"]{background:var(--vert);border-color:var(--vert);color:var(--fond)}
+.choix button[data-r="non"][aria-pressed="true"]{background:var(--rouge);border-color:var(--rouge);color:var(--fond)}
+.choix button:hover{border-color:var(--encre2)}
+.marge label{font-size:13px;color:var(--encre2)}
+.marge textarea{width:100%;min-height:92px;border:1px solid var(--trait);border-radius:10px;padding:8px 10px;font:15px/1.45 Inter,system-ui,sans-serif;background:var(--fond);color:var(--encre);resize:vertical}
+.marge__aide{font-size:13px;color:var(--encre2);margin:0}
+.attention{background:var(--ambre-f);border-radius:10px;padding:10px 14px;margin:12px 0 0;font-size:15px}
+.attention b{color:var(--ambre)}
+
+.resume{padding-block:10px 60px}
+.resume h2{font-size:26px;margin:20px 0 6px}
+.resume__boite{border:1px solid var(--trait);border-radius:14px;padding:16px 18px;background:var(--fond2)}
+.resume__boite pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--encre)}
+.resume__actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 0}
+.resume__actions button{border:1.5px solid var(--vert);background:var(--fond);color:var(--vert);border-radius:10px;padding:8px 14px;font-weight:700;cursor:pointer}
+.resume__actions p{margin:0;font-size:14px;color:var(--encre2)}
+
+@media (max-width:900px){
+  .tete__haut{grid-template-columns:minmax(0,1fr)}
+  .emploi{grid-template-columns:minmax(0,1fr);gap:10px}
+}
+@media (max-width:720px){
+  .carte{grid-template-columns:minmax(0,1fr)}
+  .marge{border-left:0;border-top:1px solid var(--trait);padding-left:0;padding-top:16px}
+}
+@media (max-width:600px){
+  .tete h1{font-size:34px}
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .murs{grid-template-columns:minmax(0,1fr)}
+  .carte{padding:18px 16px}
+  .carte h2{font-size:22px}
+}
+</style>
+
+<header class="tete">
+  <div class="enveloppe">
+    <div class="tete__haut">
+      <div>
+        <h1>Sécurité de la base : dix propositions</h1>
+        <p class="tete__intro">J'ai trié ce que vous m'avez envoyé : ce que PILIQI a déjà, ce que je garde, ce que je refuse, et pourquoi. <b>Rien n'est appliqué.</b> Cochez « Oui » ou « Non » pour chaque proposition : je n'écris dans les règles que les « Oui », et le code les suivra quand vous direz « commence à créer le code ».</p>
+      </div>
+      <div class="chiffres" aria-live="polite">
+        <div class="chiffre"><b>10</b><span>propositions</span></div>
+        <div class="chiffre"><b id="c-repondus">0</b><span>répondues</span></div>
+        <div class="chiffre chiffre--oui"><b id="c-oui">0</b><span>oui</span></div>
+        <div class="chiffre chiffre--non"><b id="c-non">0</b><span>non</span></div>
+      </div>
+    </div>
+    <div class="murs" role="list" aria-label="Les trois barrières qui séparent les établissements">
+      <div class="mur" role="listitem">
+        <div class="mur__brique" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h2><span class="mur__num">1</span>Le code</h2>
+        <p>Chaque requête de Laravel est filtrée d'office sur l'établissement ou la société actifs. <b>Arrête</b> : l'écran qui oublierait de filtrer.</p>
+        <span class="mur__etat">En place dans les règles</span>
+      </div>
+      <div class="mur" role="listitem">
+        <div class="mur__brique" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h2><span class="mur__num">2</span>Les clés de la base</h2>
+        <p>Clés composées (établissement, ligne), unicités, déclencheurs qui refusent de toucher un document émis, contrôle chaque nuit. <b>Arrête</b> : une facture d'un établissement qui pointerait le client d'un autre.</p>
+        <span class="mur__etat">En place dans les règles</span>
+      </div>
+      <div class="mur mur--propose" role="listitem">
+        <div class="mur__brique" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h2><span class="mur__num">3</span>La base elle-même (RLS)</h2>
+        <p>PostgreSQL refuse de montrer ou d'écrire une ligne d'un autre établissement, même à une requête que le code n'a pas filtrée. <b>Arrête</b> : l'oubli qui aurait passé les deux premiers murs.</p>
+        <span class="mur__etat">Proposé : P1</span>
+      </div>
+    </div>
+    <p class="legende-murs">Chaque mur arrête ce que le précédent aurait laissé passer. Les deux premiers sont déjà décidés ; le troisième est la principale idée que vous m'avez envoyée.</p>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Propositions">
+  <div class="enveloppe nav__ligne">
+    <div class="nav__liens">
+      <a href="#P1" data-lien="P1">P1 · RLS</a>
+      <a href="#P2" data-lien="P2">P2 · La migration</a>
+      <a href="#P3" data-lien="P3">P3 · Index</a>
+      <a href="#P4" data-lien="P4">P4 · Champs envoyés</a>
+      <a href="#P5" data-lien="P5">P5 · Secrets</a>
+      <a href="#P6" data-lien="P6">P6 · -&gt;html()</a>
+      <a href="#P7" data-lien="P7">P7 · Identifiants</a>
+      <a href="#P8" data-lien="P8">P8 · Micro-optimisations</a>
+      <a href="#P9" data-lien="P9">P9 · Fichiers (S3)</a>
+      <a href="#P10" data-lien="P10">P10 · Droits de la base</a>
+      <a href="#resume">Résumé</a>
+    </div>
+    <p class="statut" id="statut" data-etat="attente" role="status">Ouverture…</p>
+  </div>
+</nav>
+
+<main class="enveloppe">
+  <section class="emploi" aria-label="Mode d'emploi">
+    <p><b>1. Lisez « En deux mots »</b>Chaque carte commence par une phrase simple ; le détail technique suit, pour le jour du code.</p>
+    <p><b>2. Cochez « Oui » ou « Non »</b>« Oui » : je l'écris dans les règles. « Non » : rien ne change. Un second clic retire la réponse.</p>
+    <p><b>3. Une remarque si besoin</b>Elle s'enregistre avec la réponse. Je lis vos réponses directement : dites-moi seulement « j'ai répondu ».</p>
+  </section>
+
+  <article class="carte" id="P1" data-p="P1">
+    <div>
+      <h2><small>P1 · Proposé</small>La base refuse elle-même de mélanger les établissements (RLS)</h2>
+      <p class="deux-mots">Aujourd'hui, si un jour le code oubliait un filtre, la base obéirait. Avec la RLS, PostgreSQL ne rend jamais une ligne d'un autre établissement, même si on le lui demande par erreur.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul>
+        <li>Filtre automatique de Laravel sur l'établissement et la société (règle 2 du protocole).</li>
+        <li>Clés composées (établissement, ligne) et contrôle de toute la base chaque nuit (<code>app:verifier-isolation</code>).</li>
+      </ul>
+      <h3><span class="pastille p-propose">Ce que je propose</span></h3>
+      <ol>
+        <li>Chaque table d'un établissement ou d'une société a la RLS activée et forcée (<code>ENABLE</code> et <code>FORCE ROW LEVEL SECURITY</code>), avec une règle qui vaut pour la lecture comme pour l'écriture.</li>
+        <li>PILIQI se connecte avec un rôle qui n'est pas propriétaire des tables et ne peut pas contourner la RLS ; les migrations utilisent un autre rôle.</li>
+        <li>Au début de chaque page et de chaque tâche, PILIQI dit à la base quel établissement est actif (ou, dans l'espace de la société, la liste des établissements de la personne) ; à la fin, il l'efface. Sans cette information, la base ne rend rien.</li>
+        <li>Les lectures permises hors de l'établissement (fichier <code>isolation-et-lectures.md</code>) passent par des fonctions de la base faites pour elles, une par lecture, chacune testée ; jamais en coupant la RLS.</li>
+        <li>Tests dans la CI pour chaque table : sans établissement actif, aucune ligne ; avec l'établissement A, jamais une ligne de B ; une écriture dans B refusée. Le contrôle de chaque nuit vérifie que chaque table a sa RLS.</li>
+      </ol>
+      <p class="attention"><b>Points techniques corrigés dans l'exemple reçu :</b> <code>current_setting('…', true)::int</code> plante quand la valeur est vide ; il faut <code>NULLIF(current_setting('app.etablissement_id', true), '')::bigint</code>. <code>SET LOCAL</code> ne vaut que dans une transaction : la façon de poser l'établissement se choisit au premier lot, selon l'hébergement. Aucun coût de vitesse notable, puisque chaque index commence déjà par l'établissement (P3).</p>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>, comme troisième mur.</p>
+      <div class="choix" role="group" aria-label="Réponse à P1"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P1">Remarque (facultative)</label>
+      <textarea id="rq-P1" data-remarque="P1"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P2" data-p="P2">
+    <div>
+      <h2><small>P2 · À refuser telle quelle</small>La migration reçue : garder ses bonnes idées, refuser le reste</h2>
+      <p class="deux-mots">Elle a l'air solide, mais elle supprime les factures en cascade et laisse une facture pointer le client d'un autre établissement. Je garde ses bonnes idées, qui sont presque toutes déjà dans PILIQI.</p>
+      <h3><span class="pastille p-deja">Bonnes idées, déjà dans PILIQI</span></h3>
+      <ul>
+        <li>Montants en centimes entiers ; copie figée du client et des lignes à l'émission ; index qui commencent par l'établissement.</li>
+        <li>La RLS (P1) et l'index des ventes d'un vendeur (P3) : proposés ici.</li>
+      </ul>
+      <h3><span class="pastille p-refus">Ce que je refuse, et pourquoi</span></h3>
+      <ol>
+        <li><b>« magasin »</b> : PILIQI dit « établissement » (votre décision du 07/12/2026).</li>
+        <li><b>Suppression en cascade</b> (<code>cascadeOnDelete</code>) : effacer un établissement effacerait ses factures, que la loi fait garder dix ans. Chez PILIQI rien ne se supprime : la base refuse (<code>ON DELETE RESTRICT</code>).</li>
+        <li><b>Clés étrangères simples</b> (<code>client_id</code> vers <code>clients.id</code>) : une facture de l'établissement A pourrait pointer un client de B. Point important : <b>PostgreSQL n'applique pas la RLS quand il vérifie une clé étrangère</b>. Seule la clé composée (établissement, client), déjà une règle de PILIQI, l'empêche.</li>
+        <li><b>Lien « polymorphe »</b> (<code>nullableMorphs</code>) : la base ne peut vérifier ni que la ligne liée existe, ni qu'elle est du même établissement. À la place : une colonne par sorte de lien, chacune avec sa clé composée, et une contrainte qui en exige une seule.</li>
+        <li><b>TVA par taux en JSON</b> (<code>ventilation_tva</code>) : un JSON accepte n'importe quoi, sans contrôle. À la place : une ligne par taux, avec ses contraintes, que la CA3 additionne.</li>
+        <li><b>Client figé en JSON</b> : ce que la loi exige sur la facture et que lit la facture électronique (nom, adresse, SIREN, n° de TVA) va dans des colonnes typées.</li>
+        <li><b>Une empreinte par facture</b> (<code>hash_integrite</code>) : PILIQI a déjà mieux, la signature chaînée de la caisse sécurisée.</li>
+        <li><b>Taux de TVA par magasin</b> : chez PILIQI, les taux viennent de la liste datée des règles fiscales, la même pour tous.</li>
+        <li><b>Ce qui manque</b> : contraintes de contrôle (montants, statuts, taux permis), instants en UTC (<code>timestamptz</code>), uuid montré à l'écran au lieu de l'id, numérotation par série (FAC, TK, AV…).</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>, refuser cette migration et garder les règles actuelles de PILIQI.</p>
+      <div class="choix" role="group" aria-label="Réponse à P2"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P2">Remarque (facultative)</label>
+      <textarea id="rq-P2" data-remarque="P2"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P3" data-p="P3">
+    <div>
+      <h2><small>P3 · Proposé</small>Des index pour que PILIQI ne rame jamais</h2>
+      <p class="deux-mots">Un index est le sommaire d'une table : la base va droit à la bonne page au lieu de tout lire. Je propose d'écrire comment chaque index se fait, et de le prouver par un test de vitesse dans la CI.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul><li>Votre décision du 09/12/2026 : aucun écran ne lit plus que ce qu'il montre ; listes par pages, triées et filtrées par la base ; graphiques sur des tables de totaux.</li></ul>
+      <h3><span class="pastille p-propose">Ce que je propose</span></h3>
+      <ol>
+        <li>Chaque index d'une table d'établissement commence par l'établissement, puis les filtres, puis le tri : par exemple factures (établissement, statut, date, id).</li>
+        <li>Chaque clé composée a son index (PostgreSQL ne le crée pas tout seul).</li>
+        <li>Les longues listes avancent « après la dernière ligne vue » au lieu de « page 500 », qui ralentit ; le nombre total se lit dans une table de totaux.</li>
+        <li>Recherche « contient » (nom, numéro, référence) : index par morceaux de trois lettres (<code>pg_trgm</code>), l'établissement en tête.</li>
+        <li>Index partiels pour les listes à statut : factures dues, brouillons.</li>
+        <li>Index « mes ventes » (établissement, vendeur, date) : la bonne idée des micro-optimisations.</li>
+        <li>Journal d'audit et journal des événements, qui ne font que grandir : index compact par date (<code>BRIN</code>).</li>
+        <li>uuid rangés dans le temps (<code>uuidv7()</code>, natif dans PostgreSQL 18) : index plus petits et plus rapides que des uuid au hasard.</li>
+        <li>Une requête de l'écran ne dure jamais plus de 5 secondes : au-delà, la base l'arrête, et les autres utilisateurs ne sont jamais bloqués.</li>
+        <li>Preuve : un test « vitesse » dans la CI remplit une base de grande taille (par exemple un million de documents, dont 300 000 dans un seul établissement), vérifie que chaque liste et chaque recherche utilise un index et répond en moins de 50 millisecondes ; en production, toute requête lente prévient l'éditeur.</li>
+      </ol>
+      <p>Je ne propose pas de découper les tables par année (partitionnement) : inutile avant des dizaines de millions de lignes ; à revoir à ce moment-là.</p>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P3"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P3">Remarque (facultative)</label>
+      <textarea id="rq-P3" data-remarque="P3"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P4" data-p="P4">
+    <div>
+      <h2><small>P4 · Proposé</small>N'enregistrer que les champs prévus (affectation de masse)</h2>
+      <p class="deux-mots">Si le code enregistre tout ce que le navigateur envoie, un pirate peut ajouter « rôle : propriétaire ». La règle : on n'enregistre que les champs vérifiés un par un.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul><li>Les formulaires de Filament ne gardent que leurs champs ; une action relit la fiche avant d'écrire (règle 2 du protocole).</li></ul>
+      <h3><span class="pastille p-propose">Ce que je propose</span></h3>
+      <ol>
+        <li>Jamais <code>$request-&gt;all()</code> : une écriture ne reçoit que les champs validés (<code>FormRequest</code> et <code>validated()</code> pour les adresses et l'API, schéma du formulaire dans Filament).</li>
+        <li>Chaque modèle liste ses champs permis (<code>$fillable</code>), jamais « tout permis » ; société, établissement, rôle, propriétaire, statut, numéro et montants enregistrés ne sont jamais remplissables : seule l'action qui en a le droit les écrit.</li>
+        <li>En développement et en test, Laravel en mode strict : un champ ignoré ou un oubli lève une erreur.</li>
+        <li>Livewire : toute valeur gardée dans la page (identifiant, montant) est verrouillée (<code>#[Locked]</code>), sinon le navigateur peut la changer, et chaque geste revérifie les droits.</li>
+        <li>La CI refuse ces formes interdites.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P4"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P4">Remarque (facultative)</label>
+      <textarea id="rq-P4" data-remarque="P4"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P5" data-p="P5">
+    <div>
+      <h2><small>P5 · Proposé</small>Secrets, protection des formulaires et connexions chiffrées</h2>
+      <p class="deux-mots">Aucune clé dans le code, et jamais aucune protection coupée « pour tester ». La CI le vérifie à chaque envoi.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul><li>Votre règle du 02/10/2026 : aucune clé, aucun secret, aucun mot de passe dans le code ou le dépôt.</li></ul>
+      <h3><span class="pastille p-propose">Ce que je propose d'ajouter</span></h3>
+      <ol>
+        <li>La protection des formulaires (CSRF) n'est jamais coupée, sauf pour les adresses qui reçoivent les avis signés d'un prestataire (paiement en ligne, SUPER PDP), dont la signature se vérifie à la place.</li>
+        <li>La vérification des connexions chiffrées (TLS) n'est jamais coupée : la CI refuse <code>verify =&gt; false</code> et ses variantes.</li>
+        <li>Mode débogage toujours éteint en production ; aucun fichier <code>.env</code> dans le dépôt.</li>
+        <li>À chaque envoi, la CI cherche les secrets oubliés (gitleaks) et les failles connues des paquets (<code>composer audit</code>, <code>npm audit</code>).</li>
+        <li>En production, les secrets sont dans le coffre de l'hébergeur, jamais dans un fichier lisible par tous.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P5"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P5">Remarque (facultative)</label>
+      <textarea id="rq-P5" data-remarque="P5"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P6" data-p="P6">
+    <div>
+      <h2><small>P6 · Proposé</small><code>-&gt;html()</code> : risqué seulement sur un texte tapé par quelqu'un</h2>
+      <p class="deux-mots">Oui, c'est risqué quand il affiche, sans le neutraliser, un texte tapé par quelqu'un : un nom de client qui contient un script s'exécuterait chez celui qui ouvre la liste. Je propose de l'interdire sur ces textes.</p>
+      <h3><span class="pastille p-deja">Dans l'ancien code</span></h3>
+      <ul>
+        <li>Une seule utilisation dans un écran : la colonne « Encaissé » des relevés de caisse, qui n'affiche que des modes de paiement et des montants. Pas de risque réel.</li>
+        <li>Les autres « html » trouvés sont des fonctions internes qui fabriquent les PDF ; leurs textes sont neutralisés, et le moteur PDF a déjà le chargement de fichiers extérieurs et le PHP coupés.</li>
+        <li>L'ancien code sera réécrit de zéro : je n'y touche pas.</li>
+      </ul>
+      <h3><span class="pastille p-propose">Ce que je propose pour le nouveau code</span></h3>
+      <ol>
+        <li>Interdit sur tout texte tapé par un utilisateur ou reçu de l'extérieur : <code>-&gt;html()</code>, <code>{!! !!}</code>, <code>HtmlString</code>, <code>-&gt;markdown()</code>. Le HTML se fait dans une vue Blade avec <code>{{ }}</code>, qui neutralise tout.</li>
+        <li>Les rares exceptions (un graphique dessiné par PILIQI lui-même) sont listées dans un fichier que la CI vérifie ; toute autre utilisation fait échouer la CI.</li>
+        <li>PDF : fichiers extérieurs et PHP toujours coupés.</li>
+        <li>Un en-tête de sécurité (Content-Security-Policy) fait refuser au navigateur tout script imprévu, même si une injection passait.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P6"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P6">Remarque (facultative)</label>
+      <textarea id="rq-P6" data-remarque="P6"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P7" data-p="P7">
+    <div>
+      <h2><small>P7 · Proposé</small>La base garantit l'unicité des identifiants</h2>
+      <p class="deux-mots">Vous avez raison : c'est la base, pas le PHP, qui doit refuser deux fois le même identifiant. C'est déjà le sens de vos règles ; je propose de l'écrire mot pour mot.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul>
+        <li>Identifiant de 8 chiffres tiré au hasard, unique dans tout le logiciel, jamais redonné.</li>
+        <li>« L'absence de doublon ne repose jamais sur le seul PHP » (votre règle du 02/10/2026).</li>
+      </ul>
+      <h3><span class="pastille p-propose">Ce que je propose d'écrire</span></h3>
+      <ol>
+        <li>Contrainte <code>UNIQUE</code> en base sur l'identifiant de connexion, avec un contrôle « exactement 8 chiffres » ; un compte ne se supprime jamais, donc un identifiant n'est jamais redonné.</li>
+        <li>Si la base refuse un doublon au tirage, PILIQI tire un autre numéro, sans erreur à l'écran.</li>
+        <li><code>UNIQUE</code> sur l'adresse e-mail de connexion d'un propriétaire, que la base n'accepte qu'en minuscules, sans espaces.</li>
+        <li>Aucun écran ne dit à un tiers qu'un identifiant ou une adresse existe déjà (règle existante).</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P7"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P7">Remarque (facultative)</label>
+      <textarea id="rq-P7" data-remarque="P7"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P8" data-p="P8">
+    <div>
+      <h2><small>P8 · Tri</small>Les trois micro-optimisations</h2>
+      <p class="deux-mots">Une est bonne, une est déjà faite, une est à refuser.</p>
+      <ol>
+        <li><span class="pastille p-deja">Déjà fait</span> Retirer les déclencheurs dans <code>down()</code> : l'ancien code le fait déjà (<code>GardesDeLaVente::retirer</code>). Je propose seulement d'y retirer aussi les fonctions SQL des gardes.</li>
+        <li><span class="pastille p-propose">Oui</span> Index (établissement, vendeur, date) pour la liste « mes ventes » : repris en P3.</li>
+        <li><span class="pastille p-refus">Non</span> Mettre la RLS dans <code>GardesDesDocumentsEmis</code> : la RLS se pose au même endroit pour toutes les tables et se vérifie par le contrôle de l'isolation (P1), pas cachée dans les gardes des documents émis.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b> à ce tri.</p>
+      <div class="choix" role="group" aria-label="Réponse à P8"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P8">Remarque (facultative)</label>
+      <textarea id="rq-P8" data-remarque="P8"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P9" data-p="P9">
+    <div>
+      <h2><small>P9 · Proposé</small>Les fichiers dans un stockage objet en France (S3)</h2>
+      <p class="deux-mots">Bonne idée : PDF, logos, fichiers reçus et sauvegardes vont dans un stockage objet en France, jamais sur le disque du serveur. Je propose de le faire avec des verrous que l'exemple reçu n'avait pas.</p>
+      <h3><span class="pastille p-deja">Déjà dans PILIQI</span></h3>
+      <ul>
+        <li>Hébergement en France ou dans l'Union, chiffrement, sauvegardes sur un second site ; aucun fichier ne s'ouvre au seul fait de connaître son chemin ; fichiers reçus gardés dix ans, à l'octet près, avec antivirus.</li>
+        <li>Le choix de l'hébergeur, payant, vous revient avant la mise en production.</li>
+      </ul>
+      <h3><span class="pastille p-propose">Ce que je propose</span></h3>
+      <ol>
+        <li>Stockage compatible S3 en France (Scaleway Paris, OVHcloud, Outscale… à votre choix) ; le disque du serveur ne garde que des fichiers temporaires.</li>
+        <li>Compartiments privés, sans adresse publique ; un fichier se télécharge seulement à travers PILIQI, qui vérifie les droits à chaque fois (au plus par un lien signé de quelques minutes, créé après cette vérification).</li>
+        <li>Chaque fichier porte un nom au hasard (son uuid), jamais le nom du client ni du document.</li>
+        <li>Documents à garder dix ans : compartiment verrouillé (Object Lock, mode conformité) ; personne, pas même un pirate qui aurait les clés du serveur, ne peut les effacer avant dix ans.</li>
+        <li>Pièces de la vérification de la société, effacées sous 30 jours : compartiment à part, sans verrou.</li>
+        <li>Sauvegardes : un autre compartiment, sur un autre site, avec des clés qui permettent d'écrire mais pas d'effacer.</li>
+        <li>Tests : faux disque, aucun appel au réseau.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P9"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P9">Remarque (facultative)</label>
+      <textarea id="rq-P9" data-remarque="P9"></textarea>
+    </aside>
+  </article>
+
+  <article class="carte" id="P10" data-p="P10">
+    <div>
+      <h2><small>P10 · Mon ajout</small>Droits minimum de la base et protections du navigateur</h2>
+      <p class="deux-mots">Deux protections que l'exemple reçu n'avait pas : PILIQI ne peut faire à la base que ce dont il a besoin, et le navigateur est réglé pour refuser les attaques courantes.</p>
+      <h3><span class="pastille p-propose">Ce que je propose</span></h3>
+      <ol>
+        <li>Le rôle de PILIQI ne peut ni créer, ni modifier, ni supprimer une table, ni la vider d'un coup.</li>
+        <li>Journal d'audit, journal des événements et registre signé de la caisse : la base n'accorde que l'ajout ; ni modification ni suppression, même par erreur du code.</li>
+        <li>Cookies de session chiffrés, réservés au site et invisibles pour les scripts (<code>Secure</code>, <code>HttpOnly</code>, <code>SameSite</code>) ; le navigateur n'ouvre PILIQI qu'en HTTPS (HSTS) et refuse de l'afficher dans le cadre d'un autre site.</li>
+      </ol>
+    </div>
+    <aside class="marge">
+      <p class="marge__titre">Ma recommandation : <b>oui</b>.</p>
+      <div class="choix" role="group" aria-label="Réponse à P10"><button type="button" data-r="oui" aria-pressed="false">Oui</button><button type="button" data-r="non" aria-pressed="false">Non</button></div>
+      <label for="rq-P10">Remarque (facultative)</label>
+      <textarea id="rq-P10" data-remarque="P10"></textarea>
+    </aside>
+  </article>
+
+  <section id="resume" class="resume" aria-labelledby="resume-titre">
+    <h2 id="resume-titre">Résumé de vos réponses</h2>
+    <p class="marge__aide">Je lis vos réponses directement. Si la page dit qu'elle ne peut pas enregistrer, copiez ce résumé dans la conversation.</p>
+    <div class="resume__boite">
+      <pre id="resume-texte"></pre>
+      <div class="resume__actions"><button type="button" id="copier">Copier le résumé</button><p id="copie-etat" role="status"></p></div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  var IDS = ['P1','P2','P3','P4','P5','P6','P7','P8','P9','P10'];
+  var TITRES = {};
+  IDS.forEach(function (id) {
+    var h = document.querySelector('#' + id + ' h2');
+    var petit = h.querySelector('small');
+    TITRES[id] = h.textContent.replace(petit ? petit.textContent : '', '').trim();
+  });
+  var etat = { rep: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {};
+  var CLE = 'piliqi-securite-propositions';
+  var zones = Array.prototype.slice.call(document.querySelectorAll('textarea[data-remarque]'));
+
+  function statut(e, t) { var s = document.getElementById('statut'); s.setAttribute('data-etat', e); s.textContent = t; }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
+  function ecrireLocal() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e) {} }
+
+  function texteResume() {
+    var l = [];
+    IDS.forEach(function (id) {
+      var r = etat.rep[id];
+      var ligne = id + ' · ' + TITRES[id] + ' : ' + (r === 'oui' ? 'OUI' : r === 'non' ? 'NON' : 'sans réponse');
+      var rq = (etat.rq[id] || '').trim();
+      if (rq) ligne += '\n    Remarque : ' + rq;
+      l.push(ligne);
+    });
+    return l.join('\n');
+  }
+
+  function rendre() {
+    var nOui = 0, nNon = 0;
+    IDS.forEach(function (id) {
+      var r = etat.rep[id];
+      if (r === 'oui') nOui++; else if (r === 'non') nNon++;
+      var carte = document.getElementById(id);
+      carte.classList.toggle('est-oui', r === 'oui');
+      carte.classList.toggle('est-non', r === 'non');
+      carte.querySelectorAll('.choix button').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.getAttribute('data-r') === r ? 'true' : 'false');
+      });
+      var lien = document.querySelector('[data-lien="' + id + '"]');
+      lien.classList.toggle('est-oui', r === 'oui');
+      lien.classList.toggle('est-non', r === 'non');
+    });
+    zones.forEach(function (z) {
+      if (document.activeElement === z) return;
+      var v = etat.rq[z.getAttribute('data-remarque')] || '';
+      if (z.value !== v) z.value = v;
+    });
+    document.getElementById('c-repondus').textContent = String(nOui + nNon);
+    document.getElementById('c-oui').textContent = String(nOui);
+    document.getElementById('c-non').textContent = String(nNon);
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) {
+      if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees };
+      ecrireLocal();
+      return;
+    }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    var suivante = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () {
+      statut('ok', 'Réponses enregistrées');
+    }).catch(function () {
+      statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé.');
+    });
+    chaines[cle] = suivante;
+  }
+
+  function maintenant() { return new Date().toISOString(); }
+
+  document.querySelectorAll('.choix button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.closest('[data-p]').getAttribute('data-p');
+      var r = b.getAttribute('data-r');
+      var nouveau = etat.rep[id] === r ? null : r;
+      if (nouveau) etat.rep[id] = nouveau; else delete etat.rep[id];
+      rendre();
+      ecrire('reponses', id, nouveau ? { r: nouveau, le: maintenant() } : null);
+    });
+  });
+
+  var minuteries = {};
+  zones.forEach(function (z) {
+    z.addEventListener('input', function () {
+      var id = z.getAttribute('data-remarque');
+      etat.rq[id] = z.value;
+      document.getElementById('resume-texte').textContent = texteResume();
+      clearTimeout(minuteries[id]);
+      minuteries[id] = setTimeout(function () {
+        var v = z.value.trim();
+        ecrire('remarques', id, v ? { t: z.value, le: maintenant() } : null);
+      }, 700);
+    });
+  });
+
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume();
+    var etatCopie = document.getElementById('copie-etat');
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () { etatCopie.textContent = 'Résumé copié.'; }, function () { etatCopie.textContent = 'Copie impossible : sélectionnez le texte à la main.'; });
+    } else {
+      etatCopie.textContent = 'Copie impossible : sélectionnez le texte à la main.';
+    }
+  });
+
+  function appliquerCollection(nom, snap) {
+    var cible = {};
+    snap.forEach(function (d) {
+      var v = d.data();
+      if (nom === 'reponses' && v && (v.r === 'oui' || v.r === 'non')) cible[d.id] = v.r;
+      if (nom === 'remarques' && v && typeof v.t === 'string') cible[d.id] = v.t;
+    });
+    if (nom === 'reponses') etat.rep = cible;
+    if (nom === 'remarques') {
+      zones.forEach(function (z) {
+        var id = z.getAttribute('data-remarque');
+        if (document.activeElement === z) cible[id] = z.value;
+      });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+
+  function demarrerBase() {
+    var recus = { reponses: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    ['reponses', 'remarques'].forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquerCollection(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.reponses && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () {
+        clearTimeout(minuterie);
+        statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé.');
+      });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) {
+      etat.rep = Object.assign({}, l.rep || {}, etat.rep);
+      etat.rq = Object.assign({}, l.rq || {}, etat.rq);
+    }
+    ecrireLocal();
+    rendre();
+    statut('local', 'Réponses gardées dans ce navigateur : copiez le résumé en bas.');
+  }
+
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') {
+    statut('attente', 'Ouverture…');
+    c.use('db').then(function (base) {
+      if (!base) { passerEnLocal(); return; }
+      db = base; mode = 'base'; demarrerBase();
+    }, function () { passerEnLocal(); });
+  } else {
+    passerEnLocal();
+  }
+})();
+</script>

@@ -1,0 +1,246 @@
+/* ==================================================================
+   PILIQI · module 6 · ce que les feuilles de la maquette, module-2.css et module-3.css n’ont pas
+   Ventes, paiements, avoirs, caisse sécurisée et clôtures.
+   Feuille écrite à la main, chargée après les feuilles de la maquette (app.css à app6.css, app-m1.css), module-2.css et module-3.css.
+   ================================================================== */
+/* ------------------------------------------------------------------ 2. écrans nouveaux : enveloppe sans boîte */
+.nouveau-ecran{display:contents}
+
+/* ------------------------------------------------------------------ 3. fiches et fenêtres de formulaire */
+.grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grille-champs>.champ{min-width:0}
+@media (max-width:640px){.grille-champs{grid-template-columns:1fr}}
+.phrase-grise{margin:12px 0 0;font-size:14px;line-height:22px;color:var(--tx2)}
+select.champ__saisie--liste{appearance:auto}
+.grille-champs{align-items:start}
+
+/* ------------------------------------------------------------------ 6. ajouts aux formulaires de la maquette actuelle */
+.ajout .req{color:var(--m1-dan-texte)}
+.cx-sb .ajout::before,.cx-help .ajout::before,.db-todo .ajout::before{top:-11px;left:auto;right:10px}
+.cx-help li.ajout{outline-offset:3px;margin:28px 0 8px}
+.cx-help li.ajout::before{top:-24px;left:0;right:auto}
+.db-todo>li.ajout{outline-offset:-2px}
+.cx-sub.ajout{margin-top:24px}
+.cx-sub.ajout::before{top:-21px;left:0;right:auto}
+
+/* ------------------------------------------------------------------ 7. colonne ajoutée, listes de choix, fenêtre de la maquette actuelle figée */
+.ajout-col{outline:2px dashed var(--m1-accent-trait);outline-offset:-3px}
+th.ajout-col{position:relative}
+th.ajout-col::before{content:attr(data-etiquette);display:block;width:max-content;margin:0 0 4px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
+:root[data-theme="dark"] th.ajout-col::before{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) th.ajout-col::before{color:#0b1120}}
+.liste-choix{margin:-4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu)}
+.liste-choix li{padding:9px 12px;border-radius:8px;font-size:15px;line-height:22px;color:var(--tx)}
+.liste-choix li[aria-selected="true"]{background:var(--m1-act-fond);font-weight:600}
+.suggestions{margin:4px 0 0;padding:6px;list-style:none;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.suggestions li{padding:8px 12px;font-size:15px;line-height:22px;color:var(--tx)}
+.suggestions__groupe{font-size:12px!important;letter-spacing:.04em;text-transform:uppercase;font-weight:700;color:var(--tx2)!important}
+.modal-fige{position:absolute;inset:0;z-index:70}
+.modal-fige .ov{position:absolute;min-height:100%}
+body:has(.modal-fige) #app{position:relative}
+.champ-groupe{margin:0;padding:0;border:0;display:grid;gap:8px}
+.choix-ligne{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (max-width:640px){.choix-ligne{grid-template-columns:1fr}}
+.ajout sup,.ajout .er,.correction sup,.correction .er{color:var(--m1-dan-texte)}
+body .ajout .fi-fld>.lb sup,body .ajout .lb sup,body .ajout .fi-fld .er,body .correction .lb sup{color:var(--m1-dan-texte)}
+.ajout.ajout--pleine{grid-column:1/-1}
+.ajout.ajout--pleine>.cx-f+.cx-f{margin-top:12px}
+.fi-hd .correction::after,.acts.correction::after{left:0;right:auto}
+@media (min-width:700px){.fi-hd .correction::after,.acts.correction::after{left:auto;right:0}}
+.cx-sb .ajout,.cx-sb .correction{padding-top:8px}
+/* Boutons d'une fiche, à 390 px : l'étiquette ne touche ni le texte au-dessus ni le bouton voisin, le menu « ⋯ » reste dans l'écran */
+@media (max-width:700px){
+.cx-hero .acts:has(.ajout){margin-top:26px;row-gap:28px}
+.cx-hero .acts .menu-gestes__liste{right:auto;left:0}
+}
+.correction.correction--bloc{display:block;margin-top:24px}
+/* Trois cases voisines corrigées d'une même ligne, à 390 px : une seule étiquette, sur la première */
+@media (max-width:700px){
+td.correction{padding-top:22px}
+.correction--suite::after{display:none}
+}
+.correction.correction--bloc{padding-top:4px}
+/* Fenêtre posée sur une page très longue, à 390 px : la page derrière est coupée, l'image reste sous la limite du WebP (16 383 px) */
+@media (max-width:700px){
+body:has(.modal-fige) #app{max-height:3600px;overflow:hidden}
+}
+.suggestions.ajout{margin-top:26px}
+
+/* ------------------------------------------------------------------ 5. mise en page des écrans nouveaux : pile, chiffres, aperçus, liens */
+.pile-m5{display:grid;gap:20px;min-width:0}
+.pile-m5>*{min-width:0}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.chiffre{display:grid;gap:2px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
+.chiffre__libelle{font-size:13px;line-height:18px;color:var(--tx2)}
+.chiffre__valeur{font-size:24px;line-height:30px;font-weight:700;color:var(--tx);font-variant-numeric:tabular-nums}
+.chiffre__detail{font-size:13px;line-height:18px;color:var(--tx2)}
+.chiffre--attention{background:var(--m1-att-fond);box-shadow:none}
+.chiffre--attention .chiffre__valeur,.chiffre--attention .chiffre__libelle,.chiffre--attention .chiffre__detail{color:var(--m1-att-texte)}
+.chiffre--ok{background:var(--m1-ok-fond);box-shadow:none}
+.chiffre--ok .chiffre__valeur,.chiffre--ok .chiffre__libelle,.chiffre--ok .chiffre__detail{color:var(--m1-ok-texte)}
+.chiffre--danger{background:var(--m1-dan-fond);box-shadow:none}
+.chiffre--danger .chiffre__valeur,.chiffre--danger .chiffre__libelle,.chiffre--danger .chiffre__detail{color:var(--m1-dan-texte)}
+.lien-action{font-size:15px;line-height:22px;font-weight:600;color:var(--m1-act-texte,var(--ac-t));text-decoration:underline;text-underline-offset:3px}
+.apercu{overflow-x:auto;border:1px solid var(--ln);border-radius:12px}
+.apercu__table{width:100%;border-collapse:collapse;font-size:14px;line-height:21px}
+.apercu__table th{padding:9px 12px;text-align:left;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);background:var(--sf2)}
+.apercu__table td{padding:10px 12px;border-top:1px solid var(--ln);color:var(--tx);vertical-align:top}
+.apercu__etat{display:block}
+.apercu__raison{display:block;margin-top:4px;color:var(--tx2)}
+.apercu__ligne--danger td{background:var(--m1-dan-fond)}
+.apercu__ligne--attente td{background:var(--m1-att-fond)}
+.apercu__table td.num,.apercu__table th.num{text-align:right;font-variant-numeric:tabular-nums}
+@media (max-width:640px){
+.apercu{overflow:visible;border:0}
+.apercu__table,.apercu__table tbody,.apercu__table tr,.apercu__table td{display:block}
+.apercu__table thead{display:none}
+.apercu__table tr{margin:0 0 10px;padding:6px 12px;border:1px solid var(--ln);border-radius:12px;background:var(--sf)}
+.apercu__table td{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:6px 0;border:0;background:transparent;text-align:right}
+.apercu__table td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
+.apercu__table td:first-child{display:block;text-align:left;padding-top:8px;font-weight:650}
+.apercu__table td:first-child::before{display:none}
+.apercu__table td.num{text-align:right}
+.apercu__ligne--danger{background:var(--m1-dan-fond)}.apercu__ligne--attente{background:var(--m1-att-fond)}.apercu__ligne--grise{background:var(--m1-fond-doux)}
+}
+.apercu__ligne--ok td{background:transparent}
+
+
+.apercu__ligne--grise td{color:var(--tx2)}
+
+.barre-boutons{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+/* Menu de l'établissement : en entier sur l'image, comme sur un écran assez haut (la maquette le fait défiler) */
+.shell>.side{height:auto;overflow:visible}
+
+.champ__saisie--petit{width:92px;min-height:40px;padding:6px 10px;text-align:right}
+.apercu__table .champ__saisie--petit{display:inline-block}
+.ligne-grise{color:var(--tx2)}
+.liste-resultats{display:grid;gap:8px}
+.mention b{font-weight:650}
+
+.sous-titre-fenetre{display:flex;align-items:center;gap:6px;margin:8px 0 0;font-size:15px;line-height:22px;font-weight:700;color:var(--tx)}
+.depot{display:grid;justify-items:center;gap:8px;padding:28px 18px;border:2px dashed var(--ln2);border-radius:14px;text-align:center;background:var(--sf2)}
+.depot .i{color:var(--tx3)}
+.depot__titre{margin:0;font-size:16px;line-height:24px;font-weight:700;color:var(--tx)}
+.depot__aide{margin:0 0 6px;font-size:14px;line-height:21px;color:var(--tx2)}
+
+.carte{grid-template-columns:minmax(0,1fr)}
+.carte>*{min-width:0}
+.fenetre__corps>*{min-width:0}
+
+/* ------------------------------------------------------------------ 8. achats à vérifier : paires de factures */
+.paire{display:grid;gap:12px;padding:14px 16px;border:1px solid var(--ln);border-radius:14px;background:var(--sf)}
+.paire__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;font-size:15px;line-height:22px;color:var(--tx)}
+.paire__meta{display:block;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.paire__pieces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.paire__piece{display:grid;gap:2px;align-content:start;padding:10px 12px;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);min-width:0}
+.paire__actions{display:flex;justify-content:flex-end}
+@media (max-width:640px){.paire__pieces{grid-template-columns:minmax(0,1fr)}}
+.chiffre{align-content:start}
+
+/* Classe de la maquette actuelle (en-tête de l'« À faire » de la société) qui n'a aucune règle dans ses feuilles : déclarée vide, sans effet, pour le contrôle des classes. */
+.pg-sec-ic{}
+
+/* Liserés « Ajout » dans les lignes d'une liste : de l'air pour que l'étiquette ne couvre aucun texte */
+.cx-tb:has(.ajout){row-gap:34px;padding-top:30px}
+.cx-tiles:has(.ajout){row-gap:34px}
+.ajout--groupe{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:4px 8px}
+.lx-doc.ajout{margin-top:22px;padding:2px 6px 4px}
+
+/* Tableau de la fiche d'un produit à sept colonnes, à 390 px : une ligne devient une fiche, aucune colonne n'est coupée */
+@media (max-width:700px){
+.tab-m5 thead{display:none}
+.tab-m5,.tab-m5 tbody,.tab-m5 tr,.tab-m5 td{display:block}
+.tab-m5 tr{padding:10px 4px;border-top:1px solid var(--ln)}
+.tab-m5 td{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:4px 0;text-align:right;border:0;outline-offset:-2px}
+.tab-m5 td::before{content:attr(data-l);flex:none;font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2);text-align:left}
+}
+
+/* E5.6 · le texte orange « Retourné » de la maquette (wa600) passe à 4,5 contre le blanc avec wa700. */
+:root:not([data-theme="dark"]) span.pg-retour{color:var(--wa700)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) span.pg-retour{color:var(--wa400)}}
+
+/* E5.6 · le texte « Retourné » encadré sous le nom du produit : l'étiquette ne couvre pas le nom. */
+.ajout--retour{display:block;margin-top:24px}
+.lx-doc .cx-sub .ajout{margin-top:22px}
+
+/* E5.4 · le montant TTC d'une ligne ne se coupe pas, même quand une puce d'état est longue. */
+.lx-t td.r .lx-v{white-space:nowrap}
+@media (max-width:700px){.lx-clic .lx-v .ajout--inline{display:inline-block;margin-top:24px}}
+
+/* E5.5 · un champ de la saisie d'achat en erreur : le même liseré rouge que les fiches (cx-f). */
+.fi-fld .fi-in.bad{box-shadow:0 0 0 2px var(--da600)}
+
+/* E5.5 · un cadre « Ajout » en tête d'une section : de l'air avant les champs qui suivent. */
+.fi-sec .sb>.ajout:first-child{margin-bottom:28px}
+
+/* ------------------------------------------------------------------ 9. partie 6 : lectures, tickets, comptages */
+.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}
+.lecture{display:grid;gap:2px;min-width:0}
+.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}
+.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}
+.grand-montant{display:grid;gap:2px;justify-items:center;padding:18px 16px;border-radius:14px;background:var(--m1-ok-fond);color:var(--m1-ok-texte);text-align:center}
+.grand-montant__libelle{font-size:14px;line-height:20px;font-weight:600}
+.grand-montant__valeur{font-size:34px;line-height:42px;font-weight:700;font-variant-numeric:tabular-nums}
+.grand-montant__detail{font-size:14px;line-height:20px}
+.options-ticket{display:grid;gap:10px}
+.liste-lignes{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.liste-lignes li{display:flex;justify-content:space-between;gap:14px;align-items:baseline;padding:10px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);font-size:15px;line-height:22px;color:var(--tx)}
+.liste-lignes li span:last-child{font-variant-numeric:tabular-nums;color:var(--tx2);text-align:right}
+.ticket80{width:302px;max-width:100%;margin:0 auto;padding:18px 14px 22px;background:#fff;color:#111;border:1px solid var(--ln2);border-radius:6px;box-shadow:0 8px 24px rgba(15,23,42,.14);font:13px/18px "Courier New",ui-monospace,monospace}
+.ticket80 *{color:#111}
+.ticket80__centre{text-align:center}
+.ticket80__duplicata{margin:6px 0;padding:3px 0;text-align:center;border:2px solid #111;font-weight:700;letter-spacing:.2em}
+.ticket80__ligne{display:flex;justify-content:space-between;gap:8px}
+.ticket80__ligne span:first-child{min-width:0}
+.ticket80__sep{margin:8px 0;border-top:1px dashed #111}
+.ticket80__barres{height:42px;margin:10px 0 2px;background:repeating-linear-gradient(90deg,#111 0 2px,#fff 2px 4px,#111 4px 5px,#fff 5px 8px,#111 8px 11px,#fff 11px 13px)}
+.ticket80__petit{font-size:11px;line-height:15px}
+.page-apercu{display:grid;justify-items:center;gap:14px;padding:12px 0 24px}
+.etat-caisse{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.reglage-moyen{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sf);color:var(--tx)}
+.reglage-moyen__nom{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;line-height:22px}
+.reglage-moyen__detail{display:block;font-weight:400;font-size:13.5px;line-height:20px;color:var(--tx2)}
+.signature-bloc{display:grid;gap:6px;padding:14px 16px;border-radius:14px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring2);word-break:break-all;font:13px/20px ui-monospace,monospace;color:var(--tx)}
+.onglets-p6{display:flex;flex-wrap:wrap;gap:8px}
+.onglet-p6{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);font-size:15px;font-weight:600;color:var(--tx)}
+.onglet-p6[aria-current="true"]{background:var(--m1-act-fond);border-color:var(--m1-accent-trait);color:var(--m1-act-texte,var(--ac-t))}
+.alerte-pleine{margin:0}
+.interrupteur:disabled{opacity:.55}
+.pg-total+.pg-part{margin-top:24px}
+
+/* pastille « danger » dans une zone ajoutée : texte plus sombre pour un contraste AA */
+.ajout .fi-badge.danger,.ajout-col .fi-badge.danger,.cx-tag.ajout-badge{color:var(--m1-dan-texte)}
+:root[data-theme="dark"] .ajout .fi-badge.danger{color:var(--da400)}
+
+/* pastille ajoutée à côté d'une pastille existante d'une cellule : sous elle, l'étiquette ne la masque pas */
+.lx-v:has(>.ajout--inline){display:flex;flex-direction:column;align-items:flex-start;gap:26px}
+
+/* ligne ajoutée d'un tableau : traits pointillés au-dessus et au-dessous, pastille « Ajout » dans la première cellule */
+table tr.ajout-ligne>td{border-top:2px dashed var(--m1-accent-trait);border-bottom:2px dashed var(--m1-accent-trait)}
+table tr.ajout-ligne>td:first-child{position:relative;padding-top:26px}
+table tr.ajout-ligne>td:first-child::before{content:"Ajout";position:absolute;top:4px;left:8px;padding:0 8px;border-radius:999px;background:var(--m1-accent-trait);color:#fff;font:700 11px/16px Inter,system-ui,sans-serif}
+:root[data-theme="dark"] tr.ajout-ligne>td:first-child::before{color:#0b1120}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) tr.ajout-ligne>td:first-child::before{color:#0b1120}}
+
+/* lien de tableau de l'espace de la société ajouté : texte plus sombre pour un contraste AA */
+.ajout .card .fi-lk,.card .ajout .fi-lk{color:var(--m1-accent-texte)}
+
+/* ------------------------------------------------------------------ partie 8 : contradictions, menu d'une activité */
+.marque--contradiction{color:var(--m1-dan-texte)}
+.ajout--menu{margin:28px 6px 6px;padding:2px 0 6px}
+.ajout--menu .ng{margin-top:6px}
+.apercu__cell{display:block;min-width:0;text-align:inherit;white-space:normal}
+@media (max-width:640px){.apercu__table td .apercu__cell{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}}
+.saisie-pct{width:92px;height:36px;text-align:right;display:inline-block}
+.pct-cell{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.pct-cell b{font-weight:600}
+.mention-ligne{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 12px;padding:6px 0}
+.mention-texte{margin:0;flex:1 1 260px;min-width:0;font:500 14px/20px var(--f-b);color:var(--tx)}
+.apercu__table tr.ligne-sel td{background:var(--m1-act-fond)}
+.ligne-annulee{text-decoration:line-through;color:var(--tx2)}
+.addition{border:1px dashed var(--m1-bord-etat);border-radius:12px;padding:16px;background:var(--sf)}
+.addition__titre{margin:0 0 8px;font:700 15px/20px var(--f-b);text-align:center;text-transform:uppercase;letter-spacing:.04em}
+.liste-limites{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.limite{display:flex;flex-wrap:wrap;align-items:flex-start;gap:6px 12px}
+.limite__texte{flex:1 1 280px;min-width:0;font:500 14px/20px var(--f-b);color:var(--tx)}

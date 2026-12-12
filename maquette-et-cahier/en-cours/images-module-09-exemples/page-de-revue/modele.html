@@ -1,0 +1,655 @@
+<title>Factures de frais reçues</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : une feuille de validation que l'éditeur remplit écran par écran
+   IDEA la feuille d'épreuves d'un imprimeur : chaque épreuve avec ses cases à cocher dans la marge
+   PICTURE la bande des points : une case par point (237) et par question (11), colorée en direct par la réponse
+   COLOUR fond blanc, encre bleu-noir, vert PILIQI pour oui, brique pour non, ambre pour les corrections, bleu pour les nouveaux écrans
+   TYPE Inter partout, 700 pour les titres, 400 pour le texte
+   LAYOUT ordinateur : titre et chiffres en deux colonnes, la bande sur toute la largeur ; téléphone : titre, chiffres, bande, puis les cartes empilées */
+:root{
+  --fond:#FFFFFF;--fond2:#F3F5F3;--encre:#14202B;--encre2:#4A5563;--trait:#D6DCD8;
+  --vert:#0A6B4B;--vert-f:#E1F2E9;--vert-t:#FFFFFF;--rouge:#B42318;--rouge-f:#FCEBE8;--rouge-t:#FFFFFF;
+  --ambre:#8A4B00;--ambre-f:#FFF1D6;--bleu:#2B45B5;--bleu-f:#E8EDFF;--vide:#E2E7E3;--bande:#0E3B2C;--bande-t:#F1F7F3;--bande-t2:#B9D3C6;--bande-vide:#2E5546;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --fond:#0D1311;--fond2:#141C19;--encre:#ECF1EE;--encre2:#A7B4AD;--trait:#2A3631;
+  --vert:#5FD3A1;--vert-f:#123629;--vert-t:#06281B;--rouge:#FF8A7A;--rouge-f:#3A1713;--rouge-t:#2A0A06;
+  --ambre:#F5C46B;--ambre-f:#3A2C0E;--bleu:#9DB2FF;--bleu-f:#1A2447;--vide:#26322D;--bande:#0A2A1F;--bande-t:#ECF5F0;--bande-t2:#9FC2B1;--bande-vide:#24463A;
+}}
+:root[data-theme="dark"]{
+  --fond:#0D1311;--fond2:#141C19;--encre:#ECF1EE;--encre2:#A7B4AD;--trait:#2A3631;
+  --vert:#5FD3A1;--vert-f:#123629;--vert-t:#06281B;--rouge:#FF8A7A;--rouge-f:#3A1713;--rouge-t:#2A0A06;
+  --ambre:#F5C46B;--ambre-f:#3A2C0E;--bleu:#9DB2FF;--bleu-f:#1A2447;--vide:#26322D;--bande:#0A2A1F;--bande-t:#ECF5F0;--bande-t2:#9FC2B1;--bande-vide:#24463A;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--fond);color:var(--encre);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.enveloppe{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+a{color:var(--vert)}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--vert);outline-offset:2px}
+
+/* Bande d'en-tête */
+.tete{background:var(--bande);color:var(--bande-t);margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 40px);padding-bottom:28px}
+.tete__haut{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.tete h1{margin:0 0 10px;font-size:46px;line-height:1.05;letter-spacing:-.02em;font-weight:700}
+.tete__intro{margin:0;color:var(--bande-t2);max-width:62ch}
+.tete__intro b{color:var(--bande-t)}
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.chiffre{border-top:2px solid var(--bande-t2);padding-top:8px;min-width:0}
+.chiffre b{display:block;font-size:34px;line-height:1.05;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.chiffre span{font-size:13px;color:var(--bande-t2)}
+.chiffre--oui{border-color:#5FD3A1}.chiffre--non{border-color:#FF8A7A}
+.bande{margin-top:26px;display:grid;gap:10px}
+.bande__groupe{display:grid;grid-template-columns:210px minmax(0,1fr);gap:12px;align-items:start}
+.bande__nom{color:var(--bande-t);text-decoration:none;font-size:13px;line-height:18px;font-weight:600}
+.bande__nom span{color:var(--bande-t2);font-weight:400}
+.bande__cases{display:flex;flex-wrap:wrap;gap:3px}
+.case{display:block;width:13px;height:18px;border-radius:3px;background:var(--bande-vide);text-decoration:none}
+.case.est-oui{background:#5FD3A1}.case.est-non{background:#FF8A7A}
+.case--q{width:30px;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--bande-t2)}
+.case--q.est-choisi{background:#5FD3A1;color:#06281B}
+.legende{display:flex;flex-wrap:wrap;gap:6px 18px;margin:14px 0 0;font-size:13px;color:var(--bande-t2)}
+.legende i{display:inline-block;width:11px;height:14px;border-radius:2px;vertical-align:-2px;margin-right:6px;background:var(--bande-vide)}
+.legende .l-oui{background:#5FD3A1}.legende .l-non{background:#FF8A7A}
+
+/* Navigation */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--fond);border-bottom:1px solid var(--trait)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--fond);z-index:21}
+.nav__ligne{display:flex;align-items:center;gap:12px;min-height:52px}
+.nav__liens{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:1}
+.nav__liens::-webkit-scrollbar{display:none}
+.nav__liens a{flex:none;padding:6px 10px;border-radius:8px;text-decoration:none;color:var(--encre);font-size:14px;font-weight:600;white-space:nowrap}
+.nav__liens a:hover{background:var(--fond2)}
+.statut{flex:none;font-size:13px;color:var(--encre2);display:flex;align-items:center;gap:6px;max-width:44%}
+.statut::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--encre2);flex:none}
+.statut[data-etat="ok"]::before{background:var(--vert)}
+.statut[data-etat="erreur"]::before{background:var(--rouge)}
+.statut[data-etat="local"]::before{background:var(--ambre)}
+
+/* Mode d'emploi */
+.emploi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-block:28px 8px}
+.emploi p{margin:0;font-size:15px;color:var(--encre2)}
+.emploi b{color:var(--encre);display:block;font-size:16px;margin-bottom:2px}
+.marque{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:700;line-height:20px;white-space:nowrap}
+.marque--ajout{background:var(--vert-f);color:var(--vert)}
+.marque--correction{background:var(--ambre-f);color:var(--ambre)}
+.marque--nouveau{background:var(--bleu-f);color:var(--bleu)}
+.marque--contradiction{background:var(--rouge-f);color:var(--rouge)}
+.ecran--contradiction{border-color:var(--rouge)}
+.avis{margin:16px 0 0;padding:12px 14px;border-radius:10px;background:var(--fond2);font-size:14px;color:var(--encre2)}
+
+/* Sections */
+section{padding-block:20px}
+h2{font-size:32px;line-height:1.1;letter-spacing:-.02em;margin:24px 0 6px}
+.groupe__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;border-bottom:2px solid var(--encre);padding-bottom:12px;margin-bottom:18px}
+.groupe__tete h2{margin:0;flex:1 1 320px}
+.groupe__compte{margin:0;color:var(--encre2);font-size:14px;font-variant-numeric:tabular-nums}
+.tout-oui{border:1px solid var(--trait);background:var(--fond);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:600;cursor:pointer;color:var(--vert)}
+.tout-oui:hover{background:var(--vert-f)}
+.tout-oui.a-confirmer{background:var(--vert);color:var(--vert-t);border-color:var(--vert)}
+.tout-oui[disabled]{opacity:.5;cursor:default}
+
+/* Questions */
+.questions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.question{border:1px solid var(--trait);border-radius:14px;padding:16px 18px;min-width:0;background:var(--fond)}
+.question.est-choisi{border-color:var(--vert)}
+.question__tete{display:flex;gap:10px;align-items:baseline}
+.question__num{font-weight:700;color:var(--vert);font-size:15px;flex:none}
+.question h3{margin:0;font-size:18px;line-height:1.3}
+.question__contexte,.option__detail{font-size:14px;color:var(--encre2)}
+.question__contexte{margin:8px 0 4px}
+summary{cursor:pointer;font-weight:600;color:var(--vert);font-size:14px}
+.question__contexte ul,.option__detail ul{margin:6px 0;padding-left:20px}
+.options{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}
+.option{border-left:3px solid var(--trait);padding:2px 0 2px 10px}
+.option__tete{margin:0;font-size:15px}
+.option__lettre{color:var(--vert)}
+.reco{display:inline-block;font-size:12px;font-weight:700;color:var(--vert);background:var(--vert-f);border-radius:999px;padding:0 8px;margin-right:4px}
+.choix{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.choix__bouton{border:1.5px solid var(--trait);background:var(--fond);border-radius:999px;padding:5px 14px;font-size:14px;font-weight:600;cursor:pointer;min-height:36px}
+.choix__bouton[aria-pressed="true"]{background:var(--vert);border-color:var(--vert);color:var(--vert-t)}
+.question__ecrans{font-size:13px;color:var(--encre2);margin:6px 0 0;display:flex;flex-wrap:wrap;gap:4px 12px}
+.question__ecrans span{font-weight:600}
+
+/* Cartes des écrans */
+.ecran{border-top:1px solid var(--trait);padding:22px 0 26px;min-width:0}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
+.ecran__tete h3{margin:0;font-size:20px;line-height:1.3;flex:1 1 260px;min-width:0}
+.ecran__plage{font-size:13px;color:var(--encre2);font-variant-numeric:tabular-nums}
+.ecran__etat{font-size:13px;font-weight:600;color:var(--encre2);background:var(--fond2);border-radius:999px;padding:1px 10px}
+.ecran__etat.fini{background:var(--vert-f);color:var(--vert)}
+.ecran__etat.avec-non{background:var(--rouge-f);color:var(--rouge)}
+.ecran__phrase{margin:8px 0 0;color:var(--encre2);max-width:80ch}
+.ecran__corps{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:24px;margin-top:14px;align-items:start}
+.ecran--paire .ecran__corps{grid-template-columns:minmax(0,1fr)}
+.ecran--paire .ecran__reponses{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:4px 24px;align-items:start}
+.ecran--paire .ecran__reponses .points,.ecran--paire .ecran__reponses .tout-oui,.ecran--paire .ecran__reponses .ici-image,.ecran--paire .ecran__reponses .redessin{grid-column:1}
+.ecran--paire .ecran__reponses .qici,.ecran--paire .ecran__reponses .remarque{grid-column:2}
+.ecran--paire .ecran__reponses .qici{grid-row:1 / span 3}
+.ici-image{margin:0 0 10px;font-size:14px;color:var(--encre2);padding:8px 12px;border-radius:8px;border:1px dashed var(--trait)}
+.redessin{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--ambre);background:var(--ambre-f);padding:8px 12px;border-radius:8px}
+.redessin[hidden]{display:none}
+.ecran.va-redessiner .point{opacity:.55}
+.ecran:not(.ecran--paire) .ecran__reponses{position:sticky;top:calc(env(safe-area-inset-top,0px) + 66px)}
+.images{display:grid;gap:14px;min-width:0}
+.images--paire{grid-template-columns:repeat(2,minmax(0,1fr))}
+.vue{margin:0;min-width:0}
+.vue figcaption{font-size:13px;font-weight:600;color:var(--encre2);margin-bottom:6px;overflow-wrap:anywhere}
+.vue__bouton{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;border-radius:10px}
+.vue img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 0 0 1px var(--trait);background:#fff}
+.points{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.point{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:10px 12px;border-radius:10px;background:var(--fond2);border-left:3px solid transparent}
+.point.est-oui{border-left-color:var(--vert)}
+.point.est-non{border-left-color:var(--rouge);background:var(--rouge-f)}
+.point__num{font-weight:700;font-size:13px;color:var(--encre2);font-variant-numeric:tabular-nums;min-width:28px;padding-top:2px}
+.point__texte{font-size:15px;min-width:0;overflow-wrap:anywhere}
+.oui-non{grid-column:2;display:flex;gap:8px;margin-top:4px}
+.on{min-width:72px;min-height:38px;border-radius:8px;border:1.5px solid var(--trait);background:var(--fond);font-weight:700;font-size:14px;cursor:pointer}
+.on--oui[aria-pressed="true"]{background:var(--vert);border-color:var(--vert);color:var(--vert-t)}
+.on--non[aria-pressed="true"]{background:var(--rouge);border-color:var(--rouge);color:var(--rouge-t)}
+.ecran__reponses>.tout-oui{margin-top:10px}
+.qici{margin-top:14px;padding:12px 14px;border-radius:10px;border:1px solid var(--trait)}
+.qici__tete{margin:0;font-weight:600;font-size:15px}
+.qici__lien{font-weight:700;text-decoration:none;margin-right:4px}
+.qici__ici{margin:6px 0 0;font-size:14px;color:var(--encre2)}
+.qici .choix{margin-bottom:0}
+.remarque{display:block;margin-top:14px}
+.remarque span{display:block;font-size:13px;font-weight:600;color:var(--encre2);margin-bottom:4px}
+.remarque textarea{width:100%;font:inherit;font-size:15px;color:var(--encre);background:var(--fond);border:1px solid var(--trait);border-radius:8px;padding:8px 10px;resize:vertical}
+
+/* Résumé */
+.resume__boite{border:1px solid var(--trait);border-radius:14px;padding:16px 18px;background:var(--fond2)}
+.resume__boite pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--encre)}
+.resume__actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0 0}
+.resume__actions p{margin:0;font-size:14px;color:var(--encre2)}
+.pied{padding-block:28px 48px;color:var(--encre2);font-size:14px;border-top:1px solid var(--trait);margin-top:24px}
+
+/* Loupe */
+.loupe[hidden]{display:none}
+.loupe{position:fixed;inset:0;z-index:50;background:rgba(10,16,14,.94);display:flex;flex-direction:column}
+.loupe__barre{display:flex;align-items:center;gap:12px;padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));color:#F1F7F3}
+.loupe__titre{flex:1;min-width:0;font-weight:600;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.loupe__fermer{background:#F1F7F3;color:#0E3B2C;border:0;border-radius:8px;padding:8px 16px;font-weight:700;cursor:pointer}
+.loupe__defile{flex:1;overflow:auto;padding:0 16px calc(env(safe-area-inset-bottom,0px) + 24px)}
+.loupe__defile img{display:block;width:1280px;max-width:none;height:auto;margin:0 auto;border-radius:8px;background:#fff}
+
+@media (max-width:900px){
+  .tete__haut{grid-template-columns:minmax(0,1fr)}
+  .questions{grid-template-columns:minmax(0,1fr)}
+  .ecran__corps{grid-template-columns:minmax(0,1fr)}
+  .ecran:not(.ecran--paire) .ecran__reponses{position:static}
+  .ecran--paire .ecran__reponses{grid-template-columns:minmax(0,1fr)}
+  .ecran--paire .ecran__reponses .qici,.ecran--paire .ecran__reponses .remarque,.ecran--paire .ecran__reponses .points,.ecran--paire .ecran__reponses .tout-oui,.ecran--paire .ecran__reponses .ici-image,.ecran--paire .ecran__reponses .redessin{grid-column:1;grid-row:auto}
+  .emploi{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+@media (max-width:600px){
+  .tete{padding-top:calc(env(safe-area-inset-top,0px) + 28px)}
+  .tete h1{font-size:34px}
+  .chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .chiffre b{font-size:28px}
+  .bande__groupe{grid-template-columns:minmax(0,1fr);gap:4px}
+  .images--paire{grid-template-columns:minmax(0,1fr)}
+  h2{font-size:26px}
+  .statut{max-width:38%}
+  .statut span{display:none}
+}
+</style>
+
+<header class="tete">
+  <div class="enveloppe">
+    <div class="tete__haut">
+      <div>
+        <h1>Factures de frais reçues</h1>
+        <p class="tete__intro">Partie 9, exemples : dix factures de frais arrivées par la plateforme agréée dans l’onglet « Reçues » de « Factures d’achat », et la charge qui naît de chacune. <b>%%NB_ECRANS%% écrans dessinés</b>, <b>%%TOTAL%% points</b> à qui répondre Oui ou Non, et <b>%%NBQ%% questions</b>. Ces questions sont aussi celles de l’essai « Factures d’achat » : y répondre ici suffit.</p>
+      </div>
+      <div class="chiffres" aria-live="polite">
+        <div class="chiffre"><b id="c-repondus">0</b><span>points répondus sur %%TOTAL%%</span></div>
+        <div class="chiffre chiffre--oui"><b id="c-oui">0</b><span>oui</span></div>
+        <div class="chiffre chiffre--non"><b id="c-non">0</b><span>non</span></div>
+        <div class="chiffre"><b id="c-q">0</b><span>questions sur %%NBQ%%</span></div>
+      </div>
+    </div>
+    <div class="bande" aria-label="Un carré par point : touchez-en un pour aller à ce point">%%BANDE%%</div>
+    <p class="legende"><span><i class="l-oui"></i>Oui</span><span><i class="l-non"></i>Non</span><span><i></i>Sans réponse</span><span>Touchez un carré pour aller à son point.</span></p>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Parties de la page">
+  <div class="enveloppe nav__ligne">
+    <div class="nav__liens">%%NAV%%</div>
+    <p class="statut" id="statut" data-etat="attente" role="status"><span id="statut-texte">Ouverture…</span></p>
+  </div>
+</nav>
+
+<main>
+  <div class="enveloppe">
+    <div class="emploi">
+      <p><b>À gauche, l’image ; à droite, la règle</b>Un point numéroté dit si l’image elle-même vous va : ses textes, leur place, son aspect. La question à côté choisit la règle pour tout PILIQI. Répondez une seule fois : touchez « Non » là où l’image ne va pas, puis, à la fin, « Oui à tout le reste ».</p>
+      <p><b>Tous nouveaux</b>Les %%NB_ECRANS%% écrans sont des <span class="marque marque--nouveau">Nouvel écran</span> : ils remplacent les écrans N9.3 et N9.4 de la partie 9, à redessiner avec l’onglet « Reçues ».</p>
+      <p><b>Les questions à côté des images</b>Chaque écran qu’une question change la montre avec son choix a, celui qui est dessiné. Votre choix vaut partout où la question apparaît. Si vous choisissez b ou c, l’écran le dit et sera redessiné : ses points n’attendent alors plus de réponse.</p>
+    </div>
+    <p class="avis">Vos réponses s’enregistrent dans cette page dès que vous touchez un bouton ; je les relis ici. Chaque image porte en haut une annotation : « Exemple » dit ce que l’écran montre d’après une de vos règles, « Proposition de Claude » ce qu’aucune règle n’écrit encore. Les propositions qui changent une règle sont posées en questions ; les autres sont des points. La société, les fournisseurs, leurs SIREN et les numéros de factures sont fictifs ; les montants sont justes au centime, la TVA arrondie une fois par ligne. Non dessinés : assurance, services bancaires exonérés, denrées alimentaires. Touchez une image pour la voir en grand.</p>
+
+    <section id="questions">
+      <h2>Les %%NBQ%% questions</h2>
+      <p class="groupe__compte">Le choix « a » est celui que je recommande ; c’est lui qui est dessiné. Sans réponse, le travail continue avec lui.</p>
+      <div class="questions">%%QUESTIONS%%</div>
+    </section>
+
+    %%GROUPES%%
+
+    <section id="resume" class="resume">
+      <h2>Résumé de vos réponses</h2>
+      <p class="groupe__compte">Le même texte que je lis : vous pouvez aussi le copier dans la conversation.</p>
+      <div class="resume__boite">
+        <pre id="resume-texte"></pre>
+        <div class="resume__actions"><button type="button" class="tout-oui" data-tout-page="1">Oui à tout le reste (points sans réponse de toute la page)</button><button type="button" class="tout-oui" id="copier">Copier le résumé</button><p id="copie-etat" role="status"></p></div>
+      </div>
+    </section>
+  </div>
+  <footer class="pied"><div class="enveloppe">PILIQI · maquette, partie 9, exemples de factures de frais reçues · images clair à 1 280 et à 390 px. Les images en sombre sont dans le dossier de la maquette.</div></footer>
+</main>
+
+<div class="loupe" id="loupe" hidden role="dialog" aria-modal="true" aria-labelledby="loupe-titre">
+  <div class="loupe__barre"><span class="loupe__titre" id="loupe-titre"></span><button type="button" class="loupe__fermer" id="loupe-fermer">Fermer</button></div>
+  <div class="loupe__defile" id="loupe-defile"><img id="loupe-img" alt=""></div>
+</div>
+
+<script type="application/json" id="plan">%%PLAN%%</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var CLE_LOCALE = 'piliqi-revue-factures-de-frais';
+  var etat = { rep: {}, q: {}, rq: {} };
+  var db = null;
+  var mode = 'attente';
+  var enAttente = {};
+  var chaines = {};
+
+  var numeroDe = {};
+  var ecranDe = {};
+  var tousLesPoints = [];
+  PLAN.groupes.forEach(function (g) {
+    g.ecrans.forEach(function (ec) {
+      ec.pts.forEach(function (pid, i) {
+        numeroDe[pid] = ec.nums[i];
+        ecranDe[pid] = ec.id;
+        tousLesPoints.push(pid);
+      });
+    });
+  });
+
+  var boutonsOn = Array.prototype.slice.call(document.querySelectorAll('.on'));
+  var boutonsChoix = Array.prototype.slice.call(document.querySelectorAll('.choix__bouton'));
+  var cases = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-case]'), function (c) { cases[c.getAttribute('data-case')] = c; });
+  var qcases = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-qcase]'), function (c) { qcases[c.getAttribute('data-qcase')] = c; });
+  var lignes = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-point]'), function (l) { lignes[l.getAttribute('data-point')] = l; });
+  var etatsEcran = {};
+  Array.prototype.forEach.call(document.querySelectorAll('[data-etat]'), function (s) { etatsEcran[s.getAttribute('data-etat')] = s; });
+  var zones = Array.prototype.slice.call(document.querySelectorAll('textarea[data-remarque]'));
+
+  function lireLocal() {
+    try {
+      var brut = localStorage.getItem(CLE_LOCALE);
+      if (!brut) return null;
+      var v = JSON.parse(brut);
+      return v && typeof v === 'object' ? v : null;
+    } catch (err) { return null; }
+  }
+  function ecrireLocal() {
+    try { localStorage.setItem(CLE_LOCALE, JSON.stringify(etat)); } catch (err) { /* stockage indisponible : la page marche sans lui */ }
+  }
+
+  function statut(e, texte) {
+    var s = document.getElementById('statut');
+    s.setAttribute('data-etat', e);
+    document.getElementById('statut-texte').textContent = texte;
+    s.title = texte;
+  }
+
+  var ecranParId = {};
+  PLAN.groupes.forEach(function (g) { g.ecrans.forEach(function (ec) { ecranParId[ec.id] = ec; }); });
+  function changees(ec) {
+    return (ec.q || []).filter(function (q) { return etat.q[q] && etat.q[q] !== 'a'; });
+  }
+  function aRedessiner(pid) {
+    return changees(ecranParId[ecranDe[pid]]).length > 0;
+  }
+
+  function plages(nums) {
+    nums = nums.slice().sort(function (a, b) { return a - b; });
+    var out = [];
+    for (var i = 0; i < nums.length; i++) {
+      var debut = nums[i], fin = nums[i];
+      while (i + 1 < nums.length && nums[i + 1] === fin + 1) { fin = nums[++i]; }
+      out.push(debut === fin ? String(debut) : debut + ' à ' + fin);
+    }
+    return out.join(', ');
+  }
+
+  function texteResume() {
+    var oui = [], non = [], sans = [], redessin = [];
+    tousLesPoints.forEach(function (pid) {
+      var r = etat.rep[pid];
+      if (r === 'oui') oui.push(numeroDe[pid]);
+      else if (r === 'non') non.push(numeroDe[pid]);
+      else if (aRedessiner(pid)) redessin.push(numeroDe[pid]);
+      else sans.push(numeroDe[pid]);
+    });
+    var l = [];
+    l.push('Factures de frais reçues · réponses de l’éditeur');
+    l.push('Points répondus : ' + (oui.length + non.length) + ' sur ' + tousLesPoints.length + ' (oui : ' + oui.length + ', non : ' + non.length + ')');
+    l.push('Non : ' + (non.length ? 'n° ' + plages(non) : 'aucun'));
+    l.push('Sans réponse : ' + (sans.length ? 'n° ' + plages(sans) : 'aucun'));
+    if (redessin.length) l.push('À redessiner d’après vos choix aux questions (sans réponse) : n° ' + plages(redessin));
+    l.push('Questions : ' + PLAN.questions.map(function (q) { return q.id + ' ' + (etat.q[q.id] || 'sans réponse'); }).join(', '));
+    var rq = Object.keys(etat.rq).filter(function (k) { return etat.rq[k] && etat.rq[k].trim(); });
+    if (rq.length) {
+      l.push('Remarques :');
+      rq.forEach(function (k) {
+        var nom = PLAN.titres[k] ? PLAN.titres[k] + ' (' + k + ')' : k;
+        l.push('- ' + nom + ' : ' + etat.rq[k].trim());
+      });
+    } else {
+      l.push('Remarques : aucune');
+    }
+    return l.join('\n');
+  }
+
+  function rendre() {
+    var nOui = 0, nNon = 0;
+    tousLesPoints.forEach(function (pid) {
+      var r = etat.rep[pid];
+      if (r === 'oui') nOui++; else if (r === 'non') nNon++;
+      var c = cases[pid];
+      if (c) { c.classList.toggle('est-oui', r === 'oui'); c.classList.toggle('est-non', r === 'non'); }
+      var li = lignes[pid];
+      if (li) { li.classList.toggle('est-oui', r === 'oui'); li.classList.toggle('est-non', r === 'non'); }
+    });
+    boutonsOn.forEach(function (b) {
+      b.setAttribute('aria-pressed', etat.rep[b.getAttribute('data-pid')] === b.getAttribute('data-r') ? 'true' : 'false');
+    });
+    boutonsChoix.forEach(function (b) {
+      b.setAttribute('aria-pressed', etat.q[b.getAttribute('data-q')] === b.getAttribute('data-choix') ? 'true' : 'false');
+    });
+    var nQ = 0;
+    PLAN.questions.forEach(function (q) {
+      var choisi = !!etat.q[q.id];
+      if (choisi) nQ++;
+      if (qcases[q.id]) qcases[q.id].classList.toggle('est-choisi', choisi);
+      var carte = document.querySelector('[data-qcarte="' + q.id + '"]');
+      if (carte) carte.classList.toggle('est-choisi', choisi);
+    });
+    PLAN.groupes.forEach(function (g) {
+      var n = 0;
+      g.ecrans.forEach(function (ec) {
+        var faits = 0, avecNon = false;
+        ec.pts.forEach(function (pid) { if (etat.rep[pid]) { faits++; n++; } if (etat.rep[pid] === 'non') avecNon = true; });
+        var ch = changees(ec);
+        var bandeau = document.querySelector('[data-redessin="' + ec.id + '"]');
+        if (bandeau) {
+          if (ch.length) {
+            bandeau.textContent = 'Votre choix ' + ch.map(function (q) { return etat.q[q] + ' à ' + q; }).join(' et ') + ' change cet écran : il sera redessiné pour suivre ce choix, ou retiré si c’est une page de contradiction. Ses points n’attendent plus de réponse.';
+            bandeau.hidden = false;
+          } else {
+            bandeau.textContent = '';
+            bandeau.hidden = true;
+          }
+        }
+        var art = document.getElementById(ec.id);
+        if (art) art.classList.toggle('va-redessiner', ch.length > 0);
+        var s = etatsEcran[ec.id];
+        if (s && ch.length && faits < ec.pts.length) {
+          s.textContent = 'À redessiner';
+          s.classList.remove('fini');
+          s.classList.toggle('avec-non', avecNon);
+        } else if (s) {
+          s.textContent = faits === 0 ? 'Sans réponse' : faits === ec.pts.length ? (avecNon ? 'Répondu, avec un non' : 'Répondu') : faits + ' sur ' + ec.pts.length;
+          s.classList.toggle('fini', faits === ec.pts.length && !avecNon);
+          s.classList.toggle('avec-non', avecNon);
+        }
+      });
+      var cg = document.querySelector('[data-compte-groupe="' + g.id + '"]');
+      if (cg) cg.textContent = String(n);
+    });
+    zones.forEach(function (z) {
+      if (document.activeElement === z) return;
+      var v = etat.rq[z.getAttribute('data-remarque')] || '';
+      if (z.value !== v) z.value = v;
+    });
+    document.getElementById('c-repondus').textContent = String(nOui + nNon);
+    document.getElementById('c-oui').textContent = String(nOui);
+    document.getElementById('c-non').textContent = String(nNon);
+    document.getElementById('c-q').textContent = String(nQ);
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) {
+      if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees };
+      ecrireLocal();
+      return;
+    }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    var suivante = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () {
+      statut('ok', 'Réponses enregistrées');
+    }).catch(function (err) {
+      var code = err && err.code ? err.code : '';
+      if (code === 'quota_exceeded' || code === 'resource_exhausted') statut('erreur', 'La page est pleine : copiez le résumé dans la conversation.');
+      else statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé.');
+    });
+    chaines[cle] = suivante;
+  }
+
+  function maintenant() { return new Date().toISOString(); }
+
+  function repondre(pid, r) {
+    var nouveau = etat.rep[pid] === r ? null : r;
+    if (nouveau) etat.rep[pid] = nouveau; else delete etat.rep[pid];
+    rendre();
+    ecrire('reponses', pid, nouveau ? { r: nouveau, le: maintenant() } : null);
+  }
+
+  function choisir(q, lettre) {
+    var nouveau = etat.q[q] === lettre ? null : lettre;
+    if (nouveau) etat.q[q] = nouveau; else delete etat.q[q];
+    rendre();
+    ecrire('questions', q, nouveau ? { choix: nouveau, le: maintenant() } : null);
+  }
+
+  var minuteries = {};
+  function remarquer(id, texte) {
+    etat.rq[id] = texte;
+    document.getElementById('resume-texte').textContent = texteResume();
+    clearTimeout(minuteries[id]);
+    minuteries[id] = setTimeout(function () {
+      ecrire('remarques', id, texte.trim() ? { texte: texte, le: maintenant() } : null);
+    }, 800);
+  }
+
+  function ouiPartout(pids) {
+    pids.forEach(function (pid) {
+      if (!etat.rep[pid]) {
+        etat.rep[pid] = 'oui';
+        ecrire('reponses', pid, { r: 'oui', le: maintenant() });
+      }
+    });
+    rendre();
+  }
+
+  document.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('button') : null;
+    if (!b) return;
+    if (b.classList.contains('on')) { repondre(b.getAttribute('data-pid'), b.getAttribute('data-r')); return; }
+    if (b.classList.contains('choix__bouton')) { choisir(b.getAttribute('data-q'), b.getAttribute('data-choix')); return; }
+    if (b.hasAttribute('data-tout-ecran')) {
+      var id = b.getAttribute('data-tout-ecran');
+      PLAN.groupes.forEach(function (g) { g.ecrans.forEach(function (ec) { if (ec.id === id) ouiPartout(ec.pts); }); });
+      return;
+    }
+    if (b.hasAttribute('data-tout-groupe')) {
+      var gid = b.getAttribute('data-tout-groupe');
+      var pids = [];
+      PLAN.groupes.forEach(function (g) { if (g.id === gid) g.ecrans.forEach(function (ec) { ec.pts.forEach(function (p) { if (!etat.rep[p] && !aRedessiner(p)) pids.push(p); }); }); });
+      if (!pids.length) { b.textContent = 'Tous les points de ce groupe ont une réponse'; setTimeout(function () { b.textContent = 'Oui à tous les points sans réponse de ce groupe'; }, 2500); return; }
+      if (!b.classList.contains('a-confirmer')) {
+        b.classList.add('a-confirmer');
+        b.textContent = 'Confirmer : oui à ' + pids.length + ' points';
+        b._minuterie = setTimeout(function () { b.classList.remove('a-confirmer'); b.textContent = 'Oui à tous les points sans réponse de ce groupe'; }, 5000);
+        return;
+      }
+      clearTimeout(b._minuterie);
+      b.classList.remove('a-confirmer');
+      b.textContent = 'Oui à tous les points sans réponse de ce groupe';
+      ouiPartout(pids);
+      return;
+    }
+    if (b.hasAttribute('data-tout-page')) {
+      var reste = tousLesPoints.filter(function (p) { return !etat.rep[p] && !aRedessiner(p); });
+      var libelle = 'Oui à tout le reste (points sans réponse de toute la page)';
+      if (!reste.length) { b.textContent = 'Chaque point a déjà une réponse'; setTimeout(function () { b.textContent = libelle; }, 2500); return; }
+      if (!b.classList.contains('a-confirmer')) {
+        b.classList.add('a-confirmer');
+        b.textContent = 'Confirmer : oui à ' + reste.length + ' points';
+        b._minuterie = setTimeout(function () { b.classList.remove('a-confirmer'); b.textContent = libelle; }, 5000);
+        return;
+      }
+      clearTimeout(b._minuterie);
+      b.classList.remove('a-confirmer');
+      b.textContent = libelle;
+      ouiPartout(reste);
+      return;
+    }
+    if (b.classList.contains('vue__bouton')) { ouvrirLoupe(b); return; }
+    if (b.id === 'loupe-fermer') { fermerLoupe(); return; }
+    if (b.id === 'copier') { copier(); return; }
+  });
+
+  zones.forEach(function (z) {
+    z.addEventListener('input', function () { remarquer(z.getAttribute('data-remarque'), z.value); });
+  });
+
+  var dernierBouton = null;
+  function ouvrirLoupe(b) {
+    dernierBouton = b;
+    var img = document.getElementById('loupe-img');
+    img.src = b.getAttribute('data-grand');
+    img.alt = b.getAttribute('data-legende');
+    document.getElementById('loupe-titre').textContent = b.getAttribute('data-legende');
+    document.getElementById('loupe').hidden = false;
+    document.getElementById('loupe-defile').scrollTo(0, 0);
+    document.body.style.overflow = 'hidden';
+    document.getElementById('loupe-fermer').focus();
+  }
+  function fermerLoupe() {
+    document.getElementById('loupe').hidden = true;
+    document.getElementById('loupe-img').removeAttribute('src');
+    document.body.style.overflow = '';
+    if (dernierBouton) dernierBouton.focus();
+  }
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !document.getElementById('loupe').hidden) fermerLoupe();
+  });
+
+  function copier() {
+    var texte = texteResume();
+    var etatCopie = document.getElementById('copie-etat');
+    try {
+      navigator.clipboard.writeText(texte).then(function () {
+        etatCopie.textContent = 'Copié : collez-le dans la conversation.';
+      }, function () {
+        etatCopie.textContent = 'La copie n’a pas marché : sélectionnez le texte et copiez-le.';
+      });
+    } catch (err) {
+      etatCopie.textContent = 'La copie n’a pas marché : sélectionnez le texte et copiez-le.';
+    }
+  }
+
+  function appliquerCollection(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data();
+      if (!v) return;
+      if (nom === 'reponses' && (v.r === 'oui' || v.r === 'non') && numeroDe[d.id]) cible[d.id] = v.r;
+      if (nom === 'questions' && typeof v.choix === 'string') cible[d.id] = v.choix;
+      if (nom === 'remarques' && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'reponses') etat.rep = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      zones.forEach(function (z) {
+        var id = z.getAttribute('data-remarque');
+        if (document.activeElement === z) cible[id] = z.value;
+      });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+
+  function demarrerBase() {
+    var recus = { reponses: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () {
+      statut('erreur', 'Les réponses enregistrées ne se lisent pas encore');
+    }, 10000);
+    ['reponses', 'questions', 'remarques'].forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquerCollection(nom, snap);
+        if (!snap.metadata.fromCache) recus[nom] = true;
+        if (recus.reponses && recus.questions && recus.remarques) {
+          clearTimeout(minuterie);
+          statut('ok', 'Réponses enregistrées');
+        }
+      }, function () {
+        clearTimeout(minuterie);
+        statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé.');
+      });
+    });
+    Object.keys(enAttente).forEach(function (cle) {
+      var a = enAttente[cle];
+      ecrire(a.collection, a.id, a.donnees);
+    });
+    enAttente = {};
+  }
+
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) {
+      etat.rep = Object.assign({}, l.rep || {}, etat.rep);
+      etat.q = Object.assign({}, l.q || {}, etat.q);
+      etat.rq = Object.assign({}, l.rq || {}, etat.rq);
+    }
+    ecrireLocal();
+    rendre();
+    statut('local', 'Réponses gardées dans ce navigateur : copiez le résumé en bas.');
+  }
+
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') {
+    statut('attente', 'Ouverture…');
+    c.use('db').then(function (base) {
+      if (!base) { passerEnLocal(); return; }
+      db = base;
+      mode = 'base';
+      demarrerBase();
+    }, function () { passerEnLocal(); });
+  } else {
+    passerEnLocal();
+  }
+})();
+</script>

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 9 · exemples de factures de frais reçues</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 9 · exemples de factures de frais reçues par la plateforme agréée</h1>
+  <p class="chapeau">24 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (96 images, au facteur 2) : la page « Factures d’achat » de Montreuil, onglet « Reçues », puis, pour dix exemples de factures de frais, la facture du fournisseur telle qu’elle arrive et la charge « à valider » qui en naît (le transport de l’exemple 9 se rattache à un achat). Données fictives, société SAS Mobile Express, factures reçues en novembre 2027. Les rappels qui valent pour toutes les pages, ce qui n’est pas dessiné et les points que les règles ne tranchent pas sont dans <code>LISEZMOI.md</code>.</p>
+<h2 class="groupe">Exemples</h2>
+  <section class="ecran" id="X9.0-factures-recues-exemples">
+    <div class="ecran__tete"><h3>Factures d’achat · onglet « Reçues », les exemples de factures de frais</h3><span class="etiquette">Exemple</span><span class="fichier">X9.0-factures-recues-exemples</span></div>
+    <p>La page « Factures d’achat » de l’établissement de Montreuil, onglet « Reçues » actif : onze factures de fournisseurs arrivées par la plateforme agréée en novembre 2027, une par état possible, avec les trois chiffres et les filtres. <a href="X9.0-factures-recues-exemples.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.0-factures-recues-exemples-clair-1280.webp" alt="Factures d’achat · onglet « Reçues », les exemples de factures de frais, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.0-factures-recues-exemples-sombre-1280.webp" alt="Factures d’achat · onglet « Reçues », les exemples de factures de frais, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.0-factures-recues-exemples-clair-390.webp" alt="Factures d’achat · onglet « Reçues », les exemples de factures de frais, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.0-factures-recues-exemples-sombre-390.webp" alt="Factures d’achat · onglet « Reçues », les exemples de factures de frais, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.1-facture-recue-loyer">
+    <div class="ecran__tete"><h3>Facture reçue · loyer du local commercial</h3><span class="etiquette">Exemple</span><span class="fichier">X9.1-facture-recue-loyer</span></div>
+    <p>La facture de loyer de 1 800,00 € HT du bailleur qui a opté pour la TVA, telle qu’elle arrive par la plateforme agréée : ses mentions, ses lignes, « Importer en charge », « Refuser » et « Contester ». <a href="X9.1-facture-recue-loyer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.1-facture-recue-loyer-clair-1280.webp" alt="Facture reçue · loyer du local commercial, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.1-facture-recue-loyer-sombre-1280.webp" alt="Facture reçue · loyer du local commercial, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.1-facture-recue-loyer-clair-390.webp" alt="Facture reçue · loyer du local commercial, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.1-facture-recue-loyer-sombre-390.webp" alt="Facture reçue · loyer du local commercial, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.1-charge-loyer">
+    <div class="ecran__tete"><h3>Charge à valider · loyer</h3><span class="etiquette">Exemple</span><span class="fichier">X9.1-charge-loyer</span></div>
+    <p>La charge « Loyer » née de la facture reçue, « À valider » dans « Charges » de la société, avec la nature de sa ligne, sa TVA déductible proposée (360,00 €) et son mois de TVA. <a href="X9.1-charge-loyer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.1-charge-loyer-clair-1280.webp" alt="Charge à valider · loyer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.1-charge-loyer-sombre-1280.webp" alt="Charge à valider · loyer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.1-charge-loyer-clair-390.webp" alt="Charge à valider · loyer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.1-charge-loyer-sombre-390.webp" alt="Charge à valider · loyer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.2-facture-recue-electricite">
+    <div class="ecran__tete"><h3>Facture reçue · électricité</h3><span class="etiquette">Exemple</span><span class="fichier">X9.2-facture-recue-electricite</span></div>
+    <p>La facture d’électricité d’octobre 2027 : un abonnement, une consommation relevée et l’accise, trois lignes toutes à 20 %. <a href="X9.2-facture-recue-electricite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-clair-1280.webp" alt="Facture reçue · électricité, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-sombre-1280.webp" alt="Facture reçue · électricité, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-clair-390.webp" alt="Facture reçue · électricité, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-sombre-390.webp" alt="Facture reçue · électricité, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.2-charge-electricite">
+    <div class="ecran__tete"><h3>Charge à valider · électricité</h3><span class="etiquette">Exemple</span><span class="fichier">X9.2-charge-electricite</span></div>
+    <p>La charge « Électricité » : trois lignes de nature « toute la TVA de la ligne », 29,55 € de TVA déductible proposée. <a href="X9.2-charge-electricite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.2-charge-electricite-clair-1280.webp" alt="Charge à valider · électricité, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-charge-electricite-sombre-1280.webp" alt="Charge à valider · électricité, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.2-charge-electricite-clair-390.webp" alt="Charge à valider · électricité, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-charge-electricite-sombre-390.webp" alt="Charge à valider · électricité, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.2-facture-recue-electricite-en-litige">
+    <div class="ecran__tete"><h3>Facture reçue · électricité contestée (en litige)</h3><span class="etiquette">Exemple</span><span class="fichier">X9.2-facture-recue-electricite-en-litige</span></div>
+    <p>La seconde facture d’électricité, à la consommation estimée, que la société conteste : état « En litige », lecture seule, rien n’en naît tant que le litige dure. <a href="X9.2-facture-recue-electricite-en-litige.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-en-litige-clair-1280.webp" alt="Facture reçue · électricité contestée (en litige), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-en-litige-sombre-1280.webp" alt="Facture reçue · électricité contestée (en litige), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-en-litige-clair-390.webp" alt="Facture reçue · électricité contestée (en litige), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.2-facture-recue-electricite-en-litige-sombre-390.webp" alt="Facture reçue · électricité contestée (en litige), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.3-facture-recue-telephone">
+    <div class="ecran__tete"><h3>Facture reçue · téléphone et internet</h3><span class="etiquette">Exemple</span><span class="fichier">X9.3-facture-recue-telephone</span></div>
+    <p>Le forfait fibre et mobile de novembre 2027, 49,99 € TTC : 41,66 € HT et 8,33 € de TVA. <a href="X9.3-facture-recue-telephone.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.3-facture-recue-telephone-clair-1280.webp" alt="Facture reçue · téléphone et internet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.3-facture-recue-telephone-sombre-1280.webp" alt="Facture reçue · téléphone et internet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.3-facture-recue-telephone-clair-390.webp" alt="Facture reçue · téléphone et internet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.3-facture-recue-telephone-sombre-390.webp" alt="Facture reçue · téléphone et internet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.3-charge-telephone">
+    <div class="ecran__tete"><h3>Charge à valider · téléphone et internet</h3><span class="etiquette">Exemple</span><span class="fichier">X9.3-charge-telephone</span></div>
+    <p>La charge « Téléphone et internet » de 49,99 € TTC : 8,33 € de TVA, déductible en entier. <a href="X9.3-charge-telephone.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.3-charge-telephone-clair-1280.webp" alt="Charge à valider · téléphone et internet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.3-charge-telephone-sombre-1280.webp" alt="Charge à valider · téléphone et internet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.3-charge-telephone-clair-390.webp" alt="Charge à valider · téléphone et internet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.3-charge-telephone-sombre-390.webp" alt="Charge à valider · téléphone et internet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.4-facture-recue-honoraires">
+    <div class="ecran__tete"><h3>Facture reçue · honoraires de l’expert-comptable</h3><span class="etiquette">Exemple</span><span class="fichier">X9.4-facture-recue-honoraires</span></div>
+    <p>Les honoraires de novembre 2027 du cabinet d’expertise comptable lié à la société : 450,00 € HT, 540,00 € TTC, avec l’option pour les débits portée par la pièce. <a href="X9.4-facture-recue-honoraires.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.4-facture-recue-honoraires-clair-1280.webp" alt="Facture reçue · honoraires de l’expert-comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.4-facture-recue-honoraires-sombre-1280.webp" alt="Facture reçue · honoraires de l’expert-comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.4-facture-recue-honoraires-clair-390.webp" alt="Facture reçue · honoraires de l’expert-comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.4-facture-recue-honoraires-sombre-390.webp" alt="Facture reçue · honoraires de l’expert-comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.4-charge-honoraires">
+    <div class="ecran__tete"><h3>Charge à valider · honoraires</h3><span class="etiquette">Exemple</span><span class="fichier">X9.4-charge-honoraires</span></div>
+    <p>La charge « Honoraires » de 540,00 € TTC : 90,00 € de TVA déductible proposée et un mois de TVA sans « à confirmer au paiement ». <a href="X9.4-charge-honoraires.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.4-charge-honoraires-clair-1280.webp" alt="Charge à valider · honoraires, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.4-charge-honoraires-sombre-1280.webp" alt="Charge à valider · honoraires, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.4-charge-honoraires-clair-390.webp" alt="Charge à valider · honoraires, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.4-charge-honoraires-sombre-390.webp" alt="Charge à valider · honoraires, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.5-facture-recue-gazole">
+    <div class="ecran__tete"><h3>Facture reçue · gazole de la voiture de tourisme du dirigeant</h3><span class="etiquette">Exemple</span><span class="fichier">X9.5-facture-recue-gazole</span></div>
+    <p>Le plein de gazole du 27/11/2027, 60,00 € TTC : 50,00 € HT et 10,00 € de TVA, une livraison de biens. <a href="X9.5-facture-recue-gazole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.5-facture-recue-gazole-clair-1280.webp" alt="Facture reçue · gazole de la voiture de tourisme du dirigeant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.5-facture-recue-gazole-sombre-1280.webp" alt="Facture reçue · gazole de la voiture de tourisme du dirigeant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.5-facture-recue-gazole-clair-390.webp" alt="Facture reçue · gazole de la voiture de tourisme du dirigeant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.5-facture-recue-gazole-sombre-390.webp" alt="Facture reçue · gazole de la voiture de tourisme du dirigeant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.5-charge-gazole">
+    <div class="ecran__tete"><h3>Charge à valider · gazole</h3><span class="etiquette">Exemple</span><span class="fichier">X9.5-charge-gazole</span></div>
+    <p>La charge « Carburant » : nature « gazole ou essence (80 %) », 8,00 € de TVA déductible proposée sur 10,00 €, les 2,00 € restants dans le coût. <a href="X9.5-charge-gazole.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.5-charge-gazole-clair-1280.webp" alt="Charge à valider · gazole, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.5-charge-gazole-sombre-1280.webp" alt="Charge à valider · gazole, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.5-charge-gazole-clair-390.webp" alt="Charge à valider · gazole, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.5-charge-gazole-sombre-390.webp" alt="Charge à valider · gazole, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.6-facture-recue-hotel">
+    <div class="ecran__tete"><h3>Facture reçue · hôtel du dirigeant en déplacement</h3><span class="etiquette">Exemple</span><span class="fichier">X9.6-facture-recue-hotel</span></div>
+    <p>Une nuitée d’hôtel de la dirigeante : 100,00 € HT à 10 % et une taxe de séjour de 1,90 € hors TVA, 111,90 € à payer. <a href="X9.6-facture-recue-hotel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.6-facture-recue-hotel-clair-1280.webp" alt="Facture reçue · hôtel du dirigeant en déplacement, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.6-facture-recue-hotel-sombre-1280.webp" alt="Facture reçue · hôtel du dirigeant en déplacement, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.6-facture-recue-hotel-clair-390.webp" alt="Facture reçue · hôtel du dirigeant en déplacement, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.6-facture-recue-hotel-sombre-390.webp" alt="Facture reçue · hôtel du dirigeant en déplacement, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.6-charge-hotel">
+    <div class="ecran__tete"><h3>Charge à valider · hôtel</h3><span class="etiquette">Exemple</span><span class="fichier">X9.6-charge-hotel</span></div>
+    <p>La charge « Hébergement » : nature « logement fourni (0 %) », donc 0,00 € de TVA déductible sur 10,00 € de TVA, avec sa phrase grise. <a href="X9.6-charge-hotel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.6-charge-hotel-clair-1280.webp" alt="Charge à valider · hôtel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.6-charge-hotel-sombre-1280.webp" alt="Charge à valider · hôtel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.6-charge-hotel-clair-390.webp" alt="Charge à valider · hôtel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.6-charge-hotel-sombre-390.webp" alt="Charge à valider · hôtel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.7-facture-recue-fournitures">
+    <div class="ecran__tete"><h3>Facture reçue · fournitures de bureau (la première réception)</h3><span class="etiquette">Exemple</span><span class="fichier">X9.7-facture-recue-fournitures</span></div>
+    <p>Les fournitures de bureau de 89,90 € TTC, deux lignes à 20 % : la facture est importée en charge, sa charge attend la validation du cabinet. <a href="X9.7-facture-recue-fournitures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-clair-1280.webp" alt="Facture reçue · fournitures de bureau (la première réception), mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-sombre-1280.webp" alt="Facture reçue · fournitures de bureau (la première réception), mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-clair-390.webp" alt="Facture reçue · fournitures de bureau (la première réception), mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-sombre-390.webp" alt="Facture reçue · fournitures de bureau (la première réception), mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.7-charge-fournitures">
+    <div class="ecran__tete"><h3>Charge à valider · fournitures de bureau</h3><span class="etiquette">Exemple</span><span class="fichier">X9.7-charge-fournitures</span></div>
+    <p>La charge « Fournitures » née de la première réception : deux lignes, 14,98 € de TVA déductible proposée. <a href="X9.7-charge-fournitures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.7-charge-fournitures-clair-1280.webp" alt="Charge à valider · fournitures de bureau, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-charge-fournitures-sombre-1280.webp" alt="Charge à valider · fournitures de bureau, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.7-charge-fournitures-clair-390.webp" alt="Charge à valider · fournitures de bureau, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-charge-fournitures-sombre-390.webp" alt="Charge à valider · fournitures de bureau, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.7-facture-recue-fournitures-doublon">
+    <div class="ecran__tete"><h3>Facture reçue · la copie en doublon, refusée</h3><span class="etiquette">Exemple</span><span class="fichier">X9.7-facture-recue-fournitures-doublon</span></div>
+    <p>La même facture IR-2027-04418 reçue une seconde fois le 22/11/2027 : refusée avec le motif officiel « DOUBLON · Facture en doublon (déjà émise / reçue) », lecture seule. <a href="X9.7-facture-recue-fournitures-doublon.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-doublon-clair-1280.webp" alt="Facture reçue · la copie en doublon, refusée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-doublon-sombre-1280.webp" alt="Facture reçue · la copie en doublon, refusée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-doublon-clair-390.webp" alt="Facture reçue · la copie en doublon, refusée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-facture-recue-fournitures-doublon-sombre-390.webp" alt="Facture reçue · la copie en doublon, refusée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.7-refuser-doublon">
+    <div class="ecran__tete"><h3>Facture reçue · fenêtre « Refuser » avec le motif DOUBLON</h3><span class="etiquette">Exemple</span><span class="fichier">X9.7-refuser-doublon</span></div>
+    <p>La fenêtre « Refuser » de la copie reçue deux fois : le motif « DOUBLON · Facture en doublon (déjà émise / reçue) » est choisi dans la liste officielle, le rappel qu’un refus est définitif, la confirmation. <a href="X9.7-refuser-doublon.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.7-refuser-doublon-clair-1280.webp" alt="Facture reçue · fenêtre « Refuser » avec le motif DOUBLON, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-refuser-doublon-sombre-1280.webp" alt="Facture reçue · fenêtre « Refuser » avec le motif DOUBLON, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.7-refuser-doublon-clair-390.webp" alt="Facture reçue · fenêtre « Refuser » avec le motif DOUBLON, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.7-refuser-doublon-sombre-390.webp" alt="Facture reçue · fenêtre « Refuser » avec le motif DOUBLON, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.8-facture-recue-sous-traitance">
+    <div class="ecran__tete"><h3>Facture reçue · sous-traitance de travaux, « Autoliquidation »</h3><span class="etiquette">Exemple</span><span class="fichier">X9.8-facture-recue-sous-traitance</span></div>
+    <p>La facture d’un sous-traitant de maçonnerie, 4 800,00 € HT, sans TVA, avec la mention « Autoliquidation », reçue par l’établissement « Chantiers » de Rennes. <a href="X9.8-facture-recue-sous-traitance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.8-facture-recue-sous-traitance-clair-1280.webp" alt="Facture reçue · sous-traitance de travaux, « Autoliquidation », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.8-facture-recue-sous-traitance-sombre-1280.webp" alt="Facture reçue · sous-traitance de travaux, « Autoliquidation », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.8-facture-recue-sous-traitance-clair-390.webp" alt="Facture reçue · sous-traitance de travaux, « Autoliquidation », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.8-facture-recue-sous-traitance-sombre-390.webp" alt="Facture reçue · sous-traitance de travaux, « Autoliquidation », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.8-charge-sous-traitance">
+    <div class="ecran__tete"><h3>Charge à valider · sous-traitance autoliquidée</h3><span class="etiquette">Exemple</span><span class="fichier">X9.8-charge-sous-traitance</span></div>
+    <p>La charge « Sous-traitance de travaux » autoliquidée : HT 4 800,00 € sans TVA sur la pièce, TVA due 960,00 € et TVA déductible 960,00 €, avec les lignes de la CA3. <a href="X9.8-charge-sous-traitance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.8-charge-sous-traitance-clair-1280.webp" alt="Charge à valider · sous-traitance autoliquidée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.8-charge-sous-traitance-sombre-1280.webp" alt="Charge à valider · sous-traitance autoliquidée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.8-charge-sous-traitance-clair-390.webp" alt="Charge à valider · sous-traitance autoliquidée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.8-charge-sous-traitance-sombre-390.webp" alt="Charge à valider · sous-traitance autoliquidée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.9-facture-recue-transport">
+    <div class="ecran__tete"><h3>Facture reçue · transport des marchandises d’un achat</h3><span class="etiquette">Proposition</span><span class="fichier">X9.9-facture-recue-transport</span></div>
+    <p>La facture d’un transporteur pour la livraison de la commande F63759 de Reconditionneur Atlantique : 38,00 € HT, 45,60 € TTC, rattachable à la facture d’achat ACH-MTR-2027-000089. <a href="X9.9-facture-recue-transport.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.9-facture-recue-transport-clair-1280.webp" alt="Facture reçue · transport des marchandises d’un achat, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.9-facture-recue-transport-sombre-1280.webp" alt="Facture reçue · transport des marchandises d’un achat, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.9-facture-recue-transport-clair-390.webp" alt="Facture reçue · transport des marchandises d’un achat, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.9-facture-recue-transport-sombre-390.webp" alt="Facture reçue · transport des marchandises d’un achat, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.9-achat-rattache-transport">
+    <div class="ecran__tete"><h3>Facture d’achat · frais d’approche rattachés</h3><span class="etiquette">Proposition</span><span class="fichier">X9.9-achat-rattache-transport</span></div>
+    <p>La facture d’achat ACH-MTR-2027-000089 après le rattachement de la facture du transporteur : 38,00 € HT répartis entre ses trois lignes, le coût unitaire de chaque produit relevé. <a href="X9.9-achat-rattache-transport.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.9-achat-rattache-transport-clair-1280.webp" alt="Facture d’achat · frais d’approche rattachés, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.9-achat-rattache-transport-sombre-1280.webp" alt="Facture d’achat · frais d’approche rattachés, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.9-achat-rattache-transport-clair-390.webp" alt="Facture d’achat · frais d’approche rattachés, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.9-achat-rattache-transport-sombre-390.webp" alt="Facture d’achat · frais d’approche rattachés, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.10-facture-recue-cadeaux">
+    <div class="ecran__tete"><h3>Facture reçue · dix coffrets cadeaux pour dix clients</h3><span class="etiquette">Exemple</span><span class="fichier">X9.10-facture-recue-cadeaux</span></div>
+    <p>Dix coffrets à 35,00 € TTC, un par client, sur une seule facture de 350,00 € TTC : chaque ligne nomme son bénéficiaire. <a href="X9.10-facture-recue-cadeaux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.10-facture-recue-cadeaux-clair-1280.webp" alt="Facture reçue · dix coffrets cadeaux pour dix clients, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.10-facture-recue-cadeaux-sombre-1280.webp" alt="Facture reçue · dix coffrets cadeaux pour dix clients, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.10-facture-recue-cadeaux-clair-390.webp" alt="Facture reçue · dix coffrets cadeaux pour dix clients, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.10-facture-recue-cadeaux-sombre-390.webp" alt="Facture reçue · dix coffrets cadeaux pour dix clients, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="X9.10-charge-cadeaux">
+    <div class="ecran__tete"><h3>Charge à valider · cadeaux, un bénéficiaire par ligne</h3><span class="etiquette">Exemple</span><span class="fichier">X9.10-charge-cadeaux</span></div>
+    <p>La charge « Cadeaux » : dix lignes, chacune avec son bénéficiaire et son cumul de 35,00 € TTC sous le seuil de 73,00 € TTC, 58,30 € de TVA déductible proposée. <a href="X9.10-charge-cadeaux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="X9.10-charge-cadeaux-clair-1280.webp" alt="Charge à valider · cadeaux, un bénéficiaire par ligne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.10-charge-cadeaux-sombre-1280.webp" alt="Charge à valider · cadeaux, un bénéficiaire par ligne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="X9.10-charge-cadeaux-clair-390.webp" alt="Charge à valider · cadeaux, un bénéficiaire par ligne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="X9.10-charge-cadeaux-sombre-390.webp" alt="Charge à valider · cadeaux, un bénéficiaire par ligne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

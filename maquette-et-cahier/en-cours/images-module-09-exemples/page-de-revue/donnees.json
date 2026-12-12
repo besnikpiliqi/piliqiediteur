@@ -1,0 +1,465 @@
+[
+ {
+  "id": "g-liste",
+  "titre": "La liste",
+  "ecrans": [
+   {
+    "id": "X9.0-factures-recues-exemples",
+    "titre": "Factures d’achat · onglet « Reçues », les exemples de factures de frais",
+    "marque": "Nouvel écran",
+    "q": [],
+    "phrase": "La page « Factures d’achat » de l’établissement de Montreuil, onglet « Reçues » actif : onze factures de fournisseurs arrivées par la plateforme agréée en novembre 2027, une par état possible, avec les trois chiffres et les filtres.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.0 · La page « Factures d’achat » de l’établissement de Montreuil, onglet « Reçues » actif : onze factures de fournisseurs arrivées par la plateforme agréée en novembre 2027, une par état possible, avec les trois chiffres et les filtres.",
+     "Exemple · La liste montre chaque état d’une facture reçue : huit « À traiter » (la pastille de l’onglet « Reçues » porte 8), une « Importée en charge » (les fournitures d’IR-2027-04418), une « Refusée » (la copie reçue deux fois, motif DOUBLON) et une « En litige » (l’électricité contestée), règle « Facture électronique (SUPER PDP) ».",
+     "Exemple · La liste est celle de l’établissement de Montreuil : la facture de sous-traitance de l’établissement de Rennes n’y figure pas (isolation des établissements, « Isolation et lectures »), elle a sa propre page (X9.8).",
+     "Exemple · La colonne « À payer » donne le net à payer de la facture : l’hôtel y porte 111,90 € (110,00 € TTC plus 1,90 € de taxe de séjour hors TVA).",
+     "Exemple · Les deux onglets « Factures d’achat » et « Reçues » et la pastille du nombre de factures à traiter sont la décision de l’éditeur du 12/12/2026 : « Factures reçues » n’est plus une entrée du menu « Achats »."
+    ],
+    "qpoints": []
+   }
+  ]
+ },
+ {
+  "id": "g-courants",
+  "titre": "Frais courants (1 à 4)",
+  "ecrans": [
+   {
+    "id": "X9.1-facture-recue-loyer",
+    "titre": "Facture reçue · loyer du local commercial",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La facture de loyer de 1 800,00 € HT du bailleur qui a opté pour la TVA, telle qu’elle arrive par la plateforme agréée : ses mentions, ses lignes, « Importer en charge », « Refuser » et « Contester ».",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.1 · La facture de loyer de 1 800,00 € HT du bailleur qui a opté pour la TVA, telle qu’elle arrive par la plateforme agréée : ses mentions, ses lignes, « Importer en charge », « Refuser » et « Contester ».",
+     "Exemple · Le loyer est une facture de frais : elle ne crée ni produit ni stock, elle se consulte, se refuse, se conteste ou s’importe en charge (règle « Facture électronique (SUPER PDP) »).",
+     "Exemple · 1 800,00 € HT à 20 % font 360,00 € de TVA et 2 160,00 € TTC : le bailleur facture la TVA parce qu’il a opté pour elle, la pièce le dit (« Bail commercial soumis à la TVA sur option du bailleur »).",
+     "Exemple · La pièce porte les mentions d’une facture de fournisseur : son identité, son SIREN et son SIRET, le SIREN de la société cliente, la nature « services », l’échéance, les pénalités de retard et l’indemnité de 40 €."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.1-charge-loyer",
+    "titre": "Charge à valider · loyer",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Loyer » née de la facture reçue, « À valider » dans « Charges » de la société, avec la nature de sa ligne, sa TVA déductible proposée (360,00 €) et son mois de TVA.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.1 · La charge « Loyer » née de la facture reçue, « À valider » dans « Charges » de la société, avec la nature de sa ligne, sa TVA déductible proposée (360,00 €) et son mois de TVA.",
+     "Exemple · Le loyer est un service : son mois de TVA proposé est celui de la pièce, novembre 2027, « à confirmer au paiement » ; il deviendra celui du paiement dès que la date est saisie (règle « Charges et TVA »).",
+     "Exemple · Aucune exclusion ne le touche : toute la TVA de la ligne est déductible, 360,00 € (sa TVA, telle que l’écrit la pièce, × 100 %), avec la phrase grise qui le dit.",
+     "Décision de Claude · Le lien « Facture reçue d’origine » ne paraît qu’à qui ouvre l’établissement ; le cabinet, qui n’ouvre jamais un établissement, lit la facture reçue comme pièce jointe à la charge."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.2-facture-recue-electricite",
+    "titre": "Facture reçue · électricité",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La facture d’électricité d’octobre 2027 : un abonnement, une consommation relevée et l’accise, trois lignes toutes à 20 %.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.2 · La facture d’électricité d’octobre 2027 : un abonnement, une consommation relevée et l’accise, trois lignes toutes à 20 %.",
+     "Exemple · La TVA de l’abonnement, de la consommation et de l’accise est de 20 % (loi n° 2025-127 du 14/02/2025, art. 20 ; BOI-RES-TVA-000209) : trois lignes, chacune arrondie une seule fois (4,92 €, 21,44 € et 3,19 €), 29,55 € au total.",
+     "Exemple · L’accise est une ligne de la pièce avec son propre montant HT : elle suit le taux de la pièce et se déduit comme le reste."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.2-facture-recue-electricite-en-litige",
+    "titre": "Facture reçue · électricité contestée (en litige)",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.2"
+    ],
+    "phrase": "La seconde facture d’électricité, à la consommation estimée, que la société conteste : état « En litige », lecture seule, rien n’en naît tant que le litige dure.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.2 · La seconde facture d’électricité, à la consommation estimée, que la société conteste : état « En litige », lecture seule, rien n’en naît tant que le litige dure.",
+     "Exemple · La consommation estimée (1 480 kWh) est fausse : « Contester » a envoyé au fournisseur le statut « En litige » (207), qu’il peut lever ; une contestation se reprend, contrairement à un refus (règle « Facture électronique (SUPER PDP) »).",
+     "Exemple · Tant que la facture est contestée, aucune charge n’en naît : sa TVA n’est ni proposée ni déduite, et elle ne se paie pas sans réponse du fournisseur."
+    ],
+    "qpoints": [
+     "QF.2, choix par défaut a : la facture en litige ne s’importe pas en charge."
+    ]
+   },
+   {
+    "id": "X9.2-charge-electricite",
+    "titre": "Charge à valider · électricité",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Électricité » : trois lignes de nature « toute la TVA de la ligne », 29,55 € de TVA déductible proposée.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.2 · La charge « Électricité » : trois lignes de nature « toute la TVA de la ligne », 29,55 € de TVA déductible proposée.",
+     "Exemple · Une ligne de la pièce reste une ligne de la charge : abonnement, consommation et accise ont chacune leur nature et leur TVA déductible proposée, avec sa phrase grise (règle « Charges et TVA »).",
+     "Exemple · L’électricité est un service : le mois de TVA proposé est celui de la pièce, « à confirmer au paiement »."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.3-facture-recue-telephone",
+    "titre": "Facture reçue · téléphone et internet",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "Le forfait fibre et mobile de novembre 2027, 49,99 € TTC : 41,66 € HT et 8,33 € de TVA.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.3 · Le forfait fibre et mobile de novembre 2027, 49,99 € TTC : 41,66 € HT et 8,33 € de TVA.",
+     "Exemple · 49,99 € TTC se lisent 41,66 € HT et 8,33 € de TVA à 20 % : la pièce porte son HT, sa TVA et son TTC, PILIQI n’en recalcule aucun (règle « Prix et TVA des achats »).",
+     "Exemple · Le forfait est un service prélevé : le mois de TVA se confirmera au paiement."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.3-charge-telephone",
+    "titre": "Charge à valider · téléphone et internet",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Téléphone et internet » de 49,99 € TTC : 8,33 € de TVA, déductible en entier.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.3 · La charge « Téléphone et internet » de 49,99 € TTC : 8,33 € de TVA, déductible en entier.",
+     "Exemple · Une charge à une ligne : sa nature « toute la TVA de la ligne » donne 8,33 € de TVA déductible proposée, que le comptable confirme ou corrige.",
+     "Exemple · Le mois de TVA proposé est celui de la pièce, « à confirmer au paiement » : le forfait est un service."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.4-facture-recue-honoraires",
+    "titre": "Facture reçue · honoraires de l’expert-comptable",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "Les honoraires de novembre 2027 du cabinet d’expertise comptable lié à la société : 450,00 € HT, 540,00 € TTC, avec l’option pour les débits portée par la pièce.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.4 · Les honoraires de novembre 2027 du cabinet d’expertise comptable lié à la société : 450,00 € HT, 540,00 € TTC, avec l’option pour les débits portée par la pièce.",
+     "Exemple · La pièce porte « Option pour le paiement de la taxe d’après les débits » : le fournisseur a opté, la charge cochera « Fournisseur qui a opté pour les débits » (règle « Charges et TVA »).",
+     "Exemple · Le cabinet lié est un fournisseur comme un autre pour la société : sa facture arrive par la plateforme agréée et se traite ici."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.4-charge-honoraires",
+    "titre": "Charge à valider · honoraires",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.6",
+     "QF.1"
+    ],
+    "phrase": "La charge « Honoraires » de 540,00 € TTC : 90,00 € de TVA déductible proposée et un mois de TVA sans « à confirmer au paiement ».",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.4 · La charge « Honoraires » de 540,00 € TTC : 90,00 € de TVA déductible proposée et un mois de TVA sans « à confirmer au paiement ».",
+     "Exemple · Les honoraires sont un service, mais le fournisseur a opté pour les débits : le mois de TVA proposé est celui de la pièce, novembre 2027, sans « à confirmer au paiement » (règle « Charges et TVA »)."
+    ],
+    "qpoints": [
+     "QF.6, choix par défaut a : la charge des honoraires du cabinet est « À valider », comme toute autre.",
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g-deduction",
+  "titre": "TVA déduite en partie ou pas (5, 6, 10)",
+  "ecrans": [
+   {
+    "id": "X9.5-facture-recue-gazole",
+    "titre": "Facture reçue · gazole de la voiture de tourisme du dirigeant",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "Le plein de gazole du 27/11/2027, 60,00 € TTC : 50,00 € HT et 10,00 € de TVA, une livraison de biens.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.5 · Le plein de gazole du 27/11/2027, 60,00 € TTC : 50,00 € HT et 10,00 € de TVA, une livraison de biens.",
+     "Exemple · Le gazole est un bien : le mois de TVA de la charge est celui de la pièce, sans « à confirmer au paiement » (règle « Charges et TVA »).",
+     "Exemple · Le carburant d’une voiture de tourisme, véhicule exclu de la déduction, n’est déductible qu’à 80 % : la facture, elle, porte toute sa TVA de 10,00 €, PILIQI ne la change pas."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.5-charge-gazole",
+    "titre": "Charge à valider · gazole",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Carburant » : nature « gazole ou essence (80 %) », 8,00 € de TVA déductible proposée sur 10,00 €, les 2,00 € restants dans le coût.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.5 · La charge « Carburant » : nature « gazole ou essence (80 %) », 8,00 € de TVA déductible proposée sur 10,00 €, les 2,00 € restants dans le coût.",
+     "Exemple · La nature « Carburant · gazole ou essence (80 %) » donne 8,00 € de TVA déductible : 10,00 € × 80 %, arrondis une seule fois ; la part non récupérable de 2,00 € reste dans le coût de la charge, 52,00 € (règle « Charges et TVA »).",
+     "Exemple · Le mois de TVA proposé est celui de la pièce, novembre 2027 : un bien."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.6-facture-recue-hotel",
+    "titre": "Facture reçue · hôtel du dirigeant en déplacement",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "Une nuitée d’hôtel de la dirigeante : 100,00 € HT à 10 % et une taxe de séjour de 1,90 € hors TVA, 111,90 € à payer.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.6 · Une nuitée d’hôtel de la dirigeante : 100,00 € HT à 10 % et une taxe de séjour de 1,90 € hors TVA, 111,90 € à payer.",
+     "Exemple · La taxe de séjour est portée par la pièce hors base et hors TVA : le net à payer est 111,90 € (110,00 € TTC plus 1,90 €), la TVA reste de 10,00 €.",
+     "Exemple · La pièce nomme la personne logée, comme la règle l’exige pour une facture d’hébergement qui peut loger des tiers (« Charges et TVA »)."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.6-charge-hotel",
+    "titre": "Charge à valider · hôtel",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Hébergement » : nature « logement fourni (0 %) », donc 0,00 € de TVA déductible sur 10,00 € de TVA, avec sa phrase grise.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.6 · La charge « Hébergement » : nature « logement fourni (0 %) », donc 0,00 € de TVA déductible sur 10,00 € de TVA, avec sa phrase grise.",
+     "Exemple · L’hôtel d’un dirigeant en déplacement est un logement fourni sans contrepartie : sa TVA déductible proposée est de 0,00 €, la phrase grise dit pourquoi, les 10,00 € de TVA restent dans le coût (règle « Charges et TVA »).",
+     "Exemple · La taxe de séjour de 1,90 € n’a pas de TVA : elle s’ajoute au coût de la charge et ne se déduit pas."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.10-facture-recue-cadeaux",
+    "titre": "Facture reçue · dix coffrets cadeaux pour dix clients",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "Dix coffrets à 35,00 € TTC, un par client, sur une seule facture de 350,00 € TTC : chaque ligne nomme son bénéficiaire.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.10 · Dix coffrets à 35,00 € TTC, un par client, sur une seule facture de 350,00 € TTC : chaque ligne nomme son bénéficiaire.",
+     "Exemple · Chaque ligne a sa TVA arrondie une seule fois : 29,17 € HT et 5,83 € de TVA, soit 35,00 € TTC par coffret, 291,70 € HT, 58,30 € de TVA et 350,00 € TTC pour la facture.",
+     "Exemple · La ligne d’un cadeau demande son bénéficiaire : la pièce le porte dans sa désignation (« livré à … »), la charge le reprendra (règle « Charges et TVA »)."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.10-charge-cadeaux",
+    "titre": "Charge à valider · cadeaux, un bénéficiaire par ligne",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Cadeaux » : dix lignes, chacune avec son bénéficiaire et son cumul de 35,00 € TTC sous le seuil de 73,00 € TTC, 58,30 € de TVA déductible proposée.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.10 · La charge « Cadeaux » : dix lignes, chacune avec son bénéficiaire et son cumul de 35,00 € TTC sous le seuil de 73,00 € TTC, 58,30 € de TVA déductible proposée.",
+     "Exemple · PILIQI cumule la valeur TTC des cadeaux par bénéficiaire, par année civile et par nature d’article : chaque client n’a reçu que 35,00 € TTC, sous le seuil de 73,00 € TTC, donc toute la TVA se déduit, 5,83 € par ligne (règle « Charges et TVA »).",
+     "Exemple · Le seuil est un paramètre daté, pris à sa date d’effet : 73 € TTC aujourd’hui.",
+     "Exemple · Des biens : le mois de TVA proposé est celui de la pièce, novembre 2027."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "g-particuliers",
+  "titre": "Cas particuliers (7, 8, 9)",
+  "ecrans": [
+   {
+    "id": "X9.7-facture-recue-fournitures",
+    "titre": "Facture reçue · fournitures de bureau (la première réception)",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1",
+     "QF.3"
+    ],
+    "phrase": "Les fournitures de bureau de 89,90 € TTC, deux lignes à 20 % : la facture est importée en charge, sa charge attend la validation du cabinet.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.7 · Les fournitures de bureau de 89,90 € TTC, deux lignes à 20 % : la facture est importée en charge, sa charge attend la validation du cabinet.",
+     "Exemple · Deux lignes, chacune avec sa TVA arrondie une seule fois (4,00 € et 10,98 €) : 14,98 € de TVA, 89,90 € TTC ; le total de la pièce est la somme de ses lignes.",
+     "Exemple · Cette première réception est la bonne : une copie de la même facture reçue ensuite sera refusée comme doublon (X9.7, copie).",
+     "Exemple · Les fournitures sont des biens : le mois de TVA de la charge est celui de la pièce."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue.",
+     "QF.3, choix par défaut a : la facture importée garde « Refuser » et « Contester » tant que sa charge est à valider."
+    ]
+   },
+   {
+    "id": "X9.7-charge-fournitures",
+    "titre": "Charge à valider · fournitures de bureau",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Fournitures » née de la première réception : deux lignes, 14,98 € de TVA déductible proposée.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.7 · La charge « Fournitures » née de la première réception : deux lignes, 14,98 € de TVA déductible proposée.",
+     "Exemple · Le numéro de la pièce, IR-2027-04418, est celui de la facture du fournisseur : une seconde charge du même fournisseur avec le même numéro serait refusée dans la société (règle « Charges et TVA »).",
+     "Exemple · Des biens : le mois de TVA proposé est celui de la pièce, novembre 2027, sans « à confirmer au paiement »."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.7-facture-recue-fournitures-doublon",
+    "titre": "Facture reçue · la copie en doublon, refusée",
+    "marque": "Nouvel écran",
+    "q": [],
+    "phrase": "La même facture IR-2027-04418 reçue une seconde fois le 22/11/2027 : refusée avec le motif officiel « DOUBLON · Facture en doublon (déjà émise / reçue) », lecture seule.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.7 · La même facture IR-2027-04418 reçue une seconde fois le 22/11/2027 : refusée avec le motif officiel « DOUBLON · Facture en doublon (déjà émise / reçue) », lecture seule.",
+     "Exemple · Le doublon est refusé avec le motif de la liste officielle des motifs de refus (statut 210), « DOUBLON · Facture en doublon (déjà émise / reçue) » ; le refus est définitif, aucun geste ne le reprend (règle « Facture électronique (SUPER PDP) »).",
+     "Exemple · La copie ne crée aucune charge : celle de la première réception reste la seule, avec les mêmes montants (89,90 € TTC).",
+     "Exemple · Le fournisseur doit émettre un avoir pour effacer une facture refusée : « Importer en charge », « Refuser » et « Contester » ne sont plus offerts."
+    ],
+    "qpoints": []
+   },
+   {
+    "id": "X9.7-refuser-doublon",
+    "titre": "Facture reçue · fenêtre « Refuser » avec le motif DOUBLON",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La fenêtre « Refuser » de la copie reçue deux fois : le motif « DOUBLON · Facture en doublon (déjà émise / reçue) » est choisi dans la liste officielle, le rappel qu’un refus est définitif, la confirmation.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.7 · La fenêtre « Refuser » de la copie reçue deux fois : le motif « DOUBLON · Facture en doublon (déjà émise / reçue) » est choisi dans la liste officielle, le rappel qu’un refus est définitif, la confirmation.",
+     "Exemple · Le motif DOUBLON est celui de la liste officielle des motifs de refus (annexe 7 du dossier de la plateforme) ; « Refuser la facture » envoie le statut 210 et s’inscrit au journal (règle « Facture électronique (SUPER PDP) »).",
+     "Exemple · Le geste appartient à qui a l’autorisation « Factures reçues : refuser ou contester » ; le refus ne se reprend pas."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.8-facture-recue-sous-traitance",
+    "titre": "Facture reçue · sous-traitance de travaux, « Autoliquidation »",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La facture d’un sous-traitant de maçonnerie, 4 800,00 € HT, sans TVA, avec la mention « Autoliquidation », reçue par l’établissement « Chantiers » de Rennes.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.8 · La facture d’un sous-traitant de maçonnerie, 4 800,00 € HT, sans TVA, avec la mention « Autoliquidation », reçue par l’établissement « Chantiers » de Rennes.",
+     "Exemple · La pièce du sous-traitant n’a pas de TVA et porte « Autoliquidation » : c’est l’entreprise principale, ici la société, qui doit la TVA de 20 % (960,00 €), CGI art. 283, 2 nonies (règle « Charges et TVA »).",
+     "Exemple · La facture est attribuée à l’établissement de Rennes, qui est le sien : l’établissement de Montreuil ne la voit pas dans sa liste « Reçues » (isolation des établissements).",
+     "Exemple · Le net à payer est de 4 800,00 € : la TVA autoliquidée ne se paie pas au sous-traitant, elle se déclare.",
+     "Proposition de Claude · L’onglet « Reçues » apparaît dans le menu « Achats » de l’établissement de Rennes comme dans celui de Montreuil : les menus de Rennes dessinés (partie 8) contiennent déjà « Factures d’achat », l’onglet s’y rattache."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.8-charge-sous-traitance",
+    "titre": "Charge à valider · sous-traitance autoliquidée",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.1"
+    ],
+    "phrase": "La charge « Sous-traitance de travaux » autoliquidée : HT 4 800,00 € sans TVA sur la pièce, TVA due 960,00 € et TVA déductible 960,00 €, avec les lignes de la CA3.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.8 · La charge « Sous-traitance de travaux » autoliquidée : HT 4 800,00 € sans TVA sur la pièce, TVA due 960,00 € et TVA déductible 960,00 €, avec les lignes de la CA3.",
+     "Exemple · L’autoliquidation « Sous-traitant de travaux de construction » (la pièce porte « Autoliquidation ») se saisit HT : sa TVA est due en entier et se déduit selon sa nature, ici 100 % ; son effet sur la TVA à payer est nul (règle « Charges et TVA »).",
+     "Exemple · Sur la CA3, la base va en ligne A2, la taxe sur la ligne de son taux et la TVA déductible en ligne 20 ; ces numéros se relisent dans la notice de 2027 (règle « Déclaration de TVA (CA3) »).",
+     "Exemple · Un service : le mois de TVA proposé est celui de la pièce, « à confirmer au paiement » ; l’établissement est celui de Rennes."
+    ],
+    "qpoints": [
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.9-facture-recue-transport",
+    "titre": "Facture reçue · transport des marchandises d’un achat",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.4",
+     "QF.1"
+    ],
+    "phrase": "La facture d’un transporteur pour la livraison de la commande F63759 de Reconditionneur Atlantique : 38,00 € HT, 45,60 € TTC, rattachable à la facture d’achat ACH-MTR-2027-000089.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.9 · La facture d’un transporteur pour la livraison de la commande F63759 de Reconditionneur Atlantique : 38,00 € HT, 45,60 € TTC, rattachable à la facture d’achat ACH-MTR-2027-000089.",
+     "Exemple · Le transport de marchandises achetées n’est pas une charge : ses frais d’approche entrent dans le coût du stock de l’achat, répartis entre ses lignes selon leur valeur, et sa TVA se déduit comme celle d’un achat (règle « Achats et stock »).",
+     "Exemple · Une facture de transport rattachée à aucun achat de marchandises est une charge : le geste « Importer en charge » reste offert pour ce cas."
+    ],
+    "qpoints": [
+     "QF.4, choix par défaut a : le rattachement à un achat validé, dont le coût se corrige.",
+     "QF.1, choix par défaut a : « Importer en charge » est offert, et la charge « À valider » naît de la facture reçue."
+    ]
+   },
+   {
+    "id": "X9.9-achat-rattache-transport",
+    "titre": "Facture d’achat · frais d’approche rattachés",
+    "marque": "Nouvel écran",
+    "q": [
+     "QF.4"
+    ],
+    "phrase": "La facture d’achat ACH-MTR-2027-000089 après le rattachement de la facture du transporteur : 38,00 € HT répartis entre ses trois lignes, le coût unitaire de chaque produit relevé.",
+    "orig": null,
+    "points": [
+     "Nouveau · X9.9 · La facture d’achat ACH-MTR-2027-000089 après le rattachement de la facture du transporteur : 38,00 € HT répartis entre ses trois lignes, le coût unitaire de chaque produit relevé.",
+     "Exemple · Les 38,00 € HT du transport se répartissent selon la valeur des lignes, par cumul, au centime (14,81 €, 19,89 € et 3,30 €) et entrent dans le coût du stock : le coût du Galaxy A15 passe de 99,5000 € à 101,6157 € (règle « Achats et stock »).",
+     "Exemple · La TVA du transport (7,60 €) se déduit comme celle d’un achat ; la facture n’est pas saisie aussi en charge."
+    ],
+    "qpoints": [
+     "QF.4, choix par défaut a : le rattachement à un achat validé, dont le coût se corrige."
+    ]
+   }
+  ]
+ }
+]

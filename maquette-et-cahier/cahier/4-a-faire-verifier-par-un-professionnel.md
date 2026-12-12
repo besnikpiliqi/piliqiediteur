@@ -158,6 +158,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 11).**
+
+- **Ce que PILIQI fait, nouveau point :** « L'export complet contient aussi la comptabilité de la société : le FEC de chaque exercice clos tenu dans PILIQI et sa description, les écritures de l'exercice en cours au format du FEC, la documentation de chaque version, les comptes annuels arrêtés, les liasses préparées, les travaux d'inventaire et les bilans d'ouverture (R102). »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Ce sur quoi repose la décision, à compléter par :** « LPF, L. 102 B : le délai court « à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis », lu le 12/12/2026 dans des commentaires (KPMG, CCI Paris Île-de-France), Légifrance refusant la lecture automatique ; PILIQI compte dix ans depuis la clôture de l'exercice ou, pour un document établi après elle, depuis le jour où il l'est (R102), ce qui répond en partie à la question du point de départ de L. 123-22. »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -1333,6 +1340,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, L. 123-28 et D. 123-205-1 : lus le 10/12/2026 (codes.droit.org, édition du 01/12/2026). Le livre des recettes distingue les règlements en espèces des autres et indique les références des pièces justificatives ; le registre des achats, récapitulé par année, présente chronologiquement le détail des achats, en distinguant les règlements en espèces et en indiquant les références des pièces ; la forme électronique est admise, identifiée et datée dès l'établissement. »
 - **Questions au professionnel, à compléter par :** « Le registre des achats d'un micro-entrepreneur qui revend des marchandises, ou qui fournit le logement, doit-il reprendre aussi ses charges, ou seulement ses achats de marchandises ? » ; « PILIQI ne connaît le mode de règlement d'un achat que pour un rachat du livre de police : comment le registre distingue-t-il les achats réglés en espèces ? »
 - **État, à compléter par :** « Complétée le 10/12/2026 (étude de complétude de la partie 5). »
+
+**Complément du 12/12/2026 (étude de la partie 11).**
+
+- **Ce que PILIQI fait, nouveaux points :**
+  - « Le registre des achats reprend aussi les charges validées dont le type est un achat de marchandises, de denrées ou de fournitures (types de charge marqués « achat »), pour le restaurateur et l'hébergeur qui n'ont pas coché « Revente d'articles » (R103). »
+  - « Un remboursement noté entre au livre des recettes en négatif, à sa date, avec son mode, les espèces distinguées (R96). »
+- **Règles, à compléter par :** « `emails-audit-fichiers.md` (« Téléchargement des documents par période »), `comptabilite.md` (« Micro-entrepreneur »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, L. 123-28 (« marchandises, objets, fournitures et denrées à emporter ou à consommer sur place, ou de fournir le logement »), relu le 12/12/2026 dans le recueil des normes comptables de l'ANC (version du 1er janvier 2025). »
+- **Questions au professionnel, à compléter par :** « Un restaurateur, qui vend des denrées à consommer sur place, doit-il tenir le registre des achats (L. 123-28), alors que la règle le donne au micro-entrepreneur « s'il vend des marchandises ou de l'hébergement » ? »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
 
 ## D13 · Formes juridiques et tailles : ce qui change
 
@@ -3019,6 +3036,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règles à compléter. Maquette à mettre à jour (N3.8). À faire confirmer : la durée la plus longue d'un premier exercice ; le cas d'un premier exercice ouvert en 2026 et clos le 31/12/2027, que le message des quatre dates ne couvre pas. Réponse d'un professionnel : en attente. Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
 
+**Complément du 12/12/2026 (étude de la partie 11).**
+
+- **Ce que PILIQI fait, nouveau point :** « La date de fin de l'exercice en cours borne aussi l'exercice comptable de la société, l'exercice en cours ou précédent des graphiques et le raccourci « Exercice en cours » des téléchargements, jamais le seul mois. »
+- **Règles, à compléter par :** « `tableau-de-bord.md` (filtre de la période des graphiques), `emails-audit-fichiers.md` (« Téléchargement des documents par période »). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
+
 ## R34 · Versions des règles fiscales : publication, effet, loi qui rétroagit, version annulée
 
 **Question.** Qu'est-ce qu'une version des règles fiscales de PILIQI, quand s'applique-t-elle, et que fait PILIQI d'une loi publiée après sa date d'effet, ou annulée avant ?
@@ -3690,6 +3713,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Une quantité négative se compte-t-elle bien à zéro ?
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D2 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (N5.8, E5.1, E5.12). Réponse d'un professionnel : en attente.
+
+**Complément du 12/12/2026 (étude de la partie 11).**
+
+- **Ce que PILIQI fait, nouveau point :** « À la clôture, les travaux d'inventaire (N11.9) proposent l'écriture du stock de marchandises de chaque établissement qui a coché « Revente d'articles » (`37`, variation en `6037`), tirée de l'état du stock à la date de clôture ; qui tient la comptabilité la valide ou la corrige d'après le comptage ; une dépréciation se saisit en `397`. »
+- **Règles, à compléter par :** « `comptabilite.md` (« Travaux d'inventaire »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : comptes `37`, `397` et `6037` « Variation des stocks de marchandises » du plan de comptes, lus le 12/12/2026. »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
 
 ## R52 · Valider une facture d'achat : ce qui est exigé, ce qui s'aide, la facture reçue refusée
 
@@ -5272,6 +5302,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision de l'éditeur du 12/12/2026, complétée par Claude. Règles écrites le 12/12/2026. Remplace l'option a de Q6.1 (partie 6) et lève la contradiction C1 de la partie 6. Réponse d'un professionnel : en attente.
 
+**Complément du 12/12/2026 (étude de la partie 11).**
+
+- **Ce que PILIQI fait, nouveau point :** « 7. Comptabilité, totaux et téléchargements : l'écriture `411` contre `530` en espèces, `5115` par carte, `5118` en ligne, ou `4674` « Remboursements aux clients à rapprocher » par chèque ou par virement, à la date du remboursement, et son écriture inverse s'il est contre-passé ; le remboursé du jour par mode dans `totaux_encaissements_jour`, à part de l'encaissé ; une ligne par remboursement dans le relevé des encaissements et son CSV, et en négatif au livre des recettes ; la liste « Remboursements à rapprocher » de qui voit la banque de la société (R96). »
+- **Règles, à compléter par :** « `comptabilite.md` (« Remboursement noté d'un avoir »), `developpement.md` (« Vitesse »), `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` (« Société »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5 (pas de compensation), 1214-46 et 1215-51, lus le 12/12/2026 ; code de commerce, L. 123-28 et D. 123-205-1 (D12). »
+- **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
+
 ## R90 · Lignes de la CA3 que PILIQI remplit
 
 **Question.** Sur quelle ligne de la déclaration n° 3310-CA3 PILIQI porte-t-il chaque montant qu'il connaît, et que fait-il des lignes qu'il ne connaît pas ?
@@ -5421,6 +5458,345 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 10, repère D4 de `etudes/partie-10.md`), complétée le 12/12/2026 à la relecture de l'article 1728 et du texte du rappel. Règles écrites le 12/12/2026. Maquette à mettre à jour (E10.3). Réponse d'un professionnel : en attente (sans question de droit).
 
+## R94 · Écritures de la société : enregistrées, numérotées, validées ; mois figés
+
+**Question.** Les écritures que PILIQI tire des documents se gardent-elles, ou se calculent-elles à chaque lecture ? Comment deviennent-elles définitives ?
+
+**Décision de Claude.**
+- Chaque écriture s'enregistre une seule fois, en ajout seul, numérotée et datée dès sa création ; une écriture générée est validée à sa création, dans la transaction de son document ; une écriture saisie passe par le brouillard.
+- Numérotation continue par journal et par exercice, dans l'ordre de validation ; une erreur se corrige par une extourne liée.
+- Chaque mois se fige d'un geste, ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé s'enregistre au premier jour du premier mois ouvert, avec sa date de survenance ; seules les écritures d'inventaire se datent du dernier jour de l'exercice tant qu'il n'est pas clos.
+
+**Pourquoi**
+
+- Des documents informatiques tiennent lieu de livre-journal et de grand livre « s'ils sont identifiés, numérotés et datés dès leur établissement par des moyens offrant toute garantie en matière de preuve » (PCG, art. 1021-1 ; C. com., R. 123-173).
+- « Le caractère définitif des enregistrements du livre-journal est assuré […] par une procédure de validation, qui interdit toute modification ou suppression de l'enregistrement » (PCG, art. 1031-3).
+- « Une procédure de clôture destinée à figer la chronologie et à garantir l'intangibilité des enregistrements est mise en œuvre au plus tard avant l'expiration de la période suivante » ; l'opération d'une période figée « est enregistrée à la date du premier jour de la période non encore clôturée, avec mention expresse de sa date de survenance » (PCG, art. 1031-4).
+- L'étude figeait chaque mois « le 1er du deuxième mois qui le suit » : c'est après l'expiration de la période suivante. La relecture de l'article 1031-4 avance le figement au dernier jour du mois qui suit.
+- Le FEC classe les écritures dans l'ordre de leur validation et les numérote « sans rupture ni inversion », numérotation unique ou propre à chaque journal (LPF, A. 47 A-1, VII ; BOFiP, § 40 et 100).
+- Une écriture recalculée à chaque lecture (proposition du travail mis de côté) n'a ni numéro stable ni date de validation, change si une règle de génération change, et oblige à relire tous les documents, ce que la règle « Vitesse » interdit.
+
+**Ce que PILIQI fait**
+
+1. L'écriture générée d'un document ou d'un événement (émission, validation, paiement, contre-passation, avoir, remboursement noté, clôture du jour, CA3 notée ou copiée, décision sur un remboursement du crédit de TVA, affectation bancaire) s'enregistre dans la même transaction que lui : journal, date du document au calendrier de son établissement, pièce, lignes en centimes, document d'origine désigné par son établissement et son uuid ; elle est validée à sa création.
+2. Chaque journal a, pour chaque exercice, une numérotation continue dans l'ordre de validation ; la base refuse un trou, un doublon et toute modification d'une écriture validée.
+3. Une écriture saisie naît au brouillard, modifiable et supprimable par qui tient la comptabilité ; validée, elle ne change plus ; un brouillard n'entre ni dans un état ni dans le FEC.
+4. Chaque mois se fige d'un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jour du mois qui le suit, annoncé cinq jours avant dans son « À faire ».
+5. Une opération dont le mois est figé s'enregistre au premier jour du premier mois ouvert, sa date de survenance dans `PieceDate` et dans son libellé (« Opération du JJ/MM/AAAA ») ; une écriture d'inventaire se date du dernier jour de l'exercice tant qu'il n'est pas clos.
+6. Le livre-journal et le grand livre s'éditent en PDF, centralisés par mois et par compte ; la centralisation est une édition, jamais une écriture.
+7. Une règle de génération qui change ne touche aucune écriture enregistrée ; les écritures générées s'enregistrent quelle que soit la tenue de l'exercice (écritures de gestion).
+8. Règles : `comptabilite.md` (« Écritures »), `paiements-et-avoirs.md` (« Demandes répétées »), `isolation-et-lectures.md` (« Société »), `tableau-de-bord.md` (« À faire » de la comptabilité).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Recueil des normes comptables françaises de l'ANC, version du 1er janvier 2025 (PCG, règlement n° 2014-03 modifié, règlement n° 2022-06 compris), PDF d'anc.gouv.fr : art. 1021-1, 1021-2, 1031-1 à 1031-4 et R. 123-173, R. 123-174 du code de commerce qu'il reproduit, lus le 12/12/2026.
+- LPF, A. 47 A-1, VII, cité par l'étude (édition du 01/10/2026) ; BOFiP, BOI-CF-IOR-60-40-20-20170607, § 40, 60, 63, 100 et 250, lus le 12/12/2026.
+- Légifrance refusait la lecture automatique le 12/12/2026 (réponse 403).
+
+**Questions au professionnel**
+
+- Une numérotation par journal et par exercice, avec sept journaux de caisse par établissement, convient-elle au contrôle, ou faut-il une numérotation unique pour tout le FEC ?
+- Figer chaque mois au plus tard le dernier jour du mois qui le suit, en laissant les écritures d'inventaire datées du dernier jour de l'exercice jusqu'à sa clôture, respecte-t-il l'article 1031-4 ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D1 de `etudes/partie-11.md`), le figement avancé au dernier jour du mois qui suit à la relecture de l'article 1031-4. Règles écrites le 12/12/2026. Maquette à mettre à jour (N11.2, N11.3). Réponse d'un professionnel : en attente.
+
+## R95 · Écritures générées : une par document, les tickets par clôture du jour, leurs comptes
+
+**Question.** Quelle écriture PILIQI tire-t-il de chaque document, à quel grain, et sur quels comptes ?
+
+**Décision de Claude.**
+- Une écriture par facture, avoir, paiement, contre-passation, utilisation d'un crédit d'avoir, remboursement noté, facture d'achat, avoir fournisseur, charge, déclaration de TVA et affectation bancaire ; une écriture par clôture du jour pour les tickets.
+- Par défaut, les comptes du PCG en vigueur et la liste datée des subdivisions de PILIQI, `4674` compris (R96) ; la personnalisation du plan de comptes attend l'éditeur (Q11.3).
+
+**Pourquoi**
+
+- « Les opérations de même nature, réalisées en un même lieu et au cours d'une même journée, peuvent être récapitulées sur une pièce justificative unique » (C. com., R. 123-174 ; PCG, art. 1032-2) ; le livre-journal peut même récapituler « au moins mensuellement » les totaux, « à la condition de conserver tous les documents permettant de vérifier ces opérations jour par jour, opération par opération » (PCG, art. 1031-2). La clôture du jour (ticket Z) est cette pièce, et l'archive de la caisse garde chaque ticket dix ans.
+- Le BOFiP admet dans le FEC les écritures agrégées dont le détail reste dans les applications de gestion (§ 65). Son § 63, que l'étude citait aussi, ne vise que les ventes au comptoir de moins de 76 € réglées en espèces : il ne fonde pas l'écriture du jour de tous les tickets.
+- « La compensation des comptes est interdite » (PCG, art. 1011-5).
+- Le règlement n° 2022-06 renomme `658` « Pénalités et autres charges » et `758` « Indemnités et autres produits », et porte les cessions d'immobilisations en `657` et `757`.
+
+**Ce que PILIQI fait**
+
+1. Facture : `411` du client au débit du TTC ; `707`, `706` (services et ligne « Sur place » de la restauration), `7085` au crédit ; la TVA exigible sur la subdivision de `44571` de son territoire et de son taux, celle d'un service pas encore encaissé en `44585`, virée vers `44571…` à chaque encaissement ; débours en `4671`, taxe de séjour en `4471`, retenue de garantie en `4117`.
+2. Avoir : en sens inverse ; geste commercial sans retour en `709`.
+3. Paiement : `530`, `5112`, `5115`, `5116`, `5117` ou `5118` selon le mode, contre `411` ; crédit d'avoir utilisé, `411` contre `411`.
+4. Clôture du jour, au journal de caisse de l'établissement : les tickets du jour, par compte de nature, par territoire et taux de TVA, par mode d'encaissement, avec les avoirs et les crédits d'avoir ; jamais un remboursement noté, qui a sa propre écriture.
+5. Acompte : `4191` ; dépôt de garantie : `1651`, gardé pour un dommage en `758`, gardé pour régler une facture contre `411`.
+6. Achat : `607`, `44566`, `401` ; avoir fournisseur, l'inverse ; autoliquidation `4452` ou `44573`. Charge : le compte de son type, `44566`, `401` ou `4216`. Déclaration de TVA : écriture de liquidation au journal `TV`, écart d'arrondi en `658` ou `758`.
+7. Journaux : `VT`, `AC`, `CA-ESP`, `CA-CB`, `CA-CHQ`, `CA-VIR`, `CA-TR`, `CA-DG`, `CA-EL` suffixés de l'établissement ; `CH`, `BQ01`…, `TV`, `OD`, `IN`, `AN` pour la société.
+8. Règles : `comptabilite.md` (« Écritures générées », « Comptes de PILIQI »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5, 1031-2, 1032-2, plan de comptes de l'art. 1121-1 (`4452`, `44566`, `44567`, `44571`, `44583`, `467` et `468` sous leurs intitulés de 2022-06, `5112`, `658`, `758`), lus le 12/12/2026.
+- Code de commerce, R. 123-174, reproduit par le recueil, lu le 12/12/2026.
+- BOFiP, BOI-CF-IOR-60-40-20, § 63 et 65 : lus le 12/12/2026.
+- Écarts avec l'étude : la TVA collectée suit le travail mis de côté, une subdivision de `44571` par territoire (`445711` métropole continentale, `445712` Corse, `445713` Guadeloupe, Martinique et La Réunion), subdivisée par taux, au lieu de `445711` pour 20 % et `445712` pour 10 % ; la TVA d'un service en attente de son encaissement va en `44585` ; l'étude parlait d'« arrhes », que PILIQI ne reçoit pas (`documents-de-vente.md`).
+
+**Questions au professionnel**
+
+- L'écriture récapitulative de la clôture du jour suffit-elle pour les tickets, le détail restant dans l'archive de la caisse ?
+- Le compte d'une charge se tire-t-il bien de son type, ou faut-il un compte par ligne ?
+- La TVA collectée par territoire, puis par taux, sous `44571`, et la TVA d'un service en attente en `44585`, conviennent-elles ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D2 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, le plan de comptes personnalisable laissé à l'éditeur (Q11.3). Maquette à mettre à jour (N11.2). Réponse d'un professionnel : en attente.
+
+## R96 · Le remboursement noté d'un avoir : écriture, totaux, téléchargements
+
+**Question.** Quand le vendeur rend au client par un remboursement plutôt qu'en crédit (décision de l'éditeur du 12/12/2026, R89), comment PILIQI le compte-t-il, sans faire aucun paiement ?
+
+**Décision de Claude.**
+- L'avoir s'émet toujours ; le remboursement noté solde son crédit : `411` au débit, au crédit `530` en espèces, `5115` par carte, `5118` en ligne, ou `4674` « Remboursements aux clients à rapprocher » par chèque ou par virement.
+- Il se compte à part des encaissements partout, et attend son rapprochement avec la banque, sauf en espèces.
+
+**Pourquoi**
+
+- L'avoir réduit le chiffre d'affaires et la TVA ; le remboursement n'est que la façon de rendre le crédit qu'il crée.
+- PILIQI ne fait aucun paiement bancaire : le chèque, le virement ou le remboursement par carte partent hors de PILIQI, et la banque seule dit quand.
+- « La compensation des comptes est interdite » (PCG, art. 1011-5) : un remboursement ne se déduit pas en silence des encaissements du même mode.
+- « Les opérations dont le solde peut être indifféremment soit débiteur, soit créditeur sont comptabilisées à des subdivisions ouvertes sous le compte 467 « Divers comptes débiteurs et produits à recevoir » ou le compte 468 « Divers comptes créditeurs et charges à payer » » (PCG, art. 1214-46) : selon que la banque passe avant ou après la note, `4674` est débiteur ou créditeur.
+
+**Ce que PILIQI fait**
+
+1. Écriture à la date du remboursement : `411` du client (ou du client comptoir) contre `530` (journal `CA-ESP`), `5115` ou `5118` (que la remise de l'acquéreur ou du prestataire solde), ou `4674` (journaux `CA-CHQ`, `CA-VIR`), jamais `5112` ni `5116` ; l'opération de banque qui le paie solde le compte crédité, selon la décision de l'éditeur sur la banque (Q10.2).
+2. Un remboursement contre-passé donne l'écriture inverse, liée, jamais un effacement ; la clôture du jour ne reprend jamais le remboursement, qu'elle compte par mode.
+3. Totaux : le remboursé du jour par mode, à part de l'encaissé ; l'avoir remboursé ne compte plus dans les avoirs non utilisés ; « Aujourd'hui » dit « Remboursé : [montant] € · [mode] » sous l'encaissé ; le graphique des encaissements par mode montre les remboursements à part.
+4. Téléchargements : une ligne par remboursement au relevé des encaissements et à son CSV (date, établissement, avoir, reçu « RR », client, mode, référence, montant négatif, « À rapprocher » ou « Rapproché ») ; une ligne négative au livre des recettes du micro-entrepreneur ; le reçu « RR » avec son avoir.
+5. Liste « Remboursements à rapprocher », pour qui voit la banque de la société, chaque ligne seulement d'un établissement où la personne voit les avoirs ; au-delà de 30 jours, le nombre entre à l'« À faire ».
+6. Règles : `comptabilite.md` (« Remboursement noté d'un avoir », « Comptes de PILIQI »), `developpement.md` (« Vitesse »), `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` (« Société »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Décision de l'éditeur du 12/12/2026 et règles du même jour (`paiements-et-avoirs.md`, « Retours et remboursements » ; R89).
+- Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5, 1214-46, 1214-47 et 1215-51, plan de comptes (`467` « Divers comptes débiteurs et produits à recevoir », `468` « Divers comptes créditeurs et charges à payer », `511`, `5112`), lus le 12/12/2026.
+
+**Questions au professionnel**
+
+- Un remboursement noté avant que la banque le paie laisse `4674` créditeur : la subdivision `4674`, sous `467`, convient-elle, ou faut-il l'ouvrir sous `468` (par exemple `4684`), le PCG modifié par le règlement n° 2022-06 rangeant sous `468` les divers comptes créditeurs ? Comment présenter au bilan un solde créditeur de `4674` à la clôture ?
+- Pour un remboursement par carte ou en ligne, le crédit du compte d'attente du mode (`5115`, `5118`), soldé par la remise nette de l'acquéreur ou du prestataire, convient-il ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D3 de `etudes/partie-11.md`), d'après la décision de l'éditeur du même jour ; le geste, la caisse et la TVA sont dans R89. Règles écrites le 12/12/2026, le rapprochement avec la banque laissé à l'éditeur (Q10.2). Maquette à mettre à jour (N11.7 ; l'avoir avec la partie 6, R89). Réponse d'un professionnel : en attente.
+
+## R97 · Le FEC de la société : contenu, contrôle, remise
+
+**Question.** Que contient le fichier des écritures comptables que PILIQI produit, et comment s'assure-t-il qu'il est conforme ?
+
+**Décision de Claude.**
+- Un FEC par exercice clos tenu dans PILIQI, aux dix-huit champs de l'article A. 47 A-1, séparés par une tabulation, nommé `SIRENFECAAAAMMJJ` à la date de clôture.
+- Contrôlé avant sa remise, accompagné de sa description, gardé avec son empreinte ; pour un exercice ouvert, « Écritures de l'exercice en cours », sans le nom d'un FEC.
+
+**Pourquoi**
+
+- La comptabilité informatisée se présente en fichiers dématérialisés dès le début du contrôle (LPF, L. 47 A, I), dans les quinze jours de la demande pour un examen de comptabilité (L. 47 AA).
+- L'article A. 47 A-1 fixe un fichier par exercice, les écritures dans l'ordre de validation, hors centralisation et hors solde des comptes de gestion, les à-nouveaux en premiers numéros, la première ligne des noms de champs, les dates en AAAAMMJJ.
+- Le défaut de présentation conforme coûte 5 000 €, ou 10 % des droits s'ils sont plus élevés (CGI, art. 1729 D). L'étude citait aussi l'article 1734 pour « l'absence de documents comptables » : il sanctionne le défaut de réponse à une demande de communication (10 000 €), ce que la relecture corrige ; aucune de ces sanctions n'entre dans les règles.
+- `PieceRef` toujours rempli, d'une valeur convenue pour les à-nouveaux ; `ValidDate` égale à la date de comptabilisation sans brouillard (BOFiP, § 180 et 250).
+- Le BOFiP ajoute une 19e colonne, le code de l'établissement, quand il faut identifier l'origine de chaque écriture (§ 410) ; PILIQI la donne dans le code de chaque journal (`VT-MTR`).
+
+**Ce que PILIQI fait**
+
+1. Dix-huit champs, dans l'ordre de l'article : `JournalCode`, `JournalLib`, `EcritureNum`, `EcritureDate`, `CompteNum`, `CompteLib`, `CompAuxNum`, `CompAuxLib`, `PieceRef`, `PieceDate`, `EcritureLib`, `Debit`, `Credit`, `EcritureLet`, `DateLet`, `ValidDate`, `Montantdevise`, `Idevise`.
+2. À-nouveaux en tête, puis toutes les écritures validées, dans l'ordre de validation ; ni centralisation, ni solde des comptes de gestion, ni brouillard.
+3. Contrôle avant la remise : écritures équilibrées, numéros continus par journal, dates dans l'exercice, `PieceRef` rempli, aucune ligne sans compte, totaux égaux à la balance ; un échec arrête la production et dit quoi.
+4. Description en PDF jointe ; chaque FEC gardé avec son empreinte, sa date, son auteur et son contrôle ; produit par le propriétaire ou l'expert-comptable déclaré (règle existante) ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même.
+5. Règles : `comptabilite.md` (« FEC de la société »), `emails-audit-fichiers.md` (le FEC hors du téléchargement par période).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- LPF, L. 47 A, L. 47 AA, A. 47 A-1, cités par l'étude (édition du 01/10/2026) ; CGI, art. 1729 D et 1734, relus le 12/12/2026 dans des commentaires et le BOFiP du 21/01/2026 (une seule amende par examen de comptabilité).
+- BOFiP, BOI-CF-IOR-60-40-20-20170607, § 20, 40, 50, 60, 63, 65, 100, 180, 250, 370, 400 et 410 : lus le 12/12/2026.
+- Lus seulement dans des sources secondaires le 12/12/2026 : le nom du fichier `SIRENFECAAAAMMJJ` (le BOFiP renvoie au IX de l'article et donne un exemple au § 370) et le séparateur (tabulation ou « | ») ; les noms `CompAuxNum` et `CompAuxLib` de l'article, que la page du BOFiP écrit « CompteAuxNum ».
+
+**Questions au professionnel**
+
+- Pour une société dont chaque journal porte le code de son établissement, la 19e colonne du § 410 est-elle attendue, ou les dix-huit champs suffisent-ils ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D4 de `etudes/partie-11.md`), la sanction de l'article 1734 corrigée à la relecture. Règles écrites le 12/12/2026. Maquette à mettre à jour (N11.12). Réponse d'un professionnel : en attente.
+
+## R98 · La documentation de la comptabilité tenue par PILIQI
+
+**Question.** Qui établit la documentation des procédures comptables, quand PILIQI génère les écritures ?
+
+**Décision de Claude.**
+- PILIQI la rédige et la date, une version par changement de ses règles de génération ; chaque société la télécharge, et elle se garde aussi longtemps que les documents qu'elle décrit.
+
+**Pourquoi**
+
+- « Une documentation décrivant les procédures et l'organisation comptables est établie en vue de permettre la compréhension et le contrôle du système de traitement ; cette documentation est conservée aussi longtemps qu'est exigée la présentation des documents comptables auxquels elle se rapporte » (PCG, art. 1011-2).
+- La comptabilité informatisée ouvre au contrôle la documentation des traitements (LPF, L. 13, IV).
+- Seul PILIQI sait comment il génère les écritures.
+
+**Ce que PILIQI fait**
+
+1. « Comptabilité tenue par PILIQI · description » : plan de comptes, journaux, schéma de chaque écriture générée, numérotation, validation, périodes, clôture, à-nouveaux, contenu du FEC, conservation.
+2. Chaque version est datée ; la page dit celle de chaque exercice ; elle se télécharge depuis la comptabilité de la société et entre dans l'export complet (S11).
+3. Règles : `comptabilite.md` (« Documentation »), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-2, lu le 12/12/2026 ; LPF, L. 13, IV, cité par l'étude.
+
+**Questions au professionnel**
+
+- Aucune question de droit.
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D5 de `etudes/partie-11.md`). Règles écrites le 12/12/2026. Maquette à mettre à jour (N11.12). Réponse d'un professionnel : en attente (sans question de droit).
+
+## R99 · Les comptes annuels : modèle selon la catégorie, arrêté, dépôt
+
+**Question.** Quels comptes annuels PILIQI prépare-t-il, et que fait-il de leur dépôt ?
+
+**Décision de Claude.**
+- PILIQI propose la catégorie de la société pour ses comptes annuels, prépare le bilan, le compte de résultat et l'annexe ou les mentions qui en tiennent lieu, depuis la balance de clôture ; qui tient la comptabilité les arrête.
+- La société les approuve et les dépose elle-même ; PILIQI rappelle le dépôt et la confidentialité possible.
+
+**Pourquoi**
+
+- Les comptes annuels comprennent le bilan, le compte de résultat et une annexe (C. com., L. 123-12), chaque poste avec le montant de l'exercice précédent.
+- Une micro-entreprise peut ne pas établir d'annexe et écrit alors des mentions à la suite de son bilan (L. 123-16-1 ; PCG, art. 811-7) ; une petite entreprise peut adopter le système abrégé.
+- Seuils de l'article D. 123-200 : micro-entreprise, 450 000 € de bilan, 900 000 € de chiffre d'affaires net, 10 salariés ; petite entreprise, 7 500 000 €, 15 000 000 €, 50 ; moyenne entreprise, 25 000 000 €, 50 000 000 €, 250. Les règles renvoient à une table datée, sans les recopier.
+- Le dépôt au greffe et la confidentialité (L. 232-21 à L. 232-25) restent des gestes de la société.
+
+**Ce que PILIQI fait**
+
+1. À la clôture, la catégorie proposée d'après le bilan et le chiffre d'affaires net de l'exercice et du précédent ; le nombre moyen de salariés se saisit.
+2. Bilan et compte de résultat en PDF et en tableur, avec la colonne de l'exercice précédent, et l'annexe ou les mentions de l'art. 811-7, ce que PILIQI ne sait pas restant à saisir.
+3. « Arrêter les comptes » les fige ; une correction passe par l'exercice suivant.
+4. L'« À faire » du propriétaire rappelle le dépôt et la confidentialité, jamais pour un entrepreneur individuel.
+5. Règles : `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md` (« À faire » de la comptabilité).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 811-7 du PCG, et L. 123-16-1 et D. 123-200 du code de commerce qu'il reproduit, lus le 12/12/2026.
+- Code de commerce, L. 123-12, L. 123-16, L. 232-21 à L. 232-25 : cités par l'étude, non relus le 12/12/2026 (Légifrance refusait la lecture automatique).
+
+**Questions au professionnel**
+
+- Le délai d'approbation des comptes doit-il entrer dans l'« À faire » ?
+- Les seuils de l'article D. 123-200, lus dans le recueil de janvier 2025, sont-ils encore ceux des exercices de 2027 ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D6 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, qui tient la comptabilité laissé à l'éditeur (Q11.2). Maquette à mettre à jour (N11.10, N11.11). Réponse d'un professionnel : en attente.
+
+## R100 · La liasse fiscale : préparée ; sa transmission à l'éditeur
+
+**Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (`comptabilite.md`) : la préparer, ou la déposer ?
+
+**Décision de Claude.**
+- Tant que la liasse reste dans ce que PILIQI tient, il la prépare depuis la balance de clôture, après l'arrêté des comptes.
+- Sa transmission attend la décision de l'éditeur (Q11.4) ; d'ici là, PILIQI ne transmet rien.
+
+**Pourquoi**
+
+- La déclaration de résultat et ses annexes se souscrivent chaque année par voie électronique (CGI, art. 53 A et 1649 quater B quater).
+- La saisie dans l'espace professionnel et le dépôt par un partenaire EDI sont les deux voies (lu en résumé par l'étude) ; PILIQI n'est pas partenaire, et aucun service extérieur n'est accepté (`outillage.md`).
+
+**Ce que PILIQI fait**
+
+1. Une table datée, par millésime, range chaque compte de la balance sur sa case ; elle se relit chaque année.
+2. « Préparer la liasse » donne les tableaux du régime de la société en PDF et en tableur, chaque case avec ses comptes ; les cases que PILIQI ne sait pas remplir restent à saisir.
+3. Règles : `comptabilite.md` (« Liasse fiscale »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 53 A, 302 septies A bis et 1649 quater B quater : cités par l'étude, non relus le 12/12/2026.
+
+**Questions au professionnel**
+
+- Les tableaux 2033 et 2050 du millésime 2027 changent-ils la table de passage ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D7 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, sans trancher la transmission (Q11.4, à l'éditeur). Maquette à mettre à jour (N11.11). Réponse d'un professionnel : en attente.
+
+## R101 · Le bilan d'ouverture du premier exercice tenu dans PILIQI
+
+**Question.** Comment une société qui tenait sa comptabilité ailleurs commence-t-elle un exercice dans PILIQI ?
+
+**Décision de Claude.**
+- Le premier exercice « Tenue dans PILIQI » s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi.
+- L'étude ajoutait qu'un exercice commencé avant l'arrivée reste tenu hors de PILIQI : ce point, qui retire un choix que la décision de l'éditeur du 09/12/2026 ouvre (« Tenue dans PILIQI », par défaut, pour chaque exercice), est laissé à l'éditeur.
+
+**Pourquoi**
+
+- « Le bilan d'ouverture d'un exercice doit correspondre au bilan de clôture de l'exercice précédent » (C. com., L. 123-19).
+- Le FEC comporte les écritures du bilan d'ouverture, en premiers numéros, `PieceRef` d'une valeur convenue (BOFiP, § 50, 100 et 180) ; un exercice partagé entre deux logiciels n'est admis qu'à des conditions (§ 400).
+
+**Ce que PILIQI fait**
+
+1. Import du FEC de l'exercice précédent (soldes des classes 1 à 5, par compte et par compte auxiliaire), d'une balance, ou saisie ; contrôle d'équilibre ; le résultat précédent en `12` jusqu'à son affectation.
+2. Validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journal `AN`, en premiers numéros, `PieceRef` « Bilan d'ouverture » ; aucune écriture de l'exercice ne se valide avant.
+3. Les comptes de tiers gardent leurs auxiliaires ; une société dont le premier exercice est tenu dans PILIQI n'a pas de bilan d'ouverture.
+4. Règles : `comptabilite.md` (« Bilan d'ouverture »), `paiements-et-avoirs.md` (« Demandes répétées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-CF-IOR-60-40-20, § 50, 100, 180 et 400 : lus le 12/12/2026 ; C. com., L. 123-19, lu le 12/12/2026 dans le recueil des normes comptables de l'ANC (version du 1er janvier 2025).
+
+**Questions au professionnel**
+
+- Pour une société qui arrive en cours d'exercice, vaut-il mieux reprendre dans PILIQI les écritures des mois tenus ailleurs, ou tenir cet exercice hors de PILIQI ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D8 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, hors l'exercice en cours à l'arrivée (laissé à l'éditeur). Maquette à mettre à jour (N11.14). Réponse d'un professionnel : en attente.
+
+## R102 · Conservation des documents comptables de la société
+
+**Question.** Combien de temps PILIQI garde-t-il les écritures, le FEC, les comptes annuels et les pièces de la comptabilité d'une société, et d'où part ce délai ?
+
+**Décision de Claude.**
+- Dix ans, à compter de la clôture de l'exercice qu'ils concernent ou, pour un document établi après elle (FEC, comptes annuels, liasse), du jour où il l'est.
+- Ils entrent dans l'export complet de la société qui part (S11), et seul l'effacement qui suit cet export les touche.
+
+**Pourquoi**
+
+- « Les documents comptables et les pièces justificatives sont conservés pendant dix ans » (C. com., L. 123-22), sans dire d'où part le délai.
+- Le délai de l'article L. 102 B du LPF court « à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis » ; la loi n° 2026-534 du 25/06/2026, art. 36, le porte de six à dix ans pour les documents dont le délai expire après le 01/01/2027. L'étude comptait seulement depuis la clôture, ce qui raccourcirait le délai d'un document établi plus tard.
+- La documentation se garde aussi longtemps que les documents qu'elle décrit (PCG, art. 1011-2).
+
+**Ce que PILIQI fait**
+
+1. Écritures, journaux et grand livre édités, balances, FEC et leur description, documentation, travaux d'inventaire, comptes annuels arrêtés, liasses préparées, bilans d'ouverture et leurs fichiers : gardés dix ans, selon ce point de départ.
+2. Règles : `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Loi n° 2026-534 du 25/06/2026, art. 36, et point de départ de L. 102 B : lus le 12/12/2026 dans des commentaires (KPMG, CCI Paris Île-de-France), Légifrance refusant la lecture automatique (réponse 403).
+- Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : C. com., L. 123-22, et PCG, art. 1011-2, lus le 12/12/2026.
+
+**Questions au professionnel**
+
+- Le point de départ retenu (la plus tardive de la clôture et de la date où le document est établi) convient-il pour L. 123-22 comme pour L. 102 B ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D9 de `etudes/partie-11.md`), le point de départ précisé à la lecture de L. 102 B. Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+## R103 · Micro-entrepreneur : ses livres
+
+**Question.** Que PILIQI tient-il pour un micro-entrepreneur, à qui `comptabilite.md` promet comme à toute société « comptes annuels et liasse fiscale » ?
+
+**Décision de Claude.**
+- Ses livres obligatoires (livre des recettes, registre des achats) sont les documents qu'il doit ; son registre des achats reprend aussi les achats de marchandises, de denrées et de fournitures entrés en charges, et son livre des recettes les remboursements en négatif.
+- L'étude ajoutait que PILIQI ne lui propose ni clôture, ni inventaire, ni comptes annuels, ni liasse, ni FEC : ce point, contraire à la décision de l'éditeur du 09/12/2026 (« toute la comptabilité générale de chaque société »), est laissé à l'éditeur.
+
+**Pourquoi**
+
+- Le micro-entrepreneur « peut ne pas établir de comptes annuels » ; il tient un livre des recettes et, quand son commerce principal est de vendre des marchandises, objets, fournitures et denrées à emporter ou à consommer sur place, ou de fournir le logement, un registre des achats récapitulé par année (C. com., L. 123-28 ; D. 123-205-1).
+- Il ne dépose pas de déclaration de résultat de BIC (CGI, art. 50-0).
+- Un restaurateur achète des denrées et un hébergeur des fournitures, qui entrent par la page des charges : un registre tiré des seules factures d'achat serait vide pour eux.
+
+**Ce que PILIQI fait**
+
+1. Sa comptabilité montre ses deux livres, par période.
+2. Le registre des achats reprend aussi les charges validées dont le type est un achat de marchandises, de denrées ou de fournitures (types de charge marqués « achat »), avec le mode de règlement quand PILIQI le connaît.
+3. Le livre des recettes porte chaque remboursement noté en négatif, à sa date, les espèces distinguées (R96).
+4. Règles : `comptabilite.md` (« Micro-entrepreneur »), `emails-audit-fichiers.md` (« Téléchargement des documents par période »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 123-28, lu le 12/12/2026 dans le recueil des normes comptables de l'ANC (version du 1er janvier 2025) ; D. 123-205-1, lu le 10/12/2026 (D12) ; CGI, art. 50-0, cité par l'étude.
+
+**Questions au professionnel**
+
+- Les charges d'achat de denrées et de fournitures entrent-elles bien dans le registre des achats d'un restaurateur ou d'un hébergeur ?
+
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D10 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 pour les livres ; la clôture, les comptes annuels, la liasse et le FEC d'un micro-entrepreneur laissés à l'éditeur. Maquette à mettre à jour (N11.13). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -5445,7 +5821,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -5472,7 +5848,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Décision prise ; réponse en attente |
 | D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 9) |
-| D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | `catalogue.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -5523,7 +5899,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; sans question de droit |
 | R31 | Franchise perdue à une date passée | Deux déclarations (année en cours : date du dépassement ; année précédente : 1er janvier) ; documents émis depuis listés, jamais recalculés | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle à corriger ; réponse en attente |
 | R32 | Option pour la TVA en franchise, retour à la franchise | Effet le premier jour du mois de la déclaration, engagement jusqu'au 31 décembre de l'année qui suit, retour après dénonciation ; retour après une perte quand l'année précédente est sous les plafonds | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R33 | Date de fin de l'exercice en cours | Gardée pour le premier exercice et l'exercice ouvert en 2026 ; régime et rythme choisis dès janvier 2027, première CA3 après la clôture | `caisse-et-clotures.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R33 | Date de fin de l'exercice en cours | Gardée pour le premier exercice et l'exercice ouvert en 2026 ; régime et rythme choisis dès janvier 2027, première CA3 après la clôture | `caisse-et-clotures.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | R34 | Versions des règles fiscales | Changements datés avec leurs textes ; application d'elle-même à la date ; version programmée annulable avant sa date ; loi rétroactive sans recalcul, documents listés | `developpement.md` ou `outillage.md`, `ecrans.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Décision prise le 09/12/2026 ; à compléter ; réponse en attente |
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
@@ -5541,7 +5917,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |
 | R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
+| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | R52 | Valider une facture d'achat | Numéro et date du fournisseur exigés ; aide sur les mentions ; brouillon reçu refusé jamais validé, contesté pas tant qu'il l'est ; facture validée corrigée par un avoir | `achats-et-stock.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026 ; avoir sans retour soumis à l'éditeur (C12 de l'étude) ; règles et maquette à mettre à jour ; réponse en attente |
 | R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; plan L19 corrigé ; réponse en attente |
@@ -5579,8 +5955,18 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) et l'entité publique (Q9.2) ; réponse en attente |
 | R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
 | R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Décision prise le 10/12/2026 ; règles écrites ; XP Z12-014 non lue ; réponse en attente |
-| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` | Décision de l'éditeur du 12/12/2026, complétée par Claude ; règles écrites le 12/12/2026 ; réponse en attente |
+| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` | Décision de l'éditeur du 12/12/2026, complétée par Claude ; règles écrites le 12/12/2026 ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
 | R90 | Lignes de la CA3 que PILIQI remplit | Chaque montant sur la ligne de la notice en vigueur (cadre A, 08 à 32, TD), table datée relue à chaque notice ; lignes vides dites ; ligne 19 en attente | `charges-et-tva.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites hors la ligne 19 (Q10.1, à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
 | R91 | Avoirs, contre-passations, avoirs fournisseur et retards sur la CA3 | Avoir fournisseur, extourne et prorata en baisse en 15, prorata en hausse en 21 ; retards en 5B et en 21 (délai de l'art. 208), texte du cadre de correspondance ; avoirs et contre-passations des clients en B5, F8 et 21 proposés | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites hors les avoirs et contre-passations des clients (C3, à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
 | R92 | Nature de l'autoliquidation d'une charge | Quatre cas (A3, B2 et 17, B4, A2) ; un bien de l'Union est une acquisition intracommunautaire | `charges-et-tva.md` | Décision prise le 10/12/2026 ; règles écrites hors l'e-reporting des cas de B4 (à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
 | R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | `tableau-de-bord.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; sans question de droit |
+| R94 | Écritures de la société | Ajout seul ; numérotées par journal et par exercice dans l'ordre de validation ; brouillard pour les saisies ; mois figé au plus tard le dernier jour du mois suivant ; opération tardive au premier jour ouvert avec sa date de survenance | `comptabilite.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; plan personnalisable laissé à l'éditeur (Q11.3) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4674` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4674` sous `467` ou `468` en question ; réponse en attente |
+| R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites ; 19e colonne en question ; réponse en attente |
+| R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; sans question de droit |
+| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R100 | Liasse fiscale | Préparée depuis la balance ; transmission laissée à l'éditeur (Q11.4), rien de transmis d'ici là | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites sans trancher Q11.4 ; réponse en attente |
+| R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
+| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif ; clôture, comptes annuels, liasse et FEC laissés à l'éditeur | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |

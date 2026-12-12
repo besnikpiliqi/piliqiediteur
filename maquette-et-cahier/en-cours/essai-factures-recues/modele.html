@@ -1,0 +1,735 @@
+<title>Factures reçues à essayer</title>
+<meta name="claude:search" content="Essai cliquable d’un écran de logiciel de facturation : la page « Factures d’achat » d’un établissement, avec son onglet « Reçues » où arrivent les factures des fournisseurs par la plateforme agréée. On y ouvre une facture, on l’importe en brouillon d’achat ou en charge, on la refuse avec un motif officiel ou on la conteste, et l’on voit la TVA déductible et le mois de TVA de chaque charge. Maquette interactive, prototype, données fictives.">
+{{STYLES}}
+<style id="essai">
+/* VOICE travail : l'écran de PILIQI tel quel, dans son propre style
+   IDEA le panneau d'un établissement, que l'on manipule comme le vrai
+   PICTURE la page « Factures d'achat » et ses deux onglets, ouverte d'emblée sur « Reçues »
+   COLOUR celles de la maquette (papier vert pâle, encre vert profond), bande d'essai bleue
+   TYPE celles de la maquette (Archivo, IBM Plex Sans, Inter intégrée)
+   LAYOUT bande d'essai en haut, puis menu à gauche et page à droite ; sur téléphone, menu repliable */
+:root{--top:56px}
+.top{top:0}
+.essai{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.essai p{margin:4px 0}
+.essai details{margin:6px 0 0}
+.essai summary{cursor:pointer;font-weight:600}
+.essai ol,.essai ul{margin:4px 0 0;padding-left:22px}
+.essai li{margin:2px 0}
+.essai__boutons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
+.essai__boutons .bouton{background:var(--sf);color:var(--tx)}
+.essai .marque{margin-right:4px}
+.onglets-achat{margin:0}
+.onglets-achat .tab .compte{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:var(--sf3);color:var(--tx2);font-size:12px;font-weight:600}
+.onglets-achat .tab .compte--attention{background:var(--warn-s);color:var(--warn)}
+.filtres{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
+.filtres button.pastille{border:0;cursor:pointer;font:inherit;font-size:12.5px}
+tr.clic{cursor:pointer}
+tr.clic:hover td{background:var(--sf2)}
+tr.clic:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
+.lien-ligne{border:0;background:none;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.lien-ligne b{color:var(--tx)}
+.lien{border:0;background:none;padding:0;font:inherit;color:var(--ac-t);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+.gris{color:var(--tx3);font-size:12.5px;line-height:18px;margin:2px 0 0}
+span.gris{display:block}
+.bouton--principal .propo{color:inherit;opacity:.95}
+.bouton[disabled]{opacity:.5;cursor:not-allowed}
+.bouton--simuler{border-style:dashed!important}
+.propo{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;border:1px dashed currentColor;font-size:11px;font-weight:600;line-height:16px;vertical-align:middle;color:var(--warn)}
+.papier{background:#fff;color:#1d2420;border:1px solid #cfd8d3;border-radius:6px;padding:20px 22px;font:12.5px/1.45 var(--f-b);max-width:780px;margin:0 auto;box-shadow:0 6px 22px -14px rgba(0,0,0,.35)}
+.papier__haut{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
+.papier__haut>div{min-width:0}
+.papier b{color:#0f1512}
+.papier h3{font:700 16px var(--f-d);margin:0 0 2px;color:#0f1512}
+.papier .petit{color:#4b5752;font-size:11.5px}
+.papier__client{margin:14px 0 10px;padding:10px 12px;border:1px solid #dfe6e2;border-radius:4px;max-width:420px}
+.papier__tableau{overflow-x:auto;margin:10px 0}
+.papier table{width:100%;border-collapse:collapse;font-size:12px}
+.papier th{text-align:left;font-weight:600;color:#4b5752;border-bottom:1px solid #cfd8d3;padding:5px 6px}
+.papier td{border-bottom:1px solid #eef2f0;padding:5px 6px;vertical-align:top}
+.papier .num{text-align:right;white-space:nowrap}
+.papier__totaux{margin-left:auto;max-width:300px}
+.papier__totaux div{display:flex;justify-content:space-between;gap:12px;padding:2px 0}
+.papier__totaux .fort{border-top:1px solid #cfd8d3;margin-top:4px;padding-top:6px;font-weight:700;color:#0f1512}
+.papier__pied{margin-top:14px;padding-top:8px;border-top:1px solid #dfe6e2;color:#4b5752;font-size:11px}
+.papier__pied p{margin:2px 0}
+.nombre{white-space:nowrap;font-variant-numeric:tabular-nums}
+.choix-ligne{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border:1px solid var(--ln);border-radius:10px;cursor:pointer}
+.choix-ligne input{margin-top:3px}
+.choix-ligne+.choix-ligne{margin-top:8px}
+.totaux-charge{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:10px}
+.totaux-charge div{padding:10px 12px;border-radius:10px;background:var(--sf2)}
+.totaux-charge span{display:block;color:var(--tx3);font-size:12px}
+.totaux-charge b{font-size:16px;white-space:nowrap}
+.select-petit{width:100%;min-width:9em;max-width:100%;padding:6px 8px;border:1px solid var(--ln2);border-radius:8px;background:var(--sf);color:var(--tx);font:inherit;font-size:13px}
+.remarque{padding:10px 12px;border:1px solid var(--ln);border-radius:10px;background:var(--sf2)}
+.remarque+.remarque{margin-top:8px}
+.remarque p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.statut-rq{font-size:12.5px;color:var(--tx3)}
+.pile-champs{display:grid;gap:14px}
+@media (max-width:600px){.papier{padding:14px 12px}.essai ol,.essai ul{padding-left:18px}}
+</style>
+
+<aside class="annotation essai" aria-label="Essai à manipuler">
+  <p class="annotation__titre"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg>Essai à manipuler · données fictives · rien n’est enregistré dans PILIQI</p>
+  <p>Votre décision du 12/12/2026 : les factures reçues sont l’onglet « Reçues » de la page « Factures d’achat ». Cliquez partout : chaque geste change l’écran comme le ferait PILIQI. Vous êtes S. Haddad, propriétaire de Mobile Express ; le Cabinet Martin &amp; Associés valide les charges.</p>
+  <details open id="essai-liste">
+    <summary>À essayer</summary>
+    <ol>
+      <li>Onglet « Reçues » : 11 factures à traiter, 1 en litige, 1 refusée. Le chiffre de l’onglet suit chaque geste.</li>
+      <li>Importez « Distrimobile France · DM-2027-118452 » : un brouillon naît dans l’onglet « Factures d’achat », puis validez-le.</li>
+      <li>Importez le loyer en charge, puis donnez une date de paiement en décembre : le mois de TVA passe en décembre.</li>
+      <li>Importez le gazole en charge : 80 % de sa TVA se déduit, le reste reste dans le coût.</li>
+      <li>Importez les cadeaux en charge et changez les bénéficiaires : au-delà de 73,00 € TTC par bénéficiaire dans l’année, la TVA ne se déduit plus.</li>
+      <li>Rattachez la facture du transporteur à l’achat des chargeurs : le coût d’entrée d’un chargeur passe de 5,50 € à 5,95 €.</li>
+      <li>Refusez une facture : le refus est définitif. Contestez-en une autre : ce qui en est né ne se valide plus.</li>
+    </ol>
+  </details>
+  <details>
+    <summary>4 points que les règles ne tranchent pas (propositions de Claude)</summary>
+    <ul>
+      <li><b class="marque marque--contradiction">À trancher</b> « Importer en charge » : une facture de frais devient d’un geste une charge « à valider ». La règle écrite dit aujourd’hui qu’elle reste une facture reçue, comptabilisée à l’étape 5 ; les écrans de la partie 9 montrent ce geste.</li>
+      <li><b class="marque marque--contradiction">À trancher</b> Une facture de frais contestée ne s’importe pas en charge tant qu’elle reste contestée.</li>
+      <li><b class="marque marque--contradiction">À trancher</b> Une facture refusée après son import en charge : sa charge ne se valide jamais, comme le brouillon d’achat d’une facture refusée.</li>
+      <li><b class="marque marque--contradiction">À trancher</b> « Rattacher à une facture d’achat », pour la facture d’un transporteur, et seulement à un brouillon : son HT entre dans le coût du stock.</li>
+    </ul>
+  </details>
+  <div class="essai__boutons">
+    <button type="button" class="bouton bouton--secondaire bouton--petit" data-act="reset"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99"/></svg>Remettre l’essai à zéro</button>
+    <button type="button" class="bouton bouton--secondaire bouton--petit" data-act="remarques"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z"/></svg>Vos remarques <span id="nb-rq"></span></button>
+  </div>
+</aside>
+
+<div id="app">
+{{ENTETE}}
+<div class="shell">
+{{MENU}}
+<main class="main" id="main" tabindex="-1"></main>
+</div>
+<div class="scrim" data-a="scrim"></div>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<div id="hote"></div>
+
+<script>
+{
+  document.body.setAttribute('data-sp', 'etab');
+
+  /* ---------- outils ---------- */
+  const SEUIL_CADEAU = 7300;
+  const AUJ = '2027-12-03';
+  const fmtN = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const eur = c => fmtN.format(c / 100) + ' €';
+  const esc = v => String(v).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+  const tvaDe = (ht, taux) => Math.floor((ht * taux + 5000) / 10000);
+  const pctDe = (v, p) => Math.floor((v * p + 50) / 100);
+  const fmtTaux = t => (t / 100).toLocaleString('fr-FR') + ' %';
+  const fmtSiren = s => s.slice(0, 3) + ' ' + s.slice(3, 6) + ' ' + s.slice(6, 9);
+  const fmtSiret = s => fmtSiren(s.slice(0, 9)) + ' ' + s.slice(9);
+  const numTva = s => 'FR' + String((12 + 3 * (Number(s) % 97)) % 97).padStart(2, '0') + s;
+  const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+  const dFr = iso => iso.split('-').reverse().join('/');
+  const moisDe = iso => { const p = iso.split('-'); const m = MOIS[Number(p[1]) - 1]; return m.charAt(0).toUpperCase() + m.slice(1) + ' ' + p[0]; };
+  const plusJours = (iso, n) => { const p = iso.split('-').map(Number); const d = new Date(Date.UTC(p[0], p[1] - 1, p[2] + n)); return d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0'); };
+  const P = {
+    doc: 'M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z',
+    dl: 'M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3',
+    x: 'M6 18 18 6M6 6l12 12',
+    warn: 'M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z',
+    horloge: 'M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z',
+    recu: 'm9 14.25 6-6m4.5-3.493V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185ZM9.75 9h.008v.008H9.75V9Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm4.125 4.5h.008v.008h-.008V13.5Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z',
+    lien: 'M13.19 8.688a4.5 4.5 0 0 1 1.242 7.244l-4.5 4.5a4.5 4.5 0 0 1-6.364-6.364l1.757-1.757m13.35-.622 1.757-1.757a4.5 4.5 0 0 0-6.364-6.364l-4.5 4.5a4.5 4.5 0 0 0 1.242 7.244',
+    ok: 'm4.5 12.75 6 6 9-13.5',
+    chev: 'm8.25 4.5 7.5 7.5-7.5 7.5',
+    lignes: 'M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5',
+    info: 'm11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z',
+    camion: 'M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12',
+    plus: 'M12 4.5v15m7.5-7.5h-15'
+  };
+  const ic = (n, t) => '<svg class="i" width="' + (t || 18) + '" height="' + (t || 18) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + P[n] + '"/></svg>';
+
+  /* ---------- données fictives ---------- */
+  const ETAB = { nom: 'Montreuil · Croix-de-Chavaux', adr: '4 place de la Croix-de-Chavaux, 93100 Montreuil', siret: '00556990067341' };
+  const SOC = { nom: 'SAS Mobile Express', siren: '005569900' };
+  const CABINET = 'Cabinet Martin & Associés';
+  const F = {
+    dm: { nom: 'Distrimobile France', forme: 'SAS', siren: '009307554', siret: '00930755400015', adr: '18 rue des Entrepôts, 94200 Ivry-sur-Seine' },
+    apd: { nom: 'Accessoires Pro Distribution', forme: 'SARL', siren: '812345676', siret: '81234567600017', adr: '7 allée des Artisans, 77185 Lognes' },
+    sci: { nom: 'SCI Plateau Croix', forme: 'SCI', siren: '793456120', siret: '79345612000013', adr: '9 rue de la Mairie, 93100 Montreuil' },
+    eld: { nom: 'Énergie Locale Distribution', forme: 'SA', siren: '821567344', siret: '82156734400014', adr: '55 quai de Seine, 75019 Paris' },
+    tro: { nom: 'Télécom Rive Ouest', forme: 'SAS', siren: '804671238', siret: '80467123800017', adr: '120 boulevard de l’Europe, 92100 Boulogne-Billancourt' },
+    cma: { nom: 'Cabinet Martin & Associés', forme: 'SELARL', siren: '843125782', siret: '84312578200014', adr: '16 rue de Valmy, 93100 Montreuil' },
+    rcp: { nom: 'Relais Carburant du Parc', forme: 'SARL', siren: '839245610', siret: '83924561000010', adr: 'Route de Noisy, 93160 Noisy-le-Grand' },
+    hlc: { nom: 'Hôtel Le Cormier', forme: 'SAS', siren: '850712365', siret: '85071236500012', adr: '2 place du Marché, 44000 Nantes' },
+    fla: { nom: 'Fournitures Lacombe', forme: 'SARL', siren: '816903470', siret: '81690347000010', adr: '41 rue Voltaire, 93100 Montreuil' },
+    tve: { nom: 'Transports Valmont Express', forme: 'SAS', siren: '862134590', siret: '86213459000010', adr: 'Zone d’activités des Mardelles, 93600 Aulnay-sous-Bois' },
+    aco: { nom: 'Atelier Cadeaux Ombelle', forme: 'SARL', siren: '807421862', siret: '80742186200010', adr: '6 passage des Graveurs, 75011 Paris' },
+    pmr: { nom: 'Pièces Mobiles Réparation', forme: 'SAS', siren: '833125677', siret: '83312567700017', adr: '3 rue de l’Industrie, 93500 Pantin' }
+  };
+  const BENEFS = ['Garage Lemoine', 'Agence Horizon', 'Cabinet Roche', 'Atelier Vidal', 'Taxis du Plateau', 'Librairie Mercier', 'Auto-école Nadal', 'Pressing Duval', 'Fleurs Arnaud', 'Studio Kerbrat'];
+  const CADEAUX_ANT = { 'Garage Lemoine': [{ d: '2027-03-14', lib: 'Coffret de bienvenue', ttc: 4500, ht: 3750, taux: 2000 }] };
+  const NATURES = {
+    autre: { lib: 'Autre nature', pct: 100, phrase: 'Toute la TVA de la ligne se déduit.' },
+    carb: { lib: 'Carburant d’une voiture de tourisme (gazole, essence)', pct: 80, phrase: 'Carburant d’un véhicule exclu : 80 % de la TVA se déduit ; le reste est une part non récupérable, qui reste dans le coût.' },
+    vu: { lib: 'Véhicule utilitaire et son carburant', pct: 100, phrase: 'Véhicule utilitaire : toute la TVA se déduit.' },
+    vt: { lib: 'Voiture de tourisme (achat, location, entretien)', pct: 0, phrase: 'Véhicule conçu pour transporter des personnes : sa TVA ne se déduit pas.' },
+    logement: { lib: 'Logement du dirigeant ou du personnel', pct: 0, phrase: 'Logement du dirigeant ou d’un salarié, hôtel en déplacement compris : sa TVA ne se déduit pas.' },
+    transport: { lib: 'Transport de personnes', pct: 0, phrase: 'Transport de personnes (train, avion, taxi) : sa TVA ne se déduit pas.' },
+    cadeau: { lib: 'Cadeau', pct: null, phrase: '' }
+  };
+  const TYPES = ['Loyer', 'Électricité', 'Téléphone et internet', 'Honoraires', 'Carburant', 'Hébergement', 'Fournitures', 'Cadeaux', 'Transport et livraisons', 'Entretien et réparations'];
+  const MOTIFS = [
+    ['MONTANT_ERR', 'Montant de la facture erroné'], ['MONTANTTOTAL_ERR', 'Montant total erroné'], ['CALCUL_ERR', 'Erreur de calcul de la facture'],
+    ['TX_TVA_ERR', 'Taux de TVA erroné'], ['PU_ERR', 'Prix unitaires incorrects'], ['QTE_ERR', 'Quantité facturée incorrecte'], ['REM_ERR', 'Remise erronée'],
+    ['ART_ERR', 'Article facturé incorrect'], ['LIVR_INCOMP', 'Livraison incomplète / non effectuée'], ['QUALITE_ERR', 'Qualité d’article livré incorrecte'],
+    ['FACT_NON_CONFORME', 'Facture non conforme à la commande'], ['TRANSAC_INC', 'Transaction inconnue'], ['DOUBLON', 'Facture en doublon (déjà émise / reçue)'],
+    ['NON_CONFORME', 'Mention légale manquante'], ['MODPAI_ERR', 'Modalités de paiement incorrectes'], ['REF_ERR', 'Référence incorrecte'],
+    ['CONTRAT_TERM', 'Contrat terminé'], ['DEST_ERR', 'Erreur de destinataire'], ['ROUTAGE_ERR', 'Erreur de routage'], ['AUTRE', 'Autre']
+  ];
+  const libMotif = code => { const m = MOTIFS.find(x => x[0] === code); return m ? m[1] : code; };
+
+  function etatInitial() {
+    const R = [
+      { id: 'r1', f: 'dm', num: 'DM-2027-118452', date: '2027-12-02', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Smartphones Nova A15 128 Go', q: 12, pu: 9800, ht: 117600, taux: 2000 }] },
+      { id: 'r2', f: 'apd', num: 'APD-27-009731', date: '2027-12-01', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Coques silicone', q: 200, pu: 300, ht: 60000, taux: 2000 }, { lib: 'Verres trempés', q: 155, pu: 200, ht: 31000, taux: 2000 }] },
+      { id: 'r3', f: 'dm', num: 'DM-2027-117980', date: '2027-11-26', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Chargeurs 20 W', q: 100, pu: 550, ht: 55000, taux: 2000 }], suite: { type: 'achat', id: 'a1' }, histoPlus: [{ d: '2027-11-27', s: 'Importée', det: 'Brouillon de facture d’achat' }] },
+      { id: 'f1', f: 'sci', num: 'LOY-2027-11-MTR', date: '2027-11-01', genre: 'frais', nat: 'services', type: 'Loyer', nd: 'autre', lignes: [{ lib: 'Loyer du local commercial, novembre 2027', ht: 180000, taux: 2000 }] },
+      { id: 'f2', f: 'eld', num: 'EL-2027-0458812', date: '2027-11-08', genre: 'frais', nat: 'services', type: 'Électricité', nd: 'autre', lignes: [{ lib: 'Abonnement du 09/10 au 08/11/2027', ht: 2840, taux: 2000 }, { lib: 'Consommation du 09/10 au 08/11/2027', ht: 9680, taux: 2000 }, { lib: 'Accise sur l’électricité', ht: 1030, taux: 2000 }] },
+      { id: 'f2b', f: 'eld', num: 'EL-2027-0461177', date: '2027-11-22', genre: 'frais', nat: 'services', type: 'Électricité', nd: 'autre', lignes: [{ lib: 'Régularisation de consommation, index estimé', ht: 21000, taux: 2000 }], statut: 'litige', histoPlus: [{ d: '2027-11-24', s: 'En litige', det: 'statut 207 · « Index estimé : le relevé réel du compteur est plus bas. »' }] },
+      { id: 'f3', f: 'tro', num: 'TRO-1127-884213', date: '2027-11-05', genre: 'frais', nat: 'services', debits: true, type: 'Téléphone et internet', nd: 'autre', lignes: [{ lib: 'Forfait mobile et box, novembre 2027', ht: 4166, taux: 2000 }] },
+      { id: 'f4', f: 'cma', num: 'CMA-2027-0611', date: '2027-11-30', genre: 'frais', nat: 'services', type: 'Honoraires', nd: 'autre', lignes: [{ lib: 'Honoraires de tenue et de révision, novembre 2027', ht: 45000, taux: 2000 }] },
+      { id: 'f5', f: 'rcp', num: 'RCP-27-115508', date: '2027-11-14', genre: 'frais', nat: 'biens', type: 'Carburant', nd: 'carb', lignes: [{ lib: 'Gazole, 31,25 L', ht: 5000, taux: 2000 }] },
+      { id: 'f6', f: 'hlc', num: 'HLC-2027-03391', date: '2027-11-19', genre: 'frais', nat: 'services', type: 'Hébergement', nd: 'logement', lignes: [{ lib: 'Nuitée du 18 au 19/11/2027, chambre simple, 1 personne (S. Haddad)', ht: 10000, taux: 1000 }], horsTva: [{ lib: 'Taxe de séjour, 1 personne × 1 nuit', mt: 165 }] },
+      { id: 'f7', f: 'fla', num: 'FLA-2027-77120', date: '2027-11-12', genre: 'frais', nat: 'biens', type: 'Fournitures', nd: 'autre', lignes: [{ lib: 'Ramettes de papier A4 80 g', q: 8, pu: 499, ht: 3992, taux: 2000 }, { lib: 'Cartouches d’encre noire', q: 2, pu: 1750, ht: 3500, taux: 2000 }] },
+      { id: 'f7b', f: 'fla', num: 'FLA-2027-77120', date: '2027-11-12', recu: '2027-11-13', genre: 'frais', nat: 'biens', type: 'Fournitures', nd: 'autre', lignes: [{ lib: 'Ramettes de papier A4 80 g', q: 8, pu: 499, ht: 3992, taux: 2000 }, { lib: 'Cartouches d’encre noire', q: 2, pu: 1750, ht: 3500, taux: 2000 }], statut: 'refusee', histoPlus: [{ d: '2027-11-13', s: 'Refusée', det: 'statut 210 · DOUBLON, Facture en doublon (déjà émise / reçue) · « Déjà reçue le 12/11/2027. »' }] },
+      { id: 't1', f: 'tve', num: 'TVE-2027-55871', date: '2027-11-27', genre: 'transport', nat: 'services', type: 'Transport et livraisons', nd: 'autre', lignes: [{ lib: 'Livraison de la commande DM-2027-117980 (chargeurs), 1 palette', ht: 4500, taux: 2000 }] },
+      { id: 'k1', f: 'aco', num: 'ACO-2027-2290', date: '2027-11-20', genre: 'frais', nat: 'biens', type: 'Cadeaux', nd: 'cadeau', lignes: [{ lib: 'Coffrets stylo et carnet gravés', q: 10, pu: 3000, ht: 30000, taux: 2000 }] }
+    ];
+    R.forEach(r => {
+      r.recu = r.recu || r.date;
+      r.statut = r.statut || 'ouverte';
+      r.suite = r.suite || null;
+      r.lignes.forEach(l => { l.tva = tvaDe(l.ht, l.taux); });
+      r.horsTva = r.horsTva || [];
+      r.histo = [{ d: r.recu, s: 'Déposée par le fournisseur', det: 'statut 200' }, { d: r.recu, s: 'Attribuée à l’établissement', det: 'adresse de réception exacte' }].concat(r.histoPlus || []);
+      delete r.histoPlus;
+    });
+    const A = [
+      { id: 'a1', f: 'dm', num: 'DM-2027-117980', date: '2027-11-26', origine: 'recue', recue: 'r3', etat: 'brouillon', lignes: [{ lib: 'Chargeurs 20 W', q: 100, pu: 550, ht: 55000, taux: 2000, produit: 'Chargeur 20 W' }] },
+      { id: 'a2', f: 'apd', num: 'APD-27-009102', date: '2027-11-15', origine: 'recue', recue: null, etat: 'validee', lignes: [{ lib: 'Écouteurs sans fil', q: 40, pu: 2800, ht: 112000, taux: 2000, produit: 'Écouteurs sans fil' }] },
+      { id: 'a3', f: 'dm', num: 'DM-2027-116544', date: '2027-11-08', origine: 'recue', recue: null, etat: 'validee', lignes: [{ lib: 'Smartphones Nova A05 64 Go', q: 25, pu: 9800, ht: 245000, taux: 2000, produit: 'Smartphone Nova A05 64 Go' }] },
+      { id: 'a4', f: 'pmr', num: 'PMR-0042', date: '2027-11-03', origine: 'saisie', recue: null, etat: 'validee', lignes: [{ lib: 'Écrans de remplacement', q: 14, pu: 2900, ht: 40600, taux: 2000, produit: 'Écran de remplacement' }] }
+    ];
+    A.forEach(a => { a.frais = []; a.lignes.forEach(l => { l.tva = tvaDe(l.ht, l.taux); }); });
+    const C = [
+      { id: 'c1', recue: null, f: 'sci', num: 'LOY-2027-10-MTR', datePiece: '2027-10-01', type: 'Loyer', nat: 'services', debits: false, datePaiement: '2027-10-05', etat: 'validee', lignes: [{ lib: 'Loyer du local commercial, octobre 2027', ht: 180000, taux: 2000, tva: 36000, nd: 'autre' }], horsTva: [] },
+      { id: 'c2', recue: null, f: 'eld', num: 'EL-2027-0452270', datePiece: '2027-10-08', type: 'Électricité', nat: 'services', debits: false, datePaiement: '2027-10-20', etat: 'validee', lignes: [{ lib: 'Électricité, période du 09/09 au 08/10/2027', ht: 14130, taux: 2000, tva: 2826, nd: 'autre' }], horsTva: [] }
+    ];
+    return { R, A, C, n: 0 };
+  }
+
+  let E = etatInitial();
+  let vue = { v: 'recues', id: null, filtre: 'toutes' };
+
+  const rec = id => E.R.find(r => r.id === id);
+  const ach = id => E.A.find(a => a.id === id);
+  const chg = id => E.C.find(c => c.id === id);
+  const somme = (arr, k) => arr.reduce((s, x) => s + x[k], 0);
+  const totaux = d => { const ht = somme(d.lignes, 'ht'); const tva = somme(d.lignes, 'tva'); const hors = somme(d.horsTva || [], 'mt'); return { ht, tva, hors, ttc: ht + tva + hors }; };
+  const parTaux = d => { const m = {}; d.lignes.forEach(l => { m[l.taux] = m[l.taux] || { taux: l.taux, ht: 0, tva: 0 }; m[l.taux].ht += l.ht; m[l.taux].tva += l.tva; }); return Object.values(m).sort((a, b) => b.taux - a.taux); };
+  const achatDe = r => r.suite && r.suite.type !== 'charge' ? ach(r.suite.id) : null;
+  const chargeDe = r => r.suite && r.suite.type === 'charge' ? chg(r.suite.id) : null;
+  const estATraiter = r => r.statut === 'ouverte' && !r.suite;
+  const nbATraiter = () => E.R.filter(estATraiter).length;
+
+  function pastilleRecue(r) {
+    if (r.statut === 'refusee') return '<span class="pastille pastille--danger pastille--petite"><span class="pastille__point"></span>Refusée</span>';
+    if (r.statut === 'litige') return '<span class="pastille pastille--attention pastille--petite"><span class="pastille__point"></span>En litige</span>';
+    if (r.suite && r.suite.type === 'charge') return '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Importée en charge</span>';
+    if (r.suite && r.suite.type === 'frais') return '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Rattachée à un achat</span>';
+    if (r.suite) return '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Importée</span>';
+    return '<span class="pastille pastille--attention pastille--petite"><span class="pastille__point"></span>À traiter</span>';
+  }
+  function neDe(r) {
+    if (!r.suite) return '—';
+    if (r.suite.type === 'charge') { const c = chargeDe(r); return 'Charge à valider · ' + esc(c.type); }
+    const a = achatDe(r);
+    if (r.suite.type === 'frais') return 'Frais d’approche de l’achat ' + esc(a.num);
+    return (a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat');
+  }
+
+  /* ---------- calcul d'une charge ---------- */
+  function calculer(ch) {
+    const cumul = {}; const vus = {}; const regul = []; const regule = {};
+    const res = ch.lignes.map((l, i) => {
+      if (l.nd !== 'cadeau') { const n = NATURES[l.nd]; return { ded: pctDe(l.tva, n.pct), phrase: n.phrase }; }
+      if (!l.benef) return { ded: 0, phrase: 'Indiquez le bénéficiaire : la TVA d’un cadeau se déduit selon son cumul de l’année.', manque: true };
+      const b = l.benef;
+      if (!(b in cumul)) {
+        cumul[b] = 0; vus[b] = [];
+        (CADEAUX_ANT[b] || []).forEach(g => { cumul[b] += g.ttc; if (cumul[b] <= SEUIL_CADEAU) vus[b].push({ lib: g.lib + ' du ' + dFr(g.d), ht: g.ht, taux: g.taux }); });
+      }
+      const ttc = l.ht + l.tva;
+      cumul[b] += ttc;
+      if (cumul[b] <= SEUIL_CADEAU) {
+        vus[b].push({ lib: 'Ligne ' + (i + 1) + ' de cette charge', ht: l.ht, taux: l.taux });
+        return { ded: l.tva, phrase: 'Cadeaux 2027 pour ' + b + ' : ' + eur(cumul[b]) + ' TTC, pas plus que le seuil de 73,00 € : toute la TVA se déduit.' };
+      }
+      if (!regule[b]) { regule[b] = true; vus[b].forEach(g => regul.push({ benef: b, lib: g.lib, ht: g.ht, taux: g.taux, tva: tvaDe(g.ht, g.taux) })); }
+      return { ded: 0, phrase: 'Cadeaux 2027 pour ' + b + ' : ' + eur(cumul[b]) + ' TTC, au-delà du seuil de 73,00 € : cette ligne n’a pas de TVA déductible.' };
+    });
+    return { lignes: res, regul, ded: res.reduce((s, x) => s + x.ded, 0) };
+  }
+  function moisTva(ch) {
+    if (ch.nat === 'biens') return { m: moisDe(ch.datePiece), pourquoi: 'des biens : le mois de la pièce' };
+    if (ch.debits) return { m: moisDe(ch.datePiece), pourquoi: 'le fournisseur a opté pour les débits : le mois de la pièce' };
+    if (ch.datePaiement) return { m: moisDe(ch.datePaiement), pourquoi: 'des services : le mois du paiement' };
+    return { m: moisDe(ch.datePiece), pourquoi: 'des services : le mois de la pièce, à confirmer au paiement' };
+  }
+  function chargeDepuis(r) {
+    E.n += 1;
+    const ch = { id: 'cx' + E.n, recue: r.id, f: r.f, num: r.num, datePiece: r.date, type: r.type, nat: r.nat, debits: !!r.debits, datePaiement: '', etat: 'a_valider', lignes: [], horsTva: r.horsTva.map(h => ({ lib: h.lib, mt: h.mt })) };
+    if (r.nd === 'cadeau') {
+      r.lignes.forEach(l => { const q = l.q || 1; for (let k = 0; k < q; k++) { const ht = Math.floor(l.ht / q) + (k < l.ht % q ? 1 : 0); ch.lignes.push({ lib: l.lib.replace(/s\b/g, '') + ' (1 sur ' + q + ')', ht, taux: l.taux, tva: tvaDe(ht, l.taux), nd: 'cadeau', benef: BENEFS[k % BENEFS.length] }); } });
+    } else {
+      parTaux(r).forEach(t => { const seules = r.lignes.filter(l => l.taux === t.taux); ch.lignes.push({ lib: seules.length === 1 ? seules[0].lib : r.type + ' (' + seules.length + ' lignes de la facture)', ht: t.ht, taux: t.taux, tva: t.tva, nd: r.nd }); });
+    }
+    E.C.unshift(ch);
+    return ch;
+  }
+  function repartir(a) {
+    const total = somme(a.lignes, 'ht'); const frais = somme(a.frais, 'ht');
+    let cumulV = 0, cumulF = 0;
+    return a.lignes.map(l => { cumulV += l.ht; const jusque = total ? Math.floor((frais * cumulV * 2 + total) / (2 * total)) : 0; const part = jusque - cumulF; cumulF = jusque; return part; });
+  }
+
+  /* ---------- affichage commun ---------- */
+  const main = document.getElementById('main');
+  function lecture(lib, val) { return '<div class="lecture"><span class="lecture__libelle">' + esc(lib) + '</span><span class="lecture__valeur">' + val + '</span></div>'; }
+  function carte(icone, titre, corps, extra) { return '<section class="carte"><div class="carte__tete"><h2 class="carte__titre">' + ic(icone) + esc(titre) + (extra || '') + '</h2></div>' + corps + '</section>'; }
+  function table(entetes, lignes) {
+    return '<div class="apercu"><table class="apercu__table"><thead><tr>' + entetes.map(h => '<th class="' + (h.n ? 'num' : '') + '">' + esc(h.t) + '</th>').join('') + '</tr></thead><tbody>' + lignes.join('') + '</tbody></table></div>';
+  }
+  const td = (lib, v, n) => '<td class="' + (n ? 'num' : '') + '" data-l="' + esc(lib) + '"><span class="apercu__cell">' + v + '</span></td>';
+  function alerte(genre, html) { return '<div class="alerte alerte--' + genre + '" role="' + (genre === 'danger' ? 'alert' : 'status') + '">' + ic(genre === 'info' ? 'info' : 'warn') + '<div class="alerte__texte"><p>' + html + '</p></div></div>'; }
+  function bouton(genre, act, id, icone, texte, attrs) { return '<button type="button" class="bouton bouton--' + genre + '" data-act="' + act + '"' + (id ? ' data-id="' + esc(id) + '"' : '') + (attrs || '') + '>' + (icone ? ic(icone) : '') + texte + '</button>'; }
+  function fil(items) { return '<nav aria-label="Fil d’Ariane" class="fi-bc">' + items.map((it, k) => (k ? ic('chev', 14) : '') + (it.act ? '<button type="button" data-act="' + it.act + '"' + (it.id ? ' data-id="' + esc(it.id) + '"' : '') + '>' + esc(it.t) + '</button>' : '<span>' + esc(it.t) + '</span>')).join('') + '</nav>'; }
+  function page(entete, actions, corps) { return '<div class="page-m1"><header class="fi-hd"><div class="tt">' + entete + '</div><div class="acts"><div class="barre-boutons">' + actions + '</div></div></header><div class="fi-stack"><div class="pile-m5">' + corps + '</div></div></div>'; }
+  function menuActif(t) {
+    document.querySelectorAll('#side .ni').forEach(b => {
+      let r = ''; try { r = JSON.parse(b.getAttribute('data-r') || '{}').t; } catch (e) { r = ''; }
+      const on = r === t; b.classList.toggle('on', on); if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+  }
+
+  /* ---------- page « Factures d'achat » et ses onglets ---------- */
+  function onglets(actif) {
+    const n = nbATraiter();
+    return '<div class="tabs onglets-achat" role="tablist" aria-label="Factures d’achat">' +
+      '<button type="button" role="tab" class="tab' + (actif === 'achats' ? ' on' : '') + '" aria-selected="' + (actif === 'achats') + '" data-act="onglet" data-id="achats">Factures d’achat <span class="compte">' + E.A.length + '</span></button>' +
+      '<button type="button" role="tab" class="tab' + (actif === 'recues' ? ' on' : '') + '" aria-selected="' + (actif === 'recues') + '" data-act="onglet" data-id="recues">Reçues <span class="compte' + (n ? ' compte--attention' : '') + '" aria-label="' + n + ' à traiter">' + n + '</span></button></div>';
+  }
+  function vueAchats() {
+    const lignes = E.A.slice().sort((x, y) => y.date.localeCompare(x.date)).map(a => {
+      const t = totaux(a); const fr = somme(a.frais, 'ht');
+      const r = a.recue ? rec(a.recue) : null;
+      let etat = a.etat === 'validee' ? '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Validée</span>' : '<span class="pastille pastille--neutre pastille--petite"><span class="pastille__point"></span>Brouillon</span>';
+      if (a.etat !== 'validee' && r && r.statut === 'refusee') etat = '<span class="pastille pastille--danger pastille--petite"><span class="pastille__point"></span>Brouillon · facture refusée</span>';
+      else if (a.etat !== 'validee' && r && r.statut === 'litige') etat = '<span class="pastille pastille--attention pastille--petite"><span class="pastille__point"></span>Brouillon · facture contestée</span>';
+      return '<tr class="clic" tabindex="0" data-act="ouvrir-achat" data-id="' + a.id + '">' +
+        td('Fournisseur', '<span class="apercu__cell"><button type="button" class="lien-ligne" data-act="ouvrir-achat" data-id="' + a.id + '"><b>' + esc(F[a.f].nom) + '</b></button><span class="apercu__raison">' + esc(a.num) + '</span></span>') +
+        td('Date', dFr(a.date)) + td('TTC', '<span class="nombre">' + eur(t.ttc) + '</span>' + (fr ? '<span class="gris">+ ' + eur(fr) + ' HT de frais d’approche</span>' : ''), true) +
+        td('Origine', a.origine === 'recue' ? 'Facture reçue' : 'Saisie à la main') + td('État', etat) + '</tr>';
+    });
+    return page('<h1>Factures d’achat</h1>', bouton('principal', 'hors', null, 'plus', 'Nouvelle facture d’achat'),
+      onglets('achats') + table([{ t: 'Fournisseur' }, { t: 'Date' }, { t: 'TTC', n: 1 }, { t: 'Origine' }, { t: 'État' }], lignes) +
+      '<p class="gris">Seules les marchandises revendues sont des factures d’achat. Les frais vont dans « Charges de l’établissement ».</p>');
+  }
+  function vueRecues() {
+    const nT = nbATraiter();
+    const nI = E.R.filter(r => r.suite && r.statut === 'ouverte').length;
+    const nR = E.R.filter(r => r.statut !== 'ouverte').length;
+    const f = vue.filtre;
+    const garde = r => f === 'toutes' || (f === 'traiter' && estATraiter(r)) || (f === 'importees' && r.suite && r.statut === 'ouverte') || (f === 'refusees' && r.statut !== 'ouverte');
+    const liste = E.R.filter(garde).sort((x, y) => y.recu.localeCompare(x.recu) || y.id.localeCompare(x.id));
+    const lignes = liste.map(r => '<tr class="clic" tabindex="0" data-act="ouvrir-recue" data-id="' + r.id + '">' +
+      td('Fournisseur', '<span class="apercu__cell"><button type="button" class="lien-ligne" data-act="ouvrir-recue" data-id="' + r.id + '"><b>' + esc(F[r.f].nom) + '</b></button><span class="apercu__raison">' + esc(r.num) + '</span></span>') +
+      td('Reçue le', dFr(r.recu)) + td('TTC', '<span class="nombre">' + eur(totaux(r).ttc) + '</span>', true) + td('Ce qui en est né', neDe(r)) + td('État', pastilleRecue(r)) + '</tr>');
+    const pf = (cle, lib) => '<button type="button" class="pastille pastille--petite ' + (f === cle ? 'pastille--info' : 'pastille--neutre') + '" aria-pressed="' + (f === cle) + '" data-act="filtre" data-id="' + cle + '">' + lib + '</button>';
+    return page('<h1>Factures d’achat</h1>', bouton('secondaire', 'hors', null, 'dl', 'Télécharger les fichiers'),
+      onglets('recues') +
+      '<div class="chiffres"><div class="chiffre' + (nT ? ' chiffre--attention' : '') + '"><span class="chiffre__libelle">À traiter</span><span class="chiffre__valeur">' + nT + '</span><span class="chiffre__detail">à importer, refuser ou contester</span></div>' +
+      '<div class="chiffre"><span class="chiffre__libelle">Importées</span><span class="chiffre__valeur">' + nI + '</span><span class="chiffre__detail">brouillon d’achat, charge ou frais d’approche</span></div>' +
+      '<div class="chiffre"><span class="chiffre__libelle">Refusées ou en litige</span><span class="chiffre__valeur">' + nR + '</span><span class="chiffre__detail">le fournisseur doit répondre</span></div></div>' +
+      '<div class="filtres" role="group" aria-label="Filtrer">' + pf('toutes', 'Toutes') + pf('traiter', 'À traiter') + pf('importees', 'Importées') + pf('refusees', 'Refusées ou en litige') + '</div>' +
+      (lignes.length ? table([{ t: 'Fournisseur' }, { t: 'Reçue le' }, { t: 'TTC', n: 1 }, { t: 'Ce qui en est né' }, { t: 'État' }], lignes) : '<p class="gris">Aucune facture reçue dans ce filtre.</p>') +
+      '<p class="gris">L’établissement ne voit que les factures que la plateforme agréée lui attribue.</p>');
+  }
+
+  /* ---------- la facture telle qu'elle arrive ---------- */
+  function papier(r) {
+    const fo = F[r.f]; const t = totaux(r);
+    const avecQ = r.lignes.some(l => l.q);
+    const lignes = r.lignes.map(l => '<tr><td>' + esc(l.lib) + '</td>' + (avecQ ? '<td class="num">' + (l.q || '') + '</td><td class="num">' + (l.pu ? eur(l.pu) : '') + '</td>' : '') + '<td class="num">' + fmtTaux(l.taux) + '</td><td class="num">' + eur(l.ht) + '</td></tr>').join('') +
+      r.horsTva.map(h => '<tr><td>' + esc(h.lib) + '</td>' + (avecQ ? '<td></td><td></td>' : '') + '<td class="num">hors TVA</td><td class="num">' + eur(h.mt) + '</td></tr>').join('');
+    const pt = parTaux(r).map(x => '<div><span>TVA ' + fmtTaux(x.taux) + ' sur ' + eur(x.ht) + '</span><span class="nombre">' + eur(x.tva) + '</span></div>').join('');
+    const nature = r.nat === 'biens' ? 'Livraisons de biens' : 'Prestations de services';
+    return '<div class="papier" aria-label="Facture du fournisseur">' +
+      '<div class="papier__haut"><div><h3>' + esc(fo.nom) + '</h3><div class="petit">' + esc(fo.forme) + ' · ' + esc(fo.adr) + '<br>SIREN ' + fmtSiren(fo.siren) + ' · SIRET ' + fmtSiret(fo.siret) + '<br>N° de TVA ' + numTva(fo.siren) + '</div></div>' +
+      '<div><b>Facture n° ' + esc(r.num) + '</b><div class="petit">Date : ' + dFr(r.date) + '<br>Échéance : ' + dFr(plusJours(r.date, 30)) + '<br>Nature : ' + nature + '</div></div></div>' +
+      '<div class="papier__client"><div class="petit">Facturé à</div><b>' + esc(SOC.nom) + '</b><div class="petit">SIREN ' + fmtSiren(SOC.siren) + ' · N° de TVA ' + numTva(SOC.siren) + '<br>Établissement ' + esc(ETAB.nom) + ', ' + esc(ETAB.adr) + '</div></div>' +
+      '<div class="papier__tableau"><table><thead><tr><th>Désignation</th>' + (avecQ ? '<th class="num">Qté</th><th class="num">PU HT</th>' : '') + '<th class="num">TVA</th><th class="num">Total HT</th></tr></thead><tbody>' + lignes + '</tbody></table></div>' +
+      '<div class="papier__totaux"><div><span>Total HT</span><span class="nombre">' + eur(t.ht) + '</span></div>' + pt + (t.hors ? '<div><span>Hors TVA</span><span class="nombre">' + eur(t.hors) + '</span></div>' : '') + '<div class="fort"><span>Net à payer</span><span class="nombre">' + eur(t.ttc) + '</span></div></div>' +
+      '<div class="papier__pied">' + (r.debits ? '<p><b>Option pour le paiement de la taxe d’après les débits</b></p>' : '') +
+      '<p>Pénalités de retard : trois fois le taux d’intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d’escompte pour paiement anticipé.</p></div></div>';
+  }
+
+  /* ---------- une facture reçue ---------- */
+  function vueRecue(r) {
+    const fo = F[r.f]; const a = achatDe(r); const c = chargeDe(r);
+    const achatValide = !!(a && a.etat === 'validee');
+    let actions = '';
+    let alertes = '';
+    if (r.statut === 'refusee') {
+      alertes += alerte('danger', 'Facture refusée : le refus est définitif. Le fournisseur doit émettre un avoir.');
+    } else {
+      if (!r.suite && r.statut === 'ouverte') {
+        if (r.genre === 'marchandises') actions += bouton('principal', 'importer-achat', r.id, 'dl', 'Importer en brouillon d’achat');
+        if (r.genre === 'transport') actions += bouton('principal', 'rattacher', r.id, 'lien', 'Rattacher à une facture d’achat<span class="propo">Proposition</span>');
+        if (r.genre !== 'marchandises') actions += bouton(r.genre === 'transport' ? 'secondaire' : 'principal', 'importer-charge', r.id, 'recu', 'Importer en charge<span class="propo">Proposition</span>');
+      }
+      if (r.statut === 'litige' && !r.suite) {
+        if (r.genre === 'marchandises') actions += bouton('principal', 'importer-achat', r.id, 'dl', 'Importer en brouillon d’achat');
+        else alertes += alerte('attention', 'Facture contestée : elle ne s’importe pas en charge tant qu’elle reste contestée <span class="propo">Proposition</span>');
+      }
+      if (!achatValide) actions += bouton('secondaire', 'refuser', r.id, 'x', 'Refuser');
+      if (r.statut === 'ouverte') actions += bouton('secondaire', 'contester', r.id, 'warn', 'Contester');
+      if (r.statut === 'litige') { alertes += alerte('attention', 'Facture en litige : le statut 207 est parti au fournisseur, qui peut le lever. Ce qui en est né ne se valide pas tant qu’elle reste contestée.'); actions += bouton('secondaire bouton--simuler', 'lever', r.id, null, 'Simuler : le fournisseur lève le litige'); }
+      if (achatValide) alertes += alerte('info', (r.suite.type === 'frais' ? 'L’achat auquel elle est rattachée est validé' : 'L’achat né de cette facture est validé') + ' : elle ne se refuse plus dans PILIQI. Pour la corriger, demandez un avoir au fournisseur.');
+    }
+    let ne = '';
+    if (r.suite) {
+      if (c) ne = carte('recu', 'Ce qui en est né', '<div class="lectures">' + lecture('Charge', '<button type="button" class="lien" data-act="ouvrir-charge" data-id="' + c.id + '">' + esc(c.type) + ' · ' + esc(c.num) + '</button>') + lecture('État', c.etat === 'validee' ? 'Validée' : 'À valider par le cabinet') + '</div><p class="gris">Née de « Importer en charge » <span class="propo">Proposition</span></p>');
+      else if (r.suite.type === 'frais') ne = carte('camion', 'Ce qui en est né', '<div class="lectures">' + lecture('Frais d’approche de l’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Où va son HT', 'Dans le coût du stock, réparti entre les lignes de l’achat') + '</div><p class="gris">Rattachée par « Rattacher à une facture d’achat » <span class="propo">Proposition</span></p>');
+      else ne = carte('doc', 'Ce qui en est né', '<div class="lectures">' + lecture(a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Totaux', 'ceux de la facture reçue, ni proposés ni modifiables') + '</div>');
+    }
+    const lignesT = r.lignes.map(l => '<tr>' + td('Ligne', '<b>' + esc(l.lib) + (l.q ? ' × ' + l.q : '') + '</b>') + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', fmtTaux(l.taux), true) + '</tr>').join('') +
+      r.horsTva.map(h => '<tr>' + td('Ligne', '<b>' + esc(h.lib) + '</b>') + td('HT', '<span class="nombre">' + eur(h.mt) + '</span>', true) + td('TVA', 'hors TVA', true) + '</tr>').join('');
+    const t = totaux(r);
+    const totL = '<tr>' + td('Ligne', '<b>Total</b>') + td('HT', '<b class="nombre">' + eur(t.ht) + '</b>', true) + td('TVA', 'TVA ' + eur(t.tva) + (t.hors ? ' · hors TVA ' + eur(t.hors) : '') + ' · TTC ' + eur(t.ttc), true) + '</tr>';
+    const histo = r.histo.map(h => '<tr>' + td('Date', dFr(h.d)) + td('Statut', '<b>' + esc(h.s) + '</b>') + td('Détail', esc(h.det)) + '</tr>');
+    const genre = r.genre === 'marchandises' ? 'Marchandises : elle s’importe en brouillon de facture d’achat.' : r.genre === 'transport' ? 'Transport de marchandises : son HT va au coût du stock s’il se rattache à un achat, sinon c’est une charge.' : 'Frais : jamais de produit ni d’entrée en stock.';
+    return page(fil([{ t: 'Factures d’achat', act: 'onglet', id: 'achats' }, { t: 'Reçues', act: 'onglet', id: 'recues' }, { t: r.num }]) + '<h1>Facture reçue · ' + esc(r.num) + '</h1>', actions,
+      alertes + ne +
+      carte('doc', 'Document', papier(r) + '<div class="barre-boutons" style="margin-top:14px">' + bouton('secondaire', 'hors', null, 'dl', 'Télécharger') + '</div>') +
+      carte('recu', 'Données de la facture', '<div class="lectures">' + lecture('Fournisseur', esc(fo.nom)) + lecture('SIREN du fournisseur', '<span class="nombre-fixe">' + fmtSiren(fo.siren) + '</span>') + lecture('Numéro', esc(r.num)) + lecture('Date', dFr(r.date)) + lecture('Reçue le', dFr(r.recu)) + lecture('Adresse de réception', '<span class="nombre-fixe">' + SOC.siren + '_' + ETAB.siret + '</span>') + lecture('Genre', esc(genre)) + lecture('État', pastilleRecue(r)) + '</div>') +
+      carte('lignes', 'Lignes et totaux par taux', table([{ t: 'Ligne' }, { t: 'HT', n: 1 }, { t: 'TVA', n: 1 }], [lignesT, totL])) +
+      carte('horloge', 'Historique des statuts', table([{ t: 'Date' }, { t: 'Statut' }, { t: 'Détail' }], histo)));
+  }
+
+  /* ---------- un achat ---------- */
+  function vueAchat(a) {
+    const fo = F[a.f]; const r = a.recue ? rec(a.recue) : null; const t = totaux(a); const parts = repartir(a);
+    const avecFrais = a.frais.length > 0;
+    let alertes = '', actions = '';
+    if (a.etat !== 'validee') {
+      if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : ce brouillon ne se valide jamais, n’entre pas en stock, et les produits qu’il proposait de créer ne naissent pas.');
+      else if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle reste contestée.');
+      const bloque = r && r.statut !== 'ouverte';
+      actions = bouton('principal', 'valider-achat', a.id, 'ok', 'Valider l’achat et l’entrée en stock', bloque ? ' disabled' : '');
+    }
+    const lignes = a.lignes.map((l, k) => '<tr>' + td('Produit', '<b>' + esc(l.produit) + '</b><span class="gris">' + esc(l.lib) + '</span>') + td('Qté', String(l.q), true) + td('PU HT', '<span class="nombre">' + eur(l.pu) + '</span>', true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) +
+      (avecFrais ? td('Frais d’approche', '<span class="nombre">' + eur(parts[k]) + '</span>', true) + td('Coût d’entrée unitaire', '<span class="nombre">' + eur(Math.floor(((l.ht + parts[k]) * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + '</tr>');
+    const ent = [{ t: 'Produit' }, { t: 'Qté', n: 1 }, { t: 'PU HT', n: 1 }, { t: 'HT', n: 1 }].concat(avecFrais ? [{ t: 'Frais d’approche', n: 1 }, { t: 'Coût d’entrée unitaire', n: 1 }] : []);
+    const frais = a.frais.map(x => { const rr = rec(x.recue); return '<tr>' + td('Facture', '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + rr.id + '">' + esc(F[rr.f].nom) + ' · ' + esc(rr.num) + '</button>') + td('HT', '<span class="nombre">' + eur(x.ht) + '</span>', true) + td('TVA déductible', '<span class="nombre">' + eur(x.tva) + '</span>', true) + '</tr>'; });
+    const titre = a.etat === 'validee' ? 'Facture d’achat · ' : 'Brouillon de facture d’achat · ';
+    return page(fil([{ t: 'Factures d’achat', act: 'onglet', id: 'achats' }, { t: a.num }]) + '<h1>' + titre + esc(a.num) + '</h1>', actions,
+      alertes +
+      carte('doc', 'Fournisseur et pièce', '<div class="lectures">' + lecture('Fournisseur', esc(fo.nom) + (a.origine === 'recue' ? '<span class="gris">fiche reconnue par son SIRET</span>' : '')) + lecture('Numéro', esc(a.num)) + lecture('Date', dFr(a.date)) +
+        lecture('Origine', r ? '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + r.id + '">Facture reçue par la plateforme agréée</button>' : (a.origine === 'recue' ? 'Facture reçue par la plateforme agréée' : 'Saisie à la main')) +
+        lecture('État', a.etat === 'validee' ? '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Validée · entrée en stock faite</span>' : '<span class="pastille pastille--neutre pastille--petite"><span class="pastille__point"></span>Brouillon · rien en stock</span>') + '</div>') +
+      carte('lignes', 'Lignes', table(ent, lignes) + (a.origine === 'recue' ? '<p class="gris">Totaux de la facture reçue, gardés tels quels : HT ' + eur(t.ht) + ' · TVA ' + eur(t.tva) + ' · TTC ' + eur(t.ttc) + '.</p>' : '<p class="gris">HT ' + eur(t.ht) + ' · TVA ' + eur(t.tva) + ' · TTC ' + eur(t.ttc) + '.</p>')) +
+      carte('camion', 'Frais d’approche', frais.length ? table([{ t: 'Facture' }, { t: 'HT', n: 1 }, { t: 'TVA déductible', n: 1 }], frais) + '<p class="gris">Leur HT entre dans le coût du stock, réparti entre les lignes selon leur valeur, par cumul, au centime ; jamais saisi aussi en charge.</p>' : '<p class="gris">Aucun. La facture d’un transporteur reçue par la plateforme se rattache ici depuis l’onglet « Reçues ».</p>'));
+  }
+
+  /* ---------- les charges ---------- */
+  function vueCharges() {
+    const lignes = E.C.map(c => {
+      const t = totaux(c); const k = calculer(c);
+      const etat = c.etat === 'validee' ? '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Validée par le cabinet</span>' : (c.recue && rec(c.recue).statut === 'refusee' ? '<span class="pastille pastille--danger pastille--petite"><span class="pastille__point"></span>Facture refusée</span>' : '<span class="pastille pastille--attention pastille--petite"><span class="pastille__point"></span>À valider</span>');
+      return '<tr class="clic" tabindex="0" data-act="ouvrir-charge" data-id="' + c.id + '">' + td('État', etat) + td('Type et date', '<b>' + esc(c.type) + '</b><span class="gris">Pièce du ' + dFr(c.datePiece) + '</span>') +
+        td('Fournisseur et n°', '<button type="button" class="lien-ligne" data-act="ouvrir-charge" data-id="' + c.id + '"><b>' + esc(F[c.f].nom) + '</b></button><span class="gris">N° ' + esc(c.num) + (c.recue ? ' · plateforme agréée' : '') + '</span>') +
+        td('TTC', '<span class="nombre">' + eur(t.ttc) + '</span>', true) + td('TVA déductible', '<span class="nombre">' + eur(k.ded) + '</span>', true) + '</tr>';
+    });
+    return page('<h1>Charges de l’établissement</h1>', bouton('principal', 'hors', null, 'plus', 'Ajouter une charge'),
+      '<p class="gris">Les charges de l’établissement que vous voyez ; le ' + esc(CABINET) + ' les valide.</p>' +
+      table([{ t: 'État' }, { t: 'Type et date' }, { t: 'Fournisseur et n°' }, { t: 'TTC', n: 1 }, { t: 'TVA déductible', n: 1 }], lignes));
+  }
+  function vueCharge(c) {
+    const r = c.recue ? rec(c.recue) : null; const t = totaux(c); const k = calculer(c); const mt = moisTva(c);
+    const modifiable = c.etat !== 'validee';
+    let alertes = '';
+    if (r) alertes += alerte('info', 'Née de la facture reçue ' + esc(r.num) + ' par « Importer en charge » <span class="propo">Proposition</span>. Sa pièce est cette facture.');
+    if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : cette charge ne se valide jamais <span class="propo">Proposition</span>.');
+    if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : cette charge ne se valide pas tant qu’elle reste contestée <span class="propo">Proposition</span>.');
+    const cadeau = c.lignes.some(l => l.nd === 'cadeau');
+    const ent = [{ t: cadeau ? 'Ligne et bénéficiaire' : 'Ligne' }, { t: 'Taux', n: 1 }, { t: 'HT', n: 1 }, { t: 'TVA', n: 1 }, { t: 'Nature' }, { t: 'TVA déductible', n: 1 }];
+    const opts = (sel, liste) => liste.map(x => '<option value="' + esc(x[0]) + '"' + (x[0] === sel ? ' selected' : '') + '>' + esc(x[1]) + '</option>').join('');
+    const lignes = c.lignes.map((l, i) => {
+      const benef = l.nd === 'cadeau' ? (modifiable ? '<label class="gris" for="bn-' + i + '">Bénéficiaire</label><select class="select-petit" id="bn-' + i + '" data-chg="benef" data-i="' + i + '"><option value="">Choisir</option>' + opts(l.benef || '', BENEFS.map(b => [b, b + (CADEAUX_ANT[b] ? ' (déjà ' + eur(CADEAUX_ANT[b].reduce((s, g) => s + g.ttc, 0)) + ' en 2027)' : '')])) + '</select>' : '<span class="gris">' + esc(l.benef || '') + '</span>') : '';
+      const nat = modifiable ? '<select class="select-petit" aria-label="Nature de la ligne ' + (i + 1) + '" data-chg="nature" data-i="' + i + '">' + opts(l.nd, Object.keys(NATURES).map(n => [n, NATURES[n].lib])) + '</select>' : esc(NATURES[l.nd].lib);
+      return '<tr>' + td(ent[0].t, '<b>' + esc(l.lib) + '</b>' + benef) + td('Taux', fmtTaux(l.taux), true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', '<span class="nombre">' + eur(l.tva) + '</span>', true) + td('Nature', nat) + td('TVA déductible', '<b class="nombre">' + eur(k.lignes[i].ded) + '</b><span class="gris">' + esc(k.lignes[i].phrase) + '</span>', true) + '</tr>';
+    }).concat(c.horsTva.map(h => '<tr>' + td(ent[0].t, '<b>' + esc(h.lib) + '</b>') + td('Taux', 'sans TVA', true) + td('HT', '<span class="nombre">' + eur(h.mt) + '</span>', true) + td('TVA', '—', true) + td('Nature', '<span class="gris">Somme hors TVA</span>') + td('TVA déductible', '—', true) + '</tr>'));
+    const nonRec = t.tva - k.ded;
+    const regul = k.regul.length ? carte('warn', 'Régularisation sur la déclaration en cours', table([{ t: 'Cadeau déjà déduit' }, { t: 'Bénéficiaire' }, { t: 'HT', n: 1 }, { t: 'TVA collectée', n: 1 }], k.regul.map(g => '<tr>' + td('Cadeau déjà déduit', esc(g.lib)) + td('Bénéficiaire', esc(g.benef)) + td('HT', '<span class="nombre">' + eur(g.ht) + '</span>', true) + td('TVA collectée', '<span class="nombre">' + eur(g.tva) + '</span>', true) + '</tr>')) + '<p class="gris">Le cumul de l’année dépasse le seuil : chaque cadeau du même cumul dont la TVA était déjà déduite reçoit une TVA collectée au taux du bien sur sa valeur d’achat HT ; rien ne se reverse.</p>') : '';
+    const typeSel = modifiable ? '<select class="select-petit" id="ch-type" data-chg="type" aria-label="Type de charge">' + opts(c.type, TYPES.map(x => [x, x])) + '</select>' : esc(c.type);
+    const paiement = modifiable ? '<input class="select-petit" type="date" id="ch-paiement" data-chg="paiement" value="' + esc(c.datePaiement) + '" min="2027-01-01" max="2028-12-31">' : (c.datePaiement ? dFr(c.datePaiement) : '—');
+    return page(fil([{ t: 'Charges de l’établissement', act: 'charges' }, { t: c.num }]) + '<h1>Charge · ' + esc(c.type) + '</h1>', '',
+      alertes +
+      carte('recu', 'Pièce', '<div class="lectures">' + lecture('Fournisseur', esc(F[c.f].nom)) + lecture('N° et date de la pièce', esc(c.num) + ' du ' + dFr(c.datePiece)) + lecture('Établissement', esc(ETAB.nom)) +
+        lecture('Pièce', r ? '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + r.id + '">Facture reçue ' + esc(r.num) + '</button>' : 'PDF déposé') + lecture('Type', typeSel) + lecture('Date de paiement', paiement) +
+        lecture('Mois de TVA', '<b>' + esc(mt.m) + '</b><span class="gris">' + esc(mt.pourquoi) + (modifiable ? ' ; proposé, fixé par le cabinet qui valide' : '') + '</span>') +
+        lecture('État', c.etat === 'validee' ? 'Validée par le cabinet' : 'À valider par le ' + esc(CABINET)) + '</div>') +
+      carte('lignes', 'Lignes', table(ent, lignes) +
+        '<div class="totaux-charge" style="margin-top:12px"><div><span>HT</span><b>' + eur(t.ht) + '</b></div><div><span>TVA de la pièce</span><b>' + eur(t.tva) + '</b></div><div><span>TVA déductible proposée</span><b>' + eur(k.ded) + '</b></div><div><span>Part non récupérable</span><b>' + eur(nonRec) + '</b></div><div><span>TTC</span><b>' + eur(t.ttc) + '</b></div></div>' +
+        '<p class="gris">La nature de chaque ligne donne sa TVA déductible proposée, avec la phrase qui dit pourquoi ; le cabinet la corrige toujours. Une part non récupérable reste dans le coût de la charge.</p>') + regul);
+  }
+
+  /* ---------- rendu ---------- */
+  function rendre(garderDefilement) {
+    let html = '';
+    if (vue.v === 'achats') { html = vueAchats(); menuActif('achats'); }
+    else if (vue.v === 'recues') { html = vueRecues(); menuActif('achats'); }
+    else if (vue.v === 'recue') { html = vueRecue(rec(vue.id)); menuActif('achats'); }
+    else if (vue.v === 'achat') { html = vueAchat(ach(vue.id)); menuActif('achats'); }
+    else if (vue.v === 'charges') { html = vueCharges(); menuActif('charges'); }
+    else if (vue.v === 'charge') { html = vueCharge(chg(vue.id)); menuActif('charges'); }
+    main.innerHTML = html;
+    if (!garderDefilement) {
+      const haut = document.getElementById('app').offsetTop;
+      if (window.scrollY > haut) window.scrollTo(0, haut);
+    }
+  }
+  function aller(v, id, f) { vue = { v: v, id: id || null, filtre: f || vue.filtre || 'toutes' }; fermerMenu(); rendre(false); }
+
+  /* ---------- messages et fenêtres ---------- */
+  function message(texte, genre) {
+    const z = document.getElementById('toasts'); const t = document.createElement('div');
+    t.className = 'toast ' + (genre || 'ok'); t.textContent = texte; z.appendChild(t);
+    setTimeout(() => { t.classList.add('out'); setTimeout(() => t.remove(), 450); }, 4200);
+  }
+  const hote = document.getElementById('hote');
+  let retourFocus = null;
+  function fenetre(icone, titre, sousTitre, corps, pied) {
+    retourFocus = document.activeElement;
+    hote.innerHTML = '<div class="voile voile--centre" data-act="fermer-voile"><section class="fenetre" role="dialog" aria-modal="true" aria-labelledby="titre-fenetre"><div class="fenetre__tete"><span class="fenetre__icone">' + ic(icone) + '</span><div class="fenetre__titres"><h2 class="fenetre__titre" id="titre-fenetre">' + esc(titre) + '</h2><p class="fenetre__sous-titre">' + esc(sousTitre) + '</p></div><button type="button" class="bouton-fermer" aria-label="Fermer" data-act="fermer">' + ic('x') + '</button></div><div class="fenetre__corps"><div class="pile-champs">' + corps + '</div></div><div class="fenetre__pied">' + pied + '</div></section></div>';
+    const prem = hote.querySelector('select, textarea, input, .fenetre__pied .bouton');
+    if (prem) prem.focus();
+  }
+  function fermer() { hote.innerHTML = ''; if (retourFocus && document.contains(retourFocus)) retourFocus.focus(); retourFocus = null; }
+  function champErreur(id, texte) {
+    const c = document.getElementById(id); if (!c) return;
+    c.classList.add('champ__saisie--erreur'); c.setAttribute('aria-invalid', 'true');
+    const a = document.getElementById(id + '-aide'); if (a) a.textContent = texte;
+    c.focus();
+  }
+  const champCode = '<div class="champ"><label class="champ__libelle" for="fe-code">Code de votre application d’authentification</label><input class="champ__saisie champ__saisie--chiffres" id="fe-code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="7" placeholder="000 000" aria-describedby="fe-code-aide"><p class="champ__aide" id="fe-code-aide">Confirmez avec le code à 6 chiffres. Dans cet essai, tout code à 6 chiffres convient.</p></div>';
+  const codeOk = () => /^\d{6}$/.test((document.getElementById('fe-code').value || '').replace(/\s/g, ''));
+
+  function ouvrirRefus(r) {
+    const t = totaux(r);
+    fenetre('x', 'Refuser la facture', F[r.f].nom + ' · ' + r.num,
+      alerte('danger', 'Un refus est définitif : le fournisseur devra émettre un avoir.') +
+      '<div class="lectures">' + lecture('Facture', esc(r.num) + ' · ' + esc(F[r.f].nom)) + lecture('TTC', eur(t.ttc)) + '</div>' +
+      '<div class="champ"><label class="champ__libelle" for="fe-motif">Motif du refus</label><select class="champ__saisie champ__saisie--liste" id="fe-motif" aria-describedby="fe-motif-aide"><option value="">Choisir un motif</option>' + MOTIFS.map(m => '<option value="' + m[0] + '">' + esc(m[1]) + ' (' + m[0] + ')</option>').join('') + '</select><p class="champ__aide" id="fe-motif-aide">Les motifs sont ceux de la liste officielle des motifs de refus (annexe 7 des spécifications externes).</p></div>' +
+      '<div class="champ"><label class="champ__libelle" for="fe-texte">Précision facultative</label><textarea class="champ__saisie" id="fe-texte" rows="3" maxlength="500"></textarea></div>' + champCode,
+      '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--danger" data-act="confirmer-refus" data-id="' + r.id + '">' + ic('x') + 'Refuser la facture</button>');
+  }
+  function ouvrirContestation(r) {
+    fenetre('warn', 'Contester la facture', F[r.f].nom + ' · ' + r.num,
+      alerte('info', 'Le statut 207 « En litige » part au fournisseur, qui peut le lever. Ce qui est né de la facture ne se valide pas tant qu’elle reste contestée.') +
+      '<div class="champ"><label class="champ__libelle" for="fe-texte">Ce qui ne va pas, pour le fournisseur (facultatif)</label><textarea class="champ__saisie" id="fe-texte" rows="3" maxlength="500"></textarea></div>' + champCode,
+      '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--principal" data-act="confirmer-contestation" data-id="' + r.id + '">' + ic('warn') + 'Contester la facture</button>');
+  }
+  function ouvrirImportCharge(r) {
+    const essai = JSON.parse(JSON.stringify(r)); const t = totaux(r);
+    const lignes = (r.nd === 'cadeau' ? r.lignes.map(l => esc(l.lib) + ' : ' + (l.q || 1) + ' lignes, une par bénéficiaire') : parTaux(r).map(x => 'Une ligne à ' + fmtTaux(x.taux) + ' : HT ' + eur(x.ht) + ', TVA ' + eur(x.tva))).concat(r.horsTva.map(h => 'Une ligne sans TVA : ' + esc(h.lib) + ', ' + eur(h.mt)));
+    fenetre('recu', 'Importer en charge', F[r.f].nom + ' · ' + r.num,
+      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Proposition</span>Ce geste n’est écrit dans aucune règle : la règle dit aujourd’hui qu’une facture de frais reste une facture reçue, comptabilisée à l’étape 5.') +
+      '<div class="lectures">' + lecture('Type proposé', esc(essai.type)) + lecture('Nature proposée', esc(NATURES[r.nd].lib)) + lecture('TTC', eur(t.ttc)) + lecture('État de la charge', 'À valider par le ' + esc(CABINET)) + '</div>' +
+      '<ul style="margin:0;padding-left:20px">' + lignes.map(x => '<li>' + x + '</li>').join('') + '</ul>' +
+      '<p class="gris">La charge garde les montants de la facture. Sa TVA déductible et son mois de TVA sont proposés ; le cabinet les corrige toujours.</p>',
+      '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--principal" data-act="confirmer-charge" data-id="' + r.id + '">' + ic('recu') + 'Créer la charge</button>');
+  }
+  function ouvrirRattachement(r) {
+    const brouillons = E.A.filter(a => a.etat !== 'validee').sort((x, y) => y.date.localeCompare(x.date));
+    const liste = brouillons.length ? brouillons.map((a, k) => '<label class="choix-ligne"><input type="radio" name="fe-achat" value="' + a.id + '"' + (k === 0 && a.num === 'DM-2027-117980' ? ' checked' : '') + '><span><b>' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</b><span class="gris">' + dFr(a.date) + ' · HT ' + eur(totaux(a).ht) + ' · brouillon</span></span></label>').join('') : '<p class="gris">Aucun brouillon de facture d’achat : importez d’abord la facture des marchandises.</p>';
+    fenetre('lien', 'Rattacher à une facture d’achat', F[r.f].nom + ' · ' + r.num,
+      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Proposition</span>Le geste vient de la règle des frais d’approche ; son écran n’est écrit dans aucune règle.') +
+      '<div class="lectures">' + lecture('HT du transport', eur(totaux(r).ht)) + lecture('TVA', eur(totaux(r).tva) + ', déductible comme celle d’un achat') + '</div>' +
+      '<fieldset style="border:0;margin:0;padding:0"><legend class="champ__libelle" style="margin-bottom:8px">Achat des marchandises transportées</legend>' + liste + '</fieldset>' +
+      '<p class="gris">Son HT entre dans le coût du stock de cet achat, réparti entre ses lignes selon leur valeur ; il ne se saisit jamais aussi en charge.</p>',
+      '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--principal" data-act="confirmer-rattachement" data-id="' + r.id + '"' + (brouillons.length ? '' : ' disabled') + '>' + ic('lien') + 'Rattacher</button>');
+  }
+
+  /* ---------- gestes ---------- */
+  function histo(r, s, det) { r.histo.push({ d: AUJ, s: s, det: det }); }
+  function importerAchat(r) {
+    E.n += 1;
+    const a = { id: 'ax' + E.n, f: r.f, num: r.num, date: r.date, origine: 'recue', recue: r.id, etat: 'brouillon', frais: [], lignes: r.lignes.map(l => ({ lib: l.lib, q: l.q, pu: l.pu, ht: l.ht, taux: l.taux, tva: l.tva, produit: 'Nouveau produit : ' + l.lib.replace(/s\b/g, '') + ' (créé à la validation)' })) };
+    E.A.unshift(a); r.suite = { type: 'achat', id: a.id }; histo(r, 'Importée', 'Brouillon de facture d’achat');
+    message('Brouillon de facture d’achat créé : il est dans l’onglet « Factures d’achat ».');
+    rendre(true);
+  }
+  function confirmerRefus(r) {
+    const motif = document.getElementById('fe-motif').value; const texte = document.getElementById('fe-texte').value.trim();
+    if (!motif) { champErreur('fe-motif', 'Choisissez un motif : un refus sans motif n’est pas accepté.'); return; }
+    if (!codeOk()) { champErreur('fe-code', 'Saisissez les 6 chiffres du code.'); return; }
+    r.statut = 'refusee'; histo(r, 'Refusée', 'statut 210 · ' + motif + ', ' + libMotif(motif) + (texte ? ' · « ' + texte + ' »' : ''));
+    const af = r.suite && r.suite.type === 'frais' ? ach(r.suite.id) : null;
+    if (af) { af.frais = af.frais.filter(x => x.recue !== r.id); r.suite = null; }
+    fermer(); message(af ? 'Facture refusée : ses frais d’approche sortent du brouillon ' + af.num + '.' : 'Facture refusée : le statut 210 est parti au fournisseur.'); rendre(true);
+  }
+  function confirmerContestation(r) {
+    const texte = document.getElementById('fe-texte').value.trim();
+    if (!codeOk()) { champErreur('fe-code', 'Saisissez les 6 chiffres du code.'); return; }
+    r.statut = 'litige'; histo(r, 'En litige', 'statut 207' + (texte ? ' · « ' + texte + ' »' : ''));
+    fermer(); message('Facture contestée : le statut 207 « En litige » est parti au fournisseur.', 'warn'); rendre(true);
+  }
+  function confirmerCharge(r) {
+    const c = chargeDepuis(r); r.suite = { type: 'charge', id: c.id }; histo(r, 'Importée', 'Charge à valider');
+    fermer(); message('Charge créée, à valider par le ' + CABINET + '.'); aller('charge', c.id);
+  }
+  function confirmerRattachement(r) {
+    const choix = document.querySelector('input[name="fe-achat"]:checked');
+    if (!choix) { message('Choisissez l’achat des marchandises transportées.', 'warn'); return; }
+    const a = ach(choix.value); const t = totaux(r);
+    a.frais.push({ recue: r.id, ht: t.ht, tva: t.tva }); r.suite = { type: 'frais', id: a.id }; histo(r, 'Importée', 'Frais d’approche de l’achat ' + a.num);
+    fermer(); message('Rattachée : ' + eur(t.ht) + ' HT entrent dans le coût du stock de ' + a.num + '.'); aller('achat', a.id);
+  }
+  function validerAchat(a) {
+    const r = a.recue ? rec(a.recue) : null;
+    if (r && r.statut !== 'ouverte') { message(r.statut === 'refusee' ? 'La facture reçue est refusée : ce brouillon ne se valide jamais.' : 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle le reste.', 'warn'); return; }
+    a.etat = 'validee';
+    a.lignes.forEach(l => { l.produit = l.produit.replace(/^Nouveau produit : /, '').replace(/ \(créé à la validation\)$/, ''); });
+    message('Achat validé : ' + a.lignes.map(l => '+' + l.q + ' ' + l.produit).join(', ') + ' en stock.'); rendre(true);
+  }
+
+  /* ---------- menu sur téléphone ---------- */
+  const side = document.getElementById('side');
+  function fermerMenu() { side.classList.remove('open'); document.body.classList.remove('nav-open'); }
+
+  document.addEventListener('click', e => {
+    const a = e.target.closest('[data-act], [data-a]');
+    if (!a) return;
+    const act = a.getAttribute('data-act'); const id = a.getAttribute('data-id');
+    if (act === 'fermer-voile') { if (e.target === a) fermer(); return; }
+    if (!act) {
+      const x = a.getAttribute('data-a');
+      if (x === 'nav') { const ouvert = side.classList.toggle('open'); document.body.classList.toggle('nav-open', ouvert); return; }
+      if (x === 'scrim') { fermerMenu(); return; }
+      if (x === 'go') {
+        let t = ''; try { t = JSON.parse(a.getAttribute('data-r') || '{}').t; } catch (err) { t = ''; }
+        if (t === 'achats') { aller('achats'); return; }
+        if (t === 'charges') { aller('charges'); return; }
+        fermerMenu(); message('Cet essai ne montre que « Factures d’achat » et « Charges de l’établissement ».', 'warn'); return;
+      }
+      message('Hors de cet essai.', 'warn'); return;
+    }
+    if (a.disabled) return;
+    e.preventDefault();
+    switch (act) {
+      case 'onglet': aller(id); break;
+      case 'filtre': vue.filtre = id; rendre(true); break;
+      case 'charges': aller('charges'); break;
+      case 'ouvrir-recue': aller('recue', id); break;
+      case 'ouvrir-achat': aller('achat', id); break;
+      case 'ouvrir-charge': aller('charge', id); break;
+      case 'importer-achat': importerAchat(rec(id)); break;
+      case 'importer-charge': ouvrirImportCharge(rec(id)); break;
+      case 'rattacher': ouvrirRattachement(rec(id)); break;
+      case 'refuser': ouvrirRefus(rec(id)); break;
+      case 'contester': ouvrirContestation(rec(id)); break;
+      case 'lever': { const r = rec(id); r.statut = 'ouverte'; histo(r, 'Litige levé', 'par le fournisseur (simulé dans cet essai)'); message('Le fournisseur a levé le litige.'); rendre(true); break; }
+      case 'confirmer-refus': confirmerRefus(rec(id)); break;
+      case 'confirmer-contestation': confirmerContestation(rec(id)); break;
+      case 'confirmer-charge': confirmerCharge(rec(id)); break;
+      case 'confirmer-rattachement': confirmerRattachement(rec(id)); break;
+      case 'valider-achat': validerAchat(ach(id)); break;
+      case 'fermer': fermer(); break;
+      case 'hors': message('Hors de cet essai.', 'warn'); break;
+      case 'reset': E = etatInitial(); fermer(); aller('recues', null, 'toutes'); message('Essai remis à zéro.'); break;
+      case 'remarques': ouvrirRemarques(); break;
+      case 'envoyer-remarque': envoyerRemarque(); break;
+      default: break;
+    }
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { if (hote.innerHTML) fermer(); else fermerMenu(); return; }
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('tr.clic')) { e.preventDefault(); e.target.click(); }
+  });
+  document.addEventListener('change', e => {
+    const el = e.target; const k = el.getAttribute && el.getAttribute('data-chg');
+    if (!k || vue.v !== 'charge') return;
+    const c = chg(vue.id); if (!c || c.etat === 'validee') return;
+    const i = Number(el.getAttribute('data-i'));
+    if (k === 'nature') c.lignes[i].nd = el.value;
+    if (k === 'benef') c.lignes[i].benef = el.value;
+    if (k === 'type') c.type = el.value;
+    if (k === 'paiement') c.datePaiement = /^\d{4}-\d{2}-\d{2}$/.test(el.value) ? el.value : '';
+    const focusId = el.id || null; const sel = focusId ? null : '[data-chg="' + k + '"][data-i="' + i + '"]';
+    rendre(true);
+    const retour = focusId ? document.getElementById(focusId) : main.querySelector(sel);
+    if (retour) retour.focus();
+  });
+
+  /* ---------- remarques des personnes qui essaient (partagées) ---------- */
+  let db = null; let remarques = []; let etatRq = 'attente';
+  function lieu() {
+    if (vue.v === 'recue') return 'Facture reçue ' + rec(vue.id).num;
+    if (vue.v === 'achat') return 'Achat ' + ach(vue.id).num;
+    if (vue.v === 'charge') return 'Charge ' + chg(vue.id).num;
+    return { achats: 'Onglet « Factures d’achat »', recues: 'Onglet « Reçues »', charges: 'Charges de l’établissement' }[vue.v] || '';
+  }
+  function compteRq() { document.getElementById('nb-rq').textContent = remarques.length ? '(' + remarques.length + ')' : ''; }
+  function listeRq() {
+    if (etatRq === 'absent') return '<p class="statut-rq">Les remarques ne s’enregistrent pas sur cette page ici : écrivez-les dans la conversation.</p>';
+    if (!remarques.length) return '<p class="statut-rq">' + (etatRq === 'attente' ? 'Lecture des remarques…' : 'Aucune remarque pour l’instant. La vôtre sera la première.') + '</p>';
+    return remarques.map(r => '<div class="remarque"><p class="gris">' + esc(r.nom || 'Sans nom') + ' · ' + esc(r.lieu || '') + ' · ' + esc(r.quand || '') + '</p><p>' + esc(r.texte) + '</p></div>').join('');
+  }
+  function ouvrirRemarques() {
+    fenetre('info', 'Vos remarques', 'Sur l’écran « ' + lieu() + ' »',
+      '<div class="champ"><label class="champ__libelle" for="rq-nom">Votre prénom (facultatif)</label><input class="champ__saisie" id="rq-nom" type="text" maxlength="60" autocomplete="given-name"></div>' +
+      '<div class="champ"><label class="champ__libelle" for="rq-texte">Ce qui ne va pas, ce qui manque, ce qui vous plaît</label><textarea class="champ__saisie" id="rq-texte" rows="4" maxlength="2000" aria-describedby="rq-texte-aide"></textarea><p class="champ__aide" id="rq-texte-aide">Toutes les personnes qui ouvrent cette page lisent les remarques.</p></div>' +
+      '<div id="rq-liste">' + listeRq() + '</div>',
+      '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Fermer</button><button type="button" class="bouton bouton--principal" data-act="envoyer-remarque"' + (etatRq === 'absent' ? ' disabled' : '') + '>Envoyer la remarque</button>');
+  }
+  function majListeRq() { const z = document.getElementById('rq-liste'); if (z) z.innerHTML = listeRq(); compteRq(); }
+  function envoyerRemarque() {
+    const t = document.getElementById('rq-texte'); const texte = t.value.trim();
+    if (!texte) { champErreur('rq-texte', 'Écrivez votre remarque avant de l’envoyer.'); return; }
+    if (!db) { message('Les remarques ne s’enregistrent pas ici : écrivez-les dans la conversation.', 'warn'); return; }
+    const d = new Date(); const quand = String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear() + ' à ' + String(d.getHours()).padStart(2, '0') + ' h ' + String(d.getMinutes()).padStart(2, '0');
+    const doc = { texte: texte.slice(0, 2000), nom: document.getElementById('rq-nom').value.trim().slice(0, 60), lieu: lieu(), quand: quand, t: d.toISOString() };
+    const cle = 'rq' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+    db.collection('remarques').doc(cle).set(doc).then(() => { t.value = ''; message('Remarque enregistrée. Merci.'); }).catch(() => { message('Remarque non enregistrée : réessayez, ou écrivez-la dans la conversation.', 'warn'); });
+  }
+  function brancher() {
+    if (!window.claude || typeof window.claude.use !== 'function') { etatRq = 'absent'; majListeRq(); return; }
+    window.claude.use('db').then(base => {
+      if (!base) { etatRq = 'absent'; majListeRq(); return; }
+      db = base;
+      const minuterie = setTimeout(() => { if (etatRq === 'attente') { etatRq = 'pret'; majListeRq(); } }, 10000);
+      db.collection('remarques').onSnapshot(snap => {
+        clearTimeout(minuterie);
+        const l = [];
+        snap.docs.forEach(d => { const v = d.data(); if (v && typeof v.texte === 'string') l.push({ texte: v.texte, nom: typeof v.nom === 'string' ? v.nom : '', lieu: typeof v.lieu === 'string' ? v.lieu : '', quand: typeof v.quand === 'string' ? v.quand : '', t: typeof v.t === 'string' ? v.t : '' }); });
+        remarques = l.sort((x, y) => y.t.localeCompare(x.t)); etatRq = 'pret'; majListeRq();
+      }, () => { clearTimeout(minuterie); etatRq = 'absent'; majListeRq(); });
+    }).catch(() => { etatRq = 'absent'; majListeRq(); });
+  }
+
+  rendre(true);
+  brancher();
+}
+</script>

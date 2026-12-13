@@ -11,3 +11,4 @@ Les tables du cadre Laravel, sans société ni établissement. La table migratio
 | [`jobs`](jobs.md) | Technique | existe | aucun |
 | [`job_batches`](job_batches.md) | Technique | existe | aucun |
 | [`failed_jobs`](failed_jobs.md) | Technique | existe | aucun |
+| [`sessions_editeur`](sessions_editeur.md) | Technique | nouvelle | aucun |

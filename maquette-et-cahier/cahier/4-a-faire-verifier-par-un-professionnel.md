@@ -450,6 +450,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `caisse-et-clotures.md` (ligne « Si l'API est acceptée » de « Caisse et clôtures : une seule caisse par établissement »), `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
+**Complément du 13/12/2026 (étude de la partie 25).**
+
+- **Ce que PILIQI fait, nouveau point :** « L'attestation se délivre d'elle-même par établissement et par version majeure de PILIQI, valable pour les versions mineures de sa racine, au nom du représentant légal de l'éditeur, qui en signe le modèle une fois par version majeure, la date de la validation de la société, ou de la création de l'établissement dans une société validée, pour date d'acquisition ; à une nouvelle version majeure, chaque établissement ouvert reçoit la sienne, l'ancienne restant téléchargeable (R426). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-DECLA-30-10-30-20260325, § 370, 375, 380 et 390, lus mot pour mot le 13/12/2026 sur bofip.impots.gouv.fr : l'attestation est établie par l'éditeur ou son représentant légal, nomme la version et la date d'acquisition, vaut pour les versions mineures de la racine qu'elle identifie, une version majeure en exigeant une nouvelle, et peut se télécharger en ligne. »
+- **Questions au professionnel, nouvelle question :** « Le retrait d'un ticket Z produit sans la clôture de sa journée, son contenu gardé au journal des événements, respecte-t-il l'inaltérabilité (§ 90, 130 et 140), ou faut-il garder la ligne et l'annuler par une écriture « moins » (R428) ? »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (« Attestation », « Ticket Z »), `administration-de-l-editeur.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
+
 ## S18 · TVA non récupérable sur les charges
 
 **Question.** Quelle part de la TVA d'une charge PILIQI propose-t-il comme déductible, selon la nature de la charge ?
@@ -2366,6 +2374,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `connexion-et-securite.md` (ligne « Si l'API est acceptée » de « Double authentification »), `api-et-webhooks.md` (« Jeton de l'API », « Webhooks »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
+**Complément du 13/12/2026 (étude de la partie 25).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le propriétaire qui n'a plus ni application ni code retrouve l'accès par la récupération de l'éditeur : demande avec justificatif, code du courrier recommandé au représentant légal, sept jours où le propriétaire et les administrateurs de tous les établissements peuvent s'opposer, décision de deux opérateurs ; jamais par le seul code (R423). »
+- **Règles, à compléter par :** « `connexion-et-securite.md` (« Double authentification »), `administration-de-l-editeur.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
+
 ## R9 · Réponse unique, durée des liens et pièces déposées
 
 **Question.** Que doivent répondre les refus de connexion, de code et de lien, combien de temps vivent les liens envoyés par e-mail, et que garder des pièces déposées quand le courrier n'a pas abouti ?
@@ -2859,6 +2873,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `comptes-et-equipe.md` (« Données personnelles »), `donnees-personnelles.md`. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
 
+**Complément du 13/12/2026 (étude de la partie 25).**
+
+- **Ce que PILIQI fait, nouveau point :** « L'éditeur est aussi responsable du traitement de son journal, des comptes de ses opérateurs, des demandes de récupération et de leurs pièces, et des journaux du système ; il est sous-traitant pour les données qu'il lit pendant une ouverture ; ses statistiques ne comptent que des nombres, sans société (R421, R422, R423, R425). »
+- **Questions au professionnel, nouvelle question :** « Le compte des documents émis sur tout le site, que lit la page des statistiques, est-il un traitement pour le compte des sociétés ou de l'éditeur (R425) ? »
+- **Règles, à compléter par :** « `administration-de-l-editeur.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
+
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
 **Question.** Comment PILIQI met-il ses conditions générales à disposition, garde-t-il la version acceptée et fait-il accepter une nouvelle version ?
@@ -2933,7 +2954,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Une session prend fin après une inactivité, et au plus après une durée maximale, décidées et documentées (OWASP ASVS 5.0.0, 7.3.1 et 7.3.2 ; référentiel technique, non une loi). Sur un poste reconnu, les durées sont plus longues : une caisse reste ouverte toute une journée de travail.
 - Les 5 ans répondent au délai pendant lequel une société évincée ou l'éditeur peut agir en justice sur une inscription faite à tort.
 - La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe, pour une seule connexion (`comptes-et-equipe.md`, `connexion-et-securite.md`). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
-- Le Conseil d'État a jugé légal le décret n° 2021-1362 du 20 octobre 2021, qui oblige les hébergeurs à garder un an les données techniques de connexion (CE, 30 juin 2023, n° 459724). Si PILIQI entrait dans son champ, l'année de conservation de l'adresse IP y répondrait déjà.
+- Le décret n° 2021-1362 du 20 octobre 2021 oblige les fournisseurs d'accès et les hébergeurs de la LCEN, pour leurs services de communication au public en ligne, à garder cinq ans l'identité civile de l'utilisateur après la fin du contrat et un an ses données de compte, de paiement et de connexion ; le Conseil d'État en a été saisi (CE, 30 juin 2023, n° 459724), son issue n'étant pas relue. PILIQI, qui ne met rien à la disposition du public, n'en relève sans doute pas ; s'il en relevait, l'année de l'adresse IP n'y suffirait pas (corrigé le 13/12/2026, étude de la partie 25 ; R425).
 
 **Ce que PILIQI fait**
 
@@ -2959,6 +2980,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « La liste fermée des effacements de « Caisse et clôtures » renvoie à ces durées (R347). »
 - **Règles, à compléter par :** « `caisse-et-clotures.md` (« Seules s'effacent »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
+**Complément du 13/12/2026 (étude de la partie 25).**
+
+- **Ce que PILIQI fait, nouveau point :** « Les pièces d'une demande de récupération de l'accès du propriétaire ou de transfert forcé s'effacent 30 jours après la décision ; le journal de l'éditeur garde dix ans les actes et un an les connexions de ses opérateurs et leurs adresses IP ; les pages lues pendant une ouverture se gardent trois ans ; les journaux du système, un an (R421, R423, R425). »
+- **Ce sur quoi repose la décision, à compléter par :** « Décret n° 2021-1362 du 20/10/2021, lu mot pour mot le 13/12/2026 dans le Journal officiel n° 246 du 21/10/2021 (texte 3) : il ne vise que les personnes du 1 et du 2 du I de l'article 6 de la LCEN (art. 1), pour les seules données qu'elles collectent « lorsqu'elles assurent la mise en œuvre des services de communication au public en ligne » (art. 8) ; il impose cinq ans pour l'identité civile après la fin du contrat (art. 2) et un an pour l'identifiant, les données du mot de passe et du paiement après la clôture du compte (art. 3 et 4) et pour les données techniques de la connexion (art. 5). PILIQI, qui ne met rien à la disposition du public, n'en relève sans doute pas (R425). L'article 6 de la LCEN dans sa rédaction issue de la loi n° 2024-449 n'est toujours pas lu : à confirmer. »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (« Seules s'effacent »), `administration-de-l-editeur.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
 
 ## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
 
@@ -3503,6 +3531,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Ordonnance n° 45-2138, relue mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : art. 3, I (« Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre ») ; art. 7 ter, I (l'activité d'expertise comptable peut être exercée au sein d'associations de gestion et de comptabilité, « qui ne sont pas membres de l'ordre », et « aucune association ne peut être inscrite au tableau si elle a moins de trois cents adhérents ») ; art. 20 (exercice illégal). Une association de gestion et de comptabilité est donc inscrite au tableau sans être membre de l'Ordre, et se vérifie par la même procédure (règle existante de `cabinets.md`) ; l'étude disait à tort qu'elle « ne se vérifie pas comme un cabinet ». »
 - **Questions au professionnel, nouvelle question :** « Une association de gestion et de comptabilité, dont le code d'activité est 69.20Y ou 69.20Z, peut-elle s'inscrire comme cabinet dans PILIQI, et l'annuaire de l'Ordre la montre-t-il ? »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
+
+**Complément du 13/12/2026 (étude de la partie 25).**
+
+- **Ce que PILIQI fait, nouveau point :** « La vérification, le refus et le constat de la radiation se font sur l'écran de la procédure de l'éditeur, par l'action qui les porte, avec sa justification et sa pièce ; chacun s'inscrit au journal de l'éditeur et au journal d'audit du cabinet, auteur « L'éditeur » (R421, R428). »
+- **Règles, à compléter par :** « `administration-de-l-editeur.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
 
 ## R40 · Caisse sécurisée : les cas où la loi ne l'exige pas, et la restitution des données
 
@@ -9819,7 +9853,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - RGPD, art. 25, § 1 et 2 : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits. Art. 5, § 1, c et e : lus le 13/12/2026 par l'étude seule (copie de l'étude 20).
 - CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture, avec les citations ci-dessus.
-- CNIL, recommandation sur la journalisation (délibération n° 2021-122 du 14/10/2021) : lue en résumé par l'étude seule, le 13/12/2026 ; le texte de la délibération n'est pas lu : à confirmer.
+- CNIL, recommandation sur la journalisation (délibération n° 2021-122 du 14/10/2021) : lue en résumé par l'étude seule, le 13/12/2026, puis lue mot pour mot, § 1 à 23, par l'étude de la partie 25 le même jour (corrigé le 13/12/2026 ; R421).
 - Standard Webhooks, spécification : lue en résumé par l'étude seule, le 13/12/2026 ; référentiel technique, non une loi.
 
 **Questions au professionnel**
@@ -10537,6 +10571,343 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (D7 de `etudes/partie-24.md`, étude de complétude de la partie 24) ; C24.7 levée par la lecture des deux textes ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`, `caisse-et-clotures.md`, `donnees-personnelles.md`). Pages légales à écrire (PC24.1, PC24.2). Réponse d'un professionnel : en attente.
 
+## R420 · Les opérateurs de l'éditeur : des comptes à eux, à double authentification, en sessions courtes, et deux personnes pour chaque geste grave
+
+**Question.** Qui agit pour l'éditeur dans PILIQI, avec quel compte, quelle connexion et quels droits, et comment se font les gestes qui exigent deux personnes (D1 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Chaque personne qui agit pour l'éditeur a son compte d'opérateur, à elle seule, dans une table à part des comptes des sociétés, avec sa garde, son sous-domaine et son cookie ; elle se connecte par identifiant, mot de passe et double authentification sans SMS, une clé de sécurité exigée à la mise en production (Q25.1 a) ; sa session se ferme après 15 minutes sans geste et au plus 8 heures après la connexion ; deux rôles, « Opérateur » et « Administrateur de l'éditeur ».
+- Chaque geste grave se prépare par un opérateur et s'approuve par un autre, chacun dans sa session, dans les 24 heures ; l'éditeur a toujours deux personnes, la seconde pouvant n'avoir qu'un compte limité à l'approbation (Q25.3 a).
+
+**Pourquoi**
+
+- Le sous-traitant prend les mesures de sécurité appropriées, et toute personne qui agit sous son autorité ne traite les données que sur instruction (RGPD, art. 32, § 1 et § 4) ; chaque personne autorisée s'engage à la confidentialité (art. 28, § 3, b).
+- L'ANSSI recommande des comptes d'administration dédiés, individuels, journalisés, au moindre privilège, une authentification à deux facteurs sans SMS, une session de durée limitée et des essais limités (PA-022 et PG-078).
+- Le code existant exige déjà deux opérateurs distincts pour cinq procédures ; sur le web, saisir le secret d'un autre sur son écran ruinerait la preuve des deux personnes.
+
+**Ce que PILIQI fait**
+
+1. Comptes : aucun compte d'une société ni d'un cabinet n'ouvre l'espace de l'éditeur (« Page introuvable. »), aucun opérateur une société ; l'identifiant d'un opérateur n'est unique que parmi les opérateurs, hors des unicités voulues dans tout le logiciel. Un compte naît d'une invitation valable 24 heures ; la personne choisit son mot de passe, met en service sa double authentification, accepte l'engagement de confidentialité et l'avis de journalisation, datés.
+2. Connexion : un seul message d'échec, « Identifiant, mot de passe ou code incorrect. » ; ni « Rester connecté », ni appareil de confiance, ni poste reconnu ; les essais manqués suivent le régime des comptes des sociétés (deux minutes d'attente après cinq essais, doublée à chaque série de cinq, au plus 25 essais par 24 heures, code compris ; `connexion-et-securite.md`), sans aucun poste exempté, et au plus 30 essais par quart d'heure et par adresse IP.
+3. Session : la double authentification se redemande pour chaque geste grave et chaque approbation.
+4. Gestes à deux : révocation, correction d'un SIREN, libération d'un SIRET, annulation d'une cession, retrait d'un ticket Z non signé, changement légal de fin d'exercice, mise en demeure, suspension et levée par l'éditeur, décision d'une récupération ou d'un transfert forcé, ouverture pour un incident ou une réquisition, avoir de PILIQI, liste d'adresses IP, invitation, changement de rôle et désactivation d'un opérateur. L'action relit tout et refait chacun de ses contrôles à l'approbation ; un geste expiré ne se fait pas.
+5. Un seul opérateur actif : aucun geste à deux ne se fait ; il se prépare puis échoit au bout de 24 heures, l'écran disant « Un autre opérateur doit approuver ce geste. » ; les gestes d'un seul opérateur continuent. La seconde personne, hors du personnel de l'éditeur, agit par un contrat ou comme sous-traitant ultérieur inscrit à la liste (RGPD, art. 28, § 2 et § 4).
+6. Revue chaque trimestre ; compte sans connexion depuis 90 jours désactivé ; le dernier administrateur actif n'est jamais suspendu ni désactivé d'office ; mot de passe changé chaque année ; compte d'une personne qui part désactivé le jour même. Un opérateur qui perd son second facteur n'a aucun code de secours : une nouvelle invitation, geste à deux, remplace son compte, sinon la commande de secours.
+7. Premiers comptes : une commande du serveur, qui ne marche que tant qu'il y a moins de deux opérateurs actifs. En secours, quand un opérateur a perdu son second facteur et que son compte est celui du dernier administrateur actif ou que, sans lui, moins de deux opérateurs restent actifs, le geste à deux ne pouvant plus le remplacer, elle invite pour lui un compte nouveau au même rôle, l'ancien se désactivant quand le nouveau est accepté : l'espace ne se bloque jamais. Chaque usage au journal de l'éditeur, avec une alerte à chaque administrateur ; aucun semis.
+8. Chaque geste de l'éditeur porte son jeton unique, lié au contenu de la demande.
+9. Règles : `administration-de-l-editeur.md` (« Opérateurs », « Gestes à deux personnes »), `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, b, art. 32, § 1 et § 4 : lus le 13/12/2026 sur cnil.fr (chapitre IV), en extraits de l'outil de lecture ; art. 29 : lu par l'étude seule.
+- ANSSI, PA-022 v3.0 du 11/05/2021 (R9, R10, R27, R29 à R32, R36, R39) et PG-078 du 08/10/2021 (R8, R10, R12, R14, R18, R30) : listes lues par l'étude le 13/12/2026 ; non relues ici, aucune copie ne s'étant ouverte : numéros des recommandations à confirmer.
+- Les durées (15 minutes, 8 heures, 90 jours, une revue par trimestre, un changement de mot de passe par an) sont des choix de Claude, ni la CNIL ni l'ANSSI n'en fixant de chiffre.
+
+**Questions au professionnel**
+
+- L'engagement de confidentialité accepté dans l'application suffit-il, ou faut-il une clause du contrat de travail ou de prestation de chaque opérateur ?
+- La seconde personne de confiance, hors du personnel de l'éditeur, est-elle un sous-traitant ultérieur à annoncer aux sociétés ?
+
+**État.** Décision prise le 13/12/2026 (D1, Q25.1 et Q25.3 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.1 et Q25.3 options recommandées) ; Q25.7 reste ouverte. Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `paiements-et-avoirs.md`). Maquette à compléter (N25.1, N25.7, N25.14). Réponse d'un professionnel : en attente.
+
+## R421 · Le journal de l'éditeur : en ajout seul, chaîné, gardé selon sa nature, et ce que la société en lit
+
+**Question.** Où s'inscrivent les actes de l'éditeur, pour combien de temps, qui les lit, et que voit la société d'un acte sur elle (D2 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un journal de l'éditeur, à part de tout journal d'une société, en ajout seul, chaîné (HMAC-SHA256), une chaîne par durée de conservation, vérifié chaque nuit, lu seulement dans l'espace de l'éditeur : dix ans pour les actes sur une société, une personne ou un référentiel ; un an pour les connexions, les échecs et les sessions des opérateurs, seules lignes qui gardent l'adresse IP (Q25.5 a). Les pages lues pendant une ouverture se gardent trois ans dans la liste de cette ouverture (R422).
+- Chaque acte sur une société s'inscrit aussi à son journal d'audit, auteur « L'éditeur », avec sa nature, sa date, la catégorie de son motif et ce qui change, jamais le nom de l'opérateur, la justification entière ni la pièce.
+
+**Pourquoi**
+
+- La CNIL recommande de tracer l'auteur, l'heure, la nature et la référence de chaque opération, de ranger les traces à part, d'en limiter l'accès et de les protéger (délibération n° 2021-122, § 6, 7, 12) ; de six mois à un an pour les traces en général (§ 8), jusqu'à trois ans dans les cas les plus courants (§ 19), et plus pour « une obligation légale de conserver des traces » ou une finalité propre, comme la preuve dans un contentieux ou la transparence envers les personnes (§ 20) ; jamais par la seule prescription pénale (§ 19).
+- Les dix ans des actes reposent sur le § 20 : un acte de l'éditeur touche des documents et une piste d'audit que la société garde dix ans (`cahier/1`, ENF-14 ; `caisse-et-clotures.md`, « Conservation et effacements »), et la société doit pouvoir prouver ce qu'on a fait de ses données (RGPD, art. 28, § 3, h). ENF-14 vise les modifications des données comptables et des paramètres, le § 8 les traces de connexion et de consultation : les deux ne se contredisent pas (C25.13).
+- Une chaîne qui mêlerait des lignes de dix ans et d'un an se romprait à chaque effacement : chaque chaîne n'a qu'une durée et s'efface par sa ligne la plus ancienne.
+- `donnees-personnelles.md`, `paiements-et-avoirs.md` et `outillage.md` inscrivent déjà des actes à ce journal (C25.1) ; un acte sur un référentiel du site n'a pas de société.
+
+**Ce que PILIQI fait**
+
+1. Chaque ligne : l'instant, l'opérateur (et le second d'un geste à deux), l'action, la société et l'établissement par uuid, la justification, la pièce chiffrée, le résultat (« fait », ou « refusé » avec son motif) et l'empreinte de la ligne précédente de sa chaîne ; une tête par chaîne garde la dernière empreinte et celle de la dernière ligne effacée.
+2. Chaque nuit, les chaînes se vérifient ; une rupture alerte chaque administrateur de l'éditeur.
+3. Chaque ligne porte son terme et s'efface à ce terme, la plus ancienne d'abord, par la fonction unique des effacements.
+4. Lecture : l'administrateur de l'éditeur lit tout ; l'opérateur lit les actes d'une société dans sa fiche ; personne ne modifie ni n'efface une ligne avant son terme.
+5. Au journal d'audit de la société : la catégorie du motif parmi « À la demande de votre société », « Erreur à corriger », « Sécurité », « Réquisition d'une autorité », « Décision de justice », « Impayé », « Fraude ou usage contraire aux conditions » ; la société qui veut la justification la demande à l'éditeur, qui la donne si aucune loi ne l'interdit ; un acte qui touche deux sociétés s'inscrit à chacune sans rien de l'autre.
+6. Règles : `administration-de-l-editeur.md` (« Journal de l'éditeur »), `emails-audit-fichiers.md` (« Journal d'audit »), `caisse-et-clotures.md` (« Seules s'effacent »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CNIL, délibération n° 2021-122 du 14/10/2021 : lue mot pour mot par l'étude (PDF, § 1 à 23) ; § 8, 19 et 20 relus le 13/12/2026 dans sa copie.
+- RGPD, art. 28, § 3, h, et art. 32 : lus le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture.
+- `cahier/1`, ENF-14 (piste d'audit inaltérable, dix ans).
+
+**Questions au professionnel**
+
+- Dix ans pour les actes de l'éditeur sur une société, et trois ans pour les pages lues pendant une ouverture, sont-ils proportionnés au sens du § 20 de la délibération n° 2021-122 ?
+- Taire le nom de l'opérateur à la société s'accorde-t-il avec l'aide due au responsable du traitement (RGPD, art. 28, § 3, h) ?
+
+**État.** Décision prise le 13/12/2026 (D2 et Q25.5 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.5 option recommandée ; C25.1 et C25.13 levées). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md`). Maquette à compléter (N25.12, E25.1, R25.1). Réponse d'un professionnel : en attente.
+
+## R422 · L'accès de l'éditeur aux données d'une société : une ouverture, en lecture seule, 24 heures au plus, chaque page inscrite
+
+**Question.** Quand et comment l'éditeur lit-il les données métier d'une société ou d'un établissement, que ne lit-il jamais, et que voit la société (D3 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'éditeur ne lit les données métier d'une société que par une ouverture : à la demande du propriétaire ; pour un incident couvert par l'instruction écrite au contrat de sous-traitance ; ou pour répondre à une réquisition d'une autorité, demande de l'administration fiscale comprise, par un export limité à ce qu'elle désigne. Elle vise l'espace de la société, qui ne montre que les pages de la société, jamais un document d'un établissement, ou un établissement qu'elle nomme ; en lecture seule, par l'opérateur qui l'a prise, 24 heures au plus ; chaque page lue s'inscrit.
+- Le propriétaire la voit, avec ses pages lues, et la ferme, sauf une réquisition qui interdit expressément et par écrit de l'en informer, le temps de cette interdiction ou, à défaut de date, un an (Q25.4 a).
+- Hors d'une ouverture, la fiche d'une société ne montre aucune donnée d'activité (Q25.9 a) ; seules les statistiques comptent des documents, sans société (R425).
+
+**Pourquoi**
+
+- Le sous-traitant ne traite que sur instruction documentée du responsable, à moins d'y être tenu par le droit qui s'applique à lui ; il l'en informe alors avant, sauf si ce droit l'interdit pour des motifs importants d'intérêt public (RGPD, art. 28, § 3, a).
+- Une réquisition du procureur, de l'officier de police judiciaire ou du juge d'instruction oblige à remettre les informations, sans pouvoir opposer le secret professionnel sans motif légitime, l'abstention étant punie de 3 750 € d'amende (CPP, art. 60-1, 77-1-1, 99-3). Le secret de l'enquête lie « toute personne qui concourt à cette procédure » (CPP, art. 11) : les textes lus ne disent pas que la personne requise y concourt, ni ne lui imposent de se taire ; seule une interdiction expresse justifie donc de cacher l'ouverture au propriétaire.
+- L'administration fiscale a un droit de communication (LPF, L. 81) ; l'éditeur d'un logiciel de comptabilité, de gestion ou de caisse lui présente, sur sa demande, « tous codes, données, traitements ou documentation qui s'y rattachent » (LPF, L. 96 J) ; les livres d'une société se demandent à la société elle-même (LPF, L. 85) ; les données de connexion des prestataires du 1 et du 2 du I de l'article 6 de la LCEN ne se demandent qu'avec une autorisation préalable (LPF, L. 96 G), ce que PILIQI n'est sans doute pas (R425).
+- `developpement.md` (« Principes de sécurité ») veut un moyen explicite et audité ; la feuille de route (étape 13) veut l'accès aux données d'un établissement seulement explicite et audité : une ouverture de l'espace de la société ne montre donc aucun document d'un établissement (C25.10).
+
+**Ce que PILIQI fait**
+
+1. Demande du propriétaire : sur « Assistance de PILIQI », il coche l'espace de la société ou un établissement, écrit le motif, confirme par sa double authentification ; un opérateur la prend dans les sept jours, sinon elle échoit.
+2. Incident ou réquisition : deux opérateurs ; la réquisition déposée en pièce chiffrée avec sa référence ; le propriétaire prévenu au début par e-mail, « À faire » et cloche, sauf l'interdiction de Q25.4, prévenu à son terme ; l'administrateur de l'éditeur prévenu un mois avant ce terme.
+3. Pendant l'ouverture : un cadre rouge « Lecture seule de l'éditeur · [motif] · jusqu'à HH h » ; ni écriture, ni e-mail, ni téléchargement hors de l'export d'une réquisition ; chaque page lue s'inscrit, l'objet par son uuid ; elle se ferme au plus 24 heures après sa prise, plus tôt par le propriétaire (« Fermer l'accès ») ou par l'opérateur, sans prolongation.
+4. Jamais lus : empreintes de mot de passe, secrets de double authentification, jetons et codes, IBAN entier, pièces d'identité et justificatifs déposés par la société, données des salariés et des foyers fiscaux, messages entre la société et son cabinet, caisse personnelle d'un vendeur hors de ses totaux.
+5. Le propriétaire lit, dans « Assistance de PILIQI », chaque ouverture et la liste de ses pages lues, gardée trois ans ; son journal d'audit en porte le début, la fin et le nombre de pages lues.
+6. Le cabinet lié et l'expert-comptable déclaré ne voient aucune ouverture.
+7. Règles : `administration-de-l-editeur.md` (« Ouverture »), `developpement.md` (« Principes de sécurité »), `emails-audit-fichiers.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, a, et art. 32, § 4 : lus le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture ; art. 29 : lu par l'étude seule.
+- CPP, art. 11, 60-1, 77-1-1 et 99-3 : lus mot pour mot dans l'édition de codes.droit.org du 05/12/2026 (dernière modification du 04/12/2026), extraits relus le 13/12/2026. Code pénal, art. 434-7-2 (révélation d'informations d'une enquête) : non lu, à confirmer.
+- LPF, L. 81, L. 85, L. 96 G et L. 96 J : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 27/11/2026 (dernière modification du 01/10/2026) ; L. 96 J y porte une version de l'ordonnance n° 2026-265 du 08/04/2026 notée « (VD) », dont la date d'effet n'est pas lue : à confirmer.
+- La durée de 24 heures et le délai de sept jours sont des choix de Claude.
+
+**Questions au professionnel**
+
+- L'éditeur requis « concourt-il » à la procédure au sens de l'article 11 du CPP, ou l'article 434-7-2 du Code pénal lui impose-t-il de se taire sans interdiction expresse ?
+- L'instruction écrite d'avance au contrat de sous-traitance pour les incidents suffit-elle comme « instruction documentée » ?
+
+**État.** Décision prise le 13/12/2026 (D3, Q25.4 et Q25.9 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.4 et Q25.9 options recommandées ; remplace AD1 du plan ; C25.9 et C25.10 levées). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `developpement.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`). Maquette à compléter (N25.4, N25.11, N25.19). Réponse d'un professionnel : en attente.
+
+## R423 · Récupération de l'accès du propriétaire et transfert forcé de la propriété : justificatif, courrier, code, sept jours d'opposition, deux opérateurs
+
+**Question.** Comment une société qui a perdu l'accès de son propriétaire, ou dont le dirigeant a changé sans transmission, le retrouve-t-elle, sans qu'un usurpateur prenne la société (D4 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Deux procédures sur un même chemin : la récupération rend au propriétaire l'accès à son compte ; le transfert forcé propose la propriété au compte que le représentant légal désigne, un administrateur actif ou, sinon, un compte nouveau d'administrateur créé par une invitation (Q25.8 a). Chacune part d'une demande avec justificatif, passe par un courrier recommandé au représentant légal, au siège officiel, par le code saisi, puis par sept jours où le propriétaire et chaque administrateur de tous les établissements peuvent s'opposer, et se termine par la décision de deux opérateurs.
+- La propriété ne passe, comme à une transmission, que quand le compte désigné l'accepte avec son propre mot de passe, différent de son identifiant, sa double authentification en service et son adresse contrôlée comme à une transmission.
+
+**Pourquoi**
+
+- La feuille de route (étape 13) l'impose : justificatif, code reçu par courrier recommandé à l'adresse officielle, délai d'opposition de 7 jours.
+- `connexion-et-securite.md` y renvoie : personne d'autre ne redonne l'accès du propriétaire ; un code juste ne connecte personne (`inscription-et-verification.md`).
+- `comptes-et-equipe.md` (« Transmission de la propriété », décision du 09/12/2026) ne laisse transmettre que le propriétaire : sans lui, seule une procédure de l'éditeur, plus forte, déplace la propriété, et elle garde les conditions de la transmission pour le compte qui la reçoit (C25.4).
+- Le recouvrement d'un accès ne doit pas être plus faible que l'authentification elle-même (ANSSI, PG-078, R30, à confirmer).
+
+**Ce que PILIQI fait**
+
+1. Demande depuis « Aide et contact » : nom, adresse e-mail, SIREN, nature, extrait Kbis (ou avis de situation au répertoire Sirene) de moins de trois mois, pièce d'identité et, s'il le faut, mandat. Elle se range dans une table du site, sans lire aucune société ; chaque réponse au demandeur est la même, SIREN inscrit ou non : « Votre demande est reçue. L'éditeur l'examine sous dix jours. », puis le refus et son motif, ou « Votre demande est recevable : si une société de ce SIREN utilise PILIQI, un courrier recommandé part à son représentant légal, au siège inscrit au registre. ».
+2. Examen par un opérateur, qui compare les pièces au registre national des entreprises (ou au répertoire Sirene) ; les pièces se gardent chiffrées et s'effacent 30 jours après la décision.
+3. Courrier recommandé comme celui de la vérification ; il dit la nature de la procédure, le code et sa page, les 30 jours, les sept jours d'opposition, et « Si vous n'avez rien demandé, ne saisissez pas ce code et écrivez à l'éditeur. ».
+4. Code saisi dans les 30 jours, sinon la procédure s'abandonne : le propriétaire et chaque administrateur de tous les établissements reçoivent un e-mail, une ligne d'« À faire » et la cloche, avec « Je m'oppose » ; un compte qui s'oppose le fait connecté, double authentification redemandée.
+5. Opposition pendant sept jours de 24 heures : une opposition arrête la procédure ; la société et le demandeur en sont prévenus, sans le nom de qui s'est opposé.
+6. Décision par deux opérateurs : récupération, par un lien de confirmation valable 24 heures vers la nouvelle adresse, double authentification remise à zéro, appareils de confiance retirés, sessions fermées ; transfert forcé, par une proposition de la propriété liée à la procédure, sans demandeur de la société ; l'ancien propriétaire devient administrateur comme à une transmission ; le nouveau signe les attestations à la main.
+7. Une seule procédure en cours par société ; une transmission faite par le propriétaire pendant elle la clôt sans suite ; la décision refuse une société dont le propriétaire a changé depuis la demande.
+8. Chaque étape au journal de l'éditeur et au journal d'audit de la société.
+9. Règles : `administration-de-l-editeur.md` (« Récupération de l'accès du propriétaire et transfert forcé de la propriété »), `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Feuille de route, étape 13 ; `inscription-et-verification.md` (« Courrier recommandé ») ; `comptes-et-equipe.md` (« Transmission de la propriété »).
+- ANSSI, PG-078, R30 : lu par l'étude seule ; à confirmer.
+- RGPD, art. 32 : lu le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture.
+
+**Questions au professionnel**
+
+- Un transfert forcé décidé sur un extrait Kbis et un courrier au représentant légal, sans opposition, engage-t-il l'éditeur si le titulaire évincé conteste ?
+- Faut-il garder les pièces plus de 30 jours après la décision, pour prouver la procédure en cas de litige ?
+- Faut-il refuser « Transmettre la propriété » pendant une procédure, ce que la liste des contrôles de la transmission (`comptes-et-equipe.md`, décision du 09/12/2026) ne prévoit pas, plutôt que de laisser la transmission clore la procédure ?
+
+**État.** Décision prise le 13/12/2026 (D4 et Q25.8 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.8 option recommandée ; C25.2 et C25.4 levées). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md`). Maquette à compléter (N25.9, N25.20, E25.4 à E25.6). Réponse d'un professionnel : en attente.
+
+## R424 · La suspension par l'éditeur d'une société ou d'un établissement, et sa levée
+
+**Question.** Pour quels motifs l'éditeur suspend-il une société ou un seul établissement, avec quel préavis, comment le dit-il, et qui lève la suspension (D5 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'éditeur suspend, par deux opérateurs, une société ou un établissement pour un motif d'une liste fermée (sécurité ; fraude ou usage contraire aux conditions ; décision d'une autorité ou de justice ; demande du représentant légal), après une mise en demeure de huit jours, sauf pour la sécurité, une décision d'une autorité qui l'ordonne ou une fraude en cours (Q25.6 a) ; la suspension se notifie le jour même ; seul l'éditeur la lève, par deux opérateurs.
+- Un établissement suspendu par l'éditeur est en lecture seule, le reste de la société continuant ; il se ferme encore, ne se rouvre ni ne se modifie ; un jour où il est suspendu ne compte pas pour lui dans l'abonnement, qui ne se suspend qu'au niveau de la société.
+
+**Pourquoi**
+
+- « Une partie peut suspendre l'exécution de son obligation dès lors qu'il est manifeste que son cocontractant ne s'exécutera pas à l'échéance et que les conséquences de cette inexécution sont suffisamment graves pour elle. Cette suspension doit être notifiée dans les meilleurs délais. » (C. civ., art. 1220) ; l'exception d'inexécution suppose une inexécution « suffisamment grave » (art. 1219).
+- La feuille de route (étape 13) veut la suspension d'une société ou d'un établissement ; l'étape 12 met la suspension de l'abonnement au niveau de la société : la suspension d'un établissement par l'éditeur n'est pas celle de l'abonnement.
+- `societe-et-etablissements.md` (décision de l'éditeur du 10/12/2026) : lecture seule, obligations qui survivent, fermeture permise ; une réouverture ne lève jamais une suspension de l'éditeur.
+- La suspension pour impayé reste celle de R404 : motif l'impayé, levée d'elle-même au paiement, au niveau de la société ; les deux peuvent courir ensemble.
+
+**Ce que PILIQI fait**
+
+1. Mise en demeure : par e-mail et « À faire » au propriétaire et aux administrateurs de tous les établissements, avec le motif, ce qu'il faut faire et la date de la suspension ; à son terme, deux opérateurs relisent et suspendent, ou la closent sans suite.
+2. Notification le jour même, par e-mail et bandeau, au propriétaire et aux administrateurs de tous les établissements, avec la catégorie du motif et « Contacter l'éditeur » ; les autres comptes voient le seul bandeau ; un établissement suspendu dit « Cet établissement est suspendu par l'éditeur depuis le JJ/MM/AAAA. ».
+3. Le cabinet lié et l'expert-comptable déclaré voient « Suspendue » pour une société suspendue, jamais le motif ni la mise en demeure.
+4. Levée par deux opérateurs, notifiée de même ; jamais par une réouverture ni par un paiement.
+5. Chaque geste au journal de l'éditeur et au journal d'audit de la société.
+6. Règles : `administration-de-l-editeur.md` (« Suspension par l'éditeur »), `abonnements.md`, `tableau-de-bord.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, art. 1219 et 1220 : lus mot pour mot dans l'édition de codes.droit.org du 20/11/2026 (dernière modification du 29/07/2026), extraits relus le 13/12/2026.
+- Conditions générales, partie « Suspension par l'éditeur » (CG25.2), à écrire par l'éditeur.
+- Huit jours de préavis : choix de Claude.
+
+**Questions au professionnel**
+
+- Une suspension pour sécurité, sans faute de la société, peut-elle se fonder sur l'article 1220, ou seulement sur une clause des conditions générales ?
+- Les jours d'une suspension pour sécurité, sans faute de la société, doivent-ils se rembourser ou seulement ne pas se compter ?
+
+**État.** Décision prise le 13/12/2026 (D5 et Q25.6 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.6 option recommandée). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `abonnements.md`, `tableau-de-bord.md`). Maquette à compléter (N25.10, E25.2, E25.7). Pages légales à écrire (CG25.2). Réponse d'un professionnel : en attente.
+
+## R425 · Les statistiques de l'éditeur et les journaux du système
+
+**Question.** Que peut savoir l'éditeur de l'usage de PILIQI, d'où le lit-il, et que gardent les journaux du système (D6 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Les statistiques ne sont que des nombres du site, jamais un montant, jamais une société, jamais par société. Aucune table du site ne les garde : la page compte, pour les seuls jours affichés, les tickets, factures et avoirs des `totaux_ventes_jour` de tous les établissements, et les sociétés, cabinets, établissements et comptes sur l'index de leur état ; un nombre inférieur à 10 s'affiche « moins de 10 ».
+- Les journaux du système ne portent aucune donnée personnelle et s'effacent un an après leur écriture.
+
+**Pourquoi**
+
+- « Chaque table de totaux est une table d'établissement » et « aucun écran ne lit plus que ce qu'il montre » (`developpement.md`, « Vitesse », décision de l'éditeur du 09/12/2026) : une table de nombres du site serait une table de totaux hors d'un établissement ; additionner, pour les seuls jours affichés, les nombres que `totaux_ventes_jour` porte déjà, sur un index qui les couvre, suit la règle comme la vue de la société additionne ses établissements (C25.12).
+- Les nombres sans valeur datée (comptes connectés un jour passé, comptes avec double authentification à une date passée) ne se montrent qu'au présent ; les tickets Z ne se comptent pas, un ticket Z manquant passant par les journaux du système.
+- Un sous-traitant qui détermine lui-même les finalités d'un traitement en devient responsable (RGPD, art. 28, § 10) : aucun nombre ne se lit ni ne se garde par société.
+- Les journaux du système se gardent de six mois à un an (CNIL, délibération n° 2021-122, § 8), sans donnée excessive (§ 18). Le décret n° 2021-1362, que citait le plan, ne vise que les fournisseurs d'accès et les hébergeurs du 1 et du 2 du I de l'article 6 de la LCEN, pour les seules données qu'ils collectent « lorsqu'elles assurent la mise en œuvre des services de communication au public en ligne » (art. 1 et 8) : PILIQI, qui ne met rien à la disposition du public, n'en relève pas, et l'année des journaux repose sur la CNIL seule (C25.8).
+
+**Ce que PILIQI fait**
+
+1. La page des statistiques, lue par l'administrateur de l'éditeur seul : sociétés inscrites, validées, suspendues, résiliées, révoquées ; cabinets ; établissements ouverts par territoire et par activité ; comptes actifs et, au présent, comptes avec double authentification ; documents émis par jour ; procédures, ouvertures et alertes de l'éditeur.
+2. Elle ne lit ni une table de documents, ni une table de totaux par client, vendeur ou produit, ni une ligne d'un vendeur de `totaux_ventes_jour`, seulement la somme de ses nombres par jour ; sa lecture s'inscrit au journal de l'éditeur.
+3. Les journaux du système : source, gravité, résumé sans donnée personnelle, détail technique sans corps de requête, adresse e-mail ni identifiant de connexion, lu le et par ; effacés un an après leur écriture par la fonction unique.
+4. Règles : `administration-de-l-editeur.md` (« Statistiques et journaux du système »), `developpement.md` (« Vitesse »), `caisse-et-clotures.md` (« Seules s'effacent »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, a : lu le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture ; § 10 : lu par l'étude seule.
+- CNIL, délibération n° 2021-122, § 8 et § 18 : lus par l'étude ; § 8 relu le 13/12/2026.
+- Décret n° 2021-1362 du 20/10/2021 : lu mot pour mot le 13/12/2026 dans le Journal officiel n° 246 du 21/10/2021 (texte 3).
+- LCEN, art. 6, dans sa rédaction issue de la loi n° 2024-449 : non lu (Légifrance refuse la lecture automatique) ; d'après une recherche, son I, 2 définit l'hébergeur par renvoi au iii du g de l'article 3 du règlement (UE) 2022/2065 : à confirmer.
+
+**Questions au professionnel**
+
+- Le compte des documents émis, sur tout le site, est-il un traitement pour le compte des sociétés (à dire au contrat) ou de l'éditeur (à dire dans sa politique de confidentialité) ?
+- PILIQI est-il un « fournisseur de services d'hébergement » au sens de l'article 6 de la LCEN dans sa rédaction issue de la loi n° 2024-449 ?
+
+**État.** Décision prise le 13/12/2026 (D6 de `etudes/partie-25.md`, étude de complétude de la partie 25, sans la table `statistiques_editeur_jour` qu'elle proposait ; C25.8 et C25.12 levées). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `developpement.md`, `caisse-et-clotures.md`). Maquette à compléter (N25.13, N25.18). Réponse d'un professionnel : en attente.
+
+## R426 · L'attestation de l'éditeur : une par établissement et par version majeure, au nom de son représentant légal
+
+**Question.** Quand, pour quelle version et au nom de qui l'éditeur délivre-t-il l'attestation individuelle de la caisse (D7 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Une attestation par établissement et par version majeure de PILIQI, valable pour les versions mineures de sa racine, délivrée d'elle-même à la validation de la société ou à la création d'un établissement dans une société validée, puis à chaque version majeure ; établie au nom du représentant légal de l'éditeur, qui en signe le modèle une fois par version majeure ; la date de la validation, ou de la création de l'établissement, pour date d'acquisition.
+
+**Pourquoi**
+
+- « L'attestation doit être individuelle, c'est-à-dire délivrée nominativement à l'assujetti à la TVA qui la produit » ; elle « doit être établie par l'éditeur du logiciel ou du système de caisse ou par son représentant légal lorsqu'il s'agit d'une société » (BOI-TVA-DECLA-30-10-30, § 370).
+- Elle nomme le logiciel, « y compris la version du logiciel concernée », et « la date à laquelle le logiciel ou système a été acquis par l'assujetti » (§ 375) ; elle reste valable pour les versions mineures si elle identifie « la racine de la dernière version majeure » et les subdivisions des versions mineures, et « toute nouvelle version majeure » en exige une nouvelle (§ 380).
+- Elle peut être délivrée « de manière dématérialisée (par exemple, par téléchargement en ligne d'une attestation à compléter par l'assujetti pour y mentionner notamment son identité complète) », conforme au modèle du BOI-LETTRE-000242 (§ 390) : PILIQI la complète de l'identité de la société qu'il connaît. Le tempérament du document présigné du § 370 vise « l'achat physique du logiciel » : PILIQI n'en a pas besoin.
+- `caisse-et-clotures.md` (« Attestation ») ; S17.
+
+**Ce que PILIQI fait**
+
+1. Le représentant légal de l'éditeur signe, dans l'espace de l'éditeur, le modèle de chaque version majeure (racine « 1 », versions mineures « 1.x »), avec l'engagement de n'utiliser ces subdivisions que pour les versions mineures ; son nom et sa qualité s'impriment sur chaque attestation.
+2. À la validation d'une société, et à la création d'un établissement dans une société validée, PILIQI délivre l'attestation de chaque établissement, complétée de l'identification de la société, de la version majeure et de la date d'acquisition.
+3. À une nouvelle version majeure, chaque établissement ouvert reçoit la sienne le jour de sa mise en service ; l'ancienne reste téléchargeable.
+4. Le PDF et son empreinte se gardent dix ans ; l'opérateur n'y intervient que pour en redonner une copie ; « caisse sécurisée », jamais « certifiée ».
+5. Règles : `caisse-et-clotures.md` (« Attestation »), `administration-de-l-editeur.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-DECLA-30-10-30-20260325, § 370, 375, 380 et 390 : lus mot pour mot le 13/12/2026 sur bofip.impots.gouv.fr (version publiée le 25/03/2026).
+
+**Questions au professionnel**
+
+- Pour un logiciel en ligne, la date de la validation de la société vaut-elle « date à laquelle le logiciel ou système a été acquis » ?
+- Le modèle signé une fois par version majeure par le représentant légal, puis complété par PILIQI, répond-il au § 390 ?
+
+**État.** Décision prise le 13/12/2026 (D7 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; complète S17 ; C25.7 levée). Règles écrites le 13/12/2026 (`caisse-et-clotures.md`, `administration-de-l-editeur.md`). Maquette à compléter (N25.15, E25.9). Réponse d'un professionnel : en attente.
+
+## R427 · La sécurité de l'espace de l'éditeur, et NIS 2
+
+**Question.** Comment l'espace de l'éditeur se protège-t-il, et PILIQI est-il soumis à la directive NIS 2 (D8 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'espace de l'éditeur a son sous-domaine, ses en-têtes, sa liste d'adresses IP tenue par l'administrateur de l'éditeur (Q25.2 a), ses limites d'essais et ses alertes, sans service extérieur (Q25.7, ouverte).
+- NIS 2 ne s'applique pas tant que l'éditeur reste une petite entreprise, sauf désignation ; PILIQI suit quand même les recommandations de l'ANSSI.
+
+**Pourquoi**
+
+- La directive (UE) 2022/2555 range les fournisseurs de services d'informatique en nuage dans son annexe I, point 8, et vise les entreprises moyennes et plus (art. 2, § 1), sauf les cas de son § 2. Une petite entreprise occupe « moins de 50 personnes » et son « chiffre d'affaires annuel ou le total du bilan annuel n'excède pas 10 millions d'euros » (recommandation 2003/361/CE, annexe, art. 2, § 2), les entreprises partenaires et liées comptées (art. 3).
+- La loi française de transposition n'est pas adoptée au 13/12/2026 : la commission mixte paritaire s'est accordée le 10/12/2026, le vote définitif étant annoncé pour la semaine suivante.
+- L'ANSSI recommande un poste d'administration dédié et des journaux centralisés à part (PA-022) ; la CNIL, des alertes sur les traces (délibération n° 2021-122, § 9).
+
+**Ce que PILIQI fait**
+
+1. Adresse : un sous-domaine propre à l'éditeur ; une adresse de l'éditeur ouverte sur le domaine des sociétés, ou hors de la liste d'adresses IP, rend « Page introuvable. ».
+2. En-têtes : politique de sécurité du contenu stricte, sans script extérieur ; aucune intégration en cadre ; transport sécurisé strict ; aucune mise en cache ; aucun référent.
+3. Limites : les essais de connexion de R420 ; dix gestes graves par heure et par opérateur.
+4. Alertes à chaque administrateur de l'éditeur, par e-mail et dans l'espace : adresse IP nouvelle de la liste, cinq échecs de suite, rupture d'une chaîne du journal, plus de 50 pages lues en une heure pendant une ouverture, geste préparé hors des heures ouvrées.
+5. Aucun outil extérieur d'administration, de surveillance ou de statistiques tant que l'éditeur n'a pas répondu à Q25.7.
+6. Règles : `administration-de-l-editeur.md` (« Sécurité de l'espace »), `outillage.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Directive (UE) 2022/2555, art. 2, art. 6, annexe I, considérant 33 : lus par l'étude sur EUR-Lex.
+- Recommandation 2003/361/CE, annexe, art. 2 et 3 : lus le 13/12/2026 dans la copie de marche-public.fr, en extraits de l'outil de lecture (EUR-Lex rendait une page vide).
+- Projet de loi « résilience des infrastructures critiques et renforcement de la cybersécurité » : état lu le 13/12/2026 dans un article de LCP, en résumé de l'outil de recherche ; texte final non lu.
+- ANSSI, PA-022 : lu par l'étude seule ; à confirmer. CNIL, délibération n° 2021-122 : lue par l'étude.
+
+**Questions au professionnel**
+
+- La loi française de transposition, une fois promulguée, garde-t-elle les seuils de la directive pour les fournisseurs de services d'informatique en nuage ?
+- L'éditeur, une fois au-dessus des seuils, serait-il « entité importante » : à quelle date et par quelle inscription ?
+
+**État.** Décision prise le 13/12/2026 (D8 et Q25.2 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; Q25.2 option recommandée) ; Q25.7 reste ouverte ; à revoir à la promulgation de la loi. Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `outillage.md`). Maquette à compléter (N25.1). Réponse d'un professionnel : en attente.
+
+## R428 · Les procédures de l'éditeur à l'écran : mêmes contrôles, messages clairs, ce que voit chaque partie ; violations et demandes transmises
+
+**Question.** Comment les procédures `editeur:*` passent-elles à l'écran, que voit chaque société touchée, et comment se tiennent le registre des violations et la transmission des demandes (D9 de `etudes/partie-25.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Chaque procédure se fait à l'écran par l'action qui la fait aujourd'hui, avec ses contrôles, sa justification, sa pièce chiffrée et, pour un geste grave, deux opérateurs ; ses messages ne nomment ni commande ni option. Une procédure qui touche deux sociétés ne dit à aucune l'identité de l'autre. Le retrait d'un ticket Z non signé garde son contenu entier au journal des événements. L'éditeur tient le registre de ses violations.
+
+**Pourquoi**
+
+- Le code existant porte déjà les règles de chaque procédure ; un écran qui les recopierait divergerait.
+- `isolation-et-lectures.md` (« Unicités voulues dans tout le logiciel ») : une unicité voulue ne se révèle que dans les cas listés.
+- Les corrections « s'effectuent par des opérations de « plus » et de « moins » et non par modification directe des données d'origine enregistrées » (BOI-TVA-DECLA-30-10-30, § 90) ; le logiciel doit « empêcher leur suppression ou modification sans laisser de trace » (§ 130) et garantir « la restitution des données dans l'état de leur enregistrement d'origine » (§ 140).
+- Le responsable documente toute violation (RGPD, art. 33, § 5) ; le sous-traitant prévient le responsable « dans les meilleurs délais » (art. 33, § 2).
+
+**Ce que PILIQI fait**
+
+1. Chaque procédure : une page qui dit la règle en une phrase, ses champs, l'aperçu de ce qui changera et de ce que verra la société, la justification et la pièce ; « Préparer » (geste à deux) ou « Faire » ; l'action relit tout au moment de faire.
+2. Révocation : la société révoquée lit « Votre société est révoquée : son SIREN n'était pas le vôtre. Vos documents restent consultables et téléchargeables. » ; l'entité correcte ne lit rien de la société révoquée.
+3. Libération d'un SIRET : la société qui le réservait lit « Le SIRET de [établissement] a été libéré par l'éditeur. » ; son titulaire lit seulement que le SIRET est libre.
+4. Correction d'un SIREN : la société lit « Votre SIREN a été corrigé par l'éditeur. » et son nouveau numéro ; l'autre inscription du même SIREN ne lit rien.
+5. Retrait d'un ticket Z non signé, par deux opérateurs : le journal des événements (JET 270 `ticket_z_non_signe`) garde, en plus du numéro, de la journée et du nombre de documents détachés, chaque total du ticket Z retiré, son grand total et son empreinte.
+6. Registre des violations de l'éditeur : nature, catégories et nombre approximatif de personnes et d'enregistrements, conséquences, mesures, dates (connue, CNIL prévenue, sociétés prévenues), motif d'un retard.
+7. Transmettre une demande d'une personne : l'écran ne montre que la société désignée par son SIREN ou sa dénomination exacte.
+8. Règles : `administration-de-l-editeur.md` (« Procédures à l'écran »), `caisse-et-clotures.md` (« Ticket Z »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOI-TVA-DECLA-30-10-30-20260325, § 90, 130 et 140 : lus mot pour mot le 13/12/2026 sur bofip.impots.gouv.fr.
+- RGPD, art. 33, § 2 et § 5 : lus le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture.
+- Code existant, commit 32bc84a4.
+
+**Questions au professionnel**
+
+- Le retrait d'un ticket Z produit sans la clôture de sa journée, son contenu gardé au journal des événements, respecte-t-il l'inaltérabilité, ou faut-il garder la ligne et l'annuler par une écriture « moins » ?
+
+**État.** Décision prise le 13/12/2026 (D9 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; C25.6 et C25.11 levées) ; Q25.10 reste ouverte pour l'annulation d'une cession. Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `caisse-et-clotures.md`, `isolation-et-lectures.md`). Maquette à compléter (N25.8, N25.17). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -10617,6 +10988,19 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Question (Q24.5 de `etudes/partie-24.md`) : quelle plateforme agréée pour les factures de l'éditeur ? Recommandation de Claude (option a, pour les images seulement) : SUPER PDP, par un compte de l'éditeur à son nom, distinct de ceux des sociétés, aucune donnée d'une société ne passant par ce compte, ni l'inverse ; option b : une autre plateforme agréée, avec un second pilote.
 - En attendant : le statut de transmission d'une facture de PILIQI se dessine dans la maquette (N24.2) ; rien ne se code.
 
+## Q25.7 · Des outils extérieurs d'administration, de surveillance, de journaux ou de statistiques (en attente de l'éditeur)
+
+- Règle actuelle : un service extérieur qui recevrait des données de PILIQI se soumet à l'éditeur, un par un, avant le début du code (`outillage.md`, décision de l'éditeur) ; un outil extérieur d'administration, de surveillance, de journaux ou de statistiques de l'éditeur en fait partie (`outillage.md`, `administration-de-l-editeur.md`).
+- Question (Q25.7 de `etudes/partie-25.md`) : l'éditeur utilise-t-il un outil extérieur pour administrer, surveiller ou compter PILIQI ? Recommandation de Claude (option a, pour les images seulement) : aucun, tout se fait dans PILIQI (journaux du système, alertes par e-mail, statistiques lues dans les tables de totaux des établissements) ; option b : un outil de surveillance de la disponibilité, sans aucune donnée d'une société, inscrit au registre des sous-traitants s'il reçoit une donnée personnelle ; option c : un service de collecte de journaux et d'alertes, avec son contrat de sous-traitance et son lieu d'hébergement.
+- En attendant : les écrans de l'espace de l'éditeur se dessinent dans la maquette sans outil extérieur (N25.2, N25.13, N25.18) ; le code de l'espace de l'éditeur ne s'écrit pas ; l'étape 13 de la feuille de route et le lot L84 de `cahier/5` attendent la réponse écrite.
+
+## Q25.10 · L'annulation d'une cession (en attente de l'éditeur)
+
+- Règle actuelle : deux décisions écrites de l'éditeur se lisent de deux façons. La feuille de route, étape 13, compte parmi les procédures de l'éditeur l'« annulation d'une cession », et le code (`AnnulerCessionAction`) annule une cession enregistrée par erreur, avant toute opération qui la suit, par deux opérateurs, l'établissement reprenant son ancien motif de fermeture ou devenant « fermé temporairement », que la société peut rouvrir. `societe-et-etablissements.md` dit « Un établissement cédé ne se rouvre jamais. » (sous la décision de l'éditeur du 10/12/2026), et `cahier/2` a le déclencheur `etablissements_cede_ne_se_rouvre_pas` (C25.3).
+- Première lecture : une cession annulée n'a jamais eu lieu ; l'établissement n'est pas « cédé » et peut se rouvrir, la règle du 10/12/2026 ne visant que les cessions qui ont eu lieu. Seconde lecture : la règle du 10/12/2026 ne souffre aucune exception ; l'annulation ne sert qu'à corriger le journal, l'établissement restant fermé pour cessation, ou elle disparaît et une cession saisie par erreur se corrige par un nouvel établissement.
+- Question (Q25.10 de `etudes/partie-25.md`) : laquelle s'applique ? Recommandation de Claude (option a, pour les images seulement) : la première, pour une cession enregistrée par erreur, avant toute opération qui la suit, la règle se complétant par « sauf une cession annulée par la procédure de l'éditeur, qui n'a jamais eu lieu » et le déclencheur laissant passer la seule annulation ; option b : pas d'annulation, un nouvel établissement ; option c : l'annulation, l'établissement restant fermé pour cessation.
+- En attendant : l'écran de l'annulation se dessine dans la maquette, marqué « Question ouverte » (N25.8, ligne « Annuler une cession ») ; rien ne s'écrit sur l'option a ; l'annulation d'une cession ne se code pas.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
@@ -10643,7 +11027,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
 | S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
-| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
+| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) ; complétée le 13/12/2026 (partie 25) |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) ; complétée le 10/12/2026 (partie 9) |
@@ -10690,7 +11074,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
+| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) ; complétée le 13/12/2026 (partie 25) |
 | R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
@@ -10705,9 +11089,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) |
 | R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 22) |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -10721,7 +11105,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit ; complétée le 13/12/2026 (partie 17) |
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
-| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
+| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 25) |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente ; complétée le 10/12/2026 (partie 9) ; circuit vers Chorus Pro écrit le 13/12/2026 (Q9.2) |
@@ -10901,3 +11285,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R404 | Retard, impayé, suspension | Relances J+1 et J+7, mise en demeure J+15, suspension J+30 levée au paiement, résolution après trois mois (Q24.6 a) ; pénalités imprimées, jamais ajoutées d'office (Q24.7 a) ; préavis de six mois ; ce qui n'est jamais bloqué | `abonnements.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D5, Q24.6 et Q24.7, partie 24 ; options recommandées) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à compléter (E24.2, E24.6, N24.8) ; réponse en attente |
 | R405 | Contrat d'abonnement en ligne | Début à la validation, sans essai ; durée indéterminée ; jour compté au calendrier du territoire ; « Espace du cabinet » ; chaque société paie le sien ; résiliation en ligne au jour choisi ; nouveau prix en nouvelle formule, trois mois avant (Q24.2, Q24.3, Q24.8 à Q24.11 a) | `abonnements.md`, `cabinets.md` | Décision prise le 13/12/2026 (D6, Q24.2, Q24.3, Q24.8 à Q24.11, partie 24 ; options recommandées) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à compléter ; pages légales à écrire ; réponse en attente |
 | R406 | Conservation des factures de PILIQI | Factures, avoirs, paiements, relances et références d'un moyen de paiement gardés dix ans, même après « Effacer maintenant » ; remis sur demande après l'effacement | `abonnements.md`, `caisse-et-clotures.md`, `donnees-personnelles.md` | Décision prise le 13/12/2026 (D7, partie 24) ; C24.7 levée ; règles écrites ; pages légales à écrire ; réponse en attente |
+| R420 | Opérateurs de l'éditeur | Comptes individuels à part, garde et sous-domaine propres ; double authentification sans SMS, clé de sécurité à la production (Q25.1 a) ; essais manqués comme les comptes des sociétés ; 15 minutes et 8 heures ; deux rôles ; deux personnes pour chaque geste grave, chacune dans sa session, toujours deux personnes (Q25.3 a) | `administration-de-l-editeur.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1, Q25.1 et Q25.3, partie 25 ; options recommandées) ; Q25.7 reste ouverte ; règles écrites ; maquette à compléter (N25.1, N25.7, N25.14) ; réponse en attente |
+| R421 | Journal de l'éditeur | Ajout seul, une chaîne par durée, vérifiée la nuit ; dix ans pour les actes, un an pour les connexions et l'adresse IP (Q25.5 a) ; à la société : nature, date, catégorie du motif, ce qui change, jamais l'opérateur ni la pièce | `administration-de-l-editeur.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2 et Q25.5, partie 25 ; Q25.5 option recommandée) ; C25.1 et C25.13 levées ; règles écrites ; maquette à compléter (N25.12, E25.1, R25.1) ; réponse en attente |
+| R422 | Accès de l'éditeur aux données d'une société | Ouverture sur demande, pour un incident ou sur réquisition (fiscale comprise) ; espace de la société sans document d'un établissement, ou un établissement nommé ; lecture seule, 24 heures, chaque page inscrite, gardée trois ans ; réquisition cachée seulement sur interdiction expresse (Q25.4 a) ; fiche sans activité (Q25.9 a) | `administration-de-l-editeur.md`, `developpement.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D3, Q25.4 et Q25.9, partie 25 ; options recommandées) ; remplace AD1 du plan ; C25.9 et C25.10 levées ; règles écrites ; maquette à compléter (N25.4, N25.11, N25.19) ; réponse en attente |
+| R423 | Récupération et transfert forcé | Demande rangée sans lire de société, mêmes réponses ; courrier au représentant légal ; code ; sept jours d'opposition ; deux opérateurs ; transfert accepté par le compte désigné comme une transmission (Q25.8 a) | `administration-de-l-editeur.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D4 et Q25.8, partie 25 ; Q25.8 option recommandée) ; C25.2 et C25.4 levées ; règles écrites ; maquette à compléter (N25.9, N25.20, E25.4 à E25.6) ; réponse en attente |
+| R424 | Suspension par l'éditeur | Société ou établissement ; liste fermée de motifs ; mise en demeure de huit jours sauf urgence (Q25.6 a) ; notifiée le jour même ; levée par l'éditeur seul ; jours non comptés, l'abonnement restant suspendu au niveau de la société | `administration-de-l-editeur.md`, `abonnements.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D5 et Q25.6, partie 25 ; Q25.6 option recommandée) ; règles écrites ; maquette à compléter (N25.10, E25.2, E25.7) ; pages légales à écrire (CG25.2) ; réponse en attente |
+| R425 | Statistiques et journaux du système | Nombres du site lus pour les jours affichés dans `totaux_ventes_jour` et sur les index d'état, sans table du site ni société ; journaux du système sans donnée personnelle, un an (CNIL, § 8) ; le décret n° 2021-1362 ne vise pas PILIQI | `administration-de-l-editeur.md`, `developpement.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D6, partie 25) ; C25.8 et C25.12 levées ; règles écrites ; maquette à compléter (N25.13, N25.18) ; réponse en attente |
+| R426 | Attestation de l'éditeur | Par établissement et par version majeure ; modèle signé par le représentant légal de l'éditeur ; date de la validation ou de la création pour date d'acquisition ; délivrée d'elle-même | `caisse-et-clotures.md`, `administration-de-l-editeur.md` | Décision prise le 13/12/2026 (D7, partie 25) ; complète S17 ; C25.7 levée ; règles écrites ; maquette à compléter (N25.15, E25.9) ; réponse en attente |
+| R427 | Sécurité de l'espace de l'éditeur ; NIS 2 | Sous-domaine, liste d'adresses IP (Q25.2 a), en-têtes, limites, alertes, sans service extérieur ; NIS 2 non applicable à une petite entreprise, loi française non adoptée au 13/12/2026 | `administration-de-l-editeur.md`, `outillage.md` | Décision prise le 13/12/2026 (D8 et Q25.2, partie 25 ; Q25.2 option recommandée) ; Q25.7 reste ouverte ; règles écrites ; maquette à compléter (N25.1) ; réponse en attente |
+| R428 | Procédures de l'éditeur à l'écran | Mêmes actions et contrôles ; messages sans commande ; aucune société n'apprend l'autre ; ticket Z retiré gardé au journal des événements ; registre des violations | `administration-de-l-editeur.md`, `caisse-et-clotures.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (D9, partie 25) ; C25.6 et C25.11 levées ; Q25.10 reste ouverte ; règles écrites ; maquette à compléter (N25.8, N25.17) ; réponse en attente |

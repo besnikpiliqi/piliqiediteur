@@ -185,7 +185,7 @@ Trois panneaux Filament, chacun avec son locataire lu dans l'adresse par son `uu
 
 ### 2.6 Authentification
 
-- Garde unique `web`, modèle `User`, sessions en base.
+- Deux gardes : `web` pour les comptes des sociétés et des cabinets, modèle `User`, sessions en base ; `editeur` pour les opérateurs de l'éditeur, modèle `OperateurEditeur`, sessions dans `sessions_editeur`, sur son sous-domaine et son cookie (L84) (corrigé le 13/12/2026, étude de la partie 25, F25.3 : « garde unique » contredisait la dernière ligne de ce paragraphe, la feuille de route et L84).
 - Connexion par identifiant de 8 chiffres ou, pour un propriétaire, par son adresse e-mail (`comptes-et-equipe.md`, « Identifiant de connexion », « Connexion »).
 - Mots de passe hachés par l'algorithme par défaut de Laravel.
 - « Se souvenir de moi » pour le propriétaire seul.
@@ -2516,20 +2516,25 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 #### L84 · Administration de l'éditeur (étape 13)
 
-- **But** : les écrans de l'éditeur, qui reprennent ses commandes `editeur:*`, et ses statistiques.
-- **Dépend de** : L83.
-- **Entrée** : la lecture de l'éditeur dans les données d'un établissement, explicite et auditée, ajoutée à `isolation-et-lectures.md` avant le code ; les tables des comptes et des opérations de l'éditeur, que `cahier/2` ne décrit pas encore, écrites et validées.
-- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L84) ; le lot écrit tout ce qu'il décrit.
+- **But** : l'espace de l'éditeur : ses opérateurs et leur connexion, ses gestes à deux personnes, son journal chaîné, les ouvertures qui seules lui font lire les données d'une société, la récupération de l'accès du propriétaire et le transfert forcé de la propriété, la suspension d'une société ou d'un établissement, ses procédures exceptionnelles à l'écran, qui reprennent ses commandes `editeur:*`, l'attestation de l'éditeur par version majeure, ses statistiques et ses journaux du système.
+- **Dépend de** : L83 ; L03 (isolation), L05 (journal d'audit), L07 (connexion, double authentification), L08 (e-mails, fichiers reçus, jetons), L09 (inscription, vérification et courrier recommandé), L11 (établissements, fermeture, cession), L12 (équipe, transmission de la propriété), L20 et L26 (journal des événements, ticket Z, attestation), L80 (conservation, effacements, violations) ; et de la réponse écrite de l'éditeur sur les outils extérieurs d'administration, de surveillance, de journaux ou de statistiques (Q25.7 de l'étude de la partie 25, ouverte), sans laquelle le lot ne commence pas ; l'annulation d'une cession attend en plus sa réponse sur Q25.10, ouverte, et ne s'écrit qu'après elle.
+- **Entrée** : la réponse de l'éditeur sur Q25.7 (`outillage.md` ; `administration-de-l-editeur.md`) : tant qu'elle manque, le lot attend et l'étape 13 reste ouverte, ses écrans se dessinant seulement dans la maquette, celui de l'annulation d'une cession marqué « Question ouverte » (Q25.10) ; les écrans E25.1 à E25.9, N25.1 à N25.20, R25.1 et R25.2, et les e-mails EM25.1 à EM25.12 (étude de la partie 25) acceptés par l'éditeur avant le lot ; les règles de l'éditeur écrites dans `administration-de-l-editeur.md`, avec ses « Lectures permises hors portée », dont la lecture de l'éditeur dans les données d'un établissement, explicite et auditée (l'ouverture) ; les tables décrites par l'étude de la partie 25 dans `cahier/2` (`operateurs_editeur`, `cles_securite_editeur`, `sessions_editeur`, `gestes_a_deux`, `actions_traitees_editeur`, `journal_editeur`, `tetes_journal_editeur`, `ouvertures_editeur`, `lectures_ouverture`, `demandes_recuperation`, `pieces_demande_recuperation`, `recuperations_propriete`, `journaux_systeme`, `violations_editeur`, `modeles_attestation_editeur`, `attestations_editeur`, et les changements de `suspensions_societe`, `transmissions_propriete`, `codes_confirmation` et `violations_signalees`), validées ; la partie « Éditeur » des conditions générales et de la politique de confidentialité, écrite (CG25.1 à CG25.4, PC25.1 à PC25.3).
+- **Code existant** : les seize commandes `editeur:*` (`app/Console/Commands/`) et les actions qu'elles appellent, avec `ProcedureDeLEditeur` et `InterventionDeLEditeur`, restent la source des règles de chaque procédure : l'écran appelle l'action, jamais une copie de ses contrôles, et les commandes restent pour le secours, derrière les mêmes comptes d'opérateurs ; `InterventionDeLEditeur` porte l'uuid de chaque opérateur au lieu de l'utilisateur du système et de la machine ; `RegistreDesOperateurs` et la liste des opérateurs de `config/editeur.php` se remplacent par `operateurs_editeur` (C25.6) ; `cahier/8-reprise-du-code-existant/`, qui les marque « garder (L09) », est à corriger en « remplacer (L84) » ; le lot écrit tout le reste.
 - **Ce que le lot écrit** :
-  - les comptes de l'éditeur, distincts de ceux des sociétés, et l'authentification de ses opérateurs (2.6) ;
-  - les écrans des sociétés, des établissements, des comptes, des abonnements et de la suspension d'une société ou d'un établissement ;
-  - les écrans des procédures exceptionnelles : clôture d'une inscription (refus ou type d'activité choisi par erreur), pièces, nouveaux courriers et traitement à la main d'un courrier non reçu, révocation d'une société qui a pris le SIREN d'un autre, libération d'un SIRET, vérification et refus de l'inscription d'un cabinet à l'Ordre, constat de sa radiation, examen et correction exceptionnelle d'un SIREN, changement légal de fin d'exercice, annulation d'une cession, retrait d'un ticket Z non signé ;
-  - la récupération du compte d'un propriétaire et le transfert de propriété forcé : justificatif, code reçu par courrier recommandé à l'adresse officielle, délai d'opposition de 7 jours ;
-  - les statistiques et les journaux du système.
-- **Règles appliquées** : feuille de route, étape 13 ; `comptes-et-equipe.md` ; `societe-et-etablissements.md` ; `cabinets.md` ; `caisse-et-clotures.md` ; `isolation-et-lectures.md`, lectures de l'éditeur.
-- **Tests** : chaque procédure permise et refusée ; le délai d'opposition la veille et le jour de son terme ; un compte d'une société refusé sur chaque écran de l'éditeur ; chaque accès de l'éditeur aux données d'un établissement inscrit au journal ; concurrence entre deux opérateurs sur la même procédure ; navigateur : chaque geste.
-- **Vérification de l'isolation** : les lectures de l'éditeur, chacune filtrée et testée.
-- **Marques** : « Attend l'écran de la maquette : administration de l'éditeur (S139) ».
+  - les comptes des opérateurs, leur garde `editeur`, leur sous-domaine et leur cookie, leur invitation, leur double authentification, leur clé de sécurité à la mise en production, leurs sessions, leur revue ; la commande du serveur qui invite les deux premiers opérateurs et, en secours, remplace un opérateur qui a perdu son second facteur quand le geste à deux ne le peut plus, seule entrée sans semis (2.6) ;
+  - les gestes à deux personnes, approuvés depuis la session du second opérateur, double authentification redemandée, dans les 24 heures, chacun avec son jeton ;
+  - le journal de l'éditeur, en ajout seul, chaîné par durée de conservation, vérifié chaque nuit, et l'inscription de chaque acte sur une société à son journal d'audit, auteur « L'éditeur » ;
+  - les ouvertures (à la demande du propriétaire, pour un incident, pour une réquisition), leur cadre rouge, leurs pages lues, « Assistance de PILIQI » du propriétaire ;
+  - la récupération de l'accès du propriétaire et le transfert forcé de la propriété : demande et pièces, même réponse que le SIREN soit inscrit ou non, courrier recommandé, sept jours d'opposition, décision de deux opérateurs, transmission acceptée par le compte visé ;
+  - la suspension d'une société ou d'un établissement par l'éditeur, sa mise en demeure et sa levée ; ses gestes sur l'abonnement (avoir de PILIQI, note d'un virement reçu) ;
+  - les écrans des procédures exceptionnelles : clôture d'une inscription (refus ou type d'activité choisi par erreur), pièces, nouveaux courriers et traitement à la main d'un courrier non reçu, révocation d'une société qui a pris le SIREN d'un autre, libération d'un SIRET, vérification et refus de l'inscription d'un cabinet à l'Ordre, constat de sa radiation, examen et correction exceptionnelle d'un SIREN, changement légal de fin d'exercice, retrait d'un ticket Z non signé, registre des violations de l'éditeur, transmission d'une demande d'une personne ; l'annulation d'une cession après la réponse à Q25.10 ;
+  - l'attestation de l'éditeur, une par établissement et par version majeure, et le modèle signé de chaque version majeure ;
+  - les statistiques, sans table du site ni société, et les journaux du système ;
+  - la sécurité de l'espace : sous-domaine, liste d'adresses IP, en-têtes, limites, alertes.
+- **Règles appliquées** : feuille de route, étape 13 ; `administration-de-l-editeur.md` en entier ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `inscription-et-verification.md` ; `societe-et-etablissements.md` ; `cabinets.md` ; `caisse-et-clotures.md` (« Ticket Z », « Seules s'effacent », « Attestation ») ; `abonnements.md` ; `emails-audit-fichiers.md` ; `donnees-personnelles.md` ; `paiements-et-avoirs.md` (« Demandes répétées ») ; `tableau-de-bord.md` ; `developpement.md` (« Vitesse », « Sécurité ») ; `outillage.md` ; `isolation-et-lectures.md` ; `cahier/4`, R420 à R428, S17, R8, R23, R25 et R39.
+- **Tests** : chaque procédure permise et refusée à l'écran ; un compte d'une société refusé sur chaque adresse de l'éditeur et un opérateur sur chaque adresse d'une société (« Page introuvable. ») ; un geste à deux préparé et approuvé par le même opérateur, refusé ; un geste échu à 24 heures ; un seul opérateur actif ; l'opposition la veille et le jour de son terme, à la minute ; la même réponse à une demande de récupération, SIREN inscrit ou non ; l'ouverture échue à 24 heures, chaque page lue inscrite, l'ouverture d'une société A qui ne lit rien de B, l'ouverture de l'espace de la société qui n'ouvre aucun document d'un établissement ; la suspension d'un établissement qui laisse le reste de la société continuer ; la chaîne du journal rompue, détectée ; l'effacement à son terme ; isolation (le cabinet lié et l'expert-comptable déclaré voient « Suspendue », jamais le motif ni une ouverture ; aucune procédure ne dit à une société le nom ni le numéro d'une autre) ; concurrence (deux opérateurs qui approuvent le même geste en même temps, une approbation pendant que la règle change, une opposition au moment de la décision) ; en navigateur, chaque geste de E25.1 à E25.9 et de N25.1 à N25.20.
+- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et ses déclencheurs ; les tables de l'éditeur, de portée globale, chacune avec sa raison ; les lectures de `administration-de-l-editeur.md` (« Lectures permises hors portée »), chacune filtrée et testée, et aucune autre.
+- **Marques** : « Attend l'accord de l'éditeur : outils extérieurs de l'espace de l'éditeur (Q25.7) ; annulation d'une cession (Q25.10) ». « Attend l'écran de la maquette : E25.1 à E25.9, N25.1 à N25.20, R25.1, R25.2 (S139) ».
 - **Fait** : CI verte ; étape 13 cochée après CT4.
 
 #### CT4 · Relance de la campagne après l'étape 13
@@ -2940,18 +2945,19 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 | `catalogue.md` | L13, L14, L15, L17, L24, L27, L30, L78, L79, L81 |
 | `documents-de-vente.md` | L21, L22, L23, L25, L31, L32, L81 |
 | `prix-et-tva.md` | L15, L16, L17, L18, L19, L21, L23, L24, L30, L31, L32, L33, L39, L45 |
-| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L79, L81, L82, L83 |
-| `tableau-de-bord.md` | L04, L21, L24, L29, L36, L79, L83 |
+| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L79, L81, L82, L83, L84 |
+| `tableau-de-bord.md` | L04, L21, L24, L29, L36, L79, L83, L84 |
 | `achats-et-stock.md` | L17, L18, L19, L23, L24, L40, L42, L78, L79, L81 |
 | `charges-et-tva.md` | L10, L14, L34, L35, L45, L79, L83 |
 | `caisse-et-clotures.md` | L08, L20, L21, L22, L24, L26, L28, L31, L33, L41, L79, L80, L82, L83, L84, L87 |
 | `facture-electronique.md` | L38, L39, L40, L41, L79, L83 |
 | `ecrans.md` | L06, L08, L13, L78, L86 |
-| `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81, L83 |
-| `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L85, L87, CT5 |
+| `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81, L83, L84 |
+| `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L84, L85, L87, CT5 |
 | `api-et-webhooks.md` | L81 |
 | `integrations-et-paiement-en-ligne.md` | L82 |
-| `abonnements.md` | L83 |
+| `abonnements.md` | L83, L84 |
+| `administration-de-l-editeur.md` | L84 |
 
 ### 4.5 Ce que la couverture a trouvé, et ce que le plan en fait
 
@@ -2960,7 +2966,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 - **Écrans nécessaires que la maquette ne montre pas** : 44 lots portent « Attend l'écran de la maquette » : L07, L08, L09, L10, L11, L12, L14, L17, L21, L28, L30, L31, L32, L33, L36, L37, L38, L40, L45, L48, L50, L53, L55, L58, L61, L62, L63, L64, L66, L67, L68, L69, L71, L73, L74, L75, L77, L78, L79, L80, L81, L82, L83, L84. Aucun écran des étapes 7 à 13 n'est dans la maquette, ni aucun écran que TA ajoute ou change (TA, partie 7.1).
 - **Règles qui manquent**, mises en « Entrée » du lot qui en a besoin :
   - la lecture de la vue miroir par la société (S40), à écrire dans `isolation-et-lectures.md` : L70 ;
-  - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 ;
+  - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 ; écrite depuis (l'ouverture : `administration-de-l-editeur.md`, « Ouverture », « Lectures permises hors portée », étude de la partie 25) ;
   - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 ; écrite depuis (au nom de l'établissement, sans vendeur : `paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026 ; `integrations-et-paiement-en-ligne.md`, étude de la partie 23) ;
   - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
   - la formule, ses limites et son prix : L83, qui attend l'accord de l'éditeur (Q24.1 de l'étude de la partie 24, ouverte) ; le prix d'une période partielle est écrit depuis (au jour près, au calendrier du territoire de l'établissement : `abonnements.md`, étude de la partie 24).

@@ -41,3 +41,4 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | [`paiements_en_ligne`](paiements_en_ligne.md) | Établissement | nouvelle | Un passage du client à la page du prestataire et ce qu'il en advient ; seul « reçu » enregistre un paiement ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
 | [`remboursements_signales`](remboursements_signales.md) | Établissement | nouvelle | Un remboursement fait chez le prestataire, à noter sur l'avoir ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
 | [`versements_prestataire`](versements_prestataire.md) | Établissement | nouvelle | Le versement du prestataire à la banque, net de ses frais, avec ce qu'il porte ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
+| [`attestations_editeur`](attestations_editeur.md) | Établissement | nouvelle | L'attestation de l'éditeur d'un établissement, une par version majeure de PILIQI. |

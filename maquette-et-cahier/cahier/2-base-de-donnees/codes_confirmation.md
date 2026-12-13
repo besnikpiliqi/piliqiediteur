@@ -5,7 +5,7 @@
 - Nom dans le code existant : `codes_confirmation`
 - Migration existante : `database/migrations/2026_10_02_100013_create_codes_confirmation_table.php`
 - État : à changer
-- Ce qui change : l'unicité d'un code actif se limite à la société : (societe_id, motif) au lieu de (siren, motif), hors de la liste fermée (protocole, point 2)
+- Ce qui change : l'unicité d'un code actif se limite à la société : (societe_id, motif) au lieu de (siren, motif), hors de la liste fermée (protocole, point 2) ; étude de la partie 25 : deux motifs, `recuperation` et `transfert_force`, portent le code du courrier d'une récupération de l'accès du propriétaire ou d'un transfert forcé, `demande_par` restant vide (D4, M25.41)
 
 ## Description
 
@@ -48,6 +48,7 @@
 - Déclencheurs : 
   - `codes_confirmation_suppression_apres_conservation_delete`
   - `codes_confirmation_suppression_apres_conservation_truncate`
+- Étude de la partie 25 : le code d'une récupération ou d'un transfert forcé part comme celui de la vérification, au représentant légal, au siège inscrit au registre ; sa saisie dans les 30 jours fait passer la procédure (`recuperations_propriete`) au délai d'opposition, sans connecter personne. Index : partiel (societe_id) des codes saisis dont la procédure n'est pas faite (`utilise_le` posée, `procedure_faite_le` vide), pour la file « À traiter » de l'éditeur.
 
 ## Contrôle de la nuit
 

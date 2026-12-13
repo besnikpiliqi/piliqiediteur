@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : étude de la partie 21 : l'avis d'une violation de données que PILIQI donne à chaque société touchée, par étapes datées, lu et gardé comme sa documentation (D6, IL21.5, M21.44)
+- Ce qui change : étude de la partie 21 : l'avis d'une violation de données que PILIQI donne à chaque société touchée, par étapes datées, lu et gardé comme sa documentation (D6, IL21.5, M21.44) ; étude de la partie 25 : chaque avis cite la violation du registre de l'éditeur dont il vient (`violations_editeur`) (D9, F25.6)
 
 ## Description
 
@@ -22,6 +22,7 @@
 | `uuid` | uuid | non | — | unique : désigne l'avis dans « Violations signalées », l'« À faire » et l'e-mail |
 | `societe_id` | bigint | non | — | société touchée |
 | `reference_editeur` | varchar(40) | non | — | référence de l'avis au registre de l'éditeur, tirée au hasard pour chaque société, jamais commune à deux sociétés |
+| `violation_editeur_id` | bigint | non | — | violation du registre de l'éditeur dont l'avis vient ; jamais montrée à la société |
 | `connue_le` | timestamptz | non | — | instant où l'éditeur a eu connaissance de la violation |
 | `signalee_le` | timestamptz | non | — | instant du premier avis à la société |
 | `etapes` | jsonb | non | — | références json : aucune ; étapes datées, en ajout seul : instant, nature de la violation, catégories et nombre approximatif de personnes et d'enregistrements, conséquences probables, mesures prises ou proposées, point de contact (RGPD, art. 33, § 3 et 4) |
@@ -38,6 +39,7 @@
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, lu_par) → users (societe_id, id)
+  - violation_editeur_id → violations_editeur (id)
 - Contraintes : 
   - `violations_signalees_etapes_liste` : `jsonb_typeof(etapes) = 'array' AND jsonb_array_length(etapes) >= 1`
   - `violations_signalees_apres_connaissance` : `signalee_le >= connue_le`

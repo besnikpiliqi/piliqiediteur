@@ -14,3 +14,4 @@ Des tables communes à tout PILIQI, sans société, mises à jour par l'éditeur
 | [`taux_tva_territoires`](taux_tva_territoires.md) | Site (globale) | nouvelle | La liste complète et datée des taux de TVA de chaque territoire. |
 | [`sous_traitants_ulterieurs`](sous_traitants_ulterieurs.md) | Site (globale) | nouvelle | La liste publique et datée des sous-traitants ultérieurs de PILIQI. |
 | [`formules_abonnement`](formules_abonnement.md) | Site (globale) | nouvelle | Les formules de l'abonnement et leur prix, datés : référentiel de l'éditeur. |
+| [`modeles_attestation_editeur`](modeles_attestation_editeur.md) | Site (globale) | nouvelle | Le modèle signé de l'attestation de l'éditeur de chaque version majeure de PILIQI. |

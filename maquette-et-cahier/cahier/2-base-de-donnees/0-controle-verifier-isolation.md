@@ -39,7 +39,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `fichiers_en_controle` | ETABLISSEMENT | 3 |
 | `fichiers_en_controle_societe` | SOCIETE | 3 |
 | `abonnements` | SOCIETE | 6 |
-| `suspensions_societe` | SOCIETE | 5 |
+| `suspensions_societe` | SOCIETE | 6 |
 | `moyens_paiement_abonnement` | SOCIETE | 4 |
 | `series_factures_editeur` | SOCIETE | 3 |
 | `factures_editeur` | SOCIETE | 7 |
@@ -264,6 +264,24 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `sous_traitants_ulterieurs` | GLOBALE | 0 |
 | `formules_abonnement` | GLOBALE | 4 |
 | `migrations` | TECHNIQUE | 0 |
+| `operateurs_editeur` | GLOBALE | 4 |
+| `cles_securite_editeur` | GLOBALE | 0 |
+| `gestes_a_deux` | GLOBALE | 4 |
+| `actions_traitees_editeur` | GLOBALE | 0 |
+| `journal_editeur` | GLOBALE | 4 |
+| `tetes_journal_editeur` | GLOBALE | 2 |
+| `ouvertures_editeur` | SOCIETE | 4 |
+| `lectures_ouverture` | SOCIETE | 4 |
+| `demandes_recuperation` | GLOBALE | 3 |
+| `pieces_demande_recuperation` | GLOBALE | 2 |
+| `recuperations_propriete` | SOCIETE | 4 |
+| `journaux_systeme` | GLOBALE | 3 |
+| `violations_editeur` | GLOBALE | 2 |
+| `modeles_attestation_editeur` | GLOBALE | 3 |
+| `attestations_editeur` | ETABLISSEMENT | 3 |
+| `sessions_editeur` | TECHNIQUE | 0 |
+
+Tables de l'éditeur (étude de la partie 25) : `operateurs_editeur`, `cles_securite_editeur`, `gestes_a_deux`, `actions_traitees_editeur`, `journal_editeur`, `tetes_journal_editeur`, `demandes_recuperation`, `pieces_demande_recuperation`, `journaux_systeme`, `violations_editeur` et `modeles_attestation_editeur` sont de portée `GLOBALE` : elles appartiennent à l'éditeur, à aucune société, et aucun écran ni aucune requête d'une société ne les lit ; `sessions_editeur` est technique. `journal_editeur` seule cite une société, par `societe_id` → societes (id), et un établissement, par la clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; sa ligne n'en devient pas une ligne de la société, son « Contrôle de la nuit » vérifie l'établissement dans la société de la ligne, et « Clés composées » la couvre, comme toute table qui a `societe_id`. `gestes_a_deux` ne cite la société et l'établissement visés que par leur uuid, dans son contenu, pour que les tables qui citent un geste le fassent par une clé simple. `ouvertures_editeur`, `lectures_ouverture` et `recuperations_propriete` sont des tables de la société qu'elles visent, `attestations_editeur` une table d'un établissement, contrôlées comme les autres.
 
 ## Contrôles par table
 
@@ -308,6 +326,7 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | ligne_avoir | lignes_avoir |
 | message | messages |
 | message_declaration | messages_declaration |
+| ouverture_editeur | ouvertures_editeur |
 | paiement | paiements |
 | periode_activite | periodes_activite |
 | piece_deposee | pieces_deposees |
@@ -317,6 +336,7 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | question_dossier_declaration | questions_dossier_declaration |
 | question_piece | questions_pieces |
 | recu_paiement | recus_paiement |
+| recuperation_propriete | recuperations_propriete |
 | societe | societes |
 | type_de_charge | types_de_charge_de_la_societe |
 | utilisateur | users |
@@ -342,7 +362,7 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Chaînes
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Chaînes` : `enregistrements_fiscaux`, `tetes_registre_fiscal`, `tetes_journal_audit`, `ecritures`, `tetes_journal_editeur`.
 
 ## Lien et pont
 

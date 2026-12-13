@@ -40,6 +40,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
+| Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
 | Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |
 | Production comptable du cabinet : comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC, honoraires du cabinet, échéances d'un dossier, livrables de fin d'exercice | `production-comptable-du-cabinet.md` |

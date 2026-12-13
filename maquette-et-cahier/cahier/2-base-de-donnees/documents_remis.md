@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04
+- Ce qui change : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 : copie figée des échanges à la fin du lien, écrite par PILIQI (Q15.4, option recommandée)
 
 ## Description
 
@@ -13,7 +13,7 @@
 - Niveau : Lien (société cliente) · portée `SOCIETE`
 - Modèle et scope : DocumentRemis · BelongsToSociete (société cliente)
 - État : nouvelle
-- Source : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04
+- Source : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 (Q15.4, option recommandée)
 - Rôle : La copie d'un livrable remis au client, figée, qui lui reste à la fin du lien.
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -22,7 +22,7 @@
 | `societe_id` | bigint | non | — | société cliente |
 | `cabinet_id` | bigint | non | — | société du cabinet du lien |
 | `lien_id` | bigint | non | — | lien entre le cabinet et le client |
-| `nature` | varchar(30) | non | — | declaration, accuse, liasse, plaquette, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte |
+| `nature` | varchar(30) | non | — | declaration, accuse, liasse, plaquette, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte, echanges, echanges_paie ; echanges_paie ne se lit que par les comptes qui lisent la paie |
 | `titre` | varchar(255) | non | — |  |
 | `periode` | varchar(20) | oui | — | période ou exercice |
 | `source_nature` | varchar(40) | non | — | table du livrable dans la société du cabinet, pour mémoire |
@@ -31,8 +31,8 @@
 | `taille` | bigint | non | — |  |
 | `empreinte` | char(64) | non | — |  |
 | `remis_le` | timestamptz | non | — |  |
-| `remis_par` | bigint | non | — | compte du cabinet |
-| `remis_par_nom` | varchar(255) | non | — | nom du compte, figé |
+| `remis_par` | bigint | oui | — | compte du cabinet ; vide pour la copie figée des échanges, écrite par une tâche de PILIQI à la fin du lien (une par lien et par nature, par l'unicité de sa source) |
+| `remis_par_nom` | varchar(255) | oui | — | nom du compte, figé |
 | `lu_le` | timestamptz | oui | — | accusé de lecture |
 | `lu_par` | bigint | oui | — | compte du client |
 | `lu_par_nom` | varchar(255) | oui | — | nom du compte, figé |
@@ -48,7 +48,8 @@
   - (cabinet_id, remis_par) → users (societe_id, id)
   - (societe_id, lu_par) → users (societe_id, id)
   - cabinet_id → societes (id)
-- Contraintes : aucune
+- Contraintes : 
+  - `documents_remis_remis_par_entier` : `(remis_par IS NULL) = (remis_par_nom IS NULL) AND (remis_par IS NOT NULL OR nature IN ('echanges', 'echanges_paie'))`
 - Déclencheurs : 
   - `documents_remis_seule_la_lecture`
   - `documents_remis_sans_suppression_delete`

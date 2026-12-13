@@ -330,7 +330,7 @@ L01 → L02 → L03 → L04 → L05 → L06 → L07 → L08 → L09 → L10 → 
 | 11 · Banque de la société | 3 | L57 (`connexions_bancaires`, `comptes_bancaires_societe`, `operations_bancaires`) |
 | 12 · Tableau de bord, téléchargements, notifications | 4 | L08 (`notifications`), L28 (`telechargements_documents`), L29 (`preferences_tableau_de_bord`), L34 (`actions_traitees_de_la_societe`) |
 | 13 · Production comptable du cabinet (M01 à M17) | 45 | L53 à L69 |
-| 14 · Échanges entre le cabinet et le client lié (M18) | 6 | L52 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`), L56 (`pieces_deposees`), L67 (`documents_remis`) |
+| 14 · Échanges entre le cabinet et le client lié (M18) | 12 | L52 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`, `pieces_jointes_cabinet`, `lectures_fils`, `fils_declaration`, `messages_declaration`, `demandes_declaration`, `questions_dossier_declaration`), L56 (`pieces_deposees`), L67 (`documents_remis`) |
 | 15 · Autres missions du cabinet (M19 à M25) | 20 | L71 à L76 |
 | 16 · Référentiels du site | 8 | L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), L71 (`parametres_paie`, `conventions_collectives`) |
 | 17 · Tables techniques | 7 | L01 (`sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`), L07 (`password_reset_tokens`) ; elles existent toutes et se gardent |
@@ -2021,22 +2021,30 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 
 #### L52 · Messagerie et « Mon cabinet »
 
-- **But** : les échanges entre le cabinet et son client, et la vue « Mon cabinet » de la société.
-- **Dépend de** : L49.
-- **Entrée** : `cahier/2`, partie 14 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`), validée.
+- **But** : les échanges entre le cabinet et son client, et entre la société et son expert-comptable déclaré ; la vue « Mon cabinet » et « Mon expert-comptable » de la société ; la question du comptable sur une pièce, lue et répondue dans le panneau de l'établissement.
+- **Dépend de** : L49, L50 (comptes de l'expert-comptable déclaré, pour les tables de la déclaration).
+- **Entrée** : `cahier/2`, partie 14 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`, `pieces_jointes_cabinet`, `lectures_fils`, `fils_declaration`, `messages_declaration`, `demandes_declaration`, `questions_dossier_declaration`), validée, à jour de l'étude de la partie 15.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L52) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 218 « Messagerie » (`{"v":"msgs"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ;
   - « Échanges » de chaque dossier : 122, 134, 141, 155, 169, 183, 196 (`{"v":"dos","t":"echanges"}`), vus par `claire`, `paul`, `ines`, `sarah`, `marc` ;
   - 088 « Vue d'ensemble » (`{"v":"mc","t":"over"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
-  - 089 « À faire », 090 « Messages », 091 « Documents » (`{"v":"mc","t":"todo"}`, `msg`, `docs`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
-- **Règles appliquées** : `cahier/1` § 22 (EF-M18) ; `emails-audit-fichiers.md`, « Fichiers reçus » (pièces jointes des messages, S114) ; S81 (« Mon cabinet » par la portée) ; S115 (60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question) ; S163 (un compte du cabinet ne voit que les fils des dossiers qui lui sont ouverts ; côté société, selon les droits sur « Mon cabinet ») ; S127.
+  - 089 « À faire », 090 « Messages », 091 « Documents » (`{"v":"mc","t":"todo"}`, `msg`, `docs`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
+  - écrans de l'étude de la partie 15, une fois leur image acceptée : « Échanges » de l'expert-comptable déclaré (N15.1), « Nouvelle demande au client » (N15.2), « Répondre » (N15.3), « Mon expert-comptable » (N15.4), « Questions de votre comptable » dans le panneau de l'établissement (N15.5, E15.6), et les lignes des échanges dans l'« À faire » de l'accueil du cabinet, où se fond 216 (R15.2).
+- **Règles appliquées** : `cahier/1` § 22 (EF-M18) ; `emails-audit-fichiers.md`, « Fichiers reçus » (pièces jointes des messages, S114) ; S81 (« Mon cabinet » par la portée) ; S115 (60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question) ; S163 (un compte du cabinet ne voit que les fils des dossiers qui lui sont ouverts ; côté société, selon les droits sur « Mon cabinet ») ; S127 ; `echanges-cabinet-client.md` ; R220 (conservation dix ans, membre retiré, nouveau cabinet), R221 (échanges « Paie »), R223 (avis sans contenu, relance à la main), Q15.1 (option recommandée : échanges de l'expert-comptable déclaré), Q15.2 (216 fondu dans l'« À faire » de l'accueil), Q15.6 (qui écrit) ; `paiements-et-avoirs.md` (jetons des échanges) ; `developpement.md` (« Vitesse », index partiels et `lectures_fils`).
 - **Tests** :
   - fils : visibles seulement des comptes à qui le dossier est ouvert, et côté société selon « Mon cabinet » ;
   - limites d'e-mails du cabinet, aux deux bornes ;
   - « Mon cabinet » : propriétaire et administrateur de tous les établissements seulement ;
   - isolation : un client ne voit jamais un fil d'un autre client ;
-  - navigateur : chaque geste de 218, des Échanges, de 088 à 091 ; ouvrir un fil déjà chargé (zéro requête).
+  - navigateur : chaque geste de 218, des Échanges, de 088 à 091 ; ouvrir un fil déjà chargé (zéro requête) ;
+  - échanges « Paie » : lus et écrits par le gestionnaire de paie et le signataire seulement, côté société par le propriétaire et les comptes « Paie » ; « Page introuvable. » et absence des listes, des nombres et de l'« À faire » pour tout autre compte, propriétaire du cabinet compris ; marque jamais retirée ;
+  - rôles : la consultation lit sans écrire ; le propriétaire du cabinet sans rôle lit sans écrire ; l'annulation par l'auteur, le chef de mission ou le signataire seulement ; côté société, seul le propriétaire écrit ;
+  - relance : une par jour et par échange, refusée de part et d'autre de la limite ; aucune relance d'elle-même ; e-mail sans texte ni pièce ;
+  - jetons : chaque geste d'échange répété avec le même jeton rend le même résultat, avec une autre demande est refusé ; deux ouvertures simultanées d'un fil écrivent une seule ligne de `lectures_fils` (groupe `concurrence`) ;
+  - expert-comptable déclaré : chaque test d'échange joué aussi pour une déclaration ; au rattachement, copie unique dans le dossier, la société gardant les siens, les questions sur les pièces et les dépôts restant sur la ligne du lien ;
+  - panneau d'un établissement : un compte ne lit que les questions des pièces qu'il voit, l'auteur nommé « votre comptable » suivi de son nom, jamais le cabinet ;
+  - conservation : aucun échange ne s'efface avant dix ans ; un membre retiré ne lit plus rien ; un nouveau cabinet ne lit aucun échange du précédent.
 - **Marques** : « Attend le choix de l'éditeur : réception des e-mails et adresse de collecte d'un dossier (S115, S116) ». « À revoir après une étude : S81, S115 ; corrections S127, S163 ».
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
@@ -2096,7 +2104,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L56) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Pièces » 113, 125, 144, 158, 172, 186 (`{"v":"dos","t":"pieces"}`).
 - **Exigences** : `cahier/1` § 7, EF-M03-01 à EF-M03-11, RG-M03-01 à RG-M03-04 ; E-M03-01 à E-M03-03.
-- **Règles** : S45 (pour les ventes d'un établissement PILIQI, la CA3 reprend la répartition des encaissements de l'e-reporting ; le lettrage ne sert qu'aux ventes faites hors de PILIQI) ; S90 (le cabinet peut recevoir, pour ses dossiers non liés, les factures d'autres plateformes agréées) ; S113, S114.
+- **Règles** : S45 (pour les ventes d'un établissement PILIQI, la CA3 reprend la répartition des encaissements de l'e-reporting ; le lettrage ne sert qu'aux ventes faites hors de PILIQI) ; S90 (le cabinet peut recevoir, pour ses dossiers non liés, les factures d'autres plateformes agréées) ; S113, S114 ; R222 (10 Mo par fichier, dix par envoi, photos « Une seule pièce » rangées en un PDF, facture papier) ; Q15.5 de l'étude de la partie 15, option recommandée (un dépôt se retire tant que le comptable n'en a rien fait, son fichier gardé dix ans ; le déclencheur `pieces_deposees_aucun_effacement_avant_le_terme` remplace `pieces_deposees_gardee_une_fois_comptabilisee`, C15.6).
 - **Recette** : R26, scénario de M18 (`cahier/1` § 22) joué ici avec la file des pièces (facture d'achat de 22 380 TTC reçue dans l'espace société : dans la file du cabinet en moins d'une minute, badge « espace société », une seule pièce dans PILIQI).
 - **Marques** : « Attend le choix de l'éditeur : service de lecture des pièces (OCR), plateformes agréées autres que SUPER PDP, réception des e-mails (S115, S116) ». « À revoir après une étude : S90, S113, S114 ».
 
@@ -2164,10 +2172,10 @@ Ce qui vaut pour chaque lot de cette partie :
 
 #### L63 · Révision et supervision (M11)
 
-- **But** : le tableau de bord du dossier, les feuilles maîtresses, la revue analytique, la supervision, la file « À traiter ».
+- **But** : le tableau de bord du dossier, les feuilles maîtresses, la revue analytique, la supervision ; les entrées de la file « À traiter » se fondent dans l'« À faire » de l'accueil du cabinet, sans page ni entrée de menu à part (étude de la partie 15, Q15.2, option recommandée).
 - **Dépend de** : L62.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L63) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`.
+- **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`, fondu dans l'« À faire » de l'accueil du cabinet (R15.2 de l'étude de la partie 15).
 - **Exigences** : `cahier/1` § 15, EF-M11-01 à EF-M11-13, RG-M11-01 à RG-M11-03 ; E-M11-01 à E-M11-04.
 - **Recette** : R19 (601000 : 28 600 000 en 2026 contre 25 100 000 en 2025, +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire) ; R20 (84 200 000 HT comptabilisés, 83 850 000 déclarés : écart de 350 000 expliqué par la hausse des créances de 420 000 TTC ÷ 1,2).
 - **Marques** : « Attend l'écran de la maquette : revue analytique et supervision (E-M11-03, E-M11-04) ».
@@ -2246,7 +2254,7 @@ Ce qui vaut pour chaque lot de cette partie :
   - ajoute les écrans 093, 098, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 098 « SAS Atelier Morel », vue miroir (`{"v":"mir"}`), et 093 « Comptabilité » (`{"v":"mc","t":"compta"}`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
 - **Exigences** : `cahier/1` § 22, EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07 ; `cahier/1` § 32 (réversibilité au départ) ; une nouvelle lecture permise, filtrée par le lien, ajoutée à `isolation-et-lectures.md` avant le code (S40).
-- **Règles** : S11 (au départ, export sous 30 jours avec les archives signées ; puis, au choix du client, conservation en lecture seule jusqu'aux délais légaux ou effacement ; PILIQI ne garde que ses propres pièces) ; S40.
+- **Règles** : S11 (au départ, export sous 30 jours avec les archives signées ; puis, au choix du client, conservation en lecture seule jusqu'aux délais légaux ou effacement ; PILIQI ne garde que ses propres pièces) ; S40 ; R224 (à la fin du lien, copie figée des échanges écrite par une tâche de PILIQI dans `documents_remis`, nature `echanges`, les échanges « Paie » à part, nature `echanges_paie`, une par lien) ; R220 (les échanges du cabinet en lecture seule après la fin du lien, les demandes ouvertes « Close, lien terminé »).
 - **Recette** : R25 (liaison acceptée et tracée des deux côtés) ; R28 (fin de liaison : la société garde ses données, le cabinet garde en lecture son dossier de révision et ses livrables, plus aucune synchronisation) ; R29 (la société voit les écritures en brouillard marquées « en cours », la révision et le temps passé, sans rien modifier, ni la vigilance ni la rentabilité).
 - **Entrée** : la lecture permise de S40 écrite dans `isolation-et-lectures.md` ; l'écart 2 de `cahier/2` (ce que la société garde à la fin du lien) tranché (3.2).
 - **Marques** : « À revoir après une étude : S11 (point de loi) ; anciennes maquettes n° 8 ».

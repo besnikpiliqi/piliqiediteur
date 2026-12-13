@@ -173,12 +173,18 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `honoraires_dossier` | SOCIETE | 0 |
 | `taches_dossier` | SOCIETE | 0 |
 | `signatures_electroniques` | SOCIETE | 1 |
-| `pieces_deposees` | SOCIETE | 2 |
+| `pieces_deposees` | SOCIETE | 3 |
 | `documents_remis` | SOCIETE | 3 |
 | `questions_dossier` | SOCIETE | 1 |
-| `demandes_documents` | SOCIETE | 0 |
+| `demandes_documents` | SOCIETE | 1 |
 | `fils_messages` | SOCIETE | 1 |
 | `messages` | SOCIETE | 4 |
+| `pieces_jointes_cabinet` | SOCIETE | 2 |
+| `lectures_fils` | SOCIETE | 1 |
+| `fils_declaration` | SOCIETE | 2 |
+| `messages_declaration` | SOCIETE | 4 |
+| `demandes_declaration` | SOCIETE | 2 |
+| `questions_dossier_declaration` | SOCIETE | 2 |
 | `salaries` | SOCIETE | 0 |
 | `contrats_travail` | SOCIETE | 0 |
 | `variables_paie` | SOCIETE | 4 |
@@ -234,36 +240,47 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | cloture_caisse_personnelle | clotures_caisse_personnelles |
 | compte_expert_comptable | comptes_expert_comptable |
 | credit_de_tva | credits_de_tva |
+| demande_declaration | demandes_declaration |
+| demande_document | demandes_documents |
 | devis | devis |
 | envoi_document | envois_documents |
 | etablissement | etablissements |
 | facture | factures |
 | facture_achat | factures_achat |
+| fil_declaration | fils_declaration |
+| fil_messages | fils_messages |
 | fournisseur | fournisseurs |
 | frais_approche_achat | frais_approche_achat |
 | inventaire_ouverture | inventaires_ouverture |
 | invitation_cabinet | invitations_cabinet |
 | lien_cabinet | liens_cabinet |
 | ligne_avoir | lignes_avoir |
+| message | messages |
+| message_declaration | messages_declaration |
 | paiement | paiements |
+| piece_deposee | pieces_deposees |
+| piece_jointe_cabinet | pieces_jointes_cabinet |
 | produit | produits |
+| question_dossier | questions_dossier |
+| question_dossier_declaration | questions_dossier_declaration |
+| question_piece | questions_pieces |
 | recu_paiement | recus_paiement |
 | societe | societes |
 | type_de_charge | types_de_charge_de_la_societe |
 | utilisateur | users |
 
-Pour chaque nom trouvé dans la colonne, la table de son modèle se lit dans cette liste, et la ligne visée doit être de la même société et, quand la table a un établissement, du même établissement. Un nom sans modèle se signale. Le gabarit vaut pour actions\_traitees.resultat, actions\_traitees\_de\_la\_societe.resultat, enregistrements\_fiscaux.document, envois\_documents.document, mouvements\_stock.source, transmissions\_pdp.transmissible et journal\_audit.cible (cette dernière peut viser une ligne d'un cabinet lié).
+Pour chaque nom trouvé dans la colonne, la table de son modèle se lit dans cette liste, et la ligne visée doit être de la même société et, quand la table a un établissement, du même établissement. Un nom sans modèle se signale. Le gabarit vaut pour actions\_traitees.resultat, actions\_traitees\_de\_la\_societe.resultat, enregistrements\_fiscaux.document, envois\_documents.document, mouvements\_stock.source, transmissions\_pdp.transmissible et journal\_audit.cible (cette dernière peut viser une ligne d'un cabinet lié, comme actions\_traitees\_de\_la\_societe.resultat pour le geste d'un compte de la société cliente dans les échanges de son dossier : étude de la partie 15, M15.40).
 
 ```sql
 -- gabarit, table d'un établissement : {table}, {type}, {id}, et {table_du_nom} pour chaque {nom} trouvé
 select t.id from {table} t join {table_du_nom} r on r.id = t.{id} where t.{type} = '{nom}' and r.etablissement_id is distinct from t.etablissement_id;
--- gabarit, table d'une société ; {societe_de_r} vaut r.societe_id, ou (select e.societe_id from etablissements e where e.id = r.etablissement_id) ; seul journal_audit permet un cabinet lié
+-- gabarit, table d'une société ; {societe_de_r} vaut r.societe_id, ou (select e.societe_id from etablissements e where e.id = r.etablissement_id) ; seuls journal_audit et actions_traitees_de_la_societe permettent un cabinet lié
 select t.id from {table} t join {table_du_nom} r on r.id = t.{id} where t.{type} = '{nom}' and {societe_de_r} is distinct from t.societe_id and not exists (select 1 from liens_cabinet l where (l.cabinet_id = {societe_de_r} and l.societe_id = t.societe_id) or (l.societe_id = {societe_de_r} and l.cabinet_id = t.societe_id));
 -- nom polymorphe sans modèle (liste fermée de NomsPolymorphes)
 select t.id from {table} t where t.{type} is not null and t.{type} not in ({noms de NomsPolymorphes});
 ```
 
-Les contrôles de cette section qui ne visent qu'une table sont dans « ## Contrôle de la nuit » du fichier de la table, sous le commentaire `-- Références polymorphes` : `produits`, `notifications`, `telechargements_documents`, `questions_dossier`, `demandes_documents`, `signatures_electroniques`.
+Les contrôles de cette section qui ne visent qu'une table sont dans « ## Contrôle de la nuit » du fichier de la table, sous le commentaire `-- Références polymorphes` : `produits`, `notifications`, `telechargements_documents`, `questions_dossier`, `demandes_documents`, `signatures_electroniques`, `demandes_declaration`, `questions_dossier_declaration`.
 
 ## Ventes et encaissements
 
@@ -277,7 +294,7 @@ Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichi
 
 ## Lien et pont
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Lien et pont` : `suivis_pieces_cabinet`, `dossiers_cabinet`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Lien et pont` : `suivis_pieces_cabinet`, `dossiers_cabinet`, `lectures_fils`.
 
 ## Clés composées
 
@@ -288,10 +305,10 @@ select conrelid::regclass, conname from pg_constraint where contype = 'f' and no
 select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname <> 'etablissement_id' and a.attname <> 'societe_id' and c.confrelid in (select attrelid from pg_attribute where attname = 'etablissement_id') and c.conrelid in (select attrelid from pg_attribute where attname = 'etablissement_id');
 ```
 
-Toute clé d'une table d'une société ou d'un établissement vers une table d'une société (users comprise) porte la société de la ligne (« Notation », en tête de `0-index.md`) : le contrôle refuse toute clé simple vers une table qui a societe_id, hors la clé etablissement_id d'une table d'un établissement sans societe_id et les quatorze clés simples déclarées, chacune gardée par son déclencheur :
+Toute clé d'une table d'une société ou d'un établissement vers une table d'une société (users comprise) porte la société de la ligne (« Notation », en tête de `0-index.md`) : le contrôle refuse toute clé simple vers une table qui a societe_id, hors la clé etablissement_id d'une table d'un établissement sans societe_id et les onze clés simples déclarées, chacune gardée par son déclencheur :
 
 ```sql
-select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'fils_messages_ouvert_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'messages_auteur_id_foreign', 'questions_dossier_repondue_par_foreign', 'remboursements_credit_tva_saisi_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
+select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'remboursements_credit_tva_saisi_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
 ```
 
 ## Déclencheurs

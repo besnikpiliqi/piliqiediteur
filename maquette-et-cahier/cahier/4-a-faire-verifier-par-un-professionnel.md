@@ -191,6 +191,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, nouvelle question :** « La vigilance d'un dossier se rend-elle au cabinet qui part, ou s'efface-t-elle chez PILIQI au terme de L. 561-12 ? »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
 
+**Complément du 13/12/2026 (étude de la partie 15).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Loi n° 2026-534 du 25/06/2026, art. 36, lue mot pour mot le 13/12/2026 dans la copie du Journal officiel du 26/06/2026 publiée par l'AFG (https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf) : au premier alinéa du I de L. 102 B du LPF, « dans sa rédaction résultant de l'ordonnance no 2025-1247 du 17 décembre 2025 », les mots « doivent être conservés pendant un délai de six » sont remplacés par « sont conservés pendant un délai de dix », de même au I bis, et l'article « s'applique aux documents et aux pièces dont le délai de conservation expire après le 1er janvier 2027 ». L'édition de codes.droit.org (dernière modification du 01/10/2026), lue le même jour, ne donne encore que six ans, la rédaction modifiée n'y figurant pas ; l'entrée en vigueur de l'ordonnance n° 2025-1247 est à confirmer. Les durées de PILIQI n'en dépendent pas : L. 123-22 du code de commerce, lu le même jour (édition du 29/11/2026), donne dix ans. BOI-CF-COM-10-10-30 (version du 03/09/2025), § 110, lu par extraits, parle encore de six ans (R220, R222). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 15). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -1999,6 +2004,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `equipe-du-cabinet.md` (partie de `cabinets.md` mise à part le 13/12/2026), `connexion-et-securite.md` (« Double authentification »), `isolation-cabinets.md`. »
 - **Ce sur quoi repose la décision, à compléter par :** « Ordonnance n° 45-2138, art. 21, relu mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : le secret professionnel y est imposé aux experts-comptables, aux salariés des articles 83 ter et 83 quater, aux experts-comptables stagiaires et aux professionnels autorisés à exercer partiellement ; les autres membres d'un cabinet n'y sont pas nommés. RGPD, art. 28, § 3, b : les personnes autorisées à traiter les données s'engagent à la confidentialité. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
+
+**Complément du 13/12/2026 (étude de la partie 15).**
+
+- **Ce que PILIQI fait, nouveau point :** « 7. Les échanges avec le client (fils, messages, demandes, questions du dossier) suivent les dossiers et les rôles : tout membre de l'équipe du dossier y écrit, sauf la consultation, qui lit, et le propriétaire du cabinet lit sans écrire dans un dossier où il n'a pas de rôle (Q15.6 de l'étude de la partie 15, option recommandée) ; un échange marqué « Paie » ne se lit et ne s'écrit que par le gestionnaire de paie et le signataire, jamais par le propriétaire à ce seul titre (R221). »
+- **Règles, à compléter par :** « `echanges-cabinet-client.md` (partie de `cabinets.md` mise à part le 13/12/2026). »
+- **Ce sur quoi repose la décision, à compléter par :** « Décret n° 2012-432, art. 147 et 148, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) (https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf) : art. 147, « Sans préjudice de l'obligation au secret professionnel, les personnes mentionnées à l'article 141 sont soumises à un devoir de discrétion dans l'utilisation de toutes les informations dont elles ont connaissance dans le cadre de leur activité » ; art. 148, elles s'assurent que les collaborateurs auxquels elles confient des travaux ont une compétence appropriée et « qu'ils respectent les règles énoncées aux articles 142, 144, 146 et 147 » ; les modifications postérieures à mars 2024 sont à confirmer. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 15). »
 
 ## R1 · Dépôt de garantie gardé
 
@@ -6858,7 +6870,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Décret n° 2012-432 du 30 mars 2012, art. 163 et 168 : non lus mot pour mot, Légifrance refusant la lecture automatique ; lus en résumé le 13/12/2026 dans un commentaire d'avocat : https://simonnetavocat.fr/?p=280330 ; à confirmer, ainsi que leur rédaction après le décret n° 2024-138 du 23/02/2024, non lu.
+- Décret n° 2012-432 du 30 mars 2012, art. 163 et 168 : lus en résumé le 13/12/2026 dans un commentaire d'avocat (https://simonnetavocat.fr/?p=280330), puis mot pour mot le même jour dans le recueil du Conseil national de l'Ordre (mars 2024) (complément du 13/12/2026 ci-dessous) ; leur rédaction après le décret n° 2024-138 du 23/02/2024, non lu, reste à confirmer.
 - Cass. 1re civ., 14/09/2022, n° 21-18.211 : l'étude s'y appuyait pour limiter le droit de rétention ; ce numéro n'a pas été retrouvé le 13/12/2026, et le commentaire lu le cite pour le caractère facultatif de la conciliation ordinale : il ne fonde plus cette décision ; à confirmer.
 
 **Questions au professionnel**
@@ -6867,6 +6879,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un cabinet impayé peut-il refuser de remettre le FEC d'un exercice qu'il a tenu en « Tenue par mon cabinet » ?
 
 **État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-13.md`, étude de complétude de la partie 13). Règles écrites le 13/12/2026. Maquette à mettre à jour (R13.3, E13.2, partie 17). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 15).**
+
+- **Ce que PILIQI fait, nouveau point :** « 7. Le nouveau cabinet ne lit aucun échange du précédent ; la société lui dépose ce qu'elle veut, et garde, à la fin du lien, la copie figée de ses échanges (R220, R224). »
+- **Ce sur quoi repose la décision, à compléter par :** « Décret n° 2012-432, art. 163 et 168, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) (https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf) : art. 163, les personnes « appelées par un client ou adhérent à remplacer un confrère ne peuvent accepter leur mission qu'après en avoir informé ce dernier », et « Le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » ; art. 168, elles informent le président du conseil régional de l'ordre « de tout litige contractuel qui les conduit à envisager de procéder à la rétention des travaux effectués faute de paiement des honoraires par le client ou adhérent ». Ces lectures confirment la décision ; la mention « à relire » est retirée des règles (`cabinets.md`, `equipe-du-cabinet.md`) ; une rédaction postérieure à mars 2024 reste à confirmer. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 15). »
 
 ## R183 · Qui répond des données du lien, et le secret des membres du cabinet
 
@@ -7111,6 +7129,191 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (M14.5 de `etudes/partie-14.md`, étude de complétude de la partie 14). Règles écrites le 13/12/2026. Maquette à mettre à jour (R14.1, N14.1). Réponse d'un professionnel : en attente.
 
+## R220 · Les échanges entre le comptable et la société : durée, et ce que chacun garde
+
+**Question.** Combien de temps se gardent les questions, les demandes de documents, les messages et les dépôts entre un cabinet et son client, ou entre une société et son expert-comptable déclaré, et qui les lit après le retrait d'un membre, la fin du lien, le retrait d'une déclaration ou l'arrivée d'un nouveau cabinet (D1 de `etudes/partie-15.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Les échanges se gardent dix ans à compter de leur écriture, sans purge, même après la fin du lien, le retrait de la déclaration ou le retrait d'un membre, hors les effacements de « Caisse et clôtures » ; au terme, seule la fonction unique des effacements les efface, et aucun écran ne propose de les effacer avant.
+- Chacun garde ses lignes : le cabinet sa production (fils, messages, demandes, questions du dossier, ses pièces jointes), en lecture seule après la fin du lien ; la société les tables de son lien ou de sa déclaration (questions sur ses pièces et leurs réponses, dépôts) et, pour une déclaration, ses échanges avec son expert-comptable déclaré.
+- Un membre retiré ne lit plus rien ; son nom reste sur ce qu'il a écrit, suivi de « ne fait plus partie de l'équipe du dossier ».
+- Un nouveau cabinet ne lit jamais les échanges du précédent ; la société lui dépose ce qu'elle veut.
+
+**Pourquoi**
+
+- « Les documents comptables et les pièces justificatives sont conservés pendant dix ans » (C. com., L. 123-22) : un dépôt en réponse à une demande est le plus souvent une pièce justificative, et la règle des fichiers reçus le garde déjà dix ans, octet pour octet.
+- Les livres, registres, documents et pièces sur lesquels s'exerce le contrôle de l'administration se gardent six ans dans la rédaction de L. 102 B du LPF en vigueur aujourd'hui ; la loi n° 2026-534 du 25/06/2026, art. 36, remplace les mots « doivent être conservés pendant un délai de six » par « sont conservés pendant un délai de dix », pour les documents et pièces dont le délai expire après le 01/01/2027 : dix ans couvrent l'une et l'autre rédaction.
+- « Les actions personnelles ou mobilières se prescrivent par cinq ans à compter du jour où le titulaire d'un droit a connu ou aurait dû connaître les faits lui permettant de l'exercer » (C. civ., 2224) : ce que le comptable a demandé et ce que la société a répondu, avec leurs dates, sont la preuve de l'un et de l'autre ; le point de départ pouvant être tardif, la durée du dossier (dix ans) est retenue.
+- Les experts-comptables et leurs salariés « sont tenus au secret professionnel dans les conditions et sous les peines fixées par l'article 226-13 du code pénal » (ordonnance n° 45-2138, art. 21), la révélation étant « punie d'un an d'emprisonnement et de 15 000 euros d'amende » (C. pén., 226-13) ; ils sont soumis « à un devoir de discrétion dans l'utilisation de toutes les informations dont elles ont connaissance dans le cadre de leur activité » (décret n° 2012-432, art. 147), que leurs collaborateurs respectent (art. 148) : un membre retiré n'a plus à lire le dossier.
+- « Le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » (décret n° 2012-432, art. 163) : la transmission est un geste du cabinet quitté et du client, hors de PILIQI, jamais une lecture ouverte au nouveau cabinet (R182, R202).
+- Les données ne se gardent pas plus longtemps que nécessaire (RGPD, art. 5, § 1, e) ; le droit à l'effacement ne joue pas pour ce qu'impose « une obligation légale », ni pour ce qui sert « à la constatation, à l'exercice ou à la défense de droits en justice » (art. 17, § 3, b et e) ; la CNIL décrit, entre la base active et la suppression, un archivage intermédiaire à accès restreint : c'est l'état d'un échange après la fin du lien ou le retrait d'un membre.
+- Correction de l'étude : elle disait la loi n° 2026-534 lue seulement dans un commentaire et L. 102 B incertain ; son art. 36, lu mot pour mot le 13/12/2026, confirme les dix ans de S11 ; codes.droit.org ne montre encore que six ans : l'article modifie la rédaction de L. 102 B issue de l'ordonnance n° 2025-1247, qui n'y figure pas encore, et dont l'entrée en vigueur est à confirmer.
+
+**Ce que PILIQI fait**
+
+1. Chaque question, demande, message, réponse, pièce jointe et dépôt se garde dix ans à compter de son écriture ; la fin du lien, le retrait de la déclaration et le retrait d'un membre n'effacent rien ; au terme, la fonction unique des effacements l'efface, inscrite au journal d'audit de la société qui le tient.
+2. Du côté du cabinet, l'équipe du dossier lit les échanges selon ses rôles (R221 pour la paie), en lecture seule après la fin du lien ; un membre retiré ne lit plus rien, son nom restant sur ce qu'il a écrit ; ses demandes ouvertes reviennent au chef de mission, ou au signataire.
+3. Du côté de la société, ses dépôts, les questions sur ses pièces et leurs réponses restent dans sa société ; les messages et les demandes du cabinet se lisent dans « Mon cabinet » tant que le lien est actif, puis par la copie figée de la fin du lien (R224).
+4. Les échanges de l'expert-comptable déclaré sont des données de la société : au retrait de la déclaration, le propriétaire les lit encore ; au rattachement, ils se copient dans le dossier du cabinet, la société gardant les siens, et les questions sur les pièces et les dépôts restent sur la ligne du lien (R202).
+5. Un dépôt retiré reste un état, jamais un effacement : son fichier se garde dix ans (Q15.5 de `etudes/partie-15.md`, option recommandée).
+6. Règles : `echanges-cabinet-client.md` (partie de `cabinets.md` mise à part le 13/12/2026), `equipe-du-cabinet.md` (« Dossiers du cabinet »), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »).
+7. Base : le fichier d'un dépôt ne se vide que par la fonction unique des effacements, au terme (C15.6) ; uuid de chaque table d'échange (M15.31).
+8. Maquette : « Échanges » du dossier (R15.1), messagerie (R15.3), « Mon cabinet » (E15.2 à E15.4), « Mon expert-comptable » (N15.4).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu mot pour mot le 13/12/2026 : L. 123-22 : https://codes.droit.org/payloads/Code%20de%20commerce.xml
+- Livre des procédures fiscales, édition de codes.droit.org (dernière modification du 01/10/2026), lu mot pour mot le 13/12/2026 : L. 102 B, I (six ans, seule version en vigueur dans cette édition) : https://codes.droit.org/payloads/Livre%20des%20proc%C3%A9dures%20fiscales.xml
+- Loi n° 2026-534 du 25/06/2026 relative à la lutte contre les fraudes sociales et fiscales, Journal officiel du 26/06/2026, texte 1, lue mot pour mot le 13/12/2026 dans la copie du Journal officiel publiée par l'AFG : art. 36, I et II : https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf ; l'entrée en vigueur de l'ordonnance n° 2025-1247 qu'il modifie est à confirmer.
+- Code civil, édition de codes.droit.org (dernière modification du 29/07/2026), lu mot pour mot le 13/12/2026 : 2224 : https://codes.droit.org/payloads/Code%20civil.xml
+- Code pénal, édition de codes.droit.org (dernière modification du 26/08/2026), lu mot pour mot le 13/12/2026 : 226-13 : https://codes.droit.org/payloads/Code%20p%C3%A9nal.xml
+- Ordonnance n° 45-2138, art. 21, et décret n° 2012-432, art. 147, 148 et 163, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) ; les modifications postérieures sont à confirmer, Légifrance refusant la lecture automatique : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf
+- Règlement (UE) 2016/679, site de la CNIL, lu mot pour mot le 13/12/2026 : art. 5, § 1, e ; art. 17, § 3, b et e : https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 ; https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3
+- CNIL, « Les durées de conservation des données », lu le 13/12/2026 : https://www.cnil.fr/fr/les-durees-de-conservation-des-donnees
+
+**Questions au professionnel**
+
+- Dix ans à compter de l'écriture conviennent-ils aux échanges qui ne sont pas des pièces justificatives (messages, demandes restées sans réponse), ou faut-il une durée plus courte, cinq ans après la fin de la mission ?
+- Le cabinet quitté doit-il pouvoir remettre au nouveau cabinet, avec l'accord du client, une copie de ses échanges, au titre de l'art. 163 ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-15.md`, étude de complétude de la partie 15). Règles écrites le 13/12/2026. Base à compléter (M15.31 à M15.39, C15.6). Maquette à mettre à jour (R15.1, R15.3, E15.2 à E15.4, N15.4). Réponse d'un professionnel : en attente.
+
+## R221 · Les échanges qui touchent la paie
+
+**Question.** Les données de paie ne se lisent que par certains comptes, des deux côtés. Un message, une demande ou une question est un texte libre, avec des pièces jointes : qui lit un échange qui parle d'un salarié (bulletin, arrêt de travail, contrat, variable de paie) (D2 de `etudes/partie-15.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un fil, une demande ou une question du dossier qui touche la paie porte la marque « Paie » : d'elle-même quand il naît de la paie du dossier ou d'une variable de paie, sinon par la case « Concerne la paie » à son ouverture ou par « Passer en Paie » ensuite ; la marque ne s'enlève jamais.
+- Un échange « Paie » et ses pièces jointes ne se lisent et ne s'écrivent, du côté du cabinet, que par le gestionnaire de paie et le signataire du dossier, jamais par le propriétaire du cabinet ni le responsable du dispositif à leur seul titre ; du côté de la société, ne se lisent que par le propriétaire et les comptes qui ont l'autorisation « Paie », le propriétaire seul y écrivant.
+- Pour tout autre compte, il n'est ni dans une liste, ni dans un nombre, ni dans l'« À faire », et son adresse répond « Page introuvable. ».
+
+**Pourquoi**
+
+- Le secret professionnel (ordonnance n° 45-2138, art. 21) et le devoir de discrétion (décret n° 2012-432, art. 147), que les professionnels font respecter à leurs collaborateurs (art. 148 : ils s'assurent « qu'ils respectent les règles énoncées aux articles 142, 144, 146 et 147 »), bornent ce que chaque membre lit à ce que sa mission demande ; les règles réservent déjà les données personnelles des salariés au gestionnaire de paie et au signataire, et, dans la société, aux comptes qui ont l'autorisation « Paie ».
+- Les données sont « adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées » et « traitées de façon à garantir une sécurité appropriée » (RGPD, art. 5, § 1, c et f) ; le responsable et le sous-traitant mettent en œuvre « des moyens permettant de garantir la confidentialité, l'intégrité, la disponibilité et la résilience constantes des systèmes et des services de traitement » (art. 32, § 1, b) : un fil ouvert à toute l'équipe serait une voie autour de la règle de la paie.
+- Lecture complétée : l'étude lisait ces articles du RGPD en résumé ; lus mot pour mot le 13/12/2026, ils disent ce qu'elle en résumait.
+
+**Ce que PILIQI fait**
+
+1. La marque « Paie », posée d'elle-même ou à la main, jamais retirée ; chaque pose s'inscrit au journal d'audit de la société qui tient l'échange, sous le jeton de son geste.
+2. Les listes, les nombres, l'« À faire » et les adresses de chaque échange « Paie » filtrés par les comptes qui lisent la paie, des deux côtés ; ses pièces jointes de même, dans « Documents » de « Mon cabinet » comme ailleurs.
+3. À la fin du lien, les échanges « Paie » vont dans une copie figée à part, lue par les seuls comptes de la société qui lisent la paie (R224).
+4. Règles : `echanges-cabinet-client.md`, `isolation-et-lectures.md` (dossier du cabinet), `isolation-cabinets.md` (« Mon cabinet »), `comptes-et-equipe.md` (« Mon cabinet »), `paiements-et-avoirs.md` (« Demandes répétées »).
+5. Base : `nature` (`general` ou `paie`) de chaque fil, demande et question du dossier (M15.34).
+6. Maquette : « Échanges » du dossier (R15.1), messagerie (R15.3), « Messages » de « Mon cabinet » (E15.3), fenêtre « Nouvelle demande au client » (N15.2).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 21, et décret n° 2012-432, art. 147 et 148, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) ; les modifications postérieures sont à confirmer : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf
+- Règlement (UE) 2016/679, site de la CNIL, lu mot pour mot le 13/12/2026 : art. 5, § 1, c et f ; art. 32, § 1, b : https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 ; https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4
+
+**Questions au professionnel**
+
+- Le chef de mission d'un dossier doit-il lire les échanges sur la paie, même sans le rôle de gestionnaire de paie ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-15.md`, étude de complétude de la partie 15). Règles écrites le 13/12/2026. Base à compléter (M15.34). Maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2). Réponse d'un professionnel : en attente.
+
+## R222 · Les fichiers joints aux échanges : taille, nombre, plusieurs pages
+
+**Question.** Les règles des fichiers reçus disent le type, l'antivirus et la conservation, pas la taille ni le nombre. Combien de fichiers, de quel poids, dans une réponse, un dépôt ou un message ? Comment une facture de plusieurs pages, prise en photo, devient-elle une seule pièce (D3 de `etudes/partie-15.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- 10 Mo au plus par fichier, dix fichiers au plus par envoi (message, réponse, dépôt), des types de « Fichiers reçus », refusés avant l'envoi par le navigateur, sans appeler le serveur, puis de nouveau par le serveur.
+- Les photos d'un même envoi marquées « Une seule pièce » se rangent, dans leur ordre, dans un seul PDF, sans traitement de l'image, à côté des photos gardées telles qu'elles sont reçues.
+- Avec la case « C'est une facture papier », ce PDF est celui de la photo de facture papier, avec son empreinte et son horodatage, et le rappel de ses conditions se montre avant l'envoi.
+
+**Pourquoi**
+
+- Aucune règle ne fixait de taille ; l'image acceptée V7 de l'étude de la partie 2 dit déjà « 10 Mo au plus » pour les pièces de la vérification : la même limite évite deux messages pour une même chose.
+- Dix fichiers couvrent une facture de plusieurs pages et ses annexes, et bornent le travail de l'antivirus, qui passe au dépôt et au téléchargement.
+- Le fichier reçu se garde tel quel, octet pour octet, pendant dix ans : le PDF fait de plusieurs photos s'ajoute aux photos reçues, jamais à leur place.
+- Une facture papier numérisée se conserve au format PDF, avec un cachet serveur, une empreinte numérique ou une signature électronique, et un horodatage ; la copie doit être conforme à l'original en image et en contenu, sans traitement de l'image, une compression n'étant permise que sans perte (BOI-CF-COM-10-10-30, § 110 à 130) : c'est la règle déjà écrite de la photo de facture papier, que la case « C'est une facture papier » applique au PDF de l'envoi.
+- À noter : le § 110 de la version du 03/09/2025 parle encore de six ans, étant antérieur à la loi n° 2026-534 (R220, S11).
+
+**Ce que PILIQI fait**
+
+1. Le navigateur refuse, avant l'envoi et sans appeler le serveur, un fichier de plus de 10 Mo (« Ce fichier pèse 14,2 Mo : 10 Mo au plus. Prenez une photo par page ou réduisez le PDF. ») et un onzième fichier (« Dix fichiers au plus par envoi. ») ; le serveur vérifie de nouveau et refuse de même, chaque refus au journal d'audit.
+2. Les autres refus disent leur raison : type, PDF dangereux, antivirus (« L'antivirus a trouvé un problème dans ce fichier : il n'a pas été envoyé. »), antivirus injoignable (« Le contrôle des fichiers est indisponible : réessayez dans quelques minutes. »).
+3. « Une seule pièce », case cochée d'office quand l'envoi ne contient que des photos, range les photos dans un PDF, dans l'ordre choisi, sans traitement de l'image.
+4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus »).
+5. Maquette : fenêtre « Répondre » (N15.3), « À faire » et « Documents » de « Mon cabinet » (E15.2, E15.4).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-CF-COM-10-10-30, version du 03/09/2025, § 110 à 130, lu par extraits le 13/12/2026, la page n'ayant pu être lue en entier : https://bofip.impots.gouv.fr/bofip/645-PGP.html/identifiant=BOI-CF-COM-10-10-30-20250903 ; la rédaction exacte de ces paragraphes et l'arrêté qu'ils appliquent (LPF, A. 102 B-2), non lu, sont à confirmer.
+- Étude de complétude de la partie 2, V7 (image acceptée par l'éditeur), relue par l'étude le 13/12/2026.
+
+**Questions au professionnel**
+
+- Aucune : ce sont des limites techniques ; la valeur de la copie d'une facture papier relève de la règle déjà écrite.
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-15.md`, étude de complétude de la partie 15). Règles écrites le 13/12/2026. Maquette à mettre à jour (N15.3, E15.2, E15.4). Réponse d'un professionnel : sans objet.
+
+## R223 · L'avis et la relance d'un échange
+
+**Question.** La règle dit que la société est « prévenue et relancée » des questions de son comptable, sans dire par quel canal, avec quel contenu, ni si la relance part seule (Q15.3 de `etudes/partie-15.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- Chaque nouvel échange prévient par la cloche chaque compte qui peut y répondre, et par un e-mail sans texte ni pièce (« Votre comptable vous a posé une question. Connectez-vous à PILIQI pour y répondre. »).
+- La relance se fait à la main, « Relancer », une fois par jour et par échange au plus, et renvoie le même avis ; aucune relance ne part d'elle-même ; après la date attendue, l'échange passe « En retard ».
+- Pour l'expert-comptable déclaré, dont les comptes appartiennent à la société, l'avis et la relance sont des avis de PILIQI aux autres comptes de la société, dans les plafonds de la société, jamais un e-mail signé de lui.
+
+**Pourquoi**
+
+- Un e-mail sort de PILIQI : les experts-comptables et leurs salariés sont « tenus au secret professionnel » (ordonnance n° 45-2138, art. 21), la révélation étant punie par l'article 226-13 du code pénal, et les données se traitent « de façon à garantir une sécurité appropriée » (RGPD, art. 5, § 1, f ; art. 32, § 1, b) : l'e-mail ne porte ni le texte de l'échange ni la pièce.
+- Pour un devis, l'éditeur a décidé qu'aucun rappel ne part de lui-même (`emails-audit-fichiers.md`) : le comptable décide de même de l'insistance.
+
+**Ce que PILIQI fait**
+
+1. L'avis de la cloche et l'e-mail s'enregistrent dans la transaction du geste qui crée l'échange ou le relance, sous son jeton ; l'e-mail ne part qu'une fois.
+2. « Relancer » grisé après une relance du jour (« Déjà relancé aujourd'hui : prochaine relance possible demain. »), le nombre et les dates des relances sur l'échange.
+3. Règles : `echanges-cabinet-client.md`, `emails-audit-fichiers.md` (« E-mails »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Maquette : « Échanges » du dossier (R15.1), « À faire » de « Mon cabinet » (E15.2), questions de votre comptable dans l'établissement (N15.5).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 21, lue mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf
+- Code pénal, édition de codes.droit.org (dernière modification du 26/08/2026), lu mot pour mot le 13/12/2026 : 226-13 : https://codes.droit.org/payloads/Code%20p%C3%A9nal.xml
+- Règlement (UE) 2016/679, site de la CNIL, lu mot pour mot le 13/12/2026 : art. 5, § 1, f ; art. 32, § 1, b : https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 ; https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4
+
+**Questions au professionnel**
+
+- Un e-mail qui dit seulement « Votre comptable vous a posé une question » révèle-t-il déjà quelque chose que le secret couvre (le nom du cabinet dans l'expéditeur, par exemple) ?
+
+**État.** Décision prise le 13/12/2026 (Q15.3 de `etudes/partie-15.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (R15.1, E15.2, N15.5). Réponse d'un professionnel : en attente.
+
+## R224 · Ce que la société garde de ses échanges à la fin du lien
+
+**Question.** Les messages, les demandes et les questions du dossier sont des données du cabinet, que la société ne lit que tant que le lien est actif. À la fin du lien, que garde-t-elle de ce qu'on lui a demandé et de ce qu'elle a répondu (Q15.4 de `etudes/partie-15.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- À la fin du lien, une tâche de PILIQI, lancée dans la transaction de la fin, remet à la société une copie figée de ses échanges, un PDF « Échanges avec [dénomination du cabinet] du JJ/MM/AAAA au JJ/MM/AAAA » : fils et messages, demandes et questions du dossier avec leurs réponses et leurs dates, liste des dépôts, pièces que le cabinet lui avait jointes.
+- La copie se range comme un livrable remis et se garde dix ans ; les échanges « Paie » vont dans une copie à part, lue par les seuls comptes de la société qui lisent la paie ; la confirmation de la fin le dit.
+
+**Pourquoi**
+
+- Ce que le comptable a demandé et ce que la société a répondu, avec leurs dates, sont aussi la preuve de la société (C. civ., 2224) ; sans copie, elle perdrait ses propres mots à la fin du lien.
+- « Le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » (décret n° 2012-432, art. 163) : la société qui change de cabinet a, avec cette copie, de quoi transmettre elle-même ce qu'elle veut, sans que PILIQI ouvre rien au nouveau cabinet (R220).
+- Un livrable remis se copie déjà dans la société et lui reste à la fin du lien : la copie figée suit le même chemin, écrite par une tâche de PILIQI, jamais par un geste du cabinet.
+
+**Ce que PILIQI fait**
+
+1. La copie, écrite dans la société cliente depuis son contexte, lue dans le cabinet filtrée par le dossier et le lien ; une seule par fin de lien, protégée par son unicité.
+2. Les pièces jointes du cabinet n'entrent dans la société que dans cette copie.
+3. Règles : `echanges-cabinet-client.md`, `isolation-cabinets.md` (« Liens entre cabinets et sociétés »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Maquette : « Documents » de « Mon cabinet » (E15.4) et, après la fin, la liste des documents de la société où se range le livrable remis (partie 13).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, édition de codes.droit.org (dernière modification du 29/07/2026), lu mot pour mot le 13/12/2026 : 2224 : https://codes.droit.org/payloads/Code%20civil.xml
+- Décret n° 2012-432, art. 163, lu mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) ; les modifications postérieures sont à confirmer : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf
+
+**Questions au professionnel**
+
+- Remettre à la société la copie de ses échanges, pièces jointes du cabinet comprises, pose-t-il une difficulté au regard du secret ou de la propriété des travaux du cabinet ?
+
+**État.** Décision prise le 13/12/2026 (Q15.4 de `etudes/partie-15.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (E15.4). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -7135,7 +7338,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -7180,7 +7383,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
-| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `equipe-du-cabinet.md`, `isolation-et-lectures.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
+| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `equipe-du-cabinet.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `echanges-cabinet-client.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) |
 | R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md`, `hebergement-chantiers-location.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -7309,7 +7512,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision de l'éditeur du 12/12/2026, écrite le 13/12/2026 ; L2 (arrêté des comptes) à l'éditeur ; maquette à mettre à jour ; réponse en attente |
 | R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D1, partie 13) ; règles écrites ; maquette à mettre à jour (E13.2) ; réponse en attente |
 | R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 13) ; partenaire : R185 ; règles écrites ; maquette à mettre à jour (E13.1, parties 10 et 17) ; réponse en attente |
-| R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente |
+| R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 lu le 13/12/2026 (recueil du Conseil national de l'Ordre, mars 2024), rédaction postérieure à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente ; complétée le 13/12/2026 (partie 15) |
 | R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
 | R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
@@ -7317,3 +7520,8 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | `emails-audit-fichiers.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 14) ; règles écrites ; maquette à mettre à jour (214, 064, 102) ; réponse en attente |
 | R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q14.3, partie 14, option recommandée) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | `cabinets.md` | Décision prise le 13/12/2026 (M14.5, partie 14) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
+| R220 | Échanges entre le comptable et la société : durée, et ce que chacun garde | Dix ans à compter de l'écriture, sans purge ; le cabinet garde sa production, la société ses dépôts, les questions sur ses pièces et ses échanges avec l'expert-comptable déclaré ; membre retiré sans lecture, nom gardé ; nouveau cabinet sans lecture du précédent | `echanges-cabinet-client.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D1, partie 15) ; règles écrites ; base à compléter (M15.31 à M15.39, C15.6) ; maquette à mettre à jour (R15.1, R15.3, E15.2 à E15.4, N15.4) ; réponse en attente |
+| R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | `echanges-cabinet-client.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptes-et-equipe.md` | Décision prise le 13/12/2026 (D2, partie 15) ; règles écrites ; base à compléter (M15.34) ; maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2) ; réponse en attente |
+| R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 15) ; règles écrites ; BOI-CF-COM-10-10-30 lu par extraits, à confirmer ; maquette à mettre à jour (N15.3, E15.2, E15.4) |
+| R223 | Avis et relance d'un échange | Cloche et e-mail sans texte ni pièce ; relance à la main, une par jour et par échange, jamais d'elle-même ; pour l'expert-comptable déclaré, avis de PILIQI dans les plafonds de la société | `echanges-cabinet-client.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.3, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (R15.1, E15.2, N15.5) ; réponse en attente |
+| R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | `echanges-cabinet-client.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.4, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (E15.4) ; réponse en attente |

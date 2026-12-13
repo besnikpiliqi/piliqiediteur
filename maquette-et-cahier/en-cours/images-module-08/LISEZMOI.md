@@ -251,7 +251,7 @@ Décision de l’éditeur du 13/12/2026 : la recommandation (a) de chaque questi
 - « Départ sans paiement signalé le … » : l’étude (D2) dit que le départ sans paiement se signale au maire sous huit jours ; la fiche dessinée montre le bouton avant le 10/12/2027 pour un départ du 03/12/2027, et la date du signalement après le geste. À confirmer si l’éditeur veut un autre délai.
 - Le tableau de bord (E8.10) et les listes que la maquette montre (dernières ventes, chiffres du jour) gardent les chiffres figés de la maquette actuelle ; seuls les « À faire » et la tuile ajoutée sont de la partie 8. Sur la caisse, le devis et la facture, les lignes de vente sont celles d’un établissement de l’activité.
 - Les dates et les montants des exemples de séjour, de chantier et de location sont inventés mais cohérents d’une page à l’autre ; le BOFiP cité est « BOI-LETTRE-000280 » (modèles de la mention de certification), repris dans le bloc de certification des devis et des factures de chantier.
-- Les pages C8.2 (« moins de 1 000 € », « Travaux d’urgence », attestation annuelle d’opérateur) et C8.7 (trois prestations sur quatre, séjour de plus de trente nuitées) appliquent les recommandations a de C2 et de C7, reprises par `prix-et-tva.md` et `hebergement-chantiers-location.md` ; les articles du CGI cités sont ceux des règles (261 D, 4°, b et b bis). Le motif « Location d’un logement, hors hébergement » se déclare dans les paramètres fiscaux de la société : cet écran, de la société, n’est pas dessiné ici.
+- Les pages C8.2 (« moins de 1 000 € », « Travaux d’urgence », attestation annuelle d’opérateur) et C8.7 (trois prestations sur quatre, séjour de plus de trente nuitées) appliquent les recommandations a de C2 et de C7, reprises par `prix-et-tva.md` et `hebergement-chantiers-location.md` ; les articles du CGI cités sont ceux des règles (261 D, 4°, b et b bis). Le motif « Location d’un logement, hors hébergement » se déclare dans les paramètres fiscaux de la société, sur l’écran N3.4 « Motifs d’exonération » de la partie 3 (`images-module-03/N3.4-motifs-d-exoneration.html`), qui le liste avec sa mention « Exonération de TVA, article L. 231-21 du CIBS ».
 
 ## Contrôles faits
 
@@ -276,7 +276,6 @@ Les textes ci-dessous ne sont pas écrits mot pour mot dans une règle ; ils son
 | Facultative, sauf pour un établissement « Chantiers » : la loi impose alors l’assurance et joint son attestation aux devis et aux factures. | F8.1-identite-assurance-professionnelle |
 | prestation effectuée dans une urgence telle que la certification par le client prévue par la loi avant l’exécution des travaux ou leur facturation est impossible et que, au vu des éléments dont il dispose, son intervention a eu lieu dans un local à usage d’habitation | C8.2-facture-travaux-d-urgence |
 | Immeuble achevé depuis plus de deux ans | C8.2-facture-moins-de-1000-euros |
-| Déclarez le motif « location d’un logement, hors hébergement » dans l’identité de la société pour vendre la nuitée de ce meublé. | C8.7-sejour-refuse-sans-motif |
 | Dépôt de garantie à rendre : contrat clos le 15/11. | E8.10-tableau-de-bord-location et 2 autre(s) |
 | Créez votre premier contrat de location. | N8.7-contrats-de-location-vide |
 | Plus de trente jours : la location se taxe dans le pays du client. | N8.8-nouveau-contrat-moyen-de-transport-refus |
@@ -325,8 +324,7 @@ Les textes ci-dessous ne sont pas écrits mot pour mot dans une règle ; ils son
 | Addition provisoire, ne vaut pas ticket | E8.1-caisse-restauration-tables et 7 autre(s) |
 | Cette table vient d’être modifiée : rechargez-la. | N8.12-table-modifiee |
 | Aucun tarif de taxe de séjour pour 2028 : ajoutez-les dans « Taxe de séjour ». | E8.10-tableau-de-bord-hebergement |
-| Moins de trois prestations sur quatre : la nuitée est exonérée, avec le motif « location d’un logement, hors hébergement » que la société doit avoir déclaré dans son identité. | C8.7-hebergements-prestations |
-| Au-delà de trente nuitées, la nuitée d’un hôtel est exonérée : la ligne porte le motif « location d’un logement, hors hébergement ». | C8.7-sejour-de-plus-de-trente-nuitees |
+| Un séjour de plus de trente nuitées garde le taux de l’hébergement : les 45 nuitées sont à 10 %. | C8.7-sejour-de-plus-de-trente-nuitees |
 
 ## Remise et redessins du 13/12/2026
 
@@ -340,7 +338,7 @@ Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
 - **C2 (066, 067, C8.2)** : la fiche du client avec son attestation annuelle d’opérateur est refaite sur la fiche client de la maquette, dans un liseré « Ajout » ; la mention du prestataire des travaux d’urgence cite le § 170 ; la facture de moins de 1 000 € dit que le taux normal revient à 1 000,00 € TTC ou plus.
 - **C7 (C8.7, N8.1)** : la nuitée n’est au taux de l’hébergement que si l’hébergement offre à tout client au moins trois des quatre prestations ; sinon elle est exonérée, avec le motif « location d’un logement, hors hébergement », et sans ce motif la vente est refusée avec le message de la règle ; un séjour de plus de trente nuitées garde le taux. La carte d’hébergement de N8.1 et la fenêtre « Ajouter un hébergement » portent les quatre prestations.
 - **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » ; les écarts de texte entre le départ et l’image dessinée venaient de l’établissement choisi pour l’exemple (menu des activités cochées) et sont dits « pas le même état », sans ligne « Changé ».
-- **Non fait** : l’écran des paramètres fiscaux où la société déclare le motif « Location d’un logement, hors hébergement » (écran de la société, hors de ce dossier).
+- **Écran de la société** : le motif « Location d’un logement, hors hébergement » se déclare sur l’écran N3.4 « Motifs d’exonération » de la partie 3, déjà dessiné (`images-module-03/N3.4-motifs-d-exoneration.html`) ; le message de C8.7 renvoie à ces paramètres fiscaux, mot pour mot comme `prix-et-tva.md`.
 
 ## Reprise des règles
 

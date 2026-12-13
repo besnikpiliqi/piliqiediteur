@@ -116,5 +116,5 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Jusque-là, le cabinet n'apprend rien des sociétés qui ont déclaré son SIREN, et aucune société n'apprend qu'une autre l'a déclaré.
   - La déclaration prend fin aussi, ses comptes retirés, quand le propriétaire la retire et à la révocation de la société.
   - Au plus 50 invitations et demandes de lien par jour et par cabinet ; après le refus d'une invitation, ou après le refus, le retrait ou l'expiration d'une demande de lien, une partie ne renouvelle son invitation ou sa demande à la même autre partie qu'après 7 jours.
-  - L'abonnement d'un cabinet, qui compte ses établissements comme ceux de toute société, et la facturation des clients qu'il invite ou qui le rejoignent par la déclaration de leur expert-comptable se décident à l'étape 12.
+  - L'abonnement d'un cabinet compte ses établissements comme ceux de toute société ; chaque client, invité ou venu par la déclaration de son expert-comptable, paie le sien (voir « Abonnements ») (décision de Claude, option recommandée, 13/12/2026).
 - Équipe du cabinet (membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance) et dossiers du cabinet : voir `equipe-du-cabinet.md` (« Équipe et dossiers du cabinet »), dont chaque règle fait partie de celles-ci.

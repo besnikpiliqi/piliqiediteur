@@ -34,6 +34,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Le nouveau PILIQI : maquette, cahier, plan des lots | `nouveau-piliqi.md` |
 | Développement : repartir de zéro, semis, isolation de la base, types, vitesse, sécurité | `developpement.md` |
 | Isolation : lectures permises hors portée, unicités voulues dans tout le logiciel | `isolation-et-lectures.md` |
+| Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon cabinet », liens) | `isolation-cabinets.md` |
 | Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
 | Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
@@ -41,7 +42,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
 | Démonstration publique : la maquette | `demonstration.md` |
 | Clients, produits, fournisseurs | `catalogue.md` |
-| Documents de vente : mentions, PDF, devis, date de la livraison ou de la prestation | `documents-de-vente.md` |
+| Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |
+| Devis : états, envoi et lien, réponse du client, rétractation, devis de dépannage, devis signé hors de l'établissement, transformation | `devis.md` |
 | Prix et TVA des ventes : calcul, taux, remises, barème et seuil de revente à perte, éco-contribution et copie privée | `prix-et-tva.md` |
 | Prix et TVA des achats : montants de la facture du fournisseur, escompte, TVA non récupérable, TVA de l'avoir fournisseur | `prix-et-tva-des-achats.md` |
 | Hébergement (taxe de séjour, son état et son reversement, hébergements), réservation non honorée, chantiers (situations, retenue de garantie, avenants, réception, opposition, mention de certification, attestation d'assurance décennale), location (dépôts de garantie, moyen de transport) | `hebergement-chantiers-location.md` |
@@ -51,7 +53,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Achats et stock | `achats-et-stock.md` |
 | Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
 | Comptabilité de la société : comptabilité générale, écritures, journaux, clôture, comptes annuels, FEC | `comptabilite.md` |
-| Charges, prorata, report et crédit de TVA, CA3 | `charges-et-tva.md` |
+| Charges, prorata, report et crédit de TVA | `charges-et-tva.md` |
+| Déclaration de TVA : message de la TVA, page « TVA », déclaration de TVA (CA3) | `declaration-de-tva.md` |
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
 | Caisse sécurisée et clôtures, conservation et effacements | `caisse-et-clotures.md` |
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
@@ -77,7 +80,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
 - Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque (décision de l'éditeur du 12/12/2026) ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
-- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
+- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
 - Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
 - Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`, `livre-de-police-et-occasion.md`).
 - Aucune opération commerciale réelle avant la validation de la société, ni avant le choix du régime de TVA là où il se choisit (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md`).

@@ -5,7 +5,7 @@
 - Nom dans le code existant : `avoirs_fournisseur`
 - Migration existante : `database/migrations/2026_10_07_100003_create_avoirs_fournisseur_table.php`
 - État : à changer
-- Ce qui change : totaux en centimes ; nouvelle garde d'auteur
+- Ce qui change : totaux en centimes ; nouvelle garde d'auteur ; étude de la partie 20 : index partiel des avoirs sans pièce (M20.40)
 - Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `avoirs_fournisseur`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : AvoirFournisseur · BelongsToEtablissement
-- État : à changer : totaux en centimes ; nouvelle garde d'auteur
+- État : à changer : totaux en centimes ; nouvelle garde d'auteur ; étude de la partie 20 : index partiel des avoirs sans pièce (M20.40)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -49,6 +49,7 @@
 - Déclencheurs : 
   - `avoirs_fournisseur_seulement_avec_des_articles`
   - `avoirs_fournisseur_auteur_de_l_etablissement`
+- Index : index partiel (etablissement_id, date_emission) où piece_manquante, pour l'« À faire » des avoirs sans pièce du fournisseur, posé à la validation sans pièce et levé dans la transaction qui joint la pièce (`developpement.md`, « Pièces et fournisseurs »).
 - Décision du 7 décembre 2026 : avoirs_fournisseur_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
 - Un avoir sur une ligne de lot rend la part pas encore inscrite, sans mouvement, ou un objet inscrit désigné, avec une sortie de stock et une mention au livre (S150).
 

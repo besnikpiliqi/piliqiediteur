@@ -34,6 +34,8 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `ecarts_sirene` | SOCIETE | 0 |
 | `changements_fin_exercice` | SOCIETE | 3 |
 | `echanges_interfaces` | SOCIETE | 3 |
+| `fichiers_en_controle` | ETABLISSEMENT | 3 |
+| `fichiers_en_controle_societe` | SOCIETE | 3 |
 | `cabinets` | SOCIETE | 3 |
 | `dossiers_cabinet` | SOCIETE | 3 |
 | `equipes_dossier` | SOCIETE | 2 |
@@ -50,6 +52,8 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `questions_pieces` | SOCIETE | 2 |
 | `clients` | ETABLISSEMENT | 0 |
 | `fournisseurs` | SOCIETE | 10 |
+| `rib_fournisseurs` | SOCIETE | 3 |
+| `pieces_jointes_fournisseurs` | SOCIETE | 3 |
 | `produits` | ETABLISSEMENT | 5 |
 | `services` | ETABLISSEMENT | 1 |
 | `consultations_vies` | ETABLISSEMENT | 3 |

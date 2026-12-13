@@ -2396,19 +2396,33 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 #### L79 · Pièces jointes, contacts et coordonnées bancaires (étape 8)
 
-- **But** : les pièces jointes isolées par établissement, les contacts des clients et des fournisseurs, les coordonnées bancaires des fournisseurs.
-- **Dépend de** : L78, L13, L14.
-- **Entrée** : les tables des pièces jointes, des contacts et des coordonnées bancaires des fournisseurs, que `cahier/2` ne décrit pas encore, écrites et validées.
-- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L79) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : sur les fiches client (005, 031, 044) et fournisseur (017, 056) ; ils attendent leur image.
+- **But** : la pièce d'un achat, d'un avoir fournisseur ou d'une charge en plusieurs fichiers, contrôlés avant de rejoindre leur pièce et gardés dix ans tels qu'ils sont reçus ; les documents joints à un achat ou à un avoir fournisseur ; le contact d'un fournisseur ; le compte bancaire d'un fournisseur et les documents de sa fiche, dans l'espace de la société seulement (étude de la partie 20, 13/12/2026). Aucun contact ni document d'un client, d'un produit ou d'un document de vente (C20.2, C20.7).
+- **Dépend de** : L78, L05, L14, L17, L18, L28, L34, L36, L38 (L13 n'en est plus : la partie 20 n'ajoute rien à la fiche d'un client).
+- **Entrée** : les tables décrites dans `cahier/2` par l'étude de la partie 20 (13/12/2026) : `rib_fournisseurs`, `pieces_jointes_fournisseurs`, `fichiers_en_controle` et `fichiers_en_controle_societe`, avec ce qu'elle change dans `pieces_fournisseur` et `pieces_de_charge` (plusieurs fichiers dans leur ordre, documents joints, original et copie d'affichage, instant de réception non nul, fichier retiré ou remplacé gardé et marqué), `fournisseurs` (contact), `factures_achat` (n° du bon de commande, index des achats sans pièce) et `avoirs_fournisseur` (index des avoirs sans pièce) ; `contacts_clients`, `contacts_fournisseurs` et `pieces_jointes` du plan ne se créent pas (C20.2, C20.7, C20.8).
+- **Code existant** : aucun qui lui soit propre (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L79) ; le lot écrit tout ce qu'il décrit, et change les actions de la pièce que L17, L18 et L34 gardent du code existant (`JoindreDesPiecesAction.php`, `RetirerUnePieceAction.php` et celles de la pièce d'une charge), pour qu'un fichier retiré ou remplacé se garde au lieu d'être effacé (C20.1) ; la suppression d'un brouillon d'achat ou d'une charge non validée qui a des fichiers est à trancher (écart noté dans `pieces_fournisseur.md` et `pieces_de_charge.md`).
+- **Écrans** : 018, 019, 057, 058 et 073 (achats et avoirs fournisseur : pièce en plusieurs fichiers, documents joints, n° du bon de commande, « Sans pièce ») ; 002, 041 et 080 (pièce d'une charge) ; 017, 056 et 072 (contact du fournisseur) ; 014, 053 et 108 (documents joints dans le téléchargement) ; 113 et 114 (fichiers et documents joints lus par le comptable) ; la fenêtre « Joindre des fichiers », le bloc de la pièce, la section « Compte bancaire », la carte « Comptes bancaires à vérifier » de l'« À faire » de l'espace de la société, la section « Documents » de la fiche dans l'espace de la société et l'e-mail au propriétaire attendent leur image (N20.1 à N20.6).
 - **Ce que le lot écrit** :
-  - une pièce jointe appartient à l'établissement du document ou de la fiche qui la porte ; une pièce jointe d'une fiche fournisseur appartient à la société ;
-  - les contacts d'un client dans son établissement, ceux d'un fournisseur dans la société (S123) ;
-  - les coordonnées bancaires d'un fournisseur dans la société, l'IBAN contrôlé par sa clé (reste de la division par 97 égal à 1, norme ISO 13616) ; chaque changement inscrit au journal d'audit avec sa valeur avant et après (S111).
-- **Règles appliquées** : `emails-audit-fichiers.md`, « Fichiers reçus » et toutes ses sous-puces ; `catalogue.md` ; S123.
-- **Tests** : fichier contrôlé avant l'enregistrement, refusé s'il est infecté ou d'un type non permis ; une pièce d'un autre établissement ou d'une autre société jamais téléchargée, même par son identifiant ; IBAN juste, clé fausse, pays inconnu ; un contact d'une fiche archivée ; concurrence sur deux changements d'IBAN du même fournisseur ; navigateur : chaque geste.
-- **Vérification de l'isolation** : chaque nouvelle table et ses clés composées.
-- **Marques** : « Attend l'écran de la maquette : pièces jointes, contacts, coordonnées bancaires ». « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) ».
+  - la fenêtre de dépôt commune à la pièce, aux documents joints et aux documents d'une fiche : dix fichiers au plus par pièce, 10 Mo au plus par fichier, ordre réglable, contrôle en arrière-plan dans une zone que personne ne lit ; accepté, le fichier rejoint sa pièce dans la transaction qui relit son document dans son établissement ou sa société ; refusé, il s'efface aussitôt, le journal d'audit gardant son nom réécrit, sa taille, son empreinte, la raison, l'auteur et l'instant ; un document ne se valide pas tant qu'un de ses fichiers est en contrôle (D5, M20.48) ;
+  - l'original gardé octet pour octet, avec son empreinte SHA-256 et l'instant de sa réception, et à côté sa copie d'affichage (copie nettoyée d'une photo, JPEG d'un HEIC) ; un PDF signé ou cacheté gardé avec sa signature, jamais refusé pour elle ; la case « C'est une facture papier », qui range les photos en un PDF sans traitement de l'image, avec son empreinte et l'instant de sa création, et la page d'aide « Numériser vos factures papier » (D2, R321, R326) ;
+  - un fichier retiré ou remplacé dans un brouillon gardé dix ans et marqué, jamais effacé ; après la validation, « Ajouter une page » et « Ajouter une copie lisible » seulement ; le même fichier refusé deux fois sur un document (D2, C20.1, Q20.2 a) ;
+  - les documents joints d'un achat ou d'un avoir fournisseur (bon de livraison, bon de commande, devis…), lus avec la pièce par le cabinet lié et l'expert-comptable déclaré sous la même case, une fois acceptés ; le n° du bon de commande de la société, mention de la facture, sur l'achat ; la vue « Sans pièce » des achats et des avoirs (D1, Q20.1 a, IL20.2) ;
+  - le contact d'un fournisseur (nom et fonction), modifiable par « Fournisseurs : modifier » dans l'établissement et « Gérer les fournisseurs de la société » dans l'espace de la société, effacé trois ans après l'archivage de la fiche (D3, Q20.3 a) ;
+  - le compte bancaire d'un fournisseur, dans l'espace de la société seulement : IBAN chiffré par la clé de l'application, ses quatre derniers caractères et une empreinte HMAC propre à la société, clé contrôlée par l'application avant le chiffrement et relue chaque nuit par une tâche filtrée par société ; un compte saisi par un administrateur attend la confirmation du propriétaire, avec la case de l'appel au fournisseur ; « Afficher l'IBAN » et « Copier l'IBAN » à la demande, journalisés ; « Comparer un IBAN » ; l'historique des comptes ; la double authentification à chaque geste sur un compte ; aucun virement ni fichier de virements ; au journal d'audit et dans les e-mails, jamais l'IBAN entier, seulement ses quatre derniers caractères (D4, Q20.4 a, Q20.5 a, Q20.6 a, C20.3, C20.4) ;
+  - la comparaison du compte de paiement (BT-84) d'une facture électronique reçue au compte en cours de la fiche, et la carte « Comptes bancaires à vérifier » de l'« À faire » de l'espace de la société ; l'e-mail au propriétaire (D4, N20.4, N20.6) ;
+  - les documents de la fiche d'un fournisseur (RIB reçu, attestation, conditions générales, catalogue), dans l'espace de la société seulement, retirés sans être effacés, jamais lus par un comptable (Q20.1 a, IL20.1) ;
+  - les effacements de la nuit : le contact trois ans après l'archivage, l'IBAN chiffré d'un compte remplacé ou refusé dix ans après, la ligne d'un envoi trente jours après sa fin, par la fonction unique des effacements (`caisse-et-clotures.md`) ;
+  - chaque geste avec son jeton de demande répétée et son entrée au journal d'audit ; jamais un compte d'un cabinet ni l'expert-comptable déclaré sur un contact, un compte ou un document d'une fiche (M20.49).
+- **Règles appliquées** : `emails-audit-fichiers.md`, « Fichiers reçus » et toutes ses sous-puces ; `achats-et-stock.md`, « Achats » (pièce du fournisseur, pièce en plusieurs fichiers, documents joints, même fichier) ; `charges-et-tva.md` (pièce d'une charge) ; `catalogue.md`, « Contact, compte bancaire et documents d'un fournisseur » ; `connexion-et-securite.md` (double authentification) ; `comptes-et-equipe.md` (gestes réservés au propriétaire) ; `tableau-de-bord.md` (« Comptes bancaires à vérifier ») ; `facture-electronique.md` (« Import d'une facture reçue ») ; `paiements-et-avoirs.md` (« Demandes répétées ») ; `caisse-et-clotures.md` (« Conservation et effacements ») ; `developpement.md` (« Pièces et fournisseurs », « Sécurité ») ; `isolation-et-lectures.md` et `isolation-cabinets.md` (lectures du cabinet) ; `cabinets.md` (chemin d'une pièce) ; `cahier/4`, R320 à R326, S26, R47, R102, R120 et R222 ; S123.
+- **Tests** :
+  - permis et refusés pour chaque rôle (propriétaire, administrateur de tous les établissements, administrateur d'une sélection avec et sans « Gérer les fournisseurs de la société », responsable, vendeur, observateur, cabinet lié et ses rôles, expert-comptable déclaré) sur chaque geste ;
+  - fichier contrôlé avant de rejoindre sa pièce, refusé s'il est infecté, d'un type non permis, d'un PDF dangereux, ou sans réponse de l'antivirus ; un PDF signé accepté ; un HEIC converti, un fichier nommé `.heic` qui n'en est pas un refusé ;
+  - limites : 10 Mo exactement accepté, 10 Mo et un octet refusé ; dix fichiers acceptés, onze refusés ; un IBAN de 15 et de 34 caractères ; une clé juste, une clé fausse, un pays hors de la liste ; un n° de bon de commande de 35 caractères accepté, de 36 refusé ;
+  - isolation : un fichier, un envoi en contrôle, un compte, un contact ou un document d'un autre établissement ou d'une autre société jamais lu ni écrit, même par son uuid, avec la même réponse qu'un uuid inconnu ; l'empreinte d'un même IBAN différente dans deux sociétés ;
+  - conservation : un fichier retiré d'un brouillon reste lisible par le propriétaire ; un fichier refusé ne reste pas ; le contact s'efface trois ans après l'archivage, pas un jour avant ; l'IBAN d'un compte remplacé reste chiffré dix ans ;
+  - concurrence (groupe `concurrence`) : deux onglets qui enregistrent un nouveau compte pour le même fournisseur, un seul « À confirmer » ; deux confirmations simultanées ; un dépôt accepté pendant la validation de l'achat ; deux dépôts du même fichier sur le même achat ;
+  - navigateur : chaque geste de N20.1 à N20.6 et des écrans cités ; le refus de taille sans appel au serveur ; la relecture des seuls envois en cours ; l'ouverture d'un bloc déjà chargé sans appel ; « Copier l'IBAN » sans appel.
+- **Vérification de l'isolation** : chaque nouvelle table et chaque table changée, ses clés composées, ses déclencheurs et ses contrôles de la nuit (`0-controle-verifier-isolation.md`, « Tables connues »).
+- **Marques** : « Attend l'écran de la maquette : fenêtre « Joindre des fichiers », bloc de la pièce, compte bancaire, « Comptes bancaires à vérifier », documents d'une fiche, e-mail au propriétaire (N20.1 à N20.6) ». La marque « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) » est retirée : la règle la tranche, une bibliothèque libre ajoutée selon la règle des paquets (`emails-audit-fichiers.md`, « Fichiers reçus » ; étude de la partie 20, C20.8).
 - **Fait** : CI verte ; étape 8 cochée.
 
 #### L80 · Données personnelles et conservation (étape 9)
@@ -2668,10 +2682,10 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | N° | Écran | Lots |
 | --- | --- | --- |
 | 001 | Tableau de bord · établissement MTR | L29 |
-| 002 | Charges de l'établissement · établissement MTR | L34 |
+| 002 | Charges de l'établissement · établissement MTR | L34, L79 |
 | 003 | La société · établissement MTR | L11 |
 | 004 | Caisse · établissement MTR | L24, L43 |
-| 005 | Clients · établissement MTR | L13, L79 |
+| 005 | Clients · établissement MTR | L13 |
 | 006 | Devis · établissement MTR | L25 |
 | 007 | Factures · établissement MTR | L21 |
 | 008 | Avoirs · établissement MTR | L23 |
@@ -2680,12 +2694,12 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 011 | Clôtures de caisse · établissement MTR | L21, L26 |
 | 012 | E-reporting · établissement MTR | L41 |
 | 013 | Caisse sécurisée · établissement MTR | L20 |
-| 014 | Télécharger les documents · établissement MTR | L28 |
+| 014 | Télécharger les documents · établissement MTR | L28, L79 |
 | 015 | Produits · établissement MTR | L17 |
 | 016 | Services · établissement MTR | L15 |
 | 017 | Fournisseurs · établissement MTR | L14, L79 |
-| 018 | Factures d’achat · établissement MTR | L17 |
-| 019 | Avoirs fournisseur · établissement MTR | L18 |
+| 018 | Factures d’achat · établissement MTR | L17, L79 |
+| 019 | Avoirs fournisseur · établissement MTR | L18, L79 |
 | 020 | Inventaire d’ouverture · établissement MTR | L19, L43, L78 |
 | 021 | Livre de police · établissement MTR | L42 |
 | 022 | Coordonnées · établissement MTR | L11 |
@@ -2697,7 +2711,7 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 028 | Tableau de bord · établissement VIN | L29 |
 | 029 | La société · établissement VIN | L11 |
 | 030 | Caisse · établissement VIN | L24, L43 |
-| 031 | Clients · établissement VIN | L13, L79 |
+| 031 | Clients · établissement VIN | L13 |
 | 032 | Devis · établissement VIN | L25 |
 | 033 | Factures · établissement VIN | L21 |
 | 034 | Avoirs · établissement VIN | L23 |
@@ -2707,10 +2721,10 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 038 | Services · établissement VIN | L15 |
 | 039 | Livre de police · établissement VIN | L42 |
 | 040 | Tableau de bord · établissement LYO | L29 |
-| 041 | Charges de l'établissement · établissement LYO | L34 |
+| 041 | Charges de l'établissement · établissement LYO | L34, L79 |
 | 042 | La société · établissement LYO | L11 |
 | 043 | Caisse · établissement LYO | L24, L43 |
-| 044 | Clients · établissement LYO | L13, L79 |
+| 044 | Clients · établissement LYO | L13 |
 | 045 | Devis · établissement LYO | L25 |
 | 046 | Factures · établissement LYO | L21 |
 | 047 | Avoirs · établissement LYO | L23 |
@@ -2719,12 +2733,12 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 050 | Clôtures de caisse · établissement LYO | L21, L26 |
 | 051 | E-reporting · établissement LYO | L41 |
 | 052 | Caisse sécurisée · établissement LYO | L20 |
-| 053 | Télécharger les documents · établissement LYO | L28 |
+| 053 | Télécharger les documents · établissement LYO | L28, L79 |
 | 054 | Produits · établissement LYO | L17 |
 | 055 | Services · établissement LYO | L15 |
 | 056 | Fournisseurs · établissement LYO | L14, L79 |
-| 057 | Factures d’achat · établissement LYO | L17 |
-| 058 | Avoirs fournisseur · établissement LYO | L18 |
+| 057 | Factures d’achat · établissement LYO | L17, L79 |
+| 058 | Avoirs fournisseur · établissement LYO | L18, L79 |
 | 059 | Inventaire d’ouverture · établissement LYO | L19, L43, L78 |
 | 060 | Coordonnées · établissement LYO | L11 |
 | 061 | Équipe de l'établissement · établissement LYO | L12 |
@@ -2738,15 +2752,15 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 069 | Nouveau paiement · établissement MTR | L22 |
 | 070 | Nouveau produit · établissement MTR | non codé (S148), décision écrite en L17 |
 | 071 | Nouveau service · établissement MTR | L15 |
-| 072 | Nouveau fournisseur · établissement MTR | L14 |
-| 073 | Nouvelle facture d’achat · établissement MTR | L17 |
+| 072 | Nouveau fournisseur · établissement MTR | L14, L79 |
+| 073 | Nouvelle facture d’achat · établissement MTR | L17, L79 |
 | 074 | Créer Client · établissement MTR | L13 |
 | 075 | Bonjour J. Morel | L36 |
 | 076 | Stock et occasions · Registre des objets | L44 |
 | 077 | Stock et occasions · Livre de police | L42 |
 | 078 | Stock et occasions · Dépôt-vente | L44 |
 | 079 | Stock et occasions · TVA sur marge | L43, L44 |
-| 080 | Charges | L34 |
+| 080 | Charges | L34, L79 |
 | 081 | TVA | L35 |
 | 082 | Trésorerie | L36 |
 | 083 | Impôts et taxes | L77 |
@@ -2774,13 +2788,13 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 105 | Établissements | L11 |
 | 106 | Paramètres fiscaux de la société | L10 |
 | 107 | Les caisses | L24 |
-| 108 | Télécharger les documents | L28, L37 |
+| 108 | Télécharger les documents | L28, L37, L79 |
 | 109 | Stock et occasions | L44 |
 | 110 | Bonjour Claire | L48 |
 | 111 | Atelier Morel · Synthèse | L53 |
 | 112 | Atelier Morel · Fiche | L53 |
-| 113 | Atelier Morel · Pièces | L56 |
-| 114 | Atelier Morel · Charges | L49 |
+| 113 | Atelier Morel · Pièces | L56, L79 |
+| 114 | Atelier Morel · Charges | L49, L79 |
 | 115 | Atelier Morel · Banque | L57 |
 | 116 | Atelier Morel · Écritures | L55 |
 | 117 | Atelier Morel · Comptes | L54 |
@@ -2903,20 +2917,20 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 
 | Fichier de `.claude/rules/` | Lots qui l'appliquent |
 | --- | --- |
-| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L28, L29, L34, L35, L36, L38, L46, L49, L70, L84 |
-| `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L84 |
+| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L28, L29, L34, L35, L36, L38, L46, L49, L70, L79, L84 |
+| `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L79, L84 |
 | `societe-et-etablissements.md` | L03, L09, L10, L11, L46, L83, L84 |
-| `cabinets.md` | L04, L11, L29, L46, L47, L48, L49, L50, L51, L69, L83, L84 |
+| `cabinets.md` | L04, L11, L29, L46, L47, L48, L49, L50, L51, L69, L79, L83, L84 |
 | `demonstration.md` | L01, L08, L80, L88 |
 | `catalogue.md` | L13, L14, L15, L17, L24, L27, L30, L78, L79, L81 |
 | `documents-de-vente.md` | L21, L22, L23, L25, L31, L32, L81 |
 | `prix-et-tva.md` | L15, L16, L17, L18, L19, L21, L23, L24, L30, L31, L32, L33, L39, L45 |
-| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L81, L82 |
-| `tableau-de-bord.md` | L04, L21, L24, L29, L36 |
-| `achats-et-stock.md` | L17, L18, L19, L23, L24, L40, L42, L78, L81 |
-| `charges-et-tva.md` | L10, L14, L34, L35, L45 |
-| `caisse-et-clotures.md` | L08, L20, L21, L22, L24, L26, L28, L31, L33, L41, L80, L82, L84, L87 |
-| `facture-electronique.md` | L38, L39, L40, L41 |
+| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L79, L81, L82 |
+| `tableau-de-bord.md` | L04, L21, L24, L29, L36, L79 |
+| `achats-et-stock.md` | L17, L18, L19, L23, L24, L40, L42, L78, L79, L81 |
+| `charges-et-tva.md` | L10, L14, L34, L35, L45, L79 |
+| `caisse-et-clotures.md` | L08, L20, L21, L22, L24, L26, L28, L31, L33, L41, L79, L80, L82, L84, L87 |
+| `facture-electronique.md` | L38, L39, L40, L41, L79 |
 | `ecrans.md` | L06, L08, L13, L78, L86 |
 | `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81 |
 | `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L85, L87, CT5 |
@@ -3234,7 +3248,7 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 | Paiement des abonnements, plateforme agréée des factures de l'éditeur | feuille de route, étape 12 | L83 |
 | Hébergeur, coffre des clés, second site des sauvegardes, domaine de la démonstration | S117 ; `demonstration.md` | L87, L88 |
 | Machine dédiée au volume complet | feuille de route, étape 15 | CT5 |
-| Conversion du format HEIC | S60 | L08, L79 |
+| Conversion du format HEIC | S60 | L08 ; L79 ne l'attend plus, la règle la tranche (étude de la partie 20, C20.8) |
 | Guichet unique OSS des ventes à distance | TA, D10 | L45 (« Entrée ») |
 
 Déjà choisis par les règles, derrière une interface et une fausse implémentation (`societe-et-etablissements.md`, « Chaque fournisseur externe ») : le répertoire Sirene (INSEE), le registre national des entreprises (INPI), l'envoi recommandé, l'annuaire de l'Ordre des experts-comptables, SUPER PDP et l'antivirus.

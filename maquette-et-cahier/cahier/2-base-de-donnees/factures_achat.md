@@ -5,7 +5,7 @@
 - Nom dans le code existant : `factures_achat`
 - Migration existante : `database/migrations/2026_10_07_100001_create_factures_achat_table.php`
 - État : à changer
-- Ce qui change : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6)
+- Ce qui change : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6) ; étude de la partie 20 : n° du bon de commande de la société, index partiel des achats sans pièce (D1, M20.40)
 - Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `factures_achat`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : FactureAchat · BelongsToEtablissement
-- État : à changer : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6)
+- État : à changer : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6) ; étude de la partie 20 : n° du bon de commande de la société, index partiel des achats sans pièce (D1, M20.40)
 - Étude : à revoir après l'étude des types d'activité
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -37,6 +37,7 @@
 | `source` | varchar(20) | non | manuelle |  |
 | `numero` | varchar(40) | oui | — |  |
 | `numero_fournisseur` | varchar(60) | oui | — |  |
+| `numero_bon_commande` | varchar(35) | oui | — | « N° de votre bon de commande », facultatif, quand la société en a établi un (R320) |
 | `statut` | varchar(20) | non | brouillon |  |
 | `date_facture` | date | oui | — |  |
 | `date_validation` | timestamptz | oui | — |  |
@@ -77,6 +78,7 @@
   - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
 - Contraintes : 
   - `factures_achat_identite_du_fournisseur` : `(statut <> 'validee' AND fournisseur_nom IS NULL AND fournisseur_siret IS NULL AND fournisseur_numero_tva IS NULL AND fournisseur_adresse IS NULL AND fournisseur_complement_adresse IS NULL AND fournisseur_code_postal IS NULL AND fournisseur_ville IS NULL AND fournisseur_pays IS NULL) OR (statut = 'validee' AND fournisseur_nom IS NOT NULL AND fournisseur_pays IS NOT NULL)`
+  - `factures_achat_bon_de_commande_ecrit` : `numero_bon_commande IS NULL OR numero_bon_commande ~ '\S'`
   - `factures_achat_source_connue` : `source IN ('manuelle', 'api', 'livre_de_police')`
   - `factures_achat_nee_du_livre` : `(source = 'livre_de_police') = (rachat_id IS NOT NULL) AND (source = 'livre_de_police') = (fournisseur_id IS NULL) AND (vendeur_nom IS NULL OR source = 'livre_de_police')`
   - `factures_achat_nature_connue` : `nature_achat IN ('france', 'acquisition_intracommunautaire', 'importation', 'fournisseur_non_etabli') AND (source <> 'livre_de_police' OR nature_achat = 'france')`
@@ -92,6 +94,7 @@
   - `factures_achat_seulement_avec_des_articles`
   - `factures_achat_auteur_de_l_etablissement`
   - `factures_achat_complements_apres_validation`
+- Index : index partiel (etablissement_id, date_facture) où piece_manquante, pour l'« À faire » des achats sans pièce du fournisseur, posé à la validation sans pièce et levé dans la transaction qui joint la pièce (`developpement.md`, « Pièces et fournisseurs »).
 - Décision du 7 décembre 2026 : factures_achat_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
 - factures_achat_complements_apres_validation (G6) : sur une facture validée, seuls s'écrivent, une fois chacun, la déclaration en douane d'une importation (ses quatre colonnes ensemble, qui passent `cout_provisoire` à faux) et la régularisation de sa TVA étrangère (avec son motif pour `autre`) ; toute autre écriture de ces colonnes est refusée. La déclaration saisie corrige le coût du stock par un mouvement qu'elle justifie, sauf après un avoir fournisseur sur cet achat (`mouvements_stock`, L18).
 - En franchise en base, une acquisition intracommunautaire de marchandises et une importation sont refusées, avec un message qui dit de les traiter hors de PILIQI ; au remboursement forfaitaire agricole et en activité exonérée, leur TVA n'est ni calculée ni déclarée par PILIQI (G6) ; le geste `achat.valider` le tient selon le régime de TVA de la société (module 5).

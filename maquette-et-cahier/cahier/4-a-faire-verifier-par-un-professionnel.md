@@ -850,6 +850,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
 
+**Complément du 13/12/2026 (étude de la partie 20).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « LPF, A. 102 B-2 (arrêté du 22/03/2017), édition de codes.droit.org du 27/11/2026, lu mot pour mot le 13/12/2026 : copie conforme en image et en contenu, traitements sur l'image interdits, compression sans perte, PDF ou PDF/A-3 assorti d'un cachet serveur, d'une empreinte, d'une signature ou d'un dispositif équivalent, chaque fichier horodaté « au moins au moyen d'une source d'horodatage interne ». BOI-CF-COM-10-10-30-20250903, lu le 13/12/2026 : § 110 à 130 (numérisation), § 180 (format d'origine gardé, conversion de gestion permise à côté), § 210 à 240 (signature ou cachet gardés), § 260 (conservation séparée pour chaque société), § 300 (contenu d'origine non modifié). »
+- **Ce que PILIQI fait, nouveau point :** « Une pièce compte jusqu'à dix fichiers dans leur ordre ; rien ne se retire d'une pièce validée ; une copie lisible s'ajoute à celle d'un achat ou d'un avoir fournisseur, une charge validée se corrigeant par « Corriger » ; un fichier retiré ou remplacé d'un brouillon reste gardé, marqué ; un fichier refusé s'efface aussitôt ; les fichiers de chaque société se rangent dans un espace qui lui est propre (R320, R321, R324). »
+- **Règles, à compléter par :** « `achats-et-stock.md` (« Achats et stock »), `charges-et-tva.md` (pièce d'une charge), `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Sécurité »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 20). »
+
 ## D1 · Caisse sécurisée : qui y est tenu
 
 **Question.** Quelles entreprises la loi oblige-t-elle à utiliser une caisse sécurisée, et lesquelles PILIQI y soumet-il ?
@@ -3748,6 +3755,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D7 de `etudes/partie-04.md`). Règles à compléter. Maquette à mettre à jour (E4.8, N4.1, N4.2). Réponse d'un professionnel : en attente (sans question de droit).
 
+**Complément du 13/12/2026 (étude de la partie 20).**
+
+- **Ce que PILIQI fait, nouveau point :** « À sa réception, une facture reçue rattachée à une fiche qui a un compte bancaire en cours compare son compte de paiement (BT-84) à ce compte, par son empreinte ; s'ils diffèrent, la facture entre dans la carte « Comptes bancaires à vérifier » de l'espace de la société (R323). »
+- **Règles, à compléter par :** « `tableau-de-bord.md` (carte « Comptes bancaires à vérifier »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 20). »
+
 ## R48 · Pays ou territoire d'un client et d'un fournisseur
 
 **Question.** Comment la fiche dit-elle où le client est établi, quand le territoire change la TVA ?
@@ -6015,6 +6028,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Dossiers du cabinet »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
+**Complément du 13/12/2026 (étude de la partie 20).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « LPF, édition de codes.droit.org du 27/11/2026 (mise à jour du 01/10/2026), relue le 13/12/2026 : L. 102 B y dit encore « six ans », dans la rédaction de la loi n° 2022-1726. La loi n° 2026-534 du 25/06/2026 relative à la lutte contre les fraudes sociales et fiscales, art. 36, porte ce délai à dix ans pour les documents et pièces dont le délai de conservation expire après le 01/01/2027 (entreprendre.service-public.gouv.fr, actualité du 26/06/2026 ; KPMG Avocats, 23/07/2026, qui y range aussi les documents de la piste d'audit du I bis), lus le 13/12/2026 ; le texte de l'article 36 et le sort du I bis restent à confirmer au Journal officiel ou dans une édition du code qui le reporte. La durée de dix ans de PILIQI n'en change pas. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 20). »
+
 ## R103 · Micro-entrepreneur : ses livres
 
 **Question.** Que PILIQI tient-il pour un micro-entrepreneur, à qui `comptabilite.md` promet comme à toute société « comptes annuels et liasse fiscale » ?
@@ -6666,6 +6684,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La TVA d'une facture datée d'un mois déjà déclaré peut-elle toujours se déduire sur la déclaration en cours, dans le délai que laisse la loi ?
 
 **État.** Décision de Claude, option recommandée de Q5.4 de `etudes/partie-05.md` (13/12/2026). Règles écrites le 13/12/2026. Maquette à mettre à jour (073 : état « Facture à recevoir » ; 018 : filtre). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 20).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le bon de livraison d'un achat « Facture à recevoir » se joint à l'achat comme document joint ; il ne remplace jamais la pièce du fournisseur, qui reste « manquante » jusqu'à la facture (R320). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 20). »
 
 ## R121 · Historique daté du prix de vente et prix de référence d'une réduction
 
@@ -7395,6 +7418,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Aucune : ce sont des limites techniques ; la valeur de la copie d'une facture papier relève de la règle déjà écrite.
 
 **État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-15.md`, étude de complétude de la partie 15). Règles écrites le 13/12/2026. Maquette à mettre à jour (N15.3, E15.2, E15.4). Réponse d'un professionnel : sans objet.
+
+**Complément du 13/12/2026 (étude de la partie 20).**
+
+- **Ce que PILIQI fait, point 1, à remplacer par :** « Le navigateur refuse, avant l'envoi et sans appeler le serveur, un fichier de plus de 10 Mo (« Ce fichier pèse 14,2 Mo : 10 Mo au plus. Déposez-le en plusieurs fichiers, par exemple une page par fichier. ») et un onzième fichier (« Dix fichiers au plus par envoi. ») ; le serveur vérifie de nouveau et refuse de même, chaque refus au journal d'audit. La même limite vaut pour la pièce d'un achat, d'un avoir fournisseur et d'une charge, pour les documents joints et pour les documents d'une fiche de fournisseur (R321). »
+- **Pourquoi, nouveau point :** « Conseiller de « réduire le PDF » pousserait à recompresser une facture numérisée, alors que l'arrêté du 22/03/2017 n'admet qu'une compression sans perte et interdit tout traitement de l'image (LPF, A. 102 B-2, I). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-CF-COM-10-10-30-20250903, § 110 à 130, relus le 13/12/2026, et LPF, A. 102 B-2, lu mot pour mot le même jour (étude de la partie 20) : la réserve sur la rédaction de ces paragraphes et de l'arrêté est levée. »
+- **Règles, à compléter par :** « `achats-et-stock.md` et `charges-et-tva.md` (pièces en plusieurs fichiers). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 20). »
 
 ## R223 · L'avis et la relance d'un échange
 
@@ -8712,6 +8743,264 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q19.4 de `etudes/partie-19.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base : rien à changer. Maquette : rien à mettre à jour. Réponse d'un professionnel : en attente.
 
+## R320 · Les documents joints à un achat : pièces de la piste d'audit, gardés dix ans avec lui
+
+**Question.** Un bon de commande, un bon de livraison, un procès-verbal de réception ou un échange avec le fournisseur, joints à une facture d'achat ou à un avoir fournisseur à côté de sa pièce, se gardent-ils comme elle, et peuvent-ils se retirer (D1 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un document joint à un achat ou à un avoir fournisseur, seul endroit où un document se joint à côté d'une pièce (Q20.1 a de `etudes/partie-20.md`), est un fichier reçu (`emails-audit-fichiers.md`, « Fichiers reçus ») : contrôlé avant d'être enregistré, gardé octet pour octet avec son empreinte SHA-256 et l'instant de sa réception, pendant dix ans.
+- Il ne remplace jamais la pièce du fournisseur : l'achat sans pièce reste « pièce du fournisseur manquante » même avec un bon de livraison joint.
+- Dans un brouillon, un document joint se retire, gardé et marqué « Retiré » ; après la validation, il ne se retire plus, et un document ajouté ensuite s'ajoute sans rien remplacer.
+- Il se lit, se télécharge et entre dans le téléchargement des documents par période avec l'achat qu'il accompagne, pour les mêmes personnes, le cabinet lié et l'expert-comptable déclaré compris (Q20.8 a).
+- Le numéro du bon de commande de la société, quand elle en a établi un, se saisit sur l'achat (« N° de votre bon de commande »), puisque la facture le mentionne.
+
+**Pourquoi**
+
+- La piste d'audit fiable relie la facture à la livraison de biens ou à la prestation de services qui la fonde ; les informations, documents et données qui la constituent se conservent dans le délai de L. 102 B, quelle que soit leur forme originale (LPF, L. 102 B, I bis).
+- Un document de la piste d'audit établi sur papier peut se numériser selon l'arrêté du 07/01/2016 (LPF, A. 102 B-1) : copie conforme en image et en contenu, en PDF assorti d'une signature électronique au moins RGS une étoile, avec toute annotation du papier visible ; ce régime n'est pas celui des factures numérisées (A. 102 B-2), qui admet une simple empreinte (R326).
+- Les pièces justificatives se conservent dix ans (C. com., L. 123-22) ; la loi n° 2026-534 du 25/06/2026 porte aussi à dix ans le délai fiscal, pour les pièces dont le délai expire après le 01/01/2027 (R102).
+- Pendant toute la durée de conservation, le contenu d'origine ne se modifie pas (BOI-CF-COM-10-10-30, § 300).
+- La facture mentionne le numéro du bon de commande quand l'acheteur l'a établi (C. com., L. 441-9 ; CGI, ann. II, art. 242 nonies A).
+
+**Ce que PILIQI fait**
+
+1. Bloc « Documents joints » sous la pièce, dans la saisie et la fiche d'un achat et d'un avoir fournisseur : « Ajouter un document » (fenêtre de dépôt commune), libellé choisi dans une liste (« Bon de commande », « Bon de livraison », « Procès-verbal de réception », « Échange avec le fournisseur », « Autre »), dix fichiers au plus par envoi.
+2. Champ « N° de votre bon de commande » (texte, 35 caractères au plus) sur l'achat.
+3. Retrait dans un brouillon gardé et marqué ; aucun retrait après la validation, la base le refusant.
+4. Règles : `achats-et-stock.md` (« Achats et stock », documents joints), `emails-audit-fichiers.md` (« Fichiers reçus », « Téléchargement des documents par période »), `isolation-cabinets.md` et `cabinets.md` (lecture et suivi par le comptable), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- LPF, édition de codes.droit.org du 27/11/2026 (mise à jour du 01/10/2026), lue le 13/12/2026 : L. 102 B, I et I bis (« six ans », rédaction de la loi n° 2022-1726), A. 102 B-1 (arrêté du 07/01/2016) et A. 102 B-2 (arrêté du 22/03/2017).
+- Loi n° 2026-534 du 25/06/2026, art. 36 : lue le 13/12/2026 dans entreprendre.service-public.gouv.fr (actualité du 26/06/2026) et chez KPMG Avocats (23/07/2026) ; son texte au Journal officiel n'a pas été lu, à confirmer.
+- BOI-CF-COM-10-10-30-20250903, § 280 et 300 : lus le 13/12/2026 (https://bofip.impots.gouv.fr/bofip/645-PGP.html/identifiant=BOI-CF-COM-10-10-30-20250903).
+- CGI, ann. II, art. 242 nonies A, édition de codes.droit.org du 09/12/2026 (mise à jour du 29/07/2026), lu le 13/12/2026 ; entreprendre.service-public.gouv.fr, « Mentions obligatoires sur une facture » (vérifiée le 11/08/2026), lue le 13/12/2026 : numéro du bon de commande « lorsqu'il a préalablement été établi par l'acheteur ».
+- CGI, art. 289, VII, 1°, et C. com., L. 123-22 et L. 441-9 : lus par l'étude de la partie 20 le 13/12/2026, non relus ici.
+
+**Questions au professionnel**
+
+- Le bon de livraison joint doit-il porter la signature de qui a reçu la marchandise pour servir à la piste d'audit, et PILIQI doit-il le demander ?
+- Faut-il garder un bon de commande émis par la société elle-même, ou seulement ceux reçus ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-20.md`, sous Q20.1 a ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`pieces_fournisseur`, `factures_achat`, `avoirs_fournisseur`). Maquette à mettre à jour (E20.1, E20.2, E20.3, N20.2). Réponse d'un professionnel : en attente.
+
+## R321 · Une pièce en plusieurs fichiers, la facture signée reçue en PDF, la numérisation décrite
+
+**Question.** Comment une facture de plusieurs pages, photographiée page par page, ou accompagnée de son PDF signé, devient-elle une seule pièce d'un achat, d'un avoir fournisseur ou d'une charge ? Que dit PILIQI de la numérisation qu'il fait (D2 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La pièce du fournisseur d'un achat, d'un avoir fournisseur ou d'une charge compte jusqu'à dix fichiers, dans leur ordre, comme un envoi des échanges : 10 Mo au plus par fichier (Q20.2 a), case « Une seule pièce » cochée d'office quand l'envoi n'a que des photos, case « C'est une facture papier » ; le PDF fait des photos s'ajoute à elles, jamais à leur place.
+- Un fichier s'ajoute à une pièce déjà jointe ; dans un brouillon, il se retire ou se remplace, gardé et marqué ; après la validation, rien ne se retire : à un achat ou à un avoir fournisseur, une page oubliée ou une copie lisible s'ajoute (« Ajouter une page », « Ajouter une copie lisible »), le document restant validé, sans rien recalculer ; une charge validée, dont ni la pièce ni rien d'autre ne change, se corrige par « Corriger », qui crée une charge nouvelle avec sa pièce lisible.
+- Un PDF signé ou cacheté se garde tel quel, octet pour octet, avec sa signature ; la signature n'est jamais un motif de refus et PILIQI ne la vérifie pas ; seuls les contenus de la liste de la règle des fichiers reçus (JavaScript, lancement, action automatique, formulaire qui s'envoie, multimédia, fichier joint autre que le XML d'une Factur-X, PDF illisible) le font refuser, avec le message qui dit comment obtenir une copie propre.
+- Le format d'origine se garde : une copie d'affichage (copie nettoyée d'une photo, JPEG d'un HEIC) s'ajoute à l'original, jamais à sa place.
+- Le message de taille ne conseille plus de réduire le PDF : « Ce fichier pèse 14,2 Mo : 10 Mo au plus. Déposez-le en plusieurs fichiers, par exemple une page par fichier. »
+- Une page de l'aide, « Numériser vos factures papier », liée depuis le rappel de la case « C'est une facture papier », décrit ce que PILIQI fait de la copie numérisée (PDF sans traitement de l'image, compression sans perte seulement si nécessaire, empreinte, horodatage, original gardé, stockage en France) et ce qui reste à la société : organiser sa numérisation, contrôler que chaque copie est complète et lisible avant de jeter le papier, et garder la trace de ces contrôles.
+
+**Pourquoi**
+
+- La copie numérisée d'une facture papier est conforme à l'original en image et en contenu ; les traitements sur l'image sont interdits et une compression ne s'opère que sans perte (LPF, A. 102 B-2, I).
+- Elle se conserve en PDF ou PDF/A-3, assortie d'un cachet serveur, d'une empreinte numérique, d'une signature électronique ou d'un dispositif équivalent, et chaque fichier est horodaté, « au moins au moyen d'une source d'horodatage interne » (A. 102 B-2, III ; BOI-CF-COM-10-10-30, § 120) : l'empreinte SHA-256 et l'instant UTC que PILIQI garde répondent à la lettre du texte.
+- La numérisation suit une organisation documentée, faisant l'objet de contrôles internes, propre à l'entreprise, qui en reste responsable même quand un tiers numérise (A. 102 B-2, II).
+- La facture électronique se garde dans son format informatique original, une conversion pour la gestion étant permise si l'original est gardé à côté (BOI-CF-COM-10-10-30, § 180) ; signée ou cachetée, elle se garde avec sa signature ou son cachet et leur certificat, dans sa forme et son contenu d'origine, ce qui vaut aussi pour son destinataire (§ 210 à 240).
+- La facture émise dans son format initial reste la pièce justificative de la déduction ; son archivage numérique ne la remplace que si les modalités de numérisation sont respectées (§ 130).
+
+**Ce que PILIQI fait**
+
+1. Fenêtre de dépôt commune (N20.1) pour la pièce, les documents joints et les documents d'une fiche de fournisseur : plusieurs fichiers, ordre réglable, contrôle en arrière-plan (R324).
+2. Bloc de la pièce (N20.2) : fichiers dans leur ordre, l'original et sa copie d'affichage, l'empreinte, « Télécharger », « Télécharger l'original » (propriétaire), « Ajouter une page », « Ajouter une copie lisible », historique.
+3. Message de taille réécrit partout où il paraît, échanges compris (complément de R222).
+4. Page d'aide « Numériser vos factures papier » ; la page publique de la conservation la reprend.
+5. Règles : `achats-et-stock.md` (« Achats et stock », pièce en plusieurs fichiers), `charges-et-tva.md` (pièce d'une charge), `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- LPF, A. 102 B-2 (arrêté du 22/03/2017), I à III, édition de codes.droit.org du 27/11/2026 : lu mot pour mot le 13/12/2026.
+- BOI-CF-COM-10-10-30-20250903, § 110, 120, 130, 180, 210 à 240 : lus le 13/12/2026 (https://bofip.impots.gouv.fr/bofip/645-PGP.html/identifiant=BOI-CF-COM-10-10-30-20250903), en résumé de l'outil de lecture avec de courtes citations.
+- CGI, ann. III, art. 96 F, 96 F bis, 96 F quater, et CGI, art. 289, V et VI : lus par l'étude de la partie 20 le 13/12/2026, non relus ici.
+
+**Questions au professionnel**
+
+- La page d'aide suffit-elle à la société comme base de son « organisation documentée », ou faut-il lui proposer un modèle de procédure à signer ?
+- Le texte admet une source d'horodatage interne ; un contrôleur peut-il néanmoins exiger un horodatage qualifié d'un prestataire pour croire l'instant gardé par PILIQI ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-20.md`, sous Q20.2 a ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`pieces_fournisseur`, `pieces_de_charge`). Maquette à mettre à jour (N20.1, N20.2, E20.1, E20.2, E20.3, E20.6). Réponse d'un professionnel : en attente.
+
+## R322 · Le contact d'un fournisseur : ce qui se garde, l'information, l'effacement
+
+**Question.** Le nom d'une personne chez un fournisseur est une donnée personnelle. Sur quelle base PILIQI le traite-t-il pour la société, que garde-t-il, combien de temps (D3 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La fiche d'un fournisseur porte, selon Q20.3 a, un contact : son nom (100 caractères au plus) et sa fonction (100 au plus), facultatifs, à côté du téléphone et de l'e-mail de la fiche ; aucune autre donnée de la personne (ni date de naissance, ni adresse privée, ni note libre sur elle) ; ni liste de contacts d'un fournisseur, ni d'un client.
+- La société traite ce contact pour gérer ses achats auprès du fournisseur, sur la base de son intérêt légitime ; PILIQI n'envoie jamais rien à un fournisseur, ni à son contact, de sa propre initiative.
+- L'aide de la fiche donne à la société une phrase d'information qu'elle peut reprendre dans sa première commande : « [Société] garde votre nom et votre fonction pour gérer ses achats auprès de [fournisseur], pendant la relation et trois ans après. Vous pouvez demander à les voir, à les corriger ou à les faire effacer en écrivant à [adresse de la société]. »
+- Le nom et la fonction du contact s'effacent trois ans après l'archivage de la fiche, sauf restauration avant ; leur changement s'inscrit au journal d'audit sans leur valeur (« Contact modifié »).
+- Les liens « Appeler » (`tel:`) et « Écrire » (`mailto:`) ouvrent l'application de la personne sans appeler le serveur.
+
+**Pourquoi**
+
+- Un traitement est licite quand il « est nécessaire aux fins des intérêts légitimes poursuivis par le responsable du traitement », sans que prévalent les intérêts de la personne ; les données sont « adéquates, pertinentes et limitées à ce qui est nécessaire », et gardées une durée « n'excédant pas celle nécessaire au regard des finalités » (RGPD, art. 6, 1, f ; art. 5, 1, c et e).
+- La personne dont les données ne viennent pas d'elle est informée « au plus tard au moment de la première communication », sauf si elle « dispose déjà de ces informations » ; elle peut s'opposer à tout moment à la prospection (RGPD, art. 14, 3, b, et 5, a ; art. 21, 2).
+- Le référentiel de la CNIL sur la gestion des activités commerciales ne vise que les fichiers « clients » et « prospects » ; il garde les données d'un client utilisées pour la prospection trois ans après la fin de la relation, et celles d'un prospect trois ans après la collecte ou le dernier contact. Faute de texte propre aux fournisseurs, PILIQI reprend ce délai après la fin de la relation, qu'il mesure à l'archivage de la fiche.
+- Les fiches ne se suppriment jamais : seules les données de la personne s'effacent.
+
+**Ce que PILIQI fait**
+
+1. Fiche du fournisseur, dans l'établissement (072, E4.8) et dans l'espace de la société (N4.2) : « Contact » et « Fonction » ; liens « Appeler », « Écrire ».
+2. Tâche de nuit, filtrée par société : efface le nom et la fonction du contact des fiches archivées depuis trois ans, pose la date de l'effacement.
+3. Règles : `catalogue.md` (« Clients, produits, fournisseurs », contact d'un fournisseur), `caisse-et-clotures.md` (« Conservation et effacements »), `paiements-et-avoirs.md` (jetons et journal d'audit).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 5, 1, c et e ; art. 6, 1, f ; art. 14, 3, b, et 5, a ; art. 21, 2 : lus le 13/12/2026 sur cnil.fr (texte du règlement, chapitres 2 et 3), EUR-Lex n'ayant servi aucun texte.
+- CNIL, référentiel relatif aux traitements de données à caractère personnel mis en œuvre aux fins de gestion des activités commerciales : lu le 13/12/2026 (https://www.cnil.fr/sites/cnil/files/atoms/files/referentiel_traitements-donnees-caractere-personnel_gestion-activites-commerciales.pdf), champ et durées de conservation.
+- CNIL, guide « Les durées de conservation » (juillet 2020) : lu par l'étude de la partie 20 le 13/12/2026, non relu ici ; rien de propre aux fournisseurs.
+
+**Questions au professionnel**
+
+- Trois ans après l'archivage conviennent-ils pour un contact de fournisseur, ou faut-il cinq ans, la durée de la prescription des obligations entre commerçants (C. com., L. 110-4) ?
+- La phrase d'information suffit-elle, ou la société doit-elle l'envoyer elle-même au contact ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-20.md`, sous Q20.3 a ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`fournisseurs`). Maquette à mettre à jour (E20.4, E20.5). Réponse d'un professionnel : en attente.
+
+## R323 · Le compte bancaire d'un fournisseur : ce que PILIQI contrôle, garde et dit
+
+**Question.** Comment PILIQI garde-t-il le compte bancaire d'un fournisseur, pour que la société le paie sur le bon compte depuis sa banque, sans jamais faire lui-même d'opération de banque (D4 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un compte est un IBAN (15 à 34 caractères, lettres et chiffres, d'un pays qui l'utilise), sa clé contrôlée (reste de la division par 97 égal à 1) ; le BIC est facultatif, sa forme contrôlée ; le titulaire s'écrit tel qu'il figure sur le RIB, 150 caractères au plus.
+- L'IBAN se garde chiffré, avec ses quatre derniers caractères, son pays et une empreinte calculée avec une clé propre à la société ; il ne paraît jamais en entier dans une liste, un export, un e-mail, un journal ni un message ; « Afficher l'IBAN » selon Q20.5 a (R325).
+- Un même IBAN déjà enregistré pour un autre fournisseur de la société avertit sans refuser : « Ce compte est déjà celui du fournisseur [nom]. Vérifiez avant d'enregistrer. » ; l'empreinte ne se compare jamais d'une société à l'autre.
+- La fiche dit : « PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB. »
+- « Comparer un IBAN » : la personne colle l'IBAN d'une facture ; PILIQI répond seulement « C'est le compte enregistré » ou « Ce n'est pas le compte enregistré ».
+- Une facture électronique reçue qui porte un compte de paiement (BT-84) différent du compte en cours de son fournisseur entre dans la carte « Comptes bancaires à vérifier » ; la comparaison n'enregistre que le constat de la différence et les quatre derniers caractères de ce compte, la facture elle-même se gardant entière, comme tout fichier reçu.
+- Un changement de compte suit Q20.4 a (R325) ; l'ancien compte reste dans l'historique, marqué « Remplacé le … » ; l'IBAN chiffré d'un compte remplacé ou refusé s'efface dix ans après, la ligne gardant ses quatre derniers caractères, son titulaire et ses dates.
+- La base contrôle ce qu'elle peut lire (forme des quatre derniers caractères, pays de la liste, empreinte, un seul compte en cours, passages de statut permis) ; l'application contrôle la clé avant de chiffrer ; une tâche de nuit, filtrée par société, relit chaque clé et signale à l'éditeur toute ligne fausse, sans l'écrire dans un journal (C20.4).
+
+**Pourquoi**
+
+- L'IBAN n'est pas une mention obligatoire de la facture (CGI, ann. II, art. 242 nonies A) : PILIQI n'a rien à exiger de la pièce.
+- Une facture électronique payable par virement porte l'identifiant du compte de paiement du vendeur (EN 16931, BR-61).
+- Depuis le 09/10/2025, la banque du payeur vérifie gratuitement, avant chaque virement SEPA, que le nom et l'IBAN saisis correspondent au titulaire du compte : pour une personne morale, sur la raison sociale ou le nom commercial, selon ce qu'a saisi le payeur, ou, si les deux banques le proposent, sur un identifiant comme le SIREN ; elle répond concordance, concordance partielle (avec le nom connu de la banque), absence de concordance, ou vérification impossible ; le payeur peut passer outre ; seule une personne morale peut y renoncer, pour ses virements groupés (règlement (UE) n° 260/2012, art. 5 quater, issu du règlement (UE) 2024/886).
+- La fraude au faux RIB passe par un message qui annonce un changement de coordonnées : la parade est de confirmer par un appel au numéro habituel.
+- Aucune donnée bancaire sensible n'entre dans les journaux (`developpement.md`, « Sécurité », décision du 02/10/2026).
+- Le RIB reçu en fichier se garde dix ans comme tout fichier reçu ; l'historique des comptes se garde autant, au-delà de la prescription de cinq ans des obligations entre commerçants (C. com., L. 110-4).
+
+**Ce que PILIQI fait**
+
+1. Bloc « Compte bancaire » de la fiche dans l'espace de la société (N20.3), avec ses fenêtres et son historique.
+2. Carte « Comptes bancaires à vérifier » (N20.4).
+3. Contrôle de la forme dans la base, de la clé par l'application avant le chiffrement, relecture de nuit de chaque clé par une tâche filtrée par société.
+4. Règles : `catalogue.md` (« Clients, produits, fournisseurs », compte bancaire d'un fournisseur), `developpement.md` (« Sécurité », « Vitesse »), `facture-electronique.md` (« Import d'une facture reçue »), `tableau-de-bord.md` (carte « Comptes bancaires à vérifier »), `isolation-et-lectures.md` (page « Fournisseurs »), `caisse-et-clotures.md` (« Conservation et effacements »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, ann. II, art. 242 nonies A, édition de codes.droit.org du 09/12/2026 (mise à jour du 29/07/2026) : lu le 13/12/2026 ; aucune mention de l'IBAN.
+- Banque de France, Comité national des moyens de paiement, « Guide d'utilisation de la vérification du bénéficiaire (VoP) d'un virement SEPA à destination des usagers » (septembre 2025), lu en entier le 13/12/2026 (https://www.banque-france.fr/system/files/2025-09/CNMP_Guide-d-utilisation-Verification-du-beneficiaire.pdf), depuis la page « Les paiements SEPA » mise à jour le 15/09/2026.
+- Règlement (UE) 2024/886, art. 5 quater du règlement (UE) n° 260/2012 : EUR-Lex n'a servi aucun texte le 13/12/2026 ; connu par le guide ci-dessus seulement, à confirmer.
+- Norme EN 16931, règle BR-61 ; C. com., L. 441-9 et L. 110-4 ; Cybermalveillance.gouv.fr, fiche réflexe « Fraude au virement (faux RIB) » : lus par l'étude de la partie 20 le 13/12/2026, non relus ici.
+- Contrôle de la clé : norme ISO 13616, citée sans être lue (ce n'est pas une règle de droit).
+
+**Questions au professionnel**
+
+- Le titulaire écrit tel que sur le RIB est-il le meilleur choix pour que la vérification de la banque réponde « concordance », quand le RIB porte un nom commercial et la facture la raison sociale ?
+- Dix ans pour l'historique des comptes : est-ce trop pour l'IBAN d'un fournisseur entrepreneur individuel ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-20.md` ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`rib_fournisseurs`, `pieces_jointes_fournisseurs` ; les colonnes de la comparaison du BT-84 attendent la table des factures reçues, que `cahier/2` ne décrit pas encore). Maquette à mettre à jour (N20.3, N20.4). Réponse d'un professionnel : en attente.
+
+## R324 · Le fichier refusé et le fichier en contrôle : ce qui s'en garde
+
+**Question.** Entre son arrivée et son acceptation, où est un fichier reçu ? Que garde PILIQI d'un fichier refusé (D5 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un fichier envoyé reste dans une zone de contrôle, hors de toute pièce, jusqu'à la fin de ses contrôles ; il n'est lisible par personne, ni téléchargeable.
+- Accepté, il devient la pièce ou le document visé, dans la transaction qui relit ce document dans son établissement ou sa société.
+- Refusé, il s'efface aussitôt de la zone de contrôle ; le journal d'audit garde son nom réécrit, sa taille, son empreinte, la raison du refus, l'auteur et l'instant, jamais le fichier.
+- Un envoi resté sans réponse de l'antivirus deux minutes est refusé (« Le contrôle des fichiers est indisponible : réessayez dans quelques minutes. ») et s'efface de même.
+
+**Pourquoi**
+
+- Toute pièce reçue est contrôlée avant d'être enregistrée, et chaque refus s'inscrit au journal d'audit (`emails-audit-fichiers.md`, « Fichiers reçus »).
+- Un fichier dangereux gardé serait un risque pour tous ceux qui pourraient l'ouvrir plus tard ; un fichier refusé n'est la pièce de rien : la conservation de dix ans ne le vise pas.
+
+**Ce que PILIQI fait**
+
+1. Tables des envois en contrôle (`fichiers_en_controle` pour un établissement, `fichiers_en_controle_societe` pour la société), leurs lignes effacées après 30 jours.
+2. Effacement du fichier refusé dans la même tâche que le refus ; vérification de nuit qu'aucun fichier de la zone n'a plus d'une heure.
+3. Règles : `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Vitesse », « Sécurité »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règles existantes de PILIQI : `emails-audit-fichiers.md` (« Fichiers reçus » : contrôle avant l'enregistrement, antivirus injoignable, refus au journal d'audit) ; `developpement.md` (« Sécurité »).
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-20.md` ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`fichiers_en_controle`, `fichiers_en_controle_societe`). Maquette à mettre à jour (N20.1). Réponse d'un professionnel : sans objet.
+
+## R325 · Le changement du compte bancaire d'un fournisseur : appel, double validation, affichage, aucun fichier de virements
+
+**Question.** Comment se confirme un changement du compte bancaire d'un fournisseur, qui en lit l'IBAN entier, et PILIQI prépare-t-il les virements (Q20.4, Q20.5 et Q20.6 de `etudes/partie-20.md`) ?
+
+**Décision de Claude (13/12/2026), options recommandées sans réponse de l'éditeur.**
+- « Enregistrer un compte » et « Changer de compte » : le propriétaire ou l'administrateur coché « Gérer les fournisseurs de la société », code de la double authentification redemandé même sur un appareil de confiance, case obligatoire « J'ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message. » (Q20.4 a).
+- Saisi par un administrateur, le compte reste « À confirmer » jusqu'à ce que le propriétaire le confirme ou le refuse, motif écrit, code redemandé (plusieurs comptes avec un seul code), l'ancien compte restant celui du fournisseur ; saisi par le propriétaire, il est en cours aussitôt ; chaque enregistrement, confirmation ou refus envoie un e-mail au propriétaire (fournisseur, quatre derniers caractères, auteur, instant, jamais l'IBAN entier ni un lien qui confirme sans connexion) et s'inscrit au journal d'audit de la société (Q20.4 a).
+- L'IBAN est masqué par défaut ; « Afficher l'IBAN », pour ces deux comptes, dans l'espace de la société seulement, le lit au serveur et s'inscrit au journal d'audit ; « Copier l'IBAN » le copie ensuite sans appeler le serveur ; le téléchargement d'un RIB reçu, qui montre l'IBAN entier, s'inscrit au journal de même (Q20.5 a).
+- PILIQI ne prépare aucun fichier de virements : la société paie depuis sa banque (Q20.6 a, conforme à la décision de l'éditeur du 12/12/2026 : aucune opération de banque).
+
+**Pourquoi**
+
+- La vérification du bénéficiaire compare le nom saisi au titulaire du compte : elle ne dit pas que ce compte est bien celui du fournisseur, et le payeur peut passer outre une absence de concordance ; seul l'appel au numéro habituel du fournisseur déjoue la fraude au faux RIB.
+- Une personne morale peut renoncer à la vérification du bénéficiaire pour ses virements groupés, à ses risques ; un fichier de virements préparé par PILIQI pousserait à ce cas, et dirait à la banque quoi payer.
+- Le propriétaire et l'administrateur ont déjà la double authentification, redemandée pour les comptes de paiement des impôts ; un administrateur dont la messagerie est piratée ne peut ainsi changer seul le compte d'un fournisseur.
+
+**Ce que PILIQI fait**
+
+1. Fenêtres « Enregistrer un compte », « Changer de compte », « Confirmer le compte » (N20.3) ; groupe « À confirmer » de la carte « Comptes bancaires à vérifier » (N20.4) ; e-mail au propriétaire (N20.6).
+2. La base refuse un second compte « À confirmer » ou en cours pour un même fournisseur, et toute confirmation par un autre compte que le propriétaire.
+3. Règles : `catalogue.md` (« Clients, produits, fournisseurs »), `connexion-et-securite.md` (« Double authentification »), `comptes-et-equipe.md` (« Gestes réservés au propriétaire »), `tableau-de-bord.md`, `isolation-et-lectures.md`, `paiements-et-avoirs.md` (jetons).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Banque de France, CNMP, guide de la vérification du bénéficiaire (septembre 2025), lu le 13/12/2026 : renonciation des seules personnes morales pour les virements groupés, « vous assumerez alors le risque que les fonds soient virés sur un compte qui ne serait pas détenu par le bénéficiaire prévu ».
+- Règlement (UE) 2024/886 : non lu (EUR-Lex), à confirmer.
+
+**Questions au professionnel**
+
+- La case d'appel et la double validation suffisent-elles comme diligence de la société, si un virement part malgré tout vers un faux compte ?
+
+**État.** Décision prise le 13/12/2026 (Q20.4, Q20.5 et Q20.6 de `etudes/partie-20.md`, options recommandées, sans réponse de l'éditeur ; étude de complétude de la partie 20). Règles écrites le 13/12/2026. Base complétée (`rib_fournisseurs`). Maquette à mettre à jour (N20.3, N20.4, N20.6). Réponse d'un professionnel : en attente.
+
+## R326 · Document de la piste d'audit sur papier : ce que vaut sa copie dans PILIQI
+
+**Question.** Un bon de livraison signé ou un bon de commande annoté, reçu sur papier puis photographié comme document joint d'un achat, remplace-t-il son papier ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI garde le fichier reçu tel quel, avec son empreinte et l'instant de sa réception, et range les photos d'un document papier en un PDF sans traitement de l'image, comme une facture papier ; il n'y appose ni signature ni cachet électronique.
+- Il ne dit jamais qu'un document de la piste d'audit numérisé dans PILIQI permet de jeter son papier : la page d'aide « Numériser vos factures papier » le dit seulement des factures, et rappelle que les autres documents de la piste d'audit sur papier se gardent sur papier, sauf numérisation conforme à leur propre arrêté.
+
+**Pourquoi**
+
+- Le transfert sur support informatique des documents de la piste d'audit établis sur papier garantit leur reproduction à l'identique : copie conforme en image et en contenu, PDF assorti d'une signature électronique au moins RGS une étoile, toute annotation visible ; seul le document corrigé et numérisé à nouveau compte après une correction (LPF, A. 102 B-1 ; BOI-CF-COM-10-10-30, § 280).
+- Ce régime exige une signature, quand celui des factures admet une empreinte (A. 102 B-2, III) ; PILIQI ne signe pas les copies : il ne peut pas promettre la conformité d'un document de la piste d'audit numérisé.
+
+**Ce que PILIQI fait**
+
+1. Page d'aide « Numériser vos factures papier » (R321), avec la phrase sur les autres documents de la piste d'audit.
+2. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », page d'aide de la numérisation), `achats-et-stock.md` (documents joints).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- LPF, A. 102 B-1 (arrêté du 07/01/2016), édition de codes.droit.org du 27/11/2026 : lu mot pour mot le 13/12/2026.
+- BOI-CF-COM-10-10-30-20250903, § 280 : lu le 13/12/2026.
+
+**Questions au professionnel**
+
+- Un bon de livraison signé, photographié, sert-il encore de preuve de la livraison si le papier est jeté ?
+- Faut-il que PILIQI appose un cachet serveur sur les copies des documents de la piste d'audit, pour que la société puisse jeter leur papier ?
+
+**État.** Décision prise le 13/12/2026 (étude de complétude de la partie 20, lecture de A. 102 B-1 faite en écrivant ses règles). Règles écrites le 13/12/2026. Base : rien à changer. Maquette à mettre à jour (page d'aide de N20.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -8751,7 +9040,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
 | S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 12/12/2026 (partie 12) |
-| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
+| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 19) ; complétée le 13/12/2026 (partie 20) |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -8828,7 +9117,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (anonymisation après trois ans, export de la liste : option recommandée) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
-| R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
+| R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit ; complétée le 13/12/2026 (partie 20) |
 | R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |
 | R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
@@ -8883,7 +9172,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) |
 | R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; transmission tranchée le 13/12/2026 ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
-| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
+| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 20) |
 | R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif ; clôture, comptes annuels, liasse et FEC laissés à l'éditeur | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites en partie, case « Micro-entrepreneur » écrite le 13/12/2026 (Q3.7) ; réponse en attente |
 | R104 | Personne morale, entrepreneur individuel, mesure de protection | Qualité de la personne qui vend ; représentant d'une personne morale et sa pièce ; identité de l'entrepreneur individuel ; mesure de protection facultative | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; qualité, représentant et entrepreneur individuel écrits le 13/12/2026 (C1) ; maquette à mettre à jour ; réponse en attente |
 | R105 | Vendeur mineur | Case obligatoire, jamais cochée d'avance ; consentement exprès du parent ou du tuteur, présent et identifié ; refus sinon ; vaut aussi pour un dépôt | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
@@ -8901,7 +9190,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R117 | Globalisation | Réglage de toute la société ; période de la CA3 ; relevé par taux ; achats retirés à l'export et au régime général ; aucune restitution ; régularisation annuelle sur la variation du stock, dans les achats de l'année suivante ; sortie à relire | `prix-et-tva.md`, `isolation-et-lectures.md`, `developpement.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites ; régularisation annuelle corrigée le 13/12/2026 selon le § 320 (C12.7) ; à relire au lot ; réponse en attente |
 | R118 | Limites connues de l'occasion | Registre des métaux précieux, or, blanchiment, véhicules, armes, manifestation, IMEI volés, certificat d'art ; avertissement à 10 000 € | `societe-et-etablissements.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
 | R119 | Monnaie et langue des documents de vente | L'euro seul, sans colonne `devise` ; le français seul, hors le modèle de déclaration de l'acquéreur | `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision de l'éditeur du 10/12/2026 (Q7.7, Q7.8) ; règles écrites le 13/12/2026 ; réponse en attente |
-| R120 | Marchandise reçue avant la facture | Achat « Facture à recevoir » validé à la réception, au coût attendu, sans TVA ; facture notée ensuite, TVA à sa date, coût corrigé | `achats-et-stock.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 13/12/2026 (option recommandée de Q5.4) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R120 | Marchandise reçue avant la facture | Achat « Facture à recevoir » validé à la réception, au coût attendu, sans TVA ; facture notée ensuite, TVA à sa date, coût corrigé | `achats-et-stock.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 13/12/2026 (option recommandée de Q5.4) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 20) |
 | R121 | Historique du prix de vente | Onglet « Prix » en ajout seul ; prix le plus bas des 30 derniers jours | `catalogue.md` | Décision de Claude du 13/12/2026 (option recommandée de Q5.8) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R140 | Charge immobilisée | Case « Immobilisation » (et « Immeuble ») sur la ligne de charge, TVA en ligne 19 ; régularisation annuelle d'une société mixte rappelée sur la carte du prorata, jamais calculée | `charges-et-tva.md` | Décision prise le 13/12/2026 (Q10.1, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R170 | Plan de comptes | PCG en vigueur, subdivisions de PILIQI et comptes auxiliaires seulement ; aucun compte propre à une société ; compte inconnu d'un bilan d'ouverture rangé sur un compte de PILIQI | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.3, option recommandée) ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
@@ -8920,7 +9209,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | `cabinets.md` | Décision prise le 13/12/2026 (M14.5, partie 14) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R220 | Échanges entre le comptable et la société : durée, et ce que chacun garde | Dix ans à compter de l'écriture, sans purge ; le cabinet garde sa production, la société ses dépôts, les questions sur ses pièces et ses échanges avec l'expert-comptable déclaré ; membre retiré sans lecture, nom gardé ; nouveau cabinet sans lecture du précédent | `echanges-cabinet-client.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D1, partie 15) ; règles écrites ; base à compléter (M15.31 à M15.39, C15.6) ; maquette à mettre à jour (R15.1, R15.3, E15.2 à E15.4, N15.4) ; réponse en attente |
 | R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | `echanges-cabinet-client.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptes-et-equipe.md` | Décision prise le 13/12/2026 (D2, partie 15) ; règles écrites ; base à compléter (M15.34) ; maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2) ; réponse en attente ; complétée le 13/12/2026 (partie 18) |
-| R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 15) ; règles écrites ; BOI-CF-COM-10-10-30 lu par extraits, à confirmer ; maquette à mettre à jour (N15.3, E15.2, E15.4) |
+| R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 15) ; règles écrites ; BOI-CF-COM-10-10-30 lu par extraits, à confirmer ; maquette à mettre à jour (N15.3, E15.2, E15.4) ; complétée le 13/12/2026 (partie 20) |
 | R223 | Avis et relance d'un échange | Cloche et e-mail sans texte ni pièce ; relance à la main, une par jour et par échange, jamais d'elle-même ; pour l'expert-comptable déclaré, avis de PILIQI dans les plafonds de la société | `echanges-cabinet-client.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.3, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (R15.1, E15.2, N15.5) ; réponse en attente |
 | R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | `echanges-cabinet-client.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.4, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (E15.4) ; réponse en attente |
 | R240 | Pièce de chaque écriture saisie | Validation refusée sans pièce : document de PILIQI, fichier reçu, opération bancaire ou pièce interne numérotée par exercice ; brouillard permis sans pièce | `comptabilite.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D1, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (N16.2) ; réponse en attente |
@@ -8957,3 +9246,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R307 | Étiquettes de prix | Imprimées dans le navigateur, prix à l'unité de mesure avec une quantité nette ; quantités entières, aucune vente au poids ; arrêtés de 1987 et 1999 à relire | `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 13/12/2026 (Q19.1, partie 19, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.8) ; réponse en attente |
 | R308 | Objet d'occasion volé, perdu ou détruit | Sortie par une fiche de casse, mention datée au livre ; sans TVA à reverser s'il n'en a pas eu de déduite ; ni comptage ni transfert | `livre-de-police-et-occasion.md`, `achats-et-stock.md` | Décision prise le 13/12/2026 (Q19.3, partie 19, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.4) ; réponse en attente |
 | R309 | Lots et dates limites | Aucun suivi ; péremption et rappel notés par la fiche de casse ; traçabilité à relire | `achats-et-stock.md` | Décision prise le 13/12/2026 (Q19.4, partie 19, option recommandée) ; règles écrites ; réponse en attente |
+| R320 | Documents joints à un achat | Fichiers reçus de la piste d'audit, gardés dix ans avec l'achat ; seulement sur un achat ou un avoir fournisseur ; jamais retirés après la validation ; jamais à la place de la pièce ; lus par le comptable avec l'achat ; n° du bon de commande | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-cabinets.md`, `cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 20) ; règles écrites ; base complétée ; maquette à mettre à jour (E20.1, E20.2, E20.3, N20.2) ; réponse en attente |
+| R321 | Pièce en plusieurs fichiers, PDF signé, numérisation | Dix fichiers de 10 Mo dans leur ordre ; retrait gardé et marqué dans un brouillon ; copie lisible ajoutée, charge corrigée par « Corriger » ; signature gardée, jamais refusée ; format d'origine gardé ; page d'aide de la numérisation ; message de taille réécrit ; horodatage interne admis par le texte | `achats-et-stock.md`, `charges-et-tva.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 20) ; règles écrites ; base complétée ; maquette à mettre à jour (N20.1, N20.2, E20.1, E20.2, E20.3, E20.6) ; réponse en attente |
+| R322 | Contact d'un fournisseur | Nom et fonction, sans liste ; intérêt légitime ; phrase d'information ; effacés trois ans après l'archivage ; changement journalisé sans sa valeur | `catalogue.md`, `caisse-et-clotures.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D3, partie 20) ; règles écrites ; base complétée ; maquette à mettre à jour (E20.4, E20.5) ; réponse en attente |
+| R323 | Compte bancaire d'un fournisseur | IBAN à clé contrôlée, chiffré, quatre derniers caractères, empreinte à clé de la société ; titulaire du RIB ; « PILIQI ne vérifie pas ce compte » ; « Comparer un IBAN » ; BT-84 comparé ; historique, IBAN effacé dix ans après ; vérification du bénéficiaire par la banque, règlement 2024/886 à confirmer | `catalogue.md`, `developpement.md`, `facture-electronique.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D4, partie 20) ; règles écrites ; base complétée, sauf la table des factures reçues ; maquette à mettre à jour (N20.3, N20.4) ; réponse en attente |
+| R324 | Fichier en contrôle, fichier refusé | Zone de contrôle lisible par personne ; accepté dans la transaction qui relit son document ; refusé effacé aussitôt, trace au journal d'audit ; antivirus muet deux minutes : refus ; lignes d'envoi effacées à 30 jours | `emails-audit-fichiers.md`, `caisse-et-clotures.md`, `developpement.md` | Décision prise le 13/12/2026 (D5, partie 20) ; règles écrites ; base complétée ; maquette à mettre à jour (N20.1) ; sans objet |
+| R325 | Changement du compte d'un fournisseur | Double authentification et case d'appel ; « À confirmer » par le propriétaire quand un administrateur saisit, l'ancien compte en cours ; e-mail au propriétaire ; « Afficher l'IBAN » journalisé ; aucun fichier de virements | `catalogue.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q20.4, Q20.5, Q20.6, partie 20, options recommandées) ; règles écrites ; base complétée ; maquette à mettre à jour (N20.3, N20.4, N20.6) ; réponse en attente |
+| R326 | Document de la piste d'audit sur papier | Fichier gardé tel quel, PDF des photos sans signature ; l'aide ne dit jamais de jeter le papier d'un document de la piste d'audit autre qu'une facture (A. 102 B-1) | `emails-audit-fichiers.md`, `achats-et-stock.md` | Décision prise le 13/12/2026 (partie 20) ; règles écrites ; maquette à mettre à jour (page d'aide de N20.1) ; réponse en attente |

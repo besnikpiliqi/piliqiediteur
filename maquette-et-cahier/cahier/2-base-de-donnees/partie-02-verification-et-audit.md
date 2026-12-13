@@ -13,3 +13,5 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | [`ecarts_sirene`](ecarts_sirene.md) | Société | existe | EcartSirene · BelongsToSociete |
 | [`changements_fin_exercice`](changements_fin_exercice.md) | Société | existe | ChangementFinExercice · BelongsToSociete |
 | [`echanges_interfaces`](echanges_interfaces.md) | Société | nouvelle | Le journal à part des échanges avec chaque service extérieur, rejoué sans doublon. |
+| [`fichiers_en_controle`](fichiers_en_controle.md) | Établissement | nouvelle | L'envoi d'un fichier de la pièce ou d'un document joint d'un achat ou d'un avoir fournisseur, de son dépôt à la fin de ses contrôles, dans une zone que personne ne lit ; refusé, le fichier s'efface aussitôt (étude de la partie 20). |
+| [`fichiers_en_controle_societe`](fichiers_en_controle_societe.md) | Société | nouvelle | L'envoi d'un fichier de la pièce d'une charge ou d'un document de la fiche d'un fournisseur, de son dépôt à la fin de ses contrôles, dans une zone que personne ne lit ; refusé, le fichier s'efface aussitôt (étude de la partie 20). |

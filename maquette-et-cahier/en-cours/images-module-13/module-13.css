@@ -1,0 +1,223 @@
+/* ==================================================================
+   PILIQI · module 13 · cabinets, équipe du cabinet et lien avec le client
+   Ce que les feuilles de la maquette, module-1, module-2, module-3 et module-2d n'ont pas :
+   tableaux qui deviennent des fiches au téléphone, tuiles, onglets, piles d'avatars, rôles du dossier, liste « À faire »,
+   écritures de la comptabilité d'un dossier, ajouts aux écrans de la société.
+   Feuille écrite à la main, chargée après module-2d.css (pages du cabinet) ou après module-3.css (pages de la société).
+   ================================================================== */
+
+/* ------------------------------------------------------------------ 1. coque : le menu garde sa hauteur entière */
+@media (min-width:901px){#side{height:auto!important;max-height:none!important;overflow:visible!important}}
+
+/* ------------------------------------------------------------------ 2. tableaux qui deviennent des fiches */
+.tab13{display:grid;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);overflow:hidden;min-width:0}
+.tab13__tete,.tab13__ligne{display:grid;grid-template-columns:var(--cols);gap:6px 14px;align-items:center;padding:13px 18px;min-width:0}
+.tab13__tete{padding-top:10px;padding-bottom:10px;background:var(--m1-fond-doux);border-bottom:1px solid var(--m1-trait);font:600 12px/16px var(--f-b);color:var(--tx2)}
+.tab13__ligne{border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:19px;color:var(--tx)}
+.tab13__tete+.tab13__ligne{border-top:0}
+.tab13__ligne>*{min-width:0}
+.tab13__ligne--grise{background:var(--m1-fond-doux);color:var(--tx2)}
+.tab13__ligne--ouverte{background:var(--m1-fond-doux)}
+.tab13__nom{display:flex;align-items:center;gap:10px;min-width:0}
+.tab13__nom b{font-weight:650;font-size:14px;display:block}
+.tab13__nom small,.petit13{display:block;font-size:12.5px;line-height:17px;color:var(--tx2);font-weight:400}
+.tab13__droite{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap}
+.tab13__detail{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 14px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ring)}
+.tab13__detail h4{margin:0 0 4px;font-size:12px;font-weight:600;color:var(--tx2)}
+.tab13__detail p{margin:0;font-size:13.5px;line-height:19px}
+@media (max-width:760px){
+  .tab13__tete{display:none}
+  .tab13__ligne{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:14px 16px}
+  .tab13__ligne>[data-l]::before{content:attr(data-l) " : ";color:var(--tx2);font-weight:500}
+  .tab13__ligne>[data-l].tab13__droite::before{content:none}
+  .tab13__droite{justify-content:flex-start}
+  .tab13__detail{grid-template-columns:minmax(0,1fr);width:100%}
+}
+.code13{display:inline-grid;place-items:center;min-width:42px;height:22px;padding:0 7px;border-radius:7px;background:var(--m1-fond-gris);color:var(--tx);font:700 12px/1 var(--f-b);font-variant-numeric:tabular-nums;flex:none}
+.pile13{display:inline-flex;align-items:center;min-width:0}
+.av13{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;flex:none;font:700 10.5px/1 var(--f-b);letter-spacing:.02em;background:var(--m1-accent-fond);color:var(--m1-accent-texte);box-shadow:0 0 0 2px var(--sf)}
+.pile13 .av13+.av13{margin-left:-7px}
+.av13--sig{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire)}
+.av13--chef{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.av13--vide{background:var(--m1-fond-gris);color:var(--tx2);box-shadow:inset 0 0 0 1px var(--ring2)}
+.avatar--moyen{width:36px;height:36px;font-size:12.5px}
+.lien-discret{color:var(--m1-accent-texte);font-weight:600;text-decoration:none}
+
+/* ------------------------------------------------------------------ 3. rôles du dossier */
+.role13{display:inline-flex;align-items:center;min-height:22px;padding:1px 9px;border-radius:7px;font:600 12px/18px var(--f-b);white-space:nowrap}
+.role13--sig{background:var(--m1-role-proprietaire-fond);color:var(--m1-role-proprietaire)}
+.role13--chef{background:var(--m1-role-responsable-fond);color:var(--m1-role-responsable)}
+.role13--compta{background:var(--m1-accent-fond);color:var(--m1-accent-texte)}
+.role13--assist{background:var(--m1-role-vendeur-fond);color:var(--m1-role-vendeur)}
+.role13--lecture{background:var(--m1-role-observateur-fond);color:var(--m1-role-observateur)}
+.role13--vide{background:var(--m1-fond-gris);color:var(--tx2)}
+.roles13{display:flex;flex-wrap:wrap;gap:5px;min-width:0}
+
+/* ------------------------------------------------------------------ 4. listes « À faire », fils d'activité, échéances */
+.liste13{display:grid;margin:0;padding:0;list-style:none}
+.liste13>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:12px 0;border-top:1px solid var(--m1-trait);min-width:0}
+.liste13>li:first-child{border-top:0;padding-top:2px}
+.liste13>li:last-child{padding-bottom:0}
+.liste13__texte{display:grid;gap:2px;min-width:0;font-size:14px;line-height:20px;color:var(--tx)}
+.liste13__texte small{font-size:12.5px;line-height:17px;color:var(--tx2)}
+.liste13__gestes{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.liste13 .bouton{min-height:32px;padding:5px 12px;font-size:13px}
+.liste13__icone{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;flex:none;background:var(--m1-fond-gris);color:var(--tx2)}
+.liste13__icone .i{width:17px;height:17px}
+.liste13__icone--danger{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.liste13__icone--attention{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.liste13__icone--info{background:var(--m1-inf-fond);color:var(--m1-inf-texte)}
+.liste13__icone--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+@media (max-width:640px){.liste13>li{grid-template-columns:auto minmax(0,1fr)}.liste13__gestes{grid-column:1 / -1;justify-content:flex-start;padding-left:44px}}
+.echeance13{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-top:1px solid var(--m1-trait)}
+.echeance13:first-of-type{border-top:0;padding-top:2px}
+.echeance13__date{display:grid;place-items:center;height:44px;border-radius:11px;background:var(--m1-fond-gris);font:700 16px/1 var(--f-b);color:var(--tx)}
+.echeance13__date small{display:block;font:600 10.5px/1 var(--f-b);color:var(--tx2);text-transform:uppercase;margin-top:2px}
+.echeance13__texte{display:grid;gap:1px;min-width:0;font-size:14px;line-height:19px}
+.echeance13__texte small{font-size:12.5px;color:var(--tx2)}
+.echeance13__fin{text-align:right;font-size:12.5px;color:var(--tx2);font-variant-numeric:tabular-nums}
+.echeance13__fin b{display:block;font-size:14px;color:var(--tx)}
+.fil13{display:grid;margin:0;padding:0;list-style:none}
+.fil13>li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;padding:11px 0;border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:19px}
+.fil13>li:first-child{border-top:0;padding-top:2px}
+.fil13 small{display:block;color:var(--tx2);font-size:12.5px;line-height:17px}
+.fil13__quand{font-size:12.5px;color:var(--tx2);white-space:nowrap;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.fil13>li{grid-template-columns:auto minmax(0,1fr)}.fil13__quand{grid-column:2}}
+.deux13{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+@media (max-width:900px){.deux13{grid-template-columns:minmax(0,1fr)}}
+.pile-cartes13{display:grid;gap:20px;min-width:0}
+.etapes-repliees{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:space-between}
+.etapes-repliees__texte{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600;color:var(--tx)}
+.etapes-repliees__texte .i{width:20px;height:20px;color:var(--m1-ok-texte)}
+
+/* ------------------------------------------------------------------ 5. fiche d'un membre, d'un dossier, d'un client */
+.fiche13{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 16px;align-items:center}
+.fiche13__noms{display:grid;gap:3px;min-width:0}
+.fiche13__noms h2{margin:0;font-size:20px;line-height:26px;letter-spacing:-.02em}
+.fiche13__ligne{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;color:var(--tx2)}
+.fiche13__ligne span{display:inline-flex;align-items:center;gap:5px}
+.fiche13__ligne .i{width:15px;height:15px}
+@media (max-width:640px){.fiche13{grid-template-columns:auto minmax(0,1fr)}.fiche13>.pastille{grid-column:1 / -1;justify-self:start}}
+.donnees13{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px;margin:0}
+.donnees13>div{display:grid;gap:2px;min-width:0}
+.donnees13 dt{font-size:12.5px;font-weight:600;color:var(--tx2)}
+.donnees13 dd{margin:0;font-size:14.5px;line-height:20px;color:var(--tx)}
+.donnees13 dd small{color:var(--tx2)}
+@media (max-width:640px){.donnees13{grid-template-columns:minmax(0,1fr)}}
+.case13{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:20px;color:var(--tx);min-width:0}
+.case13 input{margin-top:3px;width:17px;height:17px;flex:none;accent-color:var(--m1-bouton)}
+.case13 small{display:block;font-size:12.5px;line-height:17px;color:var(--tx2)}
+.cases13{display:grid;gap:10px}
+.cases13--deux{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:640px){.cases13--deux{grid-template-columns:minmax(0,1fr)}}
+.gestes13{display:flex;flex-wrap:wrap;gap:10px}
+.attribution13{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--m1-trait)}
+.attribution13:first-of-type{border-top:0;padding-top:0}
+.attribution13__nom{display:grid;gap:2px;font-size:14px;font-weight:600;min-width:0}
+.attribution13__nom small{font-weight:400;font-size:12.5px;color:var(--tx2)}
+.liste-select13{display:grid;gap:0}
+@media (max-width:640px){.attribution13{grid-template-columns:minmax(0,1fr)}}
+.select13{display:flex;align-items:center;justify-content:space-between;gap:8px;height:40px;padding:0 12px;border-radius:10px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--m1-bord-etat);font:500 14px/20px var(--f-b);color:var(--tx);min-width:0}
+.select13 .i{width:16px;height:16px;color:var(--tx2);flex:none}
+.select13--grise{background:var(--m1-fond-doux);color:var(--tx2)}
+.motif13{display:block;font-size:12.5px;line-height:17px;color:var(--tx2);margin-top:3px}
+.option13{display:flex;align-items:center;gap:8px;min-height:36px;padding:6px 10px;border-radius:9px;font-size:14px;color:var(--tx)}
+.option13--grise{color:var(--tx2)}
+.option13 small{color:var(--tx2);font-size:12.5px}
+.menu-ouvert13{display:grid;gap:2px;padding:6px;border-radius:12px;background:var(--sf);box-shadow:var(--m1-ombre-menu);margin-top:6px}
+.menu-ouvert13 .option13--choisi{background:var(--m1-accent-fond);color:var(--m1-accent-texte);font-weight:600}
+
+/* ------------------------------------------------------------------ 6. comptabilité du dossier d'un client */
+.mois13{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.mois13>span{display:grid;gap:2px;place-items:center;padding:7px 2px;border-radius:9px;background:var(--m1-fond-gris);font:600 12px/14px var(--f-b);color:var(--tx)}
+.mois13>span small{font:500 10.5px/12px var(--f-b);color:var(--tx2)}
+.mois13>.mois13--fige{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.mois13>.mois13--fige small{color:var(--m1-ok-texte)}
+.mois13>.mois13--courant{box-shadow:inset 0 0 0 2px var(--m1-accent-trait)}
+@media (max-width:640px){.mois13{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.journaux13{display:flex;flex-wrap:wrap;gap:6px}
+.ecriture13{display:grid;gap:0;border-radius:12px;background:var(--m1-fond-doux);box-shadow:inset 0 0 0 1px var(--ring);overflow:hidden}
+.ecriture13__tete{display:grid;grid-template-columns:86px 74px minmax(0,1fr) auto auto;gap:6px 12px;align-items:center;padding:11px 14px;font-size:13.5px;line-height:19px;min-width:0}
+.ecriture13__tete>*{min-width:0}
+.ecriture13__qui{display:block;font-size:12.5px;color:var(--tx2)}
+.ecriture13__montant{font-weight:650;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ecriture13__lignes{display:grid;border-top:1px solid var(--m1-trait);background:var(--sf)}
+.ecriture13__lignes>div{display:grid;grid-template-columns:80px minmax(0,1fr) 96px 96px;gap:4px 12px;padding:7px 14px;font-size:13px;line-height:18px;font-variant-numeric:tabular-nums}
+.ecriture13__lignes>div+div{border-top:1px solid var(--m1-trait)}
+.ecriture13__lignes>div>:nth-child(3),.ecriture13__lignes>div>:nth-child(4){text-align:right}
+.liste-ecritures13{display:grid;gap:10px}
+@media (max-width:760px){
+  .ecriture13__tete{grid-template-columns:minmax(0,1fr) auto}
+  .ecriture13__tete>:nth-child(3){grid-column:1 / -1;grid-row:2}
+  .ecriture13__lignes>div{grid-template-columns:64px minmax(0,1fr) 78px 78px;padding:7px 10px;font-size:12px}
+}
+.geste-refuse13{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:10px;background:var(--m1-fond-gris);color:var(--tx2);font:600 13px/1 var(--f-b)}
+.geste-refuse13 .i{width:15px;height:15px}
+.roles-ici13{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:13.5px;color:var(--tx2)}
+.bloc-onglets13{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:2px}
+
+/* ------------------------------------------------------------------ 7. écrans de la société : ajouts (liseré en tirets, le reste de l'écran garde son aspect) */
+.ajout .cab13-liste{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.cab13-liste li{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;background:var(--bg-soft,rgba(120,120,140,.07));min-width:0}
+.cab13-liste li>div{min-width:0;display:grid;gap:1px}
+.cab13-liste li small{font-size:12.5px;line-height:17px;color:var(--tx2)}
+.cab13-liste .av13{width:34px;height:34px;font-size:12px}
+.cab13-p{margin:0;font-size:14px;line-height:21px}
+.cab13-note{margin:8px 0 0;font-size:13px;line-height:19px;color:var(--tx2)}
+.cab13-ligne{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0 0}
+.cab13-etat{display:inline-flex;align-items:center;gap:6px;min-height:22px;padding:1px 9px;border-radius:999px;font:600 12px/18px var(--f-b);background:rgba(120,120,140,.14);color:var(--tx)}
+.cab13-etat--ok{background:var(--m1-ok-fond);color:var(--m1-ok-texte)}
+.cab13-etat--att{background:var(--m1-att-fond);color:var(--m1-att-texte)}
+.cab13-etat--dan{background:var(--m1-dan-fond);color:var(--m1-dan-texte)}
+.cab13-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:6px 12px;border:0;border-radius:9px;font:600 13px/18px var(--f-b);background:var(--sf);color:var(--tx);box-shadow:0 0 0 1px var(--ring2);cursor:pointer}
+.cab13-btn--p{background:var(--m1-bouton);color:#fff;box-shadow:none}
+.cab13-btn--d{color:var(--m1-dan-texte)}
+.cab13-code{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin:12px 0 0}
+.cab13-code label{display:grid;gap:5px;font-size:13px;font-weight:600}
+.cab13-code input{height:40px;width:180px;max-width:100%;padding:0 12px;border:0;border-radius:10px;font:700 16px/20px var(--f-b);letter-spacing:.2em;background:var(--sf);color:var(--tx);box-shadow:inset 0 0 0 1px var(--ring2)}
+.cab13-sous{margin:14px 0 6px;font-size:14px;font-weight:650}
+
+/* ------------------------------------------------------------------ 8. téléphone : pages plus serrées (une image de page ne dépasse pas 8 000 px de haut) */
+@media (max-width:640px){
+  .annotation{padding:12px 14px}
+  .annotation__liste{gap:3px}
+  .annotation__liste li,.annotation__liste{font-size:12px;line-height:16px}
+  .chiffres .chiffre{flex-direction:column;gap:8px;padding:12px 14px}
+  .chiffre__icone{width:32px;height:32px}
+  .liste13>li{padding:7px 0}
+  .liste13__gestes{padding-left:0}
+  .echeance13{padding:8px 0}
+  .fil13>li{padding:8px 0}
+  .tab13__ligne{padding:12px 14px;gap:5px}
+}
+.role13{white-space:normal}
+.tab13__nom small .nombre-fixe{display:inline;white-space:nowrap}
+.c-h{background:#B45309}
+.c-i{background:#475569}
+@media (max-width:640px){
+  .filtres{flex-wrap:wrap;overflow:visible;margin:0;padding:0}
+  .select13{width:100%;min-width:0!important}
+}
+@media (max-width:760px){.tab13__ligne>[data-l="Dossier"]::before,.tab13__ligne>[data-l="Nom"]::before{content:none}}
+.tab13__ligne .pastille{white-space:normal}
+.gestes13 .bouton{white-space:normal;text-align:left}
+
+/* ------------------------------------------------------------------ « Tel qu'il est » : fenêtre de la maquette actuelle dessinée ouverte, au-dessus de la page inerte */
+.pile-m{display:grid;position:relative;grid-template-columns:minmax(0,1fr)}
+.pile-m>*{grid-area:1/1;min-width:0}
+.pile-m__page{position:relative}
+.pile-m__voile{position:relative;z-index:70;display:flex;background:rgba(8,14,12,.5)}
+.modal-m{align-items:flex-start}
+.modal-m [hidden]{display:none!important}
+.modal-m>.ov{position:static;inset:auto;flex:1;overflow:visible;background:none;padding:48px 16px 56px;display:flex;justify-content:center;align-items:flex-start;min-width:0;max-width:100%}
+.modal-m .mod{max-height:none;width:100%}
+@media (prefers-color-scheme:dark){.pile-m__voile{background:rgba(0,0,0,.66)}}
+:root[data-theme="dark"] .pile-m__voile{background:rgba(0,0,0,.66)}
+@media (max-width:640px){.modal-m>.ov{padding:16px 10px 24px}}
+.mod,.mod .mb,.mod .stack{min-width:0;max-width:100%}
+
+/* contraste du code d'un dossier dans le menu (4,39 -> plus de 4,5) */
+body[data-sp="cab"] .ni .nd{color:var(--tx2)}
+@media (max-width:760px){.tab13__ligne{padding:10px 12px;gap:4px}}
+.fi-sec .ajout,.card .ajout{margin-top:14px;margin-bottom:14px}
+.card .ajout .ticks,.fi-sec .ajout .ticks{margin:0}

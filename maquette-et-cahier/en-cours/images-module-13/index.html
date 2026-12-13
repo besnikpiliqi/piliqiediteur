@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 13 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 13 · cabinets, équipe du cabinet et lien avec le client</h1>
+  <p class="chapeau">66 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (264 images, au facteur 2, plus 134 images « Tel qu’il est ») : 26 écrans du cabinet modernisés, 9 ajouts aux écrans 099 et 103, 4 corrections proposées et 27 écrans nouveaux. Données fictives, ancrées au vendredi 03/12/2027 ; le cabinet est Cabinet Exemple (SIREN 009 900 119). Chaque écran s’ouvre aussi en page HTML autonome ; les notes qui valent pour toutes les pages, ce qui n’est pas dessiné et les textes écrits par Claude sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans du cabinet modernisés</li>
+    <li><a href="#sec-R13.1">R13.1 · Accueil du cabinet</a></li>
+    <li><a href="#sec-R13.2">R13.2 · Accueil selon le rôle</a></li>
+    <li><a href="#sec-R13.3">R13.3 · Dossiers</a></li>
+    <li><a href="#sec-R13.4">R13.4 · Membres et équipes</a></li>
+    <li><a href="#sec-R13.5">R13.5 · Identité du cabinet</a></li>
+    <li><a href="#sec-R13.6">R13.6 · Journal d’audit du cabinet</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E13.1">E13.1 · Liaison et partage (099)</a></li>
+    <li><a href="#sec-E13.2">E13.2 · Cabinet comptable (103)</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F13.16">F13.16 · Équipe lue par le lien</a></li>
+    <li><a href="#sec-F13.17">F13.17 · « Ont accès à votre société »</a></li>
+    <li><a href="#sec-F13.19">F13.19 · Code avant d’enregistrer</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N13.1">N13.1 · Fiche d’un membre</a></li>
+    <li><a href="#sec-N13.2">N13.2 · Équipe du dossier</a></li>
+    <li><a href="#sec-N13.3">N13.3 · Retirer un membre</a></li>
+    <li><a href="#sec-N13.4">N13.4 · Comptabilité du dossier d’un client lié</a></li>
+    <li><a href="#sec-Q13.4">Q13.4 · Rappel du secret professionnel</a></li>
+  </ul>
+<h2 class="groupe">Écrans du cabinet modernisés</h2>
+  <p class="groupe__chapeau">Écrans de l’espace du cabinet, modernisés dans le style du module 2d, avec toutes leurs fonctionnalités et ce qui manquait ; les défauts F13.n sont corrigés. Chaque page se compare à son image « Tel qu’il est » en bas de cette page.</p>
+  <h3 id="sec-R13.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.1 · Accueil du cabinet — Un seul accueil pour tout compte du cabinet (209 et 110 réunis) : chaque bloc selon les rôles de la personne ; propriétaire, cabinet pas encore actif ou suspendu, sans dossier, chef de mission, assistante et gestionnaire de paie, membre sans rôle.</h3>
+  <section class="ecran" id="R13.1-accueil-cabinet-non-actif">
+    <div class="ecran__tete"><h3>Accueil du cabinet · pas encore actif</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.1-accueil-cabinet-non-actif</span></div>
+    <p>Accueil d’un cabinet validé mais pas encore actif : dossiers non liés seulement, étapes ouvertes. <a href="R13.1-accueil-cabinet-non-actif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-non-actif-clair-1280.webp" alt="Accueil du cabinet · pas encore actif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-non-actif-sombre-1280.webp" alt="Accueil du cabinet · pas encore actif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-non-actif-clair-390.webp" alt="Accueil du cabinet · pas encore actif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-non-actif-sombre-390.webp" alt="Accueil du cabinet · pas encore actif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.1-accueil-cabinet-suspendu">
+    <div class="ecran__tete"><h3>Accueil du cabinet · suspendu</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.1-accueil-cabinet-suspendu</span></div>
+    <p>Accueil d’un cabinet suspendu : accès aux clients suspendu, liens conservés. <a href="R13.1-accueil-cabinet-suspendu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-suspendu-clair-1280.webp" alt="Accueil du cabinet · suspendu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-suspendu-sombre-1280.webp" alt="Accueil du cabinet · suspendu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-suspendu-clair-390.webp" alt="Accueil du cabinet · suspendu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-cabinet-suspendu-sombre-390.webp" alt="Accueil du cabinet · suspendu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.1-accueil-proprietaire">
+    <div class="ecran__tete"><h3>Accueil du cabinet · propriétaire</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.1-accueil-proprietaire</span></div>
+    <p>Accueil du cabinet pour son propriétaire : tuiles, « À faire », priorités, échéances, activité et liste des dossiers. <a href="R13.1-accueil-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.1-accueil-proprietaire-clair-1280.webp" alt="Accueil du cabinet · propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-proprietaire-sombre-1280.webp" alt="Accueil du cabinet · propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.1-accueil-proprietaire-clair-390.webp" alt="Accueil du cabinet · propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-proprietaire-sombre-390.webp" alt="Accueil du cabinet · propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.1-accueil-sans-dossier">
+    <div class="ecran__tete"><h3>Accueil du cabinet · aucun dossier</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.1-accueil-sans-dossier</span></div>
+    <p>Accueil d’un cabinet actif qui n’a encore aucun dossier. <a href="R13.1-accueil-sans-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.1-accueil-sans-dossier-clair-1280.webp" alt="Accueil du cabinet · aucun dossier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-sans-dossier-sombre-1280.webp" alt="Accueil du cabinet · aucun dossier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.1-accueil-sans-dossier-clair-390.webp" alt="Accueil du cabinet · aucun dossier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.1-accueil-sans-dossier-sombre-390.webp" alt="Accueil du cabinet · aucun dossier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R13.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.2 · Accueil selon le rôle — Le même accueil vu par un chef de mission, une assistante et gestionnaire de paie, un membre sans rôle.</h3>
+  <section class="ecran" id="R13.2-accueil-assistante-paie">
+    <div class="ecran__tete"><h3>Accueil du cabinet · assistante</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.2-accueil-assistante-paie</span></div>
+    <p>Accueil d’une assistante et gestionnaire de paie : un seul dossier, les chiffres que ses rôles lisent. <a href="R13.2-accueil-assistante-paie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.2-accueil-assistante-paie-clair-1280.webp" alt="Accueil du cabinet · assistante, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-assistante-paie-sombre-1280.webp" alt="Accueil du cabinet · assistante, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.2-accueil-assistante-paie-clair-390.webp" alt="Accueil du cabinet · assistante, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-assistante-paie-sombre-390.webp" alt="Accueil du cabinet · assistante, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.2-accueil-chef-de-mission">
+    <div class="ecran__tete"><h3>Accueil du cabinet · chef de mission</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.2-accueil-chef-de-mission</span></div>
+    <p>Accueil d’un membre chef de mission : ses 6 dossiers, son rôle, « Mes signatures », sans les étapes du propriétaire. <a href="R13.2-accueil-chef-de-mission.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.2-accueil-chef-de-mission-clair-1280.webp" alt="Accueil du cabinet · chef de mission, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-chef-de-mission-sombre-1280.webp" alt="Accueil du cabinet · chef de mission, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.2-accueil-chef-de-mission-clair-390.webp" alt="Accueil du cabinet · chef de mission, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-chef-de-mission-sombre-390.webp" alt="Accueil du cabinet · chef de mission, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.2-accueil-membre-sans-role">
+    <div class="ecran__tete"><h3>Accueil du cabinet · membre sans rôle</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.2-accueil-membre-sans-role</span></div>
+    <p>Accueil d’un membre sans rôle : aucun dossier, une phrase qui dit pourquoi. <a href="R13.2-accueil-membre-sans-role.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.2-accueil-membre-sans-role-clair-1280.webp" alt="Accueil du cabinet · membre sans rôle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-membre-sans-role-sombre-1280.webp" alt="Accueil du cabinet · membre sans rôle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.2-accueil-membre-sans-role-clair-390.webp" alt="Accueil du cabinet · membre sans rôle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.2-accueil-membre-sans-role-sombre-390.webp" alt="Accueil du cabinet · membre sans rôle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R13.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.3 · Dossiers — La liste des dossiers (213 « Clients »), la fiche d’un dossier (lien terminé, équipe proposée), « Nouveau dossier », « Inviter sur PILIQI » et « Mettre fin au lien ».</h3>
+  <section class="ecran" id="R13.3-dossier-equipe-proposee">
+    <div class="ecran__tete"><h3>Dossier · équipe proposée</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-dossier-equipe-proposee</span></div>
+    <p>Fiche d’un dossier tout juste lié : équipe proposée, valable seulement une fois validée. <a href="R13.3-dossier-equipe-proposee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-dossier-equipe-proposee-clair-1280.webp" alt="Dossier · équipe proposée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossier-equipe-proposee-sombre-1280.webp" alt="Dossier · équipe proposée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-dossier-equipe-proposee-clair-390.webp" alt="Dossier · équipe proposée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossier-equipe-proposee-sombre-390.webp" alt="Dossier · équipe proposée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-dossier-lien-termine">
+    <div class="ecran__tete"><h3>Dossier · lien terminé</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-dossier-lien-termine</span></div>
+    <p>Fiche d’un dossier au lien terminé : ce que garde le cabinet, date de fin de la relation à noter. <a href="R13.3-dossier-lien-termine.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-dossier-lien-termine-clair-1280.webp" alt="Dossier · lien terminé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossier-lien-termine-sombre-1280.webp" alt="Dossier · lien terminé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-dossier-lien-termine-clair-390.webp" alt="Dossier · lien terminé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossier-lien-termine-sombre-390.webp" alt="Dossier · lien terminé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-dossiers-membre">
+    <div class="ecran__tete"><h3>Dossiers · membre</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-dossiers-membre</span></div>
+    <p>Liste des dossiers vue par un membre : ses dossiers seulement, sans invitations ni heures. <a href="R13.3-dossiers-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-dossiers-membre-clair-1280.webp" alt="Dossiers · membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-membre-sombre-1280.webp" alt="Dossiers · membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-dossiers-membre-clair-390.webp" alt="Dossiers · membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-membre-sombre-390.webp" alt="Dossiers · membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-dossiers-proprietaire">
+    <div class="ecran__tete"><h3>Dossiers · propriétaire</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-dossiers-proprietaire</span></div>
+    <p>Liste des dossiers pour le propriétaire : états, rôle, pièces du mois, TVA, équipe, invitations et demandes. <a href="R13.3-dossiers-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-dossiers-proprietaire-clair-1280.webp" alt="Dossiers · propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-proprietaire-sombre-1280.webp" alt="Dossiers · propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-dossiers-proprietaire-clair-390.webp" alt="Dossiers · propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-proprietaire-sombre-390.webp" alt="Dossiers · propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-dossiers-vide">
+    <div class="ecran__tete"><h3>Dossiers · aucun dossier</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-dossiers-vide</span></div>
+    <p>Liste des dossiers vide : « Aucun dossier. » et le geste qui suit. <a href="R13.3-dossiers-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-dossiers-vide-clair-1280.webp" alt="Dossiers · aucun dossier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-vide-sombre-1280.webp" alt="Dossiers · aucun dossier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-dossiers-vide-clair-390.webp" alt="Dossiers · aucun dossier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-dossiers-vide-sombre-390.webp" alt="Dossiers · aucun dossier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-inviter-limite-du-jour">
+    <div class="ecran__tete"><h3>Inviter sur PILIQI · limite atteinte</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-inviter-limite-du-jour</span></div>
+    <p>Fenêtre d’invitation quand les 50 invitations du jour sont envoyées. <a href="R13.3-inviter-limite-du-jour.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-inviter-limite-du-jour-clair-1280.webp" alt="Inviter sur PILIQI · limite atteinte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-inviter-limite-du-jour-sombre-1280.webp" alt="Inviter sur PILIQI · limite atteinte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-inviter-limite-du-jour-clair-390.webp" alt="Inviter sur PILIQI · limite atteinte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-inviter-limite-du-jour-sombre-390.webp" alt="Inviter sur PILIQI · limite atteinte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-inviter-sur-piliqi">
+    <div class="ecran__tete"><h3>Inviter sur PILIQI</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-inviter-sur-piliqi</span></div>
+    <p>Fenêtre « Inviter sur PILIQI » depuis la fiche du dossier : établissements Sirene, activités, adresse e-mail. <a href="R13.3-inviter-sur-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-inviter-sur-piliqi-clair-1280.webp" alt="Inviter sur PILIQI, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-inviter-sur-piliqi-sombre-1280.webp" alt="Inviter sur PILIQI, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-inviter-sur-piliqi-clair-390.webp" alt="Inviter sur PILIQI, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-inviter-sur-piliqi-sombre-390.webp" alt="Inviter sur PILIQI, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-mettre-fin-au-lien">
+    <div class="ecran__tete"><h3>Mettre fin au lien</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-mettre-fin-au-lien</span></div>
+    <p>Fenêtre « Mettre fin au lien » : ce que chacun garde, code de double authentification. <a href="R13.3-mettre-fin-au-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-mettre-fin-au-lien-clair-1280.webp" alt="Mettre fin au lien, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-mettre-fin-au-lien-sombre-1280.webp" alt="Mettre fin au lien, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-mettre-fin-au-lien-clair-390.webp" alt="Mettre fin au lien, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-mettre-fin-au-lien-sombre-390.webp" alt="Mettre fin au lien, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.3-nouveau-dossier">
+    <div class="ecran__tete"><h3>Nouveau dossier</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.3-nouveau-dossier</span></div>
+    <p>Fenêtre « Nouveau dossier » : SIREN, dénomination, établissement de facturation. <a href="R13.3-nouveau-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.3-nouveau-dossier-clair-1280.webp" alt="Nouveau dossier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-nouveau-dossier-sombre-1280.webp" alt="Nouveau dossier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.3-nouveau-dossier-clair-390.webp" alt="Nouveau dossier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.3-nouveau-dossier-sombre-390.webp" alt="Nouveau dossier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R13.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.4 · Membres et équipes — Les membres du cabinet (210) et les équipes des dossiers (219), l’avis des quinze fois, « Nouveau membre », le responsable du dispositif anti-blanchiment.</h3>
+  <section class="ecran" id="R13.4-designer-responsable">
+    <div class="ecran__tete"><h3>Désigner le responsable du dispositif</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-designer-responsable</span></div>
+    <p>Fenêtre « Désigner » : choix du responsable parmi les membres actifs. <a href="R13.4-designer-responsable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-designer-responsable-clair-1280.webp" alt="Désigner le responsable du dispositif, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-designer-responsable-sombre-1280.webp" alt="Désigner le responsable du dispositif, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-designer-responsable-clair-390.webp" alt="Désigner le responsable du dispositif, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-designer-responsable-sombre-390.webp" alt="Désigner le responsable du dispositif, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.4-equipes-des-dossiers">
+    <div class="ecran__tete"><h3>Membres et équipes · équipes des dossiers</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-equipes-des-dossiers</span></div>
+    <p>Onglet « Équipes des dossiers » : signataire, chef de mission et autres rôles de chaque dossier ; bannière « Sans signataire ». <a href="R13.4-equipes-des-dossiers.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-equipes-des-dossiers-clair-1280.webp" alt="Membres et équipes · équipes des dossiers, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-equipes-des-dossiers-sombre-1280.webp" alt="Membres et équipes · équipes des dossiers, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-equipes-des-dossiers-clair-390.webp" alt="Membres et équipes · équipes des dossiers, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-equipes-des-dossiers-sombre-390.webp" alt="Membres et équipes · équipes des dossiers, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.4-membres">
+    <div class="ecran__tete"><h3>Membres et équipes · membres</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-membres</span></div>
+    <p>Onglet « Membres » : qualité et état, rôles, double authentification, statut ; responsable du dispositif anti-blanchiment. <a href="R13.4-membres.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-membres-clair-1280.webp" alt="Membres et équipes · membres, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-sombre-1280.webp" alt="Membres et équipes · membres, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-membres-clair-390.webp" alt="Membres et équipes · membres, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-sombre-390.webp" alt="Membres et équipes · membres, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.4-membres-avis-quinze-fois">
+    <div class="ecran__tete"><h3>Membres et équipes · avis des quinze membres</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-membres-avis-quinze-fois</span></div>
+    <p>Avis « Vos membres non inscrits qui ont un rôle comptable dépassent quinze fois… » au propriétaire. <a href="R13.4-membres-avis-quinze-fois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-membres-avis-quinze-fois-clair-1280.webp" alt="Membres et équipes · avis des quinze membres, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-avis-quinze-fois-sombre-1280.webp" alt="Membres et équipes · avis des quinze membres, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-membres-avis-quinze-fois-clair-390.webp" alt="Membres et équipes · avis des quinze membres, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-avis-quinze-fois-sombre-390.webp" alt="Membres et équipes · avis des quinze membres, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.4-membres-vue-membre">
+    <div class="ecran__tete"><h3>Membres et équipes · vue d’un membre</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-membres-vue-membre</span></div>
+    <p>« Membres et équipes » vu par un membre : lecture des personnes de ses dossiers. <a href="R13.4-membres-vue-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-membres-vue-membre-clair-1280.webp" alt="Membres et équipes · vue d’un membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-vue-membre-sombre-1280.webp" alt="Membres et équipes · vue d’un membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-membres-vue-membre-clair-390.webp" alt="Membres et équipes · vue d’un membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-membres-vue-membre-sombre-390.webp" alt="Membres et équipes · vue d’un membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.4-nouveau-membre">
+    <div class="ecran__tete"><h3>Nouveau membre</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.4-nouveau-membre</span></div>
+    <p>Fenêtre « Nouveau membre » : nom, mot de passe choisi en présence du propriétaire, code de double authentification. <a href="R13.4-nouveau-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.4-nouveau-membre-clair-1280.webp" alt="Nouveau membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-nouveau-membre-sombre-1280.webp" alt="Nouveau membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.4-nouveau-membre-clair-390.webp" alt="Nouveau membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.4-nouveau-membre-sombre-390.webp" alt="Nouveau membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R13.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.5 · Identité du cabinet — L’identité du cabinet (212), pour le propriétaire et pour un membre.</h3>
+  <section class="ecran" id="R13.5-identite-du-cabinet">
+    <div class="ecran__tete"><h3>Identité du cabinet · propriétaire</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.5-identite-du-cabinet</span></div>
+    <p>Identité du cabinet : identité légale et siège gardés, trois sections ajoutées (Ordre, code d’activité, établissements). <a href="R13.5-identite-du-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-clair-1280.webp" alt="Identité du cabinet · propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-sombre-1280.webp" alt="Identité du cabinet · propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-clair-390.webp" alt="Identité du cabinet · propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-sombre-390.webp" alt="Identité du cabinet · propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.5-identite-du-cabinet-membre">
+    <div class="ecran__tete"><h3>Identité du cabinet · membre</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.5-identite-du-cabinet-membre</span></div>
+    <p>Identité du cabinet en lecture seule pour un membre. <a href="R13.5-identite-du-cabinet-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-membre-clair-1280.webp" alt="Identité du cabinet · membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-membre-sombre-1280.webp" alt="Identité du cabinet · membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-membre-clair-390.webp" alt="Identité du cabinet · membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.5-identite-du-cabinet-membre-sombre-390.webp" alt="Identité du cabinet · membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R13.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R13.6 · Journal d’audit du cabinet — Le journal d’audit du cabinet (215), réservé au propriétaire.</h3>
+  <section class="ecran" id="R13.6-journal-d-audit">
+    <div class="ecran__tete"><h3>Journal d’audit du cabinet</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.6-journal-d-audit</span></div>
+    <p>Journal d’audit du cabinet : période, membre, dossier, catégorie, origine, avant et après, CSV. <a href="R13.6-journal-d-audit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-clair-1280.webp" alt="Journal d’audit du cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-sombre-1280.webp" alt="Journal d’audit du cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-clair-390.webp" alt="Journal d’audit du cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-sombre-390.webp" alt="Journal d’audit du cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R13.6-journal-d-audit-periode-vide">
+    <div class="ecran__tete"><h3>Journal d’audit · période vide</h3><span class="etiquette">Modernisé</span><span class="fichier">R13.6-journal-d-audit-periode-vide</span></div>
+    <p>Journal d’audit du cabinet : état vide pour une période. <a href="R13.6-journal-d-audit-periode-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-periode-vide-clair-1280.webp" alt="Journal d’audit · période vide, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-periode-vide-sombre-1280.webp" alt="Journal d’audit · période vide, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-periode-vide-clair-390.webp" alt="Journal d’audit · période vide, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R13.6-journal-d-audit-periode-vide-sombre-390.webp" alt="Journal d’audit · période vide, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Écrans 099 et 103 de l’espace de la société, gardés tels qu’ils sont ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ».</p>
+  <h3 id="sec-E13.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E13.1 · Liaison et partage (099) — L’écran 099 de l’espace de la société, gardé tel qu’il est ; ajouts en liseré : comptabilité, télétransmission par un partenaire EDI, ce que le cabinet ne fait jamais, code de double authentification, expert-comptable déclaré.</h3>
+  <section class="ecran" id="E13.1-liaison-et-partage-cabinet-lie">
+    <div class="ecran__tete"><h3>Liaison et partage · cabinet lié</h3><span class="etiquette">Ajout</span><span class="fichier">E13.1-liaison-et-partage-cabinet-lie</span></div>
+    <p>Écran 099 gardé ; ajouts : comptabilité, télétransmission par un partenaire EDI, ce que le cabinet ne fait jamais, code de double authentification. <a href="E13.1-liaison-et-partage-cabinet-lie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-cabinet-lie-clair-1280.webp" alt="Liaison et partage · cabinet lié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-cabinet-lie-sombre-1280.webp" alt="Liaison et partage · cabinet lié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-cabinet-lie-clair-390.webp" alt="Liaison et partage · cabinet lié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-cabinet-lie-sombre-390.webp" alt="Liaison et partage · cabinet lié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.1-liaison-et-partage-code-de-double-authentification">
+    <div class="ecran__tete"><h3>Liaison et partage · code de double authentification</h3><span class="etiquette">Ajout</span><span class="fichier">E13.1-liaison-et-partage-code-de-double-authentification</span></div>
+    <p>Fenêtre qui demande le code de double authentification avant de changer un partage. <a href="E13.1-liaison-et-partage-code-de-double-authentification.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-code-de-double-authentification-clair-1280.webp" alt="Liaison et partage · code de double authentification, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-code-de-double-authentification-sombre-1280.webp" alt="Liaison et partage · code de double authentification, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-code-de-double-authentification-clair-390.webp" alt="Liaison et partage · code de double authentification, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-code-de-double-authentification-sombre-390.webp" alt="Liaison et partage · code de double authentification, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.1-liaison-et-partage-expert-comptable-declare">
+    <div class="ecran__tete"><h3>Liaison et partage · expert-comptable déclaré</h3><span class="etiquette">Ajout</span><span class="fichier">E13.1-liaison-et-partage-expert-comptable-declare</span></div>
+    <p>Variante de l’écran 099 pour un expert-comptable déclaré : mêmes droits que le cabinet lié, sans équipe ni télétransmission. <a href="E13.1-liaison-et-partage-expert-comptable-declare.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-expert-comptable-declare-clair-1280.webp" alt="Liaison et partage · expert-comptable déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-expert-comptable-declare-sombre-1280.webp" alt="Liaison et partage · expert-comptable déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-expert-comptable-declare-clair-390.webp" alt="Liaison et partage · expert-comptable déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.1-liaison-et-partage-expert-comptable-declare-sombre-390.webp" alt="Liaison et partage · expert-comptable déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E13.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E13.2 · Cabinet comptable (103) — L’écran 103 de l’espace de la société, gardé tel qu’il est ; ajouts en liseré : vérification à l’Ordre, ce que demande la tenue de la comptabilité, expert-comptable déclaré et ses personnes, fenêtres de fin de lien et de changement de cabinet.</h3>
+  <section class="ecran" id="E13.2-ajouter-une-personne">
+    <div class="ecran__tete"><h3>Cabinet comptable · ajouter une personne</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-ajouter-une-personne</span></div>
+    <p>Fenêtre « Ajouter une personne » pour l’expert-comptable déclaré. <a href="E13.2-ajouter-une-personne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-ajouter-une-personne-clair-1280.webp" alt="Cabinet comptable · ajouter une personne, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-ajouter-une-personne-sombre-1280.webp" alt="Cabinet comptable · ajouter une personne, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-ajouter-une-personne-clair-390.webp" alt="Cabinet comptable · ajouter une personne, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-ajouter-une-personne-sombre-390.webp" alt="Cabinet comptable · ajouter une personne, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.2-cabinet-comptable-cabinet-lie-verifie">
+    <div class="ecran__tete"><h3>Cabinet comptable · cabinet lié vérifié</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-cabinet-comptable-cabinet-lie-verifie</span></div>
+    <p>Écran 103 gardé ; ajouts : état de la vérification à l’Ordre, ce que demande la tenue de la comptabilité et ce qui manque. <a href="E13.2-cabinet-comptable-cabinet-lie-verifie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-cabinet-lie-verifie-clair-1280.webp" alt="Cabinet comptable · cabinet lié vérifié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-cabinet-lie-verifie-sombre-1280.webp" alt="Cabinet comptable · cabinet lié vérifié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-cabinet-lie-verifie-clair-390.webp" alt="Cabinet comptable · cabinet lié vérifié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-cabinet-lie-verifie-sombre-390.webp" alt="Cabinet comptable · cabinet lié vérifié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.2-cabinet-comptable-expert-comptable-declare">
+    <div class="ecran__tete"><h3>Cabinet comptable · expert-comptable déclaré</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-cabinet-comptable-expert-comptable-declare</span></div>
+    <p>Écran 103 gardé ; ajout : l’expert-comptable déclaré, ses personnes, leur état et leurs gestes. <a href="E13.2-cabinet-comptable-expert-comptable-declare.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-expert-comptable-declare-clair-1280.webp" alt="Cabinet comptable · expert-comptable déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-expert-comptable-declare-sombre-1280.webp" alt="Cabinet comptable · expert-comptable déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-expert-comptable-declare-clair-390.webp" alt="Cabinet comptable · expert-comptable déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-cabinet-comptable-expert-comptable-declare-sombre-390.webp" alt="Cabinet comptable · expert-comptable déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.2-declarer-un-autre-expert-comptable">
+    <div class="ecran__tete"><h3>Cabinet comptable · déclarer un autre expert-comptable</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-declarer-un-autre-expert-comptable</span></div>
+    <p>Fenêtre de confirmation quand le client déclare un autre expert-comptable : fin du lien actuel, ce que chacun garde. <a href="E13.2-declarer-un-autre-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-declarer-un-autre-expert-comptable-clair-1280.webp" alt="Cabinet comptable · déclarer un autre expert-comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-declarer-un-autre-expert-comptable-sombre-1280.webp" alt="Cabinet comptable · déclarer un autre expert-comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-declarer-un-autre-expert-comptable-clair-390.webp" alt="Cabinet comptable · déclarer un autre expert-comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-declarer-un-autre-expert-comptable-sombre-390.webp" alt="Cabinet comptable · déclarer un autre expert-comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.2-designer-un-autre-cabinet">
+    <div class="ecran__tete"><h3>Cabinet comptable · désigner un autre cabinet</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-designer-un-autre-cabinet</span></div>
+    <p>Fenêtre de confirmation quand le client désigne un autre cabinet : fin du lien actuel, ce que chacun garde. <a href="E13.2-designer-un-autre-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-designer-un-autre-cabinet-clair-1280.webp" alt="Cabinet comptable · désigner un autre cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-designer-un-autre-cabinet-sombre-1280.webp" alt="Cabinet comptable · désigner un autre cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-designer-un-autre-cabinet-clair-390.webp" alt="Cabinet comptable · désigner un autre cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-designer-un-autre-cabinet-sombre-390.webp" alt="Cabinet comptable · désigner un autre cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E13.2-fin-du-lien">
+    <div class="ecran__tete"><h3>Cabinet comptable · fin du lien</h3><span class="etiquette">Ajout</span><span class="fichier">E13.2-fin-du-lien</span></div>
+    <p>Fenêtre de fin du lien du côté du client : ce que chacun garde, code de double authentification. <a href="E13.2-fin-du-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E13.2-fin-du-lien-clair-1280.webp" alt="Cabinet comptable · fin du lien, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-fin-du-lien-sombre-1280.webp" alt="Cabinet comptable · fin du lien, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E13.2-fin-du-lien-clair-390.webp" alt="Cabinet comptable · fin du lien, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E13.2-fin-du-lien-sombre-390.webp" alt="Cabinet comptable · fin du lien, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans 099 et 103 gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ».</p>
+  <h3 id="sec-F13.16" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F13.16 · Équipe lue par le lien — Le texte « expert-comptable : … · chef de mission : … » de 099 est écrit dans le code : il lit l’équipe du dossier.</h3>
+  <section class="ecran" id="F13.16-dossier-sans-signataire">
+    <div class="ecran__tete"><h3>Liaison et partage · dossier sans signataire</h3><span class="etiquette">Correction proposée</span><span class="fichier">F13.16-dossier-sans-signataire</span></div>
+    <p>Écran 099 : la ligne d’équipe quand le dossier n’a pas de signataire. <a href="F13.16-dossier-sans-signataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F13.16-dossier-sans-signataire-clair-1280.webp" alt="Liaison et partage · dossier sans signataire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.16-dossier-sans-signataire-sombre-1280.webp" alt="Liaison et partage · dossier sans signataire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F13.16-dossier-sans-signataire-clair-390.webp" alt="Liaison et partage · dossier sans signataire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.16-dossier-sans-signataire-sombre-390.webp" alt="Liaison et partage · dossier sans signataire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="F13.16-equipe-lue-par-le-lien">
+    <div class="ecran__tete"><h3>Liaison et partage · équipe lue par le lien</h3><span class="etiquette">Correction proposée</span><span class="fichier">F13.16-equipe-lue-par-le-lien</span></div>
+    <p>Écran 099 : la ligne d’équipe lit l’équipe du dossier, avec la qualité vérifiée du signataire. <a href="F13.16-equipe-lue-par-le-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F13.16-equipe-lue-par-le-lien-clair-1280.webp" alt="Liaison et partage · équipe lue par le lien, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.16-equipe-lue-par-le-lien-sombre-1280.webp" alt="Liaison et partage · équipe lue par le lien, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F13.16-equipe-lue-par-le-lien-clair-390.webp" alt="Liaison et partage · équipe lue par le lien, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.16-equipe-lue-par-le-lien-sombre-390.webp" alt="Liaison et partage · équipe lue par le lien, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F13.17" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F13.17 · « Ont accès à votre société » — La liste de 103 réunit tout le cabinet : elle ne dit que l’équipe du dossier.</h3>
+  <section class="ecran" id="F13.17-ont-acces-equipe-du-dossier">
+    <div class="ecran__tete"><h3>Cabinet comptable · équipe du dossier seule</h3><span class="etiquette">Correction proposée</span><span class="fichier">F13.17-ont-acces-equipe-du-dossier</span></div>
+    <p>Écran 103 : « Ont accès à votre société » ne liste que l’équipe du dossier, avec son rôle. <a href="F13.17-ont-acces-equipe-du-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F13.17-ont-acces-equipe-du-dossier-clair-1280.webp" alt="Cabinet comptable · équipe du dossier seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.17-ont-acces-equipe-du-dossier-sombre-1280.webp" alt="Cabinet comptable · équipe du dossier seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F13.17-ont-acces-equipe-du-dossier-clair-390.webp" alt="Cabinet comptable · équipe du dossier seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.17-ont-acces-equipe-du-dossier-sombre-390.webp" alt="Cabinet comptable · équipe du dossier seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F13.19" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F13.19 · Code avant d’enregistrer — Enregistrer les cases ou mettre fin au lien demande le code de double authentification.</h3>
+  <section class="ecran" id="F13.19-code-avant-enregistrer-et-fin-du-lien">
+    <div class="ecran__tete"><h3>Cabinet comptable · code avant d’enregistrer</h3><span class="etiquette">Correction proposée</span><span class="fichier">F13.19-code-avant-enregistrer-et-fin-du-lien</span></div>
+    <p>Écran 103 : le code de double authentification est demandé avant d’enregistrer ou de mettre fin au lien. <a href="F13.19-code-avant-enregistrer-et-fin-du-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F13.19-code-avant-enregistrer-et-fin-du-lien-clair-1280.webp" alt="Cabinet comptable · code avant d’enregistrer, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.19-code-avant-enregistrer-et-fin-du-lien-sombre-1280.webp" alt="Cabinet comptable · code avant d’enregistrer, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F13.19-code-avant-enregistrer-et-fin-du-lien-clair-390.webp" alt="Cabinet comptable · code avant d’enregistrer, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F13.19-code-avant-enregistrer-et-fin-du-lien-sombre-390.webp" alt="Cabinet comptable · code avant d’enregistrer, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans qui n’existent pas encore : style du module 2d, marque « Nouvel écran ».</p>
+  <h3 id="sec-N13.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N13.1 · Fiche d’un membre — La fiche d’un membre du cabinet : qualité, rôles, double authentification, date du « J’ai lu », gestes ; états sans rôle, qualité radiée, suspendu, retiré ; « Déclarer la qualité ».</h3>
+  <section class="ecran" id="N13.1-declarer-la-qualite">
+    <div class="ecran__tete"><h3>Déclarer la qualité d’un membre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-declarer-la-qualite</span></div>
+    <p>Fenêtre « Déclarer la qualité » : cinq qualités, n°, conseil régional, attestation, code de double authentification. <a href="N13.1-declarer-la-qualite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-declarer-la-qualite-clair-1280.webp" alt="Déclarer la qualité d’un membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-declarer-la-qualite-sombre-1280.webp" alt="Déclarer la qualité d’un membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-declarer-la-qualite-clair-390.webp" alt="Déclarer la qualité d’un membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-declarer-la-qualite-sombre-390.webp" alt="Déclarer la qualité d’un membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.1-fiche-d-un-membre">
+    <div class="ecran__tete"><h3>Fiche d’un membre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-fiche-d-un-membre</span></div>
+    <p>Fiche d’un membre : qualité vérifiée, rôles par dossier, double authentification, secret lu, gestes. <a href="N13.1-fiche-d-un-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-fiche-d-un-membre-clair-1280.webp" alt="Fiche d’un membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-d-un-membre-sombre-1280.webp" alt="Fiche d’un membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-fiche-d-un-membre-clair-390.webp" alt="Fiche d’un membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-d-un-membre-sombre-390.webp" alt="Fiche d’un membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.1-fiche-membre-qualite-radiee">
+    <div class="ecran__tete"><h3>Fiche d’un membre radié de l’Ordre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-fiche-membre-qualite-radiee</span></div>
+    <p>Fiche d’un membre dont la radiation a retiré les rôles de signataire. <a href="N13.1-fiche-membre-qualite-radiee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-qualite-radiee-clair-1280.webp" alt="Fiche d’un membre radié de l’Ordre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-qualite-radiee-sombre-1280.webp" alt="Fiche d’un membre radié de l’Ordre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-qualite-radiee-clair-390.webp" alt="Fiche d’un membre radié de l’Ordre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-qualite-radiee-sombre-390.webp" alt="Fiche d’un membre radié de l’Ordre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.1-fiche-membre-retire">
+    <div class="ecran__tete"><h3>Fiche d’un membre retiré</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-fiche-membre-retire</span></div>
+    <p>Fiche d’un membre retiré : réintégration sans rôle. <a href="N13.1-fiche-membre-retire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-retire-clair-1280.webp" alt="Fiche d’un membre retiré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-retire-sombre-1280.webp" alt="Fiche d’un membre retiré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-retire-clair-390.webp" alt="Fiche d’un membre retiré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-retire-sombre-390.webp" alt="Fiche d’un membre retiré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.1-fiche-membre-sans-role">
+    <div class="ecran__tete"><h3>Fiche d’un membre sans rôle</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-fiche-membre-sans-role</span></div>
+    <p>Fiche d’un membre créé aujourd’hui, sans rôle ni qualité. <a href="N13.1-fiche-membre-sans-role.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-sans-role-clair-1280.webp" alt="Fiche d’un membre sans rôle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-sans-role-sombre-1280.webp" alt="Fiche d’un membre sans rôle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-sans-role-clair-390.webp" alt="Fiche d’un membre sans rôle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-sans-role-sombre-390.webp" alt="Fiche d’un membre sans rôle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.1-fiche-membre-suspendu">
+    <div class="ecran__tete"><h3>Fiche d’un membre suspendu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.1-fiche-membre-suspendu</span></div>
+    <p>Fiche d’un membre suspendu : rôles gardés, plus de connexion. <a href="N13.1-fiche-membre-suspendu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-suspendu-clair-1280.webp" alt="Fiche d’un membre suspendu, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-suspendu-sombre-1280.webp" alt="Fiche d’un membre suspendu, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-suspendu-clair-390.webp" alt="Fiche d’un membre suspendu, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.1-fiche-membre-suspendu-sombre-390.webp" alt="Fiche d’un membre suspendu, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N13.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N13.2 · Équipe du dossier — La composition de l’équipe d’un dossier, ses refus, le dossier sans signataire, le geste refusé par le rôle, la page introuvable.</h3>
+  <section class="ecran" id="N13.2-dossier-sans-role-page-introuvable">
+    <div class="ecran__tete"><h3>Dossier sans rôle · page introuvable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-dossier-sans-role-page-introuvable</span></div>
+    <p>« Page introuvable. » pour un dossier où le membre n’a aucun rôle. <a href="N13.2-dossier-sans-role-page-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-role-page-introuvable-clair-1280.webp" alt="Dossier sans rôle · page introuvable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-role-page-introuvable-sombre-1280.webp" alt="Dossier sans rôle · page introuvable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-role-page-introuvable-clair-390.webp" alt="Dossier sans rôle · page introuvable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-role-page-introuvable-sombre-390.webp" alt="Dossier sans rôle · page introuvable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-dossier-sans-signataire-membre">
+    <div class="ecran__tete"><h3>Dossier sans signataire · membre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-dossier-sans-signataire-membre</span></div>
+    <p>Bannière « Sans signataire » vue par un membre de l’équipe. <a href="N13.2-dossier-sans-signataire-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-membre-clair-1280.webp" alt="Dossier sans signataire · membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-membre-sombre-1280.webp" alt="Dossier sans signataire · membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-membre-clair-390.webp" alt="Dossier sans signataire · membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-membre-sombre-390.webp" alt="Dossier sans signataire · membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-dossier-sans-signataire-proprietaire">
+    <div class="ecran__tete"><h3>Dossier sans signataire · propriétaire</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-dossier-sans-signataire-proprietaire</span></div>
+    <p>Bannière « Sans signataire » en tête du dossier, avec « Composer l’équipe » pour le propriétaire. <a href="N13.2-dossier-sans-signataire-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-proprietaire-clair-1280.webp" alt="Dossier sans signataire · propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-proprietaire-sombre-1280.webp" alt="Dossier sans signataire · propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-proprietaire-clair-390.webp" alt="Dossier sans signataire · propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-dossier-sans-signataire-proprietaire-sombre-390.webp" alt="Dossier sans signataire · propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-equipe-du-dossier">
+    <div class="ecran__tete"><h3>Équipe du dossier</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-equipe-du-dossier</span></div>
+    <p>Fenêtre « Équipe du dossier » : signataire (qualité vérifiée), chef de mission, autres rôles, propositions. <a href="N13.2-equipe-du-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-clair-1280.webp" alt="Équipe du dossier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-sombre-1280.webp" alt="Équipe du dossier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-clair-390.webp" alt="Équipe du dossier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-sombre-390.webp" alt="Équipe du dossier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-equipe-du-dossier-deja-un-signataire">
+    <div class="ecran__tete"><h3>Équipe du dossier · déjà un signataire</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-equipe-du-dossier-deja-un-signataire</span></div>
+    <p>Refus : le dossier a déjà un signataire. <a href="N13.2-equipe-du-dossier-deja-un-signataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-deja-un-signataire-clair-1280.webp" alt="Équipe du dossier · déjà un signataire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-deja-un-signataire-sombre-1280.webp" alt="Équipe du dossier · déjà un signataire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-deja-un-signataire-clair-390.webp" alt="Équipe du dossier · déjà un signataire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-deja-un-signataire-sombre-390.webp" alt="Équipe du dossier · déjà un signataire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-equipe-du-dossier-qualite-perdue">
+    <div class="ecran__tete"><h3>Équipe du dossier · qualité perdue</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-equipe-du-dossier-qualite-perdue</span></div>
+    <p>Refus : la personne choisie n’a plus de qualité vérifiée. <a href="N13.2-equipe-du-dossier-qualite-perdue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-qualite-perdue-clair-1280.webp" alt="Équipe du dossier · qualité perdue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-qualite-perdue-sombre-1280.webp" alt="Équipe du dossier · qualité perdue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-qualite-perdue-clair-390.webp" alt="Équipe du dossier · qualité perdue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-equipe-du-dossier-qualite-perdue-sombre-390.webp" alt="Équipe du dossier · qualité perdue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.2-geste-refuse-par-le-role">
+    <div class="ecran__tete"><h3>Geste refusé par le rôle</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.2-geste-refuse-par-le-role</span></div>
+    <p>Refus « Votre rôle dans ce dossier ne permet pas de [geste]. » et rôle de la personne sur le dossier. <a href="N13.2-geste-refuse-par-le-role.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.2-geste-refuse-par-le-role-clair-1280.webp" alt="Geste refusé par le rôle, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-geste-refuse-par-le-role-sombre-1280.webp" alt="Geste refusé par le rôle, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.2-geste-refuse-par-le-role-clair-390.webp" alt="Geste refusé par le rôle, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.2-geste-refuse-par-le-role-sombre-390.webp" alt="Geste refusé par le rôle, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N13.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N13.3 · Retirer un membre — Les remplaçants se nomment dans le geste même du retrait.</h3>
+  <section class="ecran" id="N13.3-retirer-un-membre">
+    <div class="ecran__tete"><h3>Retirer un membre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.3-retirer-un-membre</span></div>
+    <p>Fenêtre « Retirer un membre » : dossiers où il a un rôle, remplaçant ou rôle laissé vide, code de double authentification. <a href="N13.3-retirer-un-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.3-retirer-un-membre-clair-1280.webp" alt="Retirer un membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.3-retirer-un-membre-sombre-1280.webp" alt="Retirer un membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.3-retirer-un-membre-clair-390.webp" alt="Retirer un membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.3-retirer-un-membre-sombre-390.webp" alt="Retirer un membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N13.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N13.4 · Comptabilité du dossier d’un client lié — La comptabilité de la société vue dans l’espace du cabinet, avec les gestes selon les rôles du dossier ; tenue dans PILIQI et tenue par le cabinet.</h3>
+  <section class="ecran" id="N13.4-comptabilite-assistant-brouillard">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · assistant</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-assistant-brouillard</span></div>
+    <p>La comptabilité vue par une assistante : saisie au brouillard seulement, geste refusé. <a href="N13.4-comptabilite-assistant-brouillard.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-assistant-brouillard-clair-1280.webp" alt="Comptabilité du dossier · assistant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-assistant-brouillard-sombre-1280.webp" alt="Comptabilité du dossier · assistant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-assistant-brouillard-clair-390.webp" alt="Comptabilité du dossier · assistant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-assistant-brouillard-sombre-390.webp" alt="Comptabilité du dossier · assistant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-double-authentification">
+    <div class="ecran__tete"><h3>Produire le FEC · double authentification</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-double-authentification</span></div>
+    <p>Fenêtre « Produire le FEC » : exercice et code de double authentification. <a href="N13.4-comptabilite-double-authentification.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-double-authentification-clair-1280.webp" alt="Produire le FEC · double authentification, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-double-authentification-sombre-1280.webp" alt="Produire le FEC · double authentification, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-double-authentification-clair-390.webp" alt="Produire le FEC · double authentification, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-double-authentification-sombre-390.webp" alt="Produire le FEC · double authentification, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-exercice-clos">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · exercice clos</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-exercice-clos</span></div>
+    <p>Comptabilité d’un exercice clos : lecture seule. <a href="N13.4-comptabilite-exercice-clos.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-exercice-clos-clair-1280.webp" alt="Comptabilité du dossier · exercice clos, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-exercice-clos-sombre-1280.webp" alt="Comptabilité du dossier · exercice clos, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-exercice-clos-clair-390.webp" alt="Comptabilité du dossier · exercice clos, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-exercice-clos-sombre-390.webp" alt="Comptabilité du dossier · exercice clos, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-lien-insuffisant">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · lien insuffisant</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-lien-insuffisant</span></div>
+    <p>Comptabilité d’un client dont le lien n’ouvre pas ce que demande la tenue : message et aucune écriture. <a href="N13.4-comptabilite-lien-insuffisant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-insuffisant-clair-1280.webp" alt="Comptabilité du dossier · lien insuffisant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-insuffisant-sombre-1280.webp" alt="Comptabilité du dossier · lien insuffisant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-insuffisant-clair-390.webp" alt="Comptabilité du dossier · lien insuffisant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-insuffisant-sombre-390.webp" alt="Comptabilité du dossier · lien insuffisant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-lien-termine">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · lien terminé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-lien-termine</span></div>
+    <p>Comptabilité d’un dossier dont le lien est terminé : plus aucun accès. <a href="N13.4-comptabilite-lien-termine.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-termine-clair-1280.webp" alt="Comptabilité du dossier · lien terminé, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-termine-sombre-1280.webp" alt="Comptabilité du dossier · lien terminé, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-termine-clair-390.webp" alt="Comptabilité du dossier · lien terminé, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-lien-termine-sombre-390.webp" alt="Comptabilité du dossier · lien terminé, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-remise-du-fec">
+    <div class="ecran__tete"><h3>Remise du FEC à la société</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-remise-du-fec</span></div>
+    <p>Fenêtre « Remettre le FEC à la société » : exercice et code de double authentification. <a href="N13.4-comptabilite-remise-du-fec.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-remise-du-fec-clair-1280.webp" alt="Remise du FEC à la société, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-remise-du-fec-sombre-1280.webp" alt="Remise du FEC à la société, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-remise-du-fec-clair-390.webp" alt="Remise du FEC à la société, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-remise-du-fec-sombre-390.webp" alt="Remise du FEC à la société, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-sans-signataire">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · sans signataire</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-sans-signataire</span></div>
+    <p>La comptabilité d’un dossier sans signataire : brouillard seulement, validation, clôture et FEC refusés. <a href="N13.4-comptabilite-sans-signataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-sans-signataire-clair-1280.webp" alt="Comptabilité du dossier · sans signataire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-sans-signataire-sombre-1280.webp" alt="Comptabilité du dossier · sans signataire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-sans-signataire-clair-390.webp" alt="Comptabilité du dossier · sans signataire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-sans-signataire-sombre-390.webp" alt="Comptabilité du dossier · sans signataire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-tenue-dans-piliqi">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · tenue dans PILIQI</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-tenue-dans-piliqi</span></div>
+    <p>Comptabilité tenue dans PILIQI, vue par le chef de mission : mois, journaux, écritures avec leur auteur, gestes du rôle. <a href="N13.4-comptabilite-tenue-dans-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-dans-piliqi-clair-1280.webp" alt="Comptabilité du dossier · tenue dans PILIQI, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-dans-piliqi-sombre-1280.webp" alt="Comptabilité du dossier · tenue dans PILIQI, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-dans-piliqi-clair-390.webp" alt="Comptabilité du dossier · tenue dans PILIQI, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-dans-piliqi-sombre-390.webp" alt="Comptabilité du dossier · tenue dans PILIQI, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-tenue-par-le-cabinet-banque">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · tenue par le cabinet · banque</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-tenue-par-le-cabinet-banque</span></div>
+    <p>Opérations bancaires du dossier (écran 147 modernisé) : à traiter, rapprochées, validation, état de rapprochement. <a href="N13.4-comptabilite-tenue-par-le-cabinet-banque.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-banque-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-banque-sombre-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-banque-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-banque-sombre-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-tenue-par-le-cabinet-comptes">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · tenue par le cabinet · comptes</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-tenue-par-le-cabinet-comptes</span></div>
+    <p>Balance, grand livre, clients, fournisseurs du dossier (écran 149 modernisé). <a href="N13.4-comptabilite-tenue-par-le-cabinet-comptes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-comptes-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-comptes-sombre-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-comptes-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-comptes-sombre-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-tenue-par-le-cabinet-controles">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · tenue par le cabinet · contrôles</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-tenue-par-le-cabinet-controles</span></div>
+    <p>Contrôles en continu du dossier (écran 152 modernisé) : compteurs, regroupements, « Corriger ». <a href="N13.4-comptabilite-tenue-par-le-cabinet-controles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-controles-sombre-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N13.4-comptabilite-tenue-par-le-cabinet-ecritures">
+    <div class="ecran__tete"><h3>Comptabilité du dossier · tenue par le cabinet · écritures</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N13.4-comptabilite-tenue-par-le-cabinet-ecritures</span></div>
+    <p>Écritures du dossier (écran 148 modernisé) et remise du FEC à la société, comptabilité tenue par le cabinet. <a href="N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-ecritures-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-ecritures-sombre-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-ecritures-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N13.4-comptabilite-tenue-par-le-cabinet-ecritures-sombre-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-Q13.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">Q13.4 · Rappel du secret professionnel — Montré une fois à chaque membre, juste après la mise en service de sa double authentification.</h3>
+  <section class="ecran" id="Q13.4-rappel-du-secret-professionnel">
+    <div class="ecran__tete"><h3>Rappel du secret professionnel</h3><span class="etiquette">Nouvel écran</span><span class="fichier">Q13.4-rappel-du-secret-professionnel</span></div>
+    <p>Rappel du secret professionnel et de la discrétion, montré une fois juste après la mise en service de la double authentification, « J’ai lu ». <a href="Q13.4-rappel-du-secret-professionnel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="Q13.4-rappel-du-secret-professionnel-clair-1280.webp" alt="Rappel du secret professionnel, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="Q13.4-rappel-du-secret-professionnel-sombre-1280.webp" alt="Rappel du secret professionnel, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="Q13.4-rappel-du-secret-professionnel-clair-390.webp" alt="Rappel du secret professionnel, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="Q13.4-rappel-du-secret-professionnel-sombre-390.webp" alt="Rappel du secret professionnel, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<section class="departs">
+  <h2>Images « Tel qu’il est »</h2>
+  <p class="groupe__chapeau">Les écrans existants tels que la maquette actuelle les rend, avant tout changement : mode clair, à 1&nbsp;280 et à 390&nbsp;px, sans bande d’annotation. Une page qui touche deux écrans existants a deux images (la seconde se termine par « -b »).</p>
+  <div class="depart" id="depart-R13.1-accueil-proprietaire"><h3>Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (propriétaire)) <a href="depart-R13.1-accueil-proprietaire.html">Ouvrir la page</a> <span class="fichier">depart-R13.1-accueil-proprietaire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.1-accueil-proprietaire-clair-1280.webp" alt="Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (propriétaire)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.1-accueil-proprietaire-clair-390.webp" alt="Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (propriétaire)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.1-accueil-proprietaire-b"><h3>Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (membre)) <a href="depart-R13.1-accueil-proprietaire-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.1-accueil-proprietaire-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.1-accueil-proprietaire-b-clair-1280.webp" alt="Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (membre)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.1-accueil-proprietaire-b-clair-390.webp" alt="Accueil du cabinet · propriétaire · tel qu’il est (accueil du cabinet (membre)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.1-accueil-cabinet-non-actif"><h3>Accueil du cabinet · pas encore actif · tel qu’il est <a href="depart-R13.1-accueil-cabinet-non-actif.html">Ouvrir la page</a> <span class="fichier">depart-R13.1-accueil-cabinet-non-actif</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.1-accueil-cabinet-non-actif-clair-1280.webp" alt="Accueil du cabinet · pas encore actif · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.1-accueil-cabinet-non-actif-clair-390.webp" alt="Accueil du cabinet · pas encore actif · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.1-accueil-cabinet-suspendu"><h3>Accueil du cabinet · suspendu · tel qu’il est <a href="depart-R13.1-accueil-cabinet-suspendu.html">Ouvrir la page</a> <span class="fichier">depart-R13.1-accueil-cabinet-suspendu</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.1-accueil-cabinet-suspendu-clair-1280.webp" alt="Accueil du cabinet · suspendu · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.1-accueil-cabinet-suspendu-clair-390.webp" alt="Accueil du cabinet · suspendu · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.1-accueil-sans-dossier"><h3>Accueil du cabinet · aucun dossier · tel qu’il est <a href="depart-R13.1-accueil-sans-dossier.html">Ouvrir la page</a> <span class="fichier">depart-R13.1-accueil-sans-dossier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.1-accueil-sans-dossier-clair-1280.webp" alt="Accueil du cabinet · aucun dossier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.1-accueil-sans-dossier-clair-390.webp" alt="Accueil du cabinet · aucun dossier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.2-accueil-chef-de-mission"><h3>Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (membre)) <a href="depart-R13.2-accueil-chef-de-mission.html">Ouvrir la page</a> <span class="fichier">depart-R13.2-accueil-chef-de-mission</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.2-accueil-chef-de-mission-clair-1280.webp" alt="Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (membre)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.2-accueil-chef-de-mission-clair-390.webp" alt="Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (membre)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.2-accueil-chef-de-mission-b"><h3>Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (propriétaire)) <a href="depart-R13.2-accueil-chef-de-mission-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.2-accueil-chef-de-mission-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.2-accueil-chef-de-mission-b-clair-1280.webp" alt="Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (propriétaire)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.2-accueil-chef-de-mission-b-clair-390.webp" alt="Accueil du cabinet · chef de mission · tel qu’il est (accueil du cabinet (propriétaire)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.2-accueil-assistante-paie"><h3>Accueil du cabinet · assistante · tel qu’il est <a href="depart-R13.2-accueil-assistante-paie.html">Ouvrir la page</a> <span class="fichier">depart-R13.2-accueil-assistante-paie</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.2-accueil-assistante-paie-clair-1280.webp" alt="Accueil du cabinet · assistante · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.2-accueil-assistante-paie-clair-390.webp" alt="Accueil du cabinet · assistante · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.2-accueil-membre-sans-role"><h3>Accueil du cabinet · membre sans rôle · tel qu’il est <a href="depart-R13.2-accueil-membre-sans-role.html">Ouvrir la page</a> <span class="fichier">depart-R13.2-accueil-membre-sans-role</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.2-accueil-membre-sans-role-clair-1280.webp" alt="Accueil du cabinet · membre sans rôle · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.2-accueil-membre-sans-role-clair-390.webp" alt="Accueil du cabinet · membre sans rôle · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-dossiers-proprietaire"><h3>Dossiers · propriétaire · tel qu’il est <a href="depart-R13.3-dossiers-proprietaire.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-dossiers-proprietaire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-dossiers-proprietaire-clair-1280.webp" alt="Dossiers · propriétaire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-dossiers-proprietaire-clair-390.webp" alt="Dossiers · propriétaire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-dossiers-membre"><h3>Dossiers · membre · tel qu’il est <a href="depart-R13.3-dossiers-membre.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-dossiers-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-dossiers-membre-clair-1280.webp" alt="Dossiers · membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-dossiers-membre-clair-390.webp" alt="Dossiers · membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-dossiers-vide"><h3>Dossiers · aucun dossier · tel qu’il est <a href="depart-R13.3-dossiers-vide.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-dossiers-vide</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-dossiers-vide-clair-1280.webp" alt="Dossiers · aucun dossier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-dossiers-vide-clair-390.webp" alt="Dossiers · aucun dossier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-nouveau-dossier"><h3>Nouveau dossier · tel qu’il est <a href="depart-R13.3-nouveau-dossier.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-nouveau-dossier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-nouveau-dossier-clair-1280.webp" alt="Nouveau dossier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-nouveau-dossier-clair-390.webp" alt="Nouveau dossier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-inviter-sur-piliqi"><h3>Inviter sur PILIQI · tel qu’il est (liste des dossiers) <a href="depart-R13.3-inviter-sur-piliqi.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-inviter-sur-piliqi</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-inviter-sur-piliqi-clair-1280.webp" alt="Inviter sur PILIQI · tel qu’il est (liste des dossiers), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-inviter-sur-piliqi-clair-390.webp" alt="Inviter sur PILIQI · tel qu’il est (liste des dossiers), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-inviter-sur-piliqi-b"><h3>Inviter sur PILIQI · tel qu’il est (inviter un client) <a href="depart-R13.3-inviter-sur-piliqi-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-inviter-sur-piliqi-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-inviter-sur-piliqi-b-clair-1280.webp" alt="Inviter sur PILIQI · tel qu’il est (inviter un client), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-inviter-sur-piliqi-b-clair-390.webp" alt="Inviter sur PILIQI · tel qu’il est (inviter un client), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-inviter-limite-du-jour"><h3>Inviter sur PILIQI · limite atteinte · tel qu’il est <a href="depart-R13.3-inviter-limite-du-jour.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-inviter-limite-du-jour</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-inviter-limite-du-jour-clair-1280.webp" alt="Inviter sur PILIQI · limite atteinte · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-inviter-limite-du-jour-clair-390.webp" alt="Inviter sur PILIQI · limite atteinte · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-mettre-fin-au-lien"><h3>Mettre fin au lien · tel qu’il est (liste des dossiers) <a href="depart-R13.3-mettre-fin-au-lien.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-mettre-fin-au-lien</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-mettre-fin-au-lien-clair-1280.webp" alt="Mettre fin au lien · tel qu’il est (liste des dossiers), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-mettre-fin-au-lien-clair-390.webp" alt="Mettre fin au lien · tel qu’il est (liste des dossiers), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-mettre-fin-au-lien-b"><h3>Mettre fin au lien · tel qu’il est (mettre fin au lien) <a href="depart-R13.3-mettre-fin-au-lien-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-mettre-fin-au-lien-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-mettre-fin-au-lien-b-clair-1280.webp" alt="Mettre fin au lien · tel qu’il est (mettre fin au lien), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-mettre-fin-au-lien-b-clair-390.webp" alt="Mettre fin au lien · tel qu’il est (mettre fin au lien), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.3-dossier-lien-termine"><h3>Dossier · lien terminé · tel qu’il est <a href="depart-R13.3-dossier-lien-termine.html">Ouvrir la page</a> <span class="fichier">depart-R13.3-dossier-lien-termine</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.3-dossier-lien-termine-clair-1280.webp" alt="Dossier · lien terminé · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.3-dossier-lien-termine-clair-390.webp" alt="Dossier · lien terminé · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-membres"><h3>Membres et équipes · membres · tel qu’il est (membres du cabinet) <a href="depart-R13.4-membres.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-membres</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-membres-clair-1280.webp" alt="Membres et équipes · membres · tel qu’il est (membres du cabinet), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-membres-clair-390.webp" alt="Membres et équipes · membres · tel qu’il est (membres du cabinet), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-membres-b"><h3>Membres et équipes · membres · tel qu’il est (équipes des dossiers) <a href="depart-R13.4-membres-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-membres-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-membres-b-clair-1280.webp" alt="Membres et équipes · membres · tel qu’il est (équipes des dossiers), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-membres-b-clair-390.webp" alt="Membres et équipes · membres · tel qu’il est (équipes des dossiers), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-membres-avis-quinze-fois"><h3>Membres et équipes · avis des quinze membres · tel qu’il est <a href="depart-R13.4-membres-avis-quinze-fois.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-membres-avis-quinze-fois</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-membres-avis-quinze-fois-clair-1280.webp" alt="Membres et équipes · avis des quinze membres · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-membres-avis-quinze-fois-clair-390.webp" alt="Membres et équipes · avis des quinze membres · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-equipes-des-dossiers"><h3>Membres et équipes · équipes des dossiers · tel qu’il est <a href="depart-R13.4-equipes-des-dossiers.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-equipes-des-dossiers</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-equipes-des-dossiers-clair-1280.webp" alt="Membres et équipes · équipes des dossiers · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-equipes-des-dossiers-clair-390.webp" alt="Membres et équipes · équipes des dossiers · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-membres-vue-membre"><h3>Membres et équipes · vue d’un membre · tel qu’il est <a href="depart-R13.4-membres-vue-membre.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-membres-vue-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-membres-vue-membre-clair-1280.webp" alt="Membres et équipes · vue d’un membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-membres-vue-membre-clair-390.webp" alt="Membres et équipes · vue d’un membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-nouveau-membre"><h3>Nouveau membre · tel qu’il est (membres du cabinet) <a href="depart-R13.4-nouveau-membre.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-nouveau-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-nouveau-membre-clair-1280.webp" alt="Nouveau membre · tel qu’il est (membres du cabinet), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-nouveau-membre-clair-390.webp" alt="Nouveau membre · tel qu’il est (membres du cabinet), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-nouveau-membre-b"><h3>Nouveau membre · tel qu’il est (créer un collaborateur) <a href="depart-R13.4-nouveau-membre-b.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-nouveau-membre-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-nouveau-membre-b-clair-1280.webp" alt="Nouveau membre · tel qu’il est (créer un collaborateur), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-nouveau-membre-b-clair-390.webp" alt="Nouveau membre · tel qu’il est (créer un collaborateur), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.4-designer-responsable"><h3>Désigner le responsable du dispositif · tel qu’il est <a href="depart-R13.4-designer-responsable.html">Ouvrir la page</a> <span class="fichier">depart-R13.4-designer-responsable</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.4-designer-responsable-clair-1280.webp" alt="Désigner le responsable du dispositif · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.4-designer-responsable-clair-390.webp" alt="Désigner le responsable du dispositif · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.5-identite-du-cabinet"><h3>Identité du cabinet · propriétaire · tel qu’il est <a href="depart-R13.5-identite-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-R13.5-identite-du-cabinet</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.5-identite-du-cabinet-clair-1280.webp" alt="Identité du cabinet · propriétaire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.5-identite-du-cabinet-clair-390.webp" alt="Identité du cabinet · propriétaire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.5-identite-du-cabinet-membre"><h3>Identité du cabinet · membre · tel qu’il est <a href="depart-R13.5-identite-du-cabinet-membre.html">Ouvrir la page</a> <span class="fichier">depart-R13.5-identite-du-cabinet-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.5-identite-du-cabinet-membre-clair-1280.webp" alt="Identité du cabinet · membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.5-identite-du-cabinet-membre-clair-390.webp" alt="Identité du cabinet · membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.6-journal-d-audit"><h3>Journal d’audit du cabinet · tel qu’il est <a href="depart-R13.6-journal-d-audit.html">Ouvrir la page</a> <span class="fichier">depart-R13.6-journal-d-audit</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.6-journal-d-audit-clair-1280.webp" alt="Journal d’audit du cabinet · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.6-journal-d-audit-clair-390.webp" alt="Journal d’audit du cabinet · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R13.6-journal-d-audit-periode-vide"><h3>Journal d’audit · période vide · tel qu’il est <a href="depart-R13.6-journal-d-audit-periode-vide.html">Ouvrir la page</a> <span class="fichier">depart-R13.6-journal-d-audit-periode-vide</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R13.6-journal-d-audit-periode-vide-clair-1280.webp" alt="Journal d’audit · période vide · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R13.6-journal-d-audit-periode-vide-clair-390.webp" alt="Journal d’audit · période vide · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-fiche-d-un-membre"><h3>Fiche d’un membre · tel qu’il est <a href="depart-N13.1-fiche-d-un-membre.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-fiche-d-un-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-fiche-d-un-membre-clair-1280.webp" alt="Fiche d’un membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-fiche-d-un-membre-clair-390.webp" alt="Fiche d’un membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-fiche-membre-sans-role"><h3>Fiche d’un membre sans rôle · tel qu’il est <a href="depart-N13.1-fiche-membre-sans-role.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-fiche-membre-sans-role</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-sans-role-clair-1280.webp" alt="Fiche d’un membre sans rôle · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-sans-role-clair-390.webp" alt="Fiche d’un membre sans rôle · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-fiche-membre-qualite-radiee"><h3>Fiche d’un membre radié de l’Ordre · tel qu’il est <a href="depart-N13.1-fiche-membre-qualite-radiee.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-fiche-membre-qualite-radiee</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-qualite-radiee-clair-1280.webp" alt="Fiche d’un membre radié de l’Ordre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-qualite-radiee-clair-390.webp" alt="Fiche d’un membre radié de l’Ordre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-fiche-membre-suspendu"><h3>Fiche d’un membre suspendu · tel qu’il est <a href="depart-N13.1-fiche-membre-suspendu.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-fiche-membre-suspendu</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-suspendu-clair-1280.webp" alt="Fiche d’un membre suspendu · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-suspendu-clair-390.webp" alt="Fiche d’un membre suspendu · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-fiche-membre-retire"><h3>Fiche d’un membre retiré · tel qu’il est <a href="depart-N13.1-fiche-membre-retire.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-fiche-membre-retire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-retire-clair-1280.webp" alt="Fiche d’un membre retiré · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-fiche-membre-retire-clair-390.webp" alt="Fiche d’un membre retiré · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.1-declarer-la-qualite"><h3>Déclarer la qualité d’un membre · tel qu’il est <a href="depart-N13.1-declarer-la-qualite.html">Ouvrir la page</a> <span class="fichier">depart-N13.1-declarer-la-qualite</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.1-declarer-la-qualite-clair-1280.webp" alt="Déclarer la qualité d’un membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.1-declarer-la-qualite-clair-390.webp" alt="Déclarer la qualité d’un membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.2-equipe-du-dossier"><h3>Équipe du dossier · tel qu’il est <a href="depart-N13.2-equipe-du-dossier.html">Ouvrir la page</a> <span class="fichier">depart-N13.2-equipe-du-dossier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-clair-1280.webp" alt="Équipe du dossier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-clair-390.webp" alt="Équipe du dossier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.2-equipe-du-dossier-deja-un-signataire"><h3>Équipe du dossier · déjà un signataire · tel qu’il est <a href="depart-N13.2-equipe-du-dossier-deja-un-signataire.html">Ouvrir la page</a> <span class="fichier">depart-N13.2-equipe-du-dossier-deja-un-signataire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-deja-un-signataire-clair-1280.webp" alt="Équipe du dossier · déjà un signataire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-deja-un-signataire-clair-390.webp" alt="Équipe du dossier · déjà un signataire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.2-equipe-du-dossier-qualite-perdue"><h3>Équipe du dossier · qualité perdue · tel qu’il est <a href="depart-N13.2-equipe-du-dossier-qualite-perdue.html">Ouvrir la page</a> <span class="fichier">depart-N13.2-equipe-du-dossier-qualite-perdue</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-qualite-perdue-clair-1280.webp" alt="Équipe du dossier · qualité perdue · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.2-equipe-du-dossier-qualite-perdue-clair-390.webp" alt="Équipe du dossier · qualité perdue · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.3-retirer-un-membre"><h3>Retirer un membre · tel qu’il est <a href="depart-N13.3-retirer-un-membre.html">Ouvrir la page</a> <span class="fichier">depart-N13.3-retirer-un-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.3-retirer-un-membre-clair-1280.webp" alt="Retirer un membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.3-retirer-un-membre-clair-390.webp" alt="Retirer un membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-dans-piliqi"><h3>Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (écritures du dossier (148)) <a href="depart-N13.4-comptabilite-tenue-dans-piliqi.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-dans-piliqi</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-dans-piliqi-clair-1280.webp" alt="Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (écritures du dossier (148)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-dans-piliqi-clair-390.webp" alt="Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (écritures du dossier (148)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-dans-piliqi-b"><h3>Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (comptes du dossier (149)) <a href="depart-N13.4-comptabilite-tenue-dans-piliqi-b.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-dans-piliqi-b</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-dans-piliqi-b-clair-1280.webp" alt="Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (comptes du dossier (149)), écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-dans-piliqi-b-clair-390.webp" alt="Comptabilité du dossier · tenue dans PILIQI · tel qu’il est (comptes du dossier (149)), écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-assistant-brouillard"><h3>Comptabilité du dossier · assistant · tel qu’il est <a href="depart-N13.4-comptabilite-assistant-brouillard.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-assistant-brouillard</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-assistant-brouillard-clair-1280.webp" alt="Comptabilité du dossier · assistant · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-assistant-brouillard-clair-390.webp" alt="Comptabilité du dossier · assistant · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-sans-signataire"><h3>Comptabilité du dossier · sans signataire · tel qu’il est <a href="depart-N13.4-comptabilite-sans-signataire.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-sans-signataire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-sans-signataire-clair-1280.webp" alt="Comptabilité du dossier · sans signataire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-sans-signataire-clair-390.webp" alt="Comptabilité du dossier · sans signataire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-lien-insuffisant"><h3>Comptabilité du dossier · lien insuffisant · tel qu’il est <a href="depart-N13.4-comptabilite-lien-insuffisant.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-lien-insuffisant</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-lien-insuffisant-clair-1280.webp" alt="Comptabilité du dossier · lien insuffisant · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-lien-insuffisant-clair-390.webp" alt="Comptabilité du dossier · lien insuffisant · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-exercice-clos"><h3>Comptabilité du dossier · exercice clos · tel qu’il est <a href="depart-N13.4-comptabilite-exercice-clos.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-exercice-clos</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-exercice-clos-clair-1280.webp" alt="Comptabilité du dossier · exercice clos · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-exercice-clos-clair-390.webp" alt="Comptabilité du dossier · exercice clos · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-lien-termine"><h3>Comptabilité du dossier · lien terminé · tel qu’il est <a href="depart-N13.4-comptabilite-lien-termine.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-lien-termine</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-lien-termine-clair-1280.webp" alt="Comptabilité du dossier · lien terminé · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-lien-termine-clair-390.webp" alt="Comptabilité du dossier · lien terminé · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-double-authentification"><h3>Produire le FEC · double authentification · tel qu’il est <a href="depart-N13.4-comptabilite-double-authentification.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-double-authentification</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-double-authentification-clair-1280.webp" alt="Produire le FEC · double authentification · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-double-authentification-clair-390.webp" alt="Produire le FEC · double authentification · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures"><h3>Comptabilité du dossier · tenue par le cabinet · écritures · tel qu’il est <a href="depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-ecritures-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · écritures · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-par-le-cabinet-banque"><h3>Comptabilité du dossier · tenue par le cabinet · banque · tel qu’il est <a href="depart-N13.4-comptabilite-tenue-par-le-cabinet-banque.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-par-le-cabinet-banque</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-banque-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-banque-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · banque · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes"><h3>Comptabilité du dossier · tenue par le cabinet · comptes · tel qu’il est <a href="depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-comptes-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · comptes · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-tenue-par-le-cabinet-controles"><h3>Comptabilité du dossier · tenue par le cabinet · contrôles · tel qu’il est <a href="depart-N13.4-comptabilite-tenue-par-le-cabinet-controles.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-tenue-par-le-cabinet-controles</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-1280.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-tenue-par-le-cabinet-controles-clair-390.webp" alt="Comptabilité du dossier · tenue par le cabinet · contrôles · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-N13.4-comptabilite-remise-du-fec"><h3>Remise du FEC à la société · tel qu’il est <a href="depart-N13.4-comptabilite-remise-du-fec.html">Ouvrir la page</a> <span class="fichier">depart-N13.4-comptabilite-remise-du-fec</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-remise-du-fec-clair-1280.webp" alt="Remise du FEC à la société · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N13.4-comptabilite-remise-du-fec-clair-390.webp" alt="Remise du FEC à la société · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.1-liaison-et-partage-cabinet-lie"><h3>Liaison et partage · cabinet lié · tel qu’il est <a href="depart-E13.1-liaison-et-partage-cabinet-lie.html">Ouvrir la page</a> <span class="fichier">depart-E13.1-liaison-et-partage-cabinet-lie</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-cabinet-lie-clair-1280.webp" alt="Liaison et partage · cabinet lié · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-cabinet-lie-clair-390.webp" alt="Liaison et partage · cabinet lié · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.1-liaison-et-partage-expert-comptable-declare"><h3>Liaison et partage · expert-comptable déclaré · tel qu’il est <a href="depart-E13.1-liaison-et-partage-expert-comptable-declare.html">Ouvrir la page</a> <span class="fichier">depart-E13.1-liaison-et-partage-expert-comptable-declare</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-expert-comptable-declare-clair-1280.webp" alt="Liaison et partage · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-expert-comptable-declare-clair-390.webp" alt="Liaison et partage · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.1-liaison-et-partage-code-de-double-authentification"><h3>Liaison et partage · code de double authentification · tel qu’il est <a href="depart-E13.1-liaison-et-partage-code-de-double-authentification.html">Ouvrir la page</a> <span class="fichier">depart-E13.1-liaison-et-partage-code-de-double-authentification</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-code-de-double-authentification-clair-1280.webp" alt="Liaison et partage · code de double authentification · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.1-liaison-et-partage-code-de-double-authentification-clair-390.webp" alt="Liaison et partage · code de double authentification · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-cabinet-comptable-cabinet-lie-verifie"><h3>Cabinet comptable · cabinet lié vérifié · tel qu’il est <a href="depart-E13.2-cabinet-comptable-cabinet-lie-verifie.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-cabinet-comptable-cabinet-lie-verifie</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-cabinet-comptable-cabinet-lie-verifie-clair-1280.webp" alt="Cabinet comptable · cabinet lié vérifié · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-cabinet-comptable-cabinet-lie-verifie-clair-390.webp" alt="Cabinet comptable · cabinet lié vérifié · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-cabinet-comptable-expert-comptable-declare"><h3>Cabinet comptable · expert-comptable déclaré · tel qu’il est <a href="depart-E13.2-cabinet-comptable-expert-comptable-declare.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-cabinet-comptable-expert-comptable-declare</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-cabinet-comptable-expert-comptable-declare-clair-1280.webp" alt="Cabinet comptable · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-cabinet-comptable-expert-comptable-declare-clair-390.webp" alt="Cabinet comptable · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-ajouter-une-personne"><h3>Cabinet comptable · ajouter une personne · tel qu’il est <a href="depart-E13.2-ajouter-une-personne.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-ajouter-une-personne</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-ajouter-une-personne-clair-1280.webp" alt="Cabinet comptable · ajouter une personne · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-ajouter-une-personne-clair-390.webp" alt="Cabinet comptable · ajouter une personne · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-fin-du-lien"><h3>Cabinet comptable · fin du lien · tel qu’il est <a href="depart-E13.2-fin-du-lien.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-fin-du-lien</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-fin-du-lien-clair-1280.webp" alt="Cabinet comptable · fin du lien · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-fin-du-lien-clair-390.webp" alt="Cabinet comptable · fin du lien · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-designer-un-autre-cabinet"><h3>Cabinet comptable · désigner un autre cabinet · tel qu’il est <a href="depart-E13.2-designer-un-autre-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-designer-un-autre-cabinet</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-designer-un-autre-cabinet-clair-1280.webp" alt="Cabinet comptable · désigner un autre cabinet · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-designer-un-autre-cabinet-clair-390.webp" alt="Cabinet comptable · désigner un autre cabinet · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E13.2-declarer-un-autre-expert-comptable"><h3>Cabinet comptable · déclarer un autre expert-comptable · tel qu’il est <a href="depart-E13.2-declarer-un-autre-expert-comptable.html">Ouvrir la page</a> <span class="fichier">depart-E13.2-declarer-un-autre-expert-comptable</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E13.2-declarer-un-autre-expert-comptable-clair-1280.webp" alt="Cabinet comptable · déclarer un autre expert-comptable · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E13.2-declarer-un-autre-expert-comptable-clair-390.webp" alt="Cabinet comptable · déclarer un autre expert-comptable · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F13.16-equipe-lue-par-le-lien"><h3>Liaison et partage · équipe lue par le lien · tel qu’il est <a href="depart-F13.16-equipe-lue-par-le-lien.html">Ouvrir la page</a> <span class="fichier">depart-F13.16-equipe-lue-par-le-lien</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F13.16-equipe-lue-par-le-lien-clair-1280.webp" alt="Liaison et partage · équipe lue par le lien · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F13.16-equipe-lue-par-le-lien-clair-390.webp" alt="Liaison et partage · équipe lue par le lien · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F13.16-dossier-sans-signataire"><h3>Liaison et partage · dossier sans signataire · tel qu’il est <a href="depart-F13.16-dossier-sans-signataire.html">Ouvrir la page</a> <span class="fichier">depart-F13.16-dossier-sans-signataire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F13.16-dossier-sans-signataire-clair-1280.webp" alt="Liaison et partage · dossier sans signataire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F13.16-dossier-sans-signataire-clair-390.webp" alt="Liaison et partage · dossier sans signataire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F13.17-ont-acces-equipe-du-dossier"><h3>Cabinet comptable · équipe du dossier seule · tel qu’il est <a href="depart-F13.17-ont-acces-equipe-du-dossier.html">Ouvrir la page</a> <span class="fichier">depart-F13.17-ont-acces-equipe-du-dossier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F13.17-ont-acces-equipe-du-dossier-clair-1280.webp" alt="Cabinet comptable · équipe du dossier seule · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F13.17-ont-acces-equipe-du-dossier-clair-390.webp" alt="Cabinet comptable · équipe du dossier seule · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F13.19-code-avant-enregistrer-et-fin-du-lien"><h3>Cabinet comptable · code avant d’enregistrer · tel qu’il est <a href="depart-F13.19-code-avant-enregistrer-et-fin-du-lien.html">Ouvrir la page</a> <span class="fichier">depart-F13.19-code-avant-enregistrer-et-fin-du-lien</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F13.19-code-avant-enregistrer-et-fin-du-lien-clair-1280.webp" alt="Cabinet comptable · code avant d’enregistrer · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F13.19-code-avant-enregistrer-et-fin-du-lien-clair-390.webp" alt="Cabinet comptable · code avant d’enregistrer · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+</section>
+</main>
+</body>
+</html>

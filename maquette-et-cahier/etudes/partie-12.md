@@ -142,7 +142,7 @@ Chaque manque dit ce qui manque, puis où l'étude le traite.
 - **M12.35 · La TVA sur la marge (079) n'a ni taux, ni établissement, ni globalisation, ni relevé, ni option.** → E12.5.
 - **M12.36 · La vente d'un objet n'a pas la case « TVA sur le prix total ».** La règle l'ouvre ligne par ligne (`prix-et-tva.md`) ; ni la caisse ni la facture ne la dessinent. → E12.6.
 - **M12.37 · La fiche d'un objet ne montre pas son histoire.** `sectionObjet` (fiche du produit, app-occasion.js) montre l'objet ; ni ses mentions, ni sa pièce de correction, ni son dépôt, ni sa restitution. → E12.6.
-- **M12.38 · Les écrans de l'espace du cabinet (partie 14) montrent le livre et le registre.** 151, 165, 179 et 197 à 208 ouvrent « Stock et occasions » d'un client, avec son livre (198, 202, 206) ; `cabinets.md` l'interdit. Ce que la partie 12 leur impose : aucune page du livre, du registre, des dépôts ni de la marge ; les rachats sous « Factures d'achat ». → F12.13, C5.
+- **M12.38 · Les écrans de l'espace du cabinet (partie 14) montrent le livre et le registre.** 151, 165, 179 et 197 à 208 ouvrent « Stock et occasions » d'un client, avec son livre (198, 202, 206) ; `cabinets.md` l'interdit. Ce que la partie 12 leur impose : aucune page du livre, du registre ni des dépôts (la TVA sur la marge, sans objet ni document, se lit dans le bloc de N14.4 : C14.3 de l'étude de la partie 14, 13/12/2026) ; les rachats sous « Factures d'achat ». → F12.13, C5.
 
 ### 3.4 Pour le lot du code
 

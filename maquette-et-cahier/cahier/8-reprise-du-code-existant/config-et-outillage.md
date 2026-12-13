@@ -30,7 +30,7 @@
 | `config/database.php` | adapter | L01 | retire les connexions du registre et du rôle `demo_admin` de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) ; garde la session en UTC (2.3) ; perd ses renvois aux fichiers retirés (`SiteDePiliqi`) |
 | `config/demonstration.php` | retirer | L01 | retiré : réglages de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) |
 | `config/dompdf.php` | garder | L21 | rien |
-| `config/editeur.php` | garder | L09 | rien |
+| `config/editeur.php` | remplacer | L84 | la liste des opérateurs sort de la configuration : ils deviennent des comptes à part de l'éditeur (`administration-de-l-editeur.md`) ; seule l'adresse e-mail des alertes de l'éditeur (`email`) y reste |
 | `config/filesystems.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les disques · L08 : rien d'autre : il suit déjà la maquette et les règles |
 | `config/journal_audit.php` | adapter | L01 | L01 : retire les clés épinglées « démonstration » de l'ancien site de démonstration, remplacé par la maquette (décision de l'éditeur du 07/12/2026, `demonstration.md`) · L05 : rien d'autre : il suit déjà la maquette et les règles |
 | `config/livewire.php` | garder | L06 | rien |

@@ -4,23 +4,24 @@
 - Niveau : Établissement
 - Nom dans le code existant : `postes_reconnus`
 - Migration existante : `database/migrations/2026_10_02_200007_create_postes_reconnus_table.php`
-- État : existe
-- Ce qui change : —
+- État : à changer
+- Ce qui change : étude de la partie 23 (C23.2) : le témoin porte l'uuid public de sa ligne et un secret ; `jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel
 
 ## Description
 
 - Ancien nom : `postes_reconnus`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : PosteReconnu · BelongsToEtablissement
-- État : existe
+- État : à changer : uuid public du témoin, empreinte sans unicité (C23.2)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique : uuid public que porte le témoin du poste (`<uuid>.<secret>`) ; désigne la ligne |
 | `etablissement_id` | bigint | non | — |  |
 | `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
 | `nom` | varchar(100) | non | — |  |
-| `jeton_hache` | char(64) | non | — | unique |
+| `jeton_hache` | char(64) | non | — | secret : SHA-256 du secret du témoin, en hexadécimal, comparée en temps constant ; sans unicité (C23.2) |
 | `reconnu_par` | bigint | non | — |  |
 | `reconnu_par_nom` | varchar(255) | non | — |  |
 | `retire_par` | bigint | oui | — |  |
@@ -30,13 +31,15 @@
 | `updated_at` | timestamptz | oui | — |  |
 
 - Unicités : 
-  - (jeton_hache)
+  - (uuid)
 - Clés étrangères : 
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, reconnu_par) → users (societe_id, id)
   - (societe_id, retire_par) → users (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+
+- Aucune unicité sur `jeton_hache` (C23.2 de l'étude de la partie 23, comme C22.2) : l'uuid public, tiré au hasard, désigne la ligne comme tout uuid (RG-BD-06) ; le secret se compare à son empreinte en temps constant ; un témoin inconnu, faux, retiré ou d'une autre société reçoit la même réponse.
 
 ## Contrôle de la nuit
 

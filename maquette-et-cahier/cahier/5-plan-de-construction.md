@@ -1311,7 +1311,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Écrans** :
   - 014 et 053 « Télécharger les documents » (`{"v":"m","t":"dl"}`), vus par `hperrin` et `mjoseph`, s'ils ont la case ;
   - 108 « Télécharger les documents » de la société (`{"v":"s","t":"dl"}`), vu par `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, `lferrand`.
-- **Règles appliquées** : `emails-audit-fichiers.md`, « Téléchargement des documents par période » et ses sous-puces ; `isolation-et-lectures.md`, « Téléchargement des documents par période » ; `caisse-et-clotures.md`, « Conservation et effacements » (fichier effacé 7 jours après la demande) ; S133 (la case ne vient que du propriétaire) ; S162 (exports CSV : trace et désamorçage des formules).
+- **Règles appliquées** : `emails-audit-fichiers.md`, « Téléchargement des documents par période » et ses sous-puces ; `isolation-espace-de-la-societe.md`, « Téléchargement des documents par période » ; `caisse-et-clotures.md`, « Conservation et effacements » (fichier effacé 7 jours après la demande) ; S133 (la case ne vient que du propriétaire) ; S162 (exports CSV : trace et désamorçage des formules).
 - **Tests** :
   - chacun ne reçoit que les documents qu'il peut voir ; chaque téléchargement au journal d'audit ;
   - la liste se relit d'elle-même tant qu'un fichier se prépare, puis s'arrête ;
@@ -1337,7 +1337,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 001, 028 et 040 « Tableau de bord » (`{"v":"m","t":"dash"}`), vus par `hperrin`, `tgirard`, `mjoseph`.
 - **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les dix-neuf graphiques (S153).
-- **Règles appliquées** : `tableau-de-bord.md` en entier ; `isolation-et-lectures.md`, « Chiffres clés et graphiques du tableau de bord » ; S93 ; S153 ; S155 ; Q3 (ni le cabinet ni l'expert-comptable déclaré ne voient de graphiques).
+- **Règles appliquées** : `tableau-de-bord.md` en entier ; `isolation-espace-de-la-societe.md`, « Chiffres clés et graphiques du tableau de bord » ; S93 ; S153 ; S155 ; Q3 (ni le cabinet ni l'expert-comptable déclaré ne voient de graphiques).
 - **Calculs** : chiffre d'affaires net des avoirs, en HT avec le TTC à côté, par somme des montants enregistrés en centimes.
 - **Tests** :
   - chaque entrée de « À faire » et de « À surveiller », pour chaque rôle ; un clic mène à la fiche ou à la liste filtrée exacte ;
@@ -1505,7 +1505,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - la fenêtre « Ajouter une charge » ; le téléchargement de l'état des charges (PDF et Excel, modèle E3).
 - **Tables** : charges, leurs lignes par taux, leurs pièces, types de charge de la société (portée société, établissement facultatif par clé composée).
 - **Modèles, policies, autorisations** : `Charge`, `LigneDeCharge`, `TypeDeCharge` (`BelongsToSociete`) ; « Charges : ajouter » (famille commune, jamais au vendeur ni à l'observateur) ; « Charges : voir, ajouter, saisir et valider » (cabinet lié et expert-comptable déclaré, L49 et L50).
-- **Règles appliquées** : `charges-et-tva.md`, « Données et droits », « Page des charges », « Fenêtre « Ajouter une charge » », « Circuit d'une charge », « « À faire » », « Propositions, que le comptable corrige toujours », « Téléchargement de l'état des charges » ; `comptes-et-equipe.md`, « « Charges : ajouter » » ; `isolation-et-lectures.md`, « Charges de la société » ; S18 (TVA non récupérable) ; S94 ; S95 ; S154.
+- **Règles appliquées** : `charges-et-tva.md`, « Données et droits », « Page des charges », « Fenêtre « Ajouter une charge » », « Circuit d'une charge », « « À faire » », « Propositions, que le comptable corrige toujours », « Téléchargement de l'état des charges » ; `comptes-et-equipe.md`, « « Charges : ajouter » » ; `isolation-espace-de-la-societe.md`, « Charges de la société » ; S18 (TVA non récupérable) ; S94 ; S95 ; S154.
 - **Calculs** :
   - TVA d'une ligne = HT × taux, arrondie une fois : 12 345 HT à 20 % → 2 469 ; TTC 14 814 ;
   - recopie de la pièce à un centime près sans question ; au-delà, confirmation et « TVA à vérifier » ;
@@ -1540,7 +1540,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - ajoute la table nouvelle `remboursements_credit_tva`, l'écran 081, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 081 « TVA » (`{"v":"fin","t":"tva"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; le bloc du crédit de TVA sur cette page (S97) ; le message de la TVA au tableau de bord de la société.
 - **Ce que le lot écrit** : `TvaDeLaPeriode`, la seule fonction qui donne la TVA d'une période à tous les écrans (S98) : l'estimation tant que la période n'est pas déclarée, puis le montant de la déclaration déposée, avec l'écart ; la chaîne du report du crédit ; le crédit de départ ; le message de la TVA.
-- **Règles appliquées** : `tva-exigible-et-regimes.md`, « TVA d'une période », « Répartition des encaissements », « Régime de TVA daté » ; `charges-et-tva.md`, « Report du crédit de TVA », « Crédit de TVA de départ », « Message de la TVA », « Tableau de bord et page des charges » ; `isolation-et-lectures.md`, « Déclarations du crédit de TVA de la société » ; S16 (arrondi à l'euro ligne par ligne sur la CA3 seulement) ; S19 (services exigibles à l'encaissement) ; S81 ; Q5 (la période de l'arrivée est estimée en partie).
+- **Règles appliquées** : `tva-exigible-et-regimes.md`, « TVA d'une période », « Répartition des encaissements », « Régime de TVA daté » ; `charges-et-tva.md`, « Report du crédit de TVA », « Crédit de TVA de départ », « Message de la TVA », « Tableau de bord et page des charges » ; `isolation-espace-de-la-societe.md`, « Déclarations du crédit de TVA de la société » ; S16 (arrondi à l'euro ligne par ligne sur la CA3 seulement) ; S19 (services exigibles à l'encaissement) ; S81 ; Q5 (la période de l'arrivée est estimée en partie).
 - **Calculs** :
   - réelle du mois : collectée des ventes nettes des avoirs 50 000 + autoliquidation 10 000, moins déductible des achats 20 000 et des charges validées 15 000 (dont les 10 000 autoliquidés) : 25 000 à payer ;
   - report : période 1 à −30 000 (crédit), période 2 à 12 000 : 12 000 − 30 000 = −18 000, crédit reporté sur la période 3 ;
@@ -1578,7 +1578,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 086 « Ventes » (`{"v":"ventes"}`) et 087 « Achats et dépenses » (`{"v":"achats"}`), vus par `jmorel`, `srenaud`, `drak` ;
   - 082 « Trésorerie » (`{"v":"fin","t":"treso"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
 - **Ce que le lot écrit** : chiffres clés et graphiques de la société, établissement par établissement, sans nom de client ; « À faire » de la société ; rapports exportables (étape 6), en PDF et en XLSX (S112).
-- **Règles appliquées** : `tableau-de-bord.md`, « Dans l'espace d'administration », « Le tableau de bord montre aussi, à qui voit les avoirs », « Graphiques du tableau de bord » ; `isolation-et-lectures.md`, « Chiffres clés et graphiques du tableau de bord », « Espace d'administration » ; S81 ; S112 ; Q3.
+- **Règles appliquées** : `tableau-de-bord.md`, « Dans l'espace d'administration », « Le tableau de bord montre aussi, à qui voit les avoirs », « Graphiques du tableau de bord » ; `isolation-espace-de-la-societe.md`, « Chiffres clés et graphiques du tableau de bord » ; `isolation-et-lectures.md`, « Espace d'administration » ; S81 ; S112 ; Q3.
 - **Tests** :
   - chaque compte ne voit que les établissements de sa portée ;
   - les montants additionnent les montants enregistrés, jamais une TVA recalculée ;
@@ -2477,15 +2477,21 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 #### L82 · Intégrations externes (étape 11)
 
-- **But** : la couche des intégrations, branchée sur les événements de PILIQI : paiement en ligne, outils comptables, outils du client.
-- **Dépend de** : L81.
-- **Entrée** : l'accord de l'éditeur sur chaque service (`outillage.md`) ; l'écran du lien de paiement, conçu dans la maquette et accepté par l'éditeur avant le lot (plan de la maquette, module 19) ; la règle qui dit au nom de qui s'enregistre un paiement reçu en ligne existe : au nom de l'établissement, sans vendeur, en mode « Paiement en ligne » (`paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026), et `cahier/2` le permet (`paiements_en_ligne_sans_vendeur`).
+- **But** : la couche des intégrations, branchée sur les événements de PILIQI : le paiement en ligne des factures émises par un lien, sur le compte de l'établissement chez son prestataire ; les outils comptables et les outils du client, chacun seulement une fois son service accepté par l'éditeur.
+- **Dépend de** : L81 ; et de l'accord écrit de l'éditeur sur le prestataire de paiement en ligne, avec son nom (Q23.1 de l'étude de la partie 23, ouverte), sans lequel le lot ne commence pas ; les outils comptables et les outils du client attendent aussi Q23.12, et chaque autre service extérieur sa question (Q23.6 à Q23.11), toutes ouvertes : un service non accepté n'a ni code ni écran.
+- **Entrée** : l'accord de l'éditeur sur chaque service (`outillage.md` ; Q23.1, et Q23.6 à Q23.12 pour leur part, de l'étude de la partie 23, ouvertes) : tant qu'il manque, le lot attend et l'étape 11 reste ouverte, ses écrans se dessinant seulement dans la maquette ; les écrans N23.1 à N23.6, E23.1 à E23.10, R23.1 et R23.2 (étude de la partie 23 ; plan de la maquette, module 19) acceptés par l'éditeur avant le lot ; les tables du paiement en ligne, décrites par l'étude de la partie 23 dans `cahier/2` (`comptes_paiement_en_ligne`, `liens_paiement`, `paiements_en_ligne`, `remboursements_signales`, `versements_prestataire`, et la valeur `paiement_en_ligne` de `echanges_interfaces`), validées ; la règle qui dit au nom de qui s'enregistre un paiement reçu en ligne existe : au nom de l'établissement, sans vendeur, en mode « Paiement en ligne » (`paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026), et `cahier/2` le permet (`paiements_en_ligne_sans_vendeur`).
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L82) ; le lot écrit tout ce qu'il décrit.
-- **Ce que le lot écrit** : une interface par service, sa fausse implémentation, son journal des échanges ; chaque paiement reçu passe par l'action de paiement de L22, avec son jeton, dans la caisse sécurisée.
-- **Règles appliquées** : `paiements-et-avoirs.md` ; `caisse-et-clotures.md` ; S116.
-- **Tests** : un événement rejoué sans doublon (unicité de l'événement du prestataire dans l'établissement) ; un paiement en ligne d'un établissement jamais imputé dans un autre ; une notification du prestataire dont la signature est fausse, refusée ; un devis ne se paie jamais en ligne ; le lien ne propose que le restant dû et cesse quand la facture est soldée ; le paiement s'enregistre au nom de l'établissement, sans vendeur, et la facture est payée aussitôt ; les frais du prestataire ne se déduisent jamais du paiement ; la contestation s'enregistre en contre-passation faite par PILIQI, la facture redevient due, et un litige gagné est un nouveau paiement ; concurrence entre un paiement en ligne et un paiement au comptoir sur la même facture (ce que devient le trop-perçu attend la réponse de l'éditeur).
-- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et le journal des échanges des interfaces.
-- **Marques** : « Attend le choix de l'éditeur : prestataire de paiement en ligne, outils comptables, outils du client (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : intégrations ».
+- **Ce que le lot écrit** :
+  - une interface par service accepté, sa fausse implémentation, son journal des échanges ; pour le paiement en ligne, l'interface `PrestataireDePaiement` (ouvrir un passage, l'expirer, lire un paiement, vérifier une notification, lire l'état du compte), son pilote `faux` et, après Q23.1, son pilote réel, choisis dans `FournisseursExternesServiceProvider` ;
+  - le compte de l'établissement chez le prestataire, branché par le propriétaire seul, son SIREN comparé, ses secrets chiffrés, coupé à la main ou d'office à la fermeture et à la cession ;
+  - le lien de paiement d'une facture émise, son uuid public et l'empreinte de son secret, sans aucune unicité dans tout le logiciel (C23.2 de l'étude de la partie 23) ; la page publique du lien et le passage à la page du prestataire, sans formulaire ni script du prestataire ;
+  - les notifications du prestataire, leur signature vérifiée avant toute lecture, traitées en tâche de fond, gardées réduites au journal des échanges des interfaces, jamais leur corps ;
+  - chaque paiement reçu passe par l'action de paiement de L22, sans vendeur, son jeton étant l'identifiant de l'événement, dans la caisse sécurisée ; la contestation par l'action de la contre-passation, motif « Paiement en ligne contesté » ; le remboursement signalé prépare la note de l'avoir, sans rien enregistrer ; le versement du prestataire se propose à l'affectation de l'opération de banque ;
+  - `connexions_integrations` du plan ne se crée pas, et `connexions_bancaires` reste vide, tant que Q23.12 et Q23.6 restent ouvertes.
+- **Règles appliquées** : `integrations-et-paiement-en-ligne.md` en entier ; `paiements-et-avoirs.md` ; `caisse-et-clotures.md` ; `comptabilite.md` (« Banque ») ; `developpement.md` (vitesse, « Violation de données ») ; `isolation-et-lectures.md` (« Unicités voulues dans tout le logiciel ») ; `emails-audit-fichiers.md` ; `cahier/4`, R380 à R387 ; S116.
+- **Tests** : un événement rejoué sans doublon (unicité de l'événement du prestataire dans l'établissement) ; un paiement en ligne d'un établissement jamais imputé dans un autre ; une notification du prestataire dont la signature est fausse ou trop ancienne, refusée sans rien lire ; une notification adressée au compte d'un établissement qui nomme une session d'un autre établissement, ignorée ; une page de lien d'une autre société ou d'un secret faux rend la même page « Lien introuvable » ; un devis ne se paie jamais en ligne ; le lien ne propose que le restant dû, sans frais ni pénalité, et cesse quand la facture est soldée ; la règle des sept jours refuse le lien et le passage ; un paiement « en attente » n'enregistre rien, puis « reçu » enregistre une seule fois ; un refus laisse le lien ouvert ; un passage ouvert puis un paiement au comptoir expire le passage ; le paiement s'enregistre au nom de l'établissement, sans vendeur, et la facture est payée aussitôt ; les frais du prestataire ne se déduisent jamais du paiement ; la contestation s'enregistre en contre-passation faite par PILIQI, même treize mois plus tard sur un compte coupé, la facture redevient due, et un litige gagné est un nouveau paiement ; un remboursement signalé n'enregistre rien et prépare l'« À faire » ; un compte au SIREN d'une autre entreprise est refusé ; le cabinet lié et l'expert-comptable déclaré ne branchent ni ne voient le compte ; société suspendue (Q23.3, option recommandée) ; concurrence entre un paiement en ligne et un paiement au comptoir sur la même facture (l'excédent devient un crédit du client, Q23.2, option recommandée), et entre deux notifications du même événement ; en navigateur, chaque geste de N23.1 à N23.6 et de E23.1 à E23.10.
+- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et ses déclencheurs (`comptes_paiement_en_ligne`, `liens_paiement`, `paiements_en_ligne`, `remboursements_signales`, `versements_prestataire`), et le journal des échanges des interfaces ; les lectures de `integrations-et-paiement-en-ligne.md` (« Lectures permises hors portée »), et aucune autre.
+- **Marques** : « Attend l'accord de l'éditeur : prestataire de paiement en ligne (Q23.1) ; outils comptables et outils du client (Q23.12) ; autres services extérieurs (Q23.6 à Q23.11) ». « Attend l'écran de la maquette : N23.1 à N23.6, E23.1 à E23.10, R23.1, R23.2 ».
 - **Fait** : CI verte ; étape 11 cochée.
 
 #### L83 · Abonnements (étape 12)
@@ -2919,7 +2925,8 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 
 | Fichier de `.claude/rules/` | Lots qui l'appliquent |
 | --- | --- |
-| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L28, L29, L34, L35, L36, L38, L46, L49, L70, L79, L84 |
+| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L36, L38, L46, L49, L70, L79, L84 |
+| `isolation-espace-de-la-societe.md` (partie mise à part de `isolation-et-lectures.md` le 13/12/2026) | L28, L29, L34, L35, L36 |
 | `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L79, L84 |
 | `societe-et-etablissements.md` | L03, L09, L10, L11, L46, L83, L84 |
 | `cabinets.md` | L04, L11, L29, L46, L47, L48, L49, L50, L51, L69, L79, L83, L84 |
@@ -2937,6 +2944,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 | `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81 |
 | `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L85, L87, CT5 |
 | `api-et-webhooks.md` | L81 |
+| `integrations-et-paiement-en-ligne.md` | L82 |
 
 ### 4.5 Ce que la couverture a trouvé, et ce que le plan en fait
 
@@ -2946,7 +2954,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 - **Règles qui manquent**, mises en « Entrée » du lot qui en a besoin :
   - la lecture de la vue miroir par la société (S40), à écrire dans `isolation-et-lectures.md` : L70 ;
   - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 ;
-  - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 ;
+  - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 ; écrite depuis (au nom de l'établissement, sans vendeur : `paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026 ; `integrations-et-paiement-en-ligne.md`, étude de la partie 23) ;
   - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
   - les plans, leurs limites, leurs prix et le prix d'une période partielle : L83.
 - **Contradictions**, suivies comme le veut `nouveau-piliqi.md` (la maquette et le cahier priment sur une règle) et marquées :
@@ -3234,20 +3242,21 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 
 | Service | Source | Lots |
 | --- | --- | --- |
-| Signature électronique eIDAS | `outillage.md` ; S116 ; `cahier/1` § 30 | L67, L68, L69, L75 ; plus L72, qui ne fait signer aucun acte (étude de la partie 18, C18.8) |
-| Agrégateur bancaire, EBICS ou DSP2 | `outillage.md` ; S116 ; `cahier/1` § 30 | L57 |
-| Lecture des pièces (OCR) | `outillage.md` ; S116 | L56 |
-| Réception des e-mails et adresse de collecte d'un dossier | `outillage.md` ; S115 ; S116 | L52, L56 |
-| Plateformes agréées autres que SUPER PDP | `outillage.md` ; S90 ; S116 | L56 |
-| Authentification unique (SSO) | `outillage.md` ; S79 | aucun : pas de SSO tant que l'éditeur ne le demande pas |
-| API publique REST, webhooks, OAuth 2.0 | `outillage.md` | L81 (« Entrée ») |
+| Signature électronique eIDAS (Q23.7 de l'étude de la partie 23, ouverte) | `outillage.md` ; S116 ; `cahier/1` § 30 | L67, L68, L69, L75 ; plus L72, qui ne fait signer aucun acte (étude de la partie 18, C18.8) |
+| Agrégateur bancaire, EBICS ou DSP2 (Q23.6, ouverte) | `outillage.md` ; S116 ; `cahier/1` § 30 | L57 |
+| Lecture des pièces (OCR) (Q23.8, ouverte) | `outillage.md` ; S116 | L56 |
+| Réception des e-mails et adresse de collecte d'un dossier (Q23.9, ouverte) | `outillage.md` ; S115 ; S116 | L52, L56 |
+| Plateformes agréées autres que SUPER PDP (Q23.11, ouverte) | `outillage.md` ; S90 ; S116 | L56 |
+| Authentification unique (SSO) (Q23.10, ouverte) | `outillage.md` ; S79 | aucun : pas de SSO tant que l'éditeur ne le demande pas |
+| API publique REST, webhooks, OAuth 2.0 (Q22.1 de l'étude de la partie 22 ; OAuth 2.0 aussi Q23.12 de l'étude de la partie 23 ; ouvertes) | `outillage.md` | L81 (« Entrée ») |
 | Partenaire EDI (TVA et son télérèglement ; jamais la liasse ni les déclarations de résultats, étude de la partie 17, Q17.4) | `cahier/1` § 30 ; S116 | L60, L77 |
 | Guichet unique, greffe : sans objet, les formalités et le dépôt des comptes se font hors de PILIQI et se notent (étude de la partie 17, D6 ; étude de la partie 18, C18.8) | `cahier/1` § 30 | L72 |
 | Supports d'annonces légales | `cahier/1` § 30 | L72 |
 | net-entreprises.fr (canal de dépôt des DSN, étude de la partie 18, Q18.2, ouverte), import des logiciels de paie ; ni DPAE ni coffre-fort du salarié (Q18.1, option recommandée, et C18.8) | `cahier/1` § 30 | L71 |
 | Portail de la douane : sans objet, l'état récapitulatif et l'enquête se déposent hors de PILIQI et se notent (étude de la partie 18, Q18.6, option recommandée) | `cahier/1` § 30 | L77 |
 | Transmission de la déclaration de revenus du dirigeant : sans objet, PILIQI n'en télétransmet aucune (étude de la partie 18, Q18.5, option recommandée) | `cahier/1` § 30 ; EF-M22-07 | L74 |
-| Paiement en ligne, outils comptables, outils du client | `cahier/1` § 30 ; feuille de route, étape 11 | L82 |
+| Prestataire de paiement en ligne (Q23.1 de l'étude de la partie 23, ouverte) | `outillage.md` ; `cahier/1` § 30 ; feuille de route, étape 11 | L82 (« Entrée ») |
+| Outils comptables et outils du client : connecteurs, OAuth 2.0 (Q23.12 de l'étude de la partie 23, ouverte) | `outillage.md` ; `cahier/1` § 30 ; feuille de route, étape 11 | L82 (« Entrée ») |
 | Paiement des abonnements, plateforme agréée des factures de l'éditeur | feuille de route, étape 12 | L83 |
 | Hébergeur, coffre des clés, second site des sauvegardes, domaine de la démonstration | S117 ; `demonstration.md` | L87, L88 |
 | Machine dédiée au volume complet | feuille de route, étape 15 | CT5 |

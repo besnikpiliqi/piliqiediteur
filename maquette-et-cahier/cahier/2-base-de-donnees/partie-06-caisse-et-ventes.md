@@ -4,7 +4,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
-| [`postes_reconnus`](postes_reconnus.md) | Établissement | existe | PosteReconnu · BelongsToEtablissement |
+| [`postes_reconnus`](postes_reconnus.md) | Établissement | à changer | PosteReconnu · BelongsToEtablissement |
 | [`clotures_caisse`](clotures_caisse.md) | Établissement | à changer | totaux en centimes ; seule exception à l'ajout seul : le retrait d'un ticket Z qui n'a pas été produit par la clôture de sa journée, par la procédure de l'éditeur (G5) |
 | [`clotures_caisse_personnelles`](clotures_caisse_personnelles.md) | Établissement | à changer | montants en centimes ; les rachats payés en espèces sortent de la caisse et se comptent à la fermeture (Q4 A) |
 | [`clotures_caisse_personnelles_factures`](clotures_caisse_personnelles_factures.md) | Établissement | existe | aucun : lue par ClotureCaissePersonnelle |
@@ -34,5 +34,10 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | [`enregistrements_fiscaux`](enregistrements_fiscaux.md) | Établissement | existe | EnregistrementFiscal · BelongsToEtablissement |
 | [`traces_evenements`](traces_evenements.md) | Établissement | existe | TraceEvenement · BelongsToEtablissement |
 | [`actions_traitees`](actions_traitees.md) | Établissement | à changer | ActionTraitee · BelongsToEtablissement |
-| [`liens_des_devis`](liens_des_devis.md) | Établissement | existe | LienDuDevis · BelongsToEtablissement |
+| [`liens_des_devis`](liens_des_devis.md) | Établissement | à changer | LienDuDevis · BelongsToEtablissement |
 | [`reponses_des_devis`](reponses_des_devis.md) | Établissement | existe | ReponseDuDevis · BelongsToEtablissement |
+| [`comptes_paiement_en_ligne`](comptes_paiement_en_ligne.md) | Établissement | nouvelle | Le compte de l'établissement chez son prestataire de paiement en ligne, branché par le propriétaire ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
+| [`liens_paiement`](liens_paiement.md) | Établissement | nouvelle | Le lien de paiement en ligne d'une facture émise, uuid public et empreinte du secret ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
+| [`paiements_en_ligne`](paiements_en_ligne.md) | Établissement | nouvelle | Un passage du client à la page du prestataire et ce qu'il en advient ; seul « reçu » enregistre un paiement ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
+| [`remboursements_signales`](remboursements_signales.md) | Établissement | nouvelle | Un remboursement fait chez le prestataire, à noter sur l'avoir ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |
+| [`versements_prestataire`](versements_prestataire.md) | Établissement | nouvelle | Le versement du prestataire à la banque, net de ses frais, avec ce qu'il porte ; ne se crée qu'avec l'accord de l'éditeur sur le prestataire. |

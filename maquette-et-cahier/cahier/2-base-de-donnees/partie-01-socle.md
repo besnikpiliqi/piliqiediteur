@@ -19,7 +19,7 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | [`referentiel_autorisations_etablissement`](referentiel_autorisations_etablissement.md) | Site (globale) | à changer | trois clés s'ajoutent : « Livre de police : inscrire un rachat » (S83), « Charges : déposer mes notes de frais » (S82) et « Articles fabriqués : créer et modifier » ; charges.valider en sort ; libellé, famille et modèles du vendeur et de l'observateur en base |
 | [`referentiel_autorisations_societe`](referentiel_autorisations_societe.md) | Site (globale) | à changer | une clé s'ajoute : « Paie » (S84), que le propriétaire coche pour un administrateur ; le libellé en base |
 | [`demandes_inscription`](demandes_inscription.md) | Site (globale) | existe | DemandeInscription, sans scope (avant toute société) |
-| [`transmissions_propriete`](transmissions_propriete.md) | Société | existe | TransmissionPropriete · BelongsToSociete |
+| [`transmissions_propriete`](transmissions_propriete.md) | Société | à changer | TransmissionPropriete · BelongsToSociete |
 | [`sequences_documents`](sequences_documents.md) | Établissement | existe | SequenceDocument, sans scope (verrou de numérotation, établissement explicite) |
 | [`jetons_api`](jetons_api.md) | Société | nouvelle | Le jeton de l'API v1, d'une société ou d'un établissement, au nom du compte qui le crée ; ne se crée qu'avec l'accord de l'éditeur sur l'API. |
 | [`autorisations_jetons_api`](autorisations_jetons_api.md) | Société | nouvelle | Les cases d'un jeton de l'API, fixées à sa création. |

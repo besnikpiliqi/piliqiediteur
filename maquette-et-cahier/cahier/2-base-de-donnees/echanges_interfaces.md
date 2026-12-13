@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : S111 (journal des échanges de chaque interface, rejoué sans doublon) ; section 30 du cahier
+- Ce qui change : S111 (journal des échanges de chaque interface, rejoué sans doublon) ; section 30 du cahier ; étude de la partie 23 : l'interface `paiement_en_ligne`, ses notifications gardées réduites, et l'index des notifications d'un compte, si l'éditeur accepte le prestataire (Q23.1, ouverte) (D5, C23.9, M23.42)
 
 ## Description
 
@@ -21,7 +21,7 @@
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — | société de la ligne |
 | `etablissement_id` | bigint | oui | — | établissement concerné, s'il y en a un |
-| `interface` | varchar(30) | non | — | sirene, pdp, agregateur_bancaire, edi, signature, guichet_unique, net_entreprises |
+| `interface` | varchar(30) | non | — | sirene, pdp, agregateur_bancaire, edi, signature, guichet_unique, net_entreprises, paiement_en_ligne (si l'éditeur accepte le prestataire, Q23.1) |
 | `sens` | varchar(10) | non | — | envoi ou reception |
 | `cle_de_rejeu` | char(64) | non | — | empreinte de l'échange : un échange rejoué ne s'inscrit pas deux fois |
 | `reference_externe` | varchar(100) | oui | — | numéro donné par le service |
@@ -44,6 +44,8 @@
   - `echanges_interfaces_effacement_apres_expiration_delete`
   - `echanges_interfaces_effacement_apres_expiration_truncate`
   - `echanges_interfaces_effacement_apres_expiration_update`
+- Index : (societe_id, interface, survenu_le), pour l'onglet « Notifications » d'un compte de paiement en ligne et l'effacement par paquets (étude de la partie 23, M23.42).
+- Une notification d'un prestataire de paiement en ligne s'y garde réduite : `resume` ne porte que son type, ses références, son montant, son état et ses dates, jamais son corps, qui peut nommer le payeur ou montrer une partie de sa carte ; `expire_le` est dix ans après elle quand elle a fait ou changé un paiement, un an sinon (étude de la partie 23, D5, C23.9 ; `caisse-et-clotures.md`, « Seules s'effacent »).
 - Ni les appels de l'API ni les envois de ses webhooks n'y entrent : ils ont `appels_api` et `envois_webhooks`, sans la réponse reçue, gardés un an et trente jours, et non comme les échanges de cette table (étude de la partie 22, C22.3, si l'API est acceptée).
 
 ## Contrôle de la nuit

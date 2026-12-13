@@ -1906,6 +1906,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, nouvelle question :** « La signature du propriétaire du client, par la double authentification, son nom et sa qualité tapés, vaut-elle signature électronique de la lettre de mission (C. civ., art. 1366 et 1367, non relus) ? »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « Rien ne change tant que l'éditeur n'a pas répondu à Q23.7 (signature électronique eIDAS, ouverte) : la signature reste celle de cette entrée et de R263. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23) ; Q23.7 reste ouverte. »
+
 ## EQ11 · Stagiaire
 
 **Question.** Un expert-comptable stagiaire peut-il être signataire ?
@@ -2698,6 +2703,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « Le mode « Paiement en ligne » reste enregistré par PILIQI seul, sans vendeur ; si l'éditeur accepte l'API, un paiement de facture qu'elle note l'est au nom du compte du jeton, autorisé à vendre dans l'établissement au moment de l'appel, jamais en espèces, en « Paiement en ligne » ni en « Reprise » (R361). »
 - **Règles, à compléter par :** « `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
+
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, point 3, remplacé :** « La contestation par la banque du client est une contre-passation faite par PILIQI, motif « Paiement en ligne contesté », datée du jour où le prestataire retire la somme ; un litige gagné est un nouveau paiement. Un remboursement ne se fait jamais par PILIQI : l'établissement rembourse chez son prestataire, puis note le remboursement de l'avoir (décision de l'éditeur du 12/12/2026), PILIQI préparant la note quand le prestataire le lui signale (R382). »
+- **Ce que PILIQI fait, nouveaux points :** « La date de réception est celle de la confirmation que la somme est à la disposition de l'établissement sur son compte chez le prestataire ; « en attente » n'enregistre rien (R381). Le lien ne propose que le restant dû, sans aucun frais au client (R383). PILIQI n'est ni prestataire de services de paiement ni agent (R380). Tout cela ne se code qu'avec l'accord de l'éditeur sur le prestataire (Q23.1, ouverte). »
+- **Règles, à compléter par :** « `integrations-et-paiement-en-ligne.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code monétaire et financier, art. L. 314-1 et L. 521-1 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 20/11/2026 (R380) ; code de commerce, L. 441-9, I : relu le 13/12/2026 (R381). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23) ; Q23.1 reste ouverte. »
 
 ## R18 · Visa de détaxe noté pendant une suspension
 
@@ -4363,6 +4376,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, à compléter par :** « La base d'un chèque impayé va-t-elle en B5, ou seulement sa TVA en ligne 21 ? »
 - **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 10) ; le point de la CA3 attend la décision de l'éditeur sur C3. »
 
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « Paiement en ligne : le jour, au calendrier de l'établissement, où le prestataire confirme que la somme est à la disposition de l'établissement ; un paiement « en attente » ne fixe aucune date et n'enregistre rien ; sa contestation suit la contre-passation de cette entrée, datée du jour où le prestataire retire la somme, sous le motif « Paiement en ligne contesté » (R381, R382 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Règles, à compléter par :** « `integrations-et-paiement-en-ligne.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23). »
+
 ## R61 · Titres-restaurant : dimanches et jours fériés, produits admis, réforme en cours
 
 **Question.** Que contrôle la caisse quand un client paie en titres-restaurant, et comment PILIQI suit-il les changements annoncés ?
@@ -4658,6 +4677,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un chèque remis à la signature et encaissé au huitième jour reste-t-il interdit ?
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 7, repère D5 de `etudes/partie-07.md`). Règles écrites le 10/12/2026, complétées le 13/12/2026 du client professionnel (C4) et de la mention de la réparation urgente (C7), décidés par l'éditeur le 10/12/2026 (option a). Maquette à mettre à jour (066, fiche du devis, N6.8 de l'étude de la partie 6). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le lien de paiement d'une facture née d'un devis signé hors de l'établissement ne se crée qu'à partir du huitième jour qui suit la signature : « Ce devis a été signé hors de l'établissement le JJ/MM : le lien de paiement s'ouvre le JJ/MM (code de la consommation, L. 221-10). » (R381 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Règles, à compléter par :** « `integrations-et-paiement-en-ligne.md` (« Le lien de paiement »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23). »
 
 ## R68 · Noter la réponse du client hors de la page du lien
 
@@ -5215,6 +5240,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 8, repère D8 de `etudes/partie-08.md`), complétée le même jour à la lecture de 259 A, 1°. Règles écrites le 10/12/2026. Maquette à dessiner (N8.8, N8.9). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « PILIQI ne voit ni ne garde aucune donnée de carte, même pour une empreinte : l'empreinte se prend chez le prestataire de l'établissement, hors de PILIQI, qui n'en note que l'existence (R384). »
+- **Règles, à compléter par :** « `integrations-et-paiement-en-ligne.md` (« Hors des services de paiement »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23). »
+
 ## R82 · E-reporting : période, rythme et échéances selon le régime, total du SIREN
 
 **Question.** À quel rythme, pour quelle période et avant quelle date les ventes aux particuliers et les encaissements de services se transmettent-ils, et qui voit le total d'une société qui a plusieurs établissements ?
@@ -5450,6 +5481,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Pour un ticket d'un client professionnel transformé en facture, l'encaissement se déclare-t-il à la date du paiement du ticket ou à celle du geste ?
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D5 de `etudes/partie-09.md`), corrigée le même jour : la date de réception du paiement, non la date de valeur. Règles écrites le 10/12/2026, hors la date d'encaissement d'un ticket transformé (contradiction à l'éditeur) ; l'entité publique écrite le 13/12/2026 (Q9.2, option recommandée, appliquée le 13/12/2026), son circuit attendant le bac à sable. Maquette à corriger (F9.2). À vérifier sur le bac à sable : la contre-passation. Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un paiement en ligne rend la facture « Encaissée » à sa confirmation, à la date de réception qu'elle fixe ; une contestation suit la règle de la contre-passation, un litige gagné celle d'un nouveau paiement (R381, R382 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Questions au professionnel, nouvelle question :** « Un paiement en ligne confirmé pendant une suspension de la société se transmet-il dans les données de paiement de sa période (R387) ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23). »
 
 ## R87 · Codes de la facture électronique et de l'e-reporting
 
@@ -7678,6 +7715,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le lettrage automatique d'un paiement avec sa facture, au nom de PILIQI, convient-il au comptable qui tient la comptabilité ?
 
 **État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-16.md`, étude de complétude de la partie 16). Règles écrites le 13/12/2026. Base à compléter (`lettrages` en ajout seul, délettrage en ligne nouvelle ; tables des relevés importés et des états de rapprochement de la société, que `cahier/2` n'a pas encore). Maquette à mettre à jour (R16.4, N16.3, N16.4). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 23).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le versement du prestataire de paiement en ligne se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde (`5118`), ses remboursements et ses contestations ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`, motif « Frais du prestataire, facture attendue » ; le lettrage suit cette entrée (R383 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Règles, à compléter par :** « `integrations-et-paiement-en-ligne.md` (« Après le paiement »), `comptabilite.md` (« Banque »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 23). »
 
 ## R243 · La facture reçue de matières premières s'importe en charge
 
@@ -9914,6 +9957,297 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q22.6 de `etudes/partie-22.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md`). Site public et démonstration à compléter (N22.9, N22.10). Réponse d'un professionnel : en attente.
 
+## R380 · PILIQI hors des services de paiement
+
+**Question.** Quand un client paie en ligne une facture d'un établissement, PILIQI fournit-il un service de paiement, ou agit-il comme l'agent d'un prestataire ? À quelles conditions reste-t-il un simple outil de l'établissement (D1 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire de paiement en ligne (Q23.1, ouverte) : rien ne se code avant son accord écrit (`outillage.md`, décision de l'éditeur).
+- PILIQI ne fournit aucun service de paiement et n'est l'agent d'aucun prestataire, à quatre conditions que le code tient : l'argent va du client au compte de l'établissement chez son prestataire, ouvert au nom de sa société, jamais à un compte de l'éditeur ; le client choisit son moyen, saisit ses données, donne son ordre et son consentement sur la page du prestataire, jamais sur une page de PILIQI ; PILIQI n'initie aucun paiement et ne lit aucun compte bancaire ; il ne voit ni ne garde aucune donnée de carte, ni l'IBAN ni le mandat du payeur.
+
+**Pourquoi**
+
+- Fournir des services de paiement à titre de profession habituelle est interdit à qui n'est pas prestataire de services de paiement (CMF, L. 521-2, renvoyant à L. 521-1) ; l'étude cite la sanction de L. 572-5.
+- N'est pas un service de paiement la fourniture de services par un prestataire de services techniques « sans qu'il entre, à aucun moment, en possession des fonds à transférer », « à l'exception des services d'initiation de paiement et des services d'information sur les comptes » (CMF, L. 314-1, III, 7° ; directive (UE) 2015/2366, art. 3, j) : « payer depuis sa banque » ne peut être que le service du prestataire.
+- Recevoir un paiement qui vous est dû n'est pas un service de paiement ; recueillir un ordre de paiement et le consentement à son exécution est un critère de l'agent, déclaré à l'ACPR (ACPR, Forum Fintech du 09/10/2025, diapositives 5 et 13, lues par l'étude).
+
+**Ce que PILIQI fait**
+
+1. La page publique du lien montre la facture et mène, par un simple lien, à la page du prestataire : ni champ de paiement, ni choix de moyen, ni case de consentement ; aucune page de PILIQI ne charge rien du prestataire.
+2. Le passage crée chez le prestataire, par l'accès que l'établissement a donné à son compte, une page de paiement pour le restant dû ; le client y fait tout le reste.
+3. PILIQI ne reçoit du prestataire que l'état du paiement, son montant, ses dates, ses références et la famille du moyen.
+4. L'éditeur n'a aucun compte chez le prestataire pour les établissements et ne prend rien sur les paiements.
+5. Règles : `integrations-et-paiement-en-ligne.md` (« Hors des services de paiement ») ; `paiements-et-avoirs.md` (« Paiement en ligne »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 314-1 (II et III, 7°), L. 521-1, L. 521-2 et L. 521-3 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 20/11/2026 ; L. 572-5 : lu par l'étude seule.
+- Directive (UE) 2015/2366, art. 3, j : relu le 13/12/2026 sur EUR-Lex, en résumé de l'outil de lecture.
+- ACPR, Forum Fintech du 09/10/2025, diapositives 5, 7, 9 et 13 : lues par l'étude ; « Agent de PSP et PSP : qui fait quoi ? » : la page ne répondait plus le 13/12/2026 (404) : à confirmer ; la FAQ « Devenir un agent de PSP » (01/2022) n'est que trouvée.
+- Le règlement sur les services de paiement et la troisième directive, en accord provisoire depuis le 27/11/2025, ne sont pas lus : à relire à leur publication.
+
+**Questions au professionnel**
+
+- Une page de PILIQI qui montre la facture et mène à la page du prestataire suffit-elle à écarter la qualité d'agent ?
+- Le passage créé par l'accès de l'établissement à son compte est-il un service technique au sens du III, 7° ?
+- Faut-il un écrit du prestataire choisi qui décrive le rôle de PILIQI ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-23.md`, étude de complétude de la partie 23) ; remplace PE1 du plan ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`). Maquette à compléter (N23.3, N23.4). Réponse d'un professionnel : en attente.
+
+## R381 · Le lien de paiement : ce qu'il désigne, quand le paiement s'enregistre
+
+**Question.** Pour quel montant le client peut-il payer, combien de temps, et à quel moment PILIQI enregistre-t-il le paiement : quand le client valide, quand le prestataire confirme, ou quand l'argent arrive à la banque (D2 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Un lien désigne une facture émise dont le restant dû est positif, facture d'acompte comprise, jamais un devis ni le reçu d'acompte d'un devis ; un seul lien ouvert par facture ; il vaut un an et se ferme dès que la facture est soldée.
+- Le montant se fixe au passage à la page du prestataire : le restant dû de ce moment, pour une heure.
+- PILIQI enregistre le paiement quand le prestataire confirme que la somme est à la disposition de l'établissement sur son compte chez lui ; « en attente », refusé ou abandonné, rien ne s'enregistre.
+- Le lien porte un uuid public et un secret de 32 octets, dont seule l'empreinte se garde, sans aucune unicité dans tout le logiciel (C23.2).
+- Pas de lien avant le huitième jour qui suit un devis signé hors de l'établissement.
+
+**Pourquoi**
+
+- « Le règlement est réputé réalisé à la date à laquelle les fonds sont mis, par le client, à la disposition du bénéficiaire ou de son subrogé » (code de commerce, L. 441-9, I) ; dans l'acquisition, la somme est disponible pour le bénéficiaire dès qu'elle est créditée sur le compte du prestataire (ACPR, Forum Fintech 2025, diapositive 7, lue par l'étude). Le versement à la banque, plus tard et net des frais, n'est pas le paiement du client.
+- La règle ne propose que le restant dû (`paiements-et-avoirs.md`, « Paiement en ligne ») : un montant figé à la création du lien serait faux après un paiement au comptoir ou un avoir (C23.4).
+- Un lien est une adresse que n'importe qui peut ouvrir : il porte un secret, et sa ligne se désigne par un uuid public (protocole, point 2).
+
+**Ce que PILIQI fait**
+
+1. « Lien de paiement » sur la fiche d'une facture, pour qui peut encaisser (R385), aux conditions ci-dessus ; dans le délai des sept jours : « Ce devis a été signé hors de l'établissement le JJ/MM : le lien de paiement s'ouvre le JJ/MM (code de la consommation, L. 221-10). »
+2. Adresse `/payer/<uuid public>.<secret>` ; un lien inconnu, faux, retiré ou d'une autre société rend la même page « Lien introuvable ».
+3. Au passage, PILIQI relit la facture dans son établissement, fixe le montant et crée la page chez le prestataire ; un paiement au comptoir, un avoir ou le retrait du lien fait expirer les passages ouverts.
+4. À la confirmation, le paiement s'enregistre par l'action de paiement de l'établissement, sans vendeur, en mode « Paiement en ligne », à la date de la confirmation au calendrier de l'établissement, sous le jeton qu'est l'identifiant de l'événement.
+5. « En attente » : la facture et la page le disent, le restant dû ne change pas, aucun autre passage ne s'ouvre ; refusé ou abandonné : le lien reste ouvert.
+6. La page du lien ne montre que le nom et l'adresse de l'établissement, le numéro, la date, l'échéance, le total et le restant dû de la facture.
+7. Règles : `integrations-et-paiement-en-ligne.md` (« Le lien de paiement », « Le passage et la confirmation ») ; `paiements-et-avoirs.md` ; `isolation-et-lectures.md` (« Unicités voulues dans tout le logiciel »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, art. L. 441-9, I : relu mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 29/11/2026.
+- BOI-TVA-BASE-20-20, § 40 et 50 : lus par l'étude seule ; le moment de l'encaissement d'un paiement par carte en ligne n'y est pas traité : à confirmer.
+- ACPR, Forum Fintech 2025, diapositive 7 : lue par l'étude seule.
+
+**Questions au professionnel**
+
+- Pour un virement initié sur la page du prestataire, la date de réception est-elle celle de la confirmation du prestataire, comme pour la carte, et non celle du versement à la banque ?
+- Un an de validité vous paraît-il juste pour une facture de longue échéance ?
+- La page du lien doit-elle porter une mention de plus ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-23.md`, étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md`). Base complétée (`liens_paiement`, `paiements_en_ligne`). Maquette à compléter (E23.1 à E23.3, N23.3, N23.4). Réponse d'un professionnel : en attente.
+
+## R382 · Après le paiement : contestation, litige gagné, remboursement fait chez le prestataire, prélèvement
+
+**Question.** Jusqu'à quand une contestation peut-elle arriver, que fait PILIQI quand le prestataire lui signale un remboursement fait chez lui, et le prélèvement SEPA se propose-t-il par le lien (D3 et Q23.4 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Une contestation s'enregistre quand le prestataire la notifie, à toute date : contre-passation faite par PILIQI, sans vendeur, motif « Paiement en ligne contesté », datée du jour où le prestataire retire la somme ; la facture redevient due.
+- Un litige gagné est un nouveau paiement de la même facture, daté du jour où le prestataire rend la somme.
+- Un remboursement signalé par le prestataire n'enregistre rien : il prépare la note du remboursement de l'avoir, que fait un compte autorisé (décision de l'éditeur du 12/12/2026 : l'établissement rembourse chez son prestataire, puis le note).
+- Le prélèvement SEPA ne se propose pas par le lien (Q23.4 de `etudes/partie-23.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur).
+
+**Pourquoi**
+
+- L'utilisateur signale une opération non autorisée « au plus tard dans les treize mois suivant la date de débit » (CMF, L. 133-24 ; directive (UE) 2015/2366, art. 71, § 1) ; la CNIL retient treize mois, quinze pour une carte à débit différé (délibération n° 2018-303, art. 4.2).
+- Un prélèvement SEPA se rembourse sans condition dans les délais de L. 133-25, huit semaines (CMF, L. 133-25-1) : il resterait révocable longtemps après sa confirmation, et suppose un mandat que PILIQI ne garde pas.
+- PILIQI ne fait aucune opération de banque et ne déclenche aucun remboursement (`paiements-et-avoirs.md`, décision de l'éditeur du 12/12/2026).
+
+**Ce que PILIQI fait**
+
+1. Contestation : la contre-passation, sous le jeton de l'événement, même dans un mois déclaré ou un exercice clos, la TVA se corrigeant comme toute contre-passation ; « À faire » et e-mail au propriétaire et au responsable : « Paiement en ligne de [montant] contesté par la banque du client : la facture [numéro] est de nouveau due. »
+2. Sur une ligne « Paiement en ligne », « Contre-passer » ne se montre pas.
+3. Remboursement signalé : une ligne « à noter » sur la facture et dans l'« À faire » de qui peut noter un remboursement ; la note, préremplie (mode « Paiement en ligne », date, montant, référence), passe par l'avoir ; sans avoir : « Émettez d'abord l'avoir de cette facture, puis notez le remboursement. »
+4. Les notifications d'un compte coupé se lisent encore quinze mois (R385).
+5. Règles : `integrations-et-paiement-en-ligne.md` (« Après le paiement », « Le passage et la confirmation ») ; `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CMF, art. L. 133-24 : relu mot pour mot le 13/12/2026 dans la copie du fonds LEGI (à jour au 20/11/2026) ; L. 133-25 et L. 133-25-1 : relus le 13/12/2026 dans l'extrait de l'étude, tiré de la même copie.
+- Directive (UE) 2015/2366, art. 71, § 1 : relu le 13/12/2026 sur EUR-Lex, en résumé de l'outil de lecture ; art. 76 et 77 : lus par l'étude seule.
+- CNIL, délibération n° 2018-303 du 06/09/2018, art. 4.2 : relue le 13/12/2026 dans la copie de l'étude (« 13 mois suivant la date de débit », « étendu à 15 mois » pour les cartes à débit différé).
+- Règlement (UE) n° 260/2012, art. 5, § 3 : lu par l'étude seule : à confirmer.
+
+**Questions au professionnel**
+
+- La TVA d'une contestation se corrige-t-elle dans la période où le prestataire retire la somme, comme pour un chèque impayé ?
+- Un litige gagné est-il un nouvel encaissement de la même facture, avec son statut « Encaissée » ?
+
+**État.** Décision prise le 13/12/2026 (D3 et Q23.4 de `etudes/partie-23.md`, Q23.4 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`). Base complétée (`paiements_en_ligne`, `remboursements_signales`). Maquette à compléter (E23.1, E23.8, E23.9, N23.4). Réponse d'un professionnel : en attente.
+
+## R383 · Aucun frais au client ; les frais du prestataire et son versement à la banque
+
+**Question.** L'établissement peut-il faire payer au client les frais du paiement en ligne, ou ajouter au lien ses pénalités de retard ? Comment le versement net du prestataire rejoint-il la comptabilité (D4 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité, ni indemnité forfaitaire, qui se facturent par une vente ordinaire.
+- Le versement du prestataire se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`.
+
+**Pourquoi**
+
+- « Le bénéficiaire ne peut appliquer de frais pour l'utilisation d'un instrument de paiement donné » (CMF, L. 112-12 ; directive (UE) 2015/2366, art. 62, § 4).
+- Les pénalités de retard et l'indemnité forfaitaire de 40 € sont dues (code de commerce, L. 441-10, II, et D. 441-5), mais une facture émise ne change plus : un document qui la modifie fait référence à elle et porte les mentions d'une facture (CGI, art. 289, I, 5).
+- La remise du prestataire solde `5118` (`comptabilite.md`) ; les frais sont une charge, jamais déduits du paiement (`paiements-et-avoirs.md`).
+
+**Ce que PILIQI fait**
+
+1. Le montant du passage est le restant dû ; aucun champ ne l'augmente.
+2. À la notification d'un versement, PILIQI garde sa référence, son net, ses paiements, ses remboursements, ses contestations et ses frais (`versements_prestataire`).
+3. Dans « Affecter une opération », l'opération de même montant se propose : `512` au débit du net ; `5118` au crédit des paiements, au débit des remboursements et des contestations ; les frais vers la charge du prestataire saisie par la société, sinon « Mettre en attente », motif « Frais du prestataire, facture attendue ».
+4. Exemple : 240,00 € de paiements, 3,60 € de frais, versement de 236,40 € : `512` 236,40 au débit ; `401` du prestataire 3,60 au débit ; `5118` 240,00 au crédit.
+5. Règles : `integrations-et-paiement-en-ligne.md` (« Après le paiement ») ; `comptabilite.md` (« Banque »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CMF, art. L. 112-12 : relu mot pour mot le 13/12/2026 dans la copie du fonds LEGI (à jour au 20/11/2026).
+- Directive (UE) 2015/2366, art. 62, § 4 : relu le 13/12/2026 sur EUR-Lex, en résumé de l'outil de lecture.
+- Code de commerce, art. L. 441-10 (I et II) et D. 441-5 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI (à jour au 29/11/2026).
+- CGI, art. 289, I, 3 et 5 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI (à jour au 21/11/2026).
+
+**Questions au professionnel**
+
+- Les commissions du prestataire portent-elles de la TVA, ou sont-elles exonérées comme services de paiement ? PILIQI reprend la facture telle qu'elle est.
+- La compensation des frais retenus (`401` du prestataire contre le versement) vous convient-elle ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-23.md`, étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `comptabilite.md`). Base complétée (`versements_prestataire`). Maquette à compléter (E23.7, R23.2). Réponse d'un professionnel : en attente.
+
+## R384 · Les données du paiement ; le prestataire n'est pas un sous-traitant de PILIQI
+
+**Question.** Quelles données passent entre PILIQI et le prestataire, que garde PILIQI, et qui répond du prestataire au regard du RGPD (D5 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Aucune donnée de carte ni l'IBAN du payeur ne passe par PILIQI ; aucune page de PILIQI ne charge rien du prestataire.
+- PILIQI envoie au prestataire le numéro de la facture, le montant, la devise et le nom de l'établissement ; il en reçoit l'état, les dates, les références et la famille du moyen.
+- Une notification se garde réduite (type, références, montant, état, dates), jamais son corps : dix ans quand elle a fait ou changé un paiement, un an sinon (C23.9).
+- Le prestataire, choisi par la société sous son propre contrat, est un destinataire, responsable de ses traitements, jamais un sous-traitant de PILIQI.
+
+**Pourquoi**
+
+- La CNIL n'admet la conservation du numéro de carte que pour la transaction et la preuve des contestations, jamais celle du cryptogramme ; le prestataire qui garde une carte pour le marchand est le sous-traitant de ce marchand (délibération n° 2018-303, art. 3, 4 et 6, lus par l'étude).
+- Le responsable « détermine les finalités et les moyens du traitement » ; le sous-traitant traite « pour le compte du responsable du traitement » ; le destinataire « reçoit communication de données » (RGPD, art. 4, 7° à 9°) : la société choisit son prestataire et contracte avec lui, comme pour la plateforme agréée.
+- Une page de paiement hébergée par le prestataire, sans script de lui sur le site du marchand, garde ce site hors des données de carte (PCI DSS, SAQ A, lu en résumé par l'étude).
+
+**Ce que PILIQI fait**
+
+1. Le client va à la page du prestataire par un lien, sans formulaire : `form-action` ne s'élargit pas (`ecrans.md`).
+2. PILIQI ne garde ni numéro de carte, même tronqué, ni nom du titulaire, ni IBAN, ni mandat.
+3. La liste des sous-traitants de PILIQI ne porte pas le prestataire ; la politique de confidentialité dit son rôle (PC23.1, PC23.2).
+4. Règles : `integrations-et-paiement-en-ligne.md` ; `donnees-personnelles.md` ; `emails-audit-fichiers.md` ; `caisse-et-clotures.md` (« Seules s'effacent »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 4 (7° à 9°), 26, § 1, et 28, § 1 : relus le 13/12/2026 sur cnil.fr, en résumé de l'outil de lecture.
+- CNIL, délibération n° 2018-303, art. 3, 4 et 6 : lue par l'étude ; l'art. 4.2 relu le 13/12/2026 dans sa copie.
+- PCI DSS v4.0.1, SAQ A : lu en résumé seulement : à confirmer.
+
+**Questions au professionnel**
+
+- Le prestataire est-il bien un responsable distinct, et non un sous-traitant de PILIQI, ni un responsable conjoint avec lui (RGPD, art. 26), quand la société l'a choisi sur la liste fermée de PILIQI ?
+- L'établissement reste-t-il éligible au questionnaire SAQ A avec une page de PILIQI qui mène au prestataire par un lien ?
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-23.md`, étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `donnees-personnelles.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md`). Base complétée (`echanges_interfaces`). Pages légales à écrire (PC23.1 à PC23.3). Réponse d'un professionnel : en attente.
+
+## R385 · Le compte chez le prestataire : qui le branche, ce que PILIQI en garde, comment il finit ; qui crée un lien
+
+**Question.** Qui branche le compte d'un établissement et qui crée un lien, comment PILIQI s'assure que le compte est au nom de la société, que garde-t-il de ses secrets, et que devient-il à la coupure, à la fermeture et à la cession (D6 et Q23.5 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Le propriétaire seul branche, reconnecte et coupe le compte, la double authentification redemandée, jamais depuis un poste reconnu ; le lien se crée et se retire par tout compte autorisé à encaisser dans l'établissement, le propriétaire seulement là où il a coché « Je vends moi-même ici » (Q23.5 de `etudes/partie-23.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur).
+- Le SIREN du titulaire, lu chez le prestataire, doit être celui de la société ; l'identifiant chez le prestataire n'est unique que dans la société.
+- Les secrets se gardent chiffrés, montrés une seule fois ; coupé, le compte n'ouvre plus rien, ses notifications se lisent encore quinze mois, puis ses secrets s'effacent ; coupé d'office à la fermeture et à la cession de l'établissement.
+
+**Pourquoi**
+
+- Un compte au nom d'une autre entreprise ferait encaisser par PILIQI pour un tiers (R380).
+- Les secrets ne sont jamais dans le code, le dépôt ni les journaux (`developpement.md`, « Sécurité ») ; un secret qui fuit permettrait de faux paiements.
+- Les contestations arrivent jusqu'à treize mois après le débit, quinze pour un débit différé (CMF, L. 133-24 ; CNIL, délibération n° 2018-303, art. 4.2).
+- L'argent de l'établissement ne va jamais vers un compte qu'un autre que le propriétaire a branché ; le branchement est un droit de la société, comme la connexion de la plateforme agréée (`comptes-et-equipe.md`, « Gestes réservés au propriétaire »).
+
+**Ce que PILIQI fait**
+
+1. « Brancher le compte » : société validée, régime de TVA choisi ; refus : « Ce compte n'est pas au nom de [dénomination] : branchez le compte de votre entreprise. » ; « Le compte de paiement en ligne ne se branche pas depuis un poste reconnu. »
+2. États : en attente de vérification chez le prestataire, branché, à reconnecter, en erreur, coupé ; « Changer le secret des notifications » garde l'ancien vingt-quatre heures.
+3. Journal d'audit de la société : branchement, reconnexion, coupure, changement de secret, création et retrait d'un lien ; alerte de sécurité au propriétaire au branchement et à la coupure (EM23.3).
+4. Le cabinet lié et l'expert-comptable déclaré ne branchent, ne coupent ni ne voient aucun compte, ne créent ni ne retirent aucun lien.
+5. Règles : `integrations-et-paiement-en-ligne.md` (« Le compte chez le prestataire », « Le lien de paiement ») ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `caisse-et-clotures.md` ; `developpement.md` (« Violation de données »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CMF, art. L. 133-24 : relu mot pour mot le 13/12/2026 dans la copie du fonds LEGI (à jour au 20/11/2026).
+- CNIL, délibération n° 2018-303, art. 4.2 : relue le 13/12/2026 dans la copie de l'étude.
+
+**Questions au professionnel**
+
+- La comparaison du SIREN que rend le prestataire suffit-elle à établir que le compte est celui de la société ?
+- Quinze mois de lecture après la coupure vous paraissent-ils justes ?
+
+**État.** Décision prise le 13/12/2026 (D6 et Q23.5 de `etudes/partie-23.md`, Q23.5 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md`). Base complétée (`comptes_paiement_en_ligne`, `liens_paiement`). Maquette à compléter (N23.1, N23.2, N23.5, N23.6, E23.6, E23.10, EM23.3). Réponse d'un professionnel : en attente.
+
+## R386 · Paiement en ligne confirmé au-delà du restant dû
+
+**Question.** Un client paie en ligne pendant qu'un vendeur encaisse la même facture au comptoir, ou qu'un avoir la solde ; la confirmation arrive après : que devient l'excédent (Q23.2 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Le paiement s'enregistre en entier : il solde ce qui reste dû ; l'excédent s'impute sur les autres factures impayées du client dans l'établissement, de la plus ancienne, puis reste à son crédit, comme un crédit d'avoir ; l'« À faire » propose de le rembourser chez le prestataire puis de le noter, ou de le laisser en crédit.
+- Q23.2 de `etudes/partie-23.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- L'argent est sur le compte de l'établissement : il doit s'enregistrer en entier, et rien ne se perd.
+- PILIQI ne fait aucune opération de banque (décision de l'éditeur du 12/12/2026) : il ne demande jamais au prestataire de rembourser l'excédent (option c, écartée).
+- La règle « sur une facture, leur somme ne dépasse jamais le restant dû » (`paiements-et-avoirs.md`) reçoit cette seule exception, écrite sous elle.
+
+**Ce que PILIQI fait**
+
+1. « À faire » du propriétaire et du responsable : « Trop-perçu de [montant] sur la facture [numéro] : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit. »
+2. Un litige gagné sur une facture soldée entre-temps suit la même règle.
+3. Règles : `integrations-et-paiement-en-ligne.md` (« Le passage et la confirmation ») ; `paiements-et-avoirs.md` (« Modes de règlement »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- La TVA de ce crédit suivrait celle d'un acompte de services : aucun texte relu : à confirmer.
+
+**Questions au professionnel**
+
+- L'excédent d'un paiement en ligne gardé au crédit du client est-il un acompte, dont la TVA est exigible à l'encaissement pour une prestation de services ?
+
+**État.** Décision prise le 13/12/2026 (Q23.2 de `etudes/partie-23.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`). Maquette à compléter (E23.1, E23.9). Réponse d'un professionnel : en attente.
+
+## R387 · Société suspendue, résiliée ou révoquée, établissement fermé : le lien et les notifications
+
+**Question.** Un lien déjà envoyé accepte-t-il encore un paiement quand la société est suspendue, résiliée ou révoquée, et que deviennent les notifications qui arrivent alors (Q23.3 de `etudes/partie-23.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
+- Le lien n'accepte plus aucun paiement jusqu'à la levée : « Le paiement en ligne de cette facture est indisponible. Contactez [nom de l'établissement]. » ; aucun passage ne s'ouvre ; à la levée, les liens rouvrent s'ils n'ont pas expiré (Q23.3 de `etudes/partie-23.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur).
+- Les notifications des passages déjà ouverts, des contestations et des litiges gagnés s'enregistrent encore, l'argent ayant bougé, avec les clôtures, les statuts et l'e-reporting qui survivent à la lecture seule ; un remboursement signalé attend la levée pour se noter.
+- Dans un établissement fermé, et après les clôtures finales d'une société résiliée ou révoquée, une notification se garde seulement, sans rien enregistrer, et l'« À faire » du propriétaire, dans l'espace de la société, la signale.
+
+**Pourquoi**
+
+- Une société suspendue, résiliée ou révoquée est en lecture seule, sans vente ni e-mail aux clients ; ses clôtures, ses statuts et son e-reporting continuent jusqu'au bout (`societe-et-etablissements.md`, décision de l'éditeur du 10/12/2026) : rien de neuf n'y entre, mais l'encaissement déjà fait chez le prestataire est une donnée de paiement de l'e-reporting et un statut de la facture.
+- La page du lien d'un devis, dans le même cas, n'accepte plus que la rétractation.
+
+**Ce que PILIQI fait**
+
+1. Bandeau de N23.1 : « La société est suspendue : vos liens de paiement n'acceptent plus de paiement jusqu'à la levée. »
+2. Les e-mails de la partie vont à des comptes de la société, jamais aux clients : ils partent même d'une société en lecture seule.
+3. Règles : `integrations-et-paiement-en-ligne.md` (« Société suspendue, résiliée ou révoquée »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- `societe-et-etablissements.md`, lecture seule et obligations qui survivent (décision de l'éditeur du 10/12/2026) : si l'éditeur lit sa liste comme fermée aux paiements notifiés pendant la lecture seule, la deuxième puce de la décision reste à lui.
+
+**Questions au professionnel**
+
+- L'encaissement confirmé par le prestataire pendant une suspension doit-il figurer dans l'e-reporting des données de paiement de la période ?
+
+**État.** Décision prise le 13/12/2026 (Q23.3 de `etudes/partie-23.md`, option recommandée, sans réponse de l'éditeur ; le cas de l'établissement fermé et des clôtures finales, décision de Claude ; étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`). Maquette à compléter (N23.1, N23.3). Pages légales à écrire (CG23.7). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -9927,13 +10261,64 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - En attendant : `api-et-webhooks.md` est écrit et ses écrans se dessinent dans la maquette (N22.1 à N22.10, E22.1 à E22.9, R22.1) ; rien ne se code ; l'étape 10 de la feuille de route et le lot L81 de `cahier/5` attendent la réponse écrite (C22.1) ; R360 à R367 ne valent que si l'API est acceptée, et les lignes des autres thèmes commencent par « Si l'API est acceptée ».
 - `cahier/1` (§ 30) ne décide plus OAuth 2.0 : il renvoie à cette question (C22.8).
 
+## Q23.1 · Le prestataire de paiement en ligne que PILIQI propose aux établissements (en attente de l'éditeur)
+
+- Règle actuelle : un service extérieur qui reçoit des données de PILIQI se soumet à l'éditeur avant le début du code ; un service non accepté reste simulé dans la maquette (`outillage.md`, décision de l'éditeur). Le paiement en ligne d'une facture par un lien, sur le compte de l'établissement chez son prestataire, est décidé (`paiements-et-avoirs.md`, « Paiement en ligne ») ; le prestataire reste à choisir (QE4 du plan ; L82).
+- Question (Q23.1 de `etudes/partie-23.md`) : quel prestataire PILIQI propose-t-il aux établissements ? Recommandation de Claude (option a) : un seul prestataire, choisi par l'éditeur, établissement de paiement ou de crédit agréé par l'ACPR ou agréé dans l'Espace économique européen et passeporté en France, avec une page de paiement hébergée chez lui, un parcours d'autorisation pour brancher un compte, des notifications signées et ses données dans l'Union européenne, chaque établissement ouvrant son compte chez lui, en son nom ; option b : deux ou trois prestataires, au choix de l'établissement ; option c : aucun prestataire au lancement, le paiement en ligne restant dans la maquette.
+- En attendant : `integrations-et-paiement-en-ligne.md` est écrit et ses écrans se dessinent dans la maquette avec un prestataire fictif, « Prestataire de paiement (fictif) » (N23.1 à N23.6, E23.1 à E23.10, R23.1, R23.2) ; rien ne se code ; l'étape 11 de la feuille de route et le lot L82 de `cahier/5` attendent la réponse écrite, avec le nom du prestataire (C23.1) ; R380 à R387 ne valent que si le prestataire est accepté, et les lignes des autres thèmes renvoient à `integrations-et-paiement-en-ligne.md` ou commencent par « Si le paiement en ligne est accepté ».
+- `cahier/1` (§ 30) reçoit une ligne pour le prestataire, qui renvoie à cette question (F23.4).
+
+## Q23.6 · L'agrégateur bancaire (en attente de l'éditeur)
+
+- Règle actuelle : la banque de la société entre dans PILIQI par l'import de ses relevés, sans aucun service extérieur (`comptabilite.md`, « Banque ») ; l'agrégateur bancaire se soumet à l'éditeur avant le code (`outillage.md`, décision de l'éditeur). Lire les comptes de la société chez sa banque est un service d'information sur les comptes (CMF, L. 314-1, II, 8°), que seul un prestataire agréé fournit.
+- Question (Q23.6 de `etudes/partie-23.md`) : PILIQI branche-t-il un agrégateur bancaire ? Recommandation de Claude (option a) : aucun agrégateur, la banque entrant par l'import des relevés ; option b : un agrégateur agréé, avec qui la société contracte, branché comme le compte de paiement en ligne ; option c : EBICS par la banque de la société.
+- En attendant : rien ne se code ni ne se montre (`integrations-et-paiement-en-ligne.md`, « Services extérieurs non acceptés ») ; `connexions_bancaires` reste vide ; `cahier/1` (§ 30, « Banques », et EF-M05-01) renvoie à cette question (C23.7).
+
+## Q23.7 · La signature électronique eIDAS (en attente de l'éditeur)
+
+- Règle actuelle : la lettre de mission et l'attestation se signent sous double authentification (`equipe-du-cabinet.md`), le devis par une signature simple (`devis.md`) ; un service de signature eIDAS se soumet à l'éditeur avant le code (`outillage.md`, décision de l'éditeur).
+- Question (Q23.7 de `etudes/partie-23.md`) : PILIQI branche-t-il un service de signature électronique ? Recommandation de Claude (option a) : aucun service, les signatures restant celles des règles ; option b : un prestataire de signature qualifiée pour la lettre de mission et l'attestation ; option c : aussi pour le devis.
+- En attendant : rien ne se code ni ne se montre ; EQ10 et R263 ne changent pas ; L67, L69 et L75 de `cahier/5` signent sans service ; `cahier/1` (§ 30, « Signature ») renvoie à cette question.
+
+## Q23.8 · La lecture des pièces (OCR) (en attente de l'éditeur)
+
+- Règle actuelle : la lecture des pièces par reconnaissance de texte n'existe qu'une fois son service accepté par l'éditeur (`emails-audit-fichiers.md` ; `outillage.md`, décision de l'éditeur).
+- Question (Q23.8 de `etudes/partie-23.md`) : PILIQI lit-il les pièces ? Recommandation de Claude (option a) : aucune lecture, les pièces se saisissant et les factures électroniques arrivant structurées par la plateforme agréée, ENF-06 de `cahier/1` ne valant que pour elles ; option b : un service de lecture hébergé dans l'Union européenne, sous-traitant ultérieur de PILIQI, annoncé trente jours avant ; option c : une lecture sur les serveurs de PILIQI, sans service extérieur, son paquet soumis à l'éditeur.
+- En attendant : rien ne se code ni ne se montre ; L56 de `cahier/5` n'en fait rien.
+
+## Q23.9 · La réception des e-mails et l'adresse de collecte d'un dossier (en attente de l'éditeur)
+
+- Règle actuelle : l'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`emails-audit-fichiers.md` ; `outillage.md`, décision de l'éditeur).
+- Question (Q23.9 de `etudes/partie-23.md`) : PILIQI reçoit-il des e-mails ? Recommandation de Claude (option a) : aucune adresse de collecte, les pièces se déposant dans PILIQI ; option b : une adresse par dossier d'un cabinet, reçue par un service extérieur, chaque fichier passé à l'antivirus et à l'empreinte ; option c : une adresse par société.
+- En attendant : rien ne se code ni ne se montre ; `cahier/1` (§ 30, « Messagerie ») renvoie à cette question.
+
+## Q23.10 · L'authentification unique (SSO) (en attente de l'éditeur)
+
+- Règle actuelle : « Pas de SSO tant que l'éditeur ne le demande pas » (`connexion-et-securite.md`) ; le SSO se soumet à l'éditeur avant le code (`outillage.md`, décision de l'éditeur).
+- Question (Q23.10 de `etudes/partie-23.md`) : PILIQI offre-t-il une authentification unique ? Recommandation de Claude (option a) : aucun SSO, la connexion restant l'identifiant, le mot de passe et la double authentification ; option b : OpenID Connect pour les comptes d'un cabinet ; option c : SAML et OpenID Connect pour toute société.
+- En attendant : rien ne se code ni ne se montre ; ENF-08 de `cahier/1` (« SSO SAML ou OpenID Connect en option ») renvoie à cette question (C23.6).
+
+## Q23.11 · Les plateformes agréées autres que SUPER PDP (en attente de l'éditeur)
+
+- Règle actuelle : toute société émet et reçoit ses factures électroniques par SUPER PDP (`facture-electronique.md`) ; une autre plateforme se soumet à l'éditeur avant le code (`outillage.md`, décision de l'éditeur).
+- Question (Q23.11 de `etudes/partie-23.md`) : PILIQI se branche-t-il à une autre plateforme agréée ? Recommandation de Claude (option a) : SUPER PDP seulement ; option b : une deuxième plateforme, branchée comme SUPER PDP ; option c : toute plateforme agréée qui offre une API.
+- En attendant : rien ne se code ni ne se montre ; une société qui garde une autre plateforme n'en reçoit pas les factures dans PILIQI.
+
+## Q23.12 · Les connecteurs vers des outils comptables, et OAuth 2.0 (en attente de l'éditeur)
+
+- Règle actuelle : les outils comptables prennent le FEC et les exports CSV et XLSX (`comptabilite.md`, `cabinets.md`) ; OAuth 2.0 et tout connecteur se soumettent à l'éditeur avant le code (`outillage.md`, décision de l'éditeur) ; Q22.1, option a, renvoie OAuth 2.0 à cette partie.
+- Question (Q23.12 de `etudes/partie-23.md`) : PILIQI se branche-t-il à des outils comptables ou du client ? Recommandation de Claude (option a) : aucun connecteur, les outils prenant le FEC, les exports CSV et XLSX, et l'API v1 si Q22.1 est acceptée, `connexions_integrations` n'étant pas créée ; option b : OAuth 2.0 pour les outils d'éditeurs tiers, autorisés par le propriétaire, sur l'API v1 ; option c : des connecteurs nommés vers des logiciels comptables.
+- En attendant : rien ne se code ; la page « Intégrations » (N23.5) ne montre que le paiement en ligne, sans carte pour un service non accepté ; l'étape 11 de la feuille de route attend aussi cette réponse pour les outils comptables ; `cahier/1` (§ 30, « Outils du client ») renvoie à cette question.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
 - Code monétaire et financier, art. L. 314-1 et L. 521-1 (paiement en ligne).
+  - Relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 20/11/2026 (R380).
 - L'arrêté prévu par l'art. L. 213-77 du CIBS (taux de change dès le 01/01/2027) ; l'article du CIBS qui fixe l'exigibilité à l'importation ; le décret des catégories de L. 216-47.
 - PCG, art. 213-31 (le BOFiP cite 321-20) ; CJCE Reemtsma (C-35/05) et Fini H (C-32/03).
 - La circulaire détaxe de la douane du 24/04/2026 ; le délai de la déclaration écrite du client (règlement d'exécution 282/2011, art. 45 bis) ; la version en vigueur du BOI sur les bons (art. 256 ter) ; le moment de l'encaissement d'un paiement par carte en ligne.
+  - Le moment de l'encaissement d'un paiement par carte en ligne : BOI-TVA-BASE-20-20 n'en dit rien (étude de la partie 23) ; la date de réception d'un paiement en ligne est celle de la confirmation du prestataire, d'après le code de commerce, L. 441-9, I, relu le 13/12/2026 (R381) : à confirmer pour la TVA.
 
 ## Tableau récapitulatif
 
@@ -9985,7 +10370,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 18) |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
+| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 23) |
 | EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -10007,7 +10392,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
+| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) ; complétée le 13/12/2026 (partie 23) |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
@@ -10050,14 +10435,14 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | `caisse-et-clotures.md`, `documents-de-vente.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; arrêté n° 83-50/A lu en sources secondaires ; règles et maquette à mettre à jour ; réponse en attente |
 | R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | `catalogue.md`, `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
+| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; jour d'une carte à confirmer ; réponse en attente ; complétée le 12/12/2026 (partie 10) ; complétée le 13/12/2026 (partie 23) |
 | R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; réforme à relire ; réponse en attente |
 | R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | `documents-de-vente.md`, `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; série CTR ajoutée le 13/12/2026 (Q8.4) |
 | R63 | Numéroter et émettre un devis | Numéro et date à la première émission, par e-mail ou « Émettre » ; numéro gardé ; brouillon « sans valeur d'offre » ; devis émis traité comme envoyé | `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles écrites, corrigées le 13/12/2026 (Q7.1 décidée par l'éditeur : nouvelle version) ; maquette à mettre à jour ; réponse en attente |
 | R64 | Mentions d'un devis à un particulier | Date ou délai d'exécution, validité, médiateur ; métiers à devis réglementé en limites connues | `documents-de-vente.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Décision prise le 10/12/2026 ; règles écrites ; liste des métiers à confirmer ; réponse en attente |
 | R65 | Accepter un devis en ligne | Deux temps ; « Accepter le devis avec obligation de paiement » ; étapes, langue, conservation ; PDF dès la première visite | `documents-de-vente.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (C2 décidée par l'éditeur le 10/12/2026) ; maquette à dessiner ; réponse en attente |
 | R66 | Se rétracter en ligne | « Renoncer au contrat ici » pendant le délai ; accusé de réception ; « Rétracté » ; rendre dans les quatorze jours ; exclusions de L. 221-28 | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (C3, C6, C7 décidées par l'éditeur le 10/12/2026 ; Q6.1 le 12/12/2026) ; maquette à dessiner ; réponse en attente |
-| R67 | Devis signé hors de l'établissement | Case sur tout devis à un particulier ; aucun paiement avant la fin du septième jour, sauf urgence demandée | `documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (C4, C7 décidées par l'éditeur le 10/12/2026) ; décompte à confirmer ; réponse en attente |
+| R67 | Devis signé hors de l'établissement | Case sur tout devis à un particulier ; aucun paiement avant la fin du septième jour, sauf urgence demandée | `documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (C4, C7 décidées par l'éditeur le 10/12/2026) ; décompte à confirmer ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R68 | Réponse notée par l'établissement | Forme, date, signataire, document signé ; caduque après la validité ; avertissement au-delà de 1 500 € | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites ; montant du décret à confirmer ; réponse en attente |
 | R69 | Retirer ou changer une offre | Permis avec avertissement et trace ; client informé ; devis accepté jamais changé seul | `documents-de-vente.md`, `paiements-et-avoirs.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (Q7.1 décidée par l'éditeur le 10/12/2026) ; réponse en attente |
 | R70 | Envoi par e-mail | Accord tacite, case « Préfère recevoir ses factures sur papier » ; PDF, empreinte et avis de remise gardés ; aucun pistage | `emails-audit-fichiers.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (C6, Q7.2, Q7.5, Q7.6 décidées par l'éditeur le 10/12/2026) ; article du CIBS à relire ; réponse en attente |
@@ -10071,12 +10456,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R78 | Mention de certification des travaux | Modèles du BOFiP datés, au référentiel ; deux mentions pour deux taux ; acompte au taux réduit ; correction de bonne foi ; trois cas sans certification, chacun avec sa mention | `hebergement-chantiers-location.md`, `outillage.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; cas sans certification écrits le 13/12/2026 (C2) ; maquette à mettre à jour ; réponse en attente |
 | R79 | Attestation d'assurance décennale jointe | Attestations déposées par la société, désignées par établissement ; jointes aux devis et factures des travaux soumis ; refus sans attestation en vigueur | `hebergement-chantiers-location.md`, `isolation-et-lectures.md`, `catalogue.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
 | R80 | Chantier : avenants, réception, opposition | Avenant = devis rattaché ; réception avec ou sans réserves, échéance un an après ; opposition qui suspend ; caution, consignation | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; décompte d'un an à confirmer ; maquette à dessiner ; réponse en attente |
-| R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente |
+| R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R82 | E-reporting : période, rythme, échéances, total du SIREN | Clôture du jour source ; périodes du SIREN selon le régime daté (décade, mois, bimestre) ; échéances de 41 septies M et P ; total du SIREN dans l'espace de la société seulement ; rectification de toute la période | `facture-electronique.md`, `tva-exigible-et-regimes.md`, `isolation-et-lectures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting d'une grande entreprise ou d'une ETI (C2, à l'éditeur) ; bac à sable ; maquette à dessiner ; réponse en attente |
 | R83 | Date de l'obligation d'émettre, connexion tardive, sanctions | Taille déclarée ; émission au 01/09/2026 ou au 01/09/2027 ; anticipation ; « À faire » ; sanctions dites, sans calcul | `facture-electronique.md`, `societe-et-etablissements.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting (C2, à l'éditeur) ; rattrapage à la connexion (C3), Q9.1 et Q9.6 écrits le 13/12/2026 ; maquette à dessiner ; réponse en attente |
 | R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | `facture-electronique.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; bac à sable ; maquette à dessiner ; réponse en attente |
 | R85 | Cycle de vie, rejet, refus | Statuts obligatoires suivis, facultatifs montrés ; ROUTAGE_ERR retransmise sans changement ; rejet 251 corrigé par la plateforme ; refus motivé et définitif, contestation | `facture-electronique.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; règles écrites ; avoir interne (C1) et statuts envoyés (Q9.4) écrits le 13/12/2026 ; maquette à dessiner ; réponse en attente |
-| R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) ; entité publique écrite le 13/12/2026 (Q9.2), circuit attendant le bac à sable ; réponse en attente |
+| R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) ; entité publique écrite le 13/12/2026 (Q9.2), circuit attendant le bac à sable ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
 | R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Décision prise le 10/12/2026 ; règles écrites ; XP Z12-014 non lue ; réponse en attente |
 | R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` | Décision de l'éditeur du 12/12/2026, complétée par Claude ; règles écrites le 12/12/2026 ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
@@ -10134,7 +10519,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | `echanges-cabinet-client.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.4, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (E15.4) ; réponse en attente |
 | R240 | Pièce de chaque écriture saisie | Validation refusée sans pièce : document de PILIQI, fichier reçu, opération bancaire ou pièce interne numérotée par exercice ; brouillard permis sans pièce | `comptabilite.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D1, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (N16.2) ; réponse en attente |
 | R241 | Compte d'attente `4711` | Mise en attente par un geste et un motif ; « À faire » après la fin du mois qui suit ; clôture refusée tant qu'il n'est pas soldé, de même dans un dossier | `comptabilite.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (152, clôture) ; réponse en attente |
-| R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.4, N16.3, N16.4) ; réponse en attente |
+| R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.4, N16.3, N16.4) ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | `facture-electronique.md`, `achats-et-stock.md`, `charges-et-tva.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D4, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.3, N16.1) ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
 | R244 | Brouillard, équilibre, validation | Brouillard libre ; validation : deux lignes, équilibre au centime, comptes valides, auxiliaires, pièce, période ouverte ; brouillard d'un autre par qui peut valider | `comptabilite.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D5, partie 16 ; Q16.6, option recommandée) ; règles écrites ; base à compléter ; maquette à mettre à jour (N16.2) ; réponse en attente |
 | R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité de patient ; jamais la source du FEC | `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D6, partie 16) ; règles écrites ; maquette à mettre à jour (R16.4) ; réponse en attente |
@@ -10194,3 +10579,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R365 | Conditions d'utilisation de l'API | La société répond de l'outil ; case du premier jeton ; préavis de douze mois (`Deprecation`, `Sunset`) | `api-et-webhooks.md` | Décision prise le 13/12/2026 (D6, partie 22) ; Q22.1 reste ouverte ; règles écrites ; pages légales à écrire (CG22.1 à CG22.7) ; maquette à mettre à jour (N22.3, N22.9) ; réponse en attente |
 | R366 | Qui crée un jeton, qui lit les journaux, le cabinet | Propriétaire et administrateur de la portée, double authentification, jamais d'un poste reconnu ; journaux au créateur et au propriétaire ; aucun jeton du cabinet ni de l'expert-comptable sur la société cliente | `api-et-webhooks.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (Q22.2, Q22.3 et Q22.5, partie 22, options recommandées) ; Q22.1 reste ouverte ; règles écrites ; base complétée ; maquette à mettre à jour ; réponse en attente |
 | R367 | Documentation et essai de l'API | OpenAPI publique au site public ; essai dans la démonstration, réponses fixes, sans serveur ; aucun jeton d'essai dans une vraie société | `api-et-webhooks.md` | Décision prise le 13/12/2026 (Q22.6, partie 22, option recommandée) ; Q22.1 reste ouverte ; règles écrites ; site public et démonstration à compléter (N22.9, N22.10) ; réponse en attente |
+| R380 | Hors des services de paiement | L'argent au compte de l'établissement ; ordre et consentement sur la page du prestataire ; ni initiation, ni lecture de comptes, ni carte ; aucun agent | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1, partie 23) ; remplace PE1 du plan ; Q23.1 reste ouverte ; règles écrites ; maquette à compléter (N23.3, N23.4) ; réponse en attente |
+| R381 | Lien de paiement | Facture émise au restant dû positif ; un lien ouvert par facture, un an ; restant dû fixé au passage pour une heure ; enregistré à la confirmation ; attente et refus sans paiement ; uuid public et empreinte, sans unicité ; huitième jour après un devis signé hors de l'établissement | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (D2, partie 23) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; maquette à compléter (E23.1 à E23.3, N23.3, N23.4) ; réponse en attente |
+| R382 | Contestation, litige gagné, remboursement signalé, prélèvement | Contre-passation par PILIQI à toute date ; litige gagné, nouveau paiement ; remboursement signalé, note préparée ; aucun prélèvement SEPA (Q23.4 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D3 et Q23.4, partie 23 ; Q23.4 option recommandée) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; maquette à compléter (E23.1, E23.8, E23.9, N23.4) ; réponse en attente |
+| R383 | Frais et versement du prestataire | Aucun frais ni pénalité par le lien ; versement proposé contre `5118`, net en `512`, frais en charge ou en `4711` | `integrations-et-paiement-en-ligne.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D4, partie 23) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; maquette à compléter (E23.7, R23.2) ; réponse en attente |
+| R384 | Données du paiement | Aucune carte, aucun IBAN, aucun script du prestataire ; notification gardée réduite, dix ans ou un an ; prestataire destinataire, hors de la liste des sous-traitants | `integrations-et-paiement-en-ligne.md`, `donnees-personnelles.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D5, partie 23) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; pages légales à écrire (PC23.1 à PC23.3) ; réponse en attente |
+| R385 | Compte chez le prestataire, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; SIREN comparé ; secrets chiffrés ; quinze mois après la coupure ; lien par qui peut encaisser (Q23.5 a) | `integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md` | Décision prise le 13/12/2026 (D6 et Q23.5, partie 23 ; Q23.5 option recommandée) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; maquette à compléter (N23.1, N23.2, N23.5, N23.6, E23.6, E23.10) ; réponse en attente |
+| R386 | Trop-perçu d'un paiement en ligne | Enregistré en entier ; l'excédent s'impute sur les autres factures du client, puis reste à son crédit ; « À faire » (Q23.2 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q23.2, partie 23, option recommandée) ; Q23.1 reste ouverte ; règles écrites ; maquette à compléter (E23.1, E23.9) ; TVA du crédit à confirmer ; réponse en attente |
+| R387 | Société en lecture seule, établissement fermé | Lien sans paiement jusqu'à la levée ; notifications des passages ouverts, contestations et litiges gagnés enregistrées ; remboursement signalé à la levée ; établissement fermé ou clôtures finales : notification gardée seulement (Q23.3 a) | `integrations-et-paiement-en-ligne.md` | Décision prise le 13/12/2026 (Q23.3, partie 23, option recommandée ; établissement fermé, décision de Claude) ; Q23.1 reste ouverte ; règles écrites ; maquette à compléter (N23.1, N23.3) ; réponse en attente |

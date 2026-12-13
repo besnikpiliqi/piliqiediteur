@@ -9,13 +9,13 @@ Un cabinet est une société comme les autres. Il tient ses dossiers par SIREN, 
 | [`equipes_dossier`](equipes_dossier.md) | Cabinet (société du cabinet) | à changer | devient l'équipe du dossier : la ligne vise le dossier (lié ou non) et porte le rôle de la personne sur ce dossier, au lieu du lien |
 | [`invitations_cabinet`](invitations_cabinet.md) | Cabinet (société du cabinet) | à changer | vise le dossier ; ses établissements choisis dans `invitations_cabinet_etablissements`, plus de type d'activité (C13.4 de l'étude de la partie 13) ; une invitation ouverte au plus par cabinet et par SIREN (S42), déjà en base |
 | [`invitations_cabinet_etablissements`](invitations_cabinet_etablissements.md) | Cabinet (société du cabinet) | nouvelle | Les établissements que le cabinet choisit en invitant un SIREN libre, et leurs activités (C13.4) |
-| [`liens_cabinet`](liens_cabinet.md) | Lien (société cliente) | existe | LienCabinet · BelongsToSociete (la société cliente) |
+| [`liens_cabinet`](liens_cabinet.md) | Lien (société cliente) | à changer | LienCabinet · BelongsToSociete (la société cliente) |
 | [`autorisations_cabinet`](autorisations_cabinet.md) | Lien (société cliente) | à changer | la clé autorisation vise referentiel_autorisations_cabinet (huit clés) ; les gardes des paires et des autorisations permises disparaissent, la clé étrangère refuse toute autre valeur |
 | [`referentiel_autorisations_cabinet`](referentiel_autorisations_cabinet.md) | Site (globale) | nouvelle | Les huit cases que le client coche pour le cabinet lié ou l'expert-comptable déclaré. |
 | [`partages_dossier`](partages_dossier.md) | Lien (société cliente) | nouvelle | Le second jeu du client : ce que son dossier partage avec le cabinet lié, hors des pièces des établissements. |
 | [`referentiel_partages_dossier`](referentiel_partages_dossier.md) | Site (globale) | nouvelle | Les cinq partages du dossier. |
 | [`etablissements_cabinet`](etablissements_cabinet.md) | Lien (société cliente) | existe | aucun : lue par LienCabinet, société explicite |
-| [`comptes_expert_comptable`](comptes_expert_comptable.md) | Lien (société cliente) | existe | CompteExpertComptable · BelongsToSociete |
+| [`comptes_expert_comptable`](comptes_expert_comptable.md) | Lien (société cliente) | à changer | CompteExpertComptable · BelongsToSociete |
 
 ## Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable
 

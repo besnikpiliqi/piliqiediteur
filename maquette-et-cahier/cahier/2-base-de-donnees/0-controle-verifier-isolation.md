@@ -97,6 +97,11 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `actions_traitees` | ETABLISSEMENT | 0 |
 | `liens_des_devis` | ETABLISSEMENT | 0 |
 | `reponses_des_devis` | ETABLISSEMENT | 3 |
+| `comptes_paiement_en_ligne` | ETABLISSEMENT | 6 |
+| `liens_paiement` | ETABLISSEMENT | 6 |
+| `paiements_en_ligne` | ETABLISSEMENT | 6 |
+| `remboursements_signales` | ETABLISSEMENT | 4 |
+| `versements_prestataire` | ETABLISSEMENT | 4 |
 | `factures_achat` | ETABLISSEMENT | 5 |
 | `lignes_achat` | ETABLISSEMENT | 1 |
 | `avoirs_fournisseur` | ETABLISSEMENT | 2 |

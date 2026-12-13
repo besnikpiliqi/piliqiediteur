@@ -5,7 +5,7 @@
 - Nom dans le code existant : `users`
 - Migration existante : `database/migrations/0001_01_01_000001_create_users_table.php`
 - État : à changer
-- Ce qui change : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné
+- Ce qui change : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; étude de la partie 23 (C23.2) : le lien porte l'uuid public de sa ligne et un secret ; `nouvelle_adresse_jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel
 - Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `users`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : User, sans scope (lu par l'authentification), sa société fixée pour toujours
-- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné
+- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; uuid public du lien, empreinte sans unicité (C23.2)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@
 | `signaler_le_prochain_mot_de_passe` | boolean | non | false |  |
 | `jeton_acces_redonne` | uuid | oui | — | secret : jeton du lien de l'accès redonné |
 | `nouvelle_adresse` | varchar(255) | oui | — |  |
-| `nouvelle_adresse_jeton_hache` | char(64) | oui | — | secret : jeton haché du lien de confirmation de la nouvelle adresse ; unique |
+| `nouvelle_adresse_jeton_hache` | char(64) | oui | — | secret : empreinte SHA-256 du secret du lien de confirmation de la nouvelle adresse ; comparée en temps constant ; sans unicité (C23.2) |
 | `nouvelle_adresse_expire_le` | timestamptz | oui | — |  |
 | `remember_token` | varchar(100) | oui | — | secret : jeton de la connexion gardée |
 | `numero_des_sessions` | integer | non | 0 | numéro des sessions du compte : chaque session reçoit celui du compte à sa connexion et ne vaut que tant qu'il est le même ; la suspension, le retrait et chaque accès redonné l'augmentent de un, dans la même écriture que le statut ou l'accès, et ferment ainsi aussitôt toutes les sessions du compte, qui ne reviennent pas à sa réactivation ni à sa réintégration (la personne se reconnecte) |
@@ -49,7 +49,6 @@
 
 - Unicités :
   - (uuid)
-  - (nouvelle_adresse_jeton_hache)
   - (societe_id, id)
   - users_un_proprietaire_par_societe : (societe_id) où role_societe = 'proprietaire'
   - users_adresse_de_connexion : (email) où role_societe = 'proprietaire'
@@ -76,6 +75,8 @@
 - Un membre_cabinet n'a d'affectations, sans rôle, que dans les établissements de son cabinet, avec les autorisations d'établissement que le propriétaire du cabinet lui coche, jamais précochées ; il n'a aucune autorisation de société et n'ouvre jamais son compte avec son identifiant (`cabinets.md`, « Équipe du cabinet »).
 - La double authentification d'un compte est dans doubles_authentifications, obligatoire pour tout compte d'un cabinet (module 2).
 - numero_des_sessions est le seul moyen de fermer les sessions d'un compte (`comptes-et-equipe.md`, « Suspension et retrait » et « Accès perdu ») : PILIQI le garde dans la session à la connexion et le compare à celui du compte à chaque requête, comme la maquette à chaque appel (`base/session.js`) ; une session dont le numéro n'est plus celui du compte est fermée, et la suspension, le retrait et l'accès redonné effacent aussi remember_token. users_sessions_fermees_sans_retour garantit en base qu'aucune de ces écritures n'oublie de l'augmenter et qu'il ne redescend jamais.
+
+- Aucune unicité sur `nouvelle_adresse_jeton_hache` (C23.2 de l'étude de la partie 23, comme C22.2) : l'uuid public, tiré au hasard, désigne la ligne comme tout uuid (RG-BD-06) ; le secret se compare à son empreinte en temps constant ; un lien inconnu, faux, expiré ou d'une autre société reçoit la même réponse.
 
 ## Contrôle de la nuit
 

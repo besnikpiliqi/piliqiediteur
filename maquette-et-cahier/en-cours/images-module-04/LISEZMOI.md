@@ -118,7 +118,7 @@ Chaque question est dessinée avec la réponse « a » de l’étude, sans que l
 | Q4.5 | Autorisation nouvelle « Clients : exporter la liste », jamais précochée ; le bouton « Exporter » en dépend. | E4.1 |
 | Q4.6 | PILIQI propose dans l’« À faire » d’anonymiser une fiche de particulier inactive depuis 3 ans ; la société confirme. N4.5 et N4.6 sont donc dessinés. | N4.5, N4.6, E4.1 (« À faire »), E4.3 (fiche anonymisée) |
 | Q4.7 | Quantité entière ; un champ « Unité » choisi sur le service (quart d’heure, heure…). | E4.6 |
-| Q4.8 | Le cabinet reprend à la demande l’identité du dossier : bouton « Reprendre l’identité du dossier » de la fiche client d’un établissement de cabinet. Pas dessiné : voir plus bas. | aucun écran |
+| Q4.8 | Le cabinet reprend à la demande l’identité du dossier : bouton « Reprendre l’identité du dossier » de la fiche client d’un établissement de cabinet. Dessiné dans `E4.3-fiche-client-reprendre-l-identite` (réponse a appliquée, décision de l’éditeur du 13/12/2026). | E4.3 |
 
 Autres choix de Claude, à confirmer : « Fournisseurs » prend place dans le menu de l’espace de la société, après « Les caisses » (la maquette actuelle n’a aucun menu ni page de fournisseurs côté société) ; le message de refus de Chorus Pro quand une entité publique n’a ni n° d’engagement ni code service est un simple avertissement, la règle disant seulement « avec un message ».
 
@@ -126,7 +126,7 @@ Autres choix de Claude, à confirmer : « Fournisseurs » prend place dans le me
 
 - **N4.8** (copier vers un autre établissement) : Q4.4, choix a, rien ne se copie, donc aucun écran.
 - **N4.9** (fusionner) : Q4.2, choix a, pas de fusion, donc aucun écran ; la ligne « Doublon archivé » est dessinée dans E4.3.
-- **Q4.8** (« Reprendre l’identité du dossier ») : non dessiné. La maquette actuelle n’a pas de fiche client figée pour un établissement de cabinet ; le geste reste à dessiner si l’éditeur retient la réponse a.
+- **Q4.8** (« Reprendre l’identité du dossier ») : dessiné (voir « Remise et redessins du 13/12/2026 »).
 - **F4.1** (mot « magasin ») : déjà corrigé dans la maquette actuelle, rien à proposer. **F4.9** (encadrés « Proposé » de la démonstration) : retirés de toutes les pages figées, aucune page ne leur est consacrée. **F4.10** (chiffres lus dans tous les documents) : sans effet visible sur l’image, aucune page.
 - **E4.9** (recherche du client dans la caisse : SIREN et ville sous le nom, puce « Archivé ») : non dessiné ; la caisse est de la partie 6, et son état « recherche ouverte » n’est pas dans les écrans que j’ai figés. À dessiner avec la partie 6.
 - **E4.1, E4.5** : les états « compte sans droit de création » et « lecture seule » ne sont pas dessinés ; seule la garde du bouton est dessinée, dans F4.6, F4.7 et F4.8. **N4.1** : l’état « page non ouverte à votre compte » n’est pas dessiné (la page n’apparaît simplement pas dans le menu).
@@ -319,6 +319,15 @@ Les textes ci-dessous ne sont pas écrits mot pour mot dans une règle ; ils son
 | 12 place de la Mairie, 94000 Val-des-Roches · SIRET 001 116 979 06894 | E4.10-creer-facture-entite-publique |
 | Cette facture va à une entité publique : elle ne part pas par la plateforme. Déposez son PDF sur Chorus Pro. | E4.10-creer-facture-entite-publique |
 | SIREN 007 731 730 · Lyon · recherche par nom, SIREN ou SIRET | E4.11-nouvelle-facture-d-achat-fournisseur et 1 autre(s) |
+
+## Remise et redessins du 13/12/2026
+
+Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
+
+- **Q4.8, recommandation appliquée (a)** : nouvelle page `E4.3-fiche-client-reprendre-l-identite` : sur la fiche d’un client lié de l’établissement du cabinet, le bouton « Reprendre l’identité du dossier » ouvre une fenêtre qui montre ce qui change (dénomination, SIREN, adresse, lus au moment du geste) avant de recopier ; les documents déjà émis ne changent pas. Règle : `cabinets.md`.
+- **E4.10 (entité publique)** : le message ne promet plus l’envoi vers Chorus Pro ; il dit « Cette facture va à une entité publique. Tant que SUPER PDP n’a pas confirmé l’envoi vers Chorus Pro, elle reste hors plateforme : déposez son PDF sur Chorus Pro. » (Q9.2, décision de Claude du 13/12/2026, `facture-electronique.md`). Seule `E4.10-creer-facture-entite-publique` est refaite.
+- **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » à côté de « Ce que je vais faire » ; chaque ligne « Changé » ou « Refait » cite sa règle, et une différence sans règle est remise comme dans la maquette (« Remis comme dans la maquette »).
+- Les lignes « Vocabulaire » (« Magasin » devient « Établissement ») gardent leur règle, `societe-et-etablissements.md`.
 
 ## Reprise des règles
 

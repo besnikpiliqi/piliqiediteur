@@ -60,7 +60,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 <body>
 <main class="page">
   <h1>Partie 6 · ventes, paiements, avoirs, caisse sécurisée et clôtures</h1>
-  <p class="chapeau">126 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (504 images, au facteur 2, plus 36 images de départ) : 48 écrans nouveaux, 61 ajouts aux écrans existants et 17 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q6.1 à Q6.8), les images de départ et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
+  <p class="chapeau">126 écrans, chacun en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (504 images, au facteur 2, plus 36 images de départ) : 48 écrans nouveaux, 61 ajouts aux écrans existants et 17 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s’ouvre aussi en page HTML autonome ; les recommandations appliquées pour les questions (Q6.1 à Q6.8), les images de départ et les textes proposés sont dans <code>LISEZMOI.md</code>.</p>
   <ul class="sommaire">
     <li class="sommaire__groupe">Écrans nouveaux</li>
     <li><a href="#sec-N6.1">N6.1 · Transformer un ticket en facture</a></li>
@@ -581,10 +581,10 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="N6.8-acompte-sans-devis-sombre-390.webp" alt="Encaisser un acompte · paiement sans devis, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
-  <h3 id="sec-N6.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N6.9 · Rembourser — Dessiné avec le choix a de Q6.1 : il va contre la règle « Rien n’est jamais remboursé » (C1).</h3>
+  <h3 id="sec-N6.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N6.9 · Rembourser — Décision de l’éditeur du 12/12/2026 (Q6.1 et C1) : le geste note un remboursement, PILIQI ne fait aucune opération de banque.</h3>
   <section class="ecran" id="N6.9-rembourser">
     <div class="ecran__tete"><h3>Rembourser</h3><span class="etiquette">Nouveau</span><span class="fichier">N6.9-rembourser</span></div>
-    <p>La fenêtre depuis la fiche d’un avoir dont le crédit reste au client : le crédit, le motif (liste fermée), le montant (au plus le crédit), le moyen du paiement d’origine proposé, « Remboursé le ». Une ligne du registre signé, un total à part dans le relevé de caisse et la clôture, une autorisation « Rembourser un client ». <a href="N6.9-rembourser.html">Ouvrir la page</a></p>
+    <p>La fenêtre depuis la fiche d’un avoir dont le crédit reste au client, ou depuis un bon d’avoir : le crédit, le montant (au plus le crédit), le mode, la date du remboursement et sa référence. PILIQI note le remboursement, avec une ligne du registre signé et un total à part dans le relevé de caisse et la clôture ; le compte doit pouvoir créer un avoir et encaisser dans l’établissement. <a href="N6.9-rembourser.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N6.9-rembourser-clair-1280.webp" alt="Rembourser, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N6.9-rembourser-sombre-1280.webp" alt="Rembourser, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -608,7 +608,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N6.9-rembourser-especes">
     <div class="ecran__tete"><h3>Rembourser · en espèces</h3><span class="etiquette">Nouveau</span><span class="fichier">N6.9-rembourser-especes</span></div>
-    <p>Un remboursement en espèces sans caisse ouverte : la caisse personnelle s’ouvre avec lui, et ses espèces sortent du tiroir, comptées à part dans le relevé ; le moyen n’est pas celui d’origine, la case est cochée. <a href="N6.9-rembourser-especes.html">Ouvrir la page</a></p>
+    <p>Un remboursement en espèces : il sort de la caisse ouverte de la personne qui le note, dont le relevé le compte à part ; le mode n’est pas celui d’origine, la case « Accord exprès du client pour un autre moyen » est cochée ; au-delà de 1 000,00 €, les espèces sont refusées. <a href="N6.9-rembourser-especes.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N6.9-rembourser-especes-clair-1280.webp" alt="Rembourser · en espèces, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N6.9-rembourser-especes-sombre-1280.webp" alt="Rembourser · en espèces, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1001,7 +1001,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E6.4-avoirs-colonne-rembourse">
     <div class="ecran__tete"><h3>Avoirs · colonne « Remboursé »</h3><span class="etiquette">Ajout</span><span class="fichier">E6.4-avoirs-colonne-rembourse</span></div>
-    <p>Une colonne « Remboursé » : la part du crédit rendue au client dans les cas de la loi ; « — » quand rien n’a été remboursé. <a href="E6.4-avoirs-colonne-rembourse.html">Ouvrir la page</a></p>
+    <p>Une colonne « Remboursé » : la part du crédit que le vendeur a rendue au client et noté (mode, date, montant, référence) ; « — » quand rien n’a été remboursé. <a href="E6.4-avoirs-colonne-rembourse.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.4-avoirs-colonne-rembourse-clair-1280.webp" alt="Avoirs · colonne « Remboursé », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.4-avoirs-colonne-rembourse-sombre-1280.webp" alt="Avoirs · colonne « Remboursé », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1013,7 +1013,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E6.4-fiche-avoir-rembourser">
     <div class="ecran__tete"><h3>Fiche d’un avoir · « Rembourser »</h3><span class="etiquette">Ajout</span><span class="fichier">E6.4-fiche-avoir-rembourser</span></div>
-    <p>Sur la fiche d’un avoir dont le crédit reste au client : le bouton « Rembourser » (autorisation « Rembourser un client ») ; il ouvre l’écran N6.9. <a href="E6.4-fiche-avoir-rembourser.html">Ouvrir la page</a></p>
+    <p>Sur la fiche d’un avoir dont le crédit reste au client : le bouton « Rembourser », pour un compte autorisé à créer un avoir et à encaisser dans l’établissement ; il ouvre l’écran N6.9. <a href="E6.4-fiche-avoir-rembourser.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.4-fiche-avoir-rembourser-clair-1280.webp" alt="Fiche d’un avoir · « Rembourser », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.4-fiche-avoir-rembourser-sombre-1280.webp" alt="Fiche d’un avoir · « Rembourser », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1271,7 +1271,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   <h3 id="sec-E6.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E6.10 · Nouvel avoir — Le motif en liste, l’aperçu de l’imputation, les refus et l’avertissement de détaxe, l’avoir d’acompte.</h3>
   <section class="ecran" id="E6.10-avoir-motif-en-liste">
     <div class="ecran__tete"><h3>Nouvel avoir · motif en liste</h3><span class="etiquette">Ajout</span><span class="fichier">E6.10-avoir-motif-en-liste</span></div>
-    <p>Le motif de l’avoir se choisit dans une liste : « Retour d’articles », « Erreur de prix », « Geste commercial », « Annulation » et « Autre », qui exige un texte ; le motif s’imprime sur l’avoir et s’inscrit au journal d’audit. <a href="E6.10-avoir-motif-en-liste.html">Ouvrir la page</a></p>
+    <p>Le motif de l’avoir se choisit dans une liste : « Retour d’articles », « Erreur de prix », « Geste commercial », « Annulation » et « Autre », qui exige un texte ; le motif s’imprime sur l’avoir et s’inscrit au journal d’audit. Le vendeur coche aussi ce que devient le crédit qui reste : « Avoir » ou « Remboursement », avec son mode. <a href="E6.10-avoir-motif-en-liste.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.10-avoir-motif-en-liste-clair-1280.webp" alt="Nouvel avoir · motif en liste, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.10-avoir-motif-en-liste-sombre-1280.webp" alt="Nouvel avoir · motif en liste, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1283,7 +1283,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E6.10-avoir-apercu-de-l-imputation">
     <div class="ecran__tete"><h3>Nouvel avoir · aperçu de l’imputation du crédit</h3><span class="etiquette">Ajout</span><span class="fichier">E6.10-avoir-apercu-de-l-imputation</span></div>
-    <p>Avant l’émission, l’aperçu dit où le crédit ira : ici sur la facture FAC-MTR-2027-000394, dont il solde le reste dû ; ce qui a déjà été payé devient un bon d’avoir, jamais un remboursement. <a href="E6.10-avoir-apercu-de-l-imputation.html">Ouvrir la page</a></p>
+    <p>Avant l’émission, l’aperçu dit où le crédit ira : ici sur la facture FAC-MTR-2027-000394, dont il solde d’abord le reste dû ; pour le reste du crédit, le vendeur coche « Avoir » (bon d’avoir) ou « Remboursement » avec son mode. <a href="E6.10-avoir-apercu-de-l-imputation.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.10-avoir-apercu-de-l-imputation-clair-1280.webp" alt="Nouvel avoir · aperçu de l’imputation du crédit, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.10-avoir-apercu-de-l-imputation-sombre-1280.webp" alt="Nouvel avoir · aperçu de l’imputation du crédit, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1319,7 +1319,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E6.10-avoir-detaxe">
     <div class="ecran__tete"><h3>Nouvel avoir · ticket avec bordereau de détaxe</h3><span class="etiquette">Ajout</span><span class="fichier">E6.10-avoir-detaxe</span></div>
-    <p>Un ticket qui porte un bordereau de détaxe se crédite, mais l’émission avertit d’annuler ce bordereau dans PABLO, puis d’en émettre un nouveau s’il reste des articles ; le ticket l’indique jusqu’à l’annulation. <a href="E6.10-avoir-detaxe.html">Ouvrir la page</a></p>
+    <p>Un ticket qui porte un bordereau de détaxe se crédite, mais l’émission avertit d’annuler ce bordereau dans PABLO, puis d’en émettre un nouveau s’il reste des articles ; le ticket l’indique jusqu’à l’annulation. Le vendeur coche aussi ce que devient le crédit qui reste : « Avoir » ou « Remboursement », avec son mode. <a href="E6.10-avoir-detaxe.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.10-avoir-detaxe-clair-1280.webp" alt="Nouvel avoir · ticket avec bordereau de détaxe, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.10-avoir-detaxe-sombre-1280.webp" alt="Nouvel avoir · ticket avec bordereau de détaxe, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1331,7 +1331,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E6.10-avoir-d-acompte">
     <div class="ecran__tete"><h3>Nouvel avoir · avoir d’acompte</h3><span class="etiquette">Ajout</span><span class="fichier">E6.10-avoir-d-acompte</span></div>
-    <p>Un acompte en trop, devis réduit ou annulé : l’avoir d’acompte le constate et donne un crédit au client ; rien n’est remboursé, et la TVA se minore quand ce crédit est utilisé. <a href="E6.10-avoir-d-acompte.html">Ouvrir la page</a></p>
+    <p>Un acompte en trop, devis réduit ou annulé : l’avoir d’acompte le constate et donne un crédit au client, que le vendeur laisse en avoir ou rembourse dans le mode qu’il choisit ; la TVA se minore quand ce crédit est utilisé. Le vendeur coche aussi ce que devient le crédit qui reste : « Avoir » ou « Remboursement », avec son mode. <a href="E6.10-avoir-d-acompte.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E6.10-avoir-d-acompte-clair-1280.webp" alt="Nouvel avoir · avoir d’acompte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E6.10-avoir-d-acompte-sombre-1280.webp" alt="Nouvel avoir · avoir d’acompte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>

@@ -8,7 +8,7 @@
 - Chaque page HTML est autonome, du même nom que ses images, sans script ni appel extérieur ; la police Inter est intégrée et les icônes sont en SVG dans la page. Les fenêtres sont dessinées ouvertes, la page derrière elles est `inert`.
 - Chaque page existe en mode clair et sombre, à 1 280 et à 390 px, en WebP sans perte au facteur 2 : `<page>-<clair|sombre>-<1280|390>.webp`.
 - Chaque page porte en tête une bande « Annotation de maquette · ne se code pas » : une ligne par point, qui commence par « Nouveau · », « Ajout · » ou « Correction proposée · » puis le repère, par la décision de l’étude qui s’y applique (« R63 · » à « R73 · », « D1 » à « D11 » de l’étude), par « Cn » (contradiction) ou par « Q7.n, choix par défaut a : … » quand la page dépend d’une question ouverte. Cette bande n’est pas un écran.
-- **Contradictions** : 14 pages vont contre une règle installée de l’éditeur. Leur bande commence par « Cn · contre la règle « … » de l’éditeur : proposé par Claude, ne se code pas avant sa réponse » ; chacune est une page à part, et aucune page qui suit une règle installée n’en reprend un élément. Ce sont : C1 (nouvelle version d’un devis et état « Remplacé »), C2 (le PDF dès la première visite du lien), C3 (rétractation en ligne sur le lien, après l’acceptation), C4 (client professionnel protégé comme un particulier), C6 (rétractation ouverte pendant la suspension de la société), C7 (devis sans droit de rétractation) et « C1 de la partie 6 » (rendre au client ce qu’il a payé). C5 (monnaie du devis) ne se dessine pas : Q7.7, choix a, garde l’euro seul.
+- **Contradictions** : C1 à C7 sont des décisions de l’éditeur du 10/12/2026 ; leur bande commence par « Cn · décision de l’éditeur du 10/12/2026 » et cite la règle (la règle installée a été mise à jour). Les 14 pages concernées sont dessinées chacune à part ; chacune est une page à part, et aucune page qui suit une règle installée n’en reprend un élément. Ce sont : C1 (nouvelle version d’un devis et état « Remplacé »), C2 (le PDF dès la première visite du lien), C3 (rétractation en ligne sur le lien, après l’acceptation), C4 (client professionnel protégé comme un particulier), C6 (rétractation ouverte pendant la suspension de la société), C7 (devis sans droit de rétractation) et le remboursement de ce que le client a payé (décision de l’éditeur du 12/12/2026). C5 (monnaie du devis) ne se dessine pas : Q7.7, choix a, garde l’euro seul.
 - **Dit une fois ici, pas sur chaque page** : les écrans nouveaux sont dessinés dans le style des modules 1 à 3 (`module-7.css` n’ajoute que ce qui manquait) ; les ajouts et les corrections gardent l’écran existant figé tel que la maquette le rend, et seule la partie encadrée est nouvelle : l’ajout est entouré d’un liseré en tirets avec l’étiquette « Ajout », la correction est encadrée avec l’étiquette « Correction proposée » et la bande dit « Aujourd’hui : … Proposé : … ». Aucun écran existant n’est redessiné.
 - **La page publique du client** (N7.1) porte l’identité de l’établissement, jamais la marque PILIQI ni « Se connecter » : elle n’a ni menu ni couleur d’interface, et son pied reprend les liens du pied des pages publiques de la maquette (mentions légales, politique de confidentialité, conditions générales d’utilisation, aide) ; le médiateur de la consommation s’imprime au pied du PDF, pas sur cette page. Elle ne dit rien d’un autre établissement ni d’une autre société ; un lien qui ne vaut pas dit seulement « Ce lien n’est pas valable. ».
 - Aucun écran n’appelle le serveur pour un geste qui ne change que l’affichage (aperçu d’un e-mail, liste ouverte, filtre) ; le mot « magasin » n’apparaît nulle part : PILIQI parle d’établissements. Rien dans le panneau d’un établissement ne laisse deviner un autre établissement ni une autre société ; une ligne ne s’y désigne jamais par son `id`.
@@ -203,11 +203,11 @@ Dates ancrées au 03/12/2027 (un vendredi) ; la société est « Mobile Express 
 
 ## Choix par défaut pour les questions ouvertes
 
-Chaque question est dessinée avec la réponse « a » de l’étude, sans que l’éditeur ait encore tranché. Si l’éditeur choisit une autre réponse, les écrans concernés sont à refaire. Chaque page concernée le dit dans sa bande (« Q7.n, choix par défaut a : … »).
+Chaque question est dessinée avec la réponse « a » de l’étude, sans que l’éditeur ait encore tranché. Si l’éditeur choisit une autre réponse, les écrans concernés sont à refaire. Chaque page concernée le dit dans sa bande (« Q7.n, recommandation appliquée (a) : … » ou « Cn · décision de l’éditeur du 10/12/2026 »).
 
 | Question | Choix dessiné (a) | Où il se voit |
 |---|---|---|
-| Q7.1 | Une nouvelle version numérotée remplace l’ancienne, qui reste lisible et figée ; un devis émis ne se modifie plus. Contraire à la règle actuelle : page C1. | E7.1 (état « Remplacé ») |
+| Q7.1 | Une nouvelle version numérotée remplace l’ancienne, qui reste lisible et figée ; un devis émis ne se modifie plus. Décision de l’éditeur du 10/12/2026 (C1), dans `devis.md` : « Modifier » devient « Nouvelle version ». | E7.1 (état « Remplacé ») |
 | Q7.2 | « Rappeler au client », à la main : même lien, une fois par jour au plus, dès le troisième jour qui suit l’envoi, jusqu’à la fin de la validité. | E7.2, E7.1, F7.8 |
 | Q7.3 | « Dupliquer » un devis, aux prix d’aujourd’hui ; aucun modèle nommé : N7.10 n’est pas dessiné. | E7.2 (brouillon) |
 | Q7.4 | L’état de remise seulement ; aucune mesure d’ouverture du lien. | N7.2, E7.1, E7.2, E7.6, E7.7 |
@@ -231,7 +231,7 @@ Chaque question est dessinée avec la réponse « a » de l’étude, sans que l
 ## Points à trancher par l’éditeur, vus en dessinant
 
 - **« avant le JJ/MM »** : la règle écrit « avant le JJ/MM » pour trois messages, et le jour qu’elle désigne n’est pas le même. D5 (« interdit de recevoir un paiement avant le 09/12 ») : le premier jour où l’on peut encaisser, après le septième jour qui suit la signature du 01/12. D10 (« Le visa devait être obtenu avant le 01/10 ») : le lendemain du dernier jour permis (30/09), comme pour D5, car un visa daté du 30/09 est permis. D9 (« Déclaration de l’acquéreur attendue avant le 10/MM ») : dessinée « au plus tard le 10/12/2027 », car la règle dit « au plus tard le 10 du mois qui suit ». À confirmer.
-- **L’avoir de la rétractation ne rembourse rien** : le crédit reste un bon d’avoir (« rien n’est jamais remboursé »), alors que la loi veut que le client reçoive ce qu’il a payé dans les quatorze jours ; c’est la page « C1 de la partie 6 ».
+- **L’avoir de la rétractation** : le client reçoit ce qu’il a payé dans les quatorze jours (L. 221-24) ; l’avoir se rembourse dans le mode choisi, PILIQI notant le remboursement sans opération de banque (décision de l’éditeur du 12/12/2026, `paiements-et-avoirs.md`) ; la ligne « À faire » dit « Remboursez … ».
 - **Le compte des preuves de l’« À faire » de la société** (7 ventes exonérées ou bordereaux) est un exemple : la maquette actuelle le tire au hasard ; il doit lire les statuts gardés.
 
 ## Contrôles faits
@@ -446,6 +446,18 @@ Sont aussi de moi, sans figurer dans ce tableau : les phrases des bandes (résum
 | Au plus tôt la date d’émission du devis, au plus tard aujourd’hui. | E7.2-devis-noter-le-refus |
 | Entre professionnels, la loi limite le délai à 60 jours après la date de la facture, ou 45 jours fin de mois. | F7.9-factures-et-devis-delai-fin-de-mois et 1 autre(s) |
 | Cochée, l’échéance est le dernier jour du mois où tombe la date d’émission plus le délai, et le délai ne dépasse pas 45 jours. | F7.9-factures-et-devis-delai-fin-de-mois et 1 autre(s) |
+
+## Remise et redessins du 13/12/2026
+
+Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
+
+- **C1 à C7** : ce ne sont plus des contradictions en attente ; leurs bandes disent « Cn · décision de l’éditeur du 10/12/2026 » et citent leur règle (`devis.md`, `documents-de-vente.md`). Les questions Q7.n portent « recommandation appliquée (a) ».
+- **E7.2 « Nouvelle version »** : la fenêtre de confirmation, la fiche d’un devis envoyé (envois) et la liste des devis disent « Nouvelle version » au lieu de « Modifier » : la nouvelle version remplace l’ancienne (`devis.md`).
+- **N7.1 société suspendue** : la page du lien ne dessine plus de rétractation ; elle renvoie le client à l’établissement (C6, décision du 10/12/2026).
+- **C4 et C7** : la fiche d’un client professionnel porte « Cinq salariés au plus » ; le devis d’un client professionnel protégé dit « Pas de droit de rétractation » avec son motif.
+- **E7.9 « À faire »** : « Remboursez … (L. 221-24) » quand un devis rétracté a reçu un acompte.
+- **Écrans « Correction proposée » triés** : F7.1, F7.2, F7.3, F7.4, F7.5, F7.7 et F7.10 gardés avec leur règle (`documents-de-vente.md`, `territoires-et-ventes-hors-de-france.md`, `catalogue.md`, `devis.md`, `ecrans.md`) ; les écarts « Sélectionnez une option » viennent de l’état de la liste et sont dits « pas le même état ».
+- **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » à côté de « Ce que je vais faire » ; chaque ligne « Changé » ou « Refait » cite sa règle, et une différence sans règle est remise comme dans la maquette (« Remis comme dans la maquette »).
 
 ## Reprise des règles
 

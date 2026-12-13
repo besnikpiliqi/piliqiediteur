@@ -175,6 +175,14 @@ Chaque image (396) a été capturée à partir de sa page, puis contrôlée : po
 - Les classes `chips`, `pg-sec-ic` et `db-stk` des écrans existants (E3.11, F3.15 fiche, E3.5 société, E3.8) n’ont aucune règle dans les feuilles de la maquette : elles étaient déjà sans style, rien n’est donc changé à l’aspect.
 - `module-1.css` n’est pas joint : ses règles sont déjà dans les feuilles de la maquette intégrées aux pages figées.
 
+## Remise et redessins du 13/12/2026
+
+Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
+
+- **F3.15** (« échéance vers le … ») : gardée. Une règle l’exige : `declaration-de-tva.md` (« Échéance ») veut que les rappels et la page TVA disent « vers le JJ », avec la bulle « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. », et « à la date de votre espace professionnel sur impots.gouv.fr » quand la société n’a saisi aucun jour. La source de l’écran cite cette règle.
+- **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » à côté de « Ce que je vais faire » ; chaque ligne « Changé » ou « Refait » cite sa règle, et une différence sans règle est remise comme dans la maquette (« Remis comme dans la maquette »).
+- **Images** : seules les deux images de `F3.15-tva-de-la-societe-echeance-vers-le` ont été refaites ; les autres pages n’ont pas changé.
+
 ## Textes proposés
 
 330 textes écrits ou repris pour ces écrans, avec les écrans où ils se lisent.

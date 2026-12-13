@@ -185,11 +185,11 @@ Dates ancrées au 03/12/2027 (un vendredi) ; la société est « Mobile Express 
 
 ## Choix par défaut pour les questions ouvertes
 
-Chaque question est dessinée avec la réponse « a » de l’étude, sans que l’éditeur ait encore tranché. Si l’éditeur choisit une autre réponse, les écrans concernés sont à refaire. Chaque page concernée le dit dans sa bande (« Q6.n, choix par défaut a : … »), en première ligne pour N6.9 à N6.12, qui n’existent que si l’éditeur répond a.
+Chaque question est dessinée avec la réponse « a » de l’étude, sans que l’éditeur ait encore tranché. Si l’éditeur choisit une autre réponse, les écrans concernés sont à refaire. Chaque page concernée le dit dans sa bande (« Q6.n, recommandation appliquée (a) : … » ou « décision de l’éditeur du JJ/MM/AAAA »), sans condition : la recommandation (a) s’applique sans réponse, sauf quand elle irait contre une décision de l’éditeur (question laissée ouverte).
 
 | Question | Choix dessiné (a) | Où il se voit |
 |---|---|---|
-| Q6.1 | Un geste « Rembourser », limité aux cas de la loi, signé et compté à part. Il va contre « Rien n’est jamais remboursé » : la bande de N6.9 le dit (C1). | N6.9, E6.4 |
+| Q6.1 | Décision de l’éditeur du 12/12/2026 : un avoir reste en crédit ou se rembourse dans le mode choisi, PILIQI notant le remboursement sans faire d’opération de banque ; le geste « Noter le remboursement » est signé et compté à part. Règle : `paiements-et-avoirs.md`. | N6.9, E6.4, E6.10 |
 | Q6.2 | Une remise sur le total du panier, en % ou en €, répartie au centime sur les lignes. | E6.1 (remise et attente), E6.9 |
 | Q6.3 | Un panier mis en attente avec un nom libre, repris d’un clic, abandonné à la clôture. | N6.11, E6.1 (remise et attente) |
 | Q6.4 | Un comptage facultatif à la fermeture d’une caisse, un fond de caisse dans les réglages, un écart gardé sans rien changer aux ventes. | N6.4, N6.10, E6.6, E6.13 |
@@ -236,6 +236,15 @@ Sont aussi de moi, sans figurer dans ce tableau : les phrases des bandes (résum
 | Ce devis est expiré : il ne reçoit plus d’acompte. Prolongez-le ou faites-en un nouveau. | N6.8-acompte-devis-expire |
 | Le remboursement ne dépasse pas le crédit qui reste : 199,00 €. | N6.9-rembourser-refus-montant |
 | Aucune caisse n’est ouverte à votre nom : elle s’ouvre avec ce remboursement. | N6.9-rembourser-especes |
+
+## Remise et redessins du 13/12/2026
+
+Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
+
+- **Remboursement (Q6.1, C1)** : suit la décision de l’éditeur du 12/12/2026 (`paiements-et-avoirs.md`, « Retours et remboursements »). N6.9 est refaite en « Noter le remboursement » (modes de remboursement, accord exprès du client, règles des espèces) ; la liste des avoirs (colonne « Remboursé »), la fiche d’un avoir et E6.10 (motif, aperçu de l’imputation, détaxe, avoir d’acompte) montrent le bloc « Avoir » et « Remboursement ». N6.10 compte aussi les remboursements en espèces.
+- **N6.1, C2** : non redessinée ; la question reste ouverte parce que la recommandation (a) irait contre la décision de l’éditeur « Les tickets restent possibles » (`documents-de-vente.md`, « Facture à un professionnel ») ; la bande le dit.
+- **Écrans « Correction proposée » triés** : gardés avec leur règle, F6.1 (`caisse-et-clotures.md` : un ticket Z chaque jour, même à zéro ; comparée à « Clôtures de caisse »), F6.3 (`societe-et-etablissements.md`, `caisse-et-clotures.md`), F6.7 (`documents-de-vente.md`), F6.9 et F6.13 (`caisse-et-clotures.md`), F6.10 (`comptes-et-equipe.md`, `ecrans.md`), E6.4 avoir d’annulation (`paiements-et-avoirs.md`).
+- **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » à côté de « Ce que je vais faire » ; chaque ligne « Changé » ou « Refait » cite sa règle, et une différence sans règle est remise comme dans la maquette (« Remis comme dans la maquette »).
 
 ## Reprise des règles
 

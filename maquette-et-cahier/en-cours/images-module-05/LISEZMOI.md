@@ -122,7 +122,7 @@ Dates à partir du 03/12/2027. Les SIREN et SIRET qui figurent sur les pages pas
 | F5.10 | `F5.10-bouton-nouvel-avoir-fournisseur.html` | L’en-tête de la liste des avoirs fournisseur. | Correction proposée |
 | F5.11 | `F5.11-inventaire-bouton-actif.html` | Le bouton « Nouvel inventaire d’ouverture » de la liste. | Correction proposée |
 | F5.13 | `F5.13-bandeau-inventaire.html` | Le bandeau de la liste des inventaires. | Correction proposée |
-| F5.19 | `F5.19-numero-d-inventaire.html` | Le numéro de l’inventaire dans la liste. | Correction proposée |
+| F5.19 | `F5.19-numero-d-inventaire.html` | Le numéro de l’inventaire dans la liste, remis comme dans la maquette (« INV-MTR-2027-0001 ») : aucune règle ne le met sur six chiffres. | Remis comme dans la maquette |
 | F5.18 | `F5.18-brouillon-chez-un-grossiste.html` | Le fournisseur du brouillon de la liste des factures d’achat. | Correction proposée |
 | F5.20 | `F5.20-liste-vide-des-produits.html` | Le message d’une liste de produits sans produit. | Correction proposée |
 
@@ -141,7 +141,7 @@ Chaque question est dessinée avec la réponse « a » de l’étude, sans que l
 | Q5.7 | Avertissement sans refus pour une remise sous le prix d’achat. | E5.10, E5.3 |
 | Q5.8 | Onglet « Prix » de la fiche, avec le prix le plus bas des 30 derniers jours. | E5.2 |
 
-**C12, choix de Claude, en attente de l’éditeur.** L’avoir fournisseur sans retour (rabais, ristourne, escompte obtenu après coup) élargit une règle de l’éditeur : il est permis, sur le HT restant de la ligne ; il baisse le coût de ce qui reste en stock, et le reste est un rabais sur des marchandises déjà vendues (exemple : 30,00 € HT sur une ligne dont 10 pièces sur 17 restent en stock, soit 17,65 € de baisse de valeur et 12,35 € sur des produits vendus). Il est dessiné à part, dans `N5.3-avoir-sans-retour.html`, pour qu’on le retire sans toucher au reste.
+**C12, question laissée ouverte, parce qu’un avoir fournisseur sans retour irait contre la décision de l’éditeur de `achats-et-stock.md` (un avoir fournisseur rend des marchandises) ; la page garde son dessin et sa bande le dit.** L’avoir fournisseur sans retour (rabais, ristourne, escompte obtenu après coup) élargit une règle de l’éditeur : il est permis, sur le HT restant de la ligne ; il baisse le coût de ce qui reste en stock, et le reste est un rabais sur des marchandises déjà vendues (exemple : 30,00 € HT sur une ligne dont 10 pièces sur 17 restent en stock, soit 17,65 € de baisse de valeur et 12,35 € sur des produits vendus). Il est dessiné à part, dans `N5.3-avoir-sans-retour.html`, pour qu’on le retire sans toucher au reste.
 
 Autres choix de Claude, à confirmer : la « Note d’avoir à recevoir » se signale dans l’« À faire » comme un document du fournisseur manquant, sans délai de 30 jours (l’étude en proposait un) ; l’« À faire » lui-même n’est pas redessiné, la tuile « Note d’avoir à recevoir » de la liste des avoirs fournisseur (E5.7) en tient lieu ; l’état du stock à une date refuse une date à venir ; dans la liste des factures d’achat (E5.4), la nature, la monnaie et les puces d’état se montrent sous le numéro, et dans celle des avoirs fournisseur (E5.7) les dates du retour et de la note, pour que le tableau ne dépasse pas la largeur de l’écran.
 
@@ -248,6 +248,14 @@ Les textes ci-dessous ne figurent pas mot pour mot dans une règle : je les prop
 | Carte microSD 128 Go : il en reste 1, la vente en demande 2. Vous pouvez continuer : le stock passera à −1 et un avertissement vous le rappellera. | E5.10-caisse-contributions-et-avertissements |
 | Un e-mail récapitulatif des alertes du jour part chaque soir ; une alerte ne se répète pas le même jour pour le même produit. | E5.11-tableau-de-bord-stock-a-surveiller |
 | Les PDF et photos des factures reçues, rangés par fournisseur. Réservé au propriétaire de la société. | E5.12-telecharger-pieces-originales |
+
+## Remise et redessins du 13/12/2026
+
+Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
+
+- **F5.19 (numéro d’inventaire)** : remis comme dans la maquette. Aucune règle de `.claude/rules/` ne numérote l’inventaire d’ouverture ; les six chiffres de `documents-de-vente.md` valent pour les documents de vente. La correction reste une question, non appliquée.
+- **N5.3 (avoir sans retour, C12)** : non redessiné ; la question reste ouverte parce que la recommandation irait contre la décision de l’éditeur de `achats-et-stock.md` ; sa bande le dit.
+- **Avant et après** : chaque écran de la page de revue qui touche un écran existant montre « Tel qu’il est » à côté de « Ce que je vais faire » ; chaque ligne « Changé » ou « Refait » cite sa règle, et une différence sans règle est remise comme dans la maquette (« Remis comme dans la maquette »).
 
 ## Reprise des règles
 

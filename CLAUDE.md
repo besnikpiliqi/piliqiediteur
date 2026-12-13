@@ -63,6 +63,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Caisse sécurisée et clôtures, conservation et effacements | `caisse-et-clotures.md` |
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
 | Écrans | `ecrans.md` |
+| API et webhooks : jetons, ressources et forme de l'API v1, limites, journaux, webhooks et leurs envois, lectures permises hors portée (si l'éditeur accepte l'API) | `api-et-webhooks.md` |
 | E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
 | Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
 | Outillage : paquets, versions, base PostgreSQL, heures et fuseaux, tests, déploiement | `outillage.md` |

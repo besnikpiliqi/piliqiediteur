@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 14 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 14 · ce que le lien ouvre : lectures du cabinet et de l’expert-comptable déclaré</h1>
+  <p class="chapeau">56 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (224 images, au facteur 2, plus 80 images « Tel qu’il est ») : 29 écrans du cabinet modernisés (dont un retiré), 10 ajouts aux écrans existants, 2 corrections proposées, 15 écrans nouveaux. Voir LISEZMOI.md.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Écrans du cabinet modernisés</li>
+    <li><a href="#sec-R14.1">R14.1 · Ventes et achats</a></li>
+    <li><a href="#sec-R14.2">R14.2 · Charges</a></li>
+    <li><a href="#sec-R14.3">R14.3 · Stock et occasions</a></li>
+    <li><a href="#sec-R14.4">R14.4 · Télécharger les documents</a></li>
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E14.1">E14.1 · Charges de la société (080)</a></li>
+    <li><a href="#sec-E14.2">E14.2 · TVA de la société (081)</a></li>
+    <li><a href="#sec-E14.3">E14.3 · Télécharger les documents de la société (108)</a></li>
+    <li><a href="#sec-E14.4">E14.4 · Pages de la société en lecture seule (092, 093, 100, 106)</a></li>
+    <li><a href="#sec-E14.5">E14.5 · Journal d’audit de la société (102)</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F14.9">F14.9 · Types de charge montrés au comptable</a></li>
+    <li><a href="#sec-F14.10">F14.10 · « Votre tableau de bord »</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N14.1">N14.1 · Ventes et achats de l’espace de l’expert-comptable</a></li>
+    <li><a href="#sec-N14.2">N14.2 · État du stock à une date</a></li>
+    <li><a href="#sec-N14.3">N14.3 · Accueil « Bonjour » de l’expert-comptable</a></li>
+    <li><a href="#sec-N14.4">N14.4 · TVA sur la marge, ventes dans l’Union, e-reporting</a></li>
+  </ul>
+<h2 class="groupe">Écrans du cabinet modernisés</h2>
+  <p class="groupe__chapeau">Écrans de l’espace du cabinet, modernisés dans le style du module 2d, avec toutes leurs fonctionnalités ; l’onglet « Stock et occasions » est montré retiré. Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-R14.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R14.1 · Ventes et achats — Les journaux (ventes, achats, encaissements, clôtures de caisse), « Mois par mois » et « Suivi des pièces » du dossier (145, 159, 173 et 187 réunis), avec leurs fenêtres et leurs états.</h3>
+  <section class="ecran" id="R14.1-avant-votre-lien">
+    <div class="ecran__tete"><h3>Suivi des pièces · avant votre lien</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-avant-votre-lien</span></div>
+    <p>Suivi d’un exercice clos avant le lien. <a href="R14.1-avant-votre-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-avant-votre-lien-clair-1280.webp" alt="Suivi des pièces · avant votre lien, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-avant-votre-lien-sombre-1280.webp" alt="Suivi des pièces · avant votre lien, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-avant-votre-lien-clair-390.webp" alt="Suivi des pièces · avant votre lien, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-avant-votre-lien-sombre-390.webp" alt="Suivi des pièces · avant votre lien, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-cabinet-non-verifie">
+    <div class="ecran__tete"><h3>Ventes et achats · cabinet non vérifié</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-cabinet-non-verifie</span></div>
+    <p>Cabinet non vérifié : lecture arrêtée. <a href="R14.1-cabinet-non-verifie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-cabinet-non-verifie-clair-1280.webp" alt="Ventes et achats · cabinet non vérifié, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-cabinet-non-verifie-sombre-1280.webp" alt="Ventes et achats · cabinet non vérifié, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-cabinet-non-verifie-clair-390.webp" alt="Ventes et achats · cabinet non vérifié, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-cabinet-non-verifie-sombre-390.webp" alt="Ventes et achats · cabinet non vérifié, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-case-close">
+    <div class="ecran__tete"><h3>Ventes et achats · case fermée</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-case-close</span></div>
+    <p>Journaux fermés par le client. <a href="R14.1-case-close.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-case-close-clair-1280.webp" alt="Ventes et achats · case fermée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-case-close-sombre-1280.webp" alt="Ventes et achats · case fermée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-case-close-clair-390.webp" alt="Ventes et achats · case fermée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-case-close-sombre-390.webp" alt="Ventes et achats · case fermée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-export">
+    <div class="ecran__tete"><h3>Ventes et achats · exporter</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-export</span></div>
+    <p>Fenêtre d’export : CSV ou XLSX, colonnes fixes, nom du fichier. <a href="R14.1-export.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-export-clair-1280.webp" alt="Ventes et achats · exporter, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-export-sombre-1280.webp" alt="Ventes et achats · exporter, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-export-clair-390.webp" alt="Ventes et achats · exporter, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-export-sombre-390.webp" alt="Ventes et achats · exporter, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-huit-cases-fermees">
+    <div class="ecran__tete"><h3>Ventes et achats · huit cases fermées</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-huit-cases-fermees</span></div>
+    <p>Toutes les cases fermées : seuls les chiffres se lisent. <a href="R14.1-huit-cases-fermees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-huit-cases-fermees-clair-1280.webp" alt="Ventes et achats · huit cases fermées, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-huit-cases-fermees-sombre-1280.webp" alt="Ventes et achats · huit cases fermées, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-huit-cases-fermees-clair-390.webp" alt="Ventes et achats · huit cases fermées, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-huit-cases-fermees-sombre-390.webp" alt="Ventes et achats · huit cases fermées, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-journal-achats">
+    <div class="ecran__tete"><h3>Ventes et achats · journal des achats</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-journal-achats</span></div>
+    <p>Journal « Achats » : factures d’achat, rachats, factures du dépôt-vente et avoirs du fournisseur, avec les pastilles des papiers manquants. <a href="R14.1-journal-achats.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-journal-achats-clair-1280.webp" alt="Ventes et achats · journal des achats, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-achats-sombre-1280.webp" alt="Ventes et achats · journal des achats, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-journal-achats-clair-390.webp" alt="Ventes et achats · journal des achats, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-achats-sombre-390.webp" alt="Ventes et achats · journal des achats, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-journal-clotures">
+    <div class="ecran__tete"><h3>Ventes et achats · clôtures de caisse</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-journal-clotures</span></div>
+    <p>Journal « Clôtures de caisse » : une ligne par clôture du jour et la liste de ses tickets, chacun ouvrable en lecture. <a href="R14.1-journal-clotures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-journal-clotures-clair-1280.webp" alt="Ventes et achats · clôtures de caisse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-clotures-sombre-1280.webp" alt="Ventes et achats · clôtures de caisse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-journal-clotures-clair-390.webp" alt="Ventes et achats · clôtures de caisse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-clotures-sombre-390.webp" alt="Ventes et achats · clôtures de caisse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-journal-encaissements">
+    <div class="ecran__tete"><h3>Ventes et achats · encaissements</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-journal-encaissements</span></div>
+    <p>Journal « Encaissements » filtré par mode de paiement, avec le code de journal de chaque ligne. <a href="R14.1-journal-encaissements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-journal-encaissements-clair-1280.webp" alt="Ventes et achats · encaissements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-encaissements-sombre-1280.webp" alt="Ventes et achats · encaissements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-journal-encaissements-clair-390.webp" alt="Ventes et achats · encaissements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-encaissements-sombre-390.webp" alt="Ventes et achats · encaissements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-journal-ventes">
+    <div class="ecran__tete"><h3>Ventes et achats · journal des ventes</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-journal-ventes</span></div>
+    <p>Journal « Ventes » de novembre 2027 : une ligne par pièce avec son code de journal, une par clôture du jour, TVA par taux et par territoire, export et ZIP du mois. <a href="R14.1-journal-ventes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-journal-ventes-clair-1280.webp" alt="Ventes et achats · journal des ventes, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-ventes-sombre-1280.webp" alt="Ventes et achats · journal des ventes, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-journal-ventes-clair-390.webp" alt="Ventes et achats · journal des ventes, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-journal-ventes-sombre-390.webp" alt="Ventes et achats · journal des ventes, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-mois-par-mois">
+    <div class="ecran__tete"><h3>Ventes et achats · mois par mois</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-mois-par-mois</span></div>
+    <p>Vue « Mois par mois » : chiffres de novembre 2027 et tableau des mois de l’exercice. <a href="R14.1-mois-par-mois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-clair-1280.webp" alt="Ventes et achats · mois par mois, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-sombre-1280.webp" alt="Ventes et achats · mois par mois, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-clair-390.webp" alt="Ventes et achats · mois par mois, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-sombre-390.webp" alt="Ventes et achats · mois par mois, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-mois-par-mois-exercice">
+    <div class="ecran__tete"><h3>Ventes et achats · exercice en cours</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-mois-par-mois-exercice</span></div>
+    <p>Mois par mois en mode exercice, avec la mention de la journée pas encore clôturée. <a href="R14.1-mois-par-mois-exercice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-exercice-clair-1280.webp" alt="Ventes et achats · exercice en cours, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-exercice-sombre-1280.webp" alt="Ventes et achats · exercice en cours, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-exercice-clair-390.webp" alt="Ventes et achats · exercice en cours, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-par-mois-exercice-sombre-390.webp" alt="Ventes et achats · exercice en cours, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-mois-sans-piece">
+    <div class="ecran__tete"><h3>Suivi des pièces · mois sans pièce</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-mois-sans-piece</span></div>
+    <p>État vide du suivi des pièces. <a href="R14.1-mois-sans-piece.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-mois-sans-piece-clair-1280.webp" alt="Suivi des pièces · mois sans pièce, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-sans-piece-sombre-1280.webp" alt="Suivi des pièces · mois sans pièce, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-mois-sans-piece-clair-390.webp" alt="Suivi des pièces · mois sans pièce, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-mois-sans-piece-sombre-390.webp" alt="Suivi des pièces · mois sans pièce, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-piece-et-questions">
+    <div class="ecran__tete"><h3>Suivi des pièces · pièce et questions</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-piece-et-questions</span></div>
+    <p>Fenêtre d’une pièce du suivi : bon de rachat lu, fil des questions et gestes. <a href="R14.1-piece-et-questions.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-piece-et-questions-clair-1280.webp" alt="Suivi des pièces · pièce et questions, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-piece-et-questions-sombre-1280.webp" alt="Suivi des pièces · pièce et questions, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-piece-et-questions-clair-390.webp" alt="Suivi des pièces · pièce et questions, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-piece-et-questions-sombre-390.webp" alt="Suivi des pièces · pièce et questions, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-role-assistante">
+    <div class="ecran__tete"><h3>Suivi des pièces · rôle d’assistante</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-role-assistante</span></div>
+    <p>Suivi des pièces d’une assistante : elle pose des questions, elle ne marque pas traitée. <a href="R14.1-role-assistante.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-role-assistante-clair-1280.webp" alt="Suivi des pièces · rôle d’assistante, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-role-assistante-sombre-1280.webp" alt="Suivi des pièces · rôle d’assistante, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-role-assistante-clair-390.webp" alt="Suivi des pièces · rôle d’assistante, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-role-assistante-sombre-390.webp" alt="Suivi des pièces · rôle d’assistante, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-societe-suspendue">
+    <div class="ecran__tete"><h3>Ventes et achats · société suspendue</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-societe-suspendue</span></div>
+    <p>Société suspendue : lecture maintenue. <a href="R14.1-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-societe-suspendue-clair-1280.webp" alt="Ventes et achats · société suspendue, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-societe-suspendue-sombre-1280.webp" alt="Ventes et achats · société suspendue, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-societe-suspendue-clair-390.webp" alt="Ventes et achats · société suspendue, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-societe-suspendue-sombre-390.webp" alt="Ventes et achats · société suspendue, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-suivi-des-pieces">
+    <div class="ecran__tete"><h3>Ventes et achats · suivi des pièces</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-suivi-des-pieces</span></div>
+    <p>Suivi des pièces : états À traiter, Question et Traitée, réponse reçue, encaissements et règlement du déposant dans le suivi. <a href="R14.1-suivi-des-pieces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-suivi-des-pieces-clair-1280.webp" alt="Ventes et achats · suivi des pièces, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-suivi-des-pieces-sombre-1280.webp" alt="Ventes et achats · suivi des pièces, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-suivi-des-pieces-clair-390.webp" alt="Ventes et achats · suivi des pièces, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-suivi-des-pieces-sombre-390.webp" alt="Ventes et achats · suivi des pièces, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-ticket-ouvert">
+    <div class="ecran__tete"><h3>Ventes et achats · ticket ouvert</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-ticket-ouvert</span></div>
+    <p>Ticket de caisse lu depuis une clôture, avec son PDF. <a href="R14.1-ticket-ouvert.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-ticket-ouvert-clair-1280.webp" alt="Ventes et achats · ticket ouvert, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-ticket-ouvert-sombre-1280.webp" alt="Ventes et achats · ticket ouvert, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-ticket-ouvert-clair-390.webp" alt="Ventes et achats · ticket ouvert, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-ticket-ouvert-sombre-390.webp" alt="Ventes et achats · ticket ouvert, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.1-zip-du-mois">
+    <div class="ecran__tete"><h3>Ventes et achats · ZIP du mois</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.1-zip-du-mois</span></div>
+    <p>Fenêtre de préparation du ZIP du mois. <a href="R14.1-zip-du-mois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.1-zip-du-mois-clair-1280.webp" alt="Ventes et achats · ZIP du mois, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-zip-du-mois-sombre-1280.webp" alt="Ventes et achats · ZIP du mois, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.1-zip-du-mois-clair-390.webp" alt="Ventes et achats · ZIP du mois, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.1-zip-du-mois-sombre-390.webp" alt="Ventes et achats · ZIP du mois, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R14.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R14.2 · Charges — Les charges du dossier (114, 126, 146, 160, 174 et 188 réunis), selon le rôle de la personne et les établissements ouverts.</h3>
+  <section class="ecran" id="R14.2-charges-assistante">
+    <div class="ecran__tete"><h3>Charges · assistante</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-charges-assistante</span></div>
+    <p>Charges lues par l’assistante : saisie permise, validation refusée. <a href="R14.2-charges-assistante.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-charges-assistante-clair-1280.webp" alt="Charges · assistante, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-assistante-sombre-1280.webp" alt="Charges · assistante, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-charges-assistante-clair-390.webp" alt="Charges · assistante, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-assistante-sombre-390.webp" alt="Charges · assistante, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.2-charges-collaboratrice">
+    <div class="ecran__tete"><h3>Charges · collaboratrice comptable</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-charges-collaboratrice</span></div>
+    <p>Charges d’un dossier lues par la collaboratrice comptable : valider, renvoyer, corriger. <a href="R14.2-charges-collaboratrice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-charges-collaboratrice-clair-1280.webp" alt="Charges · collaboratrice comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-collaboratrice-sombre-1280.webp" alt="Charges · collaboratrice comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-charges-collaboratrice-clair-390.webp" alt="Charges · collaboratrice comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-collaboratrice-sombre-390.webp" alt="Charges · collaboratrice comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.2-charges-sans-report-du-credit">
+    <div class="ecran__tete"><h3>Charges · sans le report du crédit</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-charges-sans-report-du-credit</span></div>
+    <p>Charges avec deux établissements ouverts sur trois : TVA du mois sans le report du crédit. <a href="R14.2-charges-sans-report-du-credit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-charges-sans-report-du-credit-clair-1280.webp" alt="Charges · sans le report du crédit, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-sans-report-du-credit-sombre-1280.webp" alt="Charges · sans le report du crédit, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-charges-sans-report-du-credit-clair-390.webp" alt="Charges · sans le report du crédit, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-sans-report-du-credit-sombre-390.webp" alt="Charges · sans le report du crédit, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.2-charges-sans-signataire">
+    <div class="ecran__tete"><h3>Charges · dossier sans signataire</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-charges-sans-signataire</span></div>
+    <p>Charges d’un dossier sans signataire : aucune validation. <a href="R14.2-charges-sans-signataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-charges-sans-signataire-clair-1280.webp" alt="Charges · dossier sans signataire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-sans-signataire-sombre-1280.webp" alt="Charges · dossier sans signataire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-charges-sans-signataire-clair-390.webp" alt="Charges · dossier sans signataire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-charges-sans-signataire-sombre-390.webp" alt="Charges · dossier sans signataire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.2-renvoyer-une-charge">
+    <div class="ecran__tete"><h3>Charges · renvoyer une charge</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-renvoyer-une-charge</span></div>
+    <p>Fenêtre pour renvoyer une charge au client avec un mot. <a href="R14.2-renvoyer-une-charge.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-renvoyer-une-charge-clair-1280.webp" alt="Charges · renvoyer une charge, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-renvoyer-une-charge-sombre-1280.webp" alt="Charges · renvoyer une charge, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-renvoyer-une-charge-clair-390.webp" alt="Charges · renvoyer une charge, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-renvoyer-une-charge-sombre-390.webp" alt="Charges · renvoyer une charge, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.2-role-sans-acces">
+    <div class="ecran__tete"><h3>Charges · rôle sans accès</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.2-role-sans-acces</span></div>
+    <p>Rôle qui ne lit pas les charges. <a href="R14.2-role-sans-acces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.2-role-sans-acces-clair-1280.webp" alt="Charges · rôle sans accès, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-role-sans-acces-sombre-1280.webp" alt="Charges · rôle sans accès, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.2-role-sans-acces-clair-390.webp" alt="Charges · rôle sans accès, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.2-role-sans-acces-sombre-390.webp" alt="Charges · rôle sans accès, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R14.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R14.3 · Stock et occasions — L’onglet « Stock et occasions » (151 et ses sous-onglets) est retiré de l’espace du cabinet ; ce qui est permis se lit ailleurs.</h3>
+  <section class="ecran" id="R14.3-stock-et-occasions-retire">
+    <div class="ecran__tete"><h3>Stock et occasions · retiré</h3><span class="etiquette">Retiré</span><span class="fichier">R14.3-stock-et-occasions-retire</span></div>
+    <p>Onglet « Stock et occasions » retiré, avec les trois endroits où se lit ce qui est permis. <a href="R14.3-stock-et-occasions-retire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.3-stock-et-occasions-retire-clair-1280.webp" alt="Stock et occasions · retiré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.3-stock-et-occasions-retire-sombre-1280.webp" alt="Stock et occasions · retiré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.3-stock-et-occasions-retire-clair-390.webp" alt="Stock et occasions · retiré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.3-stock-et-occasions-retire-sombre-390.webp" alt="Stock et occasions · retiré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-R14.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R14.4 · Télécharger les documents — La page de téléchargement du cabinet (214), la liste « Vos téléchargements » et ce que voit chaque rôle.</h3>
+  <section class="ecran" id="R14.4-aucun-dossier">
+    <div class="ecran__tete"><h3>Télécharger les documents · aucun dossier</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.4-aucun-dossier</span></div>
+    <p>Page sans client pour un rôle qui ne télécharge pas. <a href="R14.4-aucun-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.4-aucun-dossier-clair-1280.webp" alt="Télécharger les documents · aucun dossier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-aucun-dossier-sombre-1280.webp" alt="Télécharger les documents · aucun dossier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.4-aucun-dossier-clair-390.webp" alt="Télécharger les documents · aucun dossier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-aucun-dossier-sombre-390.webp" alt="Télécharger les documents · aucun dossier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.4-clients-du-membre">
+    <div class="ecran__tete"><h3>Télécharger les documents · clients du membre</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.4-clients-du-membre</span></div>
+    <p>Liste des clients limitée aux dossiers permis. <a href="R14.4-clients-du-membre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.4-clients-du-membre-clair-1280.webp" alt="Télécharger les documents · clients du membre, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-clients-du-membre-sombre-1280.webp" alt="Télécharger les documents · clients du membre, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.4-clients-du-membre-clair-390.webp" alt="Télécharger les documents · clients du membre, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-clients-du-membre-sombre-390.webp" alt="Télécharger les documents · clients du membre, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.4-telechargement-pret-et-expire">
+    <div class="ecran__tete"><h3>Vos téléchargements</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.4-telechargement-pret-et-expire</span></div>
+    <p>Téléchargements prêts, en préparation et expirés. <a href="R14.4-telechargement-pret-et-expire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.4-telechargement-pret-et-expire-clair-1280.webp" alt="Vos téléchargements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-telechargement-pret-et-expire-sombre-1280.webp" alt="Vos téléchargements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.4-telechargement-pret-et-expire-clair-390.webp" alt="Vos téléchargements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-telechargement-pret-et-expire-sombre-390.webp" alt="Vos téléchargements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="R14.4-telecharger-les-documents">
+    <div class="ecran__tete"><h3>Télécharger les documents</h3><span class="etiquette">Modernisé</span><span class="fichier">R14.4-telecharger-les-documents</span></div>
+    <p>Choix du client, de la période, des types de documents dont l’état du stock à une date, et préparation du ZIP. <a href="R14.4-telecharger-les-documents.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R14.4-telecharger-les-documents-clair-1280.webp" alt="Télécharger les documents, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-telecharger-les-documents-sombre-1280.webp" alt="Télécharger les documents, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R14.4-telecharger-les-documents-clair-390.webp" alt="Télécharger les documents, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R14.4-telecharger-les-documents-sombre-390.webp" alt="Télécharger les documents, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Écrans de l’espace de la société, gardés tels qu’ils sont ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ».</p>
+  <h3 id="sec-E14.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E14.1 · Charges de la société (080) — La page « Charges » de la société, gardée telle qu’elle est, lue et validée par son expert-comptable déclaré.</h3>
+  <section class="ecran" id="E14.1-charges-expert-comptable">
+    <div class="ecran__tete"><h3>Charges · expert-comptable déclaré</h3><span class="etiquette">Ajout</span><span class="fichier">E14.1-charges-expert-comptable</span></div>
+    <p>Page Charges de la société avec les gestes de validation de l’expert-comptable déclaré. <a href="E14.1-charges-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.1-charges-expert-comptable-clair-1280.webp" alt="Charges · expert-comptable déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.1-charges-expert-comptable-sombre-1280.webp" alt="Charges · expert-comptable déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.1-charges-expert-comptable-clair-390.webp" alt="Charges · expert-comptable déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.1-charges-expert-comptable-sombre-390.webp" alt="Charges · expert-comptable déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E14.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E14.2 · TVA de la société (081) — La page « TVA », gardée telle qu’elle est : crédit de départ à vérifier et « Noter une CA3 ».</h3>
+  <section class="ecran" id="E14.2-noter-une-ca3">
+    <div class="ecran__tete"><h3>TVA · noter une CA3</h3><span class="etiquette">Ajout</span><span class="fichier">E14.2-noter-une-ca3</span></div>
+    <p>Fenêtre pour noter une CA3 avec le code de double authentification. <a href="E14.2-noter-une-ca3.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.2-noter-une-ca3-clair-1280.webp" alt="TVA · noter une CA3, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.2-noter-une-ca3-sombre-1280.webp" alt="TVA · noter une CA3, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.2-noter-une-ca3-clair-390.webp" alt="TVA · noter une CA3, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.2-noter-une-ca3-sombre-390.webp" alt="TVA · noter une CA3, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E14.2-tva-credit-a-verifier">
+    <div class="ecran__tete"><h3>TVA · crédit de départ à vérifier</h3><span class="etiquette">Ajout</span><span class="fichier">E14.2-tva-credit-a-verifier</span></div>
+    <p>Page TVA avec la confirmation du crédit de départ et le geste « Noter une CA3 ». <a href="E14.2-tva-credit-a-verifier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.2-tva-credit-a-verifier-clair-1280.webp" alt="TVA · crédit de départ à vérifier, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.2-tva-credit-a-verifier-sombre-1280.webp" alt="TVA · crédit de départ à vérifier, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.2-tva-credit-a-verifier-clair-390.webp" alt="TVA · crédit de départ à vérifier, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.2-tva-credit-a-verifier-sombre-390.webp" alt="TVA · crédit de départ à vérifier, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E14.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E14.3 · Télécharger les documents de la société (108) — La page 108, gardée telle qu’elle est : état du stock à une date, téléchargement expiré.</h3>
+  <section class="ecran" id="E14.3-telechargement-expire">
+    <div class="ecran__tete"><h3>Télécharger les documents · téléchargement expiré</h3><span class="etiquette">Ajout</span><span class="fichier">E14.3-telechargement-expire</span></div>
+    <p>Vos téléchargements : un prêt et un expiré après retrait d’accès. <a href="E14.3-telechargement-expire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.3-telechargement-expire-clair-1280.webp" alt="Télécharger les documents · téléchargement expiré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.3-telechargement-expire-sombre-1280.webp" alt="Télécharger les documents · téléchargement expiré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.3-telechargement-expire-clair-390.webp" alt="Télécharger les documents · téléchargement expiré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.3-telechargement-expire-sombre-390.webp" alt="Télécharger les documents · téléchargement expiré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E14.3-telecharger-etat-du-stock">
+    <div class="ecran__tete"><h3>Télécharger les documents · état du stock</h3><span class="etiquette">Ajout</span><span class="fichier">E14.3-telecharger-etat-du-stock</span></div>
+    <p>Type « État du stock à une date » ajouté à la page de téléchargement de la société. <a href="E14.3-telecharger-etat-du-stock.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.3-telecharger-etat-du-stock-clair-1280.webp" alt="Télécharger les documents · état du stock, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.3-telecharger-etat-du-stock-sombre-1280.webp" alt="Télécharger les documents · état du stock, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.3-telecharger-etat-du-stock-clair-390.webp" alt="Télécharger les documents · état du stock, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.3-telecharger-etat-du-stock-sombre-390.webp" alt="Télécharger les documents · état du stock, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E14.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E14.4 · Pages de la société en lecture seule (092, 093, 100, 106) — Banque, comptabilité, identité et paramètres fiscaux lus par l’expert-comptable déclaré.</h3>
+  <section class="ecran" id="E14.4-banque-lecture-seule">
+    <div class="ecran__tete"><h3>Banque · lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E14.4-banque-lecture-seule</span></div>
+    <p>La banque lue par l’expert-comptable déclaré. <a href="E14.4-banque-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.4-banque-lecture-seule-clair-1280.webp" alt="Banque · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-banque-lecture-seule-sombre-1280.webp" alt="Banque · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.4-banque-lecture-seule-clair-390.webp" alt="Banque · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-banque-lecture-seule-sombre-390.webp" alt="Banque · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E14.4-comptabilite-lecture-seule">
+    <div class="ecran__tete"><h3>Comptabilité · lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E14.4-comptabilite-lecture-seule</span></div>
+    <p>La comptabilité lue par l’expert-comptable déclaré. <a href="E14.4-comptabilite-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.4-comptabilite-lecture-seule-clair-1280.webp" alt="Comptabilité · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-comptabilite-lecture-seule-sombre-1280.webp" alt="Comptabilité · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.4-comptabilite-lecture-seule-clair-390.webp" alt="Comptabilité · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-comptabilite-lecture-seule-sombre-390.webp" alt="Comptabilité · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E14.4-identite-en-lecture-seule">
+    <div class="ecran__tete"><h3>Identité · lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E14.4-identite-en-lecture-seule</span></div>
+    <p>L’identité de la société lue par l’expert-comptable déclaré. <a href="E14.4-identite-en-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.4-identite-en-lecture-seule-clair-1280.webp" alt="Identité · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-identite-en-lecture-seule-sombre-1280.webp" alt="Identité · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.4-identite-en-lecture-seule-clair-390.webp" alt="Identité · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-identite-en-lecture-seule-sombre-390.webp" alt="Identité · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="E14.4-parametres-fiscaux-en-lecture-seule">
+    <div class="ecran__tete"><h3>Paramètres fiscaux · lecture seule</h3><span class="etiquette">Ajout</span><span class="fichier">E14.4-parametres-fiscaux-en-lecture-seule</span></div>
+    <p>Les paramètres fiscaux lus par l’expert-comptable déclaré. <a href="E14.4-parametres-fiscaux-en-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.4-parametres-fiscaux-en-lecture-seule-clair-1280.webp" alt="Paramètres fiscaux · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-parametres-fiscaux-en-lecture-seule-sombre-1280.webp" alt="Paramètres fiscaux · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.4-parametres-fiscaux-en-lecture-seule-clair-390.webp" alt="Paramètres fiscaux · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.4-parametres-fiscaux-en-lecture-seule-sombre-390.webp" alt="Paramètres fiscaux · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-E14.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E14.5 · Journal d’audit de la société (102) — Le filtre « Exports de mon expert-comptable ».</h3>
+  <section class="ecran" id="E14.5-journal-d-audit-exports-de-mon-expert-comptable">
+    <div class="ecran__tete"><h3>Journal d’audit · exports de mon expert-comptable</h3><span class="etiquette">Ajout</span><span class="fichier">E14.5-journal-d-audit-exports-de-mon-expert-comptable</span></div>
+    <p>Filtre et lignes des exports de l’expert-comptable au journal d’audit. <a href="E14.5-journal-d-audit-exports-de-mon-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E14.5-journal-d-audit-exports-de-mon-expert-comptable-clair-1280.webp" alt="Journal d’audit · exports de mon expert-comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.5-journal-d-audit-exports-de-mon-expert-comptable-sombre-1280.webp" alt="Journal d’audit · exports de mon expert-comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E14.5-journal-d-audit-exports-de-mon-expert-comptable-clair-390.webp" alt="Journal d’audit · exports de mon expert-comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E14.5-journal-d-audit-exports-de-mon-expert-comptable-sombre-390.webp" alt="Journal d’audit · exports de mon expert-comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans de la société gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ».</p>
+  <h3 id="sec-F14.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F14.9 · Types de charge montrés au comptable — Les deux boutons de réglage de la société, qui ne sont pas pour le comptable.</h3>
+  <section class="ecran" id="F14.9-types-de-charge-montres-au-comptable">
+    <div class="ecran__tete"><h3>Charges · types de charge montrés au comptable</h3><span class="etiquette">Correction proposée</span><span class="fichier">F14.9-types-de-charge-montres-au-comptable</span></div>
+    <p>Les deux boutons de types de charge que l’expert-comptable déclaré ne doit pas voir. <a href="F14.9-types-de-charge-montres-au-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.9-types-de-charge-montres-au-comptable-clair-1280.webp" alt="Charges · types de charge montrés au comptable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.9-types-de-charge-montres-au-comptable-sombre-1280.webp" alt="Charges · types de charge montrés au comptable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.9-types-de-charge-montres-au-comptable-clair-390.webp" alt="Charges · types de charge montrés au comptable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.9-types-de-charge-montres-au-comptable-sombre-390.webp" alt="Charges · types de charge montrés au comptable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-F14.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F14.10 · « Votre tableau de bord » — La phrase de la TVA du mois, lue par le comptable.</h3>
+  <section class="ecran" id="F14.10-tva-du-mois-votre-tableau-de-bord">
+    <div class="ecran__tete"><h3>Charges · TVA du mois, « votre tableau de bord »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F14.10-tva-du-mois-votre-tableau-de-bord</span></div>
+    <p>La phrase « votre tableau de bord » lue par le comptable. <a href="F14.10-tva-du-mois-votre-tableau-de-bord.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.10-tva-du-mois-votre-tableau-de-bord-clair-1280.webp" alt="Charges · TVA du mois, « votre tableau de bord », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.10-tva-du-mois-votre-tableau-de-bord-sombre-1280.webp" alt="Charges · TVA du mois, « votre tableau de bord », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.10-tva-du-mois-votre-tableau-de-bord-clair-390.webp" alt="Charges · TVA du mois, « votre tableau de bord », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.10-tva-du-mois-votre-tableau-de-bord-sombre-390.webp" alt="Charges · TVA du mois, « votre tableau de bord », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans qui n’existent pas encore : style de l’espace du cabinet (images du cabinet) ou de l’espace de la société (images de l’expert-comptable), marque « Nouvel écran ».</p>
+  <h3 id="sec-N14.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N14.1 · Ventes et achats de l’espace de l’expert-comptable — Les mêmes journaux, mois par mois et suivi que ceux du cabinet, dans l’espace de la société.</h3>
+  <section class="ecran" id="N14.1-ventes-et-achats-case-fermee">
+    <div class="ecran__tete"><h3>Ventes et achats · case fermée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.1-ventes-et-achats-case-fermee</span></div>
+    <p>Journaux fermés par la société. <a href="N14.1-ventes-et-achats-case-fermee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-case-fermee-clair-1280.webp" alt="Ventes et achats · case fermée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-case-fermee-sombre-1280.webp" alt="Ventes et achats · case fermée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-case-fermee-clair-390.webp" alt="Ventes et achats · case fermée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-case-fermee-sombre-390.webp" alt="Ventes et achats · case fermée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.1-ventes-et-achats-journaux">
+    <div class="ecran__tete"><h3>Ventes et achats · journaux</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.1-ventes-et-achats-journaux</span></div>
+    <p>Ventes et achats de l’espace de l’expert-comptable : journal des achats. <a href="N14.1-ventes-et-achats-journaux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-journaux-clair-1280.webp" alt="Ventes et achats · journaux, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-journaux-sombre-1280.webp" alt="Ventes et achats · journaux, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-journaux-clair-390.webp" alt="Ventes et achats · journaux, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-journaux-sombre-390.webp" alt="Ventes et achats · journaux, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.1-ventes-et-achats-mois-par-mois">
+    <div class="ecran__tete"><h3>Ventes et achats · mois par mois</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.1-ventes-et-achats-mois-par-mois</span></div>
+    <p>Mois par mois lu par l’expert-comptable déclaré. <a href="N14.1-ventes-et-achats-mois-par-mois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-mois-par-mois-clair-1280.webp" alt="Ventes et achats · mois par mois, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-mois-par-mois-sombre-1280.webp" alt="Ventes et achats · mois par mois, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-mois-par-mois-clair-390.webp" alt="Ventes et achats · mois par mois, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-mois-par-mois-sombre-390.webp" alt="Ventes et achats · mois par mois, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.1-ventes-et-achats-piece-ouverte">
+    <div class="ecran__tete"><h3>Ventes et achats · pièce ouverte</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.1-ventes-et-achats-piece-ouverte</span></div>
+    <p>Fenêtre d’une pièce du suivi. <a href="N14.1-ventes-et-achats-piece-ouverte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-piece-ouverte-clair-1280.webp" alt="Ventes et achats · pièce ouverte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-piece-ouverte-sombre-1280.webp" alt="Ventes et achats · pièce ouverte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-piece-ouverte-clair-390.webp" alt="Ventes et achats · pièce ouverte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-piece-ouverte-sombre-390.webp" alt="Ventes et achats · pièce ouverte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.1-ventes-et-achats-suivi-des-pieces">
+    <div class="ecran__tete"><h3>Ventes et achats · suivi des pièces</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.1-ventes-et-achats-suivi-des-pieces</span></div>
+    <p>Suivi des pièces lu et marqué par l’expert-comptable déclaré. <a href="N14.1-ventes-et-achats-suivi-des-pieces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-suivi-des-pieces-clair-1280.webp" alt="Ventes et achats · suivi des pièces, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-suivi-des-pieces-sombre-1280.webp" alt="Ventes et achats · suivi des pièces, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-suivi-des-pieces-clair-390.webp" alt="Ventes et achats · suivi des pièces, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.1-ventes-et-achats-suivi-des-pieces-sombre-390.webp" alt="Ventes et achats · suivi des pièces, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N14.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N14.2 · État du stock à une date — La fenêtre du cabinet et celle de l’espace de la société, avec son état vide.</h3>
+  <section class="ecran" id="N14.2-etat-du-stock-cabinet">
+    <div class="ecran__tete"><h3>État du stock à une date · cabinet</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.2-etat-du-stock-cabinet</span></div>
+    <p>Fenêtre de l’état du stock à une date, côté cabinet. <a href="N14.2-etat-du-stock-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-cabinet-clair-1280.webp" alt="État du stock à une date · cabinet, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-cabinet-sombre-1280.webp" alt="État du stock à une date · cabinet, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-cabinet-clair-390.webp" alt="État du stock à une date · cabinet, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-cabinet-sombre-390.webp" alt="État du stock à une date · cabinet, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.2-etat-du-stock-expert-comptable">
+    <div class="ecran__tete"><h3>État du stock à une date</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.2-etat-du-stock-expert-comptable</span></div>
+    <p>Fenêtre de l’état du stock à une date. <a href="N14.2-etat-du-stock-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-expert-comptable-clair-1280.webp" alt="État du stock à une date, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-expert-comptable-sombre-1280.webp" alt="État du stock à une date, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-expert-comptable-clair-390.webp" alt="État du stock à une date, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-expert-comptable-sombre-390.webp" alt="État du stock à une date, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.2-etat-du-stock-sans-produit">
+    <div class="ecran__tete"><h3>État du stock à une date · sans produit</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.2-etat-du-stock-sans-produit</span></div>
+    <p>Fenêtre de l’état du stock à une date. <a href="N14.2-etat-du-stock-sans-produit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-sans-produit-clair-1280.webp" alt="État du stock à une date · sans produit, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-sans-produit-sombre-1280.webp" alt="État du stock à une date · sans produit, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-sans-produit-clair-390.webp" alt="État du stock à une date · sans produit, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.2-etat-du-stock-sans-produit-sombre-390.webp" alt="État du stock à une date · sans produit, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N14.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N14.3 · Accueil « Bonjour » de l’expert-comptable — L’accueil et le menu de l’expert-comptable déclaré.</h3>
+  <section class="ecran" id="N14.3-bonjour-expert-comptable">
+    <div class="ecran__tete"><h3>Bonjour · expert-comptable déclaré</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.3-bonjour-expert-comptable</span></div>
+    <p>Accueil « Bonjour » de l’expert-comptable déclaré. <a href="N14.3-bonjour-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-clair-1280.webp" alt="Bonjour · expert-comptable déclaré, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-sombre-1280.webp" alt="Bonjour · expert-comptable déclaré, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-clair-390.webp" alt="Bonjour · expert-comptable déclaré, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-sombre-390.webp" alt="Bonjour · expert-comptable déclaré, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.3-bonjour-expert-comptable-rien-a-faire">
+    <div class="ecran__tete"><h3>Bonjour · expert-comptable déclaré · rien à faire</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.3-bonjour-expert-comptable-rien-a-faire</span></div>
+    <p>Accueil « Bonjour » de l’expert-comptable déclaré. <a href="N14.3-bonjour-expert-comptable-rien-a-faire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-rien-a-faire-clair-1280.webp" alt="Bonjour · expert-comptable déclaré · rien à faire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-rien-a-faire-sombre-1280.webp" alt="Bonjour · expert-comptable déclaré · rien à faire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-rien-a-faire-clair-390.webp" alt="Bonjour · expert-comptable déclaré · rien à faire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.3-bonjour-expert-comptable-rien-a-faire-sombre-390.webp" alt="Bonjour · expert-comptable déclaré · rien à faire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N14.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N14.4 · TVA sur la marge, ventes dans l’Union, e-reporting — Les blocs de l’onglet « TVA » du dossier et de la page « TVA » de l’expert-comptable.</h3>
+  <section class="ecran" id="N14.4-lien-sans-tous-les-etablissements">
+    <div class="ecran__tete"><h3>TVA · lien sans tous les établissements</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.4-lien-sans-tous-les-etablissements</span></div>
+    <p>Message quand le lien n’ouvre pas tous les établissements. <a href="N14.4-lien-sans-tous-les-etablissements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.4-lien-sans-tous-les-etablissements-clair-1280.webp" alt="TVA · lien sans tous les établissements, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-lien-sans-tous-les-etablissements-sombre-1280.webp" alt="TVA · lien sans tous les établissements, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.4-lien-sans-tous-les-etablissements-clair-390.webp" alt="TVA · lien sans tous les établissements, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-lien-sans-tous-les-etablissements-sombre-390.webp" alt="TVA · lien sans tous les établissements, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.4-tva-sur-la-marge-cabinet">
+    <div class="ecran__tete"><h3>TVA · TVA sur la marge</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.4-tva-sur-la-marge-cabinet</span></div>
+    <p>Bloc TVA sur la marge de l’onglet TVA du dossier. <a href="N14.4-tva-sur-la-marge-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-cabinet-clair-1280.webp" alt="TVA · TVA sur la marge, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-cabinet-sombre-1280.webp" alt="TVA · TVA sur la marge, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-cabinet-clair-390.webp" alt="TVA · TVA sur la marge, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-cabinet-sombre-390.webp" alt="TVA · TVA sur la marge, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.4-tva-sur-la-marge-expert-comptable">
+    <div class="ecran__tete"><h3>TVA · TVA sur la marge</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.4-tva-sur-la-marge-expert-comptable</span></div>
+    <p>Blocs de TVA lus par l’expert-comptable déclaré. <a href="N14.4-tva-sur-la-marge-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-expert-comptable-clair-1280.webp" alt="TVA · TVA sur la marge, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-expert-comptable-sombre-1280.webp" alt="TVA · TVA sur la marge, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-expert-comptable-clair-390.webp" alt="TVA · TVA sur la marge, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-tva-sur-la-marge-expert-comptable-sombre-390.webp" alt="TVA · TVA sur la marge, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.4-ventes-dans-l-union-et-e-reporting-cabinet">
+    <div class="ecran__tete"><h3>TVA · ventes dans l’Union et e-reporting</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.4-ventes-dans-l-union-et-e-reporting-cabinet</span></div>
+    <p>Blocs Ventes dans l’Union et e-reporting de l’onglet TVA. <a href="N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-cabinet-clair-1280.webp" alt="TVA · ventes dans l’Union et e-reporting, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-cabinet-sombre-1280.webp" alt="TVA · ventes dans l’Union et e-reporting, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-cabinet-clair-390.webp" alt="TVA · ventes dans l’Union et e-reporting, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-cabinet-sombre-390.webp" alt="TVA · ventes dans l’Union et e-reporting, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable">
+    <div class="ecran__tete"><h3>TVA · Union et e-reporting</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable</span></div>
+    <p>Blocs de TVA lus par l’expert-comptable déclaré. <a href="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable-clair-1280.webp" alt="TVA · Union et e-reporting, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable-sombre-1280.webp" alt="TVA · Union et e-reporting, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable-clair-390.webp" alt="TVA · Union et e-reporting, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable-sombre-390.webp" alt="TVA · Union et e-reporting, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<section class="departs">
+  <h2>Images « Tel qu’il est »</h2>
+  <p class="groupe__chapeau">Les écrans existants tels que la maquette actuelle les rend, avant tout changement : mode clair, à 1&nbsp;280 et à 390&nbsp;px, sans bande d’annotation. Une page qui touche deux écrans existants a deux images (la seconde se termine par « -b »).</p>
+  <div class="depart" id="depart-R14.1-journal-ventes"><h3>Ventes et achats · journal des ventes · tel qu’il est <a href="depart-R14.1-journal-ventes.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-journal-ventes</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-journal-ventes-clair-1280.webp" alt="Ventes et achats · journal des ventes · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-journal-ventes-clair-390.webp" alt="Ventes et achats · journal des ventes · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-journal-achats"><h3>Ventes et achats · journal des achats · tel qu’il est <a href="depart-R14.1-journal-achats.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-journal-achats</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-journal-achats-clair-1280.webp" alt="Ventes et achats · journal des achats · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-journal-achats-clair-390.webp" alt="Ventes et achats · journal des achats · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-journal-encaissements"><h3>Ventes et achats · encaissements · tel qu’il est <a href="depart-R14.1-journal-encaissements.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-journal-encaissements</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-journal-encaissements-clair-1280.webp" alt="Ventes et achats · encaissements · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-journal-encaissements-clair-390.webp" alt="Ventes et achats · encaissements · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-journal-clotures"><h3>Ventes et achats · clôtures de caisse · tel qu’il est <a href="depart-R14.1-journal-clotures.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-journal-clotures</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-journal-clotures-clair-1280.webp" alt="Ventes et achats · clôtures de caisse · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-journal-clotures-clair-390.webp" alt="Ventes et achats · clôtures de caisse · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-ticket-ouvert"><h3>Ventes et achats · ticket ouvert · tel qu’il est <a href="depart-R14.1-ticket-ouvert.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-ticket-ouvert</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-ticket-ouvert-clair-1280.webp" alt="Ventes et achats · ticket ouvert · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-ticket-ouvert-clair-390.webp" alt="Ventes et achats · ticket ouvert · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-mois-par-mois"><h3>Ventes et achats · mois par mois · tel qu’il est <a href="depart-R14.1-mois-par-mois.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-mois-par-mois</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-mois-par-mois-clair-1280.webp" alt="Ventes et achats · mois par mois · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-mois-par-mois-clair-390.webp" alt="Ventes et achats · mois par mois · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-mois-par-mois-exercice"><h3>Ventes et achats · exercice en cours · tel qu’il est <a href="depart-R14.1-mois-par-mois-exercice.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-mois-par-mois-exercice</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-mois-par-mois-exercice-clair-1280.webp" alt="Ventes et achats · exercice en cours · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-mois-par-mois-exercice-clair-390.webp" alt="Ventes et achats · exercice en cours · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-suivi-des-pieces"><h3>Ventes et achats · suivi des pièces · tel qu’il est <a href="depart-R14.1-suivi-des-pieces.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-suivi-des-pieces</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-suivi-des-pieces-clair-1280.webp" alt="Ventes et achats · suivi des pièces · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-suivi-des-pieces-clair-390.webp" alt="Ventes et achats · suivi des pièces · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-piece-et-questions"><h3>Suivi des pièces · pièce et questions · tel qu’il est <a href="depart-R14.1-piece-et-questions.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-piece-et-questions</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-piece-et-questions-clair-1280.webp" alt="Suivi des pièces · pièce et questions · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-piece-et-questions-clair-390.webp" alt="Suivi des pièces · pièce et questions · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-role-assistante"><h3>Suivi des pièces · rôle d’assistante · tel qu’il est <a href="depart-R14.1-role-assistante.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-role-assistante</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-role-assistante-clair-1280.webp" alt="Suivi des pièces · rôle d’assistante · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-role-assistante-clair-390.webp" alt="Suivi des pièces · rôle d’assistante · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-export"><h3>Ventes et achats · exporter · tel qu’il est <a href="depart-R14.1-export.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-export</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-export-clair-1280.webp" alt="Ventes et achats · exporter · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-export-clair-390.webp" alt="Ventes et achats · exporter · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-zip-du-mois"><h3>Ventes et achats · ZIP du mois · tel qu’il est <a href="depart-R14.1-zip-du-mois.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-zip-du-mois</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-zip-du-mois-clair-1280.webp" alt="Ventes et achats · ZIP du mois · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-zip-du-mois-clair-390.webp" alt="Ventes et achats · ZIP du mois · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-mois-sans-piece"><h3>Suivi des pièces · mois sans pièce · tel qu’il est <a href="depart-R14.1-mois-sans-piece.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-mois-sans-piece</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-mois-sans-piece-clair-1280.webp" alt="Suivi des pièces · mois sans pièce · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-mois-sans-piece-clair-390.webp" alt="Suivi des pièces · mois sans pièce · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-avant-votre-lien"><h3>Suivi des pièces · avant votre lien · tel qu’il est <a href="depart-R14.1-avant-votre-lien.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-avant-votre-lien</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-avant-votre-lien-clair-1280.webp" alt="Suivi des pièces · avant votre lien · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-avant-votre-lien-clair-390.webp" alt="Suivi des pièces · avant votre lien · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-case-close"><h3>Ventes et achats · case fermée · tel qu’il est <a href="depart-R14.1-case-close.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-case-close</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-case-close-clair-1280.webp" alt="Ventes et achats · case fermée · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-case-close-clair-390.webp" alt="Ventes et achats · case fermée · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-huit-cases-fermees"><h3>Ventes et achats · huit cases fermées · tel qu’il est <a href="depart-R14.1-huit-cases-fermees.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-huit-cases-fermees</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-huit-cases-fermees-clair-1280.webp" alt="Ventes et achats · huit cases fermées · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-huit-cases-fermees-clair-390.webp" alt="Ventes et achats · huit cases fermées · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-societe-suspendue"><h3>Ventes et achats · société suspendue · tel qu’il est <a href="depart-R14.1-societe-suspendue.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-societe-suspendue</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-societe-suspendue-clair-1280.webp" alt="Ventes et achats · société suspendue · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-societe-suspendue-clair-390.webp" alt="Ventes et achats · société suspendue · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.1-cabinet-non-verifie"><h3>Ventes et achats · cabinet non vérifié · tel qu’il est <a href="depart-R14.1-cabinet-non-verifie.html">Ouvrir la page</a> <span class="fichier">depart-R14.1-cabinet-non-verifie</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.1-cabinet-non-verifie-clair-1280.webp" alt="Ventes et achats · cabinet non vérifié · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.1-cabinet-non-verifie-clair-390.webp" alt="Ventes et achats · cabinet non vérifié · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-charges-collaboratrice"><h3>Charges · collaboratrice comptable · tel qu’il est <a href="depart-R14.2-charges-collaboratrice.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-charges-collaboratrice</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-charges-collaboratrice-clair-1280.webp" alt="Charges · collaboratrice comptable · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-charges-collaboratrice-clair-390.webp" alt="Charges · collaboratrice comptable · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-charges-assistante"><h3>Charges · assistante · tel qu’il est <a href="depart-R14.2-charges-assistante.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-charges-assistante</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-charges-assistante-clair-1280.webp" alt="Charges · assistante · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-charges-assistante-clair-390.webp" alt="Charges · assistante · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-charges-sans-signataire"><h3>Charges · dossier sans signataire · tel qu’il est <a href="depart-R14.2-charges-sans-signataire.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-charges-sans-signataire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-charges-sans-signataire-clair-1280.webp" alt="Charges · dossier sans signataire · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-charges-sans-signataire-clair-390.webp" alt="Charges · dossier sans signataire · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-charges-sans-report-du-credit"><h3>Charges · sans le report du crédit · tel qu’il est <a href="depart-R14.2-charges-sans-report-du-credit.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-charges-sans-report-du-credit</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-charges-sans-report-du-credit-clair-1280.webp" alt="Charges · sans le report du crédit · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-charges-sans-report-du-credit-clair-390.webp" alt="Charges · sans le report du crédit · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-R14.2-charges-sans-report-du-credit-clair-390-suite.webp" alt="Charges · sans le report du crédit · tel qu’il est, écran existant, suite"></div><figcaption>Clair · 390 px · suite</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-renvoyer-une-charge"><h3>Charges · renvoyer une charge · tel qu’il est <a href="depart-R14.2-renvoyer-une-charge.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-renvoyer-une-charge</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-renvoyer-une-charge-clair-1280.webp" alt="Charges · renvoyer une charge · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-renvoyer-une-charge-clair-390.webp" alt="Charges · renvoyer une charge · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.2-role-sans-acces"><h3>Charges · rôle sans accès · tel qu’il est <a href="depart-R14.2-role-sans-acces.html">Ouvrir la page</a> <span class="fichier">depart-R14.2-role-sans-acces</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.2-role-sans-acces-clair-1280.webp" alt="Charges · rôle sans accès · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.2-role-sans-acces-clair-390.webp" alt="Charges · rôle sans accès · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.4-telecharger-les-documents"><h3>Télécharger les documents · tel qu’il est <a href="depart-R14.4-telecharger-les-documents.html">Ouvrir la page</a> <span class="fichier">depart-R14.4-telecharger-les-documents</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.4-telecharger-les-documents-clair-1280.webp" alt="Télécharger les documents · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.4-telecharger-les-documents-clair-390.webp" alt="Télécharger les documents · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.4-telechargement-pret-et-expire"><h3>Vos téléchargements · tel qu’il est <a href="depart-R14.4-telechargement-pret-et-expire.html">Ouvrir la page</a> <span class="fichier">depart-R14.4-telechargement-pret-et-expire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.4-telechargement-pret-et-expire-clair-1280.webp" alt="Vos téléchargements · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.4-telechargement-pret-et-expire-clair-390.webp" alt="Vos téléchargements · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.4-clients-du-membre"><h3>Télécharger les documents · clients du membre · tel qu’il est <a href="depart-R14.4-clients-du-membre.html">Ouvrir la page</a> <span class="fichier">depart-R14.4-clients-du-membre</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.4-clients-du-membre-clair-1280.webp" alt="Télécharger les documents · clients du membre · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.4-clients-du-membre-clair-390.webp" alt="Télécharger les documents · clients du membre · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-R14.4-aucun-dossier"><h3>Télécharger les documents · aucun dossier · tel qu’il est <a href="depart-R14.4-aucun-dossier.html">Ouvrir la page</a> <span class="fichier">depart-R14.4-aucun-dossier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-R14.4-aucun-dossier-clair-1280.webp" alt="Télécharger les documents · aucun dossier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R14.4-aucun-dossier-clair-390.webp" alt="Télécharger les documents · aucun dossier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.1-charges-expert-comptable"><h3>Charges · expert-comptable déclaré · tel qu’il est <a href="depart-E14.1-charges-expert-comptable.html">Ouvrir la page</a> <span class="fichier">depart-E14.1-charges-expert-comptable</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.1-charges-expert-comptable-clair-1280.webp" alt="Charges · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.1-charges-expert-comptable-clair-390.webp" alt="Charges · expert-comptable déclaré · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F14.9-types-de-charge-montres-au-comptable"><h3>Charges · types de charge montrés au comptable · tel qu’il est <a href="depart-F14.9-types-de-charge-montres-au-comptable.html">Ouvrir la page</a> <span class="fichier">depart-F14.9-types-de-charge-montres-au-comptable</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F14.9-types-de-charge-montres-au-comptable-clair-1280.webp" alt="Charges · types de charge montrés au comptable · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.9-types-de-charge-montres-au-comptable-clair-390.webp" alt="Charges · types de charge montrés au comptable · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-F14.10-tva-du-mois-votre-tableau-de-bord"><h3>Charges · TVA du mois, « votre tableau de bord » · tel qu’il est <a href="depart-F14.10-tva-du-mois-votre-tableau-de-bord.html">Ouvrir la page</a> <span class="fichier">depart-F14.10-tva-du-mois-votre-tableau-de-bord</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-F14.10-tva-du-mois-votre-tableau-de-bord-clair-1280.webp" alt="Charges · TVA du mois, « votre tableau de bord » · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.10-tva-du-mois-votre-tableau-de-bord-clair-390.webp" alt="Charges · TVA du mois, « votre tableau de bord » · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.2-tva-credit-a-verifier"><h3>TVA · crédit de départ à vérifier · tel qu’il est <a href="depart-E14.2-tva-credit-a-verifier.html">Ouvrir la page</a> <span class="fichier">depart-E14.2-tva-credit-a-verifier</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.2-tva-credit-a-verifier-clair-1280.webp" alt="TVA · crédit de départ à vérifier · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.2-tva-credit-a-verifier-clair-390.webp" alt="TVA · crédit de départ à vérifier · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.2-noter-une-ca3"><h3>TVA · noter une CA3 · tel qu’il est <a href="depart-E14.2-noter-une-ca3.html">Ouvrir la page</a> <span class="fichier">depart-E14.2-noter-une-ca3</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.2-noter-une-ca3-clair-1280.webp" alt="TVA · noter une CA3 · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.2-noter-une-ca3-clair-390.webp" alt="TVA · noter une CA3 · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.3-telecharger-etat-du-stock"><h3>Télécharger les documents · état du stock · tel qu’il est <a href="depart-E14.3-telecharger-etat-du-stock.html">Ouvrir la page</a> <span class="fichier">depart-E14.3-telecharger-etat-du-stock</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.3-telecharger-etat-du-stock-clair-1280.webp" alt="Télécharger les documents · état du stock · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.3-telecharger-etat-du-stock-clair-390.webp" alt="Télécharger les documents · état du stock · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.3-telechargement-expire"><h3>Télécharger les documents · téléchargement expiré · tel qu’il est <a href="depart-E14.3-telechargement-expire.html">Ouvrir la page</a> <span class="fichier">depart-E14.3-telechargement-expire</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.3-telechargement-expire-clair-1280.webp" alt="Télécharger les documents · téléchargement expiré · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.3-telechargement-expire-clair-390.webp" alt="Télécharger les documents · téléchargement expiré · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.4-banque-lecture-seule"><h3>Banque · lecture seule · tel qu’il est <a href="depart-E14.4-banque-lecture-seule.html">Ouvrir la page</a> <span class="fichier">depart-E14.4-banque-lecture-seule</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.4-banque-lecture-seule-clair-1280.webp" alt="Banque · lecture seule · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.4-banque-lecture-seule-clair-390.webp" alt="Banque · lecture seule · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.4-comptabilite-lecture-seule"><h3>Comptabilité · lecture seule · tel qu’il est <a href="depart-E14.4-comptabilite-lecture-seule.html">Ouvrir la page</a> <span class="fichier">depart-E14.4-comptabilite-lecture-seule</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.4-comptabilite-lecture-seule-clair-1280.webp" alt="Comptabilité · lecture seule · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.4-comptabilite-lecture-seule-clair-390.webp" alt="Comptabilité · lecture seule · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.4-identite-en-lecture-seule"><h3>Identité · lecture seule · tel qu’il est <a href="depart-E14.4-identite-en-lecture-seule.html">Ouvrir la page</a> <span class="fichier">depart-E14.4-identite-en-lecture-seule</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.4-identite-en-lecture-seule-clair-1280.webp" alt="Identité · lecture seule · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.4-identite-en-lecture-seule-clair-390.webp" alt="Identité · lecture seule · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.4-parametres-fiscaux-en-lecture-seule"><h3>Paramètres fiscaux · lecture seule · tel qu’il est <a href="depart-E14.4-parametres-fiscaux-en-lecture-seule.html">Ouvrir la page</a> <span class="fichier">depart-E14.4-parametres-fiscaux-en-lecture-seule</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.4-parametres-fiscaux-en-lecture-seule-clair-1280.webp" alt="Paramètres fiscaux · lecture seule · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.4-parametres-fiscaux-en-lecture-seule-clair-390.webp" alt="Paramètres fiscaux · lecture seule · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  <div class="depart" id="depart-E14.5-journal-d-audit-exports-de-mon-expert-comptable"><h3>Journal d’audit · exports de mon expert-comptable · tel qu’il est <a href="depart-E14.5-journal-d-audit-exports-de-mon-expert-comptable.html">Ouvrir la page</a> <span class="fichier">depart-E14.5-journal-d-audit-exports-de-mon-expert-comptable</span></h3><div class="grille"><figure><div class="cadre"><img src="depart-E14.5-journal-d-audit-exports-de-mon-expert-comptable-clair-1280.webp" alt="Journal d’audit · exports de mon expert-comptable · tel qu’il est, écran existant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E14.5-journal-d-audit-exports-de-mon-expert-comptable-clair-390.webp" alt="Journal d’audit · exports de mon expert-comptable · tel qu’il est, écran existant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+</section>
+</main>
+</body>
+</html>

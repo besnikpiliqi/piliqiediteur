@@ -36,6 +36,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (points 1 à 4). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 14).**
+
+- **Ce que PILIQI fait, nouveau point :** « 5. La facture d'achat « Créée par le dépôt-vente » se lit comme le rachat, avec son contrat de dépôt signé, qui imprime, comme le bon, la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] », jamais son numéro ; le paiement d'un rachat et le règlement d'un déposant se lisent sous « Factures d'achat » et se suivent comme une pièce ; le cabinet est alerté quand le contrat signé manque ; le bon et le contrat restent joints à leur pièce d'achat après l'effacement de l'identité de la ligne, jusqu'à dix ans après la clôture de l'exercice de cette pièce, puis s'effacent seuls (R200). »
+- **Règles, à compléter par :** « `livre-de-police-et-occasion.md` (« L'identité du vendeur », « Le dépôt-vente »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Code pénal, édition de codes.droit.org (dernière modification du 26/08/2026), lu mot pour mot le 13/12/2026 : aucun article ne dit qui consulte le registre d'objets mobiliers d'un établissement ; R. 321-7 met les obligations à la charge des dirigeants d'une personne morale ; R. 321-1 veut le récépissé de la déclaration préalable présenté « à toute réquisition des services de police et de gendarmerie, des services fiscaux, des douanes ainsi que des services de la concurrence, de la consommation et de la répression des fraudes » ; l'article 321-8 punit le fait « de refuser de présenter ce registre à l'autorité compétente » ; R. 321-10 dit le registre tenu à la disposition des mêmes services, pour les seules manifestations publiques. Aucun texte ne donne de place à l'expert-comptable, ni ne la lui interdit ; l'exclusion repose sur la minimisation (RGPD, art. 5, 1, c, lu mot pour mot) : la comptabilité demande le prix et le mode de règlement (R. 321-5, 1°), que le bon signé porte, pas le numéro de la pièce d'identité. L'arrêté du 15/05/2020 pris pour R. 321-8 (modèle du registre) n'a pas pu être lu, Légifrance refusant la lecture automatique : à confirmer ; la fiche F39552 de service-public.fr (vérifiée le 24/04/2026), lue le 13/12/2026, le résume : https://entreprendre.service-public.gouv.fr/vosdroits/F39552 »
+- **Questions au professionnel, réponse à la troisième question :** « Le cabinet ne voit pas l'identité du vendeur au livre ; il voit le bon de rachat signé, qui porte le nom, le domicile, la nature de la pièce et le numéro d'ordre, jamais le numéro de la pièce (règle du 12/12/2026) ; le livre ne se lit jamais par le cabinet lié ni par l'expert-comptable déclaré (règle du 13/12/2026). La question reste posée pour confirmation. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 14) ; règles écrites le 13/12/2026. »
+
 ## LP2 · Le produit né du livre de police
 
 **Question.** Un objet racheté doit pouvoir se vendre comme un produit. Peut-on, pour cela, créer sa facture d'achat à partir du livre de police, et inscrire un lot acheté à un professionnel sans le nombre d'objets sur sa facture ?
@@ -1693,6 +1701,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La décision convient-elle ?
 
 **État.** Décision prise. Maquette à mettre à jour (retirer le lecteur externe du tableau des rôles et de `COMPTES.md`). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 14).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Ordonnance n° 45-2138, art. 21, modifié par les ordonnances n° 2004-279 et 2016-1809, lu mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) : « Sous réserve de toute disposition législative contraire, les experts-comptables, les salariés mentionnés à l'article 83 ter et à l'article 83 quater, les experts-comptables stagiaires et les professionnels ayant été autorisés à exercer partiellement l'activité d'expertise comptable sont tenus au secret professionnel dans les conditions et sous les peines fixées par l'article 226-13 du code pénal. » Décret n° 2012-432, art. 147, lu mot pour mot dans le même recueil : « Sans préjudice de l'obligation au secret professionnel, les personnes mentionnées à l'article 141 sont soumises à un devoir de discrétion dans l'utilisation de toutes les informations dont elles ont connaissance dans le cadre de leur activité. » Ces articles ne règlent pas ce qu'un membre du cabinet voit d'un client : dans PILIQI, c'est l'équipe du dossier et ses rôles, sous les cases du client. Un export ou un ZIP qui sort de PILIQI reste sous le secret du cabinet ; PILIQI l'inscrit au journal d'audit du client (R201). Les modifications postérieures à mars 2024 sont à confirmer, Légifrance refusant la lecture automatique : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 14). »
 
 ## EQ7 · Propriétaire non inscrit
 
@@ -6962,6 +6975,142 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q13.1 de `etudes/partie-13.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (partie 17, partie 10, E13.1). Réponse d'un professionnel : en attente.
 
+## R200 · Les pièces nées du livre de police, lues par le comptable
+
+**Question.** Le comptable (cabinet lié ou expert-comptable déclaré) lit un rachat sous « Factures d'achat », avec son bon de rachat signé, sans le numéro de la pièce d'identité. Que lit-il de la facture d'achat « Créée par le dépôt-vente » et de son contrat de dépôt, du paiement d'un rachat et du règlement d'un déposant ? Et que devient le bon quand l'identité du vendeur s'efface du livre (D1 de `etudes/partie-14.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le comptable lit chaque pièce d'achat née du livre avec la pièce signée qui la justifie, toujours sans le numéro de la pièce d'identité : le rachat avec son bon, la facture d'achat « Créée par le dépôt-vente » avec son contrat de dépôt.
+- Il lit le paiement d'un rachat et le règlement d'un déposant sous la case « Factures d'achat », et les suit comme une pièce ; le document de restitution, sans argent, ne se lit pas.
+- Le bon et le contrat signés se gardent comme pièces justificatives après l'effacement de l'identité de la ligne du livre, jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis s'effacent seuls, la pièce d'achat restant.
+
+**Pourquoi**
+
+- Le registre porte l'identité de qui vend ou dépose, avec « la nature, le numéro et la date de délivrance de la pièce d'identité produite » (code pénal, R. 321-3, 1°), et le prix d'achat et le mode de règlement de chaque objet ou, pour un dépôt, une estimation de sa valeur vénale (R. 321-5, 1°) ; ces données servent à identifier les objets et les personnes (art. 321-7), et aucun texte lu ne les ouvre à l'expert-comptable.
+- Les données doivent être « adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées » (RGPD, art. 5, 1, c) : la comptabilité demande le prix, le mode et la date du règlement, et une pièce qui les justifie, pas le numéro d'une pièce d'identité.
+- « Les documents comptables et les pièces justificatives sont conservés pendant dix ans » (C. com., L. 123-22) : le bon de rachat et le contrat de dépôt sont les pièces justificatives d'un achat à un particulier, qui ne fait pas de facture (LP1).
+- L'identité du registre informatisé se garde dix ans « à compter de leur enregistrement dans le traitement » (code pénal, R. 321-6-1) : c'est la durée du registre, pas celle de la pièce comptable, que PILIQI compte depuis la clôture de l'exercice, comme sa comptabilité (règle du 12/12/2026, `caisse-et-clotures.md`).
+- Correction de l'étude : elle disait que le bon « s'efface avec » sa pièce d'achat ; aucune règle n'efface une pièce comptable (`caisse-et-clotures.md`, « Seules s'effacent »), et le bon, qui porte le nom et le domicile de la personne, s'efface donc seul, à son terme (RGPD, art. 5, 1, e).
+
+**Ce que PILIQI fait**
+
+1. La facture d'achat « Créée par le dépôt-vente » se lit sous « Factures d'achat », au nom du déposant tel qu'il est écrit, avec son contrat de dépôt signé, qui imprime, comme le bon de rachat, la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] », jamais son numéro ; le ZIP des achats contient ce contrat.
+2. Le paiement d'un rachat et le règlement d'un déposant (montant, mode, date, référence et, en espèces, la caisse et sa clôture) se lisent sur leur pièce d'achat, sous la même case, et se suivent comme une pièce : « À traiter », « Question », « Traitée ».
+3. Le comptable est alerté quand le contrat de dépôt signé manque, comme pour le bon de rachat.
+4. Le bon et le contrat signés ont chacun leur propre empreinte, hors de la chaîne du livre ; ils restent joints à leur ligne et à leur pièce d'achat jusqu'à dix ans après la clôture de l'exercice de cette pièce, puis s'effacent seuls, par une seule fonction, inscrite au journal d'audit, la tâche planifiée filtrant par établissement ; l'effacement entre dans la liste fermée des effacements.
+5. Règles : `livre-de-police-et-occasion.md` (« L'identité du vendeur », « Le dépôt-vente »), `cabinets.md` (« Le cabinet hors des établissements de son client »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »).
+6. Maquette : « Ventes et achats » du dossier (R14.1) et de l'espace de la société (N14.1) ; contrat de dépôt (partie 12).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code pénal, édition de codes.droit.org (dernière modification du 26/08/2026), lu mot pour mot le 13/12/2026 : 321-7, R. 321-3, R. 321-5, R. 321-6-1 (« La durée de conservation des données est de dix ans à compter de leur enregistrement dans le traitement. ») : https://codes.droit.org/payloads/Code%20p%C3%A9nal.xml
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu mot pour mot le 13/12/2026 : L. 123-22, qui ne dit pas d'où courent les dix ans ; le point de départ à la clôture de l'exercice est un choix de PILIQI, à confirmer : https://codes.droit.org/payloads/Code%20de%20commerce.xml
+- Livre des procédures fiscales, édition de codes.droit.org (dernière modification du 01/10/2026), lu mot pour mot le 13/12/2026 : L. 102 B, I (six ans « à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis »), qui ne lie pas ici, le délai du code de commerce étant plus long : https://codes.droit.org/payloads/Livre%20des%20proc%C3%A9dures%20fiscales.xml
+- Règlement (UE) 2016/679, site de la CNIL, lu mot pour mot le 13/12/2026 : art. 5, 1, c et e, et art. 25, 2 : https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2 ; https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4
+
+**Questions au professionnel**
+
+- Le contrat de dépôt signé suffit-il comme pièce justificative de la somme due au déposant, ou faut-il un reçu du déposant à son règlement ?
+- Le point de départ des dix ans de L. 123-22 pour une pièce justificative est-il la clôture de l'exercice, ou la date de la pièce ?
+- Le bon et le contrat signés, qui portent le nom et le domicile de la personne, sont-ils des données du traitement du registre, à effacer dix ans après leur enregistrement (R. 321-6-1), ou des pièces justificatives gardées jusqu'au terme de L. 123-22 ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-14.md`, étude de complétude de la partie 14). Règles écrites le 13/12/2026. Base à compléter (M14.26). Maquette à mettre à jour (R14.1, N14.1, contrat de dépôt). Réponse d'un professionnel : en attente.
+
+## R201 · Ce que le comptable emporte : droits relus à chaque téléchargement
+
+**Question.** Le comptable exporte des CSV et prépare des ZIP, valables 7 jours. Si le client met fin au lien ou à la déclaration, ferme la case « Documents » ou un établissement, ou suspend le compte, entre la préparation et le clic, le fichier préparé se télécharge-t-il encore (D2 de `etudes/partie-14.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Non : les droits se relisent au clic comme à la préparation ; tout retrait rend aussitôt « Expiré » chaque téléchargement prêt qu'il touche, et son fichier s'efface.
+- Chaque téléchargement, et pas seulement sa préparation, s'inscrit au journal d'audit de la société qui le sert ; un export d'un journal se construit à la demande et ne se garde jamais.
+
+**Pourquoi**
+
+- PILIQI traite les pièces de la société pour elle (R183) : le sous-traitant « ne traite les données à caractère personnel que sur instruction documentée du responsable du traitement » (RGPD, art. 28, 3, a) et, au terme de la prestation, « supprime toutes les données à caractère personnel ou les renvoie au responsable du traitement » et « détruit les copies existantes » (art. 28, 3, g). Retirer une case ou mettre fin au lien est une instruction nouvelle de la société.
+- Les données doivent être « limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées » (art. 5, 1, c) et conservées pas plus longtemps que nécessaire (art. 5, 1, e) ; par défaut, seules les données nécessaires sont traitées, y compris pour « leur accessibilité » (art. 25, 2) ; un ZIP prêt hors des droits n'a plus de finalité.
+- La règle dit déjà que l'accès s'arrête aussitôt à la fin du lien (`cabinets.md`) et que chacun ne reçoit que les documents qu'il peut voir (`emails-audit-fichiers.md`).
+
+**Ce que PILIQI fait**
+
+1. Au clic sur un téléchargement prêt, PILIQI relit les droits de qui l'a préparé ; s'il en manque un : « Ce téléchargement n'est plus disponible : vos accès ont changé. », sans dire lequel.
+2. Dans la transaction de la fin du lien ou de la déclaration, du retrait d'une case, d'une autorisation ou d'un établissement, et de la suspension ou du retrait du compte, les téléchargements prêts qu'elle touche passent « Expiré » et leur fichier s'efface ; la liste des téléchargements les montre « Expiré », sans lien.
+3. Le journal d'audit de la société inscrit la préparation et chaque téléchargement (qui, quand, quoi, jamais le contenu) ; le propriétaire retrouve ceux de son comptable par le filtre « Exports de mon expert-comptable ».
+4. L'export d'un journal se construit à la demande, par une requête filtrée et lue par lots ; son entrée au journal d'audit dit le lien ou la déclaration, l'auteur, le journal, les établissements, la période, le format et le nombre de lignes.
+5. Règles : `emails-audit-fichiers.md` (« Téléchargement des documents par période », « Exports »), `cabinets.md` (fin du lien), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »), `caisse-et-clotures.md` (« Seules s'effacent »), `paiements-et-avoirs.md` (jeton de la préparation).
+6. Maquette : « Vos téléchargements » (214, 064 et la page de la société), journal d'audit du client (102, partie 13).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règlement (UE) 2016/679, site de la CNIL, lu mot pour mot le 13/12/2026 : art. 5, 1, c et e (https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre2) ; art. 25, 2 et art. 28, 3, a et g (https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4). L'étude les avait lus en résumé pour les art. 25 et 28 ; le texte lu confirme ce qu'elle en disait.
+
+**Questions au professionnel**
+
+- Un cabinet qui a déjà téléchargé un ZIP avant la fin du lien peut-il le garder pour son dossier de travail, et combien de temps ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-14.md`, étude de complétude de la partie 14). Règles écrites le 13/12/2026. Base à compléter (M14.28). Maquette à mettre à jour (214, 064, 102). Réponse d'un professionnel : en attente.
+
+## R202 · Le suivi des pièces et les questions quand le comptable change
+
+**Question.** Au rattachement d'une déclaration, à la naissance d'un lien avec un autre cabinet et à la fin d'un lien, que deviennent le suivi des pièces et les questions du comptable (Q14.3 de `etudes/partie-14.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- Le suivi et les questions appartiennent à leur lien ou à leur déclaration : au rattachement, qui garde la même ligne, ils continuent tels quels, leurs auteurs nommés « [nom], expert-comptable déclaré ».
+- Un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », hors celles des exercices clos à sa naissance, qui se lisent « Traitée », sans auteur, avec « Avant votre lien ».
+- Le suivi d'un lien ou d'une déclaration terminé ne se lit plus par personne ; ses questions et leurs réponses restent lisibles par la société, qui les a reçues.
+
+**Pourquoi**
+
+- Le suivi est le travail du comptable sur les pièces de la société : un cabinet qui arrive ne voit pas le travail d'un confrère, tenu au secret (ordonnance n° 45-2138, art. 21) et à un devoir de discrétion (décret n° 2012-432, art. 147).
+- Le successeur « ne [peut] accepter [sa] mission qu'après en avoir informé » son prédécesseur, et « le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » (décret n° 2012-432, art. 163) : la transmission est un geste du prédécesseur, avec l'accord du client, hors de PILIQI, jamais une copie automatique.
+- Au rattachement, la déclaration devient d'elle-même le lien du même expert-comptable (`cabinets.md`) : rien ne change de mains.
+
+**Ce que PILIQI fait**
+
+1. Le suivi et les questions restent sur la ligne du lien ou de la déclaration ; le rattachement les garde, sans copie.
+2. Les pièces des exercices clos à la naissance d'un nouveau lien ou d'une nouvelle déclaration se lisent « Traitée », « Avant votre lien », sans ligne de suivi.
+3. Règles : `cabinets.md` (« Le cabinet hors des établissements de son client »), `isolation-cabinets.md` (rattachement), `developpement.md` (« Vitesse »).
+4. Maquette : « Suivi des pièces » (R14.1, N14.1) ; confirmations du rattachement, d'un nouveau lien et de la fin d'un lien (partie 13, E13.1 et E13.2).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, art. 21, et décret n° 2012-432, art. 141, 147 et 163, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) ; les modifications postérieures sont à confirmer, Légifrance refusant la lecture automatique : https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf
+
+**Questions au professionnel**
+
+- Un nouveau cabinet a-t-il besoin de savoir quelles pièces son prédécesseur a traitées, ou la transmission du dossier par le prédécesseur suffit-elle ?
+
+**État.** Décision prise le 13/12/2026 (Q14.3 de `etudes/partie-14.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (R14.1, N14.1, E13.1, E13.2). Réponse d'un professionnel : en attente.
+
+## R203 · Un export de « Ventes et achats » n'est pas un FEC
+
+**Question.** Le comptable exporte chaque journal de « Ventes et achats » pour l'importer dans son logiciel. Comment PILIQI évite-t-il qu'un de ces fichiers passe pour le fichier des écritures comptables (M14.5 de `etudes/partie-14.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'export d'un journal est un fichier de gestion : sa première ligne nomme les colonnes en français, et son nom dit le journal, la période et l'établissement (`ventes-2027-10-MTR.csv`), jamais celui d'un FEC.
+- Le FEC ne se produit que dans la comptabilité de la société, depuis ses écritures (`comptabilite.md`).
+
+**Pourquoi**
+
+- Le FEC est la copie des fichiers des écritures comptables remise au début d'un contrôle (LPF, L. 47 A, I), nommée « SirenFECAAAAMMJJ » (A. 47 A-1, IX), dont la première ligne porte le nom des champs (BOI-CF-IOR-60-40-20) ; un journal de pièces n'est pas un fichier d'écritures.
+- L'export de gestion de la « Tenue hors de PILIQI » se fait déjà « sans le nom légal d'un FEC » (`comptabilite.md`).
+
+**Ce que PILIQI fait**
+
+1. Le nom et la première ligne de chaque export d'un journal, en CSV et en XLSX.
+2. Règles : `cabinets.md` (« Le cabinet hors des établissements de son client »).
+3. Maquette : bouton « Exporter » de chaque journal (R14.1, N14.1).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Livre des procédures fiscales, édition de codes.droit.org (dernière modification du 01/10/2026), lu mot pour mot le 13/12/2026 : L. 47 A, I, et A. 47 A-1, IX : https://codes.droit.org/payloads/Livre%20des%20proc%C3%A9dures%20fiscales.xml
+- BOFiP, BOI-CF-IOR-60-40-20, version du 07/06/2017, lu le 13/12/2026 : https://bofip.impots.gouv.fr/bofip/9028-PGP.html/identifiant=BOI-CF-IOR-60-40-20-20170607
+
+**Questions au professionnel**
+
+- Un nom et une première ligne en français suffisent-ils, ou faut-il une mention « Document de gestion, n'est pas un FEC » dans le fichier ?
+
+**État.** Décision prise le 13/12/2026 (M14.5 de `etudes/partie-14.md`, étude de complétude de la partie 14). Règles écrites le 13/12/2026. Maquette à mettre à jour (R14.1, N14.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -6982,7 +7131,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 
 | Code | Sujet | Décision | Règles | État |
 |---|---|---|---|---|
-| LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 14) |
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
@@ -7022,7 +7171,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ4 | Ratio de quinze comptables | Un avis au propriétaire, jamais un refus | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ5 | Conservation anti-blanchiment | Dix ans pour le dossier de travail ; la vigilance cinq ans après la fin de la relation, puis effacée (R184) | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
-| EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 14) |
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -7164,3 +7313,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
 | R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 14) ; règles écrites ; point de départ de L. 123-22 à confirmer ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
+| R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | `emails-audit-fichiers.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 14) ; règles écrites ; maquette à mettre à jour (214, 064, 102) ; réponse en attente |
+| R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q14.3, partie 14, option recommandée) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
+| R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | `cabinets.md` | Décision prise le 13/12/2026 (M14.5, partie 14) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |

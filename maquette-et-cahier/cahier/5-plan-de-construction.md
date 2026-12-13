@@ -1938,12 +1938,12 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - reçoit de L01, déjà renommés, 2 fichiers, qu'il garde ensuite tels quels : `ReglerLesAutorisationsDuCabinetAction.php`, `GardesDesCabinets.php` ;
   - adapte 5 fichiers : règles nouvelles (1 : `AccesDesCabinets.php`) ; écrans refaits comme la maquette (2 : `TelechargerLesDocuments.php`, `ChargesDuClient.php`) ; tables changées comme `cahier/2` (2 : `2026_10_02_100024_create_autorisations_cabinet_table.php`, `2026_10_02_100026_create_magasins_cabinet_table.php`) ;
   - tests : 7 fichiers de tests existants (6 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
-  - ajoute les tables nouvelles `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `suivis_pieces_cabinet`, `questions_pieces`, les écrans 145, 151, 159, 165, 173, 179, 187, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
+  - ajoute les tables nouvelles `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `suivis_pieces_cabinet`, `questions_pieces`, les écrans 145, 159, 173, 187, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - les cases du lien dans 103 et 099 ;
   - « Ventes et achats » d'un dossier lié : 145, 159, 173, 187 (`{"v":"dos","t":"vach"}`), avec Journaux, Mois par mois, Suivi des pièces ;
   - « Charges » d'un dossier : 114, 126, 146, 160, 174, 188 (`{"v":"dos","t":"charges"}`) ;
-  - « Stock et occasions » d'un dossier : 151, 165, 179 (`{"v":"dos","t":"stock"}`) et 197 à 208 (`x` : `reg`, `lp`, `dep`, `marge`) ;
+  - le stock et les chiffres d'un dossier lié se lisent dans « Mois par mois » et dans l'état du stock à une date de « Ventes et achats », la TVA sur la marge dans l'onglet « TVA » du dossier ; « Stock et occasions » d'un dossier (151, 165, 179, `{"v":"dos","t":"stock"}`, et 197 à 208, `x` : `reg`, `lp`, `dep`, `marge`) se retire, le cabinet ne lisant ni le livre de police, ni le registre des objets, ni les dépôts (`cabinets.md`, `isolation-cabinets.md` ; étude de la partie 14, C14.3 et C14.4) ;
   - 214 « Télécharger les documents » du cabinet (`{"v":"c","t":"dl"}`), vu par `claire`, `paul`, `ines`, `marc`.
   - Les onglets des dossiers sont vus par `claire`, `paul`, `ines`, `sarah`.
 - **Tables** : `autorisations_cabinet`, `referentiel_autorisations_cabinet` (huit lignes), `etablissements_cabinet`, `suivis_pieces_cabinet`, `questions_pieces`, et les partages du dossier (S73).
@@ -2804,7 +2804,7 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 148 | Lebrun Mobile · Écritures | L55 |
 | 149 | Lebrun Mobile · Comptes | L54 |
 | 150 | Lebrun Mobile · TVA | L60 |
-| 151 | Lebrun Mobile · Stock et occasions | L49 |
+| 151 | Lebrun Mobile · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
 | 152 | Lebrun Mobile · Contrôles | L63 |
 | 153 | Lebrun Mobile · Conseil et IS | L66, L73 |
 | 154 | Lebrun Mobile · Mission | L69 |
@@ -2818,7 +2818,7 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 162 | Mobile Express · Écritures | L55 |
 | 163 | Mobile Express · Comptes | L54 |
 | 164 | Mobile Express · TVA | L60 |
-| 165 | Mobile Express · Stock et occasions | L49 |
+| 165 | Mobile Express · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
 | 166 | Mobile Express · Contrôles | L63 |
 | 167 | Mobile Express · Conseil et IS | L66, L73 |
 | 168 | Mobile Express · Mission | L69 |
@@ -2832,7 +2832,7 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 176 | Troc Multimédia · Écritures | L55 |
 | 177 | Troc Multimédia · Comptes | L54 |
 | 178 | Troc Multimédia · TVA | L60 |
-| 179 | Troc Multimédia · Stock et occasions | L49 |
+| 179 | Troc Multimédia · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
 | 180 | Troc Multimédia · Contrôles | L63 |
 | 181 | Troc Multimédia · Conseil et IS | L66, L73 |
 | 182 | Troc Multimédia · Mission | L69 |
@@ -2850,18 +2850,18 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 194 | Maison Ferrand · Conseil et IS | L66, L73 |
 | 195 | Maison Ferrand · Mission | L69 |
 | 196 | Maison Ferrand · Échanges | L52 |
-| 197 | Mobile Express · Stock et occasions · Registre des objets | L49 |
-| 198 | Mobile Express · Stock et occasions · Livre de police | L49 |
-| 199 | Mobile Express · Stock et occasions · Dépôt-vente | L49 |
-| 200 | Mobile Express · Stock et occasions · TVA sur marge | L49 |
-| 201 | Troc Multimédia · Stock et occasions · Registre des objets | L49 |
-| 202 | Troc Multimédia · Stock et occasions · Livre de police | L49 |
-| 203 | Troc Multimédia · Stock et occasions · Dépôt-vente | L49 |
-| 204 | Troc Multimédia · Stock et occasions · TVA sur marge | L49 |
-| 205 | Lebrun Mobile · Stock et occasions · Registre des objets | L49 |
-| 206 | Lebrun Mobile · Stock et occasions · Livre de police | L49 |
-| 207 | Lebrun Mobile · Stock et occasions · Dépôt-vente | L49 |
-| 208 | Lebrun Mobile · Stock et occasions · TVA sur marge | L49 |
+| 197 | Mobile Express · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 198 | Mobile Express · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 199 | Mobile Express · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 200 | Mobile Express · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 201 | Troc Multimédia · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 202 | Troc Multimédia · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 203 | Troc Multimédia · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 204 | Troc Multimédia · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 205 | Lebrun Mobile · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 206 | Lebrun Mobile · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 207 | Lebrun Mobile · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
+| 208 | Lebrun Mobile · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
 | 209 | Cabinet Exemple | L48, L69 |
 | 210 | Collaborateurs | L47 |
 | 211 | Vérification du cabinet | L46 |

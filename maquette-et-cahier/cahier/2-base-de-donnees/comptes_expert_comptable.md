@@ -5,18 +5,19 @@
 - Nom dans le code existant : `comptes_expert_comptable`
 - Migration existante : `database/migrations/2026_10_02_100027_create_comptes_expert_comptable_table.php`
 - État : existe
-- Ce qui change : —
+- Ce qui change : `uuid` (un compte se suspend ou se retire depuis un écran) ; droits de l'expert-comptable de la société (décision de l'éditeur du 12/12/2026 ; étude de la partie 13, C13.1, M13.33, M13.41)
 
 ## Description
 
 - Ancien nom : `comptes_expert_comptable`
 - Niveau : Lien (société cliente) · portée `SOCIETE`
 - Modèle et scope : CompteExpertComptable · BelongsToSociete
-- État : existe
+- État : à changer : `uuid` ; note des droits
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique ; désigne le compte dans les écrans |
 | `societe_id` | bigint | non | — |  |
 | `lien_id` | bigint | non | — |  |
 | `user_id` | bigint | non | — | unique |
@@ -27,6 +28,7 @@
 | `updated_at` | timestamptz | oui | — |  |
 
 - Unicités : 
+  - (uuid)
   - (user_id)
   - (jeton_hache)
 - Clés étrangères : 
@@ -38,7 +40,8 @@
   - `comptes_expert_comptable_coherents`
   - `comptes_expert_comptable_sans_suppression_delete`
   - `comptes_expert_comptable_sans_suppression_truncate`
-- L'expert-comptable déclaré lit les pièces sur une page « Ventes et achats » de l'espace de la société, en lecture seule : ni suivi des pièces, ni questions (S77), ni graphique (Q3 B).
+- L'expert-comptable déclaré a les mêmes droits que le cabinet lié (`cabinets.md`, « L'expert-comptable de la société », décision de l'éditeur du 12/12/2026) : il lit les pièces sur une page « Ventes et achats » de l'espace de la société, avec ses trois vues, le suivi des pièces, les questions au client et l'export CSV de chaque journal, sans jamais changer une pièce, et tient la comptabilité de la société aux conditions de `comptabilite.md` ; il ne voit ni les chiffres clés ni les graphiques de la société (Q3 B). Son suivi et ses questions sont des lignes de `suivis_pieces_cabinet` et `questions_pieces` qui visent la déclaration, ligne de `liens_cabinet` à l'état `declare`, sans `cabinet_id`.
+- L'état du lien de son mot de passe se lit sans colonne de plus : envoyé (`jeton_hache` présent, `jeton_expire_le` à venir), expiré (`jeton_expire_le` passé), choisi (`mot_de_passe_choisi_le` rempli).
 
 ## Contrôle de la nuit
 

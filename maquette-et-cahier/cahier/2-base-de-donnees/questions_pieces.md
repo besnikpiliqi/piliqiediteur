@@ -15,17 +15,18 @@
 - Modèle et scope : QuestionPiece · BelongsToSociete (société cliente)
 - État : nouvelle
 - Source : EF-M18-04 ; EF-M18-18 ; S78 ; cahier, partie 3 de la version du 6 décembre 2026
-- Rôle : Une question du cabinet sur une pièce suivie, et la réponse du client.
+- Rôle : Une question du cabinet lié ou de l'expert-comptable déclaré sur une pièce suivie, et la réponse du client.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — | société cliente |
-| `cabinet_id` | bigint | non | — | société du cabinet du lien |
-| `lien_id` | bigint | non | — | lien entre le cabinet et le client |
+| `cabinet_id` | bigint | oui | — | société du cabinet du lien ; vide pour une déclaration |
+| `lien_id` | bigint | non | — | lien entre le cabinet et le client, ou déclaration de l'expert-comptable (`liens_cabinet` à l'état `declare`) |
 | `suivi_piece_id` | bigint | non | — | pièce suivie |
 | `texte` | text | non | — | question du cabinet |
-| `posee_par` | bigint | non | — | compte du cabinet |
+| `posee_par` | bigint | oui | — | compte du cabinet, pour un lien |
+| `posee_par_expert` | bigint | oui | — | compte de l'expert-comptable de la société, pour une déclaration |
 | `posee_par_nom` | varchar(255) | non | — | nom du compte, figé |
 | `posee_le` | timestamptz | non | — |  |
 | `reponse` | text | oui | — |  |
@@ -45,11 +46,13 @@
   - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)
   - (societe_id, suivi_piece_id) → suivis_pieces_cabinet (societe_id, id)
   - (cabinet_id, posee_par) → users (societe_id, id)
+  - (societe_id, posee_par_expert) → users (societe_id, id)
   - (societe_id, repondue_par) → users (societe_id, id)
   - (societe_id, piece_deposee_id) → pieces_deposees (societe_id, id)
   - cabinet_id → societes (id)
 - Contraintes : 
   - `questions_pieces_reponse_entiere` : `(reponse IS NULL) = (repondue_le IS NULL) AND (reponse IS NULL) = (repondue_par IS NULL)`
+  - `questions_pieces_un_auteur_de_son_cote` : `(cabinet_id IS NOT NULL) = (posee_par IS NOT NULL) AND (cabinet_id IS NULL) = (posee_par_expert IS NOT NULL)`
 - Déclencheurs : 
   - `questions_pieces_reponse_d_un_compte_qui_voit_la_piece`
   - `questions_pieces_texte_fige`
@@ -65,11 +68,13 @@ select 'questions_pieces' where not exists (select 1 from pg_constraint c where 
 -- Référence entre lignes
 select t.id from questions_pieces t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
 -- Référence entre lignes
-select t.id from questions_pieces t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
+select t.id from questions_pieces t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id is distinct from t.cabinet_id;
 -- Référence entre lignes
 select t.id from questions_pieces t join suivis_pieces_cabinet r on r.id = t.suivi_piece_id where r.societe_id <> t.societe_id;
 -- Compte cité
-select t.id from questions_pieces t join users r on r.id = t.posee_par where r.societe_id <> t.cabinet_id;
+select t.id from questions_pieces t join users r on r.id = t.posee_par where t.cabinet_id is null or r.societe_id <> t.cabinet_id;
+-- Compte cité
+select t.id from questions_pieces t join users r on r.id = t.posee_par_expert where t.cabinet_id is not null or r.societe_id <> t.societe_id;
 -- Compte cité
 select t.id from questions_pieces t join users r on r.id = t.repondue_par where r.societe_id <> t.societe_id;
 -- Référence entre lignes

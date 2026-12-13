@@ -319,7 +319,7 @@ L01 → L02 → L03 → L04 → L05 → L06 → L07 → L08 → L09 → L10 → 
 | --- | --- | --- |
 | 1 · Socle : sociétés, établissements, comptes | 17 | L03 (`societes`, `etablissements`), L04 (`users`, `identifiants`, `affectations`, `autorisations_affectations`, `autorisations_societe`, les deux référentiels), L07 (`doubles_authentifications`, `codes_de_secours`), L09 (`demandes_inscription`), L10 (`regimes_tva_societe`), L11 (`sirets_etablissements`, `periodes_activite`), L12 (`transmissions_propriete`), L21 (`sequences_documents`) |
 | 2 · Vérification de la société et journal d'audit | 9 | L05 (`journal_audit`, `tetes_journal_audit`, `traces_audit`), L09 (`verifications_societe`, `codes_confirmation`, `pieces_verification`, `ecarts_sirene`), L26 (`changements_fin_exercice`), L09 et chaque lot qui ajoute une interface (`echanges_interfaces`) |
-| 3 · Cabinet, dossiers et lien avec le client | 11 | L46 (`cabinets`), L47 (`equipes_dossier`), L48 (`dossiers_cabinet`, `invitations_cabinet`, `liens_cabinet`), L49 (`autorisations_cabinet`, `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `etablissements_cabinet`), L50 (`comptes_expert_comptable`) |
+| 3 · Cabinet, dossiers et lien avec le client | 12 | L46 (`cabinets`), L47 (`equipes_dossier`), L48 (`dossiers_cabinet`, `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`), L49 (`autorisations_cabinet`, `referentiel_autorisations_cabinet`, `partages_dossier`, `referentiel_partages_dossier`, `etablissements_cabinet`), L50 (`comptes_expert_comptable`) |
 | 4 · Ventes et achats vus par le cabinet | 2 | L49 (`suivis_pieces_cabinet`, `questions_pieces`) |
 | 5 · Clients, produits, services, fournisseurs | 5 | L13 (`clients`, `consultations_vies`), L14 (`fournisseurs`), L15 (`services`), L17 (`produits`) |
 | 6 · Caisse et ventes | 30 | L07 (`postes_reconnus`), L08 (`actions_traitees`), L20 (`tetes_registre_fiscal`, `enregistrements_fiscaux`, `traces_evenements`), L21 (`factures`, `lignes_facture`, `preuves_operation`, `bordereaux_detaxe`, `visas_detaxe`, `clotures_caisse`), L22 (`recus_paiement`, `paiements`, `paiement_allocations`, `lignes_recu_paiement`), L23 (`avoirs`, `lignes_avoir`, `avoir_allocations`), L24 (`clotures_caisse_personnelles` et ses tables de factures et de paiements, `paniers_caisse`), L25 (`devis`, `lignes_devis`, `liens_des_devis`, `reponses_des_devis`), L26 (`clotures_periodes`, `archives_fiscales`), L27 (`envois_documents`), L42 (`clotures_caisse_personnelles_rachats`) |
@@ -1874,11 +1874,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 - **Écrans** :
   - 210 « Collaborateurs » (`{"v":"c","t":"collab"}`), vu par `claire` ;
   - 219 « Équipe et droits » (`{"v":"team"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc`.
-- **Ce que le lot écrit** : les rôles du cahier (`cahier/1` § 2, « Rôles », « Matrice des droits ») et les droits de `COMPTES.md` (production, EDI, signature, paie, juridique, inviter, publier le conseil, gérer l'équipe) ; chaque compte créé par le propriétaire seul, identifiant de 8 chiffres, premier mot de passe choisi en sa présence faute de poste reconnu ; clients confiés à chaque collaborateur ; transmission de la propriété du cabinet.
-- **Règles appliquées** : `cabinets.md`, « Équipe du cabinet », « Un cabinet n'a ni établissement », que TA, partie 5, réécrit (le cabinet a ses établissements, où ses collaborateurs travaillent avec les autorisations que leur coche son propriétaire ; il n'a pas d'administrateur), « Le propriétaire du cabinet seul crée », « La propriété d'un cabinet se transmet », « Un compte d'un cabinet appartient au cabinet » ; `comptes-et-equipe.md`, « Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet » ; `cahier/1` § 2 « Règles de gestion ».
+- **Ce que le lot écrit** : la qualité de chaque membre et sa vérification, le responsable du dispositif anti-blanchiment et les rôles de chaque dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation ; gestionnaire de paie et juriste en plus) de `equipe-du-cabinet.md`, sans matrice de droits par personne : les droits d'un membre suivent ses rôles, et aucun rôle ne donne de rôle (la matrice de `COMPTES.md` ne s'applique pas, étude de la partie 13, C13.6) ; chaque compte créé par le propriétaire seul, identifiant de 8 chiffres, premier mot de passe choisi en sa présence faute de poste reconnu ; l'équipe de chaque dossier, composée par le propriétaire ; transmission de la propriété du cabinet.
+- **Règles appliquées** : `equipe-du-cabinet.md`, « Équipe du cabinet » ; `cabinets.md`, « Établissement et honoraires » (le cabinet a ses établissements, où ses membres travaillent avec les autorisations que leur coche son propriétaire ; il n'a pas d'administrateur ; étude de la partie 13, C13.3), « Le propriétaire du cabinet seul crée », « La propriété d'un cabinet se transmet », « Un compte d'un cabinet appartient au cabinet » ; `comptes-et-equipe.md`, « Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet » ; `cahier/1` § 2 « Règles de gestion ».
 - **Tests** :
   - le propriétaire seul crée, suspend, réactive, retire, réintègre ; chaque autre essai refusé ;
-  - un collaborateur ne voit que les clients qui lui sont confiés ;
+  - un membre ne voit que les dossiers où il a un rôle, et dans chacun ce que son rôle ouvre ; ailleurs, « Page introuvable. » ;
   - chaque rôle ouvre ses écrans et ses gestes, et seulement eux ;
   - double authentification obligatoire pour un compte du cabinet (S79, L07) ;
   - isolation : un compte du cabinet n'a jamais d'affectation ni de case dans la société d'un client ;
@@ -1890,7 +1890,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 
 - **But** : le cabinet tient un dossier par SIREN, lié ou non à une société PILIQI ; il invite, demande le rattachement, et le lien naît.
 - **Dépend de** : L47.
-- **Entrée** : `cahier/2`, partie 3 (`dossiers_cabinet`, `invitations_cabinet`, `liens_cabinet`), validée, d'après `en-cours/CLIENT-PAS-SUR-PILIQI.md`.
+- **Entrée** : `cahier/2`, partie 3 (`dossiers_cabinet`, `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`), validée, d'après `en-cours/CLIENT-PAS-SUR-PILIQI.md`.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 24 fichiers : `ExpirerInvitationsDesCabinets.php`, `PurgerInvitationsDesCabinets.php`, `InviterUneEntrepriseAction.php`, `RefuserLInvitationAction.php`, `RefuserLaDemandeDeLienAction.php` et 19 autres ;
   - reçoit de L01, déjà renommés, 14 fichiers, qu'il garde ensuite tels quels : `AccepterLInvitationAction.php`, `AccepterLaDemandeDeLienAction.php`, `DesignerUnCabinetAction.php`, `LienCabinet.php`, `EnvoiDesLiensDesCabinets.php` et 9 autres ;
@@ -1900,11 +1900,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - ajoute la table nouvelle `dossiers_cabinet`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 110 « Bonjour Claire » (`{"v":"home"}`) et 209 « Cabinet Exemple » (`{"v":"c","t":"dash"}`), vus par `claire`, `paul`, `ines`, `sarah`, `marc` ;
-  - 213 « Clients » (`{"v":"c","t":"clients"}`), vu par `claire`, `paul`, `ines`, `marc` : « Nouveau client », « Inviter sur PILIQI », « Inviter par SIREN », invitations et demandes ;
+  - 213 « Clients » (`{"v":"c","t":"clients"}`), vu par `claire`, `paul`, `ines`, `marc` : « Nouveau dossier » et « Inviter sur PILIQI », ce dernier depuis la fiche du dossier, au seul propriétaire, jamais une invitation hors d'un dossier (étude de la partie 13, C13.6) ; invitations et demandes ;
   - 103 « Cabinet comptable » (`{"v":"s","t":"cab"}`), vu par `nlebrun`, `shaddad`, `jmasson`, `cferrand` (propriétaires) ;
   - 099 « Liaison et partage » (`{"v":"mc","t":"liaison"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
   - la page d'activation `/invitation-cabinet/{jeton}` et la page de rattachement.
-- **Tables** : `dossiers_cabinet` (portée société du cabinet, unique (`societe_id`, `siren`), `lien_id` facultatif par (`societe_id`, `lien_id`) vers `liens_cabinet` (`cabinet_id`, `id`)), `invitations_cabinet`, `liens_cabinet`.
+- **Tables** : `dossiers_cabinet` (portée société du cabinet, unique (`societe_id`, `siren`), `lien_id` facultatif par (`societe_id`, `lien_id`) vers `liens_cabinet` (`cabinet_id`, `id`)), `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`.
 - **Règles appliquées** :
   - `cabinets.md`, « Un client est une société PILIQI », « Du côté du cabinet, seul son propriétaire », « Il invite uniquement par le SIREN », « Une invitation ou une demande sans réponse expire », « (a) Entreprise pas encore inscrite », « (b) Société déjà inscrite », « Le propriétaire d'une société inscrite peut aussi désigner », « Un rattachement ne valide jamais », « Le lien et les demandes d'une société non validée », « Du côté du client, seul son propriétaire », « Le propriétaire du client ou celui du cabinet met fin au lien », « Au plus 50 invitations et demandes » ;
   - protocole, point 2 (ce qu'apprend le cabinet d'un SIREN déjà inscrit) ;
@@ -1920,10 +1920,10 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - expiration à 7 jours ; 50 invitations et demandes par jour et par cabinet, la 51e refusée ;
   - un seul cabinet à la fois pour un client ; en lier un autre met fin au précédent ;
   - « Mon cabinet » n'existe pas pour une société non reliée (S127) ; 103 ne montre que l'équipe du dossier (S128) et n'est ouvert qu'au propriétaire (S129) ;
-  - isolation : un client ne voit jamais un autre client du cabinet ; un collaborateur ne voit que ses clients confiés ;
+  - isolation : un client ne voit jamais un autre client du cabinet ; un membre ne voit que les dossiers où il a un rôle ;
   - concurrence : deux activations du même jeton, une seule société ; deux invitations du même SIREN en même temps, une seule ouverte ;
   - navigateur : chaque geste de 110, 209, 213, 103, 099 et des pages d'activation et de rattachement.
-- **Types d'activité (TA)** : une société invitée est de type « Entreprise » et choisit ses établissements sur la page de son invitation, comme à l'inscription (TA, parties 4 et 5). Entrée : `cabinets.md` (type d'un client invité) et, dans `cahier/2`, la contrainte `invitations_cabinet_type_connu` réécrite pour ce seul type.
+- **Types d'activité (TA)** : une société invitée est de type « Entreprise » et choisit ses établissements sur la page de son invitation, comme à l'inscription (TA, parties 4 et 5). Entrée : `cabinets.md` (type d'un client invité) et, dans `cahier/2`, la colonne `type_activite` et sa contrainte `invitations_cabinet_type_connu` retirées, les établissements choisis dans `invitations_cabinet_etablissements` (étude de la partie 13, C13.4).
 - **Marques** :
   - « Attend l'écran de la maquette : page d'activation du client invité et fenêtre « Inviter sur PILIQI » (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, partie « Où en est la maquette ») ».
   - « À revoir après une étude : client pas sur PILIQI (en cours) ; S71, S72, S74, S75 ; corrections S126 à S129, S132 ».
@@ -1962,7 +1962,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - une case retirée ferme sa lecture aussitôt ; un établissement non choisi n'est ni listé, ni ouvert, ni compté ;
   - chaque changement au journal d'audit du client, à celui du cabinet et au JET 130 de chaque établissement ajouté ou retiré ;
   - question : posée par le cabinet, répondue par un compte qui voit la pièce ; un compte ne voit que les questions des pièces qu'il voit ;
-  - isolation : un cabinet ne lit jamais un établissement non ouvert, ni une pièce d'une case retirée, ni un autre client ; un collaborateur, seulement ses clients confiés ; test de chaque lecture par une adresse forgée ;
+  - isolation : un cabinet ne lit jamais un établissement non ouvert, ni une pièce d'une case retirée, ni un autre client ; un membre, seulement les dossiers où il a un rôle ; test de chaque lecture par une adresse forgée ;
   - concurrence : retrait d'une case pendant une lecture : la lecture suivante est refusée ;
   - navigateur : chaque geste de chaque onglet et de 214 ; passer de Journaux à Mois par mois avec les données déjà chargées (zéro requête).
 - **Vérification de l'isolation** : chaque ligne d'une table de lien a ses deux clés composées vers `liens_cabinet` ; aucune clé du cabinet vers une table d'établissement hors des tables de lien.
@@ -1983,13 +1983,13 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - retire 4 fichiers, ce que `cabinets.md` condamne (« Le cabinet hors des établissements de son client » : l'expert-comptable déclaré passe à l'espace de la société) : `AucunMagasin.php`, `TableauDeBordDeLaSociete.php`, `aucun-magasin.blade.php`, `tableau-de-bord-de-la-societe.blade.php` ;
   - tests : 19 fichiers de tests existants (4 gardés avec toutes leurs assertions, 15 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
-- **Écrans** : la déclaration dans 103 ; la page « Ventes et achats » de l'espace de la société, en lecture seule (S77) ; les pages Charges et TVA pour ses comptes ; le lien de 7 jours où la personne choisit son mot de passe.
+- **Écrans** : la déclaration dans 103 ; la page « Ventes et achats » de l'espace de la société, avec ses trois vues, le suivi des pièces, les questions au client et l'export CSV, sans jamais changer une pièce (décision de l'éditeur du 12/12/2026 ; étude de la partie 13, C13.1) ; les pages Charges et TVA pour ses comptes ; le lien de 7 jours où la personne choisit son mot de passe.
 - **Règles appliquées** : `cabinets.md`, « L'expert-comptable déclaré par une société », « Une société dont l'expert-comptable n'a pas encore d'espace », « Seul le propriétaire de la société déclare », « Le SIREN déclaré doit exister », « Le SIREN d'un cabinet déjà vérifié », « Déclarer remplace », « Pour chaque personne », « Ce compte n'a jamais son identifiant pour mot de passe », « PILIQI envoie à cette adresse un lien valable 7 jours », « Tant que la déclaration attend son cabinet », « La déclaration naît », « Le jour où un cabinet de ce SIREN est inscrit », « L'expert-comptable entre désormais », « Jusque-là, le cabinet n'apprend rien », « La déclaration prend fin aussi » ; `comptes-et-equipe.md`, « Expert-comptable de la société » ; protocole, point 2 (quatrième exception, et aucune unicité du SIREN déclaré hors de la société).
 - **Tests** :
   - déclaration par le propriétaire seul, en redonnant son mot de passe ; SIREN inexistant ou inactif refusé ; SIREN d'un cabinet de code 69.20Y ou 69.20Z traité de même ; SIREN d'un cabinet vérifié : refus qui ne dit que ce que la recherche des cabinets montre déjà ;
   - deux sociétés déclarent le même SIREN : permis, sans rien apprendre l'une de l'autre ;
   - lien de 7 jours : valable, expiré, déjà utilisé ;
-  - la page Ventes et achats : lecture seule, ni suivi des pièces, ni questions ;
+  - la page Ventes et achats : les trois vues, le suivi des pièces et les questions au client comme dans le dossier d'un cabinet lié, l'export CSV de chaque journal, et aucune pièce changée (décision de l'éditeur du 12/12/2026) ;
   - jamais de vente ni d'encaissement (garde en base) ;
   - isolation : un expert-comptable déclaré ne voit que la société qui l'a déclaré ;
   - navigateur : chaque geste des écrans du lot.

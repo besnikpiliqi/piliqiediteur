@@ -38,6 +38,8 @@
 | `etat` | varchar(20) | non | non_lie | non_lie, invitation_en_cours, lie ou lien_termine (S126) |
 | `lien_id` | bigint | oui | — | lien avec la société cliente, une fois lié |
 | `dossier_entreprise_id` | bigint | oui | — | pour un foyer fiscal : le dossier de l'entreprise du dirigeant |
+| `etablissement_facturation_id` | bigint | non | — | établissement du cabinet où se font la fiche client et les factures d'honoraires du dossier |
+| `fin_relation_le` | date | oui | — | fin de la relation avec le client ou refus de la mission, notée par le propriétaire ou le signataire ; part des cinq ans de la vigilance |
 | `archive_le` | timestamptz | oui | — | fin de mission, après l'export complet (EF-M01-13) |
 | `cree_par` | bigint | non | — | compte du cabinet qui l'a créé |
 | `cree_par_nom` | varchar(255) | non | — | nom du compte, figé |
@@ -52,6 +54,7 @@
   - societe_id → societes (id)
   - (societe_id, lien_id) → liens_cabinet (cabinet_id, id)
   - (societe_id, dossier_entreprise_id) → dossiers_cabinet (societe_id, id)
+  - (societe_id, etablissement_facturation_id) → etablissements (societe_id, id)
   - (societe_id, cree_par) → users (societe_id, id)
 - Contraintes : 
   - `dossiers_cabinet_nature_connue` : `nature IN ('entreprise', 'foyer_fiscal')`
@@ -66,6 +69,8 @@
 - Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel (S71, S122).
 - Créer un dossier ne lit jamais les sociétés inscrites ; seul le geste « Inviter sur PILIQI » apprend que le SIREN est inscrit (S126).
 - dossiers_cabinet_d_un_cabinet : la société de la ligne est de type cabinet.
+- L'établissement de facturation se choisit à la création du dossier, proposé d'office quand le cabinet n'en a qu'un ; son changement vaut pour les factures suivantes (`equipe-du-cabinet.md`).
+- Index : (societe_id, etat, denomination), pour la liste par pages de 50, et (societe_id, etablissement_facturation_id) pour son filtre (`developpement.md`, « Vitesse »).
 
 ## Contrôle de la nuit
 

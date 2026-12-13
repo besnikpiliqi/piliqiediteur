@@ -42,6 +42,7 @@
   - `vigilances_lcbft_ajout_seul_truncate`
   - `vigilances_lcbft_ajout_seul_update`
 - Privée au cabinet : le client lié ne la lit jamais (RG-M18-05).
+- vigilances_lcbft_ajout_seul_delete laisse passer la seule fonction d'effacement de la vigilance, cinq ans après `dossiers_cabinet.fin_relation_le`, inscrite au journal d'audit du cabinet (CMF, L. 561-12 ; `caisse-et-clotures.md`, « Seules s'effacent »).
 
 ## Contrôle de la nuit
 

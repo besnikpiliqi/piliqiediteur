@@ -21,7 +21,7 @@
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — | société cliente |
-| `lien_id` | bigint | oui | — | lien au moment du dépôt |
+| `lien_id` | bigint | oui | — | lien ou déclaration de l'expert-comptable (`liens_cabinet` à l'état `declare`) au moment du dépôt |
 | `nature` | varchar(30) | non | — | justificatif, piece_demandee, variable_paie, reponse |
 | `nom` | varchar(255) | non | — | nom du fichier reçu |
 | `type_mime` | varchar(30) | non | — | type contrôlé |

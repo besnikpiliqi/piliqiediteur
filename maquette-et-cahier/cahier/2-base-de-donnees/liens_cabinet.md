@@ -76,9 +76,9 @@ select 'liens_cabinet' where not exists (select 1 from pg_constraint c where c.c
 -- Société visée
 select t.id from liens_cabinet t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
 -- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.demande_par where u.societe_id <> t.societe_id;
+select t.id from liens_cabinet t join users u on u.id = t.demande_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
 -- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.repondu_par where u.societe_id <> t.societe_id;
+select t.id from liens_cabinet t join users u on u.id = t.repondu_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
 -- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.termine_par where u.societe_id <> t.societe_id;
+select t.id from liens_cabinet t join users u on u.id = t.termine_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
 ```

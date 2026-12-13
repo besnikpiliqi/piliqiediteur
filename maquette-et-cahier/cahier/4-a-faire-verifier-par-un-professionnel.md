@@ -176,6 +176,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « LPF, L. 102 B : le délai court « à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis », lu le 12/12/2026 dans des commentaires (KPMG, CCI Paris Île-de-France), Légifrance refusant la lecture automatique ; PILIQI compte dix ans depuis la clôture de l'exercice ou, pour un document établi après elle, depuis le jour où il l'est (R102), ce qui répond en partie à la question du point de départ de L. 123-22. »
 - **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
 
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un cabinet qui quitte PILIQI reçoit, dans son export, ses dossiers, leurs équipes, leur production et leur vigilance encore gardée ; ses liens prennent fin, chaque client prévenu, et chaque client garde ses pièces, sa comptabilité, les livrables remis et les CA3 déposées pour lui (R182). La vigilance s'efface chez PILIQI cinq ans après la fin de la relation (R184). PILIQI est le sous-traitant de chaque société, cabinet compris (R183). »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Dossiers du cabinet »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Questions au professionnel, nouvelle question :** « La vigilance d'un dossier se rend-elle au cabinet qui part, ou s'efface-t-elle chez PILIQI au terme de L. 561-12 ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -1649,6 +1656,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Décision, remplacée pour la vigilance :** « La vigilance d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) se garde cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; le reste du dossier garde ses dix ans (R184, option recommandée). »
+- **Ce que PILIQI fait, nouveaux points :** « 5. La fin de la relation est la date que le propriétaire ou le signataire note dans le dossier ; l'« À faire » du propriétaire la lui demande à la fin d'un lien. 6. L'effacement se fait par une seule fonction, inscrite au journal d'audit du cabinet, par une tâche planifiée filtrée par cabinet ; il entre dans la liste fermée des effacements. 7. PILIQI est le sous-traitant du cabinet, qui répond de sa vigilance (R183). »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Dossiers du cabinet », partie de `cabinets.md` mise à part le 13/12/2026), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CMF, L. 561-12, lu mot pour mot le 13/12/2026 (édition du 20/11/2026 de codes.droit.org) : « Sous réserve de dispositions plus contraignantes, les personnes mentionnées à l'article L. 561-2 conservent pendant cinq ans à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux les documents et informations, quel qu'en soit le support, relatifs à leurs relations d'affaires ou clients occasionnels, ainsi qu'aux mesures de vigilance mises en œuvre. » Aucune disposition lue n'impose plus de cinq ans pour la vigilance ; les dix ans du code de commerce visent les livres et pièces comptables. Règlement (UE) 2024/1624, art. 77, applicable à partir du 10/07/2027 : cinq ans après la fin de la relation, la transaction occasionnelle ou le refus de nouer la relation, puis effacement des données personnelles, lu en résumé le 13/12/2026, à confirmer. »
+- **Questions au professionnel, nouvelle question :** « Après cinq ans, la vigilance d'un client parti doit-elle s'effacer (RGPD, art. 5, § 1, c et e), ou la responsabilité du cabinet justifie-t-elle de la garder dix ans ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13) : la vigilance suit R184, cinq ans puis effacement (C13.2, option recommandée, sans réponse de l'éditeur) ; règles écrites le 13/12/2026. »
+
 ## EQ6 · Lecteur externe
 
 **Question.** Un cabinet peut-il ouvrir le dossier d'un client à un tiers en lecture (commissaire aux comptes, banquier) ?
@@ -1740,6 +1756,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La DSN déposée par un gestionnaire de paie est-elle bien couverte par le mandat du signataire ?
 
 **État.** Décision prise. Maquette à mettre à jour (la télétransmission de la TVA enregistre le mandat du signataire). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Ce que PILIQI fait, nouveaux points :** « 6. La télétransmission passe par le partenaire EDI de PILIQI (R185) ; la page de la CA3 et l'accord du client disent « Télétransmise par [partenaire EDI] au titre du mandat de [nom du signataire], [sa qualité vérifiée]. » (R181). 7. Une télétransmission se refuse tant que la lettre de mission du dossier n'est pas signée des deux côtés (R181). 8. PILIQI ne reçoit jamais les identifiants de l'espace professionnel du client ni ceux du cabinet ; le dossier peut noter, pour mémoire, la désignation du cabinet comme administrateur suppléant (R181). »
+- **Règles, à compléter par :** « `declaration-de-tva.md` (« Déclaration de TVA (CA3) », partie de « Charges et TVA »), `equipe-du-cabinet.md` (« Signataire »), `inscription-et-verification.md` (fournisseurs externes). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-DJC-EXPC-20-40-20 (en vigueur depuis le 12/05/2021), § 20, 30 et 40, lu le 13/12/2026 : seule une personne qui a la qualité de partenaire EDI transmet, désignée par convention ; l'entreprise choisit librement l'auteur de la télétransmission. Fiche DGFiP « L'entreprise et son expert-comptable » (07/04/2026), lue le 13/12/2026 : l'expert-comptable est administrateur suppléant des services de sa mission. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
 
 ## EQ9 · Qualités admises comme signataire
 
@@ -1864,6 +1887,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (vigilance du dossier, avec le deuxième lot de M17). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Ce que PILIQI fait, nouveau point :** « 5. Pour un client lié, le signataire reprend d'un geste, dans la vigilance du dossier, l'identité légale du client lue au registre national des entreprises ou au répertoire Sirene, avec sa source et sa date ; le bénéficiaire effectif se saisit, PILIQI ne lisant pas son registre. »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Signataire », vigilance), `isolation-cabinets.md` (« Espace d'un cabinet d'expertise comptable vérifié et actif »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CMF, L. 561-5, I à V, lu le 13/12/2026 (édition du 20/11/2026 de codes.droit.org) : identification et vérification de l'identité du client et du bénéficiaire effectif avant l'entrée en relation ; vérification pendant l'établissement de la relation quand le risque de blanchiment paraît faible (IV). CMF, R. 561-5, lu le 13/12/2026 : pour une personne morale, forme, dénomination, immatriculation et adresse du siège. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
+
 ## EQ13 · Personne politiquement exposée ou pays listé
 
 **Question.** Qui accepte ou garde une mission pour un client qui est une personne politiquement exposée ou situé dans un pays listé ?
@@ -1949,6 +1979,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un membre en consultation peut-il lire la paie d'un dossier ?
 
 **État.** Décision prise. Maquette à mettre à jour (visibilité des dossiers selon l'équipe ; l'équipe du dossier côté client). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Ce que PILIQI fait, nouveaux points :** « 5. Chaque membre du cabinet voit une fois, juste après la mise en service de sa double authentification, le rappel du secret professionnel et de la discrétion ; « J'ai lu » s'inscrit au journal d'audit du cabinet, la fiche du membre en dit la date, et un texte changé par l'éditeur se remontre à chacun (R183, Q13.4 option recommandée). 6. Chaque membre voit son rôle sur chacun de ses dossiers ; un geste que son rôle n'ouvre pas, demandé quand même, est refusé par « Votre rôle dans ce dossier ne permet pas de [geste]. ». »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (partie de `cabinets.md` mise à part le 13/12/2026), `connexion-et-securite.md` (« Double authentification »), `isolation-cabinets.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « Ordonnance n° 45-2138, art. 21, relu mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : le secret professionnel y est imposé aux experts-comptables, aux salariés des articles 83 ter et 83 quater, aux experts-comptables stagiaires et aux professionnels autorisés à exercer partiellement ; les autres membres d'un cabinet n'y sont pas nommés. RGPD, art. 28, § 3, b : les personnes autorisées à traiter les données s'engagent à la confidentialité. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
 
 ## R1 · Dépôt de garantie gardé
 
@@ -3304,6 +3341,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le mot « vérifié » montré aux clients engage-t-il l'éditeur ? Faut-il plutôt écrire « inscription vérifiée par PILIQI le … » ?
 
 **État.** Décision prise le 09/12/2026 (analyse des écrans existants de la partie 2, D9 de `etudes/partie-02.md`), complétée le 13/12/2026 de la revérification annuelle (Q16, option recommandée), écrite dans `cabinets.md`. Maquette à mettre à jour : « Vérification du cabinet » (211) ; l'état d'un écart à la revérification reste à dessiner. Réponse en attente.
+
+**Complément du 13/12/2026 (étude de la partie 13).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Ordonnance n° 45-2138, relue mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : art. 3, I (« Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre ») ; art. 7 ter, I (l'activité d'expertise comptable peut être exercée au sein d'associations de gestion et de comptabilité, « qui ne sont pas membres de l'ordre », et « aucune association ne peut être inscrite au tableau si elle a moins de trois cents adhérents ») ; art. 20 (exercice illégal). Une association de gestion et de comptabilité est donc inscrite au tableau sans être membre de l'Ordre, et se vérifie par la même procédure (règle existante de `cabinets.md`) ; l'étude disait à tort qu'elle « ne se vérifie pas comme un cabinet ». »
+- **Questions au professionnel, nouvelle question :** « Une association de gestion et de comptabilité, dont le code d'activité est 69.20Y ou 69.20Z, peut-elle s'inscrire comme cabinet dans PILIQI, et l'annuaire de l'Ordre la montre-t-il ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
 
 ## R40 · Caisse sécurisée : les cas où la loi ne l'exige pas, et la restitution des données
 
@@ -6698,6 +6741,227 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision de l'éditeur du 12/12/2026 (Q11.2, réponse a ; points de N11.12 refusés ; remarques sur le cabinet lié et l'expert-comptable déclaré), écrite le 13/12/2026 ; décisions de Claude du 13/12/2026 (garde des accès, rôles du dossier). L2 reste à l'éditeur. Maquette à mettre à jour. Réponse d'un professionnel : en attente.
 
+## R180 · L'expert-comptable déclaré : les mêmes droits, sans qualité vérifiée
+
+**Question.** L'expert-comptable déclaré a, depuis le 12/12/2026, les mêmes droits que le cabinet lié sur la société (R173), mais PILIQI ne vérifie ni son inscription au tableau de l'Ordre ni sa qualité. Comment PILIQI le présente-t-il, et que signe-t-il (D1 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI ne présente jamais une personne déclarée comme inscrite au tableau de l'Ordre : ni « expert-comptable inscrit », ni n° d'inscription, ni conseil régional ; pour le propriétaire de la société, son nom est suivi de « Qualité non vérifiée par PILIQI. ».
+- Elle ne signe, n'atteste ni ne vise rien : les gestes qui demandent un signataire vérifié (lettre de mission, attestation, visa, télétransmission) n'existent qu'avec un cabinet lié (règle du 13/12/2026, `cabinets.md`).
+- Les comptes annuels et la liasse préparés dans l'espace de la société, par le propriétaire ou l'expert-comptable déclaré, ne portent ni bloc de signature, ni attestation de présentation, ni visa ; le pied de leurs PDF dit « Établi dans PILIQI par [nom], [qualité dans PILIQI], le JJ/MM/AAAA ». Le FEC garde son format, sans mention ajoutée, son auteur inscrit au journal d'audit de la société.
+
+**Pourquoi**
+
+- « Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre » (ordonnance n° 45-2138, art. 3, I).
+- « Exerce illégalement la profession d'expert-comptable celui qui, sans être inscrit au tableau de l'ordre en son propre nom et sous sa responsabilité, exécute habituellement des travaux prévus par les deux premiers alinéas de l'article 2 » ; l'usage abusif du titre est un délit (art. 20).
+- PILIQI contrôle seulement que le SIREN déclaré a le code d'activité 69.20Y ou 69.20Z ; les personnes sont celles que nomme le propriétaire : il ne peut rien affirmer de plus.
+
+**Ce que PILIQI fait**
+
+1. Partout, l'expert-comptable déclaré se nomme « [nom], expert-comptable déclaré par la société » et la dénomination lue au répertoire Sirene le jour de la déclaration (règle existante), jamais avec un n° d'inscription.
+2. Sur la page du cabinet de la société (103), « Qualité non vérifiée par PILIQI. » sous chaque personne déclarée.
+3. Le pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse préparés dans l'espace de la société ; rien dans le FEC.
+4. Règles : `cabinets.md` (« L'expert-comptable de la société », « Pour chaque personne »), `comptabilite.md` (« Comptes annuels »).
+5. Maquette : 103 (E13.2 de l'étude) à compléter ; pied des PDF des comptes annuels et de la liasse (partie 11).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138 du 19 septembre 1945, version en vigueur au 10/01/2022 (PDF du ministère de l'Enseignement supérieur et de la Recherche, copie locale), art. 2, 3, I, et 20, relus mot pour mot le 13/12/2026 ; Légifrance refusant la lecture automatique, les modifications postérieures au 06/11/2020 sont à confirmer : https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000698851
+
+**Questions au professionnel**
+
+- Une personne qui tient habituellement la comptabilité d'une société dans PILIQI, sans contrat de travail avec elle et sans être inscrite, exerce-t-elle illégalement ? PILIQI doit-il demander au propriétaire de certifier que la personne déclarée est inscrite ?
+- Le pied « Établi dans PILIQI par », sur des comptes annuels qu'aucun expert-comptable n'a présentés, suffit-il ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-13.md`, étude de complétude de la partie 13). Règles écrites le 13/12/2026. Maquette à mettre à jour (E13.2 ; pied des PDF de la partie 11). Réponse d'un professionnel : en attente.
+
+## R181 · Télétransmission d'un cabinet lié : partenaire EDI, information du client, espace professionnel
+
+**Question.** Par qui passe la CA3 qu'un cabinet lié télétransmet depuis PILIQI, comment le client le sait-il, et que fait PILIQI des accès du client à son espace professionnel sur impots.gouv.fr (D2 et Q13.1 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La CA3 passe par un partenaire EDI de la DGFiP, fournisseur externe choisi par l'éditeur, derrière une interface comme les autres fournisseurs, l'accusé revenant par elle (Q13.1, option recommandée, R185).
+- La page de la CA3 du dossier et l'accord du client disent « Télétransmise par [partenaire EDI] au titre du mandat de [nom du signataire], [sa qualité vérifiée]. » ; « Mon cabinet » dit au client, dès le lien, que son cabinet peut télétransmettre ses CA3 par ce partenaire, après son accord pour chacune.
+- La télétransmission se refuse tant que la lettre de mission du dossier n'est pas signée des deux côtés.
+- Aucun champ, écran ni table ne reçoit un identifiant, un mot de passe ou un code d'accès à impots.gouv.fr ou à net-entreprises.fr, du client comme du cabinet ; le dossier peut noter, pour mémoire et sans effet, la date où le client a désigné le cabinet administrateur suppléant de son espace professionnel.
+
+**Pourquoi**
+
+- Seule une personne qui a la qualité de partenaire EDI transmet par la procédure EDI ; l'entreprise en désigne un par convention ; elle choisit librement l'auteur de la télétransmission, et l'expert-comptable a un mandat ou est informé du partenaire mandaté (BOI-DJC-EXPC-20-40-20, § 20, 30 et 40).
+- Le partenaire EDI est l'entreprise, un cabinet ou un prestataire ; l'entreprise signe avec lui un « mandat global de transmission » ; un expert-comptable transmet pour sa seule clientèle (impots.gouv.fr, « Qui sont les partenaires EDI et quel est leur rôle ? »).
+- Le représentant légal est administrateur titulaire de l'espace professionnel de l'entreprise ; il désigne son expert-comptable administrateur suppléant des services de sa mission, un seul par service, que l'expert-comptable utilise depuis son propre espace ; un changement d'expert-comptable se fait sans procédure de substitution (fiche DGFiP « L'entreprise et son expert-comptable »).
+- Les règles télétransmettent déjà au titre du mandat du signataire, après l'accord du propriétaire avec la double authentification (`declaration-de-tva.md`, `equipe-du-cabinet.md`) ; le signataire peut être un salarié autorisé d'une association de gestion et de comptabilité : la page dit sa qualité vérifiée, jamais « expert-comptable inscrit » d'office.
+
+**Ce que PILIQI fait**
+
+1. Le partenaire EDI derrière une interface, avec une implémentation factice pour les tests, sans clé dans le dépôt.
+2. Son nom sur la page de la CA3 du dossier, dans l'accord du client, dans « Mon cabinet » (099) et dans le modèle de lettre de mission.
+3. Le refus « Signez d'abord la lettre de mission : la télétransmission se fait au titre du mandat qu'elle précise. »
+4. Aucun identifiant des impôts reçu ; l'aide le dit ; la note « administrateur suppléant » pour mémoire.
+5. Règles : `declaration-de-tva.md` (« Déclaration de TVA (CA3) »), `inscription-et-verification.md` (fournisseurs externes), `equipe-du-cabinet.md` (« Signataire »).
+6. Maquette : 099 (E13.1 de l'étude), page de la CA3 du dossier et modèle de lettre de mission (partie 17), accord du client (partie 10).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-DJC-EXPC-20-40-20, en vigueur depuis le 12/05/2021, § 20, 30 et 40, lu le 13/12/2026 (l'étude l'avait lu en résumé) : https://bofip.impots.gouv.fr/doctrine/pgp/6131-PGP
+- impots.gouv.fr, « Qui sont les partenaires EDI et quel est leur rôle ? » (modifiée le 15/09/2021), lu le 13/12/2026 : https://www.impots.gouv.fr/qui-sont-les-partenaires-edi-et-quel-est-leur-role
+- impots.gouv.fr, « Téléprocédures : EFI ou EDI ? » (mise à jour du 03/04/2024), lu le 13/12/2026 : https://www.impots.gouv.fr/professionnel/teleprocedures-efi-ou-edi
+- DGFiP, fiche « Téléprocédures en ligne – L'entreprise et son expert-comptable » (07/04/2026), lue mot pour mot le 13/12/2026 : https://www.impots.gouv.fr/sites/default/files/media/3_Documentation/fiches_focus/presentation_generale/teleprocedures_expert_comptable.pdf
+- Décret n° 2012-432 du 30 mars 2012, art. 151 (mandat implicite, choix d'un partenaire EDI) : non lu, Légifrance refusant la lecture automatique ; à confirmer.
+- Aucun texte lu ne dit mot pour mot qu'un cabinet ne doit pas créer d'espace avec les identifiants de son client, comme l'étude l'écrivait : la règle « PILIQI ne reçoit jamais ces identifiants » est un choix de PILIQI, appuyé sur la fiche de la DGFiP.
+
+**Questions au professionnel**
+
+- La lettre de mission doit-elle désigner le partenaire EDI, ou le mandat implicite suffit-il ?
+- Le client doit-il signer un mandat EDI propre au partenaire, en plus de la lettre de mission ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-13.md`, étude de complétude de la partie 13 ; partenaire : Q13.1, option recommandée, R185). Règles écrites le 13/12/2026. Maquette à mettre à jour (E13.1 ; partie 17 ; partie 10). Réponse d'un professionnel : en attente.
+
+## R182 · Changement de cabinet et fin de mission
+
+**Question.** Quand une société quitte son cabinet pour un autre, ou met fin à sa mission, que dit PILIQI à chacun, que garde chacun, et que peut retenir un cabinet impayé (D3 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La confirmation de la fin d'un lien, des deux côtés, et celle qui lie ou déclare un autre cabinet disent ce que chacun garde : le cabinet quitté perd tout accès aussitôt et garde ses propres travaux ; la société garde ses pièces, sa comptabilité tenue dans PILIQI, les livrables remis et les CA3 déposées pour elle.
+- À toute fin d'un lien décidée du côté du client, le propriétaire du cabinet quitté est prévenu dans son « À faire » et par e-mail (« Le lien avec [dénomination] (SIREN [SIREN]) a pris fin le JJ/MM/AAAA à l'initiative du client. »), jamais du nom d'un autre cabinet ni du fait qu'il y en a un.
+- La lettre de mission d'un nouveau dossier porte la case « Ce client avait un autre expert-comptable : je l'ai informé de ma mission » ou « Ce client n'avait pas d'autre expert-comptable », l'une ou l'autre exigée avant sa signature et inscrite au journal du dossier.
+- Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires.
+
+**Pourquoi**
+
+- Le professionnel appelé à remplacer un confrère l'en informe avant d'accepter la mission, s'efforce d'obtenir la justification du paiement de ses honoraires et, en cas de contestation, suggère la conciliation ou l'arbitrage de l'ordre ; le prédécesseur favorise, avec l'accord du client, la transmission du dossier (décret n° 2012-432, art. 163, lu seulement en résumé).
+- Le professionnel qui envisage de retenir des travaux faute de paiement en informe d'abord le président du conseil régional (art. 168, lu seulement en résumé).
+- Dans PILIQI, les pièces sont dans la société du client, que le cabinet ne lit que par le lien ; un livrable remis se copie chez le client et lui reste (`equipe-du-cabinet.md`).
+- Révéler au cabinet quitté le nom du suivant serait une lecture d'une autre société que les règles d'isolation ne permettent pas ; le devoir d'informer pèse sur le nouveau cabinet, qui l'apprend de son client.
+
+**Ce que PILIQI fait**
+
+1. Les confirmations de 103, 099 et du dossier disent ce que chacun garde, avec la double authentification qu'exige la gestion du lien (règle existante).
+2. L'avis au cabinet quitté, écrit dans son « À faire » depuis le contexte du cabinet, sans rien lire d'autre de la société.
+3. La case de l'information du confrère dans la lettre de mission.
+4. Une facture d'honoraires impayée se relance comme toute facture, dans l'établissement de facturation du dossier.
+5. Règles : `cabinets.md` (« Le propriétaire du client ou celui du cabinet met fin au lien »), `equipe-du-cabinet.md` (« Dossiers du cabinet »), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »).
+6. Maquette : R13.3, E13.2 et le modèle de lettre de mission (partie 17).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Décret n° 2012-432 du 30 mars 2012, art. 163 et 168 : non lus mot pour mot, Légifrance refusant la lecture automatique ; lus en résumé le 13/12/2026 dans un commentaire d'avocat : https://simonnetavocat.fr/?p=280330 ; à confirmer, ainsi que leur rédaction après le décret n° 2024-138 du 23/02/2024, non lu.
+- Cass. 1re civ., 14/09/2022, n° 21-18.211 : l'étude s'y appuyait pour limiter le droit de rétention ; ce numéro n'a pas été retrouvé le 13/12/2026, et le commentaire lu le cite pour le caractère facultatif de la conciliation ordinale : il ne fonde plus cette décision ; à confirmer.
+
+**Questions au professionnel**
+
+- L'information du confrère précédent se prouve-t-elle par une case dans la lettre de mission, ou faut-il garder l'écrit envoyé ?
+- Un cabinet impayé peut-il refuser de remettre le FEC d'un exercice qu'il a tenu en « Tenue par mon cabinet » ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-13.md`, étude de complétude de la partie 13). Règles écrites le 13/12/2026. Maquette à mettre à jour (R13.3, E13.2, partie 17). Réponse d'un professionnel : en attente.
+
+## R183 · Qui répond des données du lien, et le secret des membres du cabinet
+
+**Question.** Pour les données qu'un cabinet lit chez son client et celles qu'il garde dans ses dossiers, qui est responsable du traitement, qui est sous-traitant, et comment PILIQI rappelle-t-il le secret aux membres du cabinet (D4 et Q13.4 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI est le sous-traitant de chaque société, cabinet compris.
+- La société cliente répond des données qu'elle tient et que le cabinet lit par le lien pour sa mission ; le cabinet répond de ce qu'il en tire et garde dans ses dossiers (écritures, révision, livrables, vigilance, temps passé).
+- Pour la paie, le cabinet traite pour le compte de son client, sous les clauses de l'article 28, § 3, du RGPD que porte son modèle de lettre de mission (instructions, confidentialité, sécurité, PILIQI sous-traitant ultérieur, sort des données à la fin).
+- Chaque membre du cabinet voit une fois, juste après la mise en service de sa double authentification, le rappel du secret professionnel et de la discrétion ; « J'ai lu » s'inscrit au journal d'audit du cabinet, la fiche du membre en dit la date, et un texte changé par l'éditeur se remontre à chacun (Q13.4, option recommandée).
+
+**Pourquoi**
+
+- Le sous-traitant traite sur instruction documentée du responsable du traitement, veille à ce que les personnes autorisées se soient engagées à la confidentialité et, au choix du responsable, supprime ou renvoie les données à la fin de la prestation (RGPD, art. 28, § 3, a, b et g) ; celui qui détermine les finalités et les moyens d'un traitement en est responsable (art. 28, § 10).
+- La vigilance du cabinet répond à sa propre obligation légale (CMF, L. 561-2, 12°, et L. 561-5) ; la paie se fait pour le client, qui reste employeur.
+- Le secret professionnel lie les experts-comptables, les salariés des articles 83 ter et 83 quater, les stagiaires et les professionnels à accès partiel (ordonnance n° 45-2138, art. 21) ; les autres membres d'un cabinet n'y sont pas nommés.
+
+**Ce que PILIQI fait**
+
+1. Les conditions de PILIQI disent qu'il est le sous-traitant de chaque société et de chaque cabinet (S11, R23).
+2. Le modèle de lettre de mission porte, pour une mission de paie, les clauses de l'article 28, § 3.
+3. Le rappel du secret à la première connexion de chaque membre, après la double authentification ; « J'ai lu » au journal d'audit du cabinet ; la date sur la fiche du membre.
+4. À la fin du lien, l'accès aux données du client s'arrête aussitôt ; la paie que le cabinet tenait pour lui reste dans la société du client (règle existante).
+5. Règles : `equipe-du-cabinet.md` (« Dossiers du cabinet »), `connexion-et-securite.md` (« Double authentification »).
+6. Maquette : écran nouveau du rappel du secret (partie 2) ; fiche d'un membre (N13.1 de l'étude) ; pages légales (PC13.1 à PC13.3 de l'étude).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règlement (UE) 2016/679, art. 26, § 1, et 28, § 1, 3 et 10 : lus par extraits par l'étude le 13/12/2026, non relus pour cette entrée ; à confirmer : https://eur-lex.europa.eu/eli/reg/2016/679/oj
+- Ordonnance n° 45-2138, art. 21, version en vigueur au 10/01/2022, relu mot pour mot le 13/12/2026 (copie locale du PDF du ministère) ; versions postérieures à confirmer.
+- Code monétaire et financier, art. L. 561-2, 12°, et L. 561-5, édition du 20/11/2026 de codes.droit.org, lus le 13/12/2026 : https://codes.droit.org/payloads/Code%20mon%C3%A9taire%20et%20financier.xml
+- Qualification du cabinet en responsable du traitement ou en sous-traitant selon la mission : le guide de l'Ordre sur le RGPD n'est pas lu ; à confirmer.
+
+**Questions au professionnel**
+
+- Pour la tenue de la comptabilité d'un client, le cabinet est-il responsable du traitement ou sous-traitant du client ?
+- Le rappel du secret à la première connexion d'un membre suffit-il à l'engagement de confidentialité que demande l'article 28, § 3, b ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-13.md`, étude de complétude de la partie 13 ; rappel du secret : Q13.4, option recommandée). Règles écrites le 13/12/2026. Maquette à mettre à jour (écran du rappel, N13.1). Réponse d'un professionnel : en attente.
+
+## R184 · Conservation de la vigilance anti-blanchiment : cinq ans après la fin de la relation, puis effacement
+
+**Question.** EQ5 gardait la vigilance d'un dossier dix ans, comme tout le dossier du cabinet, « à confirmer au regard du RGPD ». Combien de temps PILIQI la garde-t-il (C13.2 et M13.8 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- La vigilance d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) se garde cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; le reste du dossier garde ses dix ans.
+- La fin de la relation est la date que le propriétaire ou le signataire note dans le dossier ; l'« À faire » du propriétaire la lui demande à la fin d'un lien.
+- L'effacement se fait par une seule fonction, inscrite au journal d'audit du cabinet, par une tâche planifiée qui filtre explicitement par cabinet ; il entre dans la liste fermée des effacements de « Caisse et clôtures ».
+
+**Pourquoi**
+
+- « Sous réserve de dispositions plus contraignantes, les personnes mentionnées à l'article L. 561-2 conservent pendant cinq ans à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux les documents et informations, quel qu'en soit le support, relatifs à leurs relations d'affaires ou clients occasionnels, ainsi qu'aux mesures de vigilance mises en œuvre » (CMF, L. 561-12) ; les experts-comptables y sont soumis (L. 561-2, 12°).
+- À partir du 10/07/2027, le règlement (UE) 2024/1624 garde ces données cinq ans après la fin de la relation d'affaires, la transaction occasionnelle ou le refus de nouer la relation, puis fait effacer les données personnelles, une autorité pouvant exiger au cas par cas jusqu'à cinq ans de plus (art. 77) : loi à venir déjà publiée, que PILIQI applique d'elle-même.
+- Les données personnelles ne se gardent que le temps nécessaire (RGPD, art. 5, § 1, e) ; aucune disposition lue n'impose plus de cinq ans pour la vigilance ; les dix ans du code de commerce visent les livres et pièces comptables.
+
+**Ce que PILIQI fait**
+
+1. La date de fin de la relation, notée dans le dossier par le propriétaire ou le signataire, demandée à la fin d'un lien.
+2. L'effacement de la vigilance cinq ans après cette date, par une seule fonction journalisée ; les tables de la vigilance, en ajout seul, ne laissent passer qu'elle.
+3. Sans date notée, rien ne s'efface ; le cabinet, responsable de sa vigilance, la note.
+4. Règles : `equipe-du-cabinet.md` (« Dossiers du cabinet »), `caisse-et-clotures.md` (« Seules s'effacent »).
+5. Maquette : la note de la fin de la mission dans la fiche du dossier (partie 16).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 561-12 (rédaction issue de l'ordonnance n° 2020-115, en vigueur depuis le 13/02/2020), L. 561-2, 12°, et L. 561-5, édition du 20/11/2026 de codes.droit.org, lus mot pour mot le 13/12/2026 : https://codes.droit.org/payloads/Code%20mon%C3%A9taire%20et%20financier.xml
+- Règlement (UE) 2024/1624, art. 77 : lu en résumé le 13/12/2026 (https://springlex.eu/fr/packages/aml/amlr-regulation/article-77/), EUR-Lex n'ayant pas répondu ; texte officiel à confirmer : https://eur-lex.europa.eu/eli/reg/2024/1624/oj/fra
+- CNIL : aucun référentiel sur la lutte contre le blanchiment trouvé le 13/12/2026 ; sa réponse sur les banques dit cinq ans après la clôture du compte : https://cnil.fr/fr/cnil-direct/question/lutte-contre-le-blanchiment-dargent-que-faire
+
+**Questions au professionnel**
+
+- Après cinq ans, la vigilance d'un client parti doit-elle s'effacer, ou la responsabilité du cabinet justifie-t-elle de la garder plus longtemps ?
+- La fin de la relation est-elle la fin du lien dans PILIQI, ou la fin de la mission, que le cabinet seul connaît ?
+
+**État.** Décision prise le 13/12/2026 (C13.2 de `etudes/partie-13.md`, option recommandée, sans réponse de l'éditeur ; elle remplace les dix ans d'EQ5 pour la vigilance). Règles écrites le 13/12/2026. Maquette à mettre à jour (partie 16). Réponse d'un professionnel : en attente.
+
+## R185 · Le partenaire EDI de PILIQI
+
+**Question.** Par quel partenaire EDI le cabinet lié télétransmet-il la CA3 de son client depuis PILIQI (Q13.1 de `etudes/partie-13.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- Un partenaire EDI de la DGFiP, fournisseur externe choisi par l'éditeur, derrière une interface comme les autres fournisseurs externes, avec une implémentation factice pour les tests et sans clé dans le dépôt ; l'accusé de la DGFiP revient par elle.
+- Son nom se lit sur la page de la CA3 du dossier, dans l'accord du client, dans « Mon cabinet » et dans le modèle de lettre de mission.
+- Le contrat entre l'éditeur et le partenaire, et le coût par déclaration, se décident avec l'abonnement (étape 12).
+
+**Pourquoi**
+
+- Seul un partenaire EDI transmet par la procédure EDI, et l'entreprise en désigne un par convention (BOI-DJC-EXPC-20-40-20, § 20) ; PILIQI n'a pas d'agrément propre (option b de Q13.1, écartée), et produire seulement le fichier (option c) supprimerait l'accusé qui revient dans les deux espaces.
+
+**Ce que PILIQI fait**
+
+1. L'interface du partenaire EDI parmi les fournisseurs externes.
+2. Le nom du partenaire sur les pages et documents cités.
+3. Règles : `inscription-et-verification.md` (fournisseurs externes), `declaration-de-tva.md` (« Déclaration de TVA (CA3) »).
+4. Maquette : page de la CA3 du dossier (partie 17), accord du client (partie 10), 099 (E13.1).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-DJC-EXPC-20-40-20, en vigueur depuis le 12/05/2021, § 20, lu le 13/12/2026 : https://bofip.impots.gouv.fr/doctrine/pgp/6131-PGP
+- impots.gouv.fr, « Qui sont les partenaires EDI et quel est leur rôle ? », lu le 13/12/2026 : https://www.impots.gouv.fr/qui-sont-les-partenaires-edi-et-quel-est-leur-role
+- Cahier des charges EDI-TVA de la DGFiP : non lu ; formats et agrément du partenaire à confirmer.
+
+**Questions au professionnel**
+
+- Le client doit-il signer un mandat propre au partenaire EDI de PILIQI, en plus de la lettre de mission de son cabinet ?
+
+**État.** Décision prise le 13/12/2026 (Q13.1 de `etudes/partie-13.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (partie 17, partie 10, E13.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -6722,7 +6986,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -6757,17 +7021,17 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ2 | Professionnel à accès partiel | Jamais signataire dans PILIQI | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ4 | Ratio de quinze comptables | Un avis au propriétaire, jamais un refus | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ5 | Conservation anti-blanchiment | Dix ans, comme le dossier de travail | `cabinets.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| EQ5 | Conservation anti-blanchiment | Dix ans pour le dossier de travail ; la vigilance cinq ans après la fin de la relation, puis effacée (R184) | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `cabinets.md`, `charges-et-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
-| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `equipe-du-cabinet.md`, `isolation-et-lectures.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md`, `hebergement-chantiers-location.md` | Décision prise le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 8) |
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -6806,7 +7070,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
-| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente |
+| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
 | R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente ; complétée le 10/12/2026 (partie 9) ; circuit vers Chorus Pro écrit le 13/12/2026 (Q9.2) |
@@ -6894,3 +7158,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R171 | Transmission de la liasse | Jamais transmise par PILIQI ; voie de dépôt dite selon le régime (EFI ou EDI au simplifié, EDI au réel normal) | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.4, option recommandée) ; règles écrites ; maquette à mettre à jour (N11.11) ; réponse en attente |
 | R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | `comptabilite.md` | Décision prise le 13/12/2026 (à la demande de l'éditeur du 12/12/2026) ; règles écrites ; N11.4 gardé, N11.9 à mettre à jour ; réponse en attente |
 | R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision de l'éditeur du 12/12/2026, écrite le 13/12/2026 ; L2 (arrêté des comptes) à l'éditeur ; maquette à mettre à jour ; réponse en attente |
+| R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D1, partie 13) ; règles écrites ; maquette à mettre à jour (E13.2) ; réponse en attente |
+| R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 13) ; partenaire : R185 ; règles écrites ; maquette à mettre à jour (E13.1, parties 10 et 17) ; réponse en attente |
+| R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente |
+| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
+| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |

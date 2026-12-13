@@ -38,7 +38,7 @@
   - (societe_id, mission_id) → missions_dossier (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
-- Les factures d'honoraires ne sont pas ici : le cahier les fait émettre par une plateforme agréée (EF-M17-05), mais un cabinet n'a pas d'établissement ; voir « Écarts sans décision ».
+- Les factures d'honoraires ne sont pas ici : elles s'émettent dans l'établissement de facturation du dossier (`dossiers_cabinet.etablissement_facturation_id`), avec le moteur de toute vente de PILIQI et sa plateforme agréée (`cabinets.md`, « Établissement et honoraires », décision du 08/12/2026 ; `equipe-du-cabinet.md`, établissement de facturation).
 
 ## Contrôle de la nuit
 

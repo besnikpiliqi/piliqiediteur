@@ -14,12 +14,12 @@
 - Modèle et scope : aucun : lue par LienCabinet, société explicite
 - État : nouvelle
 - Source : S73 (deux jeux d'autorisations du client) ; EF-M18-02 ; section 4.2 du cahier
-- Rôle : Le second jeu du client : ce que son dossier partage avec le cabinet lié, hors des pièces des établissements.
+- Rôle : Le second jeu du client : ce que son dossier partage avec le cabinet lié ou l'expert-comptable déclaré, hors des pièces des établissements.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `societe_id` | bigint | non | — | société cliente |
-| `lien_id` | bigint | non | — | lien avec le cabinet |
+| `lien_id` | bigint | non | — | lien avec le cabinet, ou déclaration de l'expert-comptable (`liens_cabinet` à l'état `declare`) |
 | `partage` | varchar(40) | non | — | clé du partage |
 | `created_at` | timestamptz | non | — | instant de l'inscription |
 
@@ -32,6 +32,7 @@
 - Contraintes : aucune
 - Déclencheurs : 
   - `partages_dossier_d_un_lien_actif`
+- partages_dossier_d_un_lien_actif accepte un lien actif ou une déclaration (`declare`), dont les partages valent pour l'expert-comptable déclaré (`cabinets.md`, décision de l'éditeur du 12/12/2026).
 
 ## Contrôle de la nuit
 

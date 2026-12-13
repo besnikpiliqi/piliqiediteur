@@ -39,6 +39,7 @@
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
 - Contraintes : aucune
 - Déclencheurs : aucun
+- Partie de la vigilance du dossier : s'efface avec elle, par la même fonction, cinq ans après `dossiers_cabinet.fin_relation_le` (CMF, L. 561-12 ; `caisse-et-clotures.md`, « Seules s'effacent »).
 
 ## Contrôle de la nuit
 

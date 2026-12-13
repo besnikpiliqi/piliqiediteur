@@ -36,8 +36,9 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `echanges_interfaces` | SOCIETE | 3 |
 | `cabinets` | SOCIETE | 3 |
 | `dossiers_cabinet` | SOCIETE | 3 |
-| `equipes_dossier` | SOCIETE | 1 |
+| `equipes_dossier` | SOCIETE | 2 |
 | `invitations_cabinet` | SOCIETE | 1 |
+| `invitations_cabinet_etablissements` | SOCIETE | 1 |
 | `liens_cabinet` | SOCIETE | 6 |
 | `autorisations_cabinet` | SOCIETE | 0 |
 | `referentiel_autorisations_cabinet` | GLOBALE | 0 |

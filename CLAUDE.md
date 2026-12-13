@@ -33,8 +33,9 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Organisation, au début de chaque session et de chaque lot : agents, CI, commits, questions, notes, sauvegardes, comptes rendus | `organisation-du-travail.md` |
 | Le nouveau PILIQI : maquette, cahier, plan des lots | `nouveau-piliqi.md` |
 | Développement : repartir de zéro, semis, isolation de la base, types, vitesse, sécurité | `developpement.md` |
-| Isolation : lectures permises hors portée, unicités voulues dans tout le logiciel | `isolation-et-lectures.md` |
+| Isolation : lectures permises hors portée (hors l'espace de la société et les cabinets), unicités voulues dans tout le logiciel, liens secrets sans unicité | `isolation-et-lectures.md` |
 | Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon cabinet », liens) | `isolation-cabinets.md` |
+| Isolation, suite : lectures permises dans l'espace de la société (« Société », téléchargements par période, chiffres clés, charges, crédit de TVA) | `isolation-espace-de-la-societe.md` |
 | Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
 | Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
@@ -64,6 +65,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
 | Écrans | `ecrans.md` |
 | API et webhooks : jetons, ressources et forme de l'API v1, limites, journaux, webhooks et leurs envois, lectures permises hors portée (si l'éditeur accepte l'API) | `api-et-webhooks.md` |
+| Intégrations et paiement en ligne : compte chez le prestataire, lien de paiement, notifications, contestations, versements, services extérieurs non acceptés (si l'éditeur accepte le prestataire) | `integrations-et-paiement-en-ligne.md` |
 | E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
 | Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
 | Outillage : paquets, versions, base PostgreSQL, heures et fuseaux, tests, déploiement | `outillage.md` |

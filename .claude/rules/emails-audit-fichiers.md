@@ -94,5 +94,6 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Poste reconnu : son témoin, 13 mois après la dernière connexion sur ce poste, renouvelé à chaque connexion ; la ligne d'un poste retiré, d'office après 13 mois sans connexion ou à la main, 1 an après son retrait.
   - Appareil déjà vu d'un compte (témoin `postes_connus`) : 1 an (décision de l'éditeur du 10/12/2026).
   - Preuve de la vérification d'un cabinet au tableau de l'Ordre (copie de la page de l'annuaire ou attestation, date, voie, décision) : toute la relation, puis 5 ans après sa fin.
+  - Preuve de la vérification de la qualité d'un membre d'un cabinet (copie de la page de l'annuaire ou attestation, date, voie, décision) : tant qu'il est membre, puis 5 ans après son retrait ; la qualité, le n° d'inscription et le conseil régional restent dans l'historique des documents qu'il a signés (décision de Claude du 13/12/2026).
   - Compte retiré : adresse de contact et empreinte du mot de passe, 5 ans après le retrait ; le nom reste dans l'historique tant que les documents qui le portent sont gardés.
   - Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée ; elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches. La politique de confidentialité reprend ces durées.

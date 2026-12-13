@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M15-01 à EF-M15-08
+- Ce qui change : EF-M15-01 à EF-M15-08 ; étude de la partie 17 : publier se lit remettre au client (C17.6)
 
 ## Description
 
@@ -13,7 +13,7 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : Plaquette · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M15-01 à EF-M15-08
+- Source : EF-M15-01 à EF-M15-08 ; étude de la partie 17 (C17.6)
 - Rôle : La plaquette des comptes ou d'une situation.
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -24,7 +24,7 @@
 | `exercice_id` | bigint | oui | — |  |
 | `nature` | varchar(20) | non | — | comptes_annuels, situation |
 | `systeme` | varchar(10) | non | — | base, abrege |
-| `statut` | varchar(15) | non | en_cours | en_cours, publiee |
+| `statut` | varchar(15) | non | en_cours | en_cours, publiee ; publiee veut dire remise au client (« Remettre au client »), copiée dans `documents_remis` |
 | `empreinte_pdf` | char(64) | oui | — |  |
 | `publiee_le` | timestamptz | oui | — |  |
 | `publiee_par` | bigint | oui | — | compte auteur |

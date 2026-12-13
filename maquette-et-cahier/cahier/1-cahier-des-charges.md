@@ -4,7 +4,7 @@ Dec 2, 2026
 
 ## 1. Contexte, objectifs et périmètre
 
-Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable produit les comptes de ses clients, de la pièce justificative à la liasse fiscale télétransmise, conforme aux règles applicables à partir du 1er janvier 2027, année de sa mise en production. Le même espace sert aux autres missions du cabinet : paie, juridique, conseil, revenus du dirigeant, missions particulières. Chaque dossier peut être lié à l'espace Piliqi de la société cliente : les documents sont alors synchronisés entre les deux espaces, sans logiciel séparé.
+Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable produit les comptes de ses clients, de la pièce justificative à la liasse fiscale, déposée par le cabinet puis notée dans Piliqi (C17.2 de l'étude de la partie 17, 13/12/2026), conforme aux règles applicables à partir du 1er janvier 2027, année de sa mise en production. Le même espace sert aux autres missions du cabinet : paie, juridique, conseil, revenus du dirigeant, missions particulières. Chaque dossier peut être lié à l'espace Piliqi de la société cliente : les documents sont alors synchronisés entre les deux espaces, sans logiciel séparé.
 
 ### Objectifs
 
@@ -38,7 +38,7 @@ Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable 
 | M11 Révision | Cycles, feuilles maîtresses, contrôles, visas | La vérification des comptes par le cabinet. |
 | M12 Clôture | Contrôles bloquants, à-nouveaux, affectation du résultat | La fermeture de l'année comptable. |
 | M13 FEC | Génération, contrôle, import | Le fichier de toute la comptabilité, remis au fisc en cas de contrôle. |
-| M14 Liasse fiscale | Formulaires, correspondances, EDI-TDFC | La déclaration annuelle de résultat aux impôts. |
+| M14 Liasse fiscale | Formulaires, correspondances, dépôt noté | La déclaration annuelle de résultat aux impôts. |
 | M15 Plaquette | États financiers, SIG, attestation | Les comptes annuels présentés et signés. |
 | M16 Approbation et dépôt | Actes annuels simples, délais, dépôt au greffe | L'assemblée des associés et le dépôt des comptes au greffe. |
 | M17 Gestion interne | Lettres de mission, échéancier, temps, honoraires | L'organisation et la facturation du cabinet. |
@@ -303,8 +303,8 @@ Directives communes à tous les écrans :
 | E-M11-01 Révision | 12 | Cycles avec barre d'avancement et statut ; contrôles automatiques ; revue analytique ; feuille maîtresse du cycle choisi. |
 | E-M12-01 Assistant de clôture | 13 | Étapes numérotées avec statut ; étape irréversible signalée en rouge ; aperçu de l'écriture de clôture et de l'affectation. |
 | E-M13-01 FEC | 14 | Séparateur et encodage ; aperçu des lignes avec séparateurs visibles ; rapport de contrôle. |
-| E-M14-01 Liasse | 15 | Arbre des formulaires avec statut ; comptes d'origine poste par poste ; contrôles ; suivi EDI-TDFC. |
-| E-M15-01 Plaquette | 16 | Vignettes des pages, SIG, extrait d'attestation, bouton « Publier dans l'espace société ». |
+| E-M14-01 Liasse | 15 | Arbre des formulaires avec statut ; comptes d'origine poste par poste ; contrôles ; dépôt noté avec son accusé (C17.2 de l'étude de la partie 17, 13/12/2026). |
+| E-M15-01 Plaquette | 16 | Vignettes des pages, SIG, extrait d'attestation, bouton « Remettre au client » (C17.6 de l'étude de la partie 17, 13/12/2026). |
 | E-M16-01 Juridique annuel | 23 | Échéances d'assemblée et de dépôt, modèles d'actes, déclaration de confidentialité. |
 | E-M17-01 Portefeuille | 17 | Indicateurs en tête ; une ligne par dossier avec avancement, prochaine échéance, alerte et statut de liaison. |
 | E-M18-01 Mon cabinet, côté société | 18 | Dans l'application Piliqi de la société : solde, question du cabinet avec réponse directe, pièce demandée, bouton photo. |
@@ -667,12 +667,12 @@ Recette : scénarios R01, R02 et R10.
 
 ## 12. M08 · TVA et déclarations courantes
 
-Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque case et ses comptes, génère son écriture et part par EDI avec suivi des accusés.
+Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque case et ses comptes, génère son écriture et part par EDI avec suivi des accusés, hors les relevés d'acompte et de solde de l'impôt sur les sociétés, déposés et payés hors de Piliqi, puis notés (C17.2 de l'étude de la partie 17, 13/12/2026).
 
 ### Écrans
 
 - E-M08-01 Déclaration de TVA : formulaire, origine de chaque case, contrôles, écriture de liquidation, statut EDI.
-- E-M08-02 Acomptes et solde d'IS : calcul, échéancier, paiement.
+- E-M08-02 Acomptes et solde d'IS : calcul, échéancier, paiement fait hors de Piliqi et noté.
 - E-M08-03 Échéancier fiscal du dossier.
 
 ### Exigences
@@ -685,8 +685,8 @@ Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque ca
 | EF-M08-04 | Dès janvier 2027, CA3 pour tous les dossiers soumis à la TVA, hors régime agricole, trimestrielle ou mensuelle selon RG-M01-03 à RG-M01-05. | P1 | Depuis 2027, tous ces dossiers déclarent leur TVA chaque trimestre ou chaque mois. |
 | EF-M08-05 | Écriture de liquidation : 44571 au débit, 44566 au crédit, solde en 44551 (à décaisser) ou en 44567 (crédit à reporter). | P1 | Écriture qui solde la TVA du mois et fait apparaître le montant à payer. |
 | EF-M08-06 | Contrôles avant envoi : TVA collectée et chiffre d'affaires, TVA déductible et achats, variation anormale, crédit reporté égal à la ligne 27 précédente. | P1 | Contrôles de cohérence avant d'envoyer la déclaration. |
-| EF-M08-07 | Télétransmission EDI-TVA et télérèglement par un partenaire EDI ; accusés déposé, accepté, rejeté ; compte de prélèvement. | P1 | Envoi en ligne de la déclaration et du paiement, avec suivi des accusés. |
-| EF-M08-08 | Acomptes d'IS (2571) au 15 mars, 15 juin, 15 septembre, 15 décembre ; solde (2572) le 15 du 4e mois après la clôture ; paiement EDI-Paiement. | P1 | Acomptes et solde de l'impôt sur les sociétés, aux dates fixées. |
+| EF-M08-07 | Télétransmission EDI-TVA de la CA3 et de son télérèglement par le partenaire EDI de Piliqi, après l'accord du propriétaire du client ; accusés déposé, accepté, rejeté ; un à trois comptes de paiement des impôts de la société, choisis dans l'accord, dont le cabinet ne lit que les quatre derniers chiffres (D2 de l'étude de la partie 17, 13/12/2026 ; CGI, art. 1695 quater). | P1 | Envoi en ligne de la déclaration et du paiement, avec suivi des accusés. |
+| EF-M08-08 | Acomptes d'IS (2571) au 15 mars, 15 juin, 15 septembre, 15 décembre ; solde (2572) le 15 du 4e mois après la clôture, date lue au calendrier fiscal publié ; relevés calculés par le cabinet, déposés et payés hors de Piliqi, puis notés, la note marquant l'échéance « faite » (C17.2 de l'étude de la partie 17, 13/12/2026 ; CGI, art. 1668). | P1 | Acomptes et solde de l'impôt sur les sociétés, aux dates fixées, payés hors de Piliqi puis notés. |
 | EF-M08-09 | Échéancier fiscal par dossier, repris dans le portefeuille (M17). | P1 | Calendrier des déclarations du dossier. |
 | EF-M08-10 | CVAE : 1330-CVAE avec la liasse, acomptes et liquidation (1329), selon le taux de l'année. | P2 | Cotisation sur la valeur ajoutée des entreprises (CVAE), pour celles qui y sont soumises. |
 | EF-M08-11 | DAS2 : honoraires par bénéficiaire depuis les comptes concernés, export au format de dépôt. | P2 | Déclaration des honoraires versés à des tiers (avocats, consultants…). |
@@ -845,7 +845,7 @@ La clôture définitive est irréversible : elle n'est possible qu'après une li
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
 | EF-M12-01 | Assistant de clôture : étapes, statut de chacune, reprise là où l'utilisateur s'est arrêté. | P1 | Un assistant guide la fermeture de l'année, étape par étape. |
-| EF-M12-02 | Contrôles bloquants : aucun brouillard, toutes les périodes clôturées, journaux équilibrés, numérotation sans trou, 471 soldé, banques rapprochées, révision visée, FEC contrôlé. | P1 | Piliqi bloque la fermeture tant qu'un point n'est pas réglé. |
+| EF-M12-02 | Contrôles bloquants : aucun brouillard, toutes les périodes clôturées, journaux équilibrés, numérotation sans trou, 471 soldé, révision visée, FEC contrôlé ; un compte bancaire sans état de rapprochement justifié au dernier jour de l'exercice demande une confirmation écrite, gardée au journal d'audit, sans bloquer (C17.4 de l'étude de la partie 17, 13/12/2026). | P1 | Piliqi bloque la fermeture tant qu'un point n'est pas réglé ; un rapprochement bancaire non justifié demande seulement une confirmation écrite. |
 | EF-M12-03 | Report du résultat en 120 ou 129. Les écritures qui soldent les comptes de gestion sont exclues du FEC. | P1 | Le bénéfice ou la perte de l'année est reporté dans le bilan. |
 | EF-M12-04 | À-nouveaux : soldes des classes 1 à 5 au premier jour de N+1 ; pour les comptes de tiers, détail des lignes non lettrées, pour poursuivre le lettrage. | P1 | Les soldes de fin d'année deviennent les soldes de départ de l'année suivante. |
 | EF-M12-05 | À-nouveaux provisoires tant que N n'est pas clos, recalculés à chaque modification de N, marqués « provisoires » dans les éditions de N+1. | P1 | On peut commencer l'année suivante avant d'avoir fermé la précédente. |
@@ -915,9 +915,9 @@ Piliqi génère pour tout exercice un FEC conforme à l'article A47 A-1 du LPF, 
 
 Recette : scénario R18.
 
-## 18. M14 · Liasse fiscale, déclarations annuelles et EDI-TDFC
+## 18. M14 · Liasse fiscale, déclarations annuelles et dépôt noté
 
-La liasse se remplit depuis la balance grâce à une table de correspondance livrée pour chaque millésime, se contrôle, puis part en EDI-TDFC. Pour un exercice clos au 31/12/2026, la limite est le 2e jour ouvré après le 1er mai, soit le 4 mai 2027, et le 19 mai 2027 en télétransmission (15 jours de plus) ; Piliqi lit ces dates dans le calendrier fiscal publié chaque année.
+La liasse se remplit depuis la balance grâce à une table de correspondance livrée pour chaque millésime, se contrôle, puis le cabinet la dépose par sa propre voie et en note le dépôt : Piliqi ne la transmet pas (C17.2 de l'étude de la partie 17, 13/12/2026). Pour un exercice clos au 31/12/2026, la limite est le 2e jour ouvré après le 1er mai, soit le 4 mai 2027, et le 19 mai 2027 en télétransmission (15 jours de plus) ; Piliqi lit ces dates dans le calendrier fiscal publié chaque année.
 
 ### Formulaires
 
@@ -940,7 +940,7 @@ La liasse se remplit depuis la balance grâce à une table de correspondance liv
 | EF-M14-03 | Passer du résultat comptable au résultat fiscal (2058-A ou 2033-B) : réintégrations (IS, amendes, amortissements excédentaires des véhicules), déductions, déficits reportables. | P1 | Passage du bénéfice comptable au bénéfice imposable, en ajoutant ou retirant certains montants. |
 | EF-M14-04 | Calculer l'IS : 15 % jusqu'à 42 500 € de bénéfice pour les PME éligibles, 25 % au-delà ; imputer les crédits d'impôt. | P1 | Calcul de l'impôt sur les sociétés : 15 % sur une première tranche pour les PME, 25 % au-delà. |
 | EF-M14-05 | Contrôles : bilan équilibré, même résultat au bilan et au compte de résultat, cohérence avec N-1, contrôles bloquants du cahier des charges EDI-TDFC. | P1 | Contrôles avant l'envoi, pour éviter un rejet. |
-| EF-M14-06 | Télétransmettre en EDI-TDFC par un partenaire EDI, suivre les accusés, envoyer une liasse rectificative. | P1 | Envoi en ligne de la déclaration annuelle, avec suivi. |
+| EF-M14-06 | Piliqi ne transmet pas la liasse : le cabinet la dépose par sa propre voie, puis note le dépôt dans le dossier (date, accusé en pièce jointe), qui marque l'échéance « faite » et se remet au client avec la liasse ; une liasse rectificative se prépare, se dépose et se note de même (C17.2 de l'étude de la partie 17, 13/12/2026). | P1 | Le cabinet envoie la déclaration annuelle par sa propre voie et en note le dépôt dans Piliqi. |
 | EF-M14-07 | Calculer l'échéance par dossier : 2e jour ouvré après le 1er mai (plus 15 jours en EDI) pour une clôture au 31/12 ; 3 mois après la clôture sinon. | P1 | Calcul de la date limite de dépôt pour chaque dossier. |
 | EF-M14-08 | Imprimer les formulaires au format officiel (PDF) et les archiver. | P1 | Impression des formulaires officiels et archivage. |
 | EF-M14-09 | Livrer chaque millésime (formulaires, tables, cahier des charges EDI) avant l'ouverture de la campagne, en avril. | P1 | Les formulaires de l'année sont livrés avant le début de la saison des déclarations. |
@@ -949,7 +949,7 @@ La liasse se remplit depuis la balance grâce à une table de correspondance liv
 ### Règles de gestion
 
 - RG-M14-01 : une liasse est liée à un état figé de la balance ; toute écriture postérieure la marque « à recalculer ».
-- RG-M14-02 : une liasse acceptée par la DGFiP est figée ; une modification crée une liasse rectificative.
+- RG-M14-02 : une liasse dont le dépôt est noté est figée ; une modification crée une liasse rectificative (C17.2 de l'étude de la partie 17, 13/12/2026).
 
 Recette : scénarios R03 et R06.
 
@@ -960,7 +960,7 @@ La plaquette se génère depuis les données de la clôture, aux modèles du PCG
 ### Écrans
 
 - E-M15-01 Composition de la plaquette : pages incluses, ordre, modèle du cabinet, commentaires.
-- E-M15-02 Aperçu paginé et publication dans l'espace société.
+- E-M15-02 Aperçu paginé et remise au client (« Remettre au client », C17.6 de l'étude de la partie 17, 13/12/2026).
 
 ### Exigences
 
@@ -972,7 +972,7 @@ La plaquette se génère depuis les données de la clôture, aux modèles du PCG
 | EF-M15-04 | Attestation de présentation (NP 2300) et rapport d'examen limité (NP 2400) depuis des modèles ; signature électronique de l'expert-comptable. | P1 | Attestation signée par l'expert-comptable sur les comptes. |
 | EF-M15-05 | Mise en page du cabinet : logo, couleurs, page de garde, sommaire ; PDF paginé. | P1 | Présentation aux couleurs du cabinet. |
 | EF-M15-06 | Annexe aux tableaux normés du PCG en vigueur ; dispense pour les micro-entreprises, annexe simplifiée pour les petites. | P2 | Notes qui expliquent les comptes ; les petites entreprises en sont dispensées ou en ont moins. |
-| EF-M15-07 | Publication dans l'espace société lié, avec accusé de lecture. | P2 | Les comptes sont publiés dans l'espace du client, qui confirme les avoir lus. |
+| EF-M15-07 | « Remettre au client » : chaque livrable choisi se copie dans la société liée, avec son PDF, son empreinte, le nom de qui le remet et la date ; le cabinet lit la date de sa première ouverture par un compte de la société ; un livrable remis ne change plus, une correction en remet un nouveau qui le remplace (C17.6 de l'étude de la partie 17, 13/12/2026). | P2 | Les comptes sont remis dans l'espace du client, et le cabinet voit quand il les a ouverts. |
 | EF-M15-08 | Situations intermédiaires mensuelles ou trimestrielles au même format. | P2 | Comptes intermédiaires en cours d'année, avec la même présentation. |
 | EF-M15-09 | Prévisionnel et budget, comparés au réel. | P3 | Budget et prévisions comparés au réel. |
 
@@ -995,7 +995,7 @@ Piliqi prépare les actes annuels simples et surveille les délais : assemblée 
 | EF-M16-02 | Générer l'écriture d'affectation depuis la décision d'assemblée (M12). | P1 | La décision de l'assemblée sur le bénéfice crée l'écriture. |
 | EF-M16-03 | Modèles d'actes : rapport de gestion simplifié, texte des résolutions, procès-verbal d'assemblée ou décision de l'associé unique. | P2 | Modèles des documents juridiques de l'assemblée. |
 | EF-M16-04 | Préparer la déclaration de confidentialité selon la catégorie : comptes annuels pour une micro-entreprise, compte de résultat pour une petite entreprise. | P2 | Demande pour que les comptes ne soient pas publics, quand la taille de l'entreprise le permet. |
-| EF-M16-05 | Préparer le paquet de dépôt (comptes, procès-verbal, déclaration) pour le guichet unique ; transmission directe si une interface est disponible. | P3 | Dossier prêt à déposer au greffe par le guichet unique. |
+| EF-M16-05 | Préparer le paquet de dépôt (comptes, procès-verbal, déclaration) pour le guichet unique ; Piliqi ne dépose pas les comptes : le cabinet ou la société les dépose hors de Piliqi, puis note le dépôt avec le récépissé (D6 de l'étude de la partie 17, 13/12/2026). | P3 | Dossier prêt à déposer au greffe par le guichet unique, puis dépôt noté. |
 
 ### Règles de gestion
 
@@ -1022,7 +1022,7 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 | EF-M17-02 | Tableau de production du portefeuille, filtrable par collaborateur et par échéance. | P1 | Vue de tous les dossiers du cabinet et de leur avancement. |
 | EF-M17-03 | Échéancier fiscal et juridique calculé par dossier (CA3, IS, CFE, CVAE, liasse, DAS2, assemblée, dépôt), avec alertes. | P1 | Calendrier de toutes les déclarations à faire, avec des alertes. |
 | EF-M17-04 | Saisie des temps par dossier et par mission (chronomètre, saisie, import) ; budget et réalisé ; boni et mali. | P2 | Temps passé sur chaque dossier, comparé au temps prévu. |
-| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé ; prélèvement SEPA ; factures électroniques émises par une plateforme agréée, car le cabinet est lui-même soumis à la réforme. | P2 | Facturation des honoraires du cabinet à ses clients. |
+| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé, proposés depuis la lettre de mission signée dans « Honoraires à facturer » ; chaque facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, facture électronique émise par une plateforme agréée, car le cabinet est lui-même soumis à la réforme ; un cabinet qui prélève ses honoraires le fait hors de Piliqi, qui note le paiement reçu au mode « prélèvement » (C17.7 de l'étude de la partie 17, 13/12/2026). | P2 | Facturation des honoraires du cabinet à ses clients ; Piliqi ne prélève rien. |
 | EF-M17-06 | Rentabilité par dossier, par mission et par collaborateur. | P2 | Ce que chaque dossier rapporte au cabinet. |
 | EF-M17-07 | LCB-FT : questionnaire, niveau de risque, revue périodique, registre, alertes. | P2 | Suivi des obligations anti-blanchiment du cabinet. |
 | EF-M17-08 | Répartition des dossiers et des tâches ; flux « à faire, en cours, à superviser ». | P2 | Répartition du travail dans l'équipe. |
@@ -1031,7 +1031,7 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 ### Règles de gestion
 
 - RG-M17-01 : un dossier sans lettre de mission signée est signalé en rouge dans le portefeuille.
-- RG-M17-02 : une échéance dépassée sans déclaration acceptée déclenche une alerte au chef de mission.
+- RG-M17-02 : une échéance dépassée sans déclaration acceptée, copiée ou notée, ni dépôt noté, entre dans l'« À faire » du chef de mission, et sans lui du signataire (D3 de l'étude de la partie 17, 13/12/2026).
 
 ## 22. M18 · Liaison avec l'espace société du client
 
@@ -1319,7 +1319,7 @@ La liaison avec l'espace société est interne à Piliqi (section 4). Quatre int
 
 | Système | Usage | Protocole ou format | Sens | Priorité | En clair |
 | --- | --- | --- | --- | --- | --- |
-| Partenaire EDI (par exemple Jedeclare.com) | TVA, liasse, paiements, interrogations de l'administration | EDI-TVA, EDI-TDFC, EDI-Paiement, EDI-Requête, selon les cahiers des charges de la DGFiP | Sortant, accusés en retour | P1 | Intermédiaire agréé qui transmet les déclarations aux impôts. |
+| Partenaire EDI (par exemple Jedeclare.com) | TVA et son télérèglement, interrogations de l'administration ; jamais la liasse, les déclarations de résultats ni l'impôt sur les sociétés, déposés et payés hors de Piliqi (C17.2 de l'étude de la partie 17, 13/12/2026) | EDI-TVA, EDI-TDFC, EDI-Paiement, EDI-Requête, selon les cahiers des charges de la DGFiP | Sortant, accusés en retour | P1 | Intermédiaire agréé qui transmet les déclarations aux impôts. |
 | Plateformes agréées | Réception et émission de factures, e-reporting, statuts | API de chaque plateforme ; UBL, CII, Factur-X | Entrant et sortant | P1 | Services officiels qui font circuler les factures électroniques. |
 | Banques | Relevés quotidiens | EBICS, API DSP2 par un agrégateur agréé, fichiers CFONB 120, CAMT.053, OFX | Entrant | P1 | Récupération automatique des relevés bancaires. |
 | INSEE | Identité des entreprises | API Sirene | Entrant | P1 | Base publique d'où viennent le nom et l'adresse des entreprises. |
@@ -1329,7 +1329,7 @@ La liaison avec l'espace société est interne à Piliqi (section 4). Quatre int
 | Outils du client | Factures de vente, notes de frais | API ou CSV | Entrant | P2 | Récupérer les factures du logiciel de facturation du client. |
 | Signature électronique | Lettres de mission, procès-verbaux, attestations, actes juridiques | Prestataire conforme au règlement eIDAS | Sortant | P2 | Signer les documents en ligne, avec la même valeur qu'une signature à la main. |
 | API publique de Piliqi | Intégrations de partenaires | REST, webhooks, OAuth 2.0 | Entrant et sortant | P2 | Une porte ouverte pour que d'autres logiciels se branchent sur Piliqi. |
-| Guichet unique | Dépôt des comptes ; formalités de création, de modification et de cessation (M20) | Paquet de dépôt ; interface si disponible | Sortant | P2 | Le site officiel des formalités et du dépôt des comptes. |
+| Guichet unique | Formalités de création, de modification et de cessation (M20) ; le dépôt des comptes se fait hors de Piliqi et se note (D6 de l'étude de la partie 17, 13/12/2026) | Paquet de dépôt ; interface si disponible | Sortant | P2 | Le site officiel des formalités et du dépôt des comptes. |
 | net-entreprises.fr | DSN mensuelles et événementielles, DPAE (M19) | Fichier DSN selon le cahier technique en vigueur | Sortant, accusés en retour | P2 | Le site officiel où l'on dépose les déclarations sociales. |
 | Douane | État récapitulatif TVA et enquête EMEBI (M25) | Dépôt de fichier sur le portail de la douane | Sortant | P2 | Déclarations des échanges de marchandises avec les pays de l'UE. |
 | Supports d'annonces légales | Annonces des opérations juridiques (M20) | Commande en ligne ou API du support habilité | Sortant, attestation de parution en retour | P2 | Les journaux qui publient les annonces obligatoires des sociétés. |

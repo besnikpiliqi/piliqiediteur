@@ -10,3 +10,4 @@ Les charges sont des pièces de la société, établissement facultatif (S154). 
 | [`pieces_de_charge`](pieces_de_charge.md) | Société | existe | PieceDeCharge · BelongsToSociete |
 | [`credits_de_tva`](credits_de_tva.md) | Société | existe | CreditDeTva · BelongsToSociete |
 | [`remboursements_credit_tva`](remboursements_credit_tva.md) | Société | nouvelle | Une demande de remboursement d'un crédit de TVA (ligne 26), qui sort son montant de la chaîne du report. |
+| [`ca3_societe`](ca3_societe.md) | Société | nouvelle | Une CA3 de la société, notée par elle ou copiée à l'accusé de celle que le cabinet lié a télétransmise ; chaque version gardée, la dernière en vigueur valant. |

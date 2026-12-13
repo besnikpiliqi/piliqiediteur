@@ -196,6 +196,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Loi n° 2026-534 du 25/06/2026, art. 36, lue mot pour mot le 13/12/2026 dans la copie du Journal officiel du 26/06/2026 publiée par l'AFG (https://www.afg.asso.fr/app/uploads/2026/06/Loi-2026-534-du-25-juin-2026-lutte-contre-les-fraudes-sociales-et-fiscales.pdf) : au premier alinéa du I de L. 102 B du LPF, « dans sa rédaction résultant de l'ordonnance no 2025-1247 du 17 décembre 2025 », les mots « doivent être conservés pendant un délai de six » sont remplacés par « sont conservés pendant un délai de dix », de même au I bis, et l'article « s'applique aux documents et aux pièces dont le délai de conservation expire après le 1er janvier 2027 ». L'édition de codes.droit.org (dernière modification du 01/10/2026), lue le même jour, ne donne encore que six ans, la rédaction modifiée n'y figurant pas ; l'entrée en vigueur de l'ordonnance n° 2025-1247 est à confirmer. Les durées de PILIQI n'en dépendent pas : L. 123-22 du code de commerce, lu le même jour (édition du 29/11/2026), donne dix ans. BOI-CF-COM-10-10-30 (version du 03/09/2025), § 110, lu par extraits, parle encore de six ans (R220, R222). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 15). »
 
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce que PILIQI fait, nouveau point :** « À la fin du lien, la société garde les livrables remis, les lettres de mission signées, les CA3 déposées pour elle, chaque version comprise, et les dépôts notés ; le cabinet garde son dossier, ses déclarations, sa révision, ses temps passés, ses honoraires à facturer et ses factures d'honoraires, documents de son établissement ; une facture d'honoraires impayée reste à relancer dans son établissement, sans que rien soit retenu dans PILIQI (R263 à R265). »
+- **Règles, à compléter par :** « `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice », « Honoraires du cabinet »), `equipe-du-cabinet.md` (« Lettre de mission »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -1846,6 +1852,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (bloc de signature des documents). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce que PILIQI fait, nouveau point :** « Tant que l'éditeur n'a pas accepté de service de signature électronique qualifiée (`outillage.md`, services extérieurs ; `cahier/5`, L67 et L69), la signature d'un document du cabinet (lettre de mission, attestation) est celle-ci, avec la double authentification redemandée et l'empreinte du PDF. Le propriétaire du client signe sa lettre de mission de la même façon, dans « Mon cabinet », son nom et sa qualité tapés (R263). Une lettre signée hors de PILIQI se dépose en PDF, avec la date de la signature du client. »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Lettre de mission »), `connexion-et-securite.md`, `comptes-et-equipe.md`. »
+- **Questions au professionnel, nouvelle question :** « La signature du propriétaire du client, par la double authentification, son nom et sa qualité tapés, vaut-elle signature électronique de la lettre de mission (C. civ., art. 1366 et 1367, non relus) ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
 ## EQ11 · Stagiaire
 
 **Question.** Un expert-comptable stagiaire peut-il être signataire ?
@@ -2668,6 +2681,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **À faire confirmer.** Que la CA3 déposée au titre du mandat est bien une pièce de la société, qu'elle garde après la fin de la mission.
 
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Réponse écrite dans les règles, à compléter par :** « Une transmission rejetée ne se copie jamais dans la société. À l'accusé d'une CA3 qui remplace un dépôt avant la date limite de substitution, ou d'une rectificative, la copie de la période devient celle-ci ; la précédente reste lisible, marquée « Remplacée », et la chaîne du crédit repart de la ligne 27 de la dernière acceptée (R260). La copie porte aussi ses télérèglements (montant et quatre derniers chiffres du compte) (R261). » (`declaration-de-tva.md`, « Rejet et correction » ; `isolation-cabinets.md`)
+- **Sources, à compléter par :** « DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, § 2.1.3.5 et 2.1.3.6, lu le 13/12/2026 (adresse en R260). »
+- **À faire confirmer, à compléter par :** « Que la copie de chaque version d'une période, la dernière acceptée valant, suffise à la comptabilité de la société pour passer l'écriture de liquidation d'une rectificative. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
 ## R21 · Remboursement de crédit de TVA refusé, accordé en partie ou imputé sur une dette (décision de Claude, 09/12/2026)
 
 **Réponse écrite dans les règles** (`charges-et-tva.md`, « Report du crédit ») : chaque déclaration dont la ligne 26 est positive porte une demande de remboursement. La décision notée la partage en parts : versée, imputée par le service des impôts sur une dette fiscale de la société (accordée sans être versée), refusée en la forme (seuil non atteint compris), refusée au fond. La part refusée en la forme revient au crédit à reporter, sur la ligne 22 de la période que la décision désigne (une période déjà notée dont la ligne 27 la comprend, ou une période pas encore déclarée) ; la part refusée au fond ne revient pas. Quand la ligne 26 d'une période change, sa demande s'annule avec sa décision, gardées en historique, et une nouvelle demande naît. Écritures : refus en la forme, 44567 au débit et 44583 au crédit, à la date de la décision ; refus au fond, 6352 au débit et 44583 au crédit ; part imputée sur une dette, le compte de la dette au débit et 44583 au crédit.
@@ -3269,6 +3289,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - impots.gouv.fr, calendrier fiscal : « Entre les 15 et 24 avril 2026, dépôt et paiement de la déclaration mensuelle ou trimestrielle de TVA à la date figurant dans votre espace professionnel » ; mai 2026, entre le 15 et le 26 ; novembre 2026, entre le 16 et le 24 (pages lues en résumé le 09/12/2026).
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 3). Règle à compléter. Maquette à mettre à jour (F3.15, E3.10, E3.13, N3.2). Réponse d'un professionnel : en attente (sans question de droit). Repères N3.…, E3.…, F3.…, M…, C… et Q3.… : `etudes/partie-03.md`.
+
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce que PILIQI fait, nouveau point :** « Quand la société a saisi son jour habituel, la page de la CA3 du dossier dit aussi « Un nouveau dépôt remplace le précédent jusqu'au [JJ − 3] environ ; ensuite, une correction est une rectificative. » ; sans jour saisi, « jusqu'à trois jours avant votre date limite » (R260). »
+- **Règles, à compléter par :** « `declaration-de-tva.md` (« Rejet et correction »). »
+- **Sources, à compléter par :** « DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, § 2.1.3.5, lu le 13/12/2026 (adresse en R260) : la date limite de substitution « correspond à la troisième journée précédant la date limite de dépôt » ; PILIQI, qui ne connaît pas la date limite de la société, garde « vers le JJ » et dit « environ ». »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
 ## R38 · Témoin du poste reconnu : consentement, durée, conservation
 
@@ -5831,6 +5858,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D6 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 ; qui tient la comptabilité tranché par l'éditeur le 12/12/2026 (Q11.2, R173) ; la question L2 (le propriétaire seul arrête les comptes) reste ouverte. Maquette à mettre à jour (N11.10, N11.11). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20de%20commerce.xml) : L. 232-1, I (rédaction de la loi n° 2025-391 du 30/04/2025) : « A la clôture de chaque exercice le conseil d'administration, le directoire ou les gérants dressent l'inventaire, les comptes annuels » ; L. 223-26 et L. 225-100 (approbation dans les six mois de la clôture), L. 227-9 (SAS : selon les statuts, six mois pour l'associé unique) ; L. 232-21 à L. 232-23 (dépôt dans le mois de l'approbation, deux mois par voie électronique) ; L. 232-25 (confidentialité). Les articles du dépôt et de la confidentialité, que cette entrée disait non relus, le sont. »
+- **Ce que PILIQI fait, nouveau point :** « Le rappel du propriétaire, qui part de « Arrêter les comptes » tel qu'il est, dit aussi l'approbation dans les six mois de la clôture et s'arrête quand un dépôt est noté, par le propriétaire, l'expert-comptable déclaré ou le cabinet lié qui l'a fait hors de PILIQI, avec l'accusé ou le récépissé (R265). Qui arrête les comptes reste ouvert (question L2 de cette entrée ; Q17.7 de `etudes/partie-17.md`) : aucun acte d'arrêté enregistré par le propriétaire n'est écrit, ni de rappel qui en partirait. »
+- **Règles, à compléter par :** « `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
 ## R100 · La liasse fiscale : préparée, jamais transmise par PILIQI
 
 **Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (`comptabilite.md`) : la préparer, ou la déposer ?
@@ -5859,6 +5893,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Les tableaux 2033 et 2050 du millésime 2027 changent-ils la table de passage ?
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D7 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 ; la transmission tranchée le 13/12/2026 (Q11.4, option recommandée, R171). Maquette à mettre à jour (N11.11). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 175 (deuxième jour ouvré qui suit le 1er avril, prorogé chaque année par l'administration, jamais au-delà du 1er juillet), art. 223 (deuxième jour ouvré qui suit le 1er mai pour une clôture au 31 décembre), art. 1649 quater B quater (voie électronique). Calendrier fiscal de mai 2027, lu le 13/12/2026 : quinze jours calendaires de plus pour les téléprocédures (R262). »
+- **Ce que PILIQI fait, nouveau point :** « Le cabinet lié, l'expert-comptable déclaré ou le propriétaire qui dépose la liasse ou la déclaration de résultats hors de PILIQI note le dépôt (date, accusé en pièce jointe) ; la note marque l'échéance « faite » et, dans un dossier, se remet au client avec la liasse (R262, R265 ; Q17.4 de `etudes/partie-17.md`, option recommandée). »
+- **Règles, à compléter par :** « `comptabilite.md` (« Liasse fiscale »), `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
 ## R101 · Le bilan d'ouverture du premier exercice tenu dans PILIQI
 
@@ -5919,6 +5960,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le point de départ retenu (la plus tardive de la clôture et de la date où le document est établi) convient-il pour L. 123-22 comme pour L. 102 B ?
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D9 de `etudes/partie-11.md`), le point de départ précisé à la lecture de L. 102 B. Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « LPF, édition de codes.droit.org (dernière modification du 01/10/2026), relu le 13/12/2026 : L. 102 B y dit encore « six ans » (voir le complément de S11 du 13/12/2026, étude de la partie 15) ; la durée de dix ans de PILIQI (C. com., L. 123-22) ne change pas. »
+- **Ce que PILIQI fait, nouveau point :** « Les lettres de mission et leurs versions, les temps passés, les échéances, les déclarations et leurs comptes rendus, la révision, les livrables remis et les honoraires à facturer d'un dossier se gardent dix ans, les factures d'honoraires restant aux règles de leur établissement. »
+- **Règles, à compléter par :** « `equipe-du-cabinet.md` (« Dossiers du cabinet »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
 ## R103 · Micro-entrepreneur : ses livres
 
@@ -7019,6 +7067,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q13.1 de `etudes/partie-13.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (partie 17, partie 10, E13.1). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 17).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, version 1.0 (juin 2021), lu le 13/12/2026 (adresse en R260) : le télérèglement ne se dissocie pas de la télédéclaration ; prélèvement SEPA interentreprises sur un à trois comptes, déclarés par le redevable dans son espace professionnel ; date limite de substitution ; dépôt rectificatif complet. La ligne « Cahier des charges EDI-TVA de la DGFiP : non lu » tombe pour ce volume ; les volumes des formats restent non lus. Décret n° 2012-432, art. 151, b (« Réglementation de l'expertise comptable », mars 2024), lu le 13/12/2026 : le mandat implicite vise aussi « à choisir et à mandater un partenaire » en matière de télétransmission de déclarations fiscales. »
+- **Ce que PILIQI fait, nouveau point :** « Le partenaire transmet avec chaque CA3 les télérèglements que le propriétaire a choisis dans son accord (R261) ; ses comptes rendus, rejet ou accusé, reviennent par son interface et se gardent comme fichiers reçus (R260). La liasse, les déclarations de résultats, l'impôt sur les sociétés et les comptes n'y passent jamais : ils se déposent hors de PILIQI (Q17.4 de `etudes/partie-17.md`, option recommandée). »
+- **Questions au professionnel, nouvelle question :** « La transmission du télérèglement joint à la CA3 demande-t-elle un mandat écrit dans la lettre de mission, au-delà du mandat implicite ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
 ## R200 · Les pièces nées du livre de police, lues par le comptable
 
 **Question.** Le comptable (cabinet lié ou expert-comptable déclaré) lit un rachat sous « Factures d'achat », avec son bon de rachat signé, sans le numéro de la pièce d'identité. Que lit-il de la facture d'achat « Créée par le dépôt-vente » et de son contrat de dépôt, du paiement d'un rachat et du règlement d'un déposant ? Et que devient le bon quand l'identité du vendeur s'efface du livre (D1 de `etudes/partie-14.md`) ?
@@ -7651,6 +7706,244 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (C16.7 de `etudes/partie-16.md`, étude de complétude de la partie 16). Règles écrites le 13/12/2026. Base corrigée (`periodes_comptables`, `exercices_dossier` : plus d'état « cloture_provisoire »). Maquette à mettre à jour (R16.5). Réponse d'un professionnel : en attente.
 
+## R260 · CA3 rejetée, remplacée ou rectifiée
+
+**Question.** Que devient une CA3 que le cabinet lié a télétransmise et que la DGFiP rejette, et comment se corrige une CA3 déjà déposée (D1 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Rejet : la CA3 devient « Rejetée », avec le motif du compte rendu du partenaire EDI ou de la DGFiP, lu dans le dossier et sur la page « TVA » de la société ; elle ne compte pas comme déposée, rien ne se copie dans la société et l'accord donné tombe ; le chef de mission, ou sans lui le signataire, la reprend, la corrige si le motif le demande et la renvoie pour accord. Aucun délai ne s'ajoute après un rejet : passée l'échéance, la page dit que le dépôt sera enregistré hors délai, sans jamais calculer de majoration ni d'intérêt.
+- Jusqu'à la date limite de substitution (troisième jour avant la date limite de dépôt), un nouveau dépôt de la même période remplace le précédent en entier, télérèglement compris, par le même circuit et avec un nouvel accord ; le précédent reste dans l'historique, marqué « Remplacé ».
+- Après cette date, la correction est une rectificative complète de la même période (toutes ses lignes, jamais le seul écart), liée à la CA3 qu'elle corrige, par le même circuit et avec un nouvel accord ; la base refuse une rectificative sans CA3 acceptée de la même période. Une rectificative qui baisse le montant dû ne rembourse pas aussitôt le paiement déjà fait : le service des impôts rembourse le trop-versé après l'avoir validée, ce que la page dit.
+- À l'accusé d'un remplacement ou d'une rectificative, la copie de la société devient celle-ci, les précédentes restant lisibles, marquées « Remplacée » ; la chaîne du crédit repart de la ligne 27 de la dernière acceptée. Une CA3 notée se corrige comme avant, par une nouvelle note avec un motif.
+- Seuil : une recette omise de bonne foi d'une période déclarée se régularise sur la CA3 en cours (`tva-exigible-et-regimes.md`, « Retard ») ; quand elle vient d'une CA3 initiale débitrice d'un exercice antérieur et que la TVA rectifiée pour cet exercice dépasse 4 000 € de droits, ou quand la société a obtenu, pour la période qui suit l'omission, le remboursement d'un crédit de TVA, la page propose la rectificative de la période, où le montant compte alors, jamais aussi sur la CA3 en cours.
+
+**Pourquoi**
+
+- « Une déclaration est dite rectificative dès lors qu'une déclaration a déjà été déposée pour la période concernée » ; le redevable régularise spontanément « en déposant une déclaration de chiffre d'affaires, expressément présentée comme une déclaration rectificative » (BOI-TVA-DECLA-20-20-20-10, § 230 et 250).
+- L'entreprise qui a « de bonne foi, omis de porter des recettes imposables » « peut rectifier son erreur en ajoutant les recettes non déclarées à celles du mois de la découverte de l'omission », sauf si elle a obtenu, pour la période suivante, un remboursement de crédit de taxe (§ 240) ; pour les omissions « portant sur une déclaration initiale de TVA débitrice » « relative à un exercice comptable antérieur », cette voie vaut tant que le montant rectifié « est inférieur ou égal à 4 000 € en droits » ; « Au-delà de ce montant, la correction de ces omissions se fait par dépôt d'une déclaration rectificative » (§ 245).
+- La date limite de substitution « correspond à la troisième journée précédant la date limite de dépôt » ; avant elle, les dépôts sont « initiaux » et seul le dernier est retenu ; après, le dépôt rectificatif « vient remplacer le dépot précédent et doit donc comporter toutes les informations relatives à la période d'imposition concernée » ; une diminution du montant à payer « n'entraîne pas automatiquement l'annulation d'un éventuel trop versé », le service gestionnaire mettant « en œuvre une procédure de remboursement après validation des informations » (cahier des charges EDI-TVA, vol. II, § 2.1.3.5 et 2.1.3.6).
+- « Aucun délai supplémentaire n'est accordé pour procéder à la régularisation d'une déclaration ayant fait l'objet d'un rejet technique » ; au-delà de la date limite, la télédéclaration ou le télépaiement « seront pris en compte avec la mention «Dépôt hors délai» » (vol. II, § 2.2.2.4.1 et 2.6.1).
+- Corrections de l'étude : le seuil de 4 000 € ne vaut que pour les omissions de recettes d'une CA3 initiale débitrice d'un exercice antérieur, et non pour toute TVA d'une période régularisée sur la CA3 en cours ; le trop-versé ne se demande pas, le service le rembourse après validation ; la mention « Dépôt hors délai » se lit au vol. II, le § 160 du BOFiP que citait l'étude n'ayant pas été relu.
+
+**Ce que PILIQI fait**
+
+1. La déclaration du dossier a les états « Rejetée », « Remplacée » et « Rectificative », le motif du rejet et la déclaration qu'elle remplace ou corrige ; la base refuse une rectificative sans CA3 acceptée de la même période.
+2. Le compte rendu du partenaire EDI, rejet ou accusé, est un fichier reçu (antivirus, empreinte), gardé dix ans avec la déclaration.
+3. La page de la CA3 du dossier montre l'état, le motif, « Reprendre la déclaration », l'historique des dépôts de la période et la phrase de la date limite de substitution (R37) ; la page « TVA » de la société montre les mêmes en lecture, et l'accord à redonner.
+4. La copie de la société (`ca3_societe`) garde chaque version, la dernière acceptée valant ; aucune ne s'efface.
+5. Le message du seuil propose la rectificative ; le montant compte dans la rectificative ou sur la CA3 en cours, jamais dans les deux.
+6. Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet et à celui de la société.
+7. Règles : `declaration-de-tva.md` (« Rejet et correction »), `tva-exigible-et-regimes.md` (« Retard »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- BOFiP, BOI-TVA-DECLA-20-20-20-10 (identifiant BOI-TVA-DECLA-20-20-20-10-20150506), lu par extraits le 13/12/2026 : § 230, 240, 245 et 250 : https://bofip.impots.gouv.fr/bofip/2883-PGP.html
+- DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, version 1.0 (juin 2021), lu le 13/12/2026 : § 2.1.3.5, 2.1.3.6, 2.1.4.2.3.3, 2.2.2.4.1 et 2.6.1 : https://www.impots.gouv.fr/sites/default/files/media/1_metier/3_partenaire/edi/cdc_edi_paye/volume_ii_commun_-_edi_-_tva_et_paiement_-_2021_v1.pdf ; la page https://www.impots.gouv.fr/node/11105 (modifiée le 24/03/2022), lue le même jour, le donne comme le dernier volume II publié ; un volume plus récent est à confirmer.
+- CGI, art. 287 (dates de dépôt) : non relu (Légifrance refuse la lecture automatique).
+- BOFiP, BOI-TVA-DECLA-20-30 (régularisations et déclarations rectificatives) : non lu ; à confirmer.
+
+**Questions au professionnel**
+
+- Le seuil de 4 000 € du § 245 laisse-t-il régulariser sans limite, sur la CA3 en cours, une recette omise de l'exercice en cours ?
+- La portée retenue du seuil, lue par extraits, est-elle la bonne : omissions de recettes d'une CA3 initiale débitrice d'un exercice antérieur, plus de 4 000 € de droits rectifiés pour cet exercice (§ 245), et remboursement d'un crédit obtenu pour la période qui suit l'omission (§ 240) ?
+- Après un rejet, faut-il un nouvel accord du client quand la déclaration reprise ne change aucun montant ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-17.md`, étude de complétude de la partie 17). Règles écrites le 13/12/2026. Base complétée (`declarations_fiscales` : états, motif du rejet, déclaration remplacée ou corrigée ; `ca3_societe`, nouvelle table). Maquette à mettre à jour (R17.1, E17.1). Réponse d'un professionnel : en attente.
+
+## R261 · Le paiement de la TVA due : le télérèglement joint à la CA3
+
+**Question.** Quand le cabinet lié télétransmet une CA3 qui porte une TVA à payer, qui paie, sur quel compte, et que fait PILIQI (D2 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La TVA due se paie par le télérèglement joint à la CA3, jamais à part : il part avec elle par le partenaire EDI de PILIQI, au titre du mandat du signataire.
+- Le prélèvement SEPA interentreprises se fait par la DGFiP à l'échéance, jamais avant, sur un à trois comptes de la société, déclarés dans son espace professionnel avec le mandat qu'elle a signé auprès de sa banque ; PILIQI ne le vérifie pas et le dit.
+- Le propriétaire enregistre ces « Comptes de paiement des impôts » (trois au plus : titulaire, IBAN, BIC), à part des réglages fiscaux communs, avec la double authentification ; la clé de l'IBAN se contrôle et l'IBAN se garde chiffré ; ils ne se lisent que par leurs quatre derniers chiffres, par qui voit la TVA de la société, jamais en entier par le cabinet lié ni par l'expert-comptable déclaré ; ni les réglages fiscaux communs ni leur note au dossier ne les portent, et leur changement se dit au dossier « Comptes de paiement des impôts modifiés », avec les quatre derniers chiffres.
+- Dans son accord, le propriétaire choisit le compte et le montant de chaque télérèglement (un à trois, leur somme au plus la TVA due) ; un paiement partiel est permis, la page disant le reste à payer ; sans compte enregistré, l'accord sur une CA3 qui porte une TVA à payer ne se donne pas.
+- PILIQI ne déplace aucun fonds et ne reçoit aucun code d'accès bancaire ; le cabinet ne paie aucune dette de son client. Une CA3 notée se paie hors de PILIQI.
+
+**Pourquoi**
+
+- « Les redevables acquittent la taxe sur la valeur ajoutée ainsi que les taxes assimilées aux taxes sur le chiffre d'affaires par télérèglement » (CGI, art. 1695 quater).
+- « Le paiement par télérèglement ne peut pas être dissocié de la télédéclaration » ; le prélèvement SEPA interentreprises permet au redevable « de s'acquitter de sa dette à partir de un à trois comptes » ; le paiement peut être « total ou partiel » ; « Le compte bancaire du redevable n'est donc jamais débité avant la date d'échéance » ; jusqu'à la date limite de substitution, un nouveau dépôt « annule et remplace la précédente en totalité », ses télérèglements se substituant aux précédents (cahier des charges EDI-TVA, vol. II, introduction, § 2.1.1.2.2, 2.1.3.5, 2.1.4.2.3.3 et 2.2.2.4.2).
+- Le professionnel ne délivre des fonds que pour payer des dettes fiscales ou sociales de son client sous mandat (ordonnance n° 45-2138, art. 22), et ne les paie par virement avec les codes d'accès en ligne de son client que sous un mandat spécial (décret n° 2012-432, art. 151-3) : ici, c'est la société qui paie, par son propre mandat de prélèvement ; le cabinet transmet la déclaration et l'ordre qui l'accompagne, dans le mandat implicite qui comprend le choix d'un partenaire EDI (décret n° 2012-432, art. 151, b).
+- Correction de l'étude : le § 200 du BOFiP qu'elle citait pour le télérèglement joint n'est pas dans les extraits lus ; le vol. II suffit.
+
+**Ce que PILIQI fait**
+
+1. Dans les réglages de la société, « Comptes de paiement des impôts » (un à trois), à part des réglages fiscaux communs : propriétaire seul, double authentification redemandée, jeton de demande répétée, journal d'audit de la société ; la page dit que PILIQI ne vérifie pas le compte.
+2. La fenêtre de l'accord sur la CA3 montre le montant dû, chaque compte par ses quatre derniers chiffres et le montant de chacun, et dit « La DGFiP prélèvera [montant] sur le compte •••• [4 chiffres] à l'échéance, par le mandat de prélèvement que votre société a signé avec sa banque. » ; sans compte : « Enregistrez d'abord le compte qui paiera la TVA. ».
+3. La tâche du partenaire EDI lit l'IBAN au moment de la télétransmission, depuis le contexte de la société ; le dossier ne garde que l'uuid du compte, ses quatre derniers chiffres et le montant.
+4. La ligne 32 de la page de la CA3 dit « Payée par télérèglement à l'échéance : •••• [4 chiffres] ».
+5. Règles : `declaration-de-tva.md` (« Paiement »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 1695 quater (rédaction de la loi n° 2011-1978) et 1649 quater B quater : https://codes.droit.org/payloads/Code%20g%C3%A9n%C3%A9ral%20des%20imp%C3%B4ts.xml
+- DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, version 1.0, lu le 13/12/2026 (adresse en R260).
+- Ordonnance n° 45-2138, version en vigueur au 10/01/2022, lue le 13/12/2026 : art. 22 : https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2022-01/ordonnance-n-45-2138-du-19-septembre-1945-portant-institution-de-l-ordre-des-experts-comptables-et-r-glementant-le-titre-et-la-profession-d-expert-com-16253.pdf
+- Décret n° 2012-432, dans « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024), lu le 13/12/2026 : art. 151 et 151-3.
+
+**Questions au professionnel**
+
+- La transmission du télérèglement joint à la CA3 relève-t-elle du mandat implicite, ou faut-il un mandat écrit dans la lettre de mission ?
+- Le cahier des charges de 2021 est-il encore celui que suivent les partenaires EDI en 2027 ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-17.md`, étude de complétude de la partie 17). Règles écrites le 13/12/2026. Base complétée (`ca3_societe` : télérèglements) ; base à compléter (table des comptes de paiement des impôts de la société, IBAN chiffré et ses quatre derniers chiffres ; colonnes du télérèglement sur `declarations_fiscales`). Maquette à mettre à jour (R17.1, N17.8). Réponse d'un professionnel : en attente.
+
+## R262 · Les échéances des déclarations d'un dossier et de la société
+
+**Question.** Comment PILIQI connaît-il et montre-t-il les dates des déclarations qu'un cabinet dépose pour son client (liasse, déclarations de résultats, impôt sur les sociétés, approbation et dépôt des comptes) (D3 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un calendrier fiscal, référentiel du site par millésime, donne pour chaque déclaration sa règle légale, sa date pour une clôture au 31 décembre, la date du calendrier fiscal publié quand il l'est, sa source et sa date de lecture ; jamais une date écrite dans le code. Tant que le calendrier de l'année n'est pas publié, l'échéance dit « date légale : JJ/MM/AAAA, à confirmer au calendrier fiscal [année] ».
+- Chaque échéance d'un dossier naît à la création de l'exercice, d'après ses régimes ; elle est « à faire », « faite » (liée à la déclaration acceptée, copiée ou notée, ou au dépôt noté) ou « sans objet » avec un motif ; elle ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul remis par le cabinet ; PILIQI n'estime ni l'impôt sur les sociétés ni la cotisation foncière des entreprises.
+- Passée sans dépôt, elle entre dans l'« À faire » du chef de mission, et sans lui du signataire ; celles d'un client lié se remettent à sa société, qui les lit dans « Impôts et taxes » et dans « Déclarations » de « Mon cabinet ». La CA3 garde sa règle (R37).
+
+**Pourquoi**
+
+- La déclaration de résultat de l'impôt sur les sociétés se fait dans les trois mois de la clôture, et pour une clôture au 31 décembre au plus tard le deuxième jour ouvré qui suit le 1er mai (CGI, art. 223) ; les déclarations de résultats des bénéfices industriels et commerciaux et non commerciaux, au plus tard le deuxième jour ouvré qui suit le 1er avril, délai que l'administration proroge chaque année, jamais au-delà du 1er juillet (art. 175) : la date se lit dans le calendrier publié ; acomptes au 15 mars, 15 juin, 15 septembre et 15 décembre, relevé de solde le 15 du quatrième mois qui suit la clôture (art. 1668).
+- Calendrier fiscal de mai 2027 : déclaration de résultat n° 2065 de l'exercice clos le 31/12/2026 à partir du 04/05/2027, avec un délai supplémentaire de quinze jours calendaires pour les téléprocédures, soit le 19/05/2027 ; déclaration de résultats des entreprises individuelles (bénéfices industriels et commerciaux, non commerciaux, agricoles) au même 04/05/2027, avec le même délai, sans que la page nomme les formulaires ; relevé de solde n° 2572 au 18/05/2027, le 15 mai tombant un samedi et le 17 mai étant le lundi de Pentecôte.
+- Approbation des comptes dans les six mois de la clôture : SARL (C. com., L. 223-26), société anonyme (L. 225-100) ; société par actions simplifiée : selon ses statuts, six mois pour l'associé unique (L. 227-9) ; dépôt au greffe dans le mois de l'approbation, deux mois par voie électronique (L. 232-21 à L. 232-23).
+- Corrections de l'étude : le relevé de solde de mai 2027 est au 18 mai, non au 15 ; le calendrier de mai 2027 donne aussi la date des déclarations de résultats des entreprises individuelles, que l'étude disait absentes ; la dernière CA12 de 2026 n'y est pas nommée (à confirmer au calendrier publié).
+
+**Ce que PILIQI fait**
+
+1. Le calendrier fiscal, table du site par millésime, écrite par l'éditeur et relue à chaque calendrier publié (`outillage.md`, « Référentiels du site »).
+2. `echeances_dossier` se remplit à la création de chaque exercice d'un dossier ; l'échéancier du cabinet (R17.5) lit vingt jours de ses dossiers sur un index partiel des seules échéances à faire.
+3. « Impôts et taxes » et « Déclarations » de « Mon cabinet » lisent par le lien actif les échéances remises ; l'expert-comptable déclaré lit et note celles de la société dans « Impôts et taxes » (Q17.2 a).
+4. Exemples : exercice 2026 clos au 31/12/2026, liasse au 04/05/2027, 19/05/2027 en téléprocédure ; exercice 2027, 03/05/2028 et 18/05/2028, « à confirmer au calendrier fiscal 2028 ».
+5. Règles : `production-comptable-du-cabinet.md` (« Échéances d'un dossier »), `outillage.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptabilite.md` (« Trésorerie, impôts et taxes »), `cabinets.md`, `tableau-de-bord.md`, `developpement.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 175, 223 et 1668 (adresse en R261).
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 223-26, L. 225-100, L. 227-9, L. 232-21 à L. 232-23 : https://codes.droit.org/payloads/Code%20de%20commerce.xml
+- impots.gouv.fr, calendrier fiscal de mai 2027, lu le 13/12/2026 : https://www.impots.gouv.fr/professionnel/calendrier-fiscal/2027-05
+- Calendrier fiscal 2027 des autres mois (2031, 2035, CA3, dernière CA12, CVAE, CFE) et calendrier 2028 : non lus ; dates à confirmer au calendrier publié.
+
+**Questions au professionnel**
+
+- Le délai de quinze jours des téléprocédures vaut-il chaque année, ou faut-il l'attendre au calendrier publié ?
+- Pour une SAS à plusieurs associés dont les statuts ne disent rien, le délai de six mois est-il celui à rappeler ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-17.md`, étude de complétude de la partie 17). Règles écrites le 13/12/2026. Base à compléter (`calendrier_fiscal`, table du site ; `echeances_dossier` : uuid, état, motif, déclaration liée ; échéances notées de la société). Maquette à mettre à jour (R17.5, E17.1, N17.10). Réponse d'un professionnel : en attente.
+
+## R263 · La lettre de mission : contenu, versions, signature, effets
+
+**Question.** Que porte la lettre de mission d'un dossier, qui la signe et comment, et que change-t-elle à la production (D4 et Q17.5 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Contenu, au modèle du cabinet : l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription ; le client ; chaque mission et ce qu'elle comprend ; les droits et obligations de chacun ; le renvoi aux règles professionnelles de l'Ordre ; le mandat et son étendue, dont la télétransmission des CA3 par le partenaire EDI de PILIQI, nommé, après l'accord du client, avec leur télérèglement, et les déclarations que le cabinet dépose hors de PILIQI ; la durée et son renouvellement ; les honoraires et le budget de temps ; la case de l'art. 163 ; pour la paie, les clauses de l'art. 28 du RGPD ; pour une présentation des comptes, la nature et l'objectif de la mission, le référentiel comptable, la répartition des tâches et le fait qu'elle ne vise pas à déceler les fraudes.
+- Versions : chaque lettre est une version datée ; signée des deux côtés, elle se fige avec l'empreinte de son PDF, se copie dans la société et lui reste à la fin du lien ; un changement est une nouvelle version, la précédente restant lisible, « Remplacée ».
+- Signature : le signataire signe d'abord, avec la double authentification redemandée, une fois l'identification du client, son niveau de risque et la case de l'art. 163 enregistrés ; puis seul le propriétaire du client signe, dans « Mon cabinet », avec la double authentification, son nom et sa qualité tapés (option recommandée de Q17.5). Un client qui n'est pas sur PILIQI signe hors de PILIQI : le signataire dépose le PDF signé et la date de cette signature.
+- Effets : sans lettre signée des deux côtés, ni CA3 télétransmise ni attestation signée ; la collecte, la saisie, la révision et les questions continuent.
+
+**Pourquoi**
+
+- Le professionnel passe avec son client « un contrat écrit définissant leur mission et précisant les droits et obligations de chacune des parties » ; ce contrat « fait référence aux règles professionnelles » et, pouvant prendre la forme d'une lettre de mission, « fait état, le cas échéant, du mandat », dont l'étendue « est précisée dans la lettre de mission » ; le mandat implicite vise aussi « à choisir et à mandater un partenaire » en matière de télétransmission de déclarations fiscales (décret n° 2012-432, art. 151).
+- Le titre se suit « de la mention du tableau de la circonscription où ils sont inscrits » (ordonnance n° 45-2138, art. 18) ; les honoraires sont libres (décret n° 2012-432, art. 158) ; l'information du confrère : art. 163.
+- La norme de présentation des comptes demande que la lettre de mission dise la nature et l'objectif de la mission, les responsabilités de chacun, le référentiel comptable, la répartition des tâches et que la mission ne vise pas à déceler les fraudes (référentiel normatif de l'Ordre, édition 2022, NP 2300, § 8 et A4).
+- Du côté du client, seul le propriétaire lie, règle et termine le lien (`cabinets.md`) : il signe le contrat qui l'accompagne.
+- Corrections de l'étude : la NP 2300 est lue dans son texte (édition 2022), et ses rubriques s'ajoutent au contenu ; l'art. 151 ne parle pas d'honoraires, qui reposent sur l'art. 158 ; les art. 150 et 152, abrogés, ne se citent pas.
+
+**Ce que PILIQI fait**
+
+1. Le modèle de lettre du cabinet (propriétaire) avec ces rubriques, dont celles que PILIQI remplit (partenaire EDI, mention du tableau, case de l'art. 163) ; un champ vide se signale avant la signature.
+2. `lettres_mission` reçoit l'uuid, l'état (brouillon, signée par le cabinet, signée, remplacée), la qualité figée du signataire, le partenaire EDI nommé, le mode de signature du client et la date de sa signature hors de PILIQI.
+3. N17.6 (signataire), N17.7 (client) ; « Lettre de mission non signée » sur le dossier et dans l'« À faire » du chef de mission, du signataire et du propriétaire du cabinet.
+4. Chaque signature porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet et, pour le client, à celui de la société.
+5. Règles : `equipe-du-cabinet.md` (« Lettre de mission »), `isolation-cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Décret n° 2012-432, dans « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024), lu le 13/12/2026 : art. 151, 151-1 à 151-4, 158 et 163.
+- Ordonnance n° 45-2138, version en vigueur au 10/01/2022, lue le 13/12/2026 : art. 18 et 22 (adresse en R261).
+- Référentiel normatif et déontologique de l'Ordre des experts-comptables, édition 2022, lu le 13/12/2026 : NP 2300, § 8 et A4.
+- BOFiP, BOI-DJC-EXPC-20-30, § 10, lu le 13/12/2026 (contrat écrit ; conditions financières d'une lettre spécifique) : https://bofip.impots.gouv.fr/bofip/6129-PGP.html
+- Code civil, art. 1366 et 1367 (écrit et signature électroniques) : non relus ; la valeur d'une signature par double authentification et empreinte est à confirmer (EQ10).
+- Décrets n° 2025-483 du 30/05/2025 (assurance de la structure) et n° 2025-506 du 10/06/2025 (radiation), postérieurs à l'édition de mars 2024 lue : non lus en texte ; la rédaction en vigueur des articles cités du décret n° 2012-432 est à confirmer.
+
+**Questions au professionnel**
+
+- Une signature électronique simple, avec la double authentification et l'empreinte du PDF, suffit-elle pour la lettre et pour le mandat qu'elle porte ?
+- Le modèle doit-il reprendre d'autres rubriques de la norme de l'Ordre sur la lettre de mission ?
+
+**État.** Décision prise le 13/12/2026 (D4 et Q17.5 de `etudes/partie-17.md`, Q17.5 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 17). Règles écrites le 13/12/2026. Base à compléter (`lettres_mission` : uuid, état, mode et date de signature du client, partenaire EDI nommé). Maquette à mettre à jour (R17.4, N17.6, N17.7, E17.2). Réponse d'un professionnel : en attente.
+
+## R264 · La facture d'honoraires du cabinet
+
+**Question.** Comment le cabinet facture-t-il ses honoraires dans PILIQI, avec quelles mentions, et que se passe-t-il quand ils ne sont pas payés (D5 et Q17.6 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La facture d'honoraires est une facture ordinaire de l'établissement de facturation du dossier : sa série « FAC », continue, par établissement et par année, jamais une série par dossier ni un numéro qui porte celui du dossier ; même calcul ligne par ligne ; mêmes mentions obligatoires que toute facture ; facture électronique par la plateforme agréée du cabinet.
+- Mentions propres : le titre du cabinet suivi de la mention du tableau de l'Ordre de sa circonscription et de son n° d'inscription, dès que son inscription est vérifiée ; l'assureur et le numéro de police seulement si le cabinet les a saisis, mention permise et non obligatoire.
+- « Honoraires à facturer » propose les factures depuis chaque lettre de mission signée (forfait de chaque période, temps passé d'une mission au temps, honoraires complémentaires) ; un compte autorisé à vendre dans l'établissement de facturation émet chacune ; rien ne s'émet seul (option recommandée de Q17.6).
+- Un cabinet qui prélève ses honoraires le fait hors de PILIQI : PILIQI note le paiement reçu au mode « prélèvement ». Une facture impayée se relance comme toute facture ; rien n'en dépend dans PILIQI.
+
+**Pourquoi**
+
+- Le cabinet facture ses honoraires « avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique […]) » (`cabinets.md`, décision de l'éditeur du 08/12/2026) ; chaque nature de document a sa série par établissement et par année (`documents-de-vente.md`, « Numérotation » ; CGI, ann. II, art. 242 nonies A, I, 7° ; BOI-TVA-DECLA-30-20-20-10, § 90 et 100).
+- Les membres de l'Ordre font suivre leur titre « de la mention du tableau de la circonscription où ils sont inscrits » (ordonnance n° 45-2138, art. 18) ; l'assureur fait partie des mentions permises, « Outre les mentions obligatoires énumérées à l'article 18 de l'ordonnance » (décret n° 2012-432, art. 154, 4°) ; honoraires libres (art. 158) ; conciliation (art. 159) et rétention (art. 168) se règlent hors de PILIQI.
+- PILIQI ne fait aucune opération de banque (`comptabilite.md`, « Banque » ; `CLAUDE.md`, rappel sur les avoirs) : le prélèvement SEPA que prévoyait `cahier/1` (EF-M17-05) se fait hors de PILIQI (C17.7).
+
+**Ce que PILIQI fait**
+
+1. N17.5 « Honoraires à facturer » : lignes à émettre par dossier et par période, « Émettre » (facture préremplie), « Mettre de côté » avec un motif.
+2. `honoraires_a_facturer` (nouvelle table) ; la facture émise est une ligne de `factures` de l'établissement de facturation.
+3. L'identité du cabinet porte la mention du tableau sur ses factures, ses lettres de mission et ses livrables, dès que son inscription est vérifiée.
+4. L'onglet « Mission » lit les factures d'honoraires du client sur l'index (etablissement_id, client_id, date) et leur restant dû dans `totaux_a_encaisser`.
+5. Règles : `production-comptable-du-cabinet.md` (« Honoraires du cabinet »), `equipe-du-cabinet.md`, `cabinets.md`, `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, version en vigueur au 10/01/2022, lue le 13/12/2026 : art. 18 (adresse en R261).
+- Décret n° 2012-432, dans « Réglementation de l'expertise comptable » (mars 2024), lu le 13/12/2026 : art. 154, 158, 159 et 168.
+- Décret n° 2025-483 du 30/05/2025 (assurance de la structure), postérieur à l'édition de mars 2024 lue : non lu en texte ; la rédaction en vigueur de l'art. 154, 4° (assureur et numéro de police), est à confirmer.
+
+**Questions au professionnel**
+
+- La mention du tableau de l'Ordre sur la facture d'une société d'expertise comptable suffit-elle, sans le nom de l'expert-comptable signataire ?
+
+**État.** Décision prise le 13/12/2026 (D5, Q17.6 et C17.7 de `etudes/partie-17.md`, Q17.6 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 17). Règles écrites le 13/12/2026. Base complétée (`honoraires_a_facturer`, nouvelle table). Maquette à mettre à jour (R17.4, N17.5, E17.2 ; numéros « CE-2027-11-0427 » de 121 et 097 à remplacer par la série « FAC » de l'établissement). Réponse d'un professionnel : en attente.
+
+## R265 · Les livrables de fin d'exercice, l'approbation et le dépôt des comptes
+
+**Question.** Comment le cabinet remet-il ses livrables de fin d'exercice, dans quel ordre, et que fait PILIQI du dépôt de la liasse et de l'approbation et du dépôt des comptes (D6 et Q17.4 de `etudes/partie-17.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Ordre : les comptes arrêtés (« Arrêter les comptes », `comptabilite.md`), la révision visée au niveau 3 par le signataire, l'attestation, signée par le signataire seul avec la double authentification et seulement avec une lettre de mission signée des deux côtés, puis la remise.
+- « Remettre au client » (chef de mission ou signataire) copie dans la société chaque livrable choisi, son PDF et son empreinte, l'exercice, le nom de qui remet et la date ; le cabinet lit la date de la première ouverture par un compte de la société ; un livrable remis ne change plus, une correction étant un nouveau livrable qui remplace le précédent. « Publier » dans les règles se lit « Remettre au client » (C17.6).
+- En « Tenue par mon cabinet », les comptes annuels et la liasse remis deviennent ceux de la société, comme le FEC.
+- PILIQI ne dépose ni la liasse, ni la déclaration de résultats, ni les comptes au greffe : qui les dépose hors de PILIQI (cabinet lié, expert-comptable déclaré ou propriétaire) note « Déposée le JJ/MM/AAAA » avec l'accusé ou le récépissé ; la note marque l'échéance « faite » et arrête le rappel du propriétaire (option recommandée de Q17.4).
+- Le rappel du propriétaire part de « Arrêter les comptes » tel qu'il est : il dit l'approbation dans les six mois de la clôture et le dépôt dans le mois qui suit (deux en ligne), et la confidentialité possible.
+- Qui arrête les comptes (L. 232-1) reste ouvert (Q17.7, question L2 de R99) : aucun acte d'arrêté enregistré par le propriétaire n'est écrit, ni de rappel qui en partirait.
+
+**Pourquoi**
+
+- « A la clôture de chaque exercice le conseil d'administration, le directoire ou les gérants dressent l'inventaire, les comptes annuels » (C. com., L. 232-1, I, rédaction de la loi n° 2025-391 du 30/04/2025) : la question reste à l'éditeur (R99, R173).
+- Approbation dans les six mois (L. 223-26, L. 225-100 ; L. 227-9 pour la SAS) ; dépôt dans le mois de l'approbation, deux mois par voie électronique (L. 232-21 à L. 232-23) ; confidentialité (L. 232-25).
+- PILIQI ne transmet jamais la liasse (`comptabilite.md`, « Liasse fiscale » ; R171) : ni elle, ni les déclarations de résultats, ni les comptes ne passent par le partenaire EDI de PILIQI, qui transmet la CA3 ; la note du dépôt garde la trace que demande l'échéance.
+- L'attestation ne se signe qu'après le visa (`cahier/1`, RG-M15-02) ; le signataire vise au niveau 3 et signe seul l'attestation (`equipe-du-cabinet.md`) ; un livrable remis se copie dans la société et lui reste (`cabinets.md`).
+- Correction de l'étude : la NP 2300 est lue (référentiel de l'Ordre, édition 2022) ; elle règle la lettre de mission et le rapport de présentation, dont la forme reste au professionnel.
+
+**Ce que PILIQI fait**
+
+1. N17.3 : composer les livrables, signer l'attestation, « Remettre au client » ; N17.2 et N17.10 : noter le dépôt.
+2. `documents_remis` reçoit les natures `comptes_annuels` et `fec`, l'uuid, l'empreinte, l'exercice, le livrable remplacé et la date de première ouverture ; `declarations_fiscales` dit la remise au lieu de la publication.
+3. Règles : `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice »), `comptabilite.md` (« Comptes annuels », « Liasse fiscale »), `tableau-de-bord.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md`, `emails-audit-fichiers.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 223-26, L. 225-100, L. 227-9, L. 232-1, L. 232-21 à L. 232-23, L. 232-25 (adresse en R262).
+- Référentiel normatif et déontologique de l'Ordre des experts-comptables, édition 2022, lu le 13/12/2026 : NP 2300.
+
+**Questions au professionnel**
+
+- Le cabinet qui dépose les comptes au greffe pour son client doit-il en garder autre chose que le récépissé ?
+- L'attestation de présentation peut-elle se signer quand les comptes ont été arrêtés dans PILIQI par le cabinet, avant tout acte des dirigeants (Q17.7) ?
+
+**État.** Décision prise le 13/12/2026 (D6, Q17.4 et C17.6 de `etudes/partie-17.md`, Q17.4 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 17) ; Q17.7 reste ouverte. Règles écrites le 13/12/2026. Base complétée (`documents_remis`, `declarations_fiscales`). Maquette à mettre à jour (N17.2, N17.3, N17.10, E17.1, E17.2). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -7675,7 +7968,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -7715,7 +8008,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -7740,7 +8033,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -7757,7 +8050,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R34 | Versions des règles fiscales | Changements datés avec leurs textes ; application d'elle-même à la date ; version programmée annulable avant sa date ; loi rétroactive sans recalcul, documents listés | `developpement.md` ou `outillage.md`, `ecrans.md` | Décision prise le 09/12/2026 ; règles écrites, complétées le 13/12/2026 (Q3.5, Q3.6, Q3.8) ; maquette à mettre à jour ; réponse en attente |
 | R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Décision prise le 09/12/2026 ; à compléter ; réponse en attente |
 | R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
-| R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
+| R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit ; complétée le 13/12/2026 (partie 17) |
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
@@ -7819,10 +8112,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4674` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4674` sous `467` ou `468` en question ; réponse en attente |
 | R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | `comptabilite.md`, `cabinets.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026, corrigée le 13/12/2026 (décision de l'éditeur du 12/12/2026 sur le cabinet lié) ; règles écrites ; 19e colonne en question ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; sans question de droit |
-| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente |
-| R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; transmission tranchée le 13/12/2026 ; réponse en attente |
+| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
+| R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; transmission tranchée le 13/12/2026 ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
-| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif ; clôture, comptes annuels, liasse et FEC laissés à l'éditeur | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites en partie, case « Micro-entrepreneur » écrite le 13/12/2026 (Q3.7) ; réponse en attente |
 | R104 | Personne morale, entrepreneur individuel, mesure de protection | Qualité de la personne qui vend ; représentant d'une personne morale et sa pièce ; identité de l'entrepreneur individuel ; mesure de protection facultative | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; qualité, représentant et entrepreneur individuel écrits le 13/12/2026 (C1) ; maquette à mettre à jour ; réponse en attente |
 | R105 | Vendeur mineur | Case obligatoire, jamais cochée d'avance ; consentement exprès du parent ou du tuteur, présent et identifié ; refus sinon ; vaut aussi pour un dépôt | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
@@ -7852,7 +8145,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 lu le 13/12/2026 (recueil du Conseil national de l'Ordre, mars 2024), rédaction postérieure à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente ; complétée le 13/12/2026 (partie 15) |
 | R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
-| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 14) ; règles écrites ; point de départ de L. 123-22 à confirmer ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | `emails-audit-fichiers.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 14) ; règles écrites ; maquette à mettre à jour (214, 064, 102) ; réponse en attente |
 | R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q14.3, partie 14, option a, choisie par l'éditeur le 13/12/2026) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
@@ -7871,3 +8164,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R246 | FEC d'un dossier du cabinet | Tableau de l'A. 47 A-1 selon le client : dix-huit champs, ou vingt et un (bénéfices agricoles) et vingt-deux (bénéfices non commerciaux) en comptabilité de trésorerie ; date et mode du règlement toujours remplis | `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (relecture des sources, partie 16) ; règles écrites ; base à compléter ; réponse en attente |
 | R247 | Compte de nature des ventes | `701` articles fabriqués ou préparés, `704` services d'un établissement « Chantiers », `706` autres services, `707` marchandises | `comptabilite.md` | Décision prise le 13/12/2026 (Q16.7, partie 16, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R248 | Mois d'un dossier du cabinet | Figés pour toujours, comme ceux de la société ; aucune clôture provisoire ; verrou de travail réversible avant | `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (C16.7, partie 16) ; règles écrites ; base corrigée ; maquette à mettre à jour (R16.5) ; réponse en attente |
+| R260 | CA3 rejetée, remplacée ou rectifiée | Rejetée : motif, accord à redonner, rien de copié, aucun délai de plus ; avant la date limite de substitution, nouveau dépôt qui remplace ; après, rectificative complète liée, nouvel accord, trop-versé remboursé par le service ; seuil de 4 000 € des omissions de recettes d'une CA3 débitrice d'un exercice antérieur | `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1, partie 17) ; règles écrites ; base complétée ; maquette à mettre à jour (R17.1, E17.1) ; réponse en attente |
+| R261 | Paiement de la TVA due | Télérèglement joint à la CA3 télétransmise ; un à trois comptes de paiement des impôts de la société, enregistrés par le propriétaire, lus par leurs quatre derniers chiffres, choisis dans son accord ; prélèvement à l'échéance ; PILIQI ne déplace aucun fonds | `declaration-de-tva.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D2, partie 17) ; règles écrites ; base à compléter ; maquette à mettre à jour (R17.1, N17.8) ; réponse en attente |
+| R262 | Échéances des déclarations | Calendrier fiscal, référentiel du site par millésime, date légale et date publiée, « à confirmer » ; à faire, faite, sans objet ; montants seulement déclarés ou remis ; « À faire » du chef de mission ; remise à la société | `production-comptable-du-cabinet.md`, `outillage.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptabilite.md`, `cabinets.md`, `tableau-de-bord.md`, `developpement.md` | Décision prise le 13/12/2026 (D3, partie 17) ; règles écrites ; base à compléter ; maquette à mettre à jour (R17.5, E17.1, N17.10) ; réponse en attente |
+| R263 | Lettre de mission | Contenu de l'art. 151 et de la NP 2300, versions figées, signataire puis propriétaire du client avec la double authentification, client hors de PILIQI en PDF ; sans elle, ni télétransmission ni attestation | `equipe-du-cabinet.md`, `isolation-cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D4 et Q17.5, partie 17, option recommandée pour Q17.5) ; règles écrites ; base à compléter ; maquette à mettre à jour (R17.4, N17.6, N17.7) ; réponse en attente |
+| R264 | Facture d'honoraires | Facture ordinaire de l'établissement de facturation, série « FAC » ; mention du tableau de l'Ordre ; « Honoraires à facturer » propose, un compte autorisé émet ; prélèvement hors de PILIQI, noté ; impayé relancé, rien de bloqué | `production-comptable-du-cabinet.md`, `equipe-du-cabinet.md`, `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (D5, Q17.6 et C17.7, partie 17, option recommandée pour Q17.6) ; règles écrites ; base complétée ; maquette à mettre à jour (R17.4, N17.5) ; réponse en attente |
+| R265 | Livrables, approbation et dépôt | Arrêté, visa 3, attestation, « Remettre au client » copié dans la société et figé ; liasse et comptes déposés hors de PILIQI, dépôt noté avec son accusé ; rappel d'approbation et de dépôt depuis « Arrêter les comptes » ; Q17.7 ouverte | `production-comptable-du-cabinet.md`, `comptabilite.md`, `tableau-de-bord.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D6, Q17.4 et C17.6, partie 17, option recommandée pour Q17.4) ; règles écrites ; base complétée ; maquette à mettre à jour (N17.2, N17.3) ; réponse en attente |

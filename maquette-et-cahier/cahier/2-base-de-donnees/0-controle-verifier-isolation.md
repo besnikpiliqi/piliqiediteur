@@ -114,6 +114,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `pieces_de_charge` | SOCIETE | 3 |
 | `credits_de_tva` | SOCIETE | 4 |
 | `remboursements_credit_tva` | SOCIETE | 4 |
+| `ca3_societe` | SOCIETE | 3 |
 | `connexions_bancaires` | SOCIETE | 1 |
 | `comptes_bancaires_societe` | SOCIETE | 0 |
 | `operations_bancaires` | SOCIETE | 3 |
@@ -151,7 +152,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `releves_bancaires` | SOCIETE | 0 |
 | `operations_bancaires_dossier` | SOCIETE | 0 |
 | `rapprochements_bancaires` | SOCIETE | 3 |
-| `declarations_fiscales` | SOCIETE | 2 |
+| `declarations_fiscales` | SOCIETE | 3 |
 | `valeurs_declaration` | SOCIETE | 1 |
 | `transmissions_edi` | SOCIETE | 2 |
 | `echeances_dossier` | SOCIETE | 0 |
@@ -171,6 +172,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `attestations` | SOCIETE | 1 |
 | `temps_passes` | SOCIETE | 0 |
 | `honoraires_dossier` | SOCIETE | 0 |
+| `honoraires_a_facturer` | SOCIETE | 4 |
 | `taches_dossier` | SOCIETE | 0 |
 | `signatures_electroniques` | SOCIETE | 1 |
 | `pieces_deposees` | SOCIETE | 3 |

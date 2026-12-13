@@ -49,5 +49,6 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
 | [`attestations`](attestations.md) | Cabinet (société du cabinet) | nouvelle | Une attestation ou un rapport de mission. |
 | [`temps_passes`](temps_passes.md) | Cabinet (société du cabinet) | nouvelle | Le temps passé sur un dossier, lu aussi par le client lié. |
 | [`honoraires_dossier`](honoraires_dossier.md) | Cabinet (société du cabinet) | nouvelle | Les honoraires convenus d'une mission. |
+| [`honoraires_a_facturer`](honoraires_a_facturer.md) | Cabinet (société du cabinet) | nouvelle | Une ligne d'honoraires proposée depuis une lettre de mission signée, émise en facture dans l'établissement de facturation ou mise de côté. |
 | [`taches_dossier`](taches_dossier.md) | Cabinet (société du cabinet) | nouvelle | Une tâche du dossier. |
 | [`signatures_electroniques`](signatures_electroniques.md) | Cabinet (société du cabinet) | nouvelle | Une signature électronique demandée sur un document du dossier. |

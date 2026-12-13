@@ -2148,7 +2148,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Règles** : S80 (le propriétaire seul donne l'accord sur la CA3 préparée par le cabinet, ou pose une question ; le cabinet télétransmet dès l'accord ; une société sans cabinet lié ne prépare pas sa CA3 dans PILIQI) ; S98, S99, S100 ; S15, S16 ; Q5.
 - **Calculs** : arrondi à l'euro ligne par ligne sur la CA3 seulement (123 449 → 1 234 €, 49 centimes au compte d'arrondi) ; ligne 22 = ligne 27 de la déclaration déposée juste avant, ou le crédit de départ.
 - **Recette** : R09 (CA3 d'octobre 2027, encaissements 7 150 000 HT, déductible 698 200 : ligne 08 1 430 000, ligne 28 731 800 ; écriture 44571 débit 1 430 000, 44566 crédit 698 200, 44551 crédit 731 800) ; R21 (dossier au régime simplifié jusqu'au 31/12/2026, chiffre d'affaires 2026 de 64 000 000 : CA3 trimestrielle dès le premier trimestre 2027, dernière CA12 avant le 04/05/2027, aucun acompte en 2027).
-- **Marques** : « Attend le choix de l'éditeur : partenaire EDI pour la télétransmission (`cahier/1` § 30, S116) ». « À revoir après une étude : S80, S98, S99, S100 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 (coefficient de déduction, remboursement du crédit, arrondi de la CA3) et n° 8 (CA3 expliquée) ».
+- **Marques** : « Partenaire EDI : le principe est tranché (`cahier/4` · R185, option recommandée de Q13.1) ; le partenaire et son contrat se choisissent à l'étape 12 (`cahier/1` § 30, S116) ». « À revoir après une étude : S80, S98, S99, S100 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 (coefficient de déduction, remboursement du crédit, arrondi de la CA3) et n° 8 (CA3 expliquée) ».
 
 #### L61 · Immobilisations (M09)
 
@@ -2201,23 +2201,24 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Recette** : R18 (FEC 2026 : fichier `001234566FEC20261231.txt`, 18 champs, totaux égaux à la balance, aucune anomalie avec l'outil Test Compta Demat).
 - **Règles** : S76 (le cabinet lié produit son FEC dans son dossier).
 
-#### L66 · Liasse fiscale, impôt sur les sociétés et EDI-TDFC (M14)
+#### L66 · Liasse fiscale, impôt sur les sociétés et dépôt noté (M14)
 
-- **But** : le résultat fiscal, l'impôt sur les sociétés et ses acomptes, la liasse et les déclarations annuelles, leur télétransmission.
+- **But** : le résultat fiscal, l'impôt sur les sociétés et ses acomptes, la liasse et les déclarations annuelles, que le cabinet dépose hors de PILIQI, et la note de leur dépôt.
 - **Dépend de** : L65.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L66) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Conseil et IS » 120, 132, 153, 167, 181, 194 (`{"v":"dos","t":"conseil"}`), pour l'IS, vus par `claire`, `paul`, `ines`, `sarah` ; la liasse (E-M14-01).
 - **Exigences** : `cahier/1` § 18, EF-M14-01 à EF-M14-10, RG-M14-01 à RG-M14-02 ; E-M08-02 (acomptes et solde d'IS, `cahier/1` § 12).
 - **Calculs** : IS au taux réduit de 15 % jusqu'au plafond de la loi, puis 25 %, d'après les textes en vigueur pour l'exercice.
 - **Recette** : R03 (résultat fiscal 12 520 000, soit 9 815 000 plus l'IS réintégré : 637 500 à 15 % de 4 250 000 et 2 067 500 à 25 % de 8 270 000, IS 2 705 000) ; R06 (bilan 2026 : actif = passif = 28 792 000, capitaux propres 19 715 000).
-- **Marques** : « Attend le choix de l'éditeur : partenaire EDI-TDFC (S116) ». « Attend l'écran de la maquette : liasse fiscale (E-M14-01) ».
+- **Règles** : `comptabilite.md`, « Liasse fiscale » (PILIQI ne la transmet jamais) ; `declaration-de-tva.md`, « Déclaration de TVA (CA3) » (la liasse, les déclarations de résultats, les relevés de l'impôt sur les sociétés et les comptes ne passent jamais par le partenaire EDI) ; `production-comptable-du-cabinet.md`, « Échéances d'un dossier » et « Livrables de fin d'exercice » (dépôt noté, remis au client) ; R171, R262, R265.
+- **Marques** : « Attend l'écran de la maquette : liasse fiscale (E-M14-01) ». La marque « Attend le choix de l'éditeur : partenaire EDI-TDFC (S116) » est retirée : PILIQI ne transmet pas la liasse (étude de la partie 17, Q17.4, option recommandée, et C17.2).
 
 #### L67 · Plaquette et attestation (M15)
 
-- **But** : composer la plaquette et les états financiers, l'attestation, et les publier dans l'espace de la société.
+- **But** : composer la plaquette et les états financiers, l'attestation, et les remettre au client (« Remettre au client », étude de la partie 17, C17.6).
 - **Dépend de** : L66.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L67) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : E-M15-01, E-M15-02 ; la publication dans 091 « Documents » de la société.
+- **Écrans** : E-M15-01, E-M15-02 ; la remise dans 091 « Documents » de la société.
 - **Exigences** : `cahier/1` § 19, EF-M15-01 à EF-M15-09, RG-M15-01 à RG-M15-03.
 - **Recette** : R07 (soldes intermédiaires 2026 : valeur ajoutée 49 850 000, 59,2 % ; EBE 14 880 000, 17,7 % ; résultat d'exploitation 12 735 000 ; résultat net 9 815 000, 11,7 % ; CAF 11 960 000). L'attestation de présentation (EF-M15-04) ne se signe qu'après le visa de la révision (RG-M15-02).
 - **Règles** : S40 (un livrable remis au client se copie dans la société du client et lui reste à la fin du lien).
@@ -2225,23 +2226,23 @@ Ce qui vaut pour chaque lot de cette partie :
 
 #### L68 · Approbation et dépôt au greffe (M16)
 
-- **But** : l'approbation des comptes et leur dépôt au greffe.
+- **But** : l'approbation des comptes et la note de leur dépôt au greffe, fait hors de PILIQI.
 - **Dépend de** : L67.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L68) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Conseil et IS » et « Juridique ».
 - **Exigences** : `cahier/1` § 20, EF-M16-01 à EF-M16-05, RG-M16-01 à RG-M16-02.
-- **Marques** : « Attend le choix de l'éditeur : dépôt au guichet unique et au greffe, signature eIDAS (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : approbation et dépôt ».
+- **Marques** : « Attend le choix de l'éditeur : signature eIDAS (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : approbation et dépôt ». Le dépôt au guichet unique et au greffe n'attend plus de choix : PILIQI ne dépose pas les comptes, le dépôt fait hors de PILIQI se note (`comptabilite.md`, « Comptes annuels » ; `production-comptable-du-cabinet.md`, « Livrables de fin d'exercice » ; étude de la partie 17, D6).
 
 #### L69 · Gestion interne du cabinet (M17)
 
 - **But** : le portefeuille de production, l'échéancier du portefeuille, le temps, les lettres de mission et les honoraires, la veille.
 - **Dépend de** : L68.
-- **Entrée** : `cahier/2`, partie 13 (`lettres_mission`, `missions_dossier`, `vigilances_lcbft`, `temps_passes`, `honoraires_dossier`, `taches_dossier`) ; l'écart 1 de `cahier/2` (factures d'honoraires du cabinet), tranché par TA, partie 5, et `honoraires_a_facturer` (TA, partie 7.3) reportés dans `cahier/2` (3.2).
+- **Entrée** : `cahier/2`, partie 13 (`lettres_mission`, `missions_dossier`, `vigilances_lcbft`, `temps_passes`, `honoraires_dossier`, `taches_dossier`) ; l'écart 1 de `cahier/2` (factures d'honoraires du cabinet), tranché par TA, partie 5, et `honoraires_a_facturer` (TA, partie 7.3), écrite dans `cahier/2`, partie 13 (étude de la partie 17, C17.9).
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L69) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Mission » 121, 133, 140, 154, 168, 182, 195 (`{"v":"dos","t":"mission"}`) ; 097 « Mission et honoraires » de la société (`{"v":"mc","t":"mission"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; 220 « Veille et mises à jour » (`{"v":"params"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ; le portefeuille de production complète 209.
 - **Exigences** : `cahier/1` § 21, EF-M17-01 à EF-M17-09, RG-M17-01 à RG-M17-02 ; E-M17-01 à E-M17-03 ; la vigilance contre le blanchiment, jamais visible de la société (R29, joué en L70).
 - **Règles** : `cabinets.md`, « L'abonnement d'un cabinet et la facturation des clients » (renvoi à L83) ; S106.
-- **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, créées depuis la lettre de mission avec l'identité du client lié, ou tapées pour un client qui n'est pas sur PILIQI ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` reste une table de lien, avec les clés de TA, partie 7.3, et aucune clé vers un établissement du client (RG-BD-05). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
+- **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, créées depuis la lettre de mission avec l'identité du client lié, ou tapées pour un client qui n'est pas sur PILIQI ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` est une table du cabinet, et non du lien, ses clés composées allant au dossier, à la lettre de mission, à l'établissement de facturation et à la facture émise, aucune vers la société du client ni vers un de ses établissements (RG-BD-05 ; étude de la partie 17, C17.9). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
 - **Marques** : « Attend l'écran de la maquette : temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) ». « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) ».
 
 #### L70 · Vue miroir et fin de liaison (M18)
@@ -2638,7 +2639,7 @@ Ces tableaux se relisent à chaque changement de la maquette, du cahier ou des r
 | § 15 · M11 Révision et supervision | L63 |
 | § 16 · M12 Clôture de l'exercice | L64 |
 | § 17 · M13 FEC | L65 ; l'export de la société en L37 |
-| § 18 · M14 Liasse fiscale et EDI-TDFC | L66 |
+| § 18 · M14 Liasse fiscale et dépôt noté | L66 |
 | § 19 · M15 Plaquette, états financiers, attestation | L67 |
 | § 20 · M16 Approbation et dépôt au greffe | L68 |
 | § 21 · M17 Gestion interne du cabinet | L69 |
@@ -2650,7 +2651,7 @@ Ces tableaux se relisent à chaque changement de la maquette, du cahier ou des r
 | § 27 · M23 Missions particulières | L75 |
 | § 28 · M24 Secteurs particuliers | L76 |
 | § 29 · M25 Déclarations complémentaires | L77 |
-| § 30 · Interfaces et intégrations externes | L09 (Sirene), L38 (plateformes agréées), L56, L57, L60, L66, L68, L71, L72, L74, L77, L81, L82 ; liste en 5.9 |
+| § 30 · Interfaces et intégrations externes | L09 (Sirene), L38 (plateformes agréées), L56, L57, L60, L68, L71, L72, L74, L77, L81, L82 ; liste en 5.9 |
 | § 31 · Exigences non fonctionnelles | L05 (ENF-14), L49 (ENF-10, ENF-22), L71 (ENF-23, ENF-24), L85 à L88, CT5 |
 | § 32 · Reprise de données et réversibilité | L65 (import du FEC), L70, L71, L72, L74, L80 |
 | § 33 · Recette R01 à R37 | L53 à L77, famille `recette` des cas de référence |
@@ -3141,7 +3142,7 @@ Quarante-neuf règles. Chacune s'écrit dans son fichier de `.claude/rules/` ava
 | S113 | Une pièce reçue affichée dans la page | L08, L56 | marque « À revoir » en L08, L56 |
 | S114 | De nouvelles sortes de pièces reçues | L08, L52, L56 | marque « À revoir » en L08, L56 |
 | S115 | E-mails du cabinet et adresse de collecte | L52, L56 | marque « À revoir » en L52, L56 |
-| S116 | Les services extérieurs du cahier | L52, L56, L57, L60, L66, L67, L68, L69, L71, L72, L75, L77, L82 | marque « À revoir » en L52, L56, L57, L60, L71, L72, L77 |
+| S116 | Les services extérieurs du cahier | L52, L56, L57, L60, L67, L68, L69, L71, L72, L75, L77, L82 | marque « À revoir » en L52, L56, L57, L60, L71, L72, L77 |
 | S117 | Hébergement, chiffrement, sauvegardes | L87, L88 | marque « À revoir » en L87 |
 | S118 | Les outils de la maquette | aucun : vise la maquette, pas PILIQI | sans objet pour le code |
 
@@ -3219,8 +3220,8 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 | Plateformes agréées autres que SUPER PDP | `outillage.md` ; S90 ; S116 | L56 |
 | Authentification unique (SSO) | `outillage.md` ; S79 | aucun : pas de SSO tant que l'éditeur ne le demande pas |
 | API publique REST, webhooks, OAuth 2.0 | `outillage.md` | L81 (« Entrée ») |
-| Partenaire EDI (TVA, liasse, paiements) | `cahier/1` § 30 ; S116 | L60, L66, L77 |
-| Guichet unique, greffe | `cahier/1` § 30 | L68, L72 |
+| Partenaire EDI (TVA et son télérèglement ; jamais la liasse ni les déclarations de résultats, étude de la partie 17, Q17.4) | `cahier/1` § 30 ; S116 | L60, L77 |
+| Guichet unique, greffe (formalités ; le dépôt des comptes se note, hors de PILIQI, étude de la partie 17, D6) | `cahier/1` § 30 | L72 |
 | Supports d'annonces légales | `cahier/1` § 30 | L72 |
 | net-entreprises.fr (DSN, DPAE), coffre-fort du salarié, import des logiciels de paie | `cahier/1` § 30 | L71 |
 | Portail de la douane | `cahier/1` § 30 | L77 |

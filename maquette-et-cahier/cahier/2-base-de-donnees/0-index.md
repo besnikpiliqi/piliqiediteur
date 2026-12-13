@@ -173,6 +173,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`pieces_de_charge`](pieces_de_charge.md) | `pieces_de_charge` | 10 | Société | existe | — | à revoir après l'étude des points de loi S10 à S26 |
 | [`credits_de_tva`](credits_de_tva.md) | `credits_de_tva` | 10 | Société | existe | — | — |
 | [`remboursements_credit_tva`](remboursements_credit_tva.md) | — | 10 | Société | nouvelle | S100 ; EF-M08-14 | — |
+| [`ca3_societe`](ca3_societe.md) | — | 10 | Société | nouvelle | étude de la partie 17 : CA3 notées par la société et copiées à l'accusé, chaque version gardée (D1, D2, C17.9, M17.61) | — |
 | [`connexions_bancaires`](connexions_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116 | — |
 | [`comptes_bancaires_societe`](comptes_bancaires_societe.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-11 | — |
 | [`operations_bancaires`](operations_bancaires.md) | — | 11 | Société | nouvelle | Section 4.2 du cahier ; EF-M05-01, EF-M05-02 | — |
@@ -226,7 +227,7 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`releves_bancaires`](releves_bancaires.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M05-02 | — |
 | [`operations_bancaires_dossier`](operations_bancaires_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M05-01 à EF-M05-08 ; section 4.2 | — |
 | [`rapprochements_bancaires`](rapprochements_bancaires.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M05-09 ; EF-M05-10 | — |
-| [`declarations_fiscales`](declarations_fiscales.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M08 ; EF-M14 ; EF-M18-15 ; EF-M25 ; S80, S98 | — |
+| [`declarations_fiscales`](declarations_fiscales.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M08 ; EF-M14 ; EF-M18-15 ; EF-M25 ; S80, S98 ; étude de la partie 17 : dépôt de substitution et rectificatif, état « remplacee », remise au client (D1, C17.6) | — |
 | [`valeurs_declaration`](valeurs_declaration.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M08-01 ; EF-M14-02 ; EF-M25-02 ; S16 | — |
 | [`transmissions_edi`](transmissions_edi.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M08-07 ; EF-M14-06 ; EF-M25-03 | — |
 | [`echeances_dossier`](echeances_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M01-16 ; EF-M08-09 ; EF-M16-01 ; EF-M17-03 | — |
@@ -242,14 +243,15 @@ Chaque table suit ces huit règles ; une table qui en manque une n'entre pas dan
 | [`clotures_exercice_dossier`](clotures_exercice_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M12-01 à EF-M12-08 | à revoir après l'étude de l'équipe du cabinet |
 | [`fec_generes`](fec_generes.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M13-01 à EF-M13-07 | — |
 | [`correspondances_liasse_cabinet`](correspondances_liasse_cabinet.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M14-01 | — |
-| [`plaquettes`](plaquettes.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M15-01 à EF-M15-08 | — |
+| [`plaquettes`](plaquettes.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M15-01 à EF-M15-08 ; étude de la partie 17 : publier se lit remettre au client (C17.6) | — |
 | [`attestations`](attestations.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M15-04 ; EF-M23-01 à EF-M23-06 | à revoir après l'étude de l'équipe du cabinet |
 | [`temps_passes`](temps_passes.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M17-04 ; section 4.2 | — |
 | [`honoraires_dossier`](honoraires_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M17-05 ; EF-M17-06 | — |
+| [`honoraires_a_facturer`](honoraires_a_facturer.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | TA, partie 7.3 ; EF-M17-05 ; étude de la partie 17 : table du cabinet et non du lien (D5, Q17.6, option recommandée, C17.9) | — |
 | [`taches_dossier`](taches_dossier.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M17-08 | — |
 | [`signatures_electroniques`](signatures_electroniques.md) | — | 13 | Cabinet (société du cabinet) | nouvelle | EF-M18-09 ; EF-M20-09 ; S116 | — |
 | [`pieces_deposees`](pieces_deposees.md) | — | 14 | Lien (société cliente) | nouvelle | EF-M18-05 ; EF-M18-13 ; RG-M18-06 ; RG-LI-03, RG-LI-05, RG-LI-10 ; S114 ; étude de la partie 15 : uuid, envoi de plusieurs fichiers, copie de travail des photos, retrait, première suite du comptable, aucun effacement avant le terme (M15.31, M15.38, Q15.5, C15.6, D3) | à revoir après l'étude des points de loi S10 à S26 |
-| [`documents_remis`](documents_remis.md) | — | 14 | Lien (société cliente) | nouvelle | S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 : copie figée des échanges à la fin du lien, écrite par PILIQI (Q15.4, option recommandée) | — |
+| [`documents_remis`](documents_remis.md) | — | 14 | Lien (société cliente) | nouvelle | S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 : copie figée des échanges à la fin du lien, écrite par PILIQI (Q15.4, option recommandée) ; étude de la partie 17 : natures comptes_annuels et fec, uuid, livrable remplacé, date de la première ouverture (D6, C17.5, C17.6) | — |
 | [`questions_dossier`](questions_dossier.md) | — | 14 | Cabinet (société du cabinet) | nouvelle | EF-M03-09 ; EF-M05-07 ; EF-M11-06 ; EF-M18-04 ; RG-M18-02 ; étude de la partie 15 : uuid, état, date attendue, relances, nature « Paie », réponse par clé composée (M15.31, M15.32, M15.38, D2) | — |
 | [`demandes_documents`](demandes_documents.md) | — | 14 | Cabinet (société du cabinet) | nouvelle | RG-M18-06 ; EF-M18-13 ; EF-M03-07 ; S115 ; étude de la partie 15 : uuid, texte, date attendue, période, états « Sans document », « Annulée » et « Close, lien terminé », relances, « Redemander », nature « Paie », fil (M15.31, M15.37, D2) | — |
 | [`fils_messages`](fils_messages.md) | — | 14 | Cabinet (société du cabinet) | nouvelle | EF-M18-10 ; S163 ; étude de la partie 15 : uuid, lien, nature « Paie », auteur par clé composée, dernier message (M15.31, M15.32, M15.34, D2) | — |

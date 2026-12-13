@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 22 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
+.depart h4{margin:0 0 10px;font-size:15px}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 22 · API publique v1 et webhooks</h1>
+  <p class="chapeau">86 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (344 images, au facteur 2, plus 62 images « Tel qu’il est ») : 13 ajouts aux écrans existants, 13 corrections proposées, 2 écrans modernisés, 54 écrans nouveaux et 4 compléments de la partie 21. Toute la partie vient sous Q22.1, en attente de l’éditeur. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E-E22.1">E22.1 · Menu de l’espace de la société</a></li>
+    <li><a href="#sec-E-E22.2">E22.2 · Menu d’un établissement</a></li>
+    <li><a href="#sec-E-E22.3">E22.3 · P1 « Votre profil »</a></li>
+    <li><a href="#sec-E-E22.4">E22.4 · P15 « Déconnecter tous les autres appareils »</a></li>
+    <li><a href="#sec-E-E22.5">E22.5 · P16 « Télécharger mes données »</a></li>
+    <li><a href="#sec-E-E22.6">E22.6 · 102 « Journal d’audit »</a></li>
+    <li><a href="#sec-E-E22.7">E22.7 · E9.6 « Factures d’achat » et fiche d’un achat</a></li>
+    <li><a href="#sec-E-E22.8">E22.8 · 101 « Comptes et rôles »</a></li>
+    <li><a href="#sec-E-E22.9">E22.9 · « À faire » de la société et d’un établissement</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-C-F21b.1">F21b.1 · N18.4 : la bande</a></li>
+    <li><a href="#sec-C-F21b.2">F21b.2 · F15.7 : les bandes</a></li>
+    <li><a href="#sec-C-F21b.3">F21b.3 · Livre de police : phrase sur le cabinet</a></li>
+    <li><a href="#sec-C-F21b.4">F21b.4 · Stock et occasions : phrase sur le cabinet</a></li>
+    <li><a href="#sec-C-F22.1">F22.1 · Origine d’une facture d’achat reçue par la plateforme</a></li>
+    <li><a href="#sec-C-F22.2">F22.2 · Phrases du profil et du téléchargement</a></li>
+    <li class="sommaire__groupe">Écrans modernisés</li>
+    <li><a href="#sec-R-R22.1">R22.1 · Espace du cabinet</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N-N22.1">N22.1 · Page « API et webhooks » de la société</a></li>
+    <li><a href="#sec-N-N22.2">N22.2 · Page « API et webhooks » d’un établissement</a></li>
+    <li><a href="#sec-N-N22.3">N22.3 · Fenêtre « Créer un jeton »</a></li>
+    <li><a href="#sec-N-N22.4">N22.4 · Fenêtre « Votre jeton »</a></li>
+    <li><a href="#sec-N-N22.5">N22.5 · Fiche d’un jeton</a></li>
+    <li><a href="#sec-N-N22.6">N22.6 · Révoquer</a></li>
+    <li><a href="#sec-N-N22.7">N22.7 · Adresse de webhook et secret</a></li>
+    <li><a href="#sec-N-N22.8">N22.8 · Fiche d’une adresse</a></li>
+    <li><a href="#sec-N-N22.9">N22.9 · Documentation publique de l’API v1</a></li>
+    <li><a href="#sec-N-N22.10">N22.10 · Console de la démonstration publique</a></li>
+    <li><a href="#sec-N-EM22.1">EM22.1 · E-mail : un jeton expire</a></li>
+    <li><a href="#sec-N-EM22.2">EM22.2 · E-mail : un webhook est désactivé</a></li>
+    <li><a href="#sec-N-EM22.3">EM22.3 · E-mail : un jeton a été créé à votre nom</a></li>
+    <li><a href="#sec-N-EM22.4">EM22.4 · E-mail : un jeton a été révoqué</a></li>
+    <li class="sommaire__groupe">Compléments de la partie 21</li>
+    <li><a href="#sec-K-C21b.1">C21b.1 · « À faire » d’un établissement</a></li>
+    <li><a href="#sec-K-C21b.2">C21b.2 · Menu de l’administrateur d’une sélection</a></li>
+    <li><a href="#sec-K-C21b.3">C21b.3 · Conservation du cabinet</a></li>
+    <li><a href="#sec-K-C21b.4">C21b.4 · PDF « Attestation de départ »</a></li>
+  </ul>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Écran existant, ou déjà complété par une partie précédente, gardé tel qu’il est ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-E-E22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.1 · Menu de l’espace de la société : L’entrée « API et webhooks », après « Données personnelles ».</h3>
+  <section class="ecran" id="E22.1-075-tableau-de-bord-menu-api-et-webhooks">
+    <div class="ecran__tete"><h3>Tableau de bord : entrée « API et webhooks » du menu</h3><span class="etiquette">Ajout</span><span class="fichier">E22.1-075-tableau-de-bord-menu-api-et-webhooks</span></div>
+    <p>L’entrée « API et webhooks » du menu de l’espace de la société, après « Données personnelles ». <a href="E22.1-075-tableau-de-bord-menu-api-et-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.1-075-tableau-de-bord-menu-api-et-webhooks-clair-1280.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.1-075-tableau-de-bord-menu-api-et-webhooks-sombre-1280.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.1-075-tableau-de-bord-menu-api-et-webhooks-clair-390.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.1-075-tableau-de-bord-menu-api-et-webhooks-sombre-390.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.1-075-tableau-de-bord-menu-api-et-webhooks"><h4>Tel qu’il est <a href="depart-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html">Ouvrir la page</a> <span class="fichier">depart-E22.1-075-tableau-de-bord-menu-api-et-webhooks</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.1-075-tableau-de-bord-menu-api-et-webhooks-clair-1280.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.1-075-tableau-de-bord-menu-api-et-webhooks-clair-390.webp" alt="Tableau de bord : entrée « API et webhooks » du menu, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.2 · Menu d’un établissement : L’entrée « API et webhooks », après « Relances ».</h3>
+  <section class="ecran" id="E22.2-menu-d-un-etablissement-api-et-webhooks">
+    <div class="ecran__tete"><h3>Menu d’un établissement : « API et webhooks »</h3><span class="etiquette">Ajout</span><span class="fichier">E22.2-menu-d-un-etablissement-api-et-webhooks</span></div>
+    <p>L’entrée « API et webhooks » du menu d’un établissement, après « Relances ». <a href="E22.2-menu-d-un-etablissement-api-et-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.2-menu-d-un-etablissement-api-et-webhooks-clair-1280.webp" alt="Menu d’un établissement : « API et webhooks », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.2-menu-d-un-etablissement-api-et-webhooks-sombre-1280.webp" alt="Menu d’un établissement : « API et webhooks », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.2-menu-d-un-etablissement-api-et-webhooks-clair-390.webp" alt="Menu d’un établissement : « API et webhooks », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.2-menu-d-un-etablissement-api-et-webhooks-sombre-390.webp" alt="Menu d’un établissement : « API et webhooks », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.2-menu-d-un-etablissement-api-et-webhooks"><h4>Tel qu’il est <a href="depart-E22.2-menu-d-un-etablissement-api-et-webhooks.html">Ouvrir la page</a> <span class="fichier">depart-E22.2-menu-d-un-etablissement-api-et-webhooks</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.2-menu-d-un-etablissement-api-et-webhooks-clair-1280.webp" alt="Menu d’un établissement : « API et webhooks », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.2-menu-d-un-etablissement-api-et-webhooks-clair-390.webp" alt="Menu d’un établissement : « API et webhooks », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.3 · P1 « Votre profil » : La carte « Vos jetons de l’API », avec jetons et sans jeton.</h3>
+  <section class="ecran" id="E22.3-profil-aucun-jeton">
+    <div class="ecran__tete"><h3>Votre profil : aucun jeton à votre nom</h3><span class="etiquette">Ajout</span><span class="fichier">E22.3-profil-aucun-jeton</span></div>
+    <p>La carte « Vos jetons de l’API » quand le compte n’a aucun jeton. <a href="E22.3-profil-aucun-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.3-profil-aucun-jeton-clair-1280.webp" alt="Votre profil : aucun jeton à votre nom, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.3-profil-aucun-jeton-sombre-1280.webp" alt="Votre profil : aucun jeton à votre nom, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.3-profil-aucun-jeton-clair-390.webp" alt="Votre profil : aucun jeton à votre nom, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.3-profil-aucun-jeton-sombre-390.webp" alt="Votre profil : aucun jeton à votre nom, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.3-profil-aucun-jeton"><h4>Tel qu’il est <a href="depart-E22.3-profil-aucun-jeton.html">Ouvrir la page</a> <span class="fichier">depart-E22.3-profil-aucun-jeton</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.3-profil-aucun-jeton-clair-1280.webp" alt="Votre profil : aucun jeton à votre nom, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.3-profil-aucun-jeton-clair-390.webp" alt="Votre profil : aucun jeton à votre nom, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E22.3-profil-vos-jetons-de-l-api">
+    <div class="ecran__tete"><h3>Votre profil : « Vos jetons de l’API »</h3><span class="etiquette">Ajout</span><span class="fichier">E22.3-profil-vos-jetons-de-l-api</span></div>
+    <p>La carte « Vos jetons de l’API » du profil d’un propriétaire qui a trois jetons. <a href="E22.3-profil-vos-jetons-de-l-api.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.3-profil-vos-jetons-de-l-api-clair-1280.webp" alt="Votre profil : « Vos jetons de l’API », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.3-profil-vos-jetons-de-l-api-sombre-1280.webp" alt="Votre profil : « Vos jetons de l’API », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.3-profil-vos-jetons-de-l-api-clair-390.webp" alt="Votre profil : « Vos jetons de l’API », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.3-profil-vos-jetons-de-l-api-sombre-390.webp" alt="Votre profil : « Vos jetons de l’API », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.3-profil-vos-jetons-de-l-api"><h4>Tel qu’il est <a href="depart-E22.3-profil-vos-jetons-de-l-api.html">Ouvrir la page</a> <span class="fichier">depart-E22.3-profil-vos-jetons-de-l-api</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.3-profil-vos-jetons-de-l-api-clair-1280.webp" alt="Votre profil : « Vos jetons de l’API », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.3-profil-vos-jetons-de-l-api-clair-390.webp" alt="Votre profil : « Vos jetons de l’API », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.4 · P15 « Déconnecter tous les autres appareils » : La case « Révoquer aussi mes jetons de l’API ».</h3>
+  <section class="ecran" id="E22.4-profil-deconnecter-tous-revoquer-les-jetons">
+    <div class="ecran__tete"><h3>Déconnecter tous les appareils : révoquer aussi les jetons</h3><span class="etiquette">Ajout</span><span class="fichier">E22.4-profil-deconnecter-tous-revoquer-les-jetons</span></div>
+    <p>La fenêtre « Déconnecter tous les autres appareils » avec la case « Révoquer aussi mes jetons de l’API ». <a href="E22.4-profil-deconnecter-tous-revoquer-les-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.4-profil-deconnecter-tous-revoquer-les-jetons-clair-1280.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.4-profil-deconnecter-tous-revoquer-les-jetons-sombre-1280.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.4-profil-deconnecter-tous-revoquer-les-jetons-clair-390.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.4-profil-deconnecter-tous-revoquer-les-jetons-sombre-390.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.4-profil-deconnecter-tous-revoquer-les-jetons"><h4>Tel qu’il est <a href="depart-E22.4-profil-deconnecter-tous-revoquer-les-jetons.html">Ouvrir la page</a> <span class="fichier">depart-E22.4-profil-deconnecter-tous-revoquer-les-jetons</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.4-profil-deconnecter-tous-revoquer-les-jetons-clair-1280.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.4-profil-deconnecter-tous-revoquer-les-jetons-clair-390.webp" alt="Déconnecter tous les appareils : révoquer aussi les jetons, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.5 · P16 « Télécharger mes données » : Le fichier liste aussi les jetons et les adresses.</h3>
+  <section class="ecran" id="E22.5-profil-telecharger-mes-donnees-jetons">
+    <div class="ecran__tete"><h3>Télécharger mes données : jetons et adresses</h3><span class="etiquette">Ajout</span><span class="fichier">E22.5-profil-telecharger-mes-donnees-jetons</span></div>
+    <p>La fenêtre « Télécharger mes données » : le fichier liste aussi les jetons et les adresses du compte. <a href="E22.5-profil-telecharger-mes-donnees-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.5-profil-telecharger-mes-donnees-jetons-clair-1280.webp" alt="Télécharger mes données : jetons et adresses, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.5-profil-telecharger-mes-donnees-jetons-sombre-1280.webp" alt="Télécharger mes données : jetons et adresses, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.5-profil-telecharger-mes-donnees-jetons-clair-390.webp" alt="Télécharger mes données : jetons et adresses, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.5-profil-telecharger-mes-donnees-jetons-sombre-390.webp" alt="Télécharger mes données : jetons et adresses, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.5-profil-telecharger-mes-donnees-jetons"><h4>Tel qu’il est <a href="depart-E22.5-profil-telecharger-mes-donnees-jetons.html">Ouvrir la page</a> <span class="fichier">depart-E22.5-profil-telecharger-mes-donnees-jetons</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.5-profil-telecharger-mes-donnees-jetons-clair-1280.webp" alt="Télécharger mes données : jetons et adresses, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.5-profil-telecharger-mes-donnees-jetons-clair-390.webp" alt="Télécharger mes données : jetons et adresses, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.6 · 102 « Journal d’audit » : La gestion des jetons et des adresses, et les gestes faits par l’API.</h3>
+  <section class="ecran" id="E22.6-102-journal-d-audit-jetons-et-api">
+    <div class="ecran__tete"><h3>Journal d’audit : jetons, adresses et gestes de l’API</h3><span class="etiquette">Ajout</span><span class="fichier">E22.6-102-journal-d-audit-jetons-et-api</span></div>
+    <p>Le journal d’audit de la société reçoit la gestion des jetons et des adresses, et les gestes faits par l’API. <a href="E22.6-102-journal-d-audit-jetons-et-api.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.6-102-journal-d-audit-jetons-et-api-clair-1280.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.6-102-journal-d-audit-jetons-et-api-sombre-1280.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.6-102-journal-d-audit-jetons-et-api-clair-390.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.6-102-journal-d-audit-jetons-et-api-sombre-390.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.6-102-journal-d-audit-jetons-et-api"><h4>Tel qu’il est <a href="depart-E22.6-102-journal-d-audit-jetons-et-api.html">Ouvrir la page</a> <span class="fichier">depart-E22.6-102-journal-d-audit-jetons-et-api</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.6-102-journal-d-audit-jetons-et-api-clair-1280.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.6-102-journal-d-audit-jetons-et-api-clair-390.webp" alt="Journal d’audit : jetons, adresses et gestes de l’API, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.7 · E9.6 « Factures d’achat » et fiche d’un achat : L’origine « Saisie par l’API ».</h3>
+  <section class="ecran" id="E22.7-E9.6-factures-d-achat-saisie-par-l-api">
+    <div class="ecran__tete"><h3>Factures d’achat : origine « Saisie par l’API »</h3><span class="etiquette">Ajout</span><span class="fichier">E22.7-E9.6-factures-d-achat-saisie-par-l-api</span></div>
+    <p>Le filtre « Source » et les étiquettes de la liste des factures d’achat reçoivent « Saisie par l’API ». <a href="E22.7-E9.6-factures-d-achat-saisie-par-l-api.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.7-E9.6-factures-d-achat-saisie-par-l-api-clair-1280.webp" alt="Factures d’achat : origine « Saisie par l’API », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.7-E9.6-factures-d-achat-saisie-par-l-api-sombre-1280.webp" alt="Factures d’achat : origine « Saisie par l’API », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.7-E9.6-factures-d-achat-saisie-par-l-api-clair-390.webp" alt="Factures d’achat : origine « Saisie par l’API », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.7-E9.6-factures-d-achat-saisie-par-l-api-sombre-390.webp" alt="Factures d’achat : origine « Saisie par l’API », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.7-E9.6-factures-d-achat-saisie-par-l-api"><h4>Tel qu’il est <a href="depart-E22.7-E9.6-factures-d-achat-saisie-par-l-api.html">Ouvrir la page</a> <span class="fichier">depart-E22.7-E9.6-factures-d-achat-saisie-par-l-api</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.7-E9.6-factures-d-achat-saisie-par-l-api-clair-1280.webp" alt="Factures d’achat : origine « Saisie par l’API », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.7-E9.6-factures-d-achat-saisie-par-l-api-clair-390.webp" alt="Factures d’achat : origine « Saisie par l’API », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api">
+    <div class="ecran__tete"><h3>Fiche d’une facture d’achat : saisie par l’API</h3><span class="etiquette">Ajout</span><span class="fichier">E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api</span></div>
+    <p>La fiche d’une facture d’achat saisie par l’API : sa source, son jeton, son auteur. <a href="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-clair-1280.webp" alt="Fiche d’une facture d’achat : saisie par l’API, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-sombre-1280.webp" alt="Fiche d’une facture d’achat : saisie par l’API, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-clair-390.webp" alt="Fiche d’une facture d’achat : saisie par l’API, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-sombre-390.webp" alt="Fiche d’une facture d’achat : saisie par l’API, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api"><h4>Tel qu’il est <a href="depart-E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html">Ouvrir la page</a> <span class="fichier">depart-E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-clair-1280.webp" alt="Fiche d’une facture d’achat : saisie par l’API, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api-clair-390.webp" alt="Fiche d’une facture d’achat : saisie par l’API, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.8 · 101 « Comptes et rôles » : La suspension et le retrait d’un compte qui a des jetons.</h3>
+  <section class="ecran" id="E22.8-101-comptes-retirer-un-compte-jetons">
+    <div class="ecran__tete"><h3>Comptes et rôles : retirer un compte qui a des jetons</h3><span class="etiquette">Ajout</span><span class="fichier">E22.8-101-comptes-retirer-un-compte-jetons</span></div>
+    <p>La fenêtre « Retirer » : les jetons et adresses du compte seront révoqués et désactivés. <a href="E22.8-101-comptes-retirer-un-compte-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.8-101-comptes-retirer-un-compte-jetons-clair-1280.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.8-101-comptes-retirer-un-compte-jetons-sombre-1280.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.8-101-comptes-retirer-un-compte-jetons-clair-390.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.8-101-comptes-retirer-un-compte-jetons-sombre-390.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.8-101-comptes-retirer-un-compte-jetons"><h4>Tel qu’il est <a href="depart-E22.8-101-comptes-retirer-un-compte-jetons.html">Ouvrir la page</a> <span class="fichier">depart-E22.8-101-comptes-retirer-un-compte-jetons</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.8-101-comptes-retirer-un-compte-jetons-clair-1280.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.8-101-comptes-retirer-un-compte-jetons-clair-390.webp" alt="Comptes et rôles : retirer un compte qui a des jetons, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E22.8-101-comptes-suspendre-un-compte-jetons">
+    <div class="ecran__tete"><h3>Comptes et rôles : suspendre un compte qui a des jetons</h3><span class="etiquette">Ajout</span><span class="fichier">E22.8-101-comptes-suspendre-un-compte-jetons</span></div>
+    <p>La fenêtre « Suspendre » : les jetons et adresses du compte seront révoqués et désactivés. <a href="E22.8-101-comptes-suspendre-un-compte-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.8-101-comptes-suspendre-un-compte-jetons-clair-1280.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.8-101-comptes-suspendre-un-compte-jetons-sombre-1280.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.8-101-comptes-suspendre-un-compte-jetons-clair-390.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.8-101-comptes-suspendre-un-compte-jetons-sombre-390.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.8-101-comptes-suspendre-un-compte-jetons"><h4>Tel qu’il est <a href="depart-E22.8-101-comptes-suspendre-un-compte-jetons.html">Ouvrir la page</a> <span class="fichier">depart-E22.8-101-comptes-suspendre-un-compte-jetons</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.8-101-comptes-suspendre-un-compte-jetons-clair-1280.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.8-101-comptes-suspendre-un-compte-jetons-clair-390.webp" alt="Comptes et rôles : suspendre un compte qui a des jetons, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E22.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.9 · « À faire » de la société et d’un établissement : Un jeton qui expire, un webhook désactivé.</h3>
+  <section class="ecran" id="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook">
+    <div class="ecran__tete"><h3>Tableau de bord : « À faire » du jeton et du webhook</h3><span class="etiquette">Ajout</span><span class="fichier">E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook</span></div>
+    <p>Le « À faire » de la société reçoit un jeton qui expire et un webhook désactivé. <a href="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-clair-1280.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-sombre-1280.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-clair-390.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-sombre-390.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook"><h4>Tel qu’il est <a href="depart-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html">Ouvrir la page</a> <span class="fichier">depart-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-clair-1280.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook-clair-390.webp" alt="Tableau de bord : « À faire » du jeton et du webhook, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E22.9-tableau-de-bord-d-un-etablissement-a-faire">
+    <div class="ecran__tete"><h3>Tableau de bord d’un établissement : « À faire »</h3><span class="etiquette">Ajout</span><span class="fichier">E22.9-tableau-de-bord-d-un-etablissement-a-faire</span></div>
+    <p>Le « À faire » d’un établissement : jeton qui expire, demandes nées de ses fiches, fiches à anonymiser. <a href="E22.9-tableau-de-bord-d-un-etablissement-a-faire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-1280.webp" alt="Tableau de bord d’un établissement : « À faire », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-sombre-1280.webp" alt="Tableau de bord d’un établissement : « À faire », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-390.webp" alt="Tableau de bord d’un établissement : « À faire », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-sombre-390.webp" alt="Tableau de bord d’un établissement : « À faire », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire"><h4>Tel qu’il est <a href="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html">Ouvrir la page</a> <span class="fichier">depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-1280.webp" alt="Tableau de bord d’un établissement : « À faire », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-390.webp" alt="Tableau de bord d’un établissement : « À faire », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans déjà dessinés ou de la maquette unique que la partie 21 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-C-F21b.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.1 · N18.4 : la bande : Un compte « Paie » n’ouvre pas « Mon cabinet » à tout compte.</h3>
+  <section class="ecran" id="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande">
+    <div class="ecran__tete"><h3>N18.4 : bande corrigée, compte « Paie » en lecture seule</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande</span></div>
+    <p>Correction de la seule bande de N18.4 : « Paie » n’ouvre pas « Mon cabinet » à tout compte. <a href="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande"><h4>Tel qu’il est <a href="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F21b.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.2 · F15.7 : les bandes : Le cas de l’administrateur d’une sélection qui a « Paie ».</h3>
+  <section class="ecran" id="F21b.2-F15.7-088-administrateur-bande">
+    <div class="ecran__tete"><h3>F15.7 vue d’ensemble · administrateur : bande précisée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.2-F15.7-088-administrateur-bande</span></div>
+    <p>Précision de la seule bande de F15.7 (écran 088 « Vue d’ensemble ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-088-administrateur-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-clair-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-sombre-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-clair-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-sombre-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.2-F15.7-088-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-088-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-088-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-088-administrateur-bande-clair-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-088-administrateur-bande-clair-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21b.2-F15.7-089-administrateur-bande">
+    <div class="ecran__tete"><h3>F15.7 à faire · administrateur : bande précisée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.2-F15.7-089-administrateur-bande</span></div>
+    <p>Précision de la seule bande de F15.7 (écran 089 « À faire ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-089-administrateur-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-clair-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-sombre-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-clair-390.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-sombre-390.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.2-F15.7-089-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-089-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-089-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-089-administrateur-bande-clair-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-089-administrateur-bande-clair-390.webp" alt="F15.7 à faire · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21b.2-F15.7-090-administrateur-bande">
+    <div class="ecran__tete"><h3>F15.7 messages · administrateur : bande précisée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.2-F15.7-090-administrateur-bande</span></div>
+    <p>Précision de la seule bande de F15.7 (écran 090 « Messages ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-090-administrateur-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-clair-1280.webp" alt="F15.7 messages · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-sombre-1280.webp" alt="F15.7 messages · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-clair-390.webp" alt="F15.7 messages · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-sombre-390.webp" alt="F15.7 messages · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.2-F15.7-090-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-090-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-090-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-090-administrateur-bande-clair-1280.webp" alt="F15.7 messages · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-090-administrateur-bande-clair-390.webp" alt="F15.7 messages · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21b.2-F15.7-098-administrateur-bande">
+    <div class="ecran__tete"><h3>F15.7 miroir · administrateur : bande précisée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.2-F15.7-098-administrateur-bande</span></div>
+    <p>Précision de la seule bande de F15.7 (écran 098 « Le dossier vu par le cabinet ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-098-administrateur-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-clair-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-sombre-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-clair-390.webp" alt="F15.7 miroir · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-sombre-390.webp" alt="F15.7 miroir · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.2-F15.7-098-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-098-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-098-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-administrateur-bande-clair-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-administrateur-bande-clair-390.webp" alt="F15.7 miroir · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21b.2-F15.7-098-echanges-lecture-seule-bande">
+    <div class="ecran__tete"><h3>F15.7 miroir · échanges : bande précisée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.2-F15.7-098-echanges-lecture-seule-bande</span></div>
+    <p>Précision de la seule bande de F15.7 (écran 098, onglet « Échanges ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-098-echanges-lecture-seule-bande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-1280.webp" alt="F15.7 miroir · échanges : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-sombre-1280.webp" alt="F15.7 miroir · échanges : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-390.webp" alt="F15.7 miroir · échanges : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-sombre-390.webp" alt="F15.7 miroir · échanges : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-098-echanges-lecture-seule-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-1280.webp" alt="F15.7 miroir · échanges : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-390.webp" alt="F15.7 miroir · échanges : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F21b.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.3 · Livre de police : phrase sur le cabinet : Le cabinet ne lit pas le livre.</h3>
+  <section class="ecran" id="F21b.3-livre-de-police-phrase-du-cabinet">
+    <div class="ecran__tete"><h3>Livre de police : la phrase sur le cabinet</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.3-livre-de-police-phrase-du-cabinet</span></div>
+    <p>Correction de la phrase qui dit que le cabinet rapproche le livre de police. <a href="F21b.3-livre-de-police-phrase-du-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-clair-1280.webp" alt="Livre de police : la phrase sur le cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-1280.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-clair-390.webp" alt="Livre de police : la phrase sur le cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-390.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.3-livre-de-police-phrase-du-cabinet"><h4>Tel qu’il est <a href="depart-F21b.3-livre-de-police-phrase-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-F21b.3-livre-de-police-phrase-du-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.3-livre-de-police-phrase-du-cabinet-clair-1280.webp" alt="Livre de police : la phrase sur le cabinet, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.3-livre-de-police-phrase-du-cabinet-clair-390.webp" alt="Livre de police : la phrase sur le cabinet, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F21b.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.4 · Stock et occasions : phrase sur le cabinet : Le cabinet ne voit pas les registres.</h3>
+  <section class="ecran" id="F21b.4-stock-et-occasions-phrase-du-cabinet">
+    <div class="ecran__tete"><h3>Stock et occasions : la phrase sur le cabinet</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21b.4-stock-et-occasions-phrase-du-cabinet</span></div>
+    <p>Correction de la phrase qui dit que le cabinet contrôle les registres d’occasion. <a href="F21b.4-stock-et-occasions-phrase-du-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-390.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-390.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21b.4-stock-et-occasions-phrase-du-cabinet"><h4>Tel qu’il est <a href="depart-F21b.4-stock-et-occasions-phrase-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-F21b.4-stock-et-occasions-phrase-du-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.4-stock-et-occasions-phrase-du-cabinet-clair-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.4-stock-et-occasions-phrase-du-cabinet-clair-390.webp" alt="Stock et occasions : la phrase sur le cabinet, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F22.1 · Origine d’une facture d’achat reçue par la plateforme : « Récupérée par API » devient « Reçue par la plateforme agréée ».</h3>
+  <section class="ecran" id="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee">
+    <div class="ecran__tete"><h3>Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee</span></div>
+    <p>Correction de l’origine d’une facture reçue par la plateforme agréée, sur l’écran E9.6 dessiné par Claude. <a href="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee"><h4>Tel qu’il est <a href="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F22.1-fiche-d-une-facture-d-achat-origine">
+    <div class="ecran__tete"><h3>Fiche d’une facture d’achat : origine corrigée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F22.1-fiche-d-une-facture-d-achat-origine</span></div>
+    <p>Correction de la ligne « Source » de la fiche d’une facture d’achat reçue par la plateforme. <a href="F22.1-fiche-d-une-facture-d-achat-origine.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-clair-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-clair-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F22.1-fiche-d-une-facture-d-achat-origine"><h4>Tel qu’il est <a href="depart-F22.1-fiche-d-une-facture-d-achat-origine.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-fiche-d-une-facture-d-achat-origine</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-fiche-d-une-facture-d-achat-origine-clair-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-fiche-d-une-facture-d-achat-origine-clair-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F22.1-liste-d-achats-de-l-etablissement-origine">
+    <div class="ecran__tete"><h3>Liste des factures d’achat de l’établissement : origine corrigée</h3><span class="etiquette">Correction proposée</span><span class="fichier">F22.1-liste-d-achats-de-l-etablissement-origine</span></div>
+    <p>Correction de l’origine d’une facture d’achat reçue par la plateforme, sur la liste vivante de la maquette. <a href="F22.1-liste-d-achats-de-l-etablissement-origine.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F22.1-liste-d-achats-de-l-etablissement-origine"><h4>Tel qu’il est <a href="depart-F22.1-liste-d-achats-de-l-etablissement-origine.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-liste-d-achats-de-l-etablissement-origine</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-liste-d-achats-de-l-etablissement-origine-clair-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-liste-d-achats-de-l-etablissement-origine-clair-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F22.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F22.2 · Phrases du profil et du téléchargement : Les jetons et les adresses s’ajoutent à ce que le fichier contient.</h3>
+  <section class="ecran" id="F22.2-P1-profil-vos-donnees-phrase">
+    <div class="ecran__tete"><h3>Votre profil : phrase de « Vos données »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F22.2-P1-profil-vos-donnees-phrase</span></div>
+    <p>Correction de la phrase de la carte « Vos données » du profil. <a href="F22.2-P1-profil-vos-donnees-phrase.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-clair-1280.webp" alt="Votre profil : phrase de « Vos données », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-sombre-1280.webp" alt="Votre profil : phrase de « Vos données », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-clair-390.webp" alt="Votre profil : phrase de « Vos données », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-sombre-390.webp" alt="Votre profil : phrase de « Vos données », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F22.2-P1-profil-vos-donnees-phrase"><h4>Tel qu’il est <a href="depart-F22.2-P1-profil-vos-donnees-phrase.html">Ouvrir la page</a> <span class="fichier">depart-F22.2-P1-profil-vos-donnees-phrase</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.2-P1-profil-vos-donnees-phrase-clair-1280.webp" alt="Votre profil : phrase de « Vos données », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.2-P1-profil-vos-donnees-phrase-clair-390.webp" alt="Votre profil : phrase de « Vos données », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F22.2-P16-telecharger-mes-donnees-phrase">
+    <div class="ecran__tete"><h3>Télécharger mes données : phrase de la fenêtre</h3><span class="etiquette">Correction proposée</span><span class="fichier">F22.2-P16-telecharger-mes-donnees-phrase</span></div>
+    <p>Correction de la phrase de la fenêtre « Télécharger mes données ». <a href="F22.2-P16-telecharger-mes-donnees-phrase.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-clair-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-clair-390.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-390.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F22.2-P16-telecharger-mes-donnees-phrase"><h4>Tel qu’il est <a href="depart-F22.2-P16-telecharger-mes-donnees-phrase.html">Ouvrir la page</a> <span class="fichier">depart-F22.2-P16-telecharger-mes-donnees-phrase</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.2-P16-telecharger-mes-donnees-phrase-clair-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.2-P16-telecharger-mes-donnees-phrase-clair-390.webp" alt="Télécharger mes données : phrase de la fenêtre, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans modernisés</h2>
+  <p class="groupe__chapeau">Écrans de l’espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-R-R22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R22.1 · Espace du cabinet : L’entrée « API et webhooks » et la page bornée à la société du cabinet.</h3>
+  <section class="ecran" id="R22.1-menu-du-cabinet-api-et-webhooks">
+    <div class="ecran__tete"><h3>Menu du cabinet : « API et webhooks »</h3><span class="etiquette">Modernisé</span><span class="fichier">R22.1-menu-du-cabinet-api-et-webhooks</span></div>
+    <p>Le menu de l’espace du cabinet reçoit « API et webhooks », pour son propriétaire. <a href="R22.1-menu-du-cabinet-api-et-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R22.1-menu-du-cabinet-api-et-webhooks-clair-1280.webp" alt="Menu du cabinet : « API et webhooks », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R22.1-menu-du-cabinet-api-et-webhooks-sombre-1280.webp" alt="Menu du cabinet : « API et webhooks », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R22.1-menu-du-cabinet-api-et-webhooks-clair-390.webp" alt="Menu du cabinet : « API et webhooks », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R22.1-menu-du-cabinet-api-et-webhooks-sombre-390.webp" alt="Menu du cabinet : « API et webhooks », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R22.1-menu-du-cabinet-api-et-webhooks"><h4>Tel qu’il est <a href="depart-R22.1-menu-du-cabinet-api-et-webhooks.html">Ouvrir la page</a> <span class="fichier">depart-R22.1-menu-du-cabinet-api-et-webhooks</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R22.1-menu-du-cabinet-api-et-webhooks-clair-1280.webp" alt="Menu du cabinet : « API et webhooks », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R22.1-menu-du-cabinet-api-et-webhooks-clair-390.webp" alt="Menu du cabinet : « API et webhooks », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="R22.1-page-api-et-webhooks-du-cabinet">
+    <div class="ecran__tete"><h3>Page « API et webhooks » du cabinet</h3><span class="etiquette">Modernisé</span><span class="fichier">R22.1-page-api-et-webhooks-du-cabinet</span></div>
+    <p>La page « API et webhooks » de l’espace du cabinet, bornée à la société du cabinet. <a href="R22.1-page-api-et-webhooks-du-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R22.1-page-api-et-webhooks-du-cabinet-clair-1280.webp" alt="Page « API et webhooks » du cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R22.1-page-api-et-webhooks-du-cabinet-sombre-1280.webp" alt="Page « API et webhooks » du cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R22.1-page-api-et-webhooks-du-cabinet-clair-390.webp" alt="Page « API et webhooks » du cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R22.1-page-api-et-webhooks-du-cabinet-sombre-390.webp" alt="Page « API et webhooks » du cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R22.1-page-api-et-webhooks-du-cabinet"><h4>Tel qu’il est <a href="depart-R22.1-page-api-et-webhooks-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-R22.1-page-api-et-webhooks-du-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R22.1-page-api-et-webhooks-du-cabinet-clair-1280.webp" alt="Page « API et webhooks » du cabinet, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R22.1-page-api-et-webhooks-du-cabinet-clair-390.webp" alt="Page « API et webhooks » du cabinet, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans, fenêtres, PDF, pages publiques et e-mails qui n’existent pas encore : marque « Nouvel écran ».</p>
+  <h3 id="sec-N-N22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.1 · Page « API et webhooks » de la société : Vide, jetons, webhooks, conditions, vue de l’administrateur, société suspendue, compte sans accès, poste reconnu.</h3>
+  <section class="ecran" id="N22.1-api-et-webhooks-aucun-jeton">
+    <div class="ecran__tete"><h3>API et webhooks : aucun jeton</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-aucun-jeton</span></div>
+    <p>La page « API et webhooks » de la société, sans jeton ni adresse. <a href="N22.1-api-et-webhooks-aucun-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-aucun-jeton-clair-1280.webp" alt="API et webhooks : aucun jeton, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-aucun-jeton-sombre-1280.webp" alt="API et webhooks : aucun jeton, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-aucun-jeton-clair-390.webp" alt="API et webhooks : aucun jeton, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-aucun-jeton-sombre-390.webp" alt="API et webhooks : aucun jeton, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-compte-sans-acces">
+    <div class="ecran__tete"><h3>API et webhooks : compte sans accès</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-compte-sans-acces</span></div>
+    <p>Le message d’un compte qui n’a pas accès à la page de la société. <a href="N22.1-api-et-webhooks-compte-sans-acces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-compte-sans-acces-clair-1280.webp" alt="API et webhooks : compte sans accès, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-compte-sans-acces-sombre-1280.webp" alt="API et webhooks : compte sans accès, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-compte-sans-acces-clair-390.webp" alt="API et webhooks : compte sans accès, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-compte-sans-acces-sombre-390.webp" alt="API et webhooks : compte sans accès, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-conditions">
+    <div class="ecran__tete"><h3>API et webhooks : conditions d’utilisation</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-conditions</span></div>
+    <p>L’onglet « Conditions d’utilisation » de la page « API et webhooks ». <a href="N22.1-api-et-webhooks-conditions.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-conditions-clair-1280.webp" alt="API et webhooks : conditions d’utilisation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-conditions-sombre-1280.webp" alt="API et webhooks : conditions d’utilisation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-conditions-clair-390.webp" alt="API et webhooks : conditions d’utilisation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-conditions-sombre-390.webp" alt="API et webhooks : conditions d’utilisation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-jetons">
+    <div class="ecran__tete"><h3>API et webhooks : les jetons</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-jetons</span></div>
+    <p>La page « API et webhooks » de la société, onglet « Jetons », vue du propriétaire. <a href="N22.1-api-et-webhooks-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-jetons-clair-1280.webp" alt="API et webhooks : les jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-jetons-sombre-1280.webp" alt="API et webhooks : les jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-jetons-clair-390.webp" alt="API et webhooks : les jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-jetons-sombre-390.webp" alt="API et webhooks : les jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-poste-reconnu">
+    <div class="ecran__tete"><h3>API et webhooks : poste reconnu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-poste-reconnu</span></div>
+    <p>La page « API et webhooks » ouverte depuis un poste reconnu. <a href="N22.1-api-et-webhooks-poste-reconnu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-poste-reconnu-clair-1280.webp" alt="API et webhooks : poste reconnu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-poste-reconnu-sombre-1280.webp" alt="API et webhooks : poste reconnu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-poste-reconnu-clair-390.webp" alt="API et webhooks : poste reconnu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-poste-reconnu-sombre-390.webp" alt="API et webhooks : poste reconnu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-societe-suspendue">
+    <div class="ecran__tete"><h3>API et webhooks : société suspendue</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-societe-suspendue</span></div>
+    <p>La page « API et webhooks » d’une société suspendue. <a href="N22.1-api-et-webhooks-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-societe-suspendue-clair-1280.webp" alt="API et webhooks : société suspendue, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-societe-suspendue-sombre-1280.webp" alt="API et webhooks : société suspendue, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-societe-suspendue-clair-390.webp" alt="API et webhooks : société suspendue, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-societe-suspendue-sombre-390.webp" alt="API et webhooks : société suspendue, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-vue-de-l-administrateur">
+    <div class="ecran__tete"><h3>API et webhooks : vue de l’administrateur</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-vue-de-l-administrateur</span></div>
+    <p>La page « API et webhooks » vue de L. Fontaine, administrateur de tous les établissements. <a href="N22.1-api-et-webhooks-vue-de-l-administrateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-vue-de-l-administrateur-clair-1280.webp" alt="API et webhooks : vue de l’administrateur, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-vue-de-l-administrateur-sombre-1280.webp" alt="API et webhooks : vue de l’administrateur, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-vue-de-l-administrateur-clair-390.webp" alt="API et webhooks : vue de l’administrateur, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-vue-de-l-administrateur-sombre-390.webp" alt="API et webhooks : vue de l’administrateur, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.1-api-et-webhooks-webhooks">
+    <div class="ecran__tete"><h3>API et webhooks : les adresses de webhook</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.1-api-et-webhooks-webhooks</span></div>
+    <p>L’onglet « Webhooks » de la page « API et webhooks » de la société. <a href="N22.1-api-et-webhooks-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-webhooks-clair-1280.webp" alt="API et webhooks : les adresses de webhook, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-webhooks-sombre-1280.webp" alt="API et webhooks : les adresses de webhook, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-webhooks-clair-390.webp" alt="API et webhooks : les adresses de webhook, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.1-api-et-webhooks-webhooks-sombre-390.webp" alt="API et webhooks : les adresses de webhook, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.2 · Page « API et webhooks » d’un établissement : Jetons, adresses, vide, compte sans accès.</h3>
+  <section class="ecran" id="N22.2-api-et-webhooks-etablissement-aucun-jeton">
+    <div class="ecran__tete"><h3>API et webhooks d’un établissement : aucun jeton</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.2-api-et-webhooks-etablissement-aucun-jeton</span></div>
+    <p>La page « API et webhooks » d’un établissement sans jeton. <a href="N22.2-api-et-webhooks-etablissement-aucun-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-aucun-jeton-clair-1280.webp" alt="API et webhooks d’un établissement : aucun jeton, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-aucun-jeton-sombre-1280.webp" alt="API et webhooks d’un établissement : aucun jeton, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-aucun-jeton-clair-390.webp" alt="API et webhooks d’un établissement : aucun jeton, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-aucun-jeton-sombre-390.webp" alt="API et webhooks d’un établissement : aucun jeton, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.2-api-et-webhooks-etablissement-jetons">
+    <div class="ecran__tete"><h3>API et webhooks d’un établissement : les jetons</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.2-api-et-webhooks-etablissement-jetons</span></div>
+    <p>La page « API et webhooks » d’un établissement, onglet « Jetons ». <a href="N22.2-api-et-webhooks-etablissement-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-jetons-clair-1280.webp" alt="API et webhooks d’un établissement : les jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-jetons-sombre-1280.webp" alt="API et webhooks d’un établissement : les jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-jetons-clair-390.webp" alt="API et webhooks d’un établissement : les jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-jetons-sombre-390.webp" alt="API et webhooks d’un établissement : les jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.2-api-et-webhooks-etablissement-responsable">
+    <div class="ecran__tete"><h3>API et webhooks d’un établissement : compte sans accès</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.2-api-et-webhooks-etablissement-responsable</span></div>
+    <p>Le message d’un responsable d’établissement qui ouvre la page. <a href="N22.2-api-et-webhooks-etablissement-responsable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-responsable-clair-1280.webp" alt="API et webhooks d’un établissement : compte sans accès, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-responsable-sombre-1280.webp" alt="API et webhooks d’un établissement : compte sans accès, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-responsable-clair-390.webp" alt="API et webhooks d’un établissement : compte sans accès, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-responsable-sombre-390.webp" alt="API et webhooks d’un établissement : compte sans accès, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.2-api-et-webhooks-etablissement-webhooks">
+    <div class="ecran__tete"><h3>API et webhooks d’un établissement : les adresses</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.2-api-et-webhooks-etablissement-webhooks</span></div>
+    <p>L’onglet « Webhooks » de la page « API et webhooks » d’un établissement. <a href="N22.2-api-et-webhooks-etablissement-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-webhooks-clair-1280.webp" alt="API et webhooks d’un établissement : les adresses, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-webhooks-sombre-1280.webp" alt="API et webhooks d’un établissement : les adresses, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-webhooks-clair-390.webp" alt="API et webhooks d’un établissement : les adresses, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.2-api-et-webhooks-etablissement-webhooks-sombre-390.webp" alt="API et webhooks d’un établissement : les adresses, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.3 · Fenêtre « Créer un jeton » : Premier jeton, cases grisées, propriétaire sans vente, 365 jours, les deux refus.</h3>
+  <section class="ecran" id="N22.3-creer-un-jeton-administrateur-365-jours">
+    <div class="ecran__tete"><h3>Créer un jeton : un administrateur, 365 jours</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-administrateur-365-jours</span></div>
+    <p>La fenêtre « Créer un jeton » d’un administrateur, durée de 365 jours. <a href="N22.3-creer-un-jeton-administrateur-365-jours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-administrateur-365-jours-clair-1280.webp" alt="Créer un jeton : un administrateur, 365 jours, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-administrateur-365-jours-sombre-1280.webp" alt="Créer un jeton : un administrateur, 365 jours, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-administrateur-365-jours-clair-390.webp" alt="Créer un jeton : un administrateur, 365 jours, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-administrateur-365-jours-sombre-390.webp" alt="Créer un jeton : un administrateur, 365 jours, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.3-creer-un-jeton-aucune-case">
+    <div class="ecran__tete"><h3>Créer un jeton : aucune case cochée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-aucune-case</span></div>
+    <p>Le refus d’un jeton sans aucune case. <a href="N22.3-creer-un-jeton-aucune-case.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-aucune-case-clair-1280.webp" alt="Créer un jeton : aucune case cochée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-aucune-case-sombre-1280.webp" alt="Créer un jeton : aucune case cochée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-aucune-case-clair-390.webp" alt="Créer un jeton : aucune case cochée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-aucune-case-sombre-390.webp" alt="Créer un jeton : aucune case cochée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.3-creer-un-jeton-cases-grisees">
+    <div class="ecran__tete"><h3>Créer un jeton : cases grisées</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-cases-grisees</span></div>
+    <p>La fenêtre « Créer un jeton » d’un administrateur dont les droits sont limités. <a href="N22.3-creer-un-jeton-cases-grisees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-cases-grisees-clair-1280.webp" alt="Créer un jeton : cases grisées, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-cases-grisees-sombre-1280.webp" alt="Créer un jeton : cases grisées, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-cases-grisees-clair-390.webp" alt="Créer un jeton : cases grisées, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-cases-grisees-sombre-390.webp" alt="Créer un jeton : cases grisées, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.3-creer-un-jeton-premier-jeton">
+    <div class="ecran__tete"><h3>Créer un jeton : le premier de la société</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-premier-jeton</span></div>
+    <p>La fenêtre « Créer un jeton » du premier jeton de la société. <a href="N22.3-creer-un-jeton-premier-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-premier-jeton-clair-1280.webp" alt="Créer un jeton : le premier de la société, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-premier-jeton-sombre-1280.webp" alt="Créer un jeton : le premier de la société, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-premier-jeton-clair-390.webp" alt="Créer un jeton : le premier de la société, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-premier-jeton-sombre-390.webp" alt="Créer un jeton : le premier de la société, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.3-creer-un-jeton-proprietaire-sans-vente">
+    <div class="ecran__tete"><h3>Créer un jeton : le propriétaire, sans vente dans l’établissement</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-proprietaire-sans-vente</span></div>
+    <p>La fenêtre « Créer un jeton » du propriétaire dans un établissement où il ne vend pas. <a href="N22.3-creer-un-jeton-proprietaire-sans-vente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-proprietaire-sans-vente-clair-1280.webp" alt="Créer un jeton : le propriétaire, sans vente dans l’établissement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-proprietaire-sans-vente-sombre-1280.webp" alt="Créer un jeton : le propriétaire, sans vente dans l’établissement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-proprietaire-sans-vente-clair-390.webp" alt="Créer un jeton : le propriétaire, sans vente dans l’établissement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-proprietaire-sans-vente-sombre-390.webp" alt="Créer un jeton : le propriétaire, sans vente dans l’établissement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.3-creer-un-jeton-refus-du-nom">
+    <div class="ecran__tete"><h3>Créer un jeton : le nom est déjà pris</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.3-creer-un-jeton-refus-du-nom</span></div>
+    <p>Le refus d’un nom de jeton déjà pris dans la portée. <a href="N22.3-creer-un-jeton-refus-du-nom.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-refus-du-nom-clair-1280.webp" alt="Créer un jeton : le nom est déjà pris, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-refus-du-nom-sombre-1280.webp" alt="Créer un jeton : le nom est déjà pris, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-refus-du-nom-clair-390.webp" alt="Créer un jeton : le nom est déjà pris, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.3-creer-un-jeton-refus-du-nom-sombre-390.webp" alt="Créer un jeton : le nom est déjà pris, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.4 · Fenêtre « Votre jeton » : Le jeton montré une fois, la question de fermeture, le message de rattrapage.</h3>
+  <section class="ecran" id="N22.4-jeton-perdu">
+    <div class="ecran__tete"><h3>Jeton non copié : le message</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.4-jeton-perdu</span></div>
+    <p>Le message d’un jeton fermé sans avoir été copié. <a href="N22.4-jeton-perdu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.4-jeton-perdu-clair-1280.webp" alt="Jeton non copié : le message, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-jeton-perdu-sombre-1280.webp" alt="Jeton non copié : le message, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.4-jeton-perdu-clair-390.webp" alt="Jeton non copié : le message, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-jeton-perdu-sombre-390.webp" alt="Jeton non copié : le message, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.4-votre-jeton">
+    <div class="ecran__tete"><h3>Votre jeton : montré une seule fois</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.4-votre-jeton</span></div>
+    <p>La fenêtre « Votre jeton ». <a href="N22.4-votre-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-clair-1280.webp" alt="Votre jeton : montré une seule fois, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-sombre-1280.webp" alt="Votre jeton : montré une seule fois, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-clair-390.webp" alt="Votre jeton : montré une seule fois, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-sombre-390.webp" alt="Votre jeton : montré une seule fois, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.4-votre-jeton-fermer-sans-copier">
+    <div class="ecran__tete"><h3>Votre jeton : fermer sans l’avoir copié</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.4-votre-jeton-fermer-sans-copier</span></div>
+    <p>La question posée quand on ferme la fenêtre du jeton sans l’avoir copié. <a href="N22.4-votre-jeton-fermer-sans-copier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-fermer-sans-copier-clair-1280.webp" alt="Votre jeton : fermer sans l’avoir copié, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-fermer-sans-copier-sombre-1280.webp" alt="Votre jeton : fermer sans l’avoir copié, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-fermer-sans-copier-clair-390.webp" alt="Votre jeton : fermer sans l’avoir copié, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.4-votre-jeton-fermer-sans-copier-sombre-390.webp" alt="Votre jeton : fermer sans l’avoir copié, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.5 · Fiche d’un jeton : Actif, près d’expirer, révoqué, expiré, société suspendue, introuvable.</h3>
+  <section class="ecran" id="N22.5-fiche-d-un-jeton-actif">
+    <div class="ecran__tete"><h3>Fiche d’un jeton actif</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-fiche-d-un-jeton-actif</span></div>
+    <p>Fiche d’un jeton actif. <a href="N22.5-fiche-d-un-jeton-actif.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-actif-clair-1280.webp" alt="Fiche d’un jeton actif, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-actif-sombre-1280.webp" alt="Fiche d’un jeton actif, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-actif-clair-390.webp" alt="Fiche d’un jeton actif, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-actif-sombre-390.webp" alt="Fiche d’un jeton actif, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.5-fiche-d-un-jeton-expire">
+    <div class="ecran__tete"><h3>Fiche d’un jeton expiré</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-fiche-d-un-jeton-expire</span></div>
+    <p>Fiche d’un jeton expiré. <a href="N22.5-fiche-d-un-jeton-expire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-expire-clair-1280.webp" alt="Fiche d’un jeton expiré, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-expire-sombre-1280.webp" alt="Fiche d’un jeton expiré, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-expire-clair-390.webp" alt="Fiche d’un jeton expiré, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-expire-sombre-390.webp" alt="Fiche d’un jeton expiré, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.5-fiche-d-un-jeton-pres-d-expirer">
+    <div class="ecran__tete"><h3>Fiche d’un jeton près d’expirer</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-fiche-d-un-jeton-pres-d-expirer</span></div>
+    <p>Fiche d’un jeton près d’expirer. <a href="N22.5-fiche-d-un-jeton-pres-d-expirer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-pres-d-expirer-clair-1280.webp" alt="Fiche d’un jeton près d’expirer, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-pres-d-expirer-sombre-1280.webp" alt="Fiche d’un jeton près d’expirer, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-pres-d-expirer-clair-390.webp" alt="Fiche d’un jeton près d’expirer, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-pres-d-expirer-sombre-390.webp" alt="Fiche d’un jeton près d’expirer, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.5-fiche-d-un-jeton-revoque">
+    <div class="ecran__tete"><h3>Fiche d’un jeton révoqué</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-fiche-d-un-jeton-revoque</span></div>
+    <p>Fiche d’un jeton révoqué. <a href="N22.5-fiche-d-un-jeton-revoque.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-revoque-clair-1280.webp" alt="Fiche d’un jeton révoqué, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-revoque-sombre-1280.webp" alt="Fiche d’un jeton révoqué, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-revoque-clair-390.webp" alt="Fiche d’un jeton révoqué, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-revoque-sombre-390.webp" alt="Fiche d’un jeton révoqué, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.5-fiche-d-un-jeton-societe-suspendue">
+    <div class="ecran__tete"><h3>Fiche d’un jeton, société suspendue</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-fiche-d-un-jeton-societe-suspendue</span></div>
+    <p>Fiche d’un jeton d’une société suspendue. <a href="N22.5-fiche-d-un-jeton-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-societe-suspendue-clair-1280.webp" alt="Fiche d’un jeton, société suspendue, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-societe-suspendue-sombre-1280.webp" alt="Fiche d’un jeton, société suspendue, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-societe-suspendue-clair-390.webp" alt="Fiche d’un jeton, société suspendue, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-fiche-d-un-jeton-societe-suspendue-sombre-390.webp" alt="Fiche d’un jeton, société suspendue, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.5-jeton-introuvable">
+    <div class="ecran__tete"><h3>Jeton introuvable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.5-jeton-introuvable</span></div>
+    <p>Le message d’un jeton ou d’une adresse inconnus ou d’ailleurs. <a href="N22.5-jeton-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.5-jeton-introuvable-clair-1280.webp" alt="Jeton introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-jeton-introuvable-sombre-1280.webp" alt="Jeton introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.5-jeton-introuvable-clair-390.webp" alt="Jeton introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.5-jeton-introuvable-sombre-390.webp" alt="Jeton introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.6 · Révoquer : Un jeton, tous les jetons.</h3>
+  <section class="ecran" id="N22.6-revoquer-tous-les-jetons">
+    <div class="ecran__tete"><h3>Révoquer tous les jetons</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.6-revoquer-tous-les-jetons</span></div>
+    <p>La fenêtre « Révoquer tous les jetons ». <a href="N22.6-revoquer-tous-les-jetons.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-clair-1280.webp" alt="Révoquer tous les jetons, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-sombre-1280.webp" alt="Révoquer tous les jetons, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-clair-390.webp" alt="Révoquer tous les jetons, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-sombre-390.webp" alt="Révoquer tous les jetons, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.6-revoquer-tous-les-jetons-rempli">
+    <div class="ecran__tete"><h3>Révoquer tous les jetons : prêt à confirmer</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.6-revoquer-tous-les-jetons-rempli</span></div>
+    <p>La fenêtre « Révoquer tous les jetons » prête à confirmer. <a href="N22.6-revoquer-tous-les-jetons-rempli.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-rempli-clair-1280.webp" alt="Révoquer tous les jetons : prêt à confirmer, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-rempli-sombre-1280.webp" alt="Révoquer tous les jetons : prêt à confirmer, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-rempli-clair-390.webp" alt="Révoquer tous les jetons : prêt à confirmer, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-tous-les-jetons-rempli-sombre-390.webp" alt="Révoquer tous les jetons : prêt à confirmer, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.6-revoquer-un-jeton">
+    <div class="ecran__tete"><h3>Révoquer un jeton</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.6-revoquer-un-jeton</span></div>
+    <p>La fenêtre « Révoquer ce jeton ». <a href="N22.6-revoquer-un-jeton.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.6-revoquer-un-jeton-clair-1280.webp" alt="Révoquer un jeton, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-un-jeton-sombre-1280.webp" alt="Révoquer un jeton, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.6-revoquer-un-jeton-clair-390.webp" alt="Révoquer un jeton, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.6-revoquer-un-jeton-sombre-390.webp" alt="Révoquer un jeton, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.7 · Adresse de webhook et secret : Ajouter, contrôles en direct, réseau interne, secret montré une fois, changer le secret.</h3>
+  <section class="ecran" id="N22.7-adresse-avec-identifiant">
+    <div class="ecran__tete"><h3>Ajouter une adresse : avec identifiant</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-adresse-avec-identifiant</span></div>
+    <p>Le contrôle en direct d’une adresse avec identifiant. <a href="N22.7-adresse-avec-identifiant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-adresse-avec-identifiant-clair-1280.webp" alt="Ajouter une adresse : avec identifiant, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-avec-identifiant-sombre-1280.webp" alt="Ajouter une adresse : avec identifiant, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-adresse-avec-identifiant-clair-390.webp" alt="Ajouter une adresse : avec identifiant, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-avec-identifiant-sombre-390.webp" alt="Ajouter une adresse : avec identifiant, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-adresse-reseau-interne">
+    <div class="ecran__tete"><h3>Ajouter une adresse : réseau interne</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-adresse-reseau-interne</span></div>
+    <p>Le refus d’une adresse qui mène à un réseau interne. <a href="N22.7-adresse-reseau-interne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-adresse-reseau-interne-clair-1280.webp" alt="Ajouter une adresse : réseau interne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-reseau-interne-sombre-1280.webp" alt="Ajouter une adresse : réseau interne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-adresse-reseau-interne-clair-390.webp" alt="Ajouter une adresse : réseau interne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-reseau-interne-sombre-390.webp" alt="Ajouter une adresse : réseau interne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-adresse-sans-https">
+    <div class="ecran__tete"><h3>Ajouter une adresse : sans https</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-adresse-sans-https</span></div>
+    <p>Le contrôle en direct d’une adresse sans https. <a href="N22.7-adresse-sans-https.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-adresse-sans-https-clair-1280.webp" alt="Ajouter une adresse : sans https, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-sans-https-sombre-1280.webp" alt="Ajouter une adresse : sans https, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-adresse-sans-https-clair-390.webp" alt="Ajouter une adresse : sans https, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-adresse-sans-https-sombre-390.webp" alt="Ajouter une adresse : sans https, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-ajouter-une-adresse">
+    <div class="ecran__tete"><h3>Ajouter une adresse de webhook</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-ajouter-une-adresse</span></div>
+    <p>La fenêtre « Ajouter une adresse de webhook ». <a href="N22.7-ajouter-une-adresse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-ajouter-une-adresse-clair-1280.webp" alt="Ajouter une adresse de webhook, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-ajouter-une-adresse-sombre-1280.webp" alt="Ajouter une adresse de webhook, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-ajouter-une-adresse-clair-390.webp" alt="Ajouter une adresse de webhook, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-ajouter-une-adresse-sombre-390.webp" alt="Ajouter une adresse de webhook, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-changer-le-secret">
+    <div class="ecran__tete"><h3>Changer le secret</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-changer-le-secret</span></div>
+    <p>La fenêtre « Changer le secret ». <a href="N22.7-changer-le-secret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-changer-le-secret-clair-1280.webp" alt="Changer le secret, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-changer-le-secret-sombre-1280.webp" alt="Changer le secret, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-changer-le-secret-clair-390.webp" alt="Changer le secret, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-changer-le-secret-sombre-390.webp" alt="Changer le secret, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-le-secret-de-l-adresse">
+    <div class="ecran__tete"><h3>Le secret de l’adresse : montré une seule fois</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-le-secret-de-l-adresse</span></div>
+    <p>La fenêtre qui montre le secret d’une adresse. <a href="N22.7-le-secret-de-l-adresse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-le-secret-de-l-adresse-clair-1280.webp" alt="Le secret de l’adresse : montré une seule fois, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-le-secret-de-l-adresse-sombre-1280.webp" alt="Le secret de l’adresse : montré une seule fois, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-le-secret-de-l-adresse-clair-390.webp" alt="Le secret de l’adresse : montré une seule fois, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-le-secret-de-l-adresse-sombre-390.webp" alt="Le secret de l’adresse : montré une seule fois, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-nouveau-secret">
+    <div class="ecran__tete"><h3>Le nouveau secret</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-nouveau-secret</span></div>
+    <p>La fenêtre du nouveau secret après « Changer le secret ». <a href="N22.7-nouveau-secret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-nouveau-secret-clair-1280.webp" alt="Le nouveau secret, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-nouveau-secret-sombre-1280.webp" alt="Le nouveau secret, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-nouveau-secret-clair-390.webp" alt="Le nouveau secret, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-nouveau-secret-sombre-390.webp" alt="Le nouveau secret, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.7-secret-non-copie">
+    <div class="ecran__tete"><h3>Secret non copié : le message</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.7-secret-non-copie</span></div>
+    <p>Le message d’un secret fermé sans avoir été copié. <a href="N22.7-secret-non-copie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.7-secret-non-copie-clair-1280.webp" alt="Secret non copié : le message, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-secret-non-copie-sombre-1280.webp" alt="Secret non copié : le message, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.7-secret-non-copie-clair-390.webp" alt="Secret non copié : le message, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.7-secret-non-copie-sombre-390.webp" alt="Secret non copié : le message, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.8 · Fiche d’une adresse : Active, en échec, désactivée, désactivée par un 410.</h3>
+  <section class="ecran" id="N22.8-fiche-d-une-adresse-active">
+    <div class="ecran__tete"><h3>Fiche d’une adresse active</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.8-fiche-d-une-adresse-active</span></div>
+    <p>Fiche d’une adresse de webhook active. <a href="N22.8-fiche-d-une-adresse-active.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-active-clair-1280.webp" alt="Fiche d’une adresse active, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-active-sombre-1280.webp" alt="Fiche d’une adresse active, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-active-clair-390.webp" alt="Fiche d’une adresse active, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-active-sombre-390.webp" alt="Fiche d’une adresse active, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.8-fiche-d-une-adresse-desactivee">
+    <div class="ecran__tete"><h3>Fiche d’une adresse désactivée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.8-fiche-d-une-adresse-desactivee</span></div>
+    <p>Fiche d’une adresse de webhook désactivée. <a href="N22.8-fiche-d-une-adresse-desactivee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-clair-1280.webp" alt="Fiche d’une adresse désactivée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-sombre-1280.webp" alt="Fiche d’une adresse désactivée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-clair-390.webp" alt="Fiche d’une adresse désactivée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-sombre-390.webp" alt="Fiche d’une adresse désactivée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.8-fiche-d-une-adresse-desactivee-410">
+    <div class="ecran__tete"><h3>Fiche d’une adresse désactivée par une réponse 410</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.8-fiche-d-une-adresse-desactivee-410</span></div>
+    <p>Fiche d’une adresse de webhook désactivée par un 410. <a href="N22.8-fiche-d-une-adresse-desactivee-410.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-410-clair-1280.webp" alt="Fiche d’une adresse désactivée par une réponse 410, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-410-sombre-1280.webp" alt="Fiche d’une adresse désactivée par une réponse 410, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-410-clair-390.webp" alt="Fiche d’une adresse désactivée par une réponse 410, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-desactivee-410-sombre-390.webp" alt="Fiche d’une adresse désactivée par une réponse 410, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.8-fiche-d-une-adresse-en-echec">
+    <div class="ecran__tete"><h3>Fiche d’une adresse en échec</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.8-fiche-d-une-adresse-en-echec</span></div>
+    <p>Fiche d’une adresse de webhook en échec. <a href="N22.8-fiche-d-une-adresse-en-echec.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-en-echec-clair-1280.webp" alt="Fiche d’une adresse en échec, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-en-echec-sombre-1280.webp" alt="Fiche d’une adresse en échec, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-en-echec-clair-390.webp" alt="Fiche d’une adresse en échec, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.8-fiche-d-une-adresse-en-echec-sombre-390.webp" alt="Fiche d’une adresse en échec, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.9 · Documentation publique de l’API v1 : Présentation, ressources, erreurs, webhooks, versions.</h3>
+  <section class="ecran" id="N22.9-documentation-de-l-api-v1">
+    <div class="ecran__tete"><h3>Documentation de l’API v1</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.9-documentation-de-l-api-v1</span></div>
+    <p>La page publique de documentation de l’API : présentation, jeton, ressources, listes. <a href="N22.9-documentation-de-l-api-v1.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-clair-1280.webp" alt="Documentation de l’API v1, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-sombre-1280.webp" alt="Documentation de l’API v1, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-clair-390.webp" alt="Documentation de l’API v1, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-sombre-390.webp" alt="Documentation de l’API v1, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks">
+    <div class="ecran__tete"><h3>Documentation de l’API v1 : erreurs et webhooks</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.9-documentation-de-l-api-v1-erreurs-et-webhooks</span></div>
+    <p>La suite de la page publique de documentation : erreurs, webhooks, versions. <a href="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks-clair-1280.webp" alt="Documentation de l’API v1 : erreurs et webhooks, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks-sombre-1280.webp" alt="Documentation de l’API v1 : erreurs et webhooks, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks-clair-390.webp" alt="Documentation de l’API v1 : erreurs et webhooks, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.9-documentation-de-l-api-v1-erreurs-et-webhooks-sombre-390.webp" alt="Documentation de l’API v1 : erreurs et webhooks, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N22.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N22.10 · Console de la démonstration publique : Lister, créer, espèces refusées, limite atteinte, simuler un webhook.</h3>
+  <section class="ecran" id="N22.10-console-creer-un-client">
+    <div class="ecran__tete"><h3>Console de l’API : créer un client</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.10-console-creer-un-client</span></div>
+    <p>La console de l’API de la démonstration publique : créer un client. <a href="N22.10-console-creer-un-client.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.10-console-creer-un-client-clair-1280.webp" alt="Console de l’API : créer un client, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-creer-un-client-sombre-1280.webp" alt="Console de l’API : créer un client, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.10-console-creer-un-client-clair-390.webp" alt="Console de l’API : créer un client, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-creer-un-client-sombre-390.webp" alt="Console de l’API : créer un client, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.10-console-limite-atteinte">
+    <div class="ecran__tete"><h3>Console de l’API : limite atteinte</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.10-console-limite-atteinte</span></div>
+    <p>La console de l’API de la démonstration publique : limite atteinte. <a href="N22.10-console-limite-atteinte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.10-console-limite-atteinte-clair-1280.webp" alt="Console de l’API : limite atteinte, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-limite-atteinte-sombre-1280.webp" alt="Console de l’API : limite atteinte, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.10-console-limite-atteinte-clair-390.webp" alt="Console de l’API : limite atteinte, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-limite-atteinte-sombre-390.webp" alt="Console de l’API : limite atteinte, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.10-console-lister-les-factures">
+    <div class="ecran__tete"><h3>Console de l’API : lister les factures</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.10-console-lister-les-factures</span></div>
+    <p>La console de l’API de la démonstration publique : lister les factures. <a href="N22.10-console-lister-les-factures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.10-console-lister-les-factures-clair-1280.webp" alt="Console de l’API : lister les factures, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-lister-les-factures-sombre-1280.webp" alt="Console de l’API : lister les factures, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.10-console-lister-les-factures-clair-390.webp" alt="Console de l’API : lister les factures, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-lister-les-factures-sombre-390.webp" alt="Console de l’API : lister les factures, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.10-console-paiement-en-especes-refuse">
+    <div class="ecran__tete"><h3>Console de l’API : paiement en espèces refusé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.10-console-paiement-en-especes-refuse</span></div>
+    <p>La console de l’API de la démonstration publique : paiement en espèces refusé. <a href="N22.10-console-paiement-en-especes-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.10-console-paiement-en-especes-refuse-clair-1280.webp" alt="Console de l’API : paiement en espèces refusé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-paiement-en-especes-refuse-sombre-1280.webp" alt="Console de l’API : paiement en espèces refusé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.10-console-paiement-en-especes-refuse-clair-390.webp" alt="Console de l’API : paiement en espèces refusé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-paiement-en-especes-refuse-sombre-390.webp" alt="Console de l’API : paiement en espèces refusé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N22.10-console-simuler-un-webhook">
+    <div class="ecran__tete"><h3>Console de l’API : simuler un webhook</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N22.10-console-simuler-un-webhook</span></div>
+    <p>La console de l’API de la démonstration publique : simuler un webhook. <a href="N22.10-console-simuler-un-webhook.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N22.10-console-simuler-un-webhook-clair-1280.webp" alt="Console de l’API : simuler un webhook, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-simuler-un-webhook-sombre-1280.webp" alt="Console de l’API : simuler un webhook, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N22.10-console-simuler-un-webhook-clair-390.webp" alt="Console de l’API : simuler un webhook, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N22.10-console-simuler-un-webhook-sombre-390.webp" alt="Console de l’API : simuler un webhook, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM22.1 · E-mail : un jeton expire : À 14 jours et à 3 jours.</h3>
+  <section class="ecran" id="EM22.1-email-jeton-qui-expire-14-jours">
+    <div class="ecran__tete"><h3>E-mail : un jeton de l’API expire (14 jours)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM22.1-email-jeton-qui-expire-14-jours</span></div>
+    <p>Le créateur du jeton est prévenu par e-mail 14 jours avant l’expiration. <a href="EM22.1-email-jeton-qui-expire-14-jours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-14-jours-clair-1280.webp" alt="E-mail : un jeton de l’API expire (14 jours), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-14-jours-sombre-1280.webp" alt="E-mail : un jeton de l’API expire (14 jours), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-14-jours-clair-390.webp" alt="E-mail : un jeton de l’API expire (14 jours), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-14-jours-sombre-390.webp" alt="E-mail : un jeton de l’API expire (14 jours), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="EM22.1-email-jeton-qui-expire-3-jours">
+    <div class="ecran__tete"><h3>E-mail : un jeton de l’API expire (3 jours)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM22.1-email-jeton-qui-expire-3-jours</span></div>
+    <p>Le créateur du jeton est prévenu par e-mail 3 jours avant l’expiration. <a href="EM22.1-email-jeton-qui-expire-3-jours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-3-jours-clair-1280.webp" alt="E-mail : un jeton de l’API expire (3 jours), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-3-jours-sombre-1280.webp" alt="E-mail : un jeton de l’API expire (3 jours), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-3-jours-clair-390.webp" alt="E-mail : un jeton de l’API expire (3 jours), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.1-email-jeton-qui-expire-3-jours-sombre-390.webp" alt="E-mail : un jeton de l’API expire (3 jours), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM22.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM22.2 · E-mail : un webhook est désactivé : Au créateur et au propriétaire.</h3>
+  <section class="ecran" id="EM22.2-email-webhook-desactive">
+    <div class="ecran__tete"><h3>E-mail : un webhook est désactivé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM22.2-email-webhook-desactive</span></div>
+    <p>Le créateur et le propriétaire sont prévenus quand une adresse se désactive. <a href="EM22.2-email-webhook-desactive.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM22.2-email-webhook-desactive-clair-1280.webp" alt="E-mail : un webhook est désactivé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.2-email-webhook-desactive-sombre-1280.webp" alt="E-mail : un webhook est désactivé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM22.2-email-webhook-desactive-clair-390.webp" alt="E-mail : un webhook est désactivé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.2-email-webhook-desactive-sombre-390.webp" alt="E-mail : un webhook est désactivé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM22.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM22.3 · E-mail : un jeton a été créé à votre nom : Alerte de sécurité.</h3>
+  <section class="ecran" id="EM22.3-email-alerte-un-jeton-a-ete-cree">
+    <div class="ecran__tete"><h3>E-mail : un jeton de l’API a été créé à votre nom</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM22.3-email-alerte-un-jeton-a-ete-cree</span></div>
+    <p>La personne est prévenue quand un jeton est créé à son nom. <a href="EM22.3-email-alerte-un-jeton-a-ete-cree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM22.3-email-alerte-un-jeton-a-ete-cree-clair-1280.webp" alt="E-mail : un jeton de l’API a été créé à votre nom, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.3-email-alerte-un-jeton-a-ete-cree-sombre-1280.webp" alt="E-mail : un jeton de l’API a été créé à votre nom, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM22.3-email-alerte-un-jeton-a-ete-cree-clair-390.webp" alt="E-mail : un jeton de l’API a été créé à votre nom, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.3-email-alerte-un-jeton-a-ete-cree-sombre-390.webp" alt="E-mail : un jeton de l’API a été créé à votre nom, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM22.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM22.4 · E-mail : un jeton a été révoqué : Au créateur.</h3>
+  <section class="ecran" id="EM22.4-email-jeton-revoque">
+    <div class="ecran__tete"><h3>E-mail : un jeton de l’API a été révoqué</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM22.4-email-jeton-revoque</span></div>
+    <p>Le créateur est prévenu de la révocation de son jeton. <a href="EM22.4-email-jeton-revoque.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM22.4-email-jeton-revoque-clair-1280.webp" alt="E-mail : un jeton de l’API a été révoqué, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.4-email-jeton-revoque-sombre-1280.webp" alt="E-mail : un jeton de l’API a été révoqué, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM22.4-email-jeton-revoque-clair-390.webp" alt="E-mail : un jeton de l’API a été révoqué, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM22.4-email-jeton-revoque-sombre-390.webp" alt="E-mail : un jeton de l’API a été révoqué, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+<h2 class="groupe">Compléments de la partie 21</h2>
+  <p class="groupe__chapeau">Ce que la partie 21 n’a pas dessiné : le « À faire » d’un établissement, le menu de l’administrateur d’une sélection, la conservation du cabinet, l’attestation de départ « Garder jusqu’aux délais légaux ».</p>
+  <h3 id="sec-K-C21b.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.1 · « À faire » d’un établissement : Demandes nées d’une fiche et fiches à anonymiser, pour le responsable.</h3>
+  <section class="ecran" id="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser">
+    <div class="ecran__tete"><h3>Tableau de bord d’un établissement : demandes et fiches à anonymiser</h3><span class="etiquette">Ajout</span><span class="fichier">C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser</span></div>
+    <p>Le « À faire » d’un établissement pour son responsable : demandes nées d’une de ses fiches, fiches à anonymiser. <a href="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser"><h4>Tel qu’il est <a href="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html">Ouvrir la page</a> <span class="fichier">depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-K-C21b.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.2 · Menu de l’administrateur d’une sélection : Ce qu’il ouvre, ce qui reste fermé.</h3>
+  <section class="ecran" id="C21b.2-menu-de-l-administrateur-d-une-selection">
+    <div class="ecran__tete"><h3>Menu de l’administrateur d’une sélection d’établissements</h3><span class="etiquette">Nouvel écran</span><span class="fichier">C21b.2-menu-de-l-administrateur-d-une-selection</span></div>
+    <p>Le menu de l’espace de la société pour l’administrateur d’une sélection : ce qu’il ouvre, ce qui reste fermé. <a href="C21b.2-menu-de-l-administrateur-d-une-selection.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-K-C21b.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.3 · Conservation du cabinet : La vigilance anti-blanchiment, cinq ans après la fin de la relation.</h3>
+  <section class="ecran" id="C21b.3-donnees-personnelles-du-cabinet-conservation">
+    <div class="ecran__tete"><h3>Données personnelles du cabinet : conservation</h3><span class="etiquette">Ajout</span><span class="fichier">C21b.3-donnees-personnelles-du-cabinet-conservation</span></div>
+    <p>L’onglet « Conservation » du cabinet, avec la vigilance gardée cinq ans après la fin de la relation. <a href="C21b.3-donnees-personnelles-du-cabinet-conservation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-1280.webp" alt="Données personnelles du cabinet : conservation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-1280.webp" alt="Données personnelles du cabinet : conservation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-390.webp" alt="Données personnelles du cabinet : conservation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-390.webp" alt="Données personnelles du cabinet : conservation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-C21b.3-donnees-personnelles-du-cabinet-conservation"><h4>Tel qu’il est <a href="depart-C21b.3-donnees-personnelles-du-cabinet-conservation.html">Ouvrir la page</a> <span class="fichier">depart-C21b.3-donnees-personnelles-du-cabinet-conservation</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.3-donnees-personnelles-du-cabinet-conservation-clair-1280.webp" alt="Données personnelles du cabinet : conservation, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.3-donnees-personnelles-du-cabinet-conservation-clair-390.webp" alt="Données personnelles du cabinet : conservation, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-K-C21b.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.4 · PDF « Attestation de départ » : « Garder jusqu’aux délais légaux » : un « Gardé jusqu’au » par catégorie.</h3>
+  <section class="ecran" id="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux">
+    <div class="ecran__tete"><h3>PDF « Attestation de départ » : garder jusqu’aux délais légaux</h3><span class="etiquette">Nouvel écran</span><span class="fichier">C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux</span></div>
+    <p>L’aperçu du PDF de l’attestation de départ quand la société choisit de garder ses données jusqu’aux délais légaux. <a href="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux"><h4>Tel qu’il est <a href="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html">Ouvrir la page</a> <span class="fichier">depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+</main>
+</body>
+</html>

@@ -42,6 +42,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
 | Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |
+| Production comptable du cabinet : comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC | `production-comptable-du-cabinet.md` |
 | Démonstration publique : la maquette | `demonstration.md` |
 | Clients, produits, fournisseurs | `catalogue.md` |
 | Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |

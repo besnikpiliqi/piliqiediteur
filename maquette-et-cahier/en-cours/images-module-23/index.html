@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 23 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
+.depart h4{margin:0 0 10px;font-size:15px}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 23 · intégrations et paiement en ligne</h1>
+  <p class="chapeau">70 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (280 images, au facteur 2, plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 38 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E-E23.1">E23.1 · Fiche d’une facture</a></li>
+    <li><a href="#sec-E-E23.2">E23.2 · N7.3 · modèles d’e-mail « Envoi d’une facture » et « Relance »</a></li>
+    <li><a href="#sec-E-E23.3">E23.3 · Fenêtres « Envoyer par e-mail » et « Relancer »</a></li>
+    <li><a href="#sec-E-E23.6">E23.6 · Menu d’un établissement</a></li>
+    <li><a href="#sec-E-E23.7">E23.7 · « Banque » de la société et « Affecter une opération »</a></li>
+    <li><a href="#sec-E-E23.8">E23.8 · Fenêtre « Rembourser »</a></li>
+    <li><a href="#sec-E-E23.9">E23.9 · Tableaux de bord : « À faire »</a></li>
+    <li><a href="#sec-E-E23.10">E23.10 · Menu de la société</a></li>
+    <li><a href="#sec-E-E23.11">E23.11 · Journal d’audit de la société</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-F-F23.1">F23.1 · Liste des paiements et clôture du jour</a></li>
+    <li class="sommaire__groupe">Écrans modernisés</li>
+    <li><a href="#sec-R-R23.1">R23.1 · « Ventes et achats » du dossier</a></li>
+    <li><a href="#sec-R-R23.2">R23.2 · « Banque » du dossier</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N-N23.1">N23.1 · Page « Paiement en ligne » d’un établissement</a></li>
+    <li><a href="#sec-N-N23.2">N23.2 · Onglet « Notifications »</a></li>
+    <li><a href="#sec-N-N23.3">N23.3 · Page publique du lien de paiement</a></li>
+    <li><a href="#sec-N-N23.4">N23.4 · Pages de retour du prestataire</a></li>
+    <li><a href="#sec-N-N23.5">N23.5 · Page « Intégrations » de la société</a></li>
+    <li><a href="#sec-N-N23.6">N23.6 · Fenêtres du compte</a></li>
+    <li><a href="#sec-N-EM23.1">EM23.1 · E-mail : paiement en ligne contesté</a></li>
+    <li><a href="#sec-N-EM23.2">EM23.2 · E-mail : compte à reconnecter</a></li>
+    <li><a href="#sec-N-EM23.3">EM23.3 · E-mails : alerte de sécurité</a></li>
+  </ul>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Écran existant, ou déjà complété par une partie précédente, gardé tel qu’il est ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-E-E23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.1 · Fiche d’une facture : Le bouton « Lien de paiement », le bandeau d’attente, la section « Paiement en ligne », les fenêtres du lien, les refus et le délai de sept jours.</h3>
+  <section class="ecran" id="E23.1-fiche-facture-contestation">
+    <div class="ecran__tete"><h3>Fiche d’une facture : paiement en ligne contesté</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-contestation</span></div>
+    <p>Un paiement en ligne contesté : la contre-passation faite par PILIQI et la facture de nouveau due. <a href="E23.1-fiche-facture-contestation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-contestation-clair-1280.webp" alt="Fiche d’une facture : paiement en ligne contesté, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-contestation-sombre-1280.webp" alt="Fiche d’une facture : paiement en ligne contesté, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-contestation-clair-390.webp" alt="Fiche d’une facture : paiement en ligne contesté, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-contestation-sombre-390.webp" alt="Fiche d’une facture : paiement en ligne contesté, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-contestation"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-contestation.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-contestation</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-contestation-clair-1280.webp" alt="Fiche d’une facture : paiement en ligne contesté, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-contestation-clair-390.webp" alt="Fiche d’une facture : paiement en ligne contesté, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-fenetre-lien-cree">
+    <div class="ecran__tete"><h3>Fiche d’une facture : lien créé</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-fenetre-lien-cree</span></div>
+    <p>La fenêtre « Lien de paiement » : le lien montré une seule fois, avec « Copier le lien ». <a href="E23.1-fiche-facture-fenetre-lien-cree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-lien-cree-clair-1280.webp" alt="Fiche d’une facture : lien créé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-lien-cree-sombre-1280.webp" alt="Fiche d’une facture : lien créé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-lien-cree-clair-390.webp" alt="Fiche d’une facture : lien créé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-lien-cree-sombre-390.webp" alt="Fiche d’une facture : lien créé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-fenetre-lien-cree"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-fenetre-lien-cree.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-fenetre-lien-cree</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-fenetre-lien-cree-clair-1280.webp" alt="Fiche d’une facture : lien créé, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-fenetre-lien-cree-clair-390.webp" alt="Fiche d’une facture : lien créé, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-fenetre-nouveau-lien">
+    <div class="ecran__tete"><h3>Fiche d’une facture : fenêtre « Nouveau lien »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-fenetre-nouveau-lien</span></div>
+    <p>La fenêtre « Lien de paiement » : le nouveau lien remplace l’ouvert. <a href="E23.1-fiche-facture-fenetre-nouveau-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-nouveau-lien-clair-1280.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-nouveau-lien-sombre-1280.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-nouveau-lien-clair-390.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-fenetre-nouveau-lien-sombre-390.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-fenetre-nouveau-lien"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-fenetre-nouveau-lien.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-fenetre-nouveau-lien</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-fenetre-nouveau-lien-clair-1280.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-fenetre-nouveau-lien-clair-390.webp" alt="Fiche d’une facture : fenêtre « Nouveau lien », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-lien-devis-signe-hors-etablissement">
+    <div class="ecran__tete"><h3>Fiche d’une facture : lien refusé sous sept jours</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-lien-devis-signe-hors-etablissement</span></div>
+    <p>Un devis signé hors de l’établissement : le lien de paiement ne s’ouvre qu’au huitième jour. <a href="E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-lien-devis-signe-hors-etablissement-clair-1280.webp" alt="Fiche d’une facture : lien refusé sous sept jours, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-lien-devis-signe-hors-etablissement-sombre-1280.webp" alt="Fiche d’une facture : lien refusé sous sept jours, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-lien-devis-signe-hors-etablissement-clair-390.webp" alt="Fiche d’une facture : lien refusé sous sept jours, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-lien-devis-signe-hors-etablissement-sombre-390.webp" alt="Fiche d’une facture : lien refusé sous sept jours, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement-clair-1280.webp" alt="Fiche d’une facture : lien refusé sous sept jours, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement-clair-390.webp" alt="Fiche d’une facture : lien refusé sous sept jours, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-paiement-en-attente">
+    <div class="ecran__tete"><h3>Fiche d’une facture : paiement en ligne en attente</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-paiement-en-attente</span></div>
+    <p>Le bouton « Lien de paiement », le bandeau d’attente et la section « Paiement en ligne » de la fiche d’une facture. <a href="E23.1-fiche-facture-paiement-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-attente-clair-1280.webp" alt="Fiche d’une facture : paiement en ligne en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-attente-sombre-1280.webp" alt="Fiche d’une facture : paiement en ligne en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-attente-clair-390.webp" alt="Fiche d’une facture : paiement en ligne en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-attente-sombre-390.webp" alt="Fiche d’une facture : paiement en ligne en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-paiement-en-attente"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-paiement-en-attente.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-paiement-en-attente</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-paiement-en-attente-clair-1280.webp" alt="Fiche d’une facture : paiement en ligne en attente, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-paiement-en-attente-clair-390.webp" alt="Fiche d’une facture : paiement en ligne en attente, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-paiement-en-ligne-recu">
+    <div class="ecran__tete"><h3>Fiche d’une facture : payée en ligne</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-paiement-en-ligne-recu</span></div>
+    <p>Une facture soldée par un paiement en ligne : la ligne « Paiement en ligne » sans « Contre-passer » et le lien fermé « Payé ». <a href="E23.1-fiche-facture-paiement-en-ligne-recu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-ligne-recu-clair-1280.webp" alt="Fiche d’une facture : payée en ligne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-ligne-recu-sombre-1280.webp" alt="Fiche d’une facture : payée en ligne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-ligne-recu-clair-390.webp" alt="Fiche d’une facture : payée en ligne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-paiement-en-ligne-recu-sombre-390.webp" alt="Fiche d’une facture : payée en ligne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-paiement-en-ligne-recu"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-paiement-en-ligne-recu.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-paiement-en-ligne-recu</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-paiement-en-ligne-recu-clair-1280.webp" alt="Fiche d’une facture : payée en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-paiement-en-ligne-recu-clair-390.webp" alt="Fiche d’une facture : payée en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-fiche-facture-remboursement-a-noter">
+    <div class="ecran__tete"><h3>Fiche d’une facture : remboursement à noter</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-remboursement-a-noter</span></div>
+    <p>Le remboursement signalé par le prestataire : la ligne « à noter », « Noter le remboursement » et l’alerte sans avoir. <a href="E23.1-fiche-facture-remboursement-a-noter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-clair-1280.webp" alt="Fiche d’une facture : remboursement à noter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-sombre-1280.webp" alt="Fiche d’une facture : remboursement à noter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-clair-390.webp" alt="Fiche d’une facture : remboursement à noter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-sombre-390.webp" alt="Fiche d’une facture : remboursement à noter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-fiche-facture-remboursement-a-noter"><h4>Tel qu’il est <a href="depart-E23.1-fiche-facture-remboursement-a-noter.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-fiche-facture-remboursement-a-noter</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-remboursement-a-noter-clair-1280.webp" alt="Fiche d’une facture : remboursement à noter, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-fiche-facture-remboursement-a-noter-clair-390.webp" alt="Fiche d’une facture : remboursement à noter, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-lien-de-paiement-refus-compte-non-branche">
+    <div class="ecran__tete"><h3>Lien de paiement refusé : compte non branché</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-lien-de-paiement-refus-compte-non-branche</span></div>
+    <p>Le refus du serveur « Branchez d’abord le compte de paiement en ligne de l’établissement. ». <a href="E23.1-lien-de-paiement-refus-compte-non-branche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-compte-non-branche-clair-1280.webp" alt="Lien de paiement refusé : compte non branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-compte-non-branche-sombre-1280.webp" alt="Lien de paiement refusé : compte non branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-compte-non-branche-clair-390.webp" alt="Lien de paiement refusé : compte non branché, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-compte-non-branche-sombre-390.webp" alt="Lien de paiement refusé : compte non branché, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-lien-de-paiement-refus-compte-non-branche"><h4>Tel qu’il est <a href="depart-E23.1-lien-de-paiement-refus-compte-non-branche.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-lien-de-paiement-refus-compte-non-branche</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-compte-non-branche-clair-1280.webp" alt="Lien de paiement refusé : compte non branché, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-compte-non-branche-clair-390.webp" alt="Lien de paiement refusé : compte non branché, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-lien-de-paiement-refus-devis">
+    <div class="ecran__tete"><h3>Lien de paiement refusé : devis</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-lien-de-paiement-refus-devis</span></div>
+    <p>Le refus du serveur « Un devis ne se paie pas en ligne : transformez-le en facture. ». <a href="E23.1-lien-de-paiement-refus-devis.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-devis-clair-1280.webp" alt="Lien de paiement refusé : devis, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-devis-sombre-1280.webp" alt="Lien de paiement refusé : devis, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-devis-clair-390.webp" alt="Lien de paiement refusé : devis, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-devis-sombre-390.webp" alt="Lien de paiement refusé : devis, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-lien-de-paiement-refus-devis"><h4>Tel qu’il est <a href="depart-E23.1-lien-de-paiement-refus-devis.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-lien-de-paiement-refus-devis</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-devis-clair-1280.webp" alt="Lien de paiement refusé : devis, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-devis-clair-390.webp" alt="Lien de paiement refusé : devis, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.1-lien-de-paiement-refus-rien-a-payer">
+    <div class="ecran__tete"><h3>Lien de paiement refusé : facture soldée</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-lien-de-paiement-refus-rien-a-payer</span></div>
+    <p>Le refus du serveur « Cette facture n’a plus rien à payer. ». <a href="E23.1-lien-de-paiement-refus-rien-a-payer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-rien-a-payer-clair-1280.webp" alt="Lien de paiement refusé : facture soldée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-rien-a-payer-sombre-1280.webp" alt="Lien de paiement refusé : facture soldée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-rien-a-payer-clair-390.webp" alt="Lien de paiement refusé : facture soldée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.1-lien-de-paiement-refus-rien-a-payer-sombre-390.webp" alt="Lien de paiement refusé : facture soldée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.1-lien-de-paiement-refus-rien-a-payer"><h4>Tel qu’il est <a href="depart-E23.1-lien-de-paiement-refus-rien-a-payer.html">Ouvrir la page</a> <span class="fichier">depart-E23.1-lien-de-paiement-refus-rien-a-payer</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-rien-a-payer-clair-1280.webp" alt="Lien de paiement refusé : facture soldée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.1-lien-de-paiement-refus-rien-a-payer-clair-390.webp" alt="Lien de paiement refusé : facture soldée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.2 · N7.3 · modèles d’e-mail « Envoi d’une facture » et « Relance » : Le bloc « Payer en ligne » de l’e-mail.</h3>
+  <section class="ecran" id="E23.2-modele-envoi-payer-en-ligne">
+    <div class="ecran__tete"><h3>E-mail : envoi d’une facture avec « Payer en ligne »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.2-modele-envoi-payer-en-ligne</span></div>
+    <p>Le bloc « Payer en ligne » dans l’aperçu du modèle « Envoi d’une facture ». <a href="E23.2-modele-envoi-payer-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.2-modele-envoi-payer-en-ligne-clair-1280.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.2-modele-envoi-payer-en-ligne-sombre-1280.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.2-modele-envoi-payer-en-ligne-clair-390.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.2-modele-envoi-payer-en-ligne-sombre-390.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.2-modele-envoi-payer-en-ligne"><h4>Tel qu’il est <a href="depart-E23.2-modele-envoi-payer-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.2-modele-envoi-payer-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.2-modele-envoi-payer-en-ligne-clair-1280.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.2-modele-envoi-payer-en-ligne-clair-390.webp" alt="E-mail : envoi d’une facture avec « Payer en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.2-modele-relance-payer-en-ligne">
+    <div class="ecran__tete"><h3>E-mail : relance avec « Payer en ligne »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.2-modele-relance-payer-en-ligne</span></div>
+    <p>Le bloc « Payer en ligne » dans l’aperçu du modèle « Relance ». <a href="E23.2-modele-relance-payer-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.2-modele-relance-payer-en-ligne-clair-1280.webp" alt="E-mail : relance avec « Payer en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.2-modele-relance-payer-en-ligne-sombre-1280.webp" alt="E-mail : relance avec « Payer en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.2-modele-relance-payer-en-ligne-clair-390.webp" alt="E-mail : relance avec « Payer en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.2-modele-relance-payer-en-ligne-sombre-390.webp" alt="E-mail : relance avec « Payer en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.2-modele-relance-payer-en-ligne"><h4>Tel qu’il est <a href="depart-E23.2-modele-relance-payer-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.2-modele-relance-payer-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.2-modele-relance-payer-en-ligne-clair-1280.webp" alt="E-mail : relance avec « Payer en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.2-modele-relance-payer-en-ligne-clair-390.webp" alt="E-mail : relance avec « Payer en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.3 · Fenêtres « Envoyer par e-mail » et « Relancer » : La case « Joindre le lien de paiement en ligne ».</h3>
+  <section class="ecran" id="E23.3-facture-envoyer-par-e-mail-lien">
+    <div class="ecran__tete"><h3>Envoyer par e-mail : joindre le lien de paiement</h3><span class="etiquette">Ajout</span><span class="fichier">E23.3-facture-envoyer-par-e-mail-lien</span></div>
+    <p>La case « Joindre le lien de paiement en ligne » dans la fenêtre d’envoi d’une facture. <a href="E23.3-facture-envoyer-par-e-mail-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.3-facture-envoyer-par-e-mail-lien-clair-1280.webp" alt="Envoyer par e-mail : joindre le lien de paiement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.3-facture-envoyer-par-e-mail-lien-sombre-1280.webp" alt="Envoyer par e-mail : joindre le lien de paiement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.3-facture-envoyer-par-e-mail-lien-clair-390.webp" alt="Envoyer par e-mail : joindre le lien de paiement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.3-facture-envoyer-par-e-mail-lien-sombre-390.webp" alt="Envoyer par e-mail : joindre le lien de paiement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.3-facture-envoyer-par-e-mail-lien"><h4>Tel qu’il est <a href="depart-E23.3-facture-envoyer-par-e-mail-lien.html">Ouvrir la page</a> <span class="fichier">depart-E23.3-facture-envoyer-par-e-mail-lien</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.3-facture-envoyer-par-e-mail-lien-clair-1280.webp" alt="Envoyer par e-mail : joindre le lien de paiement, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.3-facture-envoyer-par-e-mail-lien-clair-390.webp" alt="Envoyer par e-mail : joindre le lien de paiement, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.3-facture-relancer-lien">
+    <div class="ecran__tete"><h3>Relancer : joindre le lien de paiement</h3><span class="etiquette">Ajout</span><span class="fichier">E23.3-facture-relancer-lien</span></div>
+    <p>La case « Joindre le lien de paiement en ligne » dans la fenêtre « Relancer ». <a href="E23.3-facture-relancer-lien.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.3-facture-relancer-lien-clair-1280.webp" alt="Relancer : joindre le lien de paiement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.3-facture-relancer-lien-sombre-1280.webp" alt="Relancer : joindre le lien de paiement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.3-facture-relancer-lien-clair-390.webp" alt="Relancer : joindre le lien de paiement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.3-facture-relancer-lien-sombre-390.webp" alt="Relancer : joindre le lien de paiement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.3-facture-relancer-lien"><h4>Tel qu’il est <a href="depart-E23.3-facture-relancer-lien.html">Ouvrir la page</a> <span class="fichier">depart-E23.3-facture-relancer-lien</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.3-facture-relancer-lien-clair-1280.webp" alt="Relancer : joindre le lien de paiement, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.3-facture-relancer-lien-clair-390.webp" alt="Relancer : joindre le lien de paiement, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.6 · Menu d’un établissement : L’entrée « Paiement en ligne » du groupe « Paramètres ».</h3>
+  <section class="ecran" id="E23.6-menu-etablissement-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Menu d’un établissement : « Paiement en ligne »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.6-menu-etablissement-paiement-en-ligne</span></div>
+    <p>L’entrée « Paiement en ligne » du groupe « Paramètres », après « Relances », pour le propriétaire. <a href="E23.6-menu-etablissement-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.6-menu-etablissement-paiement-en-ligne-clair-1280.webp" alt="Menu d’un établissement : « Paiement en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.6-menu-etablissement-paiement-en-ligne-sombre-1280.webp" alt="Menu d’un établissement : « Paiement en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.6-menu-etablissement-paiement-en-ligne-clair-390.webp" alt="Menu d’un établissement : « Paiement en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.6-menu-etablissement-paiement-en-ligne-sombre-390.webp" alt="Menu d’un établissement : « Paiement en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.6-menu-etablissement-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-E23.6-menu-etablissement-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.6-menu-etablissement-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.6-menu-etablissement-paiement-en-ligne-clair-1280.webp" alt="Menu d’un établissement : « Paiement en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.6-menu-etablissement-paiement-en-ligne-clair-390.webp" alt="Menu d’un établissement : « Paiement en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.7 · « Banque » de la société et « Affecter une opération » : Les versements du prestataire à affecter et les paiements pas encore versés.</h3>
+  <section class="ecran" id="E23.7-affecter-versement-du-prestataire-attente">
+    <div class="ecran__tete"><h3>Affecter une opération : frais en attente</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-attente</span></div>
+    <p>Les frais du prestataire mis en attente en 4711, motif « Frais du prestataire, facture attendue ». <a href="E23.7-affecter-versement-du-prestataire-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-clair-1280.webp" alt="Affecter une opération : frais en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-sombre-1280.webp" alt="Affecter une opération : frais en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-clair-390.webp" alt="Affecter une opération : frais en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-sombre-390.webp" alt="Affecter une opération : frais en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-attente"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-attente.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-attente</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-attente-clair-1280.webp" alt="Affecter une opération : frais en attente, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-attente-clair-390.webp" alt="Affecter une opération : frais en attente, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.7-affecter-versement-du-prestataire-charge">
+    <div class="ecran__tete"><h3>Affecter une opération : frais vers la charge du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-charge</span></div>
+    <p>Les parts remplies d’un versement du prestataire, les frais vers la charge saisie. <a href="E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-charge"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-charge</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.7-affecter-versement-du-prestataire-choix">
+    <div class="ecran__tete"><h3>Affecter une opération : versement du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-choix</span></div>
+    <p>La part « Versement du prestataire de paiement en ligne » et la proposition « même montant ». <a href="E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-1280.webp" alt="Affecter une opération : versement du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-390.webp" alt="Affecter une opération : versement du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-choix"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-choix</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.7-banque-versements-du-prestataire">
+    <div class="ecran__tete"><h3>Banque : versements du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-banque-versements-du-prestataire</span></div>
+    <p>Les versements du prestataire à affecter et les paiements en ligne pas encore versés, dans « Banque ». <a href="E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-1280.webp" alt="Banque : versements du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-390.webp" alt="Banque : versements du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.7-banque-versements-du-prestataire"><h4>Tel qu’il est <a href="depart-E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-banque-versements-du-prestataire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.8 · Fenêtre « Rembourser » : La bulle du mode « Paiement en ligne » et la fenêtre préremplie par la note du remboursement.</h3>
+  <section class="ecran" id="E23.8-rembourser-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Rembourser : mode « Paiement en ligne »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.8-rembourser-paiement-en-ligne</span></div>
+    <p>La bulle qui dit où se fait le remboursement d’un paiement en ligne. <a href="E23.8-rembourser-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.8-rembourser-paiement-en-ligne-clair-1280.webp" alt="Rembourser : mode « Paiement en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.8-rembourser-paiement-en-ligne-sombre-1280.webp" alt="Rembourser : mode « Paiement en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.8-rembourser-paiement-en-ligne-clair-390.webp" alt="Rembourser : mode « Paiement en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.8-rembourser-paiement-en-ligne-sombre-390.webp" alt="Rembourser : mode « Paiement en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.8-rembourser-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-E23.8-rembourser-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.8-rembourser-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.8-rembourser-paiement-en-ligne-clair-1280.webp" alt="Rembourser : mode « Paiement en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.8-rembourser-paiement-en-ligne-clair-390.webp" alt="Rembourser : mode « Paiement en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.8-rembourser-prerempli-depuis-la-facture">
+    <div class="ecran__tete"><h3>Rembourser : prérempli depuis la facture</h3><span class="etiquette">Ajout</span><span class="fichier">E23.8-rembourser-prerempli-depuis-la-facture</span></div>
+    <p>La fenêtre « Rembourser » préremplie par la note du remboursement signalé. <a href="E23.8-rembourser-prerempli-depuis-la-facture.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.8-rembourser-prerempli-depuis-la-facture-clair-1280.webp" alt="Rembourser : prérempli depuis la facture, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.8-rembourser-prerempli-depuis-la-facture-sombre-1280.webp" alt="Rembourser : prérempli depuis la facture, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.8-rembourser-prerempli-depuis-la-facture-clair-390.webp" alt="Rembourser : prérempli depuis la facture, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.8-rembourser-prerempli-depuis-la-facture-sombre-390.webp" alt="Rembourser : prérempli depuis la facture, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.8-rembourser-prerempli-depuis-la-facture"><h4>Tel qu’il est <a href="depart-E23.8-rembourser-prerempli-depuis-la-facture.html">Ouvrir la page</a> <span class="fichier">depart-E23.8-rembourser-prerempli-depuis-la-facture</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.8-rembourser-prerempli-depuis-la-facture-clair-1280.webp" alt="Rembourser : prérempli depuis la facture, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.8-rembourser-prerempli-depuis-la-facture-clair-390.webp" alt="Rembourser : prérempli depuis la facture, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.9 · Tableaux de bord : « À faire » : Contestation, remboursement à noter, trop-perçu, compte à reconnecter, versements à affecter.</h3>
+  <section class="ecran" id="E23.9-a-faire-etablissement-proprietaire">
+    <div class="ecran__tete"><h3>« À faire » de l’établissement : propriétaire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.9-a-faire-etablissement-proprietaire</span></div>
+    <p>Les entrées du paiement en ligne dans l’« À faire » de l’établissement, vues par le propriétaire. <a href="E23.9-a-faire-etablissement-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-proprietaire-clair-1280.webp" alt="« À faire » de l’établissement : propriétaire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-proprietaire-sombre-1280.webp" alt="« À faire » de l’établissement : propriétaire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-proprietaire-clair-390.webp" alt="« À faire » de l’établissement : propriétaire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-proprietaire-sombre-390.webp" alt="« À faire » de l’établissement : propriétaire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.9-a-faire-etablissement-proprietaire"><h4>Tel qu’il est <a href="depart-E23.9-a-faire-etablissement-proprietaire.html">Ouvrir la page</a> <span class="fichier">depart-E23.9-a-faire-etablissement-proprietaire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.9-a-faire-etablissement-proprietaire-clair-1280.webp" alt="« À faire » de l’établissement : propriétaire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.9-a-faire-etablissement-proprietaire-clair-390.webp" alt="« À faire » de l’établissement : propriétaire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.9-a-faire-etablissement-responsable">
+    <div class="ecran__tete"><h3>« À faire » de l’établissement : responsable</h3><span class="etiquette">Ajout</span><span class="fichier">E23.9-a-faire-etablissement-responsable</span></div>
+    <p>Les entrées du paiement en ligne dans l’« À faire » de l’établissement, vues par le responsable. <a href="E23.9-a-faire-etablissement-responsable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-responsable-clair-1280.webp" alt="« À faire » de l’établissement : responsable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-responsable-sombre-1280.webp" alt="« À faire » de l’établissement : responsable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-responsable-clair-390.webp" alt="« À faire » de l’établissement : responsable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-etablissement-responsable-sombre-390.webp" alt="« À faire » de l’établissement : responsable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.9-a-faire-etablissement-responsable"><h4>Tel qu’il est <a href="depart-E23.9-a-faire-etablissement-responsable.html">Ouvrir la page</a> <span class="fichier">depart-E23.9-a-faire-etablissement-responsable</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.9-a-faire-etablissement-responsable-clair-1280.webp" alt="« À faire » de l’établissement : responsable, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.9-a-faire-etablissement-responsable-clair-390.webp" alt="« À faire » de l’établissement : responsable, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E23.9-a-faire-societe">
+    <div class="ecran__tete"><h3>« À faire » de la société : paiement en ligne</h3><span class="etiquette">Ajout</span><span class="fichier">E23.9-a-faire-societe</span></div>
+    <p>Les entrées du paiement en ligne dans l’« À faire » de la société : versements à affecter, notifications, établissement fermé. <a href="E23.9-a-faire-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.9-a-faire-societe-clair-1280.webp" alt="« À faire » de la société : paiement en ligne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-societe-sombre-1280.webp" alt="« À faire » de la société : paiement en ligne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.9-a-faire-societe-clair-390.webp" alt="« À faire » de la société : paiement en ligne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.9-a-faire-societe-sombre-390.webp" alt="« À faire » de la société : paiement en ligne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.9-a-faire-societe"><h4>Tel qu’il est <a href="depart-E23.9-a-faire-societe.html">Ouvrir la page</a> <span class="fichier">depart-E23.9-a-faire-societe</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.9-a-faire-societe-clair-1280.webp" alt="« À faire » de la société : paiement en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.9-a-faire-societe-clair-390.webp" alt="« À faire » de la société : paiement en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.10 · Menu de la société : L’entrée « Intégrations ».</h3>
+  <section class="ecran" id="E23.10-menu-societe-integrations">
+    <div class="ecran__tete"><h3>Menu de la société : « Intégrations »</h3><span class="etiquette">Ajout</span><span class="fichier">E23.10-menu-societe-integrations</span></div>
+    <p>L’entrée « Intégrations » du menu de l’espace de la société. <a href="E23.10-menu-societe-integrations.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.10-menu-societe-integrations-clair-1280.webp" alt="Menu de la société : « Intégrations », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.10-menu-societe-integrations-sombre-1280.webp" alt="Menu de la société : « Intégrations », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.10-menu-societe-integrations-clair-390.webp" alt="Menu de la société : « Intégrations », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.10-menu-societe-integrations-sombre-390.webp" alt="Menu de la société : « Intégrations », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.10-menu-societe-integrations"><h4>Tel qu’il est <a href="depart-E23.10-menu-societe-integrations.html">Ouvrir la page</a> <span class="fichier">depart-E23.10-menu-societe-integrations</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.10-menu-societe-integrations-clair-1280.webp" alt="Menu de la société : « Intégrations », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.10-menu-societe-integrations-clair-390.webp" alt="Menu de la société : « Intégrations », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E23.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.11 · Journal d’audit de la société : Compte branché, coupé, secret changé, lien créé, lien retiré.</h3>
+  <section class="ecran" id="E23.11-journal-d-audit-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Journal d’audit : paiement en ligne</h3><span class="etiquette">Ajout</span><span class="fichier">E23.11-journal-d-audit-paiement-en-ligne</span></div>
+    <p>Les cinq entrées du paiement en ligne dans le journal d’audit de la société. <a href="E23.11-journal-d-audit-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E23.11-journal-d-audit-paiement-en-ligne-clair-1280.webp" alt="Journal d’audit : paiement en ligne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.11-journal-d-audit-paiement-en-ligne-sombre-1280.webp" alt="Journal d’audit : paiement en ligne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E23.11-journal-d-audit-paiement-en-ligne-clair-390.webp" alt="Journal d’audit : paiement en ligne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.11-journal-d-audit-paiement-en-ligne-sombre-390.webp" alt="Journal d’audit : paiement en ligne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E23.11-journal-d-audit-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-E23.11-journal-d-audit-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.11-journal-d-audit-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.11-journal-d-audit-paiement-en-ligne-clair-1280.webp" alt="Journal d’audit : paiement en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.11-journal-d-audit-paiement-en-ligne-clair-390.webp" alt="Journal d’audit : paiement en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans déjà dessinés ou de la maquette unique que la partie 23 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-F-F23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F23.1 · Liste des paiements et clôture du jour : Le mode « Paiement en ligne » manque au filtre des paiements et à la clôture.</h3>
+  <section class="ecran" id="F23.1-cloture-du-jour-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Clôture du jour : ligne « Paiement en ligne »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F23.1-cloture-du-jour-paiement-en-ligne</span></div>
+    <p>La ligne « Paiement en ligne » du tableau des encaissements d’une clôture, et le détail des paiements en ligne. <a href="F23.1-cloture-du-jour-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F23.1-cloture-du-jour-paiement-en-ligne-clair-1280.webp" alt="Clôture du jour : ligne « Paiement en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F23.1-cloture-du-jour-paiement-en-ligne-sombre-1280.webp" alt="Clôture du jour : ligne « Paiement en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F23.1-cloture-du-jour-paiement-en-ligne-clair-390.webp" alt="Clôture du jour : ligne « Paiement en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F23.1-cloture-du-jour-paiement-en-ligne-sombre-390.webp" alt="Clôture du jour : ligne « Paiement en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F23.1-cloture-du-jour-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-F23.1-cloture-du-jour-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-F23.1-cloture-du-jour-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F23.1-cloture-du-jour-paiement-en-ligne-clair-1280.webp" alt="Clôture du jour : ligne « Paiement en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F23.1-cloture-du-jour-paiement-en-ligne-clair-390.webp" alt="Clôture du jour : ligne « Paiement en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F23.1-paiements-liste-filtre-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Liste des paiements : filtre « Paiement en ligne »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F23.1-paiements-liste-filtre-paiement-en-ligne</span></div>
+    <p>Le filtre « Mode » de la liste des paiements sans « Paiement en ligne », corrigé, et les deux lignes de ce mode. <a href="F23.1-paiements-liste-filtre-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F23.1-paiements-liste-filtre-paiement-en-ligne-clair-1280.webp" alt="Liste des paiements : filtre « Paiement en ligne », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F23.1-paiements-liste-filtre-paiement-en-ligne-sombre-1280.webp" alt="Liste des paiements : filtre « Paiement en ligne », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F23.1-paiements-liste-filtre-paiement-en-ligne-clair-390.webp" alt="Liste des paiements : filtre « Paiement en ligne », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F23.1-paiements-liste-filtre-paiement-en-ligne-sombre-390.webp" alt="Liste des paiements : filtre « Paiement en ligne », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F23.1-paiements-liste-filtre-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-F23.1-paiements-liste-filtre-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-F23.1-paiements-liste-filtre-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F23.1-paiements-liste-filtre-paiement-en-ligne-clair-1280.webp" alt="Liste des paiements : filtre « Paiement en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F23.1-paiements-liste-filtre-paiement-en-ligne-clair-390.webp" alt="Liste des paiements : filtre « Paiement en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans modernisés</h2>
+  <p class="groupe__chapeau">Écrans de l’espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-R-R23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R23.1 · « Ventes et achats » du dossier : Le mode « Paiement en ligne » dans les journaux « Encaissements » et « Clôtures de caisse ».</h3>
+  <section class="ecran" id="R23.1-ventes-et-achats-clotures-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Ventes et achats : clôtures avec paiement en ligne</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.1-ventes-et-achats-clotures-paiement-en-ligne</span></div>
+    <p>La colonne « Paiement en ligne » du journal « Clôtures de caisse » du dossier. <a href="R23.1-ventes-et-achats-clotures-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-clotures-paiement-en-ligne-clair-1280.webp" alt="Ventes et achats : clôtures avec paiement en ligne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-clotures-paiement-en-ligne-sombre-1280.webp" alt="Ventes et achats : clôtures avec paiement en ligne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-clotures-paiement-en-ligne-clair-390.webp" alt="Ventes et achats : clôtures avec paiement en ligne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-clotures-paiement-en-ligne-sombre-390.webp" alt="Ventes et achats : clôtures avec paiement en ligne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne-clair-1280.webp" alt="Ventes et achats : clôtures avec paiement en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne-clair-390.webp" alt="Ventes et achats : clôtures avec paiement en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="R23.1-ventes-et-achats-encaissements-paiement-en-ligne">
+    <div class="ecran__tete"><h3>Ventes et achats : encaissements en ligne</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.1-ventes-et-achats-encaissements-paiement-en-ligne</span></div>
+    <p>Le mode « Paiement en ligne » dans le journal « Encaissements » du dossier : filtre, lignes, export. <a href="R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-1280.webp" alt="Ventes et achats : encaissements en ligne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-encaissements-paiement-en-ligne-sombre-1280.webp" alt="Ventes et achats : encaissements en ligne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-390.webp" alt="Ventes et achats : encaissements en ligne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.1-ventes-et-achats-encaissements-paiement-en-ligne-sombre-390.webp" alt="Ventes et achats : encaissements en ligne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-1280.webp" alt="Ventes et achats : encaissements en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-390.webp" alt="Ventes et achats : encaissements en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-R-R23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R23.2 · « Banque » du dossier : Le versement du prestataire proposé à l’affectation, puis affecté.</h3>
+  <section class="ecran" id="R23.2-banque-versement-du-prestataire-a-affecter">
+    <div class="ecran__tete"><h3>Banque du dossier : versement du prestataire à affecter</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-a-affecter</span></div>
+    <p>Le versement du prestataire proposé à l’affectation dans la banque d’un dossier tenu par le cabinet. <a href="R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement du prestataire à affecter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-390.webp" alt="Banque du dossier : versement du prestataire à affecter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-a-affecter"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-a-affecter</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="R23.2-banque-versement-du-prestataire-affecte">
+    <div class="ecran__tete"><h3>Banque du dossier : versement du prestataire affecté</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-affecte</span></div>
+    <p>L’opération affectée à un versement du prestataire, avec ses parts, dans la banque d’un dossier. <a href="R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement du prestataire affecté, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-1280.webp" alt="Banque du dossier : versement du prestataire affecté, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement du prestataire affecté, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-390.webp" alt="Banque du dossier : versement du prestataire affecté, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-affecte"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-affecte</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans, fenêtres, PDF, pages publiques et e-mails qui n’existent pas encore : marque « Nouvel écran ».</p>
+  <h3 id="sec-N-N23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.1 · Page « Paiement en ligne » d’un établissement : Les états du compte, la vue du responsable, la société suspendue, un poste reconnu, les versements.</h3>
+  <section class="ecran" id="N23.1-compte-a-reconnecter">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte à reconnecter</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-a-reconnecter</span></div>
+    <p>La carte « Compte chez le prestataire » : compte à reconnecter. <a href="N23.1-compte-a-reconnecter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-clair-1280.webp" alt="Paiement en ligne : compte à reconnecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-sombre-1280.webp" alt="Paiement en ligne : compte à reconnecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-clair-390.webp" alt="Paiement en ligne : compte à reconnecter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-sombre-390.webp" alt="Paiement en ligne : compte à reconnecter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-branche">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte branché</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-branche</span></div>
+    <p>La carte « Compte chez le prestataire » : compte branché. <a href="N23.1-compte-branche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-branche-clair-1280.webp" alt="Paiement en ligne : compte branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-branche-sombre-1280.webp" alt="Paiement en ligne : compte branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-branche-clair-390.webp" alt="Paiement en ligne : compte branché, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-branche-sombre-390.webp" alt="Paiement en ligne : compte branché, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-coupe">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte coupé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-coupe</span></div>
+    <p>La carte « Compte chez le prestataire » : compte coupé. <a href="N23.1-compte-coupe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-clair-1280.webp" alt="Paiement en ligne : compte coupé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-sombre-1280.webp" alt="Paiement en ligne : compte coupé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-clair-390.webp" alt="Paiement en ligne : compte coupé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-sombre-390.webp" alt="Paiement en ligne : compte coupé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-coupe-d-office">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte coupé d’office</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-coupe-d-office</span></div>
+    <p>Le compte coupé d’office à la fermeture d’un établissement. <a href="N23.1-compte-coupe-d-office.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-d-office-clair-1280.webp" alt="Paiement en ligne : compte coupé d’office, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-d-office-sombre-1280.webp" alt="Paiement en ligne : compte coupé d’office, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-d-office-clair-390.webp" alt="Paiement en ligne : compte coupé d’office, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-coupe-d-office-sombre-390.webp" alt="Paiement en ligne : compte coupé d’office, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-en-attente-de-verification">
+    <div class="ecran__tete"><h3>Paiement en ligne : en attente de vérification</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-en-attente-de-verification</span></div>
+    <p>La carte « Compte chez le prestataire » : en attente de vérification. <a href="N23.1-compte-en-attente-de-verification.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-clair-1280.webp" alt="Paiement en ligne : en attente de vérification, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-sombre-1280.webp" alt="Paiement en ligne : en attente de vérification, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-clair-390.webp" alt="Paiement en ligne : en attente de vérification, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-sombre-390.webp" alt="Paiement en ligne : en attente de vérification, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-en-erreur">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte en erreur</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-en-erreur</span></div>
+    <p>La carte « Compte chez le prestataire » : compte en erreur. <a href="N23.1-compte-en-erreur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-en-erreur-clair-1280.webp" alt="Paiement en ligne : compte en erreur, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-en-erreur-sombre-1280.webp" alt="Paiement en ligne : compte en erreur, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-en-erreur-clair-390.webp" alt="Paiement en ligne : compte en erreur, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-en-erreur-sombre-390.webp" alt="Paiement en ligne : compte en erreur, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-non-branche">
+    <div class="ecran__tete"><h3>Paiement en ligne : compte non branché</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-non-branche</span></div>
+    <p>La carte « Compte chez le prestataire » : compte non branché. <a href="N23.1-compte-non-branche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-non-branche-clair-1280.webp" alt="Paiement en ligne : compte non branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-non-branche-sombre-1280.webp" alt="Paiement en ligne : compte non branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-non-branche-clair-390.webp" alt="Paiement en ligne : compte non branché, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-non-branche-sombre-390.webp" alt="Paiement en ligne : compte non branché, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-poste-reconnu">
+    <div class="ecran__tete"><h3>Paiement en ligne : poste reconnu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-poste-reconnu</span></div>
+    <p>Le refus du branchement depuis un poste reconnu. <a href="N23.1-compte-poste-reconnu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-poste-reconnu-clair-1280.webp" alt="Paiement en ligne : poste reconnu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-poste-reconnu-sombre-1280.webp" alt="Paiement en ligne : poste reconnu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-poste-reconnu-clair-390.webp" alt="Paiement en ligne : poste reconnu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-poste-reconnu-sombre-390.webp" alt="Paiement en ligne : poste reconnu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-societe-suspendue">
+    <div class="ecran__tete"><h3>Paiement en ligne : société suspendue</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-societe-suspendue</span></div>
+    <p>Le compte d’un établissement dont la société est suspendue. <a href="N23.1-compte-societe-suspendue.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-societe-suspendue-clair-1280.webp" alt="Paiement en ligne : société suspendue, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-societe-suspendue-sombre-1280.webp" alt="Paiement en ligne : société suspendue, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-societe-suspendue-clair-390.webp" alt="Paiement en ligne : société suspendue, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-societe-suspendue-sombre-390.webp" alt="Paiement en ligne : société suspendue, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-compte-vue-du-responsable">
+    <div class="ecran__tete"><h3>Paiement en ligne : vue du responsable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-vue-du-responsable</span></div>
+    <p>La page « Paiement en ligne » vue par un responsable, sans bouton. <a href="N23.1-compte-vue-du-responsable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-compte-vue-du-responsable-clair-1280.webp" alt="Paiement en ligne : vue du responsable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-vue-du-responsable-sombre-1280.webp" alt="Paiement en ligne : vue du responsable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-compte-vue-du-responsable-clair-390.webp" alt="Paiement en ligne : vue du responsable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-compte-vue-du-responsable-sombre-390.webp" alt="Paiement en ligne : vue du responsable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.1-versements">
+    <div class="ecran__tete"><h3>Paiement en ligne : versements</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-versements</span></div>
+    <p>L’onglet « Versements » du compte. <a href="N23.1-versements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.1-versements-clair-1280.webp" alt="Paiement en ligne : versements, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-versements-sombre-1280.webp" alt="Paiement en ligne : versements, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.1-versements-clair-390.webp" alt="Paiement en ligne : versements, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.1-versements-sombre-390.webp" alt="Paiement en ligne : versements, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.7-page-introuvable">
+    <div class="ecran__tete"><h3>Page introuvable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.7-page-introuvable</span></div>
+    <p>La page « Page introuvable. » du panneau. <a href="N23.7-page-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.7-page-introuvable-clair-1280.webp" alt="Page introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.7-page-introuvable-sombre-1280.webp" alt="Page introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.7-page-introuvable-clair-390.webp" alt="Page introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.7-page-introuvable-sombre-390.webp" alt="Page introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.7-page-non-ouverte-a-votre-compte">
+    <div class="ecran__tete"><h3>Paiement en ligne : page non ouverte</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.7-page-non-ouverte-a-votre-compte</span></div>
+    <p>Le refus d’un compte sans accès à la page. <a href="N23.7-page-non-ouverte-a-votre-compte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.7-page-non-ouverte-a-votre-compte-clair-1280.webp" alt="Paiement en ligne : page non ouverte, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.7-page-non-ouverte-a-votre-compte-sombre-1280.webp" alt="Paiement en ligne : page non ouverte, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.7-page-non-ouverte-a-votre-compte-clair-390.webp" alt="Paiement en ligne : page non ouverte, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.7-page-non-ouverte-a-votre-compte-sombre-390.webp" alt="Paiement en ligne : page non ouverte, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.2 · Onglet « Notifications » : Les notifications réduites, avec leurs filtres, et l’état vide.</h3>
+  <section class="ecran" id="N23.2-notifications">
+    <div class="ecran__tete"><h3>Paiement en ligne : notifications</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.2-notifications</span></div>
+    <p>Les notifications du compte, réduites, avec leurs filtres. <a href="N23.2-notifications.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.2-notifications-clair-1280.webp" alt="Paiement en ligne : notifications, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.2-notifications-sombre-1280.webp" alt="Paiement en ligne : notifications, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.2-notifications-clair-390.webp" alt="Paiement en ligne : notifications, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.2-notifications-sombre-390.webp" alt="Paiement en ligne : notifications, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.2-notifications-vide">
+    <div class="ecran__tete"><h3>Paiement en ligne : aucune notification</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.2-notifications-vide</span></div>
+    <p>L’onglet « Notifications » vide. <a href="N23.2-notifications-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.2-notifications-vide-clair-1280.webp" alt="Paiement en ligne : aucune notification, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.2-notifications-vide-sombre-1280.webp" alt="Paiement en ligne : aucune notification, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.2-notifications-vide-clair-390.webp" alt="Paiement en ligne : aucune notification, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.2-notifications-vide-sombre-390.webp" alt="Paiement en ligne : aucune notification, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N23.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.3 · Page publique du lien de paiement : À payer, en attente, payée, réglée autrement, expirée, sept jours, indisponible, introuvable, puis la page du prestataire fictif.</h3>
+  <section class="ecran" id="N23.3-page-du-prestataire">
+    <div class="ecran__tete"><h3>Page du prestataire de paiement (fictif)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-du-prestataire</span></div>
+    <p>La page du prestataire fictif, où le client paie. <a href="N23.3-page-du-prestataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-du-prestataire-clair-1280.webp" alt="Page du prestataire de paiement (fictif), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-du-prestataire-sombre-1280.webp" alt="Page du prestataire de paiement (fictif), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-du-prestataire-clair-390.webp" alt="Page du prestataire de paiement (fictif), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-du-prestataire-sombre-390.webp" alt="Page du prestataire de paiement (fictif), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-a-payer">
+    <div class="ecran__tete"><h3>Lien de paiement : à payer</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-a-payer</span></div>
+    <p>La page publique du lien, facture à payer. <a href="N23.3-page-publique-a-payer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-a-payer-clair-1280.webp" alt="Lien de paiement : à payer, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-a-payer-sombre-1280.webp" alt="Lien de paiement : à payer, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-a-payer-clair-390.webp" alt="Lien de paiement : à payer, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-a-payer-sombre-390.webp" alt="Lien de paiement : à payer, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-en-attente">
+    <div class="ecran__tete"><h3>Lien de paiement : paiement en attente</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-en-attente</span></div>
+    <p>La page du lien, paiement en attente de confirmation. <a href="N23.3-page-publique-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-en-attente-clair-1280.webp" alt="Lien de paiement : paiement en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-en-attente-sombre-1280.webp" alt="Lien de paiement : paiement en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-en-attente-clair-390.webp" alt="Lien de paiement : paiement en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-en-attente-sombre-390.webp" alt="Lien de paiement : paiement en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-expiree">
+    <div class="ecran__tete"><h3>Lien de paiement : lien expiré</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-expiree</span></div>
+    <p>La page d’un lien expiré. <a href="N23.3-page-publique-expiree.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-expiree-clair-1280.webp" alt="Lien de paiement : lien expiré, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-expiree-sombre-1280.webp" alt="Lien de paiement : lien expiré, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-expiree-clair-390.webp" alt="Lien de paiement : lien expiré, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-expiree-sombre-390.webp" alt="Lien de paiement : lien expiré, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-indisponible">
+    <div class="ecran__tete"><h3>Lien de paiement : paiement indisponible</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-indisponible</span></div>
+    <p>La page du lien quand le paiement en ligne est indisponible. <a href="N23.3-page-publique-indisponible.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-indisponible-clair-1280.webp" alt="Lien de paiement : paiement indisponible, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-indisponible-sombre-1280.webp" alt="Lien de paiement : paiement indisponible, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-indisponible-clair-390.webp" alt="Lien de paiement : paiement indisponible, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-indisponible-sombre-390.webp" alt="Lien de paiement : paiement indisponible, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-introuvable">
+    <div class="ecran__tete"><h3>Lien de paiement : lien introuvable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-introuvable</span></div>
+    <p>La page « Lien introuvable ». <a href="N23.3-page-publique-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-introuvable-clair-1280.webp" alt="Lien de paiement : lien introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-introuvable-sombre-1280.webp" alt="Lien de paiement : lien introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-introuvable-clair-390.webp" alt="Lien de paiement : lien introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-introuvable-sombre-390.webp" alt="Lien de paiement : lien introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-payee">
+    <div class="ecran__tete"><h3>Lien de paiement : facture payée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-payee</span></div>
+    <p>La page du lien, facture payée. <a href="N23.3-page-publique-payee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-payee-clair-1280.webp" alt="Lien de paiement : facture payée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-payee-sombre-1280.webp" alt="Lien de paiement : facture payée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-payee-clair-390.webp" alt="Lien de paiement : facture payée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-payee-sombre-390.webp" alt="Lien de paiement : facture payée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-reglee-autrement">
+    <div class="ecran__tete"><h3>Lien de paiement : facture réglée autrement</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-reglee-autrement</span></div>
+    <p>La page du lien, facture réglée autrement. <a href="N23.3-page-publique-reglee-autrement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-reglee-autrement-clair-1280.webp" alt="Lien de paiement : facture réglée autrement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-reglee-autrement-sombre-1280.webp" alt="Lien de paiement : facture réglée autrement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-reglee-autrement-clair-390.webp" alt="Lien de paiement : facture réglée autrement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-reglee-autrement-sombre-390.webp" alt="Lien de paiement : facture réglée autrement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.3-page-publique-sept-jours">
+    <div class="ecran__tete"><h3>Lien de paiement : devis signé hors de l’établissement</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.3-page-publique-sept-jours</span></div>
+    <p>La page du lien avant le huitième jour d’un devis signé hors de l’établissement. <a href="N23.3-page-publique-sept-jours.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.3-page-publique-sept-jours-clair-1280.webp" alt="Lien de paiement : devis signé hors de l’établissement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-sept-jours-sombre-1280.webp" alt="Lien de paiement : devis signé hors de l’établissement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.3-page-publique-sept-jours-clair-390.webp" alt="Lien de paiement : devis signé hors de l’établissement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.3-page-publique-sept-jours-sombre-390.webp" alt="Lien de paiement : devis signé hors de l’établissement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N23.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.4 · Pages de retour du prestataire : Paiement réussi, en attente, non fait.</h3>
+  <section class="ecran" id="N23.4-retour-en-attente">
+    <div class="ecran__tete"><h3>Retour du prestataire : paiement en attente</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-en-attente</span></div>
+    <p>Le retour d’un paiement en attente de confirmation. <a href="N23.4-retour-en-attente.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-1280.webp" alt="Retour du prestataire : paiement en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-1280.webp" alt="Retour du prestataire : paiement en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-390.webp" alt="Retour du prestataire : paiement en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-390.webp" alt="Retour du prestataire : paiement en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.4-retour-refuse">
+    <div class="ecran__tete"><h3>Retour du prestataire : paiement non fait</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-refuse</span></div>
+    <p>Le retour d’un paiement non fait. <a href="N23.4-retour-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-1280.webp" alt="Retour du prestataire : paiement non fait, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-1280.webp" alt="Retour du prestataire : paiement non fait, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-390.webp" alt="Retour du prestataire : paiement non fait, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-390.webp" alt="Retour du prestataire : paiement non fait, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.4-retour-reussi">
+    <div class="ecran__tete"><h3>Retour du prestataire : paiement réussi</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-reussi</span></div>
+    <p>Le retour après un paiement fait. <a href="N23.4-retour-reussi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-1280.webp" alt="Retour du prestataire : paiement réussi, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-1280.webp" alt="Retour du prestataire : paiement réussi, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-390.webp" alt="Retour du prestataire : paiement réussi, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-390.webp" alt="Retour du prestataire : paiement réussi, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N23.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.5 · Page « Intégrations » de la société : Les cartes du paiement en ligne, de la plateforme agréée et de la banque.</h3>
+  <section class="ecran" id="N23.5-integrations-administrateur">
+    <div class="ecran__tete"><h3>Intégrations : vue d’un administrateur</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.5-integrations-administrateur</span></div>
+    <p>La page « Intégrations » de la société : paiement en ligne, plateforme agréée, banque. <a href="N23.5-integrations-administrateur.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.5-integrations-administrateur-clair-1280.webp" alt="Intégrations : vue d’un administrateur, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.5-integrations-administrateur-sombre-1280.webp" alt="Intégrations : vue d’un administrateur, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.5-integrations-administrateur-clair-390.webp" alt="Intégrations : vue d’un administrateur, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.5-integrations-administrateur-sombre-390.webp" alt="Intégrations : vue d’un administrateur, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.5-integrations-proprietaire">
+    <div class="ecran__tete"><h3>Intégrations : vue du propriétaire</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.5-integrations-proprietaire</span></div>
+    <p>La page « Intégrations » de la société : paiement en ligne, plateforme agréée, banque. <a href="N23.5-integrations-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.5-integrations-proprietaire-clair-1280.webp" alt="Intégrations : vue du propriétaire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.5-integrations-proprietaire-sombre-1280.webp" alt="Intégrations : vue du propriétaire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.5-integrations-proprietaire-clair-390.webp" alt="Intégrations : vue du propriétaire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.5-integrations-proprietaire-sombre-390.webp" alt="Intégrations : vue du propriétaire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N23.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.6 · Fenêtres du compte : Brancher, titulaire refusé, double authentification, changer le secret, couper.</h3>
+  <section class="ecran" id="N23.6-fenetre-brancher-le-compte">
+    <div class="ecran__tete"><h3>Brancher le compte : fenêtre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.6-fenetre-brancher-le-compte</span></div>
+    <p>La fenêtre « Brancher le compte ». <a href="N23.6-fenetre-brancher-le-compte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-le-compte-clair-1280.webp" alt="Brancher le compte : fenêtre, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-le-compte-sombre-1280.webp" alt="Brancher le compte : fenêtre, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-le-compte-clair-390.webp" alt="Brancher le compte : fenêtre, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-le-compte-sombre-390.webp" alt="Brancher le compte : fenêtre, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.6-fenetre-brancher-titulaire-refuse">
+    <div class="ecran__tete"><h3>Brancher le compte : titulaire refusé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.6-fenetre-brancher-titulaire-refuse</span></div>
+    <p>Le refus d’un compte au nom d’un autre titulaire. <a href="N23.6-fenetre-brancher-titulaire-refuse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-titulaire-refuse-clair-1280.webp" alt="Brancher le compte : titulaire refusé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-titulaire-refuse-sombre-1280.webp" alt="Brancher le compte : titulaire refusé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-titulaire-refuse-clair-390.webp" alt="Brancher le compte : titulaire refusé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-brancher-titulaire-refuse-sombre-390.webp" alt="Brancher le compte : titulaire refusé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.6-fenetre-changer-le-secret">
+    <div class="ecran__tete"><h3>Changer le secret des notifications</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.6-fenetre-changer-le-secret</span></div>
+    <p>La fenêtre « Changer le secret des notifications ». <a href="N23.6-fenetre-changer-le-secret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.6-fenetre-changer-le-secret-clair-1280.webp" alt="Changer le secret des notifications, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-changer-le-secret-sombre-1280.webp" alt="Changer le secret des notifications, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.6-fenetre-changer-le-secret-clair-390.webp" alt="Changer le secret des notifications, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-changer-le-secret-sombre-390.webp" alt="Changer le secret des notifications, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.6-fenetre-couper-le-compte">
+    <div class="ecran__tete"><h3>Couper le compte : fenêtre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.6-fenetre-couper-le-compte</span></div>
+    <p>La fenêtre « Couper le compte ». <a href="N23.6-fenetre-couper-le-compte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.6-fenetre-couper-le-compte-clair-1280.webp" alt="Couper le compte : fenêtre, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-couper-le-compte-sombre-1280.webp" alt="Couper le compte : fenêtre, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.6-fenetre-couper-le-compte-clair-390.webp" alt="Couper le compte : fenêtre, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-couper-le-compte-sombre-390.webp" alt="Couper le compte : fenêtre, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N23.6-fenetre-double-authentification">
+    <div class="ecran__tete"><h3>Double authentification redemandée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.6-fenetre-double-authentification</span></div>
+    <p>La confirmation du code avant un geste sur le compte. <a href="N23.6-fenetre-double-authentification.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N23.6-fenetre-double-authentification-clair-1280.webp" alt="Double authentification redemandée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-double-authentification-sombre-1280.webp" alt="Double authentification redemandée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N23.6-fenetre-double-authentification-clair-390.webp" alt="Double authentification redemandée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.6-fenetre-double-authentification-sombre-390.webp" alt="Double authentification redemandée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM23.1 · E-mail : paiement en ligne contesté : Au propriétaire et au responsable.</h3>
+  <section class="ecran" id="EM23.1-email-paiement-en-ligne-conteste">
+    <div class="ecran__tete"><h3>E-mail : paiement en ligne contesté</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM23.1-email-paiement-en-ligne-conteste</span></div>
+    <p>Le propriétaire et le responsable sont prévenus d’une contestation. <a href="EM23.1-email-paiement-en-ligne-conteste.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM23.1-email-paiement-en-ligne-conteste-clair-1280.webp" alt="E-mail : paiement en ligne contesté, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.1-email-paiement-en-ligne-conteste-sombre-1280.webp" alt="E-mail : paiement en ligne contesté, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM23.1-email-paiement-en-ligne-conteste-clair-390.webp" alt="E-mail : paiement en ligne contesté, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.1-email-paiement-en-ligne-conteste-sombre-390.webp" alt="E-mail : paiement en ligne contesté, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM23.2 · E-mail : compte à reconnecter : Au propriétaire.</h3>
+  <section class="ecran" id="EM23.2-email-compte-a-reconnecter">
+    <div class="ecran__tete"><h3>E-mail : compte à reconnecter</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM23.2-email-compte-a-reconnecter</span></div>
+    <p>Le propriétaire est prévenu que le compte est à reconnecter. <a href="EM23.2-email-compte-a-reconnecter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM23.2-email-compte-a-reconnecter-clair-1280.webp" alt="E-mail : compte à reconnecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.2-email-compte-a-reconnecter-sombre-1280.webp" alt="E-mail : compte à reconnecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM23.2-email-compte-a-reconnecter-clair-390.webp" alt="E-mail : compte à reconnecter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.2-email-compte-a-reconnecter-sombre-390.webp" alt="E-mail : compte à reconnecter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM23.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM23.3 · E-mails : alerte de sécurité : Compte branché, compte coupé.</h3>
+  <section class="ecran" id="EM23.3-email-alerte-de-securite-branche">
+    <div class="ecran__tete"><h3>E-mail : alerte de sécurité, compte branché</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM23.3-email-alerte-de-securite-branche</span></div>
+    <p>Alerte de sécurité : un compte de paiement en ligne est branché. <a href="EM23.3-email-alerte-de-securite-branche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-branche-clair-1280.webp" alt="E-mail : alerte de sécurité, compte branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-branche-sombre-1280.webp" alt="E-mail : alerte de sécurité, compte branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-branche-clair-390.webp" alt="E-mail : alerte de sécurité, compte branché, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-branche-sombre-390.webp" alt="E-mail : alerte de sécurité, compte branché, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="EM23.3-email-alerte-de-securite-coupe">
+    <div class="ecran__tete"><h3>E-mail : alerte de sécurité, compte coupé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM23.3-email-alerte-de-securite-coupe</span></div>
+    <p>Alerte de sécurité : un compte de paiement en ligne est coupé. <a href="EM23.3-email-alerte-de-securite-coupe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-coupe-clair-1280.webp" alt="E-mail : alerte de sécurité, compte coupé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-coupe-sombre-1280.webp" alt="E-mail : alerte de sécurité, compte coupé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-coupe-clair-390.webp" alt="E-mail : alerte de sécurité, compte coupé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM23.3-email-alerte-de-securite-coupe-sombre-390.webp" alt="E-mail : alerte de sécurité, compte coupé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

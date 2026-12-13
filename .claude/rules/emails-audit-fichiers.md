@@ -50,11 +50,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le livre des recettes porte chaque remboursement noté en négatif, à sa date, avec son mode, les espèces distinguées ; le registre des achats reprend aussi les charges validées dont le type est un achat de marchandises, de denrées ou de fournitures (types de charge marqués « achat »), avec les mêmes colonnes et le mode de règlement quand PILIQI le connaît (Code de commerce, L. 123-28) (décision de Claude du 12/12/2026).
   - Les charges se choisissent par leur mois de TVA, validées seulement par défaut ou toutes :
     - celles d'un établissement pour qui y voit les charges ;
-    - celles de « Toute la société » pour qui les voit dans l'espace de la société, du cabinet ou, dans le panneau d'un établissement, pour l'expert-comptable déclaré.
+    - celles de « Toute la société » pour qui les voit dans l'espace de la société, l'expert-comptable déclaré compris, ou dans l'espace du cabinet ; jamais dans le panneau d'un établissement (décision de Claude, option recommandée, 13/12/2026).
   - Les pièces des charges vont, telles qu'enregistrées, dans le dossier « Charges » du ZIP ; une charge sans pièce est dite « Manquante » dans le récapitulatif.
   - La liste de ses téléchargements se relit d'elle-même tant que l'un d'eux est en préparation, et dit, au bout de deux minutes, que le service des tâches en arrière-plan doit tourner.
   - Le bouton du ZIP du mois de l'écran « Ventes et achats » passe par la même préparation : en arrière-plan, lien valable 7 jours, même récapitulatif.
-  - L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamais précochée, même pour un responsable), et pour le cabinet lié par le propriétaire du client.
+  - L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamais précochée, même pour un responsable), et, pour le cabinet lié et l'expert-comptable déclaré, par le propriétaire du client (pour l'expert-comptable déclaré, décision de l'éditeur du 12/12/2026).
   - Chacun ne reçoit que les documents qu'il peut voir ; chaque téléchargement s'inscrit au journal d'audit.
   - Les originaux des pièces reçues entrent dans le téléchargement, pour que la société puisse les présenter lors d'un contrôle.
 

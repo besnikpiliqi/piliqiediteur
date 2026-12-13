@@ -15,7 +15,7 @@
 - Modèle et scope : PieceDeCharge · BelongsToSociete
 - État : à changer : étude de la partie 20 (D2, C20.1, C20.9, M20.47)
 - Source : `charges-et-tva.md`, « Charges et TVA » (pièce d'une charge) ; `emails-audit-fichiers.md`, « Fichiers reçus » ; `cahier/4`, S26, R321, R324
-- Rôle : Un fichier de la pièce d'une charge de la société : l'original reçu tel quel, avec son empreinte et l'instant de sa réception, gardé dix ans, même retiré ou remplacé avant la validation.
+- Rôle : Un fichier de la pièce d'une charge de la société : l'original reçu tel quel, avec son empreinte et l'instant de sa réception, gardé dix ans, même retiré ou remplacé avant la validation, hors la suppression de sa charge non validée, qui l'efface avec elle (`caisse-et-clotures.md`, « Seules s'effacent » ; étude de la partie 21).
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -66,10 +66,10 @@
   - `pieces_de_charge_jamais_modifiees`
 - Ce que font ses déclencheurs : 
   - `charges_coherente_pieces` : une charge ne se valide pas sans au moins un fichier non retiré.
-  - `pieces_de_charge_effacees_avec_leur_charge_seulement` : refuse la suppression d'un fichier, sauf avec sa charge non validée, que qui l'a déposée ou qui valide supprime (`charges-et-tva.md`, ligne de l'éditeur) ; il remplace `pieces_de_charge_effacees_avant_la_validation`, qui laissait effacer un fichier seul : un fichier retiré ou remplacé est marqué, jamais effacé (C20.1).
+  - `pieces_de_charge_effacees_avec_leur_charge_seulement` : refuse la suppression d'un fichier, sauf avec sa charge non validée, que qui l'a déposée ou qui valide supprime (`charges-et-tva.md`, ligne de l'éditeur), dans la transaction qui supprime la charge, tous ses fichiers ensemble, retirés ou remplacés compris, chacun effacé du stockage après la transaction ; il remplace `pieces_de_charge_effacees_avant_la_validation`, qui laissait effacer un fichier seul : un fichier retiré ou remplacé d'une charge qui reste est marqué, jamais effacé (C20.1).
   - `pieces_de_charge_jamais_modifiees` : refuse toute modification, hors la marque du retrait ou du remplacement, posée une seule fois, et seulement tant que la charge n'est pas validée ; une charge validée ne change jamais, ni sa pièce : une pièce illisible se corrige par « Corriger », qui crée une charge nouvelle avec sa pièce.
 - Index : (charge_id, ordre), pour lire les fichiers d'une pièce dans leur ordre ; (societe_id, empreinte), pour refuser le même fichier sur deux charges que la personne voit (`developpement.md`, « Pièces et fournisseurs »).
-- Écart ouvert (étude de la partie 20) : la suppression d'une charge non validée, que permet la règle de l'éditeur, efface ses lignes de fichiers ; la règle des fichiers reçus, qui garde tout fichier reçu dix ans, garderait ses fichiers. Ce que deviennent les fichiers d'une charge supprimée attend la réponse de l'éditeur.
+- Écart de l'étude de la partie 20, tranché par l'étude de la partie 21 : les fichiers d'une charge supprimée avant sa validation s'effacent avec elle, seule la trace de la suppression restant au journal d'audit de la société, sans le contenu d'un fichier ; les fichiers d'une charge validée se gardent dix ans, comme elle (`caisse-et-clotures.md`, « Seules s'effacent », ligne des fichiers d'une charge supprimée ; `emails-audit-fichiers.md`, « Fichiers reçus » ; décision de Claude du 13/12/2026).
 - Écart repris du code d'aujourd'hui : la clé composée (societe_id, ajoutee_par) → users (societe_id, id), comme `charges.deposee_par`, refuse un compte d'un cabinet lié, que les règles laissent ajouter une charge et sa pièce et que le contrôle de la nuit admet ; il en va de même de `retiree_par` ; à trancher (clé simple gardée par son déclencheur et déclarée dans `0-controle-verifier-isolation.md`, ou ajout réservé aux comptes de la société).
 - Une pièce compte au plus dix fichiers non retirés ; l'action le contrôle dans la transaction qui relit la charge. Le fichier n'est écrit ici qu'une fois accepté par ses contrôles ; jusque-là, il attend dans `fichiers_en_controle_societe` (R324).
 - S26 est tranché et écrit (`cahier/4`, S26 et R321) : l'original se garde tel qu'il est reçu ; la note « à revoir après l'étude des points de loi » se ferme.

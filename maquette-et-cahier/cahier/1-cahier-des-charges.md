@@ -395,7 +395,7 @@ Ces mentions sont fixées par les articles R. 321-3 à R. 321-5 du code pénal. 
 - Espèces : un professionnel ne paie pas en espèces une somme de plus de 1 000 € (code monétaire et financier, art. L. 112-6 et D. 112-3). Au-delà de 1 000 €, aucune partie du prix ne se paie en espèces : on ne fractionne pas. L'amende peut atteindre 5 % des sommes payées en espèces, due par l'établissement et le vendeur ensemble (art. L. 112-7). Piliqi refuse un rachat de plus de 1 000 € réglé en espèces ; 1 000 € tout rond reste permis.
 - IMEI : Piliqi vérifie qu'il compte 15 chiffres et que sa clé de contrôle est juste. Un même IMEI ne s'inscrit pas deux fois. Ce contrôle est propre à Piliqi, la loi demande seulement une description qui permette de reconnaître l'objet.
 - TVA sur la marge : l'objet racheté entre au registre des objets avec son prix d'achat. À la revente, la marge se calcule depuis ce prix (EF-M08-15).
-- Données personnelles : la pièce d'identité du vendeur est une donnée personnelle, recueillie parce que la loi l'impose (RGPD, art. 6, 1, c). Seuls ceux qui tiennent ou contrôlent le livre la voient. Elle s'efface au bout des dix ans.
+- Données personnelles : l'identité du vendeur et les références de sa pièce d'identité (nature, numéro, date, autorité), jamais une copie de la pièce, sont des données personnelles, recueillies parce que la loi l'impose (RGPD, art. 6, 1, c). Seuls ceux qui tiennent ou contrôlent le livre les voient. Elles s'effacent dix ans après l'inscription, le jour anniversaire (D7 de l'étude de la partie 21 ; `caisse-et-clotures.md`, « Seules s'effacent »).
 - Bijoux et objets en or, argent ou platine : la douane impose ses propres règles, hors de cette section.
 
 **Rachat en lot.** Un même vendeur cède plusieurs objets pour un seul prix : Piliqi enregistre un seul vendeur et une seule pièce d'identité, puis une ligne par objet, chacune avec son numéro d'ordre, à la suite, vingt objets au plus. Chaque objet garde sa description et, pour un téléphone, son IMEI. Le prix total se répartit entre les objets : la somme des parts doit égaler le prix, et la marge de chaque objet se calcule sur sa part. Le plafond des espèces porte sur le prix total du lot : un lot de 1 050 € ne se paie pas en espèces, même si chaque objet vaut moins de 1 000 €.
@@ -1395,7 +1395,7 @@ L'assistant de reprise propose la correspondance des comptes et des journaux, co
 - Export complet par dossier : FEC de chaque exercice, balances, grands livres, plan comptable, tiers, immobilisations en CSV, déclarations et accusés, liasses, plaquettes.
 - Pièces : fichiers d'origine, avec un index CSV des liens entre pièces et écritures.
 - Révision : feuilles de travail et pièces en PDF.
-- Export de tout le cabinet en une fois, livré dans les 30 jours de la demande ; données supprimées ensuite avec une attestation.
+- Export de tout le cabinet en une fois, livré dans les 30 jours de la demande ; ensuite, au choix du cabinet, ses données s'effacent aussitôt sur son instruction écrite (« Effacer maintenant »), sinon chacune au terme de son délai légal, gardée jusque-là en lecture seule ; une attestation de départ dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand (`caisse-et-clotures.md`, « Seules s'effacent » ; `donnees-personnelles.md`, « Départ » ; D9 de l'étude de la partie 21).
 - Formats documentés et publiés, sans frais de sortie.
 
 ## 33. Recette : jeu d'essai SAS Atelier Morel

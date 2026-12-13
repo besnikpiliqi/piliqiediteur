@@ -208,6 +208,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `missions-du-cabinet.md` (« Où vivent la paie et la vie sociale »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
 
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Ce que PILIQI fait, nouveau point :** « Une société résiliée lit « Résiliée · conservation légale » ; son export complet livré, son propriétaire choisit, par la double authentification et le nom de la société retapé, « Effacer maintenant » ou « Garder jusqu'aux délais légaux », le choix par défaut ; effacée, elle garde sa ligne et celles de ses établissements, jamais supprimées, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement ; l'attestation de départ dit ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand (R348). »
+- **Règles, à compléter par :** « `donnees-personnelles.md` (« Départ », « Société suspendue, résiliée ou révoquée »), `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -2800,6 +2806,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (« Télécharger mes données », réponse de l'éditeur à la question Q10 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour : inscription, code du courrier, lien de l'expert-comptable, première connexion, mise en service de la double authentification, courrier recommandé, politique de confidentialité, « Télécharger mes données » dans le profil. Réponse en attente.
 
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le contrat de sous-traitance, annexe des conditions générales acceptée par le propriétaire, reprend les clauses types de la décision d'exécution (UE) 2021/915, avec l'autorisation générale des sous-traitants ultérieurs, leur liste publique et trente jours de préavis ; les demandes des personnes et le registre prérempli de la société se tiennent dans « Données personnelles » ; une demande reçue par l'éditeur pour les données d'une société se transmet à la seule société que la personne désigne (R340, R342, R343, R344). »
+- **Règles, à compléter par :** « `comptes-et-equipe.md` (« Données personnelles »), `donnees-personnelles.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
 **Question.** Comment PILIQI met-il ses conditions générales à disposition, garde-t-il la version acceptée et fait-il accepter une nouvelle version ?
@@ -2895,6 +2907,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q3, Q4 et Q5 de l'étude de la partie 2, `etudes/partie-02.md` : journal des connexions, témoin `postes_connus`, durée des sessions), écrites dans `emails-audit-fichiers.md` et `connexion-et-securite.md`. Réponse en attente.
 
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Ce que PILIQI fait, nouveau point :** « La liste fermée des effacements de « Caisse et clôtures » renvoie à ces durées (R347). »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
 ## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
 
 **Question.** Que doivent dire les pages publiques de PILIQI, faut-il un bandeau de consentement aux témoins, en quelle langue, et avec quelle accessibilité ?
@@ -2989,6 +3007,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La société doit-elle être prévenue de toute violation qui touche ses données, ou seulement de celles qui l'obligent elle-même à notifier ?
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Procédure de l'éditeur, écran du nouveau mot de passe imposé et colonne `doit_changer_mot_de_passe_le` à ajouter. Réponse en attente.
+
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Questions au professionnel, réponse proposée :** « La société est prévenue de toute violation qui touche les données que PILIQI traite pour elle, dans les 24 heures, par étapes, chaque avis gardé dans « Violations signalées » (R345). »
+- **Règles, à compléter par :** « `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
 
 ## R28 · Changement de l'adresse de connexion : prévenir l'ancienne, attendre avant un renouvellement
 
@@ -3725,6 +3749,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « Un client importé garde son origine (date, fichier) et la source déclarée ; l'import d'un fichier venu d'une autre entreprise rappelle l'information des personnes dans le mois en nommant cette source (RGPD, art. 14) et exige « J'ai lu » ; le fichier s'efface trente jours après l'abandon ou l'application de l'import (R304). »
 - **Règles, à compléter par :** « `catalogue.md` (« Import »), `caisse-et-clotures.md` (« Conservation et effacements »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Ce que PILIQI fait, nouveau point :** « L'anonymisation est refusée tant que le client a une facture due, un devis envoyé sans réponse ou un brouillon ; une fiche se limite, avec son motif tiré de l'article 18, § 1, jusqu'à sa levée ; un client entrepreneur individuel s'anonymise comme un particulier, son SIREN restant ; le nom de contact d'un client professionnel s'efface trois ans après le dernier document, paiement ou changement de sa fiche ; l'export d'une personne se fait en CSV et en PDF dans un ZIP ; une demande se note, se suit et reçoit sa réponse dans « Données personnelles » de l'espace de la société (R340, R341). »
+- **Règles, à compléter par :** « `catalogue.md` (« Fiche d'un client »), `donnees-personnelles.md` (« Demandes des personnes », « Ce que fait chaque droit »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
 
 ## R47 · Fiche d'un fournisseur : SIREN, SIRET, n° de TVA, reconnaissance d'une facture reçue
 
@@ -7082,6 +7112,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « RGPD, art. 5, 9 et 88, lus sur cnil.fr le 13/12/2026 ; référentiel de la CNIL « Gestion des ressources humaines » (publié le 2 avril 2026, mis à jour le 20 mai 2026), lu le 13/12/2026 (R280). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
 
+**Complément du 13/12/2026 (étude de la partie 21).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le numéro de sécurité sociale n'est que dans les fichiers de paie déposés : PILIQI ne le lit, ne l'extrait, ne l'affiche ni ne le cherche jamais ; l'export des pièces de paie d'un salarié nommé, préparé par le gestionnaire de paie ou le signataire du dossier, ou par l'expert-comptable déclaré sous le partage « paie », suit « Données personnelles » (R346). »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Paie »), `donnees-personnelles.md` (« Données protégées », « Lectures permises hors portée »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
 ## R184 · Conservation de la vigilance anti-blanchiment : cinq ans après la fin de la relation, puis effacement
 
 **Question.** EQ5 gardait la vigilance d'un dossier dix ans, comme tout le dossier du cabinet, « à confirmer au regard du RGPD ». Combien de temps PILIQI la garde-t-il (C13.2 et M13.8 de `etudes/partie-13.md`) ?
@@ -9001,6 +9037,523 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (étude de complétude de la partie 20, lecture de A. 102 B-1 faite en écrivant ses règles). Règles écrites le 13/12/2026. Base : rien à changer. Maquette à mettre à jour (page d'aide de N20.1). Réponse d'un professionnel : en attente.
 
+## R340 · Les demandes des personnes : un registre de la société, une échéance, une réponse écrite
+
+**Question.** Où une société note-t-elle la demande d'une personne qui exerce ses droits, comment PILIQI en suit-il le délai, et que garde-t-il de la demande et de sa réponse (D1 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La société répond des données de son activité ; PILIQI l'aide sans répondre à sa place ni écrire à la personne.
+- La demande se note dans la page « Données personnelles » de l'espace de la société. Seuls le propriétaire et l'administrateur de tous les établissements y ont accès (Q21.1 a). Un responsable peut aussi la noter depuis la fiche d'un client, par « Noter une demande ».
+- Elle porte la personne, ses natures (accès, rectification, effacement, limitation, opposition, portabilité), sa date de réception et son canal.
+- L'échéance est la réception plus un mois, au même quantième, ou au dernier jour du mois qui n'en a pas, en jours civils de la société. Une prolongation de deux mois au plus se note avant l'échéance, avec son motif, et la lettre qui l'annonce se prépare.
+- États : « Reçue », « Prolongée », « Faite », « Faite en partie », « Refusée ». Une donnée gardée porte son motif.
+- La réponse est un PDF daté, téléchargé et envoyé par la société.
+- PILIQI ne demande ni ne garde aucune copie d'une pièce d'identité.
+- La demande et sa réponse s'effacent cinq ans après la réponse. L'export d'une personne s'efface au septième jour.
+
+**Pourquoi**
+
+- Le responsable répond « dans un délai d'un mois à compter de la réception de la demande », prolongeable de deux mois, la personne en étant informée dans le premier mois. Sans suite, il dit pourquoi, avec la réclamation à la CNIL et le recours au juge (RGPD, art. 12, § 3 et 4).
+- Une personne écrit à l'entreprise, seul responsable, et non à un établissement : la demande d'accès vise toutes ses données chez ce responsable (art. 15).
+- Un justificatif d'identité ne se demande qu'en cas de doute raisonnable (art. 12, § 6) ; la CNIL veut qu'il soit supprimé « dès qu'il a été fait droit à la demande ». Elle admet de garder la réponse « à des fins de preuve, dans la limite du délai de prescription applicable » (référentiel « Gestion des activités commerciales »).
+- Les actions personnelles se prescrivent par cinq ans (C. civ., art. 2224).
+- Les registres de la société et l'échéance au même quantième suivent le cas de référence du plan (reçue le 2027-01-31, échéance le 2027-02-28).
+
+**Ce que PILIQI fait**
+
+1. La page « Données personnelles » de l'espace de la société : la liste des demandes, leurs états et leurs échéances. La même page existe dans l'espace d'un cabinet, pour ses propres dossiers.
+2. « Noter une demande », depuis la page ou depuis la fiche d'un client.
+3. La fiche d'une demande offre :
+   - la recherche de la personne dans les établissements (IL21.1) ;
+   - l'export d'une personne (IL21.2) ;
+   - les gestes de chaque droit (R341) ;
+   - la prolongation et la réponse.
+4. L'« À faire » montre chaque demande ouverte. À huit jours de l'échéance, un e-mail prévient le propriétaire (EM21.1).
+5. La réponse en PDF dit ce qui a été fait, ce qui est gardé, pourquoi et jusqu'à quand ; elle rappelle la réclamation à la CNIL et le recours au juge.
+6. La fonction unique des effacements efface la demande et sa réponse cinq ans après la réponse, et l'export au septième jour.
+7. Règles : `donnees-personnelles.md` (« Demandes des personnes »), `caisse-et-clotures.md` (« Seules s'effacent »), `tableau-de-bord.md` (« Données personnelles, dans l'« À faire » »), `paiements-et-avoirs.md` (jetons).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 12, § 3, 4 et 6, et art. 15 : lus mot pour mot le 13/12/2026 par l'étude de la partie 21 (EUR-Lex, version française) ; relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre III), par extraits et reformulation de l'outil de lecture (« dans un délai d'un mois à compter de la réception de la demande »).
+- CNIL, référentiel « Gestion des activités commerciales » : passages sur l'exercice des droits et les pièces d'identité relus le 13/12/2026 par l'étude (copie de l'étude 20) ; durées relues le 13/12/2026 par recherche sur cnil.fr : données des clients utilisées pour la prospection gardées pendant la relation puis trois ans après sa fin, celles d'un prospect trois ans après la collecte ou le dernier contact, le référentiel étant du droit souple.
+- Code civil, art. 2224, édition du 29/07/2026 de codes.droit.org : lu le 13/12/2026 par l'étude seule, Légifrance refusant la lecture automatique.
+- Le calcul du mois au même quantième suit le plan ; le règlement (CEE, Euratom) n° 1182/71 sur les délais n'est pas relu : à confirmer.
+
+**Questions au professionnel**
+
+- Cinq ans après la réponse est-il la bonne durée de preuve d'une demande ?
+- Le délai d'un mois court-il de la réception, même quand la société doit d'abord lever un doute sur l'identité ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-21.md`, sous Q21.1 a ; étude de complétude de la partie 21). Règles écrites le 13/12/2026 (`donnees-personnelles.md`, « Demandes des personnes » ; `caisse-et-clotures.md`, « Seules s'effacent » ; `tableau-de-bord.md`). Base complétée (`demandes_personnes`, `exports_personnes`). Maquette à mettre à jour (N21.1 à N21.4, E21.1, E21.4). Réponse d'un professionnel : en attente.
+
+## R341 · Ce que fait chaque droit, personne par personne
+
+**Question.** Pour chaque personne dont PILIQI garde une donnée pour une société, que donnent l'accès, la rectification, l'effacement, la limitation, l'opposition et la portabilité, et que garde la loi (D2 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Accès et portabilité : l'export d'une personne, pour les établissements choisis, en CSV et en PDF dans un ZIP. Il contient :
+  - ses fiches (client, contact d'un fournisseur), avec l'origine d'une fiche créée par un import (date, source déclarée ; R304) ;
+  - la liste de ses documents avec leurs PDF (ventes, devis et leur page de réponse, contrats de location, séjours dont elle est le client) ;
+  - ses lignes du livre de police, pour qui lit le livre ;
+  - ses pièces de paie, pour qui lit la paie.
+- Rectification : la fiche se corrige. Un document émis ne change jamais : une erreur s'y corrige par un avoir et un nouveau document.
+- Effacement et opposition : la fiche s'anonymise. Ce que la loi oblige à garder reste, et la réponse le dit :
+  - les documents, dix ans ;
+  - l'identité du livre de police, dix ans après l'inscription ;
+  - les pièces de paie, dix ans ;
+  - les échanges, dix ans.
+- L'anonymisation est refusée tant que le client a une facture due, un devis envoyé sans réponse ou un brouillon (Q21.2 a).
+- Limitation : la fiche prend « Utilisation limitée », avec son motif choisi dans une liste fermée tirée de l'article 18, § 1, a à d (exactitude contestée, traitement illicite dont la personne refuse l'effacement, données gardées pour un droit en justice de la personne, opposition en cours d'examen). Elle ne se choisit plus sur un document nouveau, hors l'avoir d'un de ses documents, jusqu'à sa levée notée.
+- La fiche d'un client entrepreneur individuel s'anonymise comme celle d'un particulier, son SIREN restant.
+- Le nom de contact d'un client professionnel s'efface trois ans après le dernier document, paiement ou changement de la fiche.
+- La société prévient son cabinet lié ou son expert-comptable déclaré d'une rectification ou d'un effacement par un message. PILIQI le lui propose à la réponse.
+- Les autres personnes ont la même réponse : leurs données sont dans des documents que la loi garde, et l'export les montre.
+  - Cela vaut pour le salarié, le voyageur, le locataire, le signataire d'un devis, le destinataire d'un ticket et le membre d'une équipe nommé sur un document.
+  - Pour le membre d'une équipe, son compte relève de l'éditeur (`comptes-et-equipe.md`, « Données personnelles »).
+
+**Pourquoi**
+
+- L'effacement cède à l'obligation légale et à la défense d'un droit en justice (RGPD, art. 17, § 3, b et e).
+- La limitation suspend tout traitement hors la conservation (art. 18, § 1 et 2).
+- Des données qui ne viennent pas de la personne, l'accès donne « toute information disponible quant à leur source » (art. 15, § 1, g) : c'est l'origine d'un client importé.
+- La portabilité veut un format « structuré, couramment utilisé et lisible par machine » (art. 20, § 1) : le CSV l'est.
+- Le responsable notifie la rectification, l'effacement ou la limitation à chaque destinataire (art. 19).
+- L'opposition vaut contre un traitement fondé sur l'intérêt légitime (art. 21, § 1). PILIQI ne fait aucune prospection : l'opposition à la garde d'une fiche se traite comme son effacement.
+- Aucun texte ne fixe la durée du nom de contact d'un client professionnel.
+  - Le référentiel de la CNIL « Gestion des activités commerciales » garde les données nécessaires au contrat pendant la relation, puis en archive, sous une obligation légale ou pour la preuve, « dans la limite du délai de prescription applicable ».
+  - Il garde « les données des clients utilisées à des fins de prospection commerciale » « pendant la relation commerciale, puis pour une durée de trois ans à compter de la fin de la relation commerciale ».
+  - PILIQI ne fait aucune prospection : il reprend ces trois ans par analogie, la fin de la relation mesurée au dernier document, paiement ou changement de la fiche. Les documents, où le nom figure, restent dix ans.
+  - Le contact d'un fournisseur a le même délai, compté de l'archivage de sa fiche (R322).
+
+**Ce que PILIQI fait**
+
+1. La fiche d'une demande propose, pour chaque fiche trouvée, les gestes de ses natures.
+2. « Limiter l'utilisation » et « Lever la limitation » sur la fiche d'un client.
+3. La fiche d'un entrepreneur individuel s'anonymise quand la société le confirme dans la fenêtre du geste, cette confirmation inscrite au journal d'audit et jamais sur la fiche, que la liste fermée de ses champs (`catalogue.md`, « Fiche d'un client », ligne qui porte une décision de l'éditeur du 10/12/2026) ne laisse pas compléter ; elle n'entre pas dans « Fiches à anonymiser », réservée aux particuliers. Le nom de contact d'un client professionnel s'efface seul, à son terme.
+4. La réponse liste, par catégorie, ce qui est gardé et son texte de loi.
+5. Règles : `catalogue.md` (« Fiche d'un client »), `donnees-personnelles.md` (« Ce que fait chaque droit »), `caisse-et-clotures.md` (« Seules s'effacent »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 15, § 1, g, et art. 17 à 21 : lus mot pour mot le 13/12/2026 par l'étude de la partie 21 (EUR-Lex) ; art. 15, § 1, g, 17, § 3, b et e, 18, § 1, a à d, 19, 20, § 1, et 21, § 1, relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre III), par extraits et reformulation de l'outil de lecture.
+- CNIL, référentiel « Gestion des activités commerciales » : relu le 13/12/2026 (copie de l'étude 20, puis recherche sur cnil.fr), durées des données des clients et des prospects.
+- Code de commerce, L. 110-4, I : lu le 13/12/2026 dans l'extrait de la version de Légifrance (LEGIARTI000044072567) que donne la recherche, Légifrance refusant la lecture directe : « Les obligations nées à l'occasion de leur commerce entre commerçants ou entre commerçants et non-commerçants se prescrivent par cinq ans si elles ne sont pas soumises à des prescriptions spéciales plus courtes. »
+- Code de commerce, L. 123-22 : dix ans pour les documents comptables et les pièces justificatives, lu le 13/12/2026 par le BOFiP qui le cite (export 4868), l'édition de codes.droit.org étant trop lourde pour l'outil de lecture ; lu sur codes.droit.org (édition du 29/11/2026) par l'étude de la partie 15.
+- LPF, L. 102 B ; code pénal, R. 321-6-1 ; code du travail, L. 3243-4 : lus le 13/12/2026 par l'étude seule (codes.droit.org).
+
+**Questions au professionnel**
+
+- Un devis envoyé sans réponse justifie-t-il de refuser l'effacement, ou seulement une facture due ?
+- La limitation doit-elle empêcher aussi les relances d'une facture due ?
+- Trois ans après la fin de la relation conviennent-ils pour le nom de contact d'un client professionnel, ou faut-il cinq ans, la prescription des obligations entre commerçants ou entre commerçants et non-commerçants (C. com., L. 110-4, I, relu le 13/12/2026) ?
+- La confirmation de la société suffit-elle à traiter un client professionnel comme un entrepreneur individuel ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-21.md`, sous Q21.2 a ; étude de complétude de la partie 21). Règles écrites le 13/12/2026 (`catalogue.md`, `donnees-personnelles.md`, `caisse-et-clotures.md`). Base complétée (`clients`, `exports_personnes`). Maquette à mettre à jour (N21.3, E21.4). Réponse d'un professionnel : en attente.
+
+## R342 · Une demande qui arrive à l'éditeur
+
+**Question.** Que fait l'éditeur d'une demande qu'une personne lui adresse sur des données qu'une société tient dans PILIQI (D3 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Pour les données dont il est responsable (comptes, connexion, double authentification, vérification, preuve des conditions), l'éditeur répond lui-même dans le mois (`comptes-et-equipe.md`, « Données personnelles » : « avec une réponse dans le mois »).
+- Pour les données d'une société, il transmet la demande à la société que la personne nomme, désignée par son SIREN ou sa dénomination exacte. Elle arrive dans son « À faire », et un e-mail prévient le propriétaire (EM21.3).
+- Il ne cherche jamais la personne dans les données d'une société, ni dans plusieurs.
+- Il répond à la personne : « Si cette entreprise utilise PILIQI, nous lui avons transmis votre demande : c'est elle qui vous répond. »
+
+**Pourquoi**
+
+- Le sous-traitant aide le responsable à répondre aux demandes (RGPD, art. 28, § 3, e). Il ne traite que sur instruction (art. 28, § 3, a) : il ne fouille pas une société pour une personne.
+- La phrase ne dit pas si l'entreprise est sur PILIQI. Aucun écran ni aucun message ne laisse deviner l'existence d'une société (`CLAUDE.md`, « Produit »).
+
+**Ce que PILIQI fait**
+
+1. Une procédure de l'éditeur, « Transmettre une demande », dans son espace (partie 25) : SIREN ou dénomination, texte de la demande.
+2. La demande s'écrit dans l'« À faire » de la seule société désignée (IL21.6). La société la note ensuite comme toute demande (R340).
+3. Chaque transmission porte son jeton et s'inscrit au journal de l'éditeur. Règles : `donnees-personnelles.md` (« Demande reçue par l'éditeur », « Lectures permises hors portée ») ; `isolation-et-lectures.md` (renvoi).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, a et e : lus mot pour mot le 13/12/2026 par l'étude (EUR-Lex), relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV).
+
+**Questions au professionnel**
+
+- L'éditeur doit-il garder la demande transmise, et combien de temps ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-21.md` ; étude de complétude de la partie 21). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Base complétée (`demandes_personnes`, état « transmise »). Écran : procédure de l'éditeur (partie 25) ; EM21.3. Réponse d'un professionnel : en attente.
+
+## R343 · Le contrat de sous-traitance et les sous-traitants ultérieurs
+
+**Question.** Quel contrat lie l'éditeur à chaque société pour les données qu'il traite pour elle, et comment la société connaît-elle et accepte-t-elle les sous-traitants de PILIQI (D4 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le contrat de sous-traitance est une annexe des conditions générales, acceptée avec elles par le propriétaire à l'inscription, et de nouveau à chaque version.
+- Il reprend les clauses types de la décision d'exécution (UE) 2021/915, avec l'autorisation générale des sous-traitants ultérieurs (clause 7.7, option 2).
+- Leur liste est publique : nom, service, lieu des données. Un ajout ou un remplacement s'annonce trente jours avant, par e-mail au propriétaire et dans son « À faire » ; la société peut s'y opposer et résilier sans frais.
+- PILIQI n'a aucun sous-traitant ultérieur hors de l'Union européenne.
+- Ce qu'il traite pour la société, et à quel titre :
+  - sous-traitants ultérieurs : Scaleway (hébergement et sauvegardes, Paris), le prestataire d'e-mail (à nommer, dans l'Union) et le partenaire EDI de la télétransmission de la CA3 ;
+  - pour les traitements dont l'éditeur est responsable, ce sont ses propres prestataires (vérification par l'INSEE et l'INPI, envoi recommandé, annuaire de l'Ordre) ;
+  - SUPER PDP est la plateforme agréée que la société désigne par son accord formel : c'est un destinataire choisi par elle, non un sous-traitant de PILIQI ;
+  - l'antivirus tourne sur les serveurs de PILIQI : ce n'est pas un service extérieur.
+
+**Pourquoi**
+
+- Le traitement par un sous-traitant est régi par un contrat qui fixe l'objet, la durée, la nature, la finalité, les données et les personnes, et les engagements a à h (RGPD, art. 28, § 3).
+- Une autorisation générale oblige le sous-traitant à informer de tout ajout ou remplacement, pour que le responsable puisse s'y opposer (art. 28, § 2).
+- Le contrat peut reposer sur les clauses types de la Commission (art. 28, § 6 et 7 ; décision d'exécution (UE) 2021/915). Elles prévoient la notification des violations (clause 9), et la suppression ou le renvoi des données au choix du responsable à la fin (clause 10).
+- La CNIL déconseille de commencer une prestation avant ce contrat (guide du sous-traitant, 2017).
+- Un transfert hors de l'Union demande une décision d'adéquation ou des garanties (art. 44 à 46). Le cadre des États-Unis (décision du 10/07/2023) a été confirmé par le Tribunal (T-553/23, 03/09/2025), mais un pourvoi est pendant (C-703/25 P). Ne rien transférer évite ce risque.
+- L'accord formel qui désigne la plateforme agréée se signe par le représentant légal (`facture-electronique.md`).
+- Un service extérieur qui garderait des données hors de France se soumet d'abord à l'éditeur (`outillage.md`, hébergement, décision de Claude du 12/12/2026, à côté de la décision de l'éditeur du 12/12/2026 qui héberge les données et les sauvegardes en France, chez Scaleway).
+
+**Ce que PILIQI fait**
+
+1. Le contrat (CG21.1 à CG21.6) et la page publique « Sous-traitants de PILIQI » (N21.10).
+2. L'annonce d'un changement : e-mail et « À faire », trente jours avant (EM21.3).
+3. La liste versionnée et datée, sans donnée d'une société (`sous_traitants_ulterieurs`).
+4. Règles : `donnees-personnelles.md` (« Contrat de sous-traitance ») ; `outillage.md` (hébergement), déjà en accord.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 2 et 3, a à h : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV) ; art. 44, 45, § 1, et 46, § 1 : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre V), par extraits et reformulation de l'outil de lecture.
+- Décision d'exécution (UE) 2021/915 du 04/06/2021, clauses 7.7, a (option 2 : autorisation générale écrite, information préalable par écrit des ajouts et remplacements, avec un délai que les parties fixent, pour que le responsable puisse s'y opposer), 9.2 (notification sans retard indu, complétée par étapes) et 10, d (à la fin, suppression à la demande du responsable, qu'il certifie, ou renvoi et suppression des copies, sauf conservation exigée par le droit) : lues mot pour mot le 13/12/2026 dans la version espagnole du JO L 199 du 07/06/2021 (copie du Boletín Oficial del Estado), EUR-Lex ne servant aucun texte à l'outil de lecture ; la version française reste à relire.
+- CNIL, « Guide du sous-traitant » (septembre 2017) : lu le 13/12/2026 par recherche sur cnil.fr ; la mise en garde contre une prestation commencée avant le contrat n'a pas été relue mot pour mot.
+- Tribunal de l'Union, T-553/23, Latombe, arrêt du 03/09/2025 (dixième chambre élargie), recours rejeté ; pourvoi C-703/25 P formé le 31/10/2025 (JO C/2025/6610 du 22/12/2025) ; ordonnance du président de la Cour du 04/06/2026 admettant Microsoft à intervenir au soutien de la Commission : lus le 13/12/2026 par recherche (EUR-Lex, Dalloz actualité) ; aucun arrêt ni conclusions trouvés, la page de l'affaire sur curia.europa.eu ne se lisant pas : le pourvoi est tenu pour pendant, à confirmer.
+
+**Questions au professionnel**
+
+- Trente jours de préavis suffisent-ils ?
+- SUPER PDP est-il bien un destinataire désigné par la société, et non un sous-traitant ultérieur de PILIQI ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-21.md` ; étude de complétude de la partie 21). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Base complétée (`sous_traitants_ulterieurs`). Pages légales à écrire (CG21.1 à CG21.6, N21.10). Réponse d'un professionnel : en attente.
+
+## R344 · Les registres des traitements
+
+**Question.** Quels registres tient l'éditeur, et comment PILIQI aide-t-il la société à tenir le sien (D5 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'éditeur tient deux registres, écrits et versionnés dans le dépôt de l'éditeur :
+  - celui de ses traitements : comptes, connexion, vérification, abonnements, site public ;
+  - celui des catégories de traitements qu'il fait pour les sociétés.
+- « Données personnelles » donne à la société, en PDF, le registre prérempli des traitements qu'elle fait dans PILIQI, d'après les activités de ses établissements et les partages de son lien :
+  - ventes et clients ; caisse ; devis à distance ;
+  - livre de police ; hébergement et taxe de séjour ; location ;
+  - achats et fournisseurs ; paie ; équipe.
+- Chaque traitement y porte ses finalités, ses personnes, ses données, ses destinataires (cabinet lié, expert-comptable déclaré, plateforme agréée, administration, sous-traitants de PILIQI), ses durées et les mesures de sécurité de PILIQI.
+- La société le complète de ce qu'elle fait hors de PILIQI.
+
+**Pourquoi**
+
+- Chaque responsable tient le registre de ses traitements, avec les mentions a à g ; chaque sous-traitant, celui des catégories de traitements faits pour chacun de ses clients (RGPD, art. 30, § 1 et 2). La CNIL dit qu'un sous-traitant qui est aussi responsable en tient deux.
+- L'exemption des moins de 250 personnes ne vaut pas pour un traitement qui n'est pas occasionnel (art. 30, § 5) : la gestion des clients d'un commerce ne l'est pas.
+- Le sous-traitant aide le responsable à respecter ses obligations (art. 28, § 3, f).
+
+**Ce que PILIQI fait**
+
+1. « Registre des traitements » dans « Données personnelles » : un PDF daté (N21.5), préparé à la demande, sans donnée d'une personne (IL21.7 ; `donnees-personnelles.md`, « Registres »).
+2. Ses durées sont celles des règles. Sa liste de sous-traitants est celle de R343.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, f, et art. 30, § 1, 2 et 5 : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits et reformulation de l'outil de lecture ; art. 30 lu mot pour mot le 13/12/2026 par l'étude (EUR-Lex).
+- CNIL, « Guide du sous-traitant » (septembre 2017) : lu le 13/12/2026 par recherche sur cnil.fr : un organisme responsable de ses traitements et sous-traitant pour ses clients tient deux registres distincts ; celui du sous-traitant porte le nom et les coordonnées de chaque client et de chaque sous-traitant ultérieur.
+
+**Questions au professionnel**
+
+- Le registre prérempli doit-il aussi porter une analyse des risques pour les traitements du livre de police et de la paie ?
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-21.md` ; étude de complétude de la partie 21). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Base : rien de plus que `sous_traitants_ulterieurs`. Maquette à mettre à jour (N21.5). Réponse d'un professionnel : en attente.
+
+## R345 · La violation de données, du côté de la société
+
+**Question.** Quand une violation touche des données que PILIQI traite pour une société, que reçoit la société, quand, et que garde-t-elle (D6 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI prévient chaque société touchée dans les 24 heures de sa connaissance de la violation, par un e-mail à son propriétaire et dans son « À faire » (EM21.2).
+- L'avis dit ce qu'il sait de ce que demande l'article 33, § 3 :
+  - la nature de la violation ;
+  - les catégories et le nombre approximatif de personnes et d'enregistrements ;
+  - les conséquences probables ;
+  - les mesures prises ;
+  - le point de contact.
+
+  Il se complète par étapes, chaque étape datée.
+- Chaque avis reste dans « Données personnelles », « Violations signalées », lu et daté : c'est la documentation de la société.
+- L'avis ne nomme ni ne compte jamais une autre société touchée.
+
+**Pourquoi**
+
+- Le sous-traitant notifie au responsable « dans les meilleurs délais » (RGPD, art. 33, § 2). Le responsable notifie la CNIL « si possible, 72 heures au plus tard après en avoir pris connaissance » (art. 33, § 1) : vingt-quatre heures lui en laissent quarante-huit.
+- Les informations peuvent venir par étapes (art. 33, § 4). Le responsable documente toute violation (art. 33, § 5) ; la CNIL rappelle qu'une violation non notifiée se documente aussi.
+- Les clauses types prévoient cette notification (décision d'exécution (UE) 2021/915, clause 9).
+
+**Ce que PILIQI fait**
+
+1. La procédure de l'éditeur (`developpement.md`, « Violation de données » ; partie 25) écrit l'avis de chaque société, une société à la fois (IL21.5).
+2. « Violations signalées » (N21.7) : la liste des avis et de leurs étapes.
+3. La société notifie elle-même la CNIL quand elle le doit, par le téléservice de la CNIL.
+4. Règles : `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 33, § 1 et 2, et art. 34, § 1 : relus le 13/12/2026 sur cnil.fr (chapitre IV) : le responsable notifie la CNIL « dans les meilleurs délais et, si possible, 72 heures au plus tard après en avoir pris connaissance » ; le sous-traitant notifie au responsable « dans les meilleurs délais », sans délai chiffré : les 24 heures sont un choix de PILIQI, qui laisse 48 heures à la société. Art. 4, 12), 33, § 3 à 5 : lus le 13/12/2026 par l'étude (EUR-Lex).
+- Décision d'exécution (UE) 2021/915, clause 9.2 : lue le 13/12/2026 (version espagnole du JO L 199 du 07/06/2021) : notification sans retard indu, avec au moins la nature, le point de contact, les conséquences et les mesures, complétée par étapes.
+- CNIL, « Notifier une violation de données personnelles » (24/05/2018) : lu le 13/12/2026 par l'étude.
+
+**Questions au professionnel**
+
+- Vingt-quatre heures sont-elles tenables pour l'éditeur, la nuit et le week-end ?
+
+**État.** Décision prise le 13/12/2026 (D6 de `etudes/partie-21.md` ; étude de complétude de la partie 21) ; complète R27. Règles écrites le 13/12/2026 (`donnees-personnelles.md`, `developpement.md`). Base complétée (`violations_signalees`). Maquette à mettre à jour (N21.7, EM21.2). Réponse d'un professionnel : en attente.
+
+## R346 · Les données protégées : numéro de sécurité sociale, pièce d'identité, mineurs
+
+**Question.** Que fait PILIQI du numéro de sécurité sociale des salariés, des pièces d'identité et des données d'un mineur (D7 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le numéro de sécurité sociale (NIR) n'est que dans les fichiers de paie déposés (DSN, bulletins). PILIQI ne le lit, ne l'extrait, ne l'affiche ni ne le cherche jamais. Il n'a aucune colonne, et la recherche d'une personne ne le prend pas.
+- PILIQI ne demande ni ne garde aucune copie d'une pièce d'identité, hors les pièces déposées pour la procédure de vérification de l'éditeur, effacées à sa décision. Le livre de police garde la nature, le numéro, la date et l'autorité de la pièce, jamais une copie.
+- Aucun service de PILIQI ne s'adresse à un mineur. Les données d'un mineur ne sont que :
+  - celles qu'exige le livre de police : la case de majorité, et la personne qui consent, présente, avec sa pièce ;
+  - le nombre des exonérés d'un séjour, sans identité.
+
+**Pourquoi**
+
+- Le décret n° 2019-341 permet aux employeurs et à leurs tiers mandatés d'utiliser le NIR pour leurs déclarations sociales et leur paie (art. 2). La CNIL rappelle qu'il n'autorise pas tout traitement, que la minimisation s'applique, et qu'un prestataire agit sur instruction (« Le décret cadre NIR en questions »). Les États peuvent encadrer le numéro national (RGPD, art. 87).
+- Le référentiel de la CNIL sur les ressources humaines garde les bulletins de paie cinq ans à compter de leur remise et les données d'identification du salarié au plus cinq ans après son départ, sauf obligation contraire. PILIQI garde les pièces de paie dix ans, le journal de paie étant une pièce comptable (`caisse-et-clotures.md`, « Conservation et effacements » ; C. com., L. 123-22).
+- Le livre de police exige l'identité du vendeur et de qui consent pour un mineur (code pénal, R. 321-3 et R. 321-5). Il en interdit la copie au-delà de ce qui est demandé (`livre-de-police-et-occasion.md`).
+- L'article 45 de la loi n° 78-17 ne vise que le consentement d'un mineur à un service de la société de l'information qui lui est offert directement. PILIQI n'en offre aucun.
+- L'état de la taxe de séjour ne porte que des nombres de personnes et de nuitées (CGCT, L. 2333-34, III).
+
+**Ce que PILIQI fait**
+
+1. Aucune colonne, aucun index et aucun journal ne porte le NIR. Les fichiers de paie restent chiffrés au repos, chaque ouverture au journal d'audit (`emails-audit-fichiers.md`, « Journal d'audit »).
+2. La recherche d'une personne (IL21.1) cherche par nom et adresse e-mail seulement.
+3. La politique de confidentialité le dit (PC21.8, PC21.9).
+4. Règles : `donnees-personnelles.md` (« Données protégées »), `missions-du-cabinet.md` (« Paie »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Décret n° 2019-341, art. 2 : non lu mot pour mot le 13/12/2026 : Légifrance refuse la lecture automatique, la copie de l'AP-HP ne répond pas, et les pages de la CNIL sur le « décret cadre NIR » ne citent pas l'article ; à confirmer. Lu le 13/12/2026 sur cnil.fr : toute utilisation du NIR qui n'entre pas dans les cas du décret est interdite ; une analyse de Squire Patton Boggs, lue par recherche, range la paie parmi les traitements permis aux employeurs privés.
+- CNIL, référentiel « Les durées de conservation des données à caractère personnel — gestion des ressources humaines » (02/04/2026, mis à jour le 20/05/2026) : lu le 13/12/2026 par recherche sur cnil.fr : bulletins cinq ans à compter de leur remise, registre unique du personnel cinq ans après la sortie, identification et temps de travail au plus cinq ans après le départ ; la mention « six ans glissants après la DSN » de l'étude n'a pas été retrouvée : à confirmer.
+- Loi n° 78-17, art. 45 et 82 : lus en résumé le 13/12/2026 par l'étude (texte de la CNIL, version du 15/11/2024).
+- Code pénal, R. 321-6-1 (édition du 20/11/2026) et CGCT, L. 2333-34 (édition du 29/11/2026) : lus le 13/12/2026 par l'étude seule.
+
+**Questions au professionnel**
+
+- Un éditeur qui garde la DSN et les bulletins sans en lire le NIR est-il un « tiers mandaté » au sens de l'article 2 du décret ?
+
+**État.** Décision prise le 13/12/2026 (D7 de `etudes/partie-21.md` ; étude de complétude de la partie 21) ; complète R183. Règles écrites le 13/12/2026 (`donnees-personnelles.md`, `missions-du-cabinet.md`). Base : aucune colonne ni aucun index pour le NIR. Réponse d'un professionnel : en attente.
+
+## R347 · La liste fermée des effacements reçoit les durées de la partie 21
+
+**Question.** Que doit ajouter la liste fermée des effacements de « Caisse et clôtures » pour que tout ce que la partie 21 efface y figure (D8 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).** La liste fermée reçoit cinq lignes :
+- les demandes et leurs réponses, cinq ans après la réponse, et l'export d'une personne, au septième jour ;
+- le nom de contact d'un client professionnel, trois ans après le dernier document, paiement ou changement de sa fiche ;
+- les documents, pièces, échanges et journaux d'un exercice clos depuis dix ans, sur l'accord du propriétaire (Q21.4 a, R350) ;
+- le renvoi aux durées de l'inscription, de la vérification et de la connexion de « E-mails, journal d'audit, téléchargements, fichiers reçus » ;
+- pour l'écart laissé par l'étude de la partie 20 (`cahier/2`, `pieces_de_charge` et `pieces_fournisseur`) : les fichiers d'une charge supprimée avant sa validation et ceux d'un brouillon d'achat ou d'avoir fournisseur supprimé, retirés ou remplacés compris, avec la charge ou le brouillon ; seule la trace de la suppression reste au journal d'audit, sans le contenu d'un fichier ; les fichiers d'une pièce validée se gardent dix ans, comme elle.
+
+**Pourquoi**
+
+- « Seules s'effacent » (`caisse-et-clotures.md`, « Conservation et effacements ») interdit tout effacement absent de la liste.
+- Les données ne se gardent pas au-delà de leur finalité (RGPD, art. 5, § 1, e).
+
+**Ce que PILIQI fait**
+
+1. La fonction unique des effacements (IL21.4) tient chaque ligne, une portée à la fois, au journal des tâches.
+2. Règles : `caisse-et-clotures.md` (« Seules s'effacent », et les lignes de la comptabilité et des fichiers des pièces, corrigées pour renvoyer à ces effacements), `emails-audit-fichiers.md` (« Fichiers reçus »).
+3. La suppression d'une charge non validée, que permet la règle de l'éditeur (`charges-et-tva.md`), et celle d'un brouillon d'achat ou d'avoir fournisseur effacent leurs fichiers dans la même transaction ; `cahier/2` (`pieces_de_charge`, `pieces_fournisseur`) le garde.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 5, § 1, e : relu mot pour mot le 13/12/2026 sur cnil.fr (texte du règlement, chapitre II). Code civil, art. 2224 : lu le 13/12/2026 par l'étude seule, Légifrance refusant la lecture automatique.
+- Code de commerce, L. 123-22 (dix ans) : lu le 13/12/2026 par le BOFiP qui le cite ; un fichier d'une pièce supprimée avant sa validation n'est la pièce d'aucune écriture.
+
+**Questions au professionnel**
+
+- Aucune autre que celles de R340, R341 et R350.
+- Un fichier d'un brouillon supprimé doit-il se garder malgré tout, au titre de la piste d'audit, quand le brouillon a été ouvert par un fichier reçu de la plateforme agréée ?
+
+**État.** Décision prise le 13/12/2026 (D8 de `etudes/partie-21.md`, sous Q21.4 a ; étude de complétude de la partie 21 ; cinquième ligne demandée par le coordinateur pour l'écart de la partie 20). Règles écrites le 13/12/2026 (`caisse-et-clotures.md`, `emails-audit-fichiers.md`). Base complétée (`demandes_personnes`, `exports_personnes`, `clients`, `pieces_de_charge`, `pieces_fournisseur`). Réponse d'un professionnel : en attente.
+
+## R348 · Le départ d'une société : états, instruction, attestation
+
+**Question.** Une fois une société résiliée, que voit-elle, qui choisit le sort de ses données, et que reste-t-il d'une société effacée (D9 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La société résiliée lit « Résiliée · conservation légale ». Son espace reste en lecture seule (`societe-et-etablissements.md`, décision de l'éditeur du 10/12/2026) ; les demandes des personnes s'y lisent, s'y notent et y reçoivent leur réponse, et l'instruction de départ s'y donne.
+- L'export complet prêt, le propriétaire choisit :
+  - « Effacer maintenant », par la double authentification et le nom de la société retapé ;
+  - ou « Garder jusqu'aux délais légaux ».
+
+  Sans choix, la donnée se garde jusqu'à son délai (`caisse-et-clotures.md`, « Seules s'effacent »).
+- La société effacée garde sa ligne et celles de ses établissements, jamais supprimées, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement, pour qu'aucun numéro ne soit redonné (`isolation-et-lectures.md`, « Pour un même SIREN » ; `societe-et-etablissements.md`, « Une société et un établissement ne se suppriment jamais »).
+- L'attestation de départ se télécharge depuis l'e-mail qui l'annonce, par un lien désigné par son uuid, valable 30 jours (EM21.4).
+- Chaque choix s'inscrit au journal de l'éditeur, gardé avec ses propres pièces.
+
+**Pourquoi**
+
+- Au terme de la prestation, le sous-traitant supprime ou renvoie les données « selon le choix du responsable du traitement », sauf conservation exigée par la loi (RGPD, art. 28, § 3, g).
+- Les clauses types font certifier la suppression (décision d'exécution (UE) 2021/915, clause 10).
+- La réversibilité est déjà décidée (`outillage.md`, « Réversibilité »).
+
+**Ce que PILIQI fait**
+
+1. N21.8 : « Après votre départ », l'export complet et le choix.
+2. N21.9 : l'attestation de départ, en PDF. Pour chaque catégorie, elle dit ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand.
+3. Règles : `donnees-personnelles.md` (« Départ », « Société suspendue, résiliée ou révoquée »), `caisse-et-clotures.md` (dernière ligne de « Seules s'effacent »), `outillage.md` (« Réversibilité », renvoi).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, g : relu le 13/12/2026 sur cnil.fr (« selon le choix du responsable du traitement, supprime toutes les données à caractère personnel ou les renvoie […] au terme de la prestation de services »).
+- Décision d'exécution (UE) 2021/915, clause 10, d : lue mot pour mot le 13/12/2026 dans la version espagnole du JO L 199 du 07/06/2021 : à la fin du contrat, le sous-traitant supprime les données à la demande du responsable et le lui certifie, ou les lui renvoie et supprime les copies, sauf conservation exigée par le droit de l'Union ou d'un État membre.
+
+**Questions au professionnel**
+
+- Une société qui a choisi « Garder jusqu'aux délais légaux » peut-elle encore choisir l'effacement plus tard ?
+- Dans une société suspendue ou résiliée, la lecture seule décidée par l'éditeur laisse-t-elle anonymiser ou limiter la fiche d'un client à la demande d'une personne ? PILIQI ne le fait pas tant que l'éditeur n'en a pas décidé.
+
+**État.** Décision prise le 13/12/2026 (D9 de `etudes/partie-21.md` ; étude de complétude de la partie 21) ; complète S11. Règles écrites le 13/12/2026 (`donnees-personnelles.md`, `caisse-et-clotures.md`, `outillage.md`). Base complétée (`societes`). Maquette à mettre à jour (N21.8, N21.9, EM21.4). Réponse d'un professionnel : en attente.
+
+## R349 · L'administrateur d'une sélection d'établissements qui a l'autorisation « Paie » : « Rémunérations » de ses établissements employeurs
+
+**Question.** L'administrateur d'une sélection d'établissements à qui le propriétaire coche l'autorisation « Paie » : où lit-il la paie que la règle lui donne (Q21.3 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- « Rémunérations » et les pièces de paie s'ouvrent aussi à l'administrateur d'une sélection qui a l'autorisation « Paie » : c'est la seule page des finances qu'il ouvre, pour les seuls établissements employeurs de sa portée.
+- Il y lit les tuiles et les pièces de ses établissements, chaque ouverture au journal d'audit. Il n'ouvre ni les autres pages des finances, ni la TVA de la société, ni « Mon cabinet », ni les échanges « Paie », qui se lisent dans « Mon cabinet » ou « Mon expert-comptable ».
+- La ligne qui ferme les finances à l'administrateur d'une sélection le dit (« hors « Rémunérations » »).
+- Q21.3 de `etudes/partie-21.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- La paie se lit par le propriétaire « et par les comptes à qui il coche l'autorisation de société « Paie » », chacun pour les seuls établissements employeurs de sa portée (`comptes-et-equipe.md`, « Paie et foyer fiscal du dirigeant »). Sans cette page, l'administrateur d'une sélection coché « Paie » n'avait aucun écran pour lire ce que la règle lui donne.
+- Ce sont des données de salariés : la page ne lui montre que les établissements employeurs de sa portée, jamais les autres.
+- L'option b de l'étude (la case « Paie » cochée seulement au propriétaire et à l'administrateur de tous les établissements) restreindrait la règle qui laisse le propriétaire cocher « Paie » à tout compte : elle n'est pas appliquée.
+
+**Ce que PILIQI fait**
+
+1. « Rémunérations » (084, E21.3) : pour lui, les seuls établissements employeurs de sa portée ; le menu des finances ne lui montre que cette page.
+2. « Comptes et rôles » (101, E21.2) : la case « Paie » d'un administrateur d'une sélection dit ce qu'elle lui ouvre.
+3. Une requête filtrée par les établissements de sa portée, dans la société : la paie est une donnée de la société, sans lecture hors portée nouvelle.
+4. Règles : `comptes-et-equipe.md` (« Finances, TVA de la société et « Mon cabinet » » et sa ligne sur « Rémunérations »), `echanges-cabinet-client.md` (échanges « Paie »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Aucun texte ne dit qui lit la paie dans une entreprise : c'est un choix d'accès de PILIQI, qui garde le moins de lecteurs possible.
+- La ligne des finances, sans la mention « décision de l'éditeur » ni celle d'une date, ni sous un point qui la porte, s'est corrigée sur place. L'étude lit au contraire comme décisions de l'éditeur les lignes sans la mention « de Claude » : si l'éditeur tient cette ligne pour la sienne, Q21.3 reste ouverte et la correction se retire.
+
+**Questions au professionnel**
+
+- Un administrateur d'une sélection doit-il lire la paie de ses établissements, ou la paie doit-elle rester au propriétaire et à l'administrateur de tous les établissements ?
+
+**État.** Décision prise le 13/12/2026 (Q21.3 de `etudes/partie-21.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026 (`comptes-et-equipe.md`, `echanges-cabinet-client.md`). Base : rien à changer. Maquette à mettre à jour (E21.2, E21.3). Réponse d'un professionnel : en attente.
+
+## R350 · Au bout des dix ans : l'effacement d'un exercice, sur l'accord du propriétaire
+
+**Question.** Que deviennent les documents, pièces, échanges et journaux d'un exercice clos depuis dix ans (Q21.4 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Chaque nuit, une tâche filtrée par société met dans l'« À faire » du propriétaire chaque exercice clos depuis dix ans.
+- Sur son accord, donné dans une fenêtre de confirmation et inscrit au journal d'audit, la fonction unique des effacements efface les documents, pièces, échanges et journaux de cet exercice dont le terme est passé, sans supprimer aucune ligne : elle en remplace les données et en efface les fichiers. Ce dont le délai court encore (document établi après la clôture, pièce de paie, ligne du livre de police) garde le sien.
+- Rien ne s'efface sans cet accord. Un exercice gardé se repropose chaque année. La chaîne d'empreintes ne couvre ensuite que ce qui reste.
+- Q21.4 de `etudes/partie-21.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- Les documents, registres et journaux se conservent dix ans, sans purge (`caisse-et-clotures.md`, « Conservation et effacements ») ; rien ne disait ce qui les suit.
+- Les données ne se gardent pas au-delà de leur finalité (RGPD, art. 5, § 1, e) ; la loi comptable demande dix ans (C. com., L. 123-22).
+- La société, responsable, décide de ses données ; elle peut avoir un litige en cours. Un effacement d'office lui ferait perdre une pièce ; une garde sans fin irait contre l'article 5.
+- Les lignes qui disent qu'une pièce ou un document « ne s'efface jamais » parlent des gestes des comptes ; l'effacement au départ d'une société figure déjà dans la liste fermée, à côté d'elles. Comme toute anonymisation et tout effacement, celui-ci ne supprime aucune ligne : il remplace des données (décision de l'éditeur du 12/12/2026).
+
+**Ce que PILIQI fait**
+
+1. Une carte de l'« À faire » de l'espace de la société (E21.1) et sa fenêtre de confirmation (N21.6).
+2. La ligne de la liste fermée (R347) ; la ligne de la comptabilité de « Conservation et effacements » et celle des fichiers reçus renvoient à cet effacement.
+3. Un index (societe_id, date de clôture) pour la tâche de nuit (`developpement.md`, « Vitesse »).
+4. Règles : `donnees-personnelles.md` (« Au bout des dix ans »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Fichiers reçus »), `tableau-de-bord.md` (« Données personnelles, dans l'« À faire » »), `developpement.md` (« Vitesse »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 123-22 : dix ans, lu le 13/12/2026 par le BOFiP qui le cite (export 4868).
+- RGPD, art. 5, § 1, e : relu mot pour mot le 13/12/2026 sur cnil.fr (texte du règlement, chapitre II).
+- LPF, L. 102 B : dix ans pour les documents dont le délai expire après le 01/01/2027 (complément de S11 par l'étude de la partie 15).
+
+**Questions au professionnel**
+
+- Les dix ans partent-ils de la clôture de l'exercice pour toutes ses pièces, ou de la date de chacune ?
+- Un exercice visé par un contrôle fiscal ou un litige en cours doit-il sortir de la proposition ?
+- Les lignes marquées « décision de l'éditeur » qui disent qu'une pièce ou un document « ne s'efface jamais » laissent-elles cet effacement, sur l'accord du propriétaire, au bout des dix ans ?
+
+**État.** Décision prise le 13/12/2026 (Q21.4 de `etudes/partie-21.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Base : la tâche lit les exercices clos de chaque société ; aucune table des exercices de la société n'est encore au cahier 2. Maquette à mettre à jour (E21.1, N21.6). Réponse d'un professionnel : en attente.
+
+## R351 · Les professions de santé : PILIQI ne reçoit jamais l'identité d'un patient
+
+**Question.** Un établissement qui vend des soins garde-t-il dans PILIQI le nom de ses patients (Q21.5 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI ne reçoit jamais l'identité d'un patient.
+- Une vente exonérée pour des soins à finalité thérapeutique ne porte jamais la fiche d'un client particulier.
+- L'aide dit que la note d'honoraires nominative se fait dans le logiciel de soins.
+- Q21.5 de `etudes/partie-21.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- Une facture de soins nominative peut révéler une prise en charge, donc une donnée de santé (RGPD, art. 9).
+- Héberger des données de santé pour le compte d'un tiers demande un hébergeur certifié (CSP, L. 1111-8) ; PILIQI ne l'est pas.
+- Les règles le disent déjà du relevé des recettes d'un BNC (`production-comptable-du-cabinet.md`) et laissent les feuilles de soins au logiciel agréé SESAM-Vitale (`societe-et-etablissements.md`).
+
+**Ce que PILIQI fait**
+
+1. Dans un établissement qui vend des soins, un document dont une ligne porte le motif d'exonération des soins refuse la fiche d'un client particulier, par une alerte claire, en français ; la vente se fait sans fiche nominative.
+2. L'aide de la fiche d'un client et de « Créer Facture » le dit.
+3. Règles : `donnees-personnelles.md` (« Données protégées »), `prix-et-tva.md` (motifs d'exonération).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 9, § 1 : relu mot pour mot le 13/12/2026 sur cnil.fr (texte du règlement, chapitre II) : « des données concernant la santé ».
+- CSP, L. 1111-8 ; référentiel de certification HDS v2.0 (arrêté du 26/04/2024, JO du 16/05/2024), les hébergeurs déjà certifiés ayant jusqu'au 16/05/2026 pour s'y conformer ; une v2.1 en préparation (ANS, 07/10/2026) : lus le 13/12/2026 par recherche ; l'adoption de la v2.1 est à confirmer.
+
+**Questions au professionnel**
+
+- Une note d'honoraires qui ne décrit aucun acte révèle-t-elle encore une donnée de santé ?
+- Un praticien peut-il facturer dans PILIQI un soin à une personne morale (employeur, organisme) qui nomme le patient ?
+
+**État.** Décision prise le 13/12/2026 (Q21.5 de `etudes/partie-21.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Base : un contrôle dans l'action qui émet le document. Maquette à mettre à jour (fiche d'un client et « Créer Facture » d'un établissement qui vend des soins, aide). Réponse d'un professionnel : en attente.
+
+## R352 · Le délégué à la protection des données de l'éditeur
+
+**Question.** L'éditeur désigne-t-il un délégué à la protection des données (Q21.6 de `etudes/partie-21.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'éditeur désigne un délégué à la protection des données, interne ou externe, nommé dans la politique de confidentialité et au registre de ses traitements.
+- Q21.6 de `etudes/partie-21.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- Le délégué est obligatoire quand les activités de base consistent en un suivi régulier et systématique à grande échelle des personnes, ou en un traitement à grande échelle de données de l'article 9 (RGPD, art. 37, § 1, b et c).
+- La paie déposée porte des absences pour maladie de nombreux salariés, mais elle n'est pas l'activité de base de PILIQI : l'obligation est incertaine. Le désigner ôte le risque d'un défaut de désignation et donne aux sociétés et à la CNIL le point de contact qu'elles attendent.
+
+**Ce que PILIQI fait**
+
+1. La politique de confidentialité (PC21.1) et le registre de l'éditeur nomment le délégué et son moyen de contact ; ses coordonnées se communiquent à la CNIL (art. 37, § 7).
+2. Règle : `donnees-personnelles.md` (dernière ligne de « Décisions de l'éditeur »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 37, § 1, a à c : relu le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV).
+- RGPD, art. 37, § 7 : relu le 13/12/2026 sur cnil.fr (chapitre IV) : « Le responsable du traitement ou le sous-traitant publient les coordonnées du délégué à la protection des données » et les communiquent à l'autorité de contrôle.
+
+**Questions au professionnel**
+
+- PILIQI est-il tenu de désigner un délégué du fait de la paie qu'il garde pour les sociétés ?
+
+**État.** Décision prise le 13/12/2026 (Q21.6 de `etudes/partie-21.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Pages légales à écrire (PC21.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -9025,7 +9578,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) ; complétée le 13/12/2026 (partie 21) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -9093,11 +9646,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
 | R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente |
+| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; sans question de droit |
@@ -9116,7 +9669,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (anonymisation après trois ans, export de la liste : option recommandée) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
+| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (anonymisation après trois ans, export de la liste : option recommandée) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) ; complétée le 13/12/2026 (partie 21) |
 | R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit ; complétée le 13/12/2026 (partie 20) |
 | R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |
@@ -9200,7 +9753,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D1, partie 13) ; règles écrites ; maquette à mettre à jour (E13.2) ; réponse en attente |
 | R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 13) ; partenaire : R185 ; règles écrites ; maquette à mettre à jour (E13.1, parties 10 et 17) ; réponse en attente |
 | R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 lu le 13/12/2026 (recueil du Conseil national de l'Ordre, mars 2024), rédaction postérieure à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente ; complétée le 13/12/2026 (partie 15) |
-| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 18) |
+| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 18) ; complétée le 13/12/2026 (partie 21) |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
 | R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 14) ; règles écrites ; point de départ de L. 123-22 à confirmer ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
@@ -9253,3 +9806,16 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R324 | Fichier en contrôle, fichier refusé | Zone de contrôle lisible par personne ; accepté dans la transaction qui relit son document ; refusé effacé aussitôt, trace au journal d'audit ; antivirus muet deux minutes : refus ; lignes d'envoi effacées à 30 jours | `emails-audit-fichiers.md`, `caisse-et-clotures.md`, `developpement.md` | Décision prise le 13/12/2026 (D5, partie 20) ; règles écrites ; base complétée ; maquette à mettre à jour (N20.1) ; sans objet |
 | R325 | Changement du compte d'un fournisseur | Double authentification et case d'appel ; « À confirmer » par le propriétaire quand un administrateur saisit, l'ancien compte en cours ; e-mail au propriétaire ; « Afficher l'IBAN » journalisé ; aucun fichier de virements | `catalogue.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q20.4, Q20.5, Q20.6, partie 20, options recommandées) ; règles écrites ; base complétée ; maquette à mettre à jour (N20.3, N20.4, N20.6) ; réponse en attente |
 | R326 | Document de la piste d'audit sur papier | Fichier gardé tel quel, PDF des photos sans signature ; l'aide ne dit jamais de jeter le papier d'un document de la piste d'audit autre qu'une facture (A. 102 B-1) | `emails-audit-fichiers.md`, `achats-et-stock.md` | Décision prise le 13/12/2026 (partie 20) ; règles écrites ; maquette à mettre à jour (page d'aide de N20.1) ; réponse en attente |
+| R340 | Demandes des personnes | Registre de la société dans « Données personnelles », échéance à un mois au même quantième, prolongation, réponse en PDF, aucune copie de pièce d'identité, effacées cinq ans après la réponse | `donnees-personnelles.md`, `caisse-et-clotures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1, partie 21 ; Q21.1 a, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N21.1 à N21.4, E21.1, E21.4) ; réponse en attente |
+| R341 | Chaque droit | Export en CSV et PDF dans un ZIP ; rectification par un avoir ; anonymisation refusée tant qu'une facture est due, un devis envoyé sans réponse ou un brouillon ouvert ; limitation par motif ; entrepreneur individuel ; contact d'un client professionnel effacé à trois ans | `catalogue.md`, `donnees-personnelles.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 21 ; Q21.2 a, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N21.3, E21.4) ; réponse en attente |
+| R342 | Demande reçue par l'éditeur | Réponse de l'éditeur pour ses données ; transmission à la seule société désignée, sans recherche, avec une réponse qui ne dit pas si l'entreprise est sur PILIQI | `donnees-personnelles.md` | Décision prise le 13/12/2026 (D3, partie 21) ; règles écrites ; base complétée ; procédure de l'éditeur (partie 25) ; réponse en attente |
+| R343 | Contrat de sous-traitance | Annexe des conditions générales ; clauses types 2021/915, clause 7.7 option 2 ; liste publique ; trente jours de préavis ; aucun sous-traitant hors de l'Union | `donnees-personnelles.md` | Décision prise le 13/12/2026 (D4, partie 21) ; règles écrites ; base complétée ; pages légales à écrire (CG21.1 à CG21.6, N21.10) ; réponse en attente |
+| R344 | Registres des traitements | Deux registres de l'éditeur ; registre prérempli de la société, en PDF, sans donnée d'une personne | `donnees-personnelles.md` | Décision prise le 13/12/2026 (D5, partie 21) ; règles écrites ; maquette à mettre à jour (N21.5) ; réponse en attente |
+| R345 | Violation, du côté de la société | Avis en 24 heures, par étapes, gardé dans « Violations signalées » ; aucune autre société nommée ni comptée | `donnees-personnelles.md`, `developpement.md` | Décision prise le 13/12/2026 (D6, partie 21) ; règles écrites ; base complétée ; maquette à mettre à jour (N21.7, EM21.2) ; réponse en attente |
+| R346 | Données protégées | NIR jamais lu ; aucune copie de pièce d'identité ; mineurs | `donnees-personnelles.md`, `missions-du-cabinet.md` | Décision prise le 13/12/2026 (D7, partie 21) ; règles écrites ; réponse en attente |
+| R347 | Liste fermée des effacements | Cinq lignes nouvelles, dont les fichiers d'une charge ou d'un brouillon d'achat supprimés | `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D8, partie 21 ; Q21.4 a) ; règles écrites ; base complétée ; réponse en attente |
+| R348 | Départ d'une société | « Résiliée · conservation légale », instruction du propriétaire, ligne de la société et de ses établissements gardée, attestation de départ | `donnees-personnelles.md`, `caisse-et-clotures.md`, `outillage.md` | Décision prise le 13/12/2026 (D9, partie 21) ; règles écrites ; base complétée ; maquette à mettre à jour (N21.8, N21.9, EM21.4) ; réponse en attente |
+| R349 | « Rémunérations » de l'administrateur d'une sélection | Ouverte à l'administrateur d'une sélection qui a « Paie », seule page des finances, pour ses établissements employeurs ; ni « Mon cabinet » ni les échanges « Paie » | `comptes-et-equipe.md`, `echanges-cabinet-client.md` | Décision prise le 13/12/2026 (Q21.3, partie 21, option recommandée) ; règles écrites ; maquette à mettre à jour (E21.2, E21.3) ; réponse en attente |
+| R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | `donnees-personnelles.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `developpement.md` | Décision prise le 13/12/2026 (Q21.4, partie 21, option recommandée) ; règles écrites ; maquette à mettre à jour (E21.1, N21.6) ; réponse en attente |
+| R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | `donnees-personnelles.md` | Décision prise le 13/12/2026 (Q21.5, partie 21, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | `donnees-personnelles.md` | Décision prise le 13/12/2026 (Q21.6, partie 21, option recommandée) ; règles écrites ; pages légales à écrire (PC21.1) ; réponse en attente |

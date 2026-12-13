@@ -15,3 +15,6 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | [`echanges_interfaces`](echanges_interfaces.md) | Société | nouvelle | Le journal à part des échanges avec chaque service extérieur, rejoué sans doublon. |
 | [`fichiers_en_controle`](fichiers_en_controle.md) | Établissement | nouvelle | L'envoi d'un fichier de la pièce ou d'un document joint d'un achat ou d'un avoir fournisseur, de son dépôt à la fin de ses contrôles, dans une zone que personne ne lit ; refusé, le fichier s'efface aussitôt (étude de la partie 20). |
 | [`fichiers_en_controle_societe`](fichiers_en_controle_societe.md) | Société | nouvelle | L'envoi d'un fichier de la pièce d'une charge ou d'un document de la fiche d'un fournisseur, de son dépôt à la fin de ses contrôles, dans une zone que personne ne lit ; refusé, le fichier s'efface aussitôt (étude de la partie 20). |
+| [`demandes_personnes`](demandes_personnes.md) | Société | nouvelle | La demande d'une personne qui exerce ses droits, de la société, avec son échéance et sa réponse. |
+| [`exports_personnes`](exports_personnes.md) | Société | nouvelle | L'export d'une personne, ou des pièces de paie d'un salarié, effacé au septième jour. |
+| [`violations_signalees`](violations_signalees.md) | Société | nouvelle | L'avis d'une violation donné à la société, par étapes datées. |

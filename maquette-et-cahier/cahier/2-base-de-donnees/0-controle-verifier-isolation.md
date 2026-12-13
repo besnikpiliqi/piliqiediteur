@@ -8,7 +8,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 
 | Table | Portée | Déclencheurs attendus |
 | --- | --- | --- |
-| `societes` | RACINE | 4 |
+| `societes` | RACINE | 5 |
 | `regimes_tva_societe` | SOCIETE | 3 |
 | `etablissements` | SOCIETE | 11 |
 | `users` | SOCIETE | 4 |
@@ -36,6 +36,9 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `echanges_interfaces` | SOCIETE | 3 |
 | `fichiers_en_controle` | ETABLISSEMENT | 3 |
 | `fichiers_en_controle_societe` | SOCIETE | 3 |
+| `demandes_personnes` | SOCIETE | 3 |
+| `exports_personnes` | SOCIETE | 2 |
+| `violations_signalees` | SOCIETE | 2 |
 | `cabinets` | SOCIETE | 3 |
 | `dossiers_cabinet` | SOCIETE | 3 |
 | `equipes_dossier` | SOCIETE | 2 |
@@ -50,7 +53,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `comptes_expert_comptable` | SOCIETE | 3 |
 | `suivis_pieces_cabinet` | SOCIETE | 1 |
 | `questions_pieces` | SOCIETE | 2 |
-| `clients` | ETABLISSEMENT | 0 |
+| `clients` | ETABLISSEMENT | 1 |
 | `fournisseurs` | SOCIETE | 10 |
 | `rib_fournisseurs` | SOCIETE | 3 |
 | `pieces_jointes_fournisseurs` | SOCIETE | 3 |
@@ -240,6 +243,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `conventions_collectives` | GLOBALE | 0 |
 | `versions_des_regles` | GLOBALE | 0 |
 | `taux_tva_territoires` | GLOBALE | 0 |
+| `sous_traitants_ulterieurs` | GLOBALE | 0 |
 | `migrations` | TECHNIQUE | 0 |
 
 ## Contrôles par table

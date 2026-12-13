@@ -12,3 +12,4 @@ Des tables communes à tout PILIQI, sans société, mises à jour par l'éditeur
 | [`conventions_collectives`](conventions_collectives.md) | Site (globale) | nouvelle | Les conventions collectives tenues à jour. |
 | [`versions_des_regles`](versions_des_regles.md) | Site (globale) | nouvelle | La version des règles fiscales affichée en bas du menu. |
 | [`taux_tva_territoires`](taux_tva_territoires.md) | Site (globale) | nouvelle | La liste complète et datée des taux de TVA de chaque territoire. |
+| [`sous_traitants_ulterieurs`](sous_traitants_ulterieurs.md) | Site (globale) | nouvelle | La liste publique et datée des sous-traitants ultérieurs de PILIQI. |

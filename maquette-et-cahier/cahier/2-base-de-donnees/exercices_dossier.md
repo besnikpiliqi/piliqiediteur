@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M01-06 ; EF-M12-07
+- Ce qui change : EF-M01-06 ; EF-M12-07 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45), plus de clôture provisoire (C16.7)
 
 ## Description
 
@@ -13,17 +13,18 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : ExerciceDossier · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M01-06 ; EF-M12-07
+- Source : EF-M01-06 ; EF-M12-07 ; étude de la partie 16 (M16.44, M16.45)
 - Rôle : Un exercice du dossier ; un exercice clos ne se rouvre jamais.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique ; désigne l'exercice dans les écrans |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `debut` | date | non | — | premier jour |
 | `fin` | date | non | — | dernier jour |
-| `etat` | varchar(20) | non | ouvert | ouvert, cloture_provisoire ou clos |
+| `etat` | varchar(20) | non | ouvert | ouvert ou clos ; aucune clôture provisoire (C16.7 de l'étude de la partie 16) |
 | `clos_le` | timestamptz | oui | — |  |
 | `clos_par` | bigint | oui | — | expert-comptable signataire |
 | `clos_par_nom` | varchar(255) | oui | — | nom du compte, figé |
@@ -32,6 +33,8 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (societe_id, dossier_id, id)
+  - (uuid)
   - (dossier_id, debut)
 - Clés étrangères : 
   - societe_id → societes (id)
@@ -39,7 +42,7 @@
   - (societe_id, clos_par) → users (societe_id, id)
 - Contraintes : 
   - `exercices_dossier_dans_l_ordre` : `debut < fin`
-  - `exercices_dossier_etat_connu` : `etat IN ('ouvert', 'cloture_provisoire', 'clos')`
+  - `exercices_dossier_etat_connu` : `etat IN ('ouvert', 'clos')`
   - `exercices_dossier_clos_date` : `(etat = 'clos') = (clos_le IS NOT NULL)`
 - Déclencheurs : 
   - `exercices_dossier_jamais_rouverts`

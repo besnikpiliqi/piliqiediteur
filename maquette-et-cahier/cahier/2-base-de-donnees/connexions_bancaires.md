@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116
+- Ce qui change : Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116 ; étude de la partie 16 : table vide tant que l'éditeur n'a pas choisi de service (C16.6)
 
 ## Description
 
@@ -14,7 +14,7 @@
 - Modèle et scope : ConnexionBancaire · BelongsToSociete
 - État : nouvelle
 - Source : Section 4.2 du cahier (une seule connexion bancaire) ; EF-M05-01 ; S73, S116
-- Rôle : La connexion de la société à un agrégateur bancaire agréé.
+- Rôle : La connexion de la société à un agrégateur bancaire agréé ; aucune ne se crée tant que l'éditeur n'a pas choisi le service (S116), la banque entrant par l'import des relevés.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |

@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : Section 4.2 du cahier ; EF-M05-11
+- Ce qui change : Section 4.2 du cahier ; EF-M05-11 ; étude de la partie 16 : `connexion_id` jamais rempli (C16.6)
 
 ## Description
 
@@ -20,7 +20,7 @@
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
 | `societe_id` | bigint | non | — | société de la ligne |
-| `connexion_id` | bigint | oui | — | connexion qui le relève |
+| `connexion_id` | bigint | oui | — | jamais rempli : la banque de la société entre par l'import de ses relevés (`comptabilite.md`, « Banque ») ; une connexion attend le choix de l'éditeur (S116) |
 | `iban_chiffre` | text | non | — | IBAN chiffré par la clé de l'application |
 | `iban_fin` | char(4) | non | — | quatre derniers caractères, affichés |
 | `bic` | varchar(11) | oui | — |  |

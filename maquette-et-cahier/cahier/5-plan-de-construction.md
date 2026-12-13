@@ -1608,7 +1608,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Tests** :
   - chaque sorte de document donne son écriture, équilibrée au centime ;
   - le FEC a ses 18 champs, ses totaux égaux à la balance, son nom exact ;
-  - seul le propriétaire ou l'expert-comptable déclaré l'exporte ; le cabinet lié ne l'exporte pas (il produit le sien, L65) ;
+  - seuls le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, le produisent, le cabinet lié depuis le dossier de ce client, aux conditions de `comptabilite.md` ; en « Tenue par mon cabinet », le FEC de la société est celui que le cabinet lié remet depuis son dossier (L65) (C16.4 de l'étude de la partie 16) ;
   - isolation : aucun document d'une autre société ; un administrateur d'une sélection n'exporte rien ;
   - navigateur : chaque geste ajouté à 108.
 - **Marques** :
@@ -2073,7 +2073,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : « Synthèse » 111, 123, 135, 142, 156, 170, 184 (`{"v":"dos","t":"syn"}`) ; « Fiche » 112, 124, 136, 143, 157, 171, 185 (`{"v":"dos","t":"fiche"}`).
 - **Exigences** : `cahier/1` § 5, EF-M01-01 à EF-M01-18, RG-M01-01 à RG-M01-06 ; E-M01-01 à E-M01-03.
 - **Recette** : R21, pour les paramètres fiscaux datés du dossier repris (le calcul de la déclaration se rejoue en L60).
-- **Tests propres** : un dossier par SIREN dans le cabinet ; exercices consécutifs sans trou ; la fiche d'un dossier lié reprend les coordonnées copiées à l'activation, jamais lues en direct.
+- **Tests propres** : un dossier par SIREN dans le cabinet ; exercices consécutifs sans trou ; la fiche d'un dossier lié lit l'identité légale, le type d'activité et les réglages fiscaux communs dans la société par le lien actif (`isolation-cabinets.md` ; C16.4 de l'étude de la partie 16) ; une période ou un exercice du dossier ne se rouvre jamais (C16.7).
 - **Marques** : « Attend l'écran de la maquette : assistant de création (E-M01-03) ». « À revoir après une étude : client pas sur PILIQI (en cours) ».
 
 #### L54 · Plan comptable, tiers et journaux (M02)

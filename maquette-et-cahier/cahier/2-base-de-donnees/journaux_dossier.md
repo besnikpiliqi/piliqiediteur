@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M02-04
+- Ce qui change : EF-M02-04 ; étude de la partie 16 : clé au dossier (M16.44)
 
 ## Description
 
@@ -13,7 +13,7 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : JournalDossier · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M02-04
+- Source : EF-M02-04 ; étude de la partie 16 (M16.44)
 - Rôle : Un journal du dossier.
 
 | Colonne | Type | Nul | Défaut | Rôle |
@@ -30,6 +30,7 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (societe_id, dossier_id, id)
   - (dossier_id, code)
 - Clés étrangères : 
   - societe_id → societes (id)

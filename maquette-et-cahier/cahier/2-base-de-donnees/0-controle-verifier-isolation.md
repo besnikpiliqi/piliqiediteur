@@ -139,10 +139,10 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `tiers_dossier` | SOCIETE | 0 |
 | `journaux_dossier` | SOCIETE | 0 |
 | `periodes_comptables` | SOCIETE | 1 |
-| `ecritures` | SOCIETE | 4 |
+| `ecritures` | SOCIETE | 5 |
 | `lignes_ecriture` | SOCIETE | 1 |
-| `lettrages` | SOCIETE | 0 |
-| `lignes_lettrage` | SOCIETE | 0 |
+| `lettrages` | SOCIETE | 4 |
+| `lignes_lettrage` | SOCIETE | 5 |
 | `pieces_dossier` | SOCIETE | 1 |
 | `propositions_ecriture` | SOCIETE | 0 |
 | `regles_affectation` | SOCIETE | 0 |
@@ -150,7 +150,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `imports_ecritures` | SOCIETE | 0 |
 | `releves_bancaires` | SOCIETE | 0 |
 | `operations_bancaires_dossier` | SOCIETE | 0 |
-| `rapprochements_bancaires` | SOCIETE | 0 |
+| `rapprochements_bancaires` | SOCIETE | 3 |
 | `declarations_fiscales` | SOCIETE | 2 |
 | `valeurs_declaration` | SOCIETE | 1 |
 | `transmissions_edi` | SOCIETE | 2 |
@@ -310,6 +310,8 @@ Toute clé d'une table d'une société ou d'un établissement vers une table d'u
 ```sql
 select c.conrelid::regclass, c.conname from pg_constraint c join pg_attribute a on a.attrelid = c.conrelid and a.attnum = c.conkey[1] where c.contype = 'f' and array_length(c.conkey, 1) = 1 and a.attname not in ('societe_id', 'cabinet_id', 'client_societe_id') and c.confrelid in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped) and c.conrelid in (select attrelid from pg_attribute where attname in ('societe_id', 'etablissement_id') and not attisdropped) and not (a.attname = 'etablissement_id' and c.conrelid not in (select attrelid from pg_attribute where attname = 'societe_id' and not attisdropped)) and c.conname not in ('charges_renvoyee_par_foreign', 'charges_validee_par_compte_foreign', 'declarations_fiscales_accord_par_foreign', 'journal_audit_auteur_id_foreign', 'lettres_mission_signee_client_par_foreign', 'liens_cabinet_demande_par_foreign', 'liens_cabinet_repondu_par_foreign', 'liens_cabinet_termine_par_foreign', 'remboursements_credit_tva_saisi_par_foreign', 'signatures_electroniques_signataire_id_foreign', 'telechargements_documents_demande_par_foreign');
 ```
+
+Toute référence d'une table de la comptabilité d'un dossier du cabinet vers une autre table du même dossier (exercices, journaux, comptes, tiers, périodes, écritures et leurs lignes, lettrages, pièces, propositions, relevés, opérations bancaires, états de rapprochement, comptes bancaires) est une clé composée (societe_id, dossier_id, x_id) vers une unicité (societe_id, dossier_id, id), et le contrôle de la nuit de chacune refuse une ligne dont la voisine est d'un autre dossier (étude de la partie 16, M16.44).
 
 ## Déclencheurs
 

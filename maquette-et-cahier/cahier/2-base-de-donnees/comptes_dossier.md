@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M02-01 ; EF-M02-02
+- Ce qui change : EF-M02-01 ; EF-M02-02 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45)
 
 ## Description
 
@@ -13,12 +13,13 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : CompteDossier · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M02-01 ; EF-M02-02
+- Source : EF-M02-01 ; EF-M02-02 ; étude de la partie 16 (M16.44, M16.45)
 - Rôle : Le plan comptable du dossier.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique ; désigne le compte dans les écrans |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `numero` | varchar(10) | non | — |  |
@@ -32,6 +33,8 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (societe_id, dossier_id, id)
+  - (uuid)
   - (dossier_id, numero)
 - Clés étrangères : 
   - societe_id → societes (id)

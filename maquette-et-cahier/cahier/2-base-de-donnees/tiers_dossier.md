@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M02-03
+- Ce qui change : EF-M02-03 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45), nom lu sur la pièce (IL16.3)
 
 ## Description
 
@@ -13,17 +13,18 @@
 - Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
 - Modèle et scope : TiersDossier · BelongsToSociete (société du cabinet)
 - État : nouvelle
-- Source : EF-M02-03
+- Source : EF-M02-03 ; étude de la partie 16 (M16.44, M16.45)
 - Rôle : Un tiers du dossier, sous son compte collectif.
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — | unique ; désigne le tiers dans les écrans |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `compte_collectif` | varchar(10) | non | — | 401, 404, 411 |
 | `compte_auxiliaire` | varchar(17) | non | — |  |
-| `nom` | varchar(150) | non | — |  |
+| `nom` | varchar(150) | non | — | nom écrit sur sa dernière pièce, jamais lu dans la fiche d'un client ou d'un fournisseur de la société cliente (IL16.3 de l'étude de la partie 16) |
 | `siren` | char(9) | oui | — |  |
 | `numero_tva` | varchar(20) | oui | — |  |
 | `iban_chiffre` | text | oui | — |  |
@@ -35,6 +36,8 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (societe_id, dossier_id, id)
+  - (uuid)
   - (dossier_id, compte_auxiliaire)
 - Clés étrangères : 
   - societe_id → societes (id)

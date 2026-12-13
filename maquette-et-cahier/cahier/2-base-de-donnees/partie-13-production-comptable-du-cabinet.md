@@ -2,6 +2,8 @@
 
 La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée de la société du cabinet (S40) : chaque table porte le societe_id du cabinet et vise son dossier par (societe_id, dossier_id). Le client lié la lit par le lien, comme une vue miroir (RG-M18-01), par une lecture permise filtrée par le lien ; restent privés au cabinet la vigilance anti-blanchiment, la rentabilité et les notes internes (RG-M18-05). Une table du cabinet qui vise une ligne de la société cliente le fait par un pont (RG-BD-05) : client_societe_id et lien_id, avec les clés (client_societe_id, lien_id) → liens_cabinet (societe_id, id) et (societe_id, lien_id) → liens_cabinet (cabinet_id, id), puis (client_societe_id, x_id) vers la ligne. Elle ne vise jamais une table d'un établissement, sauf par suivis_pieces_cabinet. Les comptes cités sont du cabinet, sauf les colonnes marquées comme comptes du client lié.
 
+Étude de la partie 16 : ces tables tiennent la comptabilité des dossiers (client non lié, exercice « Tenue par mon cabinet » d'un client lié) ; en « Tenue dans PILIQI », les écritures que le cabinet passe sont celles de la société, dans ses tables, jamais ici (C16.1). Chaque table du dossier vise ses voisines du même dossier par (societe_id, dossier_id, x_id) vers une unicité (societe_id, dossier_id, id), contrôlée chaque nuit (M16.44) ; chaque ligne désignée dans un écran a son uuid (M16.45). Les lots ajoutent `soldes_comptes_dossier_jour` (établissement de facturation du dossier, dossier, exercice, compte, compte auxiliaire, jour : débit, crédit, écrite à chaque validation) et `lignes_a_lettrer` (lignes validées des comptes de tiers pas encore lettrées), et les index partiels des brouillards, des pièces qui attendent un geste et des opérations à affecter (M16.48 à M16.51 ; `developpement.md`, « Vitesse »). Une période ou un exercice se fige pour toujours (C16.7).
+
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
 | [`exercices_dossier`](exercices_dossier.md) | Cabinet (société du cabinet) | nouvelle | Un exercice du dossier ; un exercice clos ne se rouvre jamais. |
@@ -14,7 +16,7 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
 | [`comptes_dossier`](comptes_dossier.md) | Cabinet (société du cabinet) | nouvelle | Le plan comptable du dossier. |
 | [`tiers_dossier`](tiers_dossier.md) | Cabinet (société du cabinet) | nouvelle | Un tiers du dossier, sous son compte collectif. |
 | [`journaux_dossier`](journaux_dossier.md) | Cabinet (société du cabinet) | nouvelle | Un journal du dossier. |
-| [`periodes_comptables`](periodes_comptables.md) | Cabinet (société du cabinet) | nouvelle | La clôture d'une période, provisoire ou définitive. |
+| [`periodes_comptables`](periodes_comptables.md) | Cabinet (société du cabinet) | nouvelle | Le figement d'une période, définitif. |
 | [`ecritures`](ecritures.md) | Cabinet (société du cabinet) | nouvelle | Une écriture comptable du dossier. |
 | [`lignes_ecriture`](lignes_ecriture.md) | Cabinet (société du cabinet) | nouvelle | Une ligne d'écriture, au débit ou au crédit. |
 | [`lettrages`](lettrages.md) | Cabinet (société du cabinet) | nouvelle | Un code de lettrage d'un compte, délettrable et tracé. |
@@ -24,7 +26,7 @@ La production du cabinet (dossiers, exercices, écritures, rapprochements, révi
 | [`regles_affectation`](regles_affectation.md) | Cabinet (société du cabinet) | nouvelle | Une règle d'affectation, du dossier ou du cabinet. |
 | [`modeles_ecriture`](modeles_ecriture.md) | Cabinet (société du cabinet) | nouvelle | Un modèle d'écriture ou un abonnement, généré en brouillard. |
 | [`imports_ecritures`](imports_ecritures.md) | Cabinet (société du cabinet) | nouvelle | Un import d'écritures et son rapport. |
-| [`releves_bancaires`](releves_bancaires.md) | Cabinet (société du cabinet) | nouvelle | Un relevé importé pour un compte relevé hors de la connexion de la société. |
+| [`releves_bancaires`](releves_bancaires.md) | Cabinet (société du cabinet) | nouvelle | Un relevé importé pour un compte du dossier dont la société ne partage pas les relevés. |
 | [`operations_bancaires_dossier`](operations_bancaires_dossier.md) | Cabinet (société du cabinet) | nouvelle | Le travail du cabinet sur une opération bancaire. |
 | [`rapprochements_bancaires`](rapprochements_bancaires.md) | Cabinet (société du cabinet) | nouvelle | L'état de rapprochement d'un compte à une date. |
 | [`declarations_fiscales`](declarations_fiscales.md) | Cabinet (société du cabinet) | nouvelle | Une déclaration préparée par le cabinet. |

@@ -4,7 +4,8 @@ Le but : que le site de PILIQI soit la présentation la plus claire et la plus c
 
 ## Comment répondre
 
-- Chaque idée a son numéro, de 1 à 140, jamais deux fois le même ; rien ne va sur une page sans votre oui.
+- Chaque idée a son numéro, de 1 à 140, jamais deux fois le même.
+- Vous n'êtes pas obligé de répondre (décision de l'éditeur du 13/12/2026) : sans réponse, chaque idée « Contenu » ou « Forme » est retenue et chaque question prend son option a, recommandée ; votre réponse, quand elle vient, remplace ce choix. Au 13/12/2026, aucune réponse n'est venue : les 140 idées sont retenues, et les 32 questions (Q2 à Q140) ont leur option a.
 - Répondez par numéros, par exemple : « oui 1 à 12, non 13, 21 : b ».
 - Les pages légales (mentions légales, politique de confidentialité, conditions générales, cookies et traceurs) sont dans `pages-legales.md` : ce fichier ne les reprend pas.
 - Le fichier `idees-des-pages.json`, à côté, porte les mêmes idées, mot pour mot, pour la page où vous répondez.

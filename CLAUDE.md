@@ -41,6 +41,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
+| Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |
 | Démonstration publique : la maquette | `demonstration.md` |
 | Clients, produits, fournisseurs | `catalogue.md` |
 | Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |

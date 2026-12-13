@@ -480,7 +480,7 @@ Une erreur sur une écriture validée se corrige toujours par une contre-passati
 | EF-M02-07 | Contre-passer une écriture validée : écriture inverse en brouillard, liée à l'originale, datée dans une période ouverte. | P1 | Pour corriger une écriture validée, on passe l'écriture inverse, liée à l'originale. |
 | EF-M02-08 | Clôturer une période (le mois par défaut), par journal ou pour tous ; rappel si elle n'est pas clôturée avant la fin de la période suivante. | P1 | On ferme chaque mois ; Piliqi rappelle si on oublie. |
 | EF-M02-09 | Enregistrer une opération datée d'une période clôturée au premier jour de la période ouverte, avec sa date de survenance. | P1 | Une pièce arrivée en retard s'enregistre dans le mois encore ouvert, avec sa vraie date. |
-| EF-M02-10 | Clôture provisoire de période, annulable par un chef de mission ; clôture définitive irréversible. | P2 | Une fermeture provisoire peut être annulée par un chef de mission ; la définitive, jamais. |
+| EF-M02-10 | Mois figé au plus tard le dernier jour du mois suivant, jamais rouvert ; un verrou de travail, que le cabinet pose et lève avant ce jour, n'est jamais une clôture (C16.7 de l'étude de la partie 16, 13/12/2026 ; PCG, art. 1031-4). | P2 | Aucune clôture provisoire qui se rouvre : un mois figé ne se rouvre jamais ; une opération tardive s'enregistre au premier jour du premier mois ouvert, avec sa date de survenance. |
 | EF-M02-11 | Éditer le journal centralisateur mensuel. | P1 | Récapitulatif mensuel des totaux de chaque journal. |
 
 ### Règles de gestion

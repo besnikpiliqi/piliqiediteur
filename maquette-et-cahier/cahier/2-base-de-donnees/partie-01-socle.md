@@ -23,3 +23,11 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | [`sequences_documents`](sequences_documents.md) | Établissement | existe | SequenceDocument, sans scope (verrou de numérotation, établissement explicite) |
 | [`jetons_api`](jetons_api.md) | Société | nouvelle | Le jeton de l'API v1, d'une société ou d'un établissement, au nom du compte qui le crée ; ne se crée qu'avec l'accord de l'éditeur sur l'API. |
 | [`autorisations_jetons_api`](autorisations_jetons_api.md) | Société | nouvelle | Les cases d'un jeton de l'API, fixées à sa création. |
+| [`abonnements`](abonnements.md) | Société | nouvelle | L'abonnement de la société, une seule ligne en cours ; ne se crée qu'avec l'accord de l'éditeur (Q24.1, Q24.4, Q24.5). |
+| [`suspensions_societe`](suspensions_societe.md) | Société | nouvelle | Chaque suspension de la société, pour impayé ou décidée par l'éditeur, datée et levée. |
+| [`moyens_paiement_abonnement`](moyens_paiement_abonnement.md) | Société | nouvelle | Le mandat SEPA ou la carte de l'abonnement, par leurs seules références chez le prestataire d'encaissement. |
+| [`series_factures_editeur`](series_factures_editeur.md) | Société | nouvelle | La série des factures et avoirs de PILIQI d'une société et son dernier numéro. |
+| [`factures_editeur`](factures_editeur.md) | Société | nouvelle | Les factures et avoirs de PILIQI adressés à une société, gardés dix ans. |
+| [`lignes_facture_editeur`](lignes_facture_editeur.md) | Société | nouvelle | Une ligne par établissement compté ou « Espace du cabinet », au taux de son territoire. |
+| [`paiements_factures_editeur`](paiements_factures_editeur.md) | Société | nouvelle | Paiements, retours, imputations et remboursements d'une pièce de PILIQI. |
+| [`relances_factures_editeur`](relances_factures_editeur.md) | Société | nouvelle | Relances et mises en demeure d'une facture de PILIQI en retard. |

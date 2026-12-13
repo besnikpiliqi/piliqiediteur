@@ -5,14 +5,14 @@
 - Nom dans le code existant : `periodes_activite`
 - Migration existante : `database/migrations/2026_10_02_100004_create_periodes_activite_table.php`
 - État : à changer
-- Ce qui change : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47)
+- Ce qui change : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47) ; étude de la partie 24 : index (societe_id, etablissement_id, debut) et (societe_id, fin) pour la page « Abonnement » et la tâche du 1er du mois (M24.41)
 
 ## Description
 
 - Ancien nom : `periodes_activite`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : PeriodeActivite, sans scope (lue par les clôtures, établissement explicite)
-- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47)
+- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47) ; étude de la partie 24 : index (societe_id, etablissement_id, debut) et (societe_id, fin) pour la page « Abonnement » et la tâche du 1er du mois (M24.41)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
   - `periodes_activite_sans_suppression_delete`
   - `periodes_activite_sans_suppression_truncate`
   - `periodes_activite_cession_terminee_le_figee`
+- Index : (societe_id, etablissement_id, debut) pour les établissements comptés du mois affiché sur la page « Abonnement » ; (societe_id, fin) pour la tâche du 1er du mois, qui lit, une société à la fois, les périodes qui touchent le mois écoulé ; aucune autre lecture de l'abonnement ne parcourt les périodes (étude de la partie 24, M24.41 ; `developpement.md`, « Abonnements »).
 - ouverte_par et fermee_par sont des clés composées vers un compte de la société de l'établissement : la ligne porte societe_id, celle de son établissement, que tient la clé (societe_id, etablissement_id) ; la base refuse ainsi le compte d'une autre société. Seuls le propriétaire et les administrateurs de la société ouvrent et ferment une période ; « Comptes cités » vérifie chaque nuit que le compte n'est pas un expert-comptable et qu'un compte de membre l'est de cet établissement.
 - Une cession pose motif_fin cession sur la dernière période de l'établissement, fermée par elle ou déjà fermée ; periodes_activite_une_cession la rend unique, ce qui protège la cession d'un second envoi ; la tâche qui sort le stock, filtrée explicitement par l'établissement, écrit ses mouvements (source periode_activite), puis cession_terminee_le et valeur_stock_cede_ht dans la même transaction ; une erreur annule toute la sortie, que la tâche reprend du début (étude de la partie 19, D6, M19.47).
 

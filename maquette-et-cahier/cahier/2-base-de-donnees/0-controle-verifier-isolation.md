@@ -8,7 +8,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 
 | Table | Portée | Déclencheurs attendus |
 | --- | --- | --- |
-| `societes` | RACINE | 5 |
+| `societes` | RACINE | 6 |
 | `regimes_tva_societe` | SOCIETE | 3 |
 | `etablissements` | SOCIETE | 11 |
 | `users` | SOCIETE | 4 |
@@ -38,6 +38,14 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `echanges_interfaces` | SOCIETE | 3 |
 | `fichiers_en_controle` | ETABLISSEMENT | 3 |
 | `fichiers_en_controle_societe` | SOCIETE | 3 |
+| `abonnements` | SOCIETE | 6 |
+| `suspensions_societe` | SOCIETE | 5 |
+| `moyens_paiement_abonnement` | SOCIETE | 4 |
+| `series_factures_editeur` | SOCIETE | 3 |
+| `factures_editeur` | SOCIETE | 7 |
+| `lignes_facture_editeur` | SOCIETE | 4 |
+| `paiements_factures_editeur` | SOCIETE | 4 |
+| `relances_factures_editeur` | SOCIETE | 4 |
 | `demandes_personnes` | SOCIETE | 3 |
 | `exports_personnes` | SOCIETE | 2 |
 | `violations_signalees` | SOCIETE | 2 |
@@ -254,6 +262,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `versions_des_regles` | GLOBALE | 0 |
 | `taux_tva_territoires` | GLOBALE | 0 |
 | `sous_traitants_ulterieurs` | GLOBALE | 0 |
+| `formules_abonnement` | GLOBALE | 4 |
 | `migrations` | TECHNIQUE | 0 |
 
 ## Contrôles par table

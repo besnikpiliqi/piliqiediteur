@@ -214,6 +214,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `donnees-personnelles.md` (« Départ », « Société suspendue, résiliée ou révoquée »), `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (« Seules s'effacent »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
 
+**Complément du 13/12/2026 (étude de la partie 24).**
+
+- **Ce que PILIQI fait, nouveau point :** « Les pièces que PILIQI garde de chaque société sont ses factures et avoirs de PILIQI, leurs paiements, leurs relances, l'abonnement, ses suspensions et les références d'un moyen de paiement, dix ans après la fin de l'exercice de l'éditeur où ils sont nés, même après « Effacer maintenant » ; la société les lit dans « Factures de PILIQI » tant qu'elle n'est pas effacée, puis l'éditeur les lui remet sur demande (R406). « Effacer maintenant » attend que la société ait désigné une autre plateforme agréée, au plus un an après la résiliation, PILIQI recevant jusque-là ses factures en lecture seule, puis coupe d'abord la connexion (R402). L'export et le départ ne dépendent jamais du paiement : un reste dû se dit sur la page du départ sans rien retenir (R404). »
+- **Règles, à compléter par :** « `abonnements.md`, `donnees-personnelles.md` (« Départ »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Ce sur quoi repose la décision, à compléter par :** « LPF, L. 102 B, lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 01/10/2026) : la version en vigueur, issue de la loi n° 2022-1726, dit « six ans » ; l'article 36 de la loi n° 2026-534 modifie la rédaction issue de l'ordonnance n° 2025-1247, qui s'applique dès le 01/01/2027 (`outillage.md`), et vaut pour les documents dont le délai de conservation expire après cette date : les deux lectures ne se contredisent pas, et la durée de dix ans écrite plus haut reste juste (C24.7 de `etudes/partie-24.md`). Code de commerce, L. 123-22 : relu mot pour mot le 13/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026) ; dix ans. »
+- **Questions au professionnel, nouvelle question :** « Attendre, pour « Effacer maintenant », la fin de la réception des factures d'une société résiliée respecte-t-il le choix du responsable du traitement (RGPD, art. 28, 3, g) ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 24). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -5392,6 +5400,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 9, repère D3 de `etudes/partie-09.md`), corrigée le même jour : une adresse SIREN_SIRET pour chaque établissement, comme le veut la règle de l'éditeur. Règles écrites le 10/12/2026. Maquette à dessiner (N9.1, N9.2). À vérifier sur le bac à sable : ce que SUPER PDP rend de l'accord formel, la lecture des statuts après la déconnexion. Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 24).**
+
+- **Ce que PILIQI fait, nouveau point :** « Une facture reçue de frais adressée au seul SIREN, de PILIQI ou d'un autre fournisseur, a dans « À attribuer », en plus de « Attribuer à », « Importer en charge de toute la société » : qui voit « À attribuer » et peut ajouter une charge de « Toute la société » l'importe en charge « à valider » de « Toute la société », le geste portant son jeton ; le type « Abonnements et logiciels » est proposé pour une facture de PILIQI (R402). »
+- **Ce que PILIQI fait, nouveau point :** « Après la résiliation de la société, PILIQI continue de recevoir, en lecture seule, les factures qui lui sont adressées, jusqu'à ce qu'elle ait désigné une autre plateforme agréée et au plus un an ; « Effacer maintenant » attend, puis coupe d'abord la connexion à SUPER PDP (R402 ; Q24.12 de `etudes/partie-24.md`, option recommandée). »
+- **Règles, à compléter par :** « `facture-electronique.md` (« Importer en charge »), `abonnements.md` (« Résiliation, réactivation et prix »), `paiements-et-avoirs.md` (« Demandes répétées »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, art. 289 bis, III : lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026 ; l'ancienne plateforme assure des services minimaux pendant au moins un an après un changement. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 24). »
+
 ## R85 · Cycle de vie : statuts, facture rejetée ou refusée, refus d'une facture reçue
 
 **Question.** Quels statuts PILIQI suit-il et envoie-t-il, que fait-il d'une facture émise que la plateforme rejette ou que le client refuse, et comment la société refuse-t-elle une facture reçue ?
@@ -7268,6 +7284,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, nouveau point :** « Le partenaire transmet avec chaque CA3 les télérèglements que le propriétaire a choisis dans son accord (R261) ; ses comptes rendus, rejet ou accusé, reviennent par son interface et se gardent comme fichiers reçus (R260). La liasse, les déclarations de résultats, l'impôt sur les sociétés et les comptes n'y passent jamais : ils se déposent hors de PILIQI (Q17.4 de `etudes/partie-17.md`, option recommandée). »
 - **Questions au professionnel, nouvelle question :** « La transmission du télérèglement joint à la CA3 demande-t-elle un mandat écrit dans la lettre de mission, au-delà du mandat implicite ? »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
+
+**Complément du 13/12/2026 (étude de la partie 24).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le contrat entre l'éditeur et le partenaire EDI reste celui de l'éditeur ; son coût par déclaration se décide avec la formule et le prix de l'abonnement (Q24.1, ouverte) : la recommandation, le coût compris dans la formule, ne vaut que pour les images ; aucune facture de PILIQI n'a de ligne pour une déclaration tant que l'éditeur n'en a pas décidé. »
+- **Règles, à compléter par :** « `abonnements.md` (« Abonnement », « Formule »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 24). »
 
 ## R200 · Les pièces nées du livre de police, lues par le comptable
 
@@ -10248,6 +10270,273 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q23.3 de `etudes/partie-23.md`, option recommandée, sans réponse de l'éditeur ; le cas de l'établissement fermé et des clôtures finales, décision de Claude ; étude de complétude de la partie 23) ; Q23.1 reste ouverte. Règles écrites le 13/12/2026 (`integrations-et-paiement-en-ligne.md`). Maquette à compléter (N23.1, N23.3). Pages légales à écrire (CG23.7). Réponse d'un professionnel : en attente.
 
+## R400 · Les factures de PILIQI : l'éditeur les émet chaque mois, une série par société, avec les mentions d'une facture entre professionnels
+
+**Question.** Qui émet la facture d'abonnement d'une société, quand, sous quel numéro, avec quelles mentions et quelle échéance, et comment se corrige-t-elle (D1 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur la formule et son prix (Q24.1), sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes trois ouvertes : rien ne se code avant (`outillage.md`, décision de l'éditeur) ; d'ici là, elle vaut pour les images.
+- L'éditeur émet, en son nom, une facture par société et par mois civil, le 1er du mois suivant à 7 h, heure de Paris, pour les jours comptés du mois écoulé ; une ligne par établissement compté ; une série propre à la société ; les mentions de l'article 242 nonies A et du code de commerce ; une échéance le 15 du mois de l'émission, jamais moins de quatorze jours calendaires après l'envoi de la facture. Elle ne change plus : une erreur se corrige par un avoir de PILIQI.
+
+**Pourquoi**
+
+- L'assujetti qui rend le service s'assure qu'une facture est émise pour toute prestation à un autre assujetti (CGI, art. 289, I, 1, a) : c'est l'éditeur, jamais une société ni un établissement.
+- La prestation qui donne lieu à des décomptes successifs est effectuée à l'expiration des périodes auxquelles ils se rapportent (CGI, art. 269, 1, a bis, et non « 269, 1, a », que citait l'étude) ; la facture s'émet dès la réalisation (art. 289, I, 3). Le BOFiP précise que les factures délivrées à l'expiration de chaque période de décompte ne sont pas des factures périodiques et s'émettent sans délai après cette expiration, à quelques jours près (BOI-TVA-DECLA-30-20-10-40, § 10 et 70) : la facture du mois écoulé, émise le 1er à 7 h, quand le mois est fini dans chaque territoire, suit cette règle. La loi n'oblige donc pas à l'émettre le dernier jour du mois.
+- N'étant pas une facture périodique, elle n'entre pas dans le délai de quarante-cinq jours des factures périodiques (C. com., L. 441-10, I, quatrième alinéa), que citait l'étude, mais dans le délai convenu de soixante jours après l'émission (deuxième alinéa) ; le 15 du mois les respecte tous deux.
+- Le créancier notifie le prélèvement SEPA au moins quatorze jours calendaires avant sa date, sauf accord : une facture émise en retard reporte son échéance d'autant.
+- Mentions (CGI, ann. II, art. 242 nonies A, I, version du décret n° 2024-1195) : identité et SIREN des deux parties (1°), numéro de TVA de l'éditeur (2°), date (6°), numéro unique d'une séquence chronologique et continue, par séries distinctes quand l'activité le justifie (7°), catégorie de l'opération (8° bis), quantité, dénomination, prix unitaire hors taxe, taux ou exonération (8° et 12°), date de la prestation quand elle diffère de la date de la facture (10°), total par taux et taxe due (11°), option pour les débits si elle est prise (11° bis). Le code de commerce y ajoute la date de règlement, les conditions d'escompte, le taux des pénalités et l'indemnité forfaitaire (L. 441-9, I) ; les pénalités ne peuvent être inférieures à trois fois le taux d'intérêt légal, l'indemnité est de 40 € (L. 441-10, II ; D. 441-5).
+- Une série par société évite qu'un numéro révèle à une société le nombre de clients de l'éditeur ; son code de seize caractères, tiré au hasard (80 bits), rend un doublon entre deux séries sans vraisemblance, sans aucune unicité dans tout le logiciel, que la liste fermée du protocole de rigueur (point 2) ne permet pas ; la vérification de la nuit le contrôle sans que rien ne se montre.
+
+**Ce que PILIQI fait**
+
+1. La tâche du 1er du mois, à 7 h, heure de Paris (minuit est alors passé à Saint-Pierre-et-Miquelon et en Guadeloupe ; hors de 2 h à 3 h, `outillage.md`), émet, une société à la fois, la facture du mois écoulé de chaque société validée qui a au moins un jour compté ; une société sans jour compté ne reçoit rien (Q24.11 a : un cabinet aux liens actifs dont aucun établissement n'est ouvert reçoit une ligne « Espace du cabinet »).
+2. Chaque ligne : « Abonnement PILIQI · [nom de l'établissement] · [code] · du JJ/MM au JJ/MM · n jours sur N » ; montant HT = prix mensuel HT de la formule × jours comptés ÷ jours du mois, arrondi une fois au centime ; puis la TVA de R401 par taux ; total HT, TVA, TTC ; un jour sous deux formules compte à la formule de ce jour.
+3. La catégorie « Prestations de services » ; la période comme date de la prestation ; l'échéance « le 15/MM/AAAA, par [prélèvement SEPA | carte | virement] », reportée quand la facture part après le 1er ; « Pénalités de retard : 3 fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé. », comme les factures des sociétés (C24.10).
+4. Le numéro : le code de seize caractères de la série de la société, tiré au hasard à la première facture, puis un numéro continu dans la série (« K7Q2XD9M4PTH8WRC-000012 ») ; jamais une suite commune à toutes les sociétés.
+5. La facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256.
+6. Un avoir de PILIQI, émis par l'éditeur (partie 25), cite la facture qu'il corrige, porte ses lignes négatives aux mêmes taux et diminue le reste dû ; sur une facture payée, il laisse un crédit, imputé sur la facture suivante ou remboursé par l'éditeur à la demande de la société.
+7. Aucune facture pour une société non validée, ni pour un jour hors d'une période d'activité ; aucun jour compté pendant une suspension ni après une révocation.
+8. Règles : `abonnements.md` (« Factures de PILIQI »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 269 (1, a bis ; 2, c) et 289 (I, 1 et 3) : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026, Légifrance refusant la lecture automatique (403).
+- CGI, annexe II, art. 242 nonies A, I et II : lus le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 29/07/2026).
+- BOI-TVA-DECLA-30-20-10-40 (version du 13/08/2021, en vigueur), § 1, 10, 70 et 100 : lus en entier le 13/12/2026 (https://bofip.impots.gouv.fr/bofip/13245-PGP.html).
+- Code de commerce, L. 441-9, L. 441-10 et D. 441-5 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 29/11/2026).
+
+**Questions au professionnel**
+
+- La facture du mois écoulé, émise le 1er du mois suivant, respecte-t-elle l'émission « dès la réalisation » d'une prestation à décomptes mensuels ?
+- Une série par société, au code tiré au hasard, est-elle une justification admise des séries distinctes ?
+- La période du mois suffit-elle comme « date de la prestation » d'un abonnement ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-24.md`, étude de complétude de la partie 24) ; remplace AB1 du plan ; corrige l'étude sur deux citations (art. 269, 1, a bis ; délai de soixante jours et non de quarante-cinq) ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`). Maquette à dessiner (N24.2, N24.6). Réponse d'un professionnel : en attente.
+
+## R401 · La TVA de l'abonnement : chaque établissement compté, au taux de son territoire
+
+**Question.** Où se situe l'abonnement d'une société pour la TVA, à quel taux, avec quelle mention, et quand la TVA de l'éditeur devient-elle exigible (D2 et Q24.13 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
+- Chaque ligne d'une facture de PILIQI prend le territoire de l'établissement qu'elle compte, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de `documents-de-vente.md` pour une prestation à un professionnel établi dans un territoire tiers. La ligne « Espace du cabinet » prend le territoire du siège.
+- L'éditeur ne prend pas l'option pour les débits : sa TVA est exigible à l'encaissement, et chaque paiement fait transmettre le statut « Encaissée » (Q24.13 de `etudes/partie-24.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur).
+
+**Pourquoi**
+
+- Le lieu d'une prestation à un assujetti est le lieu où il a le siège de son activité, sauf établissement stable auquel les services sont fournis (CGI, art. 259, 1°) ; chaque ligne dit à quel établissement le service est fourni.
+- Taux normal de 8,50 % en Guadeloupe, en Martinique et à La Réunion (CGI, art. 296, 1°, b) ; TVA « provisoirement pas applicable » en Guyane et à Mayotte (art. 294, 1) ; Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon sont hors des territoires de la TVA (`territoires-et-ventes-hors-de-france.md`).
+- Une prestation de services est exigible à l'encaissement, sauf option pour les débits (CGI, art. 269, 2, c), qui s'imprime alors (ann. II, art. 242 nonies A, I, 11° bis) ; sans option, le statut « Encaissée » se transmet (`facture-electronique.md`), ce que suit l'état « Encaissée » de chaque paiement de R403.
+
+**Ce que PILIQI fait**
+
+1. Le territoire de chaque ligne est celui de l'établissement compté, lu sur sa fiche à la fin du mois facturé ; le taux, dans la table des taux par territoire à la même date ; rien ne se recalcule après l'émission.
+2. Sous une ligne sans TVA, la mention de son territoire, dans la loi en vigueur à la date de la facture, celle du CIBS dès le 01/01/2027 (`outillage.md`) ; une société dont aucun établissement n'est dans un territoire de la TVA reçoit une facture sans TVA, en PDF (R402).
+3. Chaque paiement d'une facture de PILIQI fait transmettre, par la plateforme de l'éditeur, le statut « Encaissée » à sa date.
+4. Règles : `abonnements.md` (« Factures de PILIQI »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 259, 269, 294 et 296 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026.
+- CIBS, L. 211-92 : absent de l'édition de codes.droit.org lue le 13/12/2026 (dernière modification du 10/10/2026), sa partie sur la TVA n'y étant pas encore ; le numéro vient des règles : à confirmer sur Légifrance avant la mise en production.
+- Règlement d'exécution (UE) n° 282/2011, art. 11, 21 et 22 : non lus ; à confirmer.
+
+**Questions au professionnel**
+
+- L'établissement d'une société qui reçoit l'abonnement est-il l'établissement stable auquel les services sont fournis, ou faut-il prendre le siège pour toute la facture ?
+- Une ligne pour un établissement de Guyane, quand le siège est en métropole, est-elle bien hors du champ de la TVA française ?
+
+**État.** Décision prise le 13/12/2026 (D2 et Q24.13 de `etudes/partie-24.md`, Q24.13 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 24) ; corrige le plan (C24.2) ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`). Maquette à dessiner (N24.6). Réponse d'un professionnel : en attente.
+
+## R402 · La facture électronique de PILIQI, sa réception par la société, la réception après le départ
+
+**Question.** Comment la facture de PILIQI parvient-elle à la société, comment celle-ci la reçoit-elle dans PILIQI, et que deviennent ses factures reçues après sa résiliation (D3 et Q24.12 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord de l'éditeur sur sa plateforme agréée (Q24.5, ouverte), et sur Q24.1 et Q24.4.
+- L'éditeur dépose chaque facture et chaque avoir de PILIQI sur sa plateforme agréée, par un compte à son nom, dès la première facture, à l'adresse SIREN de la société ; la société la reçoit dans « À attribuer », d'où elle s'importe en charge de « Toute la société » ; une société sans établissement dans un territoire de la TVA reçoit le PDF.
+- Une facture reçue de frais adressée au seul SIREN, de PILIQI ou d'un autre fournisseur, s'importe en charge de « Toute la société » par qui voit « À attribuer » et peut ajouter une charge de « Toute la société ».
+- La facture de PILIQI nomme chaque établissement compté : seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient dans « À attribuer » et l'importent ; importée en charge, sa pièce et ses lignes ne se lisent que par qui voit tous les établissements, le cabinet lié et l'expert-comptable déclaré compris ; les autres lisent la charge sans la pièce, sans message qui en dise la raison.
+- Après la résiliation, PILIQI continue de recevoir, en lecture seule, les factures adressées à la société, jusqu'à ce qu'elle ait changé de plateforme et au plus un an ; « Effacer maintenant » attend ce changement ou la fin de l'année et coupe d'abord la connexion (Q24.12 de `etudes/partie-24.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur).
+
+**Pourquoi**
+
+- Les factures entre assujettis établis en France s'émettent, se transmettent et se reçoivent sous forme électronique, par une plateforme agréée (CGI, art. 289 bis, I) ; la réception est obligatoire depuis le 01/09/2026 (`facture-electronique.md`).
+- L'attribuer à un établissement mettrait sous les yeux de son responsable les lignes des autres établissements (`CLAUDE.md`, « Produit ») ; une charge de « Toute la société » n'est lue que par qui voit la société (`charges-et-tva.md`).
+- Un changement de plateforme oblige l'ancienne à des services minimaux d'au moins un an (CGI, art. 289 bis, III ; ann. II, art. 242 nonies E ter et E quater, lus pour R84).
+
+**Ce que PILIQI fait**
+
+1. Dépôt le jour de l'émission ; dépôt, référence et statuts gardés sur la facture ; un dépôt s'inscrit au journal des interfaces de la société.
+2. Dans « À attribuer », une facture adressée au seul SIREN a, en plus de « Attribuer à », « Importer en charge de toute la société » ; le type « Abonnements et logiciels » est proposé pour une facture de PILIQI, qui ne se montre et ne s'importe que par le propriétaire et l'administrateur qui a accès à tous les établissements ; importée, sa pièce ne se lit que par qui voit tous les établissements ; le geste porte son jeton.
+3. La société lit aussi ses factures de PILIQI dans « Factures de PILIQI », importées ou non.
+4. Une société hors des territoires de la TVA : son PDF dans « Factures de PILIQI » et un e-mail ; l'opération entre dans l'e-reporting de l'éditeur.
+5. À la résiliation, le propriétaire lit que la réception reste obligatoire et jusqu'à quand PILIQI reçoit ; les factures reçues s'ajoutent en lecture seule ; un e-mail mensuel le rappelle ; « Effacer maintenant » attend.
+6. Règles : `abonnements.md`, `facture-electronique.md` (« Importer en charge »), `donnees-personnelles.md` (« Départ »), `caisse-et-clotures.md` (« Seules s'effacent »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 289 bis (I et III) : lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026.
+- impots.gouv.fr, « Je passe à la facturation électronique » : lu le 13/12/2026, en résumé de l'outil de lecture (réforme « effective depuis le 1er septembre 2026 ») ; le calendrier par taille reste celui de `facture-electronique.md`.
+- RGPD, art. 28, 3, g : l'effacement que demande le responsable du traitement « au terme de la prestation » ; la réception qui suit la résiliation en est la fin.
+
+**Questions au professionnel**
+
+- L'éditeur peut-il émettre ses factures par la plateforme avant sa propre date d'obligation, vers toute société établie en France ?
+- Montrer au comptable d'une société une charge sans sa pièce, quand la société ne lui ouvre pas tous ses établissements, suffit-il à la justification de la charge et de sa TVA déductible ?
+- La réception, par PILIQI, des factures d'une société résiliée, en lecture seule, demande-t-elle un contrat à part, et retarder « Effacer maintenant » jusqu'à sa fin respecte-t-il le choix du responsable du traitement ?
+
+**État.** Décision prise le 13/12/2026 (D3 et Q24.12 de `etudes/partie-24.md`, Q24.12 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 24) ; Q24.5 reste ouverte. Règles écrites le 13/12/2026 (`abonnements.md`, `facture-electronique.md`, `donnees-personnelles.md`, `caisse-et-clotures.md`). Maquette à compléter (E24.3, E24.7, E24.10, N24.2, N24.4). Réponse d'un professionnel : en attente.
+
+## R403 · Le paiement de l'abonnement : l'éditeur créancier, par prélèvement SEPA ou par carte chez son prestataire, jamais une carte ni un IBAN dans PILIQI
+
+**Question.** Comment l'éditeur se fait-il payer, sans que PILIQI garde des données de paiement ni devienne un service de paiement, et que se passe-t-il quand un paiement échoue (D4 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur son prestataire d'encaissement, avec son nom (Q24.4, ouverte), et sur Q24.1 et Q24.5.
+- L'éditeur encaisse ses propres factures, comme créancier, chez un prestataire d'encaissement agréé : prélèvement SEPA de base sur un mandat signé sur la page du prestataire, ou carte enregistrée sur cette page ; un virement règle une facture due. La facture, envoyée le jour de son émission, vaut notification préalable du prélèvement, qui part au plus tôt quatorze jours calendaires après. PILIQI ne garde que des références, jamais un IBAN entier ni un numéro de carte.
+- Un rejet, un refus, un remboursement ou une contestation font revenir la facture due, par une ligne de retour ; après un rejet, aucun nouveau prélèvement SEPA ne part d'office ; seule une carte refusée se présente de nouveau, une fois.
+- Ajouter, changer ou retirer le moyen de paiement : le propriétaire seul, la double authentification redemandée, jamais depuis un poste reconnu ; alerte de sécurité.
+
+**Pourquoi**
+
+- Recevoir un paiement qui vous est dû n'est pas un service de paiement (R380, et l'étude de la partie 23) ; l'éditeur ne touche jamais l'argent d'une société pour un tiers.
+- Le créancier notifie le prélèvement au moins quatorze jours calendaires avant sa date, sauf accord bilatéral ; le payeur demande le remboursement d'un prélèvement autorisé dans les huit semaines (Banque de France) ; il a droit au remboursement inconditionnel d'un prélèvement SEPA dans ce délai (CMF, L. 133-25-1 et L. 133-25, III), et signale une opération non autorisée dans les treize mois (L. 133-24) ; hors d'un particulier, le contrat avec sa banque peut y déroger (L. 133-2 ; L. 133-24, deuxième alinéa), ce que PILIQI ne suppose jamais.
+- Le règlement est réalisé quand les fonds sont mis à la disposition du bénéficiaire (C. com., L. 441-9, I).
+
+**Ce que PILIQI fait**
+
+1. « Ajouter un moyen de paiement » mène, par un simple lien, à la page du prestataire ; PILIQI reçoit, par une notification signée, la nature, la référence chez le prestataire, la RUM, les quatre derniers chiffres et, pour une carte, le mois d'expiration.
+2. La facture imprime la date et le montant du prélèvement, la RUM et l'identifiant créancier SEPA de l'éditeur, ou la carte masquée.
+3. Le jour de l'échéance, la tâche demande au prestataire le prélèvement ou le débit du reste dû ; le paiement s'enregistre à la notification de sa réussite, à la date où les fonds sont à la disposition de l'éditeur, l'identifiant de l'événement servant de jeton.
+4. Un retour ne supprime jamais le paiement ; la facture revient due, avec la date du retour.
+5. Un mandat révoqué ou caduc, une carte expirée : bandeau, « À faire » et e-mail.
+6. Règles : `abonnements.md` (« Paiement »), `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code monétaire et financier, art. L. 133-1, L. 133-2, L. 133-24, L. 133-25, L. 133-25-1 et L. 133-25-2 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 20/11/2026).
+- Banque de France, « Qu'est-ce qu'un prélèvement SEPA ? Comment fonctionne-t-il ? » : lu le 13/12/2026, en résumé de l'outil de lecture avec citations (« au moins 14 jours calendaires avant la date du paiement », « sauf accord bilatéral sur un délai différent », remboursement « dans les 8 semaines »).
+- Règlement (UE) n° 260/2012 et recueil des règles du prélèvement SEPA de base (EPC) : non lus le 13/12/2026 ; à confirmer.
+
+**Questions au professionnel**
+
+- La facture émise le 1er, envoyée par e-mail, vaut-elle notification préalable d'un prélèvement du 15 ?
+- Faut-il proposer le prélèvement interentreprises aux sociétés qui le demandent ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-24.md`, étude de complétude de la partie 24) ; Q24.4 reste ouverte, avec le nom du prestataire. Règles écrites le 13/12/2026 (`abonnements.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md`). Maquette à dessiner (N24.3, N24.9). Réponse d'un professionnel : en attente.
+
+## R404 · Retard, impayé, suspension et résiliation par l'éditeur ; ce qu'un impayé ou une limite ne bloque jamais
+
+**Question.** Que fait PILIQI d'une facture non payée à son échéance, quand peut-il suspendre puis résilier, et qu'est-ce qui reste toujours possible (D5, Q24.6 et Q24.7 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
+- Une facture non payée à son échéance est en retard ; elle porte les pénalités et l'indemnité de 40 €, que PILIQI n'ajoute jamais d'office (Q24.7 a). Relance le lendemain et sept jours après ; mise en demeure le quinzième jour ; suspension pour impayé le trentième jour, jamais moins de huit jours après la mise en demeure, levée d'elle-même au paiement du reste dû ; après trois mois de suspension, résolution possible après une nouvelle mise en demeure (Q24.6 a). Q24.6 et Q24.7 de `etudes/partie-24.md`, options recommandées, appliquées le 13/12/2026 sans réponse de l'éditeur.
+- Sans faute de la société, l'éditeur ne met fin à un abonnement qu'avec un préavis écrit de six mois au moins.
+- Ni un impayé, ni une suspension, ni une limite de formule ne bloque ce qui survit à la lecture seule (`societe-et-etablissements.md`, décision de l'éditeur du 10/12/2026), ni la consultation, ni l'export, ni le départ, ni le paiement du reste dû ; la CA3 et les charges s'arrêtent, comme à toute suspension.
+
+**Pourquoi**
+
+- Les pénalités sont exigibles le jour qui suit la date de règlement, sans rappel ; leur taux ne peut être inférieur à trois fois le taux d'intérêt légal ; l'indemnité forfaitaire est de 40 € (C. com., L. 441-10, II ; D. 441-5).
+- Une partie peut refuser d'exécuter son obligation si l'inexécution de l'autre est suffisamment grave, ou suspendre la sienne en le notifiant (C. civ., art. 1219 et 1220).
+- La résolution se fait par notification après une mise en demeure qui l'annonce expressément (C. civ., art. 1224 à 1226).
+- Rompre sans préavis écrit une relation commerciale établie engage son auteur, sauf inexécution de l'autre partie (C. com., L. 442-1, II) ; un contrat à durée indéterminée se termine avec un préavis raisonnable (C. civ., art. 1211).
+
+**Ce que PILIQI fait**
+
+1. J+1 : e-mail au propriétaire et aux administrateurs de tous les établissements, bandeau dans l'espace de la société, « À faire ».
+2. J+7 : nouvelle tentative sur la carte seulement, et un rappel.
+3. J+15 : mise en demeure, qui dit le montant, la date de la suspension et sa cause.
+4. J+30, et au moins huit jours après la mise en demeure : suspension pour impayé, notifiée ; aucun jour compté pendant la suspension.
+5. Levée le jour même au paiement confirmé du reste dû ; une suspension décidée par l'éditeur ne se lève que par lui.
+6. Après trois mois : mise en demeure de résolution, puis résolution notifiée ; la société devient « Résiliée · conservation légale » ; la créance reste due.
+7. Règles : `abonnements.md` (« Impayé »), `tableau-de-bord.md`, `emails-audit-fichiers.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 441-10, II, L. 442-1 (I et II, version de la loi n° 2026-796 du 18/08/2026) et D. 441-5 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 29/11/2026).
+- Code civil, art. 1211, 1219, 1220 et 1224 à 1226 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 29/07/2026).
+
+**Questions au professionnel**
+
+- La lecture seule de tous les établissements est-elle une suspension proportionnée à un impayé de trente jours ?
+- Un préavis de six mois suffit-il pour une fin du service à toutes les sociétés ?
+
+**État.** Décision prise le 13/12/2026 (D5, Q24.6 et Q24.7 de `etudes/partie-24.md`, Q24.6 et Q24.7 en options recommandées, sans réponse de l'éditeur ; étude de complétude de la partie 24) ; corrige le plan (C24.3) ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`). Maquette à compléter (E24.2, E24.6, N24.8). Réponse d'un professionnel : en attente.
+
+## R405 · Le contrat d'abonnement en ligne : prix vu avant l'engagement, durée indéterminée, résiliation à tout moment, prix changé avec préavis
+
+**Question.** Comment l'abonnement se conclut-il en ligne, combien de temps dure-t-il, comment la société le termine-t-elle, comment l'éditeur change-t-il son prix, et une petite entreprise a-t-elle les droits d'un consommateur (D6, Q24.2, Q24.3, Q24.8 à Q24.11 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes ; la formule et son prix sont ceux qu'il accepte, une ou plusieurs formules, chacune datée.
+- Les conditions générales acceptées à l'inscription ont une partie « Abonnement » ; l'abonnement commence le jour de la validation, après l'écran qui en montre le prix, et dure sans terme fixé ; rien n'est facturé avant, sans période d'essai (Q24.2 a).
+- Un jour compte pour un établissement qui a été dans une période d'activité à un moment de ce jour, au calendrier de son territoire (Q24.9 a) ; un cabinet dont aucun établissement n'est ouvert paie une ligne « Espace du cabinet » tant qu'il a un lien actif (Q24.11 a) ; chaque société paie son propre abonnement, le client d'un cabinet comme toute société (Q24.3 a).
+- La société résilie à tout moment, en ligne, sans frais ni préavis, à la fin du jour qu'elle choisit (Q24.8 a). Un changement de prix est une nouvelle formule, annoncée trois mois avant, la résiliation restant sans frais jusque-là, sans hausse dans les douze mois qui suivent la validation (Q24.10 a).
+- Q24.2, Q24.3 et Q24.8 à Q24.11 de `etudes/partie-24.md`, options recommandées, appliquées le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- Des conditions générales n'ont effet que portées à la connaissance de l'autre partie et acceptées (C. civ., art. 1119) ; le contrat en ligne demande des stipulations conservables, les étapes, la correction des erreurs, la vérification du détail et du prix total avant l'acceptation, et un accusé de réception (art. 1127-1 et 1127-2), auxquels on peut déroger entre professionnels (art. 1127-3) ; la sous-section s'arrête à 1127-4 (C24.8).
+- Un contrat à durée indéterminée se termine à tout moment, avec le préavis prévu ou un préavis raisonnable (art. 1211).
+- Le contrat à distance et la rétractation visent le consommateur (C. conso., L. 221-1) ; leur extension au professionnel de cinq salariés au plus ne vaut que pour un contrat conclu hors établissement (L. 221-3), ce que n'est pas une inscription en ligne ; l'information sur la reconduction tacite ne vise que le consommateur (L. 215-1), le professionnel agissant pour son activité (article liminaire, 1° à 3°).
+- Dans un contrat d'adhésion, une clause non négociable qui crée un déséquilibre significatif est réputée non écrite (C. civ., art. 1171) ; entre professionnels, soumettre l'autre partie à un tel déséquilibre engage son auteur (C. com., L. 442-1, I, 2°) ; dans un contrat de prestation, le prix fixé par le créancier se motive en cas de contestation (C. civ., art. 1165).
+
+**Ce que PILIQI fait**
+
+1. Les conditions générales gagnent une partie « Abonnement », versionnée comme le reste (`comptes-et-equipe.md`).
+2. Avant la validation, la page « Vérification » dit que rien n'est facturé ; la validation ouvre l'écran « Votre abonnement commence » ; l'e-mail de la validation en accuse réception, avec le prix et la version des conditions.
+3. « Résilier l'abonnement » : le propriétaire seul, la double authentification redemandée, le nom de la société retapé ; une résiliation à venir s'annule jusqu'à sa date ; puis le départ.
+4. « Réactiver l'abonnement » : une société résiliée et non effacée, ou suspendue pour impayé après paiement, le jour même ; une société révoquée ou effacée, jamais.
+5. Règles : `abonnements.md`, `cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code civil, art. 1119, 1125 à 1127-4 (1127-5 et 1127-6 absents), 1165, 1171 et 1211 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 29/07/2026).
+- Code de la consommation, article liminaire, L. 215-1, L. 221-1 et L. 221-3 : lus mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 20/11/2026).
+- Code de commerce, L. 442-1, I, 2° : lu le 13/12/2026 (R404).
+
+**Questions au professionnel**
+
+- L'abonnement commencé à la validation, sans nouvelle acceptation, satisfait-il l'article 1127-2, la société ayant vu le prix à l'inscription et le revoyant à la validation ?
+- Trois mois de préavis pour un changement de prix écartent-ils le déséquilibre significatif, et l'engagement de ne pas augmenter le prix dans les douze mois convient-il à l'éditeur ?
+
+**État.** Décision prise le 13/12/2026 (D6, Q24.2, Q24.3 et Q24.8 à Q24.11 de `etudes/partie-24.md`, options recommandées, sans réponse de l'éditeur ; étude de complétude de la partie 24) ; corrige le plan (C24.4, C24.5, C24.6) ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`, `cabinets.md`). Maquette à compléter (E24.1, E24.5, E24.8, E24.9, N24.1, N24.4, N24.5, R24.1, R24.2). Pages légales à écrire (CG24.1 à CG24.10). Réponse d'un professionnel : en attente.
+
+## R406 · Les factures de PILIQI et les données de facturation : dix ans, même après le départ
+
+**Question.** Combien de temps l'éditeur garde-t-il ses factures, ses avoirs, leurs paiements et les données de facturation d'une société, et qui les lit après le départ (D7 de `etudes/partie-24.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'éditeur garde ses factures et ses avoirs, leurs paiements, leurs relances, l'abonnement, ses suspensions et les références du moyen de paiement dix ans après la fin de l'exercice de l'éditeur où ils sont nés : ce sont ses propres pièces, qui survivent à « Effacer maintenant ». La société les lit dans « Factures de PILIQI » tant qu'elle n'est pas effacée ; après, l'éditeur les lui remet sur demande.
+
+**Pourquoi**
+
+- Les documents comptables et les pièces justificatives se conservent dix ans (C. com., L. 123-22). Le livre des procédures fiscales en vigueur dit six ans (LPF, L. 102 B, I) ; la loi n° 2026-534 du 25/06/2026, art. 36, le porte à dix ans dans sa rédaction issue de l'ordonnance n° 2025-1247, pour les documents dont le délai expire après le 01/01/2027 : les deux textes ne se contredisent pas, et S11 est juste (C24.7).
+- Après « Effacer maintenant », PILIQI ne garde que ses propres pièces (`donnees-personnelles.md`, « Départ » ; S11).
+- Les données de facturation qui sont des données personnelles se traitent pour exécuter le contrat et respecter une obligation légale (RGPD, art. 6, 1, b et c), l'éditeur en étant responsable.
+
+**Ce que PILIQI fait**
+
+1. Les tables des factures de PILIQI, de leurs lignes, de leurs paiements, de leurs relances, des abonnements, des suspensions et des moyens de paiement de l'abonnement n'entrent dans la fonction unique des effacements qu'à leur terme de dix ans, une société à la fois.
+2. Après « Effacer maintenant », la ligne de la société garde son SIREN : les factures de PILIQI y restent attachées.
+3. La politique de confidentialité nomme ce traitement (PC24.1, PC24.2).
+4. Règles : `abonnements.md`, `caisse-et-clotures.md` (« Seules s'effacent »), `donnees-personnelles.md` (« Départ »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, L. 123-22 : lu mot pour mot le 13/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026).
+- LPF, L. 102 B : lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 01/10/2026), version de la loi n° 2022-1726 : « six ans ».
+- Loi n° 2026-534 du 25/06/2026, art. 36 : lu mot pour mot le 13/12/2026 dans la copie du Journal officiel du 26/06/2026 (voir S11, complément de la partie 15).
+- RGPD, art. 6, 1, b et c : lu par l'étude de la partie 20.
+
+**Questions au professionnel**
+
+- Les références d'un mandat et d'une carte se gardent-elles dix ans comme les pièces, ou moins ?
+
+**État.** Décision prise le 13/12/2026 (D7 de `etudes/partie-24.md`, étude de complétude de la partie 24) ; C24.7 levée par la lecture des deux textes ; Q24.1, Q24.4 et Q24.5 restent ouvertes. Règles écrites le 13/12/2026 (`abonnements.md`, `caisse-et-clotures.md`, `donnees-personnelles.md`). Pages légales à écrire (PC24.1, PC24.2). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -10310,6 +10599,24 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Question (Q23.12 de `etudes/partie-23.md`) : PILIQI se branche-t-il à des outils comptables ou du client ? Recommandation de Claude (option a) : aucun connecteur, les outils prenant le FEC, les exports CSV et XLSX, et l'API v1 si Q22.1 est acceptée, `connexions_integrations` n'étant pas créée ; option b : OAuth 2.0 pour les outils d'éditeurs tiers, autorisés par le propriétaire, sur l'API v1 ; option c : des connecteurs nommés vers des logiciels comptables.
 - En attendant : rien ne se code ; la page « Intégrations » (N23.5) ne montre que le paiement en ligne, sans carte pour un service non accepté ; l'étape 11 de la feuille de route attend aussi cette réponse pour les outils comptables ; `cahier/1` (§ 30, « Outils du client ») renvoie à cette question.
 
+## Q24.1 · La formule et le prix de l'abonnement (en attente de l'éditeur)
+
+- Règle actuelle : la formule et son prix sont la décision de l'éditeur ; rien de ce qui en dépend ne se code avant son accord écrit (`abonnements.md`, décision de l'éditeur ; `outillage.md`). `abonnements.md` parle du « prix mensuel HT de la formule » et vaut pour une formule ou plusieurs, chacune datée, sans aucun montant.
+- Question (Q24.1 de `etudes/partie-24.md`) : quelle formule et quel prix ? Recommandation de Claude (option a, pour les images seulement) : une seule formule, un prix HT par établissement compté et par mois, tout compris, sans limite, le même pour un établissement d'un cabinet (l'étude propose 49 € HT, à titre d'image) ; option b : deux ou trois formules, avec des limites (comptes, caisses, modules), aucune ne bloquant ce que `abonnements.md` (« Impayé ») protège ; option c : un prix par société, plus un prix par établissement.
+- En attendant : les écrans de l'abonnement se dessinent dans la maquette avec un prix fictif (E24.1, E24.5, N24.1, N24.6, N24.7) ; rien ne se code ; l'étape 12 de la feuille de route et le lot L83 de `cahier/5` attendent la réponse écrite ; le coût du partenaire EDI (R185) et du courrier recommandé de la vérification se décident avec elle.
+
+## Q24.4 · Le prestataire d'encaissement de l'éditeur (en attente de l'éditeur)
+
+- Règle actuelle : un service extérieur qui reçoit des données de PILIQI se soumet à l'éditeur avant le début du code (`outillage.md`, décision de l'éditeur) ; l'éditeur encaisse ses factures comme créancier, sans qu'aucune carte ni aucun IBAN entier n'entre dans PILIQI (R403 ; `abonnements.md`, « Paiement »).
+- Question (Q24.4 de `etudes/partie-24.md`) : quel prestataire d'encaissement pour l'éditeur ? Recommandation de Claude (option a, pour les images seulement) : un seul établissement de paiement agréé par l'ACPR, ou agréé dans l'Espace économique européen et passeporté en France, qui offre le prélèvement SEPA de base et la carte sur ses pages hébergées, avec des notifications signées et ses données dans l'Union européenne ; option b : le prélèvement SEPA par la banque de l'éditeur, sans prestataire, PILIQI gardant l'IBAN et le mandat ; option c : le virement seul.
+- En attendant : ses écrans se dessinent dans la maquette avec un prestataire fictif, « Prestataire d'encaissement (fictif) » (N24.3, EM24.1, EM24.2) ; rien ne se code ; l'accord se dit avec le nom du prestataire ; il n'est pas le prestataire de paiement en ligne des établissements (Q23.1), même si l'éditeur peut choisir le même.
+
+## Q24.5 · La plateforme agréée des factures de l'éditeur (en attente de l'éditeur)
+
+- Règle actuelle : toute société émet et reçoit ses factures électroniques par SUPER PDP (`facture-electronique.md`) ; l'éditeur, qui facture les sociétés en son nom, contracte avec sa propre plateforme, que l'éditeur accepte avant le code (`outillage.md` ; R402).
+- Question (Q24.5 de `etudes/partie-24.md`) : quelle plateforme agréée pour les factures de l'éditeur ? Recommandation de Claude (option a, pour les images seulement) : SUPER PDP, par un compte de l'éditeur à son nom, distinct de ceux des sociétés, aucune donnée d'une société ne passant par ce compte, ni l'inverse ; option b : une autre plateforme agréée, avec un second pilote.
+- En attendant : le statut de transmission d'une facture de PILIQI se dessine dans la maquette (N24.2) ; rien ne se code.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
@@ -10330,7 +10637,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) ; complétée le 13/12/2026 (partie 21) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 24) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -10459,7 +10766,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Décision prise et complétée le 10/12/2026 ; règles écrites ; maquette à dessiner ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R82 | E-reporting : période, rythme, échéances, total du SIREN | Clôture du jour source ; périodes du SIREN selon le régime daté (décade, mois, bimestre) ; échéances de 41 septies M et P ; total du SIREN dans l'espace de la société seulement ; rectification de toute la période | `facture-electronique.md`, `tva-exigible-et-regimes.md`, `isolation-et-lectures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting d'une grande entreprise ou d'une ETI (C2, à l'éditeur) ; bac à sable ; maquette à dessiner ; réponse en attente |
 | R83 | Date de l'obligation d'émettre, connexion tardive, sanctions | Taille déclarée ; émission au 01/09/2026 ou au 01/09/2027 ; anticipation ; « À faire » ; sanctions dites, sans calcul | `facture-electronique.md`, `societe-et-etablissements.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise et complétée le 10/12/2026 ; règles écrites hors la date de l'e-reporting (C2, à l'éditeur) ; rattrapage à la connexion (C3), Q9.1 et Q9.6 écrits le 13/12/2026 ; maquette à dessiner ; réponse en attente |
-| R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | `facture-electronique.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; bac à sable ; maquette à dessiner ; réponse en attente |
+| R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | `facture-electronique.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites ; bac à sable ; maquette à dessiner ; réponse en attente ; complétée le 13/12/2026 (partie 24) |
 | R85 | Cycle de vie, rejet, refus | Statuts obligatoires suivis, facultatifs montrés ; ROUTAGE_ERR retransmise sans changement ; rejet 251 corrigé par la plateforme ; refus motivé et définitif, contestation | `facture-electronique.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md` | Décision prise le 10/12/2026 ; règles écrites ; avoir interne (C1) et statuts envoyés (Q9.4) écrits le 13/12/2026 ; maquette à dessiner ; réponse en attente |
 | R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Décision prise et corrigée le 10/12/2026 ; règles écrites hors le ticket transformé (contradiction, à l'éditeur) ; entité publique écrite le 13/12/2026 (Q9.2), circuit attendant le bac à sable ; réponse en attente ; complétée le 13/12/2026 (partie 23) |
 | R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règles écrites hors l'export en TLB1 et la franchise en Z (contradictions, à l'éditeur) ; débours et taxe de séjour à relire ; réponse en attente |
@@ -10507,7 +10814,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 lu le 13/12/2026 (recueil du Conseil national de l'Ordre, mars 2024), rédaction postérieure à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente ; complétée le 13/12/2026 (partie 15) |
 | R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 18) ; complétée le 13/12/2026 (partie 21) |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
-| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
+| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 24) |
 | R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 14) ; règles écrites ; point de départ de L. 123-22 à confirmer ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | `emails-audit-fichiers.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 14) ; règles écrites ; maquette à mettre à jour (214, 064, 102) ; réponse en attente |
 | R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q14.3, partie 14, option a, choisie par l'éditeur le 13/12/2026) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
@@ -10587,3 +10894,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R385 | Compte chez le prestataire, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; SIREN comparé ; secrets chiffrés ; quinze mois après la coupure ; lien par qui peut encaisser (Q23.5 a) | `integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md` | Décision prise le 13/12/2026 (D6 et Q23.5, partie 23 ; Q23.5 option recommandée) ; Q23.1 reste ouverte ; règles écrites ; base complétée ; maquette à compléter (N23.1, N23.2, N23.5, N23.6, E23.6, E23.10) ; réponse en attente |
 | R386 | Trop-perçu d'un paiement en ligne | Enregistré en entier ; l'excédent s'impute sur les autres factures du client, puis reste à son crédit ; « À faire » (Q23.2 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q23.2, partie 23, option recommandée) ; Q23.1 reste ouverte ; règles écrites ; maquette à compléter (E23.1, E23.9) ; TVA du crédit à confirmer ; réponse en attente |
 | R387 | Société en lecture seule, établissement fermé | Lien sans paiement jusqu'à la levée ; notifications des passages ouverts, contestations et litiges gagnés enregistrées ; remboursement signalé à la levée ; établissement fermé ou clôtures finales : notification gardée seulement (Q23.3 a) | `integrations-et-paiement-en-ligne.md` | Décision prise le 13/12/2026 (Q23.3, partie 23, option recommandée ; établissement fermé, décision de Claude) ; Q23.1 reste ouverte ; règles écrites ; maquette à compléter (N23.1, N23.3) ; réponse en attente |
+| R400 | Factures de PILIQI | L'éditeur émet le 1er à 7 h, heure de Paris, une facture par société pour le mois écoulé ; une ligne par établissement compté, au jour près ; série par société au code tiré au hasard ; mentions de 242 nonies A et du code de commerce ; échéance le 15, quatorze jours au moins après l'envoi ; avoir | `abonnements.md` | Décision prise le 13/12/2026 (D1, partie 24) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à dessiner (N24.2, N24.6) ; réponse en attente |
+| R401 | TVA de l'abonnement | Territoire de chaque établissement compté, ligne par ligne : 20 %, 8,5 % ou aucune TVA avec sa mention ; « Espace du cabinet » au territoire du siège ; pas d'option pour les débits, statut « Encaissée » transmis (Q24.13 a) | `abonnements.md` | Décision prise le 13/12/2026 (D2 et Q24.13, partie 24 ; Q24.13 option recommandée) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à dessiner (N24.6) ; réponse en attente |
+| R402 | Facture électronique de PILIQI et sa réception | Dépôt sur la plateforme agréée de l'éditeur, à l'adresse SIREN ; import en charge de « Toute la société » depuis « À attribuer » ; réception en lecture seule après la résiliation, au plus un an (Q24.12 a) | `abonnements.md`, `facture-electronique.md`, `donnees-personnelles.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D3 et Q24.12, partie 24 ; Q24.12 option recommandée) ; Q24.5 reste ouverte ; règles écrites ; maquette à compléter (E24.3, E24.7, E24.10, N24.2, N24.4) ; réponse en attente |
+| R403 | Paiement de l'abonnement | L'éditeur créancier, chez son prestataire : prélèvement SEPA de base ou carte, jamais un IBAN ni une carte dans PILIQI ; facture valant notification préalable ; retours ; propriétaire seul, double authentification, jamais d'un poste reconnu | `abonnements.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D4, partie 24) ; Q24.4 reste ouverte ; règles écrites ; maquette à dessiner (N24.3, N24.9) ; réponse en attente |
+| R404 | Retard, impayé, suspension | Relances J+1 et J+7, mise en demeure J+15, suspension J+30 levée au paiement, résolution après trois mois (Q24.6 a) ; pénalités imprimées, jamais ajoutées d'office (Q24.7 a) ; préavis de six mois ; ce qui n'est jamais bloqué | `abonnements.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D5, Q24.6 et Q24.7, partie 24 ; options recommandées) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à compléter (E24.2, E24.6, N24.8) ; réponse en attente |
+| R405 | Contrat d'abonnement en ligne | Début à la validation, sans essai ; durée indéterminée ; jour compté au calendrier du territoire ; « Espace du cabinet » ; chaque société paie le sien ; résiliation en ligne au jour choisi ; nouveau prix en nouvelle formule, trois mois avant (Q24.2, Q24.3, Q24.8 à Q24.11 a) | `abonnements.md`, `cabinets.md` | Décision prise le 13/12/2026 (D6, Q24.2, Q24.3, Q24.8 à Q24.11, partie 24 ; options recommandées) ; Q24.1, Q24.4 et Q24.5 restent ouvertes ; règles écrites ; maquette à compléter ; pages légales à écrire ; réponse en attente |
+| R406 | Conservation des factures de PILIQI | Factures, avoirs, paiements, relances et références d'un moyen de paiement gardés dix ans, même après « Effacer maintenant » ; remis sur demande après l'effacement | `abonnements.md`, `caisse-et-clotures.md`, `donnees-personnelles.md` | Décision prise le 13/12/2026 (D7, partie 24) ; C24.7 levée ; règles écrites ; pages légales à écrire ; réponse en attente |

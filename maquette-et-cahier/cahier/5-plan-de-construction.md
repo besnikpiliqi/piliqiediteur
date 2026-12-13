@@ -2241,7 +2241,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L69) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Mission » 121, 133, 140, 154, 168, 182, 195 (`{"v":"dos","t":"mission"}`) ; 097 « Mission et honoraires » de la société (`{"v":"mc","t":"mission"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; 220 « Veille et mises à jour » (`{"v":"params"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ; le portefeuille de production complète 209.
 - **Exigences** : `cahier/1` § 21, EF-M17-01 à EF-M17-09, RG-M17-01 à RG-M17-02 ; E-M17-01 à E-M17-03 ; la vigilance contre le blanchiment, jamais visible de la société (R29, joué en L70).
-- **Règles** : `cabinets.md`, « L'abonnement d'un cabinet et la facturation des clients » (renvoi à L83) ; S106.
+- **Règles** : `cabinets.md` ; l'abonnement d'un cabinet et celui de ses clients, chacun payant le sien : `abonnements.md` (renvoi à L83) ; S106.
 - **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, créées depuis la lettre de mission avec l'identité du client lié, ou tapées pour un client qui n'est pas sur PILIQI ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` est une table du cabinet, et non du lien, ses clés composées allant au dossier, à la lettre de mission, à l'établissement de facturation et à la facture émise, aucune vers la société du client ni vers un de ses établissements (RG-BD-05 ; étude de la partie 17, C17.9). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
 - **Marques** : « Attend l'écran de la maquette : temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) ». « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) ».
 
@@ -2496,16 +2496,22 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 
 #### L83 · Abonnements (étape 12)
 
-- **But** : les abonnements de chaque société pour ses établissements, leurs plans et limites, la facturation des sociétés par l'éditeur, l'abonnement d'un cabinet et la facturation des clients qu'il invite.
-- **Dépend de** : L82.
-- **Entrée** : les plans, leurs limites, leurs fonctionnalités et leurs prix, décidés par l'éditeur ; l'abonnement d'un cabinet et la facturation des clients qu'il invite ou qui le rejoignent par la déclaration de leur expert-comptable, décidés à cette étape (`cabinets.md`, « L'abonnement d'un cabinet ») ; les tables des plans, des abonnements et des factures de l'éditeur, que `cahier/2` ne décrit pas encore, écrites et validées.
-- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L83) ; le lot écrit tout ce qu'il décrit.
-- **Ce que le lot écrit** : les plans, les abonnements, leurs périodes, la suspension, la résiliation et la réactivation au niveau de la société ; l'abonnement d'un établissement s'arrête à sa fermeture et reprend à sa réouverture, d'après ses périodes d'activité (L11) ; une société non validée n'est jamais facturée ; toute société naît avec au moins un établissement, et l'établissement d'un cabinet compte comme celui de toute société (TA, parties 4 et 5) ; les factures de l'éditeur suivent les mêmes lois que celles des sociétés, facture électronique comprise.
-- **Règles appliquées** : `societe-et-etablissements.md`, « Une société sans établissement ne vend rien et n'est jamais facturée », que TA, partie 4, rend sans objet ; `cabinets.md` ; feuille de route, étape 12.
-- **Calculs** : le prix d'une période partielle suit la règle des plans, écrite dans la maquette avant le lot ; un établissement fermé toute la période n'est pas facturé.
-- **Tests** : société non validée, suspendue, résiliée, réactivée ; un établissement fermé puis rouvert dans la période ; une limite du plan atteinte et dépassée ; aucune facture d'abonnement ne révèle un autre établissement à un compte qui ne le voit pas ; concurrence entre une fermeture d'établissement et la facturation.
-- **Vérification de l'isolation** : chaque nouvelle table ; les abonnements et les factures de l'éditeur, par société.
-- **Marques** : « Attend le choix de l'éditeur : prestataire de paiement des abonnements et plateforme agréée des factures de l'éditeur (`outillage.md`) ». « Attend l'écran de la maquette : plans, abonnement, factures de l'éditeur ».
+- **But** : l'abonnement de chaque société à PILIQI, compté par établissement d'après ses périodes d'activité ; les factures et avoirs que l'éditeur adresse à chaque société, leur TVA, leur transmission par la plateforme agréée de l'éditeur et leur conservation ; le paiement de l'abonnement chez le prestataire d'encaissement de l'éditeur ; l'impayé, la suspension, la résiliation et la réactivation au niveau de la société (`abonnements.md`).
+- **Dépend de** : L82 ; L11 (périodes d'activité, fermeture et réouverture d'un établissement), L38 à L41 (facture électronique : « À attribuer », import en charge, réception), L09, L34 et L35 (lecture seule d'une société suspendue, résiliée ou révoquée : sa page, ses charges et sa CA3 arrêtées), L80 (départ, export complet, « Effacer maintenant ») ; et de l'accord écrit de l'éditeur sur la formule et son prix (Q24.1 de l'étude de la partie 24), sur son prestataire d'encaissement, avec son nom (Q24.4), et sur la plateforme agréée de ses factures (Q24.5), toutes trois ouvertes, sans lequel le lot ne commence pas.
+- **Entrée** : l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5 (`outillage.md` ; `abonnements.md`, décision de l'éditeur) : tant qu'il manque, le lot attend et l'étape 12 reste ouverte, ses écrans se dessinant seulement dans la maquette, avec un prix et un prestataire fictifs ; les écrans E24.1 à E24.11, N24.1 à N24.9, R24.1 et R24.2, et les e-mails EM24.1 à EM24.12 (étude de la partie 24) acceptés par l'éditeur avant le lot ; les tables décrites par l'étude de la partie 24 dans `cahier/2` (`formules_abonnement`, `abonnements`, `suspensions_societe`, `moyens_paiement_abonnement`, `series_factures_editeur`, `factures_editeur`, `lignes_facture_editeur`, `paiements_factures_editeur`, `relances_factures_editeur`, les valeurs `encaissement_editeur` et `pdp_editeur` de `echanges_interfaces`, les index de `periodes_activite` et le déclencheur `societes_effacement_apres_reception`), validées ; la partie « Abonnement » des conditions générales et le traitement de la facturation dans la politique de confidentialité, écrits (CG24.1 à CG24.10, PC24.1, PC24.2).
+- **Code existant** : `periodes_activite` et ses événements (`SocieteValidee`, et ceux de l'ouverture, de la fermeture et de la réouverture d'un établissement, renommés au vocabulaire des établissements), `RevoquerSocieteAction`, dont la révocation arrête l'abonnement, et le type de charge « Abonnements et logiciels » (étude de la partie 24, M24.43) ; `cahier/8-reprise-du-code-existant/` n'a aucune autre ligne pour L83 ; le lot écrit tout le reste.
+- **Ce que le lot écrit** :
+  - les formules, l'abonnement d'une société de sa validation à sa fin, sans période d'essai ; le jour compté de chaque établissement au calendrier de son territoire, aucun jour d'une suspension ni après une révocation ; la ligne « Espace du cabinet » ; chaque société paie le sien, le client d'un cabinet comme toute société ;
+  - la tâche du 1er du mois, à 7 h, heure de Paris, une société à la fois : la facture du mois écoulé, une ligne par établissement compté, au taux de son territoire ou avec sa mention, numérotée dans la série de la société, son PDF et son empreinte, son dépôt sur la plateforme de l'éditeur ou son PDF seul, son e-mail, qui vaut notification préalable du prélèvement ; les avoirs de l'éditeur ;
+  - l'interface `EncaissementEditeur` (lien vers la page du prestataire, demande de prélèvement ou de débit, vérification d'une notification), son pilote `faux` et, après Q24.4, son pilote réel ; l'interface de la plateforme de l'éditeur, son pilote `faux` et, après Q24.5, son pilote réel, choisis dans `FournisseursExternesServiceProvider` ;
+  - les notifications du prestataire d'encaissement, leur signature vérifiée avant toute lecture, rangées sans attendre puis traitées en tâche de fond dans le contexte de la société de la pièce désignée par son uuid, gardées réduites au journal des échanges des interfaces ; le paiement, le retour, l'imputation d'un avoir, le statut « Encaissée » transmis ;
+  - la tâche quotidienne des relances : relance, rappel, mise en demeure, suspension pour impayé et sa levée au paiement, mise en demeure de résolution et résolution ;
+  - les gestes du propriétaire (moyen de paiement, « Régler maintenant », résilier au jour choisi, annuler une résiliation à venir, réactiver), chacun avec la double authentification, jamais depuis un poste reconnu, son jeton et son entrée au journal d'audit ; la page « Abonnement » et « Factures de PILIQI », lues aussi par l'administrateur qui a accès à tous les établissements ; l'« À faire » de l'abonnement ; l'import en charge de « Toute la société » d'une facture reçue adressée au seul SIREN ; la réception des factures après la résiliation, qui retient « Effacer maintenant ».
+- **Règles appliquées** : `abonnements.md` en entier ; `societe-et-etablissements.md` (lecture seule) ; `cabinets.md` ; `facture-electronique.md` (« Importer en charge ») ; `charges-et-tva.md` (pièce d'une facture de PILIQI) ; `paiements-et-avoirs.md` (« Demandes répétées ») ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `caisse-et-clotures.md` (« Seules s'effacent ») ; `donnees-personnelles.md` (« Départ ») ; `emails-audit-fichiers.md` ; `tableau-de-bord.md` ; `developpement.md` (« Abonnements ») ; `isolation-et-lectures.md` ; `cahier/4`, R400 à R406, S11, R84 et R185 ; feuille de route, étape 12.
+- **Calculs** : montant HT d'une ligne = prix mensuel HT de la formule × jours comptés ÷ jours du mois, arrondi une fois au centime ; TVA de chaque ligne au taux de son territoire, arrondie une fois ; totaux par taux ; échéance le 15, jamais moins de quatorze jours calendaires après l'envoi ni plus de soixante jours après l'émission ; reste dû écrit dans la transaction de chaque mouvement, jamais recompté.
+- **Tests** : société non validée jamais facturée ; établissement fermé le 10, rouvert le 21 ; établissement fermé un soir en Guadeloupe, compté au calendrier de son territoire ; établissement de La Réunion à 8,5 % et de Guyane sans TVA sur la même facture ; cabinet sans établissement ouvert, avec et sans lien actif ; client d'un cabinet qui paie le sien ; facture émise en retard qui reporte son échéance ; numéro continu dans la série, code tiré de nouveau sans message ; avoir sur une facture due et sur une facture payée ; prélèvement rejeté, remboursement demandé dans les huit semaines, carte refusée présentée une fois ; notification rejouée sans doublon, signature fausse refusée sans rien lire, référence inconnue ignorée ; relances, mise en demeure, suspension au trentième jour et au moins huit jours après la mise en demeure, levée au paiement, suspension de l'éditeur qui reste ; résiliation le jour même et au jour choisi, annulée avant sa date ; réactivation ; « Effacer maintenant » retenu par la réception ; changement de prix annoncé trois mois avant ; isolation (aucune facture ne compte l'établissement d'une autre société ; une facture d'une autre société rend « Page introuvable. » ; un administrateur d'une sélection, un membre, le cabinet lié et l'expert-comptable déclaré ne voient rien de l'abonnement ; la pièce d'une charge née d'une facture de PILIQI ne se lit que par qui voit tous les établissements) ; concurrence (fermeture d'un établissement pendant la tâche du 1er, deux résiliations simultanées, une notification de paiement pendant la suspension) ; en navigateur, chaque geste de N24.1 à N24.9 et de E24.1 à E24.11.
+- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et ses déclencheurs, et les nouvelles valeurs de `echanges_interfaces` ; les lectures de `abonnements.md` (« Lectures permises hors portée »), et aucune autre.
+- **Marques** : « Attend l'accord de l'éditeur : formule et prix (Q24.1), prestataire d'encaissement (Q24.4), plateforme agréée des factures de l'éditeur (Q24.5) ». « Attend l'écran de la maquette : E24.1 à E24.11, N24.1 à N24.9, R24.1, R24.2 ».
 - **Fait** : CI verte ; étape 12 cochée.
 
 #### L84 · Administration de l'éditeur (étape 13)
@@ -2925,26 +2931,27 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 
 | Fichier de `.claude/rules/` | Lots qui l'appliquent |
 | --- | --- |
-| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L36, L38, L46, L49, L70, L79, L84 |
+| `isolation-et-lectures.md` | L03, L06, L09, L10, L14, L24, L25, L36, L38, L46, L49, L70, L79, L83, L84 |
 | `isolation-espace-de-la-societe.md` (partie mise à part de `isolation-et-lectures.md` le 13/12/2026) | L28, L29, L34, L35, L36 |
-| `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L79, L84 |
+| `comptes-et-equipe.md` | L04, L07, L08, L09, L12, L21, L22, L24, L26, L27, L31, L34, L38, L47, L50, L71, L79, L83, L84 |
 | `societe-et-etablissements.md` | L03, L09, L10, L11, L46, L83, L84 |
 | `cabinets.md` | L04, L11, L29, L46, L47, L48, L49, L50, L51, L69, L79, L83, L84 |
 | `demonstration.md` | L01, L08, L80, L88 |
 | `catalogue.md` | L13, L14, L15, L17, L24, L27, L30, L78, L79, L81 |
 | `documents-de-vente.md` | L21, L22, L23, L25, L31, L32, L81 |
 | `prix-et-tva.md` | L15, L16, L17, L18, L19, L21, L23, L24, L30, L31, L32, L33, L39, L45 |
-| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L79, L81, L82 |
-| `tableau-de-bord.md` | L04, L21, L24, L29, L36, L79 |
+| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L32, L33, L79, L81, L82, L83 |
+| `tableau-de-bord.md` | L04, L21, L24, L29, L36, L79, L83 |
 | `achats-et-stock.md` | L17, L18, L19, L23, L24, L40, L42, L78, L79, L81 |
-| `charges-et-tva.md` | L10, L14, L34, L35, L45, L79 |
-| `caisse-et-clotures.md` | L08, L20, L21, L22, L24, L26, L28, L31, L33, L41, L79, L80, L82, L84, L87 |
-| `facture-electronique.md` | L38, L39, L40, L41, L79 |
+| `charges-et-tva.md` | L10, L14, L34, L35, L45, L79, L83 |
+| `caisse-et-clotures.md` | L08, L20, L21, L22, L24, L26, L28, L31, L33, L41, L79, L80, L82, L83, L84, L87 |
+| `facture-electronique.md` | L38, L39, L40, L41, L79, L83 |
 | `ecrans.md` | L06, L08, L13, L78, L86 |
-| `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81 |
+| `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81, L83 |
 | `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L85, L87, CT5 |
 | `api-et-webhooks.md` | L81 |
 | `integrations-et-paiement-en-ligne.md` | L82 |
+| `abonnements.md` | L83 |
 
 ### 4.5 Ce que la couverture a trouvé, et ce que le plan en fait
 
@@ -2956,7 +2963,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
   - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 ;
   - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 ; écrite depuis (au nom de l'établissement, sans vendeur : `paiements-et-avoirs.md`, « Paiement en ligne », décision du 09/12/2026 ; `integrations-et-paiement-en-ligne.md`, étude de la partie 23) ;
   - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
-  - les plans, leurs limites, leurs prix et le prix d'une période partielle : L83.
+  - la formule, ses limites et son prix : L83, qui attend l'accord de l'éditeur (Q24.1 de l'étude de la partie 24, ouverte) ; le prix d'une période partielle est écrit depuis (au jour près, au calendrier du territoire de l'établissement : `abonnements.md`, étude de la partie 24).
 - **Contradictions**, suivies comme le veut `nouveau-piliqi.md` (la maquette et le cahier priment sur une règle) et marquées :
   - levée (étude de la partie 19, C19.4) : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement du stock, comme S70 ; L78 ne porte plus de marque ;
   - R32 met la nouvelle adresse « sur les factures », alors que `en-cours/CLIENT-PAS-SUR-PILIQI.md` copie les coordonnées à l'activation sans jamais les partager : L72 porte la marque ; le point se soumet à l'éditeur avec la fin de cette étude.
@@ -3257,7 +3264,7 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 | Transmission de la déclaration de revenus du dirigeant : sans objet, PILIQI n'en télétransmet aucune (étude de la partie 18, Q18.5, option recommandée) | `cahier/1` § 30 ; EF-M22-07 | L74 |
 | Prestataire de paiement en ligne (Q23.1 de l'étude de la partie 23, ouverte) | `outillage.md` ; `cahier/1` § 30 ; feuille de route, étape 11 | L82 (« Entrée ») |
 | Outils comptables et outils du client : connecteurs, OAuth 2.0 (Q23.12 de l'étude de la partie 23, ouverte) | `outillage.md` ; `cahier/1` § 30 ; feuille de route, étape 11 | L82 (« Entrée ») |
-| Paiement des abonnements, plateforme agréée des factures de l'éditeur | feuille de route, étape 12 | L83 |
+| Prestataire d'encaissement des abonnements et plateforme agréée des factures de l'éditeur (Q24.4 et Q24.5 de l'étude de la partie 24, ouvertes) | `outillage.md` ; `abonnements.md` ; `cahier/1` § 30 ; feuille de route, étape 12 | L83 (« Entrée ») |
 | Hébergeur, coffre des clés, second site des sauvegardes, domaine de la démonstration | S117 ; `demonstration.md` | L87, L88 |
 | Machine dédiée au volume complet | feuille de route, étape 15 | CT5 |
 | Conversion du format HEIC | S60 | L08 ; L79 ne l'attend plus, la règle la tranche (étude de la partie 20, C20.8) |

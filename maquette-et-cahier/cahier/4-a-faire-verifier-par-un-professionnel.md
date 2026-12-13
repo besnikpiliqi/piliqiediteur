@@ -5560,7 +5560,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude.**
 - Une écriture par facture, avoir, paiement, contre-passation, utilisation d'un crédit d'avoir, remboursement noté, facture d'achat, avoir fournisseur, charge, déclaration de TVA et affectation bancaire ; une écriture par clôture du jour pour les tickets.
-- Par défaut, les comptes du PCG en vigueur et la liste datée des subdivisions de PILIQI, `4674` compris (R96) ; la personnalisation du plan de comptes attend l'éditeur (Q11.3).
+- Les comptes du PCG en vigueur et la liste datée des subdivisions de PILIQI, `4674` compris (R96) ; aucun plan de comptes ne se personnalise (R170).
 
 **Pourquoi**
 
@@ -5593,7 +5593,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le compte d'une charge se tire-t-il bien de son type, ou faut-il un compte par ligne ?
 - La TVA collectée par territoire, puis par taux, sous `44571`, et la TVA d'un service en attente en `44585`, conviennent-elles ?
 
-**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D2 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, le plan de comptes personnalisable laissé à l'éditeur (Q11.3). Maquette à mettre à jour (N11.2). Réponse d'un professionnel : en attente.
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D2 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 ; le plan de comptes non personnalisable écrit le 13/12/2026 (Q11.3, option recommandée, R170). Maquette à mettre à jour (N11.2). Réponse d'un professionnel : en attente.
 
 ## R96 · Le remboursement noté d'un avoir : écriture, totaux, téléchargements
 
@@ -5639,6 +5639,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un FEC par exercice clos tenu dans PILIQI, aux dix-huit champs de l'article A. 47 A-1, séparés par une tabulation, nommé `SIRENFECAAAAMMJJ` à la date de clôture.
 - Contrôlé avant sa remise, accompagné de sa description, gardé avec son empreinte ; pour un exercice ouvert, « Écritures de l'exercice en cours », sans le nom d'un FEC.
 
+**Décision de l'éditeur (12/12/2026).**
+- Le FEC se produit par le propriétaire ou par l'expert-comptable de la société, expert-comptable déclaré ou cabinet lié, qui ont les mêmes droits sur elle ; le cabinet lié le produit depuis le dossier de ce client (R173).
+
 **Pourquoi**
 
 - La comptabilité informatisée se présente en fichiers dématérialisés dès le début du contrôle (LPF, L. 47 A, I), dans les quinze jours de la demande pour un examen de comptabilité (L. 47 AA).
@@ -5652,7 +5655,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Dix-huit champs, dans l'ordre de l'article : `JournalCode`, `JournalLib`, `EcritureNum`, `EcritureDate`, `CompteNum`, `CompteLib`, `CompAuxNum`, `CompAuxLib`, `PieceRef`, `PieceDate`, `EcritureLib`, `Debit`, `Credit`, `EcritureLet`, `DateLet`, `ValidDate`, `Montantdevise`, `Idevise`.
 2. À-nouveaux en tête, puis toutes les écritures validées, dans l'ordre de validation ; ni centralisation, ni solde des comptes de gestion, ni brouillard.
 3. Contrôle avant la remise : écritures équilibrées, numéros continus par journal, dates dans l'exercice, `PieceRef` rempli, aucune ligne sans compte, totaux égaux à la balance ; un échec arrête la production et dit quoi.
-4. Description en PDF jointe ; chaque FEC gardé avec son empreinte, sa date, son auteur et son contrôle ; produit par le propriétaire ou l'expert-comptable déclaré (règle existante) ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même.
+4. Description en PDF jointe ; chaque FEC gardé avec son empreinte, sa date, son auteur et son contrôle ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié, avec la double authentification, l'expert-comptable seulement quand sa déclaration ou son lien lui ouvre tous les établissements, présents et futurs, et les accès de la « Tenue par mon cabinet » (R173) ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même.
 5. Règles : `comptabilite.md` (« FEC de la société »), `emails-audit-fichiers.md` (le FEC hors du téléchargement par période).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -5665,7 +5668,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Pour une société dont chaque journal porte le code de son établissement, la 19e colonne du § 410 est-elle attendue, ou les dix-huit champs suffisent-ils ?
 
-**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D4 de `etudes/partie-11.md`), la sanction de l'article 1734 corrigée à la relecture. Règles écrites le 12/12/2026. Maquette à mettre à jour (N11.12). Réponse d'un professionnel : en attente.
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D4 de `etudes/partie-11.md`), la sanction de l'article 1734 corrigée à la relecture. Règles écrites le 12/12/2026. Corrigée le 13/12/2026 : l'éditeur a refusé le 12/12/2026 « jamais par un compte du cabinet lié » ; le cabinet lié produit le FEC comme l'expert-comptable déclaré (R173). Maquette à mettre à jour (N11.12). Réponse d'un professionnel : en attente.
 
 ## R98 · La documentation de la comptabilité tenue par PILIQI
 
@@ -5701,7 +5704,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Quels comptes annuels PILIQI prépare-t-il, et que fait-il de leur dépôt ?
 
 **Décision de Claude.**
-- PILIQI propose la catégorie de la société pour ses comptes annuels, prépare le bilan, le compte de résultat et l'annexe ou les mentions qui en tiennent lieu, depuis la balance de clôture ; qui tient la comptabilité les arrête.
+- PILIQI propose la catégorie de la société pour ses comptes annuels, prépare le bilan, le compte de résultat et l'annexe ou les mentions qui en tiennent lieu, depuis la balance de clôture ; qui tient la comptabilité les arrête, le propriétaire ou l'expert-comptable de la société (décision de l'éditeur du 12/12/2026, R173).
 - La société les approuve et les dépose elle-même ; PILIQI rappelle le dépôt et la confidentialité possible.
 
 **Pourquoi**
@@ -5728,16 +5731,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le délai d'approbation des comptes doit-il entrer dans l'« À faire » ?
 - Les seuils de l'article D. 123-200, lus dans le recueil de janvier 2025, sont-ils encore ceux des exercices de 2027 ?
+- Le geste « Arrêter les comptes » fait dans PILIQI par l'expert-comptable de la société vaut-il arrêté des comptes, que l'article L. 232-1 donne aux dirigeants (voir R173) ?
 
-**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D6 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, qui tient la comptabilité laissé à l'éditeur (Q11.2). Maquette à mettre à jour (N11.10, N11.11). Réponse d'un professionnel : en attente.
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D6 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 ; qui tient la comptabilité tranché par l'éditeur le 12/12/2026 (Q11.2, R173) ; la question L2 (le propriétaire seul arrête les comptes) reste ouverte. Maquette à mettre à jour (N11.10, N11.11). Réponse d'un professionnel : en attente.
 
-## R100 · La liasse fiscale : préparée ; sa transmission à l'éditeur
+## R100 · La liasse fiscale : préparée, jamais transmise par PILIQI
 
 **Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (`comptabilite.md`) : la préparer, ou la déposer ?
 
 **Décision de Claude.**
-- Tant que la liasse reste dans ce que PILIQI tient, il la prépare depuis la balance de clôture, après l'arrêté des comptes.
-- Sa transmission attend la décision de l'éditeur (Q11.4) ; d'ici là, PILIQI ne transmet rien.
+- PILIQI la prépare depuis la balance de clôture, après l'arrêté des comptes.
+- PILIQI ne la transmet jamais (Q11.4, option recommandée, R171).
 
 **Pourquoi**
 
@@ -5752,13 +5756,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- CGI, art. 53 A, 302 septies A bis et 1649 quater B quater : cités par l'étude, non relus le 12/12/2026.
+- CGI, art. 53 A et 302 septies A bis : cités par l'étude, non relus le 12/12/2026 ; art. 1649 quater B quater relu le 13/12/2026 (R171).
 
 **Questions au professionnel**
 
 - Les tableaux 2033 et 2050 du millésime 2027 changent-ils la table de passage ?
 
-**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D7 de `etudes/partie-11.md`). Règles écrites le 12/12/2026, sans trancher la transmission (Q11.4, à l'éditeur). Maquette à mettre à jour (N11.11). Réponse d'un professionnel : en attente.
+**État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D7 de `etudes/partie-11.md`). Règles écrites le 12/12/2026 ; la transmission tranchée le 13/12/2026 (Q11.4, option recommandée, R171). Maquette à mettre à jour (N11.11). Réponse d'un professionnel : en attente.
 
 ## R101 · Le bilan d'ouverture du premier exercice tenu dans PILIQI
 
@@ -6398,6 +6402,145 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 12, repère D15 de `etudes/partie-12.md`), le message adouci à la lecture de L. 561-2 et l'article 537 du CGI remplacé par le code de commerce. Règles écrites le 12/12/2026. Réponse d'un professionnel : en attente.
 
+## R170 · Le plan de comptes : celui de PILIQI, jamais personnalisé
+
+**Question.** Une société peut-elle ouvrir ses propres comptes ou subdivisions dans la comptabilité tenue par PILIQI (Q11.3 de `etudes/partie-11.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- Aucun plan de comptes ne se personnalise : ni compte ni subdivision propre à une société ; seulement les comptes du PCG en vigueur, les subdivisions de PILIQI en liste datée (R95, R96) et les comptes auxiliaires des clients et des fournisseurs.
+- Une écriture saisie précise ce qu'elle enregistre par son libellé ou son compte auxiliaire.
+- Un compte inconnu d'un bilan d'ouverture importé se range sur un compte de PILIQI avant la validation de ce bilan (R101).
+
+**Pourquoi**
+
+- L'entité établit un plan de comptes conforme à celui du PCG, assez détaillé pour enregistrer ses opérations selon les normes ; « elle peut ouvrir toute subdivision nécessaire » quand les comptes prévus ne suffisent pas, sans y être obligée (PCG, art. 1011-5 et 1131-1).
+- Un plan commun garde justes la table de passage de la liasse (R100), les comptes annuels (R99), le FEC (R97) et les totaux de « Toute la société » : un compte propre à une société n'aurait ni sa case ni son poste.
+
+**Ce que PILIQI fait**
+
+1. La saisie ne propose que les comptes du PCG en vigueur, les subdivisions de PILIQI et les comptes auxiliaires ; aucun geste « Nouveau compte ».
+2. L'import d'un bilan d'ouverture demande de ranger chaque compte inconnu sur un compte de PILIQI.
+3. Règles : `comptabilite.md` (« Écritures générées »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- PCG, règlement ANC n° 2014-03, version du 1er janvier 2026, art. 1011-5 et 1131-1, relus le 13/12/2026 : https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf
+
+**Questions au professionnel**
+
+- Les subdivisions de PILIQI suffisent-elles à une société qui a plusieurs comptes bancaires, plusieurs caisses ou plusieurs emprunts, ou faut-il lui laisser ouvrir des subdivisions de `512`, `53` ou `164` ?
+- Un bilan d'ouverture venu d'un autre logiciel, rangé sur les comptes de PILIQI, garde-t-il la continuité que demande l'article L. 123-19 du code de commerce ?
+
+**État.** Décision prise le 13/12/2026 (Q11.3 de `etudes/partie-11.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette : C11.3 de la partie 11 devient la règle. Réponse d'un professionnel : en attente.
+
+## R171 · La liasse fiscale : jamais transmise par PILIQI, la voie de dépôt dite selon le régime
+
+**Question.** PILIQI transmet-il à l'administration la liasse fiscale qu'il prépare (Q11.4 de `etudes/partie-11.md`) ?
+
+**Décision de Claude (option recommandée, 13/12/2026).**
+- PILIQI ne transmet jamais la liasse : il la prépare (R100), la société ou son expert-comptable la dépose.
+- La page de la liasse dit la voie de dépôt selon le régime de la société : au régime simplifié, dans son espace professionnel ou par un partenaire EDI ; au réel normal, par un partenaire EDI seulement, son expert-comptable par exemple.
+
+**Pourquoi**
+
+- Les entreprises soumises à l'impôt sur les sociétés, et celles soumises à l'impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux, non commerciaux ou agricoles, souscrivent leur déclaration de résultat et ses annexes par voie électronique (CGI, art. 1649 quater B quater, I et II).
+- Au réel normal, la déclaration de résultat et ses annexes se transmettent en mode EDI seulement ; au régime simplifié, en mode EFI (formulaire en ligne de l'espace professionnel) ou EDI (impots.gouv.fr, « Téléprocédures : EFI ou EDI ? », mise à jour du 03/04/2024).
+- PILIQI n'est pas partenaire EDI, et aucun service extérieur n'est accepté (`outillage.md`).
+
+**Ce que PILIQI fait**
+
+1. « Préparer la liasse » donne les tableaux du régime de la société en PDF et en tableur (R100) ; aucun geste « Transmettre ».
+2. La page dit que PILIQI ne transmet pas la liasse, et la voie de dépôt du régime de la société.
+3. Règles : `comptabilite.md` (« Liasse fiscale »).
+4. Maquette : N11.11 (liasse préparée) est à redessiner : pour une liasse 2050 du réel normal, son message dit de la déposer dans l'espace professionnel, voie que le réel normal n'a pas.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 1649 quater B quater, relu le 13/12/2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200695
+- impots.gouv.fr, « Téléprocédures : EFI ou EDI ? », lu le 13/12/2026 : https://www.impots.gouv.fr/professionnel/teleprocedures-efi-ou-edi
+
+**Questions au professionnel**
+
+- Une société au régime simplifié qui dépose seule sa liasse en EFI peut-elle reporter telles quelles les cases que PILIQI prépare ?
+- La page doit-elle rappeler aussi la date limite de dépôt de la déclaration de résultat, ou l'« À faire » suffit-il ?
+
+**État.** Décision prise le 13/12/2026 (Q11.4 de `etudes/partie-11.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026. Maquette à mettre à jour (N11.11). Réponse d'un professionnel : en attente.
+
+## R172 · L'écriture du stock à la clôture ; le grand livre d'un compte sans mouvement
+
+**Question.** Le grand livre de la maquette (N11.4) montre le compte `6037` sans mouvement sur la période, alors qu'une bulle des travaux d'inventaire (N11.9) dit que chaque écriture d'inventaire s'extourne au premier jour de l'exercice suivant : comment s'écrit le stock à la clôture, et que montre le grand livre d'un compte sans mouvement (demande de l'éditeur du 12/12/2026) ?
+
+**Décision de Claude (à la demande de l'éditeur du 12/12/2026).**
+- L'écriture du stock, au journal `IN`, datée du dernier jour de l'exercice, annule le stock initial (`6037` au débit, `37` au crédit), celui de la clôture précédente ou du bilan d'ouverture, et constate le stock final (`37` au débit, `6037` au crédit).
+- Elle ne s'extourne jamais : la clôture suivante l'annule comme stock initial ; `6037` n'a donc ni mouvement ni solde avant les travaux d'inventaire.
+- Le grand livre montre, pour chaque compte, son solde d'ouverture de la période, ses lignes et ses totaux ; un compte sans mouvement sur la période dit « Aucun mouvement sur ce compte pendant la période. », sous son solde d'ouverture quand il en a un.
+
+**Pourquoi**
+
+- Les comptes de stocks sont crédités du stock initial par le débit du compte de variation (`6037` pour les marchandises), puis, après l'inventaire, débités du stock final par le crédit de ce compte (PCG, art. 1213).
+- Le compte `603` est débité du stock initial et crédité du stock final ; son solde est la variation du stock entre le début et la fin de l'exercice (PCG, art. 1221-60).
+- Extourner l'écriture du stock au premier jour de l'exercice suivant annulerait le stock initial une seconde fois, à la clôture suivante.
+
+**Ce que PILIQI fait**
+
+1. « Valider le stock » des travaux d'inventaire passe l'écriture du stock, sans extourne ; les autres écritures d'inventaire gardent la règle de leur nature.
+2. Le grand livre de N11.4 reste tel quel ; la bulle « i » de N11.9 est à redessiner (« hors l'écriture du stock »).
+3. Règles : `comptabilite.md` (« Livre-journal et grand livre », « Travaux d'inventaire »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- PCG, règlement ANC n° 2014-03, version du 1er janvier 2026, art. 1213 et 1221-60 (compte 603), relus le 13/12/2026 : https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/recueil/2026/PCG--1er-janvier-2026.pdf
+
+**Questions au professionnel**
+
+- Une société qui suit un inventaire permanent dans PILIQI doit-elle garder cette écriture de fin d'exercice, ou passer ses variations de stock en cours d'exercice ?
+- La dépréciation du stock (`397`, `6817`, `7817`) s'extourne-t-elle de même à l'exercice suivant, ou se reprend-elle seulement à la clôture suivante ?
+
+**État.** Décision prise le 13/12/2026 (N11.4 de la partie 11, à la demande de l'éditeur du 12/12/2026). Règles écrites le 13/12/2026. Maquette : N11.4 gardé ; N11.9 à mettre à jour. Réponse d'un professionnel : en attente.
+
+## R173 · Qui tient la comptabilité de la société : le propriétaire et son expert-comptable, déclaré ou cabinet lié
+
+**Question.** Qui saisit, valide, clôture, arrête les comptes et produit le FEC d'un exercice « Tenue dans PILIQI » ; le cabinet lié a-t-il les droits de l'expert-comptable déclaré (Q11.2 de `etudes/partie-11.md`, points de N11.12) ?
+
+**Décision de l'éditeur (12/12/2026).**
+- Tiennent la comptabilité le propriétaire et l'expert-comptable de la société : saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer et produire le FEC, avec la double authentification pour la clôture et le FEC ; l'administrateur de tous les établissements la lit ; avec un expert-comptable qui la tient, les entrées de l'« À faire » de la comptabilité vont à lui, et le propriétaire les a dans « À surveiller » (Q11.2, réponse a).
+- Le cabinet lié et l'expert-comptable déclaré ont les mêmes droits, FEC compris ; seule change la place : le cabinet lié travaille depuis l'espace de son cabinet, dans le dossier de ce client, l'expert-comptable déclaré dans l'espace de la société. L'éditeur a refusé « jamais par un compte du cabinet lié » (R97).
+- L'option de la double authentification reste dans les deux cas.
+
+**Décision de Claude.**
+- La double authentification reste obligatoire pour tout compte d'un cabinet, proposée au compte de l'expert-comptable déclaré, et exigée de l'un comme de l'autre pour clôturer un exercice et produire le FEC.
+- L'expert-comptable, déclaré ou cabinet lié, n'ouvre la comptabilité, n'en lit aucune écriture et n'en produit aucun FEC que si sa déclaration ou son lien lui ouvre tous les établissements, présents et futurs, les cases des factures, des paiements, des avoirs, des clôtures de caisse, des factures d'achat, des avoirs fournisseur et des charges, et la banque en lecture seule ; sinon la page dit au propriétaire quels accès manquent.
+- Dans le cabinet lié, ces gestes suivent les rôles du dossier ; le signataire arrête les comptes et clôture ; sans signataire valable, ni validation, ni clôture, ni FEC.
+- Jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements ; rien de la comptabilité ne se montre dans le panneau d'un établissement.
+
+**Pourquoi**
+
+- Le commerçant, personne physique ou morale, enregistre chronologiquement les mouvements de son patrimoine, fait l'inventaire et établit ses comptes annuels (C. com., L. 123-12) : l'obligation est celle de la société, qui choisit qui tient ses livres.
+- L'expert-comptable a pour mission de « tenir, centraliser, ouvrir, arrêter » les comptabilités des entreprises auxquelles il n'est pas lié par un contrat de travail (ordonnance n° 45-2138 du 19 septembre 1945, art. 2) : que son cabinet soit sur PILIQI ou non n'y change rien.
+- À la clôture de chaque exercice, le conseil d'administration, le directoire ou les gérants dressent l'inventaire et les comptes annuels (C. com., L. 232-1) : le geste « Arrêter les comptes » de l'expert-comptable ne vaut pas, à lui seul, arrêté des comptes par les dirigeants ; la question L2 de l'étude (le propriétaire seul arrête les comptes) reste à l'éditeur, parce qu'elle contredit sa réponse à Q11.2.
+
+**Ce que PILIQI fait**
+
+1. Espace de la société : « Comptabilité » ouverte au propriétaire et à l'expert-comptable déclaré, lue par l'administrateur de tous les établissements.
+2. Espace du cabinet : la comptabilité du client tenue dans PILIQI, dans le dossier de ce client, selon les rôles du dossier, filtrée par le lien actif (`isolation-et-lectures.md`).
+3. Clôture et FEC : double authentification ; FEC au journal d'audit de la société, avec son auteur.
+4. Règles : `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`.
+5. Maquette : les pages de la partie 11 qui portent le bandeau de Q11.2, N11.12 (FEC) et les pages de l'expert-comptable déclaré sont à redessiner ; écrans neufs : la comptabilité du client dans le dossier du cabinet, et « Ventes et achats » de l'expert-comptable déclaré avec suivi des pièces et questions.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, art. L. 123-12, lu le 13/12/2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006219304
+- Code de commerce, art. L. 232-1, lu le 13/12/2026 : https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051559593
+- Ordonnance n° 45-2138 du 19 septembre 1945, art. 2, lu le 13/12/2026 : https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032364676
+
+**Questions au professionnel**
+
+- Le geste « Arrêter les comptes » fait dans PILIQI par l'expert-comptable, déclaré ou cabinet lié, peut-il figer les comptes, l'arrêté par les dirigeants (C. com., L. 232-1) restant à noter à part, ou doit-il revenir au propriétaire seul (L2) ?
+- Le propriétaire dans PILIQI n'est pas toujours le représentant légal de la société : faut-il demander qui arrête les comptes au sens de l'article L. 232-1 ?
+- Un expert-comptable déclaré qui n'est pas inscrit au tableau de l'Ordre peut-il tenir la comptabilité au même titre (ordonnance n° 45-2138, art. 2) ?
+
+**État.** Décision de l'éditeur du 12/12/2026 (Q11.2, réponse a ; points de N11.12 refusés ; remarques sur le cabinet lié et l'expert-comptable déclaré), écrite le 13/12/2026 ; décisions de Claude du 13/12/2026 (garde des accès, rôles du dossier). L2 reste à l'éditeur. Maquette à mettre à jour. Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -6562,12 +6705,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R92 | Nature de l'autoliquidation d'une charge | Quatre cas (A3, B2 et 17, B4, A2) ; un bien de l'Union est une acquisition intracommunautaire | `charges-et-tva.md` | Décision prise le 10/12/2026 ; règles écrites hors l'e-reporting des cas de B4 (à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
 | R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | `tableau-de-bord.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; sans question de droit |
 | R94 | Écritures de la société | Ajout seul ; numérotées par journal et par exercice dans l'ordre de validation ; brouillard pour les saisies ; mois figé au plus tard le dernier jour du mois suivant ; opération tardive au premier jour ouvert avec sa date de survenance | `comptabilite.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
-| R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; plan personnalisable laissé à l'éditeur (Q11.3) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; aucun plan personnalisable (R170) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4674` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4674` sous `467` ou `468` en question ; réponse en attente |
-| R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites ; 19e colonne en question ; réponse en attente |
+| R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | `comptabilite.md`, `cabinets.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026, corrigée le 13/12/2026 (décision de l'éditeur du 12/12/2026 sur le cabinet lié) ; règles écrites ; 19e colonne en question ; réponse en attente |
 | R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; sans question de droit |
-| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
-| R100 | Liasse fiscale | Préparée depuis la balance ; transmission laissée à l'éditeur (Q11.4), rien de transmis d'ici là | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites sans trancher Q11.4 ; réponse en attente |
+| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente |
+| R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; transmission tranchée le 13/12/2026 ; réponse en attente |
 | R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
 | R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
 | R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif ; clôture, comptes annuels, liasse et FEC laissés à l'éditeur | `comptabilite.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
@@ -6586,3 +6729,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R116 | Dépôt-vente | Contrat ; facture d'achat de la somme due à la vente, sans autre entrée au stock ; avoir ; règlement noté ; prolongation ; restitution numérotée ; échéance | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `comptabilite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026 ; règles écrites hors le compte du déposant (question) et qui fait chaque geste (à l'éditeur) ; maquette à mettre à jour ; réponse en attente |
 | R117 | Globalisation | Réglage de toute la société ; période de la CA3 ; relevé par taux ; achats retirés à l'export et au régime général ; aucune restitution ; régularisation et sortie à relire | `prix-et-tva.md`, `isolation-et-lectures.md`, `developpement.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites ; place de la régularisation soumise à l'éditeur (§ 320) ; à relire au lot ; réponse en attente |
 | R118 | Limites connues de l'occasion | Registre des métaux précieux, or, blanchiment, véhicules, armes, manifestation, IMEI volés, certificat d'art ; avertissement à 10 000 € | `societe-et-etablissements.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente |
+| R170 | Plan de comptes | PCG en vigueur, subdivisions de PILIQI et comptes auxiliaires seulement ; aucun compte propre à une société ; compte inconnu d'un bilan d'ouverture rangé sur un compte de PILIQI | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.3, option recommandée) ; règles écrites ; réponse en attente |
+| R171 | Transmission de la liasse | Jamais transmise par PILIQI ; voie de dépôt dite selon le régime (EFI ou EDI au simplifié, EDI au réel normal) | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.4, option recommandée) ; règles écrites ; maquette à mettre à jour (N11.11) ; réponse en attente |
+| R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | `comptabilite.md` | Décision prise le 13/12/2026 (à la demande de l'éditeur du 12/12/2026) ; règles écrites ; N11.4 gardé, N11.9 à mettre à jour ; réponse en attente |
+| R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision de l'éditeur du 12/12/2026, écrite le 13/12/2026 ; L2 (arrêté des comptes) à l'éditeur ; maquette à mettre à jour ; réponse en attente |

@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M16 ; EF-M20-01 à EF-M20-11
+- Ce qui change : EF-M16 ; EF-M20-01 à EF-M20-11 ; étude de la partie 18 : uuid ; un projet d'acte reste la production du cabinet, remis en copie dans `documents_remis` (nature decision_associes) ; la décision signée se dépose dans `decisions_associes` de la société ; ni signature ni registre dans PILIQI (D3, C18.6)
 
 ## Description
 
@@ -19,6 +19,7 @@
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — |  |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `nature` | varchar(30) | non | — | creation, approbation_comptes, transfert_siege, changement_dirigeant, changement_objet, changement_denomination, augmentation_capital, reduction_capital, cession_titres, dissolution, liquidation |
@@ -33,6 +34,7 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (uuid)
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)

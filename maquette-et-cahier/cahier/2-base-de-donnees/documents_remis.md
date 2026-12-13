@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 : copie figée des échanges à la fin du lien, écrite par PILIQI (Q15.4, option recommandée) ; étude de la partie 17 : natures comptes_annuels et fec, uuid, livrable remplacé, date de la première ouverture (D6, C17.5, C17.6)
+- Ce qui change : S40 ; RG-LI-07 ; EF-M15-07 ; EF-M18-06 ; EF-M25-04 ; étude de la partie 15 : copie figée des échanges à la fin du lien, écrite par PILIQI (Q15.4, option recommandée) ; étude de la partie 17 : natures comptes_annuels et fec, uuid, livrable remplacé, date de la première ouverture (D6, C17.5, C17.6) ; étude de la partie 18 : natures estimation_is, decision_associes et note_conseil ; bulletin_paie et dsn lus par le propriétaire et les seuls comptes « Paie » de tous les établissements (IL18.2, IL18.3, Q18.6, option recommandée ; C18.6)
 
 ## Description
 
@@ -23,7 +23,7 @@
 | `societe_id` | bigint | non | — | société cliente |
 | `cabinet_id` | bigint | non | — | société du cabinet du lien |
 | `lien_id` | bigint | non | — | lien entre le cabinet et le client |
-| `nature` | varchar(30) | non | — | declaration, accuse, liasse, comptes_annuels, plaquette, fec, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte, echanges, echanges_paie ; accuse comprend l'accusé ou le récépissé d'un dépôt noté ; echanges_paie ne se lit que par les comptes qui lisent la paie |
+| `nature` | varchar(30) | non | — | declaration, accuse, liasse, comptes_annuels, plaquette, fec, lettre_mission, proces_verbal, attestation, rapport, bulletin_paie, dsn, acte, echanges, echanges_paie, estimation_is, decision_associes, note_conseil ; accuse comprend l'accusé ou le récépissé d'un dépôt noté ; echanges_paie ne se lit que par les comptes qui lisent la paie ; bulletin_paie et dsn ne se lisent que par le propriétaire et les comptes qui ont l'autorisation « Paie » et l'accès à tous les établissements ; decision_associes est le projet que prépare le cabinet, la décision signée se déposant dans `decisions_associes` |
 | `titre` | varchar(255) | non | — |  |
 | `periode` | varchar(20) | oui | — | période ou exercice |
 | `source_nature` | varchar(40) | non | — | table du livrable dans la société du cabinet, pour mémoire |

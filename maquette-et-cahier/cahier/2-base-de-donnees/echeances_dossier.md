@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M01-16 ; EF-M08-09 ; EF-M16-01 ; EF-M17-03
+- Ce qui change : EF-M01-16 ; EF-M08-09 ; EF-M16-01 ; EF-M17-03 ; étude de la partie 18 : uuid ; natures distribution, declaration_2777, ifu, taxe_salaires et emebi (D4, Q18.6, option recommandée ; C18.6)
 
 ## Description
 
@@ -19,9 +19,10 @@
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — |  |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
-| `nature` | varchar(30) | non | — | ca3, is, cfe, cvae, liasse, das2, dsn, assemblee, depot_comptes |
+| `nature` | varchar(30) | non | — | ca3, is, cfe, cvae, liasse, das2, dsn, assemblee, depot_comptes, distribution, declaration_2777, ifu, taxe_salaires, emebi ; les cinq dernières sont des déclarations complémentaires et des rappels de la vie sociale, notées faites avec leur pièce ou sans objet avec un motif, jamais préparées ni transmises par PILIQI |
 | `libelle` | varchar(150) | non | — |  |
 | `due_le` | date | non | — |  |
 | `statut` | varchar(15) | non | a_faire | a_faire, faite, sans_objet |
@@ -32,6 +33,7 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (uuid)
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)

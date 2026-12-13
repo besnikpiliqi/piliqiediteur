@@ -202,6 +202,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice », « Honoraires du cabinet »), `equipe-du-cabinet.md` (« Lettre de mission »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
+**Complément du 13/12/2026 (étude de la partie 18).**
+
+- **Ce que PILIQI fait, nouveau point :** « À la fin du lien ou de la déclaration, la société garde aussi ses pièces de paie, les montants de ses salariés et les totaux de ses dépôts, ses DSN notées, ses associés, les décisions de ses associés et ses distributions, que le cabinet lié ou l'expert-comptable déclaré y a déposés ou notés sous les partages « paie » et « juridique », leurs auteurs nommés, rien n'étant copié ni effacé ; ils entrent dans son export complet ; un dépôt du cabinet arrivé après la fin se refuse ; le cabinet garde sa production (estimations de l'impôt sur les sociétés, notes de conseil, projets d'actes) et les dossiers de foyer fiscal qu'il tient (R280, R287, R288). »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Où vivent la paie et la vie sociale »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
+
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
 
 **Question.** Le journal des événements techniques de l'établissement doit-il inscrire le moment où un cabinet lié, ou l'expert-comptable déclaré, obtient ou perd l'accès aux pièces de l'établissement ?
@@ -1787,6 +1793,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `declaration-de-tva.md` (« Déclaration de TVA (CA3) », partie de « Charges et TVA »), `equipe-du-cabinet.md` (« Signataire »), `inscription-et-verification.md` (fournisseurs externes). »
 - **Ce sur quoi repose la décision, à compléter par :** « BOI-DJC-EXPC-20-40-20 (en vigueur depuis le 12/05/2021), § 20, 30 et 40, lu le 13/12/2026 : seule une personne qui a la qualité de partenaire EDI transmet, désignée par convention ; l'entreprise choisit librement l'auteur de la télétransmission. Fiche DGFiP « L'entreprise et son expert-comptable » (07/04/2026), lue le 13/12/2026 : l'expert-comptable est administrateur suppléant des services de sa mission. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 13). »
+
+**Complément du 13/12/2026 (étude de la partie 18).**
+
+- **Ce que PILIQI fait, nouveau point :** « 9. Le point 4 se lit : le gestionnaire de paie établit la paie hors de PILIQI, dans le logiciel du cabinet (Q18.1 de `etudes/partie-18.md`, option recommandée) ; dans PILIQI, il dépose les pièces de paie dans la société et note le dépôt de la DSN fait hors de PILIQI, avec son compte rendu, au titre du mandat du signataire, pour les seuls établissements employeurs que le lien ouvre (R280, R281). Le canal par lequel une DSN partirait de PILIQI reste à l'éditeur (Q18.2 de `etudes/partie-18.md`, ouverte) : tant qu'il n'est pas choisi, aucune DSN ne part de PILIQI. »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Paie », « DSN »), `tableau-de-bord.md`. »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de la sécurité sociale, édition de codes.droit.org (dernière modification du 11/12/2026), lu le 13/12/2026 : R. 133-43 (le tiers déclarant est « choisi par l'employeur » ; la déclaration de sa mission est réputée accomplie par son dépôt de la DSN ; mandat présumé des personnes de l'art. 22 de l'ordonnance n° 45-2138, II, 1°) ; R. 133-14 et R. 243-6 (DSN au 5 ou au 15, reportée au jour ouvrable suivant). »
+- **Questions au professionnel, à compléter par :** « Le cabinet tiers déclarant doit-il déposer avec son propre compte sur net-entreprises.fr, ou un partenaire de PILIQI pourrait-il déposer en son nom ? »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
 
 ## EQ9 · Qualités admises comme signataire
 
@@ -5865,6 +5879,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md`. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 17). »
 
+**Complément du 13/12/2026 (étude de la partie 18).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 223-31 et L. 227-9 (associé unique : six mois ; le dépôt des comptes dûment signés vaut approbation quand il est le seul gérant ou le président) ; L. 227-1 (les art. L. 225-17 à L. 225-102, dont L. 225-100, ne s'appliquent pas à la société par actions simplifiée) ; L. 223-27 (consultation écrite ou acte de tous les associés si les statuts le prévoient). »
+- **Ce que PILIQI fait, nouveau point :** « Le rappel dit, pour une société dont l'associé unique, personne physique, est le seul gérant ou le président, « Dépôt des comptes signés avant le JJ/MM/AAAA : il vaut approbation » ; pour une autre société par actions simplifiée, le délai de ses statuts saisi sur la société, et sans saisie « six mois, à vérifier dans vos statuts » ; le délai passé sans décision des associés déposée, « Les comptes [AAAA] ne sont pas approuvés : le délai est passé. » (R282). Qui arrête les comptes reste ouvert (question L2 de cette entrée ; Q17.7 de `etudes/partie-17.md`) : rien ici ne s'y appuie. »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Approbation des comptes et décisions des associés »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
+
 ## R100 · La liasse fiscale : préparée, jamais transmise par PILIQI
 
 **Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (`comptabilite.md`) : la préparer, ou la déposer ?
@@ -6999,6 +7020,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-13.md`, étude de complétude de la partie 13 ; rappel du secret : Q13.4, option recommandée). Règles écrites le 13/12/2026. Maquette à mettre à jour (écran du rappel, N13.1). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 18).**
+
+- **Ce que PILIQI fait, nouveau point :** « Les variables de paie ne portent que la nature d'une absence utile à la paie et ses dates, jamais un motif médical ni un certificat, sans champ libre de motif (RGPD, art. 5, § 1, c, et 9) ; PILIQI ne remet aucun bulletin aux salariés ; dans le cabinet, seuls le gestionnaire de paie et le signataire du dossier lisent les pièces de paie et les montants des salariés, le propriétaire du cabinet sans ces rôles n'en lisant que les totaux du mois et l'état des DSN ; les pièces de paie restent à la société à la fin du lien (R280, R285, R287). »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Paie », « Missions d'un dossier »). »
+- **Ce sur quoi repose la décision, à compléter par :** « RGPD, art. 5, 9 et 88, lus sur cnil.fr le 13/12/2026 ; référentiel de la CNIL « Gestion des ressources humaines » (publié le 2 avril 2026, mis à jour le 20 mai 2026), lu le 13/12/2026 (R280). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
+
 ## R184 · Conservation de la vigilance anti-blanchiment : cinq ans après la fin de la relation, puis effacement
 
 **Question.** EQ5 gardait la vigilance d'un dossier dix ans, comme tout le dossier du cabinet, « à confirmer au regard du RGPD ». Combien de temps PILIQI la garde-t-il (C13.2 et M13.8 de `etudes/partie-13.md`) ?
@@ -7293,6 +7321,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le chef de mission d'un dossier doit-il lire les échanges sur la paie, même sans le rôle de gestionnaire de paie ?
 
 **État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-15.md`, étude de complétude de la partie 15). Règles écrites le 13/12/2026. Base à compléter (M15.34). Maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 18).**
+
+- **Ce que PILIQI fait, nouveau point :** « Les variables du mois se demandent et se reçoivent par un échange « Paie », sous forme de tableau par salarié (prime, heures supplémentaires, absences par nature et dates, entrée ou sortie), pour un établissement employeur que le lien ouvre, relancé comme toute demande ; du côté de la société, un compte qui a l'autorisation « Paie » ne le lit que pour les établissements de sa portée ; une variable envoyée par le cabinet après la fin du lien se refuse (N18.4 de `etudes/partie-18.md` ; R280, R287). »
+- **Règles, à compléter par :** « `missions-du-cabinet.md` (« Paie »), `comptes-et-equipe.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 18). »
 
 ## R222 · Les fichiers joints aux échanges : taille, nombre, plusieurs pages
 
@@ -7944,6 +7978,336 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (D6, Q17.4 et C17.6 de `etudes/partie-17.md`, Q17.4 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 17) ; Q17.7 reste ouverte. Règles écrites le 13/12/2026. Base complétée (`documents_remis`, `declarations_fiscales`). Maquette à mettre à jour (N17.2, N17.3, N17.10, E17.1, E17.2). Réponse d'un professionnel : en attente.
 
+## R280 · Les pièces de paie de la société : ce que PILIQI en garde, qui les lit, combien de temps
+
+**Question.** Que garde PILIQI de la paie d'une société, pour qui, combien de temps, et calcule-t-il ou remet-il les bulletins (D1 et Q18.1 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié : la paie se fait dans le logiciel du cabinet, de l'expert-comptable ou du prestataire de la société, et sa remise, papier ou électronique, reste à l'employeur ; PILIQI ne tient aucun coffre-fort (option recommandée de Q18.1).
+- Pour chaque mois et chaque établissement employeur, un établissement de la société, la société garde sous « Paie » ses pièces de paie (bulletins en PDF, journal de paie, fichier de la DSN et son compte rendu), les montants de chaque salarié repris du journal de paie (nom, poste, brut, cotisations salariales, prélèvement à la source, net) et les totaux du dépôt (effectif, brut, cotisations salariales et patronales, prélèvement à la source, net), établis au dépôt et jamais recalculés.
+- Déposent : le propriétaire, l'expert-comptable déclaré sous le partage « paie » et, sous ce partage, le gestionnaire de paie ou le signataire du cabinet lié, l'un et l'autre comptable pour les seuls établissements que le lien ou la déclaration ouvre. Un dépôt du même mois et du même établissement remplace le précédent après confirmation, le précédent restant lisible, marqué « Remplacé le JJ/MM/AAAA par [nom] » ; un dépôt du comptable se refuse après la fin du lien ou de la déclaration.
+- Lisent, dans la société, le propriétaire et l'administrateur de tous les établissements qui a aussi l'autorisation « Paie », et l'expert-comptable déclaré sous le partage « paie » pour les établissements de sa déclaration ; un compte qui a « Paie » ne lit jamais la paie d'un établissement hors de sa portée. Dans le cabinet, le gestionnaire de paie et le signataire du dossier ; le propriétaire du cabinet sans ces rôles n'en lit que les totaux du mois et l'état des DSN. Chaque ouverture d'un bulletin ou des montants d'un salarié s'inscrit au journal d'audit de la société.
+- Les variables du mois se recueillent par un échange « Paie » ; une absence n'y porte que sa nature utile à la paie (congés payés, maladie, accident du travail, autre) et ses dates, jamais un motif médical ni un certificat, sans champ libre de motif.
+- L'écriture de paie se saisit au brouillard depuis le journal de paie, sa pièce, jamais passée seule.
+- Les pièces de paie, les montants des salariés et les totaux se gardent dix ans, le journal de paie étant la pièce de l'écriture de paie, jamais moins de cinq ans pour le double des bulletins ni de six ans pour la DSN et les autres pièces de l'assiette des cotisations ; ils restent à la société à la fin d'un lien ou d'une déclaration.
+
+**Pourquoi**
+
+- « Lors du paiement du salaire, l'employeur remet […] une pièce justificative dite bulletin de paie » ; sa remise électronique doit garantir « l'intégrité, la disponibilité pendant une durée fixée par décret et la confidentialité des données ainsi que leur accessibilité » par le compte personnel d'activité (C. trav., L. 3243-2) : PILIQI n'offre pas ce service.
+- Un moteur de paie demande chaque mois les taux, les plafonds, les conventions collectives et le cahier technique de la DSN ; une erreur touche le salaire et les droits d'une personne (Q18.1).
+- « L'employeur conserve un double des bulletins de paie des salariés ou les bulletins de paie remis aux salariés sous forme électronique pendant cinq ans » (C. trav., L. 3243-4) ; les pièces de l'assiette des cotisations se gardent « pendant une durée au moins égale à six ans » (code de la sécurité sociale, L. 243-16) ; les pièces justificatives de la comptabilité, dix ans (C. com., L. 123-22). Le référentiel de la CNIL range bulletins et DSN en archive intermédiaire pour ces mêmes cinq et six ans : PILIQI les garde dix ans, comme toute pièce de la société.
+- Les données de santé ne se traitent que dans les cas de l'art. 9, § 2, du RGPD, dont les obligations de l'employeur (b) ; la minimisation (art. 5, § 1, c) borne la variable à ce que la paie demande ; l'art. 88 laisse aux États les règles du traitement dans l'emploi.
+- La société est l'employeur ; chaque établissement est isolé : le comptable ne voit que les établissements que le lien ou la déclaration ouvre (`isolation-cabinets.md`).
+
+**Ce que PILIQI fait**
+
+1. N18.1 « Déposer les pièces de paie du mois » pour un établissement employeur ; E18.1, E18.3, N18.5 les montrent dans la société, filtrées par les établissements que le lecteur voit ; 222 perd « Calculer les bulletins » et « Publier ».
+2. Tables de la société : `pieces_paie`, `lignes_paie_mois` et `totaux_paie_mois` (une ligne par dépôt, établie dans sa transaction), chacune visant l'établissement employeur par (societe_id, etablissement_id), le lien par (societe_id, lien_id) et son auteur du cabinet par (cabinet_id, user_id) ; `bulletins_paie`, `lignes_bulletin`, `salaries`, `contrats_travail`, `parametres_paie` et `conventions_collectives` ne se créent pas.
+3. N18.4 : le tableau des variables, natures d'absence fermées, sans champ libre de motif.
+4. Règles : `missions-du-cabinet.md` (« Paie », « Où vivent la paie et la vie sociale »), `comptes-et-equipe.md`, `cabinets.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `developpement.md`, `caisse-et-clotures.md` (« Conservation et effacements »), `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code du travail, édition de codes.droit.org (dernière modification du 06/12/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20du%20travail.xml) : L. 3243-2, L. 3243-4, R. 3243-1.
+- Code de commerce, édition du 29/11/2026, lu le 13/12/2026 : L. 123-22.
+- Code de la sécurité sociale, édition du 11/12/2026, lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20de%20la%20s%C3%A9curit%C3%A9%20sociale.xml) : L. 243-16.
+- RGPD, art. 5, 9 et 88, lus sur cnil.fr le 13/12/2026.
+- CNIL, référentiel des durées de conservation « Gestion des ressources humaines » (publié le 2 avril 2026, mis à jour le 20 mai 2026), lu le 13/12/2026 (https://www.cnil.fr/sites/default/files/2026-04/referentiel_durees_de_conservation_gestion_des_ressources_humaines.pdf) : bulletins, cinq ans à compter de leur transmission (L. 3243-4) ; éléments de l'assiette et DSN, six ans (L. 243-16).
+
+**Questions au professionnel**
+
+- Le double des bulletins doit-il s'effacer cinq ans après sa date, comme le range le référentiel de la CNIL, ou peut-il se garder dix ans avec le journal de paie ?
+- Le journal de paie suffit-il comme pièce de l'écriture de paie, sans les bulletins ?
+
+**État.** Décision prise le 13/12/2026 (D1 et Q18.1 de `etudes/partie-18.md`, Q18.1 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 18). Règles écrites le 13/12/2026. Base complétée (`pieces_paie`, `lignes_paie_mois`, `totaux_paie_mois`). Maquette à mettre à jour (N18.1, N18.4, N18.5, E18.1, E18.3, 222). Réponse d'un professionnel : en attente.
+
+## R281 · La DSN : échéances, états, dépôt noté, paiement des cotisations
+
+**Question.** Quand la DSN d'une société est-elle due, quels états a-t-elle dans PILIQI, qui note son dépôt et qui paie les cotisations (D2 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La DSN d'un mois est due le 5 du mois suivant pour un employeur d'au moins cinquante salariés qui paie dans le mois du travail, le 15 sinon ; une échéance qui tombe un jour férié ou non ouvré passe au jour ouvrable suivant ; elle se dépose chaque mois, même sans salaire versé, tant que le compte de l'employeur n'est pas radié. L'effectif et le jour de paie se saisissent sur la société ; l'échéance se date par le calendrier fiscal (R262).
+- Chaque DSN d'un mois et d'un établissement employeur est « à déposer », « déposée » (date, compte rendu en pièce) ou « rejetée » (motif) ; une DSN rejetée revient « à déposer ».
+- Un dépôt fait hors de PILIQI se note avec sa date et son compte rendu par le propriétaire, par l'expert-comptable déclaré ou, sous le partage « paie », par le gestionnaire de paie ou le signataire du cabinet lié, au titre du mandat du signataire, dont le nom et la qualité s'enregistrent ; un dossier sans signataire valable ne note rien.
+- Une DSN passée sans dépôt noté entre dans l'« À faire » de qui la note, pour les seuls établissements de sa portée, de son lien ou de sa déclaration : au cabinet, le gestionnaire de paie et le signataire du dossier, au lieu du chef de mission.
+- Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds ; un paiement fait par le cabinet sous mandat se note (R285).
+- Le canal par lequel une DSN partirait de PILIQI attend l'éditeur (Q18.2) : tant qu'il n'est pas choisi, aucune DSN ne part de PILIQI.
+
+**Pourquoi**
+
+- La DSN « est adressée chaque mois au plus tard aux dates mentionnées à l'article R. 243-6 » ; un délai qui « expire un jour férié ou non ouvré » est « prorogé jusqu'au jour ouvrable suivant » ; elle se fait chaque mois « même si aucune rémunération n'a été versée » jusqu'à la radiation (code de la sécurité sociale, R. 133-14, I, rédaction du décret n° 2026-425 du 30/05/2026).
+- Échéances : « le 5 de ce mois pour les employeurs dont l'effectif est d'au moins cinquante salariés et dont la paie est effectuée au cours du même mois que la période de travail ; le 15 de ce mois dans les autres cas » (R. 243-6, II).
+- La DSN établit pour chaque salarié les montants des rémunérations, des cotisations et des contributions (L. 133-5-3, I) ; le tiers déclarant est « choisi par l'employeur », et « la déclaration de la mission confiée au tiers déclarant est réputée accomplie lorsque celui-ci a effectué la déclaration » ; l'employeur « demeure responsable du paiement des pénalités et majorations » (R. 133-43, I et III).
+- Le dépôt par le cabinet se fait au titre du mandat du signataire (EQ8) ; la DSN touche la paie, que lisent le gestionnaire de paie et le signataire, non le chef de mission (`equipe-du-cabinet.md`).
+
+**Ce que PILIQI fait**
+
+1. N18.2 « Noter le dépôt de la DSN » ; R18.2, E18.1, N18.5 montrent l'état, par établissement employeur.
+2. Table de la société `dsn_societe` (établissement employeur, mois, échéance, état, date, compte rendu, motif du rejet, auteur, mandat du signataire) ; `echeances_dossier`, nature `dsn`, pour le dossier.
+3. Entrées de l'« À faire » : « DSN de [mois] à déposer avant le JJ/MM », « DSN de [mois] : l'échéance du JJ/MM est passée et aucun dépôt n'est noté. », « DSN de [mois] rejetée : [motif]. ».
+4. Règles : `missions-du-cabinet.md` (« DSN »), `tableau-de-bord.md`, `cabinets.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la sécurité sociale, édition de codes.droit.org (dernière modification du 11/12/2026), lu le 13/12/2026 : L. 133-5-3 ; R. 133-14 (rédaction du décret n° 2026-425 du 30/05/2026) ; R. 133-43 (rédaction du décret n° 2023-90 du 11/02/2023) ; R. 243-6.
+
+**Questions au professionnel**
+
+- Le jour de paie et l'effectif pour l'échéance du 5 : faut-il les relire chaque année, et à quelle date ?
+- Les DSN événementielles (fin de contrat, arrêt) doivent-elles avoir leur propre état dans PILIQI, ou la note du dépôt suffit-elle ?
+- La DSN notée par le gestionnaire de paie hors de PILIQI est-elle bien couverte par le mandat du signataire (EQ8) ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-18.md`, étude de complétude de la partie 18) ; le canal de la DSN reste ouvert (Q18.2). Règles écrites le 13/12/2026. Base complétée (`dsn_societe`, `echeances_dossier`). Maquette à mettre à jour (R18.2, N18.2, N18.5, E18.1). Réponse d'un professionnel : en attente.
+
+## R282 · L'approbation des comptes et les décisions des associés
+
+**Question.** Quel délai d'approbation PILIQI rappelle-t-il selon la forme de la société, que garde-t-il des décisions des associés, et tient-il les registres (D3 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Délai : six mois après la clôture pour une SARL, une société anonyme et une société à associé unique ; pour une autre société par actions simplifiée, le délai de ses statuts, saisi sur la société, et, sans saisie, « six mois, à vérifier dans vos statuts ».
+- Quand l'associé unique, personne physique, est le seul gérant ou le président, le dépôt au greffe des comptes signés dans le délai vaut approbation : le rappel dit « Dépôt des comptes signés avant le JJ/MM/AAAA : il vaut approbation ».
+- Forme : assemblée ; consultation écrite ou acte signé de tous les associés seulement si la société a coché qu'ils sont prévus par ses statuts.
+- PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal. La décision signée (procès-verbal, décision de l'associé unique, acte) se dépose en PDF sous « Juridique » de la société, avec sa date, sa forme et l'affectation du résultat, par le propriétaire, l'expert-comptable déclaré, ou le juriste ou le signataire du cabinet lié sous le partage « juridique ». Le projet que prépare le cabinet est sa production, remis en copie.
+- Les associés (nom, titres, pourcentage) et les réglages juridiques (associé unique, dirigeant associé unique, délai des statuts, consultation écrite prévue) se tiennent sur la société, par les mêmes.
+- Le délai passé sans décision déposée ni, pour l'associé unique dirigeant, dépôt des comptes noté, le propriétaire et le juriste du dossier lisent « Les comptes [AAAA] ne sont pas approuvés : le délai est passé. ».
+- Les formalités (dépôt des comptes, bénéficiaires effectifs, modifications) se font sur le guichet unique, hors de PILIQI, et se notent avec leur récépissé.
+- Qui arrête les comptes reste ouvert (Q17.7, question L2 de R99) : rien ici ne s'y appuie.
+
+**Pourquoi**
+
+- SARL : approbation « dans le délai de six mois à compter de la clôture de l'exercice » (C. com., L. 223-26) ; consultation écrite ou acte unanime si les statuts le prévoient (L. 223-27, rédaction de la loi n° 2024-537) ; associé unique : six mois, et le dépôt des comptes « dûment signés » vaut approbation quand il est le seul gérant (L. 223-31).
+- SA : assemblée « dans les six mois de la clôture » (L. 225-100, I).
+- SAS : L. 227-1 écarte les art. L. 225-17 à L. 225-102 ; les statuts déterminent les décisions collectives ; associé unique : six mois, et le dépôt vaut approbation quand il est président (L. 227-9).
+- Registre coté et paraphé, ou électronique avec « une signature électronique avancée » et un horodatage « offrant toute garantie de preuve » (R. 221-3) : l'éditeur n'a retenu ni l'une ni l'autre.
+- Bénéficiaires effectifs : déclarés au registre du commerce et des sociétés par le guichet unique (CMF, L. 561-46).
+
+**Ce que PILIQI fait**
+
+1. Sur la société : associés, associé unique oui ou non, dirigeant associé unique oui ou non, délai des statuts d'une société par actions simplifiée, consultation écrite prévue ; ces réglages se lisent par le cabinet lié sous le partage « juridique ».
+2. Table de la société `decisions_associes` (exercice, nature, date, forme, PDF, empreinte, affectation, auteur) ; `associes` devient une table de la société cliente.
+3. R18.3, R18.4, N18.3, N18.6, E18.2 ; le rappel de « Arrêter les comptes » et les entrées de l'« À faire ».
+4. Règles : `missions-du-cabinet.md` (« Approbation des comptes et décisions des associés »), `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md`, `isolation-cabinets.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20de%20commerce.xml) : L. 223-26, L. 223-27, L. 223-31, L. 225-100, L. 227-1, L. 227-9, R. 221-3.
+- Code monétaire et financier : L. 561-46, repris de l'étude de la partie 18 (lu le 13/12/2026 dans l'édition du 20/11/2026), non relu.
+- Règlement (UE) n° 910/2014, art. 26 (signature électronique avancée) : non relu.
+
+**Questions au professionnel**
+
+- Pour une société par actions simplifiée dont les statuts ne disent rien du délai, faut-il rappeler six mois ?
+- Le cabinet qui tient le registre des décisions de son client le fait-il dans un outil à signature avancée qu'il faudrait relier à PILIQI ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-18.md`, étude de complétude de la partie 18) ; Q17.7 reste ouverte. Règles écrites le 13/12/2026. Base complétée (`decisions_associes`, `associes`). Maquette à mettre à jour (R18.3, R18.4, N18.3, N18.6, E18.2). Réponse d'un professionnel : en attente.
+
+## R283 · Affectation du résultat, dividendes, 2777 et IFU
+
+**Question.** Que note PILIQI d'une distribution de dividendes, que rappelle-t-il, et calcule-t-il le prélèvement (D4 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'affectation du résultat, notée avec la décision (R282), propose d'abord la dotation à la réserve légale : un vingtième au moins du bénéfice diminué des pertes antérieures, tant que la réserve n'atteint pas le dixième du capital.
+- Une distribution se note avec la décision qui la prend, après l'approbation des comptes, ou comme acompte sur dividende sur un bilan certifié ; le montant de chaque associé, proposé au prorata de ses titres, se change avec un motif ; la date de mise en paiement, au plus tard neuf mois après la clôture (« Mise en paiement avant le JJ/MM/AAAA (neuf mois après la clôture). »), se refuse au-delà sans décision de justice jointe.
+- États : « décidée », « payée le JJ/MM » pour chaque associé, « 2777 déposée le JJ/MM ».
+- Chaque paiement à une personne physique domiciliée en France fait rappeler dans l'« À faire » « Dividendes payés le JJ/MM : déclaration 2777 au plus tard le 15/MM », puis, en janvier, « IFU [année] à déposer au plus tard le 15/02 ». La dispense de prélèvement d'un associé se note avec la date de sa demande.
+- PILIQI ne calcule ni le prélèvement forfaitaire ni les prélèvements sociaux : il note les montants de la 2777 déposée (base, prélèvement, prélèvements sociaux) et sa pièce.
+- Pour un dirigeant travailleur indépendant (gérant majoritaire de SARL, associé d'EURL ou de société de personnes soumise à l'impôt sur les sociétés), la note d'une distribution avertit, sans la calculer : « Pour [nom], travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales. »
+- L'écriture d'affectation et de distribution se saisit dans la comptabilité, la décision pour pièce ; PILIQI la propose, jamais seule.
+
+**Pourquoi**
+
+- Réserve légale : « un prélèvement d'un vingtième au moins » sur le bénéfice diminué des pertes antérieures, qui cesse d'être obligatoire quand la réserve atteint le dixième du capital (C. com., L. 232-10) ; bénéfice distribuable et interdiction de distribuer quand les capitaux propres deviendraient inférieurs au capital et aux réserves indisponibles (L. 232-11) ; dividendes après approbation, acompte sur un bilan certifié (L. 232-12) ; « la mise en paiement des dividendes doit avoir lieu dans un délai maximal de neuf mois après la clôture de l'exercice », prolongé seulement par décision de justice (L. 232-13).
+- Prélèvement de 12,8 % sur les revenus distribués aux personnes physiques domiciliées en France, dispense sous condition de revenu fiscal de référence (CGI, art. 117 quater, I) ; demande avant le 30 novembre de l'année précédente (art. 242 quater) ; versement dans les quinze premiers jours du mois qui suit le paiement (art. 1671 C), soit au plus tard le 15 ; déclaration des bénéficiaires par celui qui paie (art. 242 ter), à produire « avant le 16 février de chaque année » (CGI, ann. III, art. 49 D), soit au plus tard le 15 février. Correction de l'étude : la date de l'IFU vient de l'art. 49 D, non de l'art. 49 E.
+- La contribution sociale sur ces revenus est prélevée par l'établissement payeur (code de la sécurité sociale, L. 136-7) ; son taux est de 10,6 % dans L. 136-8, I, 2°, modifié par la loi n° 2026-534 du 25/06/2026, art. 65 : les taux changent, PILIQI n'en code aucun.
+- Travailleur indépendant : la part des dividendes « supérieure à 10 % » du capital, des primes d'émission et des comptes courants d'associés entre dans l'assiette des cotisations (L. 136-3, II, 2°). Correction de l'étude : le renvoi est L. 136-3, II, 2°, non L. 136-3, 2°.
+
+**Ce que PILIQI fait**
+
+1. N18.3 « Noter une distribution », E18.4, R18.3 ; tables de la société `distributions` et `lignes_distribution` (associé, montant, payé le, dispense, montants de la 2777 et sa pièce).
+2. `echeances_dossier` et l'« À faire » : natures `distribution`, `declaration_2777`, `ifu`.
+3. Règles : `missions-du-cabinet.md` (« Dividendes »), `tableau-de-bord.md`, `paiements-et-avoirs.md`, `isolation-cabinets.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 232-10 à L. 232-13.
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20g%C3%A9n%C3%A9ral%20des%20imp%C3%B4ts.xml) : art. 117 quater, 242 ter, 242 quater, 1671 C, 200 A.
+- CGI, annexe III, édition de codes.droit.org (dernière modification du 23/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20g%C3%A9n%C3%A9ral%20des%20imp%C3%B4ts%2C%20annexe%20III.xml) : art. 49 D (rédaction du décret n° 2018-500 du 20/06/2018).
+- Code de la sécurité sociale, édition du 11/12/2026, lu le 13/12/2026 : L. 136-3, L. 136-7, L. 136-8 (rédaction de la loi n° 2026-534 du 25/06/2026, art. 65). La date d'effet de la hausse pour les distributions de 2026, lue seulement dans des sources secondaires, et le texte de la loi : à confirmer.
+
+**Questions au professionnel**
+
+- À partir de quelle date de versement le taux de 10,6 % s'applique-t-il aux dividendes ?
+- Faut-il rappeler l'IFU quand la 2777 a été déposée pour chaque paiement de l'année ?
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-18.md`, étude de complétude de la partie 18 ; date de l'IFU et renvoi de L. 136-3 corrigés). Règles écrites le 13/12/2026. Base complétée (`distributions`, `lignes_distribution`, `echeances_dossier`). Maquette à mettre à jour (N18.3, E18.4, R18.3 : « au plus tard le 15 »). Réponse d'un professionnel : en attente.
+
+## R284 · L'estimation de l'impôt sur les sociétés et de ses acomptes
+
+**Question.** Qui estime l'impôt sur les sociétés d'un dossier, sur quels taux, que propose PILIQI pour les derniers acomptes, et que lit la société (D5 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'estimation est un travail du comptable, jamais un calcul de PILIQI pour la société. Dans le dossier, le collaborateur comptable ou le chef de mission la prépare sur la comptabilité de l'exercice (résultat lu dans les soldes, réintégrations et déductions saisies), ou sur un résultat saisi quand la comptabilité n'est pas tenue dans PILIQI, aux taux de la table datée de l'exercice ; Q16.1 reste ouverte et rien ici ne s'y appuie.
+- Le taux réduit ne s'applique que si le cabinet coche ses trois conditions : chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros, capital entièrement libéré, détenu de manière continue pour 75 % au moins par des personnes physiques ou par une société qui remplit les mêmes conditions ; sinon, le taux normal.
+- Les acomptes sont ceux que le cabinet a calculés sur le dernier exercice clos, les acomptes versés lus dans la comptabilité ou notés. Quand les acomptes versés couvrent l'impôt estimé, la feuille propose de ne pas verser les suivants (« Les acomptes versés couvrent l'impôt estimé : le 4e acompte peut ne pas être versé. ») ; quand le dernier acompte dépasserait ce qui reste dû, de le limiter à l'impôt estimé moins les acomptes versés, la case « minoration » du relevé d'acompte cochée ; jamais pour une entreprise dont le chiffre d'affaires atteint 250 millions d'euros. La feuille dit, sans montant, que si l'impôt dû dépasse l'estimation, la différence non versée supporte l'intérêt de retard et la majoration.
+- Le chef de mission ou le signataire remet l'estimation ; la société la lit sous « Impôts et taxes » : « Estimation de [cabinet] du JJ/MM/AAAA : impôt [montant], acomptes versés [montant], solde estimé [montant] au JJ/MM/AAAA. » ; l'expert-comptable déclaré y note la sienne, « Estimation de [nom], expert-comptable déclaré ».
+- Une estimation remise ne change plus ; une nouvelle la remplace, la précédente restant lisible.
+
+**Pourquoi**
+
+- « Le taux normal de l'impôt est fixé à 25 % » ; taux de 15 % dans la limite de 42 500 € de bénéfice par période de douze mois pour les redevables au chiffre d'affaires d'au plus 10 millions d'euros, au capital entièrement libéré et détenu de manière continue pour 75 % au moins par des personnes physiques (CGI, art. 219, I et I, b).
+- Acomptes « déterminés à partir des résultats du dernier exercice clos », payés au plus tard les 15 mars, 15 juin, 15 septembre et 15 décembre (art. 1668, 1) ; l'entreprise qui estime que les acomptes déjà versés égalent ou dépassent la cotisation totale « peut se dispenser de nouveaux versements d'acomptes » (art. 1668, 4 bis) ; au-delà de 250 millions d'euros de chiffre d'affaires, le dernier acompte se calcule sur l'impôt estimé (art. 1668, 1, a et b).
+- La doctrine admet la réduction : « L'entreprise informe l'administration de sa décision de réduire ou de se dispenser du paiement des acomptes en cochant la case « minoration » » du relevé n° 2571-SD ; « l'entreprise peut réduire le montant de ses acomptes ou s'abstenir de les verser » ; « il est admis que les entreprises peuvent limiter leurs versements » (BOI-IS-DECLA-20-10, § 400, 430 et 440). Correction de l'étude : l'acompte limité et la case « minoration » sont admis ; la feuille les propose.
+- Une insuffisance de versement supporte l'intérêt de retard et la majoration (CGI, art. 1727 et 1731) ; PILIQI n'en chiffre aucun.
+- PILIQI n'estime pas l'impôt de la société (`comptabilite.md`, « Trésorerie, impôts et taxes »).
+
+**Ce que PILIQI fait**
+
+1. R18.1 : la feuille d'estimation, les trois cases du taux réduit, la dispense, l'acompte limité et la case « minoration », l'avertissement des art. 1727 et 1731, « Remettre au client ».
+2. Table `estimations_is` du dossier (exercice, résultat, réintégrations, déductions, conditions cochées, impôt, acomptes, solde, auteur, remise) ; copie dans la société à la remise, par une tâche de PILIQI.
+3. « Impôts et taxes » (083) lit la dernière estimation remise ou notée, avec son auteur et sa date.
+4. Règles : `missions-du-cabinet.md` (« Impôt sur les sociétés »), `comptabilite.md` (« Trésorerie, impôts et taxes »), `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 219 (I, b), 1668 (1 et 4 bis), 1727, 1731, 1731 A.
+- BOI-IS-DECLA-20-10 (version en vigueur depuis le 10/06/2020), lu le 13/12/2026 (https://bofip.impots.gouv.fr/bofip/3558-PGP.html) : § 400 à 450.
+- BOI-CF-INF-10-30 (seuil de tolérance d'une insuffisance d'acompte) : non lu, à confirmer.
+
+**Questions au professionnel**
+
+- Les conditions du taux réduit doivent-elles se revérifier à chaque estimation, ou une fois par exercice ?
+- La feuille doit-elle tenir compte des crédits d'impôt attachés aux valeurs mobilières pour proposer la limitation (§ 440 et 450) ?
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-18.md`, étude de complétude de la partie 18 ; acompte limité et case « minoration » ajoutés après lecture du BOFiP). Règles écrites le 13/12/2026. Base complétée (`estimations_is`, `documents_remis`). Maquette à mettre à jour (R18.1 : « limité » et « minoration » gardés ; 083). Réponse d'un professionnel : en attente.
+
+## R285 · Les missions d'un dossier : lettre de mission, partages, rôles, et ce que la profession permet
+
+**Question.** Quand un onglet de mission (paie, juridique, conseil et impôt sur les sociétés) s'ouvre-t-il dans un dossier, et que dit PILIQI d'une mission que la profession borne (D6 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Un onglet de mission s'ouvre quand trois conditions sont réunies : le rôle du membre la lit (« Paie et DSN » au gestionnaire de paie et au signataire, « Juridique » au juriste et au signataire, « Conseil et IS » aux rôles qui tiennent la comptabilité) ; pour un client lié, le partage correspondant est accordé (paie, juridique) ; la lettre de mission signée prévoit la mission. Sinon, l'onglet dit ce qui manque, sans rien lire du client : « La lettre de mission de ce dossier ne prévoit pas la paie. », « [Client] ne partage pas sa paie avec le cabinet. Seul son propriétaire peut l'ouvrir. ».
+- Le propriétaire du cabinet sans ces rôles ne lit de la paie que les totaux du mois et l'état des DSN, jamais une pièce ni une ligne d'un salarié.
+- Une mission juridique ou de conseil, dans une lettre qui ne prévoit auprès du même client ni mission comptable ni accompagnement déclaratif permanent, fait avertir le signataire à la signature, sans bloquer : « Une consultation ou un travail d'ordre juridique, fiscal ou social n'est permis qu'auprès d'un client dont le cabinet tient une mission comptable ou d'accompagnement déclaratif permanente, ou s'il est directement lié aux travaux comptables du cabinet (ordonnance n° 45-2138, art. 22). » La paie seule n'est pas avertie (art. 22, 1°).
+- PILIQI ne paie aucune dette du client. Un paiement de cotisations ou d'impôt que le cabinet fait sous le mandat spécial que porte la lettre de mission se note (date, montant, organisme, pièce).
+
+**Pourquoi**
+
+- La lettre de mission définit la mission et fait état du mandat confié ; mandat présumé de l'expert-comptable auprès de l'administration fiscale et des organismes de sécurité sociale (ordonnance n° 45-2138, art. 22, que rappelle le code de la sécurité sociale, R. 133-43, II, 1°) ; mandat implicite (décret n° 2012-432, art. 151) ; paiement des dettes sous mandat spécial (art. 151-3). Correction de l'étude : R. 133-44 règle le retrait de la mission d'un tiers déclarant après une fraude, non le mandat.
+- L'art. 22 de l'ordonnance n° 45-2138 permet, sans en faire l'objet principal, « 1° […] tous travaux et études à caractère administratif ou technique, dans le domaine social et fiscal » et « 2° Donner des consultations, effectuer toutes études ou tous travaux d'ordre juridique, fiscal ou social […] mais seulement s'il s'agit d'entreprises dans lesquelles ils assurent des missions d'ordre comptable ou d'accompagnement déclaratif et administratif de caractère permanent ou habituel ou dans la mesure où lesdits consultations, études, travaux ou avis sont directement liés aux travaux comptables dont ils sont chargés » ; la délivrance de fonds n'y est permise que pour payer des dettes fiscales ou sociales sous mandat.
+- Les rôles partagent ce que le client accorde, sans l'étendre (`equipe-du-cabinet.md`).
+
+**Ce que PILIQI fait**
+
+1. R18.1 à R18.3 : les trois conditions avant tout affichage ; les messages ci-dessus. La mission se lit dans `missions_dossier` (types `social`, `juridique`, `conseil`, `foyer_fiscal`), reliée à sa lettre de mission signée.
+2. Lettre de mission (N17.6) : la liste des missions porte paie, juridique, conseil ; l'avertissement de l'art. 22 à la signature.
+3. Règles : `missions-du-cabinet.md` (« Missions d'un dossier »), `cabinets.md`, `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, version du 10/01/2022 : art. 2 et 22 ; décret n° 2012-432, édition de janvier 2024 : art. 151, 151-2, 151-3. Repris de l'étude de la partie 18 (lus le 13/12/2026), non relus.
+- Code de la sécurité sociale, édition de codes.droit.org (dernière modification du 11/12/2026), lu le 13/12/2026 : R. 133-43 (II, 1° : mandat présumé des personnes de l'art. 22 de l'ordonnance), R. 133-44 (retrait de la mission après une fraude).
+
+**Questions au professionnel**
+
+- La paie seule relève-t-elle du 1° de l'art. 22, permis sans mission comptable, ou du 2°, qui la demande ?
+- Les décrets de 2025 (n° 2025-483 et 2025-506) changent-ils l'art. 151 ?
+
+**État.** Décision prise le 13/12/2026 (D6 de `etudes/partie-18.md`, étude de complétude de la partie 18). Règles écrites le 13/12/2026. Base complétée (`missions_dossier`). Maquette à mettre à jour (R18.1 à R18.3, N17.6). Réponse d'un professionnel : en attente.
+
+## R286 · Le foyer fiscal d'un dirigeant dans le cabinet
+
+**Question.** Qui lit, dans le cabinet, le dossier du foyer fiscal d'un dirigeant, et que fait PILIQI de l'impôt sur le revenu et du patrimoine (D7 et Q18.5 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le dossier d'un foyer fiscal, que le cabinet tient à part de ses dossiers par SIREN, avec sa propre équipe, est une donnée du cabinet ; il se lit par les membres de son équipe selon leurs rôles et par le propriétaire du cabinet, chaque consultation inscrite au journal d'audit du cabinet ; rien de la société ne s'y lit.
+- Il ne tient que des pièces, des notes et des échéances (déclaration de revenus, impôt sur la fortune immobilière), datées par le calendrier fiscal (option recommandée de Q18.5) ; les documents que la société remet au dirigeant (bulletins, IFU, relevés de dividendes) s'y déposent comme pièces. PILIQI n'y calcule ni l'impôt sur le revenu ni l'impôt sur la fortune immobilière, n'y fait aucun inventaire du patrimoine et ne télétransmet aucune déclaration de revenus, ce que demanderait une lettre de mission propre.
+- Ce que la société a versé au dirigeant se lit dans la société, sous « Rémunérations » et « Associés et dividendes », par les comptes qui les lisent ; la lecture du foyer côté société reste ouverte (Q18.4).
+
+**Pourquoi**
+
+- Les rôles d'un dossier foyer n'étaient désignés nulle part (`comptes-et-equipe.md` renvoie à « Cabinets d'expertise comptable », qui n'en désignait aucun) : la décision comble ce trou sans toucher la lecture du propriétaire du cabinet ni celle de la société.
+- Tiers de confiance : une lettre de mission précise l'autorisation de télétransmettre la déclaration de revenus (décret n° 2012-432, art. 151-2) ; l'expert-comptable assiste les personnes physiques dans leurs démarches déclaratives (ordonnance n° 45-2138, art. 2).
+- Un calcul d'impôt sur le revenu ou de patrimoine demande des barèmes de chaque année et des données que PILIQI ne tient pas (Q18.5).
+
+**Ce que PILIQI fait**
+
+1. Dossier foyer (N18.7), sans SIREN, son équipe, ses pièces, notes et échéances ; rien ne s'y lit de la société.
+2. Règles : `missions-du-cabinet.md` (« Foyer fiscal d'un dirigeant »), `paiements-et-avoirs.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Ordonnance n° 45-2138, version du 10/01/2022 : art. 2 ; décret n° 2012-432, édition de janvier 2024 : art. 151-2. Repris de l'étude de la partie 18 (lus le 13/12/2026), non relus.
+
+**Questions au professionnel**
+
+- Le propriétaire du cabinet doit-il lire le contenu d'un foyer fiscal où il n'a pas de rôle (`cahier/1`, ENF-23, le réserve aux rôles habilités) ?
+
+**État.** Décision prise le 13/12/2026 (D7 et Q18.5 de `etudes/partie-18.md`, Q18.5 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 18) ; Q18.4 reste ouverte. Règles écrites le 13/12/2026. Base inchangée (dossier foyer de la partie 15). Maquette à mettre à jour (N18.7). Réponse d'un professionnel : en attente.
+
+## R287 · Où vivent la paie et la vie sociale, et la paie par établissement employeur
+
+**Question.** La paie et la vie sociale d'une société cliente sont-elles des lignes de la société ou du cabinet, et qui les voit d'un établissement à l'autre (Q18.3, IL18.1 et M18.52 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Les faits de la société (pièces de paie, montants de chaque salarié, totaux des dépôts, DSN et leurs états, associés, décisions des associés, distributions et leurs 2777) sont des lignes de la société cliente ; le propriétaire, l'expert-comptable déclaré dans l'espace de la société et, par le lien actif, le cabinet lié sous les partages « paie » et « juridique » les déposent et les notent ; la société les garde à la fin du lien ou de la déclaration, leurs auteurs nommés (option recommandée de Q18.3).
+- Les travaux du cabinet (estimations de l'impôt sur les sociétés, projets d'actes, notes de conseil) sont sa production, remise en copie par une tâche de PILIQI ; pour un dossier non lié, la paie et la vie sociale sont des données du cabinet, avec les mêmes gestes, sans remise.
+- Chaque ligne de paie vise son établissement employeur par (societe_id, etablissement_id), le lien par (societe_id, lien_id) et son auteur du cabinet par (cabinet_id, user_id), jamais une table d'un établissement ; le cabinet lié et l'expert-comptable déclaré ne lisent et ne déposent la paie que des établissements que le lien ou la déclaration ouvre.
+- L'autorisation « Paie » d'un compte de la société ne vaut que pour les établissements employeurs de sa portée ; « Rémunérations » et les pièces de paie ne s'ouvrent qu'au propriétaire et à l'administrateur de tous les établissements qui a aussi « Paie ».
+- Un dépôt, une note ou une variable de paie du cabinet arrivée après la fin du lien se refuse ; rien de ce qu'il a écrit dans la société ne s'efface ni ne se copie.
+
+**Pourquoi**
+
+- La société est l'employeur et la responsable de ses données de paie ; le cabinet les traite pour son compte : les garder dans la société évite une copie à la fin du lien et une double vérité.
+- Chaque établissement est strictement isolé ; un établissement employeur a son SIRET, et la paie d'un établissement ne doit pas se lire depuis un compte qui ne voit pas cet établissement (`CLAUDE.md`, « Produit »).
+- Le cabinet n'écrit dans aucune table d'un établissement du client (`developpement.md`) : les totaux du dépôt sont une ligne de la société, établie dans la transaction du dépôt.
+
+**Ce que PILIQI fait**
+
+1. Les écrans de la paie (E18.1, E18.3, N18.1, N18.5) et l'« À faire » filtrent par les établissements employeurs que le lecteur voit ; un lien ou une déclaration qui n'ouvre pas un établissement n'en montre ni la paie ni l'existence.
+2. Tables de la société (`pieces_paie`, `lignes_paie_mois`, `totaux_paie_mois`, `dsn_societe`, `associes`, `decisions_associes`, `distributions`, `lignes_distribution`), avec uuid, clés composées et contrôle d'un seul auteur ; `estimations_is` reste une table du cabinet.
+3. Règles : `missions-du-cabinet.md` (« Où vivent la paie et la vie sociale »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `cabinets.md`, `developpement.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règlement (UE) 2016/679 (RGPD), art. 4, 7° et 8° (responsable du traitement, sous-traitant), et 28 : non relus mot pour mot le 13/12/2026.
+- Règles de PILIQI sur l'isolation des établissements et des sociétés.
+
+**Questions au professionnel**
+
+- Un cabinet qui fait la paie de tous les établissements de son client doit-il recevoir l'ouverture de chacun, ou un seul partage « paie » de la société suffit-il ?
+
+**État.** Décision prise le 13/12/2026 (Q18.3, IL18.1 à IL18.4 et M18.52 de `etudes/partie-18.md`, Q18.3 en option recommandée, sans réponse de l'éditeur ; filtre par établissement employeur ajouté par Claude ; étude de complétude de la partie 18). Règles écrites le 13/12/2026. Base complétée (tables ci-dessus, `0-controle-verifier-isolation.md`). Maquette à mettre à jour (E18.1, E18.3, N18.1, N18.5, R18.2). Réponse d'un professionnel : en attente.
+
+## R288 · Conseil, missions particulières et déclarations complémentaires
+
+**Question.** Que tient PILIQI des missions de conseil, des attestations particulières, des secteurs particuliers et des déclarations complémentaires d'un dossier (Q18.6 de `etudes/partie-18.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- « Conseil et IS » tient l'estimation de l'impôt sur les sociétés (R284) et les notes de conseil du cabinet, remises en PDF avec elle ; une attestation particulière se remet comme un livrable (R265) (option recommandée de Q18.6).
+- Les référentiels des secteurs particuliers (sociétés civiles immobilières, location meublée, associations, exploitations agricoles, groupes) n'entrent pas dans le premier PILIQI, hors la déclaration 2035 d'un dossier en bénéfices non commerciaux.
+- Les déclarations complémentaires (IFU, 2777, taxe sur les salaires, état récapitulatif et enquête statistique des échanges de biens dans l'Union) ne sont que des échéances du dossier, datées par le calendrier fiscal (R262), notées faites avec leur pièce ou « sans objet » avec un motif, jamais préparées ni transmises par PILIQI.
+
+**Pourquoi**
+
+- Chacun de ces référentiels demande des règles et des formulaires propres ; les échéances suffisent à ne rien oublier, et la pièce garde la preuve du dépôt.
+- La consultation et les travaux d'ordre juridique ou fiscal du cabinet sont bornés par l'art. 22 de l'ordonnance n° 45-2138 (R285).
+
+**Ce que PILIQI fait**
+
+1. R18.1 : les notes de conseil et leur remise ; `documents_remis` reçoit les natures `estimation_is`, `decision_associes` et `note_conseil`.
+2. `echeances_dossier` reçoit les natures `taxe_salaires` et `emebi`, à côté de `declaration_2777` et `ifu` (R283).
+3. Règles : `missions-du-cabinet.md` (« Conseil, missions particulières et déclarations complémentaires »), `isolation-cabinets.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 242 ter (IFU) ; la taxe sur les salaires (art. 231) et l'état récapitulatif des échanges de biens : non relus.
+
+**Questions au professionnel**
+
+- Quelles missions particulières (attestations, prévisionnels) faut-il ouvrir en premier ?
+
+**État.** Décision prise le 13/12/2026 (Q18.6 de `etudes/partie-18.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 18). Règles écrites le 13/12/2026. Base complétée (`documents_remis`, `echeances_dossier`). Maquette à mettre à jour (R18.1). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -7968,7 +8332,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise et appliquée dans la maquette (version 30) ; réponse en attente |
 | LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 15) ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) |
 | S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Décision prise ; réponse en attente |
 | S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -8006,7 +8370,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | EQ5 | Conservation anti-blanchiment | Dix ans pour le dossier de travail ; la vigilance cinq ans après la fin de la relation, puis effacée (R184) | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
 | EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 14) |
 | EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
-| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
+| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) ; complétée le 13/12/2026 (partie 18) |
 | EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
 | EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
@@ -8112,7 +8476,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4674` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4674` sous `467` ou `468` en question ; réponse en attente |
 | R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | `comptabilite.md`, `cabinets.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026, corrigée le 13/12/2026 (décision de l'éditeur du 12/12/2026 sur le cabinet lié) ; règles écrites ; 19e colonne en question ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; sans question de droit |
-| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
+| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) |
 | R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; transmission tranchée le 13/12/2026 ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros ; exercice en cours à l'arrivée laissé à l'éditeur | `comptabilite.md`, `paiements-et-avoirs.md` | Décision prise le 12/12/2026 ; règles écrites en partie ; réponse en attente |
 | R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
@@ -8143,7 +8507,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D1, partie 13) ; règles écrites ; maquette à mettre à jour (E13.2) ; réponse en attente |
 | R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 13) ; partenaire : R185 ; règles écrites ; maquette à mettre à jour (E13.1, parties 10 et 17) ; réponse en attente |
 | R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 13) ; décret n° 2012-432 lu le 13/12/2026 (recueil du Conseil national de l'Ordre, mars 2024), rédaction postérieure à confirmer ; règles écrites ; maquette à mettre à jour (R13.3, E13.2) ; réponse en attente ; complétée le 13/12/2026 (partie 15) |
-| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
+| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4, partie 13 ; rappel : Q13.4, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 18) |
 | R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (C13.2, partie 13, option recommandée) ; remplace EQ5 pour la vigilance ; règles écrites ; réponse en attente |
 | R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Décision prise le 13/12/2026 (Q13.1, partie 13, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D1, partie 14) ; règles écrites ; point de départ de L. 123-22 à confirmer ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
@@ -8151,7 +8515,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q14.3, partie 14, option a, choisie par l'éditeur le 13/12/2026) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | `cabinets.md` | Décision prise le 13/12/2026 (M14.5, partie 14) ; règles écrites ; maquette à mettre à jour (R14.1, N14.1) ; réponse en attente |
 | R220 | Échanges entre le comptable et la société : durée, et ce que chacun garde | Dix ans à compter de l'écriture, sans purge ; le cabinet garde sa production, la société ses dépôts, les questions sur ses pièces et ses échanges avec l'expert-comptable déclaré ; membre retiré sans lecture, nom gardé ; nouveau cabinet sans lecture du précédent | `echanges-cabinet-client.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D1, partie 15) ; règles écrites ; base à compléter (M15.31 à M15.39, C15.6) ; maquette à mettre à jour (R15.1, R15.3, E15.2 à E15.4, N15.4) ; réponse en attente |
-| R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | `echanges-cabinet-client.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptes-et-equipe.md` | Décision prise le 13/12/2026 (D2, partie 15) ; règles écrites ; base à compléter (M15.34) ; maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2) ; réponse en attente |
+| R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | `echanges-cabinet-client.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptes-et-equipe.md` | Décision prise le 13/12/2026 (D2, partie 15) ; règles écrites ; base à compléter (M15.34) ; maquette à mettre à jour (R15.1, R15.3, E15.3, N15.2) ; réponse en attente ; complétée le 13/12/2026 (partie 18) |
 | R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 15) ; règles écrites ; BOI-CF-COM-10-10-30 lu par extraits, à confirmer ; maquette à mettre à jour (N15.3, E15.2, E15.4) |
 | R223 | Avis et relance d'un échange | Cloche et e-mail sans texte ni pièce ; relance à la main, une par jour et par échange, jamais d'elle-même ; pour l'expert-comptable déclaré, avis de PILIQI dans les plafonds de la société | `echanges-cabinet-client.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.3, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (R15.1, E15.2, N15.5) ; réponse en attente |
 | R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | `echanges-cabinet-client.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (Q15.4, partie 15, option recommandée) ; règles écrites ; maquette à mettre à jour (E15.4) ; réponse en attente |
@@ -8170,3 +8534,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R263 | Lettre de mission | Contenu de l'art. 151 et de la NP 2300, versions figées, signataire puis propriétaire du client avec la double authentification, client hors de PILIQI en PDF ; sans elle, ni télétransmission ni attestation | `equipe-du-cabinet.md`, `isolation-cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md` | Décision prise le 13/12/2026 (D4 et Q17.5, partie 17, option recommandée pour Q17.5) ; règles écrites ; base à compléter ; maquette à mettre à jour (R17.4, N17.6, N17.7) ; réponse en attente |
 | R264 | Facture d'honoraires | Facture ordinaire de l'établissement de facturation, série « FAC » ; mention du tableau de l'Ordre ; « Honoraires à facturer » propose, un compte autorisé émet ; prélèvement hors de PILIQI, noté ; impayé relancé, rien de bloqué | `production-comptable-du-cabinet.md`, `equipe-du-cabinet.md`, `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (D5, Q17.6 et C17.7, partie 17, option recommandée pour Q17.6) ; règles écrites ; base complétée ; maquette à mettre à jour (R17.4, N17.5) ; réponse en attente |
 | R265 | Livrables, approbation et dépôt | Arrêté, visa 3, attestation, « Remettre au client » copié dans la société et figé ; liasse et comptes déposés hors de PILIQI, dépôt noté avec son accusé ; rappel d'approbation et de dépôt depuis « Arrêter les comptes » ; Q17.7 ouverte | `production-comptable-du-cabinet.md`, `comptabilite.md`, `tableau-de-bord.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D6, Q17.4 et C17.6, partie 17, option recommandée pour Q17.4) ; règles écrites ; base complétée ; maquette à mettre à jour (N17.2, N17.3) ; réponse en attente |
+| R280 | Pièces de paie | Paie faite hors de PILIQI, aucun bulletin calculé ni remis ; pièces, montants des salariés et totaux du dépôt par mois et établissement employeur ; dépôt et lecture bornés aux établissements ouverts ; propriétaire du cabinet : totaux et état des DSN ; absence sans motif médical ; dix ans, cinq au moins pour le double, six pour la DSN | `missions-du-cabinet.md`, `comptes-et-equipe.md`, `cabinets.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `developpement.md`, `caisse-et-clotures.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1 et Q18.1, partie 18, option recommandée pour Q18.1) ; règles écrites ; base complétée ; maquette à mettre à jour (N18.1, N18.4, N18.5, E18.1, E18.3, 222) ; réponse en attente |
+| R281 | DSN | Le 5 ou le 15, jour ouvrable suivant ; due même sans salaire ; à déposer, déposée, rejetée, par établissement employeur ; dépôt noté au titre du mandat du signataire ; « À faire » du gestionnaire de paie et du signataire ; les organismes prélèvent ; canal : Q18.2 ouverte | `missions-du-cabinet.md`, `tableau-de-bord.md`, `cabinets.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D2, partie 18) ; Q18.2 ouverte ; règles écrites ; base complétée ; maquette à mettre à jour (R18.2, N18.2, N18.5, E18.1) ; réponse en attente |
+| R282 | Approbation et décisions des associés | Six mois (SARL, SA, associé unique), statuts (autre SAS) ; dépôt des comptes signés qui vaut approbation ; consultation écrite si les statuts la prévoient ; ni registre ni signature dans PILIQI ; décision signée déposée ; avertissement le délai passé ; Q17.7 ouverte | `missions-du-cabinet.md`, `comptabilite.md`, `tableau-de-bord.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D3, partie 18) ; règles écrites ; base complétée ; maquette à mettre à jour (R18.3, R18.4, N18.3, N18.6, E18.2) ; réponse en attente |
+| R283 | Dividendes, 2777, IFU | Réserve légale proposée ; décision, montant par associé, mise en paiement sous neuf mois ; 2777 au plus tard le 15 du mois qui suit, IFU au plus tard le 15/02 (ann. III, art. 49 D) ; montants notés, jamais calculés ; avertissement pour le dirigeant travailleur indépendant (L. 136-3, II, 2°) | `missions-du-cabinet.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (D4, partie 18) ; règles écrites ; base complétée ; maquette à mettre à jour (N18.3, E18.4, R18.3) ; réponse en attente |
+| R284 | Estimation de l'impôt sur les sociétés | Travail du comptable ; taux réduit sur trois conditions cochées ; dispense, ou dernier acompte limité avec la case « minoration » (BOI-IS-DECLA-20-10), jamais à partir de 250 M€ ; avertissement des art. 1727 et 1731 ; remise lue sous « Impôts et taxes » | `missions-du-cabinet.md`, `comptabilite.md`, `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D5, partie 18, corrigée après lecture du BOFiP) ; règles écrites ; base complétée ; maquette à mettre à jour (R18.1, 083) ; réponse en attente |
+| R285 | Missions d'un dossier | Rôle, partage et lettre de mission ; propriétaire du cabinet : totaux seulement ; avertissement de l'art. 22, 2°, pour une mission juridique ou de conseil sans mission comptable ; paiement sous mandat noté, jamais fait | `missions-du-cabinet.md`, `cabinets.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D6, partie 18) ; règles écrites ; base complétée ; maquette à mettre à jour (R18.1 à R18.3, N17.6) ; réponse en attente |
+| R286 | Foyer fiscal dans le cabinet | Équipe du dossier foyer et propriétaire du cabinet, consultations tracées ; pièces, notes, échéances ; ni impôt calculé, ni inventaire du patrimoine, ni télétransmission ; Q18.4 ouverte | `missions-du-cabinet.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D7 et Q18.5, partie 18, option recommandée pour Q18.5) ; Q18.4 ouverte ; règles écrites ; maquette à mettre à jour (N18.7) ; réponse en attente |
+| R287 | Paie et vie sociale dans la société, par établissement employeur | Lignes de la société cliente, gardées à la fin du lien ; travaux du cabinet remis en copie ; paie visant son établissement employeur ; cabinet, expert-comptable déclaré et autorisation « Paie » bornés aux établissements ouverts ou de la portée ; dépôt tardif refusé | `missions-du-cabinet.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q18.3, IL18.1 à IL18.4 et M18.52, partie 18, option recommandée pour Q18.3) ; règles écrites ; base complétée ; maquette à mettre à jour (E18.1, E18.3, N18.1, N18.5, R18.2) ; réponse en attente |
+| R288 | Conseil et déclarations complémentaires | Notes de conseil remises avec l'estimation ; attestation particulière comme un livrable ; secteurs particuliers hors du premier PILIQI, sauf la 2035 ; IFU, 2777, taxe sur les salaires, EMEBI : échéances notées, jamais préparées ni transmises | `missions-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (Q18.6, partie 18, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (R18.1) ; réponse en attente |

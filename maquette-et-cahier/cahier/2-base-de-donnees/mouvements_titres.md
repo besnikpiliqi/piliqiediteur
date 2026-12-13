@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M20-04 ; EF-M20-08
+- Ce qui change : EF-M20-04 ; EF-M20-08 ; étude de la partie 18 : ne se crée pas : PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal (D3 ; C. com., R. 221-3)
 
 ## Description
 

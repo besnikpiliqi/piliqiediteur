@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M19-01 ; EF-M19-08 ; EF-M19-09
+- Ce qui change : EF-M19-01 ; EF-M19-08 ; EF-M19-09 ; étude de la partie 18 : ne se crée pas : PILIQI ne calcule aucun bulletin ; les pièces et les montants de chaque salarié sont dans `pieces_paie` et `lignes_paie_mois` de la société (Q18.1, option recommandée ; C18.6)
 
 ## Description
 

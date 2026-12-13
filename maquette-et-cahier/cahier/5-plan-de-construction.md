@@ -331,8 +331,8 @@ L01 → L02 → L03 → L04 → L05 → L06 → L07 → L08 → L09 → L10 → 
 | 12 · Tableau de bord, téléchargements, notifications | 4 | L08 (`notifications`), L28 (`telechargements_documents`), L29 (`preferences_tableau_de_bord`), L34 (`actions_traitees_de_la_societe`) |
 | 13 · Production comptable du cabinet (M01 à M17) | 45 | L53 à L69 |
 | 14 · Échanges entre le cabinet et le client lié (M18) | 12 | L52 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`, `pieces_jointes_cabinet`, `lectures_fils`, `fils_declaration`, `messages_declaration`, `demandes_declaration`, `questions_dossier_declaration`), L56 (`pieces_deposees`), L67 (`documents_remis`) |
-| 15 · Autres missions du cabinet (M19 à M25) | 20 | L71 à L76 |
-| 16 · Référentiels du site | 8 | L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), L71 (`parametres_paie`, `conventions_collectives`) |
+| 15 · Autres missions du cabinet (M19 à M25) | 31, dont 12 qui ne se créent pas (étude de la partie 18, 13/12/2026) | L71 à L74, L77 ; L75 et L76 hors du premier PILIQI |
+| 16 · Référentiels du site | 8 | L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), `parametres_paie` et `conventions_collectives` ne se créent pas (étude de la partie 18, Q18.1, option recommandée) |
 | 17 · Tables techniques | 7 | L01 (`sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`), L07 (`password_reset_tokens`) ; elles existent toutes et se gardent |
 | 18 · Tables supprimées | 16 | L01 retire leurs migrations existantes, avec l'ancien site de démonstration (`cahier/8`, `database.md`) |
 
@@ -345,10 +345,10 @@ Ce que `cahier/2` ne décrit pas encore, en « Entrée » du lot qui en a besoin
 
 Ce que TA, partie 7.3, ajoute ou change dans `cahier/2`, en « Entrée » du lot qui le code : `societes` (deux types) et `etablissements` (six activités, `proprietaire_vend`, `code_activite`, `nomenclature`) : L03, L09, L11, L12 ; la table versionnée des codes d'activité : L09 ; `motifs_exoneration_societe` et `referentiel_motifs_exoneration` : L10 ; `prorata_deduction` : L35 ; `produits` (`suivi_stock`) : L17 ; `produits` (`taux_a_emporter`) et `mode_consommation` des lignes : L30 ; `type_ligne` et `motif_exoneration` des lignes, et le total de l'année des ventes à distance : L21 ; `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour` : L31 ; `chantiers`, `retenues_garantie` et les colonnes de chantier de `factures` : L32 ; `depots_garantie` : L33 ; `honoraires_a_facturer` : L69.
 
-Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots qu'ils touchent ; TA tranche le premier, les trois autres attendent l'éditeur :
+Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots qu'ils touchent ; TA tranche le premier, l'étude de la partie 18 le deuxième, les deux autres attendent l'éditeur :
 
 1. factures d'honoraires du cabinet : TA, partie 5, lui donne un établissement où il les facture ; `cahier/2` retire la garde `etablissements_jamais_dans_un_cabinet` et ajoute `honoraires_a_facturer` : L46, L69 ;
-2. ce que la société garde à la fin du lien (paie, registres légaux, bénéficiaires effectifs) : L70, L71, L72 ;
+2. ce que la société garde à la fin du lien (paie, registres légaux, bénéficiaires effectifs) : tranché par l'étude de la partie 18 (Q18.3, option recommandée, 13/12/2026) : la paie et la vie sociale sont des lignes de la société cliente, qu'elle garde ; PILIQI ne tient aucun registre légal ; les bénéficiaires effectifs se déclarent sur le guichet unique, hors de PILIQI : L70, L71, L72 ;
 3. prix unitaires HT en millionièmes d'euro (le PU HT enregistré à six décimales de `prix-et-tva.md`) : L16, L17, L18, L21 à L25 ;
 4. suppression en cascade des lignes d'un brouillon, contre RG-BD-07 : L17, L18, L19, L21 à L25, L55.
 
@@ -2264,66 +2264,68 @@ Ce qui vaut pour chaque lot de cette partie :
 
 Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entrée, écrans, isolation, montants, lois, recette, tests, fait), avec en plus :
 
-- **Entrée** : `cahier/2`, partie 15 « Autres missions du cabinet (M19 à M25) » et partie 16 (`parametres_paie`, `conventions_collectives`), validées.
-- **Confidentialité** : les données des salariés et le foyer fiscal du dirigeant ne se lisent, côté cabinet, que par les rôles habilités du dossier ; côté société, que par le propriétaire, par les comptes à qui il coche la case de société Paie et, pour son seul foyer, par le dirigeant concerné (S84 ; RG-DR-09 ; ENF-23). Chaque consultation se trace au journal d'audit.
-- **Barèmes** : taux, plafonds et barèmes se mettent à jour avant leur date d'effet (EF-M19-03, RG-M25-02, ENF-21) ; chaque écran de calcul affiche la date des barèmes qu'il emploie (RG-M21-01, S106).
+- **Entrée** : `cahier/2`, partie 15 « Autres missions du cabinet (M19 à M25) », validée ; `missions-du-cabinet.md` (« Autres missions du cabinet »). `parametres_paie`, `conventions_collectives` et les tables de la partie 15 marquées « ne se crée pas » ne se créent pas : la paie se calcule hors de PILIQI (étude de la partie 18, Q18.1, option recommandée, et Q18.3, option recommandée, 13/12/2026).
+- **Confidentialité** : les données des salariés ne se lisent, côté cabinet, que par le gestionnaire de paie et le signataire du dossier, le propriétaire du cabinet sans ces rôles ne lisant que les totaux du mois et l'état des DSN ; côté société, que par le propriétaire et par les comptes à qui il coche la case de société Paie, chacun pour les seuls établissements employeurs de sa portée. Le foyer fiscal du dirigeant ne se lit, côté cabinet, que par l'équipe du dossier du foyer selon ses rôles et par le propriétaire du cabinet ; côté société, pour son seul foyer, par le dirigeant concerné (S84 ; RG-DR-09 ; ENF-23 ; étude de la partie 18, C18.7 et D7, 13/12/2026). Chaque consultation se trace au journal d'audit.
+- **Barèmes** : taux, plafonds et barèmes se mettent à jour avant leur date d'effet (RG-M25-02, ENF-21) ; chaque écran de calcul affiche la date des barèmes qu'il emploie (RG-M21-01, S106). PILIQI ne tient aucun barème de paie (EF-M19-03) ; l'estimation de l'impôt sur les sociétés lit la table datée des taux de son exercice (étude de la partie 18, Q18.1, option recommandée, et D5, 13/12/2026).
 
 #### L71 · Social et paie (M19)
 
-- **But** : la fiche salarié, les bulletins, la DSN, les entrées et sorties, les écritures de paie, la lecture par la société.
+- **But** : les pièces de paie de chaque mois et de chaque établissement employeur, déposées avec les montants de chaque salarié repris du journal de paie et les totaux du dépôt ; les variables du mois reçues par un échange « Paie » ; la DSN suivie et son dépôt noté ; l'écriture de paie saisie au brouillard depuis le journal de paie ; la lecture par la société. La paie se calcule hors de PILIQI, qui ne tient ni fiche salarié ni bulletin calculé (étude de la partie 18, Q18.1, option recommandée, D1 et D2, 13/12/2026 ; Q18.2 reste ouverte).
 - **Dépend de** : L70.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L71) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
-  - 222 « Atelier Morel · Paie et DSN » (`{"v":"dos","t":"paie"}`), vu par `paul`, `ines`, `sarah`, `marc` ;
+  - 222 « Atelier Morel · Paie et DSN » (`{"v":"dos","t":"paie"}`), vu par `sarah`, gestionnaire de paie, et `claire`, signataire ; plus par `paul`, chef de mission, `ines`, collaboratrice, ni `marc`, juriste, que la maquette y laisse entrer (étude de la partie 18, M18.46 et F18.2, 13/12/2026) ;
   - 095 « Paie » de la société (`{"v":"mc","t":"paie"}`), vu par `jmorel` ;
   - 084 « Rémunérations » (`{"v":"fin","t":"remu"}`), vu par `jmorel`, `srenaud`.
-- **Exigences** : `cahier/1` § 23, EF-M19-01 à EF-M19-14, RG-M19-01 à RG-M19-05 ; E-M19-01 à E-M19-04 ; reprise des salariés, des cumuls et des DSN déjà déposées (`cahier/1` § 32) ; ENF-24 (bulletins d'un dossier de 50 salariés en moins de 30 secondes).
-- **Règles** : S84 ; `comptes-et-equipe.md` pour la case de société Paie.
-- **Calculs** : le total des nets à payer du mois égale le virement des salaires en banque, sinon une alerte (RG-M19-04) ; le journal PA est équilibré.
-- **Recette** : R30 (8 bulletins, brut total 2 805 000, cotisations patronales 729 300 : nets à payer 2 146 000, égaux au virement du 26/11/2027 rapproché en banque ; journal PA équilibré à 3 534 300 ; DSN prête, échéance le 15/12/2027) ; R31 (variables du 25/11 : arrêt de K. Diallo du 18 au 20/11 avec justificatif, prime de chantier de 15 000 pour T. Bernard, 6 heures supplémentaires de E. Masson ; fin du CDD de E. Masson le 30/11 : variables reprises sans ressaisie, certificat de travail, attestation France Travail et solde de tout compte produits, fin de contrat signalée par la DSN).
-- **Tests propres** : un bulletin validé ne se modifie plus et se corrige sur le bulletin suivant ou par un bulletin rectificatif tracé (RG-M19-01) ; un compte sans la case Paie ne voit aucun salaire, ni dans la page, ni dans un export, ni dans une recherche ; un collaborateur sans rôle de paie dans le dossier non plus.
-- **Marques** : « Attend le choix de l'éditeur : dépôt des DSN et DPAE sur net-entreprises.fr, coffre-fort électronique du salarié, import des logiciels de paie (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : fiche salarié, entrées et sorties (E-M19-02, E-M19-04) ». « À revoir après une étude : équipe et rôles du cabinet, dont le gestionnaire de paie (Q2) ; S84 ; anciennes maquettes n° 9 (dirigeant non salarié, Urssaf) ».
+- **Exigences** : `cahier/1` § 23, EF-M19-01 à EF-M19-14, RG-M19-01 à RG-M19-05 ; E-M19-01 à E-M19-04 ; reprise des pièces de paie de l'année et des DSN déjà déposées (`cahier/1` § 32) ; ENF-24 sans objet, PILIQI ne calculant aucun bulletin.
+- **Règles** : S84 ; `missions-du-cabinet.md`, « Missions d'un dossier », « Où vivent la paie et la vie sociale », « Paie », « DSN » ; `comptes-et-equipe.md` pour la case de société Paie, bornée aux établissements de la portée du compte ; `isolation-cabinets.md` (partage « paie » d'un lien) ; `tableau-de-bord.md` (DSN dans l'« À faire »).
+- **Calculs** : les totaux d'un dépôt s'établissent au dépôt depuis ses lignes, puis ne se recalculent jamais ; le total des nets à payer du mois égale le virement des salaires en banque, sinon une alerte (RG-M19-04) ; l'écriture du journal PA est équilibrée ; l'échéance de la DSN au 5 ou au 15 du mois suivant, reportée au jour ouvrable suivant.
+- **Recette** : R30 (journal de paie et 8 bulletins établis hors de PILIQI et déposés pour l'établissement employeur, brut total 2 805 000, cotisations patronales 729 300 : totaux du dépôt égaux à ses 8 lignes ; nets à payer 2 146 000, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard, équilibrée à 3 534 300 ; DSN « à déposer », échéance le 15/12/2027) ; R31 (variables du 25/11 envoyées par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat, prime de chantier de 15 000 pour T. Bernard, 6 heures supplémentaires de E. Masson, sortie de E. Masson le 30/11 à la fin de son CDD : variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de PILIQI, puis déposés et notés).
+- **Tests propres** : un dépôt ne se modifie plus ; un nouveau dépôt du même mois et du même établissement le remplace après confirmation, le précédent restant lisible (RG-M19-01) ; un dépôt ou une note du cabinet refusé après la fin du lien ; un compte sans la case Paie ne voit aucun salaire, ni dans la page, ni dans un export, ni dans une recherche, ni dans l'« À faire » ; un compte « Paie » ne lit que les établissements employeurs de sa portée ; un collaborateur, un chef de mission ou un juriste sans rôle de paie dans le dossier non plus ; le propriétaire du cabinet sans ce rôle ne lit que les totaux et l'état des DSN ; une absence avec un motif médical ou un certificat refusée ; aucune DSN ne part de PILIQI.
+- **Marques** : « Attend le choix de l'éditeur : canal de dépôt des DSN (étude de la partie 18, Q18.2, ouverte), import des logiciels de paie (`cahier/1` § 30, S116) » ; la DPAE et le coffre-fort électronique du salarié en sortent : PILIQI ne fait aucune DPAE et ne remet aucun bulletin (étude de la partie 18, Q18.1, option recommandée, et C18.8). « Attend l'écran de la maquette : 222, 095 et 084 corrigés selon l'étude de la partie 18 (dépôt des pièces, DSN notée, lecture par la portée) » ; la fiche salarié et les entrées et sorties (E-M19-02, E-M19-04) n'ont plus d'écran à elles. « À revoir après une étude : équipe et rôles du cabinet, dont le gestionnaire de paie (Q2) ; S84 ; anciennes maquettes n° 9 (dirigeant non salarié, Urssaf) ».
 
 #### L72 · Juridique des sociétés (M20)
 
-- **But** : le dossier juridique, les opérations par étapes jusqu'au Kbis, les registres, l'approbation annuelle.
+- **But** : le dossier juridique, les associés et les réglages juridiques de la société, l'approbation annuelle et son délai, les décisions des associés signées hors de PILIQI et déposées, les distributions, leurs paiements et leurs 2777 notés, les opérations par étapes jusqu'au Kbis noté ; PILIQI ne tient aucun registre légal, ne fait rien signer, et les formalités se font sur le guichet unique, puis se notent (étude de la partie 18, D3, D4 et C18.8, 13/12/2026).
 - **Dépend de** : L71, L68.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L72) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 223 à 228 « Juridique » des dossiers (`{"v":"dos","t":"juridique"}`), vus par `paul`, `ines`, `marc` (227 par `paul`, `ines`) ;
   - 229 « Juridique » du cabinet (`{"v":"jur"}`), vu par `marc` ;
   - 096 « Juridique » de la société (`{"v":"mc","t":"jur"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
-- **Exigences** : `cahier/1` § 24, EF-M20-01 à EF-M20-11, RG-M20-01 à RG-M20-03 ; E-M20-01 à E-M20-03 ; reprise des associés, dirigeants et registres (`cahier/1` § 32).
-- **Recette** : R32 (transfert du siège : décision signée par les deux associés le 29/10/2027, annonce publiée le 05/11, formalité déposée le 08/11 ; l'opération reste « en cours » tant que le Kbis n'est pas revenu ; à son retour, la nouvelle adresse entre dans la fiche du dossier et sur les factures).
-- **Tests propres** : une opération ne passe « terminée » qu'au retour du Kbis (RG-M20-01) ; une écriture proposée reste en brouillard jusqu'à sa validation (RG-M20-03) ; un acte signé est archivé et visible de la société (RG-M20-02).
-- **Marques** : « Attend le choix de l'éditeur : guichet unique, supports d'annonces légales, signature électronique eIDAS (`cahier/1` § 30, S116) ». « À revoir après une étude : client pas sur PILIQI (en cours), qui dit ce que la fiche du dossier change chez une société inscrite, dont l'adresse de ses factures (R32) ; équipe et rôles du cabinet, dont le juriste (Q2) ».
+- **Exigences** : `cahier/1` § 24, EF-M20-01 à EF-M20-11, RG-M20-01 à RG-M20-03 ; E-M20-01 à E-M20-03 ; reprise des associés et des dirigeants, les registres en PDF (`cahier/1` § 32).
+- **Règles** : `missions-du-cabinet.md`, « Approbation des comptes et décisions des associés », « Dividendes » ; `isolation-cabinets.md` (partage « juridique » d'un lien).
+- **Calculs** : la dotation à la réserve légale proposée, un vingtième au moins du bénéfice diminué des pertes antérieures tant que la réserve n'atteint pas le dixième du capital ; le montant de chaque associé proposé au prorata de ses titres ; la mise en paiement au plus tard neuf mois après la clôture ; aucun prélèvement ni aucun prélèvement social calculé.
+- **Recette** : R32 (transfert du siège : décision signée par les deux associés le 29/10/2027 hors de PILIQI, puis déposée, annonce publiée le 05/11, formalité faite sur le guichet unique le 08/11 et notée avec son récépissé ; l'opération reste « en cours » tant que le Kbis n'est pas noté ; à son retour, la nouvelle adresse entre dans la fiche du dossier et sur les factures).
+- **Tests propres** : une opération ne passe « terminée » qu'au retour du Kbis (RG-M20-01) ; une écriture proposée reste en brouillard jusqu'à sa validation (RG-M20-03) ; un acte signé est archivé et visible de la société (RG-M20-02) ; une mise en paiement au-delà de neuf mois après la clôture refusée sans décision de justice jointe ; un montant d'associé changé sans motif refusé ; une décision ou une distribution du cabinet refusée après la fin du lien ; aucun geste de signature ni de registre.
+- **Marques** : « Attend le choix de l'éditeur : supports d'annonces légales (`cahier/1` § 30, S116) » ; le guichet unique et la signature électronique eIDAS en sortent : les formalités se font hors de PILIQI et se notent, et PILIQI ne fait signer aucun acte (étude de la partie 18, C18.8). « À revoir après une étude : client pas sur PILIQI (en cours), qui dit ce que la fiche du dossier change chez une société inscrite, dont l'adresse de ses factures (R32) ; équipe et rôles du cabinet, dont le juriste (Q2) ».
 
 #### L73 · Conseil, prévisionnel et pilotage (M21)
 
-- **But** : le prévisionnel, les simulations, le pilotage, les dossiers de financement, d'évaluation, de transmission et de prévention.
+- **But** : le prévisionnel, les simulations, le pilotage, les dossiers de financement, d'évaluation, de transmission et de prévention. Le premier PILIQI n'en garde que l'estimation de l'impôt sur les sociétés et de ses acomptes, préparée par le collaborateur comptable ou le chef de mission et remise par le chef de mission ou le signataire, et les notes de conseil du cabinet, remises en PDF avec elle ; le reste vient après (étude de la partie 18, D5 et Q18.6, option recommandée, 13/12/2026).
 - **Dépend de** : L72.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L73) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Conseil et IS » 120, 132, 153, 167, 181, 194 (`{"v":"dos","t":"conseil"}`), pour le conseil, vus par `claire`, `paul`, `ines`, `sarah` ; la publication dans 091 « Documents » de la société.
 - **Exigences** : `cahier/1` § 25, EF-M21-01 à EF-M21-10, RG-M21-01 à RG-M21-03 ; E-M21-01 à E-M21-04.
-- **Recette** : R33 (prévisionnel 2028, trésorerie de 1 840 000 au 01/01/2028 : fin avril −1 100 000, mois en rouge et alerte ; fin juin 2 304 500 ; aucune écriture comptable créée).
-- **Tests propres** : une simulation ne crée jamais d'écriture (RG-M21-02) ; changer une hypothèse déjà chargée recalcule le plan dans la page, sans appel au serveur (test en navigateur : zéro requête) ; enregistrer les hypothèses appelle le serveur et retient le prévisionnel.
+- **Recette** : R33, après le premier PILIQI (prévisionnel 2028, trésorerie de 1 840 000 au 01/01/2028 : fin avril −1 100 000, mois en rouge et alerte ; fin juin 2 304 500 ; aucune écriture comptable créée).
+- **Tests propres** : le taux réduit de l'impôt sur les sociétés seulement avec ses trois conditions cochées ; la limitation du dernier acompte, case « minoration » cochée, proposée seulement quand il dépasserait ce qui reste dû, jamais à 250 millions d'euros de chiffre d'affaires ou plus ; une estimation remise ne change plus, une nouvelle la remplace ; une simulation ne crée jamais d'écriture (RG-M21-02) ; changer une hypothèse déjà chargée recalcule le plan dans la page, sans appel au serveur (test en navigateur : zéro requête) ; enregistrer les hypothèses appelle le serveur et retient le prévisionnel.
 - **Marques** : « Attend l'écran de la maquette : prévisionnel, simulations, pilotage, dossiers (E-M21-01 à E-M21-04) ».
 
 #### L74 · Fiscalité personnelle du dirigeant (M22)
 
-- **But** : le dossier « foyer fiscal » du dirigeant, à part de la société, les revenus repris de PILIQI, les annexes, la validation par le dirigeant.
+- **But** : le dossier « foyer fiscal » du dirigeant, à part de la société, qui ne tient que des pièces, des notes et des échéances ; rien n'y est repris de la société, ni calculé, ni télétransmis (étude de la partie 18, D7 et Q18.5, option recommandée, 13/12/2026).
 - **Dépend de** : L73, L71.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L74) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : E-M22-01 à E-M22-03 ; dans l'espace de la société, « Ma déclaration de revenus », visible du seul dirigeant concerné (`cahier/1` § 4.4).
-- **Exigences** : `cahier/1` § 26, EF-M22-01 à EF-M22-10, RG-M22-01 à RG-M22-03 ; reprise des déclarations N-1 des dirigeants (`cahier/1` § 32).
-- **Isolation** : le foyer est un dossier du cabinet, à part de celui de la société ; il ne se lit que par le dirigeant concerné et les rôles habilités du cabinet ; les autres associés n'y ont pas accès (RG-M22-01) ; un montant repris garde le lien vers sa source et se corrige à la source (RG-M22-02).
-- **Recette** : R34 (dividendes 2027 de J. Morel 3 200 000, prélèvement déjà versé 409 600, quote-part de la SCI Les Marronniers 742 000 : cases 2DC, 2CK et 4BA remplies avec leur source ; l'associée A. Perrin n'y a pas accès ; rien n'est envoyé sans la validation de J. Morel).
+- **Exigences** : `cahier/1` § 26, EF-M22-01 à EF-M22-10, RG-M22-01 à RG-M22-03 ; reprise des déclarations N-1 des dirigeants, en pièces (`cahier/1` § 32).
+- **Isolation** : le foyer est un dossier du cabinet, à part de celui de la société ; il ne se lit que par le dirigeant concerné, l'équipe du dossier du foyer selon ses rôles et le propriétaire du cabinet, chaque consultation au journal d'audit du cabinet ; les autres associés n'y ont pas accès (RG-M22-01) ; rien de la société ne s'y lit (RG-M22-02).
+- **Recette** : R34 (IFU 2027 de J. Morel remis par la société, dividendes 3 200 000, prélèvement déjà versé 409 600 : IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par PILIQI ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée).
 - **Tests propres** : l'associée d'une même société, le propriétaire d'une autre société et un collaborateur sans rôle sur le foyer sont chacun refusés, sans message qui révèle l'existence du foyer.
-- **Marques** : « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus, à confirmer avec la DGFiP (`cahier/1` § 30, EF-M22-07) ». « Attend l'écran de la maquette : foyer fiscal (E-M22-01 à E-M22-03) ». « À revoir après une étude : S84 ».
+- **Marques** : la marque « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus » est retirée : PILIQI ne télétransmet aucune déclaration de revenus (étude de la partie 18, Q18.5, option recommandée). « Attend l'écran de la maquette : foyer fiscal (E-M22-01 à E-M22-03) ». « À revoir après une étude : S84 ; ce que le dirigeant lit de son foyer dans l'espace de la société (étude de la partie 18, Q18.4, ouverte) ».
 
 #### L75 · Missions particulières (M23)
 
-- **But** : les attestations particulières, l'assistance au contrôle fiscal et URSSAF, les missions d'assurance, chacune avec sa lettre de mission et son rapport.
+- **But** : les attestations particulières, l'assistance au contrôle fiscal et URSSAF, les missions d'assurance, chacune avec sa lettre de mission et son rapport. Hors du premier PILIQI, qui ne garde que l'attestation particulière, remise comme un livrable de L68 (étude de la partie 18, Q18.6, option recommandée, 13/12/2026).
 - **Dépend de** : L74.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L75) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Mission » (L69) ; E-M23-01 à E-M23-03.
@@ -2334,30 +2336,30 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 #### L76 · Secteurs particuliers (M24)
 
-- **But** : le référentiel de chaque dossier (PCG, BNC, SCI, LMNP, associations, agricole) et la consolidation.
+- **But** : le référentiel de chaque dossier (PCG, BNC, SCI, LMNP, associations, agricole) et la consolidation. Hors du premier PILIQI, hors la déclaration 2035 d'un dossier en BNC (étude de la partie 17), que le lot garde (étude de la partie 18, Q18.6, option recommandée, 13/12/2026).
 - **Dépend de** : L75.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L76) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : 137 « Dr A. K. · Recettes et dépenses » (`{"v":"dos","t":"banque"}` du dossier en BNC) et 138 « Dr A. K. · Déclaration 2035 » (`{"v":"dos","t":"bnc"}`), vus par `claire`, `paul`, `ines`, `sarah`.
 - **Exigences** : `cahier/1` § 28, EF-M24-01 à EF-M24-06, RG-M24-01 à RG-M24-02.
 - **Règles** : S96 (régime « activité exonérée de TVA », traité comme la franchise en base : aucune TVA affichée ni crédit de TVA ; un dossier en BNC n'a pas de page Charges).
-- **Recette** : R36 (SCI Les Marronniers en 2072 et Dr A. K. en 2035 : plan de comptes et formulaires chargés selon le référentiel ; quote-parts de la SCI reportées vers le foyer de chaque associé ; FEC de trésorerie pour le BNC).
+- **Recette** : R36 (Dr A. K. en 2035 : plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; la SCI Les Marronniers en 2072, après le premier PILIQI).
 - **Tests propres** : le référentiel ne change qu'au début d'un exercice, avec une table de passage des comptes (RG-M24-01) ; une filiale extérieure entre par un import, une filiale suivie dans PILIQI sans ressaisie (RG-M24-02).
 - **Types d'activité (TA)** : le régime « Aucune TVA à déclarer : toutes nos opérations sont exonérées » (TA, D3) correspond au régime « activité exonérée de TVA » de S96 ; chaque ligne d'un tel dossier porte son motif (TA, D7).
 - **Marques** : « À revoir après une étude : S96 ».
 
 #### L77 · Déclarations complémentaires (M25)
 
-- **But** : détecter, préparer et transmettre les déclarations moins courantes de chaque dossier, et les montrer à la société.
+- **But** : détecter les déclarations moins courantes de chaque dossier, les placer dans l'échéancier, les noter faites avec leur pièce ou « sans objet » avec leur raison, et les montrer à la société ; PILIQI ne les prépare ni ne les transmet (étude de la partie 18, Q18.6, option recommandée, 13/12/2026).
 - **Dépend de** : L76.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L77) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** :
   - 083 « Impôts et taxes » (`{"v":"fin","t":"impots"}`), vu par `jmorel`, `srenaud`, `drak` : impôt sur les sociétés (L66), échéances fiscales, coût de la paie et déclarations sociales (L71) ;
-  - 085 « Associés et dividendes » (`{"v":"fin","t":"assoc"}`), vu par `jmorel`, `srenaud` : capital et associés (L72), dividendes, déclaration 2035 (L76) ;
-  - dans le dossier du cabinet, la liste des déclarations possibles, chacune à préparer, déposée ou « sans objet » (directive 28 de `cahier/1` § 4.5).
+  - 085 « Associés et dividendes » (`{"v":"fin","t":"assoc"}`), vu par `jmorel`, `srenaud` : capital, associés, dividendes et 2777 notées (L72), déclaration 2035 (L76) ;
+  - dans le dossier du cabinet, la liste des déclarations possibles, chacune à faire, faite hors de PILIQI et notée, ou « sans objet » (directive 28 de `cahier/1` § 4.5).
 - **Exigences** : `cahier/1` § 29, EF-M25-01 à EF-M25-04, RG-M25-01 à RG-M25-02.
-- **Recette** : R37 (dividendes de 4 000 000 versés le 09/07/2027, un fourgon utilitaire, aucune vente de biens dans l'Union, assujettie à la TVA : IFU dû avant le 15/02/2028 ; 2777 déposée le 05/08/2027 avec 512 000 de prélèvement forfaitaire non libératoire ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison).
+- **Recette** : R37 (dividendes de 4 000 000 versés le 09/07/2027, un fourgon utilitaire, aucune vente de biens dans l'Union, assujettie à la TVA : IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de PILIQI et notée avec ses montants, base 4 000 000, prélèvement 512 000 et prélèvements sociaux 744 000, et sa pièce, aucun montant calculé par PILIQI ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison ; étude de la partie 18, C18.5, 13/12/2026).
 - **Tests propres** : une déclaration non due est marquée « sans objet » avec sa raison et jamais supprimée (RG-M25-01) ; la limite de chaque seuil, de part et d'autre.
-- **Marques** : « Attend le choix de l'éditeur : partenaire EDI et portail de la douane (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) ». « À revoir après une étude : anciennes maquettes n° 9 (associés, dividendes, 2777 et IFU) ».
+- **Marques** : la marque « Attend le choix de l'éditeur : partenaire EDI et portail de la douane » est retirée : PILIQI ne transmet aucune déclaration complémentaire (étude de la partie 18, Q18.6, option recommandée). « Attend l'écran de la maquette : déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) ». « À revoir après une étude : anciennes maquettes n° 9 (associés, dividendes, 2777 et IFU) ».
 
 ### 3.11 Étapes 7 à 13 de la feuille de route
 
@@ -2747,7 +2749,7 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 082 | Trésorerie | L36 |
 | 083 | Impôts et taxes | L77 |
 | 084 | Rémunérations | L71 |
-| 085 | Associés et dividendes | L77 |
+| 085 | Associés et dividendes | L72, L77 |
 | 086 | Ventes | L36 |
 | 087 | Achats et dépenses | L36 |
 | 088 | Vue d’ensemble | L52 |
@@ -3213,7 +3215,7 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 
 | Service | Source | Lots |
 | --- | --- | --- |
-| Signature électronique eIDAS | `outillage.md` ; S116 ; `cahier/1` § 30 | L67, L68, L69, L72, L75 |
+| Signature électronique eIDAS | `outillage.md` ; S116 ; `cahier/1` § 30 | L67, L68, L69, L75 ; plus L72, qui ne fait signer aucun acte (étude de la partie 18, C18.8) |
 | Agrégateur bancaire, EBICS ou DSP2 | `outillage.md` ; S116 ; `cahier/1` § 30 | L57 |
 | Lecture des pièces (OCR) | `outillage.md` ; S116 | L56 |
 | Réception des e-mails et adresse de collecte d'un dossier | `outillage.md` ; S115 ; S116 | L52, L56 |
@@ -3221,11 +3223,11 @@ Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le 
 | Authentification unique (SSO) | `outillage.md` ; S79 | aucun : pas de SSO tant que l'éditeur ne le demande pas |
 | API publique REST, webhooks, OAuth 2.0 | `outillage.md` | L81 (« Entrée ») |
 | Partenaire EDI (TVA et son télérèglement ; jamais la liasse ni les déclarations de résultats, étude de la partie 17, Q17.4) | `cahier/1` § 30 ; S116 | L60, L77 |
-| Guichet unique, greffe (formalités ; le dépôt des comptes se note, hors de PILIQI, étude de la partie 17, D6) | `cahier/1` § 30 | L72 |
+| Guichet unique, greffe : sans objet, les formalités et le dépôt des comptes se font hors de PILIQI et se notent (étude de la partie 17, D6 ; étude de la partie 18, C18.8) | `cahier/1` § 30 | L72 |
 | Supports d'annonces légales | `cahier/1` § 30 | L72 |
-| net-entreprises.fr (DSN, DPAE), coffre-fort du salarié, import des logiciels de paie | `cahier/1` § 30 | L71 |
-| Portail de la douane | `cahier/1` § 30 | L77 |
-| Transmission de la déclaration de revenus du dirigeant | `cahier/1` § 30 ; EF-M22-07 | L74 |
+| net-entreprises.fr (canal de dépôt des DSN, étude de la partie 18, Q18.2, ouverte), import des logiciels de paie ; ni DPAE ni coffre-fort du salarié (Q18.1, option recommandée, et C18.8) | `cahier/1` § 30 | L71 |
+| Portail de la douane : sans objet, l'état récapitulatif et l'enquête se déposent hors de PILIQI et se notent (étude de la partie 18, Q18.6, option recommandée) | `cahier/1` § 30 | L77 |
+| Transmission de la déclaration de revenus du dirigeant : sans objet, PILIQI n'en télétransmet aucune (étude de la partie 18, Q18.5, option recommandée) | `cahier/1` § 30 ; EF-M22-07 | L74 |
 | Paiement en ligne, outils comptables, outils du client | `cahier/1` § 30 ; feuille de route, étape 11 | L82 |
 | Paiement des abonnements, plateforme agréée des factures de l'éditeur | feuille de route, étape 12 | L83 |
 | Hébergeur, coffre des clés, second site des sauvegardes, domaine de la démonstration | S117 ; `demonstration.md` | L87, L88 |

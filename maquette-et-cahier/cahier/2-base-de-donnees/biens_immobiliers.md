@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M24-03 ; EF-M22-04 ; EF-M22-05
+- Ce qui change : EF-M24-03 ; EF-M22-04 ; EF-M22-05 ; étude de la partie 18 : ne se crée pas dans le premier PILIQI : les référentiels des secteurs particuliers n'y entrent pas (Q18.6, option recommandée)
 
 ## Description
 

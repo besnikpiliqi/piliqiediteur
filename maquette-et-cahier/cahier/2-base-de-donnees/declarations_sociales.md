@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M19-06 ; EF-M19-07 ; EF-M19-08
+- Ce qui change : EF-M19-06 ; EF-M19-07 ; EF-M19-08 ; étude de la partie 18 : ne se crée pas : la DSN d'un mois et d'un établissement employeur est dans `dsn_societe` de la société (D2, Q18.3, option recommandée ; C18.6)
 
 ## Description
 

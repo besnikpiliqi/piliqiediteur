@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M21-01 à EF-M21-10 ; EF-M15-09
+- Ce qui change : EF-M21-01 à EF-M21-10 ; EF-M15-09 ; étude de la partie 18 : uuid ; « publie » se lit « remis » : une note de conseil se remet en PDF dans `documents_remis` (nature note_conseil) (Q18.6, option recommandée ; C18.6)
 
 ## Description
 
@@ -19,6 +19,7 @@
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — |  |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `nature` | varchar(30) | non | — | previsionnel, budget, simulation_statut, simulation_remuneration, indicateurs, financement, evaluation, transmission, prevention, rapport |
@@ -34,6 +35,7 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (uuid)
 - Clés étrangères : 
   - societe_id → societes (id)
   - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)

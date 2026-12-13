@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M19-03
+- Ce qui change : EF-M19-03 ; étude de la partie 18 : ne se crée pas : PILIQI ne calcule aucun bulletin (Q18.1, option recommandée)
 
 ## Description
 

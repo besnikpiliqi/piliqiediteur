@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M22-01 ; S84 ; RG-DR-09
+- Ce qui change : EF-M22-01 ; S84 ; RG-DR-09 ; étude de la partie 18 : uuid ; lu par l'équipe de son dossier et le propriétaire du cabinet, chaque consultation au journal d'audit du cabinet (D7, C18.6)
 
 ## Description
 
@@ -19,6 +19,7 @@
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
 | `id` | bigint identité | non | — | clé primaire |
+| `uuid` | uuid | non | — |  |
 | `societe_id` | bigint | non | — | société du cabinet |
 | `dossier_id` | bigint | non | — | dossier du cabinet |
 | `client_societe_id` | bigint | oui | — | pont vers la société du dirigeant |
@@ -31,6 +32,7 @@
 
 - Unicités : 
   - (societe_id, id)
+  - (uuid)
   - (dossier_id)
 - Clés étrangères : 
   - societe_id → societes (id)

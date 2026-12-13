@@ -5,7 +5,7 @@
 - Nom dans le code existant : aucun (nouvelle table)
 - Migration existante : aucune (nouvelle table)
 - État : nouvelle
-- Ce qui change : EF-M22-02 à EF-M22-10
+- Ce qui change : EF-M22-02 à EF-M22-10 ; étude de la partie 18 : ne se crée pas : le dossier du foyer ne tient que des pièces, des notes et des échéances, sans calcul d'impôt ni inventaire du patrimoine (D7, Q18.5, option recommandée)
 
 ## Description
 

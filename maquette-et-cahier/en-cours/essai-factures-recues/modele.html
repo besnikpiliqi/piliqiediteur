@@ -86,13 +86,13 @@ span.gris{display:block}
     </ol>
   </details>
   <details>
-    <summary>6 points que les règles ne tranchent pas (propositions de Claude)</summary>
+    <summary>6 points : mes recommandations, appliquées (vous pouvez encore les changer)</summary>
     <ul>
-      <li><b class="marque marque--contradiction">À trancher</b> « Importer en charge » : une facture de frais devient d’un geste une charge « à valider ». La règle écrite dit aujourd’hui qu’elle reste une facture reçue, comptabilisée à l’étape 5 ; les écrans de la partie 9 montrent ce geste.</li>
-      <li><b class="marque marque--contradiction">À trancher</b> Une facture de frais contestée ne s’importe pas en charge tant qu’elle reste contestée.</li>
-      <li><b class="marque marque--contradiction">À trancher</b> Une facture refusée après son import en charge : sa charge ne se valide jamais, comme le brouillon d’achat d’une facture refusée.</li>
-      <li><b class="marque marque--contradiction">À trancher</b> « Rattacher à une facture d’achat », pour la facture d’un transporteur, et seulement à un brouillon : son HT entre dans le coût du stock.</li>
-      <li><b class="marque marque--contradiction">À trancher</b> Cadeaux : quand le cumul d’un bénéficiaire dépasse 73,00 € TTC, aucun cadeau de la charge en cours pour lui n’a de TVA déductible, et seuls les cadeaux déjà validés reçoivent la TVA collectée.</li>
+      <li><b class="marque marque--contradiction">Recommandation</b> « Importer en charge » : une facture de frais devient d’un geste une charge « à valider ». La règle écrite dit aujourd’hui qu’elle reste une facture reçue, comptabilisée à l’étape 5 ; les écrans de la partie 9 montrent ce geste.</li>
+      <li><b class="marque marque--contradiction">Recommandation</b> Une facture de frais contestée ne s’importe pas en charge tant qu’elle reste contestée.</li>
+      <li><b class="marque marque--contradiction">Recommandation</b> Une facture refusée après son import en charge : sa charge ne se valide jamais, comme le brouillon d’achat d’une facture refusée.</li>
+      <li><b class="marque marque--contradiction">Recommandation</b> « Rattacher à une facture d’achat », pour la facture d’un transporteur, vers un brouillon ou un achat validé : son HT entre dans le coût du stock ; sur un achat validé, le coût d’entrée se corrige, comme pour une déclaration en douane.</li>
+      <li><b class="marque marque--contradiction">Recommandation</b> Cadeaux : quand le cumul d’un bénéficiaire dépasse 73,00 € TTC, aucun cadeau de la charge en cours pour lui n’a de TVA déductible, et seuls les cadeaux déjà validés reçoivent la TVA collectée.</li>
       <li><b class="marque marque--contradiction">À vérifier</b> La fenêtre « Refuser » offre toute la liste de l’annexe 7. Les motifs permis pour un refus (statut 210), et non pour un litige (207), sont à vérifier dans la norme XP Z12-012 avant le code.</li>
     </ul>
   </details>
@@ -401,12 +401,12 @@ span.gris{display:block}
     } else {
       if (!r.suite && r.statut === 'ouverte') {
         if (r.genre === 'marchandises') actions += bouton('principal', 'importer-achat', r.id, 'dl', 'Importer en brouillon d’achat');
-        if (r.genre === 'transport') actions += bouton('principal', 'rattacher', r.id, 'lien', 'Rattacher à une facture d’achat<span class="propo">Proposition</span>');
-        if (r.genre !== 'marchandises') actions += bouton(r.genre === 'transport' ? 'secondaire' : 'principal', 'importer-charge', r.id, 'recu', 'Importer en charge<span class="propo">Proposition</span>');
+        if (r.genre === 'transport') actions += bouton('principal', 'rattacher', r.id, 'lien', 'Rattacher à une facture d’achat<span class="propo">Recommandation</span>');
+        if (r.genre !== 'marchandises') actions += bouton(r.genre === 'transport' ? 'secondaire' : 'principal', 'importer-charge', r.id, 'recu', 'Importer en charge<span class="propo">Recommandation</span>');
       }
       if (r.statut === 'litige' && !r.suite) {
         if (r.genre === 'marchandises') actions += bouton('principal', 'importer-achat', r.id, 'dl', 'Importer en brouillon d’achat');
-        else alertes += alerte('attention', 'Facture contestée : elle ne s’importe pas en charge tant qu’elle reste contestée <span class="propo">Proposition</span>');
+        else alertes += alerte('attention', 'Facture contestée : elle ne s’importe pas en charge tant qu’elle reste contestée <span class="propo">Recommandation</span>');
       }
       if (!achatValide) actions += bouton('secondaire', 'refuser', r.id, 'x', 'Refuser');
       if (r.statut === 'ouverte') actions += bouton('secondaire', 'contester', r.id, 'warn', 'Contester');
@@ -415,8 +415,8 @@ span.gris{display:block}
     }
     let ne = '';
     if (r.suite) {
-      if (c) ne = carte('recu', 'Ce qui en est né', '<div class="lectures">' + lecture('Charge', '<button type="button" class="lien" data-act="ouvrir-charge" data-id="' + c.id + '">' + esc(c.type) + ' · ' + esc(c.num) + '</button>') + lecture('État', c.etat === 'validee' ? 'Validée' : 'À valider par le cabinet') + '</div><p class="gris">Née de « Importer en charge » <span class="propo">Proposition</span></p>');
-      else if (r.suite.type === 'frais') ne = carte('camion', 'Ce qui en est né', '<div class="lectures">' + lecture('Frais d’approche de l’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Où va son HT', 'Dans le coût du stock, réparti entre les lignes de l’achat') + '</div><p class="gris">Rattachée par « Rattacher à une facture d’achat » <span class="propo">Proposition</span></p>');
+      if (c) ne = carte('recu', 'Ce qui en est né', '<div class="lectures">' + lecture('Charge', '<button type="button" class="lien" data-act="ouvrir-charge" data-id="' + c.id + '">' + esc(c.type) + ' · ' + esc(c.num) + '</button>') + lecture('État', c.etat === 'validee' ? 'Validée' : 'À valider par le cabinet') + '</div><p class="gris">Née de « Importer en charge » <span class="propo">Recommandation</span></p>');
+      else if (r.suite.type === 'frais') ne = carte('camion', 'Ce qui en est né', '<div class="lectures">' + lecture('Frais d’approche de l’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Où va son HT', 'Dans le coût du stock, réparti entre les lignes de l’achat') + '</div><p class="gris">Rattachée par « Rattacher à une facture d’achat » <span class="propo">Recommandation</span></p>');
       else ne = carte('doc', 'Ce qui en est né', '<div class="lectures">' + lecture(a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Totaux', 'ceux de la facture reçue, ni proposés ni modifiables') + '</div>');
     }
     const lignesT = r.lignes.map(l => '<tr>' + td('Ligne', '<b>' + esc(l.lib) + (l.q ? ' × ' + l.q : '') + '</b>') + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', fmtTaux(l.taux), true) + '</tr>').join('') +
@@ -437,7 +437,9 @@ span.gris{display:block}
   function vueAchat(a) {
     const fo = F[a.f]; const r = a.recue ? rec(a.recue) : null; const t = totaux(a); const parts = repartir(a);
     const avecFrais = a.frais.length > 0;
+    const corrige = a.etat === 'validee' && a.frais.some(x => x.apres);
     let alertes = '', actions = '';
+    if (corrige) alertes += alerte('info', 'Frais d’approche rattachés après la validation : le coût d’entrée de chaque ligne est corrigé, et le grand livre du stock porte la correction, comme pour une déclaration en douane.');
     if (a.etat !== 'validee') {
       if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : ce brouillon ne se valide jamais, n’entre pas en stock, et les produits qu’il proposait de créer ne naissent pas.');
       else if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle reste contestée.');
@@ -445,8 +447,8 @@ span.gris{display:block}
       actions = bouton('principal', 'valider-achat', a.id, 'ok', 'Valider l’achat et l’entrée en stock', bloque ? ' disabled' : '');
     }
     const lignes = a.lignes.map((l, k) => '<tr>' + td('Produit', '<b>' + esc(l.produit) + '</b><span class="gris">' + esc(l.lib) + '</span>') + td('Qté', String(l.q), true) + td('PU HT', '<span class="nombre">' + eur(l.pu) + '</span>', true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) +
-      (avecFrais ? td('Frais d’approche', '<span class="nombre">' + eur(parts[k]) + '</span>', true) + td('Coût d’entrée unitaire', '<span class="nombre">' + eur(Math.floor(((l.ht + parts[k]) * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + '</tr>');
-    const ent = [{ t: 'Produit' }, { t: 'Qté', n: 1 }, { t: 'PU HT', n: 1 }, { t: 'HT', n: 1 }].concat(avecFrais ? [{ t: 'Frais d’approche', n: 1 }, { t: 'Coût d’entrée unitaire', n: 1 }] : []);
+      (avecFrais ? td('Frais d’approche', '<span class="nombre">' + eur(parts[k]) + '</span>', true) + (corrige ? td('Coût unitaire avant', '<span class="nombre">' + eur(Math.floor((l.ht * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + td(corrige ? 'Coût unitaire corrigé' : 'Coût d’entrée unitaire', '<span class="nombre">' + eur(Math.floor(((l.ht + parts[k]) * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + '</tr>');
+    const ent = [{ t: 'Produit' }, { t: 'Qté', n: 1 }, { t: 'PU HT', n: 1 }, { t: 'HT', n: 1 }].concat(avecFrais ? [{ t: 'Frais d’approche', n: 1 }].concat(corrige ? [{ t: 'Coût unitaire avant', n: 1 }, { t: 'Coût unitaire corrigé', n: 1 }] : [{ t: 'Coût d’entrée unitaire', n: 1 }]) : []);
     const frais = a.frais.map(x => { const rr = rec(x.recue); return '<tr>' + td('Facture', '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + rr.id + '">' + esc(F[rr.f].nom) + ' · ' + esc(rr.num) + '</button>') + td('HT', '<span class="nombre">' + eur(x.ht) + '</span>', true) + td('TVA déductible', '<span class="nombre">' + eur(x.tva) + '</span>', true) + '</tr>'; });
     const titre = a.etat === 'validee' ? 'Facture d’achat · ' : 'Brouillon de facture d’achat · ';
     return page(fil([{ t: 'Factures d’achat', act: 'onglet', id: 'achats' }, { t: a.num }]) + '<h1>' + titre + esc(a.num) + '</h1>', actions,
@@ -475,9 +477,9 @@ span.gris{display:block}
     const r = c.recue ? rec(c.recue) : null; const t = totaux(c); const k = calculer(c); const mt = moisTva(c);
     const modifiable = c.etat !== 'validee';
     let alertes = '';
-    if (r) alertes += alerte('info', 'Née de la facture reçue ' + esc(r.num) + ' par « Importer en charge » <span class="propo">Proposition</span>. Sa pièce est cette facture.');
-    if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : cette charge ne se valide jamais <span class="propo">Proposition</span>.');
-    if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : cette charge ne se valide pas tant qu’elle reste contestée <span class="propo">Proposition</span>.');
+    if (r) alertes += alerte('info', 'Née de la facture reçue ' + esc(r.num) + ' par « Importer en charge » <span class="propo">Recommandation</span>. Sa pièce est cette facture.');
+    if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : cette charge ne se valide jamais <span class="propo">Recommandation</span>.');
+    if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : cette charge ne se valide pas tant qu’elle reste contestée <span class="propo">Recommandation</span>.');
     const cadeau = c.lignes.some(l => l.nd === 'cadeau');
     const ent = [{ t: cadeau ? 'Ligne et bénéficiaire' : 'Ligne' }, { t: 'Taux', n: 1 }, { t: 'HT', n: 1 }, { t: 'TVA', n: 1 }, { t: 'Nature' }, { t: 'TVA déductible', n: 1 }];
     const opts = (sel, liste) => liste.map(x => '<option value="' + esc(x[0]) + '"' + (x[0] === sel ? ' selected' : '') + '>' + esc(x[1]) + '</option>').join('');
@@ -487,7 +489,7 @@ span.gris{display:block}
       return '<tr>' + td(ent[0].t, '<b>' + esc(l.lib) + '</b>' + benef) + td('Taux', fmtTaux(l.taux), true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', '<span class="nombre">' + eur(l.tva) + '</span>', true) + td('Nature', nat) + td('TVA déductible', '<b class="nombre">' + eur(k.lignes[i].ded) + '</b><span class="gris">' + esc(k.lignes[i].phrase) + '</span>', true) + '</tr>';
     }).concat(c.horsTva.map(h => '<tr>' + td(ent[0].t, '<b>' + esc(h.lib) + '</b>') + td('Taux', 'sans TVA', true) + td('HT', '<span class="nombre">' + eur(h.mt) + '</span>', true) + td('TVA', '—', true) + td('Nature', '<span class="gris">Somme hors TVA</span>') + td('TVA déductible', '—', true) + '</tr>'));
     const nonRec = t.tva - k.ded;
-    const regul = k.regul.length ? carte('warn', 'Régularisation sur la déclaration en cours', table([{ t: 'Cadeau déjà déduit' }, { t: 'Bénéficiaire' }, { t: 'HT', n: 1 }, { t: 'TVA collectée', n: 1 }], k.regul.map(g => '<tr>' + td('Cadeau déjà déduit', esc(g.lib)) + td('Bénéficiaire', esc(g.benef)) + td('HT', '<span class="nombre">' + eur(g.ht) + '</span>', true) + td('TVA collectée', '<span class="nombre">' + eur(g.tva) + '</span>', true) + '</tr>')) + '<p class="gris">Le cumul de l’année dépasse le seuil : chaque cadeau déjà validé du même cumul, dont la TVA était déduite, reçoit une TVA collectée au taux du bien sur sa valeur d’achat HT ; rien ne se reverse. <span class="propo">Proposition</span></p>') : '';
+    const regul = k.regul.length ? carte('warn', 'Régularisation sur la déclaration en cours', table([{ t: 'Cadeau déjà déduit' }, { t: 'Bénéficiaire' }, { t: 'HT', n: 1 }, { t: 'TVA collectée', n: 1 }], k.regul.map(g => '<tr>' + td('Cadeau déjà déduit', esc(g.lib)) + td('Bénéficiaire', esc(g.benef)) + td('HT', '<span class="nombre">' + eur(g.ht) + '</span>', true) + td('TVA collectée', '<span class="nombre">' + eur(g.tva) + '</span>', true) + '</tr>')) + '<p class="gris">Le cumul de l’année dépasse le seuil : chaque cadeau déjà validé du même cumul, dont la TVA était déduite, reçoit une TVA collectée au taux du bien sur sa valeur d’achat HT ; rien ne se reverse. <span class="propo">Recommandation</span></p>') : '';
     const typeSel = modifiable ? '<select class="select-petit" id="ch-type" data-chg="type" aria-label="Type de charge">' + opts(c.type, TYPES.map(x => [x, x])) + '</select>' : esc(c.type);
     const paiement = modifiable ? '<input class="select-petit" type="date" id="ch-paiement" data-chg="paiement" value="' + esc(c.datePaiement) + '" min="2027-01-01" max="2028-12-31">' : (c.datePaiement ? dFr(c.datePaiement) : '—');
     return page(fil([{ t: 'Charges de l’établissement', act: 'charges' }, { t: c.num }]) + '<h1>Charge · ' + esc(c.type) + '</h1>', '',
@@ -561,20 +563,20 @@ span.gris{display:block}
     const essai = JSON.parse(JSON.stringify(r)); const t = totaux(r);
     const lignes = (r.nd === 'cadeau' ? r.lignes.map(l => esc(l.lib) + ' : ' + (l.q || 1) + ' lignes, une par bénéficiaire') : parTaux(r).map(x => 'Une ligne à ' + fmtTaux(x.taux) + ' : HT ' + eur(x.ht) + ', TVA ' + eur(x.tva))).concat(r.horsTva.map(h => 'Une ligne sans TVA : ' + esc(h.lib) + ', ' + eur(h.mt)));
     fenetre('recu', 'Importer en charge', F[r.f].nom + ' · ' + r.num,
-      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Proposition</span>Ce geste n’est écrit dans aucune règle : la règle dit aujourd’hui qu’une facture de frais reste une facture reçue, comptabilisée à l’étape 5.') +
+      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Recommandation</span>Ce geste n’est écrit dans aucune règle : la règle dit aujourd’hui qu’une facture de frais reste une facture reçue, comptabilisée à l’étape 5.') +
       '<div class="lectures">' + lecture('Type proposé', esc(essai.type)) + lecture('Nature proposée', esc(NATURES[r.nd].lib)) + lecture('TTC', eur(t.ttc)) + lecture('État de la charge', 'À valider par le ' + esc(CABINET)) + '</div>' +
       '<ul style="margin:0;padding-left:20px">' + lignes.map(x => '<li>' + x + '</li>').join('') + '</ul>' +
       '<p class="gris">La charge garde les montants de la facture. Sa TVA déductible et son mois de TVA sont proposés ; le cabinet les corrige toujours.</p>',
       '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--principal" data-act="confirmer-charge" data-id="' + r.id + '">' + ic('recu') + 'Créer la charge</button>');
   }
   function ouvrirRattachement(r) {
-    const brouillons = E.A.filter(a => a.etat !== 'validee').sort((x, y) => y.date.localeCompare(x.date));
-    const liste = brouillons.length ? brouillons.map((a, k) => '<label class="choix-ligne"><input type="radio" name="fe-achat" value="' + a.id + '"' + (k === 0 && a.num === 'DM-2027-117980' ? ' checked' : '') + '><span><b>' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</b><span class="gris">' + dFr(a.date) + ' · HT ' + eur(totaux(a).ht) + ' · brouillon</span></span></label>').join('') : '<p class="gris">Aucun brouillon de facture d’achat : importez d’abord la facture des marchandises.</p>';
+    const brouillons = E.A.slice().sort((x, y) => y.date.localeCompare(x.date));
+    const liste = brouillons.length ? brouillons.map(a => '<label class="choix-ligne"><input type="radio" name="fe-achat" value="' + a.id + '"' + (a.num === 'DM-2027-117980' ? ' checked' : '') + '><span><b>' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</b><span class="gris">' + dFr(a.date) + ' · HT ' + eur(totaux(a).ht) + ' · ' + (a.etat === 'validee' ? 'validée : son coût d’entrée se corrige' : 'brouillon') + '</span></span></label>').join('') : '<p class="gris">Aucune facture d’achat : importez d’abord la facture des marchandises.</p>';
     fenetre('lien', 'Rattacher à une facture d’achat', F[r.f].nom + ' · ' + r.num,
-      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Proposition</span>Le geste vient de la règle des frais d’approche ; son écran n’est écrit dans aucune règle.') +
+      alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Recommandation</span>Le geste vient de la règle des frais d’approche ; son écran n’est écrit dans aucune règle.') +
       '<div class="lectures">' + lecture('HT du transport', eur(totaux(r).ht)) + lecture('TVA', eur(totaux(r).tva) + ', déductible comme celle d’un achat') + '</div>' +
       '<fieldset style="border:0;margin:0;padding:0"><legend class="champ__libelle" style="margin-bottom:8px">Achat des marchandises transportées</legend>' + liste + '</fieldset>' +
-      '<p class="gris">Son HT entre dans le coût du stock de cet achat, réparti entre ses lignes selon leur valeur ; il ne se saisit jamais aussi en charge.</p>',
+      '<p class="gris">Son HT entre dans le coût du stock de cet achat, réparti entre ses lignes selon leur valeur ; il ne se saisit jamais aussi en charge. Sur un achat déjà validé, le coût d’entrée se corrige, comme à la saisie d’une déclaration en douane.</p>',
       '<button type="button" class="bouton bouton--secondaire" data-act="fermer">Annuler</button><button type="button" class="bouton bouton--principal" data-act="confirmer-rattachement" data-id="' + r.id + '"' + (brouillons.length ? '' : ' disabled') + '>' + ic('lien') + 'Rattacher</button>');
   }
 
@@ -610,8 +612,9 @@ span.gris{display:block}
     const choix = document.querySelector('input[name="fe-achat"]:checked');
     if (!choix) { message('Choisissez l’achat des marchandises transportées.', 'warn'); return; }
     const a = ach(choix.value); const t = totaux(r);
-    a.frais.push({ recue: r.id, ht: t.ht, tva: t.tva }); r.suite = { type: 'frais', id: a.id }; histo(r, 'Importée', 'Frais d’approche de l’achat ' + a.num);
-    fermer(); message('Rattachée : ' + eur(t.ht) + ' HT entrent dans le coût du stock de ' + a.num + '.'); aller('achat', a.id);
+    const apres = a.etat === 'validee';
+    a.frais.push({ recue: r.id, ht: t.ht, tva: t.tva, apres: apres }); r.suite = { type: 'frais', id: a.id }; histo(r, 'Importée', 'Frais d’approche de l’achat ' + a.num);
+    fermer(); message(apres ? 'Rattachée : ' + eur(t.ht) + ' HT corrigent le coût d’entrée de l’achat validé ' + a.num + '.' : 'Rattachée : ' + eur(t.ht) + ' HT entrent dans le coût du stock de ' + a.num + '.'); aller('achat', a.id);
   }
   function validerAchat(a) {
     const r = a.recue ? rec(a.recue) : null;

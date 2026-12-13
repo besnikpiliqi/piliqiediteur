@@ -99,6 +99,19 @@ const fs = require('fs');
   await pg.keyboard.press('Escape');
   await pg.click('button[data-act="reset"]');
   log('après reset:', await txt('.chiffres'));
+  // 8. transport rattaché à un achat validé (QF.4 a)
+  await pg.click('button.lien-ligne:has-text("Transports Valmont Express")');
+  await pg.click('button[data-act="rattacher"]');
+  log('choix:', (await pg.locator('.choix-ligne').allInnerTexts()).map(x => x.replace(/\s+/g, ' ')).join(' || '));
+  await pg.check('input[name="fe-achat"][value="a2"]');
+  await pg.click('button[data-act="confirmer-rattachement"]');
+  log('achat validé corrigé:', await txt('.alerte'), '|', await txt('.carte:has-text("Lignes")'));
+  await pg.screenshot({ path: 'cap-1280-rattache-valide.png', fullPage: true });
+  await pg.click('.fi-bc button:has-text("Factures d’achat")');
+  await pg.click('.tab[data-id="recues"]');
+  await pg.click('button.lien-ligne:has-text("Transports Valmont Express")');
+  log('reçue rattachée à un validé:', await txt('.acts'), '|', await txt('.alerte'));
+  await pg.click('button[data-act="reset"]');
   // téléphone
   const tel = await b.newPage({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1 });
   tel.on('pageerror', e => erreurs.push('tel ' + e.message));

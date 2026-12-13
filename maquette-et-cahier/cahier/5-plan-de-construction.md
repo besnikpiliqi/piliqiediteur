@@ -2460,18 +2460,19 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 #### L81 · API v1 et webhooks (étape 10)
 
 - **But** : l'API publique, ses jetons, ses ressources, ses limites de débit, sa pagination, et les webhooks.
-- **Dépend de** : CT3.
-- **Entrée** : l'accord de l'éditeur sur l'API publique REST, ses webhooks et OAuth 2.0 (`outillage.md`, « chaque service extérieur du cahier ») ; les tables de l'API (jetons, abonnements aux webhooks, envois), que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Dépend de** : CT3 ; et de l'accord écrit de l'éditeur (Q22.1 de l'étude de la partie 22, ouverte), sans lequel le lot ne commence pas, L82, qui dépend de L81, attendant avec lui.
+- **Entrée** : l'accord écrit de l'éditeur sur l'API publique REST et ses webhooks, qui dit aussi si OAuth 2.0 entre dans la v1 (`outillage.md`, « chaque service extérieur du cahier » ; Q22.1 de l'étude de la partie 22, ouverte) : tant qu'il manque, le lot attend et l'étape 10 reste ouverte, ses écrans se dessinant seulement dans la maquette ; les tables de l'API, décrites par l'étude de la partie 22 dans `cahier/2` (`jetons_api`, `autorisations_jetons_api`, `adresses_webhooks`, `envois_webhooks`, `appels_api`), validées ; les écrans N22.1 à N22.10, E22.1 à E22.9 et R22.1 acceptés.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L81) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
-  - les jetons, chacun lié à une seule société ou à un seul établissement et à des autorisations cochées ; un jeton ne lit et n'écrit que dans sa portée ;
+  - les jetons, chacun au nom du compte qui le crée, lié à une seule société ou à un seul établissement et à ses cases, son secret gardé par son empreinte, sans unicité dans tout le logiciel ; un jeton ne lit et n'écrit que dans sa portée ;
   - les ressources de la version 1, chaque écriture par la même action que l'écran, avec sa validation, son jeton de demande et sa relecture des fiches ;
-  - la limitation de débit par jeton, la pagination par curseur ;
-  - les webhooks signés, rejoués sans doublon après un échec, chacun inscrit au journal des échanges des interfaces (S111).
-- **Règles appliquées** : `paiements-et-avoirs.md`, jetons uniques liés au contenu de la demande ; `achats-et-stock.md` (achats et avoirs reçus par l'API) ; `documents-de-vente.md` ; `catalogue.md` ; `emails-audit-fichiers.md`, « Fichiers reçus ».
-- **Tests** : un jeton d'un établissement refusé dans un autre, sans message qui révèle que l'objet existe ; un jeton révoqué ; une autorisation non cochée ; la limite de débit atteinte et dépassée ; une demande rejouée avec le même jeton de demande, et le même jeton avec un autre contenu ; un webhook qui échoue puis réussit, sans doublon ; concurrence sur deux écritures du même objet.
-- **Vérification de l'isolation** : les jetons et les webhooks, leurs portées.
-- **Marques** : « Attend l'écran de la maquette : jetons de l'API et webhooks ».
+  - la limitation de débit par jeton, par établissement et par société, sans rien révéler d'un autre établissement, la pagination par curseur ;
+  - les webhooks signés, rejoués sans doublon après un échec, chaque envoi gardé trente jours dans `envois_webhooks` et chaque appel un an dans `appels_api`, jamais au journal des échanges des interfaces (C22.3 de l'étude de la partie 22) ;
+  - aucune écriture de caisse : ni ticket, ni espèces, ni clôture (D2 de l'étude de la partie 22).
+- **Règles appliquées** : `api-et-webhooks.md` en entier ; `paiements-et-avoirs.md`, jetons uniques liés au contenu de la demande ; `achats-et-stock.md` (achats et avoirs reçus par l'API) ; `documents-de-vente.md` ; `catalogue.md` ; `caisse-et-clotures.md` (« Seules s'effacent ») ; `emails-audit-fichiers.md`, « Fichiers reçus » ; `cahier/4`, R360 à R367.
+- **Tests** : un jeton d'un établissement refusé dans un autre, sans message qui révèle que l'objet existe ; la même réponse 401 pour un jeton inconnu, faux, expiré, révoqué ou suspendu ; un jeton révoqué ; une autorisation non cochée ; la limite de débit atteinte et dépassée, sans qu'un en-tête change quand un autre établissement appelle ; une adresse de webhook qui se résout en une adresse privée, refusée ; aucune réponse qui contienne un `id` ou le jeton ; une demande rejouée avec le même jeton de demande, et le même jeton avec un autre contenu ; un webhook qui échoue puis réussit, sans doublon ; concurrence sur deux écritures du même objet.
+- **Vérification de l'isolation** : les jetons et les webhooks, leurs portées ; les contrôles de la nuit de `jetons_api`, `autorisations_jetons_api`, `adresses_webhooks`, `envois_webhooks` et `appels_api`.
+- **Marques** : « Attend l'accord de l'éditeur : API publique et webhooks (Q22.1) ». « Attend l'écran de la maquette : N22.1 à N22.10, E22.1 à E22.9, R22.1 ».
 - **Fait** : CI verte ; étape 10 cochée.
 
 #### L82 · Intégrations externes (étape 11)
@@ -2935,6 +2936,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
 | `ecrans.md` | L06, L08, L13, L78, L86 |
 | `emails-audit-fichiers.md` | L05, L08, L27, L28, L31, L51, L52, L79, L80, L81 |
 | `outillage.md` | L01, L02, L05, L08, L20, L81, L82, L83, L85, L87, CT5 |
+| `api-et-webhooks.md` | L81 |
 
 ### 4.5 Ce que la couverture a trouvé, et ce que le plan en fait
 

@@ -25,6 +25,8 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `demandes_inscription` | GLOBALE | 0 |
 | `transmissions_propriete` | SOCIETE | 0 |
 | `sequences_documents` | ETABLISSEMENT | 0 |
+| `jetons_api` | SOCIETE | 6 |
+| `autorisations_jetons_api` | SOCIETE | 4 |
 | `journal_audit` | SOCIETE | 4 |
 | `tetes_journal_audit` | SOCIETE | 2 |
 | `traces_audit` | SOCIETE | 3 |
@@ -39,6 +41,9 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `demandes_personnes` | SOCIETE | 3 |
 | `exports_personnes` | SOCIETE | 2 |
 | `violations_signalees` | SOCIETE | 2 |
+| `adresses_webhooks` | SOCIETE | 5 |
+| `envois_webhooks` | SOCIETE | 4 |
+| `appels_api` | SOCIETE | 3 |
 | `cabinets` | SOCIETE | 3 |
 | `dossiers_cabinet` | SOCIETE | 3 |
 | `equipes_dossier` | SOCIETE | 2 |

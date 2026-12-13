@@ -18,3 +18,6 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | [`demandes_personnes`](demandes_personnes.md) | Société | nouvelle | La demande d'une personne qui exerce ses droits, de la société, avec son échéance et sa réponse. |
 | [`exports_personnes`](exports_personnes.md) | Société | nouvelle | L'export d'une personne, ou des pièces de paie d'un salarié, effacé au septième jour. |
 | [`violations_signalees`](violations_signalees.md) | Société | nouvelle | L'avis d'une violation donné à la société, par étapes datées. |
+| [`adresses_webhooks`](adresses_webhooks.md) | Société | nouvelle | L'adresse d'un outil qui reçoit, signés, les événements cochés ; ne se crée qu'avec l'accord de l'éditeur sur l'API. |
+| [`envois_webhooks`](envois_webhooks.md) | Société | nouvelle | L'envoi d'un événement à une adresse, effacé trente jours après l'événement. |
+| [`appels_api`](appels_api.md) | Société | nouvelle | Le journal des appels d'un jeton, effacé un an après chaque appel. |

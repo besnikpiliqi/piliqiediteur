@@ -44,6 +44,7 @@
   - `echanges_interfaces_effacement_apres_expiration_delete`
   - `echanges_interfaces_effacement_apres_expiration_truncate`
   - `echanges_interfaces_effacement_apres_expiration_update`
+- Ni les appels de l'API ni les envois de ses webhooks n'y entrent : ils ont `appels_api` et `envois_webhooks`, sans la réponse reçue, gardés un an et trente jours, et non comme les échanges de cette table (étude de la partie 22, C22.3, si l'API est acceptée).
 
 ## Contrôle de la nuit
 

@@ -25,3 +25,4 @@
 - Clés étrangères : aucune
 - Contraintes : aucune
 - Déclencheurs : aucun
+- Étude de la partie 22, si l'API est acceptée (Q22.1, ouverte) : les compteurs des limites de l'API (par jeton, par établissement, par société) et ceux du plafond contre les abus (par adresse IP) y vivent, chaque clé préfixée par sa portée (`api:jeton:<uuid>`, `api:etablissement:<uuid>`, `api:societe:<uuid>`, `api:ip:<adresse>`), jamais une table de la base ; aucun compteur ne se lit depuis une autre portée, et aucun en-tête ne montre à un jeton d'un établissement un compte de toute la société (C22.7).

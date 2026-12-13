@@ -21,3 +21,5 @@ La société est la racine, de type entreprise ou cabinet ; ses établissements 
 | [`demandes_inscription`](demandes_inscription.md) | Site (globale) | existe | DemandeInscription, sans scope (avant toute société) |
 | [`transmissions_propriete`](transmissions_propriete.md) | Société | existe | TransmissionPropriete · BelongsToSociete |
 | [`sequences_documents`](sequences_documents.md) | Établissement | existe | SequenceDocument, sans scope (verrou de numérotation, établissement explicite) |
+| [`jetons_api`](jetons_api.md) | Société | nouvelle | Le jeton de l'API v1, d'une société ou d'un établissement, au nom du compte qui le crée ; ne se crée qu'avec l'accord de l'éditeur sur l'API. |
+| [`autorisations_jetons_api`](autorisations_jetons_api.md) | Société | nouvelle | Les cases d'un jeton de l'API, fixées à sa création. |

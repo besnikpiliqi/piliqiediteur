@@ -435,6 +435,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Maquette à mettre à jour (EF-M18-17 et les écrans disent encore « certifiée »). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Si l'éditeur accepte l'API, l'attestation ne couvre que ce qui est enregistré dans PILIQI : un outil branché par l'API qui enregistre lui-même les paiements de clients particuliers doit avoir sa propre attestation ou son certificat, ce que disent la page « API et webhooks », la documentation et les conditions d'utilisation de l'API ; PILIQI n'écrit jamais qu'un outil est « dispensé » ni « conforme » (R361). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 280, relu le 13/12/2026 en résumé de l'outil de lecture : l'entreprise qui a plusieurs systèmes doit « présenter un certificat ou une attestation pour chacun de ces produits », une même entité pouvant n'en produire qu'un pour des systèmes « absolument identiques en tout point » ; le § 330 rattache le certificat à la version du logiciel détenue. »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (ligne « Si l'API est acceptée » de « Caisse et clôtures : une seule caisse par établissement »), `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
+
 ## S18 · TVA non récupérable sur les charges
 
 **Question.** Quelle part de la TVA d'une charge PILIQI propose-t-il comme déductible, selon la nature de la charge ?
@@ -894,6 +901,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Comment la loi adapte-t-elle les obligations pour une discothèque ou une billetterie ?
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Si l'éditeur accepte l'API, aucune écriture de caisse ne passe par elle : ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture ; elle lit les tickets et les clôtures ; un paiement de facture qu'elle note, jamais en espèces, entre dans la clôture du jour comme un paiement noté à l'écran (R361). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 40, relu le 13/12/2026 en résumé de l'outil de lecture : un logiciel est concerné « quelle que soit sa qualification (de caisse, comptable, de gestion ou de facturation) », dès qu'il a une fonction de caisse. »
+- **Règles, à compléter par :** « `caisse-et-clotures.md` (ligne « Si l'API est acceptée » de « Caisse et clôtures : une seule caisse par établissement »), `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
 ## D2 · Facture électronique et e-reporting : qui, quand, quelles opérations
 
@@ -2333,6 +2347,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 ; maquette à mettre à jour (module 2) ; réponse en attente. Complétée le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (réponses de l'éditeur aux questions Q1, Q2 et Q5 de l'étude de la partie 2, `etudes/partie-02.md`).
 
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Si l'éditeur accepte l'API, la double authentification est aussi exigée, code redemandé même sur un appareil de confiance, pour créer un jeton de l'API ou une adresse de webhook, jamais depuis un poste reconnu, et pour changer le secret d'une adresse (R360, R364, R366). »
+- **Règles, à compléter par :** « `connexion-et-securite.md` (ligne « Si l'API est acceptée » de « Double authentification »), `api-et-webhooks.md` (« Jeton de l'API », « Webhooks »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
+
 ## R9 · Réponse unique, durée des liens et pièces déposées
 
 **Question.** Que doivent répondre les refus de connexion, de code et de lien, combien de temps vivent les liens envoyés par e-mail, et que garder des pièces déposées quand le courrier n'a pas abouti ?
@@ -2672,6 +2692,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le prestataire choisi agit-il bien comme prestataire de l'établissement, sans que l'éditeur ait besoin d'un agrément ou d'un statut d'agent ?
 
 **État.** Décision prise le 09/12/2026 (règles G2 et réponses de l'éditeur du 09/12/2026). Maquette à mettre à jour (module 19, L82 : lien de paiement, mode « Paiement en ligne »). Réponse d'un professionnel : en attente.
+
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le mode « Paiement en ligne » reste enregistré par PILIQI seul, sans vendeur ; si l'éditeur accepte l'API, un paiement de facture qu'elle note l'est au nom du compte du jeton, autorisé à vendre dans l'établissement au moment de l'appel, jamais en espèces, en « Paiement en ligne » ni en « Reprise » (R361). »
+- **Règles, à compléter par :** « `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
 ## R18 · Visa de détaxe noté pendant une suspension
 
@@ -3013,6 +3039,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Questions au professionnel, réponse proposée :** « La société est prévenue de toute violation qui touche les données que PILIQI traite pour elle, dans les 24 heures, par étapes, chaque avis gardé dans « Violations signalées » (R345). »
 - **Règles, à compléter par :** « `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 21). »
+
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Si l'éditeur accepte l'API, la procédure révoque aussi les jetons de l'API et désactive les adresses de webhook de chaque société touchée, une société à la fois, et l'avis à la société les dit (R360, R364). »
+- **Règles, à compléter par :** « `developpement.md` (« Violation de données »), `donnees-personnelles.md` (« Violation, du côté de la société »), `api-et-webhooks.md` (« Lectures permises hors portée »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
 ## R28 · Changement de l'adresse de connexion : prévenir l'ancienne, attendre avant un renouvellement
 
@@ -3487,6 +3519,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'attestation et les aides citent l'art. 286 dans sa rédaction issue des lois n° 2026-103 et n° 2026-534.
 
 **À relire** : les normes de restitution des données archivées (non trouvées le 10/12/2026), et l'article du CIBS qui reprend les dispenses de l'art. 286, II, 2 (non lu).
+
+**Complément du 13/12/2026 (étude de la partie 22).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un site de vente en ligne branché par l'API, si l'éditeur l'accepte, peut relever de la tolérance de l'établissement de crédit ; PILIQI ne le vérifie pas et n'écrit jamais qu'il est « dispensé » ni « conforme » (R361). »
+- **Ce sur quoi repose la décision, à compléter par :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 35 et 37, relus le 13/12/2026 en résumé de l'outil de lecture. Le § 37 donne deux exemples de vente en ligne : le vendeur qui « n'accepte que des paiements par carte bancaire ou virement proposés par des établissements bancaires » est dispensé ; celui qui n'accepte que les paiements d'un prestataire de services de paiement ne l'est que si ce prestataire répond aux critères du § 35. Le résumé place au § 35, et non au § 37, la phrase « dès lors qu'une partie des ventes ou prestations est payée par un autre moyen, quelle que soit l'importance de cette partie » : à confirmer. »
+- **Règles, à compléter par :** « `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 22). »
 
 ## R41 · Identité, adresses et références du client sur une facture
 
@@ -9554,11 +9593,339 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q21.6 de `etudes/partie-21.md`, option recommandée, sans réponse de l'éditeur). Règles écrites le 13/12/2026 (`donnees-personnelles.md`). Pages légales à écrire (PC21.1). Réponse d'un professionnel : en attente.
 
+## R360 · Le jeton de l'API : un accès d'un compte, borné, montré une seule fois
+
+**Question.** Un outil branché par l'API agit-il en son propre nom, ou au nom d'une personne de la société ? Que garde PILIQI du jeton, et combien de temps vaut-il (D1 et Q22.4 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API publique et ses webhooks (Q22.1, ouverte) : rien ne se code avant son accord écrit (`outillage.md`, décision de l'éditeur).
+- Un jeton agit au nom du compte qui le crée, dans une seule portée, la société ou un établissement, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel : il n'a jamais plus que son compte.
+- Le créent le propriétaire et l'administrateur dans sa portée, la double authentification redemandée, jamais depuis un poste reconnu (R366).
+- Il vaut 30, 90, 180 ou 365 jours, jamais prolongé. Il se montre une seule fois. PILIQI n'en garde que l'uuid public qu'il porte et l'empreinte SHA-256 de son secret, sans aucune unicité dans tout le logiciel.
+- Il est révoqué par son créateur, par le propriétaire, par l'éditeur dans sa procédure d'une violation ou d'un abus, et d'office avec son compte (suspendu, retiré ou sans sa portée), son établissement (fermé ou cédé) ou sa société (révoquée, ses données effacées). Un jeton révoqué ou expiré ne revit jamais.
+- Une société suspendue ou résiliée suspend ses jetons, d'après son seul état, sans rien écrire sur eux ; à la levée, ils reprennent, sauf ceux qui ont expiré entre-temps. Q22.4 de `etudes/partie-22.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur ; elle s'accorde avec la lecture seule d'une société suspendue, résiliée ou révoquée (`societe-et-etablissements.md`, décision de l'éditeur du 10/12/2026), sans la réécrire.
+
+**Pourquoi**
+
+- La société répond des données de son activité ; PILIQI ne les traite que sur ses instructions documentées (RGPD, art. 28, § 3, a) : un jeton est l'instruction d'un compte identifié, dans les droits que la société lui a donnés.
+- La sécurité est adaptée au risque (art. 32, § 1). Un accès durable, utilisable sans la personne, se borne dans sa portée, ses droits et sa durée, et se révoque. La CNIL recommande des habilitations limitées aux données nécessaires, des accès pour une durée déterminée, un avis avant l'expiration et la révocation par le réutilisateur lui-même (recommandation technique sur les API, § 3.7).
+- Un secret gardé en clair ferait d'une fuite de la base une fuite de tous les accès (OWASP API2:2023). Une empreinte suffit à le vérifier. L'uuid public désigne la ligne sans allonger la liste fermée des unicités voulues dans tout le logiciel (protocole, point 2 ; C22.2 de l'étude).
+- Un jeton qui aurait plus de droits que son compte contournerait les autorisations (OWASP API5:2023).
+- Le serveur qui répond 401 envoie l'en-tête `WWW-Authenticate` (RFC 9110, § 15.5.2). Une seule réponse pour toute erreur d'authentification ne dit jamais si un jeton existe, ni dans quelle société.
+- Un outil qui continuerait de lire ou d'écrire chez une société suspendue pour un abus prolongerait l'abus ; l'écran, lui, reste lisible.
+
+**Ce que PILIQI fait**
+
+1. Le jeton a la forme `pq1_<uuid public>_<secret>`, le secret de 32 octets tirés au hasard ; l'empreinte se compare en temps constant.
+2. L'écran le montre une seule fois, avec « Copier », jamais par e-mail ; ensuite seul son préfixe se lit.
+3. Le premier jeton d'une société demande la case « J'ai lu les conditions d'utilisation de l'API » (R365).
+4. Chaque appel relit le compte et sa portée ; une case que le compte n'a plus se refuse en 403, décidé avant toute recherche de la ligne.
+5. Toute erreur d'authentification rend 401 « Jeton absent, expiré ou révoqué. », la même pour un jeton inconnu, faux, expiré, révoqué ou suspendu ; un appel refusé en 401 ne s'inscrit au journal d'aucune société ; dix refus en une minute depuis une même adresse IP la font attendre une minute.
+6. Le créateur est prévenu par e-mail 14 jours et 3 jours avant l'expiration, et dans l'« À faire » dès 14 jours avant ; la personne reçoit l'alerte de sécurité quand un jeton est créé à son nom.
+7. Le profil liste les jetons du compte, chacun avec « Révoquer » ; « Déconnecter tous les autres appareils » propose de les révoquer ; la suspension et le retrait d'un compte les révoquent, et leur fenêtre le dit ; la procédure d'une violation les révoque pour chaque société touchée.
+8. La création, avec l'acceptation des conditions, et la révocation s'inscrivent au journal d'audit ; la création porte son propre jeton de demande, et une demande répétée ne remontre jamais le jeton.
+9. Règles : `api-et-webhooks.md` (« Accord de l'éditeur », « Jeton de l'API », « Forme », « Lectures permises hors portée »), `connexion-et-securite.md` (« Double authentification », « Alertes de sécurité », « Vos appareils et connexions », « Télécharger mes données »), `comptes-et-equipe.md` (« Suspension et retrait »), `paiements-et-avoirs.md` (jetons), `tableau-de-bord.md`, `developpement.md` (vitesse, « Violation de données »), `isolation-et-lectures.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 3, a : lu le 13/12/2026 par l'étude seule (EUR-Lex, copie de l'étude 20). Art. 28, § 3, c et f, et art. 32, § 1, a à d : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits et reformulation de l'outil de lecture.
+- CNIL, recommandation technique sur l'utilisation des API pour le partage de données personnelles (publiée le 07/07/2023), § 3.7 : lue le 13/12/2026 par l'étude seule ; le numéro de sa délibération n'est pas trouvé : à confirmer.
+- CNIL, fiche « Sécurité : API » du guide de la sécurité des données personnelles (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture. Elle met dans « ce qu'il ne faut pas faire » le fait de « négliger la sécurité des clés d'accès aux API » ; elle demande une authentification robuste pour les appels d'administration ; elle ne dit rien de la durée d'un jeton.
+- OWASP API Security Top 10, édition 2023 : les noms des dix risques relus le 13/12/2026 (api-security.owasp.org) ; référentiel technique, non une loi.
+- RFC 9110 (juin 2022), § 15.5.2 : relu mot pour mot le 13/12/2026 (rfc-editor.org) : « The server generating a 401 response MUST send a WWW-Authenticate header field ».
+
+**Questions au professionnel**
+
+- Un an au plus est-il juste pour un site de vente en ligne, qui devra changer de jeton chaque année ?
+- Faut-il aussi permettre de limiter un jeton à des adresses IP ?
+
+**État.** Décision prise le 13/12/2026 (D1 et Q22.4 de `etudes/partie-22.md`, Q22.4 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 22) ; Q22.1 reste ouverte : rien ne se code avant l'accord écrit de l'éditeur. Règles écrites le 13/12/2026 (`api-et-webhooks.md` ; lignes « Si l'API est acceptée » de `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `developpement.md`, `donnees-personnelles.md`, `isolation-et-lectures.md`). Base complétée (`jetons_api`, `autorisations_jetons_api`). Maquette à mettre à jour (N22.1 à N22.6, E22.3, E22.4, E22.8, E22.9). Réponse d'un professionnel : en attente.
+
+## R361 · La caisse ne passe pas par l'API ; ce qu'un site de vente en ligne peut y envoyer
+
+**Question.** Un outil peut-il enregistrer par l'API une vente de caisse ou un encaissement en espèces ? Que peut envoyer un site de vente en ligne (D2 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- L'API ne fait ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture de caisse ; elle lit les tickets et les clôtures.
+- Un site de vente en ligne peut créer, émettre et envoyer des factures, et noter leurs paiements, au nom d'un compte autorisé à vendre dans l'établissement au moment de l'appel ; jamais en espèces, en « Paiement en ligne » ni en « Reprise ».
+- Un paiement de facture noté par l'API est enregistré dans PILIQI et entre dans la clôture du jour, comme un paiement noté à l'écran.
+- PILIQI ne vérifie ni ne garantit les obligations propres de l'outil, et n'écrit jamais qu'il est « dispensé » ni « conforme ».
+
+**Pourquoi**
+
+- L'assujetti qui enregistre les règlements de ses clients particuliers dans un logiciel doit utiliser un logiciel qui satisfait aux conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage, prouvées par un certificat ou une attestation individuelle de l'éditeur (CGI, art. 286, I, 3° bis).
+- Un logiciel est concerné « quelle que soit sa qualification (de caisse, comptable, de gestion ou de facturation) », dès qu'il a une fonction de caisse (BOI-TVA-DECLA-30-10-30, § 40).
+- L'entreprise qui a plusieurs systèmes doit « présenter un certificat ou une attestation pour chacun de ces produits » (§ 280), et le certificat vise la version du logiciel détenue (§ 330) : un outil qui encaisse lui-même a ses propres obligations, et l'attestation de PILIQI ne couvre que PILIQI.
+- La caisse de PILIQI suppose une caisse ouverte, un compte autorisé à vendre, son journal des événements et ses clôtures, sans vente hors ligne : un ticket venu d'un autre logiciel n'aurait ni l'un ni l'autre.
+- « Paiement en ligne » est enregistré par PILIQI seul, sans vendeur (R17) ; « Reprise » désigne une reprise inscrite au livre de police, que l'API ne touche pas.
+- Le vendeur en ligne qui n'accepte que des paiements par carte ou par virement passant par un établissement de crédit peut être dispensé de sécuriser son propre système (§ 35 et 37) ; c'est une tolérance du BOFiP, que PILIQI ne peut pas vérifier (R40).
+
+**Ce que PILIQI fait**
+
+1. Les tickets et les clôtures sont en lecture seule dans l'API ; aucune route n'écrit dans une caisse.
+2. Un paiement par l'API refuse les espèces : « Les espèces s'encaissent à la caisse de l'établissement. »
+3. Le compte du jeton doit être autorisé à vendre dans l'établissement au moment de l'appel ; le propriétaire seulement là où il a coché « Je vends moi-même ici ».
+4. Une facture créée par l'API pour un particulier est une facture de PILIQI : numérotée, émise, envoyée et payée comme à l'écran, et entrée dans l'e-reporting.
+5. La page « API et webhooks », la documentation et les conditions d'utilisation disent : un logiciel qui enregistre lui-même les paiements de clients particuliers doit avoir sa propre attestation ou son certificat ; PILIQI ne couvre que ce qui est enregistré dans PILIQI.
+6. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 »), `caisse-et-clotures.md` (« Caisse et clôtures : une seule caisse par établissement »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 286, I, 3° bis : lu le 13/12/2026 par l'étude seule (copie Légifrance de l'étude 20, rédaction de la loi n° 2026-534) ; non relu, Légifrance refusant la lecture automatique et le PDF de codes.droit.org dépassant la taille que l'outil lit : à confirmer. CIBS, art. L. 216-40, à partir du 01/01/2027 : non lu : à confirmer.
+- BOI-TVA-DECLA-30-10-30, version en vigueur du 25/03/2026 : § 35, 37, 40 et 280 relus le 13/12/2026 sur bofip.impots.gouv.fr, en résumé de l'outil de lecture, avec les citations ci-dessus ; § 330 vu dans le même résumé. Le résumé place au § 35 la phrase « dès lors qu'une partie des ventes ou prestations est payée par un autre moyen, quelle que soit l'importance de cette partie », que R40 cite au § 37 : à confirmer. Le § 37 donne deux exemples de vente en ligne : le vendeur qui « n'accepte que des paiements par carte bancaire ou virement proposés par des établissements bancaires » est dispensé, même par un prestataire de paiement ; celui qui n'accepte que les paiements d'un prestataire de services de paiement ne l'est que si ce prestataire répond aux critères du § 35.
+
+**Questions au professionnel**
+
+- Un logiciel de caisse attesté d'un autre éditeur, qui enverrait ses tickets à PILIQI pour la comptabilité, peut-il être accepté plus tard, et sous quelles preuves (numéro de son attestation, ses clôtures) ?
+- Une facture créée par un site de vente en ligne pour un particulier, payée par carte sur le site, doit-elle porter une mention particulière ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-22.md`, étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md` ; `caisse-et-clotures.md`, ligne « Si l'API est acceptée »). Maquette à mettre à jour (N22.1, N22.3, N22.9). Réponse d'un professionnel : en attente.
+
+## R362 · Une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée
+
+**Question.** Une facture créée par l'API, ou une facture d'achat saisie par l'API, a-t-elle des règles à part (D3 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- Non. Un devis, une facture ou un avoir créé par l'API porte les mêmes mentions et la même numérotation, part par la même plateforme agréée quand il le doit et ne change plus après son émission.
+- Une facture d'achat ou un avoir fournisseur saisi par l'API est une saisie du compte du jeton. Son origine se lit « Saisie par l'API », distincte de « Reçue par la plateforme agréée » et de la saisie à l'écran.
+- L'API n'est pas une plateforme agréée et ne reçoit jamais, à sa place, la facture électronique d'un fournisseur.
+- La pièce du fournisseur d'un achat saisi par l'API suit la règle installée : « Un achat reçu par l'API ou par la plateforme agréée n'en exige pas » (`achats-et-stock.md`, sous la décision de l'éditeur du 08/12/2026). L'étude proposait de le valider marqué « pièce du fournisseur manquante », comme à l'écran : ce point n'est pas appliqué et reste à l'éditeur.
+
+**Pourquoi**
+
+- Les obligations de facturation et les mentions obligatoires ne dépendent pas du chemin d'entrée (CGI, art. 289, I ; CGI, annexe II, art. 242 nonies A, I).
+- La réception des factures électroniques passe, pour toutes les entreprises, par une plateforme agréée dès le 01/09/2026 ; l'émission, dès le 01/09/2026 pour les grandes entreprises et les entreprises de taille intermédiaire, dès le 01/09/2027 pour les petites et moyennes entreprises et les micro-entreprises (`facture-electronique.md`). L'API de PILIQI n'est pas une plateforme agréée et ne remplace pas celle de la société.
+- L'origine d'une pièce doit dire vrai au comptable qui la contrôle ; « API » désignait jusqu'ici tantôt la plateforme agréée, tantôt une récupération automatique (C22.4 de l'étude).
+
+**Ce que PILIQI fait**
+
+1. Créer, émettre et envoyer une facture ou un avoir par l'API appelle les gestes de l'écran, avec leurs contrôles (mentions, client, date de la livraison ou de la prestation, taux), leur jeton de demande (l'en-tête `Idempotency-Key`) et leur verrou.
+2. L'émission part par SUPER PDP quand elle y est due, avec les mêmes messages ; un refus de la plateforme se lit comme à l'écran.
+3. Rien ne modifie un document émis ; une correction passe par un avoir.
+4. Un achat saisi par l'API porte l'origine « Saisie par l'API » ; sa fiche dit le jeton et le compte.
+5. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 »), `paiements-et-avoirs.md` (jetons), `achats-et-stock.md`, `facture-electronique.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, art. 289, I, et annexe II, art. 242 nonies A, I : lus le 13/12/2026 par l'étude seule (copie de l'étude 20) ; non relus : à confirmer.
+- CGI, art. 289 bis, ordonnance n° 2021-1190 du 15/09/2021 et décret n° 2022-1299 du 07/10/2022, sur ce qu'un logiciel peut transmettre hors d'une plateforme agréée : non lus : à confirmer.
+- Calendrier : service-public.gouv.fr, actualité A15683, et autres pages publiques, lus le 13/12/2026 en résumé d'une recherche ; la page « Je passe à la facturation électronique » d'impots.gouv.fr (modifiée le 01/09/2026), lue le même jour, renvoie à la liste des plateformes agréées sans dire si un logiciel peut transmettre seul.
+
+**Questions au professionnel**
+
+- Une facture d'achat papier ou PDF saisie par l'API, après la date où la société doit recevoir par une plateforme agréée, doit-elle porter un avertissement ?
+- Un achat saisi par l'API sans la pièce du fournisseur peut-il rester sans aucune marque ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-22.md`, étude de complétude de la partie 22) ; Q22.1 reste ouverte ; la pièce d'un achat saisi par l'API reste à l'éditeur (règle installée inchangée). Règles écrites le 13/12/2026 (`api-et-webhooks.md`). Maquette à mettre à jour (E22.7, F22.1). Réponse d'un professionnel : en attente.
+
+## R363 · Les données des personnes dans l'API, les webhooks et leurs journaux
+
+**Question.** Que rend l'API des personnes, que porte un webhook, pour quels événements, et que gardent les journaux des appels et des envois, combien de temps (D4 et Q22.7 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- L'API ne rend des personnes que ce que l'écran montre au compte : jamais l'identité d'un vendeur du livre de police, une pièce d'identité, une adresse IP, l'IBAN d'un fournisseur, la paie ni les données des comptes.
+- Un webhook ne porte que des uuid, un type et un instant : ni nom, ni montant, ni donnée d'une personne.
+- Douze événements : facture créée, émise, envoyée, soldée ; avoir créé, émis, envoyé, soldé ; paiement noté ; devis accepté ; facture d'achat validée ; clôture du jour faite ; et l'essai. Q22.7 de `etudes/partie-22.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+- Le journal des appels garde, sans aucun corps, l'instant, la méthode, la route, l'uuid de la ressource, le code, la durée et l'adresse IP, un an ; les envois des webhooks gardent leur corps et leurs essais, jamais la réponse reçue, trente jours après leur événement.
+- Ni les appels ni les envois n'entrent dans le journal des interfaces ni dans le journal d'audit ; seuls les gestes de l'API, comme ceux de l'écran, et la gestion des jetons et des adresses s'inscrivent au journal d'audit.
+
+**Pourquoi**
+
+- Les données sont limitées à ce qui est nécessaire (RGPD, art. 5, § 1, c), et la protection se règle dès la conception et par défaut : « par défaut, seules les données à caractère personnel qui sont nécessaires au regard de chaque finalité spécifique » sont traitées (art. 25, § 2).
+- La CNIL recommande de « limiter le partage aux données strictement nécessaires » et de « disposer de journaux pertinents » (fiche « Sécurité : API ») ; elle recommande de garder les traces de six mois à un an (recommandation sur la journalisation).
+- Un webhook « mince », qui ne porte que des identifiants, oblige l'outil à relire par l'API, sous ses droits du moment : un événement envoyé à une adresse qui n'a plus le droit ne livre rien (Standard Webhooks).
+- Le journal des interfaces garde le contenu envoyé et la réponse ; les appels n'ont pas de corps à garder, et la réponse d'un outil à un webhook peut porter n'importe quoi (C22.3 de l'étude).
+- Ni client, ni produit, ni stock dans les événements : un outil les relit par « modifié depuis », sans un envoi par ligne vendue.
+
+**Ce que PILIQI fait**
+
+1. Chaque ressource de l'API a la liste fermée de ses champs, celle de son écran pour ce compte ; aucun `id`, aucune colonne secrète.
+2. Le corps d'un webhook : l'uuid de l'événement, son type, son instant, l'uuid de l'établissement, l'uuid et le type de l'objet.
+3. Le journal des appels n'a jamais le corps, la réponse, l'en-tête `Authorization` ni le jeton ; l'adresse IP y est rangée à part.
+4. Les appels s'effacent un an après chacun ; les envois, trente jours après leur événement, par la fonction unique des effacements, inscrits à la liste fermée.
+5. Chaque geste de l'API s'inscrit au journal d'audit et au journal de sa ressource comme à l'écran, au nom du compte suivi de « par l'API (jeton « [nom] ») ».
+6. Le téléchargement des données d'un compte liste ses jetons et ses adresses, jamais un jeton, un secret, une empreinte ni le journal des appels.
+7. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 », « Journaux », « Webhooks »), `caisse-et-clotures.md` (« Seules s'effacent »), `emails-audit-fichiers.md`, `connexion-et-securite.md` (« Télécharger mes données »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 25, § 1 et 2 : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits. Art. 5, § 1, c et e : lus le 13/12/2026 par l'étude seule (copie de l'étude 20).
+- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture, avec les citations ci-dessus.
+- CNIL, recommandation sur la journalisation (délibération n° 2021-122 du 14/10/2021) : lue en résumé par l'étude seule, le 13/12/2026 ; le texte de la délibération n'est pas lu : à confirmer.
+- Standard Webhooks, spécification : lue en résumé par l'étude seule, le 13/12/2026 ; référentiel technique, non une loi.
+
+**Questions au professionnel**
+
+- Un an pour le journal des appels suffit-il pour enquêter sur un incident signalé tard ?
+
+**État.** Décision prise le 13/12/2026 (D4 et Q22.7 de `etudes/partie-22.md`, Q22.7 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md` ; `caisse-et-clotures.md`, « Seules s'effacent » ; `emails-audit-fichiers.md` ; `connexion-et-securite.md`). Base complétée (`appels_api`, `envois_webhooks`). Maquette à mettre à jour (N22.5, N22.8, E22.5, E22.6). Réponse d'un professionnel : en attente.
+
+## R364 · L'adresse d'un webhook : HTTPS, aucune adresse interne, une signature, un secret qui change sans coupure
+
+**Question.** Vers quelles adresses PILIQI peut-il envoyer un événement, comment l'outil sait-il qu'il vient de PILIQI, et quand une adresse cesse-t-elle de recevoir (D5 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- Vers une adresse `https://` publique seulement : à chaque essai, PILIQI résout son nom, refuse toute adresse privée, locale, partagée, de bouclage, de lien local ou de métadonnées, se connecte à l'adresse contrôlée et ne suit aucune redirection.
+- Chaque envoi est signé par HMAC-SHA256 avec le secret de l'adresse ; « Changer le secret », la double authentification redemandée, fait signer avec l'ancien et le nouveau pendant 24 heures.
+- Sept essais au plus par envoi. Une réponse 410, ou sept essais manqués de suite dont le premier date d'au moins 24 heures, désactivent l'adresse ; elle se désactive aussi d'office avec son compte, son établissement ou sa société, et par la procédure de l'éditeur.
+
+**Pourquoi**
+
+- Une adresse fournie par un tiers, appelée par le serveur, permet d'atteindre ses services internes si rien ne la contrôle (OWASP API7:2023) ; la seule protection sûre est d'interdire les réseaux internes au moment de la connexion (Standard Webhooks).
+- Les données transmises sont protégées en confidentialité et en intégrité (RGPD, art. 32, § 1, b) : HTTPS chiffre, la signature prouve l'origine et l'intégrité.
+- L'ANSSI recommande HMAC avec une fonction de hachage recommandée et une clé d'au moins 128 bits (ANSSI-PA-079, R9) ; un secret de 32 octets dépasse ce seuil.
+- Un secret changé sans période de double signature casse l'outil au moment du changement.
+- L'étude laissait un envoi s'arrêter à sept essais et l'adresse se désactiver à dix ; la règle les aligne sur sept, pour qu'une adresse ne se désactive jamais sur une salve d'événements de quelques minutes (C22.5 de l'étude).
+
+**Ce que PILIQI fait**
+
+1. L'adresse commence par `https://`, sans identifiant ni mot de passe, sur le port 443 ou un port au-dessus de 1023.
+2. À chaque essai, le nom se résout ; une adresse IP refusée note l'essai « Adresse refusée » ; la connexion se fait à l'adresse contrôlée.
+3. Une réponse 3xx est un échec, jamais suivie ; TLS 1.2 au moins, certificat valide ; dix secondes au plus par essai.
+4. Les en-têtes `webhook-id`, `webhook-timestamp` et `webhook-signature` suivent Standard Webhooks.
+5. Le secret se montre une fois, à la création et à chaque changement ; PILIQI le garde chiffré ; une demande répétée ne le remontre jamais.
+6. Les essais partent aussitôt, puis 1 minute, 5 minutes, 30 minutes, 2 heures, 6 heures et 24 heures après l'essai qui précède, puis l'envoi est « Abandonné ». La désactivation prévient le créateur et le propriétaire, dans l'« À faire ».
+7. « Renvoyer » refait un seul essai d'un envoi de moins de 30 jours, avec le même `webhook-id` ; « Réactiver » se refuse tant que la cause d'une désactivation d'office demeure.
+8. Une même adresse saisie par deux sociétés fait deux adresses sans lien.
+9. Règles : `api-et-webhooks.md` (« Webhooks »), `connexion-et-securite.md` (« Double authentification »), `comptes-et-equipe.md` (« Suspension et retrait »), `paiements-et-avoirs.md` (jetons), `tableau-de-bord.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 32, § 1, b : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits : « des moyens permettant de garantir la confidentialité, l'intégrité, la disponibilité et la résilience constantes ».
+- OWASP API7:2023 (« Server Side Request Forgery ») : nom relu le 13/12/2026 (api-security.owasp.org).
+- ANSSI-PA-079, v1.0 du 08/03/2021, R9 : lue le 13/12/2026 par l'étude seule ; aucune recommandation de l'ANSSI propre aux API REST trouvée le même jour sur cyber.gouv.fr (la plus proche, la note technique DAT-NT-009 de 2013 sur la sécurisation des sites web, ne traite pas des API) : à confirmer.
+- Standard Webhooks, spécification : lue en résumé par l'étude seule, le 13/12/2026.
+
+**Questions au professionnel**
+
+- Faut-il permettre une adresse sur le port 80 pour un outil en essai ? (Réponse de Claude : non.)
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-22.md`, étude de complétude de la partie 22 ; C22.5 réglée sur sept essais) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md` ; `connexion-et-securite.md`). Base complétée (`adresses_webhooks`, `envois_webhooks`). Maquette à mettre à jour (N22.7, N22.8). Réponse d'un professionnel : en attente.
+
+## R365 · Les conditions d'utilisation de l'API : la société répond de l'outil qu'elle branche ; versions et préavis
+
+**Question.** Qui répond de ce que fait un outil branché par l'API, et que PILIQI promet-il de son API (D6 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- La société choisit l'outil, lui remet le jeton et répond de ce qu'il en fait ; l'outil est un destinataire qu'elle choisit, jamais un sous-traitant de PILIQI ; chaque appel est une instruction de la société.
+- Les conditions générales ont une partie « API et webhooks », acceptée avec elles ; le premier jeton d'une société demande la case « J'ai lu les conditions d'utilisation de l'API ».
+- Une version de l'API se retire après un préavis de douze mois.
+- L'éditeur peut révoquer un jeton qui abuse, par sa procédure, le propriétaire prévenu.
+
+**Pourquoi**
+
+- PILIQI est le sous-traitant de la société ; il ne traite que sur ses instructions documentées (RGPD, art. 28, § 3, a), et un appel fait avec un jeton de la société en est une. L'outil que la société branche est, pour elle, un destinataire ou son propre sous-traitant, qu'elle choisit parmi ceux qui présentent des garanties suffisantes (art. 28, § 1), comme la plateforme agréée l'est pour la facture électronique (R343).
+- La CNIL met dans « ce qu'il ne faut pas faire » le fait de « conserver actives les anciennes versions d'une API » qui ne tiennent plus le niveau de sécurité attendu (fiche « Sécurité : API ») ; un préavis laisse à l'outil le temps de changer.
+- L'en-tête `Deprecation` annonce qu'une ressource est ou sera dépréciée (RFC 9745, norme de l'IETF) ; l'en-tête `Sunset` donne la date où elle cessera de répondre (RFC 8594, informative).
+
+**Ce que PILIQI fait**
+
+1. Les conditions générales reçoivent une partie « API et webhooks » (section 9 de l'étude, CG22.1 à CG22.7).
+2. La case du premier jeton se garde avec lui et au journal d'audit, une fois par société.
+3. Une version qui se retire envoie les en-têtes `Deprecation` et `Sunset` douze mois avant, et un e-mail au propriétaire de chaque société dont un jeton l'a appelée dans les 90 jours.
+4. La procédure de l'éditeur pour un abus révoque le jeton, s'inscrit au journal d'audit et prévient le propriétaire.
+5. Règles : `api-et-webhooks.md` (« Jeton de l'API », « Forme », « Conditions d'utilisation »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 28, § 1 : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits (« celui-ci fait uniquement appel à des sous-traitants qui présentent des garanties suffisantes ») ; art. 28, § 3, a : lu par l'étude seule.
+- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture.
+- RFC 9745 (mars 2025, Standards Track) et RFC 8594 (mai 2019, Informational) : relues le 13/12/2026 (rfc-editor.org).
+
+**Questions au professionnel**
+
+- Les conditions d'utilisation de l'API doivent-elles être un document à part, signé, pour les intégrateurs professionnels ?
+
+**État.** Décision prise le 13/12/2026 (D6 de `etudes/partie-22.md`, étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md`). Pages légales à écrire (CG22.1 à CG22.7). Maquette à mettre à jour (N22.3, N22.9). Réponse d'un professionnel : en attente.
+
+## R366 · Qui crée un jeton ou une adresse, qui lit leurs journaux, et le cabinet
+
+**Question.** Qui crée un jeton de l'API ou une adresse de webhook, qui lit le journal des appels d'un jeton et celui des envois d'une adresse, et le cabinet lié ou l'expert-comptable déclaré ont-ils un jeton sur la société cliente (Q22.2, Q22.3 et Q22.5 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- Le propriétaire et l'administrateur dans sa portée créent un jeton ou une adresse, la double authentification redemandée, jamais depuis un poste reconnu ; un jeton de la société demande l'accès à tous les établissements. Jamais un responsable, un vendeur, un observateur, un compte d'un cabinet chez un client ni un expert-comptable déclaré ; aucun jeton ne crée un jeton ni une adresse.
+- Le journal des appels d'un jeton et celui des envois d'une adresse se lisent, sur la page « API et webhooks », par leur créateur et par le propriétaire ; rien de l'API ne s'ouvre au-delà dans le journal d'audit, qui garde son lecteur.
+- Ni le cabinet lié ni l'expert-comptable déclaré n'ont de jeton ni d'adresse sur la société cliente ; un cabinet en a sur sa propre société et ses établissements, créés par son propriétaire, jamais sur ses dossiers, sa production, ses liens ni rien d'un client.
+- Q22.2, Q22.3 et Q22.5 de `etudes/partie-22.md`, options recommandées, appliquées le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- Un jeton ouvre un accès durable, utilisable sans la personne : la sécurité adaptée au risque (RGPD, art. 32, § 1) le réserve aux comptes dont la double authentification est obligatoire, sur un appareil personnel. Le responsable n'a la double authentification que proposée, et se connecte souvent sur un poste reconnu, partagé.
+- La CNIL demande d'identifier le rôle fonctionnel de chaque acteur pour dire qui accède à quoi, et une authentification robuste pour les appels d'administration (fiche « Sécurité : API ») ; une fonction d'administration ouverte à un rôle qui ne l'a pas est un risque connu (OWASP API5:2023).
+- Le journal d'audit est au propriétaire seul ; le journal des appels ne dit que les appels d'un jeton, sans corps, et son créateur doit pouvoir y chercher la panne de son outil (minimisation, RGPD, art. 5, § 1, c).
+- Le cabinet et l'expert-comptable déclaré lisent les pièces de leur client à l'écran, sous les cases du lien, et n'écrivent rien dans un établissement ; un jeton sur la société cliente ouvrirait des lectures hors portée nouvelles. Ils gardent l'export des journaux et le ZIP du mois.
+
+**Ce que PILIQI fait**
+
+1. Le responsable qui veut brancher un outil le demande au propriétaire ou à un administrateur de son établissement.
+2. Un administrateur voit les appels de ses jetons et les envois de ses adresses, jamais ceux d'un autre ; le propriétaire voit tout.
+3. La page « API et webhooks » de l'espace du cabinet ne montre que la société du cabinet ; aucun écran de la société cliente n'en a.
+4. Règles : `api-et-webhooks.md` (« Jeton de l'API », « Journaux », « Ce que fait l'API v1 »), `comptes-et-equipe.md` (« Responsables »), `connexion-et-securite.md` (« Double authentification »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 32, § 1 : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits. Art. 5, § 1, c : lu par l'étude seule.
+- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture (« rôle fonctionnel » ; « une authentification robuste apparaît nécessaire » pour l'administration).
+- OWASP API5:2023 (« Broken Function Level Authorization ») : nom relu le 13/12/2026 (api-security.owasp.org).
+
+**Questions au professionnel**
+
+- Un cabinet qui veut verser les pièces de son client dans son propre logiciel doit-il passer par un accès donné par la société elle-même, ou par un mandat écrit ?
+
+**État.** Décision prise le 13/12/2026 (Q22.2, Q22.3 et Q22.5 de `etudes/partie-22.md`, options recommandées, sans réponse de l'éditeur ; étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md` ; `comptes-et-equipe.md` ; `connexion-et-securite.md`). Base complétée (déclencheur qui refuse le responsable dans `jetons_api` et `adresses_webhooks`). Maquette à mettre à jour (N22.1, N22.2, N22.3, N22.5, N22.7, N22.8, E22.1, E22.2, R22.1 ; données fictives d'un administrateur, C22.6). Réponse d'un professionnel : en attente.
+
+## R367 · La documentation de l'API et son essai
+
+**Question.** Où se lit la documentation de l'API, et où un outil peut-il s'essayer sans toucher à une vraie société (Q22.6 de `etudes/partie-22.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
+- La description OpenAPI de l'API v1 est publique, au site public de PILIQI, sans aucune donnée d'une société.
+- L'essai se montre dans la démonstration publique, sur ses données fictives fixes, avec des réponses fixes, sans aucun appel à un serveur ni rien d'enregistré.
+- Jamais de jeton « d'essai » dans une vraie société : ses documents seraient numérotés et déclarés comme les vrais.
+- Q22.6 de `etudes/partie-22.md`, option recommandée, appliquée le 13/12/2026 sans réponse de l'éditeur.
+
+**Pourquoi**
+
+- La CNIL demande de maintenir à jour la documentation, avec les formats des requêtes et des données, et d'offrir un bac à sable sur des données fictives (fiche « Sécurité : API » ; recommandation technique sur les API, § 5.1 et 5.2).
+- La démonstration publique est une page à part, hors de PILIQI, qui n'enregistre rien et n'appelle aucun serveur (`demonstration.md`) : l'essai n'y touche aucune donnée réelle.
+- Un environnement d'essai à part serait une base de plus à isoler et à surveiller.
+
+**Ce que PILIQI fait**
+
+1. La documentation dit les ressources, les champs, les erreurs, les limites, les événements et la signature des webhooks, et la phrase de la caisse (R361).
+2. La console d'essai de la démonstration rend des réponses écrites d'avance, sur les données fictives de la démonstration.
+3. Règles : `api-et-webhooks.md` (« Documentation »), `demonstration.md`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture (« Maintenir à jour la documentation » ; un bac à sable de données fictives, dans « pour aller plus loin »).
+- CNIL, recommandation technique sur les API, § 5.1 et 5.2 : lue le 13/12/2026 par l'étude seule : à confirmer.
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 13/12/2026 (Q22.6 de `etudes/partie-22.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 22) ; Q22.1 reste ouverte. Règles écrites le 13/12/2026 (`api-et-webhooks.md`). Site public et démonstration à compléter (N22.9, N22.10). Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
 - O dit « hors du champ de la TVA française » (lieu de la prestation hors de France), ce qu'est cette prestation ; E dit « exonérée ».
 - Point relevé le 09/12/2026 : la règle de la norme EN 16931 BR-O-02 interdit le n° de TVA du vendeur (BT-31) dans une facture qui porte une ligne O (docs.peppol.eu, BR-O-02, règle bloquante). Cette facture ne part jamais en facture électronique (PDF et e-reporting « out ») : la règle ne gênerait que si l'e-reporting international l'applique. À relire dans les spécifications externes et au bac à sable de SUPER PDP avant le lot qui le code.
+
+## Q22.1 · API publique v1 et webhooks, avec ou sans OAuth 2.0 (en attente de l'éditeur)
+
+- Règle actuelle : l'API publique REST, ses webhooks et OAuth 2.0 se soumettent à l'éditeur avant le début du code, comme chaque service extérieur du cahier ; un service non accepté reste simulé dans la maquette (`outillage.md`, décision de l'éditeur).
+- Question (Q22.1 de `etudes/partie-22.md`) : l'éditeur accepte-t-il l'API publique v1 et ses webhooks, et OAuth 2.0 entre-t-il dans la v1 ? Recommandation de Claude (option a) : oui pour une v1 sans OAuth 2.0, renvoyé aux intégrations de la partie 23 s'il y est demandé ; option b : OAuth 2.0 dès la v1 ; option c : les webhooks seuls, sans API.
+- En attendant : `api-et-webhooks.md` est écrit et ses écrans se dessinent dans la maquette (N22.1 à N22.10, E22.1 à E22.9, R22.1) ; rien ne se code ; l'étape 10 de la feuille de route et le lot L81 de `cahier/5` attendent la réponse écrite (C22.1) ; R360 à R367 ne valent que si l'API est acceptée, et les lignes des autres thèmes commencent par « Si l'API est acceptée ».
+- `cahier/1` (§ 30) ne décide plus OAuth 2.0 : il renvoie à cette question (C22.8).
 
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
@@ -9584,7 +9951,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
 | S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Décision prise, complétée le 08/12/2026 ; réponse en attente |
-| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente |
+| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Décision prise ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 10/12/2026 (partie 7) ; complétée le 10/12/2026 (partie 8) ; complétée le 10/12/2026 (partie 9) |
@@ -9594,7 +9961,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 12/12/2026 (partie 12) |
 | S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 19) ; complétée le 13/12/2026 (partie 20) |
-| D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
+| D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; la loi change la décision de l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 6) |
@@ -9631,7 +9998,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
@@ -9640,7 +10007,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
@@ -9650,7 +10017,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
 | R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) |
+| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 22) |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; sans question de droit |
@@ -9663,7 +10030,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Décision prise le 09/12/2026 ; règle et maquette à mettre à jour ; sans question de droit ; complétée le 13/12/2026 (partie 17) |
 | R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette et pages légales à mettre à jour ; réponse en attente |
 | R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; revérification annuelle écrite le 13/12/2026 (Q16) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 13) |
-| R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente |
+| R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Décision prise le 10/12/2026 ; sans changement de la maquette ; réponse en attente ; complétée le 13/12/2026 (partie 22) |
 | R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; case « Pas de SIREN » suspendue jusqu'à la réponse de l'éditeur ; réponse en attente ; complétée le 10/12/2026 (partie 9) ; circuit vers Chorus Pro écrit le 13/12/2026 (Q9.2) |
 | R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
@@ -9819,3 +10186,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | `donnees-personnelles.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `developpement.md` | Décision prise le 13/12/2026 (Q21.4, partie 21, option recommandée) ; règles écrites ; maquette à mettre à jour (E21.1, N21.6) ; réponse en attente |
 | R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | `donnees-personnelles.md` | Décision prise le 13/12/2026 (Q21.5, partie 21, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | `donnees-personnelles.md` | Décision prise le 13/12/2026 (Q21.6, partie 21, option recommandée) ; règles écrites ; pages légales à écrire (PC21.1) ; réponse en attente |
+| R360 | Jeton de l'API | Au nom d'un compte, une portée, ses cases relues à chaque appel ; 30 à 365 jours, jamais prolongé ; montré une fois ; uuid public et empreinte, sans unicité dans tout le logiciel ; 401 identique ; suspendu avec la société (Q22.4 a) | `api-et-webhooks.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `developpement.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (D1 et Q22.4, partie 22 ; Q22.4 option recommandée) ; Q22.1 reste ouverte ; règles écrites ; base complétée ; maquette à mettre à jour (N22.1 à N22.6, E22.3, E22.4, E22.8, E22.9) ; réponse en attente |
+| R361 | Caisse et API | Aucune écriture de caisse ; factures et paiements hors espèces, « Paiement en ligne » et « Reprise » pour un site ; paiement noté dans la clôture du jour ; aucune garantie sur l'outil | `api-et-webhooks.md`, `caisse-et-clotures.md` | Décision prise le 13/12/2026 (D2, partie 22) ; Q22.1 reste ouverte ; règles écrites ; maquette à mettre à jour (N22.1, N22.3, N22.9) ; réponse en attente |
+| R362 | Factures et achats par l'API | Mêmes règles que l'écran ; la plateforme agréée reste la voie ; origine « Saisie par l'API » ; pièce d'un achat de l'API laissée à la règle installée | `api-et-webhooks.md`, `achats-et-stock.md` | Décision prise le 13/12/2026 (D3, partie 22) ; Q22.1 reste ouverte ; pièce d'un achat de l'API à l'éditeur ; règles écrites ; maquette à mettre à jour (E22.7, F22.1) ; réponse en attente |
+| R363 | Données personnelles, événements et journaux | Champs de l'écran ; webhook mince ; douze événements (Q22.7 a) ; appels un an, envois 30 jours ; hors du journal des interfaces | `api-et-webhooks.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D4 et Q22.7, partie 22 ; Q22.7 option recommandée) ; Q22.1 reste ouverte ; règles écrites ; base complétée ; maquette à mettre à jour (N22.5, N22.8, E22.5, E22.6) ; réponse en attente |
+| R364 | Adresse d'un webhook | HTTPS, aucune adresse interne, aucune redirection, HMAC-SHA256, double signature 24 heures ; sept essais ; désactivée sur 410 ou sept essais manqués sur 24 heures | `api-et-webhooks.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (D5, partie 22) ; Q22.1 reste ouverte ; règles écrites ; base complétée ; maquette à mettre à jour (N22.7, N22.8) ; réponse en attente |
+| R365 | Conditions d'utilisation de l'API | La société répond de l'outil ; case du premier jeton ; préavis de douze mois (`Deprecation`, `Sunset`) | `api-et-webhooks.md` | Décision prise le 13/12/2026 (D6, partie 22) ; Q22.1 reste ouverte ; règles écrites ; pages légales à écrire (CG22.1 à CG22.7) ; maquette à mettre à jour (N22.3, N22.9) ; réponse en attente |
+| R366 | Qui crée un jeton, qui lit les journaux, le cabinet | Propriétaire et administrateur de la portée, double authentification, jamais d'un poste reconnu ; journaux au créateur et au propriétaire ; aucun jeton du cabinet ni de l'expert-comptable sur la société cliente | `api-et-webhooks.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 13/12/2026 (Q22.2, Q22.3 et Q22.5, partie 22, options recommandées) ; Q22.1 reste ouverte ; règles écrites ; base complétée ; maquette à mettre à jour ; réponse en attente |
+| R367 | Documentation et essai de l'API | OpenAPI publique au site public ; essai dans la démonstration, réponses fixes, sans serveur ; aucun jeton d'essai dans une vraie société | `api-et-webhooks.md` | Décision prise le 13/12/2026 (Q22.6, partie 22, option recommandée) ; Q22.1 reste ouverte ; règles écrites ; site public et démonstration à compléter (N22.9, N22.10) ; réponse en attente |

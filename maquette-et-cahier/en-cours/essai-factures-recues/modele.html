@@ -19,11 +19,7 @@
 .essai__boutons{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
 .essai__boutons .bouton{background:var(--sf);color:var(--tx)}
 .essai .marque{margin-right:4px}
-.onglets-achat{margin:0}
-.onglets-achat .tab .compte{display:inline-grid;place-items:center;min-width:22px;height:20px;padding:0 6px;border-radius:10px;background:var(--sf3);color:var(--tx2);font-size:12px;font-weight:600}
-.onglets-achat .tab .compte--attention{background:var(--warn-s);color:var(--warn)}
-.filtres{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 14px}
-.filtres button.pastille{border:0;cursor:pointer;font:inherit;font-size:12.5px}
+.fi-stack>.tabs{margin:0}
 tr.clic{cursor:pointer}
 tr.clic:hover td{background:var(--sf2)}
 tr.clic:focus-visible{outline:2px solid var(--ac);outline-offset:-2px}
@@ -67,15 +63,36 @@ span.gris{display:block}
 .remarque p{margin:2px 0;white-space:pre-wrap;overflow-wrap:anywhere}
 .statut-rq{font-size:12.5px;color:var(--tx3)}
 .pile-champs{display:grid;gap:14px}
+.avant-apres{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:8px}
+.avant-apres__img{margin:0}
+.avant-apres__img img{display:block;width:100%;height:auto;border:1px solid var(--ln);border-radius:8px}
+.avant-apres__img figcaption{font-size:12.5px;margin-top:4px;opacity:.8}
+.avant-apres__txt ul{margin:4px 0 0;padding-left:20px}
+@media (max-width:700px){.avant-apres{grid-template-columns:minmax(0,1fr)}.avant-apres__img{max-width:340px}}
 @media (max-width:600px){.papier{padding:14px 12px}.essai ol,.essai ul{padding-left:18px}}
 </style>
 
 <aside class="annotation essai" aria-label="Essai à manipuler">
   <p class="annotation__titre"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg>Essai à manipuler · données fictives · rien n’est enregistré dans PILIQI</p>
   <p>Votre décision du 12/12/2026 : les factures reçues sont l’onglet « Reçues » de la page « Factures d’achat ». Cliquez partout : chaque geste change l’écran comme le ferait PILIQI. Vous êtes S. Haddad, propriétaire de Mobile Express ; le Cabinet Martin &amp; Associés valide les charges.</p>
+  <details id="essai-avant-apres">
+    <summary>Tel qu’il est · ce que je vais faire</summary>
+    <div class="avant-apres">
+      <figure class="avant-apres__img"><picture><source media="(max-width:700px)" srcset="img/avant-018-390.webp"><img src="img/avant-018-1280.webp" alt="L’écran existant « Factures d’achat · établissement MTR » (018), tel qu’il est" loading="lazy"></picture><figcaption>Tel qu’il est : l’écran 018 « Factures d’achat »</figcaption></figure>
+      <div class="avant-apres__txt"><p><b>Ce que l’essai y ajoute, rien d’autre ne change :</b></p>
+        <ul>
+          <li>la barre d’onglets « Factures d’achat » et « Reçues », sous le titre, avec la pastille du nombre à traiter ;</li>
+          <li>la puce « Facture reçue », au style de « Récupérée par API », sur les achats nés d’une facture reçue ;</li>
+          <li>l’onglet « Reçues », à l’aspect de l’écran 018, et ses gestes (importer, rattacher, refuser, contester) ;</li>
+          <li>la fiche d’un achat (l’œil), complétée des frais d’approche rattachés et du coût unitaire avant et corrigé.</li>
+        </ul>
+      </div>
+    </div>
+  </details>
   <details open id="essai-liste">
     <summary>À essayer</summary>
     <ol>
+      <li>Onglet « Factures d’achat » : l’écran existant de la maquette, avec ses cinq factures d’origine et les achats de l’essai. Filtres, recherche, tri, « Colonnes » et « Par page » marchent ; l’œil ouvre la fiche.</li>
       <li>Onglet « Reçues » : 11 factures à traiter, 1 en litige, 1 refusée. Le chiffre de l’onglet suit chaque geste.</li>
       <li>Importez « Distrimobile France · DM-2027-118452 » : un brouillon naît dans l’onglet « Factures d’achat », puis validez-le.</li>
       <li>Importez le loyer en charge, puis donnez une date de paiement en décembre : le mois de TVA passe en décembre.</li>
@@ -112,6 +129,7 @@ span.gris{display:block}
 </div>
 <div id="toasts" aria-live="polite"></div>
 <div id="hote"></div>
+<div id="pop"></div>
 
 <script>
 {
@@ -121,11 +139,11 @@ span.gris{display:block}
   const SEUIL_CADEAU = 7300;
   const AUJ = '2027-12-03';
   const fmtN = new Intl.NumberFormat('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  const eur = c => fmtN.format(c / 100) + ' €';
+  const eur = c => fmtN.format(c / 100) + ' €';
   const esc = v => String(v).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
   const tvaDe = (ht, taux) => Math.floor((ht * taux + 5000) / 10000);
   const pctDe = (v, p) => Math.floor((v * p + 50) / 100);
-  const fmtTaux = t => (t / 100).toLocaleString('fr-FR') + ' %';
+  const fmtTaux = t => (t / 100).toLocaleString('fr-FR') + ' %';
   const fmtSiren = s => s.slice(0, 3) + ' ' + s.slice(3, 6) + ' ' + s.slice(6, 9);
   const fmtSiret = s => fmtSiren(s.slice(0, 9)) + ' ' + s.slice(9);
   const numTva = s => 'FR' + String((12 + 3 * (Number(s) % 97)) % 97).padStart(2, '0') + s;
@@ -192,8 +210,8 @@ span.gris{display:block}
 
   function etatInitial() {
     const R = [
-      { id: 'r1', f: 'dm', num: 'DM-2027-118452', date: '2027-12-02', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Smartphones Nova A15 128 Go', q: 12, pu: 9800, ht: 117600, taux: 2000 }] },
-      { id: 'r2', f: 'apd', num: 'APD-27-009731', date: '2027-12-01', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Coques silicone', q: 200, pu: 300, ht: 60000, taux: 2000 }, { lib: 'Verres trempés', q: 155, pu: 200, ht: 31000, taux: 2000 }] },
+      { id: 'r1', f: 'dm', num: 'DM-2027-118452', date: '2027-12-02', genre: 'marchandises', nat: 'biens', lignes: [{ ref: 'SMS-NOVA-A15', lib: 'Smartphones Nova A15 128 Go', q: 12, pu: 9800, ht: 117600, taux: 2000 }] },
+      { id: 'r2', f: 'apd', num: 'APD-27-009731', date: '2027-12-01', genre: 'marchandises', nat: 'biens', lignes: [{ ref: 'COQ-SIL', lib: 'Coques silicone', q: 200, pu: 300, ht: 60000, taux: 2000 }, { ref: 'VTR-TR', lib: 'Verres trempés', q: 155, pu: 200, ht: 31000, taux: 2000 }] },
       { id: 'r3', f: 'dm', num: 'DM-2027-117980', date: '2027-11-26', genre: 'marchandises', nat: 'biens', lignes: [{ lib: 'Chargeurs 20 W', q: 100, pu: 550, ht: 55000, taux: 2000 }], suite: { type: 'achat', id: 'a1' }, histoPlus: [{ d: '2027-11-27', s: 'Importée', det: 'Brouillon de facture d’achat' }] },
       { id: 'f1', f: 'sci', num: 'LOY-2027-11-MTR', date: '2027-11-01', genre: 'frais', nat: 'services', type: 'Loyer', nd: 'autre', lignes: [{ lib: 'Loyer du local commercial, novembre 2027', ht: 180000, taux: 2000 }] },
       { id: 'f2', f: 'eld', num: 'EL-2027-0458812', date: '2027-11-08', genre: 'frais', nat: 'services', type: 'Électricité', nd: 'autre', lignes: [{ lib: 'Abonnement du 09/10 au 08/11/2027', ht: 2840, taux: 2000 }, { lib: 'Consommation du 09/10 au 08/11/2027', ht: 9680, taux: 2000 }, { lib: 'Accise sur l’électricité', ht: 1030, taux: 2000 }] },
@@ -216,22 +234,25 @@ span.gris{display:block}
       r.histo = [{ d: r.recu, s: 'Déposée par le fournisseur', det: 'statut 200' }, { d: r.recu, s: 'Attribuée à l’établissement', det: 'adresse de réception exacte' }].concat(r.histoPlus || []);
       delete r.histoPlus;
     });
+    const lg = (ref, nom, q, pu) => ({ ref: ref, lib: nom, produit: nom, q: q, pu: pu, ht: q * pu, taux: 2000 });
     const A = [
-      { id: 'a1', f: 'dm', num: 'DM-2027-117980', date: '2027-11-26', origine: 'recue', recue: 'r3', etat: 'brouillon', lignes: [{ lib: 'Chargeurs 20 W', q: 100, pu: 550, ht: 55000, taux: 2000, produit: 'Chargeur 20 W' }] },
-      { id: 'a2', f: 'apd', num: 'APD-27-009102', date: '2027-11-15', origine: 'recue', recue: null, etat: 'validee', lignes: [{ lib: 'Écouteurs sans fil', q: 40, pu: 2800, ht: 112000, taux: 2000, produit: 'Écouteurs sans fil' }] },
-      { id: 'a3', f: 'dm', num: 'DM-2027-116544', date: '2027-11-08', origine: 'recue', recue: null, etat: 'validee', lignes: [{ lib: 'Smartphones Nova A05 64 Go', q: 25, pu: 9800, ht: 245000, taux: 2000, produit: 'Smartphone Nova A05 64 Go' }] },
-      { id: 'a4', f: 'pmr', num: 'PMR-0042', date: '2027-11-03', origine: 'saisie', recue: null, etat: 'validee', lignes: [{ lib: 'Écrans de remplacement', q: 14, pu: 2900, ht: 40600, taux: 2000, produit: 'Écran de remplacement' }] }
+      { id: 'a1', f: 'dm', four: 'fo0', numF: 'DM-2027-117980', num: null, date: '2027-11-26', val: null, src: 'recue', recue: 'r3', etat: 'brouillon', piece: 'Reçue avec la facture électronique', par: 'S. Haddad', lignes: [{ ref: 'CHG-20W', lib: 'Chargeurs 20 W', q: 100, pu: 550, ht: 55000, taux: 2000, produit: 'Chargeur 20 W' }] },
+      { id: 'ac4', fn: 'SCI Oberkampf', four: 'fo4', numF: 'F24282', num: null, date: '2027-11-29', val: null, src: 'manuelle', recue: null, etat: 'brouillon', piece: null, par: 'H. Perrin', lignes: [lg('SUP-VOIT', 'Support voiture magnétique', 6, 912), lg('SD-128', 'Carte microSD 128 Go', 18, 978)] },
+      { id: 'ac3', fn: 'Reconditionneur Atlantique', four: 'fo3', numF: 'F63759', num: 'ACH-MTR-2027-000089', date: '2027-11-22', val: '2027-11-24', src: 'manuelle', recue: null, etat: 'validee', piece: 'facture-754.pdf', par: 'H. Perrin', lignes: [lg('SMS-A15', 'Smartphone Galaxy A15 128 Go', 7, 9950), lg('SMS-RN13', 'Smartphone Redmi Note 13', 10, 9351), lg('SUP-VOIT', 'Support voiture magnétique', 17, 912)] },
+      { id: 'ac2', fn: 'Mobilteile Großhandel GmbH', four: 'fo2', numF: 'F93283', num: 'ACH-MTR-2027-000088', date: '2027-11-13', val: '2027-11-15', src: 'manuelle', recue: null, etat: 'validee', piece: null, par: 'H. Perrin', lignes: [lg('ECO-BT', 'Écouteurs Bluetooth', 11, 2062), lg('BAT-EXT10', 'Batterie externe 10 000 mAh', 14, 1445), lg('SMS-A15', 'Smartphone Galaxy A15 128 Go', 5, 9950)] },
+      { id: 'ac1', f: 'apd', four: 'fo1', numF: 'EI-92276', num: 'ACH-MTR-2027-000087', date: '2027-11-01', val: '2027-11-03', src: 'api', recue: null, etat: 'validee', piece: 'Reçue avec la facture électronique', par: 'H. Perrin', lignes: [lg('CHG-USBC20', 'Chargeur USB-C 20 W', 14, 1287), lg('CAB-USBC1', 'Câble USB-C 1 m', 11, 548), lg('ECO-BT', 'Écouteurs Bluetooth', 12, 2062)] },
+      { id: 'ac0', f: 'dm', four: 'fo0', numF: 'F38467', num: 'ACH-MTR-2027-000086', date: '2027-10-18', val: '2027-10-20', src: 'manuelle', recue: null, etat: 'validee', piece: 'facture-848.pdf', par: 'H. Perrin', avoirs: [{ num: 'AVF-MTR-2027-000008', numF: 'AV-4663', motif: 'Produit livré abîmé', ttc: 1034 }], lignes: [Object.assign(lg('COQ-IP15', 'Coque silicone iPhone 15', 17, 862), { retour: { q: 1, avf: 'AVF-MTR-2027-000008', d: '26/10/2027' } }), lg('VTR-IP15', 'Verre trempé iPhone 15', 10, 720), lg('CHG-USBC20', 'Chargeur USB-C 20 W', 7, 1287)] }
     ];
-    A.forEach(a => { a.frais = []; a.lignes.forEach(l => { l.tva = tvaDe(l.ht, l.taux); }); });
+    A.forEach(a => { a.frais = []; a.esc = 0; a.lignes.forEach(l => { l.tva = tvaDe(l.ht, l.taux); }); });
     const C = [
       { id: 'c1', recue: null, f: 'sci', num: 'LOY-2027-10-MTR', datePiece: '2027-10-01', type: 'Loyer', nat: 'services', debits: false, datePaiement: '2027-10-05', etat: 'validee', lignes: [{ lib: 'Loyer du local commercial, octobre 2027', ht: 180000, taux: 2000, tva: 36000, nd: 'autre' }], horsTva: [] },
       { id: 'c2', recue: null, f: 'eld', num: 'EL-2027-0452270', datePiece: '2027-10-08', type: 'Électricité', nat: 'services', debits: false, datePaiement: '2027-10-20', etat: 'validee', lignes: [{ lib: 'Électricité, période du 09/09 au 08/10/2027', ht: 14130, taux: 2000, tva: 2826, nd: 'autre' }], horsTva: [] }
     ];
-    return { R, A, C, n: 0 };
+    return { R, A, C, n: 0, seqAch: 89 };
   }
 
   let E = etatInitial();
-  let vue = { v: 'recues', id: null, filtre: 'toutes' };
+  let vue = { v: 'recues', id: null };
 
   const rec = id => E.R.find(r => r.id === id);
   const ach = id => E.A.find(a => a.id === id);
@@ -256,7 +277,7 @@ span.gris{display:block}
     if (!r.suite) return '—';
     if (r.suite.type === 'charge') { const c = chargeDe(r); return 'Charge à valider · ' + esc(c.type); }
     const a = achatDe(r);
-    if (r.suite.type === 'frais') return 'Frais d’approche de l’achat ' + esc(a.num);
+    if (r.suite.type === 'frais') return 'Frais d’approche de l’achat ' + esc(a.num || a.numF);
     return (a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat');
   }
 
@@ -328,48 +349,274 @@ span.gris{display:block}
     });
   }
 
-  /* ---------- page « Factures d'achat » et ses onglets ---------- */
+  /* ---------- l'écran existant « Factures d’achat » (018) : son moteur de liste, repris de maquette/demo/app-listes.js ---------- */
+  const H = {
+    doc: "<path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/>",
+    pencil: "<path d=\"m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10\"/>",
+    paper: "<path d=\"m18.375 12.739-7.693 7.693a4.5 4.5 0 0 1-6.364-6.364l10.94-10.94A3 3 0 1 1 19.5 7.372L8.552 18.32m.009-.01-.01.01m5.699-9.941-7.81 7.81a1.5 1.5 0 0 0 2.112 2.13\"/>",
+    receipt: "<path d=\"m9 14.25 6-6m4.5-3.493V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185ZM9.75 9h.008v.008H9.75V9Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm4.125 4.5h.008v.008h-.008V13.5Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z\"/>",
+    search: "<path d=\"m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z\"/>",
+    funnel: "<path d=\"M12 3c2.755 0 5.455.232 8.083.678.533.09.917.556.917 1.096v1.044a2.25 2.25 0 0 1-.659 1.591l-5.432 5.432a2.25 2.25 0 0 0-.659 1.591v2.927a2.25 2.25 0 0 1-1.244 2.013L9.75 21v-6.568a2.25 2.25 0 0 0-.659-1.591L3.659 7.409A2.25 2.25 0 0 1 3 5.818V4.774c0-.54.384-1.006.917-1.096A48.32 48.32 0 0 1 12 3Z\"/>",
+    eye: "<path d=\"M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z\"/><path d=\"M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z\"/>",
+    plus: "<path d=\"M12 4.5v15m7.5-7.5h-15\"/>",
+    sparkles: "<path d=\"M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09ZM18.259 8.715 18 9.75l-.259-1.035a3.375 3.375 0 0 0-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 0 0 2.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 0 0 2.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 0 0-2.456 2.456Z\"/>",
+    chev: "<path d=\"m8.25 4.5 7.5 7.5-7.5 7.5\"/>",
+    inbox: "<path d=\"M2.25 13.5h3.86a2.25 2.25 0 0 1 2.012 1.244l.256.512a2.25 2.25 0 0 0 2.013 1.244h3.218a2.25 2.25 0 0 0 2.013-1.244l.256-.512a2.25 2.25 0 0 1 2.013-1.244h3.859m-19.5.338V18a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18v-4.162c0-.224-.034-.447-.1-.661L19.24 5.338a2.25 2.25 0 0 0-2.15-1.588H6.911a2.25 2.25 0 0 0-2.15 1.588L2.35 13.177a2.25 2.25 0 0 0-.1.661Z\"/>",
+    download: "<path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/>",
+    warn: "<path d=\"M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z\"/>",
+    x: "<path d=\"M6 18 18 6M6 6l12 12\"/>",
+    check: "<path d=\"M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z\"/>",
+    clip: "<path d=\"m20 11.5-8 8a5 5 0 0 1-7-7l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7L9.8 17a1.7 1.7 0 0 1-2.4-2.4l7.4-7.4\"/>",
+    uturn: "<path d=\"M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3\"/>",
+    info: "<path d=\"m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z\"/>"
+  };
+  const hi = (n, s) => '<svg class="i" width="' + (s || 24) + '" height="' + (s || 24) + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + H[n] + '</svg>';
+  const pnorm = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  const plur = (n, s, p) => n + ' ' + (n > 1 ? p : s);
+  const badge = (t, c) => '<span class="fi-badge ' + (c || 'gray') + '">' + t + '</span>';
+  const tag = (t, cls) => '<span class="cx-tag ' + (cls || '') + '">' + t + '</span>';
+  const ph = t => '<span class="cx-ph">' + (t || '—') + '</span>';
+  const doc = (num, vide, sous) => '<div class="lx-doc"><span class="lx-num">' + (num ? esc(num) : ph(vide)) + '</span>' + (sous ? '<div class="cx-sub">' + sous + '</div>' : '') + '</div>';
+  const fBtn = (lab, act, id, c, icone, kbd, dis) => '<button type="button" class="fi-btn ' + (c || '') + ' " data-act="' + act + '"' + (id ? ' data-id="' + esc(id) + '"' : '') + (kbd ? ' aria-keyshortcuts="' + kbd + '"' : '') + (dis ? ' disabled' : '') + '>' + (icone ? hi(icone, 20) : '') + lab + (kbd ? '<kbd class="rf-kbd" aria-hidden="true">' + kbd + '</kbd>' : '') + '</button>';
+  const fLien = (lab, act, id, icone) => '<button type="button" class="fi-lk' + (icone ? ' ' : '') + '" data-act="' + act + '"' + (id ? ' data-id="' + esc(id) + '"' : '') + '>' + (icone ? hi(icone, 16) : '') + lab + '</button>';
+  const fSec = (h, corps) => '<section class="fi-sec  "><div class="sh2"><div class="tt"><h3>' + h + '</h3></div></div><div class="sb">' + corps + '</div></section>';
+  const fIl = (items, cols) => '<dl class="fi-il" style="--cols:' + (cols || 2) + '">' + items.filter(Boolean).map(it => '<div><dt>' + it[0] + '</dt><dd>' + (it[1] == null || it[1] === '' ? '<span class="ph">' + (it[2] || '—') + '</span>' : it[1]) + '</dd></div>').join('') + '</dl>';
+  const fBandeau = (genre, html) => '<div class="fi-banner' + (genre ? ' ' + genre : '') + '">' + hi(genre === 'info' ? 'info' : 'warn', 20) + '<div>' + html + '</div></div>';
+  const fProp = html => '<div class="fi-prop">' + hi('sparkles', 20) + '<div>' + html + '</div></div>';
+  const fFil = items => '<nav class="fi-bc" aria-label="Fil d’Ariane">' + items.map((it, k) => (k ? hi('chev', 16) : '') + (it.act ? '<button data-act="' + it.act + '"' + (it.id ? ' data-id="' + esc(it.id) + '"' : '') + '>' + esc(it.t) + '</button>' : '<span>' + esc(it.t) + '</span>')).join('') + '</nav>';
+  const fPage = (fil, titre, acts, corps) => '<header class="fi-hd"><div class="tt">' + fil + '<h1>' + titre + '</h1></div>' + (acts ? '<div class="acts">' + acts + '</div>' : '') + '</header><div class="fi-stack">' + corps + '</div>';
+
+  const PERIODES = [['', 'Toutes les dates'], ['jour', 'Aujourd’hui'], ['7j', '7 derniers jours'], ['mois', 'Ce mois-ci'], ['moisp', 'Le mois dernier'], ['annee', 'Cette année']];
+  function dansLaPeriode(iso, v) {
+    if (!v) return true;
+    if (!iso) return false;
+    if (v === 'jour') return iso === AUJ;
+    if (v === '7j') return iso >= plusJours(AUJ, -6) && iso <= AUJ;
+    if (v === 'mois') return iso.slice(0, 7) === AUJ.slice(0, 7);
+    if (v === 'moisp') return iso.slice(0, 7) === plusJours(AUJ.slice(0, 8) + '01', -1).slice(0, 7);
+    if (v === 'annee') return iso.slice(0, 4) === AUJ.slice(0, 4);
+    return true;
+  }
+  const lxPeriode = { k: 'per', lab: 'Période', opts: PERIODES };
+  const SRC_ACHAT = { manuelle: 'Saisie manuelle', api: 'Récupérée automatiquement (API)', livre: 'Créée par le livre de police', recue: 'Facture reçue par la plateforme agréée' };
+  const ST_ACHAT = { brouillon: ['Brouillon', 'gray'], validee: ['Validée', 'success'] };
+  const FOURNISSEURS = [['fo0', 'Distrimobile France'], ['fo1', 'Accessoires Pro Distribution'], ['fo2', 'Mobilteile Großhandel GmbH'], ['fo3', 'Reconditionneur Atlantique'], ['fo4', 'SCI Oberkampf'], ['fo5', 'Foncière de l’Est'], ['fo6', 'SCI du Château'], ['fo7', 'Énergie Locale'], ['fo8', 'Télécom Pro'], ['fo9', 'Caisse Pro Solutions'], ['fo10', 'Assurance Commerce Plus'], ['fo11', 'Cabinet Exemple'], ['fo12', 'Imprimerie Rapide'], ['fo13', 'Clim Service'], ['fo14', 'Station du Canal'], ['fo15', 'Restaurant Le Comptoir'], ['fo16', 'Hôtel du Parc des Expositions'], ['fo17', 'Fleurs et Coffrets'], ['fo18', 'Parking Saint-Ambroise']];
+  const nomF = a => a.f ? F[a.f].nom : a.fn;
+
+  /* l'état de chaque liste : filtres, recherche, tri, page, colonnes ; rien n'appelle un serveur */
+  const LX = {};
+  const lxEtat = id => LX[id] || (LX[id] = { f: '', fo: '', src: '', per: '', q: '', tri: '', sens: '', p: 1, n: 25, cols: {} });
+  let lxDerniere = null;
+  const lxVal = (r, k) => (r[k] == null ? '' : String(r[k]));
+  function lxFiltrer(o, r, sauf) {
+    let L = o.rows;
+    o.filtres.forEach(f => { const v = lxVal(r, f.k); if (f.k !== sauf && v) L = L.filter(x => f.test(x, v)); });
+    const q = pnorm(r.q.trim());
+    if (q) L = L.filter(x => pnorm(o.texte(x) || '').includes(q));
+    return L;
+  }
+  const lxCmp = (a, b) => (a == null || a === '' ? (b == null || b === '' ? 0 : 1) : b == null || b === '' ? -1 : typeof a === 'number' && typeof b === 'number' ? a - b : String(a).localeCompare(String(b), 'fr', { numeric: true, sensitivity: 'base' }));
+  function lxTrier(o, r, L) {
+    const c = r.tri && o.cols.find(x => x.k === r.tri && x.sort);
+    if (!c) return L;
+    const sens = r.sens === 'desc' ? -1 : 1;
+    return L.slice().sort((a, b) => { const va = c.sort(a), vb = c.sort(b); if (va == null || va === '' || vb == null || vb === '') return lxCmp(va, vb); return lxCmp(va, vb) * sens; });
+  }
+  const lxVue = (o, r, c) => !c.opt || (r.cols[c.k] != null ? r.cols[c.k] : !c.off);
+  const lxFiltre = (o, r) => !!r.q.trim() || o.filtres.some(f => lxVal(r, f.k));
+  function lxTuiles(o, r) {
+    const cles = o.tuiles.filter(t => t.k).map(t => t.k).filter((k, i, T) => T.indexOf(k) === i);
+    return '<div class="cx-tiles">' + o.tuiles.map(t => {
+      const corps = '<span class="k"><span class="ic">' + hi(t.icon, 18) + '</span>' + t.l + '</span><span class="v">' + t.n + '</span><span class="s">' + (t.s || '') + '</span>';
+      const on = t.k ? lxVal(r, t.k) === t.val : !cles.some(k => lxVal(r, k));
+      return '<button type="button" class="cx-tile ' + (t.cls || '') + (on ? ' on' : '') + '" data-act="lxt" data-k="' + (t.k || '') + '" data-v="' + (t.val || '') + '" aria-pressed="' + on + '">' + corps + '</button>';
+    }).join('') + '</div>';
+  }
+  function lxBarre(o, r) {
+    let h = '';
+    o.selects.forEach(s => { h += '<label class="cx-lab">' + s.lab + '<select class="cx-sel" data-c="lxs" data-k="' + s.k + '">' + s.opts.map(x => '<option value="' + esc(x[0]) + '"' + (lxVal(r, s.k) === x[0] ? ' selected' : '') + '>' + esc(x[1]) + '</option>').join('') + '</select></label>'; });
+    h += '<label class="cx-srch">' + hi('search', 18) + '<input type="search" value="' + esc(r.q) + '" placeholder="' + esc(o.ph) + '" aria-label="' + esc(o.phLab) + '" aria-keyshortcuts="/" data-i="lxq" data-id="' + o.id + '" autocomplete="off"><kbd class="rf-kbd" aria-hidden="true">/</kbd></label>';
+    if (o.cols.some(c => c.opt)) h += '<button type="button" class="fi-btn gray sm" data-act="lxcols" aria-haspopup="true">' + hi('funnel', 18) + 'Colonnes</button>';
+    return '<div class="cx-tb">' + h + '</div>';
+  }
+  function lxPages(p, pages) {
+    if (pages <= 1) return '';
+    const b = (i, l, cls) => '<button type="button" class="' + (cls || '') + '" data-act="lxpage" data-p="' + i + '"' + (cls === 'on' ? ' aria-current="page"' : '') + '>' + l + '</button>';
+    const L = [1, p - 1, p, p + 1, pages].filter((i, k, T) => T.indexOf(i) === k && i >= 1 && i <= pages).sort((a, c) => a - c);
+    let h = p > 1 ? b(p - 1, 'Précédent') : '', avant = 0;
+    L.forEach(i => { if (i - avant > 1) h += '<span class="lx-gap" aria-hidden="true">…</span>'; h += b(i, i, i === p ? 'on' : ''); avant = i; });
+    if (p < pages) h += b(p + 1, 'Suivant');
+    return '<nav class="cx-pg" aria-label="Pages">' + h + '</nav>';
+  }
+  function lxTableau(o, r) {
+    const L = lxTrier(o, r, lxFiltrer(o, r));
+    if (!L.length) {
+      const f = lxFiltre(o, r), v = o.vide;
+      return '<div class="cx-empty"><span class="ico">' + hi(v.icon, 24) + '</span><h3>' + (f ? v.hf : v.h) + '</h3><p>' + (f ? 'Changez la recherche ou les filtres.' : v.p) + '</p>' + (f ? fBtn('Effacer la recherche et les filtres', 'lxvide', null, 'gray sm') : '') + '</div>';
+    }
+    const per = +r.n || 25, pages = Math.max(1, Math.ceil(L.length / per)), p = Math.min(Math.max(1, +r.p || 1), pages), vus = L.slice((p - 1) * per, p * per);
+    const C = o.cols.filter(c => lxVue(o, r, c));
+    const th = c => {
+      const on = r.tri === c.k, desc = r.sens === 'desc';
+      return '<th class="' + (c.c || '') + '" aria-sort="' + (on ? (desc ? 'descending' : 'ascending') : 'none') + '"><button type="button" class="' + (on ? 'on' : '') + '" data-act="lxtri" data-k="' + c.k + '">' + c.h + '<span aria-hidden="true">' + (on ? (desc ? '↓' : '↑') : '↕') + '</span></button></th>';
+    };
+    const lignes = vus.map(x => '<tr data-id="' + esc(x.id) + '" data-ouvrir="' + o.ouvrir + '" class="lx-clic"' + (o.ligne ? '' : '') + '>' + C.map(c => '<td class="' + (c.c || '') + '" data-l="' + esc(String(c.h).replace(/<[^>]+>/g, '')) + '"><div class="lx-v">' + c.cell(x) + '</div></td>').join('') + '<td class="lx-ra"><div class="cx-ra"><button type="button" class="cx-ib" data-act="' + o.ouvrir + '" data-id="' + esc(x.id) + '" title="Voir" aria-label="Voir ' + esc(o.nom(x)) + '">' + hi('eye', 18) + '</button></div></td></tr>').join('');
+    const total = L.reduce((s, x) => s + (o.somme(x) || 0), 0);
+    return '<div class="cx-tw"><table class="cx-t lx-t"><thead><tr>' + C.map(th).join('') + '<th class="lx-ra"><span class="sr">Actions</span></th></tr></thead><tbody>' + lignes + '</tbody></table></div>\n    <div class="cx-ft"><span>Affichage de ' + ((p - 1) * per + 1) + ' à ' + ((p - 1) * per + vus.length) + ' sur ' + L.length + ' résultat' + (L.length > 1 ? 's' : '') + '</span><span class="lx-somme">' + (o.sommeLab || 'Total TTC') + ' : <b>' + eur(total) + '</b></span><span class="sp"></span>' + lxPages(p, pages) + '<label class="cx-lab">Par page<select class="cx-sel" data-c="lxper">' + [10, 25, 50, 100].map(n => '<option' + (n === per ? ' selected' : '') + '>' + n + '</option>').join('') + '</select></label></div>';
+  }
+  function lxPage(o, r) {
+    lxDerniere = { o: o, r: r };
+    let h = lxTuiles(o, r);
+    h += '<section class="cx-panel lx" id="lx-' + o.id + '" aria-label="' + esc(o.titre) + '">' + lxBarre(o, r) + '<div id="liste-' + o.id + '" class="lx-liste">' + lxTableau(o, r) + '</div></section>';
+    h += fProp(o.prop);
+    return '<div class="lx-page">' + h + '</div>';
+  }
+  function lxMaj(page1) {
+    const d = lxDerniere; const box = d && document.getElementById('liste-' + d.o.id);
+    if (!box) { rendre(true); return; }
+    if (page1) d.r.p = 1;
+    box.innerHTML = lxTableau(d.o, d.r);
+  }
+  function lxCles(o) { return o.filtres.map(f => f.k).concat(o.tuiles.filter(t => t.k).map(t => t.k)).filter((k, i, T) => T.indexOf(k) === i); }
+  const pop = document.getElementById('pop');
+  function fermerPop() { pop.innerHTML = ''; pop.className = ''; pop.removeAttribute('style'); }
+  function ouvrirPop(html, ancre, cls) {
+    pop.className = 'pop ' + (cls || ''); pop.innerHTML = html;
+    const b = ancre.getBoundingClientRect(); const W = window.innerWidth; const w = Math.min(240, W - 24);
+    pop.style.width = w + 'px'; pop.style.top = (b.bottom + 6) + 'px'; pop.style.left = Math.max(12, Math.min(W - w - 12, b.right - w)) + 'px';
+  }
+  /* un geste d'affichage de liste : il ne change que ce qui se voit, il n'appelle rien */
+  function lxGeste(act, ds, el) {
+    const d = lxDerniere; if (!d) return false;
+    const o = d.o, r = d.r;
+    if (act === 'lxt') {
+      if (!ds.k) { lxCles(o).filter(k => o.tuiles.some(t => t.k === k)).forEach(k => { r[k] = ''; }); }
+      else { r[ds.k] = lxVal(r, ds.k) === ds.v ? '' : ds.v; }
+      r.p = 1; rendre(true); return true;
+    }
+    if (act === 'lxtri') {
+      const c = o.cols.find(x => x.k === ds.k); if (!c) return true;
+      const on = r.tri === ds.k;
+      r.sens = on ? (r.sens === 'desc' ? 'asc' : 'desc') : (c.desc ? 'desc' : 'asc'); r.tri = ds.k; r.p = 1; rendre(true); return true;
+    }
+    if (act === 'lxpage') { r.p = +ds.p; rendre(true); return true; }
+    if (act === 'lxvide') { r.q = ''; lxCles(o).forEach(k => { r[k] = ''; }); r.p = 1; rendre(true); return true; }
+    if (act === 'lxcols') {
+      ouvrirPop('<div class="cx-menu"><p class="cx-mh">Colonnes affichées</p>' + o.cols.filter(c => c.opt).map(c => '<label class="fi-chk"><input type="checkbox" data-c="lxcol" data-k="' + c.k + '"' + (lxVue(o, r, c) ? ' checked' : '') + '><span>' + c.h + '</span></label>').join('') + '</div>', el, 'cx-popm');
+      return true;
+    }
+    return false;
+  }
+
+  /* ---------- la barre d'onglets : le seul ajout à l'écran 018 ---------- */
   function onglets(actif) {
     const n = nbATraiter();
-    return '<div class="tabs onglets-achat" role="tablist" aria-label="Factures d’achat">' +
-      '<button type="button" role="tab" class="tab' + (actif === 'achats' ? ' on' : '') + '" aria-selected="' + (actif === 'achats') + '" data-act="onglet" data-id="achats">Factures d’achat <span class="compte">' + E.A.length + '</span></button>' +
-      '<button type="button" role="tab" class="tab' + (actif === 'recues' ? ' on' : '') + '" aria-selected="' + (actif === 'recues') + '" data-act="onglet" data-id="recues">Reçues <span class="compte' + (n ? ' compte--attention' : '') + '" aria-label="' + n + ' à traiter">' + n + '</span></button></div>';
+    return '<nav class="tabs" aria-label="Factures d’achat">' +
+      '<button type="button" class="tab' + (actif === 'achats' ? ' on' : '') + '" data-act="onglet" data-id="achats"' + (actif === 'achats' ? ' aria-current="page"' : '') + '>Factures d’achat<span class="tn" aria-label="' + E.A.length + ' factures d’achat">' + E.A.length + '</span></button>' +
+      '<button type="button" class="tab' + (actif === 'recues' ? ' on' : '') + '" data-act="onglet" data-id="recues"' + (actif === 'recues' ? ' aria-current="page"' : '') + '>Reçues' + (n ? '<span class="tn bad" aria-label="' + n + ' à traiter">' + n + '</span>' : '') + '</button></nav>';
+  }
+
+  /* ---------- l'onglet « Factures d'achat » : l'écran 018 ---------- */
+  function oAchats() {
+    const rows = E.A.slice();
+    const sansPiece = a => a.etat === 'validee' && a.src === 'manuelle' && !a.piece;
+    const ttcDe = a => totaux(a).ttc;
+    const sTtc = L => L.reduce((s, a) => s + ttcDe(a), 0);
+    const br = rows.filter(a => a.etat === 'brouillon'), pm = rows.filter(sansPiece), mois = rows.filter(a => dansLaPeriode(a.date, 'mois'));
+    return {
+      id: 'achats', titre: 'Factures d’achat', rows: rows, ph: 'Numéro, fournisseur, n° du fournisseur, montant…', phLab: 'Rechercher une facture d’achat',
+      texte: a => [a.num, nomF(a), a.numF, eur(ttcDe(a))].join(' '),
+      tuiles: [
+        { l: 'Factures d’achat', icon: 'doc', n: rows.length, s: eur(sTtc(rows.filter(a => a.etat === 'validee'))) + ' validés' },
+        { k: 'f', val: 'brouillon', l: 'À valider', icon: 'pencil', n: br.length, s: br.length ? eur(sTtc(br)) + ' en brouillon' : 'Aucun brouillon', cls: br.length ? 'warn' : '' },
+        { k: 'f', val: 'piece', l: 'Pièce manquante', icon: 'paper', n: pm.length, s: pm.length ? 'La facture du fournisseur est à joindre' : 'Toutes les pièces sont jointes', cls: pm.length ? 'warn' : '' },
+        { k: 'per', val: 'mois', l: 'Ce mois-ci', icon: 'receipt', n: eur(sTtc(mois)), s: plur(mois.length, 'facture', 'factures') }
+      ],
+      selects: [
+        { k: 'f', lab: 'Statut', opts: [['', 'Tous'], ['brouillon', 'Brouillon'], ['validee', 'Validée'], ['piece', 'Pièce du fournisseur manquante']] },
+        { k: 'fo', lab: 'Fournisseur', opts: [['', 'Tous']].concat(FOURNISSEURS) },
+        { k: 'src', lab: 'Source', opts: [['', 'Toutes'], ['manuelle', SRC_ACHAT.manuelle], ['api', SRC_ACHAT.api], ['livre', SRC_ACHAT.livre]] },
+        lxPeriode
+      ],
+      filtres: [
+        { k: 'f', test: (a, v) => (v === 'piece' ? sansPiece(a) : a.etat === v) },
+        { k: 'fo', test: (a, v) => a.four === v },
+        { k: 'src', test: (a, v) => a.src === v },
+        { k: 'per', test: (a, v) => dansLaPeriode(a.date, v) }
+      ],
+      cols: [
+        { k: 'num', h: 'Numéro', sort: a => a.num || '', cell: a => doc(a.num, 'Brouillon', a.src === 'api' ? tag('Récupérée par API', 'pro') : a.src === 'livre' ? tag('Livre de police', 'pro') : a.src === 'recue' ? tag('Facture reçue', 'pro') : '') },
+        { k: 'four', h: 'Fournisseur', sort: a => nomF(a), cell: a => esc(nomF(a)) },
+        { k: 'numF', h: 'N° fournisseur', opt: 1, sort: a => a.numF, cell: a => '<span class="lx-ref">' + esc(a.numF) + '</span>' },
+        { k: 'st', h: 'Statut', sort: a => a.etat, cell: a => {
+          const r = a.recue ? rec(a.recue) : null;
+          return badge.apply(null, ST_ACHAT[a.etat]) + (sansPiece(a) ? ' ' + badge('Pièce manquante', 'warning') : '') +
+            (a.etat === 'brouillon' && r && r.statut === 'refusee' ? ' ' + badge('Facture refusée', 'danger') : '') +
+            (a.etat === 'brouillon' && r && r.statut === 'litige' ? ' ' + badge('Facture contestée', 'warning') : '');
+        } },
+        { k: 'src', h: 'Source', opt: 1, off: 1, sort: a => a.src, cell: a => SRC_ACHAT[a.src] },
+        { k: 'ttc', h: 'TTC', c: 'r', desc: 1, sort: a => ttcDe(a), cell: a => '<b>' + eur(ttcDe(a)) + '</b>' },
+        { k: 'date', h: 'Date facture', desc: 1, sort: a => a.date, cell: a => dFr(a.date) }
+      ],
+      ouvrir: 'ouvrir-achat', nom: a => a.num || 'le brouillon', somme: ttcDe,
+      vide: { icon: 'doc', h: 'Aucune facture d’achat', hf: 'Aucune facture d’achat ne correspond', p: 'Les factures de vos fournisseurs entrent ici, saisies ou récupérées automatiquement.' },
+      prop: '<b>Proposé</b> : les compteurs qui filtrent, les filtres « Fournisseur », « Source » et « Période » et le total de la sélection n’existent pas encore dans PILIQI. Les colonnes, les statuts, les filtres et les droits sont ceux de PILIQI.'
+    };
   }
   function vueAchats() {
-    const lignes = E.A.slice().sort((x, y) => y.date.localeCompare(x.date)).map(a => {
-      const t = totaux(a); const fr = somme(a.frais, 'ht');
-      const r = a.recue ? rec(a.recue) : null;
-      let etat = a.etat === 'validee' ? '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Validée</span>' : '<span class="pastille pastille--neutre pastille--petite"><span class="pastille__point"></span>Brouillon</span>';
-      if (a.etat !== 'validee' && r && r.statut === 'refusee') etat = '<span class="pastille pastille--danger pastille--petite"><span class="pastille__point"></span>Brouillon · facture refusée</span>';
-      else if (a.etat !== 'validee' && r && r.statut === 'litige') etat = '<span class="pastille pastille--attention pastille--petite"><span class="pastille__point"></span>Brouillon · facture contestée</span>';
-      return '<tr class="clic" tabindex="0" data-act="ouvrir-achat" data-id="' + a.id + '">' +
-        td('Fournisseur', '<span class="apercu__cell"><button type="button" class="lien-ligne" data-act="ouvrir-achat" data-id="' + a.id + '"><b>' + esc(F[a.f].nom) + '</b></button><span class="apercu__raison">' + esc(a.num) + '</span></span>') +
-        td('Date', dFr(a.date)) + td('TTC', '<span class="nombre">' + eur(t.ttc) + '</span>' + (fr ? '<span class="gris">+ ' + eur(fr) + ' HT de frais d’approche</span>' : ''), true) +
-        td('Origine', a.origine === 'recue' ? 'Facture reçue' : 'Saisie à la main') + td('État', etat) + '</tr>';
-    });
-    return page('<h1>Factures d’achat</h1>', bouton('principal', 'hors', null, 'plus', 'Nouvelle facture d’achat'),
-      onglets('achats') + table([{ t: 'Fournisseur' }, { t: 'Date' }, { t: 'TTC', n: 1 }, { t: 'Origine' }, { t: 'État' }], lignes) +
-      '<p class="gris">Seules les marchandises revendues sont des factures d’achat. Les frais vont dans « Charges de l’établissement ».</p>');
+    return fPage('', 'Factures d’achat', fBtn('Nouvelle facture d’achat', 'hors', null, '', 'plus', 'N'), onglets('achats') + lxPage(oAchats(), lxEtat('achats')));
+  }
+
+  /* ---------- l'onglet « Reçues » : même aspect que l'écran 018 ---------- */
+  function badgeRecue(r) {
+    if (r.statut === 'refusee') return badge('Refusée', 'danger');
+    if (r.statut === 'litige') return badge('En litige', 'warning');
+    if (r.suite && r.suite.type === 'charge') return badge('Importée en charge', 'success');
+    if (r.suite && r.suite.type === 'frais') return badge('Rattachée à un achat', 'success');
+    if (r.suite) return badge('Importée', 'success');
+    return badge('À traiter', 'warning');
+  }
+  function oRecues() {
+    const rows = E.R.slice().sort((x, y) => y.recu.localeCompare(x.recu) || y.id.localeCompare(x.id));
+    const traiter = r => estATraiter(r), importee = r => !!r.suite && r.statut === 'ouverte', refusee = r => r.statut !== 'ouverte';
+    const nT = rows.filter(traiter).length, nI = rows.filter(importee).length, nR = rows.filter(refusee).length;
+    const netDe = r => totaux(r).ttc;
+    const genre = { marchandises: 'Marchandises', frais: 'Frais', transport: 'Transport' };
+    return {
+      id: 'recues', titre: 'Factures reçues', rows: rows, ph: 'Numéro, fournisseur, montant…', phLab: 'Rechercher une facture reçue',
+      texte: r => [r.num, F[r.f].nom, eur(netDe(r))].join(' '),
+      tuiles: [
+        { k: 'f', val: 'traiter', l: 'À traiter', icon: 'inbox', n: nT, s: 'à importer, refuser ou contester', cls: nT ? 'warn' : '' },
+        { k: 'f', val: 'importees', l: 'Importées', icon: 'download', n: nI, s: 'brouillon d’achat, charge ou frais d’approche' },
+        { k: 'f', val: 'refusees', l: 'Refusées ou en litige', icon: 'warn', n: nR, s: 'le fournisseur doit répondre', cls: nR ? 'warn' : '' }
+      ],
+      selects: [
+        { k: 'f', lab: 'Statut', opts: [['', 'Tous'], ['traiter', 'À traiter'], ['importees', 'Importées'], ['refusees', 'Refusées ou en litige']] },
+        { k: 'fo', lab: 'Fournisseur', opts: [['', 'Tous']].concat(Object.keys(F).map(k => [k, F[k].nom])) },
+        lxPeriode
+      ],
+      filtres: [
+        { k: 'f', test: (r, v) => (v === 'traiter' ? traiter(r) : v === 'importees' ? importee(r) : refusee(r)) },
+        { k: 'fo', test: (r, v) => r.f === v },
+        { k: 'per', test: (r, v) => dansLaPeriode(r.recu, v) }
+      ],
+      cols: [
+        { k: 'num', h: 'Numéro', sort: r => r.num, cell: r => doc(r.num, '—', '') },
+        { k: 'four', h: 'Fournisseur', sort: r => F[r.f].nom, cell: r => esc(F[r.f].nom) },
+        { k: 'st', h: 'Statut', sort: r => (r.statut === 'ouverte' ? (r.suite ? 'Importée' : 'À traiter') : r.statut), cell: badgeRecue },
+        { k: 'ne', h: 'Ce qui en est né', sort: r => neDe(r), cell: r => (r.suite ? neDe(r) : ph('—')) },
+        { k: 'genre', h: 'Genre', opt: 1, off: 1, sort: r => genre[r.genre], cell: r => genre[r.genre] },
+        { k: 'ttc', h: 'Net à payer', c: 'r', desc: 1, sort: netDe, cell: r => '<b>' + eur(netDe(r)) + '</b>' },
+        { k: 'recu', h: 'Reçue le', desc: 1, sort: r => r.recu, cell: r => dFr(r.recu) },
+        { k: 'date', h: 'Date facture', desc: 1, opt: 1, off: 1, sort: r => r.date, cell: r => dFr(r.date) }
+      ],
+      ouvrir: 'ouvrir-recue', nom: r => r.num, somme: netDe, sommeLab: 'Total net à payer',
+      vide: { icon: 'inbox', h: 'Aucune facture reçue', hf: 'Aucune facture reçue ne correspond', p: 'Les factures que la plateforme agréée attribue à l’établissement arrivent ici.' },
+      prop: '<b>Proposé</b> : l’onglet « Reçues » (l’établissement ne voit que les factures que la plateforme agréée lui attribue), ses compteurs qui filtrent, ses filtres « Statut », « Fournisseur » et « Période » et le total de la sélection n’existent pas encore dans PILIQI.'
+    };
   }
   function vueRecues() {
-    const nT = nbATraiter();
-    const nI = E.R.filter(r => r.suite && r.statut === 'ouverte').length;
-    const nR = E.R.filter(r => r.statut !== 'ouverte').length;
-    const f = vue.filtre;
-    const garde = r => f === 'toutes' || (f === 'traiter' && estATraiter(r)) || (f === 'importees' && r.suite && r.statut === 'ouverte') || (f === 'refusees' && r.statut !== 'ouverte');
-    const liste = E.R.filter(garde).sort((x, y) => y.recu.localeCompare(x.recu) || y.id.localeCompare(x.id));
-    const lignes = liste.map(r => '<tr class="clic" tabindex="0" data-act="ouvrir-recue" data-id="' + r.id + '">' +
-      td('Fournisseur', '<span class="apercu__cell"><button type="button" class="lien-ligne" data-act="ouvrir-recue" data-id="' + r.id + '"><b>' + esc(F[r.f].nom) + '</b></button><span class="apercu__raison">' + esc(r.num) + '</span></span>') +
-      td('Reçue le', dFr(r.recu)) + td('TTC', '<span class="nombre">' + eur(totaux(r).ttc) + '</span>', true) + td('Ce qui en est né', neDe(r)) + td('État', pastilleRecue(r)) + '</tr>');
-    const pf = (cle, lib) => '<button type="button" class="pastille pastille--petite ' + (f === cle ? 'pastille--info' : 'pastille--neutre') + '" aria-pressed="' + (f === cle) + '" data-act="filtre" data-id="' + cle + '">' + lib + '</button>';
-    return page('<h1>Factures d’achat</h1>', bouton('secondaire', 'hors', null, 'dl', 'Télécharger les fichiers'),
-      onglets('recues') +
-      '<div class="chiffres"><div class="chiffre' + (nT ? ' chiffre--attention' : '') + '"><span class="chiffre__libelle">À traiter</span><span class="chiffre__valeur">' + nT + '</span><span class="chiffre__detail">à importer, refuser ou contester</span></div>' +
-      '<div class="chiffre"><span class="chiffre__libelle">Importées</span><span class="chiffre__valeur">' + nI + '</span><span class="chiffre__detail">brouillon d’achat, charge ou frais d’approche</span></div>' +
-      '<div class="chiffre"><span class="chiffre__libelle">Refusées ou en litige</span><span class="chiffre__valeur">' + nR + '</span><span class="chiffre__detail">le fournisseur doit répondre</span></div></div>' +
-      '<div class="filtres" role="group" aria-label="Filtrer">' + pf('toutes', 'Toutes') + pf('traiter', 'À traiter') + pf('importees', 'Importées') + pf('refusees', 'Refusées ou en litige') + '</div>' +
-      (lignes.length ? table([{ t: 'Fournisseur' }, { t: 'Reçue le' }, { t: 'TTC', n: 1 }, { t: 'Ce qui en est né' }, { t: 'État' }], lignes) : '<p class="gris">Aucune facture reçue dans ce filtre.</p>') +
-      '<p class="gris">L’établissement ne voit que les factures que la plateforme agréée lui attribue.</p>');
+    return fPage('', 'Factures d’achat', fBtn('Télécharger les fichiers', 'hors', null, 'gray', 'download'), onglets('recues') + lxPage(oRecues(), lxEtat('recues')));
   }
 
   /* ---------- la facture telle qu'elle arrive ---------- */
@@ -416,8 +663,8 @@ span.gris{display:block}
     let ne = '';
     if (r.suite) {
       if (c) ne = carte('recu', 'Ce qui en est né', '<div class="lectures">' + lecture('Charge', '<button type="button" class="lien" data-act="ouvrir-charge" data-id="' + c.id + '">' + esc(c.type) + ' · ' + esc(c.num) + '</button>') + lecture('État', c.etat === 'validee' ? 'Validée' : 'À valider par le cabinet') + '</div><p class="gris">Née de « Importer en charge » <span class="propo">Recommandation</span></p>');
-      else if (r.suite.type === 'frais') ne = carte('camion', 'Ce qui en est né', '<div class="lectures">' + lecture('Frais d’approche de l’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Où va son HT', 'Dans le coût du stock, réparti entre les lignes de l’achat') + '</div><p class="gris">Rattachée par « Rattacher à une facture d’achat » <span class="propo">Recommandation</span></p>');
-      else ne = carte('doc', 'Ce qui en est né', '<div class="lectures">' + lecture(a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</button>') + lecture('Totaux', 'ceux de la facture reçue, ni proposés ni modifiables') + '</div>');
+      else if (r.suite.type === 'frais') ne = carte('camion', 'Ce qui en est né', '<div class="lectures">' + lecture('Frais d’approche de l’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(nomF(a)) + ' · ' + esc(a.num || a.numF) + '</button>') + lecture('Où va son HT', 'Dans le coût du stock, réparti entre les lignes de l’achat') + '</div><p class="gris">Rattachée par « Rattacher à une facture d’achat » <span class="propo">Recommandation</span></p>');
+      else ne = carte('doc', 'Ce qui en est né', '<div class="lectures">' + lecture(a.etat === 'validee' ? 'Facture d’achat validée' : 'Brouillon de facture d’achat', '<button type="button" class="lien" data-act="ouvrir-achat" data-id="' + a.id + '">' + esc(nomF(a)) + ' · ' + esc(a.num || a.numF) + '</button>') + lecture('Totaux', 'ceux de la facture reçue, ni proposés ni modifiables') + '</div>');
     }
     const lignesT = r.lignes.map(l => '<tr>' + td('Ligne', '<b>' + esc(l.lib) + (l.q ? ' × ' + l.q : '') + '</b>') + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) + td('TVA', fmtTaux(l.taux), true) + '</tr>').join('') +
       r.horsTva.map(h => '<tr>' + td('Ligne', '<b>' + esc(h.lib) + '</b>') + td('HT', '<span class="nombre">' + eur(h.mt) + '</span>', true) + td('TVA', 'hors TVA', true) + '</tr>').join('');
@@ -433,31 +680,70 @@ span.gris{display:block}
       carte('horloge', 'Historique des statuts', table([{ t: 'Date' }, { t: 'Statut' }, { t: 'Détail' }], histo)));
   }
 
-  /* ---------- un achat ---------- */
+  /* ---------- un achat : la fiche existante de la maquette (pgAchat), complétée des frais d'approche ---------- */
   function vueAchat(a) {
-    const fo = F[a.f]; const r = a.recue ? rec(a.recue) : null; const t = totaux(a); const parts = repartir(a);
+    const r = a.recue ? rec(a.recue) : null; const t = totaux(a); const parts = repartir(a);
     const avecFrais = a.frais.length > 0;
     const corrige = a.etat === 'validee' && a.frais.some(x => x.apres);
-    let alertes = '', actions = '';
-    if (corrige) alertes += alerte('info', 'Frais d’approche rattachés après la validation : le coût d’entrée de chaque ligne est corrigé, et le grand livre du stock porte la correction, comme pour une déclaration en douane.');
-    if (a.etat !== 'validee') {
-      if (r && r.statut === 'refusee') alertes += alerte('danger', 'La facture reçue est refusée : ce brouillon ne se valide jamais, n’entre pas en stock, et les produits qu’il proposait de créer ne naissent pas.');
-      else if (r && r.statut === 'litige') alertes += alerte('attention', 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle reste contestée.');
-      const bloque = r && r.statut !== 'ouverte';
-      actions = bouton('principal', 'valider-achat', a.id, 'ok', 'Valider l’achat et l’entrée en stock', bloque ? ' disabled' : '');
+    const sansPiece = a.etat === 'validee' && a.src === 'manuelle' && !a.piece;
+    const bloque = a.etat !== 'validee' && !!r && r.statut !== 'ouverte';
+    const avoirs = a.avoirs || [];
+    const apresAvoirs = t.ttc - (a.esc || 0) - avoirs.reduce((s, x) => s + x.ttc, 0);
+    let h = '';
+    if (sansPiece) h += fBandeau('', '<b>Pièce du fournisseur manquante.</b> Joignez le PDF ou la photo de la facture reçue : votre cabinet comptable en a besoin pour la déduction de la TVA.');
+    if (corrige) h += fBandeau('info', 'Frais d’approche rattachés après la validation : le coût d’entrée de chaque ligne est corrigé, et le grand livre du stock porte la correction, comme pour une déclaration en douane.');
+    if (a.etat !== 'validee' && r && r.statut === 'refusee') h += fBandeau('', 'La facture reçue est refusée : ce brouillon ne se valide jamais, n’entre pas en stock, et les produits qu’il proposait de créer ne naissent pas.');
+    else if (a.etat !== 'validee' && r && r.statut === 'litige') h += fBandeau('', 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle reste contestée.');
+    const acts = [];
+    if (a.etat === 'brouillon') {
+      acts.push(fBtn('Valider la réception', 'valider-achat', a.id, 'success', null, null, bloque));
+      if (a.src === 'manuelle') acts.push(fBtn('Supprimer', 'hors', null, 'danger'));
     }
-    const lignes = a.lignes.map((l, k) => '<tr>' + td('Produit', '<b>' + esc(l.produit) + '</b><span class="gris">' + esc(l.lib) + '</span>') + td('Qté', String(l.q), true) + td('PU HT', '<span class="nombre">' + eur(l.pu) + '</span>', true) + td('HT', '<span class="nombre">' + eur(l.ht) + '</span>', true) +
-      (avecFrais ? td('Frais d’approche', '<span class="nombre">' + eur(parts[k]) + '</span>', true) + (corrige ? td('Coût unitaire avant', '<span class="nombre">' + eur(Math.floor((l.ht * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + td(corrige ? 'Coût unitaire corrigé' : 'Coût d’entrée unitaire', '<span class="nombre">' + eur(Math.floor(((l.ht + parts[k]) * 2 + l.q) / (2 * l.q))) + '</span>', true) : '') + '</tr>');
-    const ent = [{ t: 'Produit' }, { t: 'Qté', n: 1 }, { t: 'PU HT', n: 1 }, { t: 'HT', n: 1 }].concat(avecFrais ? [{ t: 'Frais d’approche', n: 1 }].concat(corrige ? [{ t: 'Coût unitaire avant', n: 1 }, { t: 'Coût unitaire corrigé', n: 1 }] : [{ t: 'Coût d’entrée unitaire', n: 1 }]) : []);
-    const frais = a.frais.map(x => { const rr = rec(x.recue); return '<tr>' + td('Facture', '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + rr.id + '">' + esc(F[rr.f].nom) + ' · ' + esc(rr.num) + '</button>') + td('HT', '<span class="nombre">' + eur(x.ht) + '</span>', true) + td('TVA déductible', '<span class="nombre">' + eur(x.tva) + '</span>', true) + '</tr>'; });
-    const titre = a.etat === 'validee' ? 'Facture d’achat · ' : 'Brouillon de facture d’achat · ';
-    return page(fil([{ t: 'Factures d’achat', act: 'onglet', id: 'achats' }, { t: a.num }]) + '<h1>' + titre + esc(a.num) + '</h1>', actions,
-      alertes +
-      carte('doc', 'Fournisseur et pièce', '<div class="lectures">' + lecture('Fournisseur', esc(fo.nom) + (a.origine === 'recue' ? '<span class="gris">fiche reconnue par son SIRET</span>' : '')) + lecture('Numéro', esc(a.num)) + lecture('Date', dFr(a.date)) +
-        lecture('Origine', r ? '<button type="button" class="lien" data-act="ouvrir-recue" data-id="' + r.id + '">Facture reçue par la plateforme agréée</button>' : (a.origine === 'recue' ? 'Facture reçue par la plateforme agréée' : 'Saisie à la main')) +
-        lecture('État', a.etat === 'validee' ? '<span class="pastille pastille--ok pastille--petite"><span class="pastille__point"></span>Validée · entrée en stock faite</span>' : '<span class="pastille pastille--neutre pastille--petite"><span class="pastille__point"></span>Brouillon · rien en stock</span>') + '</div>') +
-      carte('lignes', 'Lignes', table(ent, lignes) + (a.origine === 'recue' ? '<p class="gris">Totaux de la facture reçue, gardés tels quels : HT ' + eur(t.ht) + ' · TVA ' + eur(t.tva) + ' · TTC ' + eur(t.ttc) + '.</p>' : '<p class="gris">HT ' + eur(t.ht) + ' · TVA ' + eur(t.tva) + ' · TTC ' + eur(t.ttc) + '.</p>')) +
-      carte('camion', 'Frais d’approche', frais.length ? table([{ t: 'Facture' }, { t: 'HT', n: 1 }, { t: 'TVA déductible', n: 1 }], frais) + '<p class="gris">Leur HT entre dans le coût du stock, réparti entre les lignes selon leur valeur, par cumul, au centime ; jamais saisi aussi en charge.</p>' : '<p class="gris">Aucun. La facture d’un transporteur reçue par la plateforme se rattache ici depuis l’onglet « Reçues ».</p>'));
+    if (a.etat === 'validee' && a.src !== 'livre') acts.push(fBtn('Créer un avoir fournisseur', 'hors', null, 'gray'));
+    if (a.src === 'manuelle' && !a.piece) acts.push(fBtn('Joindre la pièce', 'hors', null, 'gray', 'clip'));
+    h += fSec('Facture d’achat', fIl([
+      ['Numéro', a.num ? esc(a.num) : null, 'Brouillon (pas encore validée)'],
+      ['Statut', badge.apply(null, ST_ACHAT[a.etat])],
+      ['Source', SRC_ACHAT[a.src]],
+      ['Fournisseur', esc(nomF(a))],
+      ['N° de facture du fournisseur', esc(a.numF)],
+      ['Date de la facture du fournisseur', dFr(a.date)],
+      ['Validée le', a.val ? dFr(a.val) : null],
+      ['Pièce du fournisseur', a.piece ? esc(a.piece) : null, 'Manquante'],
+      ['Saisie par', esc(a.par)],
+      r ? ['Facture reçue', fLien(esc(F[r.f].nom) + ' · ' + esc(r.num), 'ouvrir-recue', r.id)] : null
+    ], 2));
+    const retour = a.etat === 'validee' && a.src !== 'livre';
+    const lignes = a.lignes.map((l, k) => {
+      const nouveau = l.nouveau && a.etat !== 'validee';
+      const ref = l.ref && !nouveau ? esc(l.ref) : '<span class="pg-gris">—</span>';
+      const nom = nouveau ? 'Nouveau produit : ' + esc(l.produit) + ' (créé à la validation)' : esc(l.produit);
+      const ret = l.retour ? '<span class="pg-retour">Retourné : ' + l.retour.q + ' (avoir ' + fLien(esc(l.retour.avf), 'hors') + ' du ' + l.retour.d + ')</span>' : '';
+      return '<tr data-ligne-achat="' + esc(l.ref || l.produit) + '"><td>' + ref + '</td><td>' + nom + ret + '</td><td class="r">' + l.q + '</td><td class="r">' + eur(l.pu) + '</td><td class="r">' + fmtTaux(l.taux) + '</td><td class="r">' + eur(l.ht) + '</td>' +
+        (retour ? '<td class="r">' + fLien('Retourner ce produit', 'hors', null, 'uturn') + '</td>' : '') + '</tr>';
+    }).join('');
+    h += fSec('Produits reçus', '<div class="pg-tw"><table class="pg-t"><thead><tr><th>Référence</th><th>Produit</th><th class="r">Quantité</th><th class="r">PU HT</th><th class="r">TVA</th><th class="r">Total HT</th>' + (retour ? '<th><span class="sr">Actions</span></th>' : '') + '</tr></thead><tbody>' + lignes + '</tbody></table></div>');
+    if (avecFrais) {
+      const frais = a.frais.map(x => { const rr = rec(x.recue); return '<tr><td>' + fLien(esc(F[rr.f].nom) + ' · ' + esc(rr.num), 'ouvrir-recue', rr.id) + '</td><td class="r">' + eur(x.ht) + '</td><td class="r">' + eur(x.tva) + '</td></tr>'; }).join('');
+      h += fSec('Frais d’approche', '<div class="pg-tw"><table class="pg-t"><thead><tr><th>Facture</th><th class="r">HT</th><th class="r">TVA déductible</th></tr></thead><tbody>' + frais + '</tbody></table></div>' +
+        '<h4 class="pg-mt6">Coût d’entrée de chaque ligne</h4><div class="pg-tw"><table class="pg-t"><thead><tr><th>Produit</th><th class="r">Frais d’approche</th>' + (corrige ? '<th class="r">Coût unitaire avant</th><th class="r">Coût unitaire corrigé</th>' : '<th class="r">Coût d’entrée unitaire</th>') + '</tr></thead><tbody>' +
+        a.lignes.map((l, k) => '<tr><td>' + esc(l.produit) + '</td><td class="r">' + eur(parts[k]) + '</td>' + (corrige ? '<td class="r">' + eur(Math.floor((l.ht * 2 + l.q) / (2 * l.q))) + '</td>' : '') + '<td class="r">' + eur(Math.floor(((l.ht + parts[k]) * 2 + l.q) / (2 * l.q))) + '</td></tr>').join('') + '</tbody></table></div>' +
+        '<p class="pg-gris pg-mt">Leur HT entre dans le coût du stock, réparti entre les lignes selon leur valeur, par cumul, au centime ; jamais saisi aussi en charge.</p>');
+    }
+    h += fSec('TVA par taux', '<div class="pg-tw"><table class="pg-t"><thead><tr><th>Taux</th><th class="r">Base HT</th><th class="r">TVA</th></tr></thead><tbody>' + parTaux(a).map(x => '<tr><td>' + fmtTaux(x.taux) + '</td><td class="r">' + eur(x.ht) + '</td><td class="r">' + eur(x.tva) + '</td></tr>').join('') + '</tbody></table></div>');
+    h += fSec('Totaux', fIl([['Total HT', eur(t.ht)], ['Total TVA', eur(t.tva)], ['Total TTC', '<b>' + eur(t.ttc) + '</b>'], ['Escompte obtenu', a.esc ? eur(a.esc) : null], ['Total après avoirs fournisseur', eur(apresAvoirs)]], 3));
+    if (avoirs.length) {
+      h += fSec('Avoirs fournisseur émis', '<div class="fi-ta"><div class="tw"><table><thead><tr><th class="">Numéro</th><th class="">N° avoir fournisseur</th><th class="">Motif</th><th class="r num rf-auto">TTC</th></tr></thead><tbody>' +
+        avoirs.map(x => '<tr data-s="   "><td class="">' + fLien(esc(x.num), 'hors') + '</td><td class="">' + esc(x.numF) + '</td><td class="">' + esc(x.motif) + '</td><td class="r num rf-auto">' + eur(x.ttc) + '</td></tr>').join('') + '</tbody></table></div></div>');
+    }
+    return fPage(fFil([{ t: 'Factures d’achat', act: 'onglet', id: 'achats' }, { t: a.num || 'Brouillon' }]), 'Facture d’achat ' + esc(a.num || '(brouillon)'), acts.join(''), h);
+  }
+  function ouvrirValidation(a) {
+    retourFocus = document.activeElement;
+    hote.innerHTML = '<div class="ov" data-act="fermer-voile"><div class="mod fi-mod sm conf" role="dialog" aria-modal="true" aria-label="Valider la réception" style="position:relative"><div class="mh"><div style="width:100%"><div class="cicon warning">' + hi('warn', 24) + '</div><h2>Valider la réception</h2></div><button type="button" class="ib" data-act="fermer" aria-label="Fermer" style="position:absolute;right:16px;top:16px">' + hi('x', 20) + '</button></div>' +
+      '<div class="mb"><p class="fi-desc">Un numéro définitif sera attribué et le stock des produits sera incrémenté. Cette action est irréversible.</p></div>' +
+      '<div class="mf"><button type="button" class="fi-btn success" data-act="confirmer-validation" data-id="' + a.id + '">Valider la réception</button><button type="button" class="fi-btn gray" data-act="fermer">Annuler</button></div></div></div>';
+    const prem = hote.querySelector('.mf .fi-btn'); if (prem) prem.focus();
   }
 
   /* ---------- les charges ---------- */
@@ -518,7 +804,7 @@ span.gris{display:block}
       if (window.scrollY > haut) window.scrollTo(0, haut);
     }
   }
-  function aller(v, id, f) { vue = { v: v, id: id || null, filtre: f || vue.filtre || 'toutes' }; fermerMenu(); rendre(false); }
+  function aller(v, id) { vue = { v: v, id: id || null }; fermerMenu(); fermerPop(); rendre(false); }
 
   /* ---------- messages et fenêtres ---------- */
   function message(texte, genre) {
@@ -571,7 +857,7 @@ span.gris{display:block}
   }
   function ouvrirRattachement(r) {
     const brouillons = E.A.slice().sort((x, y) => y.date.localeCompare(x.date));
-    const liste = brouillons.length ? brouillons.map(a => '<label class="choix-ligne"><input type="radio" name="fe-achat" value="' + a.id + '"' + (a.num === 'DM-2027-117980' ? ' checked' : '') + '><span><b>' + esc(F[a.f].nom) + ' · ' + esc(a.num) + '</b><span class="gris">' + dFr(a.date) + ' · HT ' + eur(totaux(a).ht) + ' · ' + (a.etat === 'validee' ? 'validée : son coût d’entrée se corrige' : 'brouillon') + '</span></span></label>').join('') : '<p class="gris">Aucune facture d’achat : importez d’abord la facture des marchandises.</p>';
+    const liste = brouillons.length ? brouillons.map(a => '<label class="choix-ligne"><input type="radio" name="fe-achat" value="' + a.id + '"' + (a.numF === 'DM-2027-117980' ? ' checked' : '') + '><span><b>' + esc(nomF(a)) + ' · ' + esc(a.num || a.numF) + '</b><span class="gris">' + dFr(a.date) + ' · HT ' + eur(totaux(a).ht) + ' · ' + (a.etat === 'validee' ? 'validée : son coût d’entrée se corrige' : 'brouillon') + '</span></span></label>').join('') : '<p class="gris">Aucune facture d’achat : importez d’abord la facture des marchandises.</p>';
     fenetre('lien', 'Rattacher à une facture d’achat', F[r.f].nom + ' · ' + r.num,
       alerte('attention', '<span class="propo" style="margin:0 6px 0 0">Recommandation</span>Le geste vient de la règle des frais d’approche ; son écran n’est écrit dans aucune règle.') +
       '<div class="lectures">' + lecture('HT du transport', eur(totaux(r).ht)) + lecture('TVA', eur(totaux(r).tva) + ', déductible comme celle d’un achat') + '</div>' +
@@ -584,7 +870,7 @@ span.gris{display:block}
   function histo(r, s, det) { r.histo.push({ d: AUJ, s: s, det: det }); }
   function importerAchat(r) {
     E.n += 1;
-    const a = { id: 'ax' + E.n, f: r.f, num: r.num, date: r.date, origine: 'recue', recue: r.id, etat: 'brouillon', frais: [], lignes: r.lignes.map(l => ({ lib: l.lib, q: l.q, pu: l.pu, ht: l.ht, taux: l.taux, tva: l.tva, produit: 'Nouveau produit : ' + l.lib.replace(/s\b/g, '') + ' (créé à la validation)' })) };
+    const a = { id: 'ax' + E.n, f: r.f, four: ({ dm: 'fo0', apd: 'fo1' })[r.f] || '', numF: r.num, num: null, date: r.date, val: null, src: 'recue', recue: r.id, etat: 'brouillon', piece: 'Reçue avec la facture électronique', par: 'S. Haddad', frais: [], lignes: r.lignes.map(l => ({ ref: l.ref, nouveau: true, lib: l.lib, q: l.q, pu: l.pu, ht: l.ht, taux: l.taux, tva: l.tva, produit: l.lib.replace(/s\b/g, '') })) };
     E.A.unshift(a); r.suite = { type: 'achat', id: a.id }; histo(r, 'Importée', 'Brouillon de facture d’achat');
     message('Brouillon de facture d’achat créé : il est dans l’onglet « Factures d’achat ».');
     rendre(true);
@@ -596,7 +882,7 @@ span.gris{display:block}
     r.statut = 'refusee'; histo(r, 'Refusée', 'statut 210 · ' + motif + ', ' + libMotif(motif) + (texte ? ' · « ' + texte + ' »' : ''));
     const af = r.suite && r.suite.type === 'frais' ? ach(r.suite.id) : null;
     if (af) { af.frais = af.frais.filter(x => x.recue !== r.id); r.suite = null; }
-    fermer(); message(af ? 'Facture refusée : ses frais d’approche sortent du brouillon ' + af.num + '.' : 'Facture refusée : le statut 210 est parti au fournisseur.'); rendre(true);
+    fermer(); message(af ? 'Facture refusée : ses frais d’approche sortent de l’achat ' + (af.num || af.numF) + '.' : 'Facture refusée : le statut 210 est parti au fournisseur.'); rendre(true);
   }
   function confirmerContestation(r) {
     const texte = document.getElementById('fe-texte').value.trim();
@@ -613,15 +899,21 @@ span.gris{display:block}
     if (!choix) { message('Choisissez l’achat des marchandises transportées.', 'warn'); return; }
     const a = ach(choix.value); const t = totaux(r);
     const apres = a.etat === 'validee';
-    a.frais.push({ recue: r.id, ht: t.ht, tva: t.tva, apres: apres }); r.suite = { type: 'frais', id: a.id }; histo(r, 'Importée', 'Frais d’approche de l’achat ' + a.num);
-    fermer(); message(apres ? 'Rattachée : ' + eur(t.ht) + ' HT corrigent le coût d’entrée de l’achat validé ' + a.num + '.' : 'Rattachée : ' + eur(t.ht) + ' HT entrent dans le coût du stock de ' + a.num + '.'); aller('achat', a.id);
+    a.frais.push({ recue: r.id, ht: t.ht, tva: t.tva, apres: apres }); r.suite = { type: 'frais', id: a.id }; histo(r, 'Importée', 'Frais d’approche de l’achat ' + (a.num || a.numF));
+    fermer(); message(apres ? 'Rattachée : ' + eur(t.ht) + ' HT corrigent le coût d’entrée de l’achat validé ' + a.num + '.' : 'Rattachée : ' + eur(t.ht) + ' HT entrent dans le coût du stock de l’achat ' + a.numF + '.'); aller('achat', a.id);
   }
   function validerAchat(a) {
     const r = a.recue ? rec(a.recue) : null;
     if (r && r.statut !== 'ouverte') { message(r.statut === 'refusee' ? 'La facture reçue est refusée : ce brouillon ne se valide jamais.' : 'La facture reçue est contestée : ce brouillon ne se valide pas tant qu’elle le reste.', 'warn'); return; }
-    a.etat = 'validee';
-    a.lignes.forEach(l => { l.produit = l.produit.replace(/^Nouveau produit : /, '').replace(/ \(créé à la validation\)$/, ''); });
-    message('Achat validé : ' + a.lignes.map(l => '+' + l.q + ' ' + l.produit).join(', ') + ' en stock.'); rendre(true);
+    ouvrirValidation(a);
+  }
+  function confirmerValidation(a) {
+    const r = a.recue ? rec(a.recue) : null;
+    if (a.etat === 'validee' || (r && r.statut !== 'ouverte')) { fermer(); return; }
+    E.seqAch += 1;
+    a.etat = 'validee'; a.val = AUJ; a.num = 'ACH-MTR-2027-' + String(E.seqAch).padStart(6, '0');
+    fermer();
+    message('Facture d’achat ' + a.num + ' validée : ' + a.lignes.map(l => '+' + l.q + ' ' + l.produit).join(', ') + ' en stock.'); rendre(true);
   }
 
   /* ---------- menu sur téléphone ---------- */
@@ -629,6 +921,12 @@ span.gris{display:block}
   function fermerMenu() { side.classList.remove('open'); document.body.classList.remove('nav-open'); }
 
   document.addEventListener('click', e => {
+    if (pop.childElementCount && !e.target.closest('#pop') && !e.target.closest('[data-act="lxcols"]')) fermerPop();
+    const tr = e.target.closest('.lx-t tbody tr[data-ouvrir]');
+    if (tr && !e.target.closest('button, a, input, select, textarea, label, [data-act]')) {
+      if (window.getSelection && String(window.getSelection()).length) return;
+      aller(tr.getAttribute('data-ouvrir') === 'ouvrir-recue' ? 'recue' : 'achat', tr.getAttribute('data-id')); return;
+    }
     const a = e.target.closest('[data-act], [data-a]');
     if (!a) return;
     const act = a.getAttribute('data-act'); const id = a.getAttribute('data-id');
@@ -647,9 +945,9 @@ span.gris{display:block}
     }
     if (a.disabled) return;
     e.preventDefault();
+    if (lxGeste(act, a.dataset, a)) return;
     switch (act) {
       case 'onglet': aller(id); break;
-      case 'filtre': vue.filtre = id; rendre(true); break;
       case 'charges': aller('charges'); break;
       case 'ouvrir-recue': aller('recue', id); break;
       case 'ouvrir-achat': aller('achat', id); break;
@@ -665,20 +963,38 @@ span.gris{display:block}
       case 'confirmer-charge': confirmerCharge(rec(id)); break;
       case 'confirmer-rattachement': confirmerRattachement(rec(id)); break;
       case 'valider-achat': validerAchat(ach(id)); break;
+      case 'confirmer-validation': confirmerValidation(ach(id)); break;
       case 'fermer': fermer(); break;
       case 'hors': message('Hors de cet essai.', 'warn'); break;
-      case 'reset': E = etatInitial(); fermer(); aller('recues', null, 'toutes'); message('Essai remis à zéro.'); break;
+      case 'reset': E = etatInitial(); Object.keys(LX).forEach(k => { delete LX[k]; }); fermer(); fermerPop(); aller('recues'); message('Essai remis à zéro.'); break;
       case 'remarques': ouvrirRemarques(); break;
       case 'envoyer-remarque': envoyerRemarque(); break;
       default: break;
     }
   });
   document.addEventListener('keydown', e => {
-    if (e.key === 'Escape') { if (hote.innerHTML) fermer(); else fermerMenu(); return; }
+    if (e.key === 'Escape') { if (pop.childElementCount) fermerPop(); else if (hote.innerHTML) fermer(); else fermerMenu(); return; }
+    const saisie = e.target.matches && e.target.matches('input, select, textarea, [contenteditable]');
+    if (!saisie && !hote.innerHTML && !e.ctrlKey && !e.metaKey && !e.altKey && (vue.v === 'achats' || vue.v === 'recues')) {
+      if (e.key === '/') { const q = main.querySelector('input[data-i="lxq"]'); if (q) { e.preventDefault(); q.focus(); } return; }
+      if ((e.key === 'n' || e.key === 'N') && vue.v === 'achats') { e.preventDefault(); message('Hors de cet essai.', 'warn'); return; }
+    }
     if ((e.key === 'Enter' || e.key === ' ') && e.target.matches && e.target.matches('tr.clic')) { e.preventDefault(); e.target.click(); }
   });
+  document.addEventListener('input', e => {
+    const el = e.target;
+    if (el.getAttribute && el.getAttribute('data-i') === 'lxq' && lxDerniere) { lxDerniere.r.q = el.value; lxMaj(true); }
+  });
   document.addEventListener('change', e => {
-    const el = e.target; const k = el.getAttribute && el.getAttribute('data-chg');
+    const el = e.target; const dc = el.getAttribute && el.getAttribute('data-c');
+    if (dc && lxDerniere) {
+      const r = lxDerniere.r;
+      if (dc === 'lxs') { r[el.getAttribute('data-k')] = el.value; r.p = 1; rendre(true); }
+      else if (dc === 'lxper') { r.n = el.value; r.p = 1; rendre(true); }
+      else if (dc === 'lxcol') { r.cols[el.getAttribute('data-k')] = el.checked; lxMaj(false); }
+      return;
+    }
+    const k = el.getAttribute && el.getAttribute('data-chg');
     if (!k || vue.v !== 'charge') return;
     const c = chg(vue.id); if (!c || c.etat === 'validee') return;
     const i = Number(el.getAttribute('data-i'));

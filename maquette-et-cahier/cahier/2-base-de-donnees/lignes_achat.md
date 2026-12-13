@@ -5,7 +5,7 @@
 - Nom dans le code existant : `lignes_achat`
 - Migration existante : `database/migrations/2026_10_07_100002_create_lignes_achat_table.php`
 - État : à changer
-- Ce qui change : montants en centimes, taux et remise en centièmes de point ; une ligne est un produit, un lot d'occasion ou un objet du livre (cahier, partie 4 du 6 décembre 2026)
+- Ce qui change : montants en centimes, taux et remise en centièmes de point ; une ligne est un produit, un lot d'occasion ou un objet du livre (cahier, partie 4 du 6 décembre 2026) ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35)
 - Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `lignes_achat`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : LigneAchat · BelongsToEtablissement
-- État : à changer : montants en centimes, taux et remise en centièmes de point ; une ligne est un produit, un lot d'occasion ou un objet du livre (cahier, partie 4 du 6 décembre 2026)
+- État : à changer : montants en centimes, taux et remise en centièmes de point ; une ligne est un produit, un lot d'occasion ou un objet du livre (cahier, partie 4 du 6 décembre 2026) ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,8 @@
 | `description` | varchar(255) | non | — |  |
 | `reference` | varchar(60) | oui | — |  |
 | `quantite` | integer | non | — |  |
+| `unite_nom` | varchar(50) | oui | — | nom de l'unité du produit, recopié à l'enregistrement de la ligne, figé ; vide : « unité » |
+| `unite_code` | varchar(3) | oui | — | code de l'unité (BT-130 de la facture électronique), recopié du produit à l'enregistrement de la ligne, figé ; vide : C62 (« unité »), le code d'une ligne de service ou de débours |
 | `prix_unitaire_ht` | bigint | non | — | millionièmes d'euro, précision à trancher (voir « Écarts sans décision ») ; était decimal(18,6) |
 | `taux_tva` | smallint | non | — | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
 | `remise_pourcentage` | smallint | non | 0 | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
@@ -51,6 +53,7 @@
   - `lignes_achat_type_connu` : `type IN ('produit', 'lot_occasion', 'objet_occasion')`
   - `lignes_achat_lot` : `type <> 'lot_occasion' OR (quantite = 1 AND produit_id IS NULL AND reference IS NULL AND nouveau_produit IS NULL)`
   - `lignes_achat_objet` : `(type = 'objet_occasion') = (objet_rachete_id IS NOT NULL) AND (type <> 'objet_occasion' OR taux_tva = 0)`
+  - `lignes_achat_unite_code_lisible` : `unite_code IS NULL OR unite_code IN ('C62', 'H87', 'PR', 'SET', 'DZN', 'XBX', 'XPK', 'XBO', 'XRO', 'XSA')`
 - Déclencheurs : 
   - `lignes_achat_stock_coherent`
 - Seule une ligne produit fait entrer du stock à la validation ; l'objet d'occasion entre une fois, par son inscription au livre (RG-OCC-01).

@@ -5,14 +5,14 @@
 - Nom dans le code existant : `periodes_activite`
 - Migration existante : `database/migrations/2026_10_02_100004_create_periodes_activite_table.php`
 - État : à changer
-- Ce qui change : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société
+- Ce qui change : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47)
 
 ## Description
 
 - Ancien nom : `periodes_activite`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : PeriodeActivite, sans scope (lue par les clôtures, établissement explicite)
-- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société
+- État : à changer : societe_id s'ajoute ; ouverte_par et fermee_par deviennent des clés composées vers un compte de la même société ; étude de la partie 19 : la cession, unique par établissement, porte la fin de la sortie du stock et la valeur HT sortie (D6, M19.47)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -26,20 +26,26 @@
 | `ouverte_par_nom` | varchar(255) | oui | — |  |
 | `fermee_par` | bigint | oui | — |  |
 | `fermee_par_nom` | varchar(255) | oui | — |  |
+| `cession_terminee_le` | timestamptz | oui | — | pour une période close pour cession : fin de la sortie du stock par la tâche ; vide pendant « Cession en cours » |
+| `valeur_stock_cede_ht` | bigint | oui | — | centimes : valeur HT au coût moyen du stock sorti à la cession, posée une fois par la tâche ; ne se montre qu'au propriétaire (`achats-et-stock.md`, « Isolation du stock avancé ») |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
 - Unicités : 
   - periodes_activite_une_ouverte : (etablissement_id) où fin IS NULL
+  - periodes_activite_une_cession : (etablissement_id) où motif_fin = 'cession'
 - Clés étrangères : 
   - (societe_id, etablissement_id) → etablissements (societe_id, id)
   - (societe_id, ouverte_par) → users (societe_id, id)
   - (societe_id, fermee_par) → users (societe_id, id)
-- Contraintes : aucune
+- Contraintes : 
+  - `periodes_activite_cession_terminee` : `(cession_terminee_le IS NULL AND valeur_stock_cede_ht IS NULL) OR (motif_fin = 'cession' AND fin IS NOT NULL AND cession_terminee_le IS NOT NULL AND valeur_stock_cede_ht IS NOT NULL AND valeur_stock_cede_ht >= 0)`
 - Déclencheurs : 
   - `periodes_activite_sans_suppression_delete`
   - `periodes_activite_sans_suppression_truncate`
+  - `periodes_activite_cession_terminee_le_figee`
 - ouverte_par et fermee_par sont des clés composées vers un compte de la société de l'établissement : la ligne porte societe_id, celle de son établissement, que tient la clé (societe_id, etablissement_id) ; la base refuse ainsi le compte d'une autre société. Seuls le propriétaire et les administrateurs de la société ouvrent et ferment une période ; « Comptes cités » vérifie chaque nuit que le compte n'est pas un expert-comptable et qu'un compte de membre l'est de cet établissement.
+- Une cession pose motif_fin cession sur la dernière période de l'établissement, fermée par elle ou déjà fermée ; periodes_activite_une_cession la rend unique, ce qui protège la cession d'un second envoi ; la tâche qui sort le stock, filtrée explicitement par l'établissement, écrit ses mouvements (source periode_activite), puis cession_terminee_le et valeur_stock_cede_ht dans la même transaction ; une erreur annule toute la sortie, que la tâche reprend du début (étude de la partie 19, D6, M19.47).
 
 ## Contrôle de la nuit
 

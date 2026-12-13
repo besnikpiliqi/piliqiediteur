@@ -13,9 +13,9 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | [`clotures_periodes`](clotures_periodes.md) | Établissement | nouvelle | La clôture mensuelle ou d'exercice d'un établissement, qui additionne ses tickets Z enregistrés. |
 | [`archives_fiscales`](archives_fiscales.md) | Établissement | nouvelle | L'archive signée d'une clôture d'exercice ou finale, téléchargeable. |
 | [`devis`](devis.md) | Établissement | à changer | montants en centimes, dont le prix du devis de dépannage |
-| [`lignes_devis`](lignes_devis.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point |
+| [`lignes_devis`](lignes_devis.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35) |
 | [`factures`](factures.md) | Établissement | à changer | totaux en centimes ; la facture née d'un ticket transformé désigne ce ticket (G1) |
-| [`lignes_facture`](lignes_facture.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; la ligne sur la marge garde sa marge, sa TVA et son taux (cahier, partie 4 du 6 décembre 2026 ; S10) |
+| [`lignes_facture`](lignes_facture.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; la ligne sur la marge garde sa marge, sa TVA et son taux (cahier, partie 4 du 6 décembre 2026 ; S10) ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35) |
 | [`preuves_operation`](preuves_operation.md) | Établissement | à changer | PreuveOperation · BelongsToEtablissement |
 | [`bordereaux_detaxe`](bordereaux_detaxe.md) | Établissement | existe | BordereauDetaxe · BelongsToEtablissement |
 | [`visas_detaxe`](visas_detaxe.md) | Établissement | à changer | VisaDetaxe · BelongsToEtablissement |
@@ -26,7 +26,7 @@ Tickets, factures, devis, avoirs, paiements et clôtures, tous d'un établisseme
 | [`paiement_allocations`](paiement_allocations.md) | Établissement | à changer | montant en centimes |
 | [`lignes_recu_paiement`](lignes_recu_paiement.md) | Établissement | à changer | montants en centimes |
 | [`avoirs`](avoirs.md) | Établissement | à changer | totaux en centimes ; l'avoir d'annulation d'un ticket transformé en facture désigne ce ticket (G1) |
-| [`lignes_avoir`](lignes_avoir.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; un avoir rend la marge de sa ligne (S10) |
+| [`lignes_avoir`](lignes_avoir.md) | Établissement | à changer | montants en centimes, taux et remise en centièmes de point ; un avoir rend la marge de sa ligne (S10) ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35) |
 | [`avoir_allocations`](avoir_allocations.md) | Établissement | à changer | montant en centimes ; le crédit de l'avoir d'annulation d'un ticket transformé ne s'impute que sur la facture née de ce ticket (G1) |
 | [`paniers_caisse`](paniers_caisse.md) | Établissement | existe | PanierCaisse · BelongsToEtablissement |
 | [`envois_documents`](envois_documents.md) | Établissement | à changer | l'unicité d'une relance se limite à l'établissement (protocole, point 2) |

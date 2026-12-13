@@ -4,8 +4,8 @@ Les clients, les produits et les services sont d'un établissement ; les fournis
 
 | Table | Niveau | État | Rôle |
 | --- | --- | --- | --- |
-| [`clients`](clients.md) | Établissement | existe | Client · BelongsToEtablissement |
+| [`clients`](clients.md) | Établissement | à changer | Client · BelongsToEtablissement |
 | [`fournisseurs`](fournisseurs.md) | Société | à changer | la garde des établissements ouverts à l'expert-comptable disparaît ; fournisseurs_jamais_ecrits_par_un_comptable refuse toute écriture d'un compte d'un cabinet ou d'un expert-comptable déclaré (RG-M18-07) |
-| [`produits`](produits.md) | Établissement | à changer | montants en centimes, coût moyen en dix-millièmes d'euro (S149), taux en centièmes de point ; origine, objet racheté et régime de TVA (cahier, partie 4 du 6 décembre 2026 ; S85, S51) |
-| [`services`](services.md) | Établissement | à changer | prix en centimes, taux en centièmes de point |
+| [`produits`](produits.md) | Établissement | à changer | montants en centimes, coût moyen en dix-millièmes d'euro (S149), taux en centièmes de point ; origine, objet racheté et régime de TVA (cahier, partie 4 du 6 décembre 2026 ; S85, S51) ; étude de la partie 19 : catégorie, unité de vente, quantité nette et unité de mesure des étiquettes, date du dernier comptage, index du rappel d'inventaire et de la cession (M19.45, M19.49, M19.50 ; Q19.1, option recommandée) |
+| [`services`](services.md) | Établissement | à changer | prix en centimes, taux en centièmes de point ; étude de la partie 19 : catégorie de l'établissement (M19.33, M19.50) |
 | [`consultations_vies`](consultations_vies.md) | Établissement | existe | ConsultationVies · BelongsToEtablissement |

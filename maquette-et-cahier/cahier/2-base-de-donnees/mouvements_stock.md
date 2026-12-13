@@ -5,7 +5,7 @@
 - Nom dans le code existant : `mouvements_stock`
 - Migration existante : `database/migrations/2026_10_02_200004_create_mouvements_stock_table.php`
 - État : à changer
-- Ce qui change : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6)
+- Ce qui change : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6) ; étude de la partie 19 : la fiche de stock (comptage, casse, transfert) et la période d'activité close pour cession justifient un mouvement (M19.51)
 - Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `mouvements_stock`
 - Niveau : Établissement · portée `ETABLISSEMENT`
 - Modèle et scope : MouvementStock · BelongsToEtablissement
-- État : à changer : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6)
+- État : à changer : coût en dix-millièmes d'euro ; une seule entrée par objet du livre (RG-OCC-01) ; nouvelle garde d'auteur ; aucun mouvement pour l'avoir d'annulation ni la facture d'un ticket transformé (G1) ; déclaration en douane et facture de frais justifient la seule correction du coût d'un achat (G6) ; étude de la partie 19 : la fiche de stock (comptage, casse, transfert) et la période d'activité close pour cession justifient un mouvement (M19.51)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -53,6 +53,8 @@
 - Décision du 7 décembre 2026 : mouvements_stock_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
 - source_type et source_id désignent le document de l'établissement qui justifie le mouvement : facture d'achat validée, inventaire d'ouverture, vente, avoir, avoir fournisseur, mention de correction du livre (S47), déclaration en douane d'une importation (portée par sa facture d'achat) et facture de frais rattachée à un achat (`frais_approche_achat`), ces deux dernières pour la seule correction du coût de cet achat, sans quantité (G6) ; mouvements_stock_justifies le vérifie.
 - mouvements_stock_justifies refuse tout mouvement justifié par l'avoir d'annulation d'un ticket transformé en facture (`avoirs.ticket_annule_id` rempli) ou par la facture née de cette transformation (`factures.ticket_transforme_id` rempli), la marchandise n'étant pas revenue (G1, `achats-et-stock.md`).
+- Étude de la partie 19 (M19.51) : mouvements_stock_justifies accepte aussi une fiche de stock validée de l'établissement (nom polymorphe fiche_stock), un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide, de type ajustement_comptage (écart d'un comptage), sortie_casse, sortie_transfert ou entree_transfert, et la période d'activité de l'établissement close pour cession (nom polymorphe periode_activite), de type sortie_cession, un mouvement par produit dont le stock n'est pas nul, au coût moyen, une quantité négative sortant à 0 € ; il refuse un mouvement d'une fiche en brouillon, un mouvement d'un objet d'occasion venu d'un comptage ou d'un transfert, et une seconde sortie de cession d'un même produit.
+- Index (`developpement.md`, « Vitesse ») : (etablissement_id, produit_id, survenu_le), sur lequel se lit la quantité du livre d'un produit à l'instant d'une ligne de comptage.
 
 ## Contrôle de la nuit
 

@@ -844,6 +844,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise. Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le fichier d'un import est un fichier reçu : contrôlé (CSV au modèle, type lu dans son contenu, antivirus), son empreinte gardée ; celui d'un inventaire d'ouverture appliqué se garde dix ans avec l'inventaire ; tout autre s'efface trente jours après l'abandon ou l'application de l'import, son nom, son empreinte et ses comptes restant (R303, R304). Les pièces d'une fiche de stock (constat, récépissé de plainte, attestation d'un don) sont des fichiers reçus, gardés dix ans (R300, R301). »
+- **Règles, à compléter par :** « `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
 ## D1 · Caisse sécurisée : qui y est tenu
 
 **Question.** Quelles entreprises la loi oblige-t-elle à utiliser une caisse sécurisée, et lesquelles PILIQI y soumet-il ?
@@ -3707,6 +3713,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 4, repère D6 de `etudes/partie-04.md`), complétée le 13/12/2026 de l'anonymisation, de sa durée de trois ans et de l'autorisation d'exporter la liste (Q4.5, Q4.6 et C1, option recommandée). Règles écrites. Maquette à mettre à jour (N4.5, E4.2, E4.3). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, nouveau point :** « Un client importé garde son origine (date, fichier) et la source déclarée ; l'import d'un fichier venu d'une autre entreprise rappelle l'information des personnes dans le mois en nommant cette source (RGPD, art. 14) et exige « J'ai lu » ; le fichier s'efface trente jours après l'abandon ou l'application de l'import (R304). »
+- **Règles, à compléter par :** « `catalogue.md` (« Import »), `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
 ## R47 · Fiche d'un fournisseur : SIREN, SIRET, n° de TVA, reconnaissance d'une facture reçue
 
 **Question.** Quels identifiants porte la fiche d'un fournisseur, et comment PILIQI rattache-t-il une facture électronique reçue à la bonne fiche ?
@@ -3835,6 +3847,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 10/12/2026 (étude de complétude de la partie 5, repère D1 de `etudes/partie-05.md`). Règles à compléter. Maquette à mettre à jour (E5.5, F5.17). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, nouveau point :** « Une sortie de casse, de perte, de vol, de don, de transfert ou de manquant de comptage se fait au coût moyen du moment, qui ne change pas ; un surplus de comptage entre au coût moyen du produit, à 0 € sans coût moyen ; l'entrée d'un transfert entre au coût recopié de son bon, comme un achat (R300, R302, R306). La TVA déduite moyenne de l'unité se tient comme le coût moyen, sur les mêmes mouvements et avec le même arrondi (R300). »
+- **Règles, à compléter par :** « `achats-et-stock.md` (« Comptage, casse et don », « Transfert entre établissements de la société »). »
+- **Ce sur quoi repose la décision, à compléter par :** « PCG, art. 213-30 (les pertes et gaspillages sont exclus du coût) et 213-34 (recueil de l'ANC, version du 1er janvier 2025) : lus par l'étude de la partie 19, non relus ici. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
 ## R51 · Inventaire de fin d'exercice, état du stock à une date, dépréciation
 
 **Question.** Que PILIQI doit-il donner à la société pour l'inventaire de fin d'exercice, et qui fixe une dépréciation ?
@@ -3879,6 +3898,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `comptabilite.md` (« Travaux d'inventaire »). »
 - **Ce sur quoi repose la décision, à compléter par :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : comptes `37`, `397` et `6037` « Variation des stocks de marchandises » du plan de comptes, lus le 12/12/2026. »
 - **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
+
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, point 4, à remplacer par :** « L'état dit « Quantités du grand livre, sans comptage » tant que l'établissement n'a pas de fiche de comptage validée à cette date ; sinon « Dernier inventaire complet le JJ/MM/AAAA ; N produits comptés depuis. », ou « Aucun inventaire complet ; N produits comptés. » s'il n'y a eu que des comptages partiels (R302). Il se regroupe à la demande par catégorie (PCG, art. 214-22). »
+- **Règles, à compléter par :** « `achats-et-stock.md` (« Comptage, casse et don »). »
+- **Ce sur quoi repose la décision, à compléter par :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 123-12 et R. 123-177 (« Les données d'inventaire sont conservées dans les conditions prévues à l'article L. 123-22 et organisées de manière à justifier le contenu et le mode d'évaluation de chacun des postes du bilan »). PCG, art. 214-22 : lu par l'étude de la partie 19, non relu ici. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
 
 ## R52 · Valider une facture d'achat : ce qui est exigé, ce qui s'aide, la facture reçue refusée
 
@@ -6812,6 +6838,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (N11.4 de la partie 11, à la demande de l'éditeur du 12/12/2026). Règles écrites le 13/12/2026. Maquette : N11.4 gardé ; N11.9 à mettre à jour. Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, nouveau point :** « Les fiches de casse, de comptage et de transfert ne font aucune écriture de stock : la variation de la clôture les constate. Seule la TVA à reverser d'une fiche fait une écriture, au journal `AC` de son établissement, à la date de la fiche : `607` au débit, `44574` au crédit (R300). »
+- **Règles, à compléter par :** « `comptabilite.md` (« Écritures générées »). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
 ## R173 · Qui tient la comptabilité de la société : le propriétaire et son expert-comptable, déclaré ou cabinet lié
 
 **Question.** Qui saisit, valide, clôture, arrête les comptes et produit le FEC d'un exercice « Tenue dans PILIQI » ; le cabinet lié a-t-il les droits de l'expert-comptable déclaré (Q11.2 de `etudes/partie-11.md`, points de N11.12) ?
@@ -7579,6 +7611,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-16.md`, étude de complétude de la partie 16). Règles écrites le 13/12/2026. Base à compléter (deux types dans la liste datée des types de charge). Maquette à mettre à jour (« Factures reçues » de la partie 9, R16.3, N16.1). Réponse d'un professionnel : en attente.
 
+**Complément du 13/12/2026 (étude de la partie 19).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le vol de matières premières ou de biens de frais généraux, dont la TVA déduite se reverse aussi, n'a pas de fiche dans PILIQI : qui tient la comptabilité le régularise par une écriture saisie et le porte lui-même en ligne 15 de la CA3, PILIQI ne le calculant pas (M19.21 de l'étude de la partie 19). »
+- **Règles, à compléter par :** « `achats-et-stock.md` (« Limites »). »
+- **Ce sur quoi repose la décision, à compléter par :** « CGI, annexe II, édition de codes.droit.org (dernière modification du 29/07/2026), lue le 13/12/2026 : art. 207, VI (reversement de la taxe des marchandises disparues, avant le 25 du mois qui suit l'événement). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 19). »
+
 ## R244 · Brouillard, équilibre et validation d'une écriture saisie
 
 **Question.** Un brouillard peut-il s'enregistrer déséquilibré, et qu'exige la validation d'une écriture saisie (D5 de `etudes/partie-16.md`) ?
@@ -8308,6 +8347,371 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (Q18.6 de `etudes/partie-18.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 18). Règles écrites le 13/12/2026. Base complétée (`documents_remis`, `echeances_dossier`). Maquette à mettre à jour (R18.1). Réponse d'un professionnel : en attente.
 
+## R300 · Casse, perte, vol, péremption et démarque inconnue : la fiche de casse et la TVA déduite à reverser
+
+**Question.** Quand une marchandise suivie en stock disparaît (cassée, périmée, perdue, volée, manquante au comptage), que doit faire la fiche de stock, et quelle TVA déduite PILIQI fait-il reverser (D1 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Toute sortie à la main passe par une fiche de casse, ou par le manquant d'une fiche de comptage, numérotée à sa validation ; la marchandise sort au coût moyen du moment, qui ne change pas.
+- La fiche de casse a un motif d'une liste fermée : « Destruction » (avec sa raison : accident, périmé, abîmé ou invendable, impropre à la consommation, rappel du fabricant, remis à une filière de recyclage), « Perte », « Vol » (référence de la plainte et récépissé, ou « Pas de plainte ») ou « Don » (R301). Une ligne ne sort jamais plus que le stock du livre à la validation. Une destruction accidentelle exige sa pièce (constat, déclaration de sinistre, photographies).
+- Une destruction justifiée, un vol avec plainte et un don à un bénéficiaire admis (R301) ne reversent aucune TVA. Une perte, un vol sans plainte et un manquant de comptage qui n'est pas noté « Démarque inconnue » reversent la TVA déduite des unités sorties.
+- « Démarque inconnue » ne vaut que pour le manquant d'une fiche de comptage d'un établissement qui vend au détail, sans plainte ; l'écran rappelle que la dispense ne vaut que dans les proportions habituelles et montre la démarque des douze derniers mois.
+- La TVA à reverser d'une ligne est les unités sorties × la TVA déduite moyenne de l'unité, arrondie au centime une fois, à la validation, en centimes entiers, et ne se recalcule jamais ; la TVA déduite moyenne se tient comme le coût moyen (entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; objet sur la marge ou entré par le livre de police : rien). Chaque ligne d'inventaire d'ouverture porte ce taux, proposé au taux du produit, 0 % en franchise en base, en activité exonérée et pour un objet sur la marge ; pour une activité reprise, c'est la TVA que le cédant a déduite.
+- Le reversement va en ligne 15 de la CA3 de la période de la date de la fiche ; si cette période est déjà déclarée, en ligne 15 de la CA3 en cours, avec la mention « Régularisation de [mois] : TVA déduite à reverser, fiche [numéro], [montant] € » au cadre réservé à la correspondance.
+- L'écriture : `607` au débit, `44574` au crédit, au journal `AC` de l'établissement, à la date de la fiche ; la sortie du stock n'a pas d'écriture, la variation du stock de la clôture la constate.
+- Détruire un invendu non alimentaire neuf ou une denrée encore consommable avertit sans refuser : la loi demande d'abord le don, le réemploi ou le recyclage.
+
+**Pourquoi**
+
+- « Le montant de la taxe dont la déduction a déjà été opérée doit être reversé dans les cas suivants : 1° Lorsque les marchandises ont disparu » ; « Ce reversement doit être opéré avant le 25 du mois qui suit celui au cours duquel l'événement qui motive le reversement est intervenu. Toutefois, ces reversements ne sont pas exigés lorsque les biens ont été détruits avant toute utilisation ou cession, ou volés, et qu'il est justifié de cette destruction ou de ce vol » (CGI, ann. II, art. 207, VI).
+- La doctrine admet la destruction justifiée, le vol justifié par une plainte et la démarque inconnue des commerces de détail dans les proportions habituelles ; le reversement porte sur la taxe initialement déduite et se porte sur une ligne particulière de la déclaration de la période de l'événement (BOI-TVA-DED-60-30).
+- La notice de la CA3 met en ligne 15 « le reversement de la taxe déductible en application de l'article 207 de l'annexe II au CGI », et une déduction opérée à tort s'y explique au cadre réservé à la correspondance.
+- Le bénéficiaire d'une transmission d'universalité « est réputé continuer la personne du cédant, notamment à raison des régularisations de la taxe déduite par ce dernier » (CGI, art. 257 bis).
+- Les distributeurs alimentaires ne peuvent rendre délibérément impropres à la consommation des invendus encore consommables (C. env., L. 541-15-5) ; les invendus non alimentaires neufs se réemploient, se donnent, se réutilisent ou se recyclent, sous peine d'une amende administrative jusqu'à 15 000 € pour une personne morale (L. 541-15-8, I et III).
+
+**Ce que PILIQI fait**
+
+1. La fiche de casse et la validation du comptage (N19.3, N19.4) appliquent ces motifs ; la base refuse un motif ou une raison hors de la liste, un vol sans plainte ni « Pas de plainte », une destruction accidentelle sans pièce et la démarque inconnue sur une fiche de casse.
+2. La TVA à reverser de chaque ligne et de la fiche se fige à la validation ; une erreur se corrige par une nouvelle fiche.
+3. `totaux_ajustements_stock_jour` compte, par jour, nature et motif, les quantités, la valeur HT et la TVA à reverser ; la CA3 et la démarque des douze derniers mois les lisent.
+4. Qui ne voit pas la valeur du stock ne voit ni le coût ni la TVA d'une fiche.
+5. Règles : `achats-et-stock.md` (« Comptage, casse et don », et le taux de TVA déduite d'une ligne d'inventaire d'ouverture), `declaration-de-tva.md` (ligne 15), `comptabilite.md` (écritures générées), `developpement.md` (« Vitesse »), `paiements-et-avoirs.md` (jetons).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe II, édition de codes.droit.org (dernière modification du 29/07/2026), lue le 13/12/2026 (https://codes.droit.org/payloads/Code%20g%C3%A9n%C3%A9ral%20des%20imp%C3%B4ts%2C%20annexe%20II.xml) : art. 207, III et VI (rédaction du décret n° 2022-1033).
+- Notice de la CA3 de 2026, n° 50449#29 (3310-CA3-SD), lue le 13/12/2026 (https://www.impots.gouv.fr/sites/default/files/formulaires/3310-ca3-sd/2026/3310-ca3-sd_5426.pdf) : ligne 15.
+- BOI-TVA-DED-60-30-20200826, § 20, 30, 40, 50, 110, 120 et 140 : lu le 13/12/2026 en résumé de l'outil de lecture, avec de courtes citations ; à relire en entier.
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 257 bis.
+- Code de l'environnement, édition de codes.droit.org (dernière modification du 26/11/2026), lu le 13/12/2026 : L. 541-15-5, L. 541-15-8 (rédaction de la loi n° 2021-1104).
+- PCG, art. 213-30 et 213-34 (recueil de l'ANC, version du 1er janvier 2025) : lus par l'étude de la partie 19, non relus ici.
+
+**Questions au professionnel**
+
+- La fiche de casse et sa pièce suffisent-elles à prouver une destruction volontaire, sans procès-verbal ni huissier ?
+- La TVA déduite moyenne, tenue comme le coût moyen, est-elle une base acceptée du reversement ?
+- Le compte `607` est-il le bon débit de la TVA reversée ?
+- À partir de quelle part de son chiffre d'affaires un détaillant doit-il cesser de se dire en démarque inconnue ?
+- Une fiche datée d'une période déjà déclarée va-t-elle bien en ligne 15 de la CA3 en cours, plutôt que dans une rectificative ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-19.md` ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`fiches_stock`, `lignes_fiche_stock`, `pieces_fiche_stock`, `totaux_ajustements_stock_jour`, `lignes_inventaire_ouverture`, `mouvements_stock`). Maquette à mettre à jour (N19.3, N19.4, E19.4). Réponse d'un professionnel : en attente.
+
+## R301 · Don d'invendus : sans TVA à reverser, sur attestation du bénéficiaire
+
+**Question.** Comment une société qui donne ses invendus le note-t-elle dans PILIQI, et quand la TVA déduite reste-t-elle acquise (D2 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le don est un motif de la fiche de casse. Il demande le nom du bénéficiaire et son type : « Association ou fondation reconnue d'utilité publique », « Banque alimentaire », « Autre bénéficiaire ».
+- Pour les deux premiers types, aucune TVA ne se reverse ; la fiche attend l'attestation du bénéficiaire, que l'« À faire » de l'établissement rappelle tant qu'elle manque ; une attestation annuelle peut se joindre à plusieurs fiches. Pour « Autre bénéficiaire », la TVA déduite se reverse comme une perte (R300).
+- Douze mois après la validation, un don sans attestation passe dans l'« À faire » de qui tient la comptabilité ; PILIQI ne reverse rien de lui-même, la fiche validée ne changeant plus.
+- La fiche montre le coût des unités données au coût moyen, valeur du don en nature pour la réduction d'impôt, que PILIQI ne calcule pas.
+- Une denrée impropre à la consommation ne se donne pas : elle se détruit.
+
+**Pourquoi**
+
+- « Une régularisation de la taxe initialement déduite et grevant un bien n'est pas opérée pour les invendus alimentaires et non alimentaires neufs qui ont été donnés aux associations reconnues d'utilité publique présentant un intérêt général de caractère humanitaire, éducatif, social ou charitable » (CGI, art. 273 septies D) ; la doctrine l'admet aussi pour les banques alimentaires (BOI-TVA-DED-60-30, § 70 et la suite).
+- Le bénéficiaire établit une attestation en deux exemplaires (nom, adresse et objet ; date et numéro du décret de reconnaissance d'utilité publique ; nom et adresse du donateur ; inventaire de la date du don, de la nature et de la quantité des biens), qui « peut être établie au titre d'une pluralité de dons effectués par un même donateur perçus sur une période n'excédant pas une année civile », et que le donateur conserve (CGI, ann. III, art. 84 B).
+- « Lorsque les versements […] sont effectués sous forme de dons en nature, leur valorisation est effectuée au coût de revient du bien donné » ; la réduction est retenue dans la limite de 20 000 € ou de 5 pour mille du chiffre d'affaires (CGI, art. 238 bis, 1).
+- Le don des invendus passe avant leur destruction (C. env., L. 541-15-5 et L. 541-15-8) ; les commerces de détail alimentaires au-delà du seuil de surface proposent une convention de don à une association habilitée (L. 541-15-6).
+
+**Ce que PILIQI fait**
+
+1. La fiche de casse « Don » (N19.4) : bénéficiaire, type, lignes, coût au coût moyen, attestation jointe, fichier reçu.
+2. L'« À faire » de l'établissement et celui de qui tient la comptabilité (E19.5).
+3. `totaux_ajustements_stock_jour` compte les dons à part ; un index partiel des dons sans attestation nourrit l'« À faire ».
+4. Règles : `achats-et-stock.md` (« Comptage, casse et don »), `tableau-de-bord.md` (« À faire »), `emails-audit-fichiers.md` (« Fichiers reçus »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 273 septies D (rédaction de la loi n° 2020-105, art. 36) et 238 bis, 1 (rédaction de la loi n° 2026-602 du 08/07/2026, art. 3).
+- CGI, annexe III, édition de codes.droit.org (dernière modification du 23/11/2026), lue le 13/12/2026 (https://codes.droit.org/payloads/Code%20g%C3%A9n%C3%A9ral%20des%20imp%C3%B4ts%2C%20annexe%20III.xml) : art. 84 B.
+- Code de l'environnement, édition du 26/11/2026, lu le 13/12/2026 : L. 541-15-5, L. 541-15-6, L. 541-15-8.
+- BOI-TVA-DED-60-30-20200826, § 70 et le texte qui le suit : lu le 13/12/2026 en résumé de l'outil de lecture ; à relire en entier.
+
+**Questions au professionnel**
+
+- Une attestation reçue après la déclaration du mois du don suffit-elle, sans régularisation provisoire ?
+- Le don à une association habilitée qui n'est pas reconnue d'utilité publique (une épicerie solidaire) reverse-t-il toujours la TVA ?
+- Le coût moyen du stock est-il le coût de revient qu'attend la réduction d'impôt ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-19.md` ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`fiches_stock`, `pieces_fiche_stock`, `totaux_ajustements_stock_jour`). Maquette à mettre à jour (N19.4, E19.5). Réponse d'un professionnel : en attente.
+
+## R302 · Comptage : inventaire complet et comptage partiel, rappel annuel, conservation
+
+**Question.** Comment l'établissement compte-t-il son stock pour l'inventaire annuel et en cours d'année, et que garde PILIQI (D3 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Une fiche de comptage est un inventaire complet (tous les produits suivis en stock de l'établissement) ou un comptage partiel (une catégorie, une zone, des produits choisis).
+- Chaque ligne garde la quantité comptée, son auteur et l'instant de sa dernière saisie ; la quantité du livre se lit à cet instant, et l'écart se fige à la validation. Plusieurs comptes comptent la même fiche en même temps ; chaque ajout s'additionne à sa ligne, sans écraser un autre.
+- Qui compte ne voit pas la quantité du livre, sauf si la fiche le permet ; qui valide voit l'écart de chaque ligne.
+- À la validation d'un inventaire complet, chaque produit non compté reçoit « Compter à 0 » ou « Garder la quantité du livre ». Un écart au-delà de 10 % de la quantité du livre ou de 50 € au coût moyen demande une note. Un surplus entre au coût moyen, sans TVA.
+- L'« À faire » de l'établissement rappelle l'inventaire onze mois après le dernier inventaire complet validé (ou après la première entrée en stock sans lui), urgent passé douze mois.
+- L'état du stock à une date dit « Quantités du grand livre, sans comptage » sans fiche validée ; sinon la date du dernier inventaire complet et le nombre de produits comptés depuis ; il se regroupe à la demande par catégorie.
+- Les fiches, leurs lignes, leurs pièces et leurs événements se gardent dix ans ; une fiche validée ne change plus.
+
+**Pourquoi**
+
+- Tout commerçant « doit contrôler par inventaire, au moins une fois tous les douze mois, l'existence et la valeur des éléments actifs et passifs du patrimoine de l'entreprise » (C. com., L. 123-12).
+- « L'inventaire est le contrôle annuel de l'existence et de la valeur de tous les éléments d'actif et de passif à la date de clôture. Les données d'inventaire sont conservées dans les conditions prévues à l'article L. 123-22 et organisées de manière à justifier le contenu et le mode d'évaluation de chacun des postes du bilan » (R. 123-177) ; dix ans (L. 123-22).
+- Un comptage fait pendant que l'établissement vend ne se compare qu'au livre du même instant.
+
+**Ce que PILIQI fait**
+
+1. Liste, fiche et validation du comptage (N19.1 à N19.3), feuille imprimable (N19.5).
+2. `produits.dernier_comptage_le` et l'index des inventaires complets donnent le rappel et la phrase de l'état du stock sans relire les fiches.
+3. Une fiche ne s'ouvre qu'après la première entrée en stock : avant, l'inventaire d'ouverture tient le stock.
+4. Règles : `achats-et-stock.md` (« Comptage, casse et don », « État du stock à une date »), `tableau-de-bord.md`, `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Vitesse »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 123-12, L. 123-22, R. 123-177.
+- PCG, art. 214-22 (recueil de l'ANC, version du 1er janvier 2025) : lu par l'étude de la partie 19, non relu ici.
+
+**Questions au professionnel**
+
+- Les seuils de 10 % et de 50 € qui demandent une note sont-ils utiles ?
+- Un comptage partiel qui couvre tous les produits au fil de l'année vaut-il inventaire annuel, ou faut-il un inventaire complet à la date de clôture ?
+
+**État.** Décision prise le 13/12/2026 (D3 de `etudes/partie-19.md` ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`fiches_stock`, `lignes_fiche_stock`, `produits`). Maquette à mettre à jour (N19.1 à N19.3, N19.5, E19.5, E19.12, E19.13). Réponse d'un professionnel : en attente.
+
+## R303 · Import d'un fichier : format, contrôle, doublons, import partiel, grands fichiers
+
+**Question.** Comment PILIQI reçoit-il un fichier de clients, de services, d'articles fabriqués, de fournisseurs ou d'inventaire d'ouverture, sans risque pour la société ni pour les autres (D4 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Le fichier est un CSV au modèle de PILIQI : UTF-8, séparateur point-virgule, une ligne d'en-tête aux noms du modèle, 5 Mo et 20 000 lignes au plus ; son type se lit dans son contenu ; il passe l'antivirus ; son empreinte SHA-256 se garde. Un fichier hors du modèle se refuse avant tout aperçu ; un fichier déjà appliqué dans le même établissement (la même société pour des fournisseurs), même empreinte et même nature, se refuse.
+- Chaque ligne se contrôle comme la saisie : prête, à vérifier ou refusée avec sa raison ; rien ne se crée avant « Importer », qui applique les lignes prêtes et les lignes à vérifier choisies. Les refusées se téléchargent dans un rapport : l'import partiel est la règle.
+- Une cellule se lit comme du texte, jamais comme une formule ; une valeur qui commence comme une formule ressort à l'export précédée d'une apostrophe. Un coût d'inventaire a quatre décimales au plus, l'unité du coût du stock étant le dix-millième d'euro.
+- Au-delà de 500 lignes, le contrôle et l'application passent par une tâche en file d'attente, par paquets de 500 lignes, chacun dans sa transaction ; une erreur arrête la tâche, qui reprend au premier paquet non écrit.
+- Un import ne crée jamais de produit suivi en stock : un inventaire d'ouverture importé reste un brouillon jusqu'à sa validation, qui fait naître ses produits. Aucun import ne crée de ligne hors de l'établissement actif, ni, pour un fournisseur, hors de la société active.
+- Les articles fabriqués s'importent comme les services, menus exceptés (Q19.6, option recommandée).
+
+**Pourquoi**
+
+- Un fichier reçu se contrôle avant tout enregistrement ; un CSV est un texte, qui peut porter une formule qu'un tableur exécute à la réouverture.
+- Un produit suivi en stock ne naît que d'une facture d'achat validée, d'un inventaire d'ouverture validé ou du livre de police (décision de l'éditeur du 07/12/2026).
+- Un import de milliers de lignes ne doit ni bloquer l'écran ni laisser une moitié de fichier sans moyen de reprendre.
+
+**Ce que PILIQI fait**
+
+1. La fenêtre d'import (N4.7 de l'étude de la partie 4, complétée par N19.7) pour chaque nature, avec son modèle.
+2. `imports_fichiers` et `lignes_import_fichier` (établissement), `imports_fournisseurs` et `lignes_import_fournisseurs` (société) gardent le fichier, son empreinte, ses comptes, l'état de chaque ligne et l'état de l'import.
+3. Le dépôt, l'application et l'abandon portent chacun un jeton et s'inscrivent au journal d'audit, sans le contenu du fichier.
+4. Règles : `catalogue.md` (« Import »), `achats-et-stock.md` (« Import d'un inventaire d'ouverture »), `emails-audit-fichiers.md` (« Fichiers reçus »), `paiements-et-avoirs.md`, `developpement.md` (« Vitesse »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- OWASP, « CSV Injection » : lu par l'étude de la partie 19 en résumé de l'outil de lecture, non relu ici.
+- RGPD, art. 5, 1, c) : lu par l'étude de la partie 19 (EUR-Lex), non relu ici.
+
+**Questions au professionnel**
+
+- Faut-il accepter aussi un classeur Excel, ou le CSV suffit-il aux logiciels de caisse qu'on quitte ?
+- 20 000 lignes suffisent-elles à l'inventaire d'ouverture d'un grand établissement ?
+
+**État.** Décision prise le 13/12/2026 (D4 et Q19.6 de `etudes/partie-19.md`, Q19.6 en option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`imports_fichiers`, `lignes_import_fichier`, `imports_fournisseurs`, `lignes_import_fournisseurs`). Maquette à mettre à jour (N19.7, E19.4, E19.6). Réponse d'un professionnel : en attente.
+
+## R304 · Clients et fournisseurs importés : données personnelles
+
+**Question.** Que doit la société qui importe un fichier de clients venu d'ailleurs (son ancien logiciel, ou le cédant d'une activité reprise), et que fait PILIQI du fichier (D5 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- L'import d'un fichier de clients demande d'où il vient : l'ancien logiciel de la société, ou une autre entreprise, nommée, dont elle reprend l'activité.
+- Venu d'une autre entreprise, il rappelle d'informer ces clients dans le mois en nommant cette source, et de n'importer que les clients actifs, sans les données gardées par le cédant pour sa seule comptabilité ; « J'ai lu » est exigé.
+- Chaque fiche créée garde son origine (date, fichier, source déclarée), visible sur la fiche.
+- Le fichier d'un import s'efface trente jours après son abandon ou son application ; restent son nom, son empreinte, ses comptes et le rapport des refus sans le contenu des lignes. Seul le fichier d'un inventaire d'ouverture appliqué se garde dix ans avec l'inventaire, dont il est une pièce.
+- PILIQI ne lit jamais les données du cédant, même client de PILIQI : le cédant exporte ses clients, le repreneur importe le fichier.
+
+**Pourquoi**
+
+- Quand les données ne viennent pas de la personne, le responsable lui donne, dans un délai raisonnable d'un mois au plus, les informations de l'article 14 du RGPD, dont la source des données.
+- Les données sont limitées à ce qui est nécessaire et ne se gardent pas plus longtemps que nécessaire (RGPD, art. 5, 1, c et e) ; un fichier de clients n'est pas une pièce comptable.
+
+**Ce que PILIQI fait**
+
+1. N19.7 : le choix de la source et le rappel, pour les clients seulement.
+2. `imports_fichiers.source_declaree`, `source_entreprise` et `fichier_efface_le` ; l'effacement par une tâche planifiée filtrée par établissement, ou par société pour les fournisseurs.
+3. Règles : `catalogue.md` (« Import »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Fichiers reçus ») ; page légale (PC19.3).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 5, 1, c) et e), art. 14, 2, f), 3, a) et 5, b) : lus par l'étude de la partie 19 (EUR-Lex), non relus ici.
+- CNIL, « Vente de fichiers clients : la CNIL rappelle les règles », 05/12/2022 : lu par l'étude en résumé de l'outil de lecture, non relu ici.
+
+**Questions au professionnel**
+
+- Trente jours suffisent-ils pour reprendre un import qui s'est mal passé ?
+- Faut-il rappeler l'article 14 aussi pour un import depuis l'ancien logiciel de la même société ?
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-19.md` ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`imports_fichiers`, `imports_fournisseurs`, `clients`). Maquette à mettre à jour (N19.7). Réponse d'un professionnel : en attente.
+
+## R305 · Cession d'un établissement : le stock, la TVA, les rappels
+
+**Question.** Que montre et que fait PILIQI quand le propriétaire cède un établissement, et que dit-il de la TVA et des obligations de la cession (D6 et Q19.5 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Avant la confirmation, la fenêtre de cession montre la valeur HT du stock qui sortira au coût moyen et le nombre de ses produits, les objets d'occasion et leur valeur au prix d'achat, les quantités négatives (qui sortent à 0 €), les objets en dépôt (qui ne sortent pas : ils se rendent ou se règlent à leurs déposants) et les brouillons, qui restent tels quels, en lecture seule ; elle garde le nom retapé et le mot de passe de la règle.
+- Elle dit : que le stock transmis avec le fonds à une entreprise redevable de la TVA ne porte pas de TVA et que la transmission se déclare en ligne E2 de la CA3, que la société remplit elle-même, PILIQI ne demandant ni ne gardant le prix de cession (Q19.5, option recommandée, pour la fenêtre seulement) ; qu'un stock vendu seul se facture avec TVA avant de céder ; que l'acquéreur publie la vente dans la quinzaine ; que les salariés d'une entreprise sans comité social et économique sont informés au plus tard un mois avant ; que vendeur et acquéreur visent au jour de la cession le document des chiffres d'affaires mensuels ; et, pour le dernier établissement ouvert, les délais de la déclaration de TVA et, pour un entrepreneur individuel, de l'avis et de la déclaration du bénéfice.
+- À la confirmation, l'établissement est fermé pour cession ; son stock sort produit par produit, au coût moyen, par une tâche en file d'attente, en une seule transaction ; la carte dit « Cession en cours » jusqu'à la fin. La valeur HT sortie est remise au propriétaire, comme le veut la décision de l'éditeur du 08/12/2026.
+- Rien d'autre ne suit (décision de l'éditeur). L'étude proposait de remettre aussi au propriétaire, après la cession, l'état du stock du jour et le document des chiffres d'affaires mensuels, et une phrase sur la ligne E2 dans la page TVA du mois : ces trois points ne sont pas écrits, la contradiction avec « rien d'autre ne suit » restant ouverte (C19.12) ; l'état du stock au jour de la cession se tire comme à toute date (R51).
+
+**Pourquoi**
+
+- « Lors de la transmission à titre onéreux, à titre gratuit ou sous forme d'apport à une société d'une universalité totale ou partielle de biens effectuée entre redevables de la taxe sur la valeur ajoutée, aucune livraison de biens ou prestation de services n'est réputée intervenir » (CGI, art. 257 bis) ; la notice de la CA3 met en ligne E2 « les opérations intervenues dans le cadre des transmissions d'universalités totales ou partielles de biens dispensées de TVA en application de l'article 257 bis du CGI ».
+- « Au jour de la cession, le vendeur et l'acquéreur visent un document présentant les chiffres d'affaires mensuels réalisés entre la clôture du dernier exercice comptable et le mois précédant celui de la vente. Pendant une durée de trois ans à compter de l'entrée de l'acquéreur en jouissance du fonds, le vendeur met à sa disposition, à sa demande, tous les livres de comptabilité qu'il a tenus durant les trois exercices comptables précédant celui de la vente » (C. com., L. 141-2).
+- La vente se publie dans la quinzaine, à la diligence de l'acquéreur (L. 141-12) ; dans une entreprise sans comité social et économique, les salariés sont informés au plus tard un mois avant la vente (L. 141-23).
+- « En cas de cession ou de cessation d'une activité professionnelle, les redevables sont tenus de souscrire dans les trente jours la déclaration », soixante au régime simplifié (CGI, art. 287) ; un entrepreneur individuel avise l'administration dans les quarante-cinq jours, comptés de la publication pour un fonds de commerce, et déclare son bénéfice dans les soixante (art. 201, 1 et 3).
+
+**Ce que PILIQI fait**
+
+1. La fenêtre de cession complétée (E19.9), la carte « Cession en cours » puis « Cédé » (E19.10).
+2. La valeur du stock se lit dans `totaux_stock_jour`, les produits à sortir sur l'index partiel de `produits` ; la sortie écrit un mouvement par produit, justifié par la période d'activité close pour cession, unique par établissement ; `periodes_activite.cession_terminee_le` marque la fin et `periodes_activite.valeur_stock_cede_ht` garde la valeur sortie.
+3. La valeur sortie ne se montre qu'au propriétaire ; le cabinet lié et l'expert-comptable déclaré la lisent par leur lecture du stock.
+4. Les livres restent dans la société : ses archives et le téléchargement des documents par période servent la mise à disposition de L. 141-2.
+5. Règles : `achats-et-stock.md` (« Cession d'un établissement », « Isolation du stock avancé »), `societe-et-etablissements.md`, `paiements-et-avoirs.md`, `developpement.md` (« Vitesse »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 201, 1 et 3 ; 257 bis ; 287 (la phrase de la cession ou de la cessation et le délai de soixante jours seulement).
+- Notice de la CA3 de 2026, n° 50449#29, lue le 13/12/2026 : ligne E2.
+- Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20de%20commerce.xml) : L. 141-2, L. 141-12, L. 141-23 (rédaction de la loi n° 2026-403 du 26/05/2026) ; L. 141-1 n'y figure plus.
+- BOI-TVA-CHAMP-10-10-50-10-20221025 : lu par l'étude de la partie 19, non relu ici.
+
+**Questions au professionnel**
+
+- Le document des chiffres d'affaires mensuels doit-il être HT ou TTC, par établissement cédé ou pour toute la société ?
+- La cession d'un établissement sur plusieurs d'une entreprise individuelle appelle-t-elle les délais de l'article 201 ?
+- Le cédant dépose-t-il une déclaration de TVA dans les trente jours quand il garde d'autres établissements ?
+
+**État.** Décision prise le 13/12/2026 (D6 et Q19.5 de `etudes/partie-19.md`, Q19.5 en option recommandée pour la fenêtre seulement, sans réponse de l'éditeur ; étude de complétude de la partie 19). C19.12 reste ouverte : les documents remis après la cession et la phrase de la page TVA attendent l'éditeur. Règles écrites le 13/12/2026. Base complétée (`periodes_activite`, `mouvements_stock`, `produits`). Maquette à mettre à jour (E19.9, E19.10 ; N19.10 sans ses deux documents). Réponse d'un professionnel : en attente.
+
+## R306 · Marchandises déplacées d'un établissement à un autre de la société
+
+**Question.** Comment une société note-t-elle des marchandises qu'elle déplace d'un de ses établissements à un autre, sans qu'aucun document ne vise deux établissements (Q19.2 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Deux documents séparés, un dans chaque établissement, sans lien en base, aucun écran d'un établissement ne nommant l'autre (option recommandée de Q19.2).
+- Au départ, une fiche de transfert en sortie, au coût moyen, sans TVA à reverser ; son bon imprimé porte, par produit, la quantité, le coût moyen et la TVA déduite moyenne de l'unité.
+- À l'arrivée, l'entrée se fait par l'inventaire d'ouverture avant la première vente, ou ensuite par une fiche de transfert en entrée sur un produit déjà né dans l'établissement, au coût et à la TVA déduite recopiés du bon ; un produit nouveau pour lui n'y entre que par une facture d'achat ou l'inventaire d'ouverture : un transfert ne fait naître aucun produit suivi en stock, ni ne vise un objet d'occasion.
+- Qui envoie confirme que l'établissement qui reçoit est dans le même territoire ; un envoi entre deux territoires (métropole et un département d'outre-mer) est une expédition, hors de ce transfert.
+
+**Pourquoi**
+
+- Un produit suivi en stock ne naît que d'une facture d'achat validée, d'un inventaire d'ouverture validé ou du livre de police (décision de l'éditeur du 07/12/2026) ; chaque établissement est strictement isolé.
+- Le déplacement d'un bien entre deux établissements d'une même société en France n'est pas une livraison : il n'y a ni vente ni TVA ; la TVA déduite reste acquise, sans reversement.
+- Pour la TVA, les départements d'outre-mer sont traités comme des territoires tiers : un envoi de métropole vers un DOM est une exportation et son arrivée une importation (cahier 1, EF-M08-17).
+
+**Ce que PILIQI fait**
+
+1. La fiche de transfert, en sortie et en entrée (N19.4, N19.9), troisième nature de fiche, hors de la liste des motifs de casse.
+2. `fiches_stock.nature` reçoit `transfert`, avec son sens et la confirmation du territoire ; `mouvements_stock` reçoit `sortie_transfert` et `entree_transfert`.
+3. Règles : `achats-et-stock.md` (« Transfert entre établissements de la société », « Isolation du stock avancé »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Le traitement d'un transfert entre établissements de la même société, et la notion de territoire tiers des départements d'outre-mer : non relus le 13/12/2026 (CGI, art. 256 et 294) ; à confirmer.
+
+**Questions au professionnel**
+
+- Le bon de transfert imprimé suffit-il comme pièce des deux mouvements ?
+- Le coût recopié à l'arrivée peut-il porter les frais du transport entre les deux établissements ?
+
+**État.** Décision prise le 13/12/2026 (Q19.2 de `etudes/partie-19.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`fiches_stock`, `lignes_fiche_stock`, `mouvements_stock`). Maquette à mettre à jour (N19.4, N19.9). Réponse d'un professionnel : en attente.
+
+## R307 · Étiquettes de prix et prix à l'unité de mesure
+
+**Question.** PILIQI imprime-t-il des étiquettes de prix, avec le prix à l'unité de mesure, et vend-il au poids (Q19.1 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI imprime, depuis le navigateur et sans appeler le serveur, des étiquettes de prix pour les produits choisis : nom, prix TTC et, quand la fiche a une quantité nette, le prix au kilogramme, au litre ou au mètre, calculé à l'affichage et arrondi au centime (option recommandée de Q19.1).
+- Les quantités restent entières : le vrac se vend en conditionnements, un produit par conditionnement ; aucune balance, aucun ticket de pesée ; les unités de vente sont une liste fermée d'unités qui se comptent en nombres entiers.
+
+**Pourquoi**
+
+- « Tout vendeur de produit ou tout prestataire de services informe le consommateur, par voie de marquage, d'étiquetage, d'affichage ou par tout autre procédé approprié, sur les prix et les conditions particulières de la vente […], selon des modalités fixées par arrêtés du ministre chargé de l'économie » (C. consom., L. 112-1) ; pour certains produits préemballés, le prix à l'unité de mesure s'indique aussi.
+- La vente au poids demande des quantités décimales, contraires à `ecrans.md`, et une balance soumise à la métrologie légale.
+
+**Ce que PILIQI fait**
+
+1. « Imprimer des étiquettes » depuis « Produits » (N19.8).
+2. `produits.quantite_nette` et `produits.unite_mesure` servent au seul prix à l'unité de mesure ; `unites_produits` porte les unités de vente et leur code de la facture électronique.
+3. Règles : `catalogue.md` (« Étiquettes de prix », « Catégories et unités »), `societe-et-etablissements.md` (« Limites connues »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de la consommation, édition de codes.droit.org (dernière modification du 20/11/2026), lu le 13/12/2026 : L. 112-1.
+- Arrêté du 03/12/1987 relatif à l'information du consommateur sur les prix et arrêté du 16/11/1999 relatif à l'indication des prix à l'unité de mesure de certains produits préemballés : non lus le 13/12/2026 (Légifrance refuse la lecture automatique) ; à confirmer, en particulier les produits qui doivent porter le prix à l'unité de mesure et l'unité de référence de chacun.
+
+**Questions au professionnel**
+
+- Le prix à l'unité de mesure doit-il être calculé sur la quantité nette égouttée pour certains produits ?
+- Une étiquette imprimée par l'établissement suffit-elle, ou faut-il aussi un affichage en rayon ?
+
+**État.** Décision prise le 13/12/2026 (Q19.1 de `etudes/partie-19.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`produits`, `unites_produits`). Maquette à mettre à jour (N19.8). Réponse d'un professionnel : en attente.
+
+## R308 · Un objet d'occasion volé, perdu ou détruit
+
+**Question.** Comment un objet d'occasion inscrit au livre de police sort-il du stock quand il est volé, perdu ou détruit (Q19.3 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La fiche de casse accepte un objet d'occasion : motif « Vol » (avec la plainte), « Perte » ou « Destruction » ; l'objet passe à 0 et quitte les produits à vendre (option recommandée de Q19.3).
+- Une mention datée s'ajoute à sa ligne du livre de police (motif, numéro de la fiche, référence de la plainte).
+- Acheté à un particulier ou sur la marge, il n'a aucune TVA déduite à reverser ; acheté avec TVA déduite, au régime général, la règle de la casse s'applique (R300).
+- Aucun comptage ni aucun transfert ne vise un objet d'occasion, son stock de 0 ou 1 étant tenu par la base.
+
+**Pourquoi**
+
+- Une ligne du livre de police ne se modifie pas : un oubli ou une erreur se corrige par une mention datée, toujours visible sous la ligne (`livre-de-police-et-occasion.md`).
+- Un objet volé ou détruit resté en stock fausserait l'inventaire (C. com., L. 123-12).
+- Un bien acquis sans TVA déduite n'a aucune taxe à reverser (CGI, ann. II, art. 207, VI).
+
+**Ce que PILIQI fait**
+
+1. La fiche de casse (N19.4) accepte la ligne d'un produit d'occasion, quantité 1.
+2. `lignes_fiche_stock_produit_suivi` refuse un objet d'occasion dans un comptage ou un transfert, jamais dans une casse.
+3. Règles : `livre-de-police-et-occasion.md` (« Le produit d'occasion »), `achats-et-stock.md` (« Comptage, casse et don »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, annexe II, édition du 29/07/2026, lue le 13/12/2026 : art. 207, VI.
+- Code de commerce, édition du 29/11/2026, lu le 13/12/2026 : L. 123-12.
+- Code pénal, R. 321-3 à R. 321-5 (mentions du livre de police) : non relus le 13/12/2026 ; à confirmer pour la mention de la sortie d'un objet volé.
+
+**Questions au professionnel**
+
+- La mention datée suffit-elle au livre de police, ou faut-il prévenir les services de police du vol d'un objet inscrit ?
+
+**État.** Décision prise le 13/12/2026 (Q19.3 de `etudes/partie-19.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base complétée (`lignes_fiche_stock`). Maquette à mettre à jour (N19.4). Réponse d'un professionnel : en attente.
+
+## R309 · Ni numéro de lot ni date limite
+
+**Question.** PILIQI suit-il les dates limites et les numéros de lot des marchandises (Q19.4 de `etudes/partie-19.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Aucun suivi par lot ni par date limite à l'étape 7 : un produit suivi a une quantité et un coût moyen (option recommandée de Q19.4).
+- La péremption se note par une fiche de casse (« Destruction », raison « Périmé ») ; un rappel du fabricant se traite hors de PILIQI, la fiche de casse (raison « Rappel du fabricant ») notant la sortie.
+- La facture d'achat garde le fournisseur de chaque entrée.
+
+**Pourquoi**
+
+- Le stock de PILIQI se valorise au coût moyen pondéré, seule méthode (R50) ; un suivi par lot demanderait un stock et un coût par lot, un autre modèle.
+- La traçabilité des denrées demande de pouvoir identifier le fournisseur de chaque produit et le professionnel à qui on le livre ; PILIQI garde le fournisseur sur chaque facture d'achat et le client sur chaque facture.
+
+**Ce que PILIQI fait**
+
+1. Rien de plus que la fiche de casse et ses raisons.
+2. Règles : `achats-et-stock.md` (« Limites »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Règlement (CE) n° 178/2002, art. 18 (traçabilité) : non lu le 13/12/2026 ; à confirmer.
+
+**Questions au professionnel**
+
+- Un épicier ou un caviste doit-il pouvoir retrouver dans son logiciel de caisse le lot d'un produit rappelé ?
+
+**État.** Décision prise le 13/12/2026 (Q19.4 de `etudes/partie-19.md`, option recommandée, sans réponse de l'éditeur ; étude de complétude de la partie 19). Règles écrites le 13/12/2026. Base : rien à changer. Maquette : rien à mettre à jour. Réponse d'un professionnel : en attente.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -8347,7 +8751,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 12/12/2026 (partie 12) |
 | S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Décision prise ; réponse en attente |
 | S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 6) ; complétée le 12/12/2026 (partie 12) |
-| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente |
+| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Décision prise ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
 | D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Décision prise ; réponse en attente |
 | D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Décision prise ; réponse en attente ; complétée le 10/12/2026 (partie 9) |
 | D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise, complétée le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -8423,12 +8827,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; réponse en attente |
 | R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (anonymisation après trois ans, export de la liste : option recommandée) ; maquette à mettre à jour ; réponse en attente |
+| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (anonymisation après trois ans, export de la liste : option recommandée) ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
 | R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; sans question de droit |
 | R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Décision prise le 10/12/2026 ; règle et maquette à mettre à jour ; sans question de droit |
 | R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Décision prise le 10/12/2026 ; règle à écrire ; réponse en attente |
-| R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
-| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) |
+| R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
+| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 11) ; complétée le 13/12/2026 (partie 19) |
 | R52 | Valider une facture d'achat | Numéro et date du fournisseur exigés ; aide sur les mentions ; brouillon reçu refusé jamais validé, contesté pas tant qu'il l'est ; facture validée corrigée par un avoir | `achats-et-stock.md`, `facture-electronique.md` | Décision prise le 10/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
 | R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026 ; avoir sans retour soumis à l'éditeur (C12 de l'étude) ; règles et maquette à mettre à jour ; réponse en attente |
 | R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 10/12/2026 ; règles écrites, complétées le 13/12/2026 (Q5.6, Q5.7) ; maquette à mettre à jour ; plan L19 corrigé ; réponse en attente |
@@ -8502,7 +8906,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R140 | Charge immobilisée | Case « Immobilisation » (et « Immeuble ») sur la ligne de charge, TVA en ligne 19 ; régularisation annuelle d'une société mixte rappelée sur la carte du prorata, jamais calculée | `charges-et-tva.md` | Décision prise le 13/12/2026 (Q10.1, option recommandée) ; règles écrites ; maquette à mettre à jour ; réponse en attente |
 | R170 | Plan de comptes | PCG en vigueur, subdivisions de PILIQI et comptes auxiliaires seulement ; aucun compte propre à une société ; compte inconnu d'un bilan d'ouverture rangé sur un compte de PILIQI | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.3, option recommandée) ; règles écrites ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R171 | Transmission de la liasse | Jamais transmise par PILIQI ; voie de dépôt dite selon le régime (EFI ou EDI au simplifié, EDI au réel normal) | `comptabilite.md` | Décision prise le 13/12/2026 (Q11.4, option recommandée) ; règles écrites ; maquette à mettre à jour (N11.11) ; réponse en attente |
-| R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | `comptabilite.md` | Décision prise le 13/12/2026 (à la demande de l'éditeur du 12/12/2026) ; règles écrites ; N11.4 gardé, N11.9 à mettre à jour ; réponse en attente |
+| R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | `comptabilite.md` | Décision prise le 13/12/2026 (à la demande de l'éditeur du 12/12/2026) ; règles écrites ; N11.4 gardé, N11.9 à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
 | R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision de l'éditeur du 12/12/2026, écrite le 13/12/2026 ; L2 (arrêté des comptes) à l'éditeur ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D1, partie 13) ; règles écrites ; maquette à mettre à jour (E13.2) ; réponse en attente |
 | R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 13) ; partenaire : R185 ; règles écrites ; maquette à mettre à jour (E13.1, parties 10 et 17) ; réponse en attente |
@@ -8522,7 +8926,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R240 | Pièce de chaque écriture saisie | Validation refusée sans pièce : document de PILIQI, fichier reçu, opération bancaire ou pièce interne numérotée par exercice ; brouillard permis sans pièce | `comptabilite.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D1, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (N16.2) ; réponse en attente |
 | R241 | Compte d'attente `4711` | Mise en attente par un geste et un motif ; « À faire » après la fin du mois qui suit ; clôture refusée tant qu'il n'est pas soldé, de même dans un dossier | `comptabilite.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D2, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (152, clôture) ; réponse en attente |
 | R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D3, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.4, N16.3, N16.4) ; réponse en attente |
-| R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | `facture-electronique.md`, `achats-et-stock.md`, `charges-et-tva.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D4, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.3, N16.1) ; réponse en attente |
+| R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | `facture-electronique.md`, `achats-et-stock.md`, `charges-et-tva.md`, `comptabilite.md` | Décision prise le 13/12/2026 (D4, partie 16) ; règles écrites ; base à compléter ; maquette à mettre à jour (R16.3, N16.1) ; réponse en attente ; complétée le 13/12/2026 (partie 19) |
 | R244 | Brouillard, équilibre, validation | Brouillard libre ; validation : deux lignes, équilibre au centime, comptes valides, auxiliaires, pièce, période ouverte ; brouillard d'un autre par qui peut valider | `comptabilite.md`, `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D5, partie 16 ; Q16.6, option recommandée) ; règles écrites ; base à compléter ; maquette à mettre à jour (N16.2) ; réponse en attente |
 | R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité de patient ; jamais la source du FEC | `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (D6, partie 16) ; règles écrites ; maquette à mettre à jour (R16.4) ; réponse en attente |
 | R246 | FEC d'un dossier du cabinet | Tableau de l'A. 47 A-1 selon le client : dix-huit champs, ou vingt et un (bénéfices agricoles) et vingt-deux (bénéfices non commerciaux) en comptabilité de trésorerie ; date et mode du règlement toujours remplis | `production-comptable-du-cabinet.md` | Décision prise le 13/12/2026 (relecture des sources, partie 16) ; règles écrites ; base à compléter ; réponse en attente |
@@ -8543,3 +8947,13 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R286 | Foyer fiscal dans le cabinet | Équipe du dossier foyer et propriétaire du cabinet, consultations tracées ; pièces, notes, échéances ; ni impôt calculé, ni inventaire du patrimoine, ni télétransmission ; Q18.4 ouverte | `missions-du-cabinet.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D7 et Q18.5, partie 18, option recommandée pour Q18.5) ; Q18.4 ouverte ; règles écrites ; maquette à mettre à jour (N18.7) ; réponse en attente |
 | R287 | Paie et vie sociale dans la société, par établissement employeur | Lignes de la société cliente, gardées à la fin du lien ; travaux du cabinet remis en copie ; paie visant son établissement employeur ; cabinet, expert-comptable déclaré et autorisation « Paie » bornés aux établissements ouverts ou de la portée ; dépôt tardif refusé | `missions-du-cabinet.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `cabinets.md`, `developpement.md` | Décision prise le 13/12/2026 (Q18.3, IL18.1 à IL18.4 et M18.52, partie 18, option recommandée pour Q18.3) ; règles écrites ; base complétée ; maquette à mettre à jour (E18.1, E18.3, N18.1, N18.5, R18.2) ; réponse en attente |
 | R288 | Conseil et déclarations complémentaires | Notes de conseil remises avec l'estimation ; attestation particulière comme un livrable ; secteurs particuliers hors du premier PILIQI, sauf la 2035 ; IFU, 2777, taxe sur les salaires, EMEBI : échéances notées, jamais préparées ni transmises | `missions-du-cabinet.md`, `isolation-cabinets.md` | Décision prise le 13/12/2026 (Q18.6, partie 18, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (R18.1) ; réponse en attente |
+| R300 | Casse, perte, vol, péremption, démarque inconnue | Fiche de casse à motif fermé ; TVA déduite moyenne reversée, sauf destruction justifiée, vol avec plainte, don admis, démarque inconnue d'un détaillant ; arrondie une fois à la validation ; ligne 15 de la CA3 ; `607` / `44574` au journal `AC` | `achats-et-stock.md`, `declaration-de-tva.md`, `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md` | Décision prise le 13/12/2026 (D1, partie 19) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.3, N19.4, E19.4) ; réponse en attente |
+| R301 | Don d'invendus | Motif « Don » ; sans reversement pour une association ou fondation reconnue d'utilité publique ou une banque alimentaire, sur attestation (ann. III, art. 84 B) ; « À faire » sans attestation ; coût au coût moyen pour la réduction d'impôt, jamais calculée | `achats-et-stock.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D2, partie 19) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.4, E19.5) ; réponse en attente |
+| R302 | Comptage et inventaire | Inventaire complet ou comptage partiel ; instant et auteur par ligne ; à plusieurs, sans écrasement ; sans la quantité du livre ; rappel à onze mois, urgent à douze ; état du stock daté ; dix ans | `achats-et-stock.md`, `tableau-de-bord.md`, `caisse-et-clotures.md`, `developpement.md` | Décision prise le 13/12/2026 (D3, partie 19) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.1 à N19.3, N19.5, E19.5, E19.12, E19.13) ; réponse en attente |
+| R303 | Import d'un fichier | CSV au modèle, 5 Mo, 20 000 lignes ; cellule lue comme du texte ; contrôle ligne par ligne, import partiel ; paquets de 500 en file d'attente ; inventaire d'ouverture en brouillon, jamais un produit ; articles fabriqués importés, menus exceptés | `catalogue.md`, `achats-et-stock.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md`, `developpement.md` | Décision prise le 13/12/2026 (D4 et Q19.6, partie 19, option recommandée pour Q19.6) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.7, E19.4, E19.6) ; réponse en attente |
+| R304 | Données personnelles des fiches importées | Source déclarée ; rappel de l'article 14 du RGPD pour une autre entreprise ; origine gardée sur la fiche ; fichier effacé à trente jours, sauf l'inventaire d'ouverture appliqué | `catalogue.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Décision prise le 13/12/2026 (D5, partie 19) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.7) ; réponse en attente |
+| R305 | Cession d'un établissement | Fenêtre : valeur, occasion, négatifs, dépôts, brouillons, phrases de TVA (E2), de publication, des salariés, de L. 141-2 et des délais ; « Cession en cours » par une tâche ; valeur remise au propriétaire, rien d'autre ; C19.12 ouverte (documents remis après la cession, phrase de la page TVA) | `achats-et-stock.md`, `societe-et-etablissements.md`, `paiements-et-avoirs.md`, `developpement.md` | Décision prise le 13/12/2026 (D6 et Q19.5, partie 19, option recommandée pour Q19.5, fenêtre seulement) ; C19.12 ouverte ; règles écrites ; base complétée ; maquette à mettre à jour (E19.9, E19.10) ; réponse en attente |
+| R306 | Transfert entre établissements | Deux fiches sans lien en base ; sortie au coût moyen sans TVA ; entrée par l'inventaire d'ouverture ou sur un produit déjà né ; même territoire confirmé ; aucun produit né d'un transfert | `achats-et-stock.md` | Décision prise le 13/12/2026 (Q19.2, partie 19, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.4, N19.9) ; réponse en attente |
+| R307 | Étiquettes de prix | Imprimées dans le navigateur, prix à l'unité de mesure avec une quantité nette ; quantités entières, aucune vente au poids ; arrêtés de 1987 et 1999 à relire | `catalogue.md`, `societe-et-etablissements.md` | Décision prise le 13/12/2026 (Q19.1, partie 19, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.8) ; réponse en attente |
+| R308 | Objet d'occasion volé, perdu ou détruit | Sortie par une fiche de casse, mention datée au livre ; sans TVA à reverser s'il n'en a pas eu de déduite ; ni comptage ni transfert | `livre-de-police-et-occasion.md`, `achats-et-stock.md` | Décision prise le 13/12/2026 (Q19.3, partie 19, option recommandée) ; règles écrites ; base complétée ; maquette à mettre à jour (N19.4) ; réponse en attente |
+| R309 | Lots et dates limites | Aucun suivi ; péremption et rappel notés par la fiche de casse ; traçabilité à relire | `achats-et-stock.md` | Décision prise le 13/12/2026 (Q19.4, partie 19, option recommandée) ; règles écrites ; réponse en attente |

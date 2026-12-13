@@ -2363,22 +2363,23 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 
 ### 3.11 Étapes 7 à 13 de la feuille de route
 
-La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture (L19), et `cahier/2` n'en décrit pas encore les tables. Chaque lot porte donc la marque « Attend l'écran de la maquette » pour ses écrans, et ses tables en « Entrée ».
+La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture (L19), et `cahier/2` n'en décrit pas encore les tables, hors celles du stock avancé (L78), décrites le 13/12/2026 par l'étude de la partie 19. Chaque lot porte donc la marque « Attend l'écran de la maquette » pour ses écrans, et ses tables en « Entrée ».
 
 #### L78 · Stock avancé (étape 7)
 
-- **But** : l'inventaire de comptage, les fiches de comptage et de casse, les catégories, les unités, l'import d'un catalogue et d'un inventaire d'ouverture.
+- **But** : l'inventaire de comptage, les fiches de comptage, de casse et de transfert, le don, les catégories, les unités, les étiquettes de prix, l'import de clients, de services, d'articles fabriqués et de fournisseurs, l'import d'un inventaire d'ouverture en brouillon, jamais d'un produit suivi en stock, et la sortie du stock à la cession d'un établissement (étude de la partie 19, C19.1, 13/12/2026).
 - **Dépend de** : L19, L77.
-- **Entrée** : les tables du stock avancé (fiches de comptage et de casse, leurs lignes, catégories, unités, imports), que `cahier/2` ne décrit pas encore, écrites et validées.
+- **Entrée** : les tables du stock avancé, décrites dans `cahier/2` par l'étude de la partie 19 (13/12/2026) : `fiches_stock`, `lignes_fiche_stock`, `pieces_fiche_stock`, `totaux_ajustements_stock_jour`, `categories_produits`, `unites_produits`, `imports_fichiers`, `lignes_import_fichier`, `imports_fournisseurs` et `lignes_import_fournisseurs`, avec les colonnes qu'elle ajoute à `produits`, `services`, `clients`, `lignes_inventaire_ouverture`, `mouvements_stock`, `periodes_activite` et aux lignes de vente et d'achat ; la quantité du livre gardée après chaque mouvement (M5.43 de l'étude de la partie 5), sans laquelle l'écart d'une ligne de comptage ne se lit pas (M19.46).
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L78) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : 020 et 059 « Inventaire » (`{"v":"m","t":"inventaire"}`, L19) gagnent le comptage ; les fiches de casse, les catégories, les unités et l'import attendent leur image.
+- **Écrans** : 020 et 059 « Inventaire » (`{"v":"m","t":"inventaire"}`, L19) gagnent le comptage ; les fiches de casse et de transfert, le don, les catégories, les unités, les étiquettes, l'import et la fenêtre de cession complétée attendent leur image.
 - **Ce que le lot écrit** :
-  - la fiche de comptage et la fiche de casse : documents numérotés de l'établissement, avec un motif, validés par le propriétaire, un responsable de l'établissement ou un compte à qui l'autorisation « ajuster le stock » est cochée ;
-  - à la validation, un mouvement par ligne au grand livre du stock, qui désigne la fiche ; la garde en base qui refusait tout ajustement reste : elle refuse tout ajustement sans fiche validée ;
-  - les catégories et les unités, propres à l'établissement ;
-  - l'import d'un catalogue et d'un inventaire d'ouverture par un fichier, pour la reprise d'un établissement par une autre société : le fichier se lit, jamais les données de l'ancienne société.
-- **Règles appliquées** : `achats-et-stock.md`, « Un ajustement du stock à la main », « Un produit naît seulement » et la règle du grand livre en ajout seul ; `catalogue.md`, « Une référence produit est unique dans l'établissement » ; `ecrans.md`, quantités entières (S61) ; S70 (aucun compte d'un cabinet n'ouvre le panneau d'un établissement).
-- **Calculs** : écart d'une ligne de comptage = quantité comptée moins quantité du grand livre à l'instant de la validation ; 7 comptés pour 9 au livre donnent un mouvement de −2 ; 9 comptés pour 9, aucun mouvement ; la valeur du mouvement suit la règle du coût moyen pondéré d'`achats-et-stock.md`.
+  - la fiche de comptage, la fiche de casse et la fiche de transfert : documents numérotés de l'établissement, avec un motif, validés par le propriétaire, un responsable de l'établissement ou un compte à qui l'autorisation « ajuster le stock » est cochée ; l'inventaire complet et le comptage partiel, à plusieurs et à l'aveugle ; la casse avec ses motifs (destruction et sa raison, perte, vol avec ou sans plainte, don), ses pièces et sa TVA déduite à reverser ; le transfert en sortie et en entrée, sans lien en base entre les deux établissements (étude de la partie 19, D1 à D3, Q19.2 et Q19.3) ;
+  - à la validation, un mouvement par ligne au grand livre du stock, qui désigne la fiche ; la garde en base qui refusait tout ajustement reste : elle refuse tout ajustement sans fiche validée ; la TVA à reverser va en ligne 15 de la CA3 et fait son écriture ;
+  - les catégories et les unités, propres à l'établissement, et les étiquettes de prix (Q19.1) ;
+  - l'import de clients, de services, d'articles fabriqués et de fournisseurs, et d'un inventaire d'ouverture en brouillon, dont les produits naissent à sa validation, pour la reprise d'un établissement par une autre société : le fichier se lit, jamais les données de l'ancienne société, et aucun import ne crée de produit suivi en stock (C19.1, D4, D5, Q19.6) ;
+  - à la cession d'un établissement, la fenêtre de cession complétée et la sortie du stock au coût moyen par une tâche en file d'attente (D6, Q19.5).
+- **Règles appliquées** : `achats-et-stock.md`, « Un ajustement du stock à la main », « Un produit naît seulement », la règle du grand livre en ajout seul, « Comptage, casse et don », « Transfert entre établissements de la société », « Cession d'un établissement », « Limites » et « Isolation du stock avancé » ; `catalogue.md`, « Une référence produit est unique dans l'établissement », « Import », « Catégories et unités » et « Étiquettes de prix » ; `declaration-de-tva.md` (ligne 15) ; `comptabilite.md` (écritures générées) ; `ecrans.md`, quantités entières (S61) ; S70 (aucun compte d'un cabinet n'ouvre le panneau d'un établissement).
+- **Calculs** : écart d'une ligne de comptage = quantité comptée moins quantité du grand livre à l'instant de la dernière saisie de la ligne (étude de la partie 19, C19.8) ; 7 comptés pour 9 au livre donnent un mouvement de −2 ; 9 comptés pour 9, aucun mouvement ; la valeur du mouvement suit la règle du coût moyen pondéré d'`achats-et-stock.md` ; cas de référence de l'étude de la partie 19 (M19.58) : 7 comptés pour 9 à 2,5000 € donnent −5,00 € et 1,00 € de TVA à reverser (0,5000 € par unité) ; un don de 3 unités à une banque alimentaire, avec attestation, ne reverse rien ; un vol sans plainte de 2 unités nées d'un inventaire d'ouverture à 20 % sur 2,5000 € reverse 1,00 € ; une cession de 10 unités à 2,5000 € sort 25,00 €.
 - **Tests** :
   - fiche sans motif refusée ; validée par le propriétaire, par un responsable, par un compte autorisé ; refusée à un vendeur sans l'autorisation et à tout compte d'un cabinet ;
   - quantité décimale refusée ; deux lignes du même produit refusées ;
@@ -2386,10 +2387,11 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
   - concurrence : deux fiches validées en même temps sur le même produit, une vente pendant la validation d'un comptage ;
   - import : une référence en double sans tenir compte de la casse refusée, une ligne sans quantité refusée, un fichier rejoué sans doublon ;
   - isolation : une fiche, une catégorie ou une unité d'un autre établissement ou d'une autre société n'est jamais lue ni désignée ;
-  - navigateur : chaque geste du comptage et de la casse ; filtrer les lignes déjà chargées sans appel au serveur (zéro requête).
+  - navigateur : chaque geste du comptage et de la casse ; filtrer les lignes déjà chargées sans appel au serveur (zéro requête) ;
+  - étude de la partie 19 (M19.56) : chaque cas de D1 à D6, la limite de douze mois du rappel de part et d'autre, deux comptes qui comptent la même fiche en même temps (groupe `concurrence`), deux validations simultanées, un import repris après une erreur, le même fichier importé deux fois, une formule dans une cellule, un fichier exécutable nommé `.csv`, une cession de 10 000 produits, chaque refus d'isolation (produit, catégorie, unité, pièce d'un autre établissement ; fournisseur d'une autre société), et chaque geste de chaque écran en navigateur.
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées vers l'établissement, la garde du grand livre.
 - **Types d'activité (TA)** : seuls les établissements « Revente d'articles » ont un stock ; un article fabriqué n'entre dans aucune fiche de comptage ni de casse (TA, parties 3.2 et 7.3).
-- **Marques** : « Attend l'écran de la maquette : comptage, casse, catégories, unités, import ». « À revoir après une étude : la règle d'`achats-et-stock.md` qui laisse un compte du cabinet faire un inventaire de comptage, contraire à S70 ; le lot suit S70, que la maquette et le cahier confirment ».
+- **Marques** : « Attend l'écran de la maquette : comptage, casse, transfert, don, catégories, unités, étiquettes, import, cession ». La marque « À revoir après une étude » sur le comptage par un compte du cabinet est retirée : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement, comme S70 ; le cabinet lié et l'expert-comptable déclaré lisent les fiches validées (étude de la partie 19, C19.4).
 - **Fait** : CI verte ; étape 7 cochée.
 
 #### L79 · Pièces jointes, contacts et coordonnées bancaires (étape 8)
@@ -2931,7 +2933,7 @@ Le protocole et `ecrans.md` valent pour chaque lot (1.3) ; le tableau donne les 
   - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
   - les plans, leurs limites, leurs prix et le prix d'une période partielle : L83.
 - **Contradictions**, suivies comme le veut `nouveau-piliqi.md` (la maquette et le cahier priment sur une règle) et marquées :
-  - `achats-et-stock.md` laisse un compte du cabinet faire un inventaire de comptage ; S70, que la maquette et le cahier confirment, ferme le panneau d'un établissement à tout compte d'un cabinet : L78 suit S70 ;
+  - levée (étude de la partie 19, C19.4) : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement du stock, comme S70 ; L78 ne porte plus de marque ;
   - R32 met la nouvelle adresse « sur les factures », alors que `en-cours/CLIENT-PAS-SUR-PILIQI.md` copie les coordonnées à l'activation sans jamais les partager : L72 porte la marque ; le point se soumet à l'éditeur avec la fin de cette étude.
 - **Scénarios de recette joués hors de leur module**, parce que leur calcul attend un lot suivant : R22 et R23 (M02) en L55 ; R26 et R27 (M18) en L56 et L57 ; R21 en L53 et L60 ; R10 en L57 et L59 ; R03 (M14) en L66 avec l'impôt sur les sociétés.
 - **Services extérieurs** : `outillage.md` demande que ce plan en tienne la liste ; elle est en 5.9.

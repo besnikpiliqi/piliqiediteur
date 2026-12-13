@@ -16,7 +16,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `codes_de_secours` | SOCIETE | 1 |
 | `identifiants` | SOCIETE | 2 |
 | `sirets_etablissements` | SOCIETE | 2 |
-| `periodes_activite` | ETABLISSEMENT | 2 |
+| `periodes_activite` | ETABLISSEMENT | 3 |
 | `affectations` | SOCIETE | 4 |
 | `autorisations_affectations` | DERIVEE | 2 |
 | `autorisations_societe` | SOCIETE | 2 |
@@ -50,8 +50,8 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `questions_pieces` | SOCIETE | 2 |
 | `clients` | ETABLISSEMENT | 0 |
 | `fournisseurs` | SOCIETE | 10 |
-| `produits` | ETABLISSEMENT | 4 |
-| `services` | ETABLISSEMENT | 0 |
+| `produits` | ETABLISSEMENT | 5 |
+| `services` | ETABLISSEMENT | 1 |
 | `consultations_vies` | ETABLISSEMENT | 3 |
 | `postes_reconnus` | ETABLISSEMENT | 0 |
 | `clotures_caisse` | ETABLISSEMENT | 4 |
@@ -96,6 +96,16 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `inventaires_ouverture` | ETABLISSEMENT | 2 |
 | `lignes_inventaire_ouverture` | ETABLISSEMENT | 0 |
 | `mouvements_stock` | ETABLISSEMENT | 8 |
+| `categories_produits` | ETABLISSEMENT | 2 |
+| `unites_produits` | ETABLISSEMENT | 3 |
+| `fiches_stock` | ETABLISSEMENT | 11 |
+| `lignes_fiche_stock` | ETABLISSEMENT | 6 |
+| `pieces_fiche_stock` | ETABLISSEMENT | 4 |
+| `totaux_ajustements_stock_jour` | ETABLISSEMENT | 2 |
+| `imports_fichiers` | ETABLISSEMENT | 6 |
+| `lignes_import_fichier` | ETABLISSEMENT | 3 |
+| `imports_fournisseurs` | SOCIETE | 5 |
+| `lignes_import_fournisseurs` | SOCIETE | 3 |
 | `declarations_prealables` | SOCIETE | 3 |
 | `pieces_declaration_prealable` | SOCIETE | 3 |
 | `livres_police` | ETABLISSEMENT | 6 |
@@ -260,6 +270,7 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | etablissement | etablissements |
 | facture | factures |
 | facture_achat | factures_achat |
+| fiche_stock | fiches_stock |
 | fil_declaration | fils_declaration |
 | fil_messages | fils_messages |
 | fournisseur | fournisseurs |
@@ -271,6 +282,7 @@ Une colonne polymorphe enregistre le nom de `NomsPolymorphes` (l'ancien « magas
 | message | messages |
 | message_declaration | messages_declaration |
 | paiement | paiements |
+| periode_activite | periodes_activite |
 | piece_deposee | pieces_deposees |
 | piece_jointe_cabinet | pieces_jointes_cabinet |
 | produit | produits |

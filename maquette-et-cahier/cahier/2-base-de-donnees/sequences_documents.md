@@ -33,6 +33,7 @@
 - Contraintes : aucune
 - Déclencheurs : aucun
 - Une suite par établissement, par type de document et par période ; le livre de police y prend la suite de ses numéros d'ordre (type livre_de_police).
+- Les fiches de stock y prennent leur série (type fiche_stock), par établissement et par année, continue et sans trou, le numéro donné à la validation (étude de la partie 19, M19.52).
 - sequences_documents_unique porte le nom que lui donne le schéma réel : le nom de Laravel dépasserait les 63 octets d'un nom de PostgreSQL.
 
 ## Contrôle de la nuit

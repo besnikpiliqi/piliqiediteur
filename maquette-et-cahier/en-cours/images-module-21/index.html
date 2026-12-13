@@ -1,0 +1,1271 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partie 21 · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
+.depart h4{margin:0 0 10px;font-size:15px}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Partie 21 · données personnelles, conservation et effacements</h1>
+  <p class="chapeau">92 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (368 images, au facteur 2, plus 70 images « Tel qu’il est ») : 17 ajouts aux écrans existants, 7 corrections proposées, 3 écrans modernisés et 65 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
+    <li><a href="#sec-E-E21.1">E21.1 · 075 « Tableau de bord » de la société</a></li>
+    <li><a href="#sec-E-E21.2">E21.2 · 101 « Comptes et rôles »</a></li>
+    <li><a href="#sec-E-E21.3">E21.3 · 084 « Rémunérations »</a></li>
+    <li><a href="#sec-E-E21.4">E21.4 · Fiche d’un client</a></li>
+    <li><a href="#sec-E-E21.5">E21.5 · N13 « Aide et contact »</a></li>
+    <li><a href="#sec-E-E21.6">E21.6 · N10 « Politique de confidentialité »</a></li>
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#sec-C-F21.1">F21.1 · Livre de police : phrase sur les données personnelles (077, 198, 202, 206)</a></li>
+    <li><a href="#sec-C-F21.3">F21.3 · E18.3, accès à « Rémunérations »</a></li>
+    <li class="sommaire__groupe">Écrans modernisés</li>
+    <li><a href="#sec-R-R21.1">R21.1 · Menu de l’espace du cabinet</a></li>
+    <li><a href="#sec-R-R21.2">R21.2 · 222 « Paie et DSN » d’un dossier</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#sec-N-N21.1">N21.1 · Page « Données personnelles »</a></li>
+    <li><a href="#sec-N-N21.2">N21.2 · Fenêtre « Noter une demande »</a></li>
+    <li><a href="#sec-N-N21.3">N21.3 · Fiche d’une demande</a></li>
+    <li><a href="#sec-N-N21.4">N21.4 · PDF « Réponse à votre demande »</a></li>
+    <li><a href="#sec-N-N21.5">N21.5 · PDF « Registre des traitements »</a></li>
+    <li><a href="#sec-N-N21.6">N21.6 · Onglet « Conservation »</a></li>
+    <li><a href="#sec-N-N21.7">N21.7 · « Violations signalées »</a></li>
+    <li><a href="#sec-N-N21.8">N21.8 · « Après votre départ »</a></li>
+    <li><a href="#sec-N-N21.9">N21.9 · PDF « Attestation de départ »</a></li>
+    <li><a href="#sec-N-N21.10">N21.10 · Pages publiques</a></li>
+    <li><a href="#sec-N-N21.11">N21.11 · Fenêtre « Pièces d’un salarié »</a></li>
+    <li><a href="#sec-N-EM21.1">EM21.1 · E-mail : une demande échoit</a></li>
+    <li><a href="#sec-N-EM21.2">EM21.2 · E-mail : une violation de données</a></li>
+    <li><a href="#sec-N-EM21.3">EM21.3 · E-mails : demande transmise, nouveau sous-traitant</a></li>
+    <li><a href="#sec-N-EM21.4">EM21.4 · E-mail : votre attestation de départ</a></li>
+  </ul>
+<h2 class="groupe">Ajouts aux écrans existants</h2>
+  <p class="groupe__chapeau">Écran existant, ou déjà complété par une partie précédente, gardé tel qu’il est ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-E-E21.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.1 · 075 « Tableau de bord » de la société : Les cartes de l’« À faire » : demandes ouvertes, violation, exercice clos depuis dix ans, nouveau sous-traitant.</h3>
+  <section class="ecran" id="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles">
+    <div class="ecran__tete"><h3>Tableau de bord : « À faire » des données personnelles</h3><span class="etiquette">Ajout</span><span class="fichier">E21.1-075-tableau-de-bord-a-faire-donnees-personnelles</span></div>
+    <p>Quatre cartes de l’« À faire » du propriétaire : demandes ouvertes, violation signalée, exercice clos depuis dix ans, nouveau sous-traitant. <a href="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-clair-1280.webp" alt="Tableau de bord : « À faire » des données personnelles, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-sombre-1280.webp" alt="Tableau de bord : « À faire » des données personnelles, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-clair-390.webp" alt="Tableau de bord : « À faire » des données personnelles, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-sombre-390.webp" alt="Tableau de bord : « À faire » des données personnelles, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles"><h4>Tel qu’il est <a href="depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html">Ouvrir la page</a> <span class="fichier">depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-clair-1280.webp" alt="Tableau de bord : « À faire » des données personnelles, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles-clair-390.webp" alt="Tableau de bord : « À faire » des données personnelles, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E21.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.2 · 101 « Comptes et rôles » : La colonne « Paie » et l’administrateur d’une sélection d’établissements.</h3>
+  <section class="ecran" id="E21.2-101-comptes-colonne-paie">
+    <div class="ecran__tete"><h3>Comptes : colonne « Paie »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.2-101-comptes-colonne-paie</span></div>
+    <p>La colonne « Paie » de la liste des comptes. <a href="E21.2-101-comptes-colonne-paie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-clair-1280.webp" alt="Comptes : colonne « Paie », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-sombre-1280.webp" alt="Comptes : colonne « Paie », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-clair-390.webp" alt="Comptes : colonne « Paie », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-sombre-390.webp" alt="Comptes : colonne « Paie », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.2-101-comptes-colonne-paie"><h4>Tel qu’il est <a href="depart-E21.2-101-comptes-colonne-paie.html">Ouvrir la page</a> <span class="fichier">depart-E21.2-101-comptes-colonne-paie</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.2-101-comptes-colonne-paie-clair-1280.webp" alt="Comptes : colonne « Paie », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.2-101-comptes-colonne-paie-clair-390.webp" alt="Comptes : colonne « Paie », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection">
+    <div class="ecran__tete"><h3>Comptes : colonne « Paie » (administrateur d’une sélection)</h3><span class="etiquette">Ajout</span><span class="fichier">E21.2-101-comptes-colonne-paie-administrateur-d-une-selection</span></div>
+    <p>La colonne « Paie » de la liste des comptes, avec un administrateur d’une sélection d’établissements. <a href="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-clair-1280.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-sombre-1280.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-clair-390.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-sombre-390.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection"><h4>Tel qu’il est <a href="depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection.html">Ouvrir la page</a> <span class="fichier">depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-clair-1280.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection-clair-390.webp" alt="Comptes : colonne « Paie » (administrateur d’une sélection), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E21.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.3 · 084 « Rémunérations » : La section « Pièces d’un salarié » et la vue de l’administrateur d’une sélection.</h3>
+  <section class="ecran" id="E21.3-084-remunerations-administrateur-d-une-selection">
+    <div class="ecran__tete"><h3>Rémunérations : administrateur d’une sélection d’établissements</h3><span class="etiquette">Ajout</span><span class="fichier">E21.3-084-remunerations-administrateur-d-une-selection</span></div>
+    <p>La page « Rémunérations » vue par l’administrateur d’une sélection d’établissements : ses établissements employeurs, « Ouvrir la paie » retiré. <a href="E21.3-084-remunerations-administrateur-d-une-selection.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-administrateur-d-une-selection-clair-1280.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-administrateur-d-une-selection-sombre-1280.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-administrateur-d-une-selection-clair-390.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-administrateur-d-une-selection-sombre-390.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.3-084-remunerations-administrateur-d-une-selection"><h4>Tel qu’il est <a href="depart-E21.3-084-remunerations-administrateur-d-une-selection.html">Ouvrir la page</a> <span class="fichier">depart-E21.3-084-remunerations-administrateur-d-une-selection</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-administrateur-d-une-selection-clair-1280.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-administrateur-d-une-selection-clair-390.webp" alt="Rémunérations : administrateur d’une sélection d’établissements, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.3-084-remunerations-pieces-d-un-salarie">
+    <div class="ecran__tete"><h3>Rémunérations : pièces d’un salarié</h3><span class="etiquette">Ajout</span><span class="fichier">E21.3-084-remunerations-pieces-d-un-salarie</span></div>
+    <p>La section « Pièces d’un salarié » de la page « Rémunérations ». <a href="E21.3-084-remunerations-pieces-d-un-salarie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-clair-1280.webp" alt="Rémunérations : pièces d’un salarié, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-sombre-1280.webp" alt="Rémunérations : pièces d’un salarié, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-clair-390.webp" alt="Rémunérations : pièces d’un salarié, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-sombre-390.webp" alt="Rémunérations : pièces d’un salarié, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.3-084-remunerations-pieces-d-un-salarie"><h4>Tel qu’il est <a href="depart-E21.3-084-remunerations-pieces-d-un-salarie.html">Ouvrir la page</a> <span class="fichier">depart-E21.3-084-remunerations-pieces-d-un-salarie</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-pieces-d-un-salarie-clair-1280.webp" alt="Rémunérations : pièces d’un salarié, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-pieces-d-un-salarie-clair-390.webp" alt="Rémunérations : pièces d’un salarié, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.3-084-remunerations-pieces-d-un-salarie-fenetre">
+    <div class="ecran__tete"><h3>Rémunérations : fenêtre « Pièces d’un salarié »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.3-084-remunerations-pieces-d-un-salarie-fenetre</span></div>
+    <p>La fenêtre « Pièces d’un salarié » ouverte sur « Rémunérations ». <a href="E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-fenetre-clair-1280.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-fenetre-sombre-1280.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-fenetre-clair-390.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.3-084-remunerations-pieces-d-un-salarie-fenetre-sombre-390.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre"><h4>Tel qu’il est <a href="depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html">Ouvrir la page</a> <span class="fichier">depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre-clair-1280.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre-clair-390.webp" alt="Rémunérations : fenêtre « Pièces d’un salarié », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E21.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.4 · Fiche d’un client : Demandes nées de la fiche, « Limiter l’utilisation », anonymisation refusée, entrepreneur individuel, soins.</h3>
+  <section class="ecran" id="E21.4-creer-facture-soins-sans-fiche-nominative">
+    <div class="ecran__tete"><h3>Créer Facture : soins sans fiche nominative</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-creer-facture-soins-sans-fiche-nominative</span></div>
+    <p>Créer Facture dans un établissement qui vend des soins : sans fiche nominative. <a href="E21.4-creer-facture-soins-sans-fiche-nominative.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-creer-facture-soins-sans-fiche-nominative-clair-1280.webp" alt="Créer Facture : soins sans fiche nominative, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-creer-facture-soins-sans-fiche-nominative-sombre-1280.webp" alt="Créer Facture : soins sans fiche nominative, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-creer-facture-soins-sans-fiche-nominative-clair-390.webp" alt="Créer Facture : soins sans fiche nominative, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-creer-facture-soins-sans-fiche-nominative-sombre-390.webp" alt="Créer Facture : soins sans fiche nominative, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-creer-facture-soins-sans-fiche-nominative"><h4>Tel qu’il est <a href="depart-E21.4-creer-facture-soins-sans-fiche-nominative.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-creer-facture-soins-sans-fiche-nominative</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-creer-facture-soins-sans-fiche-nominative-clair-1280.webp" alt="Créer Facture : soins sans fiche nominative, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-creer-facture-soins-sans-fiche-nominative-clair-390.webp" alt="Créer Facture : soins sans fiche nominative, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-donnees-personnelles-du-client-anonymisation-refusee">
+    <div class="ecran__tete"><h3>Données personnelles du client : anonymisation refusée</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-donnees-personnelles-du-client-anonymisation-refusee</span></div>
+    <p>Le refus de l’anonymisation d’une fiche qui a une facture due. <a href="E21.4-donnees-personnelles-du-client-anonymisation-refusee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-donnees-personnelles-du-client-anonymisation-refusee-clair-1280.webp" alt="Données personnelles du client : anonymisation refusée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-donnees-personnelles-du-client-anonymisation-refusee-sombre-1280.webp" alt="Données personnelles du client : anonymisation refusée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-donnees-personnelles-du-client-anonymisation-refusee-clair-390.webp" alt="Données personnelles du client : anonymisation refusée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-donnees-personnelles-du-client-anonymisation-refusee-sombre-390.webp" alt="Données personnelles du client : anonymisation refusée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee"><h4>Tel qu’il est <a href="depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee-clair-1280.webp" alt="Données personnelles du client : anonymisation refusée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee-clair-390.webp" alt="Données personnelles du client : anonymisation refusée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-demandes-de-cette-personne">
+    <div class="ecran__tete"><h3>Fiche client : demandes de cette personne</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-demandes-de-cette-personne</span></div>
+    <p>La carte des demandes notées depuis la fiche. <a href="E21.4-fiche-client-demandes-de-cette-personne.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-demandes-de-cette-personne-clair-1280.webp" alt="Fiche client : demandes de cette personne, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-demandes-de-cette-personne-sombre-1280.webp" alt="Fiche client : demandes de cette personne, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-demandes-de-cette-personne-clair-390.webp" alt="Fiche client : demandes de cette personne, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-demandes-de-cette-personne-sombre-390.webp" alt="Fiche client : demandes de cette personne, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-demandes-de-cette-personne"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-demandes-de-cette-personne.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-demandes-de-cette-personne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-demandes-de-cette-personne-clair-1280.webp" alt="Fiche client : demandes de cette personne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-demandes-de-cette-personne-clair-390.webp" alt="Fiche client : demandes de cette personne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-entrepreneur-individuel-anonymiser">
+    <div class="ecran__tete"><h3>Fiche d’un client entrepreneur individuel : anonymisation confirmée</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-entrepreneur-individuel-anonymiser</span></div>
+    <p>La confirmation d’anonymisation d’une fiche d’entrepreneur individuel. <a href="E21.4-fiche-client-entrepreneur-individuel-anonymiser.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-anonymiser-clair-1280.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-anonymiser-sombre-1280.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-anonymiser-clair-390.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-anonymiser-sombre-390.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser-clair-1280.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser-clair-390.webp" alt="Fiche d’un client entrepreneur individuel : anonymisation confirmée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-entrepreneur-individuel-menu">
+    <div class="ecran__tete"><h3>Fiche d’un client entrepreneur individuel : menu « ⋯ »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-entrepreneur-individuel-menu</span></div>
+    <p>Le menu « ⋯ » d’une fiche d’entrepreneur individuel. <a href="E21.4-fiche-client-entrepreneur-individuel-menu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-menu-clair-1280.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-menu-sombre-1280.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-menu-clair-390.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-entrepreneur-individuel-menu-sombre-390.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-entrepreneur-individuel-menu"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-entrepreneur-individuel-menu.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-entrepreneur-individuel-menu</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-entrepreneur-individuel-menu-clair-1280.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-entrepreneur-individuel-menu-clair-390.webp" alt="Fiche d’un client entrepreneur individuel : menu « ⋯ », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-limiter-l-utilisation">
+    <div class="ecran__tete"><h3>Fiche client : fenêtre « Limiter l’utilisation »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-limiter-l-utilisation</span></div>
+    <p>La fenêtre « Limiter l’utilisation » et ses quatre motifs. <a href="E21.4-fiche-client-limiter-l-utilisation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-limiter-l-utilisation-clair-1280.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-limiter-l-utilisation-sombre-1280.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-limiter-l-utilisation-clair-390.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-limiter-l-utilisation-sombre-390.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-limiter-l-utilisation"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-limiter-l-utilisation.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-limiter-l-utilisation</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-limiter-l-utilisation-clair-1280.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-limiter-l-utilisation-clair-390.webp" alt="Fiche client : fenêtre « Limiter l’utilisation », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-menu-noter-une-demande-et-limiter">
+    <div class="ecran__tete"><h3>Fiche client : menu « Noter une demande » et « Limiter l’utilisation »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-menu-noter-une-demande-et-limiter</span></div>
+    <p>Le menu « ⋯ » de la fiche d’un client reçoit « Noter une demande » et « Limiter l’utilisation ». <a href="E21.4-fiche-client-menu-noter-une-demande-et-limiter.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-menu-noter-une-demande-et-limiter-clair-1280.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-menu-noter-une-demande-et-limiter-sombre-1280.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-menu-noter-une-demande-et-limiter-clair-390.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-menu-noter-une-demande-et-limiter-sombre-390.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter-clair-1280.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter-clair-390.webp" alt="Fiche client : menu « Noter une demande » et « Limiter l’utilisation », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-noter-une-demande">
+    <div class="ecran__tete"><h3>Fiche client : fenêtre « Noter une demande »</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-noter-une-demande</span></div>
+    <p>La fenêtre « Noter une demande » ouverte depuis la fiche. <a href="E21.4-fiche-client-noter-une-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-noter-une-demande-clair-1280.webp" alt="Fiche client : fenêtre « Noter une demande », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-noter-une-demande-sombre-1280.webp" alt="Fiche client : fenêtre « Noter une demande », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-noter-une-demande-clair-390.webp" alt="Fiche client : fenêtre « Noter une demande », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-noter-une-demande-sombre-390.webp" alt="Fiche client : fenêtre « Noter une demande », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-noter-une-demande"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-noter-une-demande.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-noter-une-demande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-noter-une-demande-clair-1280.webp" alt="Fiche client : fenêtre « Noter une demande », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-noter-une-demande-clair-390.webp" alt="Fiche client : fenêtre « Noter une demande », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="E21.4-fiche-client-utilisation-limitee">
+    <div class="ecran__tete"><h3>Fiche client : utilisation limitée</h3><span class="etiquette">Ajout</span><span class="fichier">E21.4-fiche-client-utilisation-limitee</span></div>
+    <p>Une fiche limitée : bandeau, pastille et « Lever la limitation ». <a href="E21.4-fiche-client-utilisation-limitee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-utilisation-limitee-clair-1280.webp" alt="Fiche client : utilisation limitée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-utilisation-limitee-sombre-1280.webp" alt="Fiche client : utilisation limitée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.4-fiche-client-utilisation-limitee-clair-390.webp" alt="Fiche client : utilisation limitée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.4-fiche-client-utilisation-limitee-sombre-390.webp" alt="Fiche client : utilisation limitée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.4-fiche-client-utilisation-limitee"><h4>Tel qu’il est <a href="depart-E21.4-fiche-client-utilisation-limitee.html">Ouvrir la page</a> <span class="fichier">depart-E21.4-fiche-client-utilisation-limitee</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-utilisation-limitee-clair-1280.webp" alt="Fiche client : utilisation limitée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.4-fiche-client-utilisation-limitee-clair-390.webp" alt="Fiche client : utilisation limitée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E21.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.5 · N13 « Aide et contact » : La carte sur les soins et la note d’honoraires nominative.</h3>
+  <section class="ecran" id="E21.5-n13-aide-et-contact-exercer-mes-droits">
+    <div class="ecran__tete"><h3>Aide et contact : exercer mes droits</h3><span class="etiquette">Ajout</span><span class="fichier">E21.5-n13-aide-et-contact-exercer-mes-droits</span></div>
+    <p>La carte « Exercer mes droits sur mes données » de la page « Aide et contact ». <a href="E21.5-n13-aide-et-contact-exercer-mes-droits.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.5-n13-aide-et-contact-exercer-mes-droits-clair-1280.webp" alt="Aide et contact : exercer mes droits, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.5-n13-aide-et-contact-exercer-mes-droits-sombre-1280.webp" alt="Aide et contact : exercer mes droits, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.5-n13-aide-et-contact-exercer-mes-droits-clair-390.webp" alt="Aide et contact : exercer mes droits, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.5-n13-aide-et-contact-exercer-mes-droits-sombre-390.webp" alt="Aide et contact : exercer mes droits, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.5-n13-aide-et-contact-exercer-mes-droits"><h4>Tel qu’il est <a href="depart-E21.5-n13-aide-et-contact-exercer-mes-droits.html">Ouvrir la page</a> <span class="fichier">depart-E21.5-n13-aide-et-contact-exercer-mes-droits</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.5-n13-aide-et-contact-exercer-mes-droits-clair-1280.webp" alt="Aide et contact : exercer mes droits, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.5-n13-aide-et-contact-exercer-mes-droits-clair-390.webp" alt="Aide et contact : exercer mes droits, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-E-E21.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E21.6 · N10 « Politique de confidentialité » : Le délégué, la partie « entreprises », la demande à une entreprise, les durées nouvelles.</h3>
+  <section class="ecran" id="E21.6-n10-politique-de-confidentialite-donnees-personnelles">
+    <div class="ecran__tete"><h3>Politique de confidentialité : données personnelles</h3><span class="etiquette">Ajout</span><span class="fichier">E21.6-n10-politique-de-confidentialite-donnees-personnelles</span></div>
+    <p>Les phrases PC21.1 à PC21.10 de la politique de confidentialité. <a href="E21.6-n10-politique-de-confidentialite-donnees-personnelles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="E21.6-n10-politique-de-confidentialite-donnees-personnelles-clair-1280.webp" alt="Politique de confidentialité : données personnelles, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.6-n10-politique-de-confidentialite-donnees-personnelles-sombre-1280.webp" alt="Politique de confidentialité : données personnelles, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="E21.6-n10-politique-de-confidentialite-donnees-personnelles-clair-390.webp" alt="Politique de confidentialité : données personnelles, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E21.6-n10-politique-de-confidentialite-donnees-personnelles-sombre-390.webp" alt="Politique de confidentialité : données personnelles, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles"><h4>Tel qu’il est <a href="depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles.html">Ouvrir la page</a> <span class="fichier">depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles-clair-1280.webp" alt="Politique de confidentialité : données personnelles, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles-clair-390.webp" alt="Politique de confidentialité : données personnelles, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans déjà dessinés ou de la maquette unique que la partie 21 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-C-F21.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21.1 · Livre de police : phrase sur les données personnelles (077, 198, 202, 206) : Le cabinet ne lit jamais l’identité du livre ; elle s’efface dix ans après l’inscription.</h3>
+  <section class="ecran" id="F21.1-077-livre-de-police-completer-la-piece-d-identite">
+    <div class="ecran__tete"><h3>Livre de police : compléter la pièce d’identité (077)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.1-077-livre-de-police-completer-la-piece-d-identite</span></div>
+    <p>La phrase des données personnelles de la fenêtre « Compléter la pièce d’identité » et le champ de copie de la pièce. <a href="F21.1-077-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (077), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-077-livre-de-police-completer-la-piece-d-identite-sombre-1280.webp" alt="Livre de police : compléter la pièce d’identité (077), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (077), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-077-livre-de-police-completer-la-piece-d-identite-sombre-390.webp" alt="Livre de police : compléter la pièce d’identité (077), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.1-077-livre-de-police-completer-la-piece-d-identite"><h4>Tel qu’il est <a href="depart-F21.1-077-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a> <span class="fichier">depart-F21.1-077-livre-de-police-completer-la-piece-d-identite</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (077), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.1-077-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (077), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21.1-198-livre-de-police-completer-la-piece-d-identite">
+    <div class="ecran__tete"><h3>Livre de police : compléter la pièce d’identité (198)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.1-198-livre-de-police-completer-la-piece-d-identite</span></div>
+    <p>La phrase des données personnelles de la fenêtre « Compléter la pièce d’identité » et le champ de copie de la pièce. <a href="F21.1-198-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.1-198-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (198), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-198-livre-de-police-completer-la-piece-d-identite-sombre-1280.webp" alt="Livre de police : compléter la pièce d’identité (198), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.1-198-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (198), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-198-livre-de-police-completer-la-piece-d-identite-sombre-390.webp" alt="Livre de police : compléter la pièce d’identité (198), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.1-198-livre-de-police-completer-la-piece-d-identite"><h4>Tel qu’il est <a href="depart-F21.1-198-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a> <span class="fichier">depart-F21.1-198-livre-de-police-completer-la-piece-d-identite</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.1-198-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (198), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.1-198-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (198), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21.1-202-livre-de-police-completer-la-piece-d-identite">
+    <div class="ecran__tete"><h3>Livre de police : compléter la pièce d’identité (202)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.1-202-livre-de-police-completer-la-piece-d-identite</span></div>
+    <p>La phrase des données personnelles de la fenêtre « Compléter la pièce d’identité » et le champ de copie de la pièce. <a href="F21.1-202-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.1-202-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (202), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-202-livre-de-police-completer-la-piece-d-identite-sombre-1280.webp" alt="Livre de police : compléter la pièce d’identité (202), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.1-202-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (202), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-202-livre-de-police-completer-la-piece-d-identite-sombre-390.webp" alt="Livre de police : compléter la pièce d’identité (202), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.1-202-livre-de-police-completer-la-piece-d-identite"><h4>Tel qu’il est <a href="depart-F21.1-202-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a> <span class="fichier">depart-F21.1-202-livre-de-police-completer-la-piece-d-identite</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.1-202-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (202), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.1-202-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (202), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21.1-206-livre-de-police-completer-la-piece-d-identite">
+    <div class="ecran__tete"><h3>Livre de police : compléter la pièce d’identité (206)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.1-206-livre-de-police-completer-la-piece-d-identite</span></div>
+    <p>La phrase des données personnelles de la fenêtre « Compléter la pièce d’identité » et le champ de copie de la pièce. <a href="F21.1-206-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.1-206-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (206), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-206-livre-de-police-completer-la-piece-d-identite-sombre-1280.webp" alt="Livre de police : compléter la pièce d’identité (206), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.1-206-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (206), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.1-206-livre-de-police-completer-la-piece-d-identite-sombre-390.webp" alt="Livre de police : compléter la pièce d’identité (206), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.1-206-livre-de-police-completer-la-piece-d-identite"><h4>Tel qu’il est <a href="depart-F21.1-206-livre-de-police-completer-la-piece-d-identite.html">Ouvrir la page</a> <span class="fichier">depart-F21.1-206-livre-de-police-completer-la-piece-d-identite</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.1-206-livre-de-police-completer-la-piece-d-identite-clair-1280.webp" alt="Livre de police : compléter la pièce d’identité (206), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.1-206-livre-de-police-completer-la-piece-d-identite-clair-390.webp" alt="Livre de police : compléter la pièce d’identité (206), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-C-F21.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21.3 · E18.3, accès à « Rémunérations » : La bande dit que la page ne s’ouvre qu’au propriétaire et à l’administrateur de tous les établissements.</h3>
+  <section class="ecran" id="F21.3-E18.3-remunerations-atelier-morel">
+    <div class="ecran__tete"><h3>Rémunérations : accès corrigé (Atelier Morel)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.3-E18.3-remunerations-atelier-morel</span></div>
+    <p>L’annotation de la page « Rémunérations » de la partie 18 corrigée : l’administrateur d’une sélection y accède pour ses établissements. <a href="F21.3-E18.3-remunerations-atelier-morel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-atelier-morel-clair-1280.webp" alt="Rémunérations : accès corrigé (Atelier Morel), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-atelier-morel-sombre-1280.webp" alt="Rémunérations : accès corrigé (Atelier Morel), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-atelier-morel-clair-390.webp" alt="Rémunérations : accès corrigé (Atelier Morel), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-atelier-morel-sombre-390.webp" alt="Rémunérations : accès corrigé (Atelier Morel), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.3-E18.3-remunerations-atelier-morel"><h4>Tel qu’il est <a href="depart-F21.3-E18.3-remunerations-atelier-morel.html">Ouvrir la page</a> <span class="fichier">depart-F21.3-E18.3-remunerations-atelier-morel</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-atelier-morel-clair-1280.webp" alt="Rémunérations : accès corrigé (Atelier Morel), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-atelier-morel-clair-390.webp" alt="Rémunérations : accès corrigé (Atelier Morel), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21.3-E18.3-remunerations-correction-acces">
+    <div class="ecran__tete"><h3>Rémunérations : accès corrigé (page d’accès refusé)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.3-E18.3-remunerations-correction-acces</span></div>
+    <p>L’annotation de la page « Rémunérations » de la partie 18 corrigée : l’administrateur d’une sélection y accède pour ses établissements. <a href="F21.3-E18.3-remunerations-correction-acces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-correction-acces-clair-1280.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-correction-acces-sombre-1280.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-correction-acces-clair-390.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-correction-acces-sombre-390.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.3-E18.3-remunerations-correction-acces"><h4>Tel qu’il est <a href="depart-F21.3-E18.3-remunerations-correction-acces.html">Ouvrir la page</a> <span class="fichier">depart-F21.3-E18.3-remunerations-correction-acces</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-correction-acces-clair-1280.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-correction-acces-clair-390.webp" alt="Rémunérations : accès corrigé (page d’accès refusé), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F21.3-E18.3-remunerations-pieces-et-dsn">
+    <div class="ecran__tete"><h3>Rémunérations : accès corrigé (Troc Multimédia)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F21.3-E18.3-remunerations-pieces-et-dsn</span></div>
+    <p>L’annotation de la page « Rémunérations » de la partie 18 corrigée : l’administrateur d’une sélection y accède pour ses établissements. <a href="F21.3-E18.3-remunerations-pieces-et-dsn.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-pieces-et-dsn-clair-1280.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-pieces-et-dsn-sombre-1280.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-pieces-et-dsn-clair-390.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F21.3-E18.3-remunerations-pieces-et-dsn-sombre-390.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F21.3-E18.3-remunerations-pieces-et-dsn"><h4>Tel qu’il est <a href="depart-F21.3-E18.3-remunerations-pieces-et-dsn.html">Ouvrir la page</a> <span class="fichier">depart-F21.3-E18.3-remunerations-pieces-et-dsn</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-pieces-et-dsn-clair-1280.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21.3-E18.3-remunerations-pieces-et-dsn-clair-390.webp" alt="Rémunérations : accès corrigé (Troc Multimédia), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans modernisés</h2>
+  <p class="groupe__chapeau">Écrans de l’espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu’il est ».</p>
+  <h3 id="sec-R-R21.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R21.1 · Menu de l’espace du cabinet : L’entrée « Données personnelles », pour le propriétaire.</h3>
+  <section class="ecran" id="R21.1-menu-du-cabinet-donnees-personnelles">
+    <div class="ecran__tete"><h3>Menu du cabinet : « Données personnelles »</h3><span class="etiquette">Modernisé</span><span class="fichier">R21.1-menu-du-cabinet-donnees-personnelles</span></div>
+    <p>Le menu de l’espace du cabinet reçoit « Données personnelles », pour son propriétaire. <a href="R21.1-menu-du-cabinet-donnees-personnelles.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R21.1-menu-du-cabinet-donnees-personnelles-clair-1280.webp" alt="Menu du cabinet : « Données personnelles », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.1-menu-du-cabinet-donnees-personnelles-sombre-1280.webp" alt="Menu du cabinet : « Données personnelles », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R21.1-menu-du-cabinet-donnees-personnelles-clair-390.webp" alt="Menu du cabinet : « Données personnelles », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.1-menu-du-cabinet-donnees-personnelles-sombre-390.webp" alt="Menu du cabinet : « Données personnelles », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R21.1-menu-du-cabinet-donnees-personnelles"><h4>Tel qu’il est <a href="depart-R21.1-menu-du-cabinet-donnees-personnelles.html">Ouvrir la page</a> <span class="fichier">depart-R21.1-menu-du-cabinet-donnees-personnelles</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R21.1-menu-du-cabinet-donnees-personnelles-clair-1280.webp" alt="Menu du cabinet : « Données personnelles », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R21.1-menu-du-cabinet-donnees-personnelles-clair-390.webp" alt="Menu du cabinet : « Données personnelles », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-R-R21.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R21.2 · 222 « Paie et DSN » d’un dossier : La carte « Pièces d’un salarié ».</h3>
+  <section class="ecran" id="R21.2-222-paie-et-dsn-pieces-d-un-salarie">
+    <div class="ecran__tete"><h3>Paie et DSN : pièces d’un salarié</h3><span class="etiquette">Modernisé</span><span class="fichier">R21.2-222-paie-et-dsn-pieces-d-un-salarie</span></div>
+    <p>La carte « Pièces d’un salarié » du dossier, pour le gestionnaire de paie. <a href="R21.2-222-paie-et-dsn-pieces-d-un-salarie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-clair-1280.webp" alt="Paie et DSN : pièces d’un salarié, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-sombre-1280.webp" alt="Paie et DSN : pièces d’un salarié, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-clair-390.webp" alt="Paie et DSN : pièces d’un salarié, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-sombre-390.webp" alt="Paie et DSN : pièces d’un salarié, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie"><h4>Tel qu’il est <a href="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie.html">Ouvrir la page</a> <span class="fichier">depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-clair-1280.webp" alt="Paie et DSN : pièces d’un salarié, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-clair-390.webp" alt="Paie et DSN : pièces d’un salarié, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret">
+    <div class="ecran__tete"><h3>Paie et DSN : pièces d’un salarié, ZIP prêt</h3><span class="etiquette">Modernisé</span><span class="fichier">R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret</span></div>
+    <p>La fenêtre « Pièces d’un salarié » avec son ZIP prêt, dans le dossier. <a href="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-clair-1280.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-sombre-1280.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-clair-390.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-sombre-390.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret"><h4>Tel qu’il est <a href="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html">Ouvrir la page</a> <span class="fichier">depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-clair-1280.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret-clair-390.webp" alt="Paie et DSN : pièces d’un salarié, ZIP prêt, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écrans, fenêtres, PDF, pages publiques et e-mails qui n’existent pas encore : marque « Nouvel écran ».</p>
+  <h3 id="sec-N-N21.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.1 · Page « Données personnelles » : Les onglets, les demandes, le responsable d’un établissement, un compte sans accès, une société en lecture seule, le cabinet.</h3>
+  <section class="ecran" id="N21.1-contrat-de-sous-traitance">
+    <div class="ecran__tete"><h3>Données personnelles : contrat de sous-traitance</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-contrat-de-sous-traitance</span></div>
+    <p>L’onglet « Contrat de sous-traitance ». <a href="N21.1-contrat-de-sous-traitance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-contrat-de-sous-traitance-clair-1280.webp" alt="Données personnelles : contrat de sous-traitance, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-contrat-de-sous-traitance-sombre-1280.webp" alt="Données personnelles : contrat de sous-traitance, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-contrat-de-sous-traitance-clair-390.webp" alt="Données personnelles : contrat de sous-traitance, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-contrat-de-sous-traitance-sombre-390.webp" alt="Données personnelles : contrat de sous-traitance, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-aucune-demande">
+    <div class="ecran__tete"><h3>Données personnelles : aucune demande</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-aucune-demande</span></div>
+    <p>L’onglet « Demandes » quand aucune demande n’est notée. <a href="N21.1-donnees-personnelles-aucune-demande.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-aucune-demande-clair-1280.webp" alt="Données personnelles : aucune demande, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-aucune-demande-sombre-1280.webp" alt="Données personnelles : aucune demande, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-aucune-demande-clair-390.webp" alt="Données personnelles : aucune demande, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-aucune-demande-sombre-390.webp" alt="Données personnelles : aucune demande, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-cabinet">
+    <div class="ecran__tete"><h3>Données personnelles : espace du cabinet</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-cabinet</span></div>
+    <p>La page « Données personnelles » dans l’espace du cabinet. <a href="N21.1-donnees-personnelles-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-cabinet-clair-1280.webp" alt="Données personnelles : espace du cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-cabinet-sombre-1280.webp" alt="Données personnelles : espace du cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-cabinet-clair-390.webp" alt="Données personnelles : espace du cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-cabinet-sombre-390.webp" alt="Données personnelles : espace du cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-compte-sans-acces">
+    <div class="ecran__tete"><h3>Données personnelles : compte sans accès</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-compte-sans-acces</span></div>
+    <p>Le message d’un compte qui n’a pas accès à la page. <a href="N21.1-donnees-personnelles-compte-sans-acces.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-compte-sans-acces-clair-1280.webp" alt="Données personnelles : compte sans accès, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-compte-sans-acces-sombre-1280.webp" alt="Données personnelles : compte sans accès, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-compte-sans-acces-clair-390.webp" alt="Données personnelles : compte sans accès, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-compte-sans-acces-sombre-390.webp" alt="Données personnelles : compte sans accès, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-demandes">
+    <div class="ecran__tete"><h3>Données personnelles : les demandes</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-demandes</span></div>
+    <p>La page « Données personnelles » de l’espace de la société, onglet « Demandes » : une demande reçue, prolongée, faite, faite en partie, refusée. <a href="N21.1-donnees-personnelles-demandes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-clair-1280.webp" alt="Données personnelles : les demandes, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-sombre-1280.webp" alt="Données personnelles : les demandes, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-clair-390.webp" alt="Données personnelles : les demandes, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-sombre-390.webp" alt="Données personnelles : les demandes, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-demandes-ouvertes">
+    <div class="ecran__tete"><h3>Données personnelles : demandes ouvertes</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-demandes-ouvertes</span></div>
+    <p>Le filtre « Ouvertes » : trois demandes dont une échue. <a href="N21.1-donnees-personnelles-demandes-ouvertes.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-ouvertes-clair-1280.webp" alt="Données personnelles : demandes ouvertes, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-ouvertes-sombre-1280.webp" alt="Données personnelles : demandes ouvertes, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-ouvertes-clair-390.webp" alt="Données personnelles : demandes ouvertes, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-ouvertes-sombre-390.webp" alt="Données personnelles : demandes ouvertes, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-demandes-refusees">
+    <div class="ecran__tete"><h3>Données personnelles : demandes refusées</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-demandes-refusees</span></div>
+    <p>Le filtre « Refusées » : une demande refusée, avec son motif. <a href="N21.1-donnees-personnelles-demandes-refusees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-refusees-clair-1280.webp" alt="Données personnelles : demandes refusées, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-refusees-sombre-1280.webp" alt="Données personnelles : demandes refusées, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-refusees-clair-390.webp" alt="Données personnelles : demandes refusées, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-demandes-refusees-sombre-390.webp" alt="Données personnelles : demandes refusées, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-responsable-de-l-etablissement">
+    <div class="ecran__tete"><h3>Données personnelles : vue du responsable d’un établissement</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-responsable-de-l-etablissement</span></div>
+    <p>La vue du responsable d’un établissement. <a href="N21.1-donnees-personnelles-responsable-de-l-etablissement.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-responsable-de-l-etablissement-clair-1280.webp" alt="Données personnelles : vue du responsable d’un établissement, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-responsable-de-l-etablissement-sombre-1280.webp" alt="Données personnelles : vue du responsable d’un établissement, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-responsable-de-l-etablissement-clair-390.webp" alt="Données personnelles : vue du responsable d’un établissement, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-responsable-de-l-etablissement-sombre-390.webp" alt="Données personnelles : vue du responsable d’un établissement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-donnees-personnelles-societe-en-lecture-seule">
+    <div class="ecran__tete"><h3>Données personnelles : société en lecture seule</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-donnees-personnelles-societe-en-lecture-seule</span></div>
+    <p>La page vue d’une société suspendue : les demandes restent actives. <a href="N21.1-donnees-personnelles-societe-en-lecture-seule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-societe-en-lecture-seule-clair-1280.webp" alt="Données personnelles : société en lecture seule, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-societe-en-lecture-seule-sombre-1280.webp" alt="Données personnelles : société en lecture seule, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-societe-en-lecture-seule-clair-390.webp" alt="Données personnelles : société en lecture seule, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-donnees-personnelles-societe-en-lecture-seule-sombre-390.webp" alt="Données personnelles : société en lecture seule, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-registre-des-traitements">
+    <div class="ecran__tete"><h3>Données personnelles : registre des traitements</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-registre-des-traitements</span></div>
+    <p>L’onglet « Registre des traitements ». <a href="N21.1-registre-des-traitements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-registre-des-traitements-clair-1280.webp" alt="Données personnelles : registre des traitements, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-registre-des-traitements-sombre-1280.webp" alt="Données personnelles : registre des traitements, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-registre-des-traitements-clair-390.webp" alt="Données personnelles : registre des traitements, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-registre-des-traitements-sombre-390.webp" alt="Données personnelles : registre des traitements, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-sous-traitants-de-piliqi">
+    <div class="ecran__tete"><h3>Données personnelles : sous-traitants de PILIQI</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-sous-traitants-de-piliqi</span></div>
+    <p>L’onglet « Sous-traitants de PILIQI » sans changement annoncé. <a href="N21.1-sous-traitants-de-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-clair-1280.webp" alt="Données personnelles : sous-traitants de PILIQI, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-sombre-1280.webp" alt="Données personnelles : sous-traitants de PILIQI, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-clair-390.webp" alt="Données personnelles : sous-traitants de PILIQI, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-sombre-390.webp" alt="Données personnelles : sous-traitants de PILIQI, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce">
+    <div class="ecran__tete"><h3>Données personnelles : nouveau sous-traitant annoncé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce</span></div>
+    <p>L’onglet « Sous-traitants de PILIQI » quand un nouveau sous-traitant est annoncé trente jours avant. <a href="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce-clair-1280.webp" alt="Données personnelles : nouveau sous-traitant annoncé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce-sombre-1280.webp" alt="Données personnelles : nouveau sous-traitant annoncé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce-clair-390.webp" alt="Données personnelles : nouveau sous-traitant annoncé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce-sombre-390.webp" alt="Données personnelles : nouveau sous-traitant annoncé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.2 · Fenêtre « Noter une demande » : Les états : vide, remplie, échéance calculée, refus, transmise par PILIQI.</h3>
+  <section class="ecran" id="N21.2-noter-une-demande-aucune-nature">
+    <div class="ecran__tete"><h3>Noter une demande : aucune nature cochée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-aucune-nature</span></div>
+    <p>Aucune nature cochée : message. <a href="N21.2-noter-une-demande-aucune-nature.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-aucune-nature-clair-1280.webp" alt="Noter une demande : aucune nature cochée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-aucune-nature-sombre-1280.webp" alt="Noter une demande : aucune nature cochée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-aucune-nature-clair-390.webp" alt="Noter une demande : aucune nature cochée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-aucune-nature-sombre-390.webp" alt="Noter une demande : aucune nature cochée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.2-noter-une-demande-reception-a-venir">
+    <div class="ecran__tete"><h3>Noter une demande : date de réception à venir</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-reception-a-venir</span></div>
+    <p>Une date à venir est refusée. <a href="N21.2-noter-une-demande-reception-a-venir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-a-venir-clair-1280.webp" alt="Noter une demande : date de réception à venir, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-a-venir-sombre-1280.webp" alt="Noter une demande : date de réception à venir, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-a-venir-clair-390.webp" alt="Noter une demande : date de réception à venir, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-a-venir-sombre-390.webp" alt="Noter une demande : date de réception à venir, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.2-noter-une-demande-reception-le-31-janvier-2028">
+    <div class="ecran__tete"><h3>Noter une demande : réception le 31/01/2028</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-reception-le-31-janvier-2028</span></div>
+    <p>Reçue le 31/01/2028 : l’échéance est le 29/02/2028 (année bissextile). <a href="N21.2-noter-une-demande-reception-le-31-janvier-2028.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-le-31-janvier-2028-clair-1280.webp" alt="Noter une demande : réception le 31/01/2028, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-le-31-janvier-2028-sombre-1280.webp" alt="Noter une demande : réception le 31/01/2028, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-le-31-janvier-2028-clair-390.webp" alt="Noter une demande : réception le 31/01/2028, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-reception-le-31-janvier-2028-sombre-390.webp" alt="Noter une demande : réception le 31/01/2028, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.2-noter-une-demande-remplie">
+    <div class="ecran__tete"><h3>Noter une demande : fenêtre remplie</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-remplie</span></div>
+    <p>Une personne qui n’est pas cliente : deux natures, reçue hier par courrier. <a href="N21.2-noter-une-demande-remplie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-remplie-clair-1280.webp" alt="Noter une demande : fenêtre remplie, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-remplie-sombre-1280.webp" alt="Noter une demande : fenêtre remplie, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-remplie-clair-390.webp" alt="Noter une demande : fenêtre remplie, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-remplie-sombre-390.webp" alt="Noter une demande : fenêtre remplie, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.2-noter-une-demande-transmise-par-piliqi">
+    <div class="ecran__tete"><h3>Noter une demande : transmise par PILIQI</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-transmise-par-piliqi</span></div>
+    <p>La demande transmise par l’éditeur se note avec le canal « Transmise par PILIQI ». <a href="N21.2-noter-une-demande-transmise-par-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-transmise-par-piliqi-clair-1280.webp" alt="Noter une demande : transmise par PILIQI, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-transmise-par-piliqi-sombre-1280.webp" alt="Noter une demande : transmise par PILIQI, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-transmise-par-piliqi-clair-390.webp" alt="Noter une demande : transmise par PILIQI, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-transmise-par-piliqi-sombre-390.webp" alt="Noter une demande : transmise par PILIQI, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.2-noter-une-demande-vide">
+    <div class="ecran__tete"><h3>Noter une demande : fenêtre vide</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.2-noter-une-demande-vide</span></div>
+    <p>La fenêtre à son ouverture : la date du jour est proposée, l’échéance se calcule. <a href="N21.2-noter-une-demande-vide.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-vide-clair-1280.webp" alt="Noter une demande : fenêtre vide, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-vide-sombre-1280.webp" alt="Noter une demande : fenêtre vide, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-vide-clair-390.webp" alt="Noter une demande : fenêtre vide, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.2-noter-une-demande-vide-sombre-390.webp" alt="Noter une demande : fenêtre vide, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.3 · Fiche d’une demande : Ouverte, prolongée, échue, export, anonymiser, prévenir mon cabinet, faite, faite en partie, refusée.</h3>
+  <section class="ecran" id="N21.3-anonymiser-refus-facture-due">
+    <div class="ecran__tete"><h3>Anonymiser : refus pour facture due</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-anonymiser-refus-facture-due</span></div>
+    <p>Le refus d’anonymiser une fiche à facture due. <a href="N21.3-anonymiser-refus-facture-due.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-anonymiser-refus-facture-due-clair-1280.webp" alt="Anonymiser : refus pour facture due, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-anonymiser-refus-facture-due-sombre-1280.webp" alt="Anonymiser : refus pour facture due, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-anonymiser-refus-facture-due-clair-390.webp" alt="Anonymiser : refus pour facture due, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-anonymiser-refus-facture-due-sombre-390.webp" alt="Anonymiser : refus pour facture due, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-echeance-passee">
+    <div class="ecran__tete"><h3>Fiche d’une demande : échéance passée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-echeance-passee</span></div>
+    <p>La fiche d’une demande échue. <a href="N21.3-demande-echeance-passee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-echeance-passee-clair-1280.webp" alt="Fiche d’une demande : échéance passée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-echeance-passee-sombre-1280.webp" alt="Fiche d’une demande : échéance passée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-echeance-passee-clair-390.webp" alt="Fiche d’une demande : échéance passée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-echeance-passee-sombre-390.webp" alt="Fiche d’une demande : échéance passée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-faite">
+    <div class="ecran__tete"><h3>Fiche d’une demande : faite</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-faite</span></div>
+    <p>La fiche d’une demande faite. <a href="N21.3-demande-faite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-faite-clair-1280.webp" alt="Fiche d’une demande : faite, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-faite-sombre-1280.webp" alt="Fiche d’une demande : faite, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-faite-clair-390.webp" alt="Fiche d’une demande : faite, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-faite-sombre-390.webp" alt="Fiche d’une demande : faite, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-faite-en-partie">
+    <div class="ecran__tete"><h3>Fiche d’une demande : faite en partie</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-faite-en-partie</span></div>
+    <p>La fiche d’une demande faite en partie. <a href="N21.3-demande-faite-en-partie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-faite-en-partie-clair-1280.webp" alt="Fiche d’une demande : faite en partie, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-faite-en-partie-sombre-1280.webp" alt="Fiche d’une demande : faite en partie, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-faite-en-partie-clair-390.webp" alt="Fiche d’une demande : faite en partie, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-faite-en-partie-sombre-390.webp" alt="Fiche d’une demande : faite en partie, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-introuvable">
+    <div class="ecran__tete"><h3>Demande introuvable</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-introuvable</span></div>
+    <p>Le message d’une demande inconnue ou d’ailleurs. <a href="N21.3-demande-introuvable.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-introuvable-clair-1280.webp" alt="Demande introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-introuvable-sombre-1280.webp" alt="Demande introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-introuvable-clair-390.webp" alt="Demande introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-introuvable-sombre-390.webp" alt="Demande introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-ouverte">
+    <div class="ecran__tete"><h3>Fiche d’une demande : reçue</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-ouverte</span></div>
+    <p>La fiche d’une demande reçue. <a href="N21.3-demande-ouverte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-ouverte-clair-1280.webp" alt="Fiche d’une demande : reçue, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-ouverte-sombre-1280.webp" alt="Fiche d’une demande : reçue, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-ouverte-clair-390.webp" alt="Fiche d’une demande : reçue, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-ouverte-sombre-390.webp" alt="Fiche d’une demande : reçue, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-prolongee">
+    <div class="ecran__tete"><h3>Fiche d’une demande : prolongée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-prolongee</span></div>
+    <p>La fiche d’une demande prolongée. <a href="N21.3-demande-prolongee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-prolongee-clair-1280.webp" alt="Fiche d’une demande : prolongée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-prolongee-sombre-1280.webp" alt="Fiche d’une demande : prolongée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-prolongee-clair-390.webp" alt="Fiche d’une demande : prolongée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-prolongee-sombre-390.webp" alt="Fiche d’une demande : prolongée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-demande-refusee">
+    <div class="ecran__tete"><h3>Fiche d’une demande : refusée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-demande-refusee</span></div>
+    <p>La fiche d’une demande refusée. <a href="N21.3-demande-refusee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-demande-refusee-clair-1280.webp" alt="Fiche d’une demande : refusée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-refusee-sombre-1280.webp" alt="Fiche d’une demande : refusée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-demande-refusee-clair-390.webp" alt="Fiche d’une demande : refusée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-demande-refusee-sombre-390.webp" alt="Fiche d’une demande : refusée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-export-en-preparation">
+    <div class="ecran__tete"><h3>Export en préparation</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-export-en-preparation</span></div>
+    <p>L’export est en préparation. <a href="N21.3-export-en-preparation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-export-en-preparation-clair-1280.webp" alt="Export en préparation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-en-preparation-sombre-1280.webp" alt="Export en préparation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-export-en-preparation-clair-390.webp" alt="Export en préparation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-en-preparation-sombre-390.webp" alt="Export en préparation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-export-expire">
+    <div class="ecran__tete"><h3>Export expiré</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-export-expire</span></div>
+    <p>L’export s’est effacé au septième jour. <a href="N21.3-export-expire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-export-expire-clair-1280.webp" alt="Export expiré, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-expire-sombre-1280.webp" alt="Export expiré, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-export-expire-clair-390.webp" alt="Export expiré, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-expire-sombre-390.webp" alt="Export expiré, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-export-pret">
+    <div class="ecran__tete"><h3>Export prêt</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-export-pret</span></div>
+    <p>L’export est prêt, valable sept jours. <a href="N21.3-export-pret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-export-pret-clair-1280.webp" alt="Export prêt, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-pret-sombre-1280.webp" alt="Export prêt, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-export-pret-clair-390.webp" alt="Export prêt, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-export-pret-sombre-390.webp" alt="Export prêt, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-preparer-l-export">
+    <div class="ecran__tete"><h3>Préparer l’export</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-preparer-l-export</span></div>
+    <p>La fenêtre « Préparer l’export » : fiches cochées, établissement par établissement. <a href="N21.3-preparer-l-export.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-preparer-l-export-clair-1280.webp" alt="Préparer l’export, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-preparer-l-export-sombre-1280.webp" alt="Préparer l’export, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-preparer-l-export-clair-390.webp" alt="Préparer l’export, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-preparer-l-export-sombre-390.webp" alt="Préparer l’export, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-prevenir-mon-cabinet">
+    <div class="ecran__tete"><h3>Prévenir mon cabinet</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-prevenir-mon-cabinet</span></div>
+    <p>La fenêtre « Prévenir mon cabinet ». <a href="N21.3-prevenir-mon-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-prevenir-mon-cabinet-clair-1280.webp" alt="Prévenir mon cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prevenir-mon-cabinet-sombre-1280.webp" alt="Prévenir mon cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-prevenir-mon-cabinet-clair-390.webp" alt="Prévenir mon cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prevenir-mon-cabinet-sombre-390.webp" alt="Prévenir mon cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-prolonger-de-deux-mois">
+    <div class="ecran__tete"><h3>Prolonger de deux mois</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-prolonger-de-deux-mois</span></div>
+    <p>La fenêtre « Prolonger de deux mois ». <a href="N21.3-prolonger-de-deux-mois.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-prolonger-de-deux-mois-clair-1280.webp" alt="Prolonger de deux mois, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prolonger-de-deux-mois-sombre-1280.webp" alt="Prolonger de deux mois, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-prolonger-de-deux-mois-clair-390.webp" alt="Prolonger de deux mois, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prolonger-de-deux-mois-sombre-390.webp" alt="Prolonger de deux mois, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.3-prolonger-refuse-apres-l-echeance">
+    <div class="ecran__tete"><h3>Prolonger refusé après l’échéance</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.3-prolonger-refuse-apres-l-echeance</span></div>
+    <p>Le refus d’une prolongation après l’échéance. <a href="N21.3-prolonger-refuse-apres-l-echeance.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.3-prolonger-refuse-apres-l-echeance-clair-1280.webp" alt="Prolonger refusé après l’échéance, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prolonger-refuse-apres-l-echeance-sombre-1280.webp" alt="Prolonger refusé après l’échéance, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.3-prolonger-refuse-apres-l-echeance-clair-390.webp" alt="Prolonger refusé après l’échéance, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.3-prolonger-refuse-apres-l-echeance-sombre-390.webp" alt="Prolonger refusé après l’échéance, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.4 · PDF « Réponse à votre demande » : Une réponse qui garde des données et une réponse d’accès avec l’export joint.</h3>
+  <section class="ecran" id="N21.4-pdf-reponse-a-votre-demande-acces-avec-export">
+    <div class="ecran__tete"><h3>PDF « Réponse à votre demande » : accès avec l’export joint</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.4-pdf-reponse-a-votre-demande-acces-avec-export</span></div>
+    <p>L’aperçu du PDF d’une réponse à une demande d’accès, avec l’export joint. <a href="N21.4-pdf-reponse-a-votre-demande-acces-avec-export.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-acces-avec-export-clair-1280.webp" alt="PDF « Réponse à votre demande » : accès avec l’export joint, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-acces-avec-export-sombre-1280.webp" alt="PDF « Réponse à votre demande » : accès avec l’export joint, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-acces-avec-export-clair-390.webp" alt="PDF « Réponse à votre demande » : accès avec l’export joint, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-acces-avec-export-sombre-390.webp" alt="PDF « Réponse à votre demande » : accès avec l’export joint, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.4-pdf-reponse-a-votre-demande-faite-en-partie">
+    <div class="ecran__tete"><h3>PDF « Réponse à votre demande » : faite en partie</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.4-pdf-reponse-a-votre-demande-faite-en-partie</span></div>
+    <p>L’aperçu du PDF d’une réponse qui garde des données : chaque donnée gardée, son motif, son terme. <a href="N21.4-pdf-reponse-a-votre-demande-faite-en-partie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-faite-en-partie-clair-1280.webp" alt="PDF « Réponse à votre demande » : faite en partie, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-faite-en-partie-sombre-1280.webp" alt="PDF « Réponse à votre demande » : faite en partie, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-faite-en-partie-clair-390.webp" alt="PDF « Réponse à votre demande » : faite en partie, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.4-pdf-reponse-a-votre-demande-faite-en-partie-sombre-390.webp" alt="PDF « Réponse à votre demande » : faite en partie, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.5 · PDF « Registre des traitements » : Le registre prérempli, une page par traitement.</h3>
+  <section class="ecran" id="N21.5-pdf-registre-des-traitements">
+    <div class="ecran__tete"><h3>PDF « Registre des traitements faits dans PILIQI »</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.5-pdf-registre-des-traitements</span></div>
+    <p>L’aperçu du PDF du registre des traitements. <a href="N21.5-pdf-registre-des-traitements.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.5-pdf-registre-des-traitements-clair-1280.webp" alt="PDF « Registre des traitements faits dans PILIQI », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.5-pdf-registre-des-traitements-sombre-1280.webp" alt="PDF « Registre des traitements faits dans PILIQI », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.5-pdf-registre-des-traitements-clair-390.webp" alt="PDF « Registre des traitements faits dans PILIQI », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.5-pdf-registre-des-traitements-sombre-390.webp" alt="PDF « Registre des traitements faits dans PILIQI », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.6" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.6 · Onglet « Conservation » : Les durées, les exercices clos depuis dix ans et la confirmation de l’effacement.</h3>
+  <section class="ecran" id="N21.6-conservation">
+    <div class="ecran__tete"><h3>Données personnelles : conservation</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.6-conservation</span></div>
+    <p>L’onglet « Conservation » : toutes les durées et l’exercice 2016, clos depuis dix ans. <a href="N21.6-conservation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.6-conservation-clair-1280.webp" alt="Données personnelles : conservation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-conservation-sombre-1280.webp" alt="Données personnelles : conservation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.6-conservation-clair-390.webp" alt="Données personnelles : conservation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-conservation-sombre-390.webp" alt="Données personnelles : conservation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.6-conservation-aucun-exercice">
+    <div class="ecran__tete"><h3>Données personnelles : conservation, aucun exercice à effacer</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.6-conservation-aucun-exercice</span></div>
+    <p>L’onglet « Conservation » sans exercice clos depuis dix ans. <a href="N21.6-conservation-aucun-exercice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.6-conservation-aucun-exercice-clair-1280.webp" alt="Données personnelles : conservation, aucun exercice à effacer, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-conservation-aucun-exercice-sombre-1280.webp" alt="Données personnelles : conservation, aucun exercice à effacer, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.6-conservation-aucun-exercice-clair-390.webp" alt="Données personnelles : conservation, aucun exercice à effacer, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-conservation-aucun-exercice-sombre-390.webp" alt="Données personnelles : conservation, aucun exercice à effacer, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.6-effacer-un-exercice">
+    <div class="ecran__tete"><h3>Effacer un exercice</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.6-effacer-un-exercice</span></div>
+    <p>La fenêtre « Effacer l’exercice 2016 » : l’année à retaper et le code de la double authentification. <a href="N21.6-effacer-un-exercice.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-clair-1280.webp" alt="Effacer un exercice, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-sombre-1280.webp" alt="Effacer un exercice, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-clair-390.webp" alt="Effacer un exercice, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-sombre-390.webp" alt="Effacer un exercice, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.6-effacer-un-exercice-annee-fausse">
+    <div class="ecran__tete"><h3>Effacer un exercice : année fausse</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.6-effacer-un-exercice-annee-fausse</span></div>
+    <p>Le refus quand l’année retapée n’est pas celle de l’exercice. <a href="N21.6-effacer-un-exercice-annee-fausse.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-annee-fausse-clair-1280.webp" alt="Effacer un exercice : année fausse, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-annee-fausse-sombre-1280.webp" alt="Effacer un exercice : année fausse, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-annee-fausse-clair-390.webp" alt="Effacer un exercice : année fausse, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-annee-fausse-sombre-390.webp" alt="Effacer un exercice : année fausse, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.6-effacer-un-exercice-code-faux">
+    <div class="ecran__tete"><h3>Effacer un exercice : code faux</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.6-effacer-un-exercice-code-faux</span></div>
+    <p>Le refus quand le code de la double authentification est faux. <a href="N21.6-effacer-un-exercice-code-faux.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-code-faux-clair-1280.webp" alt="Effacer un exercice : code faux, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-code-faux-sombre-1280.webp" alt="Effacer un exercice : code faux, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-code-faux-clair-390.webp" alt="Effacer un exercice : code faux, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.6-effacer-un-exercice-code-faux-sombre-390.webp" alt="Effacer un exercice : code faux, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.7 · « Violations signalées » : Aucune, la liste des avis, un avis non lu et un avis lu.</h3>
+  <section class="ecran" id="N21.7-avis-de-violation-lu">
+    <div class="ecran__tete"><h3>Violations signalées : un avis lu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.7-avis-de-violation-lu</span></div>
+    <p>La fiche d’un avis lu, avec son lecteur et l’instant. <a href="N21.7-avis-de-violation-lu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-lu-clair-1280.webp" alt="Violations signalées : un avis lu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-lu-sombre-1280.webp" alt="Violations signalées : un avis lu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-lu-clair-390.webp" alt="Violations signalées : un avis lu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-lu-sombre-390.webp" alt="Violations signalées : un avis lu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.7-avis-de-violation-non-lu">
+    <div class="ecran__tete"><h3>Violations signalées : un avis non lu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.7-avis-de-violation-non-lu</span></div>
+    <p>La fiche d’un avis : étapes datées, personnes touchées dans la société seulement, mesures, contact, « Marquer comme lu ». <a href="N21.7-avis-de-violation-non-lu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-non-lu-clair-1280.webp" alt="Violations signalées : un avis non lu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-non-lu-sombre-1280.webp" alt="Violations signalées : un avis non lu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-non-lu-clair-390.webp" alt="Violations signalées : un avis non lu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-avis-de-violation-non-lu-sombre-390.webp" alt="Violations signalées : un avis non lu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.7-violations-signalees-aucune">
+    <div class="ecran__tete"><h3>Violations signalées : aucune</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.7-violations-signalees-aucune</span></div>
+    <p>L’onglet « Violations signalées » sans avis. <a href="N21.7-violations-signalees-aucune.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-aucune-clair-1280.webp" alt="Violations signalées : aucune, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-aucune-sombre-1280.webp" alt="Violations signalées : aucune, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-aucune-clair-390.webp" alt="Violations signalées : aucune, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-aucune-sombre-390.webp" alt="Violations signalées : aucune, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.7-violations-signalees-liste">
+    <div class="ecran__tete"><h3>Violations signalées : la liste des avis</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.7-violations-signalees-liste</span></div>
+    <p>La liste des avis : date, nature, « Lu » ou « Non lu ». <a href="N21.7-violations-signalees-liste.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-liste-clair-1280.webp" alt="Violations signalées : la liste des avis, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-liste-sombre-1280.webp" alt="Violations signalées : la liste des avis, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-liste-clair-390.webp" alt="Violations signalées : la liste des avis, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.7-violations-signalees-liste-sombre-390.webp" alt="Violations signalées : la liste des avis, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.8 · « Après votre départ » : Une société résiliée : export en préparation, prêt, choix, « Effacer maintenant ».</h3>
+  <section class="ecran" id="N21.8-apres-votre-depart-export-en-preparation">
+    <div class="ecran__tete"><h3>Après votre départ : export en préparation</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.8-apres-votre-depart-export-en-preparation</span></div>
+    <p>L’écran d’une société résiliée, export en préparation. <a href="N21.8-apres-votre-depart-export-en-preparation.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-en-preparation-clair-1280.webp" alt="Après votre départ : export en préparation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-en-preparation-sombre-1280.webp" alt="Après votre départ : export en préparation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-en-preparation-clair-390.webp" alt="Après votre départ : export en préparation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-en-preparation-sombre-390.webp" alt="Après votre départ : export en préparation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.8-apres-votre-depart-export-pret">
+    <div class="ecran__tete"><h3>Après votre départ : export prêt et choix</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.8-apres-votre-depart-export-pret</span></div>
+    <p>L’export prêt et le choix de départ. <a href="N21.8-apres-votre-depart-export-pret.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-pret-clair-1280.webp" alt="Après votre départ : export prêt et choix, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-pret-sombre-1280.webp" alt="Après votre départ : export prêt et choix, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-pret-clair-390.webp" alt="Après votre départ : export prêt et choix, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-apres-votre-depart-export-pret-sombre-390.webp" alt="Après votre départ : export prêt et choix, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.8-effacer-maintenant">
+    <div class="ecran__tete"><h3>Après votre départ : effacer maintenant</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.8-effacer-maintenant</span></div>
+    <p>La confirmation de « Effacer maintenant ». <a href="N21.8-effacer-maintenant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.8-effacer-maintenant-clair-1280.webp" alt="Après votre départ : effacer maintenant, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-effacer-maintenant-sombre-1280.webp" alt="Après votre départ : effacer maintenant, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.8-effacer-maintenant-clair-390.webp" alt="Après votre départ : effacer maintenant, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.8-effacer-maintenant-sombre-390.webp" alt="Après votre départ : effacer maintenant, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.9 · PDF « Attestation de départ » : Par catégorie, effacé le, gardé jusqu’au, pourquoi.</h3>
+  <section class="ecran" id="N21.9-pdf-attestation-de-depart">
+    <div class="ecran__tete"><h3>PDF « Attestation de départ »</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.9-pdf-attestation-de-depart</span></div>
+    <p>L’aperçu du PDF de l’attestation de départ. <a href="N21.9-pdf-attestation-de-depart.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.9-pdf-attestation-de-depart-clair-1280.webp" alt="PDF « Attestation de départ », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.9-pdf-attestation-de-depart-sombre-1280.webp" alt="PDF « Attestation de départ », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.9-pdf-attestation-de-depart-clair-390.webp" alt="PDF « Attestation de départ », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.9-pdf-attestation-de-depart-sombre-390.webp" alt="PDF « Attestation de départ », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.10 · Pages publiques : Le contrat de sous-traitance et la liste des sous-traitants de PILIQI.</h3>
+  <section class="ecran" id="N21.10-contrat-de-sous-traitance-page-publique">
+    <div class="ecran__tete"><h3>Page publique : contrat de sous-traitance</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.10-contrat-de-sous-traitance-page-publique</span></div>
+    <p>La page publique du contrat de sous-traitance. <a href="N21.10-contrat-de-sous-traitance-page-publique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.10-contrat-de-sous-traitance-page-publique-clair-1280.webp" alt="Page publique : contrat de sous-traitance, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-contrat-de-sous-traitance-page-publique-sombre-1280.webp" alt="Page publique : contrat de sous-traitance, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.10-contrat-de-sous-traitance-page-publique-clair-390.webp" alt="Page publique : contrat de sous-traitance, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-contrat-de-sous-traitance-page-publique-sombre-390.webp" alt="Page publique : contrat de sous-traitance, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.10-sous-traitants-de-piliqi-page-publique">
+    <div class="ecran__tete"><h3>Page publique : sous-traitants de PILIQI</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.10-sous-traitants-de-piliqi-page-publique</span></div>
+    <p>La liste publique des sous-traitants, sans changement annoncé. <a href="N21.10-sous-traitants-de-piliqi-page-publique.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-clair-1280.webp" alt="Page publique : sous-traitants de PILIQI, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-sombre-1280.webp" alt="Page publique : sous-traitants de PILIQI, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-clair-390.webp" alt="Page publique : sous-traitants de PILIQI, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-sombre-390.webp" alt="Page publique : sous-traitants de PILIQI, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce">
+    <div class="ecran__tete"><h3>Page publique : sous-traitants de PILIQI, changement annoncé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce</span></div>
+    <p>La liste publique avec un nouveau sous-traitant annoncé trente jours avant. <a href="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce-clair-1280.webp" alt="Page publique : sous-traitants de PILIQI, changement annoncé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce-sombre-1280.webp" alt="Page publique : sous-traitants de PILIQI, changement annoncé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce-clair-390.webp" alt="Page publique : sous-traitants de PILIQI, changement annoncé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce-sombre-390.webp" alt="Page publique : sous-traitants de PILIQI, changement annoncé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N21.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N21.11 · Fenêtre « Pièces d’un salarié » : Les états de la fenêtre, dans la société et dans le cabinet.</h3>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-expire-cabinet">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : expiré (cabinet)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-expire-cabinet</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : expiré. <a href="N21.11-pieces-d-un-salarie-expire-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-cabinet-clair-1280.webp" alt="Pièces d’un salarié : expiré (cabinet), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-cabinet-sombre-1280.webp" alt="Pièces d’un salarié : expiré (cabinet), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-cabinet-clair-390.webp" alt="Pièces d’un salarié : expiré (cabinet), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-cabinet-sombre-390.webp" alt="Pièces d’un salarié : expiré (cabinet), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-expire-cabinet"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-expire-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-expire-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-expire-cabinet-clair-1280.webp" alt="Pièces d’un salarié : expiré (cabinet), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-expire-cabinet-clair-390.webp" alt="Pièces d’un salarié : expiré (cabinet), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-expire-societe">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : expiré (société)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-expire-societe</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : expiré. <a href="N21.11-pieces-d-un-salarie-expire-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-societe-clair-1280.webp" alt="Pièces d’un salarié : expiré (société), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-societe-sombre-1280.webp" alt="Pièces d’un salarié : expiré (société), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-societe-clair-390.webp" alt="Pièces d’un salarié : expiré (société), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-expire-societe-sombre-390.webp" alt="Pièces d’un salarié : expiré (société), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-expire-societe"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-expire-societe.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-expire-societe</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-expire-societe-clair-1280.webp" alt="Pièces d’un salarié : expiré (société), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-expire-societe-clair-390.webp" alt="Pièces d’un salarié : expiré (société), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-inconnu-cabinet">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : salarié inconnu (cabinet)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-inconnu-cabinet</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : salarié inconnu. <a href="N21.11-pieces-d-un-salarie-inconnu-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-cabinet-clair-1280.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-cabinet-sombre-1280.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-cabinet-clair-390.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-cabinet-sombre-390.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-inconnu-cabinet"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-inconnu-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-inconnu-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-inconnu-cabinet-clair-1280.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-inconnu-cabinet-clair-390.webp" alt="Pièces d’un salarié : salarié inconnu (cabinet), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-inconnu-societe">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : salarié inconnu (société)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-inconnu-societe</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : salarié inconnu. <a href="N21.11-pieces-d-un-salarie-inconnu-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-societe-clair-1280.webp" alt="Pièces d’un salarié : salarié inconnu (société), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-societe-sombre-1280.webp" alt="Pièces d’un salarié : salarié inconnu (société), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-societe-clair-390.webp" alt="Pièces d’un salarié : salarié inconnu (société), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-inconnu-societe-sombre-390.webp" alt="Pièces d’un salarié : salarié inconnu (société), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-inconnu-societe"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-inconnu-societe.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-inconnu-societe</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-inconnu-societe-clair-1280.webp" alt="Pièces d’un salarié : salarié inconnu (société), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-inconnu-societe-clair-390.webp" alt="Pièces d’un salarié : salarié inconnu (société), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-preparation-cabinet">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : en préparation (cabinet)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-preparation-cabinet</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : en préparation. <a href="N21.11-pieces-d-un-salarie-preparation-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-cabinet-clair-1280.webp" alt="Pièces d’un salarié : en préparation (cabinet), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-cabinet-sombre-1280.webp" alt="Pièces d’un salarié : en préparation (cabinet), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-cabinet-clair-390.webp" alt="Pièces d’un salarié : en préparation (cabinet), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-cabinet-sombre-390.webp" alt="Pièces d’un salarié : en préparation (cabinet), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-preparation-cabinet"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-preparation-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-preparation-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-preparation-cabinet-clair-1280.webp" alt="Pièces d’un salarié : en préparation (cabinet), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-preparation-cabinet-clair-390.webp" alt="Pièces d’un salarié : en préparation (cabinet), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-preparation-societe">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : en préparation (société)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-preparation-societe</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : en préparation. <a href="N21.11-pieces-d-un-salarie-preparation-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-societe-clair-1280.webp" alt="Pièces d’un salarié : en préparation (société), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-societe-sombre-1280.webp" alt="Pièces d’un salarié : en préparation (société), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-societe-clair-390.webp" alt="Pièces d’un salarié : en préparation (société), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-preparation-societe-sombre-390.webp" alt="Pièces d’un salarié : en préparation (société), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-preparation-societe"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-preparation-societe.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-preparation-societe</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-preparation-societe-clair-1280.webp" alt="Pièces d’un salarié : en préparation (société), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-preparation-societe-clair-390.webp" alt="Pièces d’un salarié : en préparation (société), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-pret-societe">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : ZIP prêt (société)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-pret-societe</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : ZIP prêt. <a href="N21.11-pieces-d-un-salarie-pret-societe.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-pret-societe-clair-1280.webp" alt="Pièces d’un salarié : ZIP prêt (société), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-pret-societe-sombre-1280.webp" alt="Pièces d’un salarié : ZIP prêt (société), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-pret-societe-clair-390.webp" alt="Pièces d’un salarié : ZIP prêt (société), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-pret-societe-sombre-390.webp" alt="Pièces d’un salarié : ZIP prêt (société), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-pret-societe"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-pret-societe.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-pret-societe</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-pret-societe-clair-1280.webp" alt="Pièces d’un salarié : ZIP prêt (société), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-pret-societe-clair-390.webp" alt="Pièces d’un salarié : ZIP prêt (société), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="N21.11-pieces-d-un-salarie-saisie-cabinet">
+    <div class="ecran__tete"><h3>Pièces d’un salarié : saisie (cabinet)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N21.11-pieces-d-un-salarie-saisie-cabinet</span></div>
+    <p>La fenêtre « Pièces d’un salarié » : saisie. <a href="N21.11-pieces-d-un-salarie-saisie-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-saisie-cabinet-clair-1280.webp" alt="Pièces d’un salarié : saisie (cabinet), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-saisie-cabinet-sombre-1280.webp" alt="Pièces d’un salarié : saisie (cabinet), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-saisie-cabinet-clair-390.webp" alt="Pièces d’un salarié : saisie (cabinet), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N21.11-pieces-d-un-salarie-saisie-cabinet-sombre-390.webp" alt="Pièces d’un salarié : saisie (cabinet), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-N21.11-pieces-d-un-salarie-saisie-cabinet"><h4>Tel qu’il est <a href="depart-N21.11-pieces-d-un-salarie-saisie-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-N21.11-pieces-d-un-salarie-saisie-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-saisie-cabinet-clair-1280.webp" alt="Pièces d’un salarié : saisie (cabinet), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.11-pieces-d-un-salarie-saisie-cabinet-clair-390.webp" alt="Pièces d’un salarié : saisie (cabinet), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <h3 id="sec-N-EM21.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM21.1 · E-mail : une demande échoit : Huit jours avant l’échéance.</h3>
+  <section class="ecran" id="EM21.1-email-demande-qui-echoit">
+    <div class="ecran__tete"><h3>E-mail : une demande échoit</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM21.1-email-demande-qui-echoit</span></div>
+    <p>Le propriétaire est prévenu huit jours avant l’échéance d’une demande. <a href="EM21.1-email-demande-qui-echoit.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM21.1-email-demande-qui-echoit-clair-1280.webp" alt="E-mail : une demande échoit, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.1-email-demande-qui-echoit-sombre-1280.webp" alt="E-mail : une demande échoit, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM21.1-email-demande-qui-echoit-clair-390.webp" alt="E-mail : une demande échoit, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.1-email-demande-qui-echoit-sombre-390.webp" alt="E-mail : une demande échoit, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM21.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM21.2 · E-mail : une violation de données : Dans les 24 heures de la connaissance.</h3>
+  <section class="ecran" id="EM21.2-email-violation-de-donnees">
+    <div class="ecran__tete"><h3>E-mail : une violation de données</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM21.2-email-violation-de-donnees</span></div>
+    <p>Le propriétaire est prévenu d’une violation dans les 24 heures. <a href="EM21.2-email-violation-de-donnees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM21.2-email-violation-de-donnees-clair-1280.webp" alt="E-mail : une violation de données, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.2-email-violation-de-donnees-sombre-1280.webp" alt="E-mail : une violation de données, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM21.2-email-violation-de-donnees-clair-390.webp" alt="E-mail : une violation de données, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.2-email-violation-de-donnees-sombre-390.webp" alt="E-mail : une violation de données, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM21.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM21.3 · E-mails : demande transmise, nouveau sous-traitant : Deux e-mails.</h3>
+  <section class="ecran" id="EM21.3-email-demande-transmise-par-piliqi">
+    <div class="ecran__tete"><h3>E-mail : une demande transmise par PILIQI</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM21.3-email-demande-transmise-par-piliqi</span></div>
+    <p>Le propriétaire reçoit une demande que l’éditeur a reçue pour sa société. <a href="EM21.3-email-demande-transmise-par-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM21.3-email-demande-transmise-par-piliqi-clair-1280.webp" alt="E-mail : une demande transmise par PILIQI, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.3-email-demande-transmise-par-piliqi-sombre-1280.webp" alt="E-mail : une demande transmise par PILIQI, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM21.3-email-demande-transmise-par-piliqi-clair-390.webp" alt="E-mail : une demande transmise par PILIQI, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.3-email-demande-transmise-par-piliqi-sombre-390.webp" alt="E-mail : une demande transmise par PILIQI, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="EM21.3-email-nouveau-sous-traitant">
+    <div class="ecran__tete"><h3>E-mail : un nouveau sous-traitant</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM21.3-email-nouveau-sous-traitant</span></div>
+    <p>Le propriétaire est prévenu trente jours avant un nouveau sous-traitant. <a href="EM21.3-email-nouveau-sous-traitant.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM21.3-email-nouveau-sous-traitant-clair-1280.webp" alt="E-mail : un nouveau sous-traitant, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.3-email-nouveau-sous-traitant-sombre-1280.webp" alt="E-mail : un nouveau sous-traitant, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM21.3-email-nouveau-sous-traitant-clair-390.webp" alt="E-mail : un nouveau sous-traitant, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.3-email-nouveau-sous-traitant-sombre-390.webp" alt="E-mail : un nouveau sous-traitant, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM21.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM21.4 · E-mail : votre attestation de départ : Lien valable 30 jours.</h3>
+  <section class="ecran" id="EM21.4-email-attestation-de-depart">
+    <div class="ecran__tete"><h3>E-mail : votre attestation de départ</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM21.4-email-attestation-de-depart</span></div>
+    <p>Le propriétaire reçoit le lien de son attestation de départ. <a href="EM21.4-email-attestation-de-depart.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM21.4-email-attestation-de-depart-clair-1280.webp" alt="E-mail : votre attestation de départ, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.4-email-attestation-de-depart-sombre-1280.webp" alt="E-mail : votre attestation de départ, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM21.4-email-attestation-de-depart-clair-390.webp" alt="E-mail : votre attestation de départ, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM21.4-email-attestation-de-depart-sombre-390.webp" alt="E-mail : votre attestation de départ, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

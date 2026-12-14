@@ -156,7 +156,7 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `preferences_tableau_de_bord` | SOCIETE | 0 |
 | `actions_traitees_de_la_societe` | SOCIETE | 0 |
 | `telechargements_documents` | SOCIETE | 2 |
-| `notifications` | DERIVEE | 0 |
+| `notifications` | SOCIETE | 0 |
 | `password_reset_tokens` | TECHNIQUE | 0 |
 | `sessions` | TECHNIQUE | 0 |
 | `cache` | TECHNIQUE | 0 |
@@ -280,8 +280,11 @@ Toute table de la base a sa portée dans `ReglesDIsolation::PORTEES` ; une table
 | `modeles_attestation_editeur` | GLOBALE | 3 |
 | `attestations_editeur` | ETABLISSEMENT | 3 |
 | `sessions_editeur` | TECHNIQUE | 0 |
+| `maintenances` | GLOBALE | 3 |
 
 Tables de l'éditeur (étude de la partie 25) : `operateurs_editeur`, `cles_securite_editeur`, `gestes_a_deux`, `actions_traitees_editeur`, `journal_editeur`, `tetes_journal_editeur`, `demandes_recuperation`, `pieces_demande_recuperation`, `journaux_systeme`, `violations_editeur` et `modeles_attestation_editeur` sont de portée `GLOBALE` : elles appartiennent à l'éditeur, à aucune société, et aucun écran ni aucune requête d'une société ne les lit ; `sessions_editeur` est technique. `journal_editeur` seule cite une société, par `societe_id` → societes (id), et un établissement, par la clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; sa ligne n'en devient pas une ligne de la société, son « Contrôle de la nuit » vérifie l'établissement dans la société de la ligne, et « Clés composées » la couvre, comme toute table qui a `societe_id`. `gestes_a_deux` ne cite la société et l'établissement visés que par leur uuid, dans son contenu, pour que les tables qui citent un geste le fassent par une clé simple. `ouvertures_editeur`, `lectures_ouverture` et `recuperations_propriete` sont des tables de la société qu'elles visent, `attestations_editeur` une table d'un établissement, contrôlées comme les autres.
+
+Table de l'éditeur (étude de la partie 26) : `maintenances` est de portée `GLOBALE` : elle appartient à l'éditeur, à aucune société ; elle n'a ni `societe_id` ni `etablissement_id`, ne porte aucune donnée d'une société ni donnée personnelle, et tout espace la lit pour le bandeau et la page de maintenance sans que ce soit une lecture hors portée ; « Tables connues » vérifie qu'elle n'a aucune de ces deux colonnes, comme pour toute table du site.
 
 ## Contrôles par table
 
@@ -291,7 +294,7 @@ Les contrôles de chaque table sont dans le fichier de sa table, sous « ## Cont
 
 ## Tables dérivées et racine
 
-Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Tables dérivées et racine` : `autorisations_affectations`, `evenements_transmission_pdp`, `notifications`.
+Les contrôles de cette section sont dans « ## Contrôle de la nuit » du fichier de chaque table, sous le commentaire `-- Tables dérivées et racine` : `autorisations_affectations`, `evenements_transmission_pdp` ; `notifications` est de portée `SOCIETE` depuis l'étude de la partie 26, et ses contrôles sont ceux d'une table d'une société.
 
 ## Références polymorphes
 

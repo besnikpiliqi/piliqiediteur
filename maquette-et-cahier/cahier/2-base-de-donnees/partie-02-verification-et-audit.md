@@ -34,3 +34,4 @@ La vérification par courrier, les écarts avec le répertoire Sirene et le jour
 | [`recuperations_propriete`](recuperations_propriete.md) | Société | nouvelle | La récupération de l'accès du propriétaire ou le transfert forcé de la propriété d'une société, une seule en cours. |
 | [`journaux_systeme`](journaux_systeme.md) | Site (globale) | nouvelle | Les journaux du système, sans donnée personnelle, effacés après un an ; d'aucune société. |
 | [`violations_editeur`](violations_editeur.md) | Site (globale) | nouvelle | Le registre des violations de l'éditeur ; d'aucune société. |
+| [`maintenances`](maintenances.md) | Site (globale) | nouvelle | Les maintenances annoncées par l'éditeur et ses interventions urgentes ; d'aucune société, lue de tout espace pour le bandeau et la page de maintenance. |

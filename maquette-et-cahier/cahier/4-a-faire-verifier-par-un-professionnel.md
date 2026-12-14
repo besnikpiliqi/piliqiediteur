@@ -2880,6 +2880,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `administration-de-l-editeur.md`. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
 
+**Complément du 13/12/2026 (étude de la partie 26).**
+
+- **Ce que PILIQI fait, nouveau point :** « La saisie d'un formulaire gardée dans le navigateur après la fin d'une session est un traceur exempté de consentement, listé dans « Cookies et traceurs » avec sa durée, effacé dès qu'elle est envoyée ou abandonnée ; un formulaire envoyé après la fin de la session n'enregistre rien et rend « Votre session a pris fin : reconnectez-vous. » (R442). »
+- **Règles, à compléter par :** « `ecrans.md` (« Chaque page publique… », complément). »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 26) ; règles écrites le 13/12/2026. »
+
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
 **Question.** Comment PILIQI met-il ses conditions générales à disposition, garde-t-il la version acceptée et fait-il accepter une nouvelle version ?
@@ -3034,6 +3040,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un logiciel vendu seulement à des professionnels doit-il publier une déclaration d'accessibilité ?
 
 **État.** Décision prise le 09/12/2026 (étude de complétude du module 2). Complétée le 10/12/2026 (témoins `postes_connus` et « Rester connecté », réponses de l'éditeur aux questions Q4 et Q5 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour : pages publiques, « Ne plus demander le code ». Réponse en attente.
+
+**Complément du 13/12/2026 (étude de la partie 26).**
+
+- **Ce que PILIQI fait, nouveau point :** « Le niveau AA vaut sur tous les écrans de PILIQI, sur ordinateur et sur téléphone, sans déclaration due (R440) ; tout PILIQI est en français (R441) ; « Cookies et traceurs » liste aussi ce qui s'écrit dans le navigateur hors des témoins, et le thème se garde dans le compte (R442) ; « Aide et contact » et « Informations légales » s'atteignent depuis le menu du compte des trois espaces (R445). »
+- **Questions au professionnel, nouvelle question :** « Celles de R440 : le devis en ligne, le lien de paiement ou la facture reçue font-ils de la société un prestataire de commerce électronique au sens de la directive (UE) 2019/882, et un texte qui dit « PILIQI vise le niveau AA », sans audit, est-il permis ? »
+- **Règles, à compléter par :** « `demonstration.md`. »
+- **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 26) ; règles écrites le 13/12/2026. »
 
 ## R27 · Violation de données et mots de passe compromis
 
@@ -10908,6 +10921,262 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 13/12/2026 (D9 de `etudes/partie-25.md`, étude de complétude de la partie 25 ; C25.6 et C25.11 levées) ; Q25.10 reste ouverte pour l'annulation d'une cession. Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `caisse-et-clotures.md`, `isolation-et-lectures.md`). Maquette à compléter (N25.8, N25.17). Réponse d'un professionnel : en attente.
 
+## R440 · Accessibilité : aucune déclaration due par PILIQI ; le niveau AA gardé partout ; les pages que voient les clients des sociétés
+
+**Question.** PILIQI doit-il une déclaration d'accessibilité ou un niveau fixé par la loi, et qu'en est-il des pages que voient les clients particuliers des sociétés (devis en ligne, lien de paiement, facture reçue) (D1 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- PILIQI, vendu aux entreprises, n'est pas un service fourni aux consommateurs au sens de la directive (UE) 2019/882, et son éditeur n'est pas une personne que vise l'article 47 de la loi n° 2005-102 : aucune déclaration d'accessibilité n'est due. PILIQI garde quand même le niveau AA du WCAG 2.1 sur tous ses écrans, sur ordinateur comme sur téléphone. Une page qu'une société ouvre à ses clients est un service de cette société, seule tenue, sauf si elle est une microentreprise ; PILIQI la tient au niveau AA pour elle, sans rien déclarer à sa place, et n'écrit jamais « conforme » sans audit.
+
+**Pourquoi**
+
+- La directive vise, parmi les services fournis aux consommateurs, le commerce électronique (art. 2, § 2, f) ; le prestataire de services est celui qui fournit un service sur le marché de l'Union ou propose de le fournir aux consommateurs (art. 3, point 4) ; le service de commerce électronique est fourni à distance, par un site, à la demande d'un consommateur, en vue de conclure un contrat de consommation (art. 3, point 30).
+- La microentreprise emploie moins de dix personnes et a un chiffre d'affaires annuel ou un total du bilan d'au plus 2 millions d'euros (art. 3, point 23) ; celles qui fournissent des services sont exonérées (art. 4, § 5).
+- Hors le secteur public, l'article 47 de la loi n° 2005-102 ne vise que les entreprises d'au moins 250 millions d'euros de chiffre d'affaires (décret n° 2019-768, art. 2).
+- Le devis en ligne, le lien de paiement et la facture reçue servent un contrat entre la société et son client : c'est la société qui propose le service au consommateur, non l'éditeur, qui ne contracte qu'avec elle.
+
+**Ce que PILIQI fait**
+
+1. Niveau AA du WCAG 2.1 dans les trois espaces, l'espace de l'éditeur, les pages publiques, la démonstration, les pages ouvertes par un lien reçu par e-mail et les e-mails, contrôlé dans les tests en navigateur, en clair et en sombre.
+2. Aucune déclaration d'accessibilité, aucun schéma pluriannuel, aucun texte qui dise PILIQI « conforme » sans un audit.
+3. Pas de page publique « Accessibilité » : toute page nouvelle du site public attend le « oui » de l'éditeur sur sa liste d'idées (`nouveau-piliqi.md`) ; « Aide et contact » reçoit les signalements.
+4. ENF-19 de `cahier/1` vise tous les écrans (C26.4 de l'étude levée).
+5. Règles : `ecrans.md` (« Tout se fait au clavier… » et ses deux compléments).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Directive (UE) 2019/882, art. 2, § 2, art. 3, points 4, 23 et 30, art. 4, § 5 : lus le 13/12/2026 sur eur-lex.europa.eu, en extraits de l'outil de lecture ; l'annexe I n'a pas été lue (page trop longue pour une lecture).
+- Code de la consommation, art. L. 412-13, D. 412-50 et D. 412-50-1, et le décret n° 2026-883 du 23/09/2026 qui aurait créé le dernier : lus par l'étude dans une copie de la base LEGI ; le 13/12/2026, Légifrance a refusé la lecture, et la recherche n'a trouvé le décret que cité par un cabinet d'avocats, sans source officielle.
+- Loi n° 2023-171 du 9 mars 2023, art. 16, et décret n° 2023-931 : non lus (Légifrance refusé le 13/12/2026) ; la recherche du 13/12/2026 confirme seulement que l'art. 16 transpose la directive.
+- Loi n° 2005-102, art. 47, et décret n° 2019-768, art. 2 (seuil de 250 millions d'euros) : lus en résumé le 13/12/2026 (questions écrites de l'Assemblée nationale, copie du décret sur marche-public.fr) ; l'ordonnance n° 2023-859 du 6 septembre 2023 a modifié l'article 47 et un avis du CNCPH annonçait la fin du seuil : sa valeur en vigueur est à confirmer, sans effet sur PILIQI tant que l'éditeur reste petit.
+- Une ordonnance de référé du tribunal judiciaire de Lille (mai 2026), lue en résumé le 13/12/2026, aurait lu l'art. L. 412-13 avec le seuil de l'article 47 ; commentée, non définitive : à confirmer.
+
+**Questions au professionnel**
+
+- Le devis en ligne, le lien de paiement ou la facture reçue qu'une société envoie à un client particulier font-ils d'elle un prestataire de commerce électronique au sens de la directive, et PILIQI doit-il lui donner de quoi remplir l'annexe V dans ses conditions ?
+- Un texte qui dit « PILIQI vise le niveau AA », sans audit, est-il permis ?
+
+**État.** Décision prise le 13/12/2026 (D1 de `etudes/partie-26.md`, étude de complétude de la partie 26 ; C26.4 levée). Règles écrites le 13/12/2026 (`ecrans.md` ; `cahier/1`, ENF-19). Maquette à compléter (aucune image nouvelle ; la page publique « Accessibilité » de l'étude attend le « oui » de l'éditeur). Réponse d'un professionnel : en attente.
+
+## R441 · Langue : tout PILIQI en français
+
+**Question.** Dans quelle langue PILIQI écrit-il ses écrans, ses messages, ses e-mails et ses documents, et quels mots étrangers garde-t-il (D2 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Tout ce que PILIQI montre ou envoie est en français, l'espace de l'éditeur et la démonstration compris. Un mot étranger ne paraît que s'il n'a pas d'équivalent en usage chez celui qui lit (« API », « webhooks », « Factur-X », « e-reporting »), expliqué par la bulle « i » la première fois qu'il paraît dans un écran ; une touche garde son nom du clavier ; aucun texte ne montre un nom de code.
+
+**Pourquoi**
+
+- « Dans la désignation, l'offre, la présentation, le mode d'emploi ou d'utilisation, la description de l'étendue et des conditions de garantie d'un bien, d'un produit ou d'un service, ainsi que dans les factures et quittances, l'emploi de la langue française est obligatoire. » (loi n° 94-665 du 4 août 1994, art. 2, al. 1).
+- L'art. 5 de la même loi ne vise que les contrats d'une personne publique ou d'une personne privée chargée d'une mission de service public : il ne s'applique pas aux contrats de PILIQI.
+- `ecrans.md` veut des alertes claires, en français, jamais une erreur technique.
+
+**Ce que PILIQI fait**
+
+1. Chaque texte nouveau entre au catalogue des messages, en français.
+2. Les mots étrangers gardés ont leur bulle ; la palette dit « Aller à un écran » ; la touche reste « Ctrl K ».
+3. Aucune décision ici sur une traduction placée à côté du français dans les documents d'une société qui vend hors de France (`territoires-et-ventes-hors-de-france.md`).
+4. Règles : `ecrans.md` (« Langue »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Loi n° 94-665, art. 2 et 5 : lus mot pour mot le 13/12/2026 dans la copie de l'université Laval (axl.cefan.ulaval.ca), version consolidée qui peut être ancienne ; Légifrance a refusé la lecture.
+
+**Questions au professionnel**
+
+- Les mots « webhooks » et « e-reporting », expliqués par une bulle, sont-ils permis dans un service vendu en France ?
+
+**État.** Décision prise le 13/12/2026 (D2 de `etudes/partie-26.md`, étude de complétude de la partie 26). Règles écrites le 13/12/2026 (`ecrans.md`). Maquette à compléter (relecture des textes de chaque image). Réponse d'un professionnel : en attente.
+
+## R442 · Ce que PILIQI garde dans le navigateur ; le thème ; la démonstration
+
+**Question.** Hors des témoins de la connexion, que PILIQI peut-il écrire dans le navigateur, où garde-t-il le thème clair ou sombre, et que garde la démonstration (D3, Q26.1 et Q26.2 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Tout ce qui s'écrit ou se lit dans le navigateur, témoin ou stockage, est un traceur. PILIQI n'en pose que d'exemptés de consentement, chacun listé dans « Cookies et traceurs » : les témoins de la connexion et de sa sécurité, et la saisie d'un formulaire gardée après la fin d'une session. Le thème se garde dans le compte, sur le serveur (Q26.1, option a). L'état des groupes du menu, que Filament garderait dans le navigateur, ne s'y garde pas. La démonstration n'écrit rien dans le navigateur (Q26.2, option a).
+
+**Pourquoi**
+
+- L'art. 82 de la loi n° 78-17 transpose la règle européenne : toute inscription ou lecture d'informations dans le terminal demande le consentement, hors les traceurs strictement nécessaires ; la CNIL range parmi les exemptés ceux de l'authentification et de sa sécurité, ceux qui gardent le choix de la personne sur les traceurs, le panier, la personnalisation de l'interface attendue par l'utilisateur, l'équilibrage de charge.
+- Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité se soumet d'abord à l'éditeur (`ecrans.md`, décision de Claude du 09/12/2026) : un thème gardé dans le compte n'en ajoute aucun.
+- Filament 3.3 écrit, dans le navigateur, le thème et l'état replié des groupes du menu (vues `layout/base`, `theme-switcher`, `sidebar`, lues le 13/12/2026).
+
+**Ce que PILIQI fait**
+
+1. « Cookies et traceurs » liste chaque témoin et chaque autre écriture dans le navigateur : nom, finalité, durée ; la saisie gardée s'efface dès qu'elle est envoyée ou abandonnée, jamais un mot de passe ni un code.
+2. Le thème : `users.theme` (« comme l'appareil » au départ, puis clair ou sombre), changé par « Thème clair ou sombre » du menu du compte comme une préférence, sans jeton unique ; la page se dessine dans le thème du compte dès son chargement ; le sélecteur de Filament ne sert pas.
+3. La démonstration : son état vit dans la page ; un rechargement la remet à son départ ; son thème suit l'appareil.
+4. Aucune mesure d'audience.
+5. Règles : `ecrans.md` (« Chaque page publique… », compléments ; menu du compte), `demonstration.md` (« Tout se passe dans le navigateur du visiteur »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Loi n° 78-17, art. 82, et la liste des traceurs exemptés : page « Cookies et autres traceurs : que dit la loi ? » de cnil.fr, lue le 13/12/2026 ; elle date les lignes directrices et la recommandation du 17/09/2020 sans en donner les numéros (n° 2020-091 et 2020-092, cités par R26) et ne nomme pas le stockage local, qu'elle couvre par « toute inscription » dans le terminal.
+- Code de Filament 3.3.55 et de Livewire 3.8.10, lu dans `vendor` le 13/12/2026.
+
+**Questions au professionnel**
+
+- Aucune pour le thème, gardé hors du navigateur. La saisie gardée après la fin d'une session est-elle bien un traceur exempté, comme nécessaire au service demandé ?
+
+**État.** Décision prise le 13/12/2026 (D3, Q26.1 a et Q26.2 a de `etudes/partie-26.md`, étude de complétude de la partie 26 ; C26.8 levée). Règles écrites le 13/12/2026 (`ecrans.md`, `demonstration.md` ; `cahier/2`, `users`). Maquette à compléter (F26.18 : la maquette n'écrit plus rien dans le navigateur ; le menu « Thème clair ou sombre » garde son geste). Réponse d'un professionnel : en attente.
+
+## R443 · Heure légale et heure répétée : les sources de la règle
+
+**Question.** Sur quoi repose la règle de l'heure répétée de `outillage.md`, et quels territoires changent d'heure (D4 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- La règle ne change pas ; elle reçoit ses sources. L'heure d'été commence et finit à 1 heure du matin, temps universel, le dernier dimanche de mars et le dernier dimanche d'octobre ; elle ne vaut pas pour les territoires d'outre-mer ; Saint-Pierre-et-Miquelon change d'heure aux dates de l'Amérique du Nord. Les dates se lisent dans la base des fuseaux du serveur, jamais dans un tableau écrit à la main.
+
+**Pourquoi**
+
+- « À compter de l'année 2002, la période de l'heure d'été commence, dans chaque État membre, à 1 heure du matin, temps universel, le dernier dimanche de mars. » ; elle « se termine […] à 1 heure du matin, temps universel, le dernier dimanche d'octobre. » ; « La présente directive ne s'applique pas aux territoires d'outre-mer des États membres. » (directive 2000/84/CE, art. 2, 3 et 6).
+- Le décret n° 2017-292 du 6 mars 2017 fixe l'heure légale par rapport au temps universel coordonné : une heure de plus en métropole, trois de moins à Saint-Pierre-et-Miquelon (art. 2).
+
+**Ce que PILIQI fait**
+
+1. `outillage.md`, « Heure répétée », tel quel, avec ses sources.
+2. Les territoires sans changement d'heure (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Saint-Martin, Saint-Barthélemy) n'ont jamais de mention.
+3. Le test sous faketime couvre Paris et les deux changements de Saint-Pierre-et-Miquelon (`outillage.md`).
+4. Règles : `outillage.md` (« Heure répétée », « Sources »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Directive 2000/84/CE, art. 1 à 6 : lus mot pour mot le 13/12/2026 sur eur-lex.europa.eu.
+- Décret n° 2017-292, art. 2 : lu en résumé le 13/12/2026 (Observatoire de Paris, IMCCE) ; l'heure d'été de Saint-Pierre-et-Miquelon viendrait d'un arrêté du 23 février 2007, non lu.
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 13/12/2026 (D4 de `etudes/partie-26.md`, étude de complétude de la partie 26 ; sources d'une règle existante). Règles écrites le 13/12/2026 (`outillage.md`). Maquette : rien à compléter. Réponse d'un professionnel : sans objet.
+
+## R444 · Les en-têtes de sécurité de PILIQI et ce que permettent Livewire 3.8 et Filament 3.3
+
+**Question.** Quelle politique de contenu et quels en-têtes de sécurité PILIQI envoie-t-il, et que permet sa pile figée (D5 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Chaque page des trois espaces, de l'espace de l'éditeur, des pages publiques et des liens reçus par e-mail porte une politique de contenu qui n'ouvre que PILIQI : scripts et styles avec un nonce par page ; `'unsafe-eval'` pour les scripts, seulement parce que Livewire 3.8 et son Alpine évaluent leurs expressions par le constructeur de fonctions ; `'unsafe-inline'` pour les seuls attributs `style` (`style-src-attr`), que Filament 3.3 pose et qu'aucun nonce ne couvre ; aucun cadre (`frame-src 'none'`, `frame-ancestors 'none'`), aucun formulaire ni aucune connexion vers un autre site. S'y ajoutent HSTS de deux ans, `nosniff`, `X-Frame-Options`, la politique du référent, celle des fonctions, COOP et `no-store` sur les pages d'un compte et les liens secrets.
+
+**Pourquoi**
+
+- Les paquets ne se mettent pas à jour pendant le développement (`outillage.md`) : Filament 3.3.55, Livewire 3.8.10.
+- Livewire 3.8.10 n'a aucune version sans évaluation (ni fichier, ni réglage `csp_safe`) : son Alpine évalue chaque expression par `new AsyncFunction` ; le réglage `csp_safe` n'existe qu'à partir de Livewire 4, dont la documentation prévient que l'Alpine sans évaluation limite toutes les expressions.
+- Filament 3.3.55 ne pose aucun nonce : ses vues portent des blocs `<script>` et `<style>` (gabarit de base, ressources) et une trentaine d'attributs `style` ; un nonce ne couvre jamais un attribut, et, en sa présence, `'unsafe-inline'` est ignoré dans `style-src` : seul `style-src-attr 'unsafe-inline'` laisse passer les attributs.
+- Le téléversement de Filament traite les images dans un travailleur créé d'un `blob:`.
+- Le code existant (`AjouterLesEnTetesDeSecurite`) envoie déjà ces en-têtes, avec `'unsafe-inline'` pour les scripts : le nonce le retire.
+- L'ANSSI recommande une politique de contenu et HSTS ; la CNIL demande de chiffrer les échanges et de protéger les témoins de session.
+
+**Ce que PILIQI fait**
+
+1. La politique de `ecrans.md` (« En-têtes de sécurité »), testée sur une page de chaque espace, une page publique et un lien secret.
+2. Les blocs de Livewire reçoivent le nonce par son option ; ceux de Filament, par des vues publiées dans le dépôt, sans paquet nouveau ; la façon exacte se fixe au lot du code (L87).
+3. `'unsafe-eval'` sort dès que PILIQI passe à une version de Livewire qui s'en passe, à la mise à jour des paquets de L87.
+4. Les rapports de violation vont à PILIQI, au journal technique.
+5. L'espace de l'éditeur garde la même politique, sans aucune source de plus.
+6. Règles : `ecrans.md` (« En-têtes de sécurité »), `administration-de-l-editeur.md` (« Sécurité de l'espace »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de Livewire 3.8.10 et de Filament 3.3.55, lu dans `vendor` le 13/12/2026 ; documentation de Livewire 4 (« CSP »), lue en résumé de recherche le 13/12/2026 ; documentation de la version CSP d'Alpine (alpinejs.dev), en résumé.
+- ANSSI, « Recommandations pour la mise en œuvre d'un site web : maîtriser les standards de sécurité côté navigateur », SSI-PA-009, version 2.0 du 28/04/2021, trouvé sur cyber.gouv.fr le 13/12/2026 et lu en résumé ; CNIL, « Sécuriser les sites web », en résumé.
+- La prise en charge de `style-src-attr` par chaque navigateur visé reste à vérifier au lot du code ; un navigateur qui l'ignore bloquerait les attributs `style` de Filament.
+
+**Questions au professionnel**
+
+- Aucune ; à revoir par l'audit de sécurité de L87.
+
+**État.** Décision prise le 13/12/2026 (D5 de `etudes/partie-26.md`, étude de complétude de la partie 26 ; l'étude demandait des scripts sans `'unsafe-eval'` ou une question à l'éditeur : la pile figée l'exige, et la règle le dit). Règles écrites le 13/12/2026 (`ecrans.md`, `administration-de-l-editeur.md`). Maquette : rien à compléter. Réponse d'un professionnel : sans objet.
+
+## R445 · « Aide et contact » et « Informations légales » depuis chaque espace
+
+**Question.** Les mentions légales, la politique de confidentialité, « Cookies et traceurs », les conditions générales et « Aide et contact » sont-elles atteignables depuis les espaces de PILIQI, et pas seulement depuis les pages publiques (D6 et Q26.7 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Oui. Le menu du compte des trois espaces reçoit ce qui lui manque : « Votre profil », « Aide et contact », qui ouvre dans un nouvel onglet la page publique de ce nom (adresse e-mail et adresse postale de l'éditeur, sans formulaire), où mène aussi chaque « Contacter l'éditeur » (Q26.7, option a), et « Informations légales », qui déplie dans le menu les pages du pied des pages publiques, chacune dans un nouvel onglet. Rien ne se retire du menu, hors ce que le panneau d'un établissement en retire déjà. L'espace de l'éditeur ne les porte pas.
+
+**Pourquoi**
+
+- Les informations sur un traitement se donnent à la collecte et restent atteignables (RGPD, art. 13, cité par l'étude, non relu).
+- Les mentions légales d'un service en ligne doivent être accessibles (loi n° 2004-575, art. 1-1 et 19 ; R26).
+- « Aide et contact » est déjà la page des droits des personnes et des alertes de sécurité (`comptes-et-equipe.md`, décision de l'éditeur du 10/12/2026 ; `connexion-et-securite.md`).
+- Le profil exigé par `connexion-et-securite.md` (« Profil ») n'a aucune entrée dans la maquette.
+- Une page publique nouvelle attend le « oui » de l'éditeur sur sa liste d'idées (`nouveau-piliqi.md`) : « Informations légales » ne crée pas de page qui réunirait les textes ; il déplie les liens des pages qui existent.
+
+**Ce que PILIQI fait**
+
+1. Menu du compte des trois espaces : ses entrées et leur ordre gardés ; « Votre profil », « Aide et contact » et « Informations légales » ajoutés à l'aspect du menu ; « Déconnexion » partout, l'espace de l'éditeur compris.
+2. Le lien « Aide » du pied des pages publiques, gardé tel quel (décision du 09/12/2026), ouvre la page « Aide et contact ».
+3. Aucun texte légal recopié dans l'application : un seul texte, celui des pages publiques.
+4. Règles : `ecrans.md` (menu du compte ; « Chaque page publique… », complément).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 13, et loi n° 2004-575, art. 1-1 et 19 : non relus le 13/12/2026 (R26).
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 13/12/2026 (D6 et Q26.7 a de `etudes/partie-26.md`, étude de complétude de la partie 26) ; C26.6 reste ouverte pour le lien « Aide » du pied (`ecrans.md`, décision du 09/12/2026). Règles écrites le 13/12/2026 (`ecrans.md`). Maquette à compléter (E26.1, E26.2, R26.1 : entrées ajoutées au menu du compte). Réponse d'un professionnel : sans objet.
+
+## R446 · Les maintenances : annonce, bandeau, page et caisse
+
+**Question.** Comment une maintenance s'annonce-t-elle, que voit chaque personne pendant ce temps, et comment s'accorde-t-elle avec ENF-02 (Q26.3 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Option a de Q26.3 : un administrateur de l'éditeur annonce chaque maintenance planifiée dans son espace, au moins 48 heures avant, jamais en journée ouvrée (du lundi au vendredi, de 7 h à 22 h, heure de Paris), ni du 1er avril au 20 mai ; un bandeau la dit pendant les 48 heures qui précèdent, dans les trois espaces et sur les pages de connexion ; la caisse prévient 15 minutes avant, sans rien bloquer ; pendant la maintenance, une page sans geste ; une intervention urgente se fait sans délai, avec son motif au journal de l'éditeur.
+
+**Pourquoi**
+
+- ENF-02 (`cahier/1`) interdit une maintenance planifiée en journée ouvrée et pendant la campagne de la liasse, et la place la nuit ou le week-end ; elle ne disait ni la plage ni l'annonce.
+- Chaque geste de l'éditeur porte son jeton unique et s'inscrit à son journal (`administration-de-l-editeur.md`) ; une maintenance ne touche aucune donnée d'une société et n'est pas un geste à deux.
+- La caisse garde son panier à l'écran quand la connexion se perd (`caisse-et-clotures.md`) : un geste refusé pendant la maintenance suit la même règle.
+
+**Ce que PILIQI fait**
+
+1. La table du site `maintenances`, sans donnée d'une société ni donnée personnelle ; ses lignes restent ; un décalage est une annulation suivie d'une nouvelle annonce.
+2. Refus : « Une maintenance s'annonce au moins 48 heures avant. » ; « Pas de maintenance en journée ouvrée (la nuit ou le week-end seulement), ni du 1er avril au 20 mai. »
+3. Bandeau à l'heure de Paris et, dans le panneau d'un établissement d'outre-mer, aussi à l'heure de son territoire ; caisse : « Maintenance dans 15 minutes : terminez la vente en cours. » ; page : « PILIQI est en maintenance jusqu'à HH:MM. »
+4. Règles : `administration-de-l-editeur.md` (« Maintenance »), `ecrans.md` (pages du serveur), `isolation-et-lectures.md` (« Produit », table du site qui n'est pas un référentiel) ; `cahier/2`, `maintenances` ; ENF-02 de `cahier/1` reste tel quel, la plage et l'annonce étant dans la règle.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Aucun texte de loi ; ENF-02 de `cahier/1`.
+
+**Questions au professionnel**
+
+- Aucune. Pour l'éditeur, à revoir : une nuit de Paris tombe en fin d'après-midi aux Antilles, en Guyane et à Saint-Pierre-et-Miquelon ; aucune heure n'est la nuit dans tous les territoires acceptés.
+
+**État.** Décision prise le 13/12/2026 (Q26.3 a de `etudes/partie-26.md`, étude de complétude de la partie 26). Règles écrites le 13/12/2026 (`administration-de-l-editeur.md`, `ecrans.md`, `isolation-et-lectures.md` ; `cahier/2`, `maintenances`). Maquette à compléter (N26.2, N26.8, bandeau). Réponse d'un professionnel : sans objet.
+
+## R447 · Les codes EAN de la démonstration
+
+**Question.** Quels codes EAN la démonstration peut-elle montrer sans désigner un vrai produit (Q26.4 de `etudes/partie-26.md`) ?
+
+**Décision de Claude (13/12/2026).**
+- Option a de Q26.4 : des numéros à circulation restreinte de GS1, au premier chiffre 2 (préfixes 20 à 29), chacun avec sa clé de contrôle juste ; `demonstration.md` ajoute « EAN » aux numéros vérifiés ; aucun numéro ne se tire au hasard.
+
+**Pourquoi**
+
+- Les codes de la maquette commencent par 37, préfixe que GS1 France donne aux entreprises françaises, et neuf sur dix ont une clé fausse (F26.3) : un code juste pourrait être celui d'un vrai produit, ce que `demonstration.md` interdit aux numéros d'entreprise et de compte.
+- GS1 réserve les préfixes 020 à 029 aux numéros à circulation restreinte d'une région, définis par chaque organisation nationale, et 040 à 049 à ceux d'une entreprise : aucun n'est donné à un produit du commerce ouvert.
+- La clé d'un EAN-13 : les douze premiers chiffres pesés de gauche à droite par 1 et 3, la clé complétant leur somme à la dizaine supérieure.
+
+**Ce que PILIQI fait**
+
+1. Chaque EAN des produits fictifs commence par 2 et a sa clé juste, vérifiée quand il entre dans la maquette.
+2. Règles : `demonstration.md` (« Données »).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- GS1, liste des préfixes et spécifications générales : gs1.org a refusé la lecture le 13/12/2026 ; lus en résumé de recherche le même jour. L'usage que fait GS1 France des préfixes 20 à 29 (articles à poids variable de la distribution) reste à confirmer sur gs1.fr ; s'il gênait, l'option c de Q26.4 (préfixes 040 à 049) suit la même règle.
+
+**Questions au professionnel**
+
+- Aucune.
+
+**État.** Décision prise le 13/12/2026 (Q26.4 a de `etudes/partie-26.md`, étude de complétude de la partie 26). Règles écrites le 13/12/2026 (`demonstration.md`). Maquette à compléter (F26.3 à F26.7 : numéros fictifs corrigés). Réponse d'un professionnel : sans objet.
+
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union (en attente de l'éditeur)
 
 - Règle actuelle : O (`facture-electronique.md`, écrite le 13/11/2026), contre le choix E de l'éditeur du 12/11/2026 (Q427).
@@ -11001,6 +11270,24 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Question (Q25.10 de `etudes/partie-25.md`) : laquelle s'applique ? Recommandation de Claude (option a, pour les images seulement) : la première, pour une cession enregistrée par erreur, avant toute opération qui la suit, la règle se complétant par « sauf une cession annulée par la procédure de l'éditeur, qui n'a jamais eu lieu » et le déclencheur laissant passer la seule annulation ; option b : pas d'annulation, un nouvel établissement ; option c : l'annulation, l'établissement restant fermé pour cessation.
 - En attendant : l'écran de l'annulation se dessine dans la maquette, marqué « Question ouverte » (N25.8, ligne « Annuler une cession ») ; rien ne s'écrit sur l'option a ; l'annulation d'une cession ne se code pas.
 
+## Q26.6 · Un seul menu de l'espace de la société (en attente de l'éditeur)
+
+- Règle actuelle : les écrans venus avec la maquette unique ne se touchent pas, sans jamais en retirer ni en changer une partie (`ecrans.md`, décision de l'éditeur du 13/12/2026) ; la maquette montre deux menus pour l'espace de la société, « Administration de la société » (images 102 et 105) et « Espace client (proposé) » (image 075), choisis dans le menu du compte ; `ecrans.md` parle du « menu de l'espace de la société », et PILIQI n'a qu'un panneau `societe` (C26.2).
+- Question (Q26.6 de `etudes/partie-26.md`) : l'espace de la société garde-t-il ses deux menus ? Recommandation de Claude (option a, celle qui ne touche pas la maquette) : les deux menus tels que la maquette les montre, avec leur choix dans le menu du compte ; option b : un seul menu, qui garde chaque entrée des deux en groupes (« Tableau de bord », « Activité », « Finances », « Mon cabinet » ou « Mon expert-comptable », « La société ») et un seul tableau de bord, celui de l'image 075, qui reçoit les blocs de l'autre.
+- En attendant : les deux menus et leur choix restent tels que la maquette les montre ; LR26.13 de l'étude ne s'écrit pas ; l'image E26.4 ne se dessine pas ; le lot du code ne construit rien sur l'option b.
+
+## Q26.9 · Les libellés officiels des codes d'activité qui portent le mot écarté par le vocabulaire de PILIQI (en attente de l'éditeur)
+
+- Règle actuelle : PILIQI parle d'établissements, jamais du mot que la décision du 07/12/2026 écarte (`CLAUDE.md`, « Vocabulaire ») ; la page « La société » d'un établissement montre le code d'activité lu au répertoire Sirene « avec son libellé » (`inscription-et-verification.md`, sous la décision du 08/12/2026) ; des libellés officiels de la NAF rév. 2 portent ce mot (47.79Z, 47.29Z et d'autres sous-classes du commerce de détail) ; la maquette les a réécrits (« … en etablissement », F26.2), ce qui fausse un libellé officiel (C26.1).
+- Question (C26.1 de `etudes/partie-26.md`) : que montre PILIQI pour un tel code ? Recommandation de Claude (option a) : le libellé officiel cité tel quel, entre guillemets, le vocabulaire ne valant que pour les mots de PILIQI ; option b : le code seul, sans libellé, quand le libellé officiel porte le mot ; option c : le libellé de la NAF 2025 qui lui correspond (la classe 47.79 y devient « Commerce de détail de biens d'occasion », lu sur insee.fr le 13/12/2026), avec la mention de sa nomenclature.
+- En attendant : la démonstration ne montre que des codes de la NAF 2025, avec leur libellé officiel exact, choisis parmi ceux qui n'ont pas le mot (`demonstration.md`, « Données ») ; F26.2 se corrige ainsi, sans réécrire aucun libellé ; le lot du code ne construit rien sur une option pour un code de la NAF rév. 2 dont le libellé porte le mot.
+
+## Q26.10 · La pastille de la cloche (en attente de l'éditeur)
+
+- Règle actuelle : « aucun menu n'affiche de nombre » (`tableau-de-bord.md`, sous la décision du 08/12/2026) ; l'image 075 de la maquette montre une pastille « 2 » sur la cloche ; la pastille de la cloche, s'il y en a une, ne tient compte que de ce que la cloche montre (`isolation-et-lectures.md`, décision de Claude du 13/12/2026).
+- Question (posée par Claude au relevé des règles de l'étude de la partie 26 ; LR26.12 de l'étude ne s'écrit pas) : la cloche est-elle un menu au sens de cette règle ? Recommandation de Claude (option a) : non, la cloche n'est pas un menu, et sa pastille dit le nombre de notifications non lues qu'elle montre ; option b : la pastille sans nombre, un point quand il y a du non lu ; option c : aucune pastille.
+- En attendant : l'image 075 reste telle quelle ; le lot du code ne montre aucun nombre sur la cloche avant la réponse.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
@@ -11089,10 +11376,10 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) ; complétée le 13/12/2026 (partie 26) |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) |
-| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 26) |
 | R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 22) |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Décision prise le 09/12/2026 ; règles et maquette à mettre à jour ; réponse en attente |
@@ -11294,3 +11581,11 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R426 | Attestation de l'éditeur | Par établissement et par version majeure ; modèle signé par le représentant légal de l'éditeur ; date de la validation ou de la création pour date d'acquisition ; délivrée d'elle-même | `caisse-et-clotures.md`, `administration-de-l-editeur.md` | Décision prise le 13/12/2026 (D7, partie 25) ; complète S17 ; C25.7 levée ; règles écrites ; maquette à compléter (N25.15, E25.9) ; réponse en attente |
 | R427 | Sécurité de l'espace de l'éditeur ; NIS 2 | Sous-domaine, liste d'adresses IP (Q25.2 a), en-têtes, limites, alertes, sans service extérieur ; NIS 2 non applicable à une petite entreprise, loi française non adoptée au 13/12/2026 | `administration-de-l-editeur.md`, `outillage.md` | Décision prise le 13/12/2026 (D8 et Q25.2, partie 25 ; Q25.2 option recommandée) ; Q25.7 reste ouverte ; règles écrites ; maquette à compléter (N25.1) ; réponse en attente |
 | R428 | Procédures de l'éditeur à l'écran | Mêmes actions et contrôles ; messages sans commande ; aucune société n'apprend l'autre ; ticket Z retiré gardé au journal des événements ; registre des violations | `administration-de-l-editeur.md`, `caisse-et-clotures.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (D9, partie 25) ; C25.6 et C25.11 levées ; Q25.10 reste ouverte ; règles écrites ; maquette à compléter (N25.8, N25.17) ; réponse en attente |
+| R440 | Accessibilité de PILIQI et des pages vues par les clients des sociétés | Aucune déclaration due (directive (UE) 2019/882, art. 47 de la loi n° 2005-102) ; niveau AA du WCAG 2.1 gardé sur tous les écrans ; la page d'une société pour ses clients est son service, hors une microentreprise ; jamais « conforme » sans audit | `ecrans.md` | Décision prise le 13/12/2026 (D1, partie 26) ; C26.4 levée ; règles écrites ; maquette : rien de nouveau, page « Accessibilité » non retenue sans le « oui » de l'éditeur ; réponse en attente |
+| R441 | Langue | Tout PILIQI en français ; mots étrangers sans équivalent en usage, expliqués par une bulle ; aucun nom de code (loi n° 94-665, art. 2) | `ecrans.md` | Décision prise le 13/12/2026 (D2, partie 26) ; règles écrites ; maquette à relire ; réponse en attente |
+| R442 | Ce que PILIQI garde dans le navigateur ; thème ; démonstration | Seulement des traceurs exemptés, tous listés ; thème gardé dans le compte ; état des groupes du menu non gardé ; la démonstration n'écrit rien (loi n° 78-17, art. 82 ; CNIL) | `ecrans.md`, `demonstration.md` | Décision prise le 13/12/2026 (D3, Q26.1 a, Q26.2 a, partie 26) ; C26.8 levée ; règles écrites ; maquette à compléter (F26.18) ; réponse en attente |
+| R443 | Heure légale et heure répétée | Sources de la règle : directive 2000/84/CE, art. 2, 3 et 6 ; décret n° 2017-292 ; dates lues dans la base des fuseaux | `outillage.md` | Décision prise le 13/12/2026 (D4, partie 26) ; règles écrites ; réponse sans objet |
+| R444 | En-têtes de sécurité | Politique de contenu de PILIQI seul, nonce par page, `'unsafe-eval'` tant que Livewire 3.8 l'exige, `style-src-attr 'unsafe-inline'` pour les attributs de Filament 3.3 ; HSTS, `nosniff`, `X-Frame-Options`, référent, fonctions, COOP, `no-store` | `ecrans.md`, `administration-de-l-editeur.md` | Décision prise le 13/12/2026 (D5, partie 26) ; règles écrites ; réponse sans objet |
+| R445 | « Aide et contact » et « Informations légales » depuis chaque espace | Menu du compte des trois espaces : « Votre profil », « Aide et contact » (page publique, nouvel onglet), « Informations légales » (liens des pages du pied) ajoutés, rien retiré ; « Déconnexion » partout | `ecrans.md` | Décision prise le 13/12/2026 (D6, Q26.7 a, partie 26) ; C26.6 reste ouverte pour le lien « Aide » du pied ; règles écrites ; maquette à compléter (E26.1, E26.2, R26.1) ; réponse sans objet |
+| R446 | Maintenances | Annonce 48 heures avant, la nuit ou le week-end, jamais du 1er avril au 20 mai ; bandeau, avertissement de la caisse, page sans geste ; intervention urgente au journal de l'éditeur ; table du site `maintenances` | `administration-de-l-editeur.md`, `ecrans.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (Q26.3 a, partie 26) ; règles écrites ; maquette à compléter (N26.2, N26.8) ; réponse sans objet |
+| R447 | Codes EAN de la démonstration | Numéros à circulation restreinte de GS1 (premier chiffre 2), clé juste, aucun tiré au hasard | `demonstration.md` | Décision prise le 13/12/2026 (Q26.4 a, partie 26) ; règles écrites ; maquette à compléter (F26.3 à F26.7) ; réponse sans objet |

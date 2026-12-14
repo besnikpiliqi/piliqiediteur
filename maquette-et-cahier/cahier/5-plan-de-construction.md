@@ -181,7 +181,7 @@ Trois panneaux Filament, chacun avec son locataire lu dans l'adresse par son `uu
 - Panneau `societe` : `acc` → accueil ; `fin` + `t` → `finances/<t>` ; `ventes` → `ventes` ; `achats` → `achats-et-depenses` ; `mc` + `t` → `mon-cabinet/<t>` ; `mir` → `mon-cabinet/dossier` ; `soc` + `t` et `s` + `t` → `societe/<t>`.
 - Panneau `cabinet` : `home` → accueil ; `dos` + `d` + `t` → `dossiers/{uuid}/<t>` (le `d` de la maquette est le numéro d'ordre du dossier, jamais son adresse) ; `c` + `t` → `cabinet/<t>` ; `queue` → `a-traiter` ; `ech` → `echeancier` ; `msgs` → `messagerie` ; `team` → `equipe` ; `params` → `veille` ; `audit` → `journal-des-dossiers` ; `jur` → `juridique`.
 - Hors panneaux : `/connexion`, `/inscription/{jeton}`, `/invitation-cabinet/{jeton}`, `/devis/{jeton}` (réponse du client), `/superpdp/retour` (retour OAuth). Chaque route publique a sa limite de débit.
-- Un compte qui ouvre un locataire où il n'a rien reçoit la page « Page introuvable » (S105), la même que pour un locataire qui n'existe pas : elle ne dit pas si le locataire existe.
+- Un compte qui ouvre un locataire où il n'a rien reçoit la page « Page introuvable. » (S105), la même que pour un locataire qui n'existe pas : elle ne dit pas si le locataire existe.
 
 ### 2.6 Authentification
 
@@ -247,22 +247,19 @@ Fichier `.github/workflows/tests.yml`, sur l'image `ubuntu-24.04` fixée (le `qp
 
 ### 2.11 Le fichier des cas de référence
 
-Les calculs de la maquette écrivent les cas de référence que les tests de PILIQI rejouent au centime près (`demonstration.md`, « Ses calculs écrivent les cas de référence »). La maquette ne produit pas encore ce fichier (`ETAT.md`, liste à faire).
+Les cas de référence que les tests de PILIQI rejouent au centime près sont les exemples chiffrés des règles et du cahier. La maquette ne calcule rien et n'en écrit aucun (`demonstration.md`, « La démonstration de PILIQI est sa maquette » : données fixes, sans vrais calculs) : rien ne se bâtit sur un fichier de la maquette (étude de la partie 26, C26.3).
 
-- **Deux fichiers**, dans `tests/Fixtures/cas-de-reference/` :
-  - `maquette.json`, copié tel quel depuis la sortie de construction de la maquette, jamais modifié à la main ;
-  - `regles.json`, écrit par les lots, avec les exemples chiffrés des règles et du cahier.
-- **Format**, le même pour les deux :
+- **Un fichier**, dans `tests/Fixtures/cas-de-reference/` : `regles.json`, écrit par les lots, avec les exemples chiffrés des règles et du cahier.
+- **Format** :
 
 ```json
 {
-  "origine": "maquette",
-  "version": "piliqi-demo-2027-v9",
+  "origine": "regles",
   "cas": [
     {
       "id": "vente-0001",
       "famille": "vente",
-      "source": "écran 067",
+      "source": "prix-et-tva.md",
       "entree": {
         "territoire": "metropole",
         "lignes": [
@@ -280,9 +277,9 @@ Les calculs de la maquette écrivent les cas de référence que les tests de PIL
 
 - Tous les montants sont des centimes entiers ; un prix exact s'écrit en dix-millièmes d'euro (`"cout_ht_dix_millieme": 187497` pour 18,7497 €) ; un taux s'écrit en texte décimal (`"20"`, `"5.5"`, `"2.1"`, `"8.5"`) ; une quantité est un entier.
 - **Familles**, chacune ajoutée par le lot qui écrit son calcul : `vente` et `pu_ht` (L16), `retour` (L23), `bareme` (L19), `achat` (L17), `cloture` (L21, L26), `encaissement_services` (L41), `credit` (L22), `charge` (L34), `tva_periode` (L35), `marge` (L43), `rachat_partage` et `especes_rachat` (L42), `ecritures` (L37), `taxe_sejour` (L31), `situation` et `retenue` (L32), `prorata` (L35), `recette` (R01 à R37, lots du cabinet).
-- **Rejeu** : `tests/Unit/CasDeReference/<Famille>Test.php`, un test par famille, dont le fournisseur de données lit les deux fichiers par `Tests\Support\CasDeReference::famille('<famille>')`. Le test appelle le service de PILIQI et compare chaque montant attendu, au centime. Un test vérifie aussi que chaque famille écrite par un lot fait a au moins un cas dans l'un des deux fichiers.
-- **Mise à jour** : chaque construction de la maquette qui change un calcul refait son fichier ; le lot suivant qui touche ce calcul le recopie, dans un commit « Cas de référence de la maquette <version> ».
-- **Écart** : un cas que PILIQI calcule autrement fait échouer la CI. Si le code de PILIQI est faux, le lot le corrige. Si la maquette ou une règle est en cause (calcul, arrondi, obligation légale), la question va à l'éditeur (protocole, point 4) ; le lot n'est pas fait tant qu'elle n'est pas tranchée.
+- **Rejeu** : `tests/Unit/CasDeReference/<Famille>Test.php`, un test par famille, dont le fournisseur de données lit le fichier par `Tests\Support\CasDeReference::famille('<famille>')`. Le test appelle le service de PILIQI et compare chaque montant attendu, au centime. Un test vérifie aussi que chaque famille écrite par un lot fait a au moins un cas dans le fichier.
+- **Mise à jour** : chaque lot qui écrit ou change un calcul ajoute ses cas au fichier, chacun avec la règle ou le passage du cahier d'où il vient.
+- **Écart** : un cas que PILIQI calcule autrement fait échouer la CI. Si le code de PILIQI est faux, le lot le corrige. Si une règle ou le cahier est en cause (calcul, arrondi, obligation légale), la question va à l'éditeur (protocole, point 4) ; le lot n'est pas fait tant qu'elle n'est pas tranchée.
 
 ### 2.12 Le poste de l'éditeur
 
@@ -371,7 +368,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - « Retrait du semis » (protocole, point 6 ; 1.3) : `database/seeders/` (`DatabaseSeeder.php` et les 22 fichiers de `database/seeders/Semis/`), `app/Console/SemisEnCours.php` et son `skip` de `bootstrap/app.php`, `tests/Feature/DatabaseSeederTest.php`, `tests/Feature/SemisCompletTest.php`, `tests/Feature/SemisAchatDUnMoisAVenirTest.php`, `tests/Browser/Parcours/DonneesSemeesTest.php`, le test `test_aucune_tache_planifiee_ne_part_pendant_le_semis` de `PlanificateurTest`, la tâche « Semis complet » de `tests.yml`, le groupe `semis` de `phpunit.xml` (liste des groupes et phrase), l'autochargement `Database\Seeders\` de `composer.json`, `semis_mot_de_passe` de `config/piliqi.php` et `PILIQI_SEMIS_MOT_DE_PASSE` de `.env.example`, `SIREN_DU_SEMIS` de `FauxRepertoireSirene`, les lignes de `tests/Unit/matrice-des-decisions.php` que seuls ces tests protégeaient, les renvois de `tests/Browser/inventaire-des-actions.php`, les parties du `README.md` sur le semis, et chaque renvoi d'un fichier gardé vers eux ; `tests/SemeSansTransaction.php` reste (`EcartDesPrixDAchatVolumeDeLaPageTest` s'en sert), sa phrase ne parle plus du semis ; les fabriques restent ; ce commit vient avant le renommage, pour ne pas renommer du code qui part ;
   - « Renommage magasin → établissement » : fichiers, classes, traits et scopes (`BelongsToEtablissement`, `EtablissementScope`), locataire du panneau `app` (`Etablissement`), tables, colonnes, clés, gardes, routes, textes, messages, tests et commentaires, comme `cahier/8` le dit ligne par ligne ; `TenantContext` devient `ContexteActif`, avec ses compagnons (`AvecLeContexteActif`, `ContexteActifAbsentException`, `LierLeContexteActifAuLocataire`) ;
   - « Outillage du socle » : les versions de 2.2 vérifiées dans `composer.lock` et `package-lock.json` ; `config/app.php` (fuseau UTC, langue `fr`, langue de repli `fr`) et `lang/fr` complet (validation, pagination, mots de passe) ; `.env.example` pour PostgreSQL 18 ; `config/database.php` qui impose la session en UTC ; `phpunit.xml` (groupes de 2.8) ; `phpstan.neon` identique à `seuils.json` ; `pint.json` (préréglage Laravel), qui manque ; `psalm.xml` et `tools/psalm` ; `tests/Qualite/` (2.10) ; `.github/workflows/tests.yml` (2.9, sans la tâche « Semis complet ») ; `Tests\Support\CasDeReference` (lecture des deux fichiers de 2.11, contrôle de leur format), qui manque ; `README.md` : installation du poste Windows (XAMPP, PHP 8.5, PostgreSQL 18 en UTF8 et `C.UTF-8`, `composer install`, `.env`, `php artisan key:generate`, `php artisan migrate:fresh`), et la liste des commandes permises sur le poste (Pint, Larastan, artisan), sans l'ancien site de démonstration.
-- **Règles appliquées** : `outillage.md` en entier ; `demonstration.md`, « La démonstration de PILIQI est sa maquette » et « Ses calculs écrivent les cas de référence » ; `CLAUDE.md`, « Vocabulaire » ; protocole, points 2, 3, 5, 6 et 7.
+- **Règles appliquées** : `outillage.md` en entier ; `demonstration.md`, « La démonstration de PILIQI est sa maquette » ; `CLAUDE.md`, « Vocabulaire » ; protocole, points 2, 3, 5, 6 et 7.
 - **Tests** :
   - chaque test existant que `cahier/8` garde ou adapte en L01 passe, renommé, avec toutes ses assertions (`cahier/7-tests-de-piliqi/tests-existants/`) ;
   - aucune route, aucune classe, aucune vue, aucune commande ni aucun réglage de l'ancien site de démonstration ne reste (test qui lit les routes, la configuration et le code) ;
@@ -527,7 +524,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - adapte 13 fichiers : règles nouvelles (11 : `AjouterLesEnTetesDeSecurite.php`, `VerifierLeJetonCsrf.php`, `deux-modes.css`, `rangees-choisies.css` et 7 autres) ; écrans refaits comme la maquette (2 : `CouleursLisibles.php`, `TableauEntry.php`) ;
   - tests : 34 fichiers de tests existants (33 gardés avec toutes leurs assertions, 1 adapté comme le dit sa ligne, jamais affaibli), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute la table nouvelle `versions_des_regles`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
-- **Écrans** : la coquille de chaque écran : barre du haut (« Bonjour », rôle, cloche, bascule clair et sombre), menu de chaque panneau selon les droits, fil d'Ariane, cartes sur téléphone, pied de page ; la page d'un écran non ouvert, « Cette page n'est pas ouverte à votre compte. », et la page « Page introuvable » (S105) ; les bulles d'information (S104) ; la palette Ctrl K (S108) ; la version des règles affichée (S106).
+- **Écrans** : la coquille de chaque écran : barre du haut (« Bonjour », rôle, cloche, bascule clair et sombre), menu de chaque panneau selon les droits, fil d'Ariane, cartes sur téléphone, pied de page ; la page d'un écran non ouvert, « Cette page n'est pas ouverte à votre compte. », et la page « Page introuvable. » (S105) ; les bulles d'information (S104) ; la palette Ctrl K (S108) ; la version des règles affichée (S106).
 - **Ce que le lot écrit** :
   - les panneaux `app`, `societe`, `cabinet` de 2.5, le choix du locataire par `uuid`, le refus d'un locataire étranger ;
   - les feuilles de style à la main (S56) : gris Gray de la maquette (S55), contrôle du contraste AA par `App\Filament\CouleursLisibles`, police Inter servie par PILIQI, jamais par un autre site (S157) ;
@@ -536,10 +533,10 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - aucun nombre dans un menu (S158) ;
   - Ctrl K : la palette liste les écrans permis au compte, sans appel au serveur, sans chercher de fiches ;
   - une seule fonction de fenêtre pour toute fenêtre de PILIQI (le composant commun, jamais une fenêtre qui gère son clavier à elle) : à l'ouverture, le focus va au premier champ, sinon au premier bouton ; Tab et Maj+Tab tournent dans la fenêtre sans en sortir (un groupe de boutons radio n'est qu'un arrêt) ; Échap la ferme comme son bouton « Annuler » ou « Fermer », sauf pendant l'envoi d'un geste ; à la fermeture, le focus revient au bouton qui l'a ouverte, ou au titre de la page quand ce bouton n'existe plus ; ouvrir et fermer ne demandent rien au serveur (maquette : `app-ui.js`, « les fenêtres au clavier ») ;
-  - une fiche affichée se relit par son uuid avant d'ouvrir une fenêtre ou d'envoyer un geste : absente de la portée, la page du catalogue « Page introuvable » ou le refus du catalogue du geste, jamais l'erreur technique (`cahier/6`, « Fiche relue avant d'agir »).
+  - une fiche affichée se relit par son uuid avant d'ouvrir une fenêtre ou d'envoyer un geste : absente de la portée, la page du catalogue « Page introuvable. » ou le refus du catalogue du geste, jamais l'erreur technique (`cahier/6`, « Fiche relue avant d'agir »).
 - **Règles appliquées** : `ecrans.md` en entier, dont « Écrans : une erreur métier », « Aucune page ne charge rien d'un autre site », « Aucun formulaire ne part vers un autre site », « Aucun écran n'utilise une classe de style absente », « Chaque écran, chaque fenêtre, chaque menu déroulant ouvert », « Le menu de l'espace de la société ne montre à un administrateur » ; `isolation-et-lectures.md`, « Espace d'administration ».
 - **Tests** :
-  - chaque panneau refuse un locataire d'une autre société et un locataire inexistant, avec la même page « Page introuvable » ;
+  - chaque panneau refuse un locataire d'une autre société et un locataire inexistant, avec la même page « Page introuvable. » ;
   - toute fiche absente ou hors de la portée du compte, sur tout écran de tout module (client, devis, facture, document d'un autre vendeur, avoir, paiement, clôture, journée d'e-reporting, enregistrement, produit, service, fournisseur, facture d'achat, avoir fournisseur, inventaire ; au cabinet, collaborateur, entrée du journal, dossier absent ou hors de l'équipe du compte), donne la même page « Page introuvable. », jamais « pas ouverte », « Accès refusé », « Accès réservé » ni un texte propre à l'écran (le test de la maquette est `tests/pages-de-refus.js`) ;
   - dans le panneau d'un établissement, une page de la société (Comptes, Établissements, journal d'audit, identité…) montre « Cette page n'est pas ouverte à votre compte. », sans la page ni le menu de la société ; le menu du compte n'y propose ni l'administration de la société ni un autre établissement, et le rôle d'un administrateur y est « Administrateur · <établissement> » (`tests/gestes-montres.js`) ;
   - un bouton suit la garde de son geste, jamais le rôle : la vue d'un écran, rendue dans n'importe quelle session, ne montre un bouton que si le geste serait accepté ; le test appelle la fonction même de l'écran qui décide du bouton, jamais une copie de sa condition (le test de la maquette, « gestes des écrans : « Modifier la portée » et « Changer de rôle »… », appelle `peutChangerLaPorteeM1` et `peutChangerDeRoleM1` de `app-m1.js`) ;
@@ -549,7 +546,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - le menu de chaque rôle ne montre que ses entrées ;
   - aucune page ne demande une ressource d'un autre site (le test en navigateur liste les requêtes) ;
   - contraste AA de chaque couleur, en clair et en sombre ;
-  - navigateur : ouvrir et fermer le menu, basculer clair et sombre, ouvrir Ctrl K, filtrer ses écrans, ouvrir une bulle : zéro requête pour chacun ; choisir un écran dans Ctrl K ouvre sa page ;
+  - navigateur : ouvrir et fermer le menu, ouvrir Ctrl K, filtrer ses écrans, ouvrir une bulle : zéro requête pour chacun ; choisir un écran dans Ctrl K ouvre sa page ; basculer clair et sombre change l'écran aussitôt et ne fait qu'une requête, en arrière-plan, qui retient le thème dans le compte, l'écran revenant au thème enregistré avec une alerte si elle échoue, et rien ne s'écrit dans le navigateur (`ecrans.md`, menu du compte) ;
   - navigateur, les fenêtres (le test de la maquette est `tests/fenetres-clavier.js`) : pour « Rôle et autorisations », « Créer un administrateur », une fenêtre de mot de passe et la fenêtre d'un composant commun, le focus à l'ouverture, Tab et Maj+Tab qui passent par chaque arrêt attendu, dans l'ordre puis dans l'ordre inverse, et tournent sans sortir (les arrêts attendus se calculent dans le test, sur le DOM de la fenêtre : chaque élément rendu et actif, un seul par groupe de ronds, jamais par la fonction de la page), Échap qui ferme, Échap sans effet pendant l'envoi d'un geste puis qui ferme, le focus rendu au bouton ou au titre, zéro requête pour ouvrir et fermer ;
   - navigateur, chaque geste d'affichage de chaque écran du module 1, pour chaque compte : zéro requête (`tests/affichage-zero-appel.js` : 914 gestes d'affichage essayés, boutons, saisies, changements et contrôles des fenêtres, dont ceux qui n'apparaissent qu'après un autre geste, les contrôles rangés dans un menu « ⋯ » d'abord ouverts ; chacun des 37 gestionnaires d'affichage du module 1 est essayé au moins une fois, sinon le test échoue) ;
   - navigateur, deux onglets (`tests/deux-onglets.js`) : deux comptes dans deux onglets ne se mélangent pas, un geste de l'un est lu par l'autre sans rien faire, une carte périmée donne un refus du catalogue, un jeton rejoué depuis l'autre onglet rend le résultat enregistré (même contenu, même compte) ou est refusé ; rejoué par un autre compte du même établissement, autorisé au même geste, il est refusé par la règle du jeton (`refus.jeton.autre_demande`) ; une fenêtre d'autorisations ouverte avant qu'un autre onglet change les cases du compte est refusée dans son alerte, rien n'est écrit ni défait, et rouverte elle montre les cases de l'autre onglet ;
@@ -603,7 +600,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Écrans** : la cloche de chaque panneau ; la carte qui montre toute seule une notification arrivée pendant qu'une page est ouverte (modèle A, 8 secondes, barre de temps, lien « Voir ») ; la confirmation brève d'un geste, sans barre ni lien.
 - **Ce que le lot écrit** :
   - e-mails : files d'attente, limites (60 par heure et par membre, 200 par heure et par établissement), nouvel essai aussitôt, puis après 30 secondes et 2 minutes ; refus des domaines réservés en production ; un e-mail demandé ne part que si la personne a encore le droit au moment de l'envoi ;
-  - notifications : la cloche marque lue la notification ouverte (S103) ;
+  - notifications : la cloche marque lue la notification ouverte (S103) ; chaque notification porte la société de l'espace où elle se lit et, pour un établissement, cet établissement, par des clés composées ; la cloche d'un panneau ne lit que celles de son établissement, celle de l'espace de la société celles de la société et des établissements de la portée du compte, par les index de `notifications` (`isolation-et-lectures.md`, « Produit » ; étude de la partie 26, IL26.2) ;
   - jetons des demandes répétées : chaque geste de la liste de `paiements-et-avoirs.md`, « Demandes répétées », porte un jeton unique lié à l'empreinte du contenu de sa demande ; une demande répétée après une réponse perdue renvoie le résultat enregistré ; le même jeton avec un autre contenu est refusé ; les jetons s'effacent après 30 jours ; chaque lot qui écrit l'un de ces gestes l'utilise (validation d'achat dès L17) ;
   - fichiers reçus : type lu dans le contenu (PDF, JPEG, PNG), nom réécrit, PDF lu en entier par `qpdf` et refusé s'il contient du JavaScript, un lancement de programme ou une action automatique, photo décodée et réenregistrée sans ses métadonnées, antivirus derrière l'interface `Antivirus` (ClamAV en production, fausse implémentation en test), téléchargement toujours en pièce jointe, chaque refus au journal d'audit ; l'original gardé octet pour octet à côté de la copie nettoyée (S26).
 - **Règles appliquées** : `emails-audit-fichiers.md`, « E-mails », « Un envoi d'e-mail raté », « Fichiers reçus » et ses sous-puces ; `paiements-et-avoirs.md`, « Demandes répétées » et ses sous-puces ; `caisse-et-clotures.md`, « Conservation et effacements » (jetons après 30 jours) ; `comptes-et-equipe.md`, « Un e-mail demandé par une personne » ; `ecrans.md`, « Une notification de la cloche » ; `outillage.md`, « Domaines réservés » ; S26.
@@ -613,11 +610,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - chaque sorte de fichier refusée (faux PDF, PDF avec JavaScript, virus de test, type inconnu) et chaque sorte acceptée ; métadonnées retirées d'une photo ; original gardé à l'identique ;
   - notification : n'arrive qu'aux comptes qui ont la cloche et le droit ; marquée lue à l'ouverture ;
   - jetons : même jeton et même contenu renvoient le même résultat ; même jeton et autre contenu refusés ; deux demandes au même jeton en même temps n'écrivent qu'une fois (groupe `concurrence`) ; effacement au 30e jour, pas au 29e ; un jeton d'une société n'est jamais trouvé pour une autre ;
-  - isolation : un fichier, une notification ou un e-mail d'une société ne se lit jamais d'une autre ;
+  - isolation : un fichier, une notification ou un e-mail d'une société ne se lit jamais d'une autre ; une notification d'un établissement ne se lit ni dans le panneau d'un autre établissement ni, l'établissement sorti de la portée du compte, dans l'espace de la société ; la carte n'écrit rien sur la notification ;
   - navigateur : ouvrir la cloche, ouvrir une notification, la carte qui apparaît et disparaît (zéro requête pour l'ouverture de la cloche déjà chargée ; « Voir » ouvre la page).
 - **Marques** :
   - « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) ».
   - « Attend l'écran de la maquette : carte de notification du modèle A dans les trois espaces (S139) ».
+  - « Point ouvert (étude de la partie 26) : une notification « déjà montrée à ce compte » ne revient pas en carte (`ecrans.md`) ; la page tient son curseur, sans rien écrire à l'affichage, mais rien ne le tient d'un onglet, d'une session ou d'un appareil à l'autre ; le lot propose la façon de le tenir sans écrire à l'affichage, ou la question va à l'éditeur ».
   - « À revoir après une étude : S103, S113, S114 ; S26 (point de loi) ; anciennes maquettes n° 29 ».
 - **Fait** : CI verte.
 
@@ -777,7 +775,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - client comptoir : absent de la liste et des sélecteurs, ni consultable ni modifiable, même par une adresse forgée ;
   - recherche : « creme » trouve « Crème », « CRÈME » trouve « crème » ;
   - deux créations répétées après une réponse perdue : une seule fiche ;
-  - isolation : un client de l'établissement A n'existe pas pour l'établissement B de la même société ni pour une autre société (« Page introuvable ») ;
+  - isolation : un client de l'établissement A n'existe pas pour l'établissement B de la même société ni pour une autre société (« Page introuvable. ») ;
   - navigateur : chaque geste de 005, 031, 044 et 074 ; filtres rapides sur la liste déjà chargée (zéro requête, S92) ; recherche et pagination servies par le serveur, sans rien retenir (S57).
 - **Marques** : « À revoir après une étude : S92 ».
 - **Fait** : CI verte.
@@ -868,7 +866,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - PU HT enregistré de 999 à 20 % : 8,325000 € ;
   - franchise en base : 999 à 0 %, sans aucune ligne de TVA, mention « TVA non applicable, art. 293 B du CGI » (le libellé suit S14 au 01/01/2027) ;
   - deux tickets de 2 500 additionnés : 4 166 HT et 834 de TVA.
-- **Cas de référence** : familles `vente` et `pu_ht` dans `regles.json` (chaque exemple ci-dessus) et dans `maquette.json` dès que la maquette le produit.
+- **Cas de référence** : familles `vente` et `pu_ht` dans `regles.json` (chaque exemple ci-dessus).
 - **Tests** :
   - chaque exemple, et des lignes de 1 à 10 000 articles : quantité × PU HT enregistré s'écarte du HT de la ligne de moins de deux centimes ;
   - remise : arrondie une fois ; remise à 0, remise égale au TTC ;
@@ -2571,12 +2569,13 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **Ce que le lot écrit** :
   - pour chaque compte de `COMPTES.md` et chaque écran d'`ECRANS.md`, chaque action permise réussit et chaque action refusée est absente ou refusée par le serveur, avec une alerte claire ;
   - les gestes d'affichage comptés à zéro requête ;
-  - la finition : version des écrans (S54), gris (S55), cartes sur téléphone (S102), clavier, chiffres alignés, états et confirmations (S107), palette Ctrl K (S108), bulles d'information (S104), pages « Cette page n'est pas ouverte à votre compte. » et « Page introuvable » (S105) ; clavier seul dans la saisie et les écrans de production (ENF-18) ; WCAG 2.1 niveau AA dans l'espace de la société et sur téléphone (ENF-19) ; Chromium, plus le petit groupe sous Firefox et WebKit (S58, ENF-20) ;
+  - la finition : version des écrans (S54), gris (S55), cartes sur téléphone (S102), clavier, chiffres alignés, états et confirmations (S107), palette Ctrl K (S108), bulles d'information (S104), pages « Cette page n'est pas ouverte à votre compte. » et « Page introuvable. » (S105) ; clavier seul dans la saisie et les écrans de production (ENF-18) ; WCAG 2.1 niveau AA sur tous les écrans, sur ordinateur et sur téléphone (ENF-19) ; Chromium, plus le petit groupe sous Firefox et WebKit (S58, ENF-20) ;
+  - le menu du compte de chaque espace (`ecrans.md`, menu du compte : « Votre profil », « Thème clair ou sombre » retenu dans le compte, « Aide et contact », « Informations légales », « Mes établissements », « Déconnexion ») ; les pages du serveur (erreur avec sa référence tirée au hasard, trop de demandes, maintenance, session finie ou jeton de formulaire expiré) ; le bandeau de la connexion perdue hors de la caisse ; le bouton « Enregistrement… » pendant l'envoi d'un geste ; tout texte en français (étude de la partie 26, M26.29) ;
   - la double authentification des propriétaires et des administrateurs que demande l'étape 15, dans la forme de S79 codée en L07.
-- **Règles appliquées** : `ecrans.md` en entier ; protocole, point 8 ; S54, S55, S58, S102, S104, S105, S107, S108 ; S79.
-- **Tests** : la matrice elle-même, dans `tests/Browser`, groupe par panneau.
+- **Règles appliquées** : `ecrans.md` en entier ; `isolation-et-lectures.md`, « Produit » (page introuvable, notifications, palette, référence d'une erreur) ; `connexion-et-securite.md`, « Durée d'une session » ; protocole, point 8 ; S54, S55, S58, S102, S104, S105, S107, S108 ; S79.
+- **Tests** : la matrice elle-même, dans `tests/Browser`, groupe par panneau ; chaque page de refus et d'erreur dans les trois espaces (texte, code de réponse, rien d'un autre établissement ni d'une autre société), une fiche absente et une fiche d'une autre société rendant la même page « Page introuvable. » avec le même code ; la carte (8 secondes, trois au plus, une à l'ouverture de la session, jamais revue, annoncée, sans glissement avec « réduire les animations ») ; le menu du compte de chaque compte de `COMPTES.md` comparé aux gardes de ses écrans ; un formulaire envoyé après la fin de la session, qui n'enregistre rien ; la connexion coupée puis rendue, rien ne repartant de soi-même ; un double clic qui n'envoie qu'une fois ; le téléphone à 390 px (étude de la partie 26, M26.30).
 - **Vérification de l'isolation** : aucune table nouvelle ; la matrice prouve, compte par compte, qu'aucun écran ne montre un autre établissement ni une autre société.
-- **Marques** : « À revoir après une étude : S79, S102, S104, S105, S107, S108 ; anciennes maquettes à intégrer ».
+- **Marques** : « À revoir après une étude : S79, S102, S104, S105, S107, S108 ; anciennes maquettes à intégrer ». « Attend la réponse de l'éditeur : Q26.6 (menu de l'espace de la société), Q26.9 (libellés officiels des codes d'activité), Q26.10 (pastille de la cloche) ; images des écrans communs de l'étude de la partie 26 ».
 - **Fait** : CI verte.
 
 #### L87 · Configuration de production, sécurité et paquets
@@ -2593,12 +2592,14 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
   - l'export des archives signées, indépendant du moteur ;
   - les clés de production : la clé privée de signature fiscale, générée par l'éditeur (`caisse:generer-cle`), sa clé publique épinglée dans le dépôt, et la clé du journal d'audit, hors du dépôt, dans un coffre, avec une copie de secours et une rotation ;
   - le diagnostic de la configuration de production : APP_DEBUG faux, témoins de session sécurisés, HTTPS, TLS 1.2 au moins, chiffrement AES-256 au repos (ENF-09) ;
+  - les en-têtes de sécurité et la politique de contenu de `ecrans.md` (« En-têtes de sécurité ») dans `AjouterLesEnTetesDeSecurite`, le nonce de chaque page donné aux blocs de Livewire et, par des vues publiées, à ceux de Filament, sans `'unsafe-inline'` pour les scripts ni paquet nouveau ; les rapports de violation reçus par PILIQI (étude de la partie 26, D5, M26.31) ;
+  - la maintenance : la table `maintenances`, l'annonce dans l'espace de l'éditeur, le bandeau des 48 heures, l'avertissement de la caisse 15 minutes avant, la page de maintenance et l'intervention urgente (`administration-de-l-editeur.md`, « Maintenance » ; étude de la partie 26, Q26.3 a) ;
   - l'audit de sécurité interne selon l'OWASP ASVS 5.0.0, niveau 2, l'isolation des sociétés, des établissements et des clients d'un cabinet d'abord, sur une copie aux données fictives, avec son rapport dans une page privée ; le test d'intrusion extérieur si l'éditeur le commande (ENF-11) ;
   - la revue fiscale indépendante, qui relit les décisions de `cahier/4` sans qu'aucune n'en dépende ;
   - la mise à jour de tous les paquets à leur dernière version, version majeure comprise, tout testé ; Dependabot remis en route (`open-pull-requests-limit` retiré de `.github/dependabot.yml`) ; les paquets restent ensuite toujours à jour.
-- **Règles appliquées** : feuille de route, étape 15 ; `outillage.md` ; `caisse-et-clotures.md` ; S117 (hébergement en France ou dans l'Union, chiffrement, sauvegardes et objectifs de reprise) ; ENF-01, ENF-02, ENF-09, ENF-12, ENF-13.
-- **Tests** : groupe `protections` sous le compte de l'application : chaque UPDATE, DELETE et TRUNCATE refusé sur chaque table en ajout seul ; une restauration d'essai suivie de `caisse:verifier` ; le diagnostic refuse une configuration où APP_DEBUG est vrai, où les témoins ne sont pas sécurisés, où HTTPS manque.
-- **Vérification de l'isolation** : `app:verifier-isolation` tourne chaque nuit en production, sous le compte de l'application, et prévient l'éditeur au moindre problème (protocole, point 6).
+- **Règles appliquées** : feuille de route, étape 15 ; `outillage.md` ; `caisse-et-clotures.md` ; `ecrans.md`, « En-têtes de sécurité » ; `administration-de-l-editeur.md`, « Sécurité de l'espace » et « Maintenance » ; S117 (hébergement en France ou dans l'Union, chiffrement, sauvegardes et objectifs de reprise) ; ENF-01, ENF-02, ENF-09, ENF-12, ENF-13.
+- **Tests** : groupe `protections` sous le compte de l'application : chaque UPDATE, DELETE et TRUNCATE refusé sur chaque table en ajout seul ; une restauration d'essai suivie de `caisse:verifier` ; le diagnostic refuse une configuration où APP_DEBUG est vrai, où les témoins ne sont pas sécurisés, où HTTPS manque ; un test lit les en-têtes d'une page de chaque espace, d'une page publique et d'un lien secret, et un script sans nonce est refusé par le navigateur ; une maintenance annoncée à moins de 48 heures, en journée ouvrée ou du 1er avril au 20 mai est refusée, à chaque limite de part et d'autre ; pendant la maintenance, chaque espace montre la page sans geste, et un geste envoyé n'enregistre rien.
+- **Vérification de l'isolation** : `app:verifier-isolation` tourne chaque nuit en production, sous le compte de l'application, et prévient l'éditeur au moindre problème (protocole, point 6) ; elle connaît `maintenances`, table du site sans `societe_id` ni `etablissement_id`.
 - **Marques** : « Attend le choix de l'éditeur : hébergeur en France ou dans l'Union, coffre des clés, second site des sauvegardes (S117) ». « À revoir après une étude : S117 ».
 - **Fait** : CI verte, rapport d'audit publié.
 
@@ -2618,11 +2619,11 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L88) ; le lot écrit tout ce qu'il décrit.
 - **Ce que le lot écrit** :
   - le déploiement, avec les caches de configuration et de routes refaits sur chaque serveur ;
-  - la démonstration publique, construite depuis la version de la maquette que réalise entièrement le code mis en production ; cette version (le champ `version` du fichier des cas de référence) s'écrit dans ce plan, à cette ligne, au moment de la mise en ligne, et la démonstration se remplace à chaque mise en production ;
+  - la démonstration publique, construite depuis la version de la maquette que réalise entièrement le code mis en production ; cette version (l'étiquette de la maquette publiée) s'écrit dans ce plan, à cette ligne, au moment de la mise en ligne, et la démonstration se remplace à chaque mise en production ;
   - la démonstration servie comme un fichier statique, sur son propre domaine, jamais celui du site réel ni l'un de ses sous-domaines, avec `connect-src 'none'` et `form-action 'none'`, sans les annotations de travail ni l'administration de l'éditeur ;
   - le lien vers la démonstration depuis les pages publiques de PILIQI et depuis l'espace d'une société.
 - **Règles appliquées** : `demonstration.md` en entier ; feuille de route, étape 15.
-- **Tests** : le fichier publié ne charge aucune ressource d'un autre site ; ses en-têtes interdisent toute connexion et tout envoi de formulaire ; chaque document qu'il produit porte « Démonstration — sans valeur » ; les cas de référence de la version publiée sont ceux que les tests de PILIQI rejouent.
+- **Tests** : le fichier publié ne charge aucune ressource d'un autre site ; ses en-têtes interdisent toute connexion et tout envoi de formulaire ; chaque document qu'il produit porte « Démonstration — sans valeur » ; elle n'écrit rien dans le navigateur, ni témoin ni stockage ; sa police est dans la page ; chaque SIREN, SIRET, numéro de TVA, IBAN et EAN fictif a sa clé juste, et chaque EAN commence par 2 ; chaque code d'activité est de la NAF 2025, avec son libellé officiel exact ; aucune mention « (proposé) » ni annotation de travail (étude de la partie 26, M26.32, C26.3).
 - **Vérification de l'isolation** : la commande tourne sur chaque serveur après le déploiement.
 - **Types d'activité (TA)** : la démonstration montre le propriétaire qui vend, l'article fabriqué, `jmorel`, `srenaud` et `drak` avec leurs établissements, et le compte d'une personne seule qui vend, une boulangère micro-entrepreneuse (TA, partie 7.1). Entrée : `demonstration.md` réécrit (TA, partie 7.2).
 - **Marques** : « Attend le choix de l'éditeur : domaine de la démonstration et hébergeur (S117) ».

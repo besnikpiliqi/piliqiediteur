@@ -5,7 +5,7 @@
 - Nom dans le code existant : `users`
 - Migration existante : `database/migrations/0001_01_01_000001_create_users_table.php`
 - État : à changer
-- Ce qui change : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; étude de la partie 23 (C23.2) : le lien porte l'uuid public de sa ligne et un secret ; `nouvelle_adresse_jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel
+- Ce qui change : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; étude de la partie 23 (C23.2) : le lien porte l'uuid public de sa ligne et un secret ; `nouvelle_adresse_jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel ; étude de la partie 26 (Q26.1 a, M26.28) : `theme` garde le thème choisi par le compte, jamais le navigateur
 - Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `users`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : User, sans scope (lu par l'authentification), sa société fixée pour toujours
-- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; uuid public du lien, empreinte sans unicité (C23.2)
+- État : à changer : le rôle membre_cabinet remplace collaborateur ; cree_par, acces_redonne_par et statut_change_par deviennent des clés composées vers un compte de la même société ; numero_des_sessions ferme toutes les sessions du compte à sa suspension, à son retrait et à chaque accès redonné ; uuid public du lien, empreinte sans unicité (C23.2) ; thème du compte (étude de la partie 26)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -44,6 +44,7 @@
 | `nouvelle_adresse_expire_le` | timestamptz | oui | — |  |
 | `remember_token` | varchar(100) | oui | — | secret : jeton de la connexion gardée |
 | `numero_des_sessions` | integer | non | 0 | numéro des sessions du compte : chaque session reçoit celui du compte à sa connexion et ne vaut que tant qu'il est le même ; la suspension, le retrait et chaque accès redonné l'augmentent de un, dans la même écriture que le statut ou l'accès, et ferment ainsi aussitôt toutes les sessions du compte, qui ne reviennent pas à sa réactivation ni à sa réintégration (la personne se reconnecte) |
+| `theme` | varchar(20) | non | comme_l_appareil | thème choisi par le compte : comme_l_appareil, clair ou sombre ; changé par « Thème clair ou sombre » du menu du compte, sans jeton unique, jamais gardé dans le navigateur (`ecrans.md`, menu du compte) |
 | `created_at` | timestamptz | oui | — |  |
 | `updated_at` | timestamptz | oui | — |  |
 
@@ -60,6 +61,7 @@
 - Contraintes :
   - `users_statut_connu` : `statut IN ('actif', 'suspendu', 'retire')`
   - `users_nom_non_vide` : `name ~ '\S'`
+  - `users_theme_connu` : `theme IN ('comme_l_appareil', 'clair', 'sombre')`
 - Déclencheurs :
   - `users_expert_comptable_de_sa_declaration`
   - `users_role_coherent_avec_les_droits`

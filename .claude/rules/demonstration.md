@@ -26,10 +26,14 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Ce qu'elle montre suit les règles de PILIQI : chaque compte du sélecteur n'y voit que ce que son rôle voit dans le logiciel, le propriétaire ne vendant que dans les établissements où il a coché « Je vends moi-même ici », et ses montants, mentions, numéros et documents, fixes, sont justes ; aucun geste n'y calcule ni n'y enregistre rien.
 - Tout se passe dans le navigateur du visiteur :
   - après le chargement de la page, rien ne part vers un serveur : ni saisie, ni e-mail, ni appel à SUPER PDP, à l'INSEE, à l'INPI, à l'envoi recommandé, à l'annuaire de l'Ordre ou à une banque. Ces services n'y sont que montrés, avec leurs vrais statuts, et les e-mails qui seraient partis s'y affichent ;
+  - elle n'écrit rien dans le navigateur, ni témoin, ni stockage, ni base : son état ne vit que dans la page, un rechargement la remet à son départ, et son thème suit celui de l'appareil, « Thème clair ou sombre » ne valant que jusqu'au rechargement (décision de Claude, option recommandée, 13/12/2026) ;
   - aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site : polices, images et scripts sont dans la page.
 - Elle est servie comme un fichier statique, sur son propre domaine, jamais celui du site réel ni l'un de ses sous-domaines, avec une politique de contenu qui interdit toute connexion et tout envoi de formulaire (`connect-src 'none'`, `form-action 'none'`).
 - Données :
   - sociétés, personnes, clients et fournisseurs entièrement fictifs, aux formats réels (SIREN et SIRET avec leur clé, numéro de TVA intracommunautaire, IBAN, code NAF, adresses de vraies communes), et adresses e-mail sur le domaine réservé `.example` ;
-  - aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SIREN, SIRET et IBAN se vérifie quand il entre dans la maquette ;
+  - aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SIREN, SIRET, IBAN et EAN se vérifie quand il entre dans la maquette ;
+    - aucun numéro ne se tire au hasard : chaque SIREN, SIRET, numéro de TVA, IBAN et EAN s'écrit une fois dans les données, avec sa clé juste (décision de Claude du 13/12/2026) ;
+    - un EAN de la démonstration est un numéro à circulation restreinte de GS1 (premier chiffre 2, préfixes 20 à 29), qu'aucun produit du commerce ne porte, avec sa clé de contrôle (chiffres pesés de gauche à droite par 1 et 3, la clé complétant leur somme à la dizaine) (décision de Claude, option recommandée, 13/12/2026) ;
+    - un code d'activité de la démonstration est un code de la NAF 2025 avec son libellé officiel exact, choisi parmi ceux dont le libellé n'a aucun mot que le vocabulaire de PILIQI écarte (voir « Inscription et vérification de la société », « Code d'activité ») (décision de Claude du 13/12/2026) ;
   - ses données sont fixes et datées, au calendrier de chaque établissement fictif ; chacune suit les lois en vigueur à sa date.
 - Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte « Démonstration — sans valeur » ; aucune clé de PILIQI n'y est présente et les signatures qu'elle montre sont fictives.

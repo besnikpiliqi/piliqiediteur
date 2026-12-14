@@ -64,12 +64,12 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
 | Caisse sécurisée et clôtures, conservation et effacements | `caisse-et-clotures.md` |
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
-| Écrans | `ecrans.md` |
+| Écrans : maquette et images, gestes, pages de refus et d'erreur du serveur, menu du compte, cloche et cartes, en-têtes de sécurité, langue, accessibilité, traceurs du navigateur | `ecrans.md` |
 | API et webhooks : jetons, ressources et forme de l'API v1, limites, journaux, webhooks et leurs envois, lectures permises hors portée (si l'éditeur accepte l'API) | `api-et-webhooks.md` |
 | Intégrations et paiement en ligne : compte chez le prestataire, lien de paiement, notifications, contestations, versements, services extérieurs non acceptés (si l'éditeur accepte le prestataire) | `integrations-et-paiement-en-ligne.md` |
 | E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
 | Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
-| Administration de l'éditeur : opérateurs, journal de l'éditeur, accès aux données d'une société, récupération et transfert forcé, suspension par l'éditeur, procédures à l'écran, statistiques, journaux du système, sécurité de son espace | `administration-de-l-editeur.md` |
+| Administration de l'éditeur : opérateurs, journal de l'éditeur, accès aux données d'une société, récupération et transfert forcé, suspension par l'éditeur, procédures à l'écran, statistiques, journaux du système, sécurité de son espace, maintenances | `administration-de-l-editeur.md` |
 | Outillage : paquets, versions, base PostgreSQL, heures et fuseaux, tests, déploiement | `outillage.md` |
 
 # Règles du projet

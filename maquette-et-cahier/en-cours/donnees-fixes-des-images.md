@@ -32,7 +32,7 @@ Une image qui montre un établissement d'exemple sous le code ou le nom d'un aut
 
 Vannes, Rennes, Lorient et Lyon · Presqu’île ont aussi coché « Revente d'articles » : leurs menus gardent « Achats » et « Prix de vente », comme dans leurs images (`ecrans.md` l. 69 et l. 99 ; `societe-et-etablissements.md` l. 111 et l. 119). Les écrans de leur création (E8.8, F8.2) montrent le moment où leur première activité se coche ; « Revente d'articles » s'y ajoute ensuite.
 
-Cabinet Exemple a, en plus de son siège « Cabinet Exemple · Lyon 2e » (CAB, SIRET 009 900 119 00018, sans activité, `m01.js` l. 107), un second établissement d'exemple, « Cabinet Exemple · Lyon 7e » (SIRET 009 900 119 26328, sans activité), que montre R13.5.
+Cabinet Exemple a, en plus de son siège « Cabinet Exemple · Lyon 2e » (CAB, SIRET 009 900 119 00018, sans activité, `m01.js` l. 107), un second établissement d'exemple, « Cabinet Exemple · Lyon 7e » (code LY7, SIRET 009 900 119 26328, sans activité, ouvert tout le mois), que montrent R13.5 et les fiches des membres (N13.1, N13.3) ; la page « Abonnement » du cabinet (N24.1) compte donc ses deux établissements.
 
 ## Comptes
 

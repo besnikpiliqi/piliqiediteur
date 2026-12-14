@@ -31,12 +31,12 @@ Images seulement : aucun code de PILIQI n’est écrit. Ce dossier (`images-modu
 | images-module-2c | `VS1-verification-administrateur-valide` | J. Bonnet | Administrateur · Brasserie du Quai | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-2d | `VC7-membre-a-declarer` | Paul R. | Chef de mission du cabinet (membre, non propriétaire) | equipe-du-cabinet.md l. 48 ; emails-audit-fichiers.md l. 41 |
 | images-module-2d | `VC7-membre-verifiee` | Paul R. | Chef de mission du cabinet (membre, non propriétaire) | equipe-du-cabinet.md l. 48 ; emails-audit-fichiers.md l. 41 |
-| images-module-04 | `N4.1-fournisseurs-de-la-societe-administrateur` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-04 | `N4.2-fiche-fournisseur-administrateur` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-04 | `N4.1-fournisseurs-de-la-societe-administrateur` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-04 | `N4.2-fiche-fournisseur-administrateur` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-09 | `N9.1-plateforme-lecture-seule` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-10 | `N10.6-recettes-sans-banque` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-10 | `N10.6-ventes-portee-limitee` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-11 | `F11.4-graphiques-et-tva-d-un-administrateur` | L. Fontaine | Administrateur · Paris 11e et Vincennes | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-11 | `F11.4-graphiques-et-tva-d-un-administrateur` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-11 | `N11.1-lecture-seule` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-11 | `N11.10-lecture-seule` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-11 | `N11.11-lecture-seule` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
@@ -51,12 +51,12 @@ Images seulement : aucun code de PILIQI n’est écrit. Ce dossier (`images-modu
 | images-module-17 | `F17.22-F15.7-098-administrateur` | R. Lambert | Administrateur, tous les établissements · SAS Atelier Morel | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-17 | `N17.7-lettre-de-mission-lecture-par-un-administrateur` | A. Roux | Administrateur · SAS Atelier Morel | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-18 | `F18.9-F17.22-F15.7-098-administrateur` | R. Lambert | Administrateur, tous les établissements · SAS Atelier Morel | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-18 | `N18.4-societe-compte-paie-en-lecture-seule` | C. Perrin | Administrateur · Paie · Troc Multimédia | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-20 | `N20.3-compte-bancaire-a-confirmer-administrateur` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-18 | `N18.4-societe-compte-paie-en-lecture-seule` | C. Perrin | Administrateur · SARL Troc Multimédia | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-20 | `N20.3-compte-bancaire-a-confirmer-administrateur` | A. Morel | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-20 | `N20.3-compte-sans-autorisation` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-21 | `E21.3-084-remunerations-administrateur-d-une-selection` | C. Lemoine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-21 | `N21.1-donnees-personnelles-compte-sans-acces` | C. Lemoine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-22 | `F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande` | C. Perrin | Administrateur · Paie · Troc Multimédia | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-22 | `F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande` | C. Perrin | Administrateur · SARL Troc Multimédia | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-22 | `F21b.2-F15.7-098-administrateur-bande` | R. Lambert | Administrateur, tous les établissements · SAS Atelier Morel | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-22 | `N22.1-api-et-webhooks-compte-sans-acces` | C. Lemoine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-22 | `N22.1-api-et-webhooks-vue-de-l-administrateur` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
@@ -68,7 +68,7 @@ Images seulement : aucun code de PILIQI n’est écrit. Ce dossier (`images-modu
 | images-module-24 | `E24.7-a-attribuer-sans-le-bouton` | C. Lemoine | Administrateur d’une sélection | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-24 | `N24.1-abonnement-compte-sans-acces` | C. Lemoine | Administrateur d’une sélection | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-24 | `N24.1-abonnement-vue-de-l-administrateur` | L. Fontaine | Administrateur de tous les établissements | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
-| images-module-25 | `E25.8-a-faire-actes-de-l-editeur-administrateur` | L. Fontaine | Administrateur de tous les établissements | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
+| images-module-25 | `E25.8-a-faire-actes-de-l-editeur-administrateur` | L. Fontaine | Administrateur · SAS Mobile Express | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-25 | `N25.19-assistance-administrateur` | L. Fontaine | Administrateur de tous les établissements | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-25 | `N25.20-opposition-arretee-par-un-autre-compte` | L. Fontaine | Administrateur de tous les établissements | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
 | images-module-25 | `N25.20-opposition-en-cours-administrateur` | L. Fontaine | Administrateur de tous les établissements | comptes-et-equipe.md l. 91 ; ecrans.md l. 90 |
@@ -99,3 +99,5 @@ Le compte montré (en-tête, menu) est le **propriétaire**, donc le menu garde 
 - Les menus à plat des pages d’administrateur (par exemple `N4.1`, `N11.x`, `N22.x`) et celui du compte d’expert-comptable de la société (`P10`) montrent encore d’autres entrées que `ecrans.md` l. 90 et `cabinets.md` l. 102 réservent ou limitent (« Cabinet comptable », « Vérification », « Identité », « Paramètres fiscaux », pour l’expert-comptable de la société : tout le menu du propriétaire). Seule l’entrée « Journal d’audit » est retirée ici, comme demandé.
 - Le contrôle de capture signale, sur 27 pages, des contrastes de pastilles et boutons et des tableaux plus larges que l’écran à 390 px : ces alertes ne concernent ni le menu ni la bande.
 - Pages dont une ligne de bande existante dit encore que le menu est celui du propriétaire, figé (par exemple `images-module-21/E21.3-084-remunerations-administrateur-d-une-selection`, « Données fixes ») : non touchées, la consigne n’autorisant qu’une ligne de bande de plus ; la ligne « Retiré » s’ajoute sans la corriger.
+
+Lot G3.1 (14/12/2026) : les pages de ce dossier, copies périmées de leur page corrigée, sont recopiées de leur source corrigée (page de Claude, ou page à part de `images-module-1d` pour un écran de la maquette unique ou une image acceptée) ; les comptes de sept lignes ci-dessus suivent leur page (A. Morel, C. Perrin, L. Fontaine). Voir `images-module-1d/LISEZMOI-G31.md`.

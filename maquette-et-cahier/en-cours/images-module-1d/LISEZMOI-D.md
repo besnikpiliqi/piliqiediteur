@@ -40,3 +40,5 @@ REF-6 (S. Haddad, Montreuil, sans « Caisse », sans pied) : Tableau de bord, La
 ## Alertes de capture
 
 Alertes présentes aussi sur les pages de départ, non créées par ce lot : « contraste : proposé » (badge du groupe « Avec votre cabinet », REF-1 et REF-3, clair 1280) ; « texte coupé » : nom de l’établissement et rôle de l’en-tête tronqués avec des points de suspension (REF-6 à REF-10).
+
+REF-2 est retirée comme page de référence (lot G3.1, 14/12/2026) : une seule page de référence par sorte de compte, celle du propriétaire de l’espace de la société étant REF-1 (nouveau-piliqi.md l. 34) ; ses images restent pour mémoire, et sa bande le dit.

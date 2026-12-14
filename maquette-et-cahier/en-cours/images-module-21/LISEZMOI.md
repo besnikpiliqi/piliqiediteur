@@ -387,3 +387,7 @@ Les lignes ci-dessous sont celles de la bande d’annotation de chaque page.
 
 - Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (2 pages, dont 1 « tel qu’il est »).
 - Images · 2 pages recapturées sur 2 modifiées (6 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R21.1-menu-du-cabinet-donnees-personnelles, depart-R21.1-menu-du-cabinet-donnees-personnelles.
+
+## Lot G (14/12/2026)
+
+- Retirées de la revue : `F21.1-198-…`, `F21.1-202-…` et `F21.1-206-…`, sans redessin. L'onglet « Stock et occasions » du dossier (écrans 197 à 208) est retiré de l'espace du cabinet (R14.3), et le comptable ne voit ni le livre de police ni la pièce d'identité du vendeur (cabinets.md l. 21). Leurs images restent pour mémoire.

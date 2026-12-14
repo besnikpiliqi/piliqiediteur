@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PILIQI · Abonnements</title><meta name="description" content="Site public de PILIQI : un prix par établissement ouvert et par mois, tout compris, avec calculateur"><style>
+:root{
+  --bg:#EDF2EF; --sf:#FFFFFF; --sf2:#F5F8F6; --sf3:#E6EDE9;
+  --tx:#14201C; --tx2:#45554F; --tx3:#586861;
+  --ln:#D3DED9; --ln2:#B6C7BF;
+  --ac:#17694F; --ac-h:#125A43; --ac-s:#DAEDE4; --ac-t:#145C45; --on-ac:#FFFFFF;
+  --bar:#16332A; --bar-ink:#E6F0EC;
+  --warn:#8A4F00; --warn-s:#FAEBD0; --ok:#1B7340; --ok-s:#DCF0E3;
+  --m1-inf-fond:#EFF6FF; --m1-inf-texte:#1D4ED8; --m1-inf-point:#3B82F6;
+  --sh:0 1px 0 rgba(20,32,28,.04),0 10px 28px -16px rgba(20,32,28,.25);
+  --f-d:"Archivo","Arial Narrow",system-ui,sans-serif; --f-b:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-m:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1512; --sf:#121D19; --sf2:#16231E; --sf3:#1F302A;
+    --tx:#E3EDE9; --tx2:#AABBB4; --tx3:#9AABA4;
+    --ln:#23342E; --ln2:#354B42;
+    --ac:#5CC69E; --ac-h:#79D4B1; --ac-s:#15352A; --ac-t:#7DD6B3; --on-ac:#06140F;
+    --bar:#08110E; --bar-ink:#E1ECE7;
+    --warn:#F2B45C; --warn-s:#3A2A12; --ok:#73D49C; --ok-s:#14321F;
+    --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+    --sh:0 1px 0 rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1512; --sf:#121D19; --sf2:#16231E; --sf3:#1F302A;
+  --tx:#E3EDE9; --tx2:#AABBB4; --tx3:#9AABA4;
+  --ln:#23342E; --ln2:#354B42;
+  --ac:#5CC69E; --ac-h:#79D4B1; --ac-s:#15352A; --ac-t:#7DD6B3; --on-ac:#06140F;
+  --bar:#08110E; --bar-ink:#E1ECE7;
+  --warn:#F2B45C; --warn-s:#3A2A12; --ok:#73D49C; --ok-s:#14321F;
+  --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+  --sh:0 1px 0 rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--f-b);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-d);font-stretch:94%;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--tx);margin:0}
+p{margin:0}
+a{color:var(--ac-t);text-underline-offset:3px}
+a:hover{color:var(--ac-h)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ac);color:var(--on-ac);padding:10px 14px;border-radius:8px;z-index:50}
+.skip:focus{top:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+/* en-tête */
+.site{background:var(--sf);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;gap:8px 18px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);margin-right:8px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:800 20px/1 var(--f-d)}
+.bn{font:700 21px/1 var(--f-d);font-stretch:94%;letter-spacing:.01em}
+.menu{display:flex;gap:2px;flex-wrap:wrap;flex:1}
+.menu a{padding:8px 8px;border-radius:9px;color:var(--tx2);text-decoration:none;font-weight:500;font-size:14.5px}
+.menu a:hover{background:var(--sf3);color:var(--tx)}
+.menu a[aria-current="page"],.pied a[aria-current="page"]{background:var(--ac-s);color:var(--ac-t);font-weight:600}
+.acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:11px;border:1px solid var(--ln2);background:var(--sf);color:var(--tx);font:600 15.5px/1 var(--f-b);text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--tx3);color:var(--tx)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--on-ac)}
+.btn.p:hover{background:var(--ac-h);border-color:var(--ac-h);color:var(--on-ac)}
+.btn.g{border-color:transparent;background:transparent;color:var(--ac-t)}
+.btn.g:hover{background:var(--ac-s)}
+.btn.s{min-height:38px;padding:0 14px;font-size:14.5px}
+.lnk2{color:var(--ac-t);font-weight:600}
+/* sections */
+.sec{padding:40px 0}
+.sec.alt{background:var(--sf)}
+.sec.tight{padding:40px 0}
+.eyebrow{font:700 12.5px/1.2 var(--f-b);letter-spacing:.09em;text-transform:uppercase;color:var(--ac-t);margin:0 0 12px}
+h1{font-size:clamp(32px,4.2vw,50px)}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:12px}
+h3{font-size:19px;margin-bottom:8px}
+.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.55;color:var(--tx);max-width:62ch}
+.sub{color:var(--tx2);max-width:64ch;margin-bottom:28px;font-size:17px}
+.hero{padding:48px 0 56px}
+.hero .g2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{margin-bottom:20px}
+.hero .lead + .lead{margin-top:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.date{font-size:13.5px;color:var(--tx3);margin-top:20px}
+.hebergee{margin-top:16px;font-size:15px;color:var(--tx2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.cards.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cards.c3{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:18px 22px;box-shadow:var(--sh);min-width:0}
+.alt .card{background:var(--sf2);box-shadow:none}
+.card .ph{font-size:16px}
+.card h3{font-size:17px;color:var(--ac-t)}
+.ph{font-size:17px;line-height:1.6;color:var(--tx)}
+.ph + .ph{margin-top:12px}
+.liste{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.liste li{position:relative;padding-left:34px}
+.liste li::before{content:'';position:absolute;left:4px;top:8px;width:11px;height:6px;border-left:2.5px solid var(--ac);border-bottom:2.5px solid var(--ac);transform:rotate(-45deg)}
+.liste.num{counter-reset:n}
+.liste.num li::before{counter-increment:n;content:counter(n);border:0;transform:none;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:700 13px/1 var(--f-b)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.split.rev>:first-child{order:2}
+.stack{display:grid;gap:14px;min-width:0}
+.nope{background:var(--sf2);border:1px dashed var(--ln2);border-radius:14px;padding:16px 20px;color:var(--tx2);font-size:15.5px;margin-top:18px}
+.alt .nope{background:var(--bg)}
+.nope b{color:var(--tx)}
+.qa{margin-top:14px;font-size:15.5px;color:var(--tx2)}
+.qa b{color:var(--tx)}
+.petit{font-size:14px;color:var(--tx3)}
+.loi{font-size:13.5px;color:var(--tx3);margin-top:10px}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--ln2);background:var(--sf);text-decoration:none;color:var(--tx);font-weight:500;font-size:15px}
+.sommaire a:hover{border-color:var(--ac);color:var(--ac-t)}
+.tuile{display:block;text-decoration:none;color:var(--tx);background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:16px 18px;min-height:96px}
+.tuile:hover{border-color:var(--ac)}
+.tuile b{display:block;font:700 17px/1.25 var(--f-d);font-stretch:94%;margin-bottom:4px;color:var(--ac-t)}
+.tuile span{font-size:14.5px;color:var(--tx2);line-height:1.45}
+.prix{font:800 clamp(30px,4.4vw,48px)/1.1 var(--f-d);font-stretch:94%;letter-spacing:-.01em}
+.prixd{display:grid;gap:6px;margin-top:16px;padding:0;list-style:none;color:var(--tx2)}
+.prixd b{color:var(--tx)}
+/* captures */
+.shot{margin:0;min-width:0}
+.shot .fr{display:block;overflow:hidden;border:1px solid var(--ln2);border-radius:14px;background:var(--sf);box-shadow:var(--sh);aspect-ratio:16/10}
+.shot .fr:hover{border-color:var(--ac)}
+.shot img{display:block;width:100%;height:auto;margin-top:calc(var(--k,0) * -1%)}
+.shot{--k:var(--dc)}
+@media (prefers-color-scheme: dark){.shot{--k:var(--ds)}}
+@media (max-width:640px){.shot{--k:var(--mc)}.shot .fr{aspect-ratio:1/1.05}}
+@media (max-width:640px) and (prefers-color-scheme: dark){.shot{--k:var(--ms)}}
+.shot.haute .fr{aspect-ratio:4/5}
+.shot figcaption{font-size:13.5px;color:var(--tx3);margin-top:8px}
+/* appels */
+.cta{background:var(--bar);color:var(--bar-ink);padding:64px 0;text-align:center}
+.cta h2{color:var(--bar-ink);margin-bottom:10px}
+.cta p{color:var(--bar-ink);opacity:.92;max-width:60ch;margin:0 auto}
+.cta .btns{justify-content:center}
+.cta .btn.p{background:#5CC69E;border-color:#5CC69E;color:#06140F}
+.cta .btn{border-color:rgba(255,255,255,.45);background:transparent;color:var(--bar-ink)}
+.cta .btn.p:hover{background:#79D4B1}
+.cta .btn:hover{background:rgba(255,255,255,.1);color:var(--bar-ink)}
+.cta .btn.p:hover{color:#06140F}
+.btn{max-width:100%}
+.cta-row .btn{white-space:normal;text-align:center;line-height:1.3;padding-top:10px;padding-bottom:10px;height:auto}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.etapes{display:grid;gap:24px}
+.etape{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.etape .n{width:40px;height:40px;border-radius:50%;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:800 20px/1 var(--f-d);margin-bottom:14px}
+/* tableau et formulaire */
+.calc{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:24px;box-shadow:var(--sh)}
+.calc .lg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.7fr) auto;gap:10px;align-items:end;margin-bottom:10px}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--tx2);margin-bottom:4px}
+select,input[type=number]{width:100%;min-height:44px;border:1px solid var(--ln2);border-radius:10px;background:var(--sf);color:var(--tx);font:500 15.5px var(--f-b);padding:0 10px}
+.res{width:100%;border-collapse:collapse;margin-top:16px;font-size:15.5px}
+.res th{font-size:13px;text-align:left;color:var(--tx2);padding:8px 8px;border-bottom:1px solid var(--ln2)}
+.res td{padding:8px;border-bottom:1px solid var(--ln)}
+.res .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res tr.tot td{font-weight:700;border-top:2px solid var(--ln2)}
+.res tr.ttc td{background:var(--ac-s);font-weight:700;color:var(--ac-t)}
+.mois{max-width:320px;margin-bottom:16px}
+.choix{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.choix label{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:0 16px;border:1px solid var(--ln2);border-radius:11px;background:var(--sf);font-size:15.5px;font-weight:500;color:var(--tx);cursor:pointer}
+.choix input{width:20px;height:20px;accent-color:var(--ac)}
+.rep{margin-top:12px;padding:14px 18px;border-radius:12px;background:var(--ac-s);color:var(--tx)}
+.crochet{background:#F5DF6E;color:#1B1500;border-radius:5px;padding:0 6px;font-weight:600}
+.gloss{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.gloss li{padding:12px 16px;border-radius:12px;background:var(--sf2);border:1px solid var(--ln)}
+.gloss b{color:var(--ac-t)}
+.fq{display:grid;gap:12px}
+.fq details{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:0}
+.fq summary{cursor:pointer;font-weight:600;padding:16px 20px;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:'+';float:right;font-size:22px;line-height:1;color:var(--ac-t)}
+.fq details[open] summary::after{content:'−'}
+.fq .r{padding:0 20px 18px;color:var(--tx)}
+.fq .r p + p{margin-top:10px}
+/* pied */
+.pied{background:var(--sf);border-top:1px solid var(--ln);padding:32px 0 28px;font-size:15px}
+.pied .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-bottom:28px}
+.pied h2{font:700 13px/1.2 var(--f-b);letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);margin:0 0 10px}
+.pied ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pied li a{display:inline-block;padding:6px 8px;margin-left:-8px;border-radius:8px;text-decoration:none;color:var(--tx)}
+.pied li a:hover{background:var(--sf3)}
+.pied .loi2{border-top:1px solid var(--ln);padding-top:20px;display:grid;gap:6px;color:var(--tx2)}
+/* bande d'annotation de la maquette (hors de l'interface, ne se code pas) */
+.annotation{margin:0;padding:14px 28px 16px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+.annotation code{font:12px var(--f-m)}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:900px){
+  .hero .g2,.split,.etape{grid-template-columns:minmax(0,1fr);gap:28px}
+  .split.rev>:first-child{order:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .sec{padding:44px 0}.sec.tight{padding:32px 0}.hero{padding:32px 0 40px}.cta{padding:44px 0}
+  .hd{padding-top:10px;padding-bottom:10px}
+  .acts{margin-left:auto}
+  .menu{flex:none;width:100%;order:3}
+  .menu a{padding:6px 9px;font-size:14.5px}
+  .btn{min-height:44px;padding:0 16px;font-size:15px}
+  .btn.s{min-height:40px}
+  .card{padding:16px 18px}
+  .ph{font-size:16px}.card .ph{font-size:15.5px}
+  .sub{font-size:16px;margin-bottom:20px}
+  .calc{padding:16px}
+  .calc .lg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .calc .lg>div:nth-child(2){grid-column:1/-1;order:3}
+  .annotation{padding:12px 16px 14px}
+  .btns .btn{flex:1 1 auto}
+}
+</style></head><body><a class="skip" href="#contenu">Aller au contenu</a><header class="site"><div class="wrap hd"><a class="brand" href="SP1-accueil.html"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span></a><nav class="menu" aria-label="Plan du site"><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html" aria-current="page">Abonnements</a><a href="SP6-cabinets.html">Cabinets d’expertise comptable</a></nav><div class="acts"><a class="btn g s" href="../images-module-2b/C1-connexion-v2.html">Se connecter</a><a class="btn p s" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></div></header><main id="contenu"><section class="hero"><div class="wrap g2"><div><p class="eyebrow">Abonnements</p><h1 class="prixh">49 € HT par établissement ouvert et par mois, tout compris.</h1><ul class="prixd"><li><b>France métropolitaine et Corse :</b> 58,80 € TTC (TVA 20 %).</li><li><b>Guadeloupe, Martinique et La Réunion :</b> 53,17 € TTC (TVA 8,5 %).</li><li><b>Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon :</b> 49,00 €, sans TVA.</li></ul><p class="lead" style="margin-top:18px">L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui.</p><div class="cta-row"><a class="btn p" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a><a class="btn g" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div><p class="date">Texte à jour au 14/12/2026.</p></div><figure class="shot " style="--dc:33.828;--ds:33.75;--mc:275.128;--ms:274.872"><a class="fr" href="../images-module-24/N24.1-abonnement-actif-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Abonnement » d’une société"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-24/N24.1-abonnement-actif-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-24/N24.1-abonnement-actif-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-24/N24.1-abonnement-actif-sombre-1280.webp"><img src="../images-module-24/N24.1-abonnement-actif-clair-1280.webp" alt="Écran « Abonnement » d’une société"></picture></a><figcaption>L’abonnement d’une société : un prix par établissement, jour par jour.</figcaption></figure></div></section><section class="sec" id="exemple"><div class="wrap"><p class="eyebrow">Un exemple chiffré</p><h2>Une société de trois établissements</h2><div class="cards c2"><div class="card"><h3>Tout le mois, en métropole</h3><p class="ph">Une société de trois établissements ouverts tout le mois, en métropole, paie 147,00 € HT, soit 176,40 € TTC.</p></div><div class="card"><h3>Au jour près</h3><p class="ph">Une ligne par établissement, « n jours sur N » : le prix du mois se calcule sur les jours comptés, arrondi une fois au centime, comme sur la facture.</p></div></div></div></section><section class="sec alt" id="calculateur"><div class="wrap"><p class="eyebrow">Calculez</p><h2>Votre mois, ligne par ligne</h2><p class="sub">Ce calculateur ne change que l’affichage : rien n’est envoyé.</p><div class="calc"><div class="lg"><div><label for="c-n">Établissements (1 à 20)</label><input id="c-n" type="number" min="1" max="20" value="3" inputmode="numeric"></div><div><label for="c-terr">Territoire</label><select id="c-terr"><option value="200" selected>France métropolitaine et Corse</option><option value="85">Guadeloupe, Martinique, La Réunion</option><option value="0">Guyane, Mayotte, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon</option></select></div><div><label for="c-mois">Mois</label><select id="c-mois"><option value="31" selected>31 jours</option><option value="30">30 jours</option><option value="28">Février 2027 : 28 jours</option><option value="29">Février 2028 : 29 jours</option></select></div><div><label for="c-j">Jours d’ouverture</label><input id="c-j" type="number" min="0" max="31" value="31" inputmode="numeric"></div></div><table class="res" aria-live="polite"><thead><tr><th>Ligne</th><th>Jours comptés</th><th class="num">HT</th></tr></thead><tbody id="c-corps"></tbody></table><p class="petit" style="margin-top:10px">Chaque ligne : 49,00 € HT au prorata des jours d’ouverture du mois, arrondi au centime ; la TVA se calcule sur le total hors taxes du mois.</p></div></div></section><section class="sec" id="compris"><div class="wrap"><p class="eyebrow">Ce qui est compris</p><h2>Tout est dans le prix</h2><div class="split"><ul class="liste"><li>Caisse sécurisée et clôtures</li><li>Factures, devis, avoirs</li><li>Comptabilité</li><li>Facture électronique par plateforme agréée</li><li>Courrier recommandé de la vérification</li><li>Comptes et caisses sans limite</li><li>Export complet au départ</li></ul><div class="stack"><div class="card"><p class="ph"><b>Aucun frais d’installation, aucun frais de départ.</b></p></div><div class="card"><h3>Les paiements en ligne de vos clients</h3><p class="ph ">L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui.</p></div></div></div></div></section><section class="sec alt" id="facturation"><div class="wrap"><p class="eyebrow">Facturation</p><h2>Quand, comment, et ce qui se passe en cas d’impayé</h2><div class="cards c2"><div class="card"><h3>Avant la validation</h3><p class="ph">Configurez votre société gratuitement pendant que la lettre arrive : rien n’est facturé avant la validation.</p></div><div class="card"><h3>Un établissement fermé</h3><p class="ph">Un établissement fermé n’est plus compté dès le lendemain de sa fermeture, et de nouveau dès sa réouverture : vous ne payez que les jours où il est ouvert.</p></div><div class="card"><h3>Sans engagement</h3><p class="ph">Sans engagement : vous résiliez en ligne, à tout moment, à la fin du jour que vous choisissez.</p></div><div class="card"><h3>Le paiement</h3><p class="ph">Prélèvement SEPA ou carte, le 15 de chaque mois, sur la facture du mois écoulé, que vous recevez le 1er par votre plateforme agréée.</p></div><div class="card"><h3>Une facture impayée</h3><p class="ph">Une facture impayée ? Nous vous prévenons plusieurs fois avant toute suspension, et vos clôtures de caisse, votre e-reporting et vos téléchargements restent toujours possibles.</p></div><div class="card"><h3>Un nouveau prix</h3><p class="ph">Un nouveau prix vous est annoncé trois mois avant ; vous pouvez partir sans frais.</p></div><div class="card"><h3>Les cabinets</h3><p class="ph">Vous êtes un cabinet d’expertise comptable ? Votre cabinet paie ses propres établissements ; chacun de vos clients paie son abonnement.</p></div></div></div></section><section class="sec" id="questions"><div class="wrap"><p class="eyebrow">Question fréquente</p><h2>Si je pars</h2><div class="fq"><details open><summary>Que deviennent mes données si je pars ?</summary><div class="r"><p class="ph ">Vous partez ? PILIQI vous livre l'export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu'à quand.</p><p class="ph" style="margin-top:10px">Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée garde la consultation et les téléchargements.</p></div></details></div></div></section><section class="sec alt" id="textes"><div class="wrap"><p class="eyebrow">Les textes</p><h2>Les conditions, la démonstration</h2><div class="cta-row"><a class="btn g" href="../images-module-2b/N11-conditions-generales.html">Les conditions générales, partie « Abonnement »</a><a class="btn p" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a></div></div></section><section class="cta"><div class="wrap"><h2>Essayez PILIQI sans inscription.</h2><div class="btns"><a class="btn p" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a><a class="btn" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></div></section></main><footer class="pied"><div class="wrap"><div class="cols"><div><h2>Pages du site</h2><ul><li><a href="SP7-securite-et-donnees.html">Sécurité et données</a></li><li><a href="SP9-commencer.html">Commencer</a></li><li><a href="SP10-aide-et-contact.html">Aide et contact</a></li><li><a href="SP11-demonstration.html">Démonstration</a></li><li><a href="SP12-etat-du-service.html">État du service</a></li></ul></div><div><h2>Pages légales</h2><ul><li><a href="../images-module-2b/N9-mentions-legales.html">Mentions légales</a></li><li><a href="../images-module-2b/N10-politique-de-confidentialite.html">Politique de confidentialité</a></li><li><a href="../images-module-2b/N11-conditions-generales.html">Conditions générales</a></li><li><a href="../images-module-2b/N12-cookies-et-traceurs.html">Cookies et traceurs</a></li></ul></div></div><div class="loi2"><p>Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.</p><p>Fondé sur les lois en vigueur, suivies à leur date.</p><p class="petit">Texte à jour au 14/12/2026.</p></div></div></footer><aside aria-label="Annotation de maquette" class="annotation"><p class="annotation__titre"><svg aria-hidden="true" class="i" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"></path></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li><b>Idée 112</b> · Contenu · <code>societe-et-etablissements.md</code> · <code>paiements-et-avoirs.md</code></li><li><b>Idée 111</b> · Contenu · <code>outillage.md</code></li><li><b>Idée 110</b> · Contenu · <code>caisse-et-clotures.md</code> · <code>societe-et-etablissements.md</code></li><li><b>Idée 113</b> · Forme · chaque prix HT et TTC, par établissement et par mois, avec ce qui est compris à côté ; un exemple chiffré ; un calculateur qui ne change que l’affichage, sans appel au serveur ; jamais de prix « dès », de quota caché, de compte à rebours ni de prix en dollars</li><li><b>Idée 114</b> · Question, option a (Q24.1, <code>etudes/partie-24.md</code>, A24.1) · « 49 € HT par établissement ouvert et par mois, tout compris. » : la phrase de prix n’est dessinée qu’avec l’option a de Q24.1, <b>à confirmer par l’éditeur avant le code</b> ; les TTC sont calculés : 58,80 € (TVA 20 %), 53,17 € (8,5 % : 4 900 × 8,5 % = 416,5, arrondi à 417 centimes), sans TVA</li><li><b>Idée 115, 116, 117, 118, 119</b> · Questions, option a · A24.3 à A24.7 de <code>etudes/partie-24.md</code>, phrases mot pour mot ; A24.8 à A24.10 : paiement, impayé, nouveau prix ; A24.11 : question fréquente ; A24.12 : liens vers les conditions générales et la démonstration</li><li><b>Dessin</b> · Calculateur (A24.2) : affichage seul en JavaScript dans la page, aucun appel au serveur ; centimes entiers ; ligne = 4 900 centimes × jours d’ouverture ÷ jours du mois, arrondi à la moitié supérieure ; TVA sur le total hors taxes du mois (20 % = 200 ‰, 8,5 % = 85 ‰, 0 sans TVA) ; 1 à 20 établissements identiques dans le calculateur.</li><li><b>Dessin</b> · Exemple : trois établissements ouverts tout le mois en métropole = 3 × 49,00 € = 147,00 € HT, TVA 29,40 €, 176,40 € TTC.</li><li><b>Dessin</b> · Jamais écrit sur la page : « dès », « à partir de », offre de lancement, prix barré, compte à rebours, essai gratuit, « illimité » hors comptes et caisses, « PILIQI encaisse pour vous », nom du prestataire, « payé par votre cabinet », prix en dollars, TTC seul.</li><li><b>Dessin</b> · Les captures numérotées de la maquette unique (<code>modeles/ecrans/</code>) portent encore l’ancien mot de vocabulaire et d’anciens bandeaux : elles ne sont pas utilisées. Chaque écran est montré par la capture de son image de module (fichiers <code>.webp</code> existants, clair, sombre et 390 px), rognée à l’affichage de sa bande d’annotation ; aucun fichier n’est refait ni retouché, et la capture s’ouvre en entier d’un clic.</li><li><b>Écran</b> · Abonnement (module 24, N24.1) (idée 113) : <code>../images-module-24/N24.1-abonnement-actif</code> · aucune capture de « Votre abonnement commence » n’a été vérifiée</li><li><b>Idée 157</b> · Forme · pied commun : « Fondé sur les lois en vigueur, suivies à leur date. »</li></ul></aside><script>
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var NB=" ";
+  function eur(c){var s=Math.floor(c/100),r=c%100;return s+","+(r<10?"0":"")+r+NB+"€"}
+  function arrondi(num,den){return Math.floor((2*num+den)/(2*den))}
+  function calc(){
+    var n=parseInt($("c-n").value,10),jm=parseInt($("c-mois").value,10),t=parseInt($("c-terr").value,10),j=parseInt($("c-j").value,10);
+    if(!(n>=1)){n=1}if(n>20){n=20}if(!(j>=0)){j=0}if(j>jm){j=jm}
+    var out="",tot=0,ligne=arrondi(4900*j,jm),i;
+    for(i=1;i<=n;i++){out+="<tr><td>Établissement "+i+"</td><td>"+j+" jour"+(j>1?"s":"")+" sur "+jm+"</td><td class=\"num\">"+eur(ligne)+"</td></tr>";tot+=ligne}
+    var tva=arrondi(tot*t,1000);
+    out+="<tr class=\"tot\"><td colspan=\"2\">Total HT</td><td class=\"num\">"+eur(tot)+"</td></tr>";
+    out+="<tr><td colspan=\"2\">"+(t===0?"TVA : sans TVA":"TVA "+(t===200?"20 %":"8,5 %"))+"</td><td class=\"num\">"+eur(tva)+"</td></tr>";
+    out+="<tr class=\"ttc\"><td colspan=\"2\">Total TTC du mois</td><td class=\"num\">"+eur(tot+tva)+"</td></tr>";
+    $("c-corps").innerHTML=out;
+    $("c-j").max=jm;
+  }
+  ["c-n","c-mois","c-terr","c-j"].forEach(function(i){$(i).addEventListener("input",calc);$(i).addEventListener("change",calc)});
+  $("c-mois").addEventListener("change",function(){var jm=parseInt($("c-mois").value,10);if(parseInt($("c-j").value,10)>jm){$("c-j").value=jm}calc()});
+  calc();
+})();
+</script></body></html>

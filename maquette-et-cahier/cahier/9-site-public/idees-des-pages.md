@@ -705,3 +705,12 @@ Retirées, pour garder la liste courte et ne laisser que ce qui aide une sociét
 - 141, antivirus des fichiers reçus : va de soi, trop technique pour choisir.
 
 Allégée : l'ancienne 143 perd sa seconde moitié (pièce reçue gardée octet pour octet, avec son empreinte), trop technique pour la page ; la conservation de dix ans reste (idée 110).
+
+## Ajout du 14/12/2026 : la loi, fondement de PILIQI (idées 156 et 157)
+
+Demande de l'éditeur du 14/12/2026 : la présentation dit que le logiciel est fondé sur les lois et les règles en vigueur et qu'il les suit toujours. Les numéros 141 à 155 ont servi à la première liste : les idées nouvelles partent de 156.
+
+**156. Contenu.** « PILIQI est fondé sur les lois et les règles en vigueur, lues à leurs sources officielles (Légifrance, BOFiP, impots.gouv.fr), et il les suit toujours : chaque loi publiée s'applique d'elle-même à sa date, sans rien installer, et un document déjà émis ne change jamais. »
+- Source : décision de l'éditeur du 14/12/2026 (`nouveau-piliqi.md`) ; `prix-et-tva.md` (« tout code de fiscalité, de finances ou de TVA suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr) ») ; `CLAUDE.md`, protocole de rigueur, point 9 (« applique d'elles-mêmes, à leur date, les lois à venir déjà publiées ») ; écran accepté N3.9 « Veille et mises à jour » (« Chaque changement s'applique de lui-même à sa date. Un document déjà émis ne se recalcule jamais. ») ; écran accepté E3.4 (« sans rien installer »).
+
+**157. Forme.** L'idée 156 se lit en haut de l'accueil, juste sous l'accroche (idée 7), avant les deux boutons ; elle ouvre aussi la page « Ce que fait PILIQI », avec l'image de l'écran « Veille et mises à jour » de la société (`images-module-03/N3.9-veille-et-mises-a-jour`) et la version des règles fiscales au bas du menu ; le pied de chaque page la redit en une ligne : « Fondé sur les lois en vigueur, suivies à leur date. »

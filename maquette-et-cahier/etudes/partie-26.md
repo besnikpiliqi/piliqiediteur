@@ -906,6 +906,8 @@ Un script a relevé chaque défaut F des études 2 à 25 (section 6 de chacune) 
 
 Méthode : le script compte un défaut « dessiné » quand son repère paraît dans le nom ou le texte d'une page ; il ne vérifie pas que la page le corrige. Le nombre « cités » vient des `LISEZMOI.md`.
 
+Suite du 14/12/2026 : chaque défaut a été relu sur les pages elles-mêmes (`etudes/partie-26-defauts-ouverts.md`). Sur 40 : 34 réglés (13 par une page, 21 par une règle ou un cahier), F20.4 plus dû, F14.11, F16.10 et F18.19 à dessiner, avec un défaut vu en passant (deux rôles de Claire D. sur le dossier 0655, `equipe-du-cabinet.md` l. 25) ; F17.25 corrigé dans `cahier/1` ; F23.2 complété dans l’étude 23 pour son lot. Le libellé du champ du type (« Type de société » sur l’écran 003, « Type d’activité » sur l’écran 100 et dans l’espace de l’éditeur) n’est fixé par aucune règle, qui ne dit que la valeur : chaque écran garde le sien.
+
 ### Inventaire de la finition
 
 Chaque écran accepté, et ce qui le traite. Méthode : un script lit, pour chaque numéro, les entrées E et R des études 2 à 25 qui le citent comme image « Tel qu'il est », puis cherche leur page dans `en-cours/images-module-*/` ; « Dessiné » donne les entrées qui ont une page. Il ne vérifie pas que chaque page fait tout ce que dit son entrée : L86 le relit écran par écran.

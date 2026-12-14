@@ -61,7 +61,7 @@ Pages « téléphone » (E26.5 et E26.10) : 390 px seulement, clair et sombre. N
 - Changé : le libellé faussé par un code NAF 2025 exact (demonstration.md l. 37) : Maison Ferrand 47.27H (2 pages, images de la partie 3), Troc Multimédia 47.79H, Atelier Morel 43.32G (images de la partie 18). **Non redessinées** : E3.3 (2 pages), E9.12, E12.6, E19.9, E19.10, C19.12, A-modification (partie 1), R16.2 ×2 portent encore un ancien code (95.12Z, 47.42Z, 43.32A, 47.79Z) : elles le prennent à leur prochain dessin.
 
 **F26.21 · espace de l’éditeur** (1 page)
-- Changé : « Se déconnecter » devient « Déconnexion » (ecrans.md l. 77), au menu de gauche et sur la ligne du téléphone. Les autres pages N25 (134 pages) gardent l’ancien mot jusqu’à leur prochain dessin ; N26.8 le garde aussi pour être cohérente avec elles. Numéro F26.21 donné par moi.
+- Changé : « Se déconnecter » devient « Déconnexion » (ecrans.md l. 77), au menu de gauche et sur la ligne du téléphone. Numéro F26.21 donné par moi. Le 14/12/2026, les pages N25 sont passées à « Déconnexion » par le balayage des données (voir le LISEZMOI de la partie 25), et les pages N26.8 et N26.1 de l’espace de l’éditeur aussi (recapturées).
 
 **R26.1 · menu du compte du cabinet (Claire D.)** (2 pages)
 - Ajout : les trois entrées, comme E26.1. Rien de Q22.1 (aucune entrée « API et webhooks », « Intégrations », « Paiement en ligne »). Modernisé : au style R25.2.

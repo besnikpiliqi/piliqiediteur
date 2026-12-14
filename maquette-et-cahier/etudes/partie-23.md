@@ -927,6 +927,8 @@ Chaque défaut se propose à l'éditeur avec son image corrigée, dessinée à p
 | F23.3 | Plan, `liens_paiement` (unicité de l'empreinte dans tout le logiciel ; `montant` figé) ; `paiements_en_ligne` (statuts « confirmé » et « contesté » seuls) | Voir C23.2, C23.4, C23.8 | Corrigé dans M23.43 |
 | F23.4 | `cahier/1`, § 30 | Aucune ligne pour le prestataire de paiement en ligne, alors que `cahier/5` (5.9) lui attribue « Paiement en ligne, outils comptables, outils du client » | Une ligne : « Prestataire de paiement en ligne · paiement des factures émises par un lien, sur le compte de l'établissement · page hébergée, notifications signées · entrant · P2 · le service où le client paie, choisi par l'éditeur (Q23.1) » |
 
+Suite de F23.2 (14/12/2026, vérification des défauts laissés ouverts) : le test `test_l_ordre_des_releves_compte_chaque_mode_une_fois_les_especes_d_abord` s'adapte à la règle, sans s'affaiblir (`nouveau-piliqi.md`, « chaque test existant se reprend… ») : `dansLOrdreDesReleves()` donne chaque mode de caisse une fois, les espèces d'abord, et le paiement en ligne, qui n'entre dans aucune caisse personnelle (`caisse-et-clotures.md`), n'y est pas ; l'abréviation du nouveau cas se choisit au lot, sur le modèle de CB, ESP, CHQ, VIR, PRLV. Au même fichier manquent aussi « Titre-restaurant », « Chèque-vacances », « Reprise » et « Dépôt de garantie » (`paiements-et-avoirs.md`) : le lot qui touche `ModePaiement` les ajoute avec leurs tests.
+
 La mention « Paiement en ligne préparé par le cabinet » (`app-core.js`, l. 455 et 465 ; `app-fin.js`, l. 319), pour un acompte d'impôt sur les sociétés, peut se confondre avec le mode de cette partie ; aucune règle ne demande de la changer : elle reste telle quelle.
 
 ### Messages et « À faire » de la partie

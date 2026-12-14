@@ -18,10 +18,10 @@ Les images d'une activité ou d'un territoire que la base n'a pas pour SAS Mobil
 
 | Nom | Code | Territoire ou activité |
 |---|---|---|
-| Vannes · Hôtel du Golfe | VGO | Hébergement |
-| Rennes · Rénovation | RRN | Chantiers |
-| Lorient · Location | LOR | Location |
-| Lyon · Presqu’île | LYP | Restauration |
+| Vannes · Hôtel du Golfe | VGO | Hébergement, et « Revente d'articles » |
+| Rennes · Rénovation | RRN | Chantiers, et « Revente d'articles » |
+| Lorient · Location | LOR | Location, et « Revente d'articles » |
+| Lyon · Presqu’île | LYP | Restauration, et « Revente d'articles » |
 | Nantes · Commerce | NCO | Revente d'articles |
 | Saint-Denis · Centre | SDE | La Réunion |
 | Marigot · Rue de la République | MAR | Saint-Martin |
@@ -29,6 +29,10 @@ Les images d'une activité ou d'un territoire que la base n'a pas pour SAS Mobil
 | Ajaccio · Cours Napoléon | AJA | Corse |
 
 Une image qui montre un établissement d'exemple sous le code ou le nom d'un autre (« Marigot · Rue de la République » sous « MOBILE EXPRESS · MTR », « Cayenne · Place des Palmistes ») s'aligne sur ce tableau (« Données fixes »).
+
+Vannes, Rennes, Lorient et Lyon · Presqu’île ont aussi coché « Revente d'articles » : leurs menus gardent « Achats » et « Prix de vente », comme dans leurs images (`ecrans.md` l. 69 et l. 99 ; `societe-et-etablissements.md` l. 111 et l. 119). Les écrans de leur création (E8.8, F8.2) montrent le moment où leur première activité se coche ; « Revente d'articles » s'y ajoute ensuite.
+
+Cabinet Exemple a, en plus de son siège « Cabinet Exemple · Lyon 2e » (CAB, SIRET 009 900 119 00018, sans activité, `m01.js` l. 107), un second établissement d'exemple, « Cabinet Exemple · Lyon 7e » (SIRET 009 900 119 26328, sans activité), que montre R13.5.
 
 ## Comptes
 
@@ -40,6 +44,7 @@ Une image qui montre un établissement d'exemple sous le code ou le nom d'un aut
 | L. Robin, observatrice de Nantes | modèle de l'observateur seul (l. 134) | « Avoirs : voir », « Paiements : voir », « Clôture de caisse : voir celles de toute l’équipe », « Caisse sécurisée : consulter le registre et exporter le journal des événements » | `comptes-et-equipe.md` l. 55 et l. 56 ; `caisse-et-clotures.md` l. 83 (« Les caisses » pour qui voit les relevés de toute l'équipe) |
 | L. Fontaine, administratrice de tous les établissements de SAS Mobile Express | « Établissements », « Responsables », « Paramètres de la société », « Accès » (l. 38-40 et 124) | « Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) » | `emails-audit-fichiers.md` l. 70 (le propriétaire coche le téléchargement compte par compte) ; `comptes-et-equipe.md` l. 58 (« Charges : ajouter », cochée par le propriétaire à un administrateur) ; ses images montrent « Télécharger les documents » (133) et « Charges » (125) |
 | M. Joseph, responsable de Lyon (Maison Ferrand) | « Documents : télécharger les documents par période (ZIP ou CSV) » (l. 137) | « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) » | `comptes-et-equipe.md` l. 58 ; `charges-et-tva.md` l. 12 (« Charges de l'établissement » pour un responsable) |
+| Claire D., propriétaire de Cabinet Exemple | « Je vends moi-même ici » non cochée à Cabinet Exemple · Lyon 2e (l. 107 et l. 143) | « Je vends moi-même ici » à Cabinet Exemple · Lyon 2e : elle y émet les factures d'honoraires du cabinet (N17.5) | `comptes-et-equipe.md` l. 33 et l. 34 ; `cabinets.md` l. 53 ; `production-comptable-du-cabinet.md` l. 27 |
 
 ## Comptes que la base n'a pas
 
@@ -66,4 +71,6 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 - T. Girard, R. Diallo et L. Robin voient « Avoirs » ; L. Robin voit aussi « Paiements », « Les caisses », « Clôtures de caisse » et « Caisse sécurisée ». La case « Avoirs : voir » de T. Girard se coche dans B-autorisations-vendeur-occasion.
 - M. Joseph voit « Charges de l'établissement ».
 - L. Fontaine voit « Télécharger les documents » et « Charges ».
+- Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e, qui n'a ni « Achats » ni « Prix de vente » (`ecrans.md` l. 99) ; les pages de l'espace du cabinet écrivent partout « Cabinet Exemple · Lyon 2e », code CAB.
+- Les menus de Vannes, Rennes, Lorient et Lyon · Presqu’île ne changent pas.
 - Les tests arrêtés de la maquette (`tests/auts.js`, `tests/gestes-montres.js`, `tests/livre.js`, `tests/occasion.js`, `tests/comptes.js`, `tests/etab-routes.js`) ne se relancent pas et ne changent pas.

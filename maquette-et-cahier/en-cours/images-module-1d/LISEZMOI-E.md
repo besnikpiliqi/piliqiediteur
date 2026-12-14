@@ -45,3 +45,9 @@ Quatre images par page (`-clair-1280`, `-clair-390`, `-sombre-1280`, `-sombre-39
 
 - Les deux pages « Abonnement » du cabinet (`images-module-24/N24.1-abonnement-cabinet` et `N24.1-abonnement-cabinet-espace-du-cabinet`) n’avaient pas l’entrée de la page ouverte dans leur menu, et marquaient « Accueil » ouverte. « Abonnement » s’ajoute après « Données personnelles », comme dans REF-11, et se marque ouverte (`nouveau-piliqi.md` l. 34 : « l’entrée de la page ouverte y est toujours »), avec une ligne « Changé » dans la bande.
 - `N24.1-abonnement-cabinet-espace-du-cabinet` : corrigée à sa place, avec la paire `depart-images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet` / `images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet` ; dans sa bande, « Claire D., Lyon siège » devient « Claire D., Lyon 2e et Lyon 7e ». Recapturée, sans alerte.
+
+## Correction de Claude, 14/12/2026 : « Factures d'achat » rendue
+
+- La première version de `ecrans.md` l. 99 retirait tout le groupe « Achats » du panneau d'un établissement sans « Revente d'articles ». Elle contredisait la décision de l'éditeur `facture-electronique.md` l. 37 : les factures électroniques reçues se lisent dans l'onglet « Reçues » de « Factures d'achat ».
+- `ecrans.md` l. 99 est réécrite : ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » ; du groupe « Achats », seule « Factures d'achat », réduite à son onglet « Reçues ».
+- Les pages de ce lot qui retiraient le groupe entier (REF-13, E4.3 et PR6 à part, PR6 de images-module-2c et sa copie) sont reprises par le lot F1 (`LISEZMOI-F1.md`) : le titre « Achats » et l'entrée « Factures d'achat » y reviennent.

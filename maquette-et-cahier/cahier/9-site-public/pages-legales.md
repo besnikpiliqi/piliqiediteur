@@ -36,9 +36,9 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 - Vient de : `comptes-et-equipe.md` (« Premier mot de passe »), `cabinets.md`, R10, R12.
 
 **PC0d · M4, première connexion d'un membre**
-- Phrase : « Vos données. [Dénomination de la société] a donné à PILIQI votre nom pour vous ouvrir ce compte. L'éditeur de PILIQI, [dénomination de l'éditeur], l'utilise avec votre identifiant, votre mot de passe (gardé haché) et l'adresse IP de vos connexions (gardée un an), pour gérer votre accès et sa sécurité. Votre nom reste attaché aux documents que vous faites, aussi longtemps que la loi oblige à les garder. Vos droits : voir la politique de confidentialité. »
-- Source : RGPD, art. 14, § 3, b [S1].
-- Vient de : `comptes-et-equipe.md` (« Premier mot de passe », « L'historique garde le nom… »), `emails-audit-fichiers.md` (adresse IP), R10.
+- Phrase : « Vos données. [Dénomination de la société] a donné à PILIQI votre nom pour vous ouvrir ce compte. L'éditeur de PILIQI, [dénomination de l'éditeur], l'utilise avec votre identifiant, votre mot de passe (gardé haché) et l'adresse IP de vos connexions (gardée un an), pour gérer votre accès et sa sécurité. Vos gestes dans PILIQI et vos connexions s'inscrivent au journal d'audit de [dénomination de la société], que lit son propriétaire : vos gestes y restent jusqu'à dix ans, vos connexions un an. Votre nom reste attaché aux documents que vous faites, aussi longtemps que la loi oblige à les garder. Vos droits : voir la politique de confidentialité. »
+- Source : RGPD, art. 14, § 3, b [S1] ; CNIL, délibération n° 2021-122, § 13 ; code du travail, L. 1222-4 (phrase du journal d'audit, ajoutée le 14/12/2026, étude de la partie 1).
+- Vient de : `comptes-et-equipe.md` (« Premier mot de passe », « L'historique garde le nom… », information courte de la première connexion), `emails-audit-fichiers.md` (adresse IP, connexions au journal d'audit et leur durée), R10, R461, R463.
 
 **PC0e · P5, mise en service de la double authentification**
 - Phrase : « PILIQI garde le secret de votre application, chiffré, tant que la double authentification est en service, et vos codes de secours hachés. Seul le résultat de chaque vérification, réussie ou non, est noté, jamais le code. »
@@ -99,7 +99,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 
 | Données | Pour quoi | Base | Gardées |
 |---|---|---|---|
-| Adresse e-mail et mot de passe du propriétaire (le mot de passe est gardé haché) | Créer le compte, se connecter, recevoir les liens | Contrat | Le temps du compte, puis 5 ans après son retrait ; une inscription close sans validation, 5 ans après la clôture ; une demande d'inscription non suivie, 30 jours après la fin de son lien |
+| Adresse e-mail et mot de passe du propriétaire (le mot de passe est gardé haché) | Créer le compte, se connecter, recevoir les liens | Contrat | Le temps du compte ; après son retrait, l'adresse 5 ans, le mot de passe haché effacé aussitôt (R462) ; une inscription close sans validation, 5 ans après la clôture ; une demande d'inscription non suivie, 30 jours après la fin de son lien |
 | Identifiant de connexion de 8 chiffres | Se connecter | Contrat | Le temps du compte |
 | Nom de chaque personne qui a un compte | Montrer qui fait quoi : documents, journal d'audit | Intérêt légitime | Aussi longtemps que les documents qui le portent sont gardés |
 | SIREN, dénomination, catégorie juridique, code d'activité, établissements lus au répertoire Sirene | Vérifier que l'entreprise existe et est active, préparer ses établissements | Intérêt légitime | Le temps de la relation, puis 5 ans |
@@ -110,15 +110,16 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 | Adresse IP et navigateur | Sécurité des connexions, limite des inscriptions et des essais, journal d'audit | Intérêt légitime | 1 an |
 | Réponses du répertoire Sirene, du registre national des entreprises et de La Poste | Prouver ce que chacun a répondu | Intérêt légitime | 1 an ; les données retenues restent avec la vérification |
 | Liens envoyés par e-mail | Confirmer une adresse, choisir un mot de passe, transmettre la propriété | Contrat | Jusqu'à leur usage ou leur fin, puis 30 jours |
-| Secret de l'application d'authentification (chiffré) et codes de secours (hachés) | Double authentification | Contrat | Tant qu'elle est en service |
-| Appareil de confiance (témoin et nom du navigateur) | Ne pas redemander le code sur l'appareil personnel choisi | Contrat | 30 jours, ou jusqu'au retrait |
+| Secret de l'application d'authentification (chiffré) et codes de secours (hachés) | Double authentification | Contrat | Tant qu'elle est en service ; effacés au retrait du compte (R462) |
+| Appareil de confiance (témoin et nom du navigateur) | Ne pas redemander le code sur l'appareil personnel choisi | Contrat | 30 jours, ou jusqu'à son retrait ou celui du compte (R462) |
 | Postes reconnus d'un établissement | Permettre la connexion avec l'identifiant pour premier mot de passe | Intérêt légitime | Jusqu'à leur retrait, d'office après 13 mois sans connexion ; la ligne d'un poste retiré, 1 an |
 | Date de la dernière connexion | Vous montrer votre connexion précédente | Intérêt légitime | Le temps du compte |
+| Connexions de chaque compte (date, appareil, réussie ou non), au journal des connexions du compte et au journal d'audit de la société | Sécurité des connexions ; vous montrer vos connexions ; montrer au propriétaire qui s'est connecté | Intérêt légitime | 1 an (R463) |
 | Adresse professionnelle d'un expert-comptable de la société | Lui envoyer les liens de son mot de passe | Intérêt légitime | Le temps du compte, puis 5 ans après son retrait |
 | Adresse de contact facultative d'un membre | Le joindre | Intérêt légitime | Jusqu'à ce qu'il l'efface, ou 5 ans après le retrait du compte |
 
-- Source : RGPD, art. 5, § 1, c et e ; art. 6, § 1, b et f ; art. 13, § 1, c, et § 2, a [S1] ; CNIL, délibération n° 2025-019, § 3.2 et 3.7 [S3].
-- Vient de : R10, R12 ; `comptes-et-equipe.md`, `inscription-et-verification.md`, `emails-audit-fichiers.md` ; tables `users`, `demandes_inscription`, `verifications_societe`, `codes_confirmation`, `pieces_verification`, `echanges_interfaces`, `acceptations_conditions`, `doubles_authentifications`, `codes_de_secours`, `appareils_retenus`, `postes_reconnus`.
+- Source : RGPD, art. 5, § 1, c et e ; art. 6, § 1, b et f ; art. 13, § 1, c, et § 2, a [S1] ; CNIL, délibération n° 2025-019, § 3.2 et 3.7 [S3] ; CNIL, délibération n° 2021-122, § 8 et 19 (connexions).
+- Vient de : R10, R12, R462, R463 (lignes ajoutées ou complétées le 14/12/2026, étude de la partie 1) ; `comptes-et-equipe.md`, `inscription-et-verification.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` (« Seules s'effacent ») ; tables `journal_audit`, `users`, `demandes_inscription`, `verifications_societe`, `codes_confirmation`, `pieces_verification`, `echanges_interfaces`, `acceptations_conditions`, `doubles_authentifications`, `codes_de_secours`, `appareils_retenus`, `postes_reconnus`.
 
 **PC5 · D'où viennent les données**
 - Phrase : « Certaines données ne viennent pas de vous :

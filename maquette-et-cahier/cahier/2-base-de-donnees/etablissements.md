@@ -5,14 +5,14 @@
 - Nom dans le code existant : `magasins`
 - Migration existante : `database/migrations/0001_01_01_000000_create_magasins_table.php`
 - État : à changer
-- Ce qui change : prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements)
+- Ce qui change : prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) ; étude de la partie 1 (D1.1) : `exploitation` (en propre, location-gérance, gérance-mandat), imprimée sur les documents de l'établissement et figée à l'émission
 
 ## Description
 
 - Ancien nom : `magasins`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : Etablissement · BelongsToSociete (sans scope dans le panneau de l'établissement, qui le choisit par son uuid)
-- État : à changer : prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements)
+- État : à changer : prix_du_devis_de_depannage en centimes ; six activités cochées et « Je vends moi-même ici » ; code d'activité et sa nomenclature ; liste des territoires ; numéro d'enregistrement d'un hébergement ; la garde etablissements_jamais_dans_un_cabinet disparaît (un cabinet a ses établissements) ; étude de la partie 1 (D1.1) : `exploitation` (en propre, location-gérance, gérance-mandat), imprimée sur les documents de l'établissement et figée à l'émission
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -43,6 +43,7 @@
 | `numero_enregistrement_hebergeur` | char(13) | oui | — | numéro d'enregistrement à 13 chiffres d'un meublé de tourisme ou d'une chambre d'hôtes (Saint-Barthélemy, Saint-Pierre-et-Miquelon) |
 | `email` | varchar(150) | oui | — |  |
 | `telephone` | varchar(30) | oui | — |  |
+| `exploitation` | varchar(20) | non | propre | « Exploitation du fonds » : propre (« En propre »), location_gerance (« Location-gérance », mention « Locataire-gérant ») ou gerance_mandat (« Gérance-mandat », mention « Gérant-mandataire ») ; imprimée après l'adresse, sur les seuls documents de l'établissement, figée à l'émission (`documents-de-vente.md`, « Identité imprimée ») |
 | `references_acheteur` | json | oui | — |  |
 | `est_etablissement_principal` | boolean | non | false | vue de la société : dit quel est l'établissement principal, donc qu'il en existe d'autres ; ne sort qu'au propriétaire et à l'administrateur de tous les établissements, vide pour tout autre compte |
 | `statut` | varchar(20) | non | actif |  |
@@ -88,6 +89,7 @@
   - `etablissements_statut_connu` : `statut IN ('actif', 'suspendu', 'ferme')`
   - `etablissements_motif_fermeture_connu` : `motif_fermeture IS NULL OR motif_fermeture IN ('temporaire', 'cessation', 'cession')`
   - `etablissements_adresse_en_diffusion_partielle` : `NOT diffusion_partielle OR (adresse IS NOT NULL AND adresse ~ '\S' AND code_postal IS NOT NULL)`
+  - `etablissements_exploitation_connue` : `exploitation IN ('propre', 'location_gerance', 'gerance_mandat')`
 - Déclencheurs :
   - `etablissements_sans_suppression_delete`
   - `etablissements_sans_suppression_truncate`
@@ -118,6 +120,7 @@
 - Les activités se cochent à la création de l'établissement, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; l'action qui décoche une activité retire d'abord, dans la même transaction, les autorisations qui n'y ont plus de sens.
 - proprietaire_vend : la base refuse toute vente et tout encaissement du propriétaire dans un établissement où elle n'est pas cochée au moment de la vente (garde_vente_*, module 6) ; elle se décoche quand la caisse du propriétaire y est fermée, et la transmission de la propriété la décoche partout.
 - Un cabinet d'expertise comptable a ses établissements, comme toute société, et y facture ses honoraires (`honoraires_a_facturer`, module 17) : la garde etablissements_jamais_dans_un_cabinet disparaît (écart 1).
+- Étude de la partie 1 (D1.1) : `exploitation` se règle sur la fiche de l'établissement, par le propriétaire ou un administrateur autorisé à gérer les établissements, pour ceux de sa portée, jamais par un responsable, chaque changement au journal d'audit ; un établissement fermé ne la change plus (etablissements_ferme_en_lecture_seule). La mention entre dans l'identité figée de chaque document de cet établissement seul (pour un devis, `emetteur_fige`), jamais relue après l'émission ; elle ne dit rien des autres établissements.
 
 ## Contrôle de la nuit
 

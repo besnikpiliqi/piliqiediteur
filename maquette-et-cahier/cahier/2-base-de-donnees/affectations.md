@@ -5,7 +5,7 @@
 - Nom dans le code existant : `affectations`
 - Migration existante : `database/migrations/2026_10_02_100005_create_affectations_table.php`
 - État : à changer
-- Ce qui change : nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet
+- Ce qui change : nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet ; étude de la partie 1 (M1.16) : index (societe_id, etablissement_id)
 - Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `affectations`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : Affectation, sans scope (lue par les droits du compte, société explicite)
-- État : à changer : nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet
+- État : à changer : nomme_par devient une clé composée vers un compte de la même société ; rôles responsable, vendeur et observateur ; affectation sans rôle d'un membre du cabinet dans un établissement de son cabinet ; étude de la partie 1 (M1.16) : index (societe_id, etablissement_id)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -51,6 +51,7 @@
   - `affectations_portee_de_l_administrateur` : différé à la fin de la transaction (CONSTRAINT TRIGGER … DEFERRABLE INITIALLY DEFERRED) : pour le compte de chaque affectation supprimée, ou dont le compte change, refuse qu'un compte encore administrateur à la fin de la transaction reste sans affectation, ou garde societe.parametres.gerer sans son affectation à tous les établissements ; un changement de portée supprime puis insère les affectations, et retire les paramètres de la société, dans la même transaction.
 - Un membre du cabinet n'est affecté qu'à un établissement de son cabinet, ce que garantit la clé composée (societe_id, etablissement_id).
 - Toute action qui supprime une affectation (un établissement retiré de la sélection d'un administrateur, un changement de rôle) supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4, RG-BD-07) ; un compte retiré de la société garde son rôle et son établissement.
+- Index : (societe_id, etablissement_id), pour l'équipe d'un établissement (« Équipe de l'établissement », 023 et 061), que ses unicités, qui commencent par user_id, ne servent pas (étude de la partie 1, M1.16 ; `developpement.md`, « Vitesse »).
 
 ## Contrôle de la nuit
 

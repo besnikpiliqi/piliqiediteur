@@ -2265,6 +2265,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 09/12/2026 (second contrôle de la correction 3 du module 1). Point 3 précisé le 10/12/2026 (réponse de l'éditeur à la question Q11 de l'étude de la partie 2, `etudes/partie-02.md`). Maquette à mettre à jour (création et fiche d'un établissement en diffusion partielle ; textes A2, L1, V2 et V5 et écran N7 « Courrier impossible » de l'étude de la partie 2) ; réponse en attente.
 
+**Complément du 14/12/2026 (étude de la partie 1).**
+
+- **Ce sur quoi repose la décision, à compléter par :** « Page de l'INSEE sur la diffusion des données du répertoire Sirene (insee.fr, information 7456564, mise à jour le 01/12/2026), relue le 14/12/2026 : pour un entrepreneur individuel, l'opposition masque les nom, prénoms, pseudonyme, enseigne et nom commercial et l'adresse exacte dans la commune ; pour une personne morale, la seule adresse exacte dans la commune. Code de commerce, R. 123-232 et R. 123-232-1, lus mot pour mot le 14/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026), qui s'accordent avec elle. Aucun changement pour cette décision. »
+- **État, à compléter par :** « Complétée le 14/12/2026 (étude de complétude de la partie 1) ; rien à écrire dans les règles. »
+
 ## R6 · Inscription en ligne : conditions générales, récapitulatif, accusé de réception, informations
 
 **Question.** Que doit montrer et garder l'inscription d'une société, contrat conclu en ligne entre professionnels ?
@@ -2886,6 +2891,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Règles, à compléter par :** « `ecrans.md` (« Chaque page publique… », complément). »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 26) ; règles écrites le 13/12/2026. »
 
+**Complément du 14/12/2026 (étude de la partie 1).**
+
+- **Ce que PILIQI fait, nouveau point :** « Chaque connexion d'un compte s'inscrit au journal d'audit de sa société ; l'information courte de la première connexion d'un compte créé par la société dit que ses gestes et ses connexions s'inscrivent au journal d'audit de la société, que lit le propriétaire, et combien de temps ils s'y gardent (R461). »
+- **Ce sur quoi repose la décision, à compléter par :** « CNIL, délibération n° 2021-122 du 14/10/2021, § 13, et code du travail, L. 1222-4, lus mot pour mot le 14/12/2026 (R461). »
+- **Questions au professionnel, nouvelle question :** « L'expert-comptable de la société et les membres d'un cabinet, dont les gestes s'inscrivent aussi au journal d'une société, doivent-ils recevoir la même information sur le journal d'audit (R461) ? »
+- **Règles, à compléter par :** « `emails-audit-fichiers.md` (« Journal d'audit », connexions). »
+- **État, à compléter par :** « Complétée le 14/12/2026 (étude de complétude de la partie 1) ; règles écrites le 14/12/2026. »
+
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
 **Question.** Comment PILIQI met-il ses conditions générales à disposition, garde-t-il la version acceptée et fait-il accepter une nouvelle version ?
@@ -2993,6 +3006,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce sur quoi repose la décision, à compléter par :** « Décret n° 2021-1362 du 20/10/2021, lu mot pour mot le 13/12/2026 dans le Journal officiel n° 246 du 21/10/2021 (texte 3) : il ne vise que les personnes du 1 et du 2 du I de l'article 6 de la LCEN (art. 1), pour les seules données qu'elles collectent « lorsqu'elles assurent la mise en œuvre des services de communication au public en ligne » (art. 8) ; il impose cinq ans pour l'identité civile après la fin du contrat (art. 2) et un an pour l'identifiant, les données du mot de passe et du paiement après la clôture du compte (art. 3 et 4) et pour les données techniques de la connexion (art. 5). PILIQI, qui ne met rien à la disposition du public, n'en relève sans doute pas (R425). L'article 6 de la LCEN dans sa rédaction issue de la loi n° 2024-449 n'est toujours pas lu : à confirmer. »
 - **Règles, à compléter par :** « `caisse-et-clotures.md` (« Seules s'effacent »), `administration-de-l-editeur.md`. »
 - **État, à compléter par :** « Complétée le 13/12/2026 (étude de complétude de la partie 25) ; règles écrites le 13/12/2026. »
+
+**Complément du 14/12/2026 (étude de la partie 1).**
+
+- **Décision, ligne « Compte retiré » du tableau, à remplacer par :** « Compte retiré : empreinte du mot de passe, secret et codes de secours de la double authentification, appareils retenus et sessions, effacés au retrait ; adresse de contact, 5 ans après le retrait, puis effacée ; le nom reste dans l'historique tant que les documents qui le portent sont gardés (R462). » Le tableau s'accorde ainsi avec « Pourquoi », qui ne garde pas les données d'authentification au-delà de la vie du compte et réintègre sans l'ancienne empreinte (C1.1 de `etudes/partie-01.md`).
+- **Décision, nouvelle ligne du tableau :** « Lignes de connexion (journal des connexions de chaque compte, entrées « Connexion » du journal d'audit) : 1 an, puis effacées ; entrées de la gestion des accès : 5 ans ; opérations : 10 ans (R463). »
+- **Ce que PILIQI fait, nouveau point :** « La politique de confidentialité et la phrase de la première connexion (R461) reprennent ces durées. »
+- **Ce sur quoi repose la décision, à compléter par :** « CNIL, délibération n° 2021-122, § 8 et 19, et délibération n° 2025-019, § 3.7, lues mot pour mot le 14/12/2026 (PDF de cnil.fr) ; RGPD, art. 5, § 1, c et e, et art. 17, lus le 14/12/2026 sur cnil.fr (R462, R463). »
+- **Règles, à compléter par :** « `emails-audit-fichiers.md` (« Compte retiré », « L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **État, à compléter par :** « Complétée le 14/12/2026 (étude de complétude de la partie 1) ; règles écrites le 14/12/2026. »
 
 ## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
 
@@ -11288,6 +11310,150 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Question (posée par Claude au relevé des règles de l'étude de la partie 26 ; LR26.12 de l'étude ne s'écrit pas) : la cloche est-elle un menu au sens de cette règle ? Recommandation de Claude (option a) : non, la cloche n'est pas un menu, et sa pastille dit le nombre de notifications non lues qu'elle montre ; option b : la pastille sans nombre, un point quand il y a du non lu ; option c : aucune pastille.
 - En attendant : l'image 075 reste telle quelle ; le lot du code ne montre aucun nombre sur la cloche avant la réponse.
 
+## R460 · Les mentions « Société en liquidation », « Locataire-gérant » et « Gérant-mandataire »
+
+**Question.** PILIQI imprime l'identité légale de la société (raison sociale, forme, capital, SIREN, immatriculation, siège). Doit-il aussi imprimer l'état de liquidation de la société, le nom de son liquidateur et la qualité de locataire-gérant ou de gérant-mandataire d'un établissement (D1.1 de `etudes/partie-01.md`) ?
+
+**Décision de Claude (14/12/2026).**
+- La société porte une case « Société en liquidation » (« En liquidation judiciaire » pour un entrepreneur individuel), décochée au départ, et le nom du ou des liquidateurs, exigé pour une société quand la case est cochée, facultatif pour un entrepreneur individuel ; chaque établissement porte la façon dont son fonds est exploité : « En propre » (au départ), « Location-gérance » ou « Gérance-mandat ».
+- « Société en liquidation » s'imprime juste après la raison sociale, suivie du nom du ou des liquidateurs ; « En liquidation judiciaire », après la dénomination d'un entrepreneur individuel ; « Locataire-gérant » ou « Gérant-mandataire », après l'adresse de l'établissement, sur ses seuls documents. Chaque mention s'imprime partout où s'imprime l'identité légale (devis, factures, tickets, avoirs) et se fige à l'émission.
+
+**Pourquoi**
+
+- Toute personne immatriculée indique sur ses factures, notes de commande, tarifs, documents publicitaires, correspondances et récépissés « le cas échéant, qu'elle est en état de liquidation » et « la qualité de locataire-gérant ou de gérant-mandataire » (code de commerce, R. 123-237, 4° et 6°). L'étude citait les 3° et 4° : le 3° est le lieu du siège social ; la numérotation est corrigée ici.
+- La dénomination d'une société en liquidation « est suivie de la mention " société en liquidation " » (L. 237-2), et « la mention " société en liquidation " ainsi que le nom du ou des liquidateurs doivent figurer sur tous les actes et documents émanant de la société et destinés aux tiers, notamment sur toutes lettres, factures, annonces et publications diverses » (R. 237-1) : le nom du liquidateur est obligatoire pour une société, ce qui répond à la première question de l'étude.
+- Un entrepreneur individuel n'est pas une société : L. 237-2 et R. 237-1 ne le visent pas, mais R. 123-237, 4°, vise toute personne immatriculée ; pour lui, la liquidation est judiciaire (L. 640-2), le liquidateur agissant à la place du débiteur dessaisi (L. 641-9) : la mention dit « En liquidation judiciaire », et le nom du liquidateur reste facultatif.
+- Le locataire-gérant a la qualité de commerçant et en porte les obligations (L. 144-2) ; le contrat de location-gérance se publie (R. 144-1) et le gérant-mandataire s'immatricule (L. 146-1) ; aucun autre texte lu n'impose sur les documents une autre mention que celle de R. 123-237, 6°.
+- Le fonds donné en location-gérance ou en gérance-mandat est celui d'un établissement : la mention se règle par établissement et ne s'imprime que sur ses documents, sans rien dire des autres établissements.
+- Aucune règle de PILIQI ne les prévoyait (`documents-de-vente.md`, « Identité imprimée » ; `societe-et-etablissements.md`, « Identité et réglages communs »).
+
+**Ce que PILIQI fait**
+
+1. Identité de la société (100) : la case et le nom du ou des liquidateurs, réglés par le propriétaire ou un administrateur qui a la case « Paramètres de la société » ; décocher la case efface les liquidateurs.
+2. Fiche d'un établissement : « Exploitation du fonds », trois choix, réglés par le propriétaire ou un administrateur autorisé à gérer les établissements, pour ceux de sa portée ; jamais par un responsable.
+3. Chaque document fige les mentions à son émission, avec le reste de l'identité, et ne les relit jamais ensuite.
+4. Chaque changement s'inscrit au journal d'audit (réglages de la société, paramètres des établissements).
+5. Rien d'autre ne change : une société en liquidation continue d'émettre ; PILIQI ne déduit la liquidation ni la location-gérance d'aucun registre ; un établissement fermé, en lecture seule, ou cédé, qui ne se rouvre jamais, ne change plus sa mention ; une société suspendue, résiliée ou révoquée n'émet plus rien.
+6. Règles : `documents-de-vente.md` (« Identité imprimée ») ; `cahier/2` : `societes.en_liquidation`, `societes.liquidateurs`, `etablissements.exploitation`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Code de commerce, R. 123-237 (rédaction du décret n° 2022-725 du 28/04/2022, en vigueur depuis le 15/05/2022), L. 237-2, R. 237-1 (livre II, titre III, chapitre VII, « De la liquidation »), L. 640-2, L. 641-9, L. 144-2, R. 144-1 et L. 146-1 : lus mot pour mot le 14/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026), Légifrance ayant refusé la lecture.
+- La mention du contrat d'appui au projet d'entreprise (R. 123-237, 7°) n'est pas couverte : PILIQI ne sait pas nommer la structure qui accompagne l'entrepreneur.
+
+**Questions au professionnel**
+
+- La date d'ouverture de la liquidation doit-elle figurer sur les documents ? Aucun texte lu ne la demande.
+- R. 237-1, écrit pour les sociétés commerciales, vaut-il aussi pour une société civile (SCI, SCM, SCP) en liquidation ?
+- Le contrat d'appui au projet d'entreprise est-il un cas que PILIQI doit couvrir ?
+- Un ticket de caisse est-il un des documents de R. 123-237 ?
+- Ces mentions doivent-elles aussi entrer dans les données de la facture électronique (informations juridiques complémentaires du vendeur), en plus de son PDF ?
+
+**État.** Décision prise le 14/12/2026 (D1.1 de `etudes/partie-01.md`, étude de complétude de la partie 1), corrigée le même jour sur les textes relus (R. 123-237, 4° et 6° ; nom du liquidateur exigé par R. 237-1 ; mention juste après la raison sociale, L. 237-2). Règles écrites le 14/12/2026 (`documents-de-vente.md` ; `cahier/2`, `societes`, `etablissements`). Maquette à compléter (E1.2, avec le nom du ou des liquidateurs ; E1.3). Réponse d'un professionnel : en attente.
+
+## R461 · Les connexions au journal d'audit, et le dire à chaque personne
+
+**Question.** Les connexions d'un compte vont-elles au journal d'audit de la société, et l'information courte de la première connexion d'un compte créé par la société (PC0d) doit-elle parler de ce journal (D1.2 de `etudes/partie-01.md`) ?
+
+**Décision de Claude (14/12/2026).**
+- Chaque connexion d'un compte, réussie ou non, s'inscrit au journal d'audit de sa société, entrée « Connexion », dans une catégorie à part, comme au journal des connexions de son profil ; un identifiant inconnu ne s'inscrit nulle part.
+- L'information courte de la première connexion dit aussi que les gestes et les connexions du compte s'inscrivent au journal d'audit de la société, que lit le propriétaire, et combien de temps ils s'y gardent : « Vos gestes dans PILIQI et vos connexions s'inscrivent au journal d'audit de [dénomination de la société], que lit son propriétaire : vos gestes y restent jusqu'à dix ans, vos connexions un an. »
+
+**Pourquoi**
+
+- Aucune règle ne disait que les connexions vont au journal d'audit, que la maquette montre (102, entrées « Connexion ») ; le profil a déjà son journal des connexions (`connexion-et-securite.md`, « Vos appareils et connexions », décision de l'éditeur du 10/12/2026), dont l'entrée reprend les faits.
+- « Les utilisateurs habilités à accéder au traitement doivent être informés de la mise en place du dispositif de journalisation, de la nature des données collectées et de la durée de conservation de ces dernières », par exemple « via des mentions d'information présentées au moment de l'authentification » (CNIL, délibération n° 2021-122 du 14/10/2021, § 13).
+- « Aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n'a pas été porté préalablement à sa connaissance » (code du travail, L. 1222-4).
+- Le journal d'audit nomme l'auteur de chaque geste et ne se lit que par le propriétaire (`emails-audit-fichiers.md`, « Journal d'audit ») ; PC0d parlait du nom, de l'identifiant, du mot de passe et de l'adresse IP, pas du journal.
+- Le comité social et économique « est informé et consulté, préalablement à la décision de mise en œuvre dans l'entreprise, sur les moyens ou les techniques permettant un contrôle de l'activité des salariés » (L. 2312-38, al. 3) : c'est une obligation de la société employeur, que PILIQI ne remplit pas pour elle.
+
+**Ce que PILIQI fait**
+
+1. La page de connexion, hors panneau, inscrit chaque connexion d'un identifiant connu au journal de la seule société du compte, établissement vide, son adresse IP et son navigateur rangés à part ; l'entrée s'efface après un an (R463).
+2. PC0d, à la page du premier mot de passe (image `en-cours/images-module-2/M4-premier-mot-de-passe-*`), reçoit la phrase ci-dessus ; ses durées suivent la règle en vigueur (R463).
+3. La politique de confidentialité porte les mêmes durées (`cahier/9-site-public/pages-legales.md`, PC4).
+4. Règles : `comptes-et-equipe.md` (« Données personnelles », information courte) ; `emails-audit-fichiers.md` (« Journal d'audit », connexions) ; `cahier/2`, `journal_audit`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CNIL, délibération n° 2021-122 du 14/10/2021, § 13 : lue mot pour mot le 14/12/2026 (PDF de cnil.fr).
+- Code du travail, L. 1222-4 et L. 2312-38 : lus mot pour mot le 14/12/2026 (édition de codes.droit.org, dernière modification du 06/12/2026 ; L. 1222-4 aussi sur code.travail.gouv.fr).
+
+**Questions au professionnel**
+
+- La première connexion s'inscrit au journal avant que la personne lise la phrase : l'information donnée par celui qui crée le compte, en lui remettant son identifiant, suffit-elle pour cette première ligne ?
+- L'expert-comptable de la société et les membres d'un cabinet, dont les gestes s'inscrivent aussi au journal d'une société, doivent-ils recevoir la même phrase (page du lien de l'expert-comptable, PC0c ; création d'un membre du cabinet) ?
+- PILIQI doit-il rappeler à la société, comme employeur, l'information et la consultation préalables de son comité social et économique (L. 2312-38) ?
+
+**État.** Décision prise le 14/12/2026 (D1.2 de `etudes/partie-01.md`, étude de complétude de la partie 1). Règles écrites le 14/12/2026 (`comptes-et-equipe.md`, `emails-audit-fichiers.md` ; `cahier/2`, `journal_audit`). Maquette à compléter (PC0d, image M4 : une phrase). Réponse d'un professionnel : en attente.
+
+## R462 · Le mot de passe et la double authentification d'un compte retiré
+
+**Question.** Combien de temps PILIQI garde-t-il l'empreinte du mot de passe, le secret et les codes de secours de la double authentification, les appareils de confiance et les sessions d'un compte retiré (Q1.1 de `etudes/partie-01.md`) ?
+
+**Décision de Claude (14/12/2026).**
+- Option a de Q1.1, recommandée et appliquée sans attendre la réponse de l'éditeur (décision de l'éditeur du 13/12/2026) : au retrait, PILIQI efface l'empreinte du mot de passe, le secret et les codes de secours de la double authentification, les appareils de confiance et les sessions ; l'adresse de contact reste cinq ans après le retrait ; le nom reste dans l'historique tant que les documents qui le portent sont gardés.
+
+**Pourquoi**
+
+- Les données sont « adéquates, pertinentes et limitées à ce qui est nécessaire » et gardées « pendant une durée n'excédant pas celle nécessaire » à leur finalité (RGPD, art. 5, § 1, c et e) ; celles qui ne sont plus nécessaires s'effacent (art. 17, § 1, a).
+- Les données d'authentification se conservent « sans excéder la durée de vie du compte utilisateur » (CNIL, délibération n° 2025-019, § 3.7).
+- La réintégration d'un compte retiré suit les règles de la création de son rôle (`comptes-et-equipe.md`, « Suspension et retrait ») : l'identifiant pour premier mot de passe, pour une seule connexion, pour un administrateur ou un membre (`connexion-et-securite.md`, « Premier mot de passe ») ; un lien de 7 jours pour l'expert-comptable de la société ; un mot de passe choisi en présence du propriétaire pour un membre d'un cabinet : l'ancienne empreinte ne sert jamais.
+- La récupération de l'accès et le transfert forcé ne visent que le propriétaire (`administration-de-l-editeur.md`, « Récupération de l'accès du propriétaire et transfert forcé de la propriété »), qui n'est jamais retiré ; un ancien propriétaire devenu administrateur, puis retiré, suit la règle commune.
+- R25 disait déjà que les données d'authentification ne se gardent pas au-delà de la vie du compte et que la réintégration n'a pas besoin de l'ancienne empreinte, mais gardait celle-ci cinq ans dans son tableau (C1.1) : la règle et R25 s'accordent désormais.
+
+**Ce que PILIQI fait**
+
+1. Le retrait efface, dans la même transaction que le statut, l'empreinte du mot de passe, le jeton de la connexion gardée, la double authentification et ses codes de secours, les appareils de confiance et les sessions du compte ; la base refuse un compte retiré qui garde son empreinte ou ce jeton.
+2. La réintégration écrit le premier mot de passe que pose la création de ce rôle, dans la même écriture que le statut.
+3. L'adresse de contact s'efface cinq ans après le retrait, par la tâche quotidienne des effacements, filtrée par société.
+4. Règles : `emails-audit-fichiers.md` (« Compte retiré ») ; `cahier/2`, `users`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- RGPD, art. 5, § 1, c et e, et art. 17 : lus le 14/12/2026 sur cnil.fr.
+- CNIL, délibération n° 2025-019 du 20/03/2025 (authentification multifacteur), § 3.7 : lue mot pour mot le 14/12/2026 (PDF de cnil.fr).
+- Décret n° 2021-1362 du 20/10/2021, art. 3 : s'il s'appliquait à PILIQI, les données du mot de passe se garderaient un an après la clôture du compte ; R25 conclut que PILIQI n'en relève sans doute pas.
+
+**Questions au professionnel**
+
+- PILIQI entre-t-il dans le champ du décret n° 2021-1362, dont l'art. 3 ferait garder un an les données du mot de passe après la clôture du compte (déjà posée en R25) ?
+
+**État.** Décision prise le 14/12/2026 (Q1.1 a de `etudes/partie-01.md`, étude de complétude de la partie 1 ; décision de Claude, option recommandée). Règles écrites le 14/12/2026 (`emails-audit-fichiers.md` ; `cahier/2`, `users`). Maquette : rien à changer (101, 023 et 061). Réponse d'un professionnel : en attente.
+
+## R463 · Combien de temps garder les lignes de connexion
+
+**Question.** Combien de temps PILIQI garde-t-il les lignes de connexion, au journal des connexions de chaque compte et au journal d'audit, alors que leur adresse IP s'efface après un an (Q1.2 de `etudes/partie-01.md`) ?
+
+**Décision de Claude (14/12/2026).**
+- Option a de Q1.2, recommandée et appliquée sans attendre la réponse de l'éditeur (décision de l'éditeur du 13/12/2026) : un an, comme leur adresse IP ; les entrées de la gestion des accès gardent 5 ans, celles des opérations 10 ans.
+
+**Pourquoi**
+
+- Le journal des accès gardait ses lignes « aussi longtemps que le journal d'audit » (`emails-audit-fichiers.md`, décision de Claude du 09/12/2026), qui a plusieurs durées (10 ans pour les opérations, 5 ans pour la gestion des accès, `caisse-et-clotures.md`, « Conservation et effacements ») : la règle ne disait pas laquelle (C1.3).
+- La CNIL recommande de garder les traces de journalisation « pendant une durée comprise entre six mois et un an » (délibération n° 2021-122, § 8) ; une durée plus longue se justifie pour un contrôle interne, au plus trois ans « dans les cas les plus courants » (§ 19), jamais par la seule prescription pénale ; aucune obligation légale lue ne demande plus.
+- Les traces d'authentification se gardent de six à douze mois par défaut (délibération n° 2025-019, § 3.7).
+- L'adresse IP des connexions s'efface déjà après un an (décision de l'éditeur du 10/12/2026) : un seul effacement pour la ligne et son adresse ; la preuve d'un geste reste avec le geste, à sa propre durée.
+
+**Ce que PILIQI fait**
+
+1. Chaque entrée « Connexion » porte une date d'expiration d'un an, dans une catégorie à part du journal d'audit, dont la chaîne se coupe par le début ; la tâche quotidienne des effacements l'efface, filtrée par société.
+2. « Vos appareils et connexions » montre les 20 dernières connexions gardées du compte ; la date de la connexion précédente (`users.derniere_connexion_le`) reste le temps du compte.
+3. La phrase de la première connexion (R461) et la politique de confidentialité disent « un an ».
+4. Règles : `emails-audit-fichiers.md` (« L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent ») ; `cahier/2`, `journal_audit`.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CNIL, délibération n° 2021-122 du 14/10/2021, § 8, 16 à 19 : lue mot pour mot le 14/12/2026 (PDF de cnil.fr).
+- CNIL, délibération n° 2025-019, § 3.7 : lue mot pour mot le 14/12/2026 (PDF de cnil.fr).
+- RGPD, art. 5, § 1, e : lu le 14/12/2026 sur cnil.fr.
+
+**Questions au professionnel**
+
+- Un an suffit-il à la société pour prouver, en cas de litige avec un salarié ou d'incident, qui s'est connecté et quand, chaque geste gardant son auteur et son heure à sa propre durée ?
+
+**État.** Décision prise le 14/12/2026 (Q1.2 a de `etudes/partie-01.md`, étude de complétude de la partie 1 ; décision de Claude, option recommandée). Règles écrites le 14/12/2026 (`emails-audit-fichiers.md`, `caisse-et-clotures.md` ; `cahier/2`, `journal_audit`). Maquette : rien à changer (102 montre déjà les entrées « Connexion » ; « Vos appareils et connexions » ne change pas). Réponse d'un professionnel : en attente.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
@@ -11358,7 +11524,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026, complétée le 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 10/12/2026 (partie 7) |
 | R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 08/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
+| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026, précisée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 14/12/2026 (partie 1) |
 | R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
 | R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 22) ; complétée le 13/12/2026 (partie 25) |
@@ -11376,9 +11542,9 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 17) |
 | R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 12/12/2026 (partie 10) |
 | R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Décision de Claude du 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) ; complétée le 13/12/2026 (partie 26) |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) ; complétée le 13/12/2026 (partie 26) ; complétée le 14/12/2026 (partie 1) |
 | R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Décision prise le 09/12/2026 ; maquette à mettre à jour ; réponse en attente |
-| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; règles à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 25) ; complétée le 14/12/2026 (partie 1) |
 | R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Décision prise le 09/12/2026, complétée le 10/12/2026 ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 26) |
 | R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Décision prise le 09/12/2026 ; procédure à écrire ; réponse en attente ; complétée le 13/12/2026 (partie 21) ; complétée le 13/12/2026 (partie 22) |
 | R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Décision prise le 09/12/2026 ; durée fixée par l'éditeur le 10/12/2026 ; maquette à mettre à jour ; réponse en attente |
@@ -11589,3 +11755,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R445 | « Aide et contact » et « Informations légales » depuis chaque espace | Menu du compte des trois espaces : « Votre profil », « Aide et contact » (page publique, nouvel onglet), « Informations légales » (liens des pages du pied) ajoutés, rien retiré ; « Déconnexion » partout | `ecrans.md` | Décision prise le 13/12/2026 (D6, Q26.7 a, partie 26) ; C26.6 reste ouverte pour le lien « Aide » du pied ; règles écrites ; maquette à compléter (E26.1, E26.2, R26.1) ; réponse sans objet |
 | R446 | Maintenances | Annonce 48 heures avant, la nuit ou le week-end, jamais du 1er avril au 20 mai ; bandeau, avertissement de la caisse, page sans geste ; intervention urgente au journal de l'éditeur ; table du site `maintenances` | `administration-de-l-editeur.md`, `ecrans.md`, `isolation-et-lectures.md` | Décision prise le 13/12/2026 (Q26.3 a, partie 26) ; règles écrites ; maquette à compléter (N26.2, N26.8) ; réponse sans objet |
 | R447 | Codes EAN de la démonstration | Numéros à circulation restreinte de GS1 (premier chiffre 2), clé juste, aucun tiré au hasard | `demonstration.md` | Décision prise le 13/12/2026 (Q26.4 a, partie 26) ; règles écrites ; maquette à compléter (F26.3 à F26.7) ; réponse sans objet |
+| R460 | Mentions « Société en liquidation », « Locataire-gérant » et « Gérant-mandataire » | Case de la société avec le nom du ou des liquidateurs, choix de chaque établissement ; imprimés avec l'identité légale, l'établissement sur ses seuls documents, figés à l'émission (C. com., R. 123-237, 4° et 6°, L. 237-2, R. 237-1) | `documents-de-vente.md` | Décision prise le 14/12/2026 (D1.1, partie 1) ; règles écrites ; maquette à compléter (E1.2, E1.3) ; réponse en attente |
+| R461 | Connexions au journal d'audit, et le dire à chaque personne | Chaque connexion d'un compte au journal d'audit de sa société, catégorie à part ; une phrase de plus dans PC0d : gestes et connexions au journal, lu par le propriétaire, durées (CNIL, délibération n° 2021-122, § 13 ; C. trav., L. 1222-4) | `comptes-et-equipe.md`, `emails-audit-fichiers.md` | Décision prise le 14/12/2026 (D1.2, partie 1) ; règles écrites ; maquette à compléter (PC0d, image M4) ; réponse en attente |
+| R462 | Mot de passe et double authentification d'un compte retiré | Effacés au retrait, avec les appareils de confiance et les sessions ; adresse de contact 5 ans ; réintégration par le premier mot de passe de la création du rôle (RGPD, art. 5 et 17 ; CNIL, délibération n° 2025-019, § 3.7) | `emails-audit-fichiers.md` | Décision prise le 14/12/2026 (Q1.1 a, partie 1) ; règles écrites ; maquette sans changement ; réponse en attente |
+| R463 | Durée des lignes de connexion | Un an, au journal des connexions comme au journal d'audit ; gestion des accès 5 ans, opérations 10 ans (CNIL, délibération n° 2021-122, § 8 et 19) | `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Décision prise le 14/12/2026 (Q1.2 a, partie 1) ; règles écrites ; maquette sans changement ; réponse en attente |

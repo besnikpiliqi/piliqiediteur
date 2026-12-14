@@ -5,7 +5,7 @@
 - Nom dans le code existant : `journal_audit`
 - Migration existante : `database/migrations/2026_10_02_100008_create_journal_audit_table.php`
 - État : à changer
-- Ce qui change : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02)
+- Ce qui change : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02) ; étude de la partie 1 (Q1.2 a, M1.14) : entrées « Connexion » dans une catégorie à part, effacées après un an ; index (societe_id, created_at)
 - Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
 
 ## Description
@@ -13,7 +13,7 @@
 - Ancien nom : `journal_audit`
 - Niveau : Société · portée `SOCIETE`
 - Modèle et scope : EntreeAudit · BelongsToSociete
-- État : à changer : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02)
+- État : à changer : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02) ; étude de la partie 1 (Q1.2 a, M1.14) : entrées « Connexion » dans une catégorie à part, effacées après un an ; index (societe_id, created_at)
 
 | Colonne | Type | Nul | Défaut | Rôle |
 | --- | --- | --- | --- | --- |
@@ -58,6 +58,8 @@
   - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` : à l'insertion, refuse un auteur (auteur_id) qui n'est ni un compte de la société de l'entrée ni un compte d'un cabinet que liens_cabinet lie à cette société ; un auteur vide (l'éditeur, un traitement) passe, un compte absent est refusé par la clé auteur_id. Une entrée ne se modifie jamais (journal_audit_effacement_apres_expiration_update).
 - auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple : une clé composée (societe_id, auteur_id) refuserait le compte du cabinet, d'une autre société. Le déclencheur journal_audit_auteur_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » le vérifie chaque nuit.
 - S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
+- Étude de la partie 1 (Q1.2 a) : chaque connexion d'un compte, réussie ou non, s'inscrit au journal de sa société, établissement vide, action « Connexion », dans une catégorie à part (connexions), avec `expire_le` posé un an après `created_at` ; son adresse IP et son navigateur vont dans traces_audit, qui expirent de même. Sa chaîne n'a que des entrées d'un an : la tâche des effacements la coupe par le début, la vérification reprenant à la première entrée gardée (tetes_journal_audit, reprise_sequence et reprise_empreinte), sans trou au milieu d'une autre chaîne. La page de connexion, hors panneau, n'écrit que dans la société du compte ; un identifiant inconnu n'écrit rien. Les autres catégories gardent leur durée (`caisse-et-clotures.md`, « Seules s'effacent »).
+- Index : (societe_id, created_at), pour « Journal d'audit » (102), les entrées de la période choisie, et pour le journal d'audit du cabinet sur une période bornée ; partiel (societe_id, expire_le) où expire_le IS NOT NULL, pour les effacements (étude de la partie 1, M1.14 ; `developpement.md`, « Vitesse »).
 
 ## Contrôle de la nuit
 

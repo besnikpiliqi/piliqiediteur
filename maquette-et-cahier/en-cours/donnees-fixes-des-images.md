@@ -55,14 +55,15 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 | A. Bernard | SAS Mobile Express | Administrateur de tous les établissements | « Gérer les fournisseurs de la société » | N20.4, N23.5 |
 | A. Morel | SAS Mobile Express | Administrateur d'une sélection : Montreuil · Croix-de-Chavaux, Vincennes · Château | « Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) » | REF-4 (C21b.2), N4.1, N4.2, N10.6, F11.4 |
 | C. Lemoine | SAS Mobile Express | Administrateur d'une sélection : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux | « Paie », « Charges : ajouter », « Plateforme agréée : suivre », « Documents : télécharger les documents par période (ZIP ou CSV) » | F1.1, E21.3, N21.1, N22.1, N24.1 |
-| Jean P. | SAS Mobile Express | Expert-comptable de la société (déclaré), qui tient la comptabilité | tous les partages et le téléchargement des documents par période | REF-5 |
+| Jean P. | SARL Troc Multimédia | Expert-comptable de la société (déclaré), qui tient la comptabilité | tous les partages et le téléchargement des documents par période | REF-5 |
 | S. Marchetti | SAS Maison Ferrand | Expert-comptable de la société (déclaré) | ses partages | P10, P10-v2 |
 | C. Morel | SAS Mobile Express | Observateur de Montreuil · Croix-de-Chavaux | modèle de l'observateur | F7.5 |
 | Y. Bernard | SAS Lebrun Mobile | Responsable de Lyon 3e · Guillotière | aucune | E3.1 |
 | R. Lambert | SAS Atelier Morel | Administrateur de tous les établissements | celles de ses images | F15.7, F17.22, F18.9, F21b.2 |
-| A. Roux | SAS Atelier Morel | Administrateur | celles de ses images | N17.7 |
-| N. Bernard | SAS Atelier Morel | Administrateur, sans « Paie » | celles de ses images | F21.3-E18.3, E18.3-remunerations-correction-acces |
-| Paul R., Inès B., Sarah V., Marc L., L. Garnier | Cabinet Exemple | Membres du cabinet, avec les rôles de dossier de `images-module-13/R13.4-equipes-des-dossiers` (Paul R. : chef de mission, et signataire du dossier 0641) | autorisations d'établissement du cabinet : aucune | REF-12 |
+| A. Roux | SAS Atelier Morel | Administrateur de tous les établissements | celles de ses images | N17.7 |
+| N. Bernard | SAS Atelier Morel | Administrateur de tous les établissements, sans « Paie » | celles de ses images | F21.3-E18.3, E18.3-remunerations-correction-acces, E24.2 |
+| C. Perrin | SARL Troc Multimédia | Administrateur de tous les établissements | « Paie », « Paramètres de la société », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) », « Documents : télécharger les documents par période (ZIP ou CSV) » | N18.4, F21b.1-N18.4 |
+| Paul R., Inès B., Sarah V., Marc L., L. Garnier | Cabinet Exemple | Membres du cabinet, avec les rôles de dossier de `images-module-13/R13.4-equipes-des-dossiers` (Paul R. : chef de mission, et signataire du dossier 0641 ; Sarah V. : gestionnaire de paie des dossiers 0427, 0641, 0655 et 0702) | autorisations d'établissement du cabinet : aucune | REF-12 |
 
 ## Ce que ces lignes changent dans les images
 
@@ -73,4 +74,7 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 - L. Fontaine voit « Télécharger les documents » et « Charges ».
 - Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e, qui n'a, du groupe « Achats », que « Factures d'achat », réduite à son onglet « Reçues », et n'a pas « Prix de vente » (`ecrans.md` l. 99 ; `facture-electronique.md` l. 37) ; les pages de l'espace du cabinet écrivent partout « Cabinet Exemple · Lyon 2e », code CAB.
 - Les menus de Vannes, Rennes, Lorient et Lyon · Presqu’île ne changent pas.
+- Les dossiers 0427 Atelier Morel, 0641 Mobile Express, 0655 Troc Multimédia et 0702 Maison Ferrand ont la paie dans leur lettre de mission, Sarah V. en étant la gestionnaire de paie (R13.4) ; la lettre de mission de 0633 Lebrun Mobile ne la prévoit pas (R18.1-onglets-lettre-de-mission-sans-paie).
+- C. Perrin, N. Bernard et A. Roux, administrateurs de tous les établissements, voient « Mon cabinet » en lecture, jamais « Cabinet comptable » ; l'en-tête de C. Perrin est « Administrateur · SARL Troc Multimédia ».
+- SARL Troc Multimédia (Jean P.) et SAS Maison Ferrand (S. Marchetti), dossiers liés de Cabinet Exemple (R13.4), ne montrent leur expert-comptable déclaré que dans un état où elles n'ont pas de cabinet lié : aucune image ne montre à la fois l'expert-comptable déclaré et le lien avec Cabinet Exemple (`cabinets.md` l. 68).
 - Les tests arrêtés de la maquette (`tests/auts.js`, `tests/gestes-montres.js`, `tests/livre.js`, `tests/occasion.js`, `tests/comptes.js`, `tests/etab-routes.js`) ne se relancent pas et ne changent pas.

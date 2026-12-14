@@ -42,7 +42,7 @@ Pages « téléphone » (E26.5 et E26.10) : 390 px seulement, clair et sombre. N
 - Ajout : deux lignes « Connexion » du 31/10/2027 à 02:30, « (heure d’hiver) » puis « (heure d’été) » (outillage.md l. 60). Données fixes : compteur « 32 entrées » devenu « 34 entrées » (le « 32 » de E25.1 ne correspondait déjà pas aux 49 lignes de la page : écart ancien, non corrigé ici).
 
 **E26.8 · « La société » vue d’un établissement** (2 pages)
-- Ajout : « Type de société », « Code d’activité de l’établissement » (code et libellé NAF 2025) et « Activités cochées » (inscription-et-verification.md l. 70). Vincennes : 47.40Y ; Lyon : 47.27H (voir « Conflit à trancher »). Donnée fixe : la maquette vivante porte 47.79Z et 47.29Z (NAF rév. 2) (demonstration.md l. 37).
+- Ajout : « Type de société », « Code d’activité de l’établissement » (code et libellé NAF 2025) et « Activités cochées » (inscription-et-verification.md l. 70). Vincennes : 47.40Y ; Lyon : 47.27H (Lyon · Les Halles est un établissement de Maison Ferrand). Donnée fixe : la maquette vivante porte 47.79Z et 47.29Z (NAF rév. 2) (demonstration.md l. 37).
 - **Rien à dessiner pour E26.3** : la maquette vivante dit déjà « établissement » et porte déjà le SIRET 00556990000029 pour Montreuil.
 
 **E26.10 · livre de police : champ de photo** (1 page)
@@ -81,7 +81,7 @@ N26.1 erreur du serveur (établissement, société, cabinet, éditeur, hors sess
 - **Q26.9** (code NAF rév. 2 dont le libellé porte le mot écarté), **Q26.10** (pastille de la cloche : aucune ajoutée ni retirée), **Q22.1 / Q23.1** (aucune entrée « API et webhooks », « Intégrations » ni « Paiement en ligne ») : questions ouvertes, rien n’est dessiné dessus.
 - **Page « session finie »** : déjà dessinée en partie 2 (`images-module-2b/C1-connexion-session-terminee`, « Votre session a pris fin : reconnectez-vous. ») : non redessinée.
 - **« Écran indisponible »** : réponse d’un écran déjà ouvert dont le code échoue (ecrans.md l. 79), non demandée dans la liste : non dessinée.
-- La phrase « Vos données sont gardées. » du texte d’étude de N26.2 n’est pas dans la règle (ecrans.md l. 83) : elle n’est pas dessinée. À trancher.
+- La phrase « Vos données sont gardées. » du texte d’étude de N26.2 n’est pas dans la règle (ecrans.md l. 83) : elle n’est pas dessinée.
 
 ## Données fixes
 
@@ -130,9 +130,13 @@ N26.1 erreur du serveur (établissement, société, cabinet, éditeur, hors sess
 - **Stock de la carte microSD (SD-128), Montreuil (F26.4)** : la liste « Produits » en carte affiche **1** (stock bas, seuil 3), chiffre de la maquette vivante, positif. La fiche du produit liste 15 mouvements, tous des sorties de tickets (−28 au total) sans l’entrée qui les couvre : le stock 1 vient donc de 29 − 28 si l’inventaire d’ouverture est de 29, chiffre que je n’ai pas pu lire dans la maquette ; à confirmer par le coordinateur.
 - **Comptes** : S. Haddad, L. Fontaine, H. Perrin, R. Diallo, Claire D., Opérateur A ; Paul R. (notification) ; aucune personne réelle.
 
-## Conflit à trancher
+## Code d’activité de Lyon
 
-La consigne donne « Mobile Express, Lyon : 95.10Y », mais « Lyon · Les Halles » est, dans la maquette vivante, un établissement de MAISON FERRAND (SIREN 007 788 995, M. Joseph), une épicerie fine : j’y ai mis 47.27H (le code de Maison Ferrand) : le 95.10Y n’y sert pas. Le conflit est dit dans la bande de la page.
+« Lyon · Les Halles » est un établissement de Maison Ferrand (SIREN 007 788 995), une épicerie fine : son code est 47.27H, celui de Maison Ferrand. La consigne donnait à tort 95.10Y pour « Mobile Express, Lyon ».
+
+## Repère des pages N26.1
+
+Les quatre pages N26.1 (espaces connectés) citaient « Q26.3, recommandation appliquée (a) » pour ecrans.md l. 80 ; cette ligne est une décision de Claude du 13/12/2026, non l’option a de Q26.3 (la maintenance) : la ligne de bande est devenue « Écran touché », pages recapturées le 14/12/2026.
 
 ## Textes que j’ai écrits, à relire
 

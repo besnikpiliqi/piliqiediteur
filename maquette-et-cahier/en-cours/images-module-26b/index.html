@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Défauts de dessin · images</title>
+<style>
+:root{
+  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
+  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
+  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+    --ombre:0 0 0 1px rgba(255,255,255,.08);
+  }
+}
+:root[data-theme="dark"]{
+  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
+  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
+  --ombre:0 0 0 1px rgba(255,255,255,.08);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
+h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
+.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
+.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
+.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
+.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
+.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
+.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
+.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
+.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
+.espace--public{background:var(--trait);color:var(--texte)}
+.espace--societe{background:var(--accent-fond);color:var(--accent)}
+.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
+.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
+.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
+.ecran p a{color:var(--texte)}
+code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
+figure{margin:0;min-width:0}
+.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
+.cadre img{display:block;width:100%;height:auto}
+figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
+@media (max-width:760px){
+  .grille{grid-template-columns:minmax(0,1fr)}
+  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
+.sommaire__groupe a{display:none}
+.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
+.depart h4{margin:0 0 10px;font-size:15px}
+</style>
+</head>
+<body>
+<main class="page">
+  <h1>Derniers défauts des images · corrections et ajouts</h1>
+  <p class="chapeau">18 pages, 72 images au facteur 2 (modes clair et sombre, 1&nbsp;280&nbsp;px et 390&nbsp;px), plus 34 images « Tel qu’il est » : 11 corrections proposées, 6 ajouts et 1 écran nouveau. Les pages « modifiées » de chaque partie sont corrigées sur place dans leur dossier ; ce dossier garde une page par cas, avec son avant. Le détail, la liste des 92 pages de F14.11a et les règles citées sont dans <code>LISEZMOI.md</code>.</p>
+  <ul class="sommaire">
+    <li class="sommaire__groupe">Corrections proposées</li>
+    <li><a href="#F14.11b-identite-type-d-activite">F14.11b · Identité de la société (écran 100) : le type d’activité</a></li>
+    <li><a href="#F16.10-echanges-dossier-non-relie">F16.10 · Dr A. K. · Échanges (écran 141)</a></li>
+    <li><a href="#F26.22-R13.4-equipes-des-dossiers">F26.22 · Membres et équipes · équipes des dossiers</a></li>
+    <li><a href="#F26.22-F26.2-fiche-collaboratrice-troc-multimedia">F26.22 · Fiche du dossier 0655 · Équipe du dossier</a></li>
+    <li><a href="#F26.22-R13.4-membres">F26.22 · Membres et équipes · membres</a></li>
+    <li><a href="#F26.22-N13.2-equipe-du-dossier">F26.22 · Équipe du dossier (fenêtre, N13.2)</a></li>
+    <li><a href="#F26.22-R13.1-accueil-proprietaire">F26.22 · Accueil du propriétaire · « Mon rôle »</a></li>
+    <li><a href="#F26.22-R13.3-dossiers-proprietaire">F26.22 · Dossiers · état et rôle</a></li>
+    <li><a href="#F26.22-R16.1-synthese-tenue-dans-piliqi">F26.22 · Synthèse du dossier 0655 · Équipe du dossier</a></li>
+    <li><a href="#F26.22-R18.4-juridique-portefeuille-signataire">F26.22 · Juridique · portefeuille</a></li>
+    <li><a href="#F26.22-N18.1-cabinet-le-depot-remplace-le-precedent">F26.22 · Dossier 0655 · « Votre rôle dans ce dossier »</a></li>
+    <li class="sommaire__groupe">Ajouts</li>
+    <li><a href="#F14.11a-R16.1-synthese-tenue-par-mon-cabinet">F14.11a · Partie 16 · Synthèse du dossier 0427</a></li>
+    <li><a href="#F14.11a-R17.1-tva-preparee">F14.11a · Partie 17 · TVA du dossier 0427</a></li>
+    <li><a href="#F14.11a-R18.2-paie-et-dsn-dsn-a-deposer">F14.11a · Partie 18 · Paie et DSN du dossier 0427</a></li>
+    <li><a href="#F14.11a-R23.2-banque-versement-du-prestataire-affecte">F14.11a · Partie 23 · Banque du dossier 0427</a></li>
+    <li><a href="#F14.11a-F26.2-fiche-chef-de-mission-atelier-morel">F14.11a · Partie 26 · Fiche du dossier 0427</a></li>
+    <li><a href="#F18.19-R18.2-paie-et-dsn-dsn-a-deposer">F18.19 · Paie et DSN · « Saisir l’écriture de paie »</a></li>
+    <li class="sommaire__groupe">Écrans nouveaux</li>
+    <li><a href="#F18.19-saisie-ecriture-de-paie">F18.19 · Saisir l’écriture de paie (N18.8)</a></li>
+  </ul>
+<h2 class="groupe">Corrections proposées</h2>
+  <p class="groupe__chapeau">Écrans dessinés que les règles rendent faux, corrigés dans la page ; la ligne « Changé » ou « Correction proposée » de la bande cite la règle. Chaque page se compare à son image « Tel qu’il est ».</p>
+  <section class="ecran" id="F14.11b-identite-type-d-activite">
+    <div class="ecran__tete"><h3>F14.11b · Identité de la société (écran 100) : le type d’activité</h3><span class="etiquette">Correction proposée</span><span class="fichier">F14.11b-identite-type-d-activite</span></div>
+    <p>« Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63). Même valeur dans E7.9, E8.7, F8.1, E9.9 et E14.4, sur place. <a href="F14.11b-identite-type-d-activite.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11b-identite-type-d-activite-clair-1280.webp" alt="Identité de la société (écran 100) : le type d’activité, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11b-identite-type-d-activite-sombre-1280.webp" alt="Identité de la société (écran 100) : le type d’activité, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11b-identite-type-d-activite-clair-390.webp" alt="Identité de la société (écran 100) : le type d’activité, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11b-identite-type-d-activite-sombre-390.webp" alt="Identité de la société (écran 100) : le type d’activité, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11b-identite-type-d-activite"><h4>Tel qu’il est <a href="depart-F14.11b-identite-type-d-activite.html">Ouvrir la page</a> <span class="fichier">depart-F14.11b-identite-type-d-activite</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11b-identite-type-d-activite-clair-1280.webp" alt="Identité de la société (écran 100) : le type d’activité, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11b-identite-type-d-activite-clair-390.webp" alt="Identité de la société (écran 100) : le type d’activité, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F16.10-echanges-dossier-non-relie">
+    <div class="ecran__tete"><h3>F16.10 · Dr A. K. · Échanges (écran 141)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F16.10-echanges-dossier-non-relie</span></div>
+    <p>Plus de relevés « catégorisés automatiquement » : la banque entre par l’import et chaque classement est validé (production-comptable-du-cabinet.md l. 26 ; comptabilite.md l. 90). Le bloc du lien devient celui de R16.1 : demande reçue, « Accepter » et « Refuser ». <a href="F16.10-echanges-dossier-non-relie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F16.10-echanges-dossier-non-relie-clair-1280.webp" alt="Dr A. K. · Échanges (écran 141), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F16.10-echanges-dossier-non-relie-sombre-1280.webp" alt="Dr A. K. · Échanges (écran 141), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F16.10-echanges-dossier-non-relie-clair-390.webp" alt="Dr A. K. · Échanges (écran 141), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F16.10-echanges-dossier-non-relie-sombre-390.webp" alt="Dr A. K. · Échanges (écran 141), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F16.10-echanges-dossier-non-relie"><h4>Tel qu’il est <a href="depart-F16.10-echanges-dossier-non-relie.html">Ouvrir la page</a> <span class="fichier">depart-F16.10-echanges-dossier-non-relie</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F16.10-echanges-dossier-non-relie-clair-1280.webp" alt="Dr A. K. · Échanges (écran 141), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F16.10-echanges-dossier-non-relie-clair-390.webp" alt="Dr A. K. · Échanges (écran 141), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R13.4-equipes-des-dossiers">
+    <div class="ecran__tete"><h3>F26.22 · Membres et équipes · équipes des dossiers</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R13.4-equipes-des-dossiers</span></div>
+    <p>Dossier 0655 : le chef de mission est Paul R., Claire D. restant signataire (equipe-du-cabinet.md l. 25). <a href="F26.22-R13.4-equipes-des-dossiers.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R13.4-equipes-des-dossiers-clair-1280.webp" alt="Membres et équipes · équipes des dossiers, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.4-equipes-des-dossiers-sombre-1280.webp" alt="Membres et équipes · équipes des dossiers, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R13.4-equipes-des-dossiers-clair-390.webp" alt="Membres et équipes · équipes des dossiers, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.4-equipes-des-dossiers-sombre-390.webp" alt="Membres et équipes · équipes des dossiers, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R13.4-equipes-des-dossiers"><h4>Tel qu’il est <a href="depart-F26.22-R13.4-equipes-des-dossiers.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R13.4-equipes-des-dossiers</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R13.4-equipes-des-dossiers-clair-1280.webp" alt="Membres et équipes · équipes des dossiers, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R13.4-equipes-des-dossiers-clair-390.webp" alt="Membres et équipes · équipes des dossiers, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-F26.2-fiche-collaboratrice-troc-multimedia">
+    <div class="ecran__tete"><h3>F26.22 · Fiche du dossier 0655 · Équipe du dossier</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-F26.2-fiche-collaboratrice-troc-multimedia</span></div>
+    <p>Même correction dans le bloc « Équipe du dossier » et la pastille d’équipe. <a href="F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-F26.2-fiche-collaboratrice-troc-multimedia-clair-1280.webp" alt="Fiche du dossier 0655 · Équipe du dossier, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-F26.2-fiche-collaboratrice-troc-multimedia-sombre-1280.webp" alt="Fiche du dossier 0655 · Équipe du dossier, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-F26.2-fiche-collaboratrice-troc-multimedia-clair-390.webp" alt="Fiche du dossier 0655 · Équipe du dossier, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-F26.2-fiche-collaboratrice-troc-multimedia-sombre-390.webp" alt="Fiche du dossier 0655 · Équipe du dossier, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia"><h4>Tel qu’il est <a href="depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia-clair-1280.webp" alt="Fiche du dossier 0655 · Équipe du dossier, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia-clair-390.webp" alt="Fiche du dossier 0655 · Équipe du dossier, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R13.4-membres">
+    <div class="ecran__tete"><h3>F26.22 · Membres et équipes · membres</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R13.4-membres</span></div>
+    <p>Rôles recomptés d’après les équipes corrigées : Claire D. signataire de 7 dossiers et chef de mission de 1 ; Paul R. chef de mission de 6 et signataire de 1. <a href="F26.22-R13.4-membres.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R13.4-membres-clair-1280.webp" alt="Membres et équipes · membres, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.4-membres-sombre-1280.webp" alt="Membres et équipes · membres, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R13.4-membres-clair-390.webp" alt="Membres et équipes · membres, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.4-membres-sombre-390.webp" alt="Membres et équipes · membres, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R13.4-membres"><h4>Tel qu’il est <a href="depart-F26.22-R13.4-membres.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R13.4-membres</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R13.4-membres-clair-1280.webp" alt="Membres et équipes · membres, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R13.4-membres-clair-390.webp" alt="Membres et équipes · membres, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-N13.2-equipe-du-dossier">
+    <div class="ecran__tete"><h3>F26.22 · Équipe du dossier (fenêtre, N13.2)</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-N13.2-equipe-du-dossier</span></div>
+    <p>La ligne 0655 du tableau d’arrière-plan : chef de mission Paul R. (deux autres pages N13.2 : même ligne, sans avant et après). <a href="F26.22-N13.2-equipe-du-dossier.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-N13.2-equipe-du-dossier-clair-1280.webp" alt="Équipe du dossier (fenêtre, N13.2), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-N13.2-equipe-du-dossier-sombre-1280.webp" alt="Équipe du dossier (fenêtre, N13.2), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-N13.2-equipe-du-dossier-clair-390.webp" alt="Équipe du dossier (fenêtre, N13.2), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-N13.2-equipe-du-dossier-sombre-390.webp" alt="Équipe du dossier (fenêtre, N13.2), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-N13.2-equipe-du-dossier"><h4>Tel qu’il est <a href="depart-F26.22-N13.2-equipe-du-dossier.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-N13.2-equipe-du-dossier</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-N13.2-equipe-du-dossier-clair-1280.webp" alt="Équipe du dossier (fenêtre, N13.2), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-N13.2-equipe-du-dossier-clair-390.webp" alt="Équipe du dossier (fenêtre, N13.2), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R13.1-accueil-proprietaire">
+    <div class="ecran__tete"><h3>F26.22 · Accueil du propriétaire · « Mon rôle »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R13.1-accueil-proprietaire</span></div>
+    <p>Dossier 0655 : « Signataire » seul (18 pages qui reprennent cette ligne : liste dans le LISEZMOI). <a href="F26.22-R13.1-accueil-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R13.1-accueil-proprietaire-clair-1280.webp" alt="Accueil du propriétaire · « Mon rôle », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.1-accueil-proprietaire-sombre-1280.webp" alt="Accueil du propriétaire · « Mon rôle », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R13.1-accueil-proprietaire-clair-390.webp" alt="Accueil du propriétaire · « Mon rôle », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.1-accueil-proprietaire-sombre-390.webp" alt="Accueil du propriétaire · « Mon rôle », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R13.1-accueil-proprietaire"><h4>Tel qu’il est <a href="depart-F26.22-R13.1-accueil-proprietaire.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R13.1-accueil-proprietaire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R13.1-accueil-proprietaire-clair-1280.webp" alt="Accueil du propriétaire · « Mon rôle », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R13.1-accueil-proprietaire-clair-390.webp" alt="Accueil du propriétaire · « Mon rôle », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R13.3-dossiers-proprietaire">
+    <div class="ecran__tete"><h3>F26.22 · Dossiers · état et rôle</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R13.3-dossiers-proprietaire</span></div>
+    <p>Dossier 0655 : « Signataire » seul, pastille d’équipe CD PR IB. <a href="F26.22-R13.3-dossiers-proprietaire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R13.3-dossiers-proprietaire-clair-1280.webp" alt="Dossiers · état et rôle, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.3-dossiers-proprietaire-sombre-1280.webp" alt="Dossiers · état et rôle, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R13.3-dossiers-proprietaire-clair-390.webp" alt="Dossiers · état et rôle, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R13.3-dossiers-proprietaire-sombre-390.webp" alt="Dossiers · état et rôle, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R13.3-dossiers-proprietaire"><h4>Tel qu’il est <a href="depart-F26.22-R13.3-dossiers-proprietaire.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R13.3-dossiers-proprietaire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R13.3-dossiers-proprietaire-clair-1280.webp" alt="Dossiers · état et rôle, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R13.3-dossiers-proprietaire-clair-390.webp" alt="Dossiers · état et rôle, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R16.1-synthese-tenue-dans-piliqi">
+    <div class="ecran__tete"><h3>F26.22 · Synthèse du dossier 0655 · Équipe du dossier</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R16.1-synthese-tenue-dans-piliqi</span></div>
+    <p>Chef de mission : Paul R. (R16.2 et F18.2 : même bloc, sans avant et après). <a href="F26.22-R16.1-synthese-tenue-dans-piliqi.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R16.1-synthese-tenue-dans-piliqi-clair-1280.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R16.1-synthese-tenue-dans-piliqi-sombre-1280.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R16.1-synthese-tenue-dans-piliqi-clair-390.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R16.1-synthese-tenue-dans-piliqi-sombre-390.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R16.1-synthese-tenue-dans-piliqi"><h4>Tel qu’il est <a href="depart-F26.22-R16.1-synthese-tenue-dans-piliqi.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R16.1-synthese-tenue-dans-piliqi</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R16.1-synthese-tenue-dans-piliqi-clair-1280.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R16.1-synthese-tenue-dans-piliqi-clair-390.webp" alt="Synthèse du dossier 0655 · Équipe du dossier, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-R18.4-juridique-portefeuille-signataire">
+    <div class="ecran__tete"><h3>F26.22 · Juridique · portefeuille</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-R18.4-juridique-portefeuille-signataire</span></div>
+    <p>Dossier 0655, colonne « Votre rôle » : « Signataire » seul. <a href="F26.22-R18.4-juridique-portefeuille-signataire.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-R18.4-juridique-portefeuille-signataire-clair-1280.webp" alt="Juridique · portefeuille, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R18.4-juridique-portefeuille-signataire-sombre-1280.webp" alt="Juridique · portefeuille, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-R18.4-juridique-portefeuille-signataire-clair-390.webp" alt="Juridique · portefeuille, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-R18.4-juridique-portefeuille-signataire-sombre-390.webp" alt="Juridique · portefeuille, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-R18.4-juridique-portefeuille-signataire"><h4>Tel qu’il est <a href="depart-F26.22-R18.4-juridique-portefeuille-signataire.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-R18.4-juridique-portefeuille-signataire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-R18.4-juridique-portefeuille-signataire-clair-1280.webp" alt="Juridique · portefeuille, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-R18.4-juridique-portefeuille-signataire-clair-390.webp" alt="Juridique · portefeuille, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent">
+    <div class="ecran__tete"><h3>F26.22 · Dossier 0655 · « Votre rôle dans ce dossier »</h3><span class="etiquette">Correction proposée</span><span class="fichier">F26.22-N18.1-cabinet-le-depot-remplace-le-precedent</span></div>
+    <p>Claire D. : « Signataire » seul (N18.3 ×2 et R18.3 : même ligne, sans avant et après). <a href="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-clair-1280.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-sombre-1280.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-clair-390.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-sombre-390.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent"><h4>Tel qu’il est <a href="depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent.html">Ouvrir la page</a> <span class="fichier">depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-clair-1280.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent-clair-390.webp" alt="Dossier 0655 · « Votre rôle dans ce dossier », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Ajouts</h2>
+  <p class="groupe__chapeau">Écrans existants complétés : l’onglet « Ventes et achats » et le bouton de la saisie de paie. Chaque page se compare à son image « Tel qu’il est ».</p>
+  <section class="ecran" id="F14.11a-R16.1-synthese-tenue-par-mon-cabinet">
+    <div class="ecran__tete"><h3>F14.11a · Partie 16 · Synthèse du dossier 0427</h3><span class="etiquette">Ajout</span><span class="fichier">F14.11a-R16.1-synthese-tenue-par-mon-cabinet</span></div>
+    <p>L’onglet « Ventes et achats » entre « Pièces » et « Charges ». Les 25 autres pages de 0427 et les 5 de 0512 de la partie 16 le prennent de même. <a href="F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11a-R16.1-synthese-tenue-par-mon-cabinet-clair-1280.webp" alt="Partie 16 · Synthèse du dossier 0427, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R16.1-synthese-tenue-par-mon-cabinet-sombre-1280.webp" alt="Partie 16 · Synthèse du dossier 0427, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11a-R16.1-synthese-tenue-par-mon-cabinet-clair-390.webp" alt="Partie 16 · Synthèse du dossier 0427, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R16.1-synthese-tenue-par-mon-cabinet-sombre-390.webp" alt="Partie 16 · Synthèse du dossier 0427, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet"><h4>Tel qu’il est <a href="depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet-clair-1280.webp" alt="Partie 16 · Synthèse du dossier 0427, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet-clair-390.webp" alt="Partie 16 · Synthèse du dossier 0427, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F14.11a-R17.1-tva-preparee">
+    <div class="ecran__tete"><h3>F14.11a · Partie 17 · TVA du dossier 0427</h3><span class="etiquette">Ajout</span><span class="fichier">F14.11a-R17.1-tva-preparee</span></div>
+    <p>Même onglet (41 pages de 0427 et 2 de 0512 en partie 17). <a href="F14.11a-R17.1-tva-preparee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11a-R17.1-tva-preparee-clair-1280.webp" alt="Partie 17 · TVA du dossier 0427, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R17.1-tva-preparee-sombre-1280.webp" alt="Partie 17 · TVA du dossier 0427, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11a-R17.1-tva-preparee-clair-390.webp" alt="Partie 17 · TVA du dossier 0427, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R17.1-tva-preparee-sombre-390.webp" alt="Partie 17 · TVA du dossier 0427, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11a-R17.1-tva-preparee"><h4>Tel qu’il est <a href="depart-F14.11a-R17.1-tva-preparee.html">Ouvrir la page</a> <span class="fichier">depart-F14.11a-R17.1-tva-preparee</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11a-R17.1-tva-preparee-clair-1280.webp" alt="Partie 17 · TVA du dossier 0427, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11a-R17.1-tva-preparee-clair-390.webp" alt="Partie 17 · TVA du dossier 0427, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer">
+    <div class="ecran__tete"><h3>F14.11a · Partie 18 · Paie et DSN du dossier 0427</h3><span class="etiquette">Ajout</span><span class="fichier">F14.11a-R18.2-paie-et-dsn-dsn-a-deposer</span></div>
+    <p>Même onglet (11 pages de 0427 et 4 de 0512 en partie 18). <a href="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-clair-1280.webp" alt="Partie 18 · Paie et DSN du dossier 0427, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-sombre-1280.webp" alt="Partie 18 · Paie et DSN du dossier 0427, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-clair-390.webp" alt="Partie 18 · Paie et DSN du dossier 0427, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-sombre-390.webp" alt="Partie 18 · Paie et DSN du dossier 0427, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer"><h4>Tel qu’il est <a href="depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html">Ouvrir la page</a> <span class="fichier">depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-clair-1280.webp" alt="Partie 18 · Paie et DSN du dossier 0427, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer-clair-390.webp" alt="Partie 18 · Paie et DSN du dossier 0427, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F14.11a-R23.2-banque-versement-du-prestataire-affecte">
+    <div class="ecran__tete"><h3>F14.11a · Partie 23 · Banque du dossier 0427</h3><span class="etiquette">Ajout</span><span class="fichier">F14.11a-R23.2-banque-versement-du-prestataire-affecte</span></div>
+    <p>Même onglet (2 pages). <a href="F14.11a-R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11a-R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Partie 23 · Banque du dossier 0427, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R23.2-banque-versement-du-prestataire-affecte-sombre-1280.webp" alt="Partie 23 · Banque du dossier 0427, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11a-R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Partie 23 · Banque du dossier 0427, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-R23.2-banque-versement-du-prestataire-affecte-sombre-390.webp" alt="Partie 23 · Banque du dossier 0427, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte"><h4>Tel qu’il est <a href="depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a> <span class="fichier">depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Partie 23 · Banque du dossier 0427, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Partie 23 · Banque du dossier 0427, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel">
+    <div class="ecran__tete"><h3>F14.11a · Partie 26 · Fiche du dossier 0427</h3><span class="etiquette">Ajout</span><span class="fichier">F14.11a-F26.2-fiche-chef-de-mission-atelier-morel</span></div>
+    <p>Même onglet (1 page). <a href="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-clair-1280.webp" alt="Partie 26 · Fiche du dossier 0427, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-sombre-1280.webp" alt="Partie 26 · Fiche du dossier 0427, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-clair-390.webp" alt="Partie 26 · Fiche du dossier 0427, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-sombre-390.webp" alt="Partie 26 · Fiche du dossier 0427, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel"><h4>Tel qu’il est <a href="depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html">Ouvrir la page</a> <span class="fichier">depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-clair-1280.webp" alt="Partie 26 · Fiche du dossier 0427, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel-clair-390.webp" alt="Partie 26 · Fiche du dossier 0427, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+  <section class="ecran" id="F18.19-R18.2-paie-et-dsn-dsn-a-deposer">
+    <div class="ecran__tete"><h3>F18.19 · Paie et DSN · « Saisir l’écriture de paie »</h3><span class="etiquette">Ajout</span><span class="fichier">F18.19-R18.2-paie-et-dsn-dsn-a-deposer</span></div>
+    <p>Le bouton qui ouvre la saisie au brouillard, le journal de paie déposé pour pièce (missions-du-cabinet.md l. 22 ; comptabilite.md l. 26). Son « Tel qu’il est » est la page avec l’onglet de F14.11a. <a href="F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F18.19-R18.2-paie-et-dsn-dsn-a-deposer-clair-1280.webp" alt="Paie et DSN · « Saisir l’écriture de paie », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F18.19-R18.2-paie-et-dsn-dsn-a-deposer-sombre-1280.webp" alt="Paie et DSN · « Saisir l’écriture de paie », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F18.19-R18.2-paie-et-dsn-dsn-a-deposer-clair-390.webp" alt="Paie et DSN · « Saisir l’écriture de paie », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F18.19-R18.2-paie-et-dsn-dsn-a-deposer-sombre-390.webp" alt="Paie et DSN · « Saisir l’écriture de paie », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+    <div class="depart" id="depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer"><h4>Tel qu’il est <a href="depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html">Ouvrir la page</a> <span class="fichier">depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer-clair-1280.webp" alt="Paie et DSN · « Saisir l’écriture de paie », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer-clair-390.webp" alt="Paie et DSN · « Saisir l’écriture de paie », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+  </section>
+<h2 class="groupe">Écrans nouveaux</h2>
+  <p class="groupe__chapeau">Écran qui n’existe pas encore : marque « Nouvel écran ».</p>
+  <section class="ecran" id="F18.19-saisie-ecriture-de-paie">
+    <div class="ecran__tete"><h3>F18.19 · Saisir l’écriture de paie (N18.8)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">F18.19-saisie-ecriture-de-paie</span></div>
+    <p>La saisie ouverte par ce bouton, vue par Sarah V. : 30 607,00 € au débit et au crédit, « Enregistrer au brouillard » sans « Valider ». Écran nouveau, sans « Tel qu’il est ». <a href="F18.19-saisie-ecriture-de-paie.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="F18.19-saisie-ecriture-de-paie-clair-1280.webp" alt="Saisir l’écriture de paie (N18.8), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F18.19-saisie-ecriture-de-paie-sombre-1280.webp" alt="Saisir l’écriture de paie (N18.8), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="F18.19-saisie-ecriture-de-paie-clair-390.webp" alt="Saisir l’écriture de paie (N18.8), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="F18.19-saisie-ecriture-de-paie-sombre-390.webp" alt="Saisir l’écriture de paie (N18.8), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

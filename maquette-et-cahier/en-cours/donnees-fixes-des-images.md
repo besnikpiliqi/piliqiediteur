@@ -71,6 +71,6 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 - T. Girard, R. Diallo et L. Robin voient « Avoirs » ; L. Robin voit aussi « Paiements », « Les caisses », « Clôtures de caisse » et « Caisse sécurisée ». La case « Avoirs : voir » de T. Girard se coche dans B-autorisations-vendeur-occasion.
 - M. Joseph voit « Charges de l'établissement ».
 - L. Fontaine voit « Télécharger les documents » et « Charges ».
-- Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e, qui n'a ni « Achats » ni « Prix de vente » (`ecrans.md` l. 99) ; les pages de l'espace du cabinet écrivent partout « Cabinet Exemple · Lyon 2e », code CAB.
+- Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e, qui n'a, du groupe « Achats », que « Factures d'achat », réduite à son onglet « Reçues », et n'a pas « Prix de vente » (`ecrans.md` l. 99 ; `facture-electronique.md` l. 37) ; les pages de l'espace du cabinet écrivent partout « Cabinet Exemple · Lyon 2e », code CAB.
 - Les menus de Vannes, Rennes, Lorient et Lyon · Presqu’île ne changent pas.
 - Les tests arrêtés de la maquette (`tests/auts.js`, `tests/gestes-montres.js`, `tests/livre.js`, `tests/occasion.js`, `tests/comptes.js`, `tests/etab-routes.js`) ne se relancent pas et ne changent pas.

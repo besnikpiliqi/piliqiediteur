@@ -2,7 +2,7 @@
 
 Ce fichier complète les données fixes de la maquette pour les images, sans changer sa base : `maquette/demo/fictif/m01.js` reste tel qu'il est (`nouveau-piliqi.md` l. 15 : « elle ne s'étend plus et reste telle qu'elle est »). Les images de la maquette montrent les comptes et les établissements de cette base, complétés des valeurs ci-dessous (`nouveau-piliqi.md` l. 34 : « Les données fixes des images sont celles de la base arrêtée, que `maquette-et-cahier/en-cours/donnees-fixes-des-images.md` complète sans la changer (cases cochées, activités) »).
 
-Les cases portent leur libellé du référentiel (`maquette/demo/base/referentiels.js`, l. 40-62). Chaque ligne ajoute une case cochée par le propriétaire, une activité cochée ou un établissement d'exemple ; aucune ne retire rien de la base, et aucune ne crée de compte.
+Les cases portent leur libellé du référentiel (`maquette/demo/base/referentiels.js`, l. 40-62). Chaque ligne ajoute une case cochée par le propriétaire, une activité cochée, un établissement d'exemple ou un compte que la base n'a pas ; aucune ne retire rien de la base.
 
 Décision de Claude (option recommandée), 14/12/2026.
 
@@ -38,7 +38,26 @@ Une image qui montre un établissement d'exemple sous le code ou le nom d'un aut
 | T. Girard, vendeur de Vincennes | « Livre de police : inscrire un rachat » (l. 126) | « Avoirs : voir » | `comptes-et-equipe.md` l. 55 (le propriétaire coche toutes les autorisations) et l. 56 (pour un vendeur, le rôle n'est qu'un modèle) |
 | R. Diallo, vendeur de Montreuil | modèle du vendeur seul (l. 129) | « Avoirs : voir » | `comptes-et-equipe.md` l. 55 et l. 56 |
 | L. Robin, observatrice de Nantes | modèle de l'observateur seul (l. 134) | « Avoirs : voir », « Paiements : voir », « Clôture de caisse : voir celles de toute l’équipe », « Caisse sécurisée : consulter le registre et exporter le journal des événements » | `comptes-et-equipe.md` l. 55 et l. 56 ; `caisse-et-clotures.md` l. 83 (« Les caisses » pour qui voit les relevés de toute l'équipe) |
+| L. Fontaine, administratrice de tous les établissements de SAS Mobile Express | « Établissements », « Responsables », « Paramètres de la société », « Accès » (l. 38-40 et 124) | « Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) » | `emails-audit-fichiers.md` l. 70 (le propriétaire coche le téléchargement compte par compte) ; `comptes-et-equipe.md` l. 58 (« Charges : ajouter », cochée par le propriétaire à un administrateur) ; ses images montrent « Télécharger les documents » (133) et « Charges » (125) |
 | M. Joseph, responsable de Lyon (Maison Ferrand) | « Documents : télécharger les documents par période (ZIP ou CSV) » (l. 137) | « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) » | `comptes-et-equipe.md` l. 58 ; `charges-et-tva.md` l. 12 (« Charges de l'établissement » pour un responsable) |
+
+## Comptes que la base n'a pas
+
+Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout le même nom, la même société, le même rôle, la même portée et les mêmes cases, ceux-ci ; un compte qui n'est pas dans ce tableau garde ceux de ses images (`nouveau-piliqi.md` l. 34).
+
+| Compte | Société | Rôle et portée | Cases cochées par le propriétaire | Page de référence ou image qui le montre |
+|---|---|---|---|---|
+| A. Bernard | SAS Mobile Express | Administrateur de tous les établissements | « Gérer les fournisseurs de la société » | N20.4, N23.5 |
+| A. Morel | SAS Mobile Express | Administrateur d'une sélection : Montreuil · Croix-de-Chavaux, Vincennes · Château | « Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) » | REF-4 (C21b.2), N4.1, N4.2, N10.6, F11.4 |
+| C. Lemoine | SAS Mobile Express | Administrateur d'une sélection : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux | « Paie », « Charges : ajouter », « Plateforme agréée : suivre », « Documents : télécharger les documents par période (ZIP ou CSV) » | F1.1, E21.3, N21.1, N22.1, N24.1 |
+| Jean P. | SAS Mobile Express | Expert-comptable de la société (déclaré), qui tient la comptabilité | tous les partages et le téléchargement des documents par période | REF-5 |
+| S. Marchetti | SAS Maison Ferrand | Expert-comptable de la société (déclaré) | ses partages | P10, P10-v2 |
+| C. Morel | SAS Mobile Express | Observateur de Montreuil · Croix-de-Chavaux | modèle de l'observateur | F7.5 |
+| Y. Bernard | SAS Lebrun Mobile | Responsable de Lyon 3e · Guillotière | aucune | E3.1 |
+| R. Lambert | SAS Atelier Morel | Administrateur de tous les établissements | celles de ses images | F15.7, F17.22, F18.9, F21b.2 |
+| A. Roux | SAS Atelier Morel | Administrateur | celles de ses images | N17.7 |
+| N. Bernard | SAS Atelier Morel | Administrateur, sans « Paie » | celles de ses images | F21.3-E18.3, E18.3-remunerations-correction-acces |
+| Paul R., Inès B., Sarah V., Marc L., L. Garnier | Cabinet Exemple | Membres du cabinet, avec les rôles de dossier de `images-module-13/R13.4-equipes-des-dossiers` (Paul R. : chef de mission, et signataire du dossier 0641) | autorisations d'établissement du cabinet : aucune | REF-12 |
 
 ## Ce que ces lignes changent dans les images
 
@@ -46,4 +65,5 @@ Une image qui montre un établissement d'exemple sous le code ou le nom d'un aut
 - H. Perrin voit « Charges de l'établissement » et « Télécharger les documents » ; la cellule « Autorisations » de E22.8 donne ses deux cases.
 - T. Girard, R. Diallo et L. Robin voient « Avoirs » ; L. Robin voit aussi « Paiements », « Les caisses », « Clôtures de caisse » et « Caisse sécurisée ». La case « Avoirs : voir » de T. Girard se coche dans B-autorisations-vendeur-occasion.
 - M. Joseph voit « Charges de l'établissement ».
+- L. Fontaine voit « Télécharger les documents » et « Charges ».
 - Les tests arrêtés de la maquette (`tests/auts.js`, `tests/gestes-montres.js`, `tests/livre.js`, `tests/occasion.js`, `tests/comptes.js`, `tests/etab-routes.js`) ne se relancent pas et ne changent pas.

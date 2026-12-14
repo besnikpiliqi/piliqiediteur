@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PILIQI · Avec votre comptable</title><meta name="description" content="Site public de PILIQI : votre expert-comptable travaille dans PILIQI, avec vous"><style>
+:root{
+  --bg:#EDF2EF; --sf:#FFFFFF; --sf2:#F5F8F6; --sf3:#E6EDE9;
+  --tx:#14201C; --tx2:#45554F; --tx3:#586861;
+  --ln:#D3DED9; --ln2:#B6C7BF;
+  --ac:#17694F; --ac-h:#125A43; --ac-s:#DAEDE4; --ac-t:#145C45; --on-ac:#FFFFFF;
+  --bar:#16332A; --bar-ink:#E6F0EC;
+  --warn:#8A4F00; --warn-s:#FAEBD0; --ok:#1B7340; --ok-s:#DCF0E3;
+  --m1-inf-fond:#EFF6FF; --m1-inf-texte:#1D4ED8; --m1-inf-point:#3B82F6;
+  --sh:0 1px 0 rgba(20,32,28,.04),0 10px 28px -16px rgba(20,32,28,.25);
+  --f-d:"Archivo","Arial Narrow",system-ui,sans-serif; --f-b:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; --f-m:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0C1512; --sf:#121D19; --sf2:#16231E; --sf3:#1F302A;
+    --tx:#E3EDE9; --tx2:#AABBB4; --tx3:#9AABA4;
+    --ln:#23342E; --ln2:#354B42;
+    --ac:#5CC69E; --ac-h:#79D4B1; --ac-s:#15352A; --ac-t:#7DD6B3; --on-ac:#06140F;
+    --bar:#08110E; --bar-ink:#E1ECE7;
+    --warn:#F2B45C; --warn-s:#3A2A12; --ok:#73D49C; --ok-s:#14321F;
+    --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+    --sh:0 1px 0 rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7); color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0C1512; --sf:#121D19; --sf2:#16231E; --sf3:#1F302A;
+  --tx:#E3EDE9; --tx2:#AABBB4; --tx3:#9AABA4;
+  --ln:#23342E; --ln2:#354B42;
+  --ac:#5CC69E; --ac-h:#79D4B1; --ac-s:#15352A; --ac-t:#7DD6B3; --on-ac:#06140F;
+  --bar:#08110E; --bar-ink:#E1ECE7;
+  --warn:#F2B45C; --warn-s:#3A2A12; --ok:#73D49C; --ok-s:#14321F;
+  --m1-inf-fond:rgba(59,130,246,.16); --m1-inf-texte:#93C5FD; --m1-inf-point:#60A5FA;
+  --sh:0 1px 0 rgba(0,0,0,.3),0 12px 30px -16px rgba(0,0,0,.7); color-scheme:dark;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 var(--f-b);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--f-d);font-stretch:94%;font-weight:700;letter-spacing:-.01em;line-height:1.15;color:var(--tx);margin:0}
+p{margin:0}
+a{color:var(--ac-t);text-underline-offset:3px}
+a:hover{color:var(--ac-h)}
+:focus-visible{outline:3px solid var(--ac);outline-offset:2px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ac);color:var(--on-ac);padding:10px 14px;border-radius:8px;z-index:50}
+.skip:focus{top:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+/* en-tête */
+.site{background:var(--sf);border-bottom:1px solid var(--ln)}
+.hd{display:flex;align-items:center;gap:8px 18px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--tx);margin-right:8px}
+.logo{width:34px;height:34px;border-radius:10px;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:800 20px/1 var(--f-d)}
+.bn{font:700 21px/1 var(--f-d);font-stretch:94%;letter-spacing:.01em}
+.menu{display:flex;gap:2px;flex-wrap:wrap;flex:1}
+.menu a{padding:8px 8px;border-radius:9px;color:var(--tx2);text-decoration:none;font-weight:500;font-size:14.5px}
+.menu a:hover{background:var(--sf3);color:var(--tx)}
+.menu a[aria-current="page"],.pied a[aria-current="page"]{background:var(--ac-s);color:var(--ac-t);font-weight:600}
+.acts{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:11px;border:1px solid var(--ln2);background:var(--sf);color:var(--tx);font:600 15.5px/1 var(--f-b);text-decoration:none;white-space:nowrap}
+.btn:hover{border-color:var(--tx3);color:var(--tx)}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--on-ac)}
+.btn.p:hover{background:var(--ac-h);border-color:var(--ac-h);color:var(--on-ac)}
+.btn.g{border-color:transparent;background:transparent;color:var(--ac-t)}
+.btn.g:hover{background:var(--ac-s)}
+.btn.s{min-height:38px;padding:0 14px;font-size:14.5px}
+.lnk2{color:var(--ac-t);font-weight:600}
+/* sections */
+.sec{padding:40px 0}
+.sec.alt{background:var(--sf)}
+.sec.tight{padding:40px 0}
+.eyebrow{font:700 12.5px/1.2 var(--f-b);letter-spacing:.09em;text-transform:uppercase;color:var(--ac-t);margin:0 0 12px}
+h1{font-size:clamp(32px,4.2vw,50px)}
+h2{font-size:clamp(26px,3.4vw,38px);margin-bottom:12px}
+h3{font-size:19px;margin-bottom:8px}
+.lead{font-size:clamp(17px,1.6vw,20px);line-height:1.55;color:var(--tx);max-width:62ch}
+.sub{color:var(--tx2);max-width:64ch;margin-bottom:28px;font-size:17px}
+.hero{padding:48px 0 56px}
+.hero .g2{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{margin-bottom:20px}
+.hero .lead + .lead{margin-top:14px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.date{font-size:13.5px;color:var(--tx3);margin-top:20px}
+.hebergee{margin-top:16px;font-size:15px;color:var(--tx2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;margin-top:8px}
+.cards.c2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.cards.c3{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:18px 22px;box-shadow:var(--sh);min-width:0}
+.alt .card{background:var(--sf2);box-shadow:none}
+.card .ph{font-size:16px}
+.card h3{font-size:17px;color:var(--ac-t)}
+.ph{font-size:17px;line-height:1.6;color:var(--tx)}
+.ph + .ph{margin-top:12px}
+.liste{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.liste li{position:relative;padding-left:34px}
+.liste li::before{content:'';position:absolute;left:4px;top:8px;width:11px;height:6px;border-left:2.5px solid var(--ac);border-bottom:2.5px solid var(--ac);transform:rotate(-45deg)}
+.liste.num{counter-reset:n}
+.liste.num li::before{counter-increment:n;content:counter(n);border:0;transform:none;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:700 13px/1 var(--f-b)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.split.rev>:first-child{order:2}
+.stack{display:grid;gap:14px;min-width:0}
+.nope{background:var(--sf2);border:1px dashed var(--ln2);border-radius:14px;padding:16px 20px;color:var(--tx2);font-size:15.5px;margin-top:18px}
+.alt .nope{background:var(--bg)}
+.nope b{color:var(--tx)}
+.qa{margin-top:14px;font-size:15.5px;color:var(--tx2)}
+.qa b{color:var(--tx)}
+.petit{font-size:14px;color:var(--tx3)}
+.loi{font-size:13.5px;color:var(--tx3);margin-top:10px}
+.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none}
+.sommaire a{display:inline-block;padding:8px 14px;border-radius:999px;border:1px solid var(--ln2);background:var(--sf);text-decoration:none;color:var(--tx);font-weight:500;font-size:15px}
+.sommaire a:hover{border-color:var(--ac);color:var(--ac-t)}
+.tuile{display:block;text-decoration:none;color:var(--tx);background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:16px 18px;min-height:96px}
+.tuile:hover{border-color:var(--ac)}
+.tuile b{display:block;font:700 17px/1.25 var(--f-d);font-stretch:94%;margin-bottom:4px;color:var(--ac-t)}
+.tuile span{font-size:14.5px;color:var(--tx2);line-height:1.45}
+.prix{font:800 clamp(30px,4.4vw,48px)/1.1 var(--f-d);font-stretch:94%;letter-spacing:-.01em}
+.prixd{display:grid;gap:6px;margin-top:16px;padding:0;list-style:none;color:var(--tx2)}
+.prixd b{color:var(--tx)}
+/* captures */
+.shot{margin:0;min-width:0}
+.shot .fr{display:block;overflow:hidden;border:1px solid var(--ln2);border-radius:14px;background:var(--sf);box-shadow:var(--sh);aspect-ratio:16/10}
+.shot .fr:hover{border-color:var(--ac)}
+.shot img{display:block;width:100%;height:auto;margin-top:calc(var(--k,0) * -1%)}
+.shot{--k:var(--dc)}
+@media (prefers-color-scheme: dark){.shot{--k:var(--ds)}}
+@media (max-width:640px){.shot{--k:var(--mc)}.shot .fr{aspect-ratio:1/1.05}}
+@media (max-width:640px) and (prefers-color-scheme: dark){.shot{--k:var(--ms)}}
+.shot.haute .fr{aspect-ratio:4/5}
+.shot figcaption{font-size:13.5px;color:var(--tx3);margin-top:8px}
+/* appels */
+.cta{background:var(--bar);color:var(--bar-ink);padding:64px 0;text-align:center}
+.cta h2{color:var(--bar-ink);margin-bottom:10px}
+.cta p{color:var(--bar-ink);opacity:.92;max-width:60ch;margin:0 auto}
+.cta .btns{justify-content:center}
+.cta .btn.p{background:#5CC69E;border-color:#5CC69E;color:#06140F}
+.cta .btn{border-color:rgba(255,255,255,.45);background:transparent;color:var(--bar-ink)}
+.cta .btn.p:hover{background:#79D4B1}
+.cta .btn:hover{background:rgba(255,255,255,.1);color:var(--bar-ink)}
+.cta .btn.p:hover{color:#06140F}
+.btn{max-width:100%}
+.cta-row .btn{white-space:normal;text-align:center;line-height:1.3;padding-top:10px;padding-bottom:10px;height:auto}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.etapes{display:grid;gap:24px}
+.etape{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.etape .n{width:40px;height:40px;border-radius:50%;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:800 20px/1 var(--f-d);margin-bottom:14px}
+/* tableau et formulaire */
+.calc{background:var(--sf);border:1px solid var(--ln);border-radius:16px;padding:24px;box-shadow:var(--sh)}
+.calc .lg{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.7fr) auto;gap:10px;align-items:end;margin-bottom:10px}
+label{display:block;font-size:13.5px;font-weight:600;color:var(--tx2);margin-bottom:4px}
+select,input[type=number]{width:100%;min-height:44px;border:1px solid var(--ln2);border-radius:10px;background:var(--sf);color:var(--tx);font:500 15.5px var(--f-b);padding:0 10px}
+.res{width:100%;border-collapse:collapse;margin-top:16px;font-size:15.5px}
+.res th{font-size:13px;text-align:left;color:var(--tx2);padding:8px 8px;border-bottom:1px solid var(--ln2)}
+.res td{padding:8px;border-bottom:1px solid var(--ln)}
+.res .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.res tr.tot td{font-weight:700;border-top:2px solid var(--ln2)}
+.res tr.ttc td{background:var(--ac-s);font-weight:700;color:var(--ac-t)}
+.mois{max-width:320px;margin-bottom:16px}
+.choix{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+.choix label{display:flex;align-items:center;gap:10px;margin:0;min-height:44px;padding:0 16px;border:1px solid var(--ln2);border-radius:11px;background:var(--sf);font-size:15.5px;font-weight:500;color:var(--tx);cursor:pointer}
+.choix input{width:20px;height:20px;accent-color:var(--ac)}
+.rep{margin-top:12px;padding:14px 18px;border-radius:12px;background:var(--ac-s);color:var(--tx)}
+.crochet{background:#F5DF6E;color:#1B1500;border-radius:5px;padding:0 6px;font-weight:600}
+.gloss{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.gloss li{padding:12px 16px;border-radius:12px;background:var(--sf2);border:1px solid var(--ln)}
+.gloss b{color:var(--ac-t)}
+.fq{display:grid;gap:12px}
+.fq details{background:var(--sf);border:1px solid var(--ln);border-radius:14px;padding:0}
+.fq summary{cursor:pointer;font-weight:600;padding:16px 20px;list-style:none}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary::after{content:'+';float:right;font-size:22px;line-height:1;color:var(--ac-t)}
+.fq details[open] summary::after{content:'−'}
+.fq .r{padding:0 20px 18px;color:var(--tx)}
+.fq .r p + p{margin-top:10px}
+/* pied */
+.pied{background:var(--sf);border-top:1px solid var(--ln);padding:32px 0 28px;font-size:15px}
+.pied .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;margin-bottom:28px}
+.pied h2{font:700 13px/1.2 var(--f-b);letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);margin:0 0 10px}
+.pied ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.pied li a{display:inline-block;padding:6px 8px;margin-left:-8px;border-radius:8px;text-decoration:none;color:var(--tx)}
+.pied li a:hover{background:var(--sf3)}
+.pied .loi2{border-top:1px solid var(--ln);padding-top:20px;display:grid;gap:6px;color:var(--tx2)}
+/* bande d'annotation de la maquette (hors de l'interface, ne se code pas) */
+.annotation{margin:0;padding:14px 28px 16px;box-sizing:border-box;background:var(--m1-inf-fond);color:var(--m1-inf-texte);box-shadow:inset 0 2px 0 0 var(--m1-inf-point);font-size:13.5px;line-height:20px}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+.annotation code{font:12px var(--f-m)}
+
+/* le fil : une bande d'étapes reliées par des flèches */
+.fil-b{margin-top:36px}
+.fil-b h2,.fil-b .fil-t{font:700 15px/1.3 var(--f-b);letter-spacing:.08em;text-transform:uppercase;color:var(--ac-t);margin:0 0 12px}
+.fil{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:0 22px;counter-reset:f}
+.fil li{position:relative;min-width:0}
+.fil a{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;height:100%;padding:12px 6px 12px;border:1px solid var(--ln2);border-radius:14px;background:var(--sf);color:var(--tx);text-decoration:none;font:600 15px/1.25 var(--f-b);text-align:center;box-shadow:var(--sh)}
+.fil a:hover{border-color:var(--ac);color:var(--ac-t)}
+.fil .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--on-ac);display:grid;place-items:center;font:700 14px/1 var(--f-b)}
+.fil .fl{position:absolute;right:-19px;top:50%;width:16px;height:16px;margin-top:-8px;color:var(--ac-t);display:block}
+.fil li:last-child .fl{display:none}
+.fil.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.fil.c4 + .fil.c4{margin-top:14px}
+.fil-court{display:grid;gap:14px}
+.fil-court .fil a{flex-direction:row;justify-content:center;gap:10px;padding:10px 8px;min-height:56px}
+.fil-court .fil-t{margin:0 0 -4px}
+.fil-liens{margin-top:20px}
+@media (max-width:1100px){
+  .fil{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 22px}
+  .fil .fl{display:block}
+  .fil li:nth-child(3n) .fl{display:none}
+  .fil.c4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fil.c4 li:nth-child(2n) .fl{display:none}
+}
+@media (max-width:640px){
+  .fil,.fil.c4{grid-template-columns:minmax(0,1fr);gap:20px}
+  .fil a,.fil-court .fil a{flex-direction:row;justify-content:flex-start;text-align:left;gap:12px;padding:8px 14px 8px 10px;min-height:48px}
+  .fil .fl,.fil li:nth-child(3n) .fl,.fil.c4 li:nth-child(2n) .fl{display:block;right:auto;left:20px;top:auto;bottom:-19px;margin-top:0;transform:rotate(90deg)}
+  .fil li:last-child .fl,.fil.c4 li:last-child .fl{display:none}
+}
+.sous{margin:22px 0 0}
+.sous:first-of-type{margin-top:0}
+.sous h3{font-size:18px;color:var(--ac-t);margin-bottom:6px}
+.plus{margin-top:12px}
+@media (prefers-reduced-motion: reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:900px){
+  .hero .g2,.split,.etape{grid-template-columns:minmax(0,1fr);gap:28px}
+  .split.rev>:first-child{order:0}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .sec{padding:44px 0}.sec.tight{padding:32px 0}.hero{padding:32px 0 40px}.cta{padding:44px 0}
+  .hd{padding-top:10px;padding-bottom:10px}
+  .acts{margin-left:auto}
+  .menu{flex:none;width:100%;order:3}
+  .menu a{padding:6px 9px;font-size:14.5px}
+  .btn{min-height:44px;padding:0 16px;font-size:15px}
+  .btn.s{min-height:40px}
+  .card{padding:16px 18px}
+  .ph{font-size:16px}.card .ph{font-size:15.5px}
+  .sub{font-size:16px;margin-bottom:20px}
+  .calc{padding:16px}
+  .calc .lg{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .calc .lg>div:nth-child(2){grid-column:1/-1;order:3}
+  .annotation{padding:12px 16px 14px}
+  .btns .btn{flex:1 1 auto}
+}
+</style></head><body><a class="skip" href="#contenu">Aller au contenu</a><header class="site"><div class="wrap hd"><a class="brand" href="SP1-accueil.html"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span></a><nav class="menu" aria-label="Plan du site"><a href="SP2-ce-que-fait-piliqi.html">Ce que fait PILIQI</a><a href="SP5-pour-votre-activite.html">Pour votre activité</a><a href="SP3-facture-electronique.html">Facture électronique</a><a href="SP4-caisse-securisee.html">Caisse sécurisée</a><a href="SP8-abonnements.html">Abonnements</a><a href="SP6-cabinets.html">Cabinets d’expertise comptable</a></nav><div class="acts"><a class="btn g s" href="../images-module-2b/C1-connexion-v2.html">Se connecter</a><a class="btn p s" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></div></header><main id="contenu"><section class="hero"><div class="wrap g2"><div><p class="eyebrow">Avec votre comptable</p><h1>Votre expert-comptable travaille dans PILIQI, avec vous.</h1><p class="lead">Votre expert-comptable travaille avec vous de l'une de deux façons, un seul à la fois : depuis l'espace de son cabinet, lié au vôtre, ou, tant que son cabinet n'est pas vérifié dans PILIQI, directement dans l'espace de votre société, avec un compte que vous lui créez. Il a les mêmes droits dans les deux cas ; seul un cabinet lié peut tenir votre comptabilité dans son dossier et télétransmettre votre déclaration de TVA.</p><div class="fil-b fil-court" id="fil"><p class="fil-t">Le fil du comptable</p><ol class="fil c4" aria-label="Le fil d’une pièce"><li><a href="#question"><span class="n" aria-hidden="true">1</span><span>La pièce</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#question"><span class="n" aria-hidden="true">2</span><span>Sa question</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#question"><span class="n" aria-hidden="true">3</span><span>Votre réponse</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#lit"><span class="n" aria-hidden="true">4</span><span>« Traitée »</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li></ol><ol class="fil c4" aria-label="Le fil d’une charge"><li><a href="#charges"><span class="n" aria-hidden="true">1</span><span>La charge</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#charges"><span class="n" aria-hidden="true">2</span><span>Validée</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#tva-direct"><span class="n" aria-hidden="true">3</span><span>La TVA du mois</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li><li><a href="#ca3"><span class="n" aria-hidden="true">4</span><span>La CA3</span></a><svg class="fl" aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h11M9 4l4 4-4 4"></path></svg></li></ol></div><div class="cta-row"><a class="btn p" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a><a class="btn g" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div><p class="date">Texte à jour au 14/12/2026.</p></div><figure class="shot " style="--dc:15.703;--ds:15.625;--mc:88.974;--ms:88.718"><a class="fr" href="../images-module-15/E15.1-088-vue-d-ensemble-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Vue d’ensemble » de « Mon cabinet »"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-15/E15.1-088-vue-d-ensemble-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-15/E15.1-088-vue-d-ensemble-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-15/E15.1-088-vue-d-ensemble-sombre-1280.webp"><img src="../images-module-15/E15.1-088-vue-d-ensemble-clair-1280.webp" alt="Écran « Vue d’ensemble » de « Mon cabinet »"></picture></a><figcaption>« Mon cabinet » : la vue d’ensemble de ce que votre comptable fait pour vous.</figcaption></figure></div></section><section class="sec alt" id="lier"><div class="wrap"><p class="eyebrow">Le lien</p><h2>Le lier, et choisir ce qu’il voit</h2><div class="split"><div class="stack"><div class="card"><h3>Vous le désignez</h3><p class="ph">Vous désignez vous-même un cabinet vérifié, cherché par son SIREN ou son nom, et le lien naît quand il accepte ; un expert-comptable dont le cabinet n'est pas encore dans PILIQI, vous le déclarez par le SIREN de son cabinet et le nom de chaque personne qui doit entrer.</p></div><div class="card"><h3>Vous choisissez ce qu’il voit</h3><p class="ph">Vous choisissez ce qu'il voit : huit cases, vos établissements, tous ou quelques-uns, et vos partages (banque en lecture seule, justificatifs, factures reçues, paie, juridique) ; il ne vend, n'achète et ne touche jamais à votre stock.</p></div></div><div><figure class="shot " style="--dc:22.188;--ds:22.109;--mc:143.077;--ms:142.821"><a class="fr" href="../images-module-13/E13.1-liaison-et-partage-cabinet-lie-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Liaison et partage » : les cases de ce que le cabinet voit"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-13/E13.1-liaison-et-partage-cabinet-lie-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-13/E13.1-liaison-et-partage-cabinet-lie-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-13/E13.1-liaison-et-partage-cabinet-lie-sombre-1280.webp"><img src="../images-module-13/E13.1-liaison-et-partage-cabinet-lie-clair-1280.webp" alt="Écran « Liaison et partage » : les cases de ce que le cabinet voit"></picture></a><figcaption>Liaison et partage : les cases de ce que le cabinet voit.</figcaption></figure></div></div></div></section><section class="sec" id="lit"><div class="wrap"><p class="eyebrow">Ses accès</p><h2>Ce qu’il lit, ce qu’il ne voit pas</h2><div class="split"><div class="stack"><div class="card"><h3>Ce qu’il lit</h3><p class="ph">Il lit vos pièces mois par mois, avec les fichiers reçus de vos fournisseurs, le stock de chaque établissement ouvert à toute date et vos chiffres par mois et par année ; il marque chaque pièce « Traitée » et exporte chaque journal.</p></div><div class="card"><h3>Ce qu’il ne voit jamais</h3><p class="ph">Il ne voit jamais vos fiches de clients, de fournisseurs ou de produits, vos devis, vos graphiques ni votre journal d'audit.</p></div></div><div><figure class="shot " style="--dc:19.062;--ds:18.984;--mc:118.462;--ms:118.205"><a class="fr" href="../images-module-14/N14.1-ventes-et-achats-mois-par-mois-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Ventes et achats » : la vue « Mois par mois »"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-14/N14.1-ventes-et-achats-mois-par-mois-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-14/N14.1-ventes-et-achats-mois-par-mois-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-14/N14.1-ventes-et-achats-mois-par-mois-sombre-1280.webp"><img src="../images-module-14/N14.1-ventes-et-achats-mois-par-mois-clair-1280.webp" alt="Écran « Ventes et achats » : la vue « Mois par mois »"></picture></a><figcaption>Ventes et achats, mois par mois : les pièces que le comptable lit.</figcaption></figure></div></div></div></section><section class="sec alt" id="comptabilite"><div class="wrap"><p class="eyebrow">Comptabilité</p><h2>Votre comptabilité, en temps réel</h2><div class="split"><div class="stack"><div class="card"><h3>La même pour vous deux</h3><p class="ph">Votre comptabilité tenue dans PILIQI s'écrit en temps réel : chaque facture, achat validé, paiement ou clôture du jour passe son écriture dans le même enregistrement que lui, et vous la tenez avec votre expert-comptable, la même pour vous deux.</p></div><div class="card"><h3>Avec un cabinet lié</h3><p class="ph">Avec votre cabinet lié, « Mon cabinet » vous montre, sur les mêmes écrans que les siens et en lecture seule, ce qu'il produit pour vous (écritures, révision, livrables, échéances), et vous y signez sa lettre de mission.</p></div></div><div><figure class="shot " style="--dc:23.203;--ds:23.125;--mc:214.615;--ms:214.359"><a class="fr" href="../images-module-11/N11.2-ecritures-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Écritures » de la comptabilité de la société"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-11/N11.2-ecritures-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-11/N11.2-ecritures-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-11/N11.2-ecritures-sombre-1280.webp"><img src="../images-module-11/N11.2-ecritures-clair-1280.webp" alt="Écran « Écritures » de la comptabilité de la société"></picture></a><figcaption>Écritures : la comptabilité de la société, tenue avec son comptable.</figcaption></figure></div></div></div></section><section class="sec" id="charges"><div class="wrap"><p class="eyebrow">Charges</p><h2>Vos charges, validées par lui</h2><div class="split"><div class="stack"><div class="card"><h3>Sur la page qu’il ouvre aussi</h3><p class="ph">Vos charges, de toute la société comme de chaque établissement, se voient dès leur dépôt sur la page que votre comptable ouvre aussi : il les valide, ou vous les renvoie avec un mot. Chaque ligne reçoit sa TVA déductible proposée, avec sa raison, et son mois de TVA, suivi en direct ; la TVA du mois, sous la liste, en tient compte aussitôt, en estimation tant qu'elles attendent sa validation.</p></div></div><div><figure class="shot " style="--dc:17.031;--ds:16.953;--mc:84.103;--ms:83.846"><a class="fr" href="../images-module-14/E14.1-charges-expert-comptable-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Charges » de la société, lu et validé par son expert-comptable déclaré"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-14/E14.1-charges-expert-comptable-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-14/E14.1-charges-expert-comptable-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-14/E14.1-charges-expert-comptable-sombre-1280.webp"><img src="../images-module-14/E14.1-charges-expert-comptable-clair-1280.webp" alt="Écran « Charges » de la société, lu et validé par son expert-comptable déclaré"></picture></a><figcaption>Charges : la page de la société, lue et validée par son expert-comptable.</figcaption></figure></div></div></div></section><section class="sec alt" id="tva"><div class="wrap"><p class="eyebrow">TVA</p><h2>Votre TVA, jusqu’à la déclaration</h2><div class="split"><div class="stack"><div class="card" id="tva-direct"><h3>En temps réel</h3><p class="ph">Votre TVA se calcule en temps réel, mois par mois, à chaque affichage, depuis vos ventes, vos achats et vos charges : une estimation jusqu'à votre déclaration, puis le montant déclaré. Quand vous lui ouvrez tous vos établissements et vos charges, votre expert-comptable la voit aussi, avec votre e-reporting et vos ventes dans l'Union.</p></div><div class="card" id="credit"><h3>Le crédit de TVA en arrivant</h3><p class="ph">Le crédit de TVA que vous aviez en arrivant reste « à vérifier par votre comptable » jusqu'à ce qu'il le confirme ou le corrige, avec un motif.</p></div><div class="card" id="ca3"><h3>La déclaration (CA3)</h3><p class="ph">Avec votre cabinet lié, votre déclaration de TVA (CA3) se prépare et se valide dans son dossier ; vous donnez votre accord avec la double authentification, il la télétransmet dès votre accord, et sa copie revient dans votre société, qui en tire l'écriture. Votre expert-comptable déclaré, lui, la dépose hors de PILIQI et la note, avec la double authentification.</p></div></div><div><figure class="shot " style="--dc:13.672;--ds:13.594;--mc:71.026;--ms:70.769"><a class="fr" href="../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « TVA » de la société : déclaration en attente de l’accord du propriétaire"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord-sombre-1280.webp"><img src="../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord-clair-1280.webp" alt="Écran « TVA » de la société : déclaration en attente de l’accord du propriétaire"></picture></a><figcaption>TVA de la société : une déclaration en attente de l’accord du propriétaire.</figcaption></figure></div></div></div></section><section class="sec" id="question"><div class="wrap"><p class="eyebrow">Une pièce, une question</p><h2>La question posée sur la pièce</h2><div class="split"><div class="stack"><div class="card"><p class="ph">Votre comptable pose sa question sur la pièce elle-même ; vous la lisez et y répondez sur la fiche de cette pièce, par un texte ou des pièces jointes. Votre « À faire » compte ces questions, et l'e-mail qui vous prévient ne porte ni texte ni pièce : la question et votre réponse ne se lisent que dans PILIQI.</p></div></div><div><figure class="shot " style="--dc:12.109;--ds:12.031;--mc:62.821;--ms:62.564"><a class="fr" href="../images-module-15/N15.5-fiche-repondue-clair-1280.webp" aria-label="Voir l’écran en entier : Écran d’une facture d’achat : la question du comptable et la réponse de la société"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-15/N15.5-fiche-repondue-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-15/N15.5-fiche-repondue-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-15/N15.5-fiche-repondue-sombre-1280.webp"><img src="../images-module-15/N15.5-fiche-repondue-clair-1280.webp" alt="Écran d’une facture d’achat : la question du comptable et la réponse de la société"></picture></a><figcaption>Une facture d’achat : la question du comptable et la réponse de la société.</figcaption></figure></div></div></div></section><section class="sec alt" id="echanges"><div class="wrap"><p class="eyebrow">Échanges</p><h2>Vos échanges, gardés et tracés</h2><div class="split"><div class="stack"><div class="card"><h3>Messages, demandes et dépôts</h3><p class="ph">Vos messages, ses demandes de documents, chacune avec sa date attendue, et vos dépôts se font sur « Mon cabinet » ou « Mon expert-comptable » et se gardent dix ans, même après la fin du lien ; un dépôt se retire tant qu'il n'en a rien fait.</p></div><div class="card"><h3>Identité, réglages et exports</h3><p class="ph">Votre identité légale et vos réglages fiscaux, il les lit, et chaque changement que vous y faites lui est signalé de lui-même ; chacun de ses gestes se fait à son nom, et chacun de ses exports s'inscrit à votre journal d'audit.</p></div></div><div><figure class="shot " style="--dc:17.266;--ds:17.188;--mc:93.077;--ms:92.821"><a class="fr" href="../images-module-15/E15.3-090-messages-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Messages » de « Mon cabinet »"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-15/E15.3-090-messages-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-15/E15.3-090-messages-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-15/E15.3-090-messages-sombre-1280.webp"><img src="../images-module-15/E15.3-090-messages-clair-1280.webp" alt="Écran « Messages » de « Mon cabinet »"></picture></a><figcaption>Messages de « Mon cabinet » : les échanges avec le comptable.</figcaption></figure></div></div></div></section><section class="sec" id="fin"><div class="wrap"><p class="eyebrow">Fin du lien</p><h2>La fin du lien</h2><div class="split"><div class="stack"><div class="card"><p class="ph">Vous mettez fin au lien quand vous voulez : l'accès s'arrête aussitôt, et vous gardez vos pièces, votre comptabilité tenue dans PILIQI, les livrables remis, les CA3 déposées pour vous et la copie de vos échanges.</p></div></div><div><figure class="shot " style="--dc:15.469;--ds:15.391;--mc:88.205;--ms:87.949"><a class="fr" href="../images-module-13/E13.2-fin-du-lien-clair-1280.webp" aria-label="Voir l’écran en entier : Écran « Cabinet comptable » : fin du lien et ce que chacun garde"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="../images-module-13/E13.2-fin-du-lien-sombre-390.webp"><source media="(max-width: 640px)" srcset="../images-module-13/E13.2-fin-du-lien-clair-390.webp"><source media="(prefers-color-scheme: dark)" srcset="../images-module-13/E13.2-fin-du-lien-sombre-1280.webp"><img src="../images-module-13/E13.2-fin-du-lien-clair-1280.webp" alt="Écran « Cabinet comptable » : fin du lien et ce que chacun garde"></picture></a><figcaption>La fin du lien : ce que chacun garde.</figcaption></figure></div></div></div></section><section class="cta"><div class="wrap"><h2>Essayez PILIQI sans inscription.</h2><div class="btns"><a class="btn p" href="../../maquette/piliqi-demo-publique.html">Essayer la démonstration</a><a class="btn" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a></div></div></section></main><footer class="pied"><div class="wrap"><div class="cols"><div><h2>Pages du site</h2><ul><li><a href="SP7-securite-et-donnees.html">Sécurité et données</a></li><li><a href="SP13-avec-votre-comptable.html" aria-current="page">Avec votre comptable</a></li><li><a href="SP9-commencer.html">Commencer</a></li><li><a href="SP10-aide-et-contact.html">Aide et contact</a></li><li><a href="SP11-demonstration.html">Démonstration</a></li><li><a href="SP12-etat-du-service.html">État du service</a></li></ul></div><div><h2>Pages légales</h2><ul><li><a href="../images-module-2b/N9-mentions-legales.html">Mentions légales</a></li><li><a href="../images-module-2b/N10-politique-de-confidentialite.html">Politique de confidentialité</a></li><li><a href="../images-module-2b/N11-conditions-generales.html">Conditions générales</a></li><li><a href="../images-module-2b/N12-cookies-et-traceurs.html">Cookies et traceurs</a></li></ul></div></div><div class="loi2"><p>Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.</p><p>Fondé sur les lois en vigueur, suivies à leur date.</p><p class="petit">Texte à jour au 14/12/2026.</p></div></div></footer><aside aria-label="Annotation de maquette" class="annotation"><p class="annotation__titre"><svg aria-hidden="true" class="i" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="16"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"></path></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li><b>Idée 191</b> · Contenu · <code>cabinets.md</code> l. 64, 68, 15, 16 · titre « Votre expert-comptable travaille dans PILIQI, avec vous. », en haut de la page</li><li><b>Idée 192</b> · Contenu · <code>cabinets.md</code> l. 79, 96 · section « Le lier, et choisir ce qu’il voit »</li><li><b>Idée 193</b> · Contenu · <code>cabinets.md</code> l. 84, 86, 39, 20 · section « Le lier, et choisir ce qu’il voit »</li><li><b>Idée 194</b> · Contenu · <code>cabinets.md</code> l. 25, 38, 20 ; <code>isolation-cabinets.md</code> l. 24 · section « Ce qu’il lit, ce qu’il ne voit pas »</li><li><b>Idée 195</b> · Contenu · <code>cabinets.md</code> l. 19, 24 · section « Ce qu’il lit, ce qu’il ne voit pas »</li><li><b>Idée 196</b> · Contenu · <code>comptabilite.md</code> l. 25, 18 ; <code>cabinets.md</code> l. 41 · section « Votre comptabilité, en temps réel »</li><li><b>Idée 197</b> · Contenu · <code>cabinets.md</code> l. 40 ; <code>production-comptable-du-cabinet.md</code> l. 32 ; <code>isolation-cabinets.md</code> l. 59 · section « Votre comptabilité, en temps réel »</li><li><b>Idée 198</b> · Contenu · <code>charges-et-tva.md</code> l. 12, 19, 45, 56, 36, 119 ; <code>tva-exigible-et-regimes.md</code> l. 33 · section « Vos charges, validées par lui »</li><li><b>Idée 199</b> · Contenu · <code>charges-et-tva.md</code> l. 93 ; <code>tva-exigible-et-regimes.md</code> l. 15 ; <code>declaration-de-tva.md</code> l. 23 ; <code>isolation-espace-de-la-societe.md</code> l. 47, 38 · section « Votre TVA, jusqu’à la déclaration », sous-titre « En temps réel »</li><li><b>Idée 200</b> · Contenu · <code>charges-et-tva.md</code> l. 109, 107 · sous-titre « Le crédit de TVA en arrivant »</li><li><b>Idée 201</b> · Contenu · <code>declaration-de-tva.md</code> l. 27, 36, 28, 53 · sous-titre « La déclaration (CA3) »</li><li><b>Idée 202</b> · Contenu · <code>cabinets.md</code> l. 25 ; <code>echanges-cabinet-client.md</code> l. 24, 18 · section « La question posée sur la pièce »</li><li><b>Idée 203</b> · Contenu · <code>echanges-cabinet-client.md</code> l. 17, 22, 25, 26 · section « Vos échanges, gardés et tracés »</li><li><b>Idée 204</b> · Contenu · <code>isolation-cabinets.md</code> l. 20 ; <code>cabinets.md</code> l. 90, 89 ; <code>emails-audit-fichiers.md</code> l. 77 · section « Vos échanges, gardés et tracés »</li><li><b>Idée 205</b> · Contenu · <code>cabinets.md</code> l. 91, 92 ; <code>echanges-cabinet-client.md</code> l. 27 · section « La fin du lien »</li><li><b>Idée 190</b> · Forme · page nouvelle (idée 206, option a), dix sections : le haut (titre, idée 191, bande du fil du comptable, deux boutons, image de « Mon cabinet »), « Le lier, et choisir ce qu’il voit », « Ce qu’il lit, ce qu’il ne voit pas », « Votre comptabilité, en temps réel », « Vos charges, validées par lui », « Votre TVA, jusqu’à la déclaration » (trois sous-titres), « La question posée sur la pièce », « Vos échanges, gardés et tracés », « La fin du lien », l’appel final ; deux phrases au plus par section ou par sous-titre ; le menu du haut garde ses cinq entrées (idée 1) ; on y vient de l’accueil, de « Ce que fait PILIQI », de la page des cabinets et du pied de chaque page · affichage seul</li><li><b>Idée 159</b> · Forme · bande courte, le fil du comptable : La pièce → Sa question → Votre réponse → « Traitée » ; La charge → Validée → La TVA du mois → La CA3 ; chaque étape mène à sa section ; sur un téléphone, en colonne, sans défilement de côté · affichage seul</li><li><b>Idée 206</b> · Question, option a, appliquée sans réponse · la page « Avec votre comptable » existe (<code>SP13-avec-votre-comptable.html</code>), reliée depuis l’accueil, « Ce que fait PILIQI », la page des cabinets et le pied de chaque page · affichage seul</li><li><b>Idée 1</b> · Forme · plan du site : la page se place après « Cabinets d’expertise comptable » ; son entrée est dans le pied commun, à côté de « Sécurité et données » ; en-tête et pied communs aux treize pages · affichage seul</li><li><b>Idée 3</b> · Forme · preuves vérifiables seulement : écrans réels, aucun chiffre de clients, aucun avis · affichage seul</li><li><b>Idée 4</b> · Forme · une chose par section, dix sections au plus, deux phrases au plus sous chaque sous-titre, date de mise à jour en haut de page · affichage seul</li><li><b>Idée 2</b> · Question, option a · bouton principal « Essayer la démonstration », « Inscrire ma société » à côté, moins visible : en haut et en bas de la page · affichage seul</li><li><b>Dessin</b> · Les titres de carte (« Vous le désignez », « Ce qu’il ne voit jamais », « La même pour vous deux »…) sont des liaisons : le texte de chaque carte est la phrase de son idée, mot pour mot ; les titres de section sont ceux de l’idée 190.</li><li><b>Dessin</b> · La page parle de « votre expert-comptable » sans nommer de cabinet ni de personne : aucun nom, aucun chiffre de clients, aucun avis.</li><li><b>Dessin</b> · Les captures numérotées de la maquette unique (<code>modeles/ecrans/</code>) portent encore l’ancien mot de vocabulaire et d’anciens bandeaux : elles ne sont pas utilisées. Chaque écran est montré par la capture de son image de module (fichiers <code>.webp</code> existants, clair, sombre et 390 px), rognée à l’affichage de sa bande d’annotation ; aucun fichier n’est refait ni retouché, et la capture s’ouvre en entier d’un clic.</li><li><b>Écran</b> · 088 « Vue d’ensemble » de « Mon cabinet » (module 15, E15.1) (idée 190) : <code>../images-module-15/E15.1-088-vue-d-ensemble</code></li><li><b>Écran</b> · 099 « Liaison et partage » (module 13, E13.1) (idée 190) : <code>../images-module-13/E13.1-liaison-et-partage-cabinet-lie</code></li><li><b>Écran</b> · « Ventes et achats », mois par mois (module 14, N14.1) (idée 190) : <code>../images-module-14/N14.1-ventes-et-achats-mois-par-mois</code></li><li><b>Écran</b> · « Écritures » (module 11, N11.2) (idée 190) : <code>../images-module-11/N11.2-ecritures</code></li><li><b>Écran</b> · 080 « Charges » de l’expert-comptable déclaré (module 14, E14.1) (idée 190) : <code>../images-module-14/E14.1-charges-expert-comptable</code></li><li><b>Écran</b> · 081 « TVA » en attente de l’accord (module 17, E17.1) (idée 190) : <code>../images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord</code></li><li><b>Écran</b> · Facture d’achat répondue (module 15, N15.5) (idée 190) : <code>../images-module-15/N15.5-fiche-repondue</code></li><li><b>Écran</b> · 090 « Messages » de « Mon cabinet » (module 15, E15.3) (idée 190) : <code>../images-module-15/E15.3-090-messages</code></li><li><b>Écran</b> · 103 « Cabinet comptable », fin du lien (module 13, E13.2) (idée 190) : <code>../images-module-13/E13.2-fin-du-lien</code></li><li><b>Idée 190</b> · Forme · pied commun de la page : le lien « Avec votre comptable » à côté de « Sécurité et données » (idée 206, option a) ; le menu du haut garde ses cinq entrées et le lien des cabinets (idée 1) · affichage seul</li><li><b>Idée 157</b> · Forme · pied commun : « Fondé sur les lois en vigueur, suivies à leur date. »</li></ul></aside></body></html>

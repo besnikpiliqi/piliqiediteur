@@ -1,0 +1,30 @@
+# Lot DG-2 · accueil de Paul R. et membres du cabinet (14/12/2026)
+
+Huit pages de l'espace du cabinet : six corrigées à leur place (écrans de l'espace du cabinet, modernisés), quatre images WebP recapturées chacune (nom de capture `DG-2`), et deux copies de `images-module-26b` recopiées (`cp`) depuis leur source une fois celle-ci corrigée et capturée, HTML identique (`cmp`), quatre WebP copiées sous leur nom, sans recapture. Aucun fichier `depart-*` créé ni touché.
+
+## Ce qui est appliqué
+
+- L'accueil de Paul R. (chef de mission) prend la tuile et la carte « À faire » de `R15.2-a-faire-borne-au-role` (même compte, même jour : vendredi 3 décembre 2027) : 30 entrées, dont 5 urgentes, sans la DSN, qui va au gestionnaire de paie et au signataire du dossier (`cabinets.md` l. 67 ; `echanges-cabinet-client.md` l. 23 ; `tableau-de-bord.md` l. 22, l. 23, l. 31 et l. 51 ; `equipe-du-cabinet.md` l. 40).
+- Sarah V. est gestionnaire de paie de 0427, 0641, 0655 et 0702 : « Gestionnaire de paie 4 dossiers » sur les pages de Claire D., et une ligne pour elle sur la vue d'Inès B., qui compte désormais 5 membres (`donnees-fixes-des-images.md` l. 66 ; `ecrans.md` l. 98 ; `nouveau-piliqi.md` l. 34).
+- Chaque changement ajoute sa ligne à la bande ; sur F18.2-R13.2, la ligne « Changé · … est à retirer » devient « Retiré · … » comme le plan le dit.
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-13 | R13.2-accueil-chef-de-mission | Paul R., membre du cabinet | à sa place, quatre images recapturées | « À faire 5 · 2 prioritaires » → « À faire 30 · 5 urgentes » (tuile) ; la carte « À faire » prend celle de R15.2-a-faire-borne-au-role (bulle d’aide, filtres Tout 30 / Urgent 5 / En attente 19 / Pour information 6, filtre par dossier, 30 lignes), sans la ligne « Déposer la DSN de novembre » ; CSS de `.carte15` et `.chips14` ajouté ; style de hauteur à 390 px (page trop haute) ; bande : Changé | cabinets.md l. 67 ; echanges-cabinet-client.md l. 23 ; tableau-de-bord.md l. 22, l. 23, l. 31 et l. 51 ; equipe-du-cabinet.md l. 40 |
+| images-module-26b | F26.22-R13.2-accueil-chef-de-mission | Paul R. | copie recopiée (HTML identique à R13.2, quatre WebP copiées) | HTML et quatre WebP de images-module-13/R13.2-accueil-chef-de-mission | cabinets.md l. 67 ; echanges-cabinet-client.md l. 23 ; tableau-de-bord.md l. 22, l. 23, l. 31 et l. 51 ; equipe-du-cabinet.md l. 40 |
+| images-module-18 | F18.2-R13.2-accueil-chef-de-mission | Paul R. | à sa place, quatre images recapturées | « À faire 5 · 2 prioritaires » → « À faire 30 · 5 urgentes » (tuile) ; la carte « À faire » prend celle de R15.2-a-faire-borne-au-role (bulle d’aide, filtres Tout 30 / Urgent 5 / En attente 19 / Pour information 6, filtre par dossier, 30 lignes), sans la ligne « Déposer la DSN de novembre » ; CSS de `.carte15` et `.chips14` ajouté ; style de hauteur à 390 px (page trop haute) ; bande : Changé ; la ligne de bande « Changé · … est à retirer » devient « Retiré · … » ; l'ancienne carte (avec « À retirer : la DSN… ») disparaît | cabinets.md l. 67 ; echanges-cabinet-client.md l. 23 ; tableau-de-bord.md l. 22, l. 23, l. 31 et l. 51 ; equipe-du-cabinet.md l. 40 |
+| images-module-13 | R13.4-membres | Claire D., propriétaire du cabinet | à sa place, quatre images recapturées | Sarah V. : « Gestionnaire de paie 1 dossier » → « 4 dossiers » ; bande : Données fixes | donnees-fixes-des-images.md l. 66 ; nouveau-piliqi.md l. 34 |
+| images-module-26b | F26.22-R13.4-membres | Claire D. | copie recopiée (HTML identique à R13.4-membres, quatre WebP copiées) | HTML et quatre WebP de images-module-13/R13.4-membres | donnees-fixes-des-images.md l. 66 ; nouveau-piliqi.md l. 34 |
+| images-module-13 | R13.4-designer-responsable | Claire D. | à sa place, quatre images recapturées | idem R13.4-membres | donnees-fixes-des-images.md l. 66 ; nouveau-piliqi.md l. 34 |
+| images-module-13 | R13.4-nouveau-membre | Claire D. | à sa place, quatre images recapturées | idem R13.4-membres | donnees-fixes-des-images.md l. 66 ; nouveau-piliqi.md l. 34 |
+| images-module-13 | R13.4-membres-vue-membre | Inès B., membre du cabinet | à sa place, quatre images recapturées | « Membres 4 » → « Membres 5 » ; ligne de Sarah V. (SV, Membre, Assistante, Gestionnaire de paie) entre Inès B. et Marc L. ; bande : Données fixes | ecrans.md l. 98 ; donnees-fixes-des-images.md l. 66 ; nouveau-piliqi.md l. 34 |
+
+Alertes de capture : aucune nouvelle. Les deux pages d'accueil étaient « trop hautes » à 390 px : le style `@media (max-width:640px){main.main{max-height:7000px;overflow:hidden}}` les coupe à 390 px seulement ; les images à 1280 px restent entières. Ligne du plan laissée telle quelle : la ligne d'échéance « DSN de novembre et cotisations sociales » et l'activité « Sarah V. a préparé la DSN » de R13.2 restent (le plan ne retire que la ligne de l'« À faire »).
+
+## Ajout de Claude après le lot (14/12/2026)
+
+R13.2-accueil-chef-de-mission et F18.2-R13.2-accueil-chef-de-mission (Paul R., chef de mission de 0427) perdent l'échéance « DSN de novembre et cotisations sociales » (15/12, 13 463 €) et l'activité de Sarah V. sur la DSN : le chef de mission ne lit ni la paie ni la DSN, que lisent seuls le gestionnaire de paie et le signataire (equipe-du-cabinet.md l. 40 ; isolation-cabinets.md l. 28 ; tableau-de-bord.md l. 51). La tuile « Échéances des 20 jours » passe de 24 à 23 et de 81 858 € à 68 395 €. Sur F18.2-R13.2, les deux lignes « Changé » sur cette DSN et cette activité sont remplacées par la ligne « Retiré ». R13.2 : hauteur à 390 px limitée à 6600 px. F26.22-R13.2 recopiée (cmp identique, quatre WebP copiées). Capture sous le nom DG-R132, sans alerte.
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-13 | R13.2-accueil-chef-de-mission | Paul R., membre du cabinet | à sa place, quatre images recapturées | Retiré : échéance DSN et activité DSN ; tuile « Échéances des 20 jours » 23 · 68 395 € | equipe-du-cabinet.md l. 40 ; isolation-cabinets.md l. 28 ; tableau-de-bord.md l. 51 |

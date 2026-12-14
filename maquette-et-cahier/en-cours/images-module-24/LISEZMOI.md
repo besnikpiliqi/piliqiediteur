@@ -398,3 +398,19 @@ Les lignes ci-dessous sont celles de la bande d’annotation de chaque page.
 - « 23 entrées » devenu « 32 entrées » (E24.11) et « 3 factures » devenu « 4 factures » (E24.7, facture de PILIQI) sont passés en « Données fixes » : ils ne changent que des exemples.
 - La pastille « Suspendue pour impayé » ou « Suspendue par l’éditeur » (E24.2) s’appuie sur `abonnements.md` l. 63 (l. 62 au commit e76f4c61, où elle a été complétée) : « la pastille et la page de la société disent laquelle ».
 - Les numéros de ligne cités ont été remis à jour sur les règles du commit df946a83 (règles de la partie 25 installées), par le texte de chaque ligne ; les pages `depart-*` restent telles qu’elles étaient.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (8 pages, dont 4 « tel qu’il est »).
+- Données fixes · SIRET 498 … 19 (numéro réel, masqué) → 004 981 270 00012, clé de Luhn recalculée (2 pages, dont 1 « tel qu’il est »).
+- Données fixes · SIRET 498 … 27 (numéro réel, masqué) → 004 981 270 00020, clé de Luhn recalculée (2 pages, dont 1 « tel qu’il est »).
+- Données fixes · code d’activité 10.71C → 10.71H (1 page).
+- Données fixes · code d’activité 47.19B (NAF rév. 2) → 47.78H (NAF 2025) (3 pages).
+- Données fixes · code d’activité 47.25Z (NAF rév. 2) → 47.25Y (NAF 2025) (2 pages).
+- Données fixes · code d’activité 47.29Z (NAF rév. 2) → 47.27H (NAF 2025) (3 pages).
+- Données fixes · code d’activité 55.10Z (NAF rév. 2) → 55.10Y (NAF 2025) (3 pages).
+- Données fixes · code d’activité 55.20Z (NAF rév. 2) → 55.20Y (NAF 2025) (3 pages).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 6 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : E24.5-creation-derniere-etape-apres-la-validation, E24.5-creation-derniere-etape-avant-la-validation, E24.5-etablissements-compte-ce-mois, E24.5-fermer-un-etablissement-fenetre, E24.5-rouvrir-un-etablissement-fenetre, R24.1-inviter-sur-piliqi-qui-paie.
+- Images · 13 pages recapturées sur 13 modifiées (44 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E24.5-creation-derniere-etape-apres-la-validation, E24.5-creation-derniere-etape-avant-la-validation, E24.5-etablissements-compte-ce-mois, E24.5-fermer-un-etablissement-fenetre, E24.5-rouvrir-un-etablissement-fenetre, R24.1-dossiers-invitations-envoyees-qui-paie, R24.1-inviter-sur-piliqi-qui-paie, R24.2-accueil-du-cabinet-espace-du-cabinet, R24.2-accueil-du-cabinet-menu-et-a-faire, depart-R24.1-dossiers-invitations-envoyees-qui-paie, depart-R24.1-inviter-sur-piliqi-qui-paie, depart-R24.2-accueil-du-cabinet-espace-du-cabinet, depart-R24.2-accueil-du-cabinet-menu-et-a-faire.
+
+- Complément du 14/12/2026 : le SIREN du Garage Lemoine (R24.1-dossiers-invitations-envoyees-qui-paie), 527 340 910 à clé fausse, devient 005 273 404, le numéro déjà donné à cette société ; ligne « Données fixes » ajoutée, page recapturée ; le départ garde l’ancien numéro.

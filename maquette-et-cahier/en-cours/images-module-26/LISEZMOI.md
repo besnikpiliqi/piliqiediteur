@@ -153,3 +153,9 @@ Les quatre pages N26.1 (espaces connectés) citaient « Q26.3, recommandation ap
 1. **F26.20** (menu du compte du panneau, deux pages) : seule correction exigée par une règle ; sans réponse, elle s’applique.
 2. **E26.1 et E26.2** (menu du compte), puis **E26.5** (une liste, par exemple Factures), **N26.5** (carte de notification) et **N26.2** (maintenance, caisse).
 3. **N26.6** (impression, sans règle) et **N26.8** (maintenances de l’éditeur).
+
+## Balayage des données du 14/12/2026
+
+- Données fixes : le SIREN de la Boulangerie des Quais, qui appartenait à une vraie entreprise, devient 004 981 270 (même remplacement que dans les parties 1 à 25), sur les pages du cabinet N26.2, N26.3, N26.4, R26.1 et R26.2 et leurs départs ; pages recapturées.
+- Données fixes : les codes-barres de `E26.5-liste-produits-telephone` commencent par 2, avec leur clé (demonstration.md l. 36), mêmes codes que dans les parties 1 à 25 ; ligne « Données fixes » ajoutée à la bande ; le départ garde ceux de la maquette vivante.
+- Les numéros cités plus haut dans ce fichier (§ « Numéros remplacés dans les listes ») le sont comme anciens numéros, remplacés.

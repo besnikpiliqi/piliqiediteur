@@ -55,3 +55,18 @@ Chaque page porte une bande d'annotation : la marque, puis une ligne par changem
 2. `R13.3-dossiers-proprietaire` et `R13.4-membres`, avec leur « Tel qu'il est ».
 3. `E13.1-liaison-et-partage-cabinet-lie` et `E13.2-cabinet-comptable-cabinet-lie-verifie` : écrans gardés, ajouts en liseré.
 4. `N13.2-equipe-du-dossier`, `N13.3-retirer-un-membre`, `N13.4-comptabilite-tenue-dans-piliqi`.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 402 … 33 (numéro réel, masqué) → 004 021 184 (1 page).
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (18 pages, dont 12 « tel qu’il est »).
+- Données fixes · SIREN 527 340 913 → 005 273 404 (1 page).
+- Données fixes · SIRET 498 … 19 (numéro réel, masqué) → 004 981 270 00012, clé de Luhn recalculée (1 page).
+- Données fixes · SIRET 498 … 27 (numéro réel, masqué) → 004 981 270 00020, clé de Luhn recalculée (1 page).
+- Données fixes · code d’activité 10.71C → 10.71H (1 page).
+- Données fixes · code d’activité 69.20Z → 69.20Y (2 pages).
+- Gardé volontairement · le code 69.20Z (NAF rév. 2) reste dans 2 pages, parce qu’elle montre exprès un code NAF rév. 2 (le répertoire en donne encore un, ou la règle cite « 69.20Y ou 69.20Z ») : R13.1-accueil-proprietaire, R13.1-accueil-sans-dossier.
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 1 page dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : R13.1-accueil-sans-dossier.
+- Images · 19 pages recapturées sur 19 modifiées (52 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R13.1-accueil-proprietaire, R13.1-accueil-sans-dossier, R13.3-dossiers-proprietaire, R13.3-inviter-limite-du-jour, R13.3-inviter-sur-piliqi, R13.3-nouveau-dossier, R13.6-journal-d-audit, depart-R13.3-dossier-lien-termine, depart-R13.3-dossiers-membre, depart-R13.3-dossiers-proprietaire, depart-R13.3-dossiers-vide, depart-R13.3-inviter-limite-du-jour, depart-R13.3-inviter-sur-piliqi, depart-R13.3-inviter-sur-piliqi-b, depart-R13.3-mettre-fin-au-lien, depart-R13.3-mettre-fin-au-lien-b, depart-R13.3-nouveau-dossier, depart-R13.6-journal-d-audit, depart-R13.6-journal-d-audit-periode-vide.
+
+- Complément du 14/12/2026 : le SIREN d’Atelier du Port (R13.3-dossiers-proprietaire), 402 118 530 à clé fausse, devient 004 021 184, le numéro déjà donné à cette société ; ligne « Données fixes » ajoutée, page recapturée.

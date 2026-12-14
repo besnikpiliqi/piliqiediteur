@@ -436,3 +436,8 @@ Les lignes ci-dessous sont celles de la bande d’annotation de chaque page.
 - `EM22.4-email-jeton-revoque`
   - Ajout : objet « Votre jeton de l’API « Ancien site » a été révoqué » ; le corps dit par qui ou pourquoi (« par le propriétaire », « compte retiré », « établissement fermé », « procédure de l’éditeur ») (api-et-webhooks.md l. 27).
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (3 pages, dont 2 « tel qu’il est »).
+- Images · 3 pages recapturées sur 3 modifiées (8 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R22.1-menu-du-cabinet-api-et-webhooks, depart-R22.1-menu-du-cabinet-api-et-webhooks, depart-R22.1-page-api-et-webhooks-du-cabinet.

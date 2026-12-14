@@ -24,10 +24,10 @@ Dates à partir du jour d’ancrage, le 03/12/2027, à l’heure de Paris. Chaqu
 |---|---|---|
 | SAS Brasserie du Quai | SIREN 006 371 298, établissements …00016 (siège), …00024, …00032 ; propriétaire qui s’inscrit : gerance.brasserie@exemple.fr | A1 à A4, L1 à L4, K1 à K4 |
 | SARL Cabinet Delmas Expertise | SIREN 002 619 419, code 69.20Z, Nantes | A2-inscription-cabinet, D5 |
-| SARL Boutique Lemoine | SIREN 007 141 930, code 47.71Z | A2-cabinet-code |
+| SARL Boutique Lemoine | SIREN 007 141 930, code 47.71Y | A2-cabinet-code |
 | SARL Atelier Roche | SIREN 009 712 415, cessée le 30/06/2027 | A2-siren-ferme |
-| Entrepreneur individuel (diffusion partielle) | SIREN 005 739 255, Rennes, code 74.10Z | A2-diffusion-partielle, L1-lien-diffusion-partielle |
-| Dr A. K. (cabinet médical) | SIREN 003 344 553, établissement …00015, code 86.21Z | L1-lien-avertissement |
+| Entrepreneur individuel (diffusion partielle) | SIREN 005 739 255, Rennes, code 74.14Y | A2-diffusion-partielle, L1-lien-diffusion-partielle |
+| Dr A. K. (cabinet médical) | SIREN 003 344 553, établissement …00015, code 86.21Y | L1-lien-avertissement |
 | SIREN inconnu | SIREN 002 772 424 (valide, absent du répertoire) | A2-siren-inconnu |
 | SARL Garage Lambert | SIREN 009 324 625 ; propriétaire J. Lambert ; code qui expire le 05/12/2027 | V4, V5, X1 |
 | SAS Librairie Vasseur | SIREN 009 214 891 ; propriétaire M. Vasseur ; second courrier déjà parti | V6 à V8 |
@@ -79,7 +79,7 @@ Le message « vérifiez vos e-mails », puis les trois dernières étapes que le
 | `A4-inscription-envoyee` · Inscription · vérifiez vos e-mails | public | Le message neutre de PILIQI, quoi que contiennent les informations saisies, et ce qui suit : le lien valable 24 heures, les établissements, le courrier recommandé. |
 | `L1-lien-aucun-etablissement` · Le lien · étape 4, aucun établissement coché | public | Le refus de continuer sans établissement : la société naît avec au moins un établissement. |
 | `L1-lien-etablissements` · Le lien · étape 4, les établissements | public | Les trois établissements actifs de Brasserie du Quai lus au répertoire : le siège et la Cave cochés, chacun avec son code et ses activités proposées d’après son code d’activité ; Traiteur du Quai décoché. |
-| `L1-lien-avertissement` · Le lien · étape 4, un avertissement du code d’activité | public | Un cabinet médical (code 86.21Z, activité exonérée de TVA) : aucune activité proposée, et l’avertissement du code d’activité, qui ne bloque rien. |
+| `L1-lien-avertissement` · Le lien · étape 4, un avertissement du code d’activité | public | Un cabinet médical (code 86.21Y, activité exonérée de TVA) : aucune activité proposée, et l’avertissement du code d’activité, qui ne bloque rien. |
 | `L2-lien-vente` · Le lien · étape 5, « Je vends moi-même ici » | public | Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu’elle ouvre et le mot de passe redemandé. |
 | `L2-lien-vente-mot-de-passe` · Le lien · étape 5, mot de passe incorrect | public | Le refus du catalogue sous le champ du mot de passe redemandé. |
 | `L3-lien-case-non-cochee` · Le lien · étape 6, la case « définitif » non cochée | public | Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. |
@@ -351,7 +351,7 @@ Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs �
 | `prop` | Cochez au moins un établissement : une société naît avec au moins un établissement. | `L1-lien-aucun-etablissement` |
 | `prop` | diffusion partielle | `L1-lien-diffusion-partielle` |
 | `prop` | Établissement non diffusé | `L1-lien-diffusion-partielle` |
-| `prop` | Rennes · 74.10Z Activités spécialisées de design : seules la commune et le code d’activité sont publics. | `L1-lien-diffusion-partielle` |
+| `prop` | Rennes · 74.14Y Autres activités spécialisées de design : seules la commune et le code d’activité sont publics. | `L1-lien-diffusion-partielle` |
 | `prop` | NIC de l’établissement | `L1-lien-diffusion-partielle`, `L1-lien-nic-refuse` |
 | `prop` | Les 5 derniers chiffres de votre SIRET. | `L1-lien-diffusion-partielle` |
 | `prop` | Adresse de l’établissement | `L1-lien-diffusion-partielle` |
@@ -760,3 +760,21 @@ Des choix de produit, chacun avec ma proposition.
 - La consigne cite `app-m1.css` (`maquette/demo/app-m1.css`, qui existe) ; les images du module 1 acceptées ne l’emploient pas (elles embarquent `app.css` à `app6.css` et `module-1.css`), et celles-ci font de même.
 - Le QR code de la double authentification est fictif (SVG en ligne, sans lien avec un compte) ; l’image le dit.
 - Les écrans de la liste de la consigne « code expiré » et « code épuisé » n’ont pas de page à eux : voir la dernière question.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIRET 006 371 298 00015 → 003 344 553 00015, clé de Luhn recalculée (1 page).
+- Données fixes · code d’activité 25.62A · Décolletage, usinage → 25.53Y · Usinage des métaux (1 page).
+- Données fixes · code d’activité 47.25Z → 47.25Y (1 page).
+- Données fixes · code d’activité 47.25Z · Commerce de détail de boissons → 47.25Y · Commerce de détail de boissons (2 pages).
+- Données fixes · code d’activité 47.71Z → 47.71Y (1 page).
+- Données fixes · code d’activité 47.71Z · Commerce de détail d’habillement → 47.71Y · Commerce de détail d’habillement (1 page).
+- Données fixes · code d’activité 56.10A → 56.11G (1 page).
+- Données fixes · code d’activité 56.10A · Restauration traditionnelle → 56.11G · Restauration traditionnelle (3 pages).
+- Données fixes · code d’activité 56.21Z · Services des traiteurs → 56.21Y · Activités de traiteur événementiel (2 pages).
+- Données fixes · code d’activité 74.10Z → 74.14Y (1 page).
+- Données fixes · code d’activité 74.10Z · Activités spécialisées de design → 74.14Y · Autres activités spécialisées de design (3 pages).
+- Données fixes · code d’activité 86.21Z → 86.21Y (3 pages).
+- Données fixes · code d’activité 86.21Z · Activité des médecins généralistes → 86.21Y · Activités de médecine générale (1 page).
+- Gardé volontairement · le code 69.20Z (NAF rév. 2) reste dans 1 page, parce qu’elle montre exprès un code NAF rév. 2 (le répertoire en donne encore un, ou la règle cite « 69.20Y ou 69.20Z ») : A2-cabinet-code.
+- Images · 8 pages recapturées sur 8 modifiées (32 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : A2-cabinet-code, A2-diffusion-partielle, A2-inscription-siren, A2-siren-ferme, L1-lien-aucun-etablissement, L1-lien-avertissement, L1-lien-diffusion-partielle, L1-lien-etablissements.

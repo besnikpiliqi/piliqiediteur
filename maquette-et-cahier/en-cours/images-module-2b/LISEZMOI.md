@@ -306,3 +306,10 @@ Ce qui ne se dessine pas, avec la référence de l’étude (3.4) :
 
 Aucun. Les écrans « Postes reconnus », « Vérification du cabinet », « Comptes », « Journal d’audit » et les autres de la maquette unique ne sont pas touchés : les profils montrent la carte « Postes reconnus » telle qu’elle est acceptée.
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code d’activité 74.10Z · Activités spécialisées de design → 74.14Y · Autres activités spécialisées de design (2 pages).
+- Données fixes · code d’activité 86.21Z → 86.21Y (1 page).
+- Données fixes · code d’activité 86.21Z · Activité des médecins généralistes → 86.21Y · Activités de médecine générale (1 page).
+- Images · 3 pages recapturées sur 3 modifiées (12 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : A2-diffusion-partielle-v2, L1-lien-avertissement-v2, L1-lien-diffusion-partielle-v2.

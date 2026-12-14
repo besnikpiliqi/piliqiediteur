@@ -299,3 +299,23 @@ Les textes écrits mot pour mot dans les règles :
 | tableau-de-bord.md | Période d’e-reporting du 11/11 au 20/11 à transmettre avant le 30/11. | N9.6-e-reporting-periode-en-retard et 1 autre(s) |
 | tableau-de-bord.md | Période d’e-reporting du 01/12 au 10/12 à transmettre avant le 20/12. | E9.8-a-faire-de-la-societe |
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 812 … 76 (numéro réel, masqué) → 008 123 473 (1 page).
+- Données fixes · SIREN 816 903 470 → 008 169 039 (1 page).
+- Données fixes · SIREN 821 … 44 (numéro réel, masqué) → 008 215 675 (1 page).
+- Données fixes · SIREN 843 … 82 (numéro réel, masqué) → 008 431 256 (1 page).
+- Données fixes · SIRET 812 … 17 (numéro réel, masqué) → 008 123 473 00012, clé de Luhn recalculée (1 page).
+- Données fixes · SIRET 816 903 470 00010 → 008 169 039 00016, clé de Luhn recalculée (1 page).
+- Données fixes · SIRET 821 … 14 (numéro réel, masqué) → 008 215 675 00011, clé de Luhn recalculée (1 page).
+- Données fixes · SIRET 843 … 14 (numéro réel, masqué) → 008 431 256 00018, clé de Luhn recalculée (1 page).
+- Données fixes · numéro de TVA FR1 … 76 (numéro réel, masqué) → FR54 008 123 473, clé recalculée (1 page).
+- Données fixes · numéro de TVA FR2 … 82 (numéro réel, masqué) → FR60 008 431 256, clé recalculée (1 page).
+- Données fixes · numéro de TVA FR4 … 44 (numéro réel, masqué) → FR16 008 215 675, clé recalculée (1 page).
+- Données fixes · numéro de TVA FR87 816 903 470 → FR79 008 169 039, clé recalculée (1 page).
+- Données fixes · code d’activité 47.42Z (NAF rév. 2) → 47.40Y (NAF 2025) (2 pages).
+- Données fixes · code d’activité 47.42Z (NAF rév. 2) → 95.10Y (NAF 2025) (2 pages).
+- Données fixes · code d’activité 47.79Z (NAF rév. 2) → 47.40Y (NAF 2025) (2 pages).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 2 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : E9.12-etablissements-adresse-de-reception, E9.12-etablissements-ceder-adresse-retiree.
+- Images · 6 pages recapturées sur 6 modifiées (24 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E9.12-etablissements-adresse-de-reception, E9.12-etablissements-ceder-adresse-retiree, N9.4-facture-recue-charge, N9.4-facture-recue-en-litige, N9.4-facture-recue-refusee, N9.4-facture-recue-sans-autorisation.

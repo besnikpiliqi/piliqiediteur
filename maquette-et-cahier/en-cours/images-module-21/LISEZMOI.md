@@ -382,3 +382,8 @@ Les lignes ci-dessous sont celles de la bande d’annotation de chaque page.
 - `EM21.4-email-attestation-de-depart`
   - Ajout : objet « Votre attestation de départ » ; le lien, désigné par l’uuid de l’attestation, est valable 30 jours (donnees-personnelles.md l. 47).
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (2 pages, dont 1 « tel qu’il est »).
+- Images · 2 pages recapturées sur 2 modifiées (6 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R21.1-menu-du-cabinet-donnees-personnelles, depart-R21.1-menu-du-cabinet-donnees-personnelles.

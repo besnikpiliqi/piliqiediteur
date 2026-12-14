@@ -464,7 +464,7 @@ Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
 | Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d’après les débits » s’imprime sur vos factures | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
 | Entreprise | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
 | Type de société | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
-| 95.12Z · Réparation d’équipements de communication | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
+| 95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
 | Code d’activité de l’établissement | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
 | Revente d’articles · Objets d’occasion | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
 | Activités cochées | `E3.3-la-societe-depuis-debits-type-et-activite`, `E3.3-la-societe-saint-martin-tgca` |
@@ -519,3 +519,10 @@ Décisions de l’éditeur du 13/12/2026 appliquées à ce dossier.
 | Pour information | `E3.13-a-traiter-changement-de-reglage-fiscal` |
 | Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 | `E3.13-a-traiter-changement-de-reglage-fiscal` |
 | Au réel normal seulement, sans valeur par défaut. | `F3.1-parametres-fiscaux-cinq-regimes-et-rythme` |
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code d’activité 47.29Z · Autres commerces de détail alimentaires en etablissement spécialisé → 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a. (2 pages).
+- Données fixes · code d’activité 69.20Z → 69.20Y (1 page).
+- Données fixes · code d’activité 95.12Z · Réparation d’équipements de communication → 95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication (3 pages).
+- Images · 5 pages recapturées sur 5 modifiées (20 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E3.11-dossier-fiche-fiscalite-reglages-de-la-societe, E3.3-la-societe-depuis-debits-type-et-activite, E3.3-la-societe-saint-martin-tgca, E3.5-menu-du-cabinet-version-des-regles, F3.15-dossier-fiche-echeance-vers-le.

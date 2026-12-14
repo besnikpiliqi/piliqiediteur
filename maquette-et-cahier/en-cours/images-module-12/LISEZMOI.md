@@ -240,3 +240,19 @@ Décisions suivies : écrans de la maquette unique (021, 039, 077…) gardés te
 - L'image de départ du bon à 390 px déborde (largeur 412) : c'est le défaut de la maquette vivante, gardé tel quel.
 
 **Textes écrits par moi, à relire** : « Le rachat à un entrepreneur individuel ou à une personne morale s'inscrit sur sa facture d'achat, qui reste la pièce du prix. » ; l'aide de la facture (« … Elle reste la pièce du prix ; le livre porte aussi l'identité de la personne qui vend, celle de son représentant présent pour une personne morale, avec sa pièce d'identité. ») ; « Données gardées dix ans après l'inscription, jour pour jour, puis effacées ; votre cabinet ne les voit pas. » ; les puces réécrites de « Qui fait quoi, selon la loi » ; « Recopier la description sur toutes les lignes » et la phrase sur les vingt objets ; « Signature du père, de la mère ou du tuteur » ; l'exemple « 15/03/2037 » du bloc.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code-barres 3711884002828 → 2711884002827, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3711951113304 → 2711951113302, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3711952099042 → 2711952099049, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712018223780 → 2712018223781, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712019209518 → 2712019209517, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712086319994 → 2712086319997, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3713831339465 → 2713831339468, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3713898449941 → 2713898449940, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3714165906107 → 2714165906104, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3714233016583 → 2714233016582, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code d’activité 47.42Z → 47.40Y (1 page).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 2 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : E12.6-limites-occasion, F12.9-liste-des-produits.
+- Images · 2 pages recapturées sur 2 modifiées (8 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E12.6-limites-occasion, F12.9-liste-des-produits.

@@ -269,3 +269,22 @@ Les textes écrits mot pour mot dans les règles :
 | prix-et-tva-des-achats.md | PILIQI accepte ces montants sans rien demander jusqu’à 0,02 € d’écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA. | E5.5-totaux-par-taux |
 | prix-et-tva.md | Arrondi au-dessus : le prix le plus proche serait sous votre prix d’achat. | E5.9-essai-arrondi-au-dessus |
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code-barres 3711884002828 → 2711884002827, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3711951113304 → 2711951113302, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3711952099042 → 2711952099049, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3712018223780 → 2712018223781, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3712019209518 → 2712019209517, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3712086319420 → 2712086319423, préfixe 2 des usages restreints et clé recalculée (2 pages).
+- Données fixes · code-barres 3712086319581 → 2712086319584, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712086319703 → 2712086319706, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712086319987 → 2712086319980, préfixe 2 des usages restreints et clé recalculée (2 pages).
+- Données fixes · code-barres 3712086319994 → 2712086319997, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3713831339465 → 2713831339468, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3713898449941 → 2713898449940, préfixe 2 des usages restreints et clé recalculée (8 pages).
+- Données fixes · code-barres 3714000000015 → 2714000000011, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3714165906107 → 2714165906104, préfixe 2 des usages restreints et clé recalculée (19 pages).
+- Données fixes · code-barres 3714233016583 → 2714233016582, préfixe 2 des usages restreints et clé recalculée (9 pages).
+- Images · 26 pages recapturées sur 26 modifiées (104 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E5.1-liste-produits, E5.1-liste-produits-archives, E5.1-liste-produits-lecture-seule, E5.1-liste-produits-menu-ouvert, E5.1-liste-produits-sans-valeur, E5.2-fiche-produit-achats, E5.2-fiche-produit-mouvements, E5.2-fiche-produit-prix, E5.2-fiche-produit-prix-a-revoir, E5.2-fiche-produit-sans-valeur, E5.3-modification-produit, E5.3-modification-produit-denree, E5.3-modification-produit-sous-le-seuil, E5.5-code-barres, E5.5-creer-produit, E5.5-creer-produit-prix-impose, F5.1-liste-nouvel-article-fabrique, F5.1-modification-sans-suivi-de-stock, F5.13-stock-actuel-fiche, F5.2-fournisseur-en-lecture-seule, F5.4-code-barres-avertissement, F5.9-mouvements-grand-livre, N5.1-modification-article-fabrique, N5.8-etat-du-stock, N5.8-etat-du-stock-aucun-stock, N5.8-etat-du-stock-date-a-venir.

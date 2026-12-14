@@ -79,3 +79,10 @@ Chaque page porte une bande d'annotation : la marque, puis une ligne par changem
 4. `E16.1-comptabilite-tenue-par-mon-cabinet` (écran gardé, ajouts en liseré) et `F16.11-…`.
 5. `Q16.1-tenue-hors-de-piliqi-d-un-client-lie` et `Q16.2-tuiles-et-graphique-de-la-synthese` : les deux questions ouvertes.
 6. `F16.17-cloture-compte-4711-et-etats` (la case « Je clôture sans état de rapprochement justifié… »).
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code d’activité 43.32A · Travaux de menuiserie bois et PVC → 43.32G · Travaux de menuiserie bois et PVC (1 page).
+- Données fixes · code d’activité 47.79Z · Commerce de détail de biens d’occasion en établissement → 47.79H · Commerce de détail d’autres biens d’occasion (1 page).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 2 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : R16.2-fiche-chef-de-mission, R16.2-fiche-collaboratrice.
+- Images · 2 pages recapturées sur 2 modifiées (8 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R16.2-fiche-chef-de-mission, R16.2-fiche-collaboratrice.

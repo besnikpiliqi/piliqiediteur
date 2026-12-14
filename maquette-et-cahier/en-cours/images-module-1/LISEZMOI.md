@@ -44,7 +44,7 @@ Toutes acceptées par l'éditeur le 08/12/2026 (`ecrans.md`) : la fiche d'un ét
 | Écran | Ce qui change |
 |---|---|
 | `A-etablissements` | Les cinq établissements de `m01.js` au lieu de six inventés. Les chiffres deviennent : Ouverts 4 sur 5, Fermés 1, Territoires 5 dont 3 sans TVA, Répertoire Sirene 4 sur 4. Gustavia est fermé le 24/10/2027. Le menu « ⋯ » est ouvert sur Fort-de-France, puisque Atelier Ferrand n'existe plus. |
-| `A-creation-etape-1` | Les tuiles libres du répertoire sont Cave Ferrand · Terreaux (…00038, 47.25Z, Lyon 1er, 69381), choisie, et Cayenne (…00053, 47.29Z, 97302). « Déjà dans PILIQI » liste LYO, FDF, MAR, GUS et SPM. |
+| `A-creation-etape-1` | Les tuiles libres du répertoire sont Cave Ferrand · Terreaux (…00038, 47.25Y, Lyon 1er, 69381), choisie, et Cayenne (…00053, 47.27H, 97302). « Déjà dans PILIQI » liste LYO, FDF, MAR, GUS et SPM. |
 | `A-creation` | Le rappel de Cave Ferrand avec son nouveau SIRET. |
 | `B-equipe` | L'équipe de Lyon dans `m01.js` : M. Joseph, responsable, avec « + Télécharger les documents » ; D. Roux, vendeur, 17 sur 51, dont le mot de passe est encore son identifiant ; A. Vidal, observateur, 8 sur 51. Le propriétaire ne vend pas à Lyon : l'interrupteur est éteint et « Caisse » n'est pas au menu. Le menu « ⋯ » de D. Roux est ouvert. |
 
@@ -250,3 +250,15 @@ Deux écrans sur la fiche d'un établissement (même dessin que `A-modification`
 6. `m01.js` ne donne aucun code de commune à ses établissements, alors que le territoire se lit au code de commune. Ces images prennent ceux de l'INSEE : Lyon 3e 69383, Fort-de-France 97209, Marigot 97801, Gustavia 97701, Saint-Pierre 97502 (et Lyon 1er 69381, Cayenne 97302 pour les tuiles Sirene).
 7. Le catalogue `messages-fr.json` n'a de message ni pour décocher « Je vends moi-même ici » caisse ouverte (C1), ni pour le déclencheur `etablissements_activite_gardee_par_ses_documents` (C3). Les deux textes de ces images sont des propositions.
 8. Le répertoire Sirene simulé doit connaître les établissements libres que montre la création, Cave Ferrand …00038 et Cayenne …00053, ou les images changent.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code d’activité 47.19B (NAF rév. 2) → 47.78H (NAF 2025) (1 page).
+- Données fixes · code d’activité 47.25Z → 47.25Y (8 pages).
+- Données fixes · code d’activité 47.25Z (NAF rév. 2) → 47.25Y (NAF 2025) (3 pages).
+- Données fixes · code d’activité 47.29Z → 47.27H (4 pages).
+- Données fixes · code d’activité 47.29Z (NAF rév. 2) → 47.27H (NAF 2025) (6 pages).
+- Données fixes · code d’activité 47.79Z (NAF rév. 2) → 47.40Y (NAF 2025) (1 page).
+- Données fixes · code d’activité 55.10Z (NAF rév. 2) → 55.10Y (NAF 2025) (1 page).
+- Données fixes · code d’activité 55.20Z (NAF rév. 2) → 55.20Y (NAF 2025) (1 page).
+- Images · 13 pages recapturées sur 13 modifiées (52 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : A-creation, A-creation-bulle, A-creation-etape-1, A-creation-etape-3, A-creation-etape-4, A-creation-guyane, A-etablissements, A-modification, A-modification-decocher-occasion, A-modification-decocher-revente, C3-refus-activite-utilisee, C4-refus-occasion-sans-revente, C5-refus-activites-administrateur.

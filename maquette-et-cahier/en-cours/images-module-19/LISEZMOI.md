@@ -16,7 +16,7 @@ Images proposées, à accepter par l'éditeur. Aucun code de PILIQI n'est écrit
 - C19.12 reste ouverte : N19.10 « Documents de la cession » est dessinée sans « État du stock au JJ/MM/AAAA » ni « Chiffres d'affaires mensuels HT » ; elle garde la valeur HT du stock sorti et le rappel de « Télécharger les documents ». Les deux documents et la phrase de la page « TVA » ne figurent que sur la page `C19.12-documents-de-la-cession-deux-documents`, marquée « Question ouverte : ne s'applique pas ; la décision de l'éditeur du 08/12/2026 s'applique en attendant ».
 - Contradictions C19.1 à C19.11 : aucune page, aucune ne change un écran.
 - Données fixes : celles de la maquette (Mobile Express, établissements de Montreuil, Vincennes, Lyon, Paris Oberkampf ; Cabinet Exemple ; Jean P., Cabinet Voisin). Date de référence : vendredi 3 décembre 2027. Les fiches (CMP-MTR-2027-0001 à 0002, CAS-MTR-2027-0001 à 0005, TRF-MTR-2027-0001), les écarts, les valeurs et la TVA à reverser sont fictifs et exacts au centime (coût moyen à quatre décimales, TVA d'une ligne arrondie une seule fois). Le total du stock de Montreuil est 7 696,74 €. Premier inventaire complet daté du 14/01/2027, après l'inventaire d'ouverture validé le 12/01/2027.
-- Codes-barres : 9 des 10 codes-barres de la maquette ont une clé EAN-13 fausse ; les pages de cette partie les corrigent (ex. 3713831339465 devient 3713831339467). Les images « Tel qu'il est » gardent les anciens.
+- Codes-barres : 9 des 10 codes-barres de la maquette ont une clé EAN-13 fausse ; les pages de cette partie les corrigent (ex. 2713831339468 devient 2713831339468). Les images « Tel qu'il est » gardent les anciens.
 - Aucun écran d'un établissement n'en nomme un autre (transfert : « Vers un autre établissement de la société », « Reçu d'un autre établissement de la société ») ; seul l'espace de la société nomme ses établissements. Aucune pièce d'identité, aucun domicile ni numéro de série chez le cabinet ; une ligne ne se désigne jamais par son `id`.
 - Alertes de la capture : les contrastes un peu faibles (puces « Stock bas », « Validé », « En attente », « proposé », date sombre du tableau de bord), le texte coupé de 1 à 2 px de `fi-ta`, la bulle d'aide hors écran à 390 px et le bouton « Télécharger en CSV » de l'expert-comptable viennent des pages de départ des parties 5, 7, 11 et 14, que ces pages gardent telles quelles.
 
@@ -38,3 +38,25 @@ Séries CMP-, CAS-, TRF- ; « Association Solidarité 93 » ; chiffres de la ces
 ## Non dessiné
 
 Refus d'import « pas un texte » et « antivirus » (même fenêtre que N4.7 / E19.11) ; l'entrée d'import dans le menu « ⋯ » après la première vente ; le bloc « Stock négatif » de la validation d'un comptage ; la variante « sans stock » de la fenêtre de cession (E19.9) ; la page « TVA » du mois seule.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code-barres 3700045678116 → 2700045678117, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3700045678284 → 2700045678285, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3700045678901 → 2700045678902, préfixe 2 des usages restreints et clé recalculée (2 pages).
+- Données fixes · code-barres 3711884002826 → 2711884002827, préfixe 2 des usages restreints et clé recalculée (9 pages).
+- Données fixes · code-barres 3711951113301 → 2711951113302, préfixe 2 des usages restreints et clé recalculée (9 pages).
+- Données fixes · code-barres 3711952099048 → 2711952099049, préfixe 2 des usages restreints et clé recalculée (12 pages).
+- Données fixes · code-barres 3712018223780 → 2712018223781, préfixe 2 des usages restreints et clé recalculée (11 pages).
+- Données fixes · code-barres 3712019209516 → 2712019209517, préfixe 2 des usages restreints et clé recalculée (10 pages).
+- Données fixes · code-barres 3712086319996 → 2712086319997, préfixe 2 des usages restreints et clé recalculée (10 pages).
+- Données fixes · code-barres 3713831339465 → 2713831339468, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3713831339467 → 2713831339468, préfixe 2 des usages restreints et clé recalculée (13 pages).
+- Données fixes · code-barres 3713898449949 → 2713898449940, préfixe 2 des usages restreints et clé recalculée (10 pages).
+- Données fixes · code-barres 3714165906103 → 2714165906104, préfixe 2 des usages restreints et clé recalculée (16 pages).
+- Données fixes · code-barres 3714233016581 → 2714233016582, préfixe 2 des usages restreints et clé recalculée (12 pages).
+- Données fixes · code d’activité 47.42Z (NAF rév. 2) → 47.40Y (NAF 2025) (9 pages).
+- Données fixes · code d’activité 47.42Z (NAF rév. 2) → 95.10Y (NAF 2025) (9 pages).
+- Données fixes · code d’activité 47.79Z (NAF rév. 2) → 47.40Y (NAF 2025) (9 pages).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 14 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : E19.1-produits, E19.1-produits-aucun-inventaire, E19.1-produits-lecture-seule, E19.1-produits-menu-ouvert, E19.1-produits-sans-valeur, E19.10-bandeau-cession-en-cours, E19.10-carte-cedee, E19.10-carte-cession-en-cours, E19.12-etat-du-stock, E19.12-etat-du-stock-aucun-inventaire, E19.12-etat-du-stock-par-categorie, E19.9-ceder-dernier-etablissement, E19.9-ceder-etablissement, F19.1-ceder-etablissement-champs.
+- Images · 28 pages recapturées sur 28 modifiées (112 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : C19.12-documents-de-la-cession-deux-documents, E19.1-produits, E19.1-produits-aucun-inventaire, E19.1-produits-lecture-seule, E19.1-produits-menu-ouvert, E19.1-produits-sans-valeur, E19.10-bandeau-cession-en-cours, E19.10-carte-cedee, E19.10-carte-cession-en-cours, E19.12-etat-du-stock, E19.12-etat-du-stock-aucun-inventaire, E19.12-etat-du-stock-par-categorie, E19.2-fiche-produit-mouvements, E19.2-fiche-produit-sans-valeur, E19.3-modification-produit, E19.3-modification-produit-unite-changee, E19.9-ceder-dernier-etablissement, E19.9-ceder-etablissement, F19.1-ceder-etablissement-champs, F19.2-stock-actuel-fiche, N19.10-documents-de-la-cession, N19.10-documents-de-la-cession-en-cours, N19.10-documents-de-la-cession-sans-stock, N19.2-fiche-comptage-code-barres-inconnu, N19.5-feuille-de-comptage, N19.5-feuille-de-comptage-avec-livre, N19.7-import-inventaire-apercu, N19.9-entree-transfert-produit-inconnu.

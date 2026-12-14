@@ -57,3 +57,8 @@ Chaque page porte une bande d'annotation : la marque, puis une ligne par changem
 2. Les corrections F15.7 (l'administrateur ne fait que lire) et F15.11.
 3. `N15.3-repondre-refus-fichiers` et `N15.3-repondre-photos` (D3).
 4. `N15.5-fiche-de-la-piece` : la question du comptable dans le panneau de l'établissement, sans jamais nommer le cabinet.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (3 pages, dont 2 « tel qu’il est »).
+- Images · 3 pages recapturées sur 3 modifiées (8 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : R15.2-a-faire-du-cabinet, depart-R15.2-a-faire-borne-au-role, depart-R15.2-a-faire-du-cabinet.

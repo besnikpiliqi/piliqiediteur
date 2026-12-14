@@ -68,3 +68,8 @@ Gestes dont la fenêtre ou l'écran n'était dessiné nulle part. Chaque état e
 ## Vérifications
 
 Les 24 pages ont été contrôlées à 390 px, en clair et en sombre : pas de défilement latéral, rien de coupé, contrastes lisibles, aucun appel extérieur, aucun script, police Inter chargée. Le seul point signalé par l'outil de contrôle à 390 px est le texte des bulles « i » fermées, qui n'est pas peint.
+
+## Balayage des données du 14/12/2026
+
+- Gardé volontairement · le code 69.20Z (NAF rév. 2) reste dans 1 page, parce qu’elle montre exprès un code NAF rév. 2 (le répertoire en donne encore un, ou la règle cite « 69.20Y ou 69.20Z ») : VC1-verification-cabinet-v2.
+- Images · 1 page recapturée sur 1 modifiée (4 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : VC1-verification-cabinet-v2.

@@ -40,7 +40,7 @@ Celles de la maquette unique et du module 2 (jour d’ancrage : 03/12/2027), plu
 | Propriété transmise (A22) | C. Marchand, propriétaire de la SAS Brasserie du Quai depuis le 09/12/2027 ; code saisi par É. Garnier le 06/12/2027 | VS3 |
 | Adresses | toutes en `@exemple.fr` (aucune n’est affichée dans ce module) | — |
 
-SIREN utilisés, tous passant la clé de Luhn (calcul fait) : 009 900 119 (Cabinet Exemple), 006 371 298 (Brasserie du Quai), 009 324 625 (Garage Lambert), 009 214 891 (Librairie Vasseur) ; SIRET 006 371 298 00016 et 006 371 298 00024 (déjà dans V2). **SIREN corrigé** : « 812 345 678 » (image acceptée 211, F6) ne passe pas la clé ; il n’apparaît plus que cité dans l’annotation de VC1. « 512 846 391 » de l’image 104 n’est plus montré : V2 à V8 la remplacent, et VS1 à VS3 partent de V2 à V8.
+SIREN utilisés, tous passant la clé de Luhn (calcul fait) : 009 900 119 (Cabinet Exemple), 006 371 298 (Brasserie du Quai), 009 324 625 (Garage Lambert), 009 214 891 (Librairie Vasseur) ; SIRET 006 371 298 00016 et 006 371 298 00024 (déjà dans V2). **SIREN corrigé** : celui de l’image acceptée 211 (F6) ne passe pas la clé ; il n’est plus montré, et l’annotation de VC1 ne le cite plus. « 512 846 391 » de l’image 104 n’est plus montré : V2 à V8 la remplacent, et VS1 à VS3 partent de V2 à V8.
 
 ## Les écrans
 
@@ -188,3 +188,9 @@ Les textes entre guillemets des écrans sont ceux de l’étude `etudes/partie-0
 - Le SIREN de chaque écran a été vérifié par le calcul de la clé de Luhn (voir plus haut).
 - Quelques captures de chaque famille ont été relues à l’œil : annotation, cadres, cartes de téléphone, fenêtres, mode sombre.
 
+
+## Balayage des données du 14/12/2026
+
+- Gardé volontairement · le code 69.20Z (NAF rév. 2) reste dans 1 page, parce qu’elle montre exprès un code NAF rév. 2 (le répertoire en donne encore un, ou la règle cite « 69.20Y ou 69.20Z ») : VC1-verification-cabinet-v2.
+- Bande · les quatre lignes F6 (VC1, VC1 v2, index, ce fichier) qui citaient en exemple un SIREN à la clé fausse sans le numéro de la table sont réécrites sans le numéro : le remplacer par un SIREN valide aurait fait dire à la ligne que ce numéro-là échoue au contrôle de la clé.
+- Images · 1 page recapturée sur 1 modifiée (4 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : VC1-verification-cabinet-v2.

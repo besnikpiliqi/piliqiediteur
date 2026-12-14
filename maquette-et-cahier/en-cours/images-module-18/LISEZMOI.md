@@ -70,3 +70,11 @@ Les images d'origine ne sont pas modifiées : chaque correction est une copie de
 - Cohérences illustratives : 0633 a des dividendes dans l'« À faire » du juriste et une lettre sans juridique sur une autre page ; 0512 a un partage « juridique » fermé sur une page et une distribution notée sur une autre ; chaque page est marquée « état illustratif ».
 - « solde estimé −697 € » (Troc) est un excédent d'acomptes, non une somme due : le libellé est à relire.
 - Les libellés des entrées de menu « Rémunérations », « Associés et dividendes » et « Échanges » ajoutés au menu de l'expert-comptable déclaré.
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · SIREN 498 … 53 (numéro réel, masqué) → 004 981 270 (4 pages, dont 2 « tel qu’il est »).
+- Données fixes · code d’activité 43.32A · Travaux de menuiserie bois et PVC → 43.32G · Travaux de menuiserie bois et PVC (1 page).
+- Données fixes · code d’activité 47.79Z · Commerce de détail de biens d’occasion en établissement → 47.79H · Commerce de détail d’autres biens d’occasion (1 page).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 2 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : F18.2-R16.2-fiche-chef-de-mission, F18.2-R16.2-fiche-collaboratrice.
+- Images · 6 pages recapturées sur 6 modifiées (20 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : F18.2-R13.1-accueil-proprietaire, F18.2-R15.2-a-faire-du-cabinet, F18.2-R16.2-fiche-chef-de-mission, F18.2-R16.2-fiche-collaboratrice, depart-F18.2-R13.1-accueil-proprietaire, depart-F18.2-R15.2-a-faire-du-cabinet.

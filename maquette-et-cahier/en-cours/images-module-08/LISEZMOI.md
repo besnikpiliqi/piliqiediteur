@@ -361,3 +361,9 @@ Les textes écrits mot pour mot dans les règles :
 | tableau-de-bord.md | État de la taxe de séjour à établir avant le 10/12. | E8.10-tableau-de-bord-hebergement |
 | tableau-de-bord.md | Dépôt de garantie à rendre : contrat clos le 15/11. | E8.10-tableau-de-bord-location et 2 autre(s) |
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code d’activité 55.10Z → 55.10Y (4 pages).
+- Données fixes · code d’activité 68.20A → 68.20G (1 page).
+- Images · 4 pages recapturées sur 4 modifiées (16 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : E8.8-creation-code-68-20-logements, E8.8-creation-limites-connues, E8.8-creation-premier-hebergement, F8.2-creation-code-55-restauration.

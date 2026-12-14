@@ -189,3 +189,10 @@ Les lignes ci-dessous sont celles de la bande d’annotation de chaque page.
 - `F20b.4-N3.1-regime-de-tva-simplifie-agricole-justificatif`
   - Changé : « Facultatif · PDF, JPG ou PNG · gardée dix ans, lisible dans l’historique » devient « Facultatif · PDF, JPEG, PNG ou photo d’iPhone · gardée dix ans, lisible dans l’historique » : la pièce d’un réglage est « contrôlée et gardée dix ans comme tout fichier reçu » (tva-exigible-et-regimes.md l. 75), et pour tout fichier reçu un HEIC s’accepte, gardé avec sa copie en JPEG (emails-audit-fichiers.md l. 74 ; emails-audit-fichiers.md l. 82).
 
+
+## Balayage des données du 14/12/2026
+
+- Données fixes · code-barres 3712086319420 → 2712086319423, préfixe 2 des usages restreints et clé recalculée (1 page).
+- Données fixes · code-barres 3712086319987 → 2712086319980, préfixe 2 des usages restreints et clé recalculée (2 pages).
+- Bande · une ligne « Données fixes » ajoutée dans la liste des changements de 3 pages dont les numéros ou les codes diffèrent maintenant de ceux de leur page « tel qu’il est » : F20b.2-E5.5-code-barres-piece, F20b.2-E5.5-creer-produit-piece, F20b.2-E5.5-creer-produit-prix-impose-piece.
+- Images · 3 pages recapturées sur 3 modifiées (12 images, mêmes variantes qu’avant : clair et sombre à 1 280 et à 390 px, clair seul pour les pages « tel qu’il est », WebP sans perte, mêmes noms) : F20b.2-E5.5-code-barres-piece, F20b.2-E5.5-creer-produit-piece, F20b.2-E5.5-creer-produit-prix-impose-piece.

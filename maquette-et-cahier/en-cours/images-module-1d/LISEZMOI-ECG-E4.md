@@ -1,0 +1,14 @@
+# LISEZMOI du lot ECG-E4 : pages à part nouvelles
+
+14/12/2026. 6 pages à part nouvelles, copies de pages acceptées ou de la maquette unique, corrigées dans `images-module-1d`. La page d’origine ne change pas : c’est elle, « Tel qu’il est » ; aucune page `depart-…` n’est créée (décision QM28, option a). Chaque page à part a ses quatre images WebP (`-clair-1280`, `-clair-390`, `-sombre-1280`, `-sombre-390`), capturées sous le nom ECG-E4. Chaque bande porte « Correction proposée » (elle s’applique, sauf si vous dites non) et « Données fixes » (ligne de `donnees-fixes-des-images.md` ou `m01.js`).
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-2 | D5-2fa-obligatoire | L. Garnier, Membre du cabinet | Page à part nouvelle (`images-module-2-D5-2fa-obligatoire`), bande créée | « Cabinet Delmas Expertise » devient « Cabinet Exemple » (en-tête et infobulle) ; la barre « Administration de la société » devient « Espace du cabinet » | donnees-fixes-des-images.md l. 66 ; comptes-et-equipe.md l. 16 ; ecrans.md l. 100 ; nouveau-piliqi.md l. 34 |
+| images-module-2b | D6-2fa-plus-de-code-cabinet | L. Garnier, Membre du cabinet (carte de la page) | Page à part nouvelle, deux lignes ajoutées à la bande existante | Dans la carte du compte, « Cabinet Delmas Expertise » devient « Cabinet Exemple » | donnees-fixes-des-images.md l. 66 ; comptes-et-equipe.md l. 16 ; nouveau-piliqi.md l. 34 |
+| images-remises-p1-p2 | PR1-postes-reconnus-responsable | M. Joseph, Responsable | Page à part nouvelle, bande créée | « Responsable de l’établissement des Halles (Lyon) » devient « Responsable de l’établissement Lyon · Les Halles » (en-tête et infobulle) | maquette/demo/fictif/m01.js l. 101 et l. 137 ; nouveau-piliqi.md l. 34 |
+| images-remises-p1-p2 | PR2-postes-reconnus-telephone-v2 | M. Joseph, Responsable | Page à part nouvelle, bande créée | Idem PR1 | idem PR1 |
+| images-module-10 | E10.3-tva-remboursement-forfaitaire-agricole | M. Brunet, Propriétaire · SAS Ferme du Val | Page à part nouvelle, deux lignes ajoutées à la bande existante | « CM C. Marchand » devient « MB M. Brunet » (avatar, nom, infobulle) | donnees-fixes-des-images.md l. 69 ; comptes-et-equipe.md l. 16 ; nouveau-piliqi.md l. 34 |
+| images-module-10 | E10.3-tva-simplifie-agricole | S. Carpentier, Propriétaire · SAS Domaine des Cèdres | Page à part nouvelle, deux lignes ajoutées à la bande existante | « CM C. Marchand » devient « SC S. Carpentier » (avatar, nom, infobulle) | donnees-fixes-des-images.md l. 70 ; comptes-et-equipe.md l. 16 ; nouveau-piliqi.md l. 34 |
+
+D5 et D6 sont des écrans sans menu latéral (carte centrée) : aucune entrée de menu à marquer. Pour les pages sans bande ou sans son style (D5, PR1, PR2), la bande et son style (`ecg-e4-annotation`, avec ses couleurs pour PR1 et PR2) sont ajoutés à la copie seulement.

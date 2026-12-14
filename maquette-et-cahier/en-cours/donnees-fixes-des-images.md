@@ -64,6 +64,10 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 | N. Bernard | SAS Atelier Morel | Administrateur de tous les établissements, sans « Paie » | celles de ses images | F21.3-E18.3, E18.3-remunerations-correction-acces, E24.2 |
 | C. Perrin | SARL Troc Multimédia | Administrateur de tous les établissements | « Paie », « Paramètres de la société », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) », « Documents : télécharger les documents par période (ZIP ou CSV) » | N18.4, F21b.1-N18.4 |
 | Paul R., Inès B., Sarah V., Marc L., L. Garnier | Cabinet Exemple | Membres du cabinet, avec les rôles de dossier de `images-module-13/R13.4-equipes-des-dossiers` (Paul R. : chef de mission, et signataire du dossier 0641 ; Sarah V. : gestionnaire de paie des dossiers 0427, 0641, 0655 et 0702) | autorisations d'établissement du cabinet : aucune | REF-12 |
+| R. Lemoine | EI Atelier Lemoine | Propriétaire | — (propriétaire) | C11.6, N11.13 |
+| B. Lacroix | SAS Librairie Vasseur | Administrateur | celles de ses images | VS1 (images-module-2c) |
+| M. Brunet | SAS Ferme du Val | Propriétaire | — (propriétaire) | E10.3-tva-remboursement-forfaitaire-agricole |
+| S. Carpentier | SAS Domaine des Cèdres | Propriétaire | — (propriétaire) | E10.3-tva-simplifie-agricole |
 
 ## Ce que ces lignes changent dans les images
 
@@ -77,4 +81,6 @@ Les images montrent aussi des comptes que la base n'a pas. Chacun garde partout 
 - Les dossiers 0427 Atelier Morel, 0641 Mobile Express, 0655 Troc Multimédia et 0702 Maison Ferrand ont la paie dans leur lettre de mission, Sarah V. en étant la gestionnaire de paie (R13.4) ; la lettre de mission de 0633 Lebrun Mobile ne la prévoit pas (R18.1-onglets-lettre-de-mission-sans-paie).
 - C. Perrin, N. Bernard et A. Roux, administrateurs de tous les établissements, voient « Mon cabinet » en lecture, jamais « Cabinet comptable » ; l'en-tête de C. Perrin est « Administrateur · SARL Troc Multimédia ».
 - SARL Troc Multimédia (Jean P.) et SAS Maison Ferrand (S. Marchetti), dossiers liés de Cabinet Exemple (R13.4), ne montrent leur expert-comptable déclaré que dans un état où elles n'ont pas de cabinet lié : aucune image ne montre à la fois l'expert-comptable déclaré et le lien avec Cabinet Exemple (`cabinets.md` l. 68).
+- T3-transmission-acceptee et VS3-verification-propriete-transmise (images-module-2c et images-remises-p1-p2) montrent l'état après une transmission de la propriété : L. Fontaine, propriétaire de SAS Mobile Express, C. Marchand, propriétaire de SAS Brasserie du Quai, N. Lebrun, propriétaire de SAS Lebrun Mobile par transmission depuis le 09/12/2027 ; toute autre image montre SAS Mobile Express et SAS Brasserie du Quai avant elle, avec leur propriétaire S. Haddad et É. Garnier (`comptes-et-equipe.md` l. 97).
+- SAS Mobile Express ne montre son expert-comptable déclaré, C. Martin, que sur C11.1 (2 images) et C11.3, dans un état où elle n'a pas de cabinet lié ; toute autre image la montre liée à Cabinet Exemple (dossier 0641, R13.4) (`cabinets.md` l. 68).
 - Les tests arrêtés de la maquette (`tests/auts.js`, `tests/gestes-montres.js`, `tests/livre.js`, `tests/occasion.js`, `tests/comptes.js`, `tests/etab-routes.js`) ne se relancent pas et ne changent pas.

@@ -714,3 +714,276 @@ Demande de l'éditeur du 14/12/2026 : la présentation dit que le logiciel est f
 - Source : décision de l'éditeur du 14/12/2026 (`nouveau-piliqi.md`) ; `prix-et-tva.md` (« tout code de fiscalité, de finances ou de TVA suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr) ») ; `CLAUDE.md`, protocole de rigueur, point 9 (« applique d'elles-mêmes, à leur date, les lois à venir déjà publiées ») ; écran accepté N3.9 « Veille et mises à jour » (« Chaque changement s'applique de lui-même à sa date. Un document déjà émis ne se recalcule jamais. ») ; écran accepté E3.4 (« sans rien installer »).
 
 **157. Forme.** L'idée 156 se lit en haut de l'accueil, juste sous l'accroche (idée 7), avant les deux boutons ; elle ouvre aussi la page « Ce que fait PILIQI », avec l'image de l'écran « Veille et mises à jour » de la société (`images-module-03/N3.9-veille-et-mises-a-jour`) et la version des règles fiscales au bas du menu ; le pied de chaque page la redit en une ligne : « Fondé sur les lois en vigueur, suivies à leur date. »
+
+## Ajout du 14/12/2026 : tout PILIQI, relié (idées 158 à 213)
+
+Décision de l'éditeur du 14/12/2026 (`nouveau-piliqi.md`) : le site présente tout ce que les sociétés font dans PILIQI, chaque fonction reliée aux autres, pour qu'elles comprennent et se convainquent ; chaque phrase reste vraie selon les règles. Les idées partent de 158, à la suite de l'idée 157 ; elles se retiennent comme les autres : sans réponse, chaque « Contenu » et chaque « Forme » est retenue, et chaque question prend son option a.
+
+Elles viennent de l'étude du 14/12/2026 : l'inventaire de ce que font la société et son comptable dans les 26 parties (185 fonctions, chacune avec sa règle et son écran accepté), et les fils qui mènent d'une fonction à la suivante (de la facture du fournisseur à la déclaration de TVA). Elles couvrent les six points de l'éditeur, le fil, et chaque fonction que le site ne disait pas, sauf l'API, absente tant que l'éditeur ne l'a pas acceptée.
+
+### Les six points de l'éditeur, au plus près de ses mots
+
+Pour chaque point : les idées qui le disent, puis, en une ligne, où un mot de l'éditeur va plus loin que les règles.
+
+1. **Le catalogue et le stock, tenus à la main ou alimentés par la plateforme agréée** : idées 162, 165, 211.
+   - Écart : « Tenus à la main » : vrai pour les services, les articles fabriqués et les clients (`catalogue.md` l. 38, l. 58, l. 74) ; un produit suivi en stock ne se crée jamais à la main, il naît d'un achat validé, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md` l. 22), et « à la main », c'est un achat saisi avec sa pièce (l. 25) ou une fiche de comptage ou de casse (l. 72).
+2. **Les factures d'achat reçues par la plateforme agréée : valider la facture enregistre ses produits d'elle-même, en un clic** : idées 163, 164.
+   - Écart : « En un clic » : deux gestes, « Importer en brouillon d'achat » (écran N9.4 ; `facture-electronique.md` l. 37) puis la validation, manuelle, après vérification (l. 39), par qui a aussi le droit de créer des produits (`achats-et-stock.md` l. 22) ; seulement pour une facture de marchandises d'un établissement « Revente d'articles » (l. 39) ; quantités décimales, unités de poids ou de volume et remises de pied de facture passent en saisie manuelle (l. 39) ; un fournisseur sans fiche se choisit ou se crée (l. 40). « D'elle-même » est vrai : la validation crée les produits inconnus (l. 39).
+3. **La comptabilité en temps réel avec le comptable : la société et le comptable voient la même chose et échangent dans le document même, sans e-mail ni téléphone** : idées 160, 194, 195, 196, 197, 202, 203.
+   - Écart : « En temps réel » : vrai pour les écritures générées, nées dans la transaction du document (`comptabilite.md` l. 25), en « Tenue dans PILIQI » ; en « Tenue par mon cabinet », chaque document donne une proposition que le cabinet valide (`production-comptable-du-cabinet.md` l. 23). « La même chose » : la même page des charges (`charges-et-tva.md` l. 12), les mêmes écrans de la production du cabinet (`cabinets.md` l. 40), mais jamais les fiches, les devis ni le journal d'audit (l. 19), ni les chiffres clés et les graphiques (l. 24), et la TVA de la société seulement avec tous les établissements et les charges (`declaration-de-tva.md` l. 23). « Dans le document même » : vrai pour la question sur une pièce (`echanges-cabinet-client.md` l. 24) ; les autres échanges se font sur « Mon cabinet » ou « Mon expert-comptable » (l. 22). « Sans e-mail » : un e-mail sans texte ni pièce prévient de chaque échange (l. 18). « Sans téléphone » : aucune règle, le site ne le dit pas.
+4. **Les charges de la société et de ses établissements, visibles en temps réel, validées par le comptable, leur TVA calculée en temps réel** : idées 171, 198.
+   - Écart : « Visibles en temps réel » : « dès leur dépôt », sur la même page (`charges-et-tva.md` l. 12). « Validées par le comptable » : quand il a « Charges : voir, ajouter, saisir et valider », que le propriétaire peut lui retirer (l. 19) ; sans comptable, le propriétaire valide (l. 17). « TVA calculée en temps réel » : TVA déductible proposée à chaque ligne (l. 56), mois de TVA « suivi en direct » (l. 36), estimation qui compte les charges à valider (`tva-exigible-et-regimes.md` l. 33).
+5. **La TVA de la société en temps réel, vue et validée par son expert-comptable** : idées 199, 200, 201.
+   - Écart : « En temps réel » : une estimation jusqu'à la déclaration, qui « se calcule à chaque affichage » (`charges-et-tva.md` l. 93 ; `tva-exigible-et-regimes.md` l. 15). « Vue » : seulement par le comptable qui voit tous les établissements et a les charges (`declaration-de-tva.md` l. 23). « Validée » : le cabinet lié valide la CA3 et le propriétaire donne l'accord avec la double authentification (l. 27, l. 36) ; l'expert-comptable déclaré ne télétransmet pas, il note la CA3 déposée hors de PILIQI (l. 53 ; `cabinets.md` l. 16) ; sans comptable, la société dépose hors de PILIQI et note (`declaration-de-tva.md` l. 27, l. 52).
+6. **L'expert-comptable dans l'espace de la société (expert-comptable déclaré), ou le lien de l'espace de la société avec l'espace de son cabinet** : idées 191, 192, 193, 205.
+   - Écart : Aucun écart sur le fond ; l'expert-comptable déclaré l'est seulement « tant que son cabinet n'est pas vérifié dans PILIQI » (`cabinets.md` l. 64), et sans « Tenue par mon cabinet », équipe du dossier, vue miroir ni télétransmission (l. 16).
+
+### Tout le site (idées 158 et 159)
+
+#### Le fil
+
+**158. Contenu.** « De la facture de votre fournisseur à votre déclaration de TVA, chaque étape part de la précédente : l'achat validé fait entrer vos produits en stock, vos factures et vos clôtures du jour passent leurs écritures d'elles-mêmes, et votre TVA se calcule depuis vos pièces. »
+- Source : `achats-et-stock.md` (« Un produit suivi en stock y naît seulement de la validation d'une facture d'achat ») ; `comptabilite.md` (« Une écriture générée naît validée, dans la transaction du document ou de l'événement qui la fait ») et (« documents de PILIQI comptabilisés d'eux-mêmes ce mois ») et (« clôture du jour, au journal de caisse de l'établissement ») ; `tva-exigible-et-regimes.md` (« Réelle : TVA collectée des ventes nettes des avoirs ») et (« moins la TVA déductible des achats de marchandises et des charges validées »).
+
+**159. Forme.** Le fil se dessine en une bande d'étapes reliées par des flèches, un mot chacune : Facture reçue → Achat validé → Stock → Vente → Clôture du jour → Écritures → TVA du mois → Votre comptable → Déclaration ; chaque étape mène à la section qui la montre avec l'image de son écran ; sur un téléphone, la bande passe en colonne, sans défilement de côté. Sur « Ce que fait PILIQI », la bande prend la place du sommaire de l'idée 14, sous l'idée 156 et l'idée 158, les liens « Garder », « L'équipe », « Plusieurs établissements » et « Ce que PILIQI ne fait pas » restant dessous : aucune section de plus. Sur « Facture électronique », la section « Recevoir ses factures électroniques » finit par le lien « Et ensuite : la facture reçue devient un achat », vers la section « Acheter » de « Ce que fait PILIQI ». Sur « Avec votre comptable », une bande courte fait le fil du comptable : La pièce → Sa question → Votre réponse → « Traitée » ; La charge → Validée → La TVA du mois → La CA3.
+
+### Accueil (idées 160 et 161)
+
+#### Votre expert-comptable
+
+**160. Contenu.** « Il voit vos charges sur la même page que vous, et pose ses questions sur vos pièces mêmes, où vous lui répondez. »
+- Source : `charges-et-tva.md` (« que l'expert-comptable déclaré y ouvre aussi, la même pour chaque client lié dans le dossier de ce client ») ; `cabinets.md` (« y pose une question au client ») ; `echanges-cabinet-client.md` (« lit, sur la fiche de cette pièce, la question du comptable qui la vise et y répond »).
+
+#### La page
+
+**161. Forme.** Section 2 « Ce que vous faites avec PILIQI » (idée 13) : l'idée 158 avant les cinq verbes, l'idée 11 après ; son lien « Tout ce que fait PILIQI » mène à la bande du fil (idée 159). Section 7 « Votre expert-comptable » : l'idée 32, puis l'idée 160, avec l'image de l'écran « Charges » de l'expert-comptable déclaré (`images-module-14/E14.1-charges-expert-comptable`) et le lien « Avec votre comptable » (idée 206), avant celui des cabinets. L'accueil reste à dix sections.
+
+### Ce que fait PILIQI (idées 162 à 181)
+
+#### Acheter
+
+**162. Contenu.** « Votre catalogue et votre stock se tiennent à la main ou s'alimentent par la plateforme agréée. Vos services et vos articles fabriqués se créent à la main, et vos produits entrent en stock à la validation de vos achats, saisis avec la pièce de votre fournisseur ou reçus par la plateforme. »
+- Source : `catalogue.md` (« « Services : modifier », qui permet de créer et de modifier une fiche ») et (« tout établissement en crée au catalogue, à côté des produits et des services ») ; `achats-et-stock.md` (« Un produit suivi en stock y naît seulement de la validation d'une facture d'achat ou d'un inventaire d'ouverture ») et (« Une facture d'achat ou un avoir fournisseur saisi à la main porte la pièce du fournisseur (PDF ou photo) ») et (« Un achat reçu par l'API ou par la plateforme agréée n'en exige pas ») ; `facture-electronique.md` (« s'importe en brouillon de facture d'achat »).
+
+**163. Contenu.** « Une facture de marchandises reçue par la plateforme agréée s'importe, d'un geste, en brouillon de facture d'achat, son fournisseur reconnu par son SIRET et ses totaux repris tels quels. Vous la vérifiez, et sa validation crée d'elle-même les produits que vous n'aviez pas encore et les fait entrer en stock. »
+- Source : `facture-electronique.md` (« celle de marchandises s'y importe ») ; écran accepté N9.4 « Facture reçue » (« Importer en brouillon d'achat ») ; `facture-electronique.md` (« l'entrée en stock reste une validation manuelle, un produit inconnu est créé ») et (« un fournisseur est reconnu par son SIRET parmi les fournisseurs de la société ») et (« ce brouillon prend ses totaux (HT, TVA et TTC de chaque taux) de la facture, sans les proposer ni les laisser changer »).
+
+**164. Contenu.** « Les cas que l'import ne gère pas (quantités décimales, unités de poids ou de volume, remises de pied de facture) se saisissent à la main, et une facture reçue refusée ou contestée ne se valide pas. »
+- Source : `facture-electronique.md` (« les cas non gérés (quantités décimales, unités de poids ou de volume, remises de pied de facture) passent en saisie manuelle ») et (« le brouillon d'une facture reçue refusée ne se valide jamais, et celui d'une facture contestée ne se valide pas tant qu'elle reste contestée »).
+
+**165. Contenu.** « Un comptage ou une casse se note par une fiche numérotée, avec son motif ; l'état du stock à une date, la fin de l'exercice proposée, se donne en PDF et en Excel. »
+- Source : `achats-et-stock.md` (« Un ajustement du stock à la main (casse, perte, comptage) passe toujours par un document numéroté (fiche de comptage ou de casse) avec son motif ») et (« donne en PDF et en Excel, à la date choisie (la fin du dernier exercice proposée, jamais une date à venir) »).
+
+**166. Contenu.** « Les étiquettes de vos produits s'impriment depuis votre navigateur, avec le prix au kilogramme, au litre ou au mètre quand la fiche porte une quantité nette. »
+- Source : `catalogue.md` (« PILIQI imprime depuis le navigateur, sans appeler le serveur, le nom, le prix TTC et, quand la fiche a une quantité nette, le prix au kilogramme, au litre ou au mètre »).
+
+**167. Forme.** Section « Acheter » (« Du fournisseur au prix de vente »), deux phrases au plus sous chaque sous-titre (idée 4) : sous « Le stock naît des achats », l'idée 26 seule ; un sous-titre nouveau, « À la main ou par la plateforme », avec l'idée 162 ; un autre, « Reçue, vérifiée, validée », avec l'idée 163 ; un autre, « Ce qui reste à saisir », avec l'idée 164 ; sous « Le prix de vente », l'idée 27 puis l'idée 166 ; un sous-titre nouveau, « Le stock, à toute date », avec l'idée 165. L'image de la facture reçue dont l'achat est validé (`images-module-09/N9.4-facture-recue-achat-valide`, « Ce qui en est né : facture d'achat validée ») prend la place de celle des factures d'achat (idée 15) ; celle du prix de vente (`images-module-05/E5.9-prix-de-vente`) reste.
+
+#### Encaisser
+
+**168. Contenu.** « Un nouveau client se crée depuis la vente, dans une fenêtre, sans la quitter. »
+- Source : `catalogue.md` (« crée un client depuis la vente, dans une fenêtre, sans la quitter »).
+
+**169. Contenu.** « Vous pouvez aussi rembourser votre client hors de PILIQI : PILIQI note le remboursement, avec son mode, sa date et sa référence, sans faire aucune opération de banque. »
+- Source : décision de l'éditeur du 12/12/2026 ; `paiements-et-avoirs.md` (« le vendeur coche comment il rend la somme au client : « Avoir » ou « Remboursement », avec son mode ») et (« PILIQI ne fait aucune opération de banque et ne rembourse rien lui-même : la société rend l'argent à son client hors de PILIQI, PILIQI note le remboursement avec son mode, sa date, son montant et sa référence »).
+
+**170. Forme.** Section « Encaisser » : l'idée 168 après l'idée 20 (« Trouver, scanner, encaisser ») ; l'idée 169 après l'idée 21 (« Du ticket à la facture »), dont la source ne cite plus de règle (« Rien n'est jamais remboursé » n'est plus dans `paiements-et-avoirs.md`) et devient (« Un retour donne un avoir, dont le crédit s'impute automatiquement d'abord sur ce qui reste dû des factures qu'il corrige »). Image inchangée (`images-module-06/E6.1-caisse-titres-restaurant`).
+
+#### Déclarer
+
+**171. Contenu.** « Une facture de frais reçue par la plateforme agréée (loyer, énergie, honoraires) devient, d'un geste, une charge à valider, avec sa pièce ; vos vendeurs déposent leurs notes de frais, chacun ne voyant que les siennes. »
+- Source : `facture-electronique.md` (« une facture reçue de frais (loyer, énergie, honoraires, sous-traitance…) ») et (« « Importer en charge », sur une facture reçue de frais ») et (« crée dans « Charges » une charge « à valider » de l'établissement auquel la facture est attribuée ») et (« la facture reçue jointe comme pièce ») ; `comptes-et-equipe.md` (« le vendeur dépose ses notes de frais et ne voit que les siennes »).
+
+**172. Contenu.** « La page « Trésorerie » réunit le solde de votre banque, tiré de vos relevés importés, les espèces de vos caisses, vos factures à encaisser et votre TVA estimée. »
+- Source : `comptabilite.md` (« le solde de la banque tiré des relevés importés, les espèces des caisses et les factures à encaisser des établissements de sa portée, la TVA estimée ») et (« La banque de la société entre dans PILIQI par l'import de ses relevés, sans aucun service extérieur ni clé de banque »).
+
+**173. Forme.** Section « Déclarer » : l'idée 171 après l'idée 29 (« Charges et TVA déductible ») ; l'idée 172 sous un sous-titre nouveau, « Trésorerie », après « Toute la comptabilité » ; sous « Votre expert-comptable », après l'idée 32, le lien « Avec votre comptable » (idée 206), qui dit le reste : comptabilité en temps réel, charges validées, TVA, échanges. Image inchangée (`images-module-10/E10.3-tva-lignes-de-la-ca3`).
+
+#### Garder
+
+**174. Contenu.** « Les pièces de vos achats et de vos charges se déposent en PDF ou en photo, celle de votre téléphone comprise, jusqu'à dix fichiers chacune, chaque fichier contrôlé avant d'être enregistré. Chaque document que vous envoyez par e-mail se garde dix ans, avec son PDF et son état de remise. »
+- Source : `charges-et-tva.md` (« La pièce (PDF, JPEG, PNG) ») et (« Une photo d'iPhone (HEIC) s'y accepte aussi ») et (« la pièce compte jusqu'à dix fichiers dans leur ordre, comme celle d'un achat ») ; `emails-audit-fichiers.md` (« toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée ») et (« le PDF joint, gardé dix ans comme le document ») et (« l'état de remise »).
+
+#### L'équipe
+
+**175. Contenu.** « Les graphiques ne se montrent qu'au propriétaire et à l'administrateur ou au responsable à qui il les coche, jamais à un vendeur ; votre comptable ne voit ni vos graphiques ni vos chiffres clés. »
+- Source : `tableau-de-bord.md` (« Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsable à qui il coche la case, jamais à un vendeur ») et (« à un compte d'un cabinet ni à l'expert-comptable déclaré, qui ne voient pas non plus les chiffres clés de leur client »).
+
+#### Plusieurs établissements
+
+**176. Contenu.** « Dans l'espace de la société, l'« À faire » vous signale une même facture saisie deux fois, dans deux établissements ou en achat et en charge, et le compte bancaire d'un fournisseur à confirmer, que seul le propriétaire confirme. »
+- Source : `tableau-de-bord.md` (« la carte « Achats à vérifier » montre au propriétaire et à l'administrateur de tous les établissements chaque paire de pièces du même fournisseur et du même numéro du fournisseur ») et (« saisies dans deux établissements de la société, ou en facture d'achat et en charge ») et (« la carte « Comptes bancaires à vérifier » montre les comptes de fournisseurs « À confirmer », que seul le propriétaire confirme ou refuse »).
+
+#### La page
+
+**177. Forme.** Section « Garder » : l'idée 174 sous un sous-titre nouveau, « Vos pièces et vos envois », après « Vos documents par période » (idée 36), pour garder deux phrases au plus sous chaque sous-titre (idée 4). Section « L'équipe » : l'idée 175 sous un sous-titre nouveau, « Les chiffres, pour qui vous choisissez ». Section « Plusieurs établissements » : l'idée 176 après l'idée 42 (« Vue d'ensemble de la société »). Images inchangées (idée 15) ; la page garde ses sections, la bande du fil (idée 159) remplaçant son sommaire.
+
+#### Ce que PILIQI ne fait pas
+
+**178. Contenu.** « PILIQI ne pilote pas votre terminal de paiement, ne fait aucune opération de banque et ne vend ni carte cadeau ni bon d'achat. »
+- Source : `paiements-et-avoirs.md` (« PILIQI ne pilote aucun terminal de paiement sur place : la carte bancaire au comptoir reste un mode noté ») et (« PILIQI ne fait aucune opération de banque et ne rembourse rien lui-même ») ; `catalogue.md` (« PILIQI ne vend ni carte cadeau ni bon d'achat »).
+
+**179. Contenu.** « PILIQI prépare vos comptes annuels et votre liasse fiscale sans les déposer : vous les déposez par votre propre voie, puis notez le dépôt ; il n'estime ni votre impôt sur les sociétés ni votre cotisation foncière des entreprises (CFE), qui relèvent des missions de votre cabinet. »
+- Source : `comptabilite.md` (« comptes annuels et liasse fiscale ») et (« sans jamais déposer à sa place ») et (« Le propriétaire ou l'expert-comptable déclaré note le dépôt de la liasse ou de la déclaration de résultats fait hors de PILIQI ») et (« PILIQI n'estime ni l'impôt sur les sociétés ni la cotisation foncière des entreprises, qui relèvent des missions du cabinet »).
+
+**180. Forme.** Section « Ce que PILIQI ne fait pas » : l'idée 178 prend la place de l'idée 43, dont la phrase « ne rembourse jamais (un retour donne un avoir) » ne suit plus la décision de l'éditeur du 12/12/2026 sur le remboursement noté, et dont la fin sur le transfert dépend de l'idée 181 ; l'idée 179 vient en troisième, sous « Les déclarations qu'il ne dépose pas ». Dans la liste « Ce que le site ne dit pas exprès », la ligne « Remboursement : jamais, un retour donne un avoir » devient « Remboursement fait par PILIQI : jamais ; il note celui que la société fait hors de lui (`paiements-et-avoirs.md`) ».
+
+**181. Question.** Le transfert de marchandises entre établissements : deux règles se contredisent, `societe-et-etablissements.md` (« aucun transfert de marchandises entre établissements »), que reprennent l'idée 43 et la liste « Ce que le site ne dit pas exprès », et `achats-et-stock.md` (« Transfert entre établissements de la société (décision de Claude, option recommandée, 13/12/2026) : deux documents, chacun dans son établissement »), dont les écrans sont dessinés (`images-module-19/N19.9-entree-transfert-validee`).
+- a. (recommandée) Tant que vous n'avez pas tranché entre les deux règles, le site ne dit rien du transfert, ni pour ni contre : l'idée 43 perd « et ne transfère pas de marchandises d'un établissement à l'autre » (idée 178), et la ligne de la liste devient « Transfert de marchandises entre établissements : rien avant la décision de l'éditeur » : une phrase sur l'une des deux règles serait fausse si vous gardez l'autre.
+- b. Garder le transfert (`achats-et-stock.md`) : le site dit « Un établissement envoie des produits à un autre de la société, dans le même territoire, par une fiche de transfert, au coût moyen », et la règle de `societe-et-etablissements.md` se corrige.
+- c. Garder « aucun transfert » (`societe-et-etablissements.md`) : l'idée 43 garde sa fin, et la règle de `achats-et-stock.md` et ses écrans se retirent.
+
+### Pour votre activité (idées 182 à 185)
+
+#### Hébergement
+
+**182. Contenu.** « Une réservation non honorée, en hébergement comme en restauration, se facture depuis le devis, depuis l'acompte ou sans eux, au prix que vous gardez, au plus celui de la réservation. »
+- Source : `hebergement-chantiers-location.md` (« « Facturer la réservation non honorée », depuis un devis, un acompte ou sans eux, émet une facture de nature « Réservation non honorée » ») et (« au prix que garde l'établissement, au plus celui de la réservation, au taux de l'hébergement ou de la restauration « Sur place » du territoire »).
+
+#### Objets d'occasion
+
+**183. Contenu.** « Le récépissé de votre déclaration à la préfecture se saisit avant votre premier livre de police ; votre comptable lit chaque rachat comme une pièce d'achat, jamais le livre ni la pièce d'identité du vendeur. »
+- Source : `livre-de-police-et-occasion.md` (« la déclaration préalable à la préfecture appartient à la société : son récépissé (numéro, date, préfecture) se saisit avant d'ouvrir un premier livre ») ; `cabinets.md` (« Un rachat au livre de police est une pièce du journal des achats ») et (« ils ne voient ni la page du livre, ni le registre des objets, ni le numéro ou la copie de la pièce d'identité du vendeur »).
+
+#### Commerce
+
+**184. Contenu.** « Vous vendez dans l'Union ? PILIQI vérifie le numéro de TVA de votre client auprès du service européen VIES à chaque facture qu'il exonère, et prépare chaque mois la liste de vos ventes dans l'Union, que vous déposez vous-même. »
+- Source : `territoires-et-ventes-hors-de-france.md` (« À l'émission d'une facture dont la nature exonère par un n° de TVA de l'Union ») et (« PILIQI interroge VIES d'office pour le n° figé sur le document ») et (« La page « Ventes dans l'Union » de l'espace de la société prépare, pour un mois, deux listes ») ; `societe-et-etablissements.md` (« dépôt de l'état récapitulatif des ventes dans l'Union, que PILIQI prépare sans le déposer »).
+
+#### La page
+
+**185. Forme.** L'idée 182 entre dans la section « Chaque séjour, sa taxe de séjour », en paragraphe à part après « Une réservation payée d'avance ? » ; l'idée 183, dans « Le livre de police, tenu dans PILIQI », en paragraphe à part après celui de la TVA sur la marge ; l'idée 184, dans « Vendre mieux, sans rien oublier de la loi » (commerce), sous un sous-titre « Vendre dans l'Union ». Chaque paragraphe garde deux phrases au plus (idée 4). Images inchangées, aucune section de plus.
+
+### Cabinets d'expertise comptable (idées 186 à 189)
+
+#### Votre production
+
+**186. Contenu.** « Chaque dossier a ses échéances fiscales et juridiques, datées par le calendrier fiscal ; celles d'un client lié se remettent à sa société, qui les lit dans « Impôts et taxes ». »
+- Source : `production-comptable-du-cabinet.md` (« chaque dossier a ses échéances fiscales et juridiques, nées à la création de chaque exercice d'après ses régimes et datées par le calendrier fiscal ») et (« celles d'un client lié se remettent à sa société, qui les lit dans « Impôts et taxes » »).
+
+**187. Contenu.** « Les variables de paie du mois se demandent et se reçoivent dans un échange marqué « Paie », que seuls lisent, au cabinet, le gestionnaire de paie et le signataire du dossier, et qui ne porte jamais un motif médical. »
+- Source : `missions-du-cabinet.md` (« Les variables du mois se demandent et se reçoivent par un échange « Paie » ») et (« jamais un motif médical ni un certificat ») ; `echanges-cabinet-client.md` (« un échange « Paie » et ses pièces jointes ne se lisent et ne s'écrivent, du côté du cabinet, que par le gestionnaire de paie et le signataire du dossier »).
+
+#### Ce que PILIQI ne fait pas pour vous
+
+**188. Contenu.** « PILIQI ne calcule aucun bulletin de paie et ne dépose ni la liasse ni les comptes au greffe : vous les déposez par votre voie, puis notez le dépôt, qui se remet à votre client ; l'estimation de l'impôt sur les sociétés reste votre travail. »
+- Source : `missions-du-cabinet.md` (« PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié ») ; `production-comptable-du-cabinet.md` (« PILIQI ne dépose ni la liasse, ni la déclaration de résultats, ni les comptes au greffe ») et (« la note marque l'échéance « faite », se remet au client ») ; `missions-du-cabinet.md` (« l'estimation de l'impôt et de ses acomptes est un travail du comptable, jamais un calcul de PILIQI pour la société »).
+
+#### La page
+
+**189. Forme.** Dans « Le dossier, de l'écriture au livrable », l'idée 186 après l'idée 94 et l'idée 187 après l'idée 96 ; une section nouvelle, « Ce que PILIQI ne fait pas pour vous », avant « Il garde la main », avec l'idée 188 et l'image `images-module-18/R18.2-paie-et-dsn-aucune-paie` ; dans « Il garde la main », après l'idée 32, le lien « Ce que votre client voit et décide » vers la page « Avec votre comptable » (idée 206). La page passe de cinq à six sections.
+
+### Avec votre comptable, page nouvelle (idées 190 à 206)
+
+#### La page
+
+**190. Forme.** Si l'idée 206 est retenue en a : une page pour la société, en dix sections. 1. Le haut : le titre « Votre expert-comptable travaille dans PILIQI, avec vous. », l'idée 191, la bande du fil du comptable (idée 159), les deux boutons et l'image de « Mon cabinet » (`images-module-15/E15.1-088-vue-d-ensemble`). 2. « Le lier, et choisir ce qu'il voit » : idées 192 et 193, image `images-module-13/E13.1-liaison-et-partage-cabinet-lie`. 3. « Ce qu'il lit, ce qu'il ne voit pas » : idées 194 et 195, image `images-module-14/N14.1-ventes-et-achats-mois-par-mois`. 4. « Votre comptabilité, en temps réel » : idées 196 et 197, image `images-module-11/N11.2-ecritures`. 5. « Vos charges, validées par lui » : idée 198, image `images-module-14/E14.1-charges-expert-comptable`. 6. « Votre TVA, jusqu'à la déclaration » : trois sous-titres, « En temps réel » (idée 199), « Le crédit de TVA en arrivant » (idée 200) et « La déclaration (CA3) » (idée 201), image `images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord`. 7. « La question posée sur la pièce » : idée 202, image `images-module-15/N15.5-fiche-repondue`. 8. « Vos échanges, gardés et tracés » : idées 203 et 204, image `images-module-15/E15.3-090-messages`. 9. « La fin du lien » : idée 205, image `images-module-13/E13.2-fin-du-lien`. 10. L'appel final. Deux phrases au plus par section, ou par sous-titre dans la section 6 (idée 4). On y vient de l'accueil (idée 161), de « Ce que fait PILIQI » (idée 173), de la page des cabinets (idée 189) et du pied de chaque page, à côté de « Sécurité et données » ; le menu garde ses cinq entrées (idée 1).
+
+#### Haut de page
+
+**191. Contenu.** « Votre expert-comptable travaille avec vous de l'une de deux façons, un seul à la fois : depuis l'espace de son cabinet, lié au vôtre, ou, tant que son cabinet n'est pas vérifié dans PILIQI, directement dans l'espace de votre société, avec un compte que vous lui créez. Il a les mêmes droits dans les deux cas ; seul un cabinet lié peut tenir votre comptabilité dans son dossier et télétransmettre votre déclaration de TVA. »
+- Source : `cabinets.md` (« Un expert-comptable accède à un client par le lien de son cabinet ou, tant que son cabinet n'est pas vérifié dans PILIQI, par un compte d'expert-comptable que ce client lui crée ») et (« n'a qu'un cabinet à la fois, lié ou déclaré ») et (« l'un et l'autre ont les mêmes droits sur la société ») et (« où il voit et fait ce que le cabinet lié voit et fait dans son espace, de la même façon ») et (« N'existent qu'avec un cabinet lié, faute d'espace du cabinet de l'expert-comptable déclaré dans PILIQI : la « Tenue par mon cabinet » ») et (« la télétransmission de la CA3 et de la DSN au titre du mandat d'un signataire vérifié »).
+
+#### Le lier, et choisir ce qu'il voit
+
+**192. Contenu.** « Vous désignez vous-même un cabinet vérifié, cherché par son SIREN ou son nom, et le lien naît quand il accepte ; un expert-comptable dont le cabinet n'est pas encore dans PILIQI, vous le déclarez par le SIREN de son cabinet et le nom de chaque personne qui doit entrer. »
+- Source : `cabinets.md` (« Le propriétaire d'une société inscrite peut aussi désigner lui-même un cabinet vérifié, cherché par SIREN ou par nom ; le lien naît quand le propriétaire du cabinet accepte, dans les 7 jours ») et (« le déclare, par le SIREN de son cabinet et le nom de chaque personne de ce cabinet qui doit entrer »).
+
+**193. Contenu.** « Vous choisissez ce qu'il voit : huit cases, vos établissements, tous ou quelques-uns, et vos partages (banque en lecture seule, justificatifs, factures reçues, paie, juridique) ; il ne vend, n'achète et ne touche jamais à votre stock. »
+- Source : `cabinets.md` (« Le propriétaire du client coche et décoche à son gré chacune des huit cases ») et (« il n'accorde jamais au cabinet ni à l'expert-comptable déclaré les fiches, les achats et le stock, la vente ») et (« « Tous les établissements, présents et futurs » (par défaut) ou une sélection d'au moins un établissement ») et (« banque en lecture seule, justificatifs déposés, factures électroniques reçues, paie, juridique ») et (« ils ne comptent ni ne changent jamais le stock »).
+
+#### Ce qu'il lit, ce qu'il ne voit pas
+
+**194. Contenu.** « Il lit vos pièces mois par mois, avec les fichiers reçus de vos fournisseurs, le stock de chaque établissement ouvert à toute date et vos chiffres par mois et par année ; il marque chaque pièce « Traitée » et exporte chaque journal. »
+- Source : `cabinets.md` (« « Ventes et achats » du dossier a trois vues (« Journaux », « Mois par mois », « Suivi des pièces ») ») et (« le cabinet y marque une pièce « Traitée » ») et (« exporte chaque journal en CSV ») et (« la même que celle du dossier d'un cabinet lié ») ; `isolation-cabinets.md` (« chacun des fichiers reçus du fournisseur et les documents joints ») ; `cabinets.md` (« le stock de chaque établissement ouvert (quantités et valeur à toute date) et les chiffres de leur client par mois et par année »).
+
+**195. Contenu.** « Il ne voit jamais vos fiches de clients, de fournisseurs ou de produits, vos devis, vos graphiques ni votre journal d'audit. »
+- Source : `cabinets.md` (« Ils ne voient ni les fiches des clients, des fournisseurs, des produits ou des services, ni les devis, ni le registre ni le journal des événements de la caisse, ni le journal d'audit ») et (« ne voient les chiffres clés ni les graphiques du tableau de bord de leur client »).
+
+#### Votre comptabilité, en temps réel
+
+**196. Contenu.** « Votre comptabilité tenue dans PILIQI s'écrit en temps réel : chaque facture, achat validé, paiement ou clôture du jour passe son écriture dans le même enregistrement que lui, et vous la tenez avec votre expert-comptable, la même pour vous deux. »
+- Source : `comptabilite.md` (« Une écriture générée naît validée, dans la transaction du document ou de l'événement qui la fait (émission, validation, paiement ») et (« le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié ») ; `cabinets.md` (« En « Tenue dans PILIQI », les écritures que le cabinet passe sont celles de la société, dans sa comptabilité »).
+
+**197. Contenu.** « Avec votre cabinet lié, « Mon cabinet » vous montre, sur les mêmes écrans que les siens et en lecture seule, ce qu'il produit pour vous (écritures, révision, livrables, échéances), et vous y signez sa lettre de mission. »
+- Source : `cabinets.md` (« Tant que le lien est actif, le client lié la lit en lecture seule, sur les mêmes écrans (vue miroir) ») et (« dossiers, exercices, écritures, rapprochements, révision, livrables ») ; `production-comptable-du-cabinet.md` (« qui les lit dans « Impôts et taxes » et dans « Déclarations » de « Mon cabinet » ») ; `isolation-cabinets.md` (« la signature de la lettre de mission par le propriétaire d'un client lié »).
+
+#### Vos charges, validées par lui
+
+**198. Contenu.** « Vos charges, de toute la société comme de chaque établissement, se voient dès leur dépôt sur la page que votre comptable ouvre aussi : il les valide, ou vous les renvoie avec un mot. Chaque ligne reçoit sa TVA déductible proposée, avec sa raison, et son mois de TVA, suivi en direct ; la TVA du mois, sous la liste, en tient compte aussitôt, en estimation tant qu'elles attendent sa validation. »
+- Source : `charges-et-tva.md` (« une page « Charges » dans l'espace de la société, que l'expert-comptable déclaré y ouvre aussi, la même pour chaque client lié dans le dossier de ce client ») et (« ils voient, ajoutent, valident, corrigent et renvoient au client les charges de « Toute la société » et des établissements qu'il leur ouvre ») et (« Renvoyée au client avec un mot obligatoire ») et (« donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi ») et (« Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé ») et (« La page des charges montre aussi, sous sa liste, la TVA du mois choisi ») ; `tva-exigible-et-regimes.md` (« Estimée : avec aussi les charges à valider. »).
+
+#### Votre TVA, jusqu'à la déclaration
+
+**199. Contenu.** « Votre TVA se calcule en temps réel, mois par mois, à chaque affichage, depuis vos ventes, vos achats et vos charges : une estimation jusqu'à votre déclaration, puis le montant déclaré. Quand vous lui ouvrez tous vos établissements et vos charges, votre expert-comptable la voit aussi, avec votre e-reporting et vos ventes dans l'Union. »
+- Source : `charges-et-tva.md` (« se calcule à chaque affichage ») ; `tva-exigible-et-regimes.md` (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée ») ; `declaration-de-tva.md` (« voit la TVA de la société quand son lien ou sa déclaration couvre tous les établissements de la société et lui accorde « Charges : voir, ajouter, saisir et valider » ») ; `isolation-espace-de-la-societe.md` (« les journées d'e-reporting de tous les établissements de la société ») et (« la liste mensuelle des ventes dans l'Union de tous les établissements de la société »).
+
+**200. Contenu.** « Le crédit de TVA que vous aviez en arrivant reste « à vérifier par votre comptable » jusqu'à ce qu'il le confirme ou le corrige, avec un motif. »
+- Source : `charges-et-tva.md` (« il est « à vérifier par votre comptable » quand la société en a un ») et (« Le comptable le confirme ou le corrige avec un motif obligatoire »).
+
+**201. Contenu.** « Avec votre cabinet lié, votre déclaration de TVA (CA3) se prépare et se valide dans son dossier ; vous donnez votre accord avec la double authentification, il la télétransmet dès votre accord, et sa copie revient dans votre société, qui en tire l'écriture. Votre expert-comptable déclaré, lui, la dépose hors de PILIQI et la note, avec la double authentification. »
+- Source : `declaration-de-tva.md` (« le collaborateur comptable ou le chef de mission la prépare, le chef de mission la valide et l'envoie au client pour accord ») et (« Seul le propriétaire donne l'accord de la société sur une CA3 préparée par le cabinet lié, ou pose une question à la place, avec la double authentification ») et (« le chef de mission la télétransmet dès l'accord ») et (« PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle ») et (« sa comptabilité en tire l'écriture de liquidation ») et (« Seuls le propriétaire et l'expert-comptable déclaré qui voit la TVA de la société la notent, avec la double authentification »).
+
+#### La question posée sur la pièce
+
+**202. Contenu.** « Votre comptable pose sa question sur la pièce elle-même ; vous la lisez et y répondez sur la fiche de cette pièce, par un texte ou des pièces jointes. Votre « À faire » compte ces questions, et l'e-mail qui vous prévient ne porte ni texte ni pièce : la question et votre réponse ne se lisent que dans PILIQI. »
+- Source : `cabinets.md` (« y pose une question au client ») ; `echanges-cabinet-client.md` (« lit, sur la fiche de cette pièce, la question du comptable qui la vise et y répond, par un texte ou des pièces jointes ») et (« Comptable · [N] questions de votre comptable sur vos pièces ») et (« par un e-mail sans texte ni pièce »).
+
+#### Vos échanges, gardés et tracés
+
+**203. Contenu.** « Vos messages, ses demandes de documents, chacune avec sa date attendue, et vos dépôts se font sur « Mon cabinet » ou « Mon expert-comptable » et se gardent dix ans, même après la fin du lien ; un dépôt se retire tant qu'il n'en a rien fait. »
+- Source : `echanges-cabinet-client.md` (« une demande de documents vise une pièce, une opération ou une période, avec un texte et une date attendue ») et (« la société lui répond sur « Mon expert-comptable », fait comme « Mon cabinet » ») et (« se gardent dix ans à compter de leur écriture, sans purge : la fin du lien, le retrait de la déclaration et le retrait d'un membre n'effacent rien ») et (« Un dépôt se retire, « Retirer », tant que le comptable n'en a rien fait »).
+
+**204. Contenu.** « Votre identité légale et vos réglages fiscaux, il les lit, et chaque changement que vous y faites lui est signalé de lui-même ; chacun de ses gestes se fait à son nom, et chacun de ses exports s'inscrit à votre journal d'audit. »
+- Source : `isolation-cabinets.md` (« l'identité légale, le type d'activité et les réglages fiscaux communs de chacun ») ; `cabinets.md` (« Chaque réglage fiscal commun que le client enregistre se signale par un message de PILIQI dans le fil de son dossier ») et (« Chaque action d'un compte du cabinet ou d'un expert-comptable de la société chez un client se fait en son nom ») ; `emails-audit-fichiers.md` (« Chaque export s'inscrit au journal d'audit de la société dont il sort les données »).
+
+#### La fin du lien
+
+**205. Contenu.** « Vous mettez fin au lien quand vous voulez : l'accès s'arrête aussitôt, et vous gardez vos pièces, votre comptabilité tenue dans PILIQI, les livrables remis, les CA3 déposées pour vous et la copie de vos échanges. »
+- Source : `cabinets.md` (« met fin au lien quand il veut : l'accès s'arrête aussitôt ») et (« la société garde ses pièces, sa comptabilité tenue dans PILIQI, les livrables remis et les CA3 déposées pour elle ») ; `echanges-cabinet-client.md` (« remet à la société une copie figée de ses échanges »).
+
+#### Questions
+
+**206. Question.** Une page « Avec votre comptable », pour la société ?
+- a. (recommandée) Oui, sur le plan de l'idée 190, reliée depuis l'accueil, « Ce que fait PILIQI », la page des cabinets et le pied de chaque page, le menu gardant ses cinq entrées (idée 1) : quatre des six points de votre décision du 14/12/2026 parlent du comptable, et ni l'accueil ni « Ce que fait PILIQI », à dix sections chacune (idées 4, 13 et 14), n'ont la place de les dire.
+- b. Pas de page nouvelle : les idées 191 à 205 vont dans la section « Déclarer » de « Ce que fait PILIQI », un sous-titre chacune, avec une seule image (`images-module-14/E14.1-charges-expert-comptable`).
+
+### Sécurité et données (idées 207 à 209)
+
+#### Les données de vos clients
+
+**207. Contenu.** « Le contrat de sous-traitance des données personnelles s'accepte avec les conditions générales ; la liste des sous-traitants de PILIQI est publique, et tout ajout s'annonce trente jours avant, vous laissant vous y opposer et résilier sans frais. »
+- Source : `donnees-personnelles.md` (« annexe des conditions générales, acceptée avec elles par le propriétaire ») et (« leur liste est publique (nom, service, lieu des données), versionnée et datée, et tout ajout ou remplacement s'annonce trente jours avant ») et (« la société pouvant s'y opposer et résilier sans frais »).
+
+**208. Contenu.** « Une demande d'un de vos clients sur ses données (accès, rectification, effacement…) se note dans « Données personnelles », avec son échéance d'un mois ; PILIQI vous aide à y répondre, sans jamais répondre à votre place. »
+- Source : `donnees-personnelles.md` (« Une demande (accès, rectification, effacement, limitation, opposition, portabilité) se note dans « Données personnelles » de l'espace de la société ») et (« L'échéance est la réception plus un mois ») et (« PILIQI l'aide, sans jamais répondre à sa place ni écrire à la personne »).
+
+#### La page
+
+**209. Forme.** Une section nouvelle, « Les données de vos clients », entre « Dix ans, même après la fin de l'abonnement » et « Vous partez avec tout » : idées 207 et 208, image `images-module-21/N21.2-noter-une-demande-remplie`. La page passe de sept à huit sections.
+
+### Abonnements (idée 210)
+
+#### Ce qui est déjà fixé
+
+**210. Contenu.** « Cette facture se lit dans « Factures de PILIQI » et s'importe en charge de toute la société, comme celles de vos fournisseurs, le type « Abonnements et logiciels » proposé. »
+- Source : `abonnements.md` (« chaque facture et chaque avoir de PILIQI se déposent sur la plateforme agréée de l'éditeur ») et (« la société lit aussi chaque facture et chaque avoir dans « Factures de PILIQI » ») et (« l'importent en charge de « Toute la société », le type « Abonnements et logiciels » proposé ») ; `facture-electronique.md` (« « Importer en charge », sur une facture reçue de frais »).
+
+### Commencer (idées 211 et 212)
+
+#### Passer à PILIQI
+
+**211. Contenu, conditionnelle (idée 212, option a).** « Vos clients, vos services et vos fournisseurs s'importent par un fichier CSV, avec un aperçu ligne par ligne, et votre inventaire d'ouverture par un fichier, en brouillon que vous validez. »
+- Source : `catalogue.md` (« les clients et les services s'importent par un fichier CSV dans un établissement, les fournisseurs dans l'espace de la société ») et (« un aperçu ligne par ligne ») et (« un produit suivi en stock ne s'importe jamais ») ; `achats-et-stock.md` (« un fichier crée un brouillon d'inventaire d'ouverture de l'établissement actif ») et (« ses produits naissent à la validation de ce brouillon »).
+
+**212. Question.** La liste « Ce que le site ne dit pas exprès » garde trois lignes que les règles tiennent maintenant : l'import d'un fichier (« aucune règle (idée 131) », alors que `catalogue.md` et `achats-et-stock.md` l'écrivent depuis le 13/12/2026 et que la page « Commencer » le dit) ; « Société non validée jamais facturée, établissement fermé non compté : rien avant la règle », alors que `abonnements.md` dit « rien n'est facturé avant la validation » et ne compte un jour que pour un établissement en activité ; « Sans engagement » (« rien avant vos réponses à l'idée 118 »), retenue en a, que dit la page « Abonnements ».
+- a. (recommandée) Mettre ces trois lignes à jour : l'import des clients, des services, des fournisseurs et de l'inventaire d'ouverture se dit (idée 211), jamais celui d'un produit suivi en stock ni la reprise des factures de l'ancien logiciel ; la société non validée et l'établissement fermé ne sont jamais facturés ; « sans engagement » se dit : la condition de chaque ligne (une règle écrite, votre réponse) est remplie, et une liste qui contredit les pages ne protège plus rien.
+- b. Garder les trois lignes et retirer des pages « Commencer » et « Abonnements » les phrases qu'elles visent.
+
+### Tout le site, fin (idée 213)
+
+#### Le reste de l'inventaire
+
+**213. Question.** Les fonctions de l'inventaire que le site ne dit pas et qu'aucune idée ci-dessus ne reprend : le lien de 7 jours où l'expert-comptable déclaré choisit son mot de passe ; la déclaration qui devient d'elle-même le lien quand le cabinet est vérifié (l'ancienne idée 117, retirée comme cas rare) ; la page « Bonjour » de l'expert-comptable déclaré ; le journal grisé d'une case fermée ; le téléchargement des documents par période, que seul le propriétaire coche au comptable ; la fenêtre de cession d'un établissement ; les fiches de comptage et de casse lues par le comptable ; l'export des pièces de paie d'un salarié ; le paiement en ligne lu par le comptable comme toute pièce (si vous acceptez le prestataire) ; l'état « Suspendue » vu par le comptable, sans le motif ; l'erreur métier en alerte claire, en français ; la notification qui arrive en carte ; le passage de l'espace du cabinet à sa société par le menu du compte.
+- a. (recommandée) Ne pas les dire sur le site : chacune s'explique dans l'application, à l'endroit du geste, et aucune n'est un motif de choisir un logiciel ; le site reste simple à lire (idée 4 ; votre décision du 14/12/2026 : « fluide, simple, moderne et convaincante »).
+- b. Les dire en une ligne chacune dans les questions fréquentes de « Aide et contact » (idée 135).

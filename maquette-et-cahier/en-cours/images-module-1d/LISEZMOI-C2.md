@@ -69,3 +69,7 @@ Dessinateur : lot C2, 40 pages. Plan : `menus/plan/lot-C2.json`. Consignes : `co
 - PR6 et B n’avaient pas de bande : une bande et son style local y sont ajoutés ; B reçoit en plus un décalage de la fenêtre.
 - N23.7 : aucune ligne « Retiré » n’est identique mot pour mot à une autre (chacune nomme son entrée) ; rien n’a été fusionné.
 - Alertes de capture : seule E3.1 en a une nouvelle (texte du rôle coupé dans l’en-tête, « Responsable de l’établissement … », comme les autres pages d’établissement) ; les autres sont égales à celles du départ ou moins nombreuses.
+
+## Points tranchés (décision de Claude, option recommandée, 14/12/2026)
+
+- E3.1 : le titre « Paramètres fiscaux de la société » reste au-dessus de l’alerte. Une page refusée garde son titre, comme la page de refus de « Rémunérations » (E18.3, F21.3). « Sans la page » (ecrans.md l. 72) vise son contenu.

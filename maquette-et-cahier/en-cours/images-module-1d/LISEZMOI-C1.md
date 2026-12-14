@@ -61,3 +61,10 @@ Images seulement : aucun code de PILIQI n’est écrit. Chaque page du lot a dan
 - N20.3-compte-sans-autorisation : la page ouverte est le refus « Cette page n’est pas ouverte à votre compte. » ; sans « Fournisseurs », aucune entrée du menu n’est active (tension entre `ecrans.md` l. 90 et `nouveau-piliqi.md` l. 34 ; même choix que N25.19 et N25.20 du balayage 1c).
 - F11.4 : `ecrans.md` l. 96 (« Charges de l’établissement ») ne parle pas de l’isolation des chiffres ; la bande cite `isolation-et-lectures.md` l. 54. « Achats HT du mois » (4 776,56 €) est le montant d’origine ramené au même poids que le chiffre d’affaires (0,5500) : la base n’a aucun achat par établissement ; les pourcentages « +4,3 % » et « -3 % sur un an » sont gardés.
 - C5 : la ligne existante « Retiré · rien : tout l’écran d’origine est gardé » décrit l’écran remis ; une note de la page à part le précise.
+
+## Points tranchés (décision de Claude, option recommandée, 14/12/2026)
+
+- N24.1, compte sans accès (C. Lemoine) : « API et webhooks » reste hors du menu de la société. Les jetons y sont ceux de la société, qui demandent l’accès à tous les établissements. L’administrateur d’une sélection crée les jetons de ses établissements dans leur panneau (api-et-webhooks.md l. 21 et l. 22), comme sur REF-4. La ligne de bande est réécrite dans ce sens et la page est recapturée (sur place et copie, identiques).
+- N20.3, compte sans autorisation : aucune entrée active dans le menu, comme N25.19. Une page refusée n’a pas d’entrée à elle.
+- C5 : la ligne d’origine « Retiré · rien » reste, avec sa note.
+- F11.4 : « Achats HT du mois » est ramené au poids de Montreuil et Vincennes (0,5500), faute d’achats par établissement dans la base. Les pourcentages sur un an restent. La bande cite isolation-et-lectures.md l. 54.

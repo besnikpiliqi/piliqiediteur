@@ -1,0 +1,27 @@
+{
+ "sorte": "personnes",
+ "commit": "866d690c",
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "ecran": "0427 : CD IB SV ML",
+   "attendu": "équipe du dossier 0427 : CD IB ML PR SV ; manque PR",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0427",
+   "exception": "X06"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T3-transmission-acceptee.html",
+   "ecran": "L. Fontaine · Propriétaire · SAS Mobile Express",
+   "attendu": "Administrateur",
+   "source": "m01.js l. 124, donnees-fixes-des-images.md l. 45",
+   "genre": "rôle (en-tête)",
+   "personne": "L. Fontaine",
+   "exception": "X01"
+  }
+ ],
+ "notes": []
+}

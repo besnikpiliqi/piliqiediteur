@@ -1,0 +1,281 @@
+{
+ "sorte": "filtre-couleur",
+ "commit": "866d690c",
+ "erreurs": [
+  {
+   "page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-19/F19.1-ceder-etablissement-champs.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-19/F19.1-ceder-etablissement-champs.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-ceder-adresse-retiree.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-ceder-adresse-retiree.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cedee.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cedee.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-dernier-etablissement.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-dernier-etablissement.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-etablissement.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-etablissement.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.7-etablissements-suspendu-par-l-editeur.html",
+   "ecran": "filtre « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "filtre d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "filtre__point--ok"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.7-etablissements-suspendu-par-l-editeur.html",
+   "ecran": "tuile « Ouverts » en vert",
+   "attendu": "en bleu (tableau des états : « Ouvert »)",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "tuile d’une autre couleur que son état",
+   "etat": "Ouvert",
+   "classe": "chiffre__icone--ok"
+  }
+ ],
+ "nombre": 30,
+ "couvertes_par_exception": [],
+ "notes": [
+  "260 filtres et tuiles de couleur lus"
+ ]
+}

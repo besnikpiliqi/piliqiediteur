@@ -1,0 +1,27 @@
+{
+ "sorte": "ordre-annonce",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-14-E14.5-journal-d-audit-exports-de-mon-expert-comptable.html",
+   "ecran": "02/12/2027 17:03 puis 03/12/2027 08:41 (ligne 2 : 03/12/2027 08:41 | Opérations | Export du journal des ventes de novembre 2027 (CSV) | Nantes · Talensac | Jean P., Cabinet Voisin | )",
+   "attendu": "du plus récent au plus ancien (journal (« Journal d’audit ») : du plus récent au plus ancien)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : ordre des listes) ; QM95, option a",
+   "genre": "ordre annoncé",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-14-E14.5-journal-d-audit-exports-de-mon-expert-comptable.html",
+   "ecran": "03/12/2027 08:41 puis 03/12/2027 09:12 (ligne 3 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | J. Masson | Afficher)",
+   "attendu": "du plus récent au plus ancien (journal (« Journal d’audit ») : du plus récent au plus ancien)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : ordre des listes) ; QM95, option a",
+   "genre": "ordre annoncé",
+   "ou": "tableau 1"
+  }
+ ],
+ "nombre": 2,
+ "couvertes_par_exception": [],
+ "notes": [
+  "32 listes datées à ordre annoncé lues"
+ ]
+}

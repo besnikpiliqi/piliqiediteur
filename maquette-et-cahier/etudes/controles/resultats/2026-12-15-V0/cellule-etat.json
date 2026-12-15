@@ -1,0 +1,21 @@
+{
+ "sorte": "cellule-etat",
+ "commit": "866d690c",
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+   "ecran": "« En stock » en texte nu à côté d’une pastille (5 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Oberkampf | TVA sur ma)",
+   "attendu": "« En stock » dans sa pastille vert",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot ») ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot nu à côté d’une pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 6, 9, 10",
+   "etat": "En stock",
+   "lignes": 5
+  }
+ ],
+ "nombre": 1,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2203 cellules d’état avec au moins une pastille lues"
+ ]
+}

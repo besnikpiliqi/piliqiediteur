@@ -1,0 +1,39 @@
+{
+ "sorte": "dates-calculees",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "genre": "preuve de sortie datée avant sa facture",
+   "ecran": "champ « Date du document » : 19/11/2027",
+   "attendu": "une date au plus tôt le 30/11/2027 (« Émise le 30/11/2027 »)",
+   "source": "nouveau-piliqi.md l. 35 ; territoires-et-ventes-hors-de-france.md l. 85, l. 86, l. 97 ; jour des images (registre)"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "genre": "date de départ autre que la facture de l’écran",
+   "ecran": "Facture du 15/11/2027 : 18 jours",
+   "attendu": "Facture du 30/11/2027 (« Émise le 30/11/2027 » sur l’écran)",
+   "source": "nouveau-piliqi.md l. 35 ; territoires-et-ventes-hors-de-france.md l. 85, l. 86, l. 97 ; jour des images (registre)"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "genre": "date de départ autre que la facture de l’écran",
+   "ecran": "Facture du 29/10/2027 : 35 jours",
+   "attendu": "Facture du 06/07/2027 (« Émise le 06/07/2027 » sur l’écran)",
+   "source": "nouveau-piliqi.md l. 35 ; territoires-et-ventes-hors-de-france.md l. 85, l. 86, l. 97 ; jour des images (registre)"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "genre": "preuve de sortie datée avant sa facture",
+   "ecran": " Certification de sortie (MRN)  ·  27FRXXXXXXXXXXXXX1  ·  19/11/2027  ·  Douane  ·  H. Perrin  ·  —  ·  Annuler ",
+   "attendu": "une date au plus tôt le 30/11/2027 (« Émise le 30/11/2027 »)",
+   "source": "nouveau-piliqi.md l. 35 ; territoires-et-ventes-hors-de-france.md l. 85, l. 86, l. 97 ; jour des images (registre)"
+  }
+ ],
+ "nombre": 4,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2661 pages lues, 41 dates ou nombres de jours calculés comparés"
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "sorte": "totaux",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-06/F6.1-clotures-chaque-jour.html",
+   "ecran": "tuile « Clôtures » 258 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 9 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 17 836,58 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "ecran": "tuile « Clôtures » 258 ; Affichage de 1 à 9 sur 9",
+   "attendu": "la tuile choisie compte les lignes de la liste : 9",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "ecran": "« Total TTC : 107 017,91 € » sous 8 lignes",
+   "attendu": "somme de la colonne « TTC » : 945,90 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "ecran": "tuile « Ventes » 872 ; Affichage de 1 à 8 sur 8",
+   "attendu": "la tuile choisie compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-06/F6.12-paiements-sans-encadre-propose.html",
+   "ecran": "tuile « Paiements » 864 ; Affichage de 1 à 8 sur 8",
+   "attendu": "la tuile choisie compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 7 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 13 851,86 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "ecran": "tuile « Clôtures » 258 ; Affichage de 1 à 7 sur 7",
+   "attendu": "la tuile choisie compte les lignes de la liste : 7",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html",
+   "ecran": "tuile « Produits » 10 ; Affichage de 1 à 11 sur 11",
+   "attendu": "la tuile choisie compte les lignes de la liste : 11",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.1-liste-produits.html",
+   "ecran": "tuile « Produits » 10 ; Affichage de 1 à 11 sur 11",
+   "attendu": "la tuile choisie compte les lignes de la liste : 11",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+   "ecran": "« Total TTC : 4 488,67 € » sous 9 lignes",
+   "attendu": "somme de la colonne « TTC » : 9 825,34 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+   "ecran": "tuile « Factures d’achat » 5 ; Affichage de 1 à 9 sur 9",
+   "attendu": "la tuile choisie compte les lignes de la liste : 9",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+   "ecran": "« Total TTC : 10,34 € » sous 3 lignes",
+   "attendu": "somme de la colonne « TTC » : 120,57 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+   "ecran": "tuile « Avoirs fournisseur » 1 ; Affichage de 1 à 3 sur 3",
+   "attendu": "la tuile choisie compte les lignes de la liste : 3",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-lecture-seule.html",
+   "ecran": "« Total TTC : 107 017,91 € » sous 6 lignes",
+   "attendu": "somme de la colonne « TTC » : 886,20 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-lecture-seule.html",
+   "ecran": "tuile « Ventes » 872 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+   "ecran": "« Total TTC : 107 017,91 € » sous 6 lignes",
+   "attendu": "somme de la colonne « TTC » : 886,20 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+   "ecran": "tuile « Ventes » 872 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "ecran": "« Total TTC : 107 017,91 € » sous 8 lignes",
+   "attendu": "somme de la colonne « TTC » : 945,90 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "ecran": "tuile « Ventes » 872 ; Affichage de 1 à 8 sur 8",
+   "attendu": "la tuile choisie compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html",
+   "ecran": "tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html",
+   "ecran": "tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html",
+   "ecran": "tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6",
+   "attendu": "la tuile choisie compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 7 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 13 851,86 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+   "ecran": "tuile « Clôtures » 258 ; Affichage de 1 à 7 sur 7",
+   "attendu": "la tuile choisie compte les lignes de la liste : 7",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 9 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 17 836,58 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "ecran": "tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9",
+   "attendu": "la tuile choisie compte les lignes de la liste : 9",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 9 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 17 836,58 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "ecran": "tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9",
+   "attendu": "la tuile choisie compte les lignes de la liste : 9",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "ecran": "« Total TTC : 105 993,81 € » sous 9 lignes",
+   "attendu": "somme de la colonne « Total TTC » : 17 836,58 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "total du pied"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "ecran": "tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9",
+   "attendu": "la tuile choisie compte les lignes de la liste : 9",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html",
+   "ecran": "tuile « Ventes » 872 ; Affichage de 1 à 12 sur 12",
+   "attendu": "la tuile choisie compte les lignes de la liste : 12",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html",
+   "ecran": "tuile « Produits » 10 ; Affichage de 1 à 11 sur 11",
+   "attendu": "la tuile choisie compte les lignes de la liste : 11",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.1-produits-sans-valeur.html",
+   "ecran": "tuile « Produits » 10 ; Affichage de 1 à 11 sur 11",
+   "attendu": "la tuile choisie compte les lignes de la liste : 11",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.1-produits.html",
+   "ecran": "tuile « Produits » 10 ; Affichage de 1 à 11 sur 11",
+   "attendu": "la tuile choisie compte les lignes de la liste : 11",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html",
+   "ecran": "tuile « Clôtures » 258 ; Affichage de 1 à 25 sur 54",
+   "attendu": "la tuile choisie compte les lignes de la liste : 54",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  },
+  {
+   "page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html",
+   "ecran": "tuile « Paiements » 864 ; Affichage de 1 à 8 sur 8",
+   "attendu": "la tuile choisie compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; QM95, option a",
+   "genre": "tuile active"
+  }
+ ],
+ "nombre": 37,
+ "couvertes_par_exception": [],
+ "notes": [
+  "38 totaux de pied comparés à leur colonne (liste entière)"
+ ]
+}

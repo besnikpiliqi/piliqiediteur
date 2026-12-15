@@ -11,7 +11,8 @@ Erreurs :
    comptent des cartes et non les lignes d'un tableau d'aperçu, sont laissés) ;
  - somme : un onglet « Tout » (« Tous », « Toutes ») qui ne vaut pas la somme des autres onglets du même groupe, quand ceux-ci
    se partagent la liste (chaque ligne est d'un seul onglet : types de documents).
-Règle : ecrans.md (une liste montre ce qu'elle compte ; aucun écran ne lit plus que ce qu'il montre, developpement.md).
+Règle : nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; aucun écran ne lit plus que ce qu'il
+montre (developpement.md).
 """
 import os
 import re
@@ -21,7 +22,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun as c
 
 PIED = re.compile(r'(?:de\s+)?(\d[\d ]*)\s*(?:à|–|-)\s*(\d[\d ]*)\s+sur\s+(\d[\d ]*)')
-SRC = 'ecrans.md l. 65 (chaque état a un mot ; une liste annonce ce qu’elle montre) ; pied « Affichage de … » de la maquette'
+SRC = 'nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette'
 
 
 # Lignes qui ne sont pas des lignes de la liste : solde d'ouverture ou de clôture, report, totaux de la période (grand livre,

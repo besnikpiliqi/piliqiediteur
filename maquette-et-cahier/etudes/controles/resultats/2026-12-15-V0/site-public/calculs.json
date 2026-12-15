@@ -1,0 +1,10 @@
+{
+ "sorte": "calculs",
+ "commit": "866d690c",
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "vérifiés : lignes HT+TVA 0, lignes TVA 0, lignes qté 0, totaux 0, blocs 0"
+ ]
+}

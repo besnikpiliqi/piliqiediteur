@@ -1,0 +1,3993 @@
+{
+ "base": "maquette au commit 26f8d566 (plan U terminé, 31 lots passés à leur porte), arbre de travail identique hors essai-factures-recues/ ; contrôles de l’étude relancés sur cet état (etude-v/controles/resultats/v2)",
+ "lots": {
+  "V1": [
+   {
+    "page": "images-module-23/N23.1-compte-a-reconnecter.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-a-reconnecter.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-a-reconnecter.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-branche.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-branche.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-coupe-d-office.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-coupe-d-office.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-coupe-d-office.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-coupe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-coupe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-coupe.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-coupe.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-en-attente-de-verification.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-en-attente-de-verification.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-en-attente-de-verification.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-en-erreur.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-en-erreur.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-en-erreur.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-en-erreur.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-non-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-non-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-non-branche.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-non-branche.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-poste-reconnu.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-poste-reconnu.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-poste-reconnu.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-societe-suspendue.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.1-compte-societe-suspendue.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.1-compte-societe-suspendue.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.1-compte-vue-du-responsable.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-23/N23.6-fenetre-brancher-le-compte.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.6-fenetre-brancher-le-compte.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.6-fenetre-brancher-le-compte.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.6-fenetre-changer-le-secret.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.6-fenetre-changer-le-secret.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.6-fenetre-changer-le-secret.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.6-fenetre-couper-le-compte.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.6-fenetre-couper-le-compte.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.6-fenetre-couper-le-compte.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.6-fenetre-double-authentification.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-23/N23.6-fenetre-double-authentification.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.6-fenetre-double-authentification.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X01"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.3-page-du-prestataire.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P28"
+    ],
+    "ids": [
+     "X02"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Page du prestataire de paiement (fictif) » → « Page de paiement de Stripe (fictive) » ; l’écran (« Vous payez Mobile Express · Montreuil · Croix-de-Chavaux ») ne change pas, il suit les pages publiques N23.3 et l. 25",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; l. 25",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-23/N23.4-retour-reussi.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P28"
+    ],
+    "ids": [
+     "X03"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Retour du prestataire : … » → « Retour de Stripe : … » (paiement réussi, en attente, non fait)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-23/N23.4-retour-en-attente.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P28"
+    ],
+    "ids": [
+     "X03"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Retour du prestataire : … » → « Retour de Stripe : … » (paiement réussi, en attente, non fait)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   },
+   {
+    "page": "images-module-23/N23.4-retour-refuse.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P28"
+    ],
+    "ids": [
+     "X03"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Retour du prestataire : … » → « Retour de Stripe : … » (paiement réussi, en attente, non fait)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V1"
+   }
+  ],
+  "V2": [
+   {
+    "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X04"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · valeur « Versement du prestataire de paiement en ligne » → « Versement de Stripe » ; valeur « Motif : Frais du prestataire, facture attendue » → « Motif : Frais de Stripe, facture attendue » (le menu déroulant dit déjà « Versement de Stripe »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; l. 52 (le prestataire, c’est Stripe)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X04b"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · valeur « Versement du prestataire de paiement en ligne » → « Versement de Stripe » ; valeur « Frais du prestataire de paiement » → « Frais de Stripe » ; <title> et description « Affecter une opération : frais vers la charge du prestataire » → « Affecter une opération : frais vers la charge de Stripe »",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X04c"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · « les versements du prestataire de ses établissements » → « les versements de Stripe de ses établissements » ; <title> et description « Affecter une opération : versement du prestataire » → « Affecter une opération : versement de Stripe »",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P26"
+    ],
+    "ids": [
+     "X04d"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Banque : versements du prestataire » → « Banque : versements de Stripe » (l’écran dit déjà « Versements de Stripe à affecter »)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+    "compte": "Inès B. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P25"
+    ],
+    "ids": [
+     "X05"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · « Affectée au versement du prestataire de paiement en ligne » → « Affectée au versement de Stripe » (comme la page sœur R23.2-…-a-affecter, W214) ; <title> et description « Banque du dossier : versement du prestataire affecté » → « Banque du dossier : versement de Stripe affecté » ; l’intitulé de compte « 627800 Commissions et frais du prestataire de paiement » reste : c’est le compte du plan standard du cabinet, pour tout prestataire de paiement",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; production-comptable-du-cabinet.md l. 18 ; comptabilite.md l. 56",
+      "erreurs": [
+       "c-stripe",
+       "relecture (suites-apres-u.md l. 37)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+    "compte": "Inès B. · Membre du cabinet",
+    "facon": "copie",
+    "source": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+    "facon_texte": "copie : recopier depuis images-module-23/R23.2-banque-versement-du-prestataire-affecte.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P25"
+    ],
+    "ids": [
+     "X05"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · « Affectée au versement du prestataire de paiement en ligne » → « Affectée au versement de Stripe » (comme la page sœur R23.2-…-a-affecter, W214) ; <title> et description « Banque du dossier : versement du prestataire affecté » → « Banque du dossier : versement de Stripe affecté » ; l’intitulé de compte « 627800 Commissions et frais du prestataire de paiement » reste : c’est le compte du plan standard du cabinet, pour tout prestataire de paiement",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; production-comptable-du-cabinet.md l. 18 ; comptabilite.md l. 56",
+      "erreurs": [
+       "c-stripe",
+       "relecture (suites-apres-u.md l. 37)"
+      ]
+     }
+    ],
+    "lot": "V2",
+    "remplacements_titre": [
+     [
+      "versement du prestataire affecté",
+      "versement de Stripe affecté"
+     ]
+    ]
+   },
+   {
+    "page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+    "compte": "Inès B. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P25"
+    ],
+    "ids": [
+     "X05b"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · <title> et description « Banque du dossier : versement du prestataire à affecter » → « Banque du dossier : versement de Stripe à affecter »",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+      "erreurs": [
+       "c-stripe"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/N23.5-integrations-proprietaire.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P33"
+    ],
+    "ids": [
+     "X06"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · bandeau « 2 comptes de paiement en ligne à reconnecter ou en erreur. » → « 1 compte de paiement en ligne à reconnecter ou en erreur. » (seul Vincennes est « En erreur » ; un compte « Coupé d’office » est coupé, pas à reconnecter)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 33 (états) et l. 34 (coupé d’office à la fermeture)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 45)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/N23.5-integrations-administrateur.html",
+    "compte": "A. Bernard · Administrateur de tous les établissements",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P33"
+    ],
+    "ids": [
+     "X06"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · bandeau « 2 comptes de paiement en ligne à reconnecter ou en erreur. » → « 1 compte de paiement en ligne à reconnecter ou en erreur. » (seul Vincennes est « En erreur » ; un compte « Coupé d’office » est coupé, pas à reconnecter)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 33 (états) et l. 34 (coupé d’office à la fermeture)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 45)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-1c/images-module-23-N23.5-integrations-administrateur.html",
+    "compte": "A. Bernard · Administrateur de tous les établissements",
+    "facon": "copie",
+    "source": "images-module-23/N23.5-integrations-administrateur.html",
+    "facon_texte": "copie : recopier depuis images-module-23/N23.5-integrations-administrateur.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P33"
+    ],
+    "ids": [
+     "X06"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · bandeau « 2 comptes de paiement en ligne à reconnecter ou en erreur. » → « 1 compte de paiement en ligne à reconnecter ou en erreur. » (seul Vincennes est « En erreur » ; un compte « Coupé d’office » est coupé, pas à reconnecter)",
+      "regles": "integrations-et-paiement-en-ligne.md l. 33 (états) et l. 34 (coupé d’office à la fermeture)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 45)"
+      ]
+     }
+    ],
+    "lot": "V2",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-23/N23.8-compte-de-la-societe-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P27"
+    ],
+    "ids": [
+     "X07"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d’office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a)",
+      "regles": "donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 39) ; recherche de « Créteil » sur toute la maquette (N23.5 le montre déjà « Coupé d’office »)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P27"
+    ],
+    "ids": [
+     "X07"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d’office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a)",
+      "regles": "donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 39) ; recherche de « Créteil » sur toute la maquette (N23.5 le montre déjà « Coupé d’office »)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P27"
+    ],
+    "ids": [
+     "X07"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d’office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a)",
+      "regles": "donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 39) ; recherche de « Créteil » sur toute la maquette (N23.5 le montre déjà « Coupé d’office »)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P27"
+    ],
+    "ids": [
+     "X07"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d’office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a)",
+      "regles": "donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 39) ; recherche de « Créteil » sur toute la maquette (N23.5 le montre déjà « Coupé d’office »)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-23/index.html",
+    "compte": "",
+    "facon": "galerie",
+    "facon_texte": "galerie (index.html du dossier), corrigée à sa place, sans image",
+    "points": [
+     "P31"
+    ],
+    "ids": [
+     "X08"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · galerie de la partie 23 : chapeau « 70 pages … (280 images, … plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 38 écrans nouveaux » → « 76 pages … (304 images, … plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 44 écrans nouveaux » (76 cartes comptées : 44 « Nouvel écran », 26 « Ajout », 4 « Modernisé », 2 « Correction proposée » ; 304 images standard et 64 « Tel qu’il est ») ; dans les textes affichés (titres et textes des cartes, textes de remplacement des images, en-têtes de section), les 68 emplois que c-stripe relève dans la galerie (o-stripe.txt), et eux seuls : « du prestataire » → « de Stripe », « chez le prestataire » → « chez Stripe », « par le prestataire » → « par Stripe » (la galerie n’a aucun emploi d’un autre sens, paie ou compte 627800 ; « Pages de retour du prestataire », « La carte « Compte chez le prestataire » », « Les frais du prestataire mis en attente… », « Le remboursement signalé par le prestataire » → « … signalé par Stripe », « versements du prestataire »…) ; les noms de fichiers (« …-du-prestataire-… ») ne changent jamais",
+      "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; nouveau-piliqi.md l. 35",
+      "erreurs": [
+       "c-stripe",
+       "relecture (suites-apres-u.md l. 43)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html",
+    "compte": "L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P34"
+    ],
+    "ids": [
+     "X09"
+    ],
+    "changements": [
+     {
+      "texte": "Retiré · dans le « À faire » de l’établissement, la carte « Expire le 17/12/2027 · Jeton « Tableau de stock » · expire le 17/12/2027 : créez un jeton pour le remplacer avant cette date. · Ouvrir le jeton » (l’API n’est pas retenue) ; « Tout 9 » ne change pas (la carte n’y était pas comptée) ; les cartes « Demande reçue » et « À anonymiser » restent",
+      "regles": "api-et-webhooks.md l. 21 ; outillage.md l. 30 (API non retenue, décision du 15/12/2026)",
+      "erreurs": [
+       "c-api"
+      ]
+     }
+    ],
+    "lot": "V2"
+   },
+   {
+    "page": "images-module-22/index.html",
+    "compte": "",
+    "facon": "galerie",
+    "facon_texte": "galerie (index.html du dossier), corrigée à sa place, sans image",
+    "points": [
+     "P29"
+    ],
+    "ids": [
+     "X10"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · galerie de la partie 22 : titre « Partie 22 · API publique v1 et webhooks » → « Partie 22 · suites de l’API publique non retenue et compléments de la partie 21 » ; section E22.9 « « À faire » de la société et d’un établissement : Un jeton qui expire, un webhook désactivé. » → « « À faire » d’un établissement : les demandes nées de ses fiches et les fiches à anonymiser. » ; carte « Le « À faire » d’un établissement : jeton qui expire, demandes nées de ses fiches, fiches à anonymiser. » → « Le « À faire » d’un établissement : demandes nées de ses fiches, fiches à anonymiser. » ; carte F22.2 « Les jetons et les adresses s’ajoutent à ce que le fichier contient. » → « Les jetons de l’API et les adresses de webhook sont retirés de ce que le fichier contient. » ; la carte F22.1 (« « Récupérée par API » devient « Reçue par la plateforme agréée » ») reste : elle dit la correction ; le chapeau (18 pages, 72 images, 34 « Tel qu’il est ») est juste (18 cartes, 72 et 34 images comptées)",
+      "regles": "api-et-webhooks.md l. 21 ; nouveau-piliqi.md l. 35",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 41)"
+      ]
+     }
+    ],
+    "lot": "V2"
+   }
+  ],
+  "V3": [
+   {
+    "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X11"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · « Facture du 15/11/2027 : 18 jours. Rappel en rouge à partir du 31e jour (16/12/2027) ; régularisation possible à partir du 150e jour (13/04/2028). » → « Facture du 30/11/2027 : 3 jours. Rappel en rouge à partir du 31e jour (31/12/2027) ; régularisation possible à partir du 150e jour (28/04/2028). » (la facture de l’écran, FAC-MTR-2027-000399, est émise le 30/11/2027 ; jours du calendrier de l’établissement, jour de l’écran 03/12/2027)",
+      "regles": "territoires-et-ventes-hors-de-france.md l. 85 et l. 86 ; donnees-fixes-des-images.md l. 167",
+      "erreurs": [
+       "c-dates-calculees"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X12"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · la facture en retard de preuve devient celle que N7.5 montre en retard (QM103, option a) : « FAC-MTR-2027-000262 » → « FAC-MTR-2027-000370 » à chaque mention ; « Sunrise Trading Ltd · Royaume-Uni » → « Pacific Gadgets Pty · Australie » ; « Émise le 06/07/2027 à 10:40 » → « Émise le 29/08/2027 à 10:40 » ; « Facture du 29/10/2027 : 35 jours. Régularisation possible à partir du 150e jour (27/03/2028). » → « Facture du 29/08/2027 : 96 jours. Régularisation possible à partir du 150e jour (26/01/2028). » ; lignes, mention d’exonération et montants inchangés (donnees-fixes-des-images.md l. 191). FAC-MTR-2027-000262, à 150 jours ce jour, reste la vente à régulariser de N7.5 et N7.7",
+      "regles": "territoires-et-ventes-hors-de-france.md l. 85, l. 86 et l. 97 ; donnees-fixes-des-images.md l. 124 ; N7.5-preuves-et-visas-a-suivre (« FAC-MTR-2027-000370 · Pacific Gadgets Pty · 29/08/2027 · Preuve de sortie 96 jours »)",
+      "erreurs": [
+       "c-dates-calculees"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-07/N7.4-preuves-export-prouve.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X13"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · date de la certification de sortie (MRN 27FRXXXXXXXXXXXXX1) « 19/11/2027 » → « 02/12/2027 » (dans le tableau des preuves et dans le champ « Date du document ») : une preuve de sortie ne précède pas l’émission de sa facture du 30/11/2027 (donnees-fixes-des-images.md l. 192)",
+      "regles": "territoires-et-ventes-hors-de-france.md l. 85 et l. 97 ; donnees-fixes-des-images.md l. 167",
+      "erreurs": [
+       "c-dates-calculees"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X13"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · date de la certification de sortie (MRN 27FRXXXXXXXXXXXXX1) « 19/11/2027 » → « 02/12/2027 » (dans le tableau des preuves et dans le champ « Date du document ») : une preuve de sortie ne précède pas l’émission de sa facture du 30/11/2027 (donnees-fixes-des-images.md l. 192)",
+      "regles": "territoires-et-ventes-hors-de-france.md l. 85 et l. 97 ; donnees-fixes-des-images.md l. 167",
+      "erreurs": [
+       "c-dates-calculees"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-08/N8.3-chantiers-receptionnes.html",
+    "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X14",
+     "X15"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le filtre « Réceptionnés », la ligne de M. Kerven, réceptionné comme dans « Tous » : « M. Kerven 4 rue de l’Exemple, 35000 Rennes · DEV-RRN-2027-000050 · 100 % · 15 000,00 € · 14 250,00 € · 750,00 € · 26/04/2027 · Réceptionné », après SARL Bati Ouest (même ordre que la liste « Tous »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (un filtre montre toutes les lignes de son état) ; donnees-fixes-des-images.md l. 157",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 21)"
+      ]
+     },
+     {
+      "texte": "Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d’alerte, comme les trois autres tuiles : aucune retenue n’est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste",
+      "regles": "ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 21)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-08/N8.3-chantiers.html",
+    "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X15"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d’alerte, comme les trois autres tuiles : aucune retenue n’est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste",
+      "regles": "ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 21)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-08/N8.3-chantiers-sans-attestation.html",
+    "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X15"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d’alerte, comme les trois autres tuiles : aucune retenue n’est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste",
+      "regles": "ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 21)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-08/N8.3-chantiers-lecture-seule.html",
+    "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X15"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d’alerte, comme les trois autres tuiles : aucune retenue n’est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste",
+      "regles": "ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 21)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-14-E14.5-journal-d-audit-exports-de-mon-expert-comptable.html",
+    "compte": "J. Masson · Propriétaire · SARL Troc Multimédia",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P20"
+    ],
+    "ids": [
+     "X16"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ordre des quatre lignes de décembre, du plus récent au plus ancien, comme l’en-tête « Date (heure de Paris) » l’annonce : « 02/12/2027 17:03 · ZIP du mois d’octobre 2027 préparé · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 02/12/2027 21:10 · Connexion depuis « Qui regarde » » → « 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 02/12/2027 21:10 · Connexion depuis « Qui regarde » · 02/12/2027 17:03 · ZIP du mois d’octobre 2027 préparé » ; chaque ligne garde toutes ses cellules (catégorie, établissement, auteur, bouton) ; les quatre lignes de février ne bougent pas",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (ordre que la liste annonce)",
+      "erreurs": [
+       "c-ordre-annonce"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X17"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · pied « Total TTC : 4 488,67 € » → « Total TTC : 9 825,34 € » (somme des 9 lignes) ; tuile « Factures d’achat 5 » → « Factures d’achat 9 » et son détail « 4 211,76 € validés » → « 9 548,43 € validés » (8 factures validées) ; tuile « Ce mois-ci 0,00 € · 0 facture » → « Ce mois-ci 2 143,97 € · 1 facture » (ACH-MTR-2027-000092 du 01/12/2027)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X18"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · pied « Total TTC : 10,34 € » → « Total TTC : 120,57 € » (somme des 3 lignes) ; tuile « Avoirs fournisseur 1 » → « Avoirs fournisseur 3 » et son détail « 10,34 € à recevoir ou reçus » → « 120,57 € à recevoir ou reçus »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.1-liste-produits.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X19"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html",
+    "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X19"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.1-produits.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X19"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X19"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.1-produits-sans-valeur.html",
+    "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P19"
+    ],
+    "ids": [
+     "X19"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "c-totaux"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.13-achats-et-depenses-factures-d-achat.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P35"
+    ],
+    "ids": [
+     "X20"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne du rachat « Rachat à un particulier · livre de police n° 2027-311 · … LP-2027-311 · 70,00 € » : origine « Facture électronique » → « Créée par le livre de police » (avec l’icône des autres lignes de cette origine), comme la ligne « Données fixes » de la bande l’annonce",
+      "regles": "livre-de-police-et-occasion.md l. 18 ; ecrans.md l. 17 (la bande dit ce que montre l’écran)",
+      "erreurs": [
+       "c-bande-ecran"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-1d/images-module-09-E9.7-achats-et-depenses-origine.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P35"
+    ],
+    "ids": [
+     "X20"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne du rachat « Rachat à un particulier · livre de police n° 2027-311 · … LP-2027-311 · 70,00 € » : origine « Facture électronique » → « Créée par le livre de police » (avec l’icône des autres lignes de cette origine), comme la ligne « Données fixes » de la bande l’annonce",
+      "regles": "livre-de-police-et-occasion.md l. 18 ; ecrans.md l. 17 (la bande dit ce que montre l’écran)",
+      "erreurs": [
+       "c-bande-ecran"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html",
+    "compte": "L. Robin · Observateur · établissement Nantes · Talensac",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P24"
+    ],
+    "ids": [
+     "X21"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · ligne du fournisseur Cabinet Exemple (SIRET 009 900 119 00018) : ville « Vincennes » → « Lyon »",
+      "regles": "donnees-fixes-des-images.md l. 114 (siège 69002 Lyon)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 36)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-26/N26.6-impression-liste-des-factures.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P23"
+    ],
+    "ids": [
+     "X36"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : « @media (prefers-color-scheme:dark){body.p26-a4{background:#d9dde3}} » → « :root[data-theme=\"dark\"] body.p26-a4{background:var(--bg)}@media (prefers-color-scheme:dark){:root:not([data-theme=\"light\"]) body.p26-a4{background:var(--bg)}} » : en mode sombre, le tour de la feuille prend le fond du mode sombre, la feuille reste blanche, et la bande se lit (contraste 1,04 à 1,14 → aucune alerte, mesuré à 794 px, o-mesures-navigateur.txt, 6) ; la page se capture à 1 280 px, en clair et en sombre, sans image à 390 px (QM104, option a ; mesuré à 1 280 px : aucune alerte, ni de contraste ni de largeur, o-mesures-navigateur.txt, 7)",
+      "regles": "ecrans.md l. 64",
+      "erreurs": [
+       "capture ECH-U17 (« contraste : 1.14 … », « défilement de côté : scrollWidth 794 > 390 »)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   },
+   {
+    "page": "images-module-26/N26.6-impression-fiche-d-une-facture.html",
+    "compte": "",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P23"
+    ],
+    "ids": [
+     "X36"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : « @media (prefers-color-scheme:dark){body.p26-a4{background:#d9dde3}} » → « :root[data-theme=\"dark\"] body.p26-a4{background:var(--bg)}@media (prefers-color-scheme:dark){:root:not([data-theme=\"light\"]) body.p26-a4{background:var(--bg)}} » : en mode sombre, le tour de la feuille prend le fond du mode sombre, la feuille reste blanche, et la bande se lit (contraste 1,04 à 1,14 → aucune alerte, mesuré à 794 px, o-mesures-navigateur.txt, 6) ; la page se capture à 1 280 px, en clair et en sombre, sans image à 390 px (QM104, option a ; mesuré à 1 280 px : aucune alerte, ni de contraste ni de largeur, o-mesures-navigateur.txt, 7)",
+      "regles": "ecrans.md l. 64",
+      "erreurs": [
+       "capture ECH-U17 (« contraste : 1.14 … », « défilement de côté : scrollWidth 794 > 390 »)"
+      ]
+     }
+    ],
+    "lot": "V3"
+   }
+  ],
+  "V4": [
+   {
+    "page": "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part à créer dans 1d depuis images-module-05/E5.2-fiche-produit-mouvements.html (écran de la maquette unique gardé tel quel, nouveau-piliqi.md l. 35) : la recopier, première ligne de bande « Correction proposée », puis les lignes de sa bande telles quelles, puis les nouvelles ; la page d’origine ne change pas ; quatre images",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros (la série des tickets suit l’ordre de leur émission), du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 · 9,7800 € · 19,56 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 · 9,7800 € · 48,90 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 · 9,7800 € · 68,46 € » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 · 9,7800 € · 29,34 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 · 9,7800 € · 58,68 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 · 9,7800 € · 78,24 € » (quantité après et valeur après recalculées de bas en haut depuis la ligne du 01/12/2027, 9 et 88,02 €, qui ne change pas) ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part à créer dans 1d depuis images-module-05/E5.2-fiche-produit-prix-a-revoir.html (écran de la maquette unique gardé tel quel, nouveau-piliqi.md l. 35) : la recopier, première ligne de bande « Correction proposée », puis les lignes de sa bande telles quelles, puis les nouvelles ; la page d’origine ne change pas ; quatre images",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros (la série des tickets suit l’ordre de leur émission), du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 · 9,7800 € · 19,56 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 · 9,7800 € · 48,90 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 · 9,7800 € · 68,46 € » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 · 9,7800 € · 29,34 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 · 9,7800 € · 58,68 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 · 9,7800 € · 78,24 € » (quantité après et valeur après recalculées de bas en haut depuis la ligne du 01/12/2027, 9 et 88,02 €, qui ne change pas) ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros (la série des tickets suit l’ordre de leur émission), du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 · 9,7800 € · 19,56 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 · 9,7800 € · 48,90 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 · 9,7800 € · 68,46 € » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 · 9,7800 € · 29,34 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 · 9,7800 € · 58,68 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 · 9,7800 € · 78,24 € » (quantité après et valeur après recalculées de bas en haut depuis la ligne du 01/12/2027, 9 et 88,02 €, qui ne change pas) ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html",
+    "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part à créer dans 1d depuis images-module-05/E5.2-fiche-produit-sans-valeur.html (écran de la maquette unique gardé tel quel, nouveau-piliqi.md l. 35) : la recopier, première ligne de bande « Correction proposée », puis les lignes de sa bande telles quelles, puis les nouvelles ; la page d’origine ne change pas ; quatre images",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22b"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (fiche sans valeur : colonnes Date, Document, Quantité, Auteur, Quantité après) : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 » ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html",
+    "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22b"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (fiche sans valeur : colonnes Date, Document, Quantité, Auteur, Quantité après) : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 » ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-05/F5.9-mouvements-grand-livre.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P17"
+    ],
+    "ids": [
+     "X22c"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros, du plus récent au plus ancien (colonnes Date, Document, Quantité) : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 » ; le 30/11/2027, « 008133 · 008134 · 008135 · 008137 · 008140 » → « 008140 · 008137 · 008135 · 008134 · 008133 » ; le 27/11/2027, « 008105 · 008106 · 008107 · 008108 » → « 008108 · 008107 · 008106 · 008105 » (donnees-fixes-des-images.md l. 194)",
+      "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 29)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P11",
+     "P12"
+    ],
+    "ids": [
+     "X23",
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · colonne « Statut », 5 cellules (lignes 3, 4, 6, 9 et 10) : « En stock » nu → « <span class=\"chip ok s\">En stock</span> », la pastille verte de l’état, à côté de « Prix à fixer » qui garde la sienne",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-cellule-etat"
+      ]
+     },
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-12/F12.10-registre.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P12"
+    ],
+    "ids": [
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-12/F12.11-registre.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P12"
+    ],
+    "ids": [
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P12"
+    ],
+    "ids": [
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.8-stock-et-occasions-societe.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P12"
+    ],
+    "ids": [
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   },
+   {
+    "page": "images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P12"
+    ],
+    "ids": [
+     "X24"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 16)"
+      ]
+     }
+    ],
+    "lot": "V4"
+   }
+  ],
+  "V5": [
+   {
+    "page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-C19.12-documents-de-la-cession-deux-documents.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+    "facon_texte": "copie : recopier depuis images-module-19/C19.12-documents-de-la-cession-deux-documents.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-19/F19.1-ceder-etablissement-champs.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-F19.1-ceder-etablissement-champs.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-19/F19.1-ceder-etablissement-champs.html",
+    "facon_texte": "copie : recopier depuis images-module-19/F19.1-ceder-etablissement-champs.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-N19.10-documents-de-la-cession-en-cours.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+    "facon_texte": "copie : recopier depuis images-module-19/N19.10-documents-de-la-cession-en-cours.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-N19.10-documents-de-la-cession-sans-stock.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+    "facon_texte": "copie : recopier depuis images-module-19/N19.10-documents-de-la-cession-sans-stock.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-19/N19.10-documents-de-la-cession.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-N19.10-documents-de-la-cession.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "copie",
+    "source": "images-module-19/N19.10-documents-de-la-cession.html",
+    "facon_texte": "copie : recopier depuis images-module-19/N19.10-documents-de-la-cession.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-09-E9.12-etablissements-ceder-adresse-retiree.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.10-carte-cedee.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.9-ceder-dernier-etablissement.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-19-E19.9-ceder-etablissement.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-25-E25.7-etablissements-suspendu-par-l-editeur.html",
+    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P02"
+    ],
+    "ids": [
+     "X25"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "c-filtre-couleur"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-2c/VC6-cabinet-suspendu.html",
+    "compte": "Claire D. · Propriétaire du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P05"
+    ],
+    "ids": [
+     "X26"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · bandeau « Votre cabinet est suspendu » : « bandeau bandeau--danger » → « bandeau bandeau--attention », avec la règle ajoutée « .bandeau--attention{background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point)} » ; étape « Cabinet actif » : « verif-etape verif-etape--refuse » → « verif-etape verif-etape--attente » (l’état « Suspendu » est orange, comme sa pastille)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 9)"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-2d/VC6-cabinet-suspendu.html",
+    "compte": "Claire D. · Propriétaire du cabinet",
+    "facon": "copie",
+    "source": "images-module-2c/VC6-cabinet-suspendu.html",
+    "facon_texte": "copie : recopier depuis images-module-2c/VC6-cabinet-suspendu.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P05"
+    ],
+    "ids": [
+     "X26"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · bandeau « Votre cabinet est suspendu » : « bandeau bandeau--danger » → « bandeau bandeau--attention », avec la règle ajoutée « .bandeau--attention{background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point)} » ; étape « Cabinet actif » : « verif-etape verif-etape--refuse » → « verif-etape verif-etape--attente » (l’état « Suspendu » est orange, comme sa pastille)",
+      "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 9)"
+      ]
+     }
+    ],
+    "lot": "V5",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-1d/images-module-15-E15.7-075-mon-cabinet.html",
+    "compte": "J. Morel · Propriétaire · SAS Atelier Morel",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P01"
+    ],
+    "ids": [
+     "X27"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la liste « Mon cabinet » : « .tasks li > span:nth-child(2){flex:1;min-width:0} » → « .tasks li > span:not(.chip){flex:1;min-width:0} » : avec deux pastilles (« En retard », « Justificatif bancaire »), le texte « Relevé de novembre du compte Crédit Mutuel » prend la place qui reste et ne passe plus sous la pastille",
+      "regles": "ecrans.md l. 64 (chaque écran se lit, aucun texte caché)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 5)"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-18/F18.9-E15.7-075-mon-cabinet.html",
+    "compte": "J. Morel · Propriétaire · SAS Atelier Morel",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P01"
+    ],
+    "ids": [
+     "X27"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la liste « Mon cabinet » : « .tasks li > span:nth-child(2){flex:1;min-width:0} » → « .tasks li > span:not(.chip){flex:1;min-width:0} » : avec deux pastilles (« En retard », « Justificatif bancaire »), le texte « Relevé de novembre du compte Crédit Mutuel » prend la place qui reste et ne passe plus sous la pastille",
+      "regles": "ecrans.md l. 64 (chaque écran se lit, aucun texte caché)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 5)"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-19/index.html",
+    "compte": "",
+    "facon": "galerie",
+    "facon_texte": "galerie (index.html du dossier), corrigée à sa place, sans image",
+    "points": [
+     "P15"
+    ],
+    "ids": [
+     "X28"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · galerie de la partie 19 : chapeau « 103 pages … (412 images, … plus 90 images « Tel qu’il est ») : 26 ajouts aux écrans de la société, 19 corrections proposées, 57 écrans nouveaux et 1 question ouverte » → « 98 pages … (392 images, … plus 90 images « Tel qu’il est ») : 26 ajouts aux écrans de la société, 19 corrections proposées, 52 écrans nouveaux et 1 question ouverte » (98 cartes comptées) ; « L’aide sous « Stock actuel » nomme aussi les fiches de comptage, de casse et de transfert, le livre de police et la cession. » → « L’aide sous « Stock actuel » nomme aussi les fiches de comptage et de casse, le livre de police et la cession. » ; « Le bandeau de la liste des inventaires nomme aussi les fiches de comptage, de casse et de transfert. » → « … les fiches de comptage et de casse. » ; « N19.4 · Fiche de casse : Destruction, perte, vol, don, objet d’occasion et sortie d’un transfert. » → « N19.4 · Fiche de casse : Destruction, perte, vol, don et objet d’occasion. »",
+      "regles": "achats-et-stock.md l. 119 (Q19.2 bis : aucun transfert, les écrans du transfert se retirent) ; societe-et-etablissements.md l. 96 ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 27)"
+      ]
+     }
+    ],
+    "lot": "V5"
+   },
+   {
+    "page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P06"
+    ],
+    "ids": [
+     "X35"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : « th.ajout-col button{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer} » ajouté : le bouton de tri « Écart » de la colonne ajoutée perd le fond gris du navigateur (#EFEFEF en clair, #6B6B6B en sombre) et prend celui de son en-tête, comme les autres en-têtes (contraste 4,20 → 4,63 en clair, 2,10 → 6,12 en sombre, o-mesures-navigateur.txt, 1)",
+      "regles": "ecrans.md l. 64",
+      "erreurs": [
+       "capture ECH-U10 (« contraste : 2.10 « Écart » BUTTON »)"
+      ]
+     }
+    ],
+    "lot": "V5"
+   }
+  ],
+  "V6": [
+   {
+    "page": "images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+    "compte": "Sarah V. · Membre du cabinet",
+    "facon": "cabinet",
+    "facon_texte": "à sa place (écran de l’espace du cabinet, modernisé à sa place), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X29"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+      "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 23)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+    "compte": "Jean P. · Expert-comptable · Cabinet Voisin",
+    "facon": "claude",
+    "facon_texte": "à sa place (page de Claude), quatre images recapturées",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X30"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · « état illustratif de janvier 2028 » et « l’écran montre l’état d’après » (lignes d’avant) ne valent plus : l’écran est du 03/12/2027, la distribution payée et la 2777 déposée ce jour (lignes d’avant non réécrites)",
+      "regles": "donnees-fixes-des-images.md l. 164",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 22)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-18-N18.6-expert-comptable-distribution-et-2777.html",
+    "compte": "Jean P. · Expert-comptable · Cabinet Voisin",
+    "facon": "copie",
+    "source": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+    "facon_texte": "copie : recopier depuis images-module-18/N18.6-expert-comptable-distribution-et-2777.html une fois corrigée, par etude-v/scripts/copies_bande_propre_v.py (bande de la copie gardée, lignes nouvelles de la source ajoutées) ; quatre images",
+    "points": [
+     "P13"
+    ],
+    "ids": [
+     "X30"
+    ],
+    "changements": [
+     {
+      "texte": "Recopiée de sa source : Changé · « état illustratif de janvier 2028 » et « l’écran montre l’état d’après » (lignes d’avant) ne valent plus : l’écran est du 03/12/2027, la distribution payée et la 2777 déposée ce jour (lignes d’avant non réécrites)",
+      "regles": "donnees-fixes-des-images.md l. 164",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 22)"
+      ]
+     }
+    ],
+    "lot": "V6",
+    "remplacements_titre": []
+   },
+   {
+    "page": "images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P16"
+    ],
+    "ids": [
+     "X31"
+    ],
+    "changements": [
+     {
+      "texte": "Ajout · les deux lignes « Ajout » d’avant sont justes : U35 est l’identifiant de la ligne du plan S (lot S3) et V22 celui de la ligne du plan T (lot T3) qui la reprend ; aucune ne se réécrit",
+      "regles": "etude-s/plan.json (lot S3, U35) ; etude-t/plan.json (lot T3, V22)",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 28)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32a"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 3 autres se lisent aux pages suivantes ; « Affichage de 1 à 28 sur 28 résultats » → « Affichage de 1 à 25 sur 28 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32b"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 8 autres se lisent aux pages suivantes ; « Affichage de 1 à 33 sur 33 résultats » → « Affichage de 1 à 25 sur 33 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32c"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 17 autres se lisent aux pages suivantes ; « Affichage de 1 à 42 sur 42 résultats » → « Affichage de 1 à 25 sur 42 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32d"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 24 autres se lisent aux pages suivantes ; « Affichage de 1 à 49 sur 49 résultats » → « Affichage de 1 à 25 sur 49 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32e"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 24 autres se lisent aux pages suivantes ; « Affichage de 1 à 49 sur 49 résultats » → « Affichage de 1 à 25 sur 49 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+    "compte": "S. Haddad · Propriétaire · SAS Mobile Express",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P21"
+    ],
+    "ids": [
+     "X32f"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 26 autres se lisent aux pages suivantes ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 1 à 25 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 », « 3 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+      "erreurs": [
+       "c-par-page"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1d/images-module-07-E7.1-devis-colonne-envoi.html",
+    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "facon": "part",
+    "facon_texte": "page à part existante de 1d : corriger à sa place ; la page d’origine ne change pas ; quatre images recapturées",
+    "points": [
+     "P06"
+    ],
+    "ids": [
+     "X33"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · style de la page : « .cx-tw{position:relative} » ajouté : le texte caché aux yeux (« <span class=\"sr\"> », en position absolue) de la dernière colonne ne sort plus du cadre du tableau et la page ne défile plus de côté à 1 280 px (largeur de la page 1 410 → 1 280 px, mesurée dans le navigateur, o-mesures-navigateur.txt, 3) ; le tableau, plus large avec la colonne « Envoi » ajoutée, défile dans son cadre (« .cx-tw{overflow-x:auto} »)",
+      "regles": "ecrans.md l. 36 et l. 64",
+      "erreurs": [
+       "capture ECH-U10 (« défilement de côté : scrollWidth 1410 > 1280 »)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   },
+   {
+    "page": "images-module-1c/index.html",
+    "compte": "",
+    "facon": "galerie",
+    "facon_texte": "galerie (index.html du dossier), corrigée à sa place, sans image",
+    "points": [
+     "P30"
+    ],
+    "ids": [
+     "X34"
+    ],
+    "changements": [
+     {
+      "texte": "Changé · galerie 1c : chapeau « 57 pages corrigées sur les 113 pages de la liste de départ, … 228 images au facteur 2 …, plus 228 images « Tel qu’il est » » → « 54 pages corrigées et 3 pages retirées (copies de pages de l’API) sur les 113 pages de la liste de départ, … 216 images au facteur 2 …, plus 108 images « Tel qu’il est » » (54 cartes, 216 et 108 images comptées) ; LISEZMOI.md nomme déjà les trois pages retirées (l. 104 et l. 105)",
+      "regles": "nouveau-piliqi.md l. 35",
+      "erreurs": [
+       "relecture (suites-apres-u.md l. 42)"
+      ]
+     }
+    ],
+    "lot": "V6"
+   }
+  ]
+ },
+ "titres_des_lots": {
+  "V1": "Stripe : compte, page et retours (partie 23)",
+  "V2": "Stripe : banque et affectation, intégrations, galeries 22 et 23, jeton",
+  "V3": "Ventes, preuves d’export, chantiers, achats et journaux",
+  "V4": "Stock : mouvements et registres",
+  "V5": "Couleur des états, chevauchement, galerie 19",
+  "V6": "Cabinet : DSN, bandes, journaux par page, largeur, galerie 1c"
+ },
+ "ordre_des_lots": [
+  "passe P",
+  "V1",
+  "V2",
+  "V3",
+  "V4",
+  "V5",
+  "V6",
+  "recapture finale"
+ ],
+ "nombre_de_pages": 127,
+ "changements": [
+  {
+   "id": "X01",
+   "point": "P26",
+   "etiquette": "Changé",
+   "texte": "Changé · aria-label de la carte « Compte chez le prestataire » → « Compte chez Stripe » (son titre visible est déjà « Compte chez Stripe »)",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 15,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X02",
+   "point": "P28",
+   "etiquette": "Changé",
+   "texte": "Changé · <title> et description « Page du prestataire de paiement (fictif) » → « Page de paiement de Stripe (fictive) » ; l’écran (« Vous payez Mobile Express · Montreuil · Croix-de-Chavaux ») ne change pas, il suit les pages publiques N23.3 et l. 25",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; l. 25",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X03",
+   "point": "P28",
+   "etiquette": "Changé",
+   "texte": "Changé · <title> et description « Retour du prestataire : … » → « Retour de Stripe : … » (paiement réussi, en attente, non fait)",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 3,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X04",
+   "point": "P26",
+   "etiquette": "Changé",
+   "texte": "Changé · valeur « Versement du prestataire de paiement en ligne » → « Versement de Stripe » ; valeur « Motif : Frais du prestataire, facture attendue » → « Motif : Frais de Stripe, facture attendue » (le menu déroulant dit déjà « Versement de Stripe »)",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; l. 52 (le prestataire, c’est Stripe)",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X04b",
+   "point": "P26",
+   "etiquette": "Changé",
+   "texte": "Changé · valeur « Versement du prestataire de paiement en ligne » → « Versement de Stripe » ; valeur « Frais du prestataire de paiement » → « Frais de Stripe » ; <title> et description « Affecter une opération : frais vers la charge du prestataire » → « Affecter une opération : frais vers la charge de Stripe »",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X04c",
+   "point": "P26",
+   "etiquette": "Changé",
+   "texte": "Changé · « les versements du prestataire de ses établissements » → « les versements de Stripe de ses établissements » ; <title> et description « Affecter une opération : versement du prestataire » → « Affecter une opération : versement de Stripe »",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X04d",
+   "point": "P26",
+   "etiquette": "Changé",
+   "texte": "Changé · <title> et description « Banque : versements du prestataire » → « Banque : versements de Stripe » (l’écran dit déjà « Versements de Stripe à affecter »)",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X05",
+   "point": "P25",
+   "etiquette": "Changé",
+   "texte": "Changé · « Affectée au versement du prestataire de paiement en ligne » → « Affectée au versement de Stripe » (comme la page sœur R23.2-…-a-affecter, W214) ; <title> et description « Banque du dossier : versement du prestataire affecté » → « Banque du dossier : versement de Stripe affecté » ; l’intitulé de compte « 627800 Commissions et frais du prestataire de paiement » reste : c’est le compte du plan standard du cabinet, pour tout prestataire de paiement",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; production-comptable-du-cabinet.md l. 18 ; comptabilite.md l. 56",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe",
+    "relecture (suites-apres-u.md l. 37)"
+   ]
+  },
+  {
+   "id": "X05b",
+   "point": "P25",
+   "etiquette": "Changé",
+   "texte": "Changé · <title> et description « Banque du dossier : versement du prestataire à affecter » → « Banque du dossier : versement de Stripe à affecter »",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe"
+   ]
+  },
+  {
+   "id": "X06",
+   "point": "P33",
+   "etiquette": "Changé",
+   "texte": "Changé · bandeau « 2 comptes de paiement en ligne à reconnecter ou en erreur. » → « 1 compte de paiement en ligne à reconnecter ou en erreur. » (seul Vincennes est « En erreur » ; un compte « Coupé d’office » est coupé, pas à reconnecter)",
+   "regles": "integrations-et-paiement-en-ligne.md l. 33 (états) et l. 34 (coupé d’office à la fermeture)",
+   "pages": 2,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 45)"
+   ]
+  },
+  {
+   "id": "X07",
+   "point": "P27",
+   "etiquette": "Changé",
+   "texte": "Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d’office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a)",
+   "regles": "donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34",
+   "pages": 4,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 39) ; recherche de « Créteil » sur toute la maquette (N23.5 le montre déjà « Coupé d’office »)"
+   ]
+  },
+  {
+   "id": "X08",
+   "point": "P31",
+   "etiquette": "Changé",
+   "texte": "Changé · galerie de la partie 23 : chapeau « 70 pages … (280 images, … plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 38 écrans nouveaux » → « 76 pages … (304 images, … plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 44 écrans nouveaux » (76 cartes comptées : 44 « Nouvel écran », 26 « Ajout », 4 « Modernisé », 2 « Correction proposée » ; 304 images standard et 64 « Tel qu’il est ») ; dans les textes affichés (titres et textes des cartes, textes de remplacement des images, en-têtes de section), les 68 emplois que c-stripe relève dans la galerie (o-stripe.txt), et eux seuls : « du prestataire » → « de Stripe », « chez le prestataire » → « chez Stripe », « par le prestataire » → « par Stripe » (la galerie n’a aucun emploi d’un autre sens, paie ou compte 627800 ; « Pages de retour du prestataire », « La carte « Compte chez le prestataire » », « Les frais du prestataire mis en attente… », « Le remboursement signalé par le prestataire » → « … signalé par Stripe », « versements du prestataire »…) ; les noms de fichiers (« …-du-prestataire-… ») ne changent jamais",
+   "regles": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire) ; nouveau-piliqi.md l. 35",
+   "pages": 1,
+   "erreurs": [
+    "c-stripe",
+    "relecture (suites-apres-u.md l. 43)"
+   ]
+  },
+  {
+   "id": "X09",
+   "point": "P34",
+   "etiquette": "Retiré",
+   "texte": "Retiré · dans le « À faire » de l’établissement, la carte « Expire le 17/12/2027 · Jeton « Tableau de stock » · expire le 17/12/2027 : créez un jeton pour le remplacer avant cette date. · Ouvrir le jeton » (l’API n’est pas retenue) ; « Tout 9 » ne change pas (la carte n’y était pas comptée) ; les cartes « Demande reçue » et « À anonymiser » restent",
+   "regles": "api-et-webhooks.md l. 21 ; outillage.md l. 30 (API non retenue, décision du 15/12/2026)",
+   "pages": 1,
+   "erreurs": [
+    "c-api"
+   ]
+  },
+  {
+   "id": "X10",
+   "point": "P29",
+   "etiquette": "Changé",
+   "texte": "Changé · galerie de la partie 22 : titre « Partie 22 · API publique v1 et webhooks » → « Partie 22 · suites de l’API publique non retenue et compléments de la partie 21 » ; section E22.9 « « À faire » de la société et d’un établissement : Un jeton qui expire, un webhook désactivé. » → « « À faire » d’un établissement : les demandes nées de ses fiches et les fiches à anonymiser. » ; carte « Le « À faire » d’un établissement : jeton qui expire, demandes nées de ses fiches, fiches à anonymiser. » → « Le « À faire » d’un établissement : demandes nées de ses fiches, fiches à anonymiser. » ; carte F22.2 « Les jetons et les adresses s’ajoutent à ce que le fichier contient. » → « Les jetons de l’API et les adresses de webhook sont retirés de ce que le fichier contient. » ; la carte F22.1 (« « Récupérée par API » devient « Reçue par la plateforme agréée » ») reste : elle dit la correction ; le chapeau (18 pages, 72 images, 34 « Tel qu’il est ») est juste (18 cartes, 72 et 34 images comptées)",
+   "regles": "api-et-webhooks.md l. 21 ; nouveau-piliqi.md l. 35",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 41)"
+   ]
+  },
+  {
+   "id": "X11",
+   "point": "P13",
+   "etiquette": "Changé",
+   "texte": "Changé · « Facture du 15/11/2027 : 18 jours. Rappel en rouge à partir du 31e jour (16/12/2027) ; régularisation possible à partir du 150e jour (13/04/2028). » → « Facture du 30/11/2027 : 3 jours. Rappel en rouge à partir du 31e jour (31/12/2027) ; régularisation possible à partir du 150e jour (28/04/2028). » (la facture de l’écran, FAC-MTR-2027-000399, est émise le 30/11/2027 ; jours du calendrier de l’établissement, jour de l’écran 03/12/2027)",
+   "regles": "territoires-et-ventes-hors-de-france.md l. 85 et l. 86 ; donnees-fixes-des-images.md l. 167",
+   "pages": 1,
+   "erreurs": [
+    "c-dates-calculees"
+   ]
+  },
+  {
+   "id": "X12",
+   "point": "P13",
+   "etiquette": "Changé",
+   "texte": "Changé · la facture en retard de preuve devient celle que N7.5 montre en retard (QM103, option a) : « FAC-MTR-2027-000262 » → « FAC-MTR-2027-000370 » à chaque mention ; « Sunrise Trading Ltd · Royaume-Uni » → « Pacific Gadgets Pty · Australie » ; « Émise le 06/07/2027 à 10:40 » → « Émise le 29/08/2027 à 10:40 » ; « Facture du 29/10/2027 : 35 jours. Régularisation possible à partir du 150e jour (27/03/2028). » → « Facture du 29/08/2027 : 96 jours. Régularisation possible à partir du 150e jour (26/01/2028). » ; lignes, mention d’exonération et montants inchangés (donnees-fixes-des-images.md l. 191). FAC-MTR-2027-000262, à 150 jours ce jour, reste la vente à régulariser de N7.5 et N7.7",
+   "regles": "territoires-et-ventes-hors-de-france.md l. 85, l. 86 et l. 97 ; donnees-fixes-des-images.md l. 124 ; N7.5-preuves-et-visas-a-suivre (« FAC-MTR-2027-000370 · Pacific Gadgets Pty · 29/08/2027 · Preuve de sortie 96 jours »)",
+   "pages": 1,
+   "erreurs": [
+    "c-dates-calculees"
+   ]
+  },
+  {
+   "id": "X13",
+   "point": "P13",
+   "etiquette": "Changé",
+   "texte": "Changé · date de la certification de sortie (MRN 27FRXXXXXXXXXXXXX1) « 19/11/2027 » → « 02/12/2027 » (dans le tableau des preuves et dans le champ « Date du document ») : une preuve de sortie ne précède pas l’émission de sa facture du 30/11/2027 (donnees-fixes-des-images.md l. 192)",
+   "regles": "territoires-et-ventes-hors-de-france.md l. 85 et l. 97 ; donnees-fixes-des-images.md l. 167",
+   "pages": 2,
+   "erreurs": [
+    "c-dates-calculees"
+   ]
+  },
+  {
+   "id": "X14",
+   "point": "P13",
+   "etiquette": "Ajout",
+   "texte": "Ajout · dans le filtre « Réceptionnés », la ligne de M. Kerven, réceptionné comme dans « Tous » : « M. Kerven 4 rue de l’Exemple, 35000 Rennes · DEV-RRN-2027-000050 · 100 % · 15 000,00 € · 14 250,00 € · 750,00 € · 26/04/2027 · Réceptionné », après SARL Bati Ouest (même ordre que la liste « Tous »)",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (un filtre montre toutes les lignes de son état) ; donnees-fixes-des-images.md l. 157",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 21)"
+   ]
+  },
+  {
+   "id": "X15",
+   "point": "P13",
+   "etiquette": "Changé",
+   "texte": "Changé · tuile « Retenues échues 0,00 € » : « chiffre chiffre--attention » → « chiffre » (sans couleur d’alerte, comme les trois autres tuiles : aucune retenue n’est échue au 03/12/2027) ; le filtre « Soldés », vide ce jour, reste",
+   "regles": "ecrans.md l. 65 ; donnees-fixes-des-images.md l. 157 et l. 158",
+   "pages": 4,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 21)"
+   ]
+  },
+  {
+   "id": "X16",
+   "point": "P20",
+   "etiquette": "Changé",
+   "texte": "Changé · ordre des quatre lignes de décembre, du plus récent au plus ancien, comme l’en-tête « Date (heure de Paris) » l’annonce : « 02/12/2027 17:03 · ZIP du mois d’octobre 2027 préparé · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 02/12/2027 21:10 · Connexion depuis « Qui regarde » » → « 03/12/2027 09:12 · Connexion depuis « Qui regarde » · 03/12/2027 08:41 · Export du journal des ventes de novembre 2027 (CSV) · 02/12/2027 21:10 · Connexion depuis « Qui regarde » · 02/12/2027 17:03 · ZIP du mois d’octobre 2027 préparé » ; chaque ligne garde toutes ses cellules (catégorie, établissement, auteur, bouton) ; les quatre lignes de février ne bougent pas",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) (ordre que la liste annonce)",
+   "pages": 1,
+   "erreurs": [
+    "c-ordre-annonce"
+   ]
+  },
+  {
+   "id": "X17",
+   "point": "P19",
+   "etiquette": "Changé",
+   "texte": "Changé · pied « Total TTC : 4 488,67 € » → « Total TTC : 9 825,34 € » (somme des 9 lignes) ; tuile « Factures d’achat 5 » → « Factures d’achat 9 » et son détail « 4 211,76 € validés » → « 9 548,43 € validés » (8 factures validées) ; tuile « Ce mois-ci 0,00 € · 0 facture » → « Ce mois-ci 2 143,97 € · 1 facture » (ACH-MTR-2027-000092 du 01/12/2027)",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-totaux"
+   ]
+  },
+  {
+   "id": "X18",
+   "point": "P19",
+   "etiquette": "Changé",
+   "texte": "Changé · pied « Total TTC : 10,34 € » → « Total TTC : 120,57 € » (somme des 3 lignes) ; tuile « Avoirs fournisseur 1 » → « Avoirs fournisseur 3 » et son détail « 10,34 € à recevoir ou reçus » → « 120,57 € à recevoir ou reçus »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; etude-u/plan.md QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-totaux"
+   ]
+  },
+  {
+   "id": "X19",
+   "point": "P19",
+   "etiquette": "Changé",
+   "texte": "Changé · tuile « Produits 10 » → « Produits 11 » (« Affichage de 1 à 11 sur 11 »)",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+   "pages": 5,
+   "erreurs": [
+    "c-totaux"
+   ]
+  },
+  {
+   "id": "X20",
+   "point": "P35",
+   "etiquette": "Changé",
+   "texte": "Changé · ligne du rachat « Rachat à un particulier · livre de police n° 2027-311 · … LP-2027-311 · 70,00 € » : origine « Facture électronique » → « Créée par le livre de police » (avec l’icône des autres lignes de cette origine), comme la ligne « Données fixes » de la bande l’annonce",
+   "regles": "livre-de-police-et-occasion.md l. 18 ; ecrans.md l. 17 (la bande dit ce que montre l’écran)",
+   "pages": 2,
+   "erreurs": [
+    "c-bande-ecran"
+   ]
+  },
+  {
+   "id": "X21",
+   "point": "P24",
+   "etiquette": "Changé",
+   "texte": "Changé · ligne du fournisseur Cabinet Exemple (SIRET 009 900 119 00018) : ville « Vincennes » → « Lyon »",
+   "regles": "donnees-fixes-des-images.md l. 114 (siège 69002 Lyon)",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 36)"
+   ]
+  },
+  {
+   "id": "X22",
+   "point": "P17",
+   "etiquette": "Changé",
+   "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros (la série des tickets suit l’ordre de leur émission), du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 · 9,7800 € · 19,56 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 · 9,7800 € · 48,90 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 · 9,7800 € · 68,46 € » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 · 9,7800 € · 9,78 € ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 · 9,7800 € · 29,34 € ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 · 9,7800 € · 39,12 € ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 · 9,7800 € · 58,68 € ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 · 9,7800 € · 78,24 € » (quantité après et valeur après recalculées de bas en haut depuis la ligne du 01/12/2027, 9 et 88,02 €, qui ne change pas) ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+   "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+   "pages": 3,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 29)"
+   ]
+  },
+  {
+   "id": "X22b",
+   "point": "P17",
+   "etiquette": "Changé",
+   "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (fiche sans valeur : colonnes Date, Document, Quantité, Auteur, Quantité après) : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 » ; le 30/11/2027, tickets « 008133 (R. Diallo) · 008134 (H. Perrin) · 008135 (R. Diallo) · 008137 (H. Perrin) · 008140 (R. Diallo) » → « 008140 (R. Diallo) · 008137 (H. Perrin) · 008135 (R. Diallo) · 008134 (H. Perrin) · 008133 (R. Diallo) » et le 27/11/2027 « 008105 (H. Perrin) · 008106 (R. Diallo) · 008107 (H. Perrin) · 008108 (R. Diallo) » → « 008108 (R. Diallo) · 008107 (H. Perrin) · 008106 (R. Diallo) · 008105 (H. Perrin) » : chaque ticket garde son auteur ; les autres colonnes (Quantité -2 et les suivantes) restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194)",
+   "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+   "pages": 2,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 29)"
+   ]
+  },
+  {
+   "id": "X22c",
+   "point": "P17",
+   "etiquette": "Changé",
+   "texte": "Changé · lignes des tickets dans l’ordre de leurs numéros, du plus récent au plus ancien (colonnes Date, Document, Quantité) : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 ; 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 ; 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 ; 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 ; 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 » ; le 30/11/2027, « 008133 · 008134 · 008135 · 008137 · 008140 » → « 008140 · 008137 · 008135 · 008134 · 008133 » ; le 27/11/2027, « 008105 · 008106 · 008107 · 008108 » → « 008108 · 008107 · 008106 · 008105 » (donnees-fixes-des-images.md l. 194)",
+   "regles": "documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l’ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 29)"
+   ]
+  },
+  {
+   "id": "X23",
+   "point": "P11",
+   "etiquette": "Changé",
+   "texte": "Changé · colonne « Statut », 5 cellules (lignes 3, 4, 6, 9 et 10) : « En stock » nu → « <span class=\"chip ok s\">En stock</span> », la pastille verte de l’état, à côté de « Prix à fixer » qui garde la sienne",
+   "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+   "pages": 1,
+   "erreurs": [
+    "c-cellule-etat"
+   ]
+  },
+  {
+   "id": "X24",
+   "point": "P12",
+   "etiquette": "Changé",
+   "texte": "Changé · style de la page : ajout de « @media (min-width:768px){td[data-l=\"Statut\"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie",
+   "regles": "ecrans.md l. 36 et l. 64",
+   "pages": 6,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 16)"
+   ]
+  },
+  {
+   "id": "X25",
+   "point": "P02",
+   "etiquette": "Changé",
+   "texte": "Changé · filtre « Ouverts » : « <span class=\"filtre__point filtre__point--ok\"></span>Ouverts » → « <span class=\"filtre__point filtre__point--info\"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l’état « Ouvert » est bleu, comme les pastilles des cartes)",
+   "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+   "pages": 15,
+   "erreurs": [
+    "c-filtre-couleur"
+   ]
+  },
+  {
+   "id": "X26",
+   "point": "P05",
+   "etiquette": "Changé",
+   "texte": "Changé · bandeau « Votre cabinet est suspendu » : « bandeau bandeau--danger » → « bandeau bandeau--attention », avec la règle ajoutée « .bandeau--attention{background:var(--m1-att-fond);color:var(--m1-att-texte);box-shadow:inset 0 0 0 1.5px var(--m1-att-point)} » ; étape « Cabinet actif » : « verif-etape verif-etape--refuse » → « verif-etape verif-etape--attente » (l’état « Suspendu » est orange, comme sa pastille)",
+   "regles": "ecrans.md l. 65 (chaque état a une couleur et un mot) ; etude-u/etats-et-couleurs.md (QM94)",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 9)"
+   ]
+  },
+  {
+   "id": "X27",
+   "point": "P01",
+   "etiquette": "Changé",
+   "texte": "Changé · style de la liste « Mon cabinet » : « .tasks li > span:nth-child(2){flex:1;min-width:0} » → « .tasks li > span:not(.chip){flex:1;min-width:0} » : avec deux pastilles (« En retard », « Justificatif bancaire »), le texte « Relevé de novembre du compte Crédit Mutuel » prend la place qui reste et ne passe plus sous la pastille",
+   "regles": "ecrans.md l. 64 (chaque écran se lit, aucun texte caché)",
+   "pages": 2,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 5)"
+   ]
+  },
+  {
+   "id": "X28",
+   "point": "P15",
+   "etiquette": "Changé",
+   "texte": "Changé · galerie de la partie 19 : chapeau « 103 pages … (412 images, … plus 90 images « Tel qu’il est ») : 26 ajouts aux écrans de la société, 19 corrections proposées, 57 écrans nouveaux et 1 question ouverte » → « 98 pages … (392 images, … plus 90 images « Tel qu’il est ») : 26 ajouts aux écrans de la société, 19 corrections proposées, 52 écrans nouveaux et 1 question ouverte » (98 cartes comptées) ; « L’aide sous « Stock actuel » nomme aussi les fiches de comptage, de casse et de transfert, le livre de police et la cession. » → « L’aide sous « Stock actuel » nomme aussi les fiches de comptage et de casse, le livre de police et la cession. » ; « Le bandeau de la liste des inventaires nomme aussi les fiches de comptage, de casse et de transfert. » → « … les fiches de comptage et de casse. » ; « N19.4 · Fiche de casse : Destruction, perte, vol, don, objet d’occasion et sortie d’un transfert. » → « N19.4 · Fiche de casse : Destruction, perte, vol, don et objet d’occasion. »",
+   "regles": "achats-et-stock.md l. 119 (Q19.2 bis : aucun transfert, les écrans du transfert se retirent) ; societe-et-etablissements.md l. 96 ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes)",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 27)"
+   ]
+  },
+  {
+   "id": "X29",
+   "point": "P13",
+   "etiquette": "Ajout",
+   "texte": "Ajout · dans le « À faire », après « DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire », la ligne « DSN de novembre à déposer avant le 15/12 Mobile Express · Montreuil À faire » (Montreuil est un établissement employeur ouvert au cabinet, sa DSN de novembre de 2 750,00 € est « À déposer avant le 15/12/2027 » sur la même page) (donnees-fixes-des-images.md l. 193)",
+   "regles": "tableau-de-bord.md l. 52 ; donnees-fixes-des-images.md l. 138",
+   "pages": 7,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 23)"
+   ]
+  },
+  {
+   "id": "X30",
+   "point": "P13",
+   "etiquette": "Changé",
+   "texte": "Changé · « état illustratif de janvier 2028 » et « l’écran montre l’état d’après » (lignes d’avant) ne valent plus : l’écran est du 03/12/2027, la distribution payée et la 2777 déposée ce jour (lignes d’avant non réécrites)",
+   "regles": "donnees-fixes-des-images.md l. 164",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 22)"
+   ]
+  },
+  {
+   "id": "X31",
+   "point": "P16",
+   "etiquette": "Ajout",
+   "texte": "Ajout · les deux lignes « Ajout » d’avant sont justes : U35 est l’identifiant de la ligne du plan S (lot S3) et V22 celui de la ligne du plan T (lot T3) qui la reprend ; aucune ne se réécrit",
+   "regles": "etude-s/plan.json (lot S3, U35) ; etude-t/plan.json (lot T3, V22)",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 28)"
+   ]
+  },
+  {
+   "id": "X32a",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 3 autres se lisent aux pages suivantes ; « Affichage de 1 à 28 sur 28 résultats » → « Affichage de 1 à 25 sur 28 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X32b",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 8 autres se lisent aux pages suivantes ; « Affichage de 1 à 33 sur 33 résultats » → « Affichage de 1 à 25 sur 33 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X32c",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 17 autres se lisent aux pages suivantes ; « Affichage de 1 à 42 sur 42 résultats » → « Affichage de 1 à 25 sur 42 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X32d",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 24 autres se lisent aux pages suivantes ; « Affichage de 1 à 49 sur 49 résultats » → « Affichage de 1 à 25 sur 49 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X32e",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 24 autres se lisent aux pages suivantes ; « Affichage de 1 à 49 sur 49 résultats » → « Affichage de 1 à 25 sur 49 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X32f",
+   "point": "P21",
+   "etiquette": "Changé",
+   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 26 autres se lisent aux pages suivantes ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 1 à 25 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 », « 3 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
+   "pages": 1,
+   "erreurs": [
+    "c-par-page"
+   ]
+  },
+  {
+   "id": "X33",
+   "point": "P06",
+   "etiquette": "Changé",
+   "texte": "Changé · style de la page : « .cx-tw{position:relative} » ajouté : le texte caché aux yeux (« <span class=\"sr\"> », en position absolue) de la dernière colonne ne sort plus du cadre du tableau et la page ne défile plus de côté à 1 280 px (largeur de la page 1 410 → 1 280 px, mesurée dans le navigateur, o-mesures-navigateur.txt, 3) ; le tableau, plus large avec la colonne « Envoi » ajoutée, défile dans son cadre (« .cx-tw{overflow-x:auto} »)",
+   "regles": "ecrans.md l. 36 et l. 64",
+   "pages": 1,
+   "erreurs": [
+    "capture ECH-U10 (« défilement de côté : scrollWidth 1410 > 1280 »)"
+   ]
+  },
+  {
+   "id": "X35",
+   "point": "P06",
+   "etiquette": "Changé",
+   "texte": "Changé · style de la page : « th.ajout-col button{border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer} » ajouté : le bouton de tri « Écart » de la colonne ajoutée perd le fond gris du navigateur (#EFEFEF en clair, #6B6B6B en sombre) et prend celui de son en-tête, comme les autres en-têtes (contraste 4,20 → 4,63 en clair, 2,10 → 6,12 en sombre, o-mesures-navigateur.txt, 1)",
+   "regles": "ecrans.md l. 64",
+   "pages": 1,
+   "erreurs": [
+    "capture ECH-U10 (« contraste : 2.10 « Écart » BUTTON »)"
+   ]
+  },
+  {
+   "id": "X34",
+   "point": "P30",
+   "etiquette": "Changé",
+   "texte": "Changé · galerie 1c : chapeau « 57 pages corrigées sur les 113 pages de la liste de départ, … 228 images au facteur 2 …, plus 228 images « Tel qu’il est » » → « 54 pages corrigées et 3 pages retirées (copies de pages de l’API) sur les 113 pages de la liste de départ, … 216 images au facteur 2 …, plus 108 images « Tel qu’il est » » (54 cartes, 216 et 108 images comptées) ; LISEZMOI.md nomme déjà les trois pages retirées (l. 104 et l. 105)",
+   "regles": "nouveau-piliqi.md l. 35",
+   "pages": 1,
+   "erreurs": [
+    "relecture (suites-apres-u.md l. 42)"
+   ]
+  },
+  {
+   "id": "X36",
+   "point": "P23",
+   "etiquette": "Changé",
+   "texte": "Changé · style de la page : « @media (prefers-color-scheme:dark){body.p26-a4{background:#d9dde3}} » → « :root[data-theme=\"dark\"] body.p26-a4{background:var(--bg)}@media (prefers-color-scheme:dark){:root:not([data-theme=\"light\"]) body.p26-a4{background:var(--bg)}} » : en mode sombre, le tour de la feuille prend le fond du mode sombre, la feuille reste blanche, et la bande se lit (contraste 1,04 à 1,14 → aucune alerte, mesuré à 794 px, o-mesures-navigateur.txt, 6) ; la page se capture à 1 280 px, en clair et en sombre, sans image à 390 px (QM104, option a ; mesuré à 1 280 px : aucune alerte, ni de contraste ni de largeur, o-mesures-navigateur.txt, 7)",
+   "regles": "ecrans.md l. 64",
+   "pages": 2,
+   "erreurs": [
+    "capture ECH-U17 (« contraste : 1.14 … », « défilement de côté : scrollWidth 794 > 390 »)"
+   ]
+  }
+ ],
+ "questions": {
+  "QM101": {
+   "titre": "Palette des pastilles, boutons et liens sous le contraste AA, et écrans de la maquette unique",
+   "changements": [
+    "passe P"
+   ]
+  },
+  "QM102": {
+   "titre": "Journaux plus longs que leur « par page 25 »",
+   "changements": [
+    "X32a",
+    "X32b",
+    "X32c",
+    "X32d",
+    "X32e",
+    "X32f"
+   ]
+  },
+  "QM103": {
+   "titre": "N7.4 : facture en retard de preuve de sortie",
+   "changements": [
+    "X12"
+   ]
+  },
+  "QM104": {
+   "titre": "Capture et contrôle d’une page d’impression (N26.6)",
+   "changements": [
+    "X36"
+   ]
+  },
+  "QM105": {
+   "titre": "Ajouts hors plan des pages N23.8 et N23.9 (lot U30)",
+   "changements": [
+    "X07"
+   ]
+  }
+ },
+ "pages_retirees": [],
+ "nouveaux_ecrans": [],
+ "pages_a_part_a_creer": [
+  "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html",
+  "images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html",
+  "images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html"
+ ],
+ "erreurs_sans_issue": [
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-lecture-seule.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-lecture-seule.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-nature-et-recherche.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-nature-et-recherche.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.5-paiements-encaisser-un-acompte.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.5-paiements-modes-et-cloture.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/E6.5-paiements-motif-de-la-contre-passation.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.1-clotures-chaque-jour.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.12-paiements-sans-encadre-propose.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "totaux",
+   "page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses"
+  },
+  {
+   "controle": "bande-ecran",
+   "page": "images-module-16/R16.2-fiche-chef-de-mission.html",
+   "raison": "fausse alerte : la paire vise l’ordre des missions d’une ligne d’avant, remplacée par une ligne « Retiré » qui ne reprend pas la paire"
+  },
+  {
+   "controle": "bande-ecran",
+   "page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+   "raison": "fausse alerte : copie de R16.2 (même ligne)"
+  },
+  {
+   "controle": "bande-ecran",
+   "page": "images-module-18/N18.8-saisie-ecriture-de-paie.html",
+   "raison": "fausse alerte : F2027-0188 est un exemple dans une ligne générale de la bande, pas un texte de l’écran"
+  },
+  {
+   "controle": "bande-ecran",
+   "page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+   "raison": "fausse alerte : une ligne « Retiré » plus bas ôte « AC-ATM Achats » ; la paire d’avant n’a plus d’objet"
+  },
+  {
+   "controle": "bande-ecran",
+   "page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+   "raison": "fausse alerte : la paire décrit l’ordre des missions, que l’écran montre en colonnes"
+  }
+ ],
+ "passe_palette": {
+  "script": "etude-v/scripts/palette_v.py",
+  "pages": 2553,
+  "declarations": 48507,
+  "ecrans_maquette_unique_laisses": 402,
+  "question": "QM101",
+  "liste_des_pages": "etude-v/scripts/passe-p-pages.json",
+  "ligne_de_bande": "Changé · palette au contraste AA … (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V), ajoutée à la fin de la bande de chaque page",
+  "porte": "porte propre à la passe P : chaque page de passe-p-pages.json change, garde ses lignes de bande identiques et dans l’ordre et a la ligne nouvelle ; aucune autre page ne change ; palette_v.py compter rend 0 page sans --p700 ou --p400 et 0 page sans bande",
+  "ordre": "avant le lot V1, sans capture ; chaque lot V recapture ses pages ; à la fin, une seule recapture des pages de la passe que les lots n’ont pas recapturées",
+  "pages_recapturees_dans_les_lots": 120,
+  "pages_a_recapturer_a_la_fin": 2433,
+  "pages_a_part_creees_apres_la_passe": [
+   "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html",
+   "images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html",
+   "images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html"
+  ]
+ },
+ "controles": [
+  {
+   "sorte": "totaux",
+   "script": "c-totaux.py",
+   "quoi": "pied ou tuile ≠ ses lignes",
+   "avant": 37,
+   "corrigees": 9,
+   "apres": 28,
+   "raisons": {
+    "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses": 28
+   }
+  },
+  {
+   "sorte": "ordre-annonce",
+   "script": "c-ordre-annonce.py",
+   "quoi": "liste datée hors de l’ordre annoncé",
+   "avant": 2,
+   "corrigees": 2,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "par-page",
+   "script": "c-par-page.py",
+   "quoi": "journal plus long que son « par page »",
+   "avant": 12,
+   "corrigees": 12,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "cellule-etat",
+   "script": "c-cellule-etat.py",
+   "quoi": "mot d’état sans pastille",
+   "avant": 1,
+   "corrigees": 1,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "filtre-couleur",
+   "script": "c-filtre-couleur.py",
+   "quoi": "filtre ou tuile d’une autre couleur que son état",
+   "avant": 30,
+   "corrigees": 30,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "stripe",
+   "script": "c-stripe.py",
+   "quoi": "Stripe nommé autrement",
+   "avant": 124,
+   "corrigees": 124,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "dates-calculees",
+   "script": "c-dates-calculees.py",
+   "quoi": "date calculée qui ne suit pas sa date de départ",
+   "avant": 4,
+   "corrigees": 4,
+   "apres": 0,
+   "raisons": {}
+  },
+  {
+   "sorte": "bande-ecran",
+   "script": "c-bande-ecran.py",
+   "quoi": "ligne de bande qui contredit l’écran",
+   "avant": 7,
+   "corrigees": 2,
+   "apres": 5,
+   "raisons": {
+    "fausse alerte : la paire vise l’ordre des missions d’une ligne d’avant, remplacée par une ligne « Retiré » qui ne reprend pas la paire": 1,
+    "fausse alerte : copie de R16.2 (même ligne)": 1,
+    "fausse alerte : F2027-0188 est un exemple dans une ligne générale de la bande, pas un texte de l’écran": 1,
+    "fausse alerte : une ligne « Retiré » plus bas ôte « AC-ATM Achats » ; la paire d’avant n’a plus d’objet": 1,
+    "fausse alerte : la paire décrit l’ordre des missions, que l’écran montre en colonnes": 1
+   }
+  },
+  {
+   "sorte": "api",
+   "script": "c-api.py",
+   "quoi": "API ou jeton encore à l’écran",
+   "avant": 2,
+   "corrigees": 2,
+   "apres": 0,
+   "raisons": {}
+  }
+ ],
+ "points": {
+  "P01": {
+   "ligne": "suites-apres-u.md l. 5",
+   "changements": [
+    "X27"
+   ],
+   "sans_changement": ""
+  },
+  "P02": {
+   "ligne": "suites-apres-u.md l. 6",
+   "changements": [
+    "X25"
+   ],
+   "sans_changement": ""
+  },
+  "P03": {
+   "ligne": "suites-apres-u.md l. 7",
+   "changements": [],
+   "sans_changement": "passe P (palette_v.py), QM101 a ; contrastes : o-contrastes.txt"
+  },
+  "P04": {
+   "ligne": "suites-apres-u.md l. 8",
+   "changements": [],
+   "sans_changement": "aucune page ne change : la ligne « Ajout » est juste (FAC-MTR-2027-000412 et ACH-MTR-2027-000087, l. 169) et une bande ne se réécrit pas"
+  },
+  "P05": {
+   "ligne": "suites-apres-u.md l. 9",
+   "changements": [
+    "X26"
+   ],
+   "sans_changement": ""
+  },
+  "P06": {
+   "ligne": "suites-apres-u.md l. 10",
+   "changements": [
+    "X33",
+    "X35"
+   ],
+   "sans_changement": "o-captures.txt : 74 alertes de U10 classées ; vraies erreurs corrigées par X33 (largeur de E7.1), X35 (« Écart » de E6.6), passe P (pastilles, « Parcourir » de E7.2) ; les autres sont des fausses alertes notées"
+  },
+  "P07": {
+   "ligne": "suites-apres-u.md l. 11",
+   "changements": [
+    "X25"
+   ],
+   "sans_changement": ""
+  },
+  "P08": {
+   "ligne": "suites-apres-u.md l. 12",
+   "changements": [],
+   "sans_changement": "o-captures.txt : 2 fausses alertes (SMALL et B coupés par une ellipse voulue)"
+  },
+  "P09": {
+   "ligne": "suites-apres-u.md l. 13",
+   "changements": [],
+   "sans_changement": "passe P (palette_v.py), QM101 a"
+  },
+  "P10": {
+   "ligne": "suites-apres-u.md l. 14",
+   "changements": [],
+   "sans_changement": "o-captures.txt : 94 alertes de U15 classées ; vraies erreurs de contraste corrigées par la passe P ; les autres sont des fausses alertes notées"
+  },
+  "P11": {
+   "ligne": "suites-apres-u.md l. 15",
+   "changements": [
+    "X23"
+   ],
+   "sans_changement": ""
+  },
+  "P12": {
+   "ligne": "suites-apres-u.md l. 16",
+   "changements": [
+    "X24"
+   ],
+   "sans_changement": ""
+  },
+  "P13": {
+   "ligne": "suites-apres-u.md l. 17",
+   "changements": [
+    "X11",
+    "X12",
+    "X13",
+    "X14",
+    "X15",
+    "X29",
+    "X30"
+   ],
+   "sans_changement": "pages « écran du 16/05/2028 » (N8.4 ×3, N8.6, E8.4 à part) : leur en-tête ne porte aucune date du jour (ni texte ni attribut), rien ne change ; la note « DSN de novembre de Vincennes » du plan U est fausse : la ligne changée est celle de Montreuil (données fixes l. 138), dit dans le compte rendu"
+  },
+  "P14": {
+   "ligne": "suites-apres-u.md l. 26",
+   "changements": [],
+   "sans_changement": "aucune page ne change : « Expert-comptable associée » est la qualité de Claire D. dans l’équipe (equipe-du-cabinet.md l. 18), « Propriétaire du cabinet » son rôle de compte dans l’en-tête ; les deux sont justes"
+  },
+  "P15": {
+   "ligne": "suites-apres-u.md l. 27",
+   "changements": [
+    "X28"
+   ],
+   "sans_changement": ""
+  },
+  "P16": {
+   "ligne": "suites-apres-u.md l. 28",
+   "changements": [
+    "X31"
+   ],
+   "sans_changement": ""
+  },
+  "P17": {
+   "ligne": "suites-apres-u.md l. 29",
+   "changements": [
+    "X22",
+    "X22b",
+    "X22c"
+   ],
+   "sans_changement": ""
+  },
+  "P18": {
+   "ligne": "suites-apres-u.md l. 30",
+   "changements": [],
+   "sans_changement": "aucune page ne change : aucune ligne de bande ne cite ecrans.md l. 65 pour un compteur ou un ordre ; 14 lignes du plan U (W146 à W168 et etude-u/plan.md l. 117) et controles/c-compteurs.py l. 24 la citent, au lieu de nouveau-piliqi.md l. 35 : correction à faire dans etude-u et controles/ hors de cette étude (les portes de U sont finies ; l’étude n’écrit que dans etude-v/), par le coordinateur"
+  },
+  "P19": {
+   "ligne": "suites-apres-u.md l. 31",
+   "changements": [
+    "X17",
+    "X18",
+    "X19"
+   ],
+   "sans_changement": ""
+  },
+  "P20": {
+   "ligne": "suites-apres-u.md l. 32",
+   "changements": [
+    "X16"
+   ],
+   "sans_changement": ""
+  },
+  "P21": {
+   "ligne": "suites-apres-u.md l. 33",
+   "changements": [
+    "X32a",
+    "X32b",
+    "X32c",
+    "X32d",
+    "X32e",
+    "X32f"
+   ],
+   "sans_changement": ""
+  },
+  "P22": {
+   "ligne": "suites-apres-u.md l. 34",
+   "changements": [],
+   "sans_changement": "aucune page ne change : R13.4-membres montre déjà Paul R. « Expert-comptable inscrit · Vérifiée n° 14-0051930 · Auvergne-Rhône-Alpes », chef de mission de 7 dossiers et signataire d’un dossier ; donnees-fixes-des-images.md l. 190"
+  },
+  "P23": {
+   "ligne": "suites-apres-u.md l. 35",
+   "changements": [
+    "X36"
+   ],
+   "sans_changement": ""
+  },
+  "P24": {
+   "ligne": "suites-apres-u.md l. 36",
+   "changements": [
+    "X21"
+   ],
+   "sans_changement": ""
+  },
+  "P25": {
+   "ligne": "suites-apres-u.md l. 37",
+   "changements": [
+    "X05",
+    "X05b"
+   ],
+   "sans_changement": ""
+  },
+  "P26": {
+   "ligne": "suites-apres-u.md l. 38",
+   "changements": [
+    "X01",
+    "X04",
+    "X04b",
+    "X04c",
+    "X04d"
+   ],
+   "sans_changement": ""
+  },
+  "P27": {
+   "ligne": "suites-apres-u.md l. 39",
+   "changements": [
+    "X07"
+   ],
+   "sans_changement": ""
+  },
+  "P28": {
+   "ligne": "suites-apres-u.md l. 40",
+   "changements": [
+    "X02",
+    "X03"
+   ],
+   "sans_changement": ""
+  },
+  "P29": {
+   "ligne": "suites-apres-u.md l. 41",
+   "changements": [
+    "X10"
+   ],
+   "sans_changement": ""
+  },
+  "P30": {
+   "ligne": "suites-apres-u.md l. 42",
+   "changements": [
+    "X34"
+   ],
+   "sans_changement": ""
+  },
+  "P31": {
+   "ligne": "suites-apres-u.md l. 43",
+   "changements": [
+    "X08"
+   ],
+   "sans_changement": ""
+  },
+  "P32": {
+   "ligne": "suites-apres-u.md l. 44",
+   "changements": [],
+   "sans_changement": "aucune page ne change : « Prestataire d’encaissement (fictif) » de N24.4 est le prestataire de l’abonnement de PILIQI, laissé tant que Q24.4 attend l’éditeur ; exclu de c-stripe"
+  },
+  "P33": {
+   "ligne": "suites-apres-u.md l. 45",
+   "changements": [
+    "X06"
+   ],
+   "sans_changement": ""
+  },
+  "P34": {
+   "ligne": "nouveau : c-api.py (carte de jeton dans le « À faire » de 1d E22.9)",
+   "changements": [
+    "X09"
+   ],
+   "sans_changement": ""
+  },
+  "P35": {
+   "ligne": "nouveau : c-bande-ecran.py (origine de LP-2027-311 sur 1d E5.13 et E9.7)",
+   "changements": [
+    "X20"
+   ],
+   "sans_changement": ""
+  }
+ }
+}

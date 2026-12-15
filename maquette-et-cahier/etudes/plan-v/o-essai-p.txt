@@ -1,0 +1,82 @@
+Essai de la passe P (palette au contraste AA, QM101 a) — 15/12/2026, base maquette 866d690c
+=========================================================================================
+
+Où : /tmp/claude-0/s/776445562285/scratchpad/etude-v/essai-p/
+  avant/   les 16 pages telles qu'au commit 866d690c (pour une page à part : son origine)
+  apres/   les mêmes pages calculées par palette_v.py (mode essai, rien d'écrit dans EC)
+  images/avant/<dossier>/ et images/apres/<dossier>/   128 images WebP (cap-essai.js : cap.js sans réseau),
+           clair et sombre, 1 280 et 390 px, nom « <page>-<clair|sombre>-<1280|390>.webp »
+  rapport-avant.json, rapport-apres.json   alertes des captures (texte coupé, hors de l'écran, contraste)
+  contraste-navigateur.json   contraste mesuré dans le navigateur, élément par élément, avant et après
+  contraste-avant.json, contraste-apres.json   c-contraste.py --fichiers sur avant/ et apres/
+
+Pages (16), choisies pour couvrir chaque cas de la passe :
+  à leur place : E3.5-menu-du-cabinet-version-des-regles (cabinet, liens bleus), N7.4-noter-une-preuve (« Parcourir »),
+                 E9.3-fiche-facture-refusee-par-le-client (bouton vert, pastille verte), F12.10-registre (nombres des
+                 filtres), N26.6-impression-liste-des-factures (impression, 2 images), images-module-1d/
+                 images-remises-p1-p2-B-autorisations-vendeur-occasion (page à part existante, fenêtre ouverte)
+  pages à part créées : E5.2-fiche-produit-mouvements (page à part de V4), L1-lien-avertissement, PR3-reconnaitre
+                 (bande sans style de marque), B-autorisations-observateur (fenêtre), B-cocher-je-vends (voile),
+                 B-equipe, PR1-postes-reconnus-bulle, PR4-retirer (fenêtre)
+  copies refaites : images-module-2b/L1-lien-avertissement-v2, images-remises-p1-p2/PR1-postes-reconnus-proprietaire
+
+1. Couleurs justes (images regardées, avant et après côte à côte)
+  - Pastilles, boutons verts et orange, liens, « Parcourir » : en 700 en clair, la teinte de la famille est gardée
+    (bleu reste bleu, vert reste vert) ; rien ne change de place ni de taille.
+  - Nombres des filtres (F12.10) : pleine couleur (opacité 1) ; lisibles.
+  - Sombre : liens en 400 (bleu clair, rouge clair, vert clair, orange clair), lisibles sur #111827.
+  - Pages à part : bande « Correction proposée » en tête, ligne de la passe en dernier, comme les pages à part de U ;
+    copies : même écran que leur page à part, titre et description gardés.
+
+2. Rien de cassé
+  - Alertes des captures (rapport-*.json) : les mêmes avant et après, hors contraste (texte coupé et éléments hors de
+    l'écran déjà là, dans les tableaux à 390 px).
+  - Fenêtres ouvertes : sans correctif, la bande allongée passait sous la fenêtre (ou la fenêtre sous la bande) sur
+    8 pages ; avec la table FENETRES de palette_v.py, la fenêtre est sous la bande en clair et en sombre, à 1 280
+    et à 390 px (B-autorisations-observateur, B-autorisations-vendeur-occasion, PR4-retirer, B-cocher-je-vends
+    vérifiées à l'image). Remesure par fenetres.js sur les 759 pages à fenêtre : aucun recouvrement nouveau ; restent
+    les 8 d'avant la passe (N14.1, N14.2 ×2, leurs pages à part de 1d, A-modification-decocher-occasion et -revente).
+  - Liens en sombre : la première version de la passe baissait le contraste en sombre (lien 2,82 → 2,24, lien orange
+    5,57 → 3,53), car 771 pages n'ont leurs règles sombres de liens que sous :root[data-theme="dark"], que les captures
+    n'appliquent pas. Corrigé : la passe ajoute la même règle pour la préférence sombre du système. Après : lien 5,95,
+    lien rouge 6,41, lien vert 10,18, lien orange 10,63 (B-autorisations-vendeur-occasion).
+
+3. Contraste mesuré
+  c-contraste.py (statique, paires de la palette) :
+    avant : 47 erreurs sur les 16 pages ; après : 0.
+  Navigateur (contraste-navigateur.json, tous les textes visibles, bande comprise) :
+    avant : 163 alertes ; après : 67 ; aucune alerte nouvelle, sauf une sur N26.6 en sombre.
+    Restes après la passe, hors de la palette (ce que la passe ne touche pas) :
+    - gabarit des remises p1-p2, en sombre : tri des colonnes « rf-tri » 2,43, pastille « badge » 2,77, boutons natifs
+      2,99 (B-autorisations-*, B-cocher-je-vends, B-equipe, PR1, PR4) ;
+    - F12.10, en clair : pastille « chip gray » « Vendu » 4,39 (7 fois) ;
+    - N26.6, en sombre : texte de la bande 1,14 (la bande de cette page n'a pas de style sombre : défaut déjà là, que
+      la ligne nouvelle de la passe hérite ; X36 de V3 le corrige).
+  Sur les paires de la palette, c-contraste.py trouve les valeurs du navigateur, ou plus basses pour un lien, car il
+  prend le plus bas de ses deux fonds (E3.5 : lien #0284C7 à 3,92 sur la page #F9FAFB, 4,10 sur la carte blanche
+  mesurée par le navigateur) : il ne laisse passer aucune paire que le navigateur refuserait.
+
+4. Ce que l'essai ne tranche pas
+  - Les restes hors palette ci-dessus existent sur bien d'autres pages. Estimation sur les 2 955 pages de la passe,
+    calculées et mesurées dans le navigateur comme cap.js, à 1 280 px, clair et sombre (explo-p/recapture_estimee.py,
+    sortie explo-p/recapture-estimee.json) : 320 pages au moins gardent une alerte « contraste » après la passe
+    (mesure à 1 280 px seulement ; cap.js capture aussi à 390 px : c'est un minimum). Sur ces
+    320 pages, relues telles qu'au commit 866d690c (explo-p/rc-avant-sortie.json), toutes ces alertes existaient déjà,
+    sauf sur les deux pages N26.6 (texte de la bande en sombre, X36 de V3). Ce sont des styles propres à une page ou à un
+    gabarit, hors de la palette : boutons « .b.p » et « .b.p.s » (108 pages), pastille « badge » du gabarit des remises
+    (43), date du tableau de bord « db-date » (42), textes en SPAN (46), nombres « n » et « nl » (54), tris « rf-tri »
+    (18), astérisques des champs requis (28), « Mot du comptable » (9), liens du livre de police, etc. La porte de
+    recapture, qui refuse toute page dont le rapport a une ligne « contraste », refusera au moins ces 318 pages tant qu'un
+    lot ne les corrige pas : point bloquant pour la recapture finale, à trancher par le coordinateur ou l'éditeur (étendre
+    la passe P à ces styles, ou porte qui ne refuse que les alertes nouvelles). c-contraste à 0 ne suffit donc pas.
+  - 181 pages à part n'avaient aucune couleur montrée qui change (la passe change une règle que leur écran n'utilise pas).
+
+5. Après l'essai : écrans sans page à part (15/12/2026, décision de Claude)
+  La passe ne crée plus de page à part pour ces 181 écrans : ni page à part, ni copie refaite, ni images
+  (scripts/passe-p-sans-page-a-part.json, raison « aucun élément de la palette changé n'est rendu »). Parmi les pages de
+  l'essai, L1-lien-avertissement en est (sa page à part ci-dessus n'est plus créée, et sa copie
+  images-module-2b/L1-lien-avertissement-v2 reste telle quelle) ; les autres pages de l'essai ne changent pas.
+  Passe : 2 773 pages (2 553 à leur place, 219 pages à part, 1 copie), 60 728 déclarations. Estimation de la recapture
+  sur ces 2 773 pages : au moins 318 pages avec une alerte « contraste » (316 d'avant la passe, et les deux N26.6) ;
+  la porte de recapture garde 0 alerte « contraste », et ces styles hors palette seront traités par une passe à part,
+  plus tard (décision du coordinateur).

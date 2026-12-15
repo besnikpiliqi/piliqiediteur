@@ -1,0 +1,10 @@
+{
+ "sorte": "documents",
+ "commit": "866d690c",
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "340 numéros lus dans des tableaux, titres de fiches ou phrases « <numéro> du <date> » ; 319 au registre"
+ ]
+}

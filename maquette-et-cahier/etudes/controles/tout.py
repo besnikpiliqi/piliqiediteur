@@ -3,7 +3,7 @@
 Usage : python3 -I tout.py [--commit 4f55a495] [--date AAAA-MM-JJ] [--sans-pages] [--sans-registre]
 
 Ordre : pages.py (pages suivies), registre.py (registre et conflits), puis chaque contrôle c-<sorte>.py, chacun avec le même commit
-(ou le dossier de travail sans --commit). --sans-pages et --sans-registre reprennent pages-suivies.json et registre.json tels quels.
+(ou le dossier de travail sans --commit) : les dix contrôles de départ, puis les neuf venus de l'étude V et c-contraste.py (15/12/2026). --sans-pages et --sans-registre reprennent pages-suivies.json et registre.json tels quels.
 """
 import collections
 import datetime
@@ -28,6 +28,17 @@ CONTROLES = [
     ('identifiants', 'c-identifiants.py', 'graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu'),
     ('dates', 'c-dates.py', 'dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation'),
     ('etablissements', 'c-etablissements.py', 'un établissement nommé avec sa société, et son code, sont de cette société ; une page d’une entreprise ne montre que ses établissements (QM100)'),
+    # contrôles venus de l'étude V (branchés le 15/12/2026), et le contrôle du contraste de la palette (QM101)
+    ('totaux', 'c-totaux.py', 'pied, tuile ou total d’une liste égal à la somme ou au nombre de ses lignes'),
+    ('ordre-annonce', 'c-ordre-annonce.py', 'liste datée rangée dans l’ordre qu’elle annonce'),
+    ('par-page', 'c-par-page.py', 'journal pas plus long que son « par page »'),
+    ('cellule-etat', 'c-cellule-etat.py', 'mot d’état d’une cellule dans sa pastille'),
+    ('filtre-couleur', 'c-filtre-couleur.py', 'filtre ou tuile de la couleur de son état'),
+    ('stripe', 'c-stripe.py', 'Stripe nommé comme les règles le nomment'),
+    ('dates-calculees', 'c-dates-calculees.py', 'date calculée qui suit sa date de départ'),
+    ('bande-ecran', 'c-bande-ecran.py', 'ligne de bande « avant → après » que l’écran montre'),
+    ('api', 'c-api.py', 'ni API ni jeton à l’écran (API non acceptée)'),
+    ('contraste', 'c-contraste.py', 'palette des pastilles, boutons, liens, filtres et « Parcourir » au contraste AA, en clair et en sombre'),
 ]
 
 

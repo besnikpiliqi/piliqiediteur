@@ -1,0 +1,1276 @@
+{
+ "note": "écrans de la maquette unique sans page à part créée par la passe P (décision de Claude du 15/12/2026) : changements_visibles() de palette_v.py, méthode de controles/c-contraste.py (sans navigateur, 1 280 px, clair et sombre), ne trouve aucune paire montrée dont la couleur du texte ou du fond change entre l’écran et sa page à part calculée ; ni page à part, ni copie refaite, ni images",
+ "raison": "aucun élément de la palette changé n’est rendu",
+ "nombre": 181,
+ "ecrans": [
+  {
+   "origine": "images-module-03/E3.3-la-societe-depuis-debits-type-et-activite.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-03-E3.3-la-societe-depuis-debits-type-et-activite.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-05/E5.1-liste-produits-lecture-seule.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-05-E5.1-liste-produits-lecture-seule.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-05/E5.10-caisse-contributions-et-avertissements.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-05-E5.10-caisse-contributions-et-avertissements.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-05/E5.9-prix-de-vente-lecture-seule.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-journee-cloturee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-journee-cloturee.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-lecture-seule.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-lecture-seule.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-numero-tgca-a-saisir.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-numero-tgca-a-saisir.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-ouverte-ailleurs.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-ouverte-ailleurs.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-refus-especes.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-refus-especes.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-regime-de-tva-a-choisir.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-regime-de-tva-a-choisir.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-retrouver-un-ticket.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-retrouver-un-ticket.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.1-caisse-societe-non-validee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.1-caisse-societe-non-validee.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.11-paiement-lecture-seule.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.11-paiement-lecture-seule.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-06/E6.6-releves-journee-cloturee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.2-devis-sans-attestation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.2-devis-sans-attestation.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.3-facture-certification-manquante.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.3-facture-certification-manquante.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.3-facture-sans-attestation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.3-facture-sans-attestation.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.4-fiche-avoir-situation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.4-fiche-avoir-situation.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.8-creation-code-68-20-logements.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.8-creation-code-68-20-logements.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.8-creation-limites-connues.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.8-creation-limites-connues.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-08/E8.8-creation-premier-hebergement.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-08-E8.8-creation-premier-hebergement.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-10/E10.2-charges-etablissement-ferme.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-10-E10.2-charges-etablissement-ferme.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-10/E10.3-tva-ecart-avec-la-note.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-10-E10.3-tva-ecart-avec-la-note.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-10/E10.3-tva-sans-cabinet.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-10-E10.3-tva-sans-cabinet.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-10/E10.3-tva-societe-suspendue.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-10-E10.3-tva-societe-suspendue.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-19/E19.1-produits-lecture-seule.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-19-E19.1-produits-lecture-seule.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-19/E19.10-bandeau-cession-en-cours.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-19-E19.10-bandeau-cession-en-cours.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-19/E19.4-apres-premiere-vente.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-19-E19.4-apres-premiere-vente.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-19/E19.4-inventaire-saisie.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-19-E19.4-inventaire-saisie.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-1b/E1.2-facture-mention-liquidation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-1b-E1.2-facture-mention-liquidation.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A1-inscription-type-choisi.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A1-inscription-type-choisi.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A1-inscription-type-refus.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A1-inscription-type-refus.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A1-inscription-type.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A1-inscription-type.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-cabinet-code.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-cabinet-code.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-diffusion-partielle.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-diffusion-partielle.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-inscription-cabinet.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-inscription-cabinet.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-inscription-siren.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-inscription-siren.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-repertoire-indisponible.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-repertoire-indisponible.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-siren-ferme.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-siren-ferme.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-siren-inconnu.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-siren-inconnu.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-siren-invalide.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-siren-invalide.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A2-siren-pris.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A2-siren-pris.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A3-inscription-adresse-exemple.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A3-inscription-adresse-exemple.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A3-inscription-champs-obligatoires.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A3-inscription-champs-obligatoires.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A3-inscription-erreurs.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A3-inscription-erreurs.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A3-inscription-proprietaire.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A3-inscription-proprietaire.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A3-mot-de-passe-refus.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A3-mot-de-passe-refus.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/A4-inscription-envoyee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-A4-inscription-envoyee.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C1-connexion-proprietaire.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C1-connexion-proprietaire.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C1-connexion.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C1-connexion.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C2-connexion-erreur.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C2-connexion-erreur.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C2-connexion-forme.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C2-connexion-forme.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C3-connexion-attente.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C3-connexion-attente.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C4-connexion-poste-non-reconnu.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C4-connexion-poste-non-reconnu.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/C5-connexion-compte-ferme.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-C5-connexion-compte-ferme.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/D1-2fa-code.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-D1-2fa-code.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/D2-2fa-code-faux.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-D2-2fa-code-faux.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/D3-2fa-secours.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-D3-2fa-secours.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/D4-2fa-appareil.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-D4-2fa-appareil.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K1-code-saisie.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K1-code-saisie.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K2-code-faux.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K2-code-faux.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K3-code-trop-de-saisies.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K3-code-trop-de-saisies.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K4-code-mot-de-passe.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K4-code-mot-de-passe.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K5-code-validation-impossible.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K5-code-validation-impossible.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/K6-code-procedure-editeur.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-K6-code-procedure-editeur.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-aucun-etablissement.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-aucun-etablissement.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-avertissement.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-avertissement.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [
+    "images-module-2b/L1-lien-avertissement-v2.html"
+   ],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-code-refuse.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-code-refuse.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-diffusion-partielle.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-diffusion-partielle.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-etablissements.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-etablissements.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L1-lien-nic-refuse.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L1-lien-nic-refuse.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L2-lien-vente-mot-de-passe.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L2-lien-vente-mot-de-passe.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L2-lien-vente.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L2-lien-vente.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L3-lien-case-non-cochee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L3-lien-case-non-cochee.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L3-lien-confirmation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L3-lien-confirmation.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L3-lien-trop-de-courriers.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L3-lien-trop-de-courriers.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/L4-lien-invalide.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-L4-lien-invalide.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M1-lien-attente.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M1-lien-attente.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M1-lien-envoye.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M1-lien-envoye.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M1-mot-de-passe-oublie.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M1-mot-de-passe-oublie.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M2-lien-invalide.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M2-lien-invalide.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M2-mot-de-passe-enregistre.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M2-mot-de-passe-enregistre.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M2-nouveau-mot-de-passe-refus.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M2-nouveau-mot-de-passe-refus.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M2-nouveau-mot-de-passe.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M2-nouveau-mot-de-passe.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M3-expert-comptable-identifiant.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M3-expert-comptable-identifiant.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M3-expert-comptable-lien.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M3-expert-comptable-lien.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M4-mot-de-passe-refus.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M4-mot-de-passe-refus.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/M4-premier-mot-de-passe.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-M4-premier-mot-de-passe.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/P11-adresse-confirmee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-P11-adresse-confirmee.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/P11-adresse-connexion-requise.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-P11-adresse-connexion-requise.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/P12-adresse-expert-confirmee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-P12-adresse-expert-confirmee.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/P9-profil-membre.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-P9-profil-membre.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/T4-transmission-expiree.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-T4-transmission-expiree.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2/X1-inscription-close.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2-X1-inscription-close.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.5-fiche-fournisseur-archivee-compte-et-documents.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.5-fiche-fournisseur-archivee-compte-et-documents.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.5-nouveau-fournisseur-contact-et-fonction.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.5-nouveau-fournisseur-contact-et-fonction.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.7-fournisseurs-de-la-societe-aucun-compte-a-confirmer.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.7-fournisseurs-de-la-societe-aucun-compte-a-confirmer.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.7-fournisseurs-de-la-societe-filtres-compte.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.7-fournisseurs-de-la-societe-filtres-compte.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-20/E20.7-fournisseurs-de-la-societe-sans-revente.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-20-E20.7-fournisseurs-de-la-societe-sans-revente.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-21-E21.5-n13-aide-et-contact-exercer-mes-droits.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-21-E21.6-n10-politique-de-confidentialite-donnees-personnelles.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-24/E24.9-conditions-changent-prix.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-24/E24.9-conditions-generales-abonnement.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-25-E25.4-plus-de-code-proprietaire-les-etapes.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-25/E25.5-aide-et-contact-demande.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-25-E25.5-aide-et-contact-demande.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-25-E25.6-code-du-courrier-recuperation-code-reconnu.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-26/E26.5-liste-avf-telephone.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-26-E26.5-liste-avf-telephone.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-26/E26.8-la-societe-lyon.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-26-E26.8-la-societe-lyon.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-26/E26.8-la-societe-vincennes.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-26-E26.8-la-societe-vincennes.html",
+   "declarations_qui_auraient_change": 21,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/A2-diffusion-partielle-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-A2-diffusion-partielle-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/A3-inscription-anti-robot-echec.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-A3-inscription-anti-robot-echec.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/A3-inscription-proprietaire-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-A3-inscription-proprietaire-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/A3-mot-de-passe-refus-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-A3-mot-de-passe-refus-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C1-connexion-proprietaire-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C1-connexion-proprietaire-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C1-connexion-session-terminee.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C1-connexion-session-terminee.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C1-connexion-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C1-connexion-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C2-connexion-erreur-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C2-connexion-erreur-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C2-connexion-forme-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C2-connexion-forme-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C3-connexion-attente-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C3-connexion-attente-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C4-connexion-poste-non-reconnu-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C4-connexion-poste-non-reconnu-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C5-connexion-compte-ferme-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C5-connexion-compte-ferme-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C6-conditions-changent-acceptees.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C6-conditions-changent-acceptees.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/C6-conditions-changent.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-C6-conditions-changent.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D1-2fa-code-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D1-2fa-code-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D3-2fa-secours-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D3-2fa-secours-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D4-2fa-appareil-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D4-2fa-appareil-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D5-2fa-obligatoire-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D5-2fa-obligatoire-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D6-2fa-plus-de-code-expert-comptable.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D6-2fa-plus-de-code-expert-comptable.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D6-2fa-plus-de-code-proprietaire.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D6-2fa-plus-de-code-proprietaire.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D6-2fa-plus-de-code-responsable.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D6-2fa-plus-de-code-responsable.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D7-2fa-attente-application.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D7-2fa-attente-application.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/D7-2fa-attente-secours.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-D7-2fa-attente-secours.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM01-lien-inscription.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM01-lien-inscription.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM02-accuse-de-reception.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM02-accuse-de-reception.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM03-nouvelle-adresse.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM03-nouvelle-adresse.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM03b-ancienne-adresse.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM03b-ancienne-adresse.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM04-mot-de-passe-oublie.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM04-mot-de-passe-oublie.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM05-lien-expert-comptable.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM05-lien-expert-comptable.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM06-transmission-proposition.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM06-transmission-proposition.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM06b-transmission-refus.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM06b-transmission-refus.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM06c-transmission-acceptation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM06c-transmission-acceptation.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM07-inscription-close.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM07-inscription-close.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM08-premiere-connexion-compte.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM08-premiere-connexion-compte.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM09-acces-redonne.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM09-acces-redonne.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM09b-premier-mot-de-passe-choisi.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM09b-premier-mot-de-passe-choisi.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM10-alerte-appareil-jamais-vu.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM10-alerte-appareil-jamais-vu.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM10b-alerte-mot-de-passe-change.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM10b-alerte-mot-de-passe-change.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM10c-alerte-double-authentification.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM10c-alerte-double-authentification.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM10d-alerte-nouveaux-codes.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM10d-alerte-nouveaux-codes.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM10e-alerte-echecs-proprietaire.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM10e-alerte-echecs-proprietaire.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/EM11-violation-de-donnees.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-EM11-violation-de-donnees.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/K1-code-saisie-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-K1-code-saisie-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/K2-code-faux-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-K2-code-faux-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/K3-code-trop-de-saisies-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-K3-code-trop-de-saisies-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/K4-code-mot-de-passe-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-K4-code-mot-de-passe-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/K5-code-validation-impossible-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-K5-code-validation-impossible-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/L1-lien-diffusion-partielle-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-L1-lien-diffusion-partielle-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/L3-lien-adresse-introuvable.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-L3-lien-adresse-introuvable.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M1-lien-envoye-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M1-lien-envoye-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M1-mot-de-passe-oublie-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M1-mot-de-passe-oublie-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M2-mot-de-passe-enregistre-expert-comptable.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M2-mot-de-passe-enregistre-expert-comptable.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M2-mot-de-passe-enregistre-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M2-mot-de-passe-enregistre-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M2-nouveau-mot-de-passe-refus-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M2-nouveau-mot-de-passe-refus-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M2-nouveau-mot-de-passe-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M2-nouveau-mot-de-passe-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M3-expert-comptable-lien-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M3-expert-comptable-lien-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M4-mot-de-passe-refus-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M4-mot-de-passe-refus-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M4-premier-mot-de-passe-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M4-premier-mot-de-passe-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/M5-nouveau-mot-de-passe-impose.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-M5-nouveau-mot-de-passe-impose.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N10-politique-de-confidentialite.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N11-conditions-generales.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N11-conditions-generales.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N12-cookies-et-traceurs.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N12-cookies-et-traceurs.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N13-aide-et-contact-recuperation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N13-aide-et-contact-recuperation.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N13-aide-et-contact.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N13-aide-et-contact.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N8-courrier-recommande-recuperation.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N8-courrier-recommande-recuperation.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N8-courrier-recommande.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N8-courrier-recommande.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/N9-mentions-legales.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-N9-mentions-legales.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/P11-adresse-confirmee-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-P11-adresse-confirmee-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-autre-compte.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/P8-profil-2fa-desactiver-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-P8-profil-2fa-desactiver-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  },
+  {
+   "origine": "images-module-2b/P9-profil-membre-v2.html",
+   "page_a_part_non_creee": "images-module-1d/images-module-2b-P9-profil-membre-v2.html",
+   "declarations_qui_auraient_change": 25,
+   "copies_non_refaites": [],
+   "raison": "aucun élément de la palette changé n’est rendu"
+  }
+ ]
+}

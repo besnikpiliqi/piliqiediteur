@@ -23,7 +23,7 @@ python3 -I tout.py --commit 4f55a495
 `tout.py` lance trois étapes, dans cet ordre :
 1. `pages.py` écrit `pages-suivies.json` et `pages-suivies.md`.
 2. `registre.py` écrit `registre.json` et `conflits.md`.
-3. Il lance ensuite chaque contrôle `c-<sorte>.py` sur le même commit.
+3. Il lance ensuite chaque contrôle `c-<sorte>.py` sur le même commit, dont les dix venus du plan V (J24) : totaux, ordre-annonce, par-page, cellule-etat, filtre-couleur, stripe, dates-calculees, bande-ecran, api et contraste. Ces dix-là ne lisent pas le site public.
 
 Il écrit `resultats/<date>/<sorte>.json`, puis `resultats/<date>/resume.json` et `resume.md`. Il lance ensuite sur le site public les contrôles qui s'y appliquent et écrit `resultats/<date>/site-public/<sorte>.json` ; le résumé les donne dans un tableau à part.
 
@@ -39,7 +39,7 @@ python3 -I c-documents.py --commit 4f55a495 --sortie resultats/x/documents.json
 python3 -I c-dates.py --site-public --sortie resultats/x/site-public/dates.json
 ```
 
-Sans `--sortie`, le contrôle affiche son compte et ses trente premières erreurs. Avec `--site-public`, il lit les 13 pages de `EC/site-public/` au lieu des pages suivies.
+Sans `--sortie`, le contrôle affiche son compte et ses trente premières erreurs. Avec `--site-public`, il lit les 13 pages de `EC/site-public/` au lieu des pages suivies. `c-contraste.py --fichiers <page.html> …` lit des pages hors de EC (essai de la passe P).
 
 Chaque erreur donne quatre éléments :
 - `page` : la page, relative à EC ;
@@ -59,6 +59,7 @@ Le cache `cache/vues.json.gz` garde la lecture de chaque page. Il est indexé pa
 | `pages.py` | Pages suivies et pages écartées, chacune avec sa raison et sa preuve. |
 | `docs.py` | Lecture des documents vus sur une page : numéro, type, date, client, TTC, état. |
 | `registre.py` | Registre des données d'exemple (`registre.json`) et conflits (`conflits.md`). |
+| `outils_v.py` | Outils des dix contrôles du plan V : HTML brut d'une page au commit demandé, tableau des états, jour de l'écran. |
 | `c-<sorte>.py` | Un contrôle par sorte d'erreur. |
 | `tout.py` | Lance tout et écrit le résumé. |
 | `exceptions.json` | Exceptions justifiées, chacune citée. |
@@ -204,6 +205,27 @@ Un établissement nommé avec sa société (« Mobile Express · Vincennes · Ch
 - **page d'une autre société** : sur une page de l'espace d'une entreprise (son panneau ou l'espace de la société), « <Autre société> · … » montre un établissement d'une autre entreprise (CLAUDE.md, « Produit »). Les pages du cabinet, de l'éditeur et sans locataire sont laissées.
 - Une société sans établissement au registre (EI Atelier Lemoine) garde le nom d'établissement que ses pages lui donnent : seul son nom entier est comparé.
 
+### Contrôles du plan V (depuis J24)
+
+Le détail de chacun est en tête de son fichier.
+
+| Contrôle | Erreur | Règle |
+|---|---|---|
+| totaux | total du pied d'une liste, tuile active ou tuile d'état qui ne suit pas les lignes | `nouveau-piliqi.md` l. 35 ; QM95 a |
+| ordre-annonce | ligne d'une liste datée hors de l'ordre que la page annonce (flèche, texte, journal) | `nouveau-piliqi.md` l. 35 ; QM95 a |
+| par-page | plus de lignes, ou un pied plus long, que le « Par page » choisi | `nouveau-piliqi.md` l. 35 ; `ecrans.md` l. 33 ; QM95 a |
+| cellule-etat | mot d'état en texte nu à côté d'une pastille, dans une colonne « État » ou « Statut » | `ecrans.md` l. 65 |
+| filtre-couleur | point d'un filtre ou icône d'une tuile d'une autre couleur que l'état qu'il nomme | `ecrans.md` l. 65 ; tableau `etude-u/etats-et-couleurs.md` |
+| stripe | « prestataire », « PSP »… pour le prestataire de paiement en ligne, nommé Stripe | `integrations-et-paiement-en-ligne.md` l. 17 et l. 28 |
+| dates-calculees | date ou nombre de jours qui ne suit plus sa date de départ | `nouveau-piliqi.md` l. 35 ; `territoires-et-ventes-hors-de-france.md` l. 85, l. 86 et l. 97 |
+| bande-ecran | ligne « « X » → « Y » » de la bande que l'écran contredit ; `ecran` vaut « « X » → « Y » » | `nouveau-piliqi.md` l. 35 ; `ecrans.md` l. 17 |
+| api | « API », jeton ou webhook encore à l'écran | `api-et-webhooks.md` l. 21 ; `outillage.md` l. 30 |
+| contraste | voir ci-dessous | `ecrans.md` l. 64 et l. 65 |
+
+### contraste (`c-contraste.py`, depuis J25)
+
+Il lit, sans navigateur, le style de chaque page suivie, en clair et en sombre (préférence sombre du système, comme les captures), à 1 280 px, et mesure chaque paire de la palette que l'écran montre : pastilles, boutons, texte blanc sur la couleur du panneau (page en cours, filtre choisi, avatars, logo), liens sur le fond et sur la carte, nombre d'un filtre, « Parcourir ». Erreur : une paire sous 4,5:1 (3:1 pour un grand texte), une par page, paire et mode. Un élément désactivé ne compte pas. Ses mesures concordent avec celles du navigateur sur l'essai de la passe P.
+
 ## Site public
 
 `tout.py` contrôle les 13 pages de `EC/site-public/`. Leurs erreurs se comptent à part (`resultats/<date>/site-public/`) et n'entrent dans aucun lot : un autre travail redessine le site public, que l'étude ne touche pas.
@@ -227,6 +249,8 @@ Un établissement nommé avec sa société (« Mobile Express · Vincennes · Ch
 
 - X01 à X05 : voir `exceptions.json`.
 - X06 (étude U) : la pile « CD IB SV ML » du dossier 0427 sur `images-module-17/R17.1-tva-sans-chef-de-mission.html`, état illustratif sans chef de mission (données fixes l. 166 ; `declaration-de-tva.md` l. 37).
+- X07 (J20) et X08 (J22) : voir le journal. X04 couvre aussi la page à part de son écran que crée la passe P (J29).
+- X09 à X13 (plan V, J27) : cinq lignes de bande que `c-bande-ecran.py` lit comme contredites alors que l'écran est juste. X09 à X11 : journaux d'Atelier Morel · Grands Champs sur R16.2, F18.2-R16.2 et F26.2-fiche-chef-de-mission-atelier-morel (données fixes l. 101, QM46 a). X12 : « F2027-0188 » → « FAC-ATM-2027-000188 » sur N18.8, forme des numéros (`documents-de-vente.md` l. 33). X13 : mission « Paie et DSN (2 salariés) » de 0655 sur F26.2-fiche-collaboratrice-troc-multimedia (données fixes l. 137, QM84 a).
 
 Deux lignes des données fixes ne sont jamais des exceptions :
 - **l. 137** dit au contraire que les pages « Déposée par le prestataire de paie » restent à revoir.
@@ -264,9 +288,23 @@ Un contrôle ne change que s'il lit mal une page. Chaque changement dit la page 
 | J22 | `exceptions.json`, `etude-u/plan.json` | X08 : sur la page à part `images-module-1d/images-remises-p1-p2-A-etablissements` (et son origine), « Fort-de-France Martinique » n'est pas un nom mal écrit : ce sont deux cellules voisines, colonnes « Ville » et « Territoire », que le texte de l'écran lit à la suite ; la colonne « Nom » écrit bien « Fort-de-France · Martinique ». Le changement W91 du plan U (lot U14), né de cette fausse lecture, est ôté du plan (copie d'avant : `etude-u/plan.avant-W91.json`). | `m01.js` l. 102 (`maquette/demo/fictif`) : nom de l'établissement FDF de SAS Maison Ferrand. |
 | J23 | `c-etats.py`, `etude-u/plan.json` | Le mot nouveau d'un état dans une partie (« Déposée » → « À valider » en parties 10 et 20) ne vaut plus sur une page de facture reçue (`facture-recue` dans son nom) : dans l'historique d'une facture reçue, « Déposée » est le dépôt sur la plateforme (statut 200), un fait, en vert. W87 du plan U (E20.8, F20.5 et sa copie) devient « Déposée » dans sa pastille verte (copies d'avant : `controles/c-etats.avant-J23.py`, `etude-u/plan.avant-W87.json`). | `donnees-fixes-des-images.md` l. 160 : « À valider » pour une note de frais déposée et pas encore validée ; « Déposée » reste le mot d'un dépôt auprès de l'administration ou de la plateforme (vert). |
 
+### Plan V (15/12/2026, base `866d690c`)
+
+Copies d'avant : `tout.avant-v.py`, `LISEZMOI.avant-v.md`, `exceptions.avant-v.json`, `c-compteurs.avant-v.py`. Comptes de départ : `resultats/2026-12-15-V0/`.
+
+| N° | Fichier | Changement | Pourquoi |
+|---|---|---|---|
+| J24 | `tout.py`, `outils_v.py`, `c-totaux.py`, `c-ordre-annonce.py`, `c-par-page.py`, `c-cellule-etat.py`, `c-filtre-couleur.py`, `c-stripe.py`, `c-dates-calculees.py`, `c-bande-ecran.py`, `c-api.py` | Les neuf contrôles de l'étude V (`etude-v/controles/`) sont branchés : `tout.py` les lance, chacun prend `--commit` et lit le HTML brut de ce commit (`outils_v.brut`). | Consigne du plan V : les portes des lots V les lancent. Dans l'étude, ils lisaient toujours le dossier de travail. |
+| J25 | `c-contraste.py`, `tout.py` | Nouveau contrôle « contraste ». Compte sur `866d690c` : 1 589 erreurs sur 627 pages ; la passe P doit le mettre à 0. | QM101 a : contraste AA (`ecrans.md` l. 64) ; « contraste AA » était dans « Ce qu'aucun contrôle ne couvre ». |
+| J26 | `c-bande-ecran.py` | Chaque erreur porte `ecran`, la paire entière « « X » → « Y » », et `attendu`, comme celles des autres contrôles. | Sans `ecran`, aucune exception ne pouvait viser l'erreur : `commun.py` les applique par la page et le texte de l'écran. |
+| J27 | `exceptions.json` | X09 à X13 (voir « Exceptions »). Le compte de bande-ecran passe de 7 à 2. | Les cinq erreurs sans suite de l'étude V : l'écran est juste, la ligne de bande est d'avant et ne se réécrit pas. |
+| J28 | `c-compteurs.py` | La source citée devient `nouveau-piliqi.md` l. 35 au lieu de `ecrans.md` l. 65 (P18). Aucun compte ne change. | `ecrans.md` l. 65 parle des états et du WCAG, pas des compteurs ; l. 35 de `nouveau-piliqi.md` dit « zéro erreur » pour les compteurs, totaux et ordre des listes. |
+| J29 | `exceptions.json` | X04 (E4.2-creer-client-siren-inexistant) couvre aussi sa page à part, `images-module-1d/images-module-04-E4.2-…`, que crée la passe P (copie d'avant : `exceptions.avant-v.json`). X07 ne change pas : E8.8 est un des écrans sans page à part (`etude-v/scripts/passe-p-sans-page-a-part.json`). | Même écran, même justification, comme J21 pour X01. Sans cela, la passe déplace ces deux erreurs couvertes de l'origine, écartée, vers la page à part, suivie : « identifiants » monterait de 0 à 2 et la porte de la passe refuserait. |
+
 ## Ce qu'aucun contrôle ne couvre (à relire à la main)
 
-- **Dessin** : mise en page, alignements, gestes et ce qu'ils ouvrent, mode sombre, contraste AA, clavier, accessibilité.
+- **Dessin** : mise en page, alignements, gestes et ce qu'ils ouvrent, mode sombre, clavier, accessibilité.
+- **Contraste AA hors de la palette** : `c-contraste.py` ne lit que les paires de la palette. Restent à voir dans les images : règles propres à un contexte, survol, couleurs mêlées (color-mix, dégradé), boutons et tris du gabarit des remises (« rf-tri », boutons natifs), texte de la bande.
 - **Pagination, graphiques et tuiles** : boutons de pagination, graphiques (barres, courbes, axes), sens des tuiles et des chiffres clés, et leur accord avec les tables de totaux.
 - **Texte libre** : texte non structuré (phrases d'aide, bulles « i », e-mails), sauf les motifs lus par les contrôles. Justesse juridique et fiscale des textes, mentions obligatoires, citations de lois.
 - **Menus** : menus permis à chaque rôle et à chaque activité d'un établissement.

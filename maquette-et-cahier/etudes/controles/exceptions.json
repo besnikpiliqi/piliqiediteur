@@ -25,7 +25,7 @@
   {
    "id": "X04",
    "sorte": "identifiants",
-   "page": "^images-module-04/E4\\.2-creer-client-siren-inexistant\\.html$",
+   "page": "^images-module-04/E4\\.2-creer-client-siren-inexistant\\.html$|^images-module-1d/images-module-04-E4\\.2-creer-client-siren-inexistant\\.html$",
    "ecran": "SIREN \\* 123456789 9 chiffres, sans espace\\. Ou un SIRET à la place\\.",
    "source": "catalogue.md l. 20 : la clé du SIREN se vérifie, refus « Ce SIREN n'existe pas : vérifiez ses 9 chiffres. » ; l'écran montre ce refus sous le numéro saisi"
   },
@@ -56,6 +56,41 @@
    "page": "^images-module-1d/images-remises-p1-p2-A-etablissements\\.html$|^images-remises-p1-p2/A-etablissements\\.html$",
    "ecran": "FDF 00778899500020 Fort-de-France Martinique ",
    "source": "m01.js l. 102 (maquette/demo/fictif) : l’établissement FDF de SAS Maison Ferrand s’appelle « Fort-de-France · Martinique » ; la page l’écrit ainsi dans la colonne « Nom », et « Fort-de-France » puis « Martinique » sont deux cellules voisines, colonnes « Ville » et « Territoire », que le texte de l’écran lit à la suite"
+  },
+  {
+   "id": "X09",
+   "sorte": "bande-ecran",
+   "page": "^images-module-16/R16\\.2-fiche-chef-de-mission\\.html$",
+   "ecran": "^« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »$",
+   "source": "donnees-fixes-des-images.md l. 101 : « Atelier Morel · Grands Champs (ATM) n'a que l'activité « Chantiers » : ni facture d'achat ni journal AC-ATM (QM46, option a) » ; la ligne « Retiré » plus bas dans la bande ôte « AC-ATM Achats · » de la liste des journaux du dossier 0427 et dit que la ligne « Données fixes » d'avant, qui l'écrivait, ne vaut plus ; l'écran montre « VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux » ; la bande ne se réécrit pas (ecrans.md l. 17), et c-bande-ecran ne lit pas qu'une ligne « Retiré » qui ne cite qu'une partie de l'« après » remplace la paire"
+  },
+  {
+   "id": "X10",
+   "sorte": "bande-ecran",
+   "page": "^images-module-18/F18\\.2-R16\\.2-fiche-chef-de-mission\\.html$",
+   "ecran": "^« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »$",
+   "source": "donnees-fixes-des-images.md l. 101 : « Atelier Morel · Grands Champs (ATM) n'a que l'activité « Chantiers » : ni facture d'achat ni journal AC-ATM (QM46, option a) » ; la ligne « Retiré » plus bas dans la bande ôte « AC-ATM Achats · » de la liste des journaux du dossier 0427 et dit que la ligne « Données fixes » d'avant, qui l'écrivait, ne vaut plus ; l'écran montre « VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux » ; la bande ne se réécrit pas (ecrans.md l. 17), et c-bande-ecran ne lit pas qu'une ligne « Retiré » qui ne cite qu'une partie de l'« après » remplace la paire ; F18.2-R16.2 porte la même bande que R16.2 (même ligne « Retiré »)"
+  },
+  {
+   "id": "X11",
+   "sorte": "bande-ecran",
+   "page": "^images-module-26/F26\\.2-fiche-chef-de-mission-atelier-morel\\.html$",
+   "ecran": "^« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »$",
+   "source": "donnees-fixes-des-images.md l. 101 : « Atelier Morel · Grands Champs (ATM) n'a que l'activité « Chantiers » : ni facture d'achat ni journal AC-ATM (QM46, option a) » ; la ligne « Retiré » plus bas dans la bande ôte « AC-ATM Achats · » de la liste des journaux du dossier 0427 et dit que la ligne « Données fixes » d'avant, qui l'écrivait, ne vaut plus ; l'écran montre « VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux » ; la bande ne se réécrit pas (ecrans.md l. 17), et c-bande-ecran ne lit pas qu'une ligne « Retiré » qui ne cite qu'une partie de l'« après » remplace la paire"
+  },
+  {
+   "id": "X12",
+   "sorte": "bande-ecran",
+   "page": "^images-module-18/N18\\.8-saisie-ecriture-de-paie\\.html$",
+   "ecran": "^« F2027-0188 » → « FAC-ATM-2027-000188 »$",
+   "source": "documents-de-vente.md l. 33 (forme des numéros : préfixe, code de l'établissement, année, six chiffres) : la ligne « Changé » de la bande change « chaque « F2027-0NNN » » de la page et donne « F2027-0188 » → « FAC-ATM-2027-000188 » « par exemple », comme modèle ; cette page n'a jamais montré F2027-0188 (seule F2027-0214, devenue FAC-ATM-2027-000214, données fixes l. 122) et ne montre plus aucun numéro « F2027- » : l'« après » d'un exemple n'a pas à être à l'écran"
+  },
+  {
+   "id": "X13",
+   "sorte": "bande-ecran",
+   "page": "^images-module-26/F26\\.2-fiche-collaboratrice-troc-multimedia\\.html$",
+   "ecran": "^« Comptes annuels et liasse CD Claire D\\. Signataire » → « Comptes annuels et liasse Paie et DSN \\(2 salariés\\) CD Claire D\\. Signataire »$",
+   "source": "donnees-fixes-des-images.md l. 137 (QM84, option a) : « la mission de 0655 a « Paie et DSN (2 salariés) » et son équipe Sarah V., gestionnaire de paie » ; l'écran montre, sous « Mission et équipe », les missions en colonne (« Comptes annuels et liasse », « Tenue de la comptabilité et TVA », « Livre de police et registre des dépôts contrôlés chaque mois », « Paie et DSN (2 salariés) ») puis l'équipe (« CD Claire D. Signataire ») : la paire joint en une ligne des cellules que la page montre en colonnes, et son « après » se lit en entier, « Paie et DSN (2 salariés) CD Claire D. Signataire », après les missions"
   }
  ]
 }

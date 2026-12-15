@@ -54,6 +54,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Hébergement (taxe de séjour, son état et son reversement, hébergements), réservation non honorée, chantiers (situations, retenue de garantie, avenants, réception, opposition, mention de certification, attestation d'assurance décennale), location (dépôts de garantie, moyen de transport) | `hebergement-chantiers-location.md` |
 | Territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) et ventes hors de France | `territoires-et-ventes-hors-de-france.md` |
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
+| Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
 | Abonnements : formule et prix, établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension, résiliation, réactivation, changement de prix | `abonnements.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |

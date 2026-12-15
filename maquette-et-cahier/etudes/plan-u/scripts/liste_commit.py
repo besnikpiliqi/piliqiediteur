@@ -21,7 +21,7 @@ for lot in lots:
     for x in PLAN['lots'][lot]:
         rel = EC_REL + x['page']
         base = rel[:-5]
-        for f in [rel] + [base + s for s in ('-clair-1280.webp', '-clair-390.webp', '-sombre-1280.webp', '-sombre-390.webp')]:
+        for f in [rel] + [base + s for s in ('-clair-1280.webp', '-clair-390.webp', '-sombre-1280.webp', '-sombre-390.webp', '-clair-a4.webp')]:  # A4 : page d'impression
             if f in changes:
                 chemins.append(f)
         if rel not in changes and x['facon'] != 'retiree':
@@ -31,6 +31,11 @@ for lot in lots:
         chemins.append(lis)
     else:
         manque.append('LISEZMOI-ECH-' + lot)
+    # LISEZMOI des dossiers qui reçoivent les lignes « Pages retirées » du lot (plan.json)
+    for lm in PLAN.get('lignes_lisezmoi_pages_retirees', {}).get(lot, {}):
+        f = EC_REL + lm
+        if f in changes and f not in chemins:
+            chemins.append(f)
 
 # fichiers d'étude recopiés
 COPIES = [

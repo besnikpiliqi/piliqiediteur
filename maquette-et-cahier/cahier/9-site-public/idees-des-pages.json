@@ -2399,5 +2399,96 @@
         "recommandee": false
       }
     ]
+  },
+  {
+    "n": 300,
+    "page": "Ce que fait PILIQI",
+    "section": "Acheter",
+    "type": "Contenu",
+    "texte": "Une même facture de fournisseur saisie deux fois, dans deux établissements ou en achat et en charge ? PILIQI vous la signale. Une facture reçue qui demande un paiement sur un autre compte que celui enregistré ? Elle s'affiche à vérifier, et seul le propriétaire confirme un nouveau compte.",
+    "source": "`tableau-de-bord.md` (« chaque paire de pièces du même fournisseur et du même numéro du fournisseur ») et (« saisies dans deux établissements de la société, ou en facture d'achat et en charge ») et (« dont le compte de paiement diffère du compte enregistré ») et (« que seul le propriétaire confirme ou refuse »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 301,
+    "page": "Ce que fait PILIQI",
+    "section": "Acheter",
+    "type": "Contenu",
+    "texte": "Une remise fait passer un article sous son prix d'achat ? La caisse vous prévient, sans bloquer la vente.",
+    "source": "`prix-et-tva.md` (« une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser : « Ce prix est sous votre prix d'achat. » »). Complète l'idée 27.",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 302,
+    "page": "Ce que fait PILIQI",
+    "section": "Acheter",
+    "type": "Contenu",
+    "texte": "La marchandise arrive avant la facture ? Validez la réception : le stock entre aussitôt au coût attendu, et la facture s'y joint à son arrivée.",
+    "source": "`achats-et-stock.md` (« un achat dont la marchandise arrive avant la facture se valide « Facture à recevoir » ») et (« le stock entre au coût attendu ») et (« la facture arrivée, « Joindre la facture » joint sa pièce »). Complète l'idée 26.",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 303,
+    "page": "Ce que fait PILIQI",
+    "section": "Plusieurs établissements",
+    "type": "Contenu",
+    "texte": "Comparez avec l'année précédente d'un clic, et suivez votre marge brute et vos meilleurs produits, pour un établissement ou pour tous.",
+    "source": "`tableau-de-bord.md` (« « Comparer avec l'année précédente » ») et (« marge brute des articles suivis au coût moyen rejoué du grand livre ») et (« meilleurs produits ») et (« « Tous mes établissements » ou un seul »). Complète l'idée 42.",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 304,
+    "page": "Ce que fait PILIQI",
+    "section": "Encaisser",
+    "type": "Question",
+    "texte": "L'idée 43 et la ligne « Remboursement : jamais » de « Ce que le site ne dit pas exprès » disent que PILIQI ne rembourse jamais, et l'idée 21 ne cite que l'avoir et le bon d'avoir ; votre décision du 12/12/2026 fait choisir, à un retour, « Avoir » ou « Remboursement », PILIQI notant le remboursement sans aucune opération de banque.",
+    "source": "`paiements-et-avoirs.md` (« « Avoir » ou « Remboursement », avec son mode (décision de l'éditeur du 12/12/2026) ») et (« PILIQI ne fait aucune opération de banque et ne rembourse rien lui-même ») et (« PILIQI note le remboursement avec son mode, sa date, son montant et sa référence »).",
+    "conditionnelle": null,
+    "options": [
+      {
+        "lettre": "a",
+        "texte": "Mettre à jour l'idée 43 et la ligne, et compléter l'idée 21 : « Un retour donne un avoir : vous le laissez en crédit à votre client, ou vous le remboursez dans le mode de votre choix, et PILIQI note le remboursement ; il ne fait lui-même aucune opération de banque. » : sinon la page dit le contraire de la règle.",
+        "recommandee": true
+      },
+      {
+        "lettre": "b",
+        "texte": "Retirer de l'idée 43 et de la ligne « ne rembourse jamais », sans rien dire du remboursement.",
+        "recommandee": false
+      }
+    ]
+  },
+  {
+    "n": 305,
+    "page": "Sécurité et données",
+    "section": "Qui y accède",
+    "type": "Contenu",
+    "texte": "Un e-mail vous prévient, à votre adresse si votre compte en a une, quand votre compte se connecte depuis un appareil jamais vu, quand votre mot de passe change ou quand votre double authentification est désactivée ; votre profil liste vos appareils connectés, et vous déconnectez les autres d'un geste.",
+    "source": "`connexion-et-securite.md` (« un e-mail part à la personne, à son adresse si elle en a une ») et (« quand son compte se connecte depuis un appareil jamais vu (hors postes reconnus), quand son mot de passe change, quand sa double authentification est désactivée ou remise à zéro ») et (« « Vos appareils et connexions », dans le profil : les appareils où le compte est connecté ») et (« « Déconnecter tous les autres appareils » »).",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 306,
+    "page": "Cabinets d'expertise comptable",
+    "section": "Vos clients",
+    "type": "Contenu",
+    "texte": "Avec un client sur PILIQI, la lettre de mission se signe dans PILIQI : votre signataire d'abord, puis le propriétaire de la société cliente, chacun avec la double authentification ; la lettre signée se range dans l'espace de votre client.",
+    "source": "`equipe-du-cabinet.md` (« Le signataire signe d'abord, avec la double authentification redemandée ») et (« puis seul le propriétaire du client la signe, dans « Mon cabinet », avec la double authentification ») ; `isolation-cabinets.md` (« copiés dans la société comme un livrable remis »). Complète l'idée 97.",
+    "conditionnelle": null,
+    "options": []
+  },
+  {
+    "n": 307,
+    "page": "Commencer",
+    "section": "Passer à PILIQI",
+    "type": "Contenu",
+    "texte": "Vous teniez votre comptabilité ailleurs ? Votre premier exercice tenu dans PILIQI s'ouvre par votre bilan d'ouverture, importé du FEC de l'exercice précédent ou d'une balance, et contrôlé équilibré.",
+    "source": "`comptabilite.md` (« le premier exercice « Tenue dans PILIQI » d'une société qui tenait sa comptabilité ailleurs s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent ») et (« importé d'un FEC de l'exercice précédent ») et (« ou d'une balance ») et (« il se contrôle équilibré »). Ce n'est pas la reprise des factures de l'ancien logiciel, que la liste « Ce que le site ne dit pas exprès » et l'idée 212 gardent hors du site.",
+    "conditionnelle": null,
+    "options": []
   }
 ]

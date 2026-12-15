@@ -987,3 +987,78 @@ Pour chaque point : les idées qui le disent, puis, en une ligne, où un mot de 
 **213. Question.** Les fonctions de l'inventaire que le site ne dit pas et qu'aucune idée ci-dessus ne reprend : le lien de 7 jours où l'expert-comptable déclaré choisit son mot de passe ; la déclaration qui devient d'elle-même le lien quand le cabinet est vérifié (l'ancienne idée 117, retirée comme cas rare) ; la page « Bonjour » de l'expert-comptable déclaré ; le journal grisé d'une case fermée ; le téléchargement des documents par période, que seul le propriétaire coche au comptable ; la fenêtre de cession d'un établissement ; les fiches de comptage et de casse lues par le comptable ; l'export des pièces de paie d'un salarié ; le paiement en ligne lu par le comptable comme toute pièce (si vous acceptez le prestataire) ; l'état « Suspendue » vu par le comptable, sans le motif ; l'erreur métier en alerte claire, en français ; la notification qui arrive en carte ; le passage de l'espace du cabinet à sa société par le menu du compte.
 - a. (recommandée) Ne pas les dire sur le site : chacune s'explique dans l'application, à l'endroit du geste, et aucune n'est un motif de choisir un logiciel ; le site reste simple à lire (idée 4 ; votre décision du 14/12/2026 : « fluide, simple, moderne et convaincante »).
 - b. Les dire en une ligne chacune dans les questions fréquentes de « Aide et contact » (idée 135).
+
+# Site public de PILIQI : idées 300 et suivantes, ce que PILIQI fait mieux
+
+Tirées de l'étude des fonctions des logiciels comparables (`etude-fonctions.md`, section 5), pages lues le 14/12/2026. Même forme et mêmes règles que `idees-des-pages.md` : aucune phrase sans règle citée mot pour mot, aucun logiciel nommé, aucune comparaison ni superlatif, rien de la liste « Ce que le site ne dit pas exprès ». Les numéros 214 à 299 servent à une autre étude.
+
+Comment répondre : comme pour `idees-des-pages.md`, par numéros ; sans réponse, une idée « Contenu » est retenue et une question prend son option a. Une idée qui « complète » une idée déjà retenue se place juste après elle.
+
+### Ce que fait PILIQI
+
+#### Acheter
+
+**300. Contenu.** « Une même facture de fournisseur saisie deux fois, dans deux établissements ou en achat et en charge ? PILIQI vous la signale. Une facture reçue qui demande un paiement sur un autre compte que celui enregistré ? Elle s'affiche à vérifier, et seul le propriétaire confirme un nouveau compte. »
+- Source : `tableau-de-bord.md` (« chaque paire de pièces du même fournisseur et du même numéro du fournisseur ») et (« saisies dans deux établissements de la société, ou en facture d'achat et en charge ») et (« dont le compte de paiement diffère du compte enregistré ») et (« que seul le propriétaire confirme ou refuse »).
+
+**301. Contenu.** « Une remise fait passer un article sous son prix d'achat ? La caisse vous prévient, sans bloquer la vente. »
+- Source : `prix-et-tva.md` (« une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser : « Ce prix est sous votre prix d'achat. » »).
+- Complète l'idée 27.
+
+**302. Contenu.** « La marchandise arrive avant la facture ? Validez la réception : le stock entre aussitôt au coût attendu, et la facture s'y joint à son arrivée. »
+- Source : `achats-et-stock.md` (« un achat dont la marchandise arrive avant la facture se valide « Facture à recevoir » ») et (« le stock entre au coût attendu ») et (« la facture arrivée, « Joindre la facture » joint sa pièce »).
+- Complète l'idée 26.
+
+#### Plusieurs établissements
+
+**303. Contenu.** « Comparez avec l'année précédente d'un clic, et suivez votre marge brute et vos meilleurs produits, pour un établissement ou pour tous. »
+- Source : `tableau-de-bord.md` (« « Comparer avec l'année précédente » ») et (« marge brute des articles suivis au coût moyen rejoué du grand livre ») et (« meilleurs produits ») et (« « Tous mes établissements » ou un seul »).
+- Complète l'idée 42.
+
+#### Encaisser
+
+**304. Question.** L'idée 43 et la ligne « Remboursement : jamais » de « Ce que le site ne dit pas exprès » disent que PILIQI ne rembourse jamais, et l'idée 21 ne cite que l'avoir et le bon d'avoir ; votre décision du 12/12/2026 fait choisir, à un retour, « Avoir » ou « Remboursement », PILIQI notant le remboursement sans aucune opération de banque.
+- a. (recommandée) Mettre à jour l'idée 43 et la ligne, et compléter l'idée 21 : « Un retour donne un avoir : vous le laissez en crédit à votre client, ou vous le remboursez dans le mode de votre choix, et PILIQI note le remboursement ; il ne fait lui-même aucune opération de banque. » : sinon la page dit le contraire de la règle.
+- b. Retirer de l'idée 43 et de la ligne « ne rembourse jamais », sans rien dire du remboursement.
+- Source : `paiements-et-avoirs.md` (« « Avoir » ou « Remboursement », avec son mode (décision de l'éditeur du 12/12/2026) ») et (« PILIQI ne fait aucune opération de banque et ne rembourse rien lui-même ») et (« PILIQI note le remboursement avec son mode, sa date, son montant et sa référence »).
+
+### Sécurité et données
+
+#### Qui y accède
+
+**305. Contenu.** « Un e-mail vous prévient, à votre adresse si votre compte en a une, quand votre compte se connecte depuis un appareil jamais vu, quand votre mot de passe change ou quand votre double authentification est désactivée ; votre profil liste vos appareils connectés, et vous déconnectez les autres d'un geste. »
+- Source : `connexion-et-securite.md` (« un e-mail part à la personne, à son adresse si elle en a une ») et (« quand son compte se connecte depuis un appareil jamais vu (hors postes reconnus), quand son mot de passe change, quand sa double authentification est désactivée ou remise à zéro ») et (« « Vos appareils et connexions », dans le profil : les appareils où le compte est connecté ») et (« « Déconnecter tous les autres appareils » »).
+
+### Cabinets d'expertise comptable
+
+#### Vos clients
+
+**306. Contenu.** « Avec un client sur PILIQI, la lettre de mission se signe dans PILIQI : votre signataire d'abord, puis le propriétaire de la société cliente, chacun avec la double authentification ; la lettre signée se range dans l'espace de votre client. »
+- Source : `equipe-du-cabinet.md` (« Le signataire signe d'abord, avec la double authentification redemandée ») et (« puis seul le propriétaire du client la signe, dans « Mon cabinet », avec la double authentification ») ; `isolation-cabinets.md` (« copiés dans la société comme un livrable remis »).
+- Complète l'idée 97.
+
+### Commencer
+
+#### Passer à PILIQI
+
+**307. Contenu.** « Vous teniez votre comptabilité ailleurs ? Votre premier exercice tenu dans PILIQI s'ouvre par votre bilan d'ouverture, importé du FEC de l'exercice précédent ou d'une balance, et contrôlé équilibré. »
+- Source : `comptabilite.md` (« le premier exercice « Tenue dans PILIQI » d'une société qui tenait sa comptabilité ailleurs s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent ») et (« importé d'un FEC de l'exercice précédent ») et (« ou d'une balance ») et (« il se contrôle équilibré »).
+- Ce n'est pas la reprise des factures de l'ancien logiciel, que la liste « Ce que le site ne dit pas exprès » et l'idée 212 gardent hors du site.
+
+## Points déjà portés par une idée retenue
+
+Chaque point de « Ce que PILIQI fait mieux » (`etude-fonctions.md`, section 5) a son idée de site. Ceux-ci sont déjà dits par une idée de `idees-des-pages.md` : rien à ajouter.
+
+- Point 1, Tout dans un seul logiciel, le comptable compris : idées 8 et 197.
+- Point 2, Chaque établissement strictement isolé : idée 41.
+- Point 3, La question du comptable posée sur la pièce même : idée 202.
+- Point 4, La CA3 préparée par le cabinet, l'accord du propriétaire par double authentification : idée 201.
+- Point 6, La TVA déductible proposée, avec sa raison : idée 29.
+- Point 9, Facture électronique : chaque facture reçue à son établissement, l'e-reporting à chaque clôture : idées 48 et 51.
+- Point 10, Les métiers réglementés tenus par la loi : idées 73 et 82.
+- Point 12, Une équipe sans adresse e-mail, des droits cochés un à un : idées 37 et 38.
+- Point 15, La démonstration ouverte, sans inscription : idée 136.
+- Point 16, Partir avec tout, garder dix ans : idées 110 et 111.
+- Point 17, Les ventes dans l'Union préparées chaque mois : idée 184.
+- Point 20, L'outre-mer et ses taux : idée 88.
+- Point 21, Un calcul fait une seule fois, ligne par ligne : idée 18.

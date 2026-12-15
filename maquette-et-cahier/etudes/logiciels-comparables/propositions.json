@@ -1,0 +1,1118 @@
+[
+ {
+  "n": 1,
+  "titre": "Factures récurrentes",
+  "famille": "Devis et factures",
+  "codes": [
+   "DF5"
+  ],
+  "valeur": "Haute : six logiciels de facturation lus sur vingt-quatre l'ont ; utile à toute société qui facture chaque mois les mêmes services (DF5 : 6 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Aucune règle ne prévoit de facture qui revient. Rien ne s'y oppose si chaque facture reste un document neuf, calculé une seule fois à son émission, avec les prix et la fiche du client du jour.",
+   "lignes": [
+    {
+     "fichier": "prix-et-tva.md",
+     "ligne": 72,
+     "extrait": "se calcule une seule fois, à son enregistrement"
+    }
+   ]
+  },
+  "loi": "Chaque facture reste complète et prend le numéro suivant de sa série, sans trou (CGI, ann. II, art. 242 nonies A, I, 2°). Une facture périodique, qui réunit plusieurs opérations d'un même mois, est autre chose (CGI, art. 289, I, 3) ; la règle de l'abonnement de PILIQI le rappelle déjà (abonnements.md l. 39).",
+  "isolation": "Le modèle appartient à l'établissement (BelongsToEtablissement) et vise son client par une clé composée (etablissement_id, client_id). La tâche planifiée qui prépare les factures du jour filtre par établissement et relit le client et les produits avant d'écrire.",
+  "ecrans": "« Factures » : onglet « Modèles répétés » (liste, création, prochaine date) ; fiche du client (ses modèles) ; « À faire » (« Factures répétées à émettre »).",
+  "texte": [
+   "Six logiciels de facturation lus proposent un modèle de facture qui revient à date fixe. PILIQI n'en a pas : une société de services, de maintenance ou de location ressaisit chaque mois la même facture.",
+   "Aucune règle ne s'y oppose. Le point sensible est l'émission sans geste humain : une facture émise ne change plus jamais, et la fiche du client ou un prix peuvent avoir changé depuis le mois dernier."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter des « modèles répétés » qui préparent la facture en brouillon à sa date ; un membre autorisé l'émet d'un geste, seul ou par lot, chaque facture calculée une seule fois à son émission, avec la fiche et les prix du jour. Règle à écrire dans `documents-de-vente.md` : le modèle, son rythme, sa fin, le brouillon du jour, la tâche planifiée filtrée par établissement. Écrans à dessiner : onglet « Modèles répétés » des factures, ligne de la fiche du client, carte « Factures répétées à émettre » de l'« À faire ».",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Émettre et envoyer la facture d'elle-même à sa date, sans geste humain.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "titre": "Variantes d'un produit (taille, couleur)",
+  "famille": "Produits et stock",
+  "codes": [
+   "PS2"
+  ],
+  "valeur": "Haute pour le commerce de mode, de chaussures et de cosmétiques : cinq logiciels lus l'ont, dont trois caisses (PS2 : 5 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Aucune règle ne prévoit de déclinaison. Rien ne s'y oppose si chaque déclinaison reste un produit à part entière, avec sa référence unique, et naît comme tout produit suivi en stock.",
+   "lignes": [
+    {
+     "fichier": "catalogue.md",
+     "ligne": 69,
+     "extrait": "Une référence produit est unique dans l'établissement"
+    },
+    {
+     "fichier": "societe-et-etablissements.md",
+     "ligne": 111,
+     "extrait": "nés d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre. Chaque déclinaison garde le taux de TVA de son article.",
+  "isolation": "L'article et ses déclinaisons sont des produits de l'établissement ; chaque déclinaison vise son article par une clé composée (etablissement_id, article_id).",
+  "ecrans": "Fiche produit (grille des déclinaisons) ; caisse (choix de la déclinaison après le nom) ; facture d'achat (saisie en grille) ; inventaire et étiquettes.",
+  "texte": [
+   "Un vêtement en cinq tailles et trois couleurs fait quinze fiches dans PILIQI. Les caisses lues regroupent ces déclinaisons sous un article.",
+   "La règle veut une référence unique par produit et un produit suivi en stock qui ne naît que d'un achat, d'un inventaire d'ouverture ou du livre de police. Une déclinaison qui reste un produit à part entière respecte les deux."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter l'« article à déclinaisons » : chaque déclinaison reste un produit (référence, code-barres, stock, coût moyen), né comme tout produit suivi en stock ; l'article ne sert qu'à regrouper, chercher, saisir en grille et étiqueter. Règle à écrire dans `catalogue.md` et `achats-et-stock.md`. Écrans à dessiner : grille de la fiche produit, choix de la déclinaison à la caisse, saisie en grille de la facture d'achat et de l'inventaire.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Pas maintenant : une fiche par déclinaison, nommée par sa taille et sa couleur.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "titre": "Trésorerie des semaines à venir",
+  "famille": "Comptabilité",
+  "codes": [
+   "CO8"
+  ],
+  "valeur": "Haute pour une petite société : quatre logiciels lus ont un prévisionnel, un cinquième en partie (CO8 : 4 oui, 1 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "PILIQI l'a en partie",
+   "texte": "La page « Trésorerie » existe et ne montre que ce que PILIQI tient, sans date à venir par semaine. Une vue par échéance reste dans cette règle si elle ne montre que des montants que PILIQI connaît.",
+   "lignes": [
+    {
+     "fichier": "comptabilite.md",
+     "ligne": 103,
+     "extrait": "ne montre que ce que PILIQI tient"
+    },
+    {
+     "fichier": "charges-et-tva.md",
+     "ligne": 34,
+     "extrait": "la date de paiement"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre.",
+  "isolation": "Page de l'espace de la société, pour qui voit les finances ; elle ne lit que les établissements de sa portée, par une table de totaux par établissement et par jour d'échéance (developpement.md l. 37).",
+  "ecrans": "Page « Trésorerie » : onglet « Semaines à venir » (encaissements attendus, achats à payer, TVA de la CA3, solde de départ).",
+  "texte": [
+   "La page « Trésorerie » montre le solde de la banque, les espèces, les factures à encaisser, la TVA estimée et les échéances que PILIQI connaît. Elle ne les range pas par semaine à venir.",
+   "La règle dit que la page ne montre que ce que PILIQI tient. Une vue par échéance reste dans cette règle : elle ne montre que des montants enregistrés, à leur date d'échéance, sans montant inventé."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter à « Trésorerie » un onglet « Semaines à venir » : treize semaines, le solde de départ tiré des relevés, les factures à encaisser à leur échéance, les achats non payés à la date d'échéance de leur facture quand elle est saisie (champ facultatif à ajouter à l'achat, faute de règle qui la garde aujourd'hui), les charges non payées à leur date de paiement saisie, telle quelle (`charges-et-tva.md` l. 34), la TVA de la CA3 à sa date ; aucun montant prévu saisi à la main. Règle à écrire dans `comptabilite.md` et `achats-et-stock.md` (date d'échéance facultative de l'achat), avec sa table de totaux par établissement et par jour d'échéance (`developpement.md`). Écran à dessiner : l'onglet, sa courbe et son tableau.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter aussi des montants prévus saisis à la main (loyer, salaires), marqués « prévu ».",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "titre": "Commande au fournisseur, proposée depuis le stock bas",
+  "famille": "Achats et fournisseurs",
+  "codes": [
+   "AF2",
+   "AF7"
+  ],
+  "valeur": "Moyenne à haute pour les établissements qui revendent : quatre logiciels lus ont le bon de commande (dont un en partie), deux proposent les quantités (dont un en partie) (AF2 : 3 oui, 1 en partie ; AF7 : 1 oui, 1 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose ; absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "La règle ne garde que le numéro du bon de commande sur l'achat. Rien n'empêche PILIQI de l'émettre, s'il ne crée ni produit, ni stock, ni écriture. L'alerte de stock bas existe ; rien ne propose une quantité à commander. Rien ne s'y oppose.",
+   "lignes": [
+    {
+     "fichier": "achats-et-stock.md",
+     "ligne": 32,
+     "extrait": "l'achat porte aussi, facultatif, le numéro du bon de commande de la société"
+    },
+    {
+     "fichier": "emails-audit-fichiers.md",
+     "ligne": 17,
+     "extrait": "Les alertes de stock bas ou négatif vont au propriétaire de la société"
+    }
+   ]
+  },
+  "loi": "Un bon de commande n'est pas une facture : il ne porte ni TVA à déduire ni écriture ; seule la facture du fournisseur ouvre la déduction (CGI, art. 271, II, 1, a). Aucune loi propre.",
+  "isolation": "La commande appartient à l'établissement et vise un fournisseur de la société par une clé composée (societe_id, fournisseur_id) ; ses lignes visent des produits de l'établissement (etablissement_id, produit_id). Lit le stock et les totaux de ventes de l'établissement seul, par ses tables de totaux.",
+  "ecrans": "« Achats » : « Commandes » (liste, création, PDF, envoi par e-mail, état reçue en partie ou en entier) ; facture d'achat : « Reprendre une commande ». « Commandes » : bouton « Proposer depuis le stock bas » (quantités modifiables avant l'envoi).",
+  "texte": [
+   "PILIQI garde le numéro du bon de commande sur l'achat, mais ne l'écrit pas. Il prévient du stock bas, sans proposer quoi commander.",
+   "Une commande n'est pas une facture : elle ne crée ni produit, ni stock, ni écriture, ni TVA. Le produit suivi en stock continue de naître de la facture d'achat validée."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter la « Commande fournisseur » : lignes de produits de l'établissement ou lignes libres, quantités proposées depuis le stock bas et les ventes des quatre dernières semaines, PDF envoyé par e-mail, état « reçue en partie » ou « reçue » ; la facture d'achat ou la « Facture à recevoir » la reprend. Règle à écrire dans `achats-et-stock.md`. Écrans à dessiner : liste et fiche des commandes, « Proposer depuis le stock bas », « Reprendre une commande » sur la facture d'achat.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Le bon de commande seul, sans quantités proposées.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "titre": "Logo sur les documents",
+  "famille": "Devis et factures",
+  "codes": [
+   "DF6"
+  ],
+  "valeur": "Moyenne, mais demandée : sept logiciels lus personnalisent leurs documents ; coût petit (DF6 : 7 oui, 0 en partie).",
+  "cout": "petit",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Le PDF a une forme unique, sans logo. Rien ne s'y oppose si le logo s'ajoute à l'en-tête sans retirer aucune mention.",
+   "lignes": [
+    {
+     "fichier": "documents-de-vente.md",
+     "ligne": 61,
+     "extrait": "En tête, l'établissement qui vend (nom, adresse, SIRET, coordonnées)"
+    }
+   ]
+  },
+  "loi": "Toutes les mentions obligatoires restent (CGI, ann. II, art. 242 nonies A) ; le logo n'en remplace aucune.",
+  "isolation": "Le fichier appartient à l'établissement, suit les règles des fichiers reçus (contrôle, taille, format) et n'est lu que par ses documents et la page du lien de ses devis.",
+  "ecrans": "Réglages de l'établissement : « Logo » (dépôt, aperçu, retrait) ; aperçu du PDF.",
+  "texte": [
+   "Le PDF de PILIQI a une seule forme, sans logo. Les logiciels de facturation lus laissent tous mettre au moins le logo.",
+   "Le logo ne remplace aucune mention. Une mise en page libre (couleurs, polices, blocs déplacés) ferait courir le risque d'une mention cachée et d'un contraste trop faible."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter le logo de l'établissement en tête de ses PDF, à gauche du bloc de l'établissement, rien d'autre ; le fichier suit les règles des fichiers reçus. Règle à écrire dans `documents-de-vente.md`. Écrans à dessiner : « Logo » dans les réglages de l'établissement, aperçu d'une facture.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Logo et couleur d'accent, contrôlée pour le contraste.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "titre": "Indemnités kilométriques dans les notes de frais",
+  "famille": "Charges et notes de frais",
+  "codes": [
+   "CN3"
+  ],
+  "valeur": "Moyenne : deux logiciels lus l'ont ; utile à toute société dont les membres roulent avec leur véhicule (CN3 : 2 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Les notes de frais existent, sans type « kilomètres ». Rien ne s'y oppose.",
+   "lignes": [
+    {
+     "fichier": "comptes-et-equipe.md",
+     "ligne": 60,
+     "extrait": "le vendeur dépose ses notes de frais et ne voit que les siennes"
+    },
+    {
+     "fichier": "comptabilite.md",
+     "ligne": 47,
+     "extrait": "`4216` (note de frais) au crédit"
+    }
+   ]
+  },
+  "loi": "Le barème se publie chaque année, une grille par motorisation (impots.gouv.fr, « Frais de transport », lue le 14/12/2026) ; pour les automobiles, une ligne par puissance administrative et trois tranches de distance annuelle : jusqu'à 5 000 km, de 5 001 à 20 000 km, au-delà (BOFiP BOI-BAREME-000001, version du 26/03/2019 lue pour sa forme ; les montants changent chaque année). Une indemnité n'a pas de facture : aucune TVA à déduire (CGI, art. 271, II, 1, a).",
+  "isolation": "La note est dans l'établissement où elle est déposée. Le cumul des kilomètres de l'année se compte par personne et par véhicule dans la société ; il ne s'affiche qu'à la personne et à qui voit tous les établissements où elle a des notes.",
+  "ecrans": "« Mes notes de frais » : type « Kilomètres » (date, trajet, motif, kilomètres, véhicule) ; profil : « Mes véhicules » (puissance fiscale, motorisation) ; validation des charges.",
+  "texte": [
+   "Les notes de frais existent, mais un trajet se calcule à la main. Le barème de l'administration change chaque année et a trois tranches de distance.",
+   "Calcul proposé, à faire confirmer par l'éditeur parce qu'il touche un montant : chaque trajet vaut la différence entre le barème appliqué au cumul de l'année après le trajet et le barème appliqué au cumul avant, chacun arrondi au centime ; la somme de l'année tombe alors juste sur le barème, sans rien recalculer."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter le type « Kilomètres » aux notes de frais, avec le calcul ci-dessus, le barème en table datée par année de publication, aucune TVA déductible, et le véhicule de la personne (puissance, motorisation). Règle à écrire dans `charges-et-tva.md` et `comptabilite.md` (`4216`). Écrans à dessiner : saisie d'un trajet, « Mes véhicules » dans le profil, ligne de la note dans la validation.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Calculer chaque trajet à la première tranche, et régulariser à la main en fin d'année.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "titre": "Bon de livraison imprimé pour le client",
+  "famille": "Devis et factures",
+  "codes": [
+   "DF9"
+  ],
+  "valeur": "Moyenne pour le négoce et le bâtiment : deux logiciels lus l'ont ; coût petit (DF9 : 2 oui, 0 en partie).",
+  "cout": "petit",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Le bon de livraison n'existe que côté achats, joint à l'achat. Côté ventes, aucune règle. Rien ne s'y oppose s'il ne change ni le stock ni la facture.",
+   "lignes": [
+    {
+     "fichier": "achats-et-stock.md",
+     "ligne": 31,
+     "extrait": "un bon de livraison, un procès-verbal de réception"
+    },
+    {
+     "fichier": "emails-audit-fichiers.md",
+     "ligne": 95,
+     "extrait": "bon de livraison signé, bon de commande annoté"
+    }
+   ]
+  },
+  "loi": "La facture porte la date de la livraison (CGI, ann. II, art. 242 nonies A) ; une facture périodique peut réunir les livraisons d'un même mois (CGI, art. 289, I, 3).",
+  "isolation": "Il s'imprime depuis un document de l'établissement ; aucune donnée nouvelle n'est gardée.",
+  "ecrans": "Facture émise et devis accepté : bouton « Imprimer le bon de livraison ».",
+  "texte": [
+   "Une marchandise livrée part souvent avec un bon que le client signe. PILIQI ne l'imprime pas.",
+   "Un vrai bon de livraison émis avant la facture ferait sortir le stock sans facture et demanderait une facture qui réunit les livraisons du mois : un gros chantier. Un bon imprimé depuis un document existant ne change rien au stock ni à la facture."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter « Imprimer le bon de livraison » sur une facture émise ou un devis accepté : mêmes lignes, quantités sans prix, numéro du document d'origine, place pour la date et la signature ; aucune donnée nouvelle gardée. Règle à écrire dans `documents-de-vente.md`. Écran à dessiner : le PDF du bon.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Un bon de livraison émis avant la facture, qui fait sortir le stock, et une facture mensuelle qui réunit les bons.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "titre": "Fidélité par une remise",
+  "famille": "Clients et fidélité",
+  "codes": [
+   "CF4"
+  ],
+  "valeur": "Moyenne : huit logiciels lus ont un programme de fidélité, surtout les caisses ; une société y voit un argument de choix (CF4 : 8 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, mais une règle en limite la forme",
+   "texte": "Aucune règle sur la fidélité. Une récompense en bon d'achat ou en carte est écartée. Une remise reste permise, avec son autorisation. La fiche du client ne recueille que ce que la règle liste : pas de compteur de points.",
+   "lignes": [
+    {
+     "fichier": "catalogue.md",
+     "ligne": 59,
+     "extrait": "PILIQI ne vend ni carte cadeau ni bon d'achat"
+    },
+    {
+     "fichier": "prix-et-tva.md",
+     "ligne": 65,
+     "extrait": "Accorder une remise, fixer le prix d'un service"
+    },
+    {
+     "fichier": "catalogue.md",
+     "ligne": 26,
+     "extrait": "La fiche ne recueille que le nom, les adresses"
+    }
+   ]
+  },
+  "loi": "Une remise consentie directement au client sort de la base de la TVA (CGI, art. 267, II, 1° ; BOI-TVA-BASE-10-10-30).",
+  "isolation": "Le cumul des achats se lit dans la table de totaux par client de l'établissement ; un client d'un autre établissement n'est jamais lu.",
+  "ecrans": "Réglages de l'établissement : « Fidélité » (seuil, remise) ; caisse et facture : « Remise de fidélité » proposée ; fiche du client : cumul et droit ouvert.",
+  "texte": [
+   "Les caisses lues ont presque toutes un programme de fidélité, souvent en points ou en bons. Un bon d'achat ou une carte est écarté par la règle (« PILIQI ne vend ni carte cadeau ni bon d'achat »).",
+   "Reste une forme permise : une remise. Le cumul des achats d'un client se lit déjà dans les totaux par client ; la fiche du client n'a pas à garder de points."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter la « Remise de fidélité » : l'établissement fixe un seuil d'achats cumulés et un pourcentage ; quand un client identifié l'atteint, la caisse ou la facture propose la remise sur la vente suivante, appliquée comme toute remise ; le cumul se compte depuis la dernière vente du client qui a porté une remise de fidélité, sans aucun champ nouveau sur sa fiche ; ni points, ni bon, ni carte. Règle à écrire dans `catalogue.md` et `prix-et-tva.md` (qui règle la fidélité, et si elle vaut sans l'autorisation « accorder des remises »). Écrans à dessiner : réglage « Fidélité », ligne proposée à la caisse, cumul sur la fiche du client.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "titre": "Centre d'aide public",
+  "famille": "Aide et prise en main",
+  "codes": [
+   "AP6"
+  ],
+  "valeur": "Moyenne : cinq logiciels lus ont un centre d'aide ; il aide à choisir et à démarrer seul (AP6 : 5 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "L'aide est dans l'écran (bulles). Aucune règle ne prévoit de pages d'aide publiques ; rien ne s'y oppose.",
+   "lignes": [
+    {
+     "fichier": "ecrans.md",
+     "ligne": 67,
+     "extrait": "Une longue explication sous un champ devient une bulle « i »"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre ; les pages publiques visent le niveau AA d'accessibilité (ecrans.md l. 65).",
+  "isolation": "Pages publiques, sans aucune donnée de société.",
+  "ecrans": "Site public : « Aide » (sommaire par geste, recherche, une page par geste) ; lien « En savoir plus » depuis une bulle.",
+  "texte": [
+   "PILIQI explique chaque champ dans l'écran. Il n'a pas de pages d'aide publiques qu'une société lit avant de s'inscrire ou quand elle cherche un geste.",
+   "Rien ne s'y oppose. Chaque page dirait un geste tel que la règle le décrit, avec l'image acceptée de son écran."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter une rubrique « Aide » au site public : une page par geste, rangée comme le menu, avec une recherche dans le site ; chaque bulle de l'application peut y mener. Règle à écrire dans `ecrans.md`. Écrans à dessiner : sommaire de l'aide et une page type.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Pas maintenant : les bulles et le parcours de la démonstration suffisent.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 10,
+  "titre": "Joindre l'éditeur",
+  "famille": "Aide et prise en main",
+  "codes": [
+   "AP5"
+  ],
+  "valeur": "Moyenne : seize logiciels lus disent comment les joindre ; c'est ce qu'une société cherche avant de choisir (AP5 : 12 oui, 4 en partie).",
+  "cout": "petit",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "La règle prévoit l'ouverture des données à l'éditeur à la demande du propriétaire, pas le canal pour le joindre. L'idée 134 du site pose déjà la question.",
+   "lignes": [
+    {
+     "fichier": "administration-de-l-editeur.md",
+     "ligne": 39,
+     "extrait": "à la demande du propriétaire (« Assistance de PILIQI », double authentification"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre.",
+  "isolation": "Une demande d'assistance ne montre aucune donnée de la société à l'éditeur, hors l'ouverture que demande le propriétaire.",
+  "ecrans": "Page publique « Aide et contact » ; menu du compte : « Écrire à l'éditeur ».",
+  "texte": [
+   "L'idée 134 du site pose déjà la question : recommandé, une adresse e-mail et l'adresse postale, sans formulaire, avec un délai de réponse tenu. Les logiciels lus offrent souvent le téléphone ou une messagerie, parfois à toute heure.",
+   "Cette proposition complète l'idée 134 : elle ne change pas sa recommandation."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Suivre l'option a de l'idée 134 du site, et ajouter dans le menu du compte « Écrire à l'éditeur », qui ouvre l'e-mail avec le nom de la société, sans aucune donnée de ses établissements. Règle à écrire dans `ecrans.md` (menu du compte). Écran à dessiner : l'entrée du menu.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter une messagerie dans l'application.",
+    "recommandee": false
+   },
+   {
+    "lettre": "c",
+    "texte": "Ajouter un téléphone avec ses horaires.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "titre": "Paiement d'une facture par un lien",
+  "famille": "Paiements et relances",
+  "codes": [
+   "PR2"
+  ],
+  "valeur": "Haute pour les factures à distance : huit logiciels lus l'ont ; mais le service attend l'accord de l'éditeur (PR2 : 8 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : service soumis à l'éditeur (`outillage.md` l. 28)",
+   "texte": "La règle est écrite ; le prestataire attend l'accord de l'éditeur. Tant qu'il n'est pas accepté, aucun écran ne l'annonce.",
+   "lignes": [
+    {
+     "fichier": "integrations-et-paiement-en-ligne.md",
+     "ligne": 29,
+     "extrait": "Le lien de paiement (décision de Claude du 13/12/2026)"
+    },
+    {
+     "fichier": "integrations-et-paiement-en-ligne.md",
+     "ligne": 52,
+     "extrait": "aucun écran de PILIQI ne les annonce, ni « bientôt », ni bouton grisé"
+    }
+   ]
+  },
+  "loi": "PILIQI reste hors des services de paiement (code monétaire et financier, L. 314-1, III, 7°, et L. 521-2, cités par integrations-et-paiement-en-ligne.md l. 17).",
+  "isolation": "Déjà réglée par la règle : compte du prestataire par établissement, lien secret par facture.",
+  "ecrans": "Déjà décrits par la règle (lien de paiement, page du prestataire, versements).",
+  "texte": [
+   "La règle du lien de paiement est écrite. Le prestataire de paiement est un service extérieur soumis à l'éditeur ; tant qu'il n'est pas accepté, aucun écran ne l'annonce."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant dans cette étude : la décision reste celle de l'éditeur sur le prestataire ; cette étude lui donne seulement le compte des logiciels qui l'ont.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Soumettre tout de suite le prestataire à l'éditeur, avec ce chiffre.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "titre": "Connecteurs vers d'autres outils",
+  "famille": "Imports et exports",
+  "codes": [
+   "IE7"
+  ],
+  "valeur": "Haute pour les logiciels lus (onze l'ont) ; chaque connecteur est un service extérieur soumis à l'éditeur (IE7 : 10 oui, 1 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : service soumis à l'éditeur (`outillage.md` l. 28)",
+   "texte": "Service soumis à l'éditeur, un par un.",
+   "lignes": [
+    {
+     "fichier": "integrations-et-paiement-en-ligne.md",
+     "ligne": 52,
+     "extrait": "connecteurs d'outils comptables) restent hors de PILIQI tant que l'éditeur ne les a pas acceptés"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre ; un outil qui enregistre des paiements de particuliers a sa propre attestation (api-et-webhooks.md l. 35).",
+  "isolation": "À écrire avec le service, s'il est accepté.",
+  "ecrans": "Aucun tant que le service n'est pas accepté.",
+  "texte": [
+   "Les connecteurs vers une boutique, un outil d'automatisation ou un logiciel comptable sont des services extérieurs. La règle les garde hors de PILIQI tant que l'éditeur ne les a pas acceptés, un par un."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant : chaque connecteur reste soumis à l'éditeur, un par un, comme le veut la règle.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Soumettre à l'éditeur un premier connecteur, vers l'outil comptable le plus demandé par les cabinets.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 13,
+  "titre": "API publique",
+  "famille": "Imports et exports",
+  "codes": [
+   "IE6"
+  ],
+  "valeur": "Moyenne : dix logiciels lus ont une API ; la règle `api-et-webhooks.md` est prête si l'éditeur l'accepte (IE6 : 10 oui, 0 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : service soumis à l'éditeur (`outillage.md` l. 28)",
+   "texte": "Service soumis à l'éditeur ; la règle `api-et-webhooks.md` est prête s'il l'accepte.",
+   "lignes": [
+    {
+     "fichier": "outillage.md",
+     "ligne": 28,
+     "extrait": "API publique REST avec webhooks et OAuth 2.0) se soumet à l'éditeur, un par un"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre ; l'API ne fait ni ticket ni clôture (caisse-et-clotures.md l. 30).",
+  "isolation": "Déjà écrite dans `api-et-webhooks.md` (jeton par établissement ou par société).",
+  "ecrans": "Déjà prévus par la règle si l'éditeur l'accepte.",
+  "texte": [
+   "L'API publique est un service soumis à l'éditeur. Sa règle est déjà écrite pour le jour où il l'accepte."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant : la décision reste celle de l'éditeur.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "La lui soumettre maintenant, avec ce chiffre.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "titre": "Lecture automatique des pièces",
+  "famille": "Achats et fournisseurs",
+  "codes": [
+   "AF3"
+  ],
+  "valeur": "Moyenne : quatre logiciels de gestion et deux outils de cabinet lisent les pièces ; la facture électronique reçue donne déjà ses données sans lecture (AF3 : 3 oui, 1 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : service soumis à l'éditeur (`outillage.md` l. 28)",
+   "texte": "Service soumis à l'éditeur. La facture électronique reçue donne déjà ses données sans lecture.",
+   "lignes": [
+    {
+     "fichier": "emails-audit-fichiers.md",
+     "ligne": 100,
+     "extrait": "n'existe qu'une fois son service accepté par l'éditeur"
+    }
+   ]
+  },
+  "loi": "La lecture ne remplace pas la pièce : la déduction suit la facture (CGI, art. 271, II, 1, a).",
+  "isolation": "À écrire avec le service : la pièce ne quitte l'établissement que vers ce service, s'il est accepté.",
+  "ecrans": "Aucun tant que le service n'est pas accepté.",
+  "texte": [
+   "La lecture par reconnaissance de texte n'existe qu'une fois son service accepté par l'éditeur. Avec la facture électronique, une part croissante des pièces arrive déjà lisible."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant : le service reste soumis à l'éditeur ; à revoir quand les factures électroniques reçues seront nombreuses.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Le soumettre maintenant à l'éditeur.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "titre": "Plan de salle et envoi en cuisine",
+  "famille": "Vente et caisse",
+  "codes": [
+   "VC5"
+  ],
+  "valeur": "Moyenne, pour les restaurants à service à table seulement : cinq caisses lues l'ont (VC5 : 4 oui, 1 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Les tables existent comme paniers en attente ; ni plan ni envoi en cuisine. L'idée 75 du site pose déjà la question.",
+   "lignes": [
+    {
+     "fichier": "caisse-et-clotures.md",
+     "ligne": 32,
+     "extrait": "Une table est un panier mis en attente, nommé par son numéro"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre : une commande en cuisine n'est pas une vente ; la vente reste le ticket de la caisse sécurisée.",
+  "isolation": "Plan et bons de cuisine appartiennent à l'établissement.",
+  "ecrans": "Caisse : « Plan de salle » ; bon de cuisine imprimé par le navigateur.",
+  "texte": [
+   "PILIQI tient les tables comme des paniers en attente, nommés par leur numéro. L'idée 75 du site recommande de viser d'abord le comptoir, la vente à emporter, le traiteur et le café, et de dire franchement ce que PILIQI ne fait pas."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant, comme le recommande l'idée 75 du site.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter un plan de salle (les tables en attente placées sur un dessin de la salle) et un bon de cuisine imprimé par le navigateur, sans écran de cuisine ; règle dans `caisse-et-clotures.md`.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "titre": "Savoir quand le client a ouvert son devis",
+  "famille": "Devis et factures",
+  "codes": [
+   "DF10"
+  ],
+  "valeur": "Petite à moyenne : deux logiciels lus suivent l'ouverture ; coût petit (DF10 : 2 oui, 0 en partie).",
+  "cout": "petit",
+  "regles": {
+   "statut": "PILIQI l'a en partie",
+   "texte": "PILIQI garde l'état de remise de l'e-mail, pas son ouverture. Il ne pose que des traceurs exemptés de consentement. La page du lien d'un devis sait déjà quand le client la visite.",
+   "lignes": [
+    {
+     "fichier": "emails-audit-fichiers.md",
+     "ligne": 23,
+     "extrait": "et l'état de remise"
+    },
+    {
+     "fichier": "ecrans.md",
+     "ligne": 43,
+     "extrait": "il n'en pose que d'exemptés de consentement"
+    },
+    {
+     "fichier": "devis.md",
+     "ligne": 39,
+     "extrait": "dès la première visite"
+    }
+   ]
+  },
+  "loi": "Un pixel de suivi dans un e-mail lit le terminal du destinataire : il demande son consentement (loi n° 78-17 du 06/01/1978, art. 82).",
+  "isolation": "La date de la première visite du lien se garde sur le devis de l'établissement.",
+  "ecrans": "Devis : « Lien ouvert le … » sur la fiche du devis.",
+  "texte": [
+   "Les logiciels lus suivent l'ouverture d'un e-mail ou d'un document. Un pixel caché dans l'e-mail est un traceur et demande l'accord du destinataire ; PILIQI ne pose que des traceurs exemptés.",
+   "La page du lien d'un devis est sur PILIQI : sa première visite se sait sans aucun traceur."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Ajouter sur la fiche du devis « Lien ouvert le … », date de la première visite de son lien ; aucun pixel dans les e-mails. Règle à écrire dans `devis.md`. Écran à dessiner : la ligne sur la fiche du devis.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Pas maintenant.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 17,
+  "titre": "Boutique en ligne",
+  "famille": "Vente et caisse",
+  "codes": [
+   "VC11"
+  ],
+  "valeur": "Haute pour certains commerces (sept logiciels lus l'ont), mais c'est un autre métier : un site marchand entier (VC11 : 6 oui, 1 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "La règle dit comment s'enregistrent les ventes d'une boutique en ligne ; aucune ne fait fournir la boutique par PILIQI.",
+   "lignes": [
+    {
+     "fichier": "territoires-et-ventes-hors-de-france.md",
+     "ligne": 76,
+     "extrait": "Une boutique en ligne en France vend comme tout établissement"
+    }
+   ]
+  },
+  "loi": "Vente à distance à un particulier : droit de rétractation de quatorze jours et ses informations (code de la consommation, L. 221-18) ; paiement en ligne soumis à l'éditeur.",
+  "isolation": "La boutique serait un établissement de la société, isolé comme les autres.",
+  "ecrans": "Un site public par établissement, son panier, ses commandes, ses retours : un module entier.",
+  "texte": [
+   "PILIQI dit comment s'enregistrent les ventes d'une boutique en ligne, mais n'en fournit pas. Il faudrait un site par établissement, son panier, le paiement en ligne (soumis à l'éditeur), la rétractation et les retours."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant : coût grand, paiement en ligne non accepté, et la vente à distance a ses propres obligations.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter une boutique en ligne par établissement, fournie par PILIQI, ses ventes enregistrées comme celles de tout établissement, avec le paiement en ligne une fois son prestataire accepté par l'éditeur, la rétractation de quatorze jours et les retours ; règle dans un fichier à part.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 18,
+  "titre": "Campagnes d'e-mails ou de SMS",
+  "famille": "Clients et fidélité",
+  "codes": [
+   "CF5"
+  ],
+  "valeur": "Moyenne pour les commerces : cinq logiciels lus l'ont ; mais elle demande l'accord de chaque client (CF5 : 5 oui, 0 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, mais une règle en limite la forme",
+   "texte": "Aucune règle. La fiche du client ne garde aucun accord de prospection : il faudrait l'y ajouter.",
+   "lignes": [
+    {
+     "fichier": "catalogue.md",
+     "ligne": 26,
+     "extrait": "La fiche ne recueille que le nom, les adresses"
+    }
+   ]
+  },
+  "loi": "La prospection par e-mail ou SMS vers une personne physique demande son accord préalable, sauf pour des produits analogues vendus au même client, avec un refus simple dans chaque message (code des postes et des communications électroniques, L. 34-5). Le Conseil constitutionnel a jugé contraires à la Constitution ses sixième, huitième et avant-dernier alinéas, qui permettent de sanctionner deux fois les mêmes faits, abrogés au 31/10/2027 (décision n° 2026-1210 QPC du 25/06/2026, lue sur conseil-constitutionnel.fr) ; la règle de l'accord préalable n'est pas en cause.",
+  "isolation": "La liste d'envoi ne lirait que les clients de l'établissement.",
+  "ecrans": "Fiche du client (accord de prospection daté) ; « Campagnes » (message, liste, envoi, désinscription).",
+  "texte": [
+   "Écrire à ses clients pour une promotion demande, pour un particulier, son accord préalable, sauf exceptions, et un refus simple dans chaque message. La fiche du client ne garde aucun accord de ce genre, et elle ne recueille que ce que la règle liste."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant : il faudrait rouvrir la liste de la fiche du client et y garder les accords et les refus.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "L'ajouter avec un accord daté sur la fiche et un lien de désinscription dans chaque message.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 19,
+  "titre": "Espace en ligne du client",
+  "famille": "Clients et fidélité",
+  "codes": [
+   "CF8"
+  ],
+  "valeur": "Petite à moyenne : deux logiciels lus l'ont (CF8 : 2 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Le lien secret ne sert qu'au devis, au lien de paiement et à la facture reçue. Aucun compte client.",
+   "lignes": [
+    {
+     "fichier": "devis.md",
+     "ligne": 38,
+     "extrait": "Par un lien secret propre à cet envoi"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre ; la facture envoyée reste celle de l'e-mail ou de la plateforme agréée.",
+  "isolation": "Un lien secret par client et par établissement, comme les autres liens secrets (isolation-et-lectures.md l. 94).",
+  "ecrans": "Page publique du client (liste de ses documents) ; fiche du client : « Envoyer son lien ».",
+  "texte": [
+   "Le client reçoit déjà son devis par un lien et sa facture par e-mail ou par la plateforme agréée. Un espace qui réunit tous ses documents est un confort, pas un besoin."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Un lien secret par client qui liste ses devis, factures et reçus de l'établissement.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "titre": "Suivi des prospects (CRM)",
+  "famille": "Clients et fidélité",
+  "codes": [
+   "CF6"
+  ],
+  "valeur": "Petite pour le public de PILIQI : deux logiciels de gestion lus l'ont (CF6 : 2 oui, 0 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, mais une règle en limite la forme",
+   "texte": "La fiche du client garde un seul contact, sans carnet ni liste. Un CRM demanderait de rouvrir cette règle.",
+   "lignes": [
+    {
+     "fichier": "catalogue.md",
+     "ligne": 24,
+     "extrait": "sans carnet d'adresses ni liste de contacts"
+    }
+   ]
+  },
+  "loi": "Données de prospects : règlement général sur la protection des données ; aucune loi fiscale.",
+  "isolation": "Les prospects seraient des fiches de l'établissement.",
+  "ecrans": "« Affaires » (étapes, montants, relances) ; fiche du prospect.",
+  "texte": [
+   "La fiche du client garde un seul contact, sans carnet ni liste (décision de Claude, option recommandée, 13/12/2026). Un suivi d'affaires est un autre logiciel."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter des affaires par étape, liées aux devis.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 21,
+  "titre": "Planning et pointage",
+  "famille": "Équipe et droits",
+  "codes": [
+   "EQ5"
+  ],
+  "valeur": "Petite à moyenne : un logiciel lu l'a, un autre en partie (EQ5 : 1 oui, 1 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Aucune règle. La paie se fait hors de PILIQI ; le pointage la nourrirait.",
+   "lignes": [
+    {
+     "fichier": "missions-du-cabinet.md",
+     "ligne": 19,
+     "extrait": "PILIQI ne calcule aucun bulletin"
+    }
+   ]
+  },
+  "loi": "Quand les salariés n'ont pas tous le même horaire collectif, l'employeur tient le décompte de leur durée du travail (code du travail, L. 3171-2).",
+  "isolation": "Le planning appartiendrait à l'établissement ; un vendeur de deux établissements aurait deux plannings.",
+  "ecrans": "« Planning » de l'établissement ; pointage à la caisse.",
+  "texte": [
+   "La paie se fait hors de PILIQI. Un planning et un pointage obligent à tenir le décompte du temps de travail selon le code du travail : c'est un module à part."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter un planning par établissement et un pointage à la caisse.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 22,
+  "titre": "Changement rapide de vendeur",
+  "famille": "Équipe et droits",
+  "codes": [
+   "EQ4"
+  ],
+  "valeur": "Moyenne au comptoir, mais un seul logiciel lu le dit ; il touche à la sécurité de la connexion (EQ4 : 1 oui, 0 en partie).",
+  "cout": "moyen",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, mais une règle en limite la forme",
+   "texte": "Sur un poste reconnu, chaque compte se connecte à chaque fois. Un code court serait une connexion plus faible. L'idée 39 du site pose déjà la question.",
+   "lignes": [
+    {
+     "fichier": "connexion-et-securite.md",
+     "ligne": 30,
+     "extrait": "où il se connecte à chaque fois (décision du 08/12/2026)"
+    }
+   ]
+  },
+  "loi": "Caisse sécurisée : chaque opération garde qui l'a faite (caisse-et-clotures.md).",
+  "isolation": "Le code ne vaudrait que sur un poste reconnu de l'établissement.",
+  "ecrans": "Caisse : « Changer de vendeur » ; profil : « Mon code de caisse ».",
+  "texte": [
+   "L'idée 39 du site pose déjà la question, avec pour option a de l'étudier avec la caisse et de l'écrire dans une règle. Sur un poste reconnu, chaque compte se connecte à chaque fois ; un code court serait une connexion plus faible."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant dans cette étude : la question reste celle de l'idée 39.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Un code de six chiffres, propre au compte, valable seulement sur un poste reconnu de l'établissement, après une connexion complète du jour.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "titre": "Rapports construits à la demande",
+  "famille": "Tableaux de bord",
+  "codes": [
+   "TB6"
+  ],
+  "valeur": "Petite : un logiciel lu l'a en partie (TB6 : 0 oui, 1 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, mais une règle en limite la forme",
+   "texte": "Aucune règle. Un rapport libre lirait tous les documents, ce que la règle de vitesse refuse.",
+   "lignes": [
+    {
+     "fichier": "developpement.md",
+     "ligne": 35,
+     "extrait": "aucun écran ne lit plus que ce qu'il montre"
+    },
+    {
+     "fichier": "developpement.md",
+     "ligne": 37,
+     "extrait": "Graphiques, chiffres clés et résumés lisent des tables de totaux, jamais tous les documents"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre.",
+  "isolation": "Il ne lirait que les établissements de la portée du compte.",
+  "ecrans": "« Rapports » : choix des colonnes et des filtres.",
+  "texte": [
+   "Un rapport libre lirait tous les documents, ce que la règle de vitesse refuse : les chiffres viennent des tables de totaux. Le téléchargement des documents par période en CSV couvre déjà l'analyse dans un tableur."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter quelques rapports fixes de plus, chacun avec sa table de totaux.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 24,
+  "titre": "Comptabilité analytique",
+  "famille": "Comptabilité",
+  "codes": [
+   "CO6"
+  ],
+  "valeur": "Petite : un logiciel lu l'a ; chaque établissement sert déjà d'axe (CO6 : 1 oui, 0 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Aucune règle. Les écritures naissent de chaque document de l'établissement ; l'établissement sert déjà d'axe.",
+   "lignes": [
+    {
+     "fichier": "comptabilite.md",
+     "ligne": 25,
+     "extrait": "Une écriture générée naît validée, dans la transaction du document ou de l'événement qui la fait"
+    }
+   ]
+  },
+  "loi": "Aucune obligation légale.",
+  "isolation": "Un axe appartiendrait à la société ou à l'établissement.",
+  "ecrans": "Réglages : « Axes » ; une colonne sur les écritures et les charges.",
+  "texte": [
+   "Les écritures naissent de chaque document de l'établissement ; le grand livre, la balance et les graphiques se lisent déjà par établissement."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter des axes libres sur les charges et les écritures.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 25,
+  "titre": "Nomenclatures et fabrication",
+  "famille": "Produits et stock",
+  "codes": [
+   "PS8"
+  ],
+  "valeur": "Petite : un logiciel lu l'a en partie (PS8 : 0 oui, 1 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "PILIQI l'a en partie",
+   "texte": "L'article fabriqué existe, sans stock ni composants.",
+   "lignes": [
+    {
+     "fichier": "catalogue.md",
+     "ligne": 41,
+     "extrait": "il n'a jamais de stock"
+    }
+   ]
+  },
+  "loi": "Aucune loi propre.",
+  "isolation": "Les composants seraient des produits de l'établissement.",
+  "ecrans": "Fiche de l'article fabriqué : « Composants » ; « Fabriquer ».",
+  "texte": [
+   "L'article fabriqué se vend sans stock. Suivre le stock de ses composants serait un module de production."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "Ajouter des composants à l'article fabriqué, déduits du stock à chaque vente.",
+    "recommandee": false
+   }
+  ]
+ },
+ {
+  "n": 26,
+  "titre": "Certification de sécurité",
+  "famille": "Sécurité",
+  "codes": [
+   "SE6"
+  ],
+  "valeur": "Petite pour une petite société, réelle pour un cabinet : trois logiciels lus la disent (SE6 : 3 oui, 0 en partie).",
+  "cout": "grand",
+  "regles": {
+   "statut": "absente : aucune règle ne la prévoit, aucune ne s'y oppose",
+   "texte": "Aucune règle. Ce n'est pas une fonction du logiciel, mais une démarche de l'éditeur.",
+   "lignes": [
+    {
+     "fichier": "outillage.md",
+     "ligne": 72,
+     "extrait": "hébergement en France, chez Scaleway"
+    }
+   ]
+  },
+  "loi": "Aucune obligation pour PILIQI.",
+  "isolation": "Sans objet.",
+  "ecrans": "Aucun ; une ligne du site si elle est obtenue.",
+  "texte": [
+   "Ce n'est pas une fonction du logiciel : c'est une démarche longue et coûteuse de l'éditeur, contrôlée par un organisme. Le site ne dit jamais « certifié » sans certificat."
+  ],
+  "options": [
+   {
+    "lettre": "a",
+    "texte": "Pas maintenant.",
+    "recommandee": true
+   },
+   {
+    "lettre": "b",
+    "texte": "L'éditeur engage la démarche après la mise en production.",
+    "recommandee": false
+   }
+  ]
+ }
+]

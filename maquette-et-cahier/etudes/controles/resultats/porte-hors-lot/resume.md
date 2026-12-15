@@ -19,7 +19,8 @@ Commit : `dossier de travail` · lancé le porte-hors-lot · fichiers : `resulta
 | etats | 337 | 272 | 0 | couleur 180, sans pastille 146, mot 11 |
 | identifiants | 318 | 316 | 3 | sélecteur avatar 276, SIRET du registre 28, SIREN du registre 4, sélecteur écriture 3, TVA du registre 2, clé SIREN 2, SIREN réel possible 2, graphie 1 |
 | dates | 16 | 15 | 1 | fait passé après le jour des images 15, avant la validation 1 |
-| **en tout** | **841** | | | |
+| etablissements | 138 | 45 | 0 | nom court ambigu 45, page d’une autre société 36, code d’une autre société 29, autre société 28 |
+| **en tout** | **979** | | | |
 
 ## Site public (à part, hors lots)
 
@@ -33,8 +34,9 @@ Commit : `dossier de travail` · lancé le porte-hors-lot · fichiers : `resulta
 | ordre | 0 | 0 | 0 |  |
 | etats | 0 | 0 | 0 |  |
 | identifiants | 0 | 0 | 0 |  |
-| dates | 1 | 1 | 0 | jour de référence 1 |
-| **en tout** | **1** | | | |
+| dates | 0 | 0 | 0 |  |
+| etablissements | 0 | 0 | 0 |  |
+| **en tout** | **0** | | | |
 
 ## Conflits du registre (`conflits.md`)
 

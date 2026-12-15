@@ -6244,7 +6244,7 @@
    },
    "Déposée": {
     "couleur": "vert",
-    "sens": "déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 79, facture-electronique.md l. 108 et l. 114)",
+    "sens": "déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)",
     "nouveau": "À valider",
     "parties_nouveau": [
      "10",
@@ -6297,7 +6297,7 @@
    },
    "En retard": {
     "couleur": "rouge",
-    "sens": "échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 54 et l. 63)"
+    "sens": "échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64)"
    },
    "En stock": {
     "couleur": "vert",
@@ -6709,7 +6709,7 @@
    },
    "Échue": {
     "couleur": "orange",
-    "sens": "l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 38)",
+    "sens": "l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 39)",
     "nouveau": "Expirée",
     "parties_nouveau": [
      "25"

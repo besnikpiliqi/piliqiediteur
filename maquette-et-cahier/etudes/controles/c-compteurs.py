@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun as c
 
 PIED = re.compile(r'(?:de\s+)?(\d[\d ]*)\s*(?:à|–|-)\s*(\d[\d ]*)\s+sur\s+(\d[\d ]*)')
-SRC = 'ecrans.md l. 64 (chaque état a un mot ; une liste annonce ce qu’elle montre) ; pied « Affichage de … » de la maquette'
+SRC = 'ecrans.md l. 65 (chaque état a un mot ; une liste annonce ce qu’elle montre) ; pied « Affichage de … » de la maquette'
 
 
 # Lignes qui ne sont pas des lignes de la liste : solde d'ouverture ou de clôture, report, totaux de la période (grand livre,

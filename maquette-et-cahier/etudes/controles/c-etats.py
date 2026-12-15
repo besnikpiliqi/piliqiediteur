@@ -1,4 +1,4 @@
-"""Contrôle « états » : chaque mot d'état a sa pastille de couleur, et un même état a la même couleur partout (ecrans.md l. 64 :
+"""Contrôle « états » : chaque mot d'état a sa pastille de couleur, et un même état a la même couleur partout (ecrans.md l. 65 :
 « chaque état a une couleur et un mot »).
 
 Usage : python3 -I c-etats.py [--commit 4f55a495] [--sortie resultats/<date>/etats.json]
@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import commun as c
 
 H_ETAT = re.compile(r'^(État|Statut|Etat|État de la ligne)\s*[↓↑]?$', re.I)
-SRC = 'ecrans.md l. 64 (« chaque état a une couleur et un mot »)'
+SRC = 'ecrans.md l. 65 (« chaque état a une couleur et un mot »)'
 
 
 def cle_etat(t):

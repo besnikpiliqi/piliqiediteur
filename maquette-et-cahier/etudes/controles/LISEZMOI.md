@@ -193,6 +193,17 @@ Sans le tableau, l'ancienne lecture s'applique : couleur de la majorité des pag
 - **avant la validation** de la société, ou avant les premières ventes de Mobile Express (l. 112).
 - **jour de référence** : « Texte à jour au <date> » autre que le jour de l'écran.
 
+### etablissements (`c-etablissements.py`, depuis J20)
+
+Un établissement nommé avec sa société (« Mobile Express · Vincennes · Château ») est un établissement de cette société, d'après le registre (`m01.js` l. 93 à l. 107, données fixes l. 21 à l. 29 et l. 35) et Créteil · Soleil (CRS, données fixes l. 174, QM100).
+
+- **autre société** : le nom entier, ou le début du nom avant « · », n'est que celui d'établissements d'autres sociétés (« Mobile Express · Fort-de-France · Centre » : FDF est de SAS Maison Ferrand).
+- **nom court ambigu** : le début du nom (« Lyon », « Nantes », « Marigot ») est celui de plusieurs établissements du registre ; le nom entier lève le doute.
+- **code d'une autre société** : « <SOCIÉTÉ> · <CODE> » ou « <début du nom> <CODE> » dont le code est celui d'un établissement d'une autre société (« Mobile Express · Lyon LYO »).
+- **nom inconnu** : « <début de nom> · <Suite> » dont le début est celui d'un établissement du registre et le nom entier celui d'aucun (« Territoire corrigé Fort-de-France · Centre »), hors de la forme « <Société> · … » et des listes de noms séparés par « · ».
+- **page d'une autre société** : sur une page de l'espace d'une entreprise (son panneau ou l'espace de la société), « <Autre société> · … » montre un établissement d'une autre entreprise (CLAUDE.md, « Produit »). Les pages du cabinet, de l'éditeur et sans locataire sont laissées.
+- Une société sans établissement au registre (EI Atelier Lemoine) garde le nom d'établissement que ses pages lui donnent : seul son nom entier est comparé.
+
 ## Site public
 
 `tout.py` contrôle les 13 pages de `EC/site-public/`. Leurs erreurs se comptent à part (`resultats/<date>/site-public/`) et n'entrent dans aucun lot : un autre travail redessine le site public, que l'étude ne touche pas.
@@ -208,6 +219,7 @@ Sans le tableau, l'ancienne lecture s'applique : couleur de la majorité des pag
 | dates | oui | Une date d'exemple ne peut pas être impossible, et « Texte à jour au » doit valoir le jour des images. |
 | personnes | non | Le site public ne montre ni l'en-tête d'un compte, ni un dossier de cabinet, ni une équipe : ce contrôle lit le menu du compte et les dossiers. |
 | dossiers | non | Le site public ne montre aucun dossier de cabinet : ce contrôle lit le fil « Dossiers › Dossier 0427 ». |
+| établissements | oui | Un établissement d'exemple nommé avec sa société doit être le sien (J20). |
 
 ## Exceptions
 
@@ -247,6 +259,7 @@ Un contrôle ne change que s'il lit mal une page. Chaque changement dit la page 
 | J17 | `c-personnes.py` | « rôle (dossier) » lit aussi la carte « Votre équipe » ou « Votre équipe au cabinet » d'une page de société. Le compte passe de 4 à 14. | Mal lu : sur F15.7-088, F15.7-090 et leurs pages F17.22 et F21b.2 (0641), la carte donne à Claire D. « Expert-comptable signataire » et à Paul R. « Chef de mission », contre R13.4 et les données fixes l. 66 et l. 139 (Paul R. signataire, Claire D. cheffe de mission). Le contrôle ne lisait que les pages où le numéro du dossier paraît. |
 | J18 | `etude-u/etats-et-couleurs.md` (lu par `registre.py`) | « Échue » a un nouveau mot dans la partie 25 : « Expirée ». Les quatre erreurs « couleur » de N25.11, N25.19 et N25.4 deviennent des erreurs « mot » ; le compte reste 337. | Dans la partie 25, « Échue » veut dire « n'est plus valable » (ouverture arrivée à son terme, demande pas prise dans les sept jours), pas « reste à encaisser » comme la retenue de garantie (`tableau-de-bord.md` l. 38). Le critère du tableau veut alors un autre mot (QM94). |
 | J19 | `registre.py` | Le registre lit aussi la l. 170 des données fixes (Stripe, décision de l'éditeur du 15/12/2026) : le jour illustratif de N23.10-banque-versement-du-compte-de-la-societe, nouvel écran du plan U, est le 06/12/2027. Aucun compte ne change (la page n'existe pas encore). | Sans cette entrée, le contrôle des dates lirait cet écran au 03/12/2027, alors que la l. 170 le dit au 06/12/2027 : il lirait mal la page une fois dessinée. |
+| J20 | `c-etablissements.py`, `tout.py`, `etude-u/verif/porte-lot.py` | Nouveau contrôle « établissements » (15/12/2026, QM100) : il relie chaque établissement nommé avec sa société, et chaque code, à sa société, et voit une page d'une entreprise qui montre les établissements d'une autre. Son compte de départ est écrit dans `resultats/2026-12-14-U0/etablissements.json` (144 erreurs sur 50 pages, toutes dans des lots U : W273 à W277 ; une exception, X07, pour l'établissement d'exemple que crée E8.8) et `site-public/etablissements.json` (0), lancé le 15/12/2026 sur les mêmes pages que U0 (aucune page de la maquette n'a changé depuis ; seul le site public a changé, contrôlé à part). | Des pages de SAS Mobile Express montraient « Lyon LYO » et « Fort-de-France · Centre FDF », établissements de SAS Maison Ferrand, et des pages d'Atelier Morel les établissements de Mobile Express : aucun contrôle ne le voyait (« Ce qu'aucun contrôle ne couvre », « Établissement nommé ailleurs »). |
 
 ## Ce qu'aucun contrôle ne couvre (à relire à la main)
 
@@ -266,5 +279,5 @@ Un contrôle ne change que s'il lit mal une page. Chaque changement dit la page 
 - **Versions** : les 44 pages « -v2 » sont candidates à « version remplacée ». La preuve proposée (point P-V2 du plan U) n'est pas encore écrite dans un LISEZMOI : les deux versions restent suivies, et leur double compte n'est pas retiré.
 - **Transferts** : aucun contrôle ne cherche un transfert de marchandises entre établissements à l'écran (`achats-et-stock.md` l. 118). Le relevé est fait à la main dans le plan U (point P-TRF).
 - **API, connecteurs, Stripe** : aucun contrôle ne cherche l'API, ses jetons et webhooks, un connecteur, la lecture automatique des pièces ou le nom du prestataire de paiement à l'écran (décisions de l'éditeur du 15/12/2026). Le relevé est fait par script dans le plan U (`etude-u/scripts/scan_15-12.py` et `scan_bandes_15-12.py`, points U16 et U17).
-- **Établissement nommé ailleurs** : un établissement montré sous une autre société que la sienne (« Fort-de-France · Centre » sous Mobile Express, par exemple) n'est pas vu.
+- **Établissement nommé ailleurs** : depuis J20, le contrôle « établissements » voit un établissement nommé avec une autre société que la sienne et une page d'une entreprise qui montre les établissements d'une autre ; un établissement nommé seul (sans sa société ni son code) sur la page d'une autre société n'est toujours pas vu.
 - **Copies proches** : une page presque identique à une autre (pas octet pour octet) est suivie et comptée à part, comme une page distincte.

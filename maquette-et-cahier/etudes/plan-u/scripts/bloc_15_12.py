@@ -1,6 +1,6 @@
 
 # ---- U16 API, webhooks et jetons retirés (décisions de l'éditeur du 15/12/2026)
-API = 'api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 34'
+API = 'api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35'
 RX_RET_API = re.compile(r'^(images-module-22/(?:N22|R22|EM22|E22)\.|images-module-1[cd]/images-module-22-(?:N22|R22|EM22|E22)\.)')
 TOUTES_PAGES = [x['page'] for x in PS['suivies']] + [x['page'] for x in PS['ecartees']]
 RET_API = sorted(p for p in TOUTES_PAGES if RX_RET_API.match(p) and not p.split('/')[-1].startswith('depart-'))
@@ -53,7 +53,7 @@ for p in SUIV:
     m = re.search(r'(\S+ \S+), jetons de l’API et adresses de webhook, (acceptations des conditions)', e)
     if m:
         ajoute(p, 'U16', 'Retiré', '« %s, jetons de l’API et adresses de webhook, %s » → « %s, %s » (le fichier de « Télécharger mes données » ne liste plus '
-               'de jeton ni d’adresse de webhook)' % (m.group(1), m.group(2), m.group(1), m.group(2)), API + ' ; connexion-et-securite.md l. 61', [])
+               'de jeton ni d’adresse de webhook)' % (m.group(1), m.group(2), m.group(1), m.group(2)), API + ' ; connexion-et-securite.md l. 62', [])
 # Bande : une ligne dit que l'API n'est plus retenue, sur chaque page qui change ou dont la bande parle de l'API
 RX_BANDE_API = re.compile(r'\bAPI\b|[Ww]ebhook|Q22\.\d|jetons? de l.API')
 LIGNE_API = ('Ajout · à la fin de la bande, une ligne dit que l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : '
@@ -165,7 +165,7 @@ CH[GAL_23].append({'point': 'U17', 'etiquette': 'Changé', 'texte': 'Changé · 
                    'paiement (fictif) » → « Page de Stripe » ; « La page du prestataire fictif, où le client paie. » → « La page de Stripe, où le client paie. »',
                    'regles': STR, 'erreurs': []})
 CH[GAL_23].append({'point': 'U17', 'etiquette': 'Ajout', 'texte': 'Ajout · les entrées et les cartes des six nouveaux écrans du compte Stripe de la société '
-                   '(N23.8 à N23.10), chacune avec ses quatre images, après celles de N23.7', 'regles': 'integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 72 (QP1)',
+                   '(N23.8 à N23.10), chacune avec ses quatre images, après celles de N23.7', 'regles': 'integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 73 (QP1)',
                    'erreurs': []})
 # N23.5 « Intégrations » : le compte Stripe de la société en tête
 for p in ['images-module-23/N23.5-integrations-proprietaire.html', 'images-module-23/N23.5-integrations-administrateur.html']:
@@ -188,7 +188,7 @@ for p in SUIV:
     if RX_BANDE_STR.search(b) and (p in STRIPE_PAGES or re.search(r'Q23\.1\b[^.;]{0,40}attente', b)):
         ajoute(p, 'U17', 'Ajout', LIGNE_STR, STR, [])
 
-# Nouveaux écrans du compte Stripe de la société (QP1 ; integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 72)
+# Nouveaux écrans du compte Stripe de la société (QP1 ; integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 73)
 QP1 = 'integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)'
 EN_TETE_SOC = ('Changé · l’espace « Établissement » → « Administration de la société » ; le sélecteur « MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR » → '
                '« MO MOBILE EXPRESS SIREN 005 569 900 » ; le menu de l’établissement → le menu de l’espace de la société, « Intégrations » ouvert, comme sur '

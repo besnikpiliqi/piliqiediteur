@@ -144,7 +144,7 @@ def main():
             if x in S and x not in ecartees:
                 par = (ecartees[r]['se_controle_par'] or r) if r in ecartees else r
                 ecarter(x, 'version remplacée', {'citations': [v2l], 'remplacee_par': par}, par)
-    # Pages retirées (plan U, point P-TRF ; achats-et-stock.md l. 118) : une ligne d'un LISEZMOI qui commence par
+    # Pages retirées (plan U, point P-TRF ; achats-et-stock.md l. 119) : une ligne d'un LISEZMOI qui commence par
     # « - Pages retirées » et nomme chaque page entre accents graves. Tant qu'elle n'est pas écrite, rien ne change.
     for f, lignes in lz.items():
         for i, l in enumerate(lignes, 1):

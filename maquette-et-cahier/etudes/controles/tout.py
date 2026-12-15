@@ -27,12 +27,13 @@ CONTROLES = [
     ('etats', 'c-etats.py', 'pastille de chaque état, même couleur pour un même état'),
     ('identifiants', 'c-identifiants.py', 'graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu'),
     ('dates', 'c-dates.py', 'dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation'),
+    ('etablissements', 'c-etablissements.py', 'un établissement nommé avec sa société, et son code, sont de cette société ; une page d’une entreprise ne montre que ses établissements (QM100)'),
 ]
 
 
 # Site public (EC/site-public/) : contrôlé à part, compté sous « site public », jamais dans un lot de la maquette. Les contrôles
 # « personnes » et « dossiers » ne s'y appliquent pas (LISEZMOI, « Site public »).
-SITE_PUBLIC = ['documents', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates']
+SITE_PUBLIC = ['documents', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates', 'etablissements']
 
 
 def arg(nom, defaut=None):

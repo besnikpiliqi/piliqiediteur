@@ -155,9 +155,24 @@
    },
    "pages_touchees": 15,
    "notes": 0
+  },
+  {
+   "sorte": "etablissements",
+   "script": "c-etablissements.py",
+   "couvre": "un établissement nommé avec sa société, et son code, sont de cette société ; une page d’une entreprise ne montre que ses établissements (QM100)",
+   "erreurs": 138,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "nom court ambigu": 45,
+    "page d’une autre société": 36,
+    "code d’une autre société": 29,
+    "autre société": 28
+   },
+   "pages_touchees": 45,
+   "notes": 1
   }
  ],
- "erreurs_en_tout": 841,
+ "erreurs_en_tout": 979,
  "site_public": {
   "pages": 13,
   "controles": [
@@ -205,34 +220,41 @@
    },
    {
     "sorte": "dates",
-    "erreurs": 1,
+    "erreurs": 0,
     "couvertes_par_exception": 0,
-    "par_genre": {
-     "jour de référence": 1
-    },
-    "pages_touchees": 1
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "etablissements",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
    }
   ],
-  "erreurs_en_tout": 1
+  "erreurs_en_tout": 0
  },
  "durees_s": {
-  "pages.py": 33.1,
-  "registre.py": 9.0,
-  "c-documents.py": 9.6,
-  "c-personnes.py": 14.5,
-  "c-dossiers.py": 13.9,
-  "c-compteurs.py": 6.4,
-  "c-calculs.py": 6.5,
-  "c-ordre.py": 7.4,
-  "c-etats.py": 6.1,
-  "c-identifiants.py": 17.5,
-  "c-dates.py": 8.2,
-  "c-documents.py (site public)": 4.5,
-  "c-compteurs.py (site public)": 1.1,
-  "c-calculs.py (site public)": 1.1,
+  "pages.py": 37.8,
+  "registre.py": 7.5,
+  "c-documents.py": 8.4,
+  "c-personnes.py": 12.2,
+  "c-dossiers.py": 12.6,
+  "c-compteurs.py": 5.2,
+  "c-calculs.py": 6.0,
+  "c-ordre.py": 6.8,
+  "c-etats.py": 5.7,
+  "c-identifiants.py": 15.5,
+  "c-dates.py": 7.1,
+  "c-etablissements.py": 5.9,
+  "c-documents.py (site public)": 1.2,
+  "c-compteurs.py (site public)": 1.2,
+  "c-calculs.py (site public)": 1.0,
   "c-ordre.py (site public)": 1.2,
-  "c-etats.py (site public)": 1.2,
+  "c-etats.py (site public)": 1.1,
   "c-identifiants.py (site public)": 1.3,
-  "c-dates.py (site public)": 1.2
+  "c-dates.py (site public)": 1.2,
+  "c-etablissements.py (site public)": 1.1
  }
 }

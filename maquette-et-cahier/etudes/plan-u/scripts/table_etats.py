@@ -6,11 +6,11 @@ CHOIX = {
  'Brouillon': ('neutre', 'pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25)'),
  'Caution': ('neutre', 'la caution bancaire remplace la retenue : rien à encaisser'),
  'Départ passé': ('orange', 'le séjour reste à facturer'),
- 'Déposée': ('vert', 'déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 79, facture-electronique.md l. 108 et l. 114)'),
+ 'Déposée': ('vert', 'déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)'),
  'Dépôt à rendre': ('orange', 'le dépôt de garantie reste à rendre'),
  'Désactivé': ('rouge', 'coupé, comme « Révoqué » et « Désactivée »'),
  'En cours': ('bleu', 'commencé, pas fini, rien à faire tout de suite'),
- 'En retard': ('rouge', 'échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 54 et l. 63)'),
+ 'En retard': ('rouge', 'échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64)'),
  'En échec': ('rouge', 'l’envoi ou l’appel a échoué'),
  'Envoyé': ('bleu', 'parti, la réponse du destinataire reste à venir'),
  'Expirée': ('neutre', 'n’est plus valable, comme « Expiré »'),
@@ -33,7 +33,7 @@ CHOIX = {
  'À classer': ('orange', 'reste à classer'),
  'À faire': ('orange', 'reste à faire'),
  'À venir': ('bleu', 'prévu, pas encore commencé'),
- 'Échue': ('orange', 'l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 38)'),
+ 'Échue': ('orange', 'l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 39)'),
 }
 # Sens des mots à une seule couleur (court).
 SENS = {
@@ -99,7 +99,7 @@ for mot in sorted(L, key=lambda s: s.lower()):
     lignes.append('| %s | %s | %s | %s | %s | %s |' % (mot, sens, coul, ', '.join(parties), nv or '—', note or '—'))
 entete = """# États et couleurs de PILIQI (étude U)
 
-Source des contrôles : `controles/c-etats.py` et `controles/registre.py` lisent ce tableau. Chaque mot d'état a une seule couleur dans tout PILIQI (`ecrans.md` l. 64 : « chaque état a une couleur et un mot »).
+Source des contrôles : `controles/c-etats.py` et `controles/registre.py` lisent ce tableau. Chaque mot d'état a une seule couleur dans tout PILIQI (`ecrans.md` l. 65 : « chaque état a une couleur et un mot »).
 
 Critère : un mot qui veut dire la même chose pour l'utilisateur dans deux parties est le même état, d'une seule couleur ; un mot qui veut dire autre chose dans une partie y change de mot (colonne « Nouveau mot »).
 

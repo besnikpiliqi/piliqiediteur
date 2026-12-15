@@ -63,9 +63,9 @@ Un autre travail propose une ligne de données fixes pour l'aide publique (commi
 
 Aucun contrôle ne cherche l'API, les connecteurs ou le prestataire de paiement. Une lecture du texte des 13 pages (dossier de travail du 15/12/2026) montre qu'elles suivent déjà les décisions du 15/12/2026 :
 
-- Stripe est nommé (SP1, SP2, SP8, SP10) : paiement par carte bancaire, Apple Pay et Google Pay compris, sur le compte Stripe de la société, dans la formule Complète seule (`integrations-et-paiement-en-ligne.md` l. 17 à l. 19 ; `abonnements.md` l. 34).
+- Stripe est nommé (SP1, SP2, SP8, SP10) : paiement par carte bancaire, Apple Pay et Google Pay compris, sur le compte Stripe de la société, dans la formule Complète seule (`integrations-et-paiement-en-ligne.md` l. 17 à l. 19 ; `abonnements.md` l. 35).
 - SP8 dit « aucune API dans aucune formule ». Aucune page ne parle de webhook, de connecteur, ni de lecture automatique des pièces.
-- SP2 ne parle pas du transfert de marchandises entre établissements (`achats-et-stock.md` l. 118).
+- SP2 ne parle pas du transfert de marchandises entre établissements (`achats-et-stock.md` l. 119).
 - Aucun « PayPal » ni « Depuis ma banque ».
 
 Rien de plus à corriger sur ces points.

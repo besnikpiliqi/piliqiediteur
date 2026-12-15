@@ -73,7 +73,12 @@ a('- Le plan U : %d pages en %d lots (U1 à U31, 35 pages au plus chacun), %d ch
                     ', '.join('%s %d' % (k, v) for k, v in sorted(nf.items(), key=lambda kv: -kv[1]))))
 a('- Sur les 841 erreurs : 825 sont corrigées par un changement, 16 restent sous la question QM96 (plan à part pour les caisses), 0 sans issue. '
   'Après les lots U1 à U31, chaque contrôle est à 0, sauf `compteurs`, à 16 jusqu’au plan à part de QM96.')
-a('- 22 lignes ajoutées aux données fixes (l. 151 à 172), 8 questions (QM92 à QM99), chacune avec son option a, que le plan suit déjà. '
+a('- Ajout du 15/12/2026 (J20, QM100) : un dixième contrôle, « établissements », relie chaque établissement nommé avec sa société, et chaque code, '
+  'à sa société. Sur les mêmes pages qu’à U0, il compte 144 erreurs sur 50 pages (0 sur le site public), toutes dans des lots U et toutes corrigées '
+  'par W273 à W277 (55 pages avec les copies) : « Mobile Express · Lyon LYO » et « Mobile Express · Fort-de-France · Centre FDF » (établissements de '
+  'SAS Maison Ferrand) deviennent « Créteil · Soleil » (CRS) et « Saint-Denis · Centre » (SDE), même sans le nom de la société (journal d’audit, e-mail), et les pages de l’abonnement d’Atelier Morel ne montrent '
+  'plus que son établissement. Son compte de départ est dans `controles/resultats/2026-12-14-U0/etablissements.json` ; attendu après les lots : 0.')
+a('- 22 lignes ajoutées aux données fixes (l. 151 à 172), 8 questions (QM92 à QM99), chacune avec son option a, que le plan suit déjà ; puis, le 15/12/2026, les l. 173 (numéros de ligne des règles) et 174 (QM100), et la question QM100. '
   'QP1 à QP3 (Stripe) sont déjà tranchées dans les règles et ne se reposent pas.')
 a('- Décisions du 15/12/2026 : 86 pages retirées (5 du transfert entre établissements, 81 de l’API), 117 pages à corriger pour Stripe, '
   '6 écrans nouveaux du compte Stripe de la société. Les 13 pages du site public n’entrent dans aucun lot : leurs 13 erreurs de U0 sont dans '
@@ -183,12 +188,12 @@ POINTS = {
             '→ les deux premières lettres de la raison sociale sans sa forme, ou du code de l’établissement. Règle : donnees-fixes-des-images.md l. 156 (QM92).'),
     'U02': ('Couleur des pastilles d’état',
             'Un même mot en plusieurs couleurs (« En retard » orange ou rouge, « Ouvert » vert ou bleu…) → la couleur du tableau des états. '
-            'Règle : ecrans.md l. 64 ; `etude-u/etats-et-couleurs.md` ; donnees-fixes-des-images.md l. 160 (QM94).'),
+            'Règle : ecrans.md l. 65 ; `etude-u/etats-et-couleurs.md` ; donnees-fixes-des-images.md l. 160 (QM94).'),
     'U03': ('Mots d’état écrits sans pastille',
-            'Une colonne « État » ou « Statut » écrit le mot sans pastille → le même mot dans sa pastille, de la couleur du tableau. Règle : ecrans.md l. 64 (QM94).'),
+            'Une colonne « État » ou « Statut » écrit le mot sans pastille → le même mot dans sa pastille, de la couleur du tableau. Règle : ecrans.md l. 65 (QM94).'),
     'U04': ('Mot nouveau là où le sens diffère',
             'Note de frais « Déposée » pas encore validée → « À valider » (orange) ; « Échue » de la partie 25 → « Expirée » (neutre). '
-            'Règle : ecrans.md l. 64 ; donnees-fixes-des-images.md l. 160 (QM94).'),
+            'Règle : ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160 (QM94).'),
     'U05': ('SIRET, SIREN et n° de TVA du registre',
             'SIRET de Montreuil, SIREN de Cabinet Exemple et de SAS Atelier Morel, n° de TVA de Cabinet Exemple autres que ceux du registre (`m01.js`, '
             '`numeros-fictifs.json`) → ceux du registre.'),
@@ -198,7 +203,7 @@ POINTS = {
     'U07': ('Chantiers de Rennes en 2027',
             'Devis, factures, réceptions et retenues de 2026, retenues « Échue » au 03/12/2027 → numéros et dates de 2027, retenues « Pas encore due » ; '
             'écrans d’une retenue échue au 16/05/2028. Règle : donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; inscription-et-verification.md l. 48 ; '
-            'hebergement-chantiers-location.md l. 97 et l. 98 ; tableau-de-bord.md l. 38.'),
+            'hebergement-chantiers-location.md l. 97 et l. 98 ; tableau-de-bord.md l. 39.'),
     'U08': ('Documents : numéros, dates, montants et clients',
             'Tickets de Vannes du 01/11/2027, export à Sunrise Trading Ltd, FAC-RRN-2027-000124, FAC-MTR-2027-000391, avoir AVF-MTR-2027-000008 sur la '
             'fiche d’un produit qu’il ne touche pas → valeurs des l. 124, 154 et 167 ; documents-de-vente.md l. 27 ; territoires-et-ventes-hors-de-france.md l. 85.'),
@@ -208,7 +213,7 @@ POINTS = {
             'avec sa raison, et se lisent à leur jour (J08).'),
     'U10': ('Compteurs des listes',
             'Un compteur ou un onglet qui ne compte pas les lignes de sa liste → le nombre des lignes, recompté par script sur la page corrigée. Règle : '
-            'ecrans.md l. 64 ; pour une page à part de la maquette unique, QM95 a. Les 16 compteurs des caisses vont à QM96.'),
+            'ecrans.md l. 65 ; pour une page à part de la maquette unique, QM95 a. Les 16 compteurs des caisses vont à QM96.'),
     'U11': ('Ordre des listes',
             'Journaux d’audit dont les lignes ajoutées ne suivent pas l’ordre des dates annoncé ; liste des paiements de F23.1 → lignes remises dans l’ordre '
             'annoncé (QM95 a pour les pages à part).'),
@@ -219,24 +224,24 @@ POINTS = {
             'Paie de 0641 et 0655 dite « confiée à un prestataire » → tenue par le cabinet (l. 81, 137, 139), avec Sarah V. dans l’équipe ; honoraires '
             'du dossier 0388 → 220,00 € HT par mois (l. 168, QM98).'),
     'U14': ('Transferts entre établissements retirés',
-            'PILIQI ne fait aucun transfert de marchandises entre établissements (achats-et-stock.md l. 118, Q19.2 bis ; societe-et-etablissements.md l. 96) : '
+            'PILIQI ne fait aucun transfert de marchandises entre établissements (achats-et-stock.md l. 119, Q19.2 bis ; societe-et-etablissements.md l. 96) : '
             '5 pages retirées, le choix « Transfert » ôté des filtres et des listes « Nature », la ligne TRF-MTR-2027-0001 ôtée, une ligne de bande sur 8 pages.'),
     'U15': ('Points laissés par le plan T',
             'Voir « Restes du plan T » plus bas.'),
     'U16': ('API, jetons et webhooks retirés',
             'L’éditeur ne retient pas l’API publique ni ses webhooks (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40) : 81 pages '
             'retirées ; l’entrée « API et webhooks » ôtée du menu de 178 pages ; « Récupérée par API » → « Reçue par la plateforme agréée » '
-            '(facture-electronique.md l. 39 ; l. 169) ; jetons et webhooks ôtés du téléchargement des données d’un compte (connexion-et-securite.md l. 61) ; '
+            '(facture-electronique.md l. 39 ; l. 169) ; jetons et webhooks ôtés du téléchargement des données d’un compte (connexion-et-securite.md l. 62) ; '
             'une ligne de bande sur 65 pages ; galeries mises à jour. Les connecteurs vers d’autres outils (boutique, outil d’automatisation, logiciel '
             'comptable : QL12) et la lecture automatique des pièces (QL14), refusés le même jour (outillage.md l. 30 ; nouveau-piliqi.md l. 40), ne '
             'paraissent sur aucun écran : la recherche par script ne trouve que « connecteur de charge » et « Réparation d’un connecteur », deux '
             'réparations de téléphone. L’agrégateur bancaire (« Partage du compte bancaire (DSP2) » de F9.4, banque « synchronisée chaque jour » de '
             'pages « Banque » du cabinet) est un autre service de outillage.md l. 28, que la décision du 15/12/2026 ne refuse pas : il reste simulé '
-            'dans la maquette (integrations-et-paiement-en-ligne.md l. 58) et ne change pas.'),
+            'dans la maquette (integrations-et-paiement-en-ligne.md l. 59) et ne change pas.'),
     'U17': ('Paiement en ligne avec Stripe',
             'Le prestataire fictif devient Stripe, avatar « ST », page checkout.stripe.com ; la page de Stripe ne propose que la carte bancaire, Apple Pay et '
             'Google Pay compris (QP2) ; le compte Stripe de la société s’ajoute à « Intégrations » (QP1), avec six écrans nouveaux ; une ligne de bande sur '
-            '70 pages. Règle : integrations-et-paiement-en-ligne.md l. 17 à l. 22 et l. 72 ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170 (QM99).'),
+            '70 pages. Règle : integrations-et-paiement-en-ligne.md l. 17 à l. 22 et l. 73 ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170 (QM99).'),
 }
 TITRES_U = dict()
 a('## Par point')
@@ -301,7 +306,7 @@ a('### Stripe : pages à corriger')
 a('')
 a('QP1 à QP3 sont tranchées dans les règles (commit `7fa07931`) : un compte Stripe pour la société, branché une fois par le propriétaire dans '
   '« Intégrations », sauf un autre compte pour un établissement (QP1, integrations-et-paiement-en-ligne.md l. 19) ; carte seule, Apple Pay et Google Pay '
-  'compris (QP2, l. 18) ; paiement Stripe dans la Complète seule (QP3, abonnements.md l. 34). Aucune page de la maquette hors du site public ne nomme '
+  'compris (QP2, l. 18) ; paiement Stripe dans la Complète seule (QP3, abonnements.md l. 35). Aucune page de la maquette hors du site public ne nomme '
   'une formule de l’abonnement (aucun « Complète », cherché par script) : QP3 ne change aucun écran. Qui se sert du compte de la société est la '
   'question QM99 (l. 170).')
 a('')
@@ -399,7 +404,7 @@ DOUTEUX = [
     'DEV-RRN-2027-000053 : un remplacement « à chaque mention » ne doit pas le toucher. Non vérifié ligne par ligne.',
     'Pages N8 : les dates de Rennes changent « à chaque mention » sur la page ; une même date d’un autre fait sur la même page n’a pas été cherchée ligne par ligne.',
     'Sens de la tuile « Retenues à encaisser » de N8.3 (5 140,00 € : retenues pas encore dues comprises) ; bouton « Encaisser la retenue » montré '
-    'avant l’échéance (tableau-de-bord.md l. 38 dit « jamais avant son échéance » pour la carte « À faire »).',
+    'avant l’échéance (tableau-de-bord.md l. 39 dit « jamais avant son échéance » pour la carte « À faire »).',
     'E19.2 : la liste des mouvements commence au don (quantité 33 avant) ; les mouvements plus anciens ne sont pas montrés.',
     'R16.1 dit « lettre de mission à signer après la liaison » alors que R17.4 montre la lettre de 0388 signée hors de PILIQI le 14/03/2027.',
     '« Comptable au quotidien » et « Collaboratrice comptable » : deux libellés pour un même rôle ? Non tranché.',

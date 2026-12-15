@@ -5,6 +5,9 @@ Usage :
   python3 -I porte-lot.py --hors-lot         vérifie seulement ce qui vaut hors de tout lot (pages hors plan, comptes, copies)
 Options :
   --resultats <dossier>   lit des résultats déjà faits (controles/resultats/<date>) au lieu de lancer controles/tout.py
+  --sans-comptes          porte d'un dessinateur quand d'autres lots se dessinent en même temps : un compte de contrôle plus haut
+                          qu'avant n'est qu'un avertissement (tout le reste reste un problème) ; Claude relance ensuite la porte de
+                          chaque lot, dans l'ordre, sans cette option
   --avant <dossier>       résultats d'avant le lot, pour les comptes (par défaut : ceux de la porte du lot précédent,
                           controles/resultats/porte-U<n-1>, sinon controles/resultats/2026-12-14-U0)
 
@@ -47,10 +50,10 @@ CTRL = R + 'controles/'
 U0 = CTRL + 'resultats/2026-12-14-U0'
 BASE = '0d41c96e'
 PLAN = json.load(open(R + 'etude-u/plan.json', encoding='utf-8'))
-SORTES = ['documents', 'personnes', 'dossiers', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates']
-SORTES_SP = ['documents', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates']
+SORTES = ['documents', 'personnes', 'dossiers', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates', 'etablissements']
+SORTES_SP = ['documents', 'compteurs', 'calculs', 'ordre', 'etats', 'identifiants', 'dates', 'etablissements']
 ABR = {'documents': 'DOC', 'personnes': 'PER', 'dossiers': 'DOS', 'compteurs': 'CPT', 'calculs': 'CAL', 'ordre': 'ORD', 'etats': 'ETA',
-       'identifiants': 'IDE', 'dates': 'DAT'}
+       'identifiants': 'IDE', 'dates': 'DAT', 'etablissements': 'ETB'}
 SUF = ['-clair-1280.webp', '-sombre-1280.webp', '-clair-390.webp', '-sombre-390.webp']
 HORS = re.compile(r'(^|/)depart-|^essai-factures-recues/|^site-public/')
 
@@ -318,7 +321,10 @@ for i, e in apres.items():
 c_av, c_ap = comptes(ref), comptes(res)
 for s in SORTES:
     if s in c_av and s in c_ap and c_ap[s] > c_av[s]:
-        pb.append('compte monté : %s %d → %d' % (s, c_av[s], c_ap[s]))
+        if '--sans-comptes' in sys.argv:
+            av.append('compte monté (porte d’un dessinateur, d’autres lots en cours ; la porte de Claude, sans --sans-comptes, le juge) : %s %d → %d' % (s, c_av[s], c_ap[s]))
+        else:
+            pb.append('compte monté : %s %d → %d' % (s, c_av[s], c_ap[s]))
 sp_av, sp_ap = comptes(ref, True), comptes(res, True)
 for s in SORTES_SP:
     if s in sp_av and s in sp_ap and sp_ap[s] > sp_av[s]:

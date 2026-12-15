@@ -25,7 +25,7 @@ DF = 'donnees-fixes-des-images.md'
 POINTS = collections.OrderedDict([
     ('U01', 'Lettres de l’avatar du sélecteur (données fixes l. 156, QM92)'),
     ('U02', 'Couleur des pastilles d’état (tableau des états, données fixes l. 160, QM94)'),
-    ('U03', 'Mots d’état écrits sans pastille (ecrans.md l. 64, tableau des états)'),
+    ('U03', 'Mots d’état écrits sans pastille (ecrans.md l. 65, tableau des états)'),
     ('U04', 'Note de frais « À valider » (données fixes l. 160)'),
     ('U05', 'SIRET, SIREN et n° de TVA du registre'),
     ('U06', 'SIREN fictifs à clé juste, graphies et écriture du sélecteur'),
@@ -36,7 +36,7 @@ POINTS = collections.OrderedDict([
     ('U11', 'Ordre des listes'),
     ('U12', 'Rôles des personnes'),
     ('U13', 'Paie et honoraires des dossiers (données fixes l. 81, l. 137, l. 139, l. 168)'),
-    ('U14', 'Transferts entre établissements retirés (achats-et-stock.md l. 118)'),
+    ('U14', 'Transferts entre établissements retirés (achats-et-stock.md l. 119)'),
     ('U15', 'Points laissés par le plan T'),
     ('U16', 'API, jetons et webhooks retirés (api-et-webhooks.md l. 21, décision de l’éditeur du 15/12/2026)'),
     ('U17', 'Paiement en ligne avec Stripe, carte seule, compte de la société (integrations-et-paiement-en-ligne.md l. 17 à l. 22, QP1 à QP3)'),
@@ -94,7 +94,7 @@ def table(mot):
 CLASSE = {'vert': 'verte (`fi-badge success`, ou la classe verte de la page)', 'orange': 'orange (`fi-badge warning`, ou la classe orange de la page)',
           'rouge': 'rouge (`fi-badge danger`, ou la classe rouge de la page)', 'bleu': 'bleue (`fi-badge info`, ou la classe bleue de la page)',
           'neutre': 'grise (`fi-badge gray`, ou la classe neutre de la page)'}
-SRC_TAB = 'ecrans.md l. 64 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160'
+SRC_TAB = 'ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160'
 
 
 # ------------------------------------------------------------------ cible de chaque page
@@ -272,7 +272,7 @@ for p in pages_rennes:
 E810 = 'images-module-08/E8.10-tableau-de-bord-chantiers.html'
 ajoute(E810, 'U07', 'Retiré', 'la carte « Retenue de garantie échue : à encaisser. (2) » de « À faire » → aucune carte (au 03/12/2027, aucune retenue de Rennes '
        'n’est échue) ; « Tout 11 » → « Tout 10 » ; « En attente 7 » → « En attente 6 »',
-       'donnees-fixes-des-images.md l. 157 (QM93) ; tableau-de-bord.md l. 38 (jamais avant son échéance)', [])
+       'donnees-fixes-des-images.md l. 157 (QM93) ; tableau-de-bord.md l. 39 (jamais avant son échéance)', [])
 ajoute(E810, 'U07', 'Données fixes', '« Retenues à encaisser 4 870,00 € dont 1 940,00 € échues » → « Retenues à encaisser 5 140,00 € dont 0,00 € échues » '
        '(même compte que la liste des chantiers N8.3 corrigée)', 'donnees-fixes-des-images.md l. 157 (QM93) ; hebergement-chantiers-location.md l. 97 et l. 98', [])
 
@@ -361,7 +361,7 @@ for i, e in ERR.items():
         continue
     m = re.match(r'(Affichage de 1 à (\d+) sur (\d+)) ; lignes montrées : (\d+)', e['ecran'])
     mu = p.startswith('images-module-1d/') or est_mu(p)
-    regles = 'ecrans.md l. 64 (une liste annonce ce qu’elle montre)' + (' ; QM95, option a (le nombre du compteur d’un écran de la maquette unique suit ses lignes)' if mu else '')
+    regles = 'ecrans.md l. 65 (une liste annonce ce qu’elle montre)' + (' ; QM95, option a (le nombre du compteur d’un écran de la maquette unique suit ses lignes)' if mu else '')
     if m:
         n = int(m.group(4))
         ajoute(p, 'U10', 'Changé', '« %s » → « Affichage de 1 à %d sur %d » : le compteur compte les %d lignes de la liste (à recompter par script sur la page corrigée)'
@@ -434,12 +434,12 @@ for i, e in ERR.items():
     else:
         raise SystemExit('dossier sans changement : %s %s' % (p, t[:80]))
 
-# ---- U14 transferts (achats-et-stock.md l. 118)
-TRF = 'achats-et-stock.md l. 118 (Q19.2 bis) ; societe-et-etablissements.md l. 96'
+# ---- U14 transferts (achats-et-stock.md l. 119)
+TRF = 'achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96'
 RETIREES = ['images-module-19/N19.4-transfert-sortie.html', 'images-module-19/N19.9-entree-transfert.html',
             'images-module-19/N19.9-entree-transfert-produit-inconnu.html', 'images-module-19/N19.9-entree-transfert-territoire-non-coche.html',
             'images-module-19/N19.9-entree-transfert-validee.html']
-LIGNE_LISEZMOI = ('- Pages retirées (achats-et-stock.md l. 118, Q19.2 bis) : ' + ', '.join('`%s`' % x.split('/')[-1] for x in RETIREES)
+LIGNE_LISEZMOI = ('- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : ' + ', '.join('`%s`' % x.split('/')[-1] for x in RETIREES)
                   + ' : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas.')
 for p in RETIREES:
     FACON[p] = ('retiree', 'page retirée : elle ne se redessine pas et ne se supprime pas ; la ligne « - Pages retirées … » s’écrit à la fin de '
@@ -515,7 +515,7 @@ for p in ['images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html', '
                'n’est pas réécrite', 'caisse-et-clotures.md l. 59 et l. 67', [])
 
 # ---- U16 API, webhooks et jetons retirés (décisions de l'éditeur du 15/12/2026)
-API = 'api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 34'
+API = 'api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35'
 RX_RET_API = re.compile(r'^(images-module-22/(?:N22|R22|EM22|E22)\.|images-module-1[cd]/images-module-22-(?:N22|R22|EM22|E22)\.)')
 TOUTES_PAGES = [x['page'] for x in PS['suivies']] + [x['page'] for x in PS['ecartees']]
 # E22.9-tableau-de-bord-d-un-etablissement-a-faire n'a rien de l'API à l'écran (son « À faire » ne montre aucun jeton) : elle reste, sa bande seule change.
@@ -570,7 +570,7 @@ for p in SUIV:
     m = re.search(r'(\S+ \S+), jetons de l’API et adresses de webhook, (acceptations des conditions)', e)
     if m:
         ajoute(p, 'U16', 'Retiré', '« %s, jetons de l’API et adresses de webhook, %s » → « %s, %s » (le fichier de « Télécharger mes données » ne liste plus '
-               'de jeton ni d’adresse de webhook)' % (m.group(1), m.group(2), m.group(1), m.group(2)), API + ' ; connexion-et-securite.md l. 61', [])
+               'de jeton ni d’adresse de webhook)' % (m.group(1), m.group(2), m.group(1), m.group(2)), API + ' ; connexion-et-securite.md l. 62', [])
 # Bande : une ligne dit que l'API n'est plus retenue, sur chaque page qui change ou dont la bande parle de l'API
 RX_BANDE_API = re.compile(r'\bAPI\b|[Ww]ebhook|Q22\.\d|jetons? de l.API')
 LIGNE_API = ('Ajout · à la fin de la bande, une ligne dit que l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : '
@@ -678,7 +678,7 @@ CH[GAL_23].append({'point': 'U17', 'etiquette': 'Changé', 'texte': 'Changé · 
                    'paiement (fictif) » → « Page de Stripe » ; « La page du prestataire fictif, où le client paie. » → « La page de Stripe, où le client paie. »',
                    'regles': STR, 'erreurs': []})
 CH[GAL_23].append({'point': 'U17', 'etiquette': 'Ajout', 'texte': 'Ajout · les entrées et les cartes des six nouveaux écrans du compte Stripe de la société '
-                   '(N23.8 à N23.10), chacune avec ses quatre images, après celles de N23.7', 'regles': 'integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 72 (QP1)',
+                   '(N23.8 à N23.10), chacune avec ses quatre images, après celles de N23.7', 'regles': 'integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 73 (QP1)',
                    'erreurs': []})
 # N23.5 « Intégrations » : le compte Stripe de la société en tête
 for p in ['images-module-23/N23.5-integrations-proprietaire.html', 'images-module-23/N23.5-integrations-administrateur.html']:
@@ -707,7 +707,7 @@ for p in SUIV:
     if RX_BANDE_STR.search(b) and (p in STRIPE_PAGES or re.search(r'Q23\.1\b[^.;]{0,40}attente', b)):
         ajoute(p, 'U17', 'Ajout', LIGNE_STR, STR, [])
 
-# Nouveaux écrans du compte Stripe de la société (QP1 ; integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 72)
+# Nouveaux écrans du compte Stripe de la société (QP1 ; integrations-et-paiement-en-ligne.md l. 19 à l. 22 et l. 73)
 QP1 = 'integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)'
 EN_TETE_SOC = ('Changé · l’espace « Établissement » → « Administration de la société » ; le sélecteur « MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR » → '
                '« MO MOBILE EXPRESS SIREN 005 569 900 » ; le menu de l’établissement → le menu de l’espace de la société, « Intégrations » ouvert, comme sur '
@@ -906,7 +906,7 @@ couvertes = {i for v in cat.values() for i in v['erreurs']}
 en_question = {i for v in QUESTIONS.values() for i in v}
 sans_issue = [i for i in ERR if i not in couvertes and i not in en_question]
 # Lignes « - Pages retirées » : une par dossier et par lot (pages.py les lit dans tout LISEZMOI*.md du dossier)
-POURQUOI_RET = {'U14': ('achats-et-stock.md l. 118, Q19.2 bis', 'PILIQI ne fait aucun transfert de marchandises entre établissements'),
+POURQUOI_RET = {'U14': ('achats-et-stock.md l. 119, Q19.2 bis', 'PILIQI ne fait aucun transfert de marchandises entre établissements'),
                 'U16': ('api-et-webhooks.md l. 21 ; outillage.md l. 30', 'l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026)')}
 lignes_ret = collections.OrderedDict()
 for k, xs in lots.items():

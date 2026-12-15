@@ -1,6 +1,6 @@
 # États et couleurs de PILIQI (étude U)
 
-Source des contrôles : `controles/c-etats.py` et `controles/registre.py` lisent ce tableau. Chaque mot d'état a une seule couleur dans tout PILIQI (`ecrans.md` l. 64 : « chaque état a une couleur et un mot »).
+Source des contrôles : `controles/c-etats.py` et `controles/registre.py` lisent ce tableau. Chaque mot d'état a une seule couleur dans tout PILIQI (`ecrans.md` l. 65 : « chaque état a une couleur et un mot »).
 
 Critère : un mot qui veut dire la même chose pour l'utilisateur dans deux parties est le même état, d'une seule couleur ; un mot qui veut dire autre chose dans une partie y change de mot (colonne « Nouveau mot »).
 
@@ -40,7 +40,7 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | Due | à payer | orange | 8 | — | — |
 | Dédouanement à compléter | dédouanement à compléter | orange | 5 | — | — |
 | Départ passé | le séjour reste à facturer | orange | 8 | — | aujourd’hui : orange 3, neutre 2 |
-| Déposée | déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 79, facture-electronique.md l. 108 et l. 114) | vert | 9, 10, 17, 18, 20, 21 | « À valider » pour une note de frais déposée par un salarié et pas encore validée (parties 10 et 20) : là, « Déposée » ne dit pas « fait » mais « à valider » | aujourd’hui : vert 38, bleu 22, neutre 2, orange 1 |
+| Déposée | déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114) | vert | 9, 10, 17, 18, 20, 21 | « À valider » pour une note de frais déposée par un salarié et pas encore validée (parties 10 et 20) : là, « Déposée » ne dit pas « fait » mais « à valider » | aujourd’hui : vert 38, bleu 22, neutre 2, orange 1 |
 | Dépôt à rendre | le dépôt de garantie reste à rendre | orange | 8 | — | aujourd’hui : orange 13, bleu 1, neutre 1 |
 | Désactivé | coupé, comme « Révoqué » et « Désactivée » | rouge | 22, 25 | — | aujourd’hui : rouge 1, neutre 1 |
 | Désactivée | coupée | rouge | 22 | — | — |
@@ -52,7 +52,7 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | En dépôt | objet en dépôt-vente | bleu | 12 | — | — |
 | En litige | en litige, à régler | orange | 9, 22 | — | — |
 | En préparation | en cours de préparation, comme « En cours » | bleu | 9 | — | lu sans pastille seulement |
-| En retard | échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 54 et l. 63) | rouge | 6, 8, 9, 15, 18, 20, 23, 24, 25 | — | aujourd’hui : rouge 27, orange 11 |
+| En retard | échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64) | rouge | 6, 8, 9, 15, 18, 20, 23, 24, 25 | — | aujourd’hui : rouge 27, orange 11 |
 | En stock | en stock, prêt à la vente, comme « Actif » | vert | 5, 12, 22 | — | lu sans pastille seulement |
 | En vigueur | valable aujourd’hui | vert | 2, 3, 8, 17, 21, 24, 25 | — | — |
 | En échec | l’envoi ou l’appel a échoué | rouge | 7, 22 | — | aujourd’hui : orange 8, rouge 5, neutre 3, bleu 1 |
@@ -155,5 +155,5 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | À venir | prévu, pas encore commencé | bleu | 3, 8, 11, 16 | — | aujourd’hui : bleu 4, neutre 3 |
 | À vérifier par votre comptable | chez le comptable, réponse à venir | bleu | 14, 17 | — | — |
 | À émettre | à émettre | orange | 6, 8, 9, 26 | — | — |
-| Échue | l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 38) | orange | 8, 25 | « Expirée » pour une ouverture de l’éditeur arrivée à son terme ou une demande d’assistance pas prise dans les sept jours (partie 25) : là, « Échue » ne dit pas « reste à encaisser » mais « n’est plus valable », comme « Expirée » ; administration-de-l-editeur.md l. 39 dit « sinon échue » dans sa phrase, sans mot d’écran entre guillemets | aujourd’hui : orange 10, neutre 4 |
+| Échue | l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 39) | orange | 8, 25 | « Expirée » pour une ouverture de l’éditeur arrivée à son terme ou une demande d’assistance pas prise dans les sept jours (partie 25) : là, « Échue » ne dit pas « reste à encaisser » mais « n’est plus valable », comme « Expirée » ; administration-de-l-editeur.md l. 39 dit « sinon échue » dans sa phrase, sans mot d’écran entre guillemets | aujourd’hui : orange 10, neutre 4 |
 | Émis | émis | neutre | 10 | — | — |

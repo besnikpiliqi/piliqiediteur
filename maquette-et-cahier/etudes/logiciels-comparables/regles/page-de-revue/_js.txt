@@ -1,0 +1,156 @@
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var IDS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'revue-ql-v1';
+
+  /* ---------- réponses ---------- */
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) {
+      if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees };
+      ecrireLocal();
+      return;
+    }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    var suivante = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () {
+      statut('ok', 'Réponses enregistrées');
+    }).catch(function () {
+      statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.');
+    });
+    chaines[cle] = suivante;
+  }
+
+  function texteResume() {
+    var l = [];
+    IDS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : les options a s’appliquent.';
+  }
+
+  function rendre() {
+    var n = 0;
+    IDS.forEach(function (id) {
+      var c = etat.q[id];
+      if (c) n++;
+      document.querySelectorAll('.opt[data-q="' + id + '"]').forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      var et = document.querySelector('[data-etat="' + id + '"]');
+      if (et) {
+        et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique';
+        et.classList.toggle('choisi', !!c);
+      }
+      var nav = document.querySelector('[data-nav="' + id + '"]');
+      if (nav) nav.classList.toggle('fait', !!c);
+      var z = document.getElementById('rq-' + id);
+      if (z && document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; }
+    });
+    document.getElementById('c-rep').textContent = String(n);
+    document.getElementById('c-rep').nextSibling.textContent = n > 1 ? ' questions répondues sur ' + IDS.length : ' question répondue sur ' + IDS.length;
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nouveau = etat.q[id] === l ? null : l;
+      if (nouveau) etat.q[id] = nouveau; else delete etat.q[id];
+      rendre();
+      ecrire('questions', id, nouveau ? { choix: nouveau, le: maintenant() } : null);
+    });
+  });
+
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre();
+      ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try {
+      navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; });
+    } catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data();
+      if (!v || IDS.indexOf(d.id) < 0) return;
+      if (nom === 'questions' && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+        if (document.activeElement === z) { var id = z.getAttribute('data-rq'); cible[id] = z.value; }
+      });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    ['questions', 'remarques'].forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () {
+        clearTimeout(minuterie);
+        statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.');
+      });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal();
+    rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') {
+    c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal);
+  } else {
+    passerEnLocal();
+  }
+})();
+</script>

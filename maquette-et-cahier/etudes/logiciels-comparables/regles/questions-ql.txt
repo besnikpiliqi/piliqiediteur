@@ -1,0 +1,106 @@
+### QL1.1 · Une facture répétée pour une période passée ou à venir
+
+Un modèle répété prépare, à chaque date prévue, le brouillon d'une facture qui revient. La période facturée peut être à venir (un forfait payé d'avance) ou passée (un entretien fait le mois d'avant). La loi veut qu'une période passée se facture dès sa fin, sans attendre (BOFiP, BOI-TVA-DECLA-30-20-10-40, § 70).
+
+- **a (décision de Claude, option recommandée)** : le modèle choisit. À venir : la période commence à la date prévue. Passée : elle finit la veille de la date prévue, et la facture se prépare dès sa fin. La facture imprime « du … au … ».
+- **b** : une période passée seulement. C'est plus simple, mais un abonnement payé d'avance ne peut pas se répéter.
+
+### QL3.1 · « Noter le paiement » d'une facture d'achat, sans la banque
+
+Une société qui n'importe pas ses relevés de banque veut voir quand même quels achats sont payés.
+
+- **a (décision de Claude, option recommandée)** : « Noter le paiement » (une date et un mode : virement, prélèvement, chèque ou carte, jamais espèces) dit la facture payée, sans écriture comptable. Elle sort des achats à payer. L'écriture ne naît que de l'opération de banque, qui confirme la mention. Tant que la banque ne l'a pas confirmée, la mention peut se retirer.
+- **b** : écrire tout de suite l'écriture du paiement, au risque de la doubler quand l'opération de banque arrive.
+- **c** : rien sans la banque.
+
+### QL4.1 · Les ventes qui servent à proposer une commande au fournisseur
+
+« Proposer depuis le stock bas » propose une quantité à commander d'après les ventes récentes de chaque produit.
+
+- **a (décision de Claude, option recommandée)** : les ventes des 28 jours qui finissent la veille, soit quatre semaines entières.
+- **b** : les ventes des 30 derniers jours.
+- **c** : un nombre de jours réglé par l'établissement, par exemple le délai de livraison du fournisseur. C'est un réglage de plus.
+
+### QL6.1 · Le montant d'un trajet avec son véhicule
+
+Un salarié ou un dirigeant qui roule avec son véhicule personnel pour l'entreprise est remboursé au barème kilométrique de l'administration. Le barème donne un montant pour tous les kilomètres de l'année ; PILIQI rembourse trajet par trajet.
+
+- **a (décision de Claude, option recommandée)** : le barème des kilomètres de l'année après le trajet, moins le barème des kilomètres avant lui, chaque montant arrondi au centime (un demi-centime au centime supérieur). À la fin de l'année, le total des trajets est exactement le barème de l'année. Exemple, 5 CV, 4 800 km déjà remboursés, trajet de 320 km : 3 222,84 € − 3 052,80 € = 170,04 €.
+- **b** : les kilomètres du trajet multipliés par le coefficient du moment. C'est plus simple, mais faux au passage d'une tranche du barème.
+- **c** : un seul calcul à la fin de l'année. Rien n'est remboursé avant.
+
+### QL6.2 · L'ordre des trajets dans le cumul de l'année
+
+- **a (décision de Claude, option recommandée)** : l'ordre des validations. Un trajet validé ne se recalcule jamais.
+- **b** : l'ordre des dates des trajets. Un trajet ancien validé tard obligerait à recalculer des trajets déjà validés, ce que vos règles refusent.
+
+### QL6.3 · Les véhicules 100 % électriques
+
+La loi majore de 20 % le montant du barème pour un véhicule 100 % électrique (CGI, annexe IV, art. 6 B).
+
+- **a (décision de Claude, option recommandée)** : la majoration s'applique au montant du barème, avant l'arrondi, comme le dit le texte.
+- **b** : elle s'applique au montant du trajet, après l'arrondi. Un centime d'écart est possible à chaque trajet.
+
+### QL6.4 · Le barème de l'année n'est pas encore publié
+
+Le barème qui vaut pour une année se publie au printemps de l'année suivante. Au 15/12/2026, celui de 2026 n'est pas publié ; le dernier publié n'a pas changé depuis 2023.
+
+- **a (décision de Claude, option recommandée)** : chaque trajet prend le dernier barème publié à sa date. Quand le barème de l'année sort, l'état annuel montre l'écart, sans rien recalculer, et la société le règle avec son comptable.
+- **b** : bloquer les trajets jusqu'à la publication.
+- **c** : recalculer les trajets à la publication, ce que vos règles refusent.
+
+### QL6.5 · Un trajet corrigé
+
+« Corriger » annule le trajet par une extourne et en crée un nouveau. Les trajets validés après lui ne changent pas.
+
+- **a (décision de Claude, option recommandée)** : l'état annuel montre l'écart, sans rien recalculer.
+- **b** : PILIQI propose une ligne de régularisation, à valider.
+
+### QL6.6 · Une personne qui a deux comptes dans la même société
+
+Par exemple un compte d'administrateur et un compte de vendeur, avec le même véhicule.
+
+- **a (décision de Claude, option recommandée)** : le cumul suit le compte et l'immatriculation. L'aide le dit, et les kilomètres déjà remboursés hors de PILIQI servent à corriger.
+- **b** : une immatriculation ne se déclare que sur un seul compte de la société. Le refus montrerait qu'un autre compte, peut-être d'un autre établissement, a déjà ce véhicule : c'est contraire à l'isolation des établissements.
+
+### QL6.7 · La carte grise exigée pour valider un véhicule
+
+- **a (décision de Claude, option recommandée)** : oui. Elle prouve la puissance, et l'administration peut la demander (BOFiP, BOI-RSA-BASE-30-50-30-20, § 230). Le véhicule peut être celui d'un membre du foyer : l'aide le dit.
+- **b** : facultative, au risque d'une puissance que rien ne prouve.
+
+### QL6.8 · Le compte comptable du remboursement
+
+Vos règles mettent toute note de frais au compte 4216 (`comptabilite.md` l. 47). Pour un dirigeant qui n'est pas salarié, un cabinet passe souvent par le compte 455 ou 467.
+
+- **a (décision de Claude, option recommandée)** : 4216 pour tous ; le cabinet reclasse s'il le veut.
+- **b** : 455 d'office pour un dirigeant associé. PILIQI devrait alors savoir qui est associé.
+
+### QL6.9 · L'entrepreneur individuel, pour lui-même
+
+- **a (décision de Claude, option recommandée)** : non. Ses frais de véhicule sont des frais de son entreprise, au barème ou au réel, un choix qu'il fait avec son comptable.
+- **b** : oui, avec le compte de l'exploitant (108).
+
+### QL8.1 · Qui applique la remise de fidélité
+
+Quand un client atteint son seuil d'achats, la caisse et la nouvelle facture proposent la remise.
+
+- **a (décision de Claude, option recommandée)** : seul un compte qui a l'autorisation « accorder des remises et fixer le prix d'un service ». Un vendeur sans elle voit la remise proposée, sans pouvoir l'appliquer.
+- **b** : tout vendeur, d'office. Une remise deviendrait un geste sans l'autorisation des remises.
+
+### QL8.2 · Le seuil de la remise de fidélité, en HT ou en TTC
+
+- **a (décision de Claude, option recommandée)** : HT. Les totaux de chaque client sont tenus en HT, et le seuil ne change pas avec les taux de TVA.
+- **b** : TTC, plus parlant pour le client, mais il faudrait un total TTC par client.
+
+### QL8.3 · Le départ du cumul de la remise de fidélité
+
+- **a (décision de Claude, option recommandée)** : le lendemain de la dernière vente qui a eu la remise ; avant toute remise, la date où le réglage commence.
+- **b** : l'année civile.
+- **c** : les douze derniers mois. Avec b ou c, la remise peut revenir à chaque vente une fois le seuil atteint.
+
+### QL16.1 · Savoir quand le client a ouvert son devis
+
+La relecture a retiré cette fonction. Vos règles disent que PILIQI ne mesure aucune ouverture (`emails-audit-fichiers.md` l. 24). La CNIL range ce relevé sous l'article 82 de la loi Informatique et Libertés : il faut l'accord du client.
+
+- **a (décision de Claude, option recommandée)** : rien n'est relevé ; la colonne « Lien ouvert le » ne se fait pas.
+- **b** : la page du devis informe le client et lui demande son accord ; s'il accepte, la date de sa visite s'écrit pour le vendeur.

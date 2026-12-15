@@ -1,0 +1,385 @@
+<title>Fonctions des logiciels comparables</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : un relevé de décisions que l'éditeur relit et tranche
+   IDEA le tableau d'affichage d'un atelier : 26 fiches épinglées, chacune avec son état
+   PICTURE la grille des 26 fonctions, colorée par état (retenue, retirée, écartée)
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour retenu, ambre pour retiré, gris pour écarté
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte en haut, la grille pleine largeur dessous ; au téléphone titre, décompte, grille */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --l:#b4561f; --e:#2d5ba8; --c:#17694f; --ac:#17694f; --ac-s:#e3f1ea;
+  --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a; --err-s:#fbe4e4;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --l:#f0905a; --e:#86a9f0; --c:#5cc69e; --ac:#5cc69e; --ac-s:#173328;
+    --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c; --err-s:#3a1819;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --l:#f0905a; --e:#86a9f0; --c:#5cc69e; --ac:#5cc69e; --ac-s:#173328;
+  --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c; --err-s:#3a1819;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:10px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+code{font-size:.88em;background:var(--surface);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.nb,td.nb,th.nb{text-align:right;font-variant-numeric:tabular-nums}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.prix{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.prix > div{border-top:5px solid;padding-top:8px;min-width:0}
+.prix .pl{border-color:var(--l)} .prix .pe{border-color:var(--e)} .prix .pc{border-color:var(--c)}
+.prix b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.prix span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.prix strong{display:block;font-size:16px;font-weight:600}
+
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ok,#1b7340)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.graphe{margin-top:22px}
+.graphe__tete{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between}
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2)}
+.legende span{display:inline-flex;align-items:center;gap:6px}
+.legende i{width:22px;height:4px;border-radius:2px;display:inline-block}
+.legende .l i{background:var(--l)} .legende .e i{background:var(--e)} .legende .c i{background:var(--c)}
+.graphe svg{display:block;width:100%;height:auto;margin-top:8px}
+.graphe .tel{display:none}
+svg .grille{stroke:var(--ln);stroke-width:1}
+svg .trait{stroke:var(--ink2);stroke-width:1}
+svg .axe{fill:var(--ink2);font-size:12px;font-family:inherit;font-variant-numeric:tabular-nums}
+svg .courbe{fill:none;stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round}
+svg .courbe.l{stroke:var(--l)} svg .courbe.e{stroke:var(--e);stroke-dasharray:none} svg .courbe.c{stroke:var(--c)}
+svg .point{fill:var(--bg);stroke:var(--ink);stroke-width:2}
+svg .note{fill:var(--ink);font-size:13px;font-weight:500;font-family:inherit}
+svg .num{fill:var(--ink);font-size:13px;font-weight:700;font-family:inherit}
+svg .curseur{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:4 4}
+.curseur-bloc{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 22px;align-items:center;margin-top:10px;padding:12px 14px;background:var(--surface);border-radius:10px}
+.curseur-bloc label{font-size:14px;font-weight:600;display:flex;align-items:center;gap:12px;min-width:0}
+.curseur-bloc input[type=range]{flex:1;min-width:0;accent-color:var(--ac)}
+.curseur-bloc output{font-variant-numeric:tabular-nums;font-weight:700;min-width:3.2ch;text-align:right}
+.lecture{display:flex;gap:16px;font-variant-numeric:tabular-nums;font-size:15px}
+.lecture span{white-space:nowrap} .lecture b{font-size:18px}
+.lecture .l b{color:var(--l)} .lecture .e b{color:var(--e)} .lecture .c b{color:var(--c)}
+.reperes{list-style:none;padding:0;margin:12px 0 0;display:none;font-size:14px}
+.reperes li{display:flex;gap:8px;margin-bottom:4px}
+.rnum{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--ink);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:700}
+
+section{margin-top:40px}
+.deux{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:start}
+.deux > *{min-width:0}
+.defile{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top}
+thead th{font-size:14px;color:var(--ink2);font-weight:600;border-bottom:2px solid var(--ink)}
+table.formules td{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums}
+table.formules th[scope=row]{font-weight:500}
+table.formules thead .fl{color:var(--l)} table.formules thead .fe{color:var(--e)} table.formules thead .fc{color:var(--c)}
+table.formules thead th:not(:first-child){text-align:center;font-size:16px;font-weight:700}
+td.oui{color:var(--ac);font-weight:600} td.non{color:var(--ink2)}
+.note-bas{font-size:14px;color:var(--ink2);margin-top:8px}
+ul.liste{margin:0;padding-left:20px} ul.liste li{margin-bottom:6px}
+
+.qnav{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 16px}
+.qnav a{font-size:14px;font-weight:600;text-decoration:none;color:var(--ink);border:1px solid var(--ln);border-radius:999px;padding:4px 10px;font-variant-numeric:tabular-nums}
+.qnav a.fait{background:var(--ac-s);border-color:var(--ac);color:var(--ac)}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.suite li code{font-size:.85em}
+
+@media (max-width:900px){
+  .tete{grid-template-columns:minmax(0,1fr);gap:18px}
+  .deux{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  .graphe .large{display:none} .graphe .tel{display:block}
+  .reperes{display:block}
+  .curseur-bloc{grid-template-columns:minmax(0,1fr)}
+  .lecture{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;font-size:13px}
+  .lecture span{white-space:normal;min-width:0} .lecture b{display:block;font-size:17px}
+  table.formules td{white-space:normal}
+  table{font-size:14px}
+  th,td{padding:8px 6px}
+}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .df{border-color:var(--ac)} .decompte .dr{border-color:var(--warn)} .decompte .de{border-color:var(--ink2)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.grille26{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.t{display:flex;flex-direction:column;gap:3px;padding:10px 12px;border-radius:10px;border:1.5px solid var(--ln);border-left-width:6px;min-width:0}
+.t--fait{border-left-color:var(--ac);background:var(--ac-s)}
+.t--retire{border-left-color:var(--warn);background:var(--warn-s)}
+.t--ecarte{border-left-color:var(--ln);color:var(--ink2)}
+.t__id{font-weight:700;font-size:13px;font-variant-numeric:tabular-nums}
+.t--fait .t__id{color:var(--ac)} .t--retire .t__id{color:var(--warn)}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3}
+.t--ecarte .t__nom{font-weight:500}
+.t__etat{font-size:13px}
+.faites{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.faites li{display:grid;gap:2px}
+.faites span{color:var(--ink2);font-size:15px}
+.chg{margin:0;padding-left:20px} .chg li{margin-bottom:8px}
+h3.groupe{font-size:22px;margin-top:30px}
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Logiciels comparables · revue du 15/12/2026</div>
+      <h1>Onze fonctions reprises, chacune relue contre vos règles et la loi</h1>
+      <p class="tete__intro">J’ai lu ce que font les logiciels comme PILIQI, sans rien copier. Vous avez gardé le paiement par Stripe et écarté le reste de la liste « pas maintenant ». Les dix autres fonctions retenues sont écrites dans les règles, après une relecture indépendante. Sans réponse de votre part, l’option a de chaque question s’applique.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="df"><b>11</b><span>retenues</span></div>
+        <div class="dr"><b>1</b><span>retirée par la relecture</span></div>
+        <div class="de"><b>14</b><span>écartées par vous</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-rep">0</b> question répondue sur 16</span>
+      </div>
+    </div>
+  </header>
+
+  <ul class="grille26" aria-label="Les 26 fonctions et leur état"><li class="t t--fait"><span class="t__id">QL1</span><span class="t__nom">Factures récurrentes</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL2</span><span class="t__nom">Variantes d&#x27;un produit (taille, couleur)</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL3</span><span class="t__nom">Trésorerie des semaines à venir</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL4</span><span class="t__nom">Commande au fournisseur, proposée depuis le stock bas</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL5</span><span class="t__nom">Logo sur les documents</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL6</span><span class="t__nom">Indemnités kilométriques dans les notes de frais</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL7</span><span class="t__nom">Bon de livraison imprimé pour le client</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL8</span><span class="t__nom">Fidélité par une remise</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL9</span><span class="t__nom">Centre d&#x27;aide public</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL10</span><span class="t__nom">Joindre l&#x27;éditeur</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--fait"><span class="t__id">QL11</span><span class="t__nom">Paiement d&#x27;une facture par un lien</span><span class="t__etat">Retenue, dans les règles</span></li><li class="t t--ecarte"><span class="t__id">QL12</span><span class="t__nom">Connecteurs vers d&#x27;autres outils</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL13</span><span class="t__nom">API publique</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL14</span><span class="t__nom">Lecture automatique des pièces</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL15</span><span class="t__nom">Plan de salle et envoi en cuisine</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--retire"><span class="t__id">QL16</span><span class="t__nom">Savoir quand le client a ouvert son devis</span><span class="t__etat">Retirée par la relecture (QL16.1)</span></li><li class="t t--ecarte"><span class="t__id">QL17</span><span class="t__nom">Boutique en ligne</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL18</span><span class="t__nom">Campagnes d&#x27;e-mails ou de SMS</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL19</span><span class="t__nom">Espace en ligne du client</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL20</span><span class="t__nom">Suivi des prospects (CRM)</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL21</span><span class="t__nom">Planning et pointage</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL22</span><span class="t__nom">Changement rapide de vendeur</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL23</span><span class="t__nom">Rapports construits à la demande</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL24</span><span class="t__nom">Comptabilité analytique</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL25</span><span class="t__nom">Nomenclatures et fabrication</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li><li class="t t--ecarte"><span class="t__id">QL26</span><span class="t__nom">Certification de sécurité</span><span class="t__etat">Écartée par vous le 15/12/2026</span></li></ul>
+
+  <section class="deux" aria-labelledby="t-faites">
+    <div>
+      <h2 id="t-faites">Ce que font les fonctions retenues</h2>
+      <ul class="faites"><li><b>QL1 · Factures récurrentes</b><span>Un modèle prépare le brouillon à chaque date prévue ; l’établissement le relit et l’émet. Rien ne s’émet seul.</span></li><li><b>QL2 · Variantes d&#x27;un produit (taille, couleur)</b><span>Les tailles et couleurs d’un même article se regroupent sous un modèle ; chaque déclinaison reste une fiche.</span></li><li><b>QL3 · Trésorerie des semaines à venir</b><span>Treize semaines d’entrées et de sorties déjà connues ; échéance et « Noter le paiement » des factures d’achat.</span></li><li><b>QL4 · Commande au fournisseur, proposée depuis le stock bas</b><span>Une commande au fournisseur, proposée depuis le stock bas, puis reprise dans la facture d’achat.</span></li><li><b>QL5 · Logo sur les documents</b><span>Le logo de l’établissement sur ses PDF A4 et sur la page du lien d’un devis.</span></li><li><b>QL6 · Indemnités kilométriques dans les notes de frais</b><span>Les trajets avec son véhicule, remboursés au barème kilométrique, le véhicule et sa carte grise dans le profil.</span></li><li><b>QL7 · Bon de livraison imprimé pour le client</b><span>Un bon de livraison imprimé, sans prix ni numéro, signé par le client sur papier.</span></li><li><b>QL8 · Fidélité par une remise</b><span>Une remise proposée quand un client atteint son seuil d’achats HT.</span></li><li><b>QL9 · Centre d&#x27;aide public</b><span>L’aide publique, une page par geste, ouverte depuis la bulle « i » d’un écran.</span></li><li><b>QL10 · Joindre l&#x27;éditeur</b><span>« Écrire à l’éditeur » dans le menu du compte, sans aucune donnée de la société.</span></li><li><b>QL11 · Paiement d&#x27;une facture par un lien</b><span>Le paiement d’une facture par un lien, avec Stripe : vos questions QP1 à QP3 sont sur la page des formules.</span></li></ul>
+    </div>
+    <div>
+      <h2>Ce que la relecture a changé</h2>
+      <ul class="chg">
+        <li>Une facture répétée pour une période passée part dès la fin de la période, pas « au plus tard à sa fin ».</li>
+        <li>La tâche qui prépare les brouillons passe toutes les heures, au calendrier de chaque établissement ; un brouillon supprimé ne revient pas.</li>
+        <li>Les achats à payer se lisent dans une table de totaux, jamais document par document, comme le veut votre décision sur la vitesse.</li>
+        <li>« Noter le paiement » refuse les espèces, et la banque confirme ensuite la mention.</li>
+        <li>Le cumul des kilomètres suit l’immatriculation : un véhicule remplacé ne fait pas payer deux fois le début du barème.</li>
+        <li>Un demi-centime s’arrondit au centime supérieur, comme partout dans PILIQI.</li>
+        <li>« Lien ouvert le … » est retiré : vos règles ne mesurent aucune ouverture, et la loi demanderait l’accord du client (QL16.1).</li>
+      </ul>
+      <p class="note-bas">30 lignes ajoutées dans 15 fichiers de règles, sans en réécrire aucune ; chaque fichier reste sous 40 000 caractères.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-questions">
+    <h2 id="t-questions">Vos 16 questions</h2>
+    <p style="max-width:78ch">Touchez une option pour la choisir, touchez-la de nouveau pour revenir à l’option a. Votre choix s’enregistre sur cette page et je le lis à chaque tour.</p>
+    <nav class="qnav" aria-label="Aller à une question"><a href="#QL1.1" data-nav="QL1.1">QL1.1</a><a href="#QL3.1" data-nav="QL3.1">QL3.1</a><a href="#QL4.1" data-nav="QL4.1">QL4.1</a><a href="#QL6.1" data-nav="QL6.1">QL6.1</a><a href="#QL6.2" data-nav="QL6.2">QL6.2</a><a href="#QL6.3" data-nav="QL6.3">QL6.3</a><a href="#QL6.4" data-nav="QL6.4">QL6.4</a><a href="#QL6.5" data-nav="QL6.5">QL6.5</a><a href="#QL6.6" data-nav="QL6.6">QL6.6</a><a href="#QL6.7" data-nav="QL6.7">QL6.7</a><a href="#QL6.8" data-nav="QL6.8">QL6.8</a><a href="#QL6.9" data-nav="QL6.9">QL6.9</a><a href="#QL8.1" data-nav="QL8.1">QL8.1</a><a href="#QL8.2" data-nav="QL8.2">QL8.2</a><a href="#QL8.3" data-nav="QL8.3">QL8.3</a><a href="#QL16.1" data-nav="QL16.1">QL16.1</a></nav>
+    <h3 class="groupe">Factures répétées (QL1)</h3><article class="q" id="QL1.1"><header class="q__tete"><span class="q__id">QL1.1</span><h3>Une facture répétée pour une période passée ou à venir</h3><span class="q__etat" data-etat="QL1.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Un modèle répété prépare, à chaque date prévue, le brouillon d&#x27;une facture qui revient. La période facturée peut être à venir (un forfait payé d&#x27;avance) ou passée (un entretien fait le mois d&#x27;avant). La loi veut qu&#x27;une période passée se facture dès sa fin, sans attendre (BOFiP, BOI-TVA-DECLA-30-20-10-40, § 70).</p></div><div class="opts" role="group" aria-label="Options de QL1.1"><button type="button" class="opt rec" data-q="QL1.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>le modèle choisit. À venir : la période commence à la date prévue. Passée : elle finit la veille de la date prévue, et la facture se prépare dès sa fin. La facture imprime « du … au … ».</span></button><button type="button" class="opt" data-q="QL1.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">une période passée seulement. C&#x27;est plus simple, mais un abonnement payé d&#x27;avance ne peut pas se répéter.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL1.1" data-rq="QL1.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><h3 class="groupe">Paiement d’un achat (QL3)</h3><article class="q" id="QL3.1"><header class="q__tete"><span class="q__id">QL3.1</span><h3>« Noter le paiement » d&#x27;une facture d&#x27;achat, sans la banque</h3><span class="q__etat" data-etat="QL3.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Une société qui n&#x27;importe pas ses relevés de banque veut voir quand même quels achats sont payés.</p></div><div class="opts" role="group" aria-label="Options de QL3.1"><button type="button" class="opt rec" data-q="QL3.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>« Noter le paiement » (une date et un mode : virement, prélèvement, chèque ou carte, jamais espèces) dit la facture payée, sans écriture comptable. Elle sort des achats à payer. L&#x27;écriture ne naît que de l&#x27;opération de banque, qui confirme la mention. Tant que la banque ne l&#x27;a pas confirmée, la mention peut se retirer.</span></button><button type="button" class="opt" data-q="QL3.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">écrire tout de suite l&#x27;écriture du paiement, au risque de la doubler quand l&#x27;opération de banque arrive.</span></button><button type="button" class="opt" data-q="QL3.1" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">rien sans la banque.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL3.1" data-rq="QL3.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><h3 class="groupe">Commande au fournisseur (QL4)</h3><article class="q" id="QL4.1"><header class="q__tete"><span class="q__id">QL4.1</span><h3>Les ventes qui servent à proposer une commande au fournisseur</h3><span class="q__etat" data-etat="QL4.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>« Proposer depuis le stock bas » propose une quantité à commander d&#x27;après les ventes récentes de chaque produit.</p></div><div class="opts" role="group" aria-label="Options de QL4.1"><button type="button" class="opt rec" data-q="QL4.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>les ventes des 28 jours qui finissent la veille, soit quatre semaines entières.</span></button><button type="button" class="opt" data-q="QL4.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">les ventes des 30 derniers jours.</span></button><button type="button" class="opt" data-q="QL4.1" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">un nombre de jours réglé par l&#x27;établissement, par exemple le délai de livraison du fournisseur. C&#x27;est un réglage de plus.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL4.1" data-rq="QL4.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><h3 class="groupe">Indemnités kilométriques (QL6)</h3><article class="q" id="QL6.1"><header class="q__tete"><span class="q__id">QL6.1</span><h3>Le montant d&#x27;un trajet avec son véhicule</h3><span class="q__etat" data-etat="QL6.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Un salarié ou un dirigeant qui roule avec son véhicule personnel pour l&#x27;entreprise est remboursé au barème kilométrique de l&#x27;administration. Le barème donne un montant pour tous les kilomètres de l&#x27;année ; PILIQI rembourse trajet par trajet.</p></div><div class="opts" role="group" aria-label="Options de QL6.1"><button type="button" class="opt rec" data-q="QL6.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>le barème des kilomètres de l&#x27;année après le trajet, moins le barème des kilomètres avant lui, chaque montant arrondi au centime (un demi-centime au centime supérieur). À la fin de l&#x27;année, le total des trajets est exactement le barème de l&#x27;année. Exemple, 5 CV, 4 800 km déjà remboursés, trajet de 320 km : 3 222,84 € − 3 052,80 € = 170,04 €.</span></button><button type="button" class="opt" data-q="QL6.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">les kilomètres du trajet multipliés par le coefficient du moment. C&#x27;est plus simple, mais faux au passage d&#x27;une tranche du barème.</span></button><button type="button" class="opt" data-q="QL6.1" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">un seul calcul à la fin de l&#x27;année. Rien n&#x27;est remboursé avant.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.1" data-rq="QL6.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.2"><header class="q__tete"><span class="q__id">QL6.2</span><h3>L&#x27;ordre des trajets dans le cumul de l&#x27;année</h3><span class="q__etat" data-etat="QL6.2">Sans réponse : a s’applique</span></header><div class="q__corps"></div><div class="opts" role="group" aria-label="Options de QL6.2"><button type="button" class="opt rec" data-q="QL6.2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>l&#x27;ordre des validations. Un trajet validé ne se recalcule jamais.</span></button><button type="button" class="opt" data-q="QL6.2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">l&#x27;ordre des dates des trajets. Un trajet ancien validé tard obligerait à recalculer des trajets déjà validés, ce que vos règles refusent.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.2" data-rq="QL6.2" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.3"><header class="q__tete"><span class="q__id">QL6.3</span><h3>Les véhicules 100 % électriques</h3><span class="q__etat" data-etat="QL6.3">Sans réponse : a s’applique</span></header><div class="q__corps"><p>La loi majore de 20 % le montant du barème pour un véhicule 100 % électrique (CGI, annexe IV, art. 6 B).</p></div><div class="opts" role="group" aria-label="Options de QL6.3"><button type="button" class="opt rec" data-q="QL6.3" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>la majoration s&#x27;applique au montant du barème, avant l&#x27;arrondi, comme le dit le texte.</span></button><button type="button" class="opt" data-q="QL6.3" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">elle s&#x27;applique au montant du trajet, après l&#x27;arrondi. Un centime d&#x27;écart est possible à chaque trajet.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.3" data-rq="QL6.3" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.4"><header class="q__tete"><span class="q__id">QL6.4</span><h3>Le barème de l&#x27;année n&#x27;est pas encore publié</h3><span class="q__etat" data-etat="QL6.4">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Le barème qui vaut pour une année se publie au printemps de l&#x27;année suivante. Au 15/12/2026, celui de 2026 n&#x27;est pas publié ; le dernier publié n&#x27;a pas changé depuis 2023.</p></div><div class="opts" role="group" aria-label="Options de QL6.4"><button type="button" class="opt rec" data-q="QL6.4" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>chaque trajet prend le dernier barème publié à sa date. Quand le barème de l&#x27;année sort, l&#x27;état annuel montre l&#x27;écart, sans rien recalculer, et la société le règle avec son comptable.</span></button><button type="button" class="opt" data-q="QL6.4" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">bloquer les trajets jusqu&#x27;à la publication.</span></button><button type="button" class="opt" data-q="QL6.4" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">recalculer les trajets à la publication, ce que vos règles refusent.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.4" data-rq="QL6.4" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.5"><header class="q__tete"><span class="q__id">QL6.5</span><h3>Un trajet corrigé</h3><span class="q__etat" data-etat="QL6.5">Sans réponse : a s’applique</span></header><div class="q__corps"><p>« Corriger » annule le trajet par une extourne et en crée un nouveau. Les trajets validés après lui ne changent pas.</p></div><div class="opts" role="group" aria-label="Options de QL6.5"><button type="button" class="opt rec" data-q="QL6.5" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>l&#x27;état annuel montre l&#x27;écart, sans rien recalculer.</span></button><button type="button" class="opt" data-q="QL6.5" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">PILIQI propose une ligne de régularisation, à valider.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.5" data-rq="QL6.5" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.6"><header class="q__tete"><span class="q__id">QL6.6</span><h3>Une personne qui a deux comptes dans la même société</h3><span class="q__etat" data-etat="QL6.6">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Par exemple un compte d&#x27;administrateur et un compte de vendeur, avec le même véhicule.</p></div><div class="opts" role="group" aria-label="Options de QL6.6"><button type="button" class="opt rec" data-q="QL6.6" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>le cumul suit le compte et l&#x27;immatriculation. L&#x27;aide le dit, et les kilomètres déjà remboursés hors de PILIQI servent à corriger.</span></button><button type="button" class="opt" data-q="QL6.6" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">une immatriculation ne se déclare que sur un seul compte de la société. Le refus montrerait qu&#x27;un autre compte, peut-être d&#x27;un autre établissement, a déjà ce véhicule : c&#x27;est contraire à l&#x27;isolation des établissements.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.6" data-rq="QL6.6" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.7"><header class="q__tete"><span class="q__id">QL6.7</span><h3>La carte grise exigée pour valider un véhicule</h3><span class="q__etat" data-etat="QL6.7">Sans réponse : a s’applique</span></header><div class="q__corps"></div><div class="opts" role="group" aria-label="Options de QL6.7"><button type="button" class="opt rec" data-q="QL6.7" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>oui. Elle prouve la puissance, et l&#x27;administration peut la demander (BOFiP, BOI-RSA-BASE-30-50-30-20, § 230). Le véhicule peut être celui d&#x27;un membre du foyer : l&#x27;aide le dit.</span></button><button type="button" class="opt" data-q="QL6.7" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">facultative, au risque d&#x27;une puissance que rien ne prouve.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.7" data-rq="QL6.7" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.8"><header class="q__tete"><span class="q__id">QL6.8</span><h3>Le compte comptable du remboursement</h3><span class="q__etat" data-etat="QL6.8">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Vos règles mettent toute note de frais au compte 4216 (comptabilite.md l. 47). Pour un dirigeant qui n&#x27;est pas salarié, un cabinet passe souvent par le compte 455 ou 467.</p></div><div class="opts" role="group" aria-label="Options de QL6.8"><button type="button" class="opt rec" data-q="QL6.8" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>4216 pour tous ; le cabinet reclasse s&#x27;il le veut.</span></button><button type="button" class="opt" data-q="QL6.8" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">455 d&#x27;office pour un dirigeant associé. PILIQI devrait alors savoir qui est associé.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.8" data-rq="QL6.8" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL6.9"><header class="q__tete"><span class="q__id">QL6.9</span><h3>L&#x27;entrepreneur individuel, pour lui-même</h3><span class="q__etat" data-etat="QL6.9">Sans réponse : a s’applique</span></header><div class="q__corps"></div><div class="opts" role="group" aria-label="Options de QL6.9"><button type="button" class="opt rec" data-q="QL6.9" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>non. Ses frais de véhicule sont des frais de son entreprise, au barème ou au réel, un choix qu&#x27;il fait avec son comptable.</span></button><button type="button" class="opt" data-q="QL6.9" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">oui, avec le compte de l&#x27;exploitant (108).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL6.9" data-rq="QL6.9" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><h3 class="groupe">Remise de fidélité (QL8)</h3><article class="q" id="QL8.1"><header class="q__tete"><span class="q__id">QL8.1</span><h3>Qui applique la remise de fidélité</h3><span class="q__etat" data-etat="QL8.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>Quand un client atteint son seuil d&#x27;achats, la caisse et la nouvelle facture proposent la remise.</p></div><div class="opts" role="group" aria-label="Options de QL8.1"><button type="button" class="opt rec" data-q="QL8.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>seul un compte qui a l&#x27;autorisation « accorder des remises et fixer le prix d&#x27;un service ». Un vendeur sans elle voit la remise proposée, sans pouvoir l&#x27;appliquer.</span></button><button type="button" class="opt" data-q="QL8.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">tout vendeur, d&#x27;office. Une remise deviendrait un geste sans l&#x27;autorisation des remises.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL8.1" data-rq="QL8.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL8.2"><header class="q__tete"><span class="q__id">QL8.2</span><h3>Le seuil de la remise de fidélité, en HT ou en TTC</h3><span class="q__etat" data-etat="QL8.2">Sans réponse : a s’applique</span></header><div class="q__corps"></div><div class="opts" role="group" aria-label="Options de QL8.2"><button type="button" class="opt rec" data-q="QL8.2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>HT. Les totaux de chaque client sont tenus en HT, et le seuil ne change pas avec les taux de TVA.</span></button><button type="button" class="opt" data-q="QL8.2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">TTC, plus parlant pour le client, mais il faudrait un total TTC par client.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL8.2" data-rq="QL8.2" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><article class="q" id="QL8.3"><header class="q__tete"><span class="q__id">QL8.3</span><h3>Le départ du cumul de la remise de fidélité</h3><span class="q__etat" data-etat="QL8.3">Sans réponse : a s’applique</span></header><div class="q__corps"></div><div class="opts" role="group" aria-label="Options de QL8.3"><button type="button" class="opt rec" data-q="QL8.3" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>le lendemain de la dernière vente qui a eu la remise ; avant toute remise, la date où le réglage commence.</span></button><button type="button" class="opt" data-q="QL8.3" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">l&#x27;année civile.</span></button><button type="button" class="opt" data-q="QL8.3" data-l="c" aria-pressed="false"><span class="lettre">c</span><span class="otexte">les douze derniers mois. Avec b ou c, la remise peut revenir à chaque vente une fois le seuil atteint.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL8.3" data-rq="QL8.3" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article><h3 class="groupe">Ouverture du lien d’un devis (QL16)</h3><article class="q" id="QL16.1"><header class="q__tete"><span class="q__id">QL16.1</span><h3>Savoir quand le client a ouvert son devis</h3><span class="q__etat" data-etat="QL16.1">Sans réponse : a s’applique</span></header><div class="q__corps"><p>La relecture a retiré cette fonction. Vos règles disent que PILIQI ne mesure aucune ouverture (emails-audit-fichiers.md l. 24). La CNIL range ce relevé sous l&#x27;article 82 de la loi Informatique et Libertés : il faut l&#x27;accord du client.</p></div><div class="opts" role="group" aria-label="Options de QL16.1"><button type="button" class="opt rec" data-q="QL16.1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>rien n&#x27;est relevé ; la colonne « Lien ouvert le » ne se fait pas.</span></button><button type="button" class="opt" data-q="QL16.1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">la page du devis informe le client et lui demande son accord ; s&#x27;il accepte, la date de sa visite s&#x27;écrit pour le vendeur.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QL16.1" data-rq="QL16.1" rows="2" placeholder="Écrivez ici ce que vous voulez changer"></textarea></label></article>
+    <div class="resume" aria-labelledby="t-resume">
+      <h3 id="t-resume" style="margin-bottom:8px">Résumé de vos réponses</h3>
+      <pre id="resume-texte">Aucune réponse : les options a s’appliquent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+
+  <section class="suite" aria-labelledby="t-suite">
+    <h2 id="t-suite">Ce qui suit</h2>
+    <p style="max-width:78ch">Les écrans de ces fonctions se dessinent après les lots du plan U, qui corrigent d’abord toute la maquette : environ 25 écrans nouveaux et 25 pages à compléter, chacune montrée « Tel qu’il est » à côté de « Ce que je vais faire ». Les pages de l’aide publique se font avec le site public, idées puis image acceptées par vous.</p>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"questions": [{"id": "QL1.1", "titre": "Une facture répétée pour une période passée ou à venir", "opts": ["a", "b"]}, {"id": "QL3.1", "titre": "« Noter le paiement » d'une facture d'achat, sans la banque", "opts": ["a", "b", "c"]}, {"id": "QL4.1", "titre": "Les ventes qui servent à proposer une commande au fournisseur", "opts": ["a", "b", "c"]}, {"id": "QL6.1", "titre": "Le montant d'un trajet avec son véhicule", "opts": ["a", "b", "c"]}, {"id": "QL6.2", "titre": "L'ordre des trajets dans le cumul de l'année", "opts": ["a", "b"]}, {"id": "QL6.3", "titre": "Les véhicules 100 % électriques", "opts": ["a", "b"]}, {"id": "QL6.4", "titre": "Le barème de l'année n'est pas encore publié", "opts": ["a", "b", "c"]}, {"id": "QL6.5", "titre": "Un trajet corrigé", "opts": ["a", "b"]}, {"id": "QL6.6", "titre": "Une personne qui a deux comptes dans la même société", "opts": ["a", "b"]}, {"id": "QL6.7", "titre": "La carte grise exigée pour valider un véhicule", "opts": ["a", "b"]}, {"id": "QL6.8", "titre": "Le compte comptable du remboursement", "opts": ["a", "b"]}, {"id": "QL6.9", "titre": "L'entrepreneur individuel, pour lui-même", "opts": ["a", "b"]}, {"id": "QL8.1", "titre": "Qui applique la remise de fidélité", "opts": ["a", "b"]}, {"id": "QL8.2", "titre": "Le seuil de la remise de fidélité, en HT ou en TTC", "opts": ["a", "b"]}, {"id": "QL8.3", "titre": "Le départ du cumul de la remise de fidélité", "opts": ["a", "b", "c"]}, {"id": "QL16.1", "titre": "Savoir quand le client a ouvert son devis", "opts": ["a", "b"]}]}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var IDS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'revue-ql-v1';
+
+  /* ---------- réponses ---------- */
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) {
+      if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees };
+      ecrireLocal();
+      return;
+    }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    var suivante = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () {
+      statut('ok', 'Réponses enregistrées');
+    }).catch(function () {
+      statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.');
+    });
+    chaines[cle] = suivante;
+  }
+
+  function texteResume() {
+    var l = [];
+    IDS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : les options a s’appliquent.';
+  }
+
+  function rendre() {
+    var n = 0;
+    IDS.forEach(function (id) {
+      var c = etat.q[id];
+      if (c) n++;
+      document.querySelectorAll('.opt[data-q="' + id + '"]').forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      var et = document.querySelector('[data-etat="' + id + '"]');
+      if (et) {
+        et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique';
+        et.classList.toggle('choisi', !!c);
+      }
+      var nav = document.querySelector('[data-nav="' + id + '"]');
+      if (nav) nav.classList.toggle('fait', !!c);
+      var z = document.getElementById('rq-' + id);
+      if (z && document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; }
+    });
+    document.getElementById('c-rep').textContent = String(n);
+    document.getElementById('c-rep').nextSibling.textContent = n > 1 ? ' questions répondues sur ' + IDS.length : ' question répondue sur ' + IDS.length;
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nouveau = etat.q[id] === l ? null : l;
+      if (nouveau) etat.q[id] = nouveau; else delete etat.q[id];
+      rendre();
+      ecrire('questions', id, nouveau ? { choix: nouveau, le: maintenant() } : null);
+    });
+  });
+
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre();
+      ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try {
+      navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; });
+    } catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data();
+      if (!v || IDS.indexOf(d.id) < 0) return;
+      if (nom === 'questions' && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+        if (document.activeElement === z) { var id = z.getAttribute('data-rq'); cible[id] = z.value; }
+      });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    ['questions', 'remarques'].forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () {
+        clearTimeout(minuterie);
+        statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.');
+      });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal();
+    rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') {
+    c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal);
+  } else {
+    passerEnLocal();
+  }
+})();
+</script>

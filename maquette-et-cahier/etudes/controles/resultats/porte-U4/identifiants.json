@@ -1,0 +1,375 @@
+{
+ "sorte": "identifiants",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html",
+   "ecran": "ucune Cabinet Exemple Vincennes FR 00289883118175 FR67002898831 factures@cabinetexemple.example 0,00 € Aucune Cai",
+   "attendu": "FR36009900119, numéro de TVA de la société CAB",
+   "source": "registre.json, société CAB",
+   "genre": "TVA du registre",
+   "numero": "FR67002898831"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-accepte.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-email-en-echec.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-expire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-particulier.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-professionnel.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-recapitulatif.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-refuse.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-remplace-par-un-envoi.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-reponse-incomplete.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-retire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-societe-suspendue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-adresse-invalide.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-delai-passe.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-formulaire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-pas-de-droit.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-recue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-societe-suspendue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-rappel-d-un-devis.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-cheque-rejete.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-particulier.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-09-exemples/X9.4-charge-honoraires.html",
+   "ecran": "Fournisseur Cabinet Exemple SIREN du fournisseur 000 996 538 N° de la pièce FAC-CAB-2027-000294 Date de la piè",
+   "attendu": "SIREN 009 900 119 de la société CAB",
+   "source": "registre.json, société CAB (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "000996538"
+  },
+  {
+   "page": "images-module-13/R13.3-dossiers-proprietaire.html",
+   "ecran": "envoyée le 12/11/2027 Close Garage Lemoine SIREN 527 340 910 · expirée le 20/11/2027 Expirée Demandes de ratta",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "527340910"
+  },
+  {
+   "page": "images-module-13/R13.3-dossiers-proprietaire.html",
+   "ecran": "envoyée le 12/11/2027 Close Garage Lemoine SIREN 527 340 910 · expirée le 20/11/2027 Expirée Demandes de ratta",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "527340910"
+  },
+  {
+   "page": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Présentation des comptes annuels",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Présentation des comptes annuels",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Juridique annuel · conseil. Une",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-1d/images-remises-p1-p2-A-etablissements.html",
+   "ecran": "-France · Martinique FDF 00778899500020 Fort-de-France Martinique vérifié Ouvert Gérer Affichage de 1 à 2",
+   "attendu": "Fort-de-France · Martinique",
+   "source": "registre.json (nom du registre : données fixes, m01.js)",
+   "genre": "graphie",
+   "nom": "Fort-de-France · Martinique"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+   "ecran": "11/2027 Non activée Retirer Atelier du Port SIREN 402 118 530 · refusée le 27/11/2027 · vous pourrez l’inviter",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "402118530"
+  },
+  {
+   "page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+   "ecran": "11/2027 Non activée Retirer Atelier du Port SIREN 402 118 530 · refusée le 27/11/2027 · vous pourrez l’inviter",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "402118530"
+  },
+  {
+   "page": "images-module-26/E26.5-liste-fournisseurs-telephone.html",
+   "ecran": "binet Exemple Lyon FR SIRET 00808555768411 N° TVA FR87008085557 E-mail factures@cabinetexemple.example Achats en",
+   "attendu": "FR36009900119, numéro de TVA de la société CAB",
+   "source": "registre.json, société CAB",
+   "genre": "TVA du registre",
+   "numero": "FR87008085557"
+  },
+  {
+   "page": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "sélecteur : Cabinet Exemple / SIREN 009900119",
+   "attendu": "« SIREN 009 900 119 », comme 391 autres pages",
+   "source": "pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (391 pages), SIREN 009900119 (2 pages)",
+   "genre": "sélecteur écriture"
+  },
+  {
+   "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "sélecteur : Cabinet Exemple / SIREN 009900119",
+   "attendu": "« SIREN 009 900 119 », comme 391 autres pages",
+   "source": "pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (391 pages), SIREN 009900119 (2 pages)",
+   "genre": "sélecteur écriture"
+  },
+  {
+   "page": "images-module-22/E22.3-profil-aucun-jeton.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.3-profil-vos-jetons-de-l-api.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  }
+ ],
+ "nombre": 43,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-04/E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-04/E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-20/N20.3-enregistrer-un-compte-iban-invalide.html",
+   "ecran": "SAS Écrivez-le exactement comme sur le RIB. IBAN FR76 9999 9001 0104 1200 0567 869 Cet IBAN n’est pas valide : vérifiez ses caractèr",
+   "attendu": "un IBAN dont la clé est juste",
+   "source": "catalogue.md l. 101 (IBAN : reste de la division par 97 égal à 1) ; demonstration.md l. 35",
+   "genre": "clé IBAN",
+   "numero": "FR76 9999 9001 0104 1200 0567 869",
+   "exception": "X05"
+  }
+ ],
+ "notes": []
+}

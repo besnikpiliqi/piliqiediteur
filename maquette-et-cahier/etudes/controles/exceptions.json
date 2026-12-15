@@ -49,6 +49,13 @@
    "page": "^images-module-08/E8\\.8-creation-code-68-20-logements\\.html$",
    "ecran": "Vannes · Locations du Golfe",
    "source": "donnees-fixes-des-images.md l. 17 : « Les images d'une activité ou d'un territoire que la base n'a pas pour SAS Mobile Express montrent un établissement d'exemple de cette société, comme le fait la maquette unique (E8.1 à E8.11 […]) » ; E8.8, écran de la maquette unique gardé tel quel, crée l'établissement d'exemple « Vannes · Locations du Golfe » (LGM), qui n'est montré que là"
+  },
+  {
+   "id": "X08",
+   "sorte": "identifiants",
+   "page": "^images-module-1d/images-remises-p1-p2-A-etablissements\\.html$|^images-remises-p1-p2/A-etablissements\\.html$",
+   "ecran": "FDF 00778899500020 Fort-de-France Martinique ",
+   "source": "m01.js l. 102 (maquette/demo/fictif) : l’établissement FDF de SAS Maison Ferrand s’appelle « Fort-de-France · Martinique » ; la page l’écrit ainsi dans la colonne « Nom », et « Fort-de-France » puis « Martinique » sont deux cellules voisines, colonnes « Ville » et « Territoire », que le texte de l’écran lit à la suite"
   }
  ]
 }

@@ -15,7 +15,10 @@ Vérifications (comme etude-t/verif/verif-lot.py, base 0d41c96e, plan etude-u/pl
   1. pages du lot : quatre images plus récentes que la page ; copie identique à sa source (html et quatre WebP) ;
      lignes de bande d'avant gardées telles quelles et dans l'ordre, au moins une ligne nouvelle ; page à part créée :
      « Correction proposée », puis les lignes de sa page d'origine telles quelles, puis les nouvelles ; page d'origine
-     inchangée ; page retirée inchangée, nommée par la ligne « - Pages retirées » de son LISEZMOI et écartée par pages.py ;
+     inchangée (sauf si le plan la corrige à sa place ou la recopie : façons « cabinet », « claude », « copie ») ; copie à bande
+     propre (etude-u/copies-a-bande-propre.json : sa bande, au commit de base, n'était pas celle de sa source) : écran
+     identique à sa source, lignes d'avant de sa bande telles quelles, puis les lignes nouvelles de sa source, quatre images
+     recapturées ; page retirée inchangée, nommée par la ligne « - Pages retirées » de son LISEZMOI et écartée par pages.py ;
      texte d'avant « → » parti de l'écran et texte d'après présent (paires « a » → « b ») ;
      images-module-1d/LISEZMOI-ECH-<lot>.md avec son en-tête et une ligne par page ;
   2. pages hors plan : aucune page HTML de EC changée ou ajoutée depuis la base hors des pages du plan ; les lignes 1 à 150
@@ -147,6 +150,8 @@ def comptes(dossier, sp=False):
 
 toutes = {x['page']: x for xs in PLAN['lots'].values() for x in xs}
 LOT_DE = {x['page']: k for k, xs in PLAN['lots'].items() for x in xs}
+# copies dont la bande, au commit de base, n'était pas celle de leur source : écran recopié, bande d'avant gardée, images recapturées
+COPIES_BP = {pg for xs in json.load(open(R + 'etude-u/copies-a-bande-propre.json', encoding='utf-8')).values() for pg in xs}
 hors_lot = '--hors-lot' in sys.argv
 lot = None if hors_lot else next((a for a in sys.argv[1:] if re.fullmatch(r'U\d+', a)), None)
 if not hors_lot and lot not in PLAN['lots']:
@@ -182,7 +187,7 @@ for x in pages_lot:
                 continue
             if os.path.getsize(w) < 5000:
                 pb.append('image vide ou tronquée ' + w)
-            if os.path.getmtime(w) < os.path.getmtime(EC + pg) and x['facon'] != 'copie':
+            if os.path.getmtime(w) < os.path.getmtime(EC + pg) and (x['facon'] != 'copie' or pg in COPIES_BP):
                 pb.append('image plus vieille que la page ' + w)
     if x['facon'] == 'copie':
         m = re.search(r'depuis (images-[^ ]+\.html)', x['facon_texte'])
@@ -192,6 +197,22 @@ for x in pages_lot:
             src = m.group(1)
             if ecran(lire(src)) != ecran(txt):
                 pb.append('copie : écran différent de sa source %s ' % src + pg)
+            if pg in COPIES_BP:
+                # copie à bande propre : lignes d'avant de la copie telles quelles, puis les lignes nouvelles de sa source
+                anc_c = items(base(pg) or '') or []
+                src_b = base(src)
+                if src_b is not None:
+                    n_src = len(items(src_b) or [])
+                else:
+                    o_src = origine(src)
+                    n_src = 1 + len(items(base(o_src) or '') or []) if o_src else 0
+                nouv_s = (items(lire(src)) or [])[n_src:]
+                nouv_c = items(txt) or []
+                if nouv_c[:len(anc_c)] != anc_c:
+                    pb.append('copie à bande propre : lignes d’avant de la copie changées ' + pg)
+                elif nouv_c[len(anc_c):] != nouv_s or not nouv_s:
+                    pb.append('copie à bande propre : lignes nouvelles différentes de celles de sa source %s ' % src + pg)
+                continue
             for s in SUF:
                 if os.path.exists(EC + src[:-5] + s) and os.path.exists(EC + pg[:-5] + s) and not filecmp.cmp(EC + src[:-5] + s, EC + pg[:-5] + s, shallow=False):
                     pb.append('image de copie différente ' + pg + s)
@@ -231,7 +252,7 @@ for x in pages_lot:
     if x['facon'] == 'part':
         o = origine(pg)
         if o and os.path.exists(EC + o):
-            if lire(o) != (base(o) or '') and not any(y['page'] == o and y['facon'] in ('cabinet', 'claude') for y in toutes.values()):
+            if lire(o) != (base(o) or '') and not any(y['page'] == o and y['facon'] in ('cabinet', 'claude', 'copie') for y in toutes.values()):
                 pb.append('page d’origine modifiée ' + o)
         elif o:
             pb.append('page d’origine introuvable ' + o)
@@ -274,7 +295,7 @@ for f in sorted(chg):
         if rel not in toutes:
             pb.append('page hors plan changée ou ajoutée : ' + rel)
     elif rel.endswith('.webp'):
-        pg = re.sub(r'-(clair|sombre)-(1280|390)\.webp$', '.html', rel)
+        pg = re.sub(r'-(clair|sombre)-(1280|390|a4)\.webp$', '.html', rel)  # « -clair-a4 » : image d'impression d'une page du plan
         if pg not in toutes:
             pb.append('image hors plan changée ou ajoutée : ' + rel)
     elif rel == 'donnees-fixes-des-images.md':

@@ -1,0 +1,414 @@
+{
+ "sorte": "documents",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "ecran": "14:05 Échéance29/11/2026 Créée parH. Perrin Devis d’origineDEV-RRN-2026-000071 Nature de l’opérationVente en France Lignes Référence Artic",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "ecran": "reconnus Factures et devis Prix de vente Relances Factures FAC-RRN-2026-000188 Facture FAC-RRN-2026-000188 Encaisser la retenue Encaisser",
+   "attendu": "FAC-RRN-2027-000044",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000188",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-lecture-seule.html",
+   "ecran": "2026 Réceptionné M. Kerven 4 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000040 100 % 15 000,00 € 15 000,00 € 750,00 € 15/03/2026 Soldé",
+   "attendu": "DEV-RRN-2027-000050",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000040",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-lecture-seule.html",
+   "ecran": "ceptionné Mme Dubreuil 5 impasse de l’Exemple, 35200 Rennes DEV-RRN-2026-000064 100 % 9 600,00 € 9 120,00 € 480,00 € 10/09/2026 Opposition",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-lecture-seule.html",
+   "ecran": "027 Réceptionné SARL Bati Ouest ZA de l’Exemple, 35170 Bruz DEV-RRN-2026-000058 100 % 14 000,00 € 13 300,00 € 700,00 € 05/11/2026 Réception",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000058",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-lecture-seule.html",
+   "ecran": "— Ouvert M. et Mme Guéguen 2 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000071 100 % 24 800,00 € 23 560,00 € 1 240,00 € 12/11/2026 Récepti",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-receptionnes.html",
+   "ecran": "027 Réceptionné SARL Bati Ouest ZA de l’Exemple, 35170 Bruz DEV-RRN-2026-000058 100 % 14 000,00 € 13 300,00 € 700,00 € 05/11/2026 Réception",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000058",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-receptionnes.html",
+   "ecran": "ion État M. et Mme Guéguen 2 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000071 100 % 24 800,00 € 23 560,00 € 1 240,00 € 12/11/2026 Récepti",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-sans-attestation.html",
+   "ecran": "2026 Réceptionné M. Kerven 4 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000040 100 % 15 000,00 € 15 000,00 € 750,00 € 15/03/2026 Soldé",
+   "attendu": "DEV-RRN-2027-000050",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000040",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-sans-attestation.html",
+   "ecran": "ceptionné Mme Dubreuil 5 impasse de l’Exemple, 35200 Rennes DEV-RRN-2026-000064 100 % 9 600,00 € 9 120,00 € 480,00 € 10/09/2026 Opposition",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-sans-attestation.html",
+   "ecran": "027 Réceptionné SARL Bati Ouest ZA de l’Exemple, 35170 Bruz DEV-RRN-2026-000058 100 % 14 000,00 € 13 300,00 € 700,00 € 05/11/2026 Réception",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000058",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers-sans-attestation.html",
+   "ecran": "— Ouvert M. et Mme Guéguen 2 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000071 100 % 24 800,00 € 23 560,00 € 1 240,00 € 12/11/2026 Récepti",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers.html",
+   "ecran": "2026 Réceptionné M. Kerven 4 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000040 100 % 15 000,00 € 15 000,00 € 750,00 € 15/03/2026 Soldé",
+   "attendu": "DEV-RRN-2027-000050",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000040",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers.html",
+   "ecran": "ceptionné Mme Dubreuil 5 impasse de l’Exemple, 35200 Rennes DEV-RRN-2026-000064 100 % 9 600,00 € 9 120,00 € 480,00 € 10/09/2026 Opposition",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers.html",
+   "ecran": "027 Réceptionné SARL Bati Ouest ZA de l’Exemple, 35170 Bruz DEV-RRN-2026-000058 100 % 14 000,00 € 13 300,00 € 700,00 € 05/11/2026 Réception",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000058",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.3-chantiers.html",
+   "ecran": "— Ouvert M. et Mme Guéguen 2 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000071 100 % 24 800,00 € 23 560,00 € 1 240,00 € 12/11/2026 Récepti",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-consignation.html",
+   "ecran": "resse du chantier ZA de l’Exemple, 35170 Bruz Devis initial DEV-RRN-2026-000058 · accepté le 20/01/2026 Ouvert le 09/02/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000058",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-lecture-seule.html",
+   "ecran": "du chantier 2 rue de l’Exemple, 35000 Rennes Devis initial DEV-RRN-2026-000071 · accepté le 02/03/2026 Ouvert le 16/03/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-noter-une-opposition-apres-l-echeance.html",
+   "ecran": "chantier 5 impasse de l’Exemple, 35200 Rennes Devis initial DEV-RRN-2026-000064 · accepté le 11/02/2026 Ouvert le 23/02/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-noter-une-opposition.html",
+   "ecran": "chantier 5 impasse de l’Exemple, 35200 Rennes Devis initial DEV-RRN-2026-000064 · accepté le 11/02/2026 Ouvert le 23/02/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-retenue-echue.html",
+   "ecran": "du chantier 2 rue de l’Exemple, 35000 Rennes Devis initial DEV-RRN-2026-000071 · accepté le 02/03/2026 Ouvert le 16/03/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000071",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-solde.html",
+   "ecran": "du chantier 4 rue de l’Exemple, 35000 Rennes Devis initial DEV-RRN-2026-000040 · accepté le 07/01/2026 Ouvert le 19/01/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000050",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000040",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-sous-opposition.html",
+   "ecran": "chantier 5 impasse de l’Exemple, 35200 Rennes Devis initial DEV-RRN-2026-000064 · accepté le 11/02/2026 Ouvert le 23/02/2026 Retenue de gar",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "DEV-RRN-2026-000064",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+   "ecran": "Échue Encaisser SARL Bati Ouest Entrepôt, dalle et bardage FAC-RRN-2026-000177 700,00 € 05/11/2027 Étude notariale Prigent, Rennes Échue C",
+   "attendu": "FAC-RRN-2027-000047",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000177",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+   "ecran": "Payeur prévu État M. et Mme Guéguen Extension de la maison FAC-RRN-2026-000188 1 240,00 € 12/11/2027 Client Échue Encaisser SARL Bati Oues",
+   "attendu": "FAC-RRN-2027-000044",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000188",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-encaisser-la-retenue.html",
+   "ecran": "Échue Encaisser SARL Bati Ouest Entrepôt, dalle et bardage FAC-RRN-2026-000177 700,00 € 05/11/2027 Étude notariale Prigent, Rennes Échue C",
+   "attendu": "FAC-RRN-2027-000047",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000177",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-encaisser-la-retenue.html",
+   "ecran": "Payeur prévu État M. et Mme Guéguen Extension de la maison FAC-RRN-2026-000188 1 240,00 € 12/11/2027 Client Échue Encaisser SARL Bati Oues",
+   "attendu": "FAC-RRN-2027-000044",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000188",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-retenues-a-encaisser-echues.html",
+   "ecran": "Échue Encaisser SARL Bati Ouest Entrepôt, dalle et bardage FAC-RRN-2026-000177 700,00 € 05/11/2027 Étude notariale Prigent, Rennes Échue C",
+   "attendu": "FAC-RRN-2027-000047",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000177",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-08/N8.6-retenues-a-encaisser-echues.html",
+   "ecran": "Payeur prévu État M. et Mme Guéguen Extension de la maison FAC-RRN-2026-000188 1 240,00 € 12/11/2027 Client Échue Encaisser SARL Bati Oues",
+   "attendu": "FAC-RRN-2027-000044",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "numero": "FAC-RRN-2026-000188",
+   "genre": "numéro remplacé"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "29/11/2027",
+   "attendu": "05/11/2027",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "date",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 276,91 €",
+   "attendu": "2 087,32 €",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "montant TTC",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : SCI Oberkampf",
+   "attendu": "Shenzhen Accessoires Ltd",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "client",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-05/F5.9-mouvements-grand-livre.html",
+   "ecran": "26/11/2027",
+   "attendu": "26/10/2027",
+   "source": "donnees-fixes-des-images.md l. 154",
+   "numero": "AVF-MTR-2027-000008",
+   "genre": "date",
+   "ou": "tableau 1, ligne 16"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "Émise le : 29/10/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html",
+   "ecran": "17/09/2027",
+   "attendu": "14/09/2027",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "numero": "FAC-RRN-2027-000124",
+   "genre": "date",
+   "ou": "tableau 1, ligne 5"
+  },
+  {
+   "page": "images-module-09/C9.3-tout-rattraper.html",
+   "ecran": "17/09/2027",
+   "attendu": "14/09/2027",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "numero": "FAC-RRN-2027-000124",
+   "genre": "date",
+   "ou": "tableau 1, ligne 5"
+  },
+  {
+   "page": "images-module-09/N9.8-tout-transmettre.html",
+   "ecran": "17/09/2027",
+   "attendu": "14/09/2027",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "numero": "FAC-RRN-2027-000124",
+   "genre": "date",
+   "ou": "tableau 1, ligne 5"
+  }
+ ],
+ "nombre": 48,
+ "couvertes_par_exception": [],
+ "notes": [
+  "343 numéros lus dans des tableaux, titres de fiches ou phrases « <numéro> du <date> » ; 318 au registre"
+ ]
+}

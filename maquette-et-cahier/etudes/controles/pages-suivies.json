@@ -1,14 +1,14 @@
 {
  "commit": "dossier de travail",
  "genere_le": "2026-12-15",
- "nombre_pages": 3594,
- "nombre_suivies": 2732,
- "nombre_ecartees": 862,
+ "nombre_pages": 3620,
+ "nombre_suivies": 2723,
+ "nombre_ecartees": 897,
  "ecartees_par_raison": {
   "pas un écran": 39,
-  "version remplacée": 82,
-  "page à part": 444,
-  "copie identique": 297
+  "version remplacée": 87,
+  "page à part": 470,
+  "copie identique": 301
  },
  "suivies": [
   {
@@ -1884,19 +1884,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-05/E5.1-liste-produits-archives.html",
-   "partie": 5,
-   "ecran": {
-    "titre": "Produits",
-    "repere": "E5.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-05/E5.1-liste-produits-lecture-seule.html",
    "partie": 5,
    "ecran": {
@@ -1923,33 +1910,7 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-05/E5.1-liste-produits-sans-valeur.html",
-   "partie": 5,
-   "ecran": {
-    "titre": "Produits",
-    "repere": "E5.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-05/E5.1-liste-produits-vide.html",
-   "partie": 5,
-   "ecran": {
-    "titre": "Produits",
-    "repere": "E5.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-05/E5.1-liste-produits.html",
    "partie": 5,
    "ecran": {
     "titre": "Produits",
@@ -2106,19 +2067,6 @@
   },
   {
    "page": "images-module-05/E5.4-liste-achats-vide.html",
-   "partie": 5,
-   "ecran": {
-    "titre": "Factures d’achat",
-    "repere": "E5.4",
-    "numero_229": "018",
-    "titre_229": "Factures d’achat · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-05/E5.4-liste-achats.html",
    "partie": 5,
    "ecran": {
     "titre": "Factures d’achat",
@@ -2356,19 +2304,6 @@
    "partie": 5,
    "ecran": {
     "titre": "Avoir fournisseur AVF-MTR-2027-000008",
-    "repere": "E5.7",
-    "numero_229": "019",
-    "titre_229": "Avoirs fournisseur · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-05/E5.7-liste-avoirs-fournisseur.html",
-   "partie": 5,
-   "ecran": {
-    "titre": "Avoirs fournisseur",
     "repere": "E5.7",
     "numero_229": "019",
     "titre_229": "Avoirs fournisseur · établissement MTR",
@@ -3522,72 +3457,7 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-06/E6.6-ma-caisse-especes-a-part.html",
-   "partie": 6,
-   "ecran": {
-    "titre": "Ma caisse",
-    "repere": "E6.6",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "T. Girard · Vendeur · établissement Vincennes · Château"
-  },
-  {
-   "page": "images-module-06/E6.6-releves-aucune-caisse.html",
-   "partie": 6,
-   "ecran": {
-    "titre": "Les caisses",
-    "repere": "E6.6",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-06/E6.6-releves-compter-et-ecart.html",
-   "partie": 6,
-   "ecran": {
-    "titre": "Les caisses",
-    "repere": "E6.6",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-06/E6.6-releves-especes-a-part.html",
-   "partie": 6,
-   "ecran": {
-    "titre": "Les caisses",
-    "repere": "E6.6",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-06/E6.6-releves-journee-cloturee.html",
-   "partie": 6,
-   "ecran": {
-    "titre": "Les caisses",
-    "repere": "E6.6",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-06/E6.6-releves-lecture-seule.html",
    "partie": 6,
    "ecran": {
     "titre": "Les caisses",
@@ -6122,19 +5992,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe"
   },
   {
-   "page": "images-module-08/E8.10-tableau-de-bord-chantiers.html",
-   "partie": 8,
-   "ecran": {
-    "titre": "Tableau de bord",
-    "repere": "E8.10",
-    "numero_229": "001",
-    "titre_229": "Tableau de bord · établissement MTR",
-    "partie_229": 11
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation"
-  },
-  {
    "page": "images-module-08/E8.11-telecharger-chantiers.html",
    "partie": 8,
    "ecran": {
@@ -6266,19 +6123,6 @@
   },
   {
    "page": "images-module-08/E8.4-fiche-facture-chantier.html",
-   "partie": 8,
-   "ecran": {
-    "titre": "Fiche d’une facture",
-    "repere": "E8.4",
-    "numero_229": "007",
-    "titre_229": "Factures · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation"
-  },
-  {
-   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
    "partie": 8,
    "ecran": {
     "titre": "Fiche d’une facture",
@@ -8174,45 +8018,6 @@
    },
    "espace": "Administration de la société",
    "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
-   "partie": 9,
-   "ecran": {
-    "titre": "Facture FAC-MTR-2027-000396",
-    "repere": "E9.3",
-    "numero_229": "007",
-    "titre_229": "Factures · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
-   "partie": 9,
-   "ecran": {
-    "titre": "Facture FAC-MTR-2027-000391",
-    "repere": "E9.3",
-    "numero_229": "007",
-    "titre_229": "Factures · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
-   "partie": 9,
-   "ecran": {
-    "titre": "Facture FAC-MTR-2027-000394",
-    "repere": "E9.3",
-    "numero_229": "007",
-    "titre_229": "Factures · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
    "page": "images-module-09/E9.5-creer-facture-e-reporting.html",
@@ -17107,19 +16912,6 @@
    "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
   },
   {
-   "page": "images-module-19/E19.1-produits-aucun-inventaire.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Produits · aucun inventaire complet",
-    "repere": "E19.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-19/E19.1-produits-lecture-seule.html",
    "partie": 19,
    "ecran": {
@@ -17137,32 +16929,6 @@
    "partie": 19,
    "ecran": {
     "titre": "Produits · menu des gestes",
-    "repere": "E19.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/E19.1-produits-sans-valeur.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Produits · compte sans la valeur",
-    "repere": "E19.1",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/E19.1-produits.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Produits · catégorie et inventaire",
     "repere": "E19.1",
     "numero_229": "015",
     "titre_229": "Produits · établissement MTR",
@@ -17352,32 +17118,6 @@
    },
    "espace": "Espace du cabinet",
    "compte": "Inès B. · Membre du cabinet"
-  },
-  {
-   "page": "images-module-19/E19.2-fiche-produit-mouvements.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Fiche produit · mouvements",
-    "repere": "E19.2",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/E19.2-fiche-produit-sans-valeur.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Fiche produit · mouvements sans valeur",
-    "repere": "E19.2",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
   },
   {
    "page": "images-module-19/E19.3-modification-produit-unite-changee.html",
@@ -18043,19 +17783,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-19/N19.4-transfert-sortie.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Fiche de transfert · sortie",
-    "repere": "N19.4",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-19/N19.5-feuille-de-comptage-avec-livre.html",
    "partie": 19,
    "ecran": {
@@ -18243,58 +17970,6 @@
    "ecran": {
     "titre": "Étiquettes de prix · planche de 21",
     "repere": "N19.8",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/N19.9-entree-transfert-produit-inconnu.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Entrée de transfert · produit inconnu ici",
-    "repere": "N19.9",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/N19.9-entree-transfert-territoire-non-coche.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Entrée de transfert · territoire non confirmé",
-    "repere": "N19.9",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/N19.9-entree-transfert-validee.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Entrée de transfert · validée",
-    "repere": "N19.9",
-    "numero_229": "015",
-    "titre_229": "Produits · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-19/N19.9-entree-transfert.html",
-   "partie": 19,
-   "ecran": {
-    "titre": "Entrée de transfert · brouillon",
-    "repere": "N19.9",
     "numero_229": "015",
     "titre_229": "Produits · établissement MTR",
     "partie_229": 5
@@ -18940,6 +18615,45 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
+   "page": "images-module-1d/images-module-05-E5.1-liste-produits-archives.html",
+   "partie": 5,
+   "ecran": {
+    "titre": "Produits",
+    "repere": "E5.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html",
+   "partie": 5,
+   "ecran": {
+    "titre": "Produits",
+    "repere": "E5.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.1-liste-produits.html",
+   "partie": 5,
+   "ecran": {
+    "titre": "Produits",
+    "repere": "E5.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
    "page": "images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock.html",
    "partie": 5,
    "ecran": {
@@ -18990,6 +18704,32 @@
    },
    "espace": "Administration de la société",
    "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+   "partie": 5,
+   "ecran": {
+    "titre": "Factures d’achat",
+    "repere": "E5.4",
+    "numero_229": "018",
+    "titre_229": "Factures d’achat · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+   "partie": 5,
+   "ecran": {
+    "titre": "Avoirs fournisseur",
+    "repere": "E5.7",
+    "numero_229": "019",
+    "titre_229": "Avoirs fournisseur · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
    "page": "images-module-1d/images-module-06-E6.10-avoir-d-acompte.html",
@@ -19103,6 +18843,71 @@
     "repere": "E6.4",
     "numero_229": "008",
     "titre_229": "Avoirs · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html",
+   "partie": 6,
+   "ecran": {
+    "titre": "Ma caisse",
+    "repere": "E6.6",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "T. Girard · Vendeur · établissement Vincennes · Château"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html",
+   "partie": 6,
+   "ecran": {
+    "titre": "Les caisses",
+    "repere": "E6.6",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+   "partie": 6,
+   "ecran": {
+    "titre": "Les caisses",
+    "repere": "E6.6",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-especes-a-part.html",
+   "partie": 6,
+   "ecran": {
+    "titre": "Les caisses",
+    "repere": "E6.6",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-lecture-seule.html",
+   "partie": 6,
+   "ecran": {
+    "titre": "Les caisses",
+    "repere": "E6.6",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
     "partie_229": 6
    },
    "espace": "Établissement",
@@ -19538,6 +19343,19 @@
    "compte": "H. Perrin · Responsable de l’établissement Lyon · Presqu’île"
   },
   {
+   "page": "images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html",
+   "partie": 8,
+   "ecran": {
+    "titre": "Tableau de bord",
+    "repere": "E8.10",
+    "numero_229": "001",
+    "titre_229": "Tableau de bord · établissement MTR",
+    "partie_229": 11
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation"
+  },
+  {
    "page": "images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html",
    "partie": 8,
    "ecran": {
@@ -19640,6 +19458,19 @@
    },
    "espace": "Établissement",
    "compte": "H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html",
+   "partie": 8,
+   "ecran": {
+    "titre": "Fiche d’une facture",
+    "repere": "E8.4",
+    "numero_229": "007",
+    "titre_229": "Factures · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Rennes · Rénovation"
   },
   {
    "page": "images-module-1d/images-module-08-E8.4-fiche-facture-sejour-signale.html",
@@ -19971,6 +19802,45 @@
    "partie": 9,
    "ecran": {
     "titre": "Facture FAC-MTR-2027-000393",
+    "repere": "E9.3",
+    "numero_229": "007",
+    "titre_229": "Factures · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.3-fiche-facture-non-transmise-incident.html",
+   "partie": 9,
+   "ecran": {
+    "titre": "Facture FAC-MTR-2027-000396",
+    "repere": "E9.3",
+    "numero_229": "007",
+    "titre_229": "Factures · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "partie": 9,
+   "ecran": {
+    "titre": "Facture FAC-MTR-2027-000391",
+    "repere": "E9.3",
+    "numero_229": "007",
+    "titre_229": "Factures · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "partie": 9,
+   "ecran": {
+    "titre": "Facture FAC-MTR-2027-000394",
     "repere": "E9.3",
     "numero_229": "007",
     "titre_229": "Factures · établissement MTR",
@@ -21436,32 +21306,6 @@
    "compte": "N. Lebrun · Propriétaire · SAS Lebrun Mobile"
   },
   {
-   "page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html",
-   "partie": 13,
-   "ecran": {
-    "titre": "Accueil du cabinet · pas encore actif",
-    "repere": "R13.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Claire D. · Propriétaire du cabinet"
-  },
-  {
-   "page": "images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html",
-   "partie": 13,
-   "ecran": {
-    "titre": "Accueil du cabinet · aucun dossier",
-    "repere": "R13.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Claire D. · Propriétaire du cabinet"
-  },
-  {
    "page": "images-module-1d/images-module-14-E14.1-charges-expert-comptable.html",
    "partie": 14,
    "ecran": {
@@ -22151,6 +21995,45 @@
    "compte": "J. Morel · Propriétaire · SAS Atelier Morel"
   },
   {
+   "page": "images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html",
+   "partie": 19,
+   "ecran": {
+    "titre": "Produits · aucun inventaire complet",
+    "repere": "E19.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.1-produits-sans-valeur.html",
+   "partie": 19,
+   "ecran": {
+    "titre": "Produits · compte sans la valeur",
+    "repere": "E19.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.1-produits.html",
+   "partie": 19,
+   "ecran": {
+    "titre": "Produits · catégorie et inventaire",
+    "repere": "E19.1",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
    "page": "images-module-1d/images-module-19-E19.10-carte-cedee.html",
    "partie": 19,
    "ecran": {
@@ -22201,6 +22084,32 @@
    },
    "espace": "Expert-comptable déclaré",
    "compte": "Jean P. · Expert-comptable · Cabinet Voisin"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html",
+   "partie": 19,
+   "ecran": {
+    "titre": "Fiche produit · mouvements",
+    "repere": "E19.2",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html",
+   "partie": 19,
+   "ecran": {
+    "titre": "Fiche produit · mouvements sans valeur",
+    "repere": "E19.2",
+    "numero_229": "015",
+    "titre_229": "Produits · établissement MTR",
+    "partie_229": 5
+   },
+   "espace": "Établissement",
+   "compte": "R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux"
   },
   {
    "page": "images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html",
@@ -23074,6 +22983,32 @@
    "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
   },
   {
+   "page": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html",
+   "partie": 23,
+   "ecran": {
+    "titre": "E-mail : envoi d’une facture avec « Payer en ligne »",
+    "repere": "E23.2",
+    "numero_229": "007",
+    "titre_229": "Factures · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.2-modele-relance-payer-en-ligne.html",
+   "partie": 23,
+   "ecran": {
+    "titre": "E-mail : relance avec « Payer en ligne »",
+    "repere": "E23.2",
+    "numero_229": "027",
+    "titre_229": "Relances · établissement MTR",
+    "partie_229": 7
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
    "page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html",
    "partie": 23,
    "ecran": {
@@ -23399,6 +23334,19 @@
    "compte": "C. Lemoine · Administrateur d’une sélection"
   },
   {
+   "page": "images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html",
+   "partie": 24,
+   "ecran": {
+    "titre": "Premières étapes : « Rien n’est facturé avant la validation »",
+    "repere": "E24.8",
+    "numero_229": "075",
+    "titre_229": "Bonjour J. Morel",
+    "partie_229": 11
+   },
+   "espace": "Administration de la société",
+   "compte": "É. Garnier · Propriétaire · SAS Brasserie du Quai"
+  },
+  {
    "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
    "partie": 25,
    "ecran": {
@@ -23633,6 +23581,19 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
+   "page": "images-module-1d/images-module-26-E26.5-liste-fournisseurs-telephone.html",
+   "partie": 26,
+   "ecran": {
+    "titre": "« Fournisseurs » sur téléphone, en cartes",
+    "repere": "E26.5",
+    "numero_229": "017",
+    "titre_229": "Fournisseurs · établissement MTR",
+    "partie_229": 4
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
    "page": "images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
    "partie": 26,
    "ecran": {
@@ -23659,6 +23620,19 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
+   "page": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html",
+   "partie": 26,
+   "ecran": {
+    "titre": "« Les caisses » sur téléphone, en cartes",
+    "repere": "E26.5",
+    "numero_229": "010",
+    "titre_229": "Les caisses · établissement MTR",
+    "partie_229": 6
+   },
+   "espace": "Établissement",
+   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+  },
+  {
    "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
    "partie": 26,
    "ecran": {
@@ -23670,6 +23644,19 @@
    },
    "espace": "Administration de la société",
    "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
+  },
+  {
+   "page": "images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html",
+   "partie": 2,
+   "ecran": {
+    "titre": "Inscription · anti-robot en cours",
+    "repere": "A3",
+    "numero_229": null,
+    "titre_229": null,
+    "partie_229": null
+   },
+   "espace": "soc",
+   "compte": ""
   },
   {
    "page": "images-module-1d/images-module-2b-D6-2fa-plus-de-code-cabinet.html",
@@ -26984,7 +26971,7 @@
     "partie_229": 14
    },
    "espace": "Espace du cabinet",
-   "compte": "Claire D. · Expert-comptable associée"
+   "compte": "Claire D. · Propriétaire du cabinet"
   },
   {
    "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
@@ -26997,7 +26984,7 @@
     "partie_229": 14
    },
    "espace": "Espace du cabinet",
-   "compte": "Claire D. · Expert-comptable associée"
+   "compte": "Claire D. · Propriétaire du cabinet"
   },
   {
    "page": "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
@@ -27010,7 +26997,7 @@
     "partie_229": 14
    },
    "espace": "Espace du cabinet",
-   "compte": "Claire D. · Expert-comptable associée"
+   "compte": "Claire D. · Propriétaire du cabinet"
   },
   {
    "page": "images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
@@ -29015,32 +29002,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
-   "partie": 23,
-   "ecran": {
-    "titre": "E-mail : envoi d’une facture avec « Payer en ligne »",
-    "repere": "E23.2",
-    "numero_229": "007",
-    "titre_229": "Factures · établissement MTR",
-    "partie_229": 6
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
-   "partie": 23,
-   "ecran": {
-    "titre": "E-mail : relance avec « Payer en ligne »",
-    "repere": "E23.2",
-    "numero_229": "027",
-    "titre_229": "Relances · établissement MTR",
-    "partie_229": 7
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
    "partie": 23,
    "ecran": {
@@ -29728,19 +29689,6 @@
    },
    "espace": "Espace du cabinet",
    "compte": "Inès B. · Membre du cabinet"
-  },
-  {
-   "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
-   "partie": 24,
-   "ecran": {
-    "titre": "Premières étapes : « Rien n’est facturé avant la validation »",
-    "repere": "E24.8",
-    "numero_229": "075",
-    "titre_229": "Bonjour J. Morel",
-    "partie_229": 11
-   },
-   "espace": "Administration de la société",
-   "compte": "É. Garnier · Propriétaire · SAS Brasserie du Quai"
   },
   {
    "page": "images-module-24/E24.9-conditions-changent-prix.html",
@@ -33305,19 +33253,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-26/E26.5-liste-fournisseurs-telephone.html",
-   "partie": 26,
-   "ecran": {
-    "titre": "« Fournisseurs » sur téléphone, en cartes",
-    "repere": "E26.5",
-    "numero_229": "017",
-    "titre_229": "Fournisseurs · établissement MTR",
-    "partie_229": 4
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
    "page": "images-module-26/E26.5-liste-inventaire-telephone.html",
    "partie": 26,
    "ecran": {
@@ -33365,19 +33300,6 @@
     "numero_229": "015",
     "titre_229": "Produits · établissement MTR",
     "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-26/E26.5-liste-releves-telephone.html",
-   "partie": 26,
-   "ecran": {
-    "titre": "« Les caisses » sur téléphone, en cartes",
-    "repere": "E26.5",
-    "numero_229": "010",
-    "titre_229": "Les caisses · établissement MTR",
-    "partie_229": 6
    },
    "espace": "Établissement",
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
@@ -34046,32 +33968,6 @@
    "compte": "Claire D. · Propriétaire du cabinet"
   },
   {
-   "page": "images-module-26b/F14.11a-R17.1-tva-preparee.html",
-   "partie": 26,
-   "ecran": {
-    "titre": "TVA · préparée",
-    "repere": "F14.11a",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Paul R. · Membre du cabinet"
-  },
-  {
-   "page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html",
-   "partie": 26,
-   "ecran": {
-    "titre": "Échéancier · chef de mission",
-    "repere": "F26.22",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Paul R. · Membre du cabinet"
-  },
-  {
    "page": "images-module-2b/A2-diffusion-partielle-v2.html",
    "partie": 2,
    "ecran": {
@@ -34089,19 +33985,6 @@
    "partie": 2,
    "ecran": {
     "titre": "Inscription · anti-robot refusé",
-    "repere": "A3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-2b/A3-inscription-anti-robot-en-cours.html",
-   "partie": 2,
-   "ecran": {
-    "titre": "Inscription · anti-robot en cours",
     "repere": "A3",
     "numero_229": null,
     "titre_229": null,
@@ -35534,7 +35417,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
-    "empreinte_ecran": "b9db59e5886c",
+    "empreinte_ecran": "5821e2b8a0d3",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html"
@@ -35544,7 +35427,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
-    "empreinte_ecran": "642cb0940b7d",
+    "empreinte_ecran": "bb4575ee7ca4",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html"
@@ -35554,7 +35437,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html",
-    "empreinte_ecran": "3304ae852a75",
+    "empreinte_ecran": "8728f4b3a453",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html"
@@ -35664,7 +35547,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
-    "empreinte_ecran": "71ed0de75a52",
+    "empreinte_ecran": "a43e1b8a6c7d",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html"
@@ -36114,7 +35997,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html",
-    "empreinte_ecran": "bc10b2fe6e76",
+    "empreinte_ecran": "fba3198da344",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html"
@@ -36224,7 +36107,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.1-facture-recue-loyer.html",
-    "empreinte_ecran": "b119435c5a9d",
+    "empreinte_ecran": "c864afab16bc",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.1-facture-recue-loyer.html"
@@ -36234,7 +36117,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.10-facture-recue-cadeaux.html",
-    "empreinte_ecran": "550d51f7140e",
+    "empreinte_ecran": "a0dbe4875dfe",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.10-facture-recue-cadeaux.html"
@@ -36244,7 +36127,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html",
-    "empreinte_ecran": "9fe083c6d8a5",
+    "empreinte_ecran": "73f6a138a24b",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html"
@@ -36254,7 +36137,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.2-facture-recue-electricite.html",
-    "empreinte_ecran": "1d79348b9f94",
+    "empreinte_ecran": "72cd27e0faaf",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.2-facture-recue-electricite.html"
@@ -36264,7 +36147,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.3-facture-recue-telephone.html",
-    "empreinte_ecran": "0efbf667f79e",
+    "empreinte_ecran": "483f6b0c493e",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.3-facture-recue-telephone.html"
@@ -36274,7 +36157,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.4-facture-recue-honoraires.html",
-    "empreinte_ecran": "cdba501aa502",
+    "empreinte_ecran": "a735633af4e6",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.4-facture-recue-honoraires.html"
@@ -36284,7 +36167,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.5-facture-recue-gazole.html",
-    "empreinte_ecran": "04478726a261",
+    "empreinte_ecran": "a4ce8796b5d6",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.5-facture-recue-gazole.html"
@@ -36294,7 +36177,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.6-facture-recue-hotel.html",
-    "empreinte_ecran": "31f2e37a9d4a",
+    "empreinte_ecran": "410ae65e88e8",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.6-facture-recue-hotel.html"
@@ -36304,7 +36187,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html",
-    "empreinte_ecran": "d6f790a97446",
+    "empreinte_ecran": "548f4be92e79",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html"
@@ -36314,7 +36197,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.7-facture-recue-fournitures.html",
-    "empreinte_ecran": "d518f847b9aa",
+    "empreinte_ecran": "941f7638e136",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.7-facture-recue-fournitures.html"
@@ -36324,7 +36207,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.7-refuser-doublon.html",
-    "empreinte_ecran": "836296f83706",
+    "empreinte_ecran": "5291d4e746f4",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.7-refuser-doublon.html"
@@ -36334,7 +36217,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.8-facture-recue-sous-traitance.html",
-    "empreinte_ecran": "7081a035b772",
+    "empreinte_ecran": "728a577ae227",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.8-facture-recue-sous-traitance.html"
@@ -36354,7 +36237,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-09-exemples/X9.9-facture-recue-transport.html",
-    "empreinte_ecran": "cd1911ba02b2",
+    "empreinte_ecran": "d816eb7a577a",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-09-exemples/X9.9-facture-recue-transport.html"
@@ -36394,7 +36277,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
-    "empreinte_ecran": "71ed0de75a52",
+    "empreinte_ecran": "a43e1b8a6c7d",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html"
@@ -36560,6 +36443,16 @@
    "se_controle_par": "images-module-13/N13.3-retirer-un-membre.html"
   },
   {
+   "page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html",
+   "raison": "copie identique",
+   "preuve": {
+    "source": "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+    "empreinte_ecran": "d17d9b1d8809",
+    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
+   },
+   "se_controle_par": "images-module-13/R13.1-accueil-cabinet-non-actif.html"
+  },
+  {
    "page": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
    "raison": "copie identique",
    "preuve": {
@@ -36568,6 +36461,16 @@
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-13/R13.1-accueil-proprietaire.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html",
+   "raison": "copie identique",
+   "preuve": {
+    "source": "images-module-13/R13.1-accueil-sans-dossier.html",
+    "empreinte_ecran": "ab3a7988cd95",
+    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
+   },
+   "se_controle_par": "images-module-13/R13.1-accueil-sans-dossier.html"
   },
   {
    "page": "images-module-1d/images-module-13-R13.3-dossier-equipe-proposee.html",
@@ -37124,7 +37027,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-18/N18.1-expert-comptable-deposer-les-pieces-de-paie.html",
-    "empreinte_ecran": "49b955ef8682",
+    "empreinte_ecran": "d7a003407f69",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-18/N18.1-expert-comptable-deposer-les-pieces-de-paie.html"
@@ -37224,7 +37127,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
-    "empreinte_ecran": "1966cbe46e10",
+    "empreinte_ecran": "2c12dd821c3e",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html"
@@ -37234,7 +37137,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
-    "empreinte_ecran": "7f66c07c53ba",
+    "empreinte_ecran": "e467fc817074",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
@@ -37244,7 +37147,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/F19.1-ceder-etablissement-champs.html",
-    "empreinte_ecran": "ba1c682d35e8",
+    "empreinte_ecran": "fa2102d760cd",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/F19.1-ceder-etablissement-champs.html"
@@ -37264,7 +37167,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
-    "empreinte_ecran": "e1143292aa89",
+    "empreinte_ecran": "0d5ad9578b57",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
@@ -37274,7 +37177,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
-    "empreinte_ecran": "f4050ba932d8",
+    "empreinte_ecran": "343c135a774f",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html"
@@ -37284,7 +37187,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession.html",
-    "empreinte_ecran": "961bcf817a95",
+    "empreinte_ecran": "e0b9561080c4",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession.html"
@@ -37294,7 +37197,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-20/F20.5-N9.4-facture-recue-a-traiter-document-lu.html",
-    "empreinte_ecran": "f500d1639e16",
+    "empreinte_ecran": "2a89fdb8649f",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-20/F20.5-N9.4-facture-recue-a-traiter-document-lu.html"
@@ -37324,7 +37227,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
-    "empreinte_ecran": "1f16fd05f4e2",
+    "empreinte_ecran": "1078eb02eb74",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html"
@@ -37944,7 +37847,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html",
-    "empreinte_ecran": "bc10b2fe6e76",
+    "empreinte_ecran": "fba3198da344",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html"
@@ -37988,6 +37891,16 @@
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R17.1-tva-preparee.html",
+   "raison": "copie identique",
+   "preuve": {
+    "source": "images-module-17/R17.1-tva-preparee.html",
+    "empreinte_ecran": "2f3c234396c8",
+    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
+   },
+   "se_controle_par": "images-module-17/R17.1-tva-preparee.html"
   },
   {
    "page": "images-module-26b/F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html",
@@ -38144,7 +38057,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-13/R13.3-dossiers-proprietaire.html",
-    "empreinte_ecran": "128240aceee1",
+    "empreinte_ecran": "aee6d431675e",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-13/R13.3-dossiers-proprietaire.html"
@@ -38250,6 +38163,16 @@
    "se_controle_par": "images-module-17/R17.1-tva-lien-termine.html"
   },
   {
+   "page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html",
+   "raison": "copie identique",
+   "preuve": {
+    "source": "images-module-17/R17.5-echeancier-chef-de-mission.html",
+    "empreinte_ecran": "83c35e342568",
+    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
+   },
+   "se_controle_par": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+  },
+  {
    "page": "images-module-26b/F26.22-R18.4-juridique-portefeuille-signataire.html",
    "raison": "copie identique",
    "preuve": {
@@ -38304,7 +38227,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html",
-    "empreinte_ecran": "bc10b2fe6e76",
+    "empreinte_ecran": "fba3198da344",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html"
@@ -38354,7 +38277,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC3-courrier-attente.html",
-    "empreinte_ecran": "9db64fd1e989",
+    "empreinte_ecran": "934bf90d5e73",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC3-courrier-attente.html"
@@ -38364,7 +38287,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC3-courrier-epuise.html",
-    "empreinte_ecran": "a4134f5770a4",
+    "empreinte_ecran": "620e5cc4536c",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC3-courrier-epuise.html"
@@ -38374,7 +38297,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC4-declarer.html",
-    "empreinte_ecran": "93ffe00d2763",
+    "empreinte_ecran": "a1eb8e919b88",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC4-declarer.html"
@@ -38384,7 +38307,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC4-ordre-a-declarer.html",
-    "empreinte_ecran": "c971d605ff03",
+    "empreinte_ecran": "4a7de1d5bd5b",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC4-ordre-a-declarer.html"
@@ -38394,7 +38317,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC4-ordre-a-reverifier.html",
-    "empreinte_ecran": "0b968b3c6eae",
+    "empreinte_ecran": "9ea78b5d3f63",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC4-ordre-a-reverifier.html"
@@ -38434,7 +38357,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC5-code-en-attente.html",
-    "empreinte_ecran": "3bc243b559fb",
+    "empreinte_ecran": "d173b96b657c",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC5-code-en-attente.html"
@@ -38464,7 +38387,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC6-cabinet-suspendu.html",
-    "empreinte_ecran": "892a8cb04f03",
+    "empreinte_ecran": "5e64eea9c8d9",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC6-cabinet-suspendu.html"
@@ -38474,7 +38397,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html",
-    "empreinte_ecran": "bc10b2fe6e76",
+    "empreinte_ecran": "fba3198da344",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html"
@@ -38819,6 +38742,39 @@
    "se_controle_par": "images-module-1d/images-module-04-E4.7-fournisseurs-colonne-siren-et-pays.html"
   },
   {
+   "page": "images-module-05/E5.1-liste-produits-archives.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-05-E5.1-liste-produits-archives.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-05-E5.1-liste-produits-archives.html"
+  },
+  {
+   "page": "images-module-05/E5.1-liste-produits-sans-valeur.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html"
+  },
+  {
+   "page": "images-module-05/E5.1-liste-produits.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-05-E5.1-liste-produits.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-05-E5.1-liste-produits.html"
+  },
+  {
    "page": "images-module-05/E5.12-telecharger-etat-du-stock.html",
    "raison": "page à part",
    "preuve": {
@@ -38861,6 +38817,28 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html"
+  },
+  {
+   "page": "images-module-05/E5.4-liste-achats.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-05-E5.4-liste-achats.html"
+  },
+  {
+   "page": "images-module-05/E5.7-liste-avoirs-fournisseur.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
   },
   {
    "page": "images-module-06/E6.10-avoir-d-acompte.html",
@@ -38960,6 +38938,61 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-06-E6.4-avoirs-nature.html"
+  },
+  {
+   "page": "images-module-06/E6.6-ma-caisse-especes-a-part.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-aucune-caisse.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-compter-et-ecart.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-especes-a-part.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-06-E6.6-releves-especes-a-part.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-06-E6.6-releves-especes-a-part.html"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-lecture-seule.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-06-E6.6-releves-lecture-seule.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-06-E6.6-releves-lecture-seule.html"
   },
   {
    "page": "images-module-06/E6.7-clotures-onglets-et-archives.html",
@@ -39325,6 +39358,17 @@
    "se_controle_par": "images-module-1d/images-module-08-E8.1-caisse-restauration-tables.html"
   },
   {
+   "page": "images-module-08/E8.10-tableau-de-bord-chantiers.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html"
+  },
+  {
    "page": "images-module-08/E8.10-tableau-de-bord-hebergement.html",
    "raison": "page à part",
    "preuve": {
@@ -39411,6 +39455,17 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-08-E8.3-facture-sejour.html"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html"
   },
   {
    "page": "images-module-08/E8.4-fiche-facture-sejour-signale.html",
@@ -39697,6 +39752,39 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-09-E9.3-fiche-facture-deposee.html"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-09-E9.3-fiche-facture-non-transmise-incident.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-09-E9.3-fiche-facture-non-transmise-incident.html"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-erreur-de-routage.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-erreur-de-routage.html"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html"
   },
   {
    "page": "images-module-09/E9.3-liste-des-factures-transmission.html",
@@ -41415,6 +41503,39 @@
    "se_controle_par": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html"
   },
   {
+   "page": "images-module-19/E19.1-produits-aucun-inventaire.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html"
+  },
+  {
+   "page": "images-module-19/E19.1-produits-sans-valeur.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-19-E19.1-produits-sans-valeur.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-19-E19.1-produits-sans-valeur.html"
+  },
+  {
+   "page": "images-module-19/E19.1-produits.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-19-E19.1-produits.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-19-E19.1-produits.html"
+  },
+  {
    "page": "images-module-19/E19.10-carte-cedee.html",
    "raison": "page à part",
    "preuve": {
@@ -41457,6 +41578,28 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-19-E19.13-etat-du-stock-expert-comptable.html"
+  },
+  {
+   "page": "images-module-19/E19.2-fiche-produit-mouvements.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html"
+  },
+  {
+   "page": "images-module-19/E19.2-fiche-produit-sans-valeur.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html"
   },
   {
    "page": "images-module-19/E19.5-a-faire-comptable-don.html",
@@ -42196,6 +42339,28 @@
    "se_controle_par": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html"
   },
   {
+   "page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-23-E23.2-modele-relance-payer-en-ligne.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-23-E23.2-modele-relance-payer-en-ligne.html"
+  },
+  {
    "page": "images-module-23/E23.6-menu-etablissement-paiement-en-ligne.html",
    "raison": "page à part",
    "preuve": {
@@ -42471,6 +42636,17 @@
    "se_controle_par": "images-module-1d/images-module-24-E24.7-a-attribuer-sans-le-bouton.html"
   },
   {
+   "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html"
+  },
+  {
    "page": "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html",
    "raison": "page à part",
    "preuve": {
@@ -42669,6 +42845,17 @@
    "se_controle_par": "images-module-1d/images-module-26-E26.5-liste-devis-telephone.html"
   },
   {
+   "page": "images-module-26/E26.5-liste-fournisseurs-telephone.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-26-E26.5-liste-fournisseurs-telephone.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-26-E26.5-liste-fournisseurs-telephone.html"
+  },
+  {
    "page": "images-module-26/E26.5-liste-police-telephone.html",
    "raison": "page à part",
    "preuve": {
@@ -42689,6 +42876,17 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-26-E26.5-liste-registre-telephone.html"
+  },
+  {
+   "page": "images-module-26/E26.5-liste-releves-telephone.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html",
+    "ecran_identique": false,
+    "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
+   },
+   "se_controle_par": "images-module-1d/images-module-26-E26.5-liste-releves-telephone.html"
   },
   {
    "page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html",
@@ -42733,6 +42931,17 @@
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html"
+  },
+  {
+   "page": "images-module-2b/A3-inscription-anti-robot-en-cours.html",
+   "raison": "page à part",
+   "preuve": {
+    "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
+    "page_a_part": "images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html",
+    "ecran_identique": false,
+    "pourquoi": "image acceptée des modules 1 et 2 (images-module-2b)"
+   },
+   "se_controle_par": "images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html"
   },
   {
    "page": "images-module-2b/D6-2fa-plus-de-code-cabinet.html",
@@ -44356,6 +44565,86 @@
     "remplacee_par": "images-remises-p1-p2/C5-refus-activites-administrateur.html"
    },
    "se_controle_par": "images-remises-p1-p2/C5-refus-activites-administrateur.html"
+  },
+  {
+   "page": "images-module-19/N19.4-transfert-sortie.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-19/LISEZMOI.md",
+      "ligne": 64,
+      "texte": "- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : `N19.4-transfert-sortie.html`, `N19.9-entree-transfert-produit-inconnu.html`, `N19.9-entree-transfert-territoire-non-coche.html`, `N19.9-entree-transfert-validee.html`, `N19.9-entree-transfert.html` : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-19/N19.9-entree-transfert-produit-inconnu.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-19/LISEZMOI.md",
+      "ligne": 64,
+      "texte": "- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : `N19.4-transfert-sortie.html`, `N19.9-entree-transfert-produit-inconnu.html`, `N19.9-entree-transfert-territoire-non-coche.html`, `N19.9-entree-transfert-validee.html`, `N19.9-entree-transfert.html` : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-19/N19.9-entree-transfert-territoire-non-coche.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-19/LISEZMOI.md",
+      "ligne": 64,
+      "texte": "- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : `N19.4-transfert-sortie.html`, `N19.9-entree-transfert-produit-inconnu.html`, `N19.9-entree-transfert-territoire-non-coche.html`, `N19.9-entree-transfert-validee.html`, `N19.9-entree-transfert.html` : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-19/N19.9-entree-transfert-validee.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-19/LISEZMOI.md",
+      "ligne": 64,
+      "texte": "- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : `N19.4-transfert-sortie.html`, `N19.9-entree-transfert-produit-inconnu.html`, `N19.9-entree-transfert-territoire-non-coche.html`, `N19.9-entree-transfert-validee.html`, `N19.9-entree-transfert.html` : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-19/N19.9-entree-transfert.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-19/LISEZMOI.md",
+      "ligne": 64,
+      "texte": "- Pages retirées (achats-et-stock.md l. 119, Q19.2 bis) : `N19.4-transfert-sortie.html`, `N19.9-entree-transfert-produit-inconnu.html`, `N19.9-entree-transfert-territoire-non-coche.html`, `N19.9-entree-transfert-validee.html`, `N19.9-entree-transfert.html` : PILIQI ne fait aucun transfert de marchandises entre établissements ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
   },
   {
    "page": "images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html",
@@ -46061,11 +46350,23 @@
    ]
   },
   {
+   "source": "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+   "copies": [
+    "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+   ]
+  },
+  {
    "source": "images-module-13/R13.1-accueil-proprietaire.html",
    "copies": [
     "images-module-26b/F26.22-R13.1-accueil-proprietaire.html",
     "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
     "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+   ]
+  },
+  {
+   "source": "images-module-13/R13.1-accueil-sans-dossier.html",
+   "copies": [
+    "images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html"
    ]
   },
   {
@@ -46466,6 +46767,18 @@
    "source": "images-module-17/R17.1-tva-lien-termine.html",
    "copies": [
     "images-module-26b/F26.22-R17.1-tva-lien-termine.html"
+   ]
+  },
+  {
+   "source": "images-module-17/R17.1-tva-preparee.html",
+   "copies": [
+    "images-module-26b/F14.11a-R17.1-tva-preparee.html"
+   ]
+  },
+  {
+   "source": "images-module-17/R17.5-echeancier-chef-de-mission.html",
+   "copies": [
+    "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
    ]
   },
   {

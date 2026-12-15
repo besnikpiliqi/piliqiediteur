@@ -271,6 +271,7 @@ page = (modele.replace('<title>Menus des comptes</title>', '<title>%s</title>' %
         .replace('%%SECTIONS%%', ''.join(sections))
         .replace('%%IDS%%', json.dumps(ids, ensure_ascii=False).replace('<', '\\u003c'))
         .replace('%%QIDS%%', json.dumps([q for q, _, _ in QUESTIONS]).replace('<', '\\u003c')))
+page = page.replace('Chaque menu ne montre plus que ce que le compte peut ouvrir, d’après les règles. ', '')
 k = page.index('</header>')
 page = page[:k] + '<p class="chapo">' + chapo + '</p>' + page[k:]
 if '%%' in page:

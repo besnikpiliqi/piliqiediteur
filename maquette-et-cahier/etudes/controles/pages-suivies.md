@@ -2,9 +2,9 @@
 
 Écrit par `pages.py` (commit `dossier de travail`, 2026-12-15). Une page suivie est une page que le code suivra : tous les contrôles portent sur elles, et sur elles seules ; une page écartée se contrôle par la page qui la remplace, par sa page à part ou par sa source.
 
-- Pages lues : 3594 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
-- Pages suivies : **2732**.
-- Pages écartées : **862** : copie identique 297 ; page à part 444 ; pas un écran 39 ; version remplacée 82.
+- Pages lues : 3620 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
+- Pages suivies : **2723**.
+- Pages écartées : **897** : copie identique 301 ; page à part 470 ; pas un écran 39 ; version remplacée 87.
 
 ## Règles de l’écart
 
@@ -29,26 +29,26 @@
 | 10 | 103 |
 | 11 | 119 |
 | 12 | 79 |
-| 13 | 68 |
+| 13 | 66 |
 | 14 | 56 |
 | 15 | 68 |
 | 16 | 70 |
 | 17 | 129 |
 | 18 | 96 |
-| 19 | 103 |
+| 19 | 98 |
 | 20 | 119 |
 | 21 | 92 |
 | 22 | 86 |
 | 23 | 70 |
 | 24 | 90 |
 | 25 | 208 |
-| 26 | 79 |
+| 26 | 77 |
 
 ## Pages écartées
 
-### Copie identique (297)
+### Copie identique (301)
 
-Groupes (source, puis ses copies) : 245 groupes.
+Groupes (source, puis ses copies) : 249 groupes.
 
 - `images-module-03/F3.8-la-societe-regime-hors-territoire-de-la-tva.html` : `images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html`
 - `images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html` : `images-module-1d/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`, `images-module-1c/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`
@@ -99,7 +99,9 @@ Groupes (source, puis ses copies) : 245 groupes.
 - `images-module-13/N13.2-equipe-du-dossier.html` : `images-module-26b/F26.22-N13.2-equipe-du-dossier.html`
 - `images-module-13/N13.2-geste-refuse-par-le-role.html` : `images-module-1d/images-module-13-N13.2-geste-refuse-par-le-role.html`
 - `images-module-13/N13.3-retirer-un-membre.html` : `images-module-26b/F26.22-N13.3-retirer-un-membre.html`, `images-module-1d/images-module-13-N13.3-retirer-un-membre.html`, `images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html`
+- `images-module-13/R13.1-accueil-cabinet-non-actif.html` : `images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html`
 - `images-module-13/R13.1-accueil-proprietaire.html` : `images-module-26b/F26.22-R13.1-accueil-proprietaire.html`, `images-module-1d/images-module-13-R13.1-accueil-proprietaire.html`, `images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html`
+- `images-module-13/R13.1-accueil-sans-dossier.html` : `images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html`
 - `images-module-13/R13.2-accueil-chef-de-mission.html` : `images-module-18/F18.2-R13.2-accueil-chef-de-mission.html`, `images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html`
 - `images-module-13/R13.3-dossier-equipe-proposee.html` : `images-module-1d/images-module-13-R13.3-dossier-equipe-proposee.html`
 - `images-module-13/R13.3-dossier-lien-termine.html` : `images-module-26b/F26.22-R13.3-dossier-lien-termine.html`, `images-module-1d/images-module-13-R13.3-dossier-lien-termine.html`, `images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html`
@@ -165,6 +167,8 @@ Groupes (source, puis ses copies) : 245 groupes.
 - `images-module-17/N17.7-lettre-de-mission-lecture-par-un-administrateur.html` : `images-module-1d/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html`, `images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html`
 - `images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html` : `images-module-1d/images-module-17-N17.9-controles-de-la-comptabilite-expert-comptable-declare.html`
 - `images-module-17/R17.1-tva-lien-termine.html` : `images-module-26b/F26.22-R17.1-tva-lien-termine.html`
+- `images-module-17/R17.1-tva-preparee.html` : `images-module-26b/F14.11a-R17.1-tva-preparee.html`
+- `images-module-17/R17.5-echeancier-chef-de-mission.html` : `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html`
 - `images-module-18/F18.2-R13.1-accueil-proprietaire.html` : `images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html`
 - `images-module-18/F18.2-R15.2-a-faire-du-cabinet.html` : `images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html`
 - `images-module-18/F18.9-F17.22-F15.7-098-administrateur.html` : `images-module-1d/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html`, `images-module-1c/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html`
@@ -296,7 +300,7 @@ Groupes (source, puis ses copies) : 245 groupes.
 - `images-module-2c/VC6-cabinet-suspendu.html` : `images-module-2d/VC6-cabinet-suspendu.html`
 - `images-remises-p1-p2/PR1-postes-reconnus-bulle.html` : `images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html`
 
-### Page à part (444)
+### Page à part (470)
 
 Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (`images-module-1d/`), que le code suit »). Preuve : la page à part existe au commit.
 
@@ -329,10 +333,15 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-04/E4.3-fiche-client-reprendre-l-identite.html` → `images-module-1d/images-module-04-E4.3-fiche-client-reprendre-l-identite.html`
 - `images-module-04/E4.3-fiche-client-verifications-vies.html` → `images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html`
 - `images-module-04/E4.7-fournisseurs-colonne-siren-et-pays.html` → `images-module-1d/images-module-04-E4.7-fournisseurs-colonne-siren-et-pays.html`
+- `images-module-05/E5.1-liste-produits-archives.html` → `images-module-1d/images-module-05-E5.1-liste-produits-archives.html`
+- `images-module-05/E5.1-liste-produits-sans-valeur.html` → `images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html`
+- `images-module-05/E5.1-liste-produits.html` → `images-module-1d/images-module-05-E5.1-liste-produits.html`
 - `images-module-05/E5.12-telecharger-etat-du-stock.html` → `images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock.html`
 - `images-module-05/E5.12-telecharger-pieces-originales.html` → `images-module-1d/images-module-05-E5.12-telecharger-pieces-originales.html`
 - `images-module-05/E5.13-achats-et-depenses-factures-d-achat.html` → `images-module-1d/images-module-05-E5.13-achats-et-depenses-factures-d-achat.html`
 - `images-module-05/E5.14-stock-et-occasions-valeur-du-stock.html` → `images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html`
+- `images-module-05/E5.4-liste-achats.html` → `images-module-1d/images-module-05-E5.4-liste-achats.html`
+- `images-module-05/E5.7-liste-avoirs-fournisseur.html` → `images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html`
 - `images-module-06/E6.10-avoir-d-acompte.html` → `images-module-1d/images-module-06-E6.10-avoir-d-acompte.html`
 - `images-module-06/E6.10-avoir-refus-ticket-transforme.html` → `images-module-1d/images-module-06-E6.10-avoir-refus-ticket-transforme.html`
 - `images-module-06/E6.12-ventes-de-la-societe-par-etablissement.html` → `images-module-1d/images-module-06-E6.12-ventes-de-la-societe-par-etablissement.html`
@@ -342,6 +351,11 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-06/E6.3-fiche-facture-acomptes-deduits.html` → `images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html`
 - `images-module-06/E6.4-avoirs-colonne-rembourse.html` → `images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html`
 - `images-module-06/E6.4-avoirs-nature.html` → `images-module-1d/images-module-06-E6.4-avoirs-nature.html`
+- `images-module-06/E6.6-ma-caisse-especes-a-part.html` → `images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html`
+- `images-module-06/E6.6-releves-aucune-caisse.html` → `images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html`
+- `images-module-06/E6.6-releves-compter-et-ecart.html` → `images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html`
+- `images-module-06/E6.6-releves-especes-a-part.html` → `images-module-1d/images-module-06-E6.6-releves-especes-a-part.html`
+- `images-module-06/E6.6-releves-lecture-seule.html` → `images-module-1d/images-module-06-E6.6-releves-lecture-seule.html`
 - `images-module-06/E6.7-clotures-onglets-et-archives.html` → `images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html`
 - `images-module-06/E6.7-fiche-cloture-contenu.html` → `images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html`
 - `images-module-06/E6.7-fiche-cloture-dimanche-a-zero.html` → `images-module-1d/images-module-06-E6.7-fiche-cloture-dimanche-a-zero.html`
@@ -375,6 +389,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-08/E8.1-caisse-restauration-a-emporter.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-a-emporter.html`
 - `images-module-08/E8.1-caisse-restauration-sur-place.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html`
 - `images-module-08/E8.1-caisse-restauration-tables.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-tables.html`
+- `images-module-08/E8.10-tableau-de-bord-chantiers.html` → `images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html`
 - `images-module-08/E8.10-tableau-de-bord-hebergement.html` → `images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html`
 - `images-module-08/E8.10-tableau-de-bord-location.html` → `images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html`
 - `images-module-08/E8.11-telecharger-hebergement.html` → `images-module-1d/images-module-08-E8.11-telecharger-hebergement.html`
@@ -383,6 +398,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-08/E8.3-facture-reservation-non-honoree.html` → `images-module-1d/images-module-08-E8.3-facture-reservation-non-honoree.html`
 - `images-module-08/E8.3-facture-restauration.html` → `images-module-1d/images-module-08-E8.3-facture-restauration.html`
 - `images-module-08/E8.3-facture-sejour.html` → `images-module-1d/images-module-08-E8.3-facture-sejour.html`
+- `images-module-08/E8.4-fiche-facture-retenue-echue.html` → `images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html`
 - `images-module-08/E8.4-fiche-facture-sejour-signale.html` → `images-module-1d/images-module-08-E8.4-fiche-facture-sejour-signale.html`
 - `images-module-08/E8.4-fiche-facture-sejour.html` → `images-module-1d/images-module-08-E8.4-fiche-facture-sejour.html`
 - `images-module-08/E8.4-fiche-ticket-sejour.html` → `images-module-1d/images-module-08-E8.4-fiche-ticket-sejour.html`
@@ -409,6 +425,9 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-09/E9.2-fiche-d-une-journee-marge-et-non-soumis.html` → `images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html`
 - `images-module-09/E9.2-fiche-d-une-journee.html` → `images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html`
 - `images-module-09/E9.3-fiche-facture-deposee.html` → `images-module-1d/images-module-09-E9.3-fiche-facture-deposee.html`
+- `images-module-09/E9.3-fiche-facture-non-transmise-incident.html` → `images-module-1d/images-module-09-E9.3-fiche-facture-non-transmise-incident.html`
+- `images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html` → `images-module-1d/images-module-09-E9.3-fiche-facture-refusee-erreur-de-routage.html`
+- `images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html` → `images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html`
 - `images-module-09/E9.3-liste-des-factures-transmission.html` → `images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html`
 - `images-module-09/E9.3-ventes-de-la-societe-transmission.html` → `images-module-1d/images-module-09-E9.3-ventes-de-la-societe-transmission.html`
 - `images-module-09/E9.4-fiche-d-une-cloture.html` → `images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html`
@@ -565,10 +584,15 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-18/E18.4-associes-et-dividendes-associe-unique.html` → `images-module-1d/images-module-18-E18.4-associes-et-dividendes-associe-unique.html`
 - `images-module-18/E18.4-associes-et-dividendes-distribution-et-2777.html` → `images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html`
 - `images-module-18/E18.4-associes-et-dividendes-reglages-et-decisions.html` → `images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html`
+- `images-module-19/E19.1-produits-aucun-inventaire.html` → `images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html`
+- `images-module-19/E19.1-produits-sans-valeur.html` → `images-module-1d/images-module-19-E19.1-produits-sans-valeur.html`
+- `images-module-19/E19.1-produits.html` → `images-module-1d/images-module-19-E19.1-produits.html`
 - `images-module-19/E19.10-carte-cedee.html` → `images-module-1d/images-module-19-E19.10-carte-cedee.html`
 - `images-module-19/E19.10-carte-cession-en-cours.html` → `images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html`
 - `images-module-19/E19.12-etat-du-stock-societe.html` → `images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html`
 - `images-module-19/E19.13-etat-du-stock-expert-comptable.html` → `images-module-1d/images-module-19-E19.13-etat-du-stock-expert-comptable.html`
+- `images-module-19/E19.2-fiche-produit-mouvements.html` → `images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html`
+- `images-module-19/E19.2-fiche-produit-sans-valeur.html` → `images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html`
 - `images-module-19/E19.5-a-faire-comptable-don.html` → `images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html`
 - `images-module-19/E19.6-telecharger-les-documents-etablissement.html` → `images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html`
 - `images-module-19/E19.6-telecharger-les-documents-societe.html` → `images-module-1d/images-module-19-E19.6-telecharger-les-documents-societe.html`
@@ -636,6 +660,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-23/E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html` → `images-module-1d/images-module-23-E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html`
 - `images-module-23/E23.10-menu-societe-integrations.html` → `images-module-1d/images-module-23-E23.10-menu-societe-integrations.html`
 - `images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html` → `images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html`
+- `images-module-23/E23.2-modele-envoi-payer-en-ligne.html` → `images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html`
+- `images-module-23/E23.2-modele-relance-payer-en-ligne.html` → `images-module-1d/images-module-23-E23.2-modele-relance-payer-en-ligne.html`
 - `images-module-23/E23.6-menu-etablissement-paiement-en-ligne.html` → `images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html`
 - `images-module-23/E23.8-rembourser-prerempli-depuis-la-facture.html` → `images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html`
 - `images-module-23/E23.9-a-faire-societe.html` → `images-module-1d/images-module-23-E23.9-a-faire-societe.html`
@@ -661,6 +687,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-24/E24.7-a-attribuer-facture-de-piliqi.html` → `images-module-1d/images-module-24-E24.7-a-attribuer-facture-de-piliqi.html`
 - `images-module-24/E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html` → `images-module-1d/images-module-24-E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html`
 - `images-module-24/E24.7-a-attribuer-sans-le-bouton.html` → `images-module-1d/images-module-24-E24.7-a-attribuer-sans-le-bouton.html`
+- `images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html` → `images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html`
 - `images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html` → `images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html`
 - `images-module-25/E25.1-journal-d-audit-intervention-de-l-editeur.html` → `images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html`
 - `images-module-25/E25.2-societe-mise-en-demeure.html` → `images-module-1d/images-module-25-E25.2-societe-mise-en-demeure.html`
@@ -679,12 +706,15 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-26/E26.5-liste-avoirs-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html`
 - `images-module-26/E26.5-liste-clotures-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html`
 - `images-module-26/E26.5-liste-devis-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-devis-telephone.html`
+- `images-module-26/E26.5-liste-fournisseurs-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-fournisseurs-telephone.html`
 - `images-module-26/E26.5-liste-police-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-police-telephone.html`
 - `images-module-26/E26.5-liste-registre-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-registre-telephone.html`
+- `images-module-26/E26.5-liste-releves-telephone.html` → `images-module-1d/images-module-26-E26.5-liste-releves-telephone.html`
 - `images-module-26/E26.6-journal-d-audit-heure-repetee.html` → `images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html`
 - `images-module-26c/E18.3-remunerations-atelier-morel.html` → `images-module-1d/images-module-26c-E18.3-remunerations-atelier-morel.html`
 - `images-module-26c/E18.3-remunerations-correction-acces.html` → `images-module-1d/images-module-26c-E18.3-remunerations-correction-acces.html`
 - `images-module-26c/E18.3-remunerations-pieces-et-dsn.html` → `images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html`
+- `images-module-2b/A3-inscription-anti-robot-en-cours.html` → `images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html`
 - `images-module-2b/D6-2fa-plus-de-code-cabinet.html` → `images-module-1d/images-module-2b-D6-2fa-plus-de-code-cabinet.html`
 - `images-module-2b/N14-confirmer-double-authentification-attente.html` → `images-module-1d/images-module-2b-N14-confirmer-double-authentification-attente.html`
 - `images-module-2b/N14-confirmer-double-authentification-refus.html` → `images-module-1d/images-module-2b-N14-confirmer-double-authentification-refus.html`
@@ -787,7 +817,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-2c/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2c · propositions » ; ni bande d’annotation ni espace (`data-sp`) : oui
 - `images-module-2d/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2d · images » ; ni bande d’annotation ni espace (`data-sp`) : oui
 
-### Version remplacée (82)
+### Version remplacée (87)
 
 - Preuve : `en-cours/essai-factures-recues/LISEZMOI.md` l. 10 : « - N9.3 et N9.4 (images-module-09) montrent encore « Factures reçues » comme page à part : remplacées par la décision du 12/12/2026, à redessiner. »
 
@@ -852,6 +882,14 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-2c/VS1-verification-administrateur-valide.html` → `images-remises-p1-p2/VS1-verification-administrateur-valide.html`
   - `images-module-2c/VS2-verification-invitation-cabinet.html` → `images-remises-p1-p2/VS2-verification-invitation-cabinet.html`
   - `images-module-2c/VS3-verification-propriete-transmise.html` → `images-remises-p1-p2/VS3-verification-propriete-transmise.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-19/LISEZMOI.md` l. 64
+
+  - `images-module-19/N19.4-transfert-sortie.html`
+  - `images-module-19/N19.9-entree-transfert-produit-inconnu.html`
+  - `images-module-19/N19.9-entree-transfert-territoire-non-coche.html`
+  - `images-module-19/N19.9-entree-transfert-validee.html`
+  - `images-module-19/N19.9-entree-transfert.html`
 
 - Preuve : copie de 1c non identique à sa source corrigée : copie périmée ; preuve : `en-cours/images-module-1c/LISEZMOI.md` l. 103
 
@@ -1064,12 +1102,9 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-04/N4.7-importer-des-clients-resultat.html` | 4 | N4.7 · Importer des clients · étape 3, le résultat | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-04/N4.7-importer-des-fournisseurs-apercu.html` | 4 | N4.7 · Importer des fournisseurs · aperçu, espace de la société | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-04/N4.7-importer-des-services-apercu.html` | 4 | N4.7 · Importer des services · aperçu | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-05/E5.1-liste-produits-archives.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.1-liste-produits-lecture-seule.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.1-liste-produits-menu-ouvert.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-05/E5.1-liste-produits-sans-valeur.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.1-liste-produits-vide.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-05/E5.1-liste-produits.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.10-caisse-contributions-et-avertissements.html` | 5 | E5.10 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.11-tableau-de-bord-stock-a-surveiller.html` | 5 | E5.11 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.2-fiche-produit-achats.html` | 5 | E5.2 · Support voiture magnétique | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -1082,7 +1117,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-05/E5.3-modification-produit.html` | 5 | E5.3 · Modifier Carte microSD 128 Go | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.4-liste-achats-lecture-seule.html` | 5 | E5.4 · Factures d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.4-liste-achats-vide.html` | 5 | E5.4 · Factures d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-05/E5.4-liste-achats.html` | 5 | E5.4 · Factures d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.5-acquisition-ue.html` | 5 | E5.5 · Nouvelle facture d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.5-code-barres.html` | 5 | E5.5 · Nouvelle facture d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.5-creer-produit-prix-impose.html` | 5 | E5.5 · Nouvelle facture d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -1101,7 +1135,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-05/E5.6-fiche-achat.html` | 5 | E5.6 · Facture d’achat ACH-MTR-2027-000088 | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.6-joindre-la-facture.html` | 5 | E5.6 · Facture d’achat ACH-MTR-2027-000092 | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.7-fiche-avoir-a-recevoir.html` | 5 | E5.7 · Avoir fournisseur AVF-MTR-2027-000008 | 019 Avoirs fournisseur · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-05/E5.7-liste-avoirs-fournisseur.html` | 5 | E5.7 · Avoirs fournisseur | 019 Avoirs fournisseur · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.8-fiche-inventaire.html` | 5 | E5.8 · Inventaire INV-MTR-2027-0001 | 020 Inventaire d’ouverture · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.8-liste-inventaires.html` | 5 | E5.8 · Inventaire d’ouverture | 020 Inventaire d’ouverture · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-05/E5.9-essai-arrondi-au-dessus.html` | 5 | E5.9 · Prix de vente | 026 Prix de vente · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -1190,12 +1223,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-06/E6.5-paiements-encaisser-un-acompte.html` | 6 | E6.5 · Paiements | 009 Paiements · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.5-paiements-modes-et-cloture.html` | 6 | E6.5 · Paiements | 009 Paiements · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.5-paiements-motif-de-la-contre-passation.html` | 6 | E6.5 · Paiements | 009 Paiements · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-06/E6.6-ma-caisse-especes-a-part.html` | 6 | E6.6 · Ma caisse | 010 Les caisses · établissement MTR | T. Girard · Vendeur · établissement Vincennes · Château |
-| `images-module-06/E6.6-releves-aucune-caisse.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-06/E6.6-releves-compter-et-ecart.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-06/E6.6-releves-especes-a-part.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.6-releves-journee-cloturee.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-06/E6.6-releves-lecture-seule.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.8-registre-nouveaux-evenements.html` | 6 | E6.8 · Caisse sécurisée | 013 Caisse sécurisée · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.9-facture-reference-et-adresses.html` | 6 | E6.9 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-06/E6.9-facture-remise-sur-le-total.html` | 6 | E6.9 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -1390,7 +1418,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-08/C8.7-hebergements-prestations.html` | 8 | C8.7 · Taxe de séjour | — | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html` | 8 | C8.7 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/C8.7-sejour-refuse-sans-motif.html` | 8 | C8.7 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.10-tableau-de-bord-chantiers.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.11-telecharger-chantiers.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.12-factures-et-devis-chantiers.html` | 8 | E8.12 · Factures et devis | 025 Factures et devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.2-devis-avenant.html` | 8 | E8.2 · Créer Devis | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
@@ -1402,7 +1429,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-08/E8.3-facture-sans-attestation.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.4-fiche-avoir-situation.html` | 8 | E8.4 · Fiche d’un avoir | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.4-fiche-facture-chantier.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.4-fiche-facture-retenue-echue.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.6-service-travaux-decennale.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.8-creation-code-68-20-logements.html` | 8 | E8.8 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-08/E8.8-creation-limites-connues.html` | 8 | E8.8 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -1548,9 +1574,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html` | 9 | C9.1 · Facture FAC-MTR-2027-000394 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html` | 9 | C9.3 · Facture électronique | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-09/C9.3-tout-rattraper.html` | 9 | C9.3 · Facture électronique | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-09/E9.3-fiche-facture-non-transmise-incident.html` | 9 | E9.3 · Facture FAC-MTR-2027-000396 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html` | 9 | E9.3 · Facture FAC-MTR-2027-000391 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html` | 9 | E9.3 · Facture FAC-MTR-2027-000394 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-e-reporting.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-entite-publique-par-la-plateforme.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-entite-publique.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2235,11 +2258,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-18/R18.4-juridique-portefeuille-juriste.html` | 18 | R18.4 · Juridique du portefeuille · vu par un juriste | — | Marc L. · Membre du cabinet |
 | `images-module-18/R18.4-juridique-portefeuille-signataire.html` | 18 | R18.4 · Juridique du portefeuille · vu par la propriétaire | — | Claire D. · Propriétaire du cabinet |
 | `images-module-19/C19.12-documents-de-la-cession-deux-documents.html` | 19 | C19.12 · Question ouverte · deux documents de la cession | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-19/E19.1-produits-aucun-inventaire.html` | 19 | E19.1 · Produits · aucun inventaire complet | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.1-produits-lecture-seule.html` | 19 | E19.1 · Produits · lecture seule | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.1-produits-menu-ouvert.html` | 19 | E19.1 · Produits · menu des gestes | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/E19.1-produits-sans-valeur.html` | 19 | E19.1 · Produits · compte sans la valeur | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/E19.1-produits.html` | 19 | E19.1 · Produits · catégorie et inventaire | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.10-bandeau-cession-en-cours.html` | 19 | E19.10 · Établissement · bandeau « Cession en cours » | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.11-articles-fabriques-apercu.html` | 19 | E19.11 · Importer des articles fabriqués · aperçu | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.11-clients-fichier-autre-entreprise.html` | 19 | E19.11 · Importer des clients · fichier d’une autre entreprise | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2254,8 +2274,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-19/E19.12-etat-du-stock-par-categorie.html` | 19 | E19.12 · État du stock à une date · par catégorie | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.12-etat-du-stock.html` | 19 | E19.12 · État du stock à une date · avec comptage | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.13-etat-du-stock-cabinet.html` | 19 | E19.13 · État du stock à une date · cabinet | — | Inès B. · Membre du cabinet |
-| `images-module-19/E19.2-fiche-produit-mouvements.html` | 19 | E19.2 · Fiche produit · mouvements | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/E19.2-fiche-produit-sans-valeur.html` | 19 | E19.2 · Fiche produit · mouvements sans valeur | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.3-modification-produit-unite-changee.html` | 19 | E19.3 · Modifier un produit · unité changée | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.3-modification-produit.html` | 19 | E19.3 · Modifier un produit · catégorie et unité | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/E19.4-apres-premiere-vente.html` | 19 | E19.4 · Inventaire d’ouverture · après la première vente (nouveau) | 020 Inventaire d’ouverture · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2307,7 +2325,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-19/N19.4-casse-vol-avec-plainte.html` | 19 | N19.4 · Fiche de casse · vol avec plainte | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.4-casse-vol-sans-plainte.html` | 19 | N19.4 · Fiche de casse · vol sans plainte | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.4-don-valide-attestation-attendue.html` | 19 | N19.4 · Fiche de casse · don validé, attestation attendue | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/N19.4-transfert-sortie.html` | 19 | N19.4 · Fiche de transfert · sortie | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.5-feuille-de-comptage-avec-livre.html` | 19 | N19.5 · Feuille de comptage · avec les quantités du livre | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.5-feuille-de-comptage.html` | 19 | N19.5 · Feuille de comptage · à l’aveugle | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.6-categorie-nom-en-double.html` | 19 | N19.6 · Catégories et unités · nom déjà pris | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2323,10 +2340,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-19/N19.7-import-inventaire-resultat-partiel.html` | 19 | N19.7 · Importer un inventaire d’ouverture · résultat partiel | 020 Inventaire d’ouverture · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.8-etiquettes-de-prix-planche-40.html` | 19 | N19.8 · Étiquettes de prix · planche de 40 | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-19/N19.8-etiquettes-de-prix.html` | 19 | N19.8 · Étiquettes de prix · planche de 21 | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/N19.9-entree-transfert-produit-inconnu.html` | 19 | N19.9 · Entrée de transfert · produit inconnu ici | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/N19.9-entree-transfert-territoire-non-coche.html` | 19 | N19.9 · Entrée de transfert · territoire non confirmé | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/N19.9-entree-transfert-validee.html` | 19 | N19.9 · Entrée de transfert · validée | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-19/N19.9-entree-transfert.html` | 19 | N19.9 · Entrée de transfert · brouillon | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1b/D1.2-premier-mot-de-passe-journal-d-audit.html` | 1 | D1.2 · Premier mot de passe · un membre doit choisir le sien (v2) | — | M. Joseph · Responsable · Lyon · Les Halles |
 | `images-module-1b/E1.2-facture-mention-liquidation.html` | 1 | E1.2 · Ticket de caisse de 80 mm | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1b/F1.4-a-modification.html` | 1 | F1.4 · Fiche d’un établissement · Lyon · Les Halles | 105 Établissements | C. Ferrand · Propriétaire · SAS Maison Ferrand |
@@ -2376,10 +2389,15 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-04-E4.3-fiche-client-reprendre-l-identite.html` | 4 | E4.3 · Fiche d’un client | 005 Clients · établissement MTR | Claire D. · Propriétaire · Cabinet Exemple |
 | `images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html` | 4 | E4.3 · Fiche d’un client | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-04-E4.7-fournisseurs-colonne-siren-et-pays.html` | 4 | E4.7 · Fournisseurs | 017 Fournisseurs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-05-E5.1-liste-produits-archives.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-05-E5.1-liste-produits.html` | 5 | E5.1 · Produits | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock.html` | 5 | E5.12 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-05-E5.12-telecharger-pieces-originales.html` | 5 | E5.12 · Télécharger les documents | 108 Télécharger les documents | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-05-E5.13-achats-et-depenses-factures-d-achat.html` | 5 | E5.13 · Achats et dépenses | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html` | 5 | E5.14 · Stock et occasions | — | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-05-E5.4-liste-achats.html` | 5 | E5.4 · Factures d’achat | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html` | 5 | E5.7 · Avoirs fournisseur | 019 Avoirs fournisseur · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.10-avoir-d-acompte.html` | 6 | E6.10 · Nouvel avoir | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.10-avoir-refus-ticket-transforme.html` | 6 | E6.10 · Nouvel avoir | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.12-ventes-de-la-societe-par-etablissement.html` | 6 | E6.12 · Ventes | — | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2389,6 +2407,11 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html` | 6 | E6.3 · Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html` | 6 | E6.4 · Avoirs | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.4-avoirs-nature.html` | 6 | E6.4 · Avoirs | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html` | 6 | E6.6 · Ma caisse | 010 Les caisses · établissement MTR | T. Girard · Vendeur · établissement Vincennes · Château |
+| `images-module-1d/images-module-06-E6.6-releves-aucune-caisse.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-06-E6.6-releves-especes-a-part.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-06-E6.6-releves-lecture-seule.html` | 6 | E6.6 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html` | 6 | E6.7 · Clôtures de caisse | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html` | 6 | E6.7 · Clôture | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-06-E6.7-fiche-cloture-dimanche-a-zero.html` | 6 | E6.7 · Clôture | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2422,6 +2445,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-08-E8.1-caisse-restauration-a-emporter.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
 | `images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
 | `images-module-1d/images-module-08-E8.1-caisse-restauration-tables.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
 | `images-module-1d/images-module-08-E8.11-telecharger-hebergement.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
@@ -2430,6 +2454,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-08-E8.3-facture-reservation-non-honoree.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.3-facture-restauration.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
 | `images-module-1d/images-module-08-E8.3-facture-sejour.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-1d/images-module-08-E8.4-fiche-facture-sejour-signale.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.4-fiche-facture-sejour.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.4-fiche-ticket-sejour.html` | 8 | E8.4 · Fiche d’un ticket | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
@@ -2456,6 +2481,9 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html` | 9 | E9.2 · E-reporting du 02/12/2027 | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html` | 9 | E9.2 · E-reporting du 02/12/2027 | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.3-fiche-facture-deposee.html` | 9 | E9.3 · Facture FAC-MTR-2027-000393 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.3-fiche-facture-non-transmise-incident.html` | 9 | E9.3 · Facture FAC-MTR-2027-000396 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.3-fiche-facture-refusee-erreur-de-routage.html` | 9 | E9.3 · Facture FAC-MTR-2027-000391 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html` | 9 | E9.3 · Facture FAC-MTR-2027-000394 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html` | 9 | E9.3 · Factures | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.3-ventes-de-la-societe-transmission.html` | 9 | E9.3 · Ventes | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html` | 9 | E9.4 · Clôture Z-MTR-2027-000258 | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2568,8 +2596,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html` | 13 | E13.2 · Cabinet comptable · déclarer un autre expert-comptable | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
 | `images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html` | 13 | E13.2 · Cabinet comptable · désigner un autre cabinet | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
 | `images-module-1d/images-module-13-E13.2-fin-du-lien.html` | 13 | E13.2 · Cabinet comptable · fin du lien | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
-| `images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html` | 13 | R13.1 · Accueil du cabinet · pas encore actif | — | Claire D. · Propriétaire du cabinet |
-| `images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html` | 13 | R13.1 · Accueil du cabinet · aucun dossier | — | Claire D. · Propriétaire du cabinet |
 | `images-module-1d/images-module-14-E14.1-charges-expert-comptable.html` | 14 | E14.1 · Charges · expert-comptable déclaré | — | Jean P. · Expert-comptable · Cabinet Voisin |
 | `images-module-1d/images-module-14-E14.2-noter-une-ca3.html` | 14 | E14.2 · TVA · noter une CA3 | — | Jean P. · Expert-comptable · Cabinet Voisin |
 | `images-module-1d/images-module-14-E14.2-tva-credit-a-verifier.html` | 14 | E14.2 · TVA · crédit de départ à vérifier | — | Jean P. · Expert-comptable · Cabinet Voisin |
@@ -2623,10 +2649,15 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-18-E18.4-associes-et-dividendes-associe-unique.html` | 18 | E18.4 · Associés et dividendes · associé unique et dirigeant | 085 Associés et dividendes | J. Masson · Propriétaire · SARL Troc Multimédia |
 | `images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html` | 18 | E18.4 · Associés et dividendes · distribution et 2777 | — | S. Renaud · Propriétaire · SARL Hôtel des Tilleuls |
 | `images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html` | 18 | E18.4 · Associés et dividendes · réglages et décisions | — | J. Morel · Propriétaire · SAS Atelier Morel |
+| `images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html` | 19 | E19.1 · Produits · aucun inventaire complet | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-19-E19.1-produits-sans-valeur.html` | 19 | E19.1 · Produits · compte sans la valeur | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-19-E19.1-produits.html` | 19 | E19.1 · Produits · catégorie et inventaire | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-19-E19.10-carte-cedee.html` | 19 | E19.10 · Établissements · carte d’un établissement cédé | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html` | 19 | E19.10 · Établissements · carte « Cession en cours » | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html` | 19 | E19.12 · État du stock à une date · société | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-19-E19.13-etat-du-stock-expert-comptable.html` | 19 | E19.13 · État du stock à une date · expert-comptable déclaré | — | Jean P. · Expert-comptable · Cabinet Voisin |
+| `images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html` | 19 | E19.2 · Fiche produit · mouvements | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html` | 19 | E19.2 · Fiche produit · mouvements sans valeur | 015 Produits · établissement MTR | R. Diallo · Vendeur · établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html` | 19 | E19.5 · Tableau de bord de la société · don sans attestation | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-19-E19.6-telecharger-les-documents-etablissement.html` | 19 | E19.6 · Télécharger les documents · établissement | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-19-E19.6-telecharger-les-documents-societe.html` | 19 | E19.6 · Télécharger les documents · société | 108 Télécharger les documents | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2694,6 +2725,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-23-E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html` | 23 | E23.1 · Fiche d’une facture : lien refusé sous sept jours | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.10-menu-societe-integrations.html` | 23 | E23.10 · Menu de la société : « Intégrations » | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html` | 23 | E23.11 · Journal d’audit : paiement en ligne | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html` | 23 | E23.2 · E-mail : envoi d’une facture avec « Payer en ligne » | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-23-E23.2-modele-relance-payer-en-ligne.html` | 23 | E23.2 · E-mail : relance avec « Payer en ligne » | 027 Relances · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html` | 23 | E23.6 · Menu d’un établissement : « Paiement en ligne » | 007 Factures · établissement MTR | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html` | 23 | E23.8 · Rembourser : prérempli depuis la facture | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.9-a-faire-societe.html` | 23 | E23.9 · « À faire » de la société : paiement en ligne | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2719,6 +2752,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-24-E24.7-a-attribuer-facture-de-piliqi.html` | 24 | E24.7 · « À attribuer » : la facture de PILIQI | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-24-E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html` | 24 | E24.7 · « À attribuer » : importer en charge de toute la société | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-24-E24.7-a-attribuer-sans-le-bouton.html` | 24 | E24.7 · « À attribuer » : sans le bouton | — | C. Lemoine · Administrateur d’une sélection |
+| `images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html` | 24 | E24.8 · Premières étapes : « Rien n’est facturé avant la validation » | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html` | 25 | E25.1 · Journal d’audit : les actes de l’éditeur | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html` | 25 | E25.1 · Journal d’audit : intervention de l’éditeur | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-25-E25.2-societe-mise-en-demeure.html` | 25 | E25.2 · Société : mise en demeure de l’éditeur | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2737,9 +2771,12 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html` | 26 | E26.5 · « Avoirs » sur téléphone, en cartes | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html` | 26 | E26.5 · « Clôtures de caisse » sur téléphone, en cartes | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.5-liste-devis-telephone.html` | 26 | E26.5 · « Devis » sur téléphone, en cartes | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-26-E26.5-liste-fournisseurs-telephone.html` | 26 | E26.5 · « Fournisseurs » sur téléphone, en cartes | 017 Fournisseurs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.5-liste-police-telephone.html` | 26 | E26.5 · « Livre de police » sur téléphone, en cartes | 021 Livre de police · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.5-liste-registre-telephone.html` | 26 | E26.5 · « Caisse sécurisée » sur téléphone, en cartes | 013 Caisse sécurisée · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-26-E26.5-liste-releves-telephone.html` | 26 | E26.5 · « Les caisses » sur téléphone, en cartes | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html` | 26 | E26.6 · Journal d’audit : l’heure répétée | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2b-A3-inscription-anti-robot-en-cours.html` | 2 | A3 · Inscription · anti-robot en cours | — |  |
 | `images-module-1d/images-module-2b-D6-2fa-plus-de-code-cabinet.html` | 2 | D6 · Double authentification · vous n’avez plus de code (cabinet) | — |  |
 | `images-module-1d/images-module-2b-N14-confirmer-double-authentification-attente.html` | 2 | N14 · Confirmez avec la double authentification · attente | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-1d/images-module-2b-N14-confirmer-double-authentification-refus.html` | 2 | N14 · Confirmez avec la double authentification · code refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
@@ -2994,9 +3031,9 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-21/EM21.3-email-nouveau-sous-traitant.html` | 21 | EM21.3 · E-mail : un nouveau sous-traitant | — |  |
 | `images-module-21/EM21.4-email-attestation-de-depart.html` | 21 | EM21.4 · E-mail : votre attestation de départ | — |  |
 | `images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (077) | — | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
-| `images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (198) | 165 Mobile Express · Stock et occasions | Claire D. · Expert-comptable associée |
-| `images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (202) | 179 Troc Multimédia · Stock et occasions | Claire D. · Expert-comptable associée |
-| `images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (206) | 151 Lebrun Mobile · Stock et occasions | Claire D. · Expert-comptable associée |
+| `images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (198) | 165 Mobile Express · Stock et occasions | Claire D. · Propriétaire du cabinet |
+| `images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (202) | 179 Troc Multimédia · Stock et occasions | Claire D. · Propriétaire du cabinet |
+| `images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html` | 21 | F21.1 · Livre de police : compléter la pièce d’identité (206) | 151 Lebrun Mobile · Stock et occasions | Claire D. · Propriétaire du cabinet |
 | `images-module-21/F21.3-E18.3-remunerations-atelier-morel.html` | 21 | F21.3 · Rémunérations : accès corrigé (Atelier Morel) | — | J. Morel · Propriétaire · SAS Atelier Morel |
 | `images-module-21/F21.3-E18.3-remunerations-correction-acces.html` | 21 | F21.3 · Rémunérations : accès corrigé (page d’accès refusé) | — | N. Bernard · Administrateur · SAS Atelier Morel |
 | `images-module-21/F21.3-E18.3-remunerations-pieces-et-dsn.html` | 21 | F21.3 · Rémunérations : accès corrigé (Troc Multimédia) | 084 Rémunérations | J. Masson · Propriétaire · SARL Troc Multimédia |
@@ -3151,8 +3188,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-23/E23.1-lien-de-paiement-refus-compte-non-branche.html` | 23 | E23.1 · Lien de paiement refusé : compte non branché | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-23/E23.1-lien-de-paiement-refus-devis.html` | 23 | E23.1 · Lien de paiement refusé : devis | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-23/E23.1-lien-de-paiement-refus-rien-a-payer.html` | 23 | E23.1 · Lien de paiement refusé : facture soldée | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-23/E23.2-modele-envoi-payer-en-ligne.html` | 23 | E23.2 · E-mail : envoi d’une facture avec « Payer en ligne » | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-23/E23.2-modele-relance-payer-en-ligne.html` | 23 | E23.2 · E-mail : relance avec « Payer en ligne » | 027 Relances · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html` | 23 | E23.3 · Envoyer par e-mail : joindre le lien de paiement | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-23/E23.3-facture-relancer-lien.html` | 23 | E23.3 · Relancer : joindre le lien de paiement | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-23/E23.7-affecter-versement-du-prestataire-attente.html` | 23 | E23.7 · Affecter une opération : frais en attente | — | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -3206,7 +3241,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html` | 23 | R23.1 · Ventes et achats : encaissements en ligne | — | Inès B. · Membre du cabinet |
 | `images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html` | 23 | R23.2 · Banque du dossier : versement du prestataire à affecter | — | Inès B. · Membre du cabinet |
 | `images-module-23/R23.2-banque-versement-du-prestataire-affecte.html` | 23 | R23.2 · Banque du dossier : versement du prestataire affecté | — | Inès B. · Membre du cabinet |
-| `images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html` | 24 | E24.8 · Premières étapes : « Rien n’est facturé avant la validation » | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-24/E24.9-conditions-changent-prix.html` | 24 | E24.9 · Les conditions changent : le prix | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-24/E24.9-conditions-generales-abonnement.html` | 24 | E24.9 · Conditions générales : la partie « Abonnement » | — |  |
 | `images-module-24/EM24.1-email-votre-facture-carte.html` | 24 | EM24.1 · E-mail : votre facture, carte | — |  |
@@ -3481,12 +3515,10 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-26/E26.5-liste-clients-telephone.html` | 26 | E26.5 · « Clients » sur téléphone, en cartes | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-ereporting-telephone.html` | 26 | E26.5 · « E-reporting » sur téléphone, en cartes | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-factures-telephone.html` | 26 | E26.5 · « Factures » sur téléphone, en cartes | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-26/E26.5-liste-fournisseurs-telephone.html` | 26 | E26.5 · « Fournisseurs » sur téléphone, en cartes | 017 Fournisseurs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-inventaire-telephone.html` | 26 | E26.5 · « Inventaire d’ouverture » sur téléphone, en cartes | 020 Inventaire d’ouverture · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-paiements-telephone.html` | 26 | E26.5 · « Paiements » sur téléphone, en cartes | 009 Paiements · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-postes-telephone.html` | 26 | E26.5 · « Postes reconnus » sur téléphone, en cartes | 024 Postes reconnus · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-produits-telephone.html` | 26 | E26.5 · « Produits » sur téléphone, en cartes | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-26/E26.5-liste-releves-telephone.html` | 26 | E26.5 · « Les caisses » sur téléphone, en cartes | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.5-liste-services-telephone.html` | 26 | E26.5 · « Services » sur téléphone, en cartes | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-26/E26.8-la-societe-lyon.html` | 26 | E26.8 · « La société » de Lyon · Les Halles | 003 La société · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |
 | `images-module-26/E26.8-la-societe-vincennes.html` | 26 | E26.8 · « La société » de Vincennes · Château | 003 La société · établissement MTR | T. Girard · Vendeur · établissement Vincennes · Château |
@@ -3538,11 +3570,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : ouverture de session | — | Claire D. · Propriétaire du cabinet |
 | `images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : trois cartes | — | Claire D. · Propriétaire du cabinet |
 | `images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : une carte | — | Claire D. · Propriétaire du cabinet |
-| `images-module-26b/F14.11a-R17.1-tva-preparee.html` | 26 | F14.11a · TVA · préparée | — | Paul R. · Membre du cabinet |
-| `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html` | 26 | F26.22 · Échéancier · chef de mission | — | Paul R. · Membre du cabinet |
 | `images-module-2b/A2-diffusion-partielle-v2.html` | 2 | A2 · Inscription · diffusion partielle (v2) | — |  |
 | `images-module-2b/A3-inscription-anti-robot-echec.html` | 2 | A3 · Inscription · anti-robot refusé | — |  |
-| `images-module-2b/A3-inscription-anti-robot-en-cours.html` | 2 | A3 · Inscription · anti-robot en cours | — |  |
 | `images-module-2b/A3-inscription-proprietaire-v2.html` | 2 | A3 · Inscription · le propriétaire (v2) | — |  |
 | `images-module-2b/A3-mot-de-passe-refus-v2.html` | 2 | A3 · Inscription · mots de passe refusés (v2) | — |  |
 | `images-module-2b/C1-connexion-proprietaire-v2.html` | 2 | C1 · Connexion · propriétaire (v2) | — |  |

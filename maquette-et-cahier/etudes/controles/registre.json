@@ -2323,13 +2323,6 @@
    ],
    "nom": "Extension de la maison"
   },
-  "NUIT-GOLFE": {
-   "reference": "NUIT-GOLFE",
-   "sources": [
-    "pages concordantes (3)"
-   ],
-   "nom": "Nuitée · Hôtel du Golfe"
-  },
   "MTR-086": {
    "reference": "MTR-086",
    "sources": [
@@ -2337,6 +2330,13 @@
    ],
    "nom": "Smartphone Samsung Galaxy S23 · 128 Go · noir",
    "code_barres": "354123087654325"
+  },
+  "NUIT-GOLFE": {
+   "reference": "NUIT-GOLFE",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "nom": "Nuitée · Hôtel du Golfe"
   }
  },
  "documents": {
@@ -3962,55 +3962,67 @@
    "num": "TK-VGO-2027-004736",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 690
   },
   "TK-VGO-2027-004737": {
    "num": "TK-VGO-2027-004737",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 3980
   },
   "TK-VGO-2027-004738": {
    "num": "TK-VGO-2027-004738",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 5980
   },
   "TK-VGO-2027-004739": {
    "num": "TK-VGO-2027-004739",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 3980
   },
   "TK-VGO-2027-004740": {
    "num": "TK-VGO-2027-004740",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 9960
   },
   "TK-VGO-2027-004741": {
    "num": "TK-VGO-2027-004741",
    "type": "ticket",
    "sources": [
-    "donnees-fixes-des-images.md l. 167"
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
    ],
    "date": "01/11/2027",
-   "client": "Client comptoir"
+   "client": "Client comptoir",
+   "ttc": 8960
   },
   "FAC-RRN-2027-000124": {
    "num": "FAC-RRN-2027-000124",
@@ -5299,66 +5311,6 @@
    "ttc": 8960,
    "client": "Client comptoir"
   },
-  "TK-VGO-2027-007736": {
-   "num": "TK-VGO-2027-007736",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 690,
-   "client": "Client comptoir"
-  },
-  "TK-VGO-2027-007737": {
-   "num": "TK-VGO-2027-007737",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 3980,
-   "client": "Client comptoir"
-  },
-  "TK-VGO-2027-007738": {
-   "num": "TK-VGO-2027-007738",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 5980,
-   "client": "Client comptoir"
-  },
-  "TK-VGO-2027-007739": {
-   "num": "TK-VGO-2027-007739",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 3980,
-   "client": "Client comptoir"
-  },
-  "TK-VGO-2027-007740": {
-   "num": "TK-VGO-2027-007740",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 9960,
-   "client": "Client comptoir"
-  },
-  "TK-VGO-2027-007741": {
-   "num": "TK-VGO-2027-007741",
-   "type": "ticket",
-   "sources": [
-    "pages concordantes (1)"
-   ],
-   "date": "01/11/2027",
-   "ttc": 8960,
-   "client": "Client comptoir"
-  },
   "TK-VIN-2027-004802": {
    "num": "TK-VIN-2027-004802",
    "type": "ticket",
@@ -5918,22 +5870,24 @@
  "selecteurs": {
   "ATELIER COLIN": {
    "avatars": {
-    "AC": 1
+    "AT": 1
    }
   },
   "ATELIER LEMOINE": {
    "avatars": {
-    "AL": 5
+    "AT": 5
    }
   },
   "ATELIER MOREL": {
    "avatars": {
-    "AM": 97
-   }
+    "AT": 85,
+    "AM": 12
+   },
+   "conflit": "réglé par donnees-fixes-des-images.md l. 156"
   },
   "ATELIER REY": {
    "avatars": {
-    "AR": 1
+    "AT": 1
    }
   },
   "Ajaccio · Cours Napoléon": {
@@ -5943,12 +5897,14 @@
   },
   "BRASSERIE DU QUAI": {
    "avatars": {
-    "BD": 8
-   }
+    "BR": 6,
+    "BD": 2
+   },
+   "conflit": "réglé par donnees-fixes-des-images.md l. 156"
   },
   "Cabinet Exemple": {
    "avatars": {
-    "CA": 393
+    "CA": 397
    }
   },
   "Cabinet Exemple · Lyon 2e": {
@@ -5963,12 +5919,12 @@
   },
   "DOMAINE DES CÈDRES": {
    "avatars": {
-    "DD": 1
+    "DO": 1
    }
   },
   "FERME DU VAL": {
    "avatars": {
-    "FD": 1
+    "FE": 1
    }
   },
   "Fort-de-France · Martinique": {
@@ -5978,12 +5934,12 @@
   },
   "GARAGE LAMBERT": {
    "avatars": {
-    "GL": 2
+    "GA": 2
    }
   },
   "HOTEL DES TILLEULS": {
    "avatars": {
-    "HT": 1
+    "HO": 1
    }
   },
   "LEBRUN MOBILE": {
@@ -5993,12 +5949,12 @@
   },
   "LIBRAIRIE VASSEUR": {
    "avatars": {
-    "LV": 3
+    "LI": 3
    }
   },
   "Lorient · Location": {
    "avatars": {
-    "LL": 26
+    "LO": 26
    }
   },
   "Lyon 3e · Guillotière": {
@@ -6013,20 +5969,20 @@
   },
   "Lyon · Presqu’île": {
    "avatars": {
-    "LP": 13
+    "LY": 13
    }
   },
   "MAISON FERRAND": {
    "avatars": {
-    "MF": 42,
-    "MA": 21
+    "MA": 59,
+    "MF": 4
    },
    "conflit": "réglé par donnees-fixes-des-images.md l. 156"
   },
   "MOBILE EXPRESS": {
    "avatars": {
-    "MO": 570,
-    "ME": 15
+    "MO": 583,
+    "ME": 2
    },
    "conflit": "réglé par donnees-fixes-des-images.md l. 156"
   },
@@ -6077,7 +6033,7 @@
   },
   "Vannes · Hôtel du Golfe": {
    "avatars": {
-    "VH": 60
+    "VG": 60
    }
   },
   "Vincennes · Château": {
@@ -6902,23 +6858,39 @@
   },
   {
    "id": "R15",
-   "sujet": "Avatar du sélecteur de MAISON FERRAND (MF/MA) et de MOBILE EXPRESS (MO/ME)",
+   "sujet": "Avatar du sélecteur de ATELIER MOREL (AT/AM) et de BRASSERIE DU QUAI (BR/BD) et de MAISON FERRAND (MA/MF) et de MOBILE EXPRESS (MO/ME)",
    "montre": [
     {
-     "ou": "MAISON FERRAND : images-module-1d/images-module-2-P10-profil-expert-comptable.html, images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html, images-module-2/P1-profil-proprietaire.html (+39 pages)",
-     "valeur": "« MF » (42 pages)"
+     "ou": "ATELIER MOREL : images-module-13/F13.16-dossier-sans-signataire.html, images-module-13/F13.16-equipe-lue-par-le-lien.html, images-module-15/F15.11-090-phrase-d-en-tete.html (+82 pages)",
+     "valeur": "« AT » (85 pages)"
     },
     {
-     "ou": "MAISON FERRAND : images-module-03/N3.6-tgca-de-saint-martin-changer.html, images-module-03/N3.6-tgca-de-saint-martin.html, images-module-1b/F1.4-a-modification.html (+18 pages)",
-     "valeur": "« MA » (21 pages)"
+     "ou": "ATELIER MOREL : images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html, images-module-1d/images-module-24-E24.6-a-faire-plateforme-a-designer.html, images-module-1d/images-module-25-E25.2-societe-suspendue-par-l-editeur-motif-proprietaire.html (+9 pages)",
+     "valeur": "« AM » (12 pages)"
     },
     {
-     "ou": "MOBILE EXPRESS : images-module-04/F4.12-charges-aide-du-fournisseur.html, images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html, images-module-04/N4.1-fournisseurs-de-la-societe-archives.html (+567 pages)",
-     "valeur": "« MO » (570 pages)"
+     "ou": "BRASSERIE DU QUAI : images-module-1d/images-module-2-V1-premieres-etapes.html, images-module-1d/images-module-2-V2-verification-attente.html, images-module-1d/images-module-2-V3-verification-valide.html (+3 pages)",
+     "valeur": "« BR » (6 pages)"
     },
     {
-     "ou": "MOBILE EXPRESS : images-module-1d/images-module-2-T1-transmission-proposition.html, images-module-1d/images-module-2-T2-transmission-refus.html, images-module-1d/images-module-2-T5-transmission-adresse-changee.html (+12 pages)",
-     "valeur": "« ME » (15 pages)"
+     "ou": "BRASSERIE DU QUAI : images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html, images-module-24/N24.2-factures-de-piliqi-vide.html",
+     "valeur": "« BD » (2 pages)"
+    },
+    {
+     "ou": "MAISON FERRAND : images-module-03/N3.6-tgca-de-saint-martin-changer.html, images-module-03/N3.6-tgca-de-saint-martin.html, images-module-1b/F1.4-a-modification.html (+56 pages)",
+     "valeur": "« MA » (59 pages)"
+    },
+    {
+     "ou": "MAISON FERRAND : images-module-22/E22.3-profil-aucun-jeton.html, images-module-22/E22.3-profil-vos-jetons-de-l-api.html, images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html (+1 pages)",
+     "valeur": "« MF » (4 pages)"
+    },
+    {
+     "ou": "MOBILE EXPRESS : images-module-04/F4.12-charges-aide-du-fournisseur.html, images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html, images-module-04/N4.1-fournisseurs-de-la-societe-archives.html (+580 pages)",
+     "valeur": "« MO » (583 pages)"
+    },
+    {
+     "ou": "MOBILE EXPRESS : images-module-25/N25.11-ouverte-cadre-rouge.html, images-module-25/N25.11-page-interdite.html",
+     "valeur": "« ME » (2 pages)"
     }
    ],
    "regle": "donnees-fixes-des-images.md l. 156"
@@ -7209,26 +7181,10 @@
   "TK-RRN-2027-007739": 1,
   "TK-RRN-2027-007740": 1,
   "TK-RRN-2027-007741": 1,
-  "ACH-VGO-2027-000087": 1,
-  "TK-VGO-2027-007736": 1,
-  "TK-VGO-2027-007737": 1,
-  "TK-VGO-2027-007738": 1,
-  "TK-VGO-2027-007739": 1,
-  "TK-VGO-2027-007740": 1,
-  "TK-VGO-2027-007741": 1,
-  "ACH-LOR-2027-000087": 1,
-  "TK-LOR-2027-007736": 1,
-  "TK-LOR-2027-007737": 1,
-  "TK-LOR-2027-007738": 1,
-  "TK-LOR-2027-007739": 1,
-  "TK-LOR-2027-007740": 1,
-  "TK-LOR-2027-007741": 1,
   "AV-RRN-2027-000007": 1,
   "ACC-RRN-2027-000019": 1,
   "FAC-RRN-2027-000131": 9,
   "FAC-RRN-2026-000188": 6,
-  "FAC-VGO-2027-000253": 2,
-  "TK-VGO-2027-005198": 1,
   "FAC-VGO-2027-000241": 1,
   "FAC-VGO-2027-000244": 1,
   "TK-VGO-2027-005120": 1,
@@ -7259,13 +7215,8 @@
   "FAC-MTR-2027-000386": 3,
   "FAC-LYP-2027-000042": 3,
   "FAC-RRN-2027-000124": 3,
-  "FAC-MTR-2027-000393": 3,
   "FAC-MTR-2027-000396": 5,
-  "FAC-MTR-2027-000392": 1,
-  "FAC-MTR-2027-000390": 1,
-  "FAC-MTR-2027-000389": 1,
-  "FAC-MTR-2027-000388": 8,
-  "FAC-MTR-2027-000387": 1,
+  "FAC-MTR-2027-000393": 3,
   "FAC-VIN-2027-000058": 10,
   "FAC-PAR-2027-000321": 4,
   "AV-MTR-2027-000036": 6,
@@ -7361,6 +7312,7 @@
   "AV-MTR-2027-000014": 12,
   "AV-VIN-2027-000007": 12,
   "AV-PAR-2027-000021": 12,
+  "FAC-MTR-2027-000388": 8,
   "ACH-MTR-2027-000095": 3,
   "FAC-CAB-2027-000291": 6,
   "TK-NTE-2027-008041": 1,
@@ -7385,6 +7337,22 @@
   "TK-MTR-2027-008163": 1,
   "FAC-MTR-2027-000410": 1,
   "FAC-MTR-2027-000415": 6,
+  "ACH-VGO-2027-000087": 1,
+  "TK-VGO-2027-004736": 1,
+  "TK-VGO-2027-004737": 1,
+  "TK-VGO-2027-004738": 1,
+  "TK-VGO-2027-004739": 1,
+  "TK-VGO-2027-004740": 1,
+  "TK-VGO-2027-004741": 1,
+  "ACH-LOR-2027-000087": 1,
+  "TK-LOR-2027-007736": 1,
+  "TK-LOR-2027-007737": 1,
+  "TK-LOR-2027-007738": 1,
+  "TK-LOR-2027-007739": 1,
+  "TK-LOR-2027-007740": 1,
+  "TK-LOR-2027-007741": 1,
+  "FAC-VGO-2027-000253": 2,
+  "TK-VGO-2027-005198": 1,
   "Z-VGO-2027-000258": 1,
   "Z-VGO-2027-000257": 1,
   "Z-VGO-2027-000256": 1,
@@ -7412,6 +7380,10 @@
   "Z-LYP-2027-000252": 1,
   "Z-LYP-2027-000251": 1,
   "Z-LYP-2027-000250": 1,
+  "FAC-MTR-2027-000392": 1,
+  "FAC-MTR-2027-000390": 1,
+  "FAC-MTR-2027-000389": 1,
+  "FAC-MTR-2027-000387": 1,
   "ACH-NTE-2027-000082": 2,
   "TK-NTE-2027-007751": 2,
   "TK-NTE-2027-007752": 2,

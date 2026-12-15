@@ -4,7 +4,7 @@
   {
    "id": "X01",
    "sorte": "personnes",
-   "page": "^images-module-2c?/T3-transmission-acceptee\\.html$|^images-remises-p1-p2/T3-transmission-acceptee\\.html$|VS3-verification-propriete-transmise",
+   "page": "^images-module-2c?/T3-transmission-acceptee\\.html$|^images-remises-p1-p2/T3-transmission-acceptee\\.html$|^images-module-1d/images-module-2-T3-transmission-acceptee\\.html$|VS3-verification-propriete-transmise",
    "ecran": "^L\\. Fontaine · Propriétaire · SAS Mobile Express$",
    "source": "donnees-fixes-des-images.md l. 84 : « T3-transmission-acceptee et VS3-verification-propriete-transmise […] montrent l'état après une transmission de la propriété : L. Fontaine, propriétaire de SAS Mobile Express […] par transmission depuis le 09/12/2027 »"
   },

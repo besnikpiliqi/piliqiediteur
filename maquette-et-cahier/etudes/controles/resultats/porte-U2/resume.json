@@ -1,0 +1,260 @@
+{
+ "commit": "dossier de travail",
+ "date": "porte-U2",
+ "pages": {
+  "en_tout": 3588,
+  "suivies": 2735,
+  "ecartees": 853,
+  "ecartees_par_raison": {
+   "pas un écran": 39,
+   "version remplacée": 84,
+   "page à part": 438,
+   "copie identique": 292
+  },
+  "groupes_de_copies": 244,
+  "candidats_sans_preuve": 30
+ },
+ "registre": {
+  "societes": 14,
+  "etablissements": 25,
+  "personnes": 49,
+  "dossiers": 9,
+  "clients": 33,
+  "fournisseurs": 16,
+  "produits": 19,
+  "documents": 318,
+  "series": 11,
+  "selecteurs": 33,
+  "avatars": 5,
+  "etats": 2,
+  "observations_pages": 341
+ },
+ "conflits": [],
+ "controles": [
+  {
+   "sorte": "documents",
+   "script": "c-documents.py",
+   "couvre": "un numéro a partout un seul type, une date, un client, un montant et un état possible ; forme et série des numéros",
+   "erreurs": 56,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "numéro remplacé": 35,
+    "date": 11,
+    "montant TTC": 5,
+    "client": 5
+   },
+   "pages_touchees": 28,
+   "notes": 1
+  },
+  {
+   "sorte": "personnes",
+   "script": "c-personnes.py",
+   "couvre": "nom, initiales, rôle par société et par dossier ; piles d’avatars et équipe du registre",
+   "erreurs": 14,
+   "couvertes_par_exception": 2,
+   "par_genre": {
+    "rôle (dossier)": 11,
+    "rôle (en-tête)": 3
+   },
+   "pages_touchees": 9,
+   "notes": 0
+  },
+  {
+   "sorte": "dossiers",
+   "script": "c-dossiers.py",
+   "couvre": "client, missions (paie), honoraires et DSN d’un dossier ; ce que la société dit de sa paie",
+   "erreurs": 14,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "paie société": 10,
+    "honoraires": 3,
+    "paie": 1
+   },
+   "pages_touchees": 13,
+   "notes": 0
+  },
+  {
+   "sorte": "compteurs",
+   "script": "c-compteurs.py",
+   "couvre": "pagination, onglets et lignes montrées des listes entières",
+   "erreurs": 38,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "pied": 32,
+    "onglet": 4,
+    "liste entière": 2
+   },
+   "pages_touchees": 38,
+   "notes": 0
+  },
+  {
+   "sorte": "calculs",
+   "script": "c-calculs.py",
+   "couvre": "HT + TVA = TTC, TVA d’une ligne, quantité × prix, totaux de colonne, écritures équilibrées",
+   "erreurs": 0,
+   "couvertes_par_exception": 0,
+   "par_genre": {},
+   "pages_touchees": 0,
+   "notes": 1
+  },
+  {
+   "sorte": "ordre",
+   "script": "c-ordre.py",
+   "couvre": "listes rangées par date, numéros d’une série croissant avec les dates, rang des Z",
+   "erreurs": 35,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "liste": 35
+   },
+   "pages_touchees": 12,
+   "notes": 0
+  },
+  {
+   "sorte": "etats",
+   "script": "c-etats.py",
+   "couvre": "pastille de chaque état, même couleur pour un même état",
+   "erreurs": 332,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "couleur": 175,
+    "sans pastille": 146,
+    "mot": 11
+   },
+   "pages_touchees": 267,
+   "notes": 3
+  },
+  {
+   "sorte": "identifiants",
+   "script": "c-identifiants.py",
+   "couvre": "graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu",
+   "erreurs": 67,
+   "couvertes_par_exception": 3,
+   "par_genre": {
+    "SIRET du registre": 28,
+    "sélecteur avatar": 25,
+    "SIREN du registre": 4,
+    "sélecteur écriture": 3,
+    "TVA du registre": 2,
+    "clé SIREN": 2,
+    "SIREN réel possible": 2,
+    "graphie": 1
+   },
+   "pages_touchees": 65,
+   "notes": 0
+  },
+  {
+   "sorte": "dates",
+   "script": "c-dates.py",
+   "couvre": "dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation",
+   "erreurs": 16,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "fait passé après le jour des images": 15,
+    "avant la validation": 1
+   },
+   "pages_touchees": 15,
+   "notes": 0
+  },
+  {
+   "sorte": "etablissements",
+   "script": "c-etablissements.py",
+   "couvre": "un établissement nommé avec sa société, et son code, sont de cette société ; une page d’une entreprise ne montre que ses établissements (QM100)",
+   "erreurs": 144,
+   "couvertes_par_exception": 2,
+   "par_genre": {
+    "nom court ambigu": 45,
+    "page d’une autre société": 36,
+    "code d’une autre société": 29,
+    "autre société": 28,
+    "nom inconnu": 6
+   },
+   "pages_touchees": 50,
+   "notes": 1
+  }
+ ],
+ "erreurs_en_tout": 716,
+ "site_public": {
+  "pages": 13,
+  "controles": [
+   {
+    "sorte": "documents",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "compteurs",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "calculs",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "ordre",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "etats",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "identifiants",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "dates",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "etablissements",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   }
+  ],
+  "erreurs_en_tout": 0
+ },
+ "durees_s": {
+  "pages.py": 35.7,
+  "registre.py": 9.5,
+  "c-documents.py": 9.3,
+  "c-personnes.py": 15.2,
+  "c-dossiers.py": 13.4,
+  "c-compteurs.py": 6.4,
+  "c-calculs.py": 7.7,
+  "c-ordre.py": 7.8,
+  "c-etats.py": 6.7,
+  "c-identifiants.py": 18.5,
+  "c-dates.py": 8.9,
+  "c-etablissements.py": 7.8,
+  "c-documents.py (site public)": 1.3,
+  "c-compteurs.py (site public)": 1.3,
+  "c-calculs.py (site public)": 1.4,
+  "c-ordre.py (site public)": 1.3,
+  "c-etats.py (site public)": 1.2,
+  "c-identifiants.py (site public)": 1.8,
+  "c-dates.py (site public)": 1.3,
+  "c-etablissements.py (site public)": 1.2
+ }
+}

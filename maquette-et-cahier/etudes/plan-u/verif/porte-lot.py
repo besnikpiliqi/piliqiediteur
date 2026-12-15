@@ -24,7 +24,8 @@ Vérifications (comme etude-t/verif/verif-lot.py, base 0d41c96e, plan etude-u/pl
      dont l'identifiant est porté par un changement du lot ; aucun compte de contrôle plus haut qu'avant le lot ; aucun
      conflit du registre ; un compte du site public plus haut qu'avant le lot est un avertissement « à relire », pas un
      problème : le site public est hors des lots et un autre travail le change (décision de l'éditeur du 15/12/2026) ;
-  4. copies : chaque groupe de copies du lancement U0 est encore identique (chaque copie encore écartée « copie identique »), sauf
+  4. copies (un groupe dont toutes les pages sont d'un lot plus loin n'est qu'un avertissement : sa porte le vérifie) :
+     chaque groupe de copies du lancement U0 est encore identique (chaque copie encore écartée « copie identique »), sauf
      les groupes d'une page retirée par le plan (points U14 et U16), dont chaque copie se retire aussi.
 Nouvel écran (façon « nouveau », point U17) : page absente de la base, page de départ inchangée, bande qui commence par
 « Nouvel écran », quatre images ; textes d'avant (lus sur la page de départ) partis, textes d'après présents.
@@ -145,6 +146,7 @@ def comptes(dossier, sp=False):
 
 
 toutes = {x['page']: x for xs in PLAN['lots'].values() for x in xs}
+LOT_DE = {x['page']: k for k, xs in PLAN['lots'].items() for x in xs}
 hors_lot = '--hors-lot' in sys.argv
 lot = None if hors_lot else next((a for a in sys.argv[1:] if re.fullmatch(r'U\d+', a)), None)
 if not hors_lot and lot not in PLAN['lots']:
@@ -208,7 +210,7 @@ for x in pages_lot:
     elif x['facon'] == 'part':
         o = origine(pg)
         ob = base(o) if o else None
-        anc = items(ob) if ob else None
+        anc = (items(ob) or []) if ob is not None else None  # origine sans bande : aucune ligne à reprendre
         if anc is None:
             pb.append('page à part créée sans page d’origine lisible ' + pg)
         elif not nouv or 'Correction proposée' not in nouv[0] or nouv[1:1 + len(anc)] != anc or len(nouv) <= len(anc) + 1:
@@ -348,7 +350,13 @@ for g in ps0['groupes_de_copies']:
                 pb.append('copie d’une page retirée, pas retirée elle-même (nommez-la sur une ligne « - Pages retirées » de son dossier) : ' + cp)
             continue
         if x is None or x['raison'] != 'copie identique':
-            pb.append('groupe de copies plus identique : %s (copie de %s)' % (cp, g['source']))
+            # groupe d'un lot plus loin (pas encore passé à sa porte officielle, peut-être en train d'être dessiné) :
+            # avertissement seulement ; sa propre porte le vérifie. Groupe d'un lot passé ou hors plan : problème.
+            lots_g = {LOT_DE[q] for q in (cp, g['source']) if q in LOT_DE}
+            if lot and lots_g and all(int(l[1:]) > int(lot[1:]) for l in lots_g):
+                av.append('groupe de copies d’un lot plus loin (%s), pas encore identique : %s (copie de %s)' % (', '.join(sorted(lots_g)), cp, g['source']))
+            else:
+                pb.append('groupe de copies plus identique : %s (copie de %s)' % (cp, g['source']))
 
 print('%s : %d pages ; %d problèmes ; %d avertissements ; comptes %s (avant : %s)' % (
     lot or 'hors lot', len(pages_lot), len(pb), len(av), ', '.join('%s %d' % kv for kv in c_ap.items()), os.path.basename(ref)))

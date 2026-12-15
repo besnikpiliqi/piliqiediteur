@@ -2,9 +2,9 @@
 
 Écrit par `pages.py` (commit `dossier de travail`, 2026-12-15). Une page suivie est une page que le code suivra : tous les contrôles portent sur elles, et sur elles seules ; une page écartée se contrôle par la page qui la remplace, par sa page à part ou par sa source.
 
-- Pages lues : 3518 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
-- Pages suivies : **2728**.
-- Pages écartées : **790** : copie identique 301 ; page à part 368 ; pas un écran 39 ; version remplacée 82.
+- Pages lues : 3594 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
+- Pages suivies : **2732**.
+- Pages écartées : **862** : copie identique 297 ; page à part 444 ; pas un écran 39 ; version remplacée 82.
 
 ## Règles de l’écart
 
@@ -29,7 +29,7 @@
 | 10 | 103 |
 | 11 | 119 |
 | 12 | 79 |
-| 13 | 66 |
+| 13 | 68 |
 | 14 | 56 |
 | 15 | 68 |
 | 16 | 70 |
@@ -42,13 +42,13 @@
 | 23 | 70 |
 | 24 | 90 |
 | 25 | 208 |
-| 26 | 77 |
+| 26 | 79 |
 
 ## Pages écartées
 
-### Copie identique (301)
+### Copie identique (297)
 
-Groupes (source, puis ses copies) : 249 groupes.
+Groupes (source, puis ses copies) : 245 groupes.
 
 - `images-module-03/F3.8-la-societe-regime-hors-territoire-de-la-tva.html` : `images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html`
 - `images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html` : `images-module-1d/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`, `images-module-1c/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`
@@ -99,9 +99,7 @@ Groupes (source, puis ses copies) : 249 groupes.
 - `images-module-13/N13.2-equipe-du-dossier.html` : `images-module-26b/F26.22-N13.2-equipe-du-dossier.html`
 - `images-module-13/N13.2-geste-refuse-par-le-role.html` : `images-module-1d/images-module-13-N13.2-geste-refuse-par-le-role.html`
 - `images-module-13/N13.3-retirer-un-membre.html` : `images-module-26b/F26.22-N13.3-retirer-un-membre.html`, `images-module-1d/images-module-13-N13.3-retirer-un-membre.html`, `images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html`
-- `images-module-13/R13.1-accueil-cabinet-non-actif.html` : `images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html`
 - `images-module-13/R13.1-accueil-proprietaire.html` : `images-module-26b/F26.22-R13.1-accueil-proprietaire.html`, `images-module-1d/images-module-13-R13.1-accueil-proprietaire.html`, `images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html`
-- `images-module-13/R13.1-accueil-sans-dossier.html` : `images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html`
 - `images-module-13/R13.2-accueil-chef-de-mission.html` : `images-module-18/F18.2-R13.2-accueil-chef-de-mission.html`, `images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html`
 - `images-module-13/R13.3-dossier-equipe-proposee.html` : `images-module-1d/images-module-13-R13.3-dossier-equipe-proposee.html`
 - `images-module-13/R13.3-dossier-lien-termine.html` : `images-module-26b/F26.22-R13.3-dossier-lien-termine.html`, `images-module-1d/images-module-13-R13.3-dossier-lien-termine.html`, `images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html`
@@ -167,8 +165,6 @@ Groupes (source, puis ses copies) : 249 groupes.
 - `images-module-17/N17.7-lettre-de-mission-lecture-par-un-administrateur.html` : `images-module-1d/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html`, `images-module-1c/images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur.html`
 - `images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html` : `images-module-1d/images-module-17-N17.9-controles-de-la-comptabilite-expert-comptable-declare.html`
 - `images-module-17/R17.1-tva-lien-termine.html` : `images-module-26b/F26.22-R17.1-tva-lien-termine.html`
-- `images-module-17/R17.1-tva-preparee.html` : `images-module-26b/F14.11a-R17.1-tva-preparee.html`
-- `images-module-17/R17.5-echeancier-chef-de-mission.html` : `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html`
 - `images-module-18/F18.2-R13.1-accueil-proprietaire.html` : `images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html`
 - `images-module-18/F18.2-R15.2-a-faire-du-cabinet.html` : `images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html`
 - `images-module-18/F18.9-F17.22-F15.7-098-administrateur.html` : `images-module-1d/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html`, `images-module-1c/images-module-18-F18.9-F17.22-F15.7-098-administrateur.html`
@@ -300,7 +296,7 @@ Groupes (source, puis ses copies) : 249 groupes.
 - `images-module-2c/VC6-cabinet-suspendu.html` : `images-module-2d/VC6-cabinet-suspendu.html`
 - `images-remises-p1-p2/PR1-postes-reconnus-bulle.html` : `images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html`
 
-### Page à part (368)
+### Page à part (444)
 
 Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (`images-module-1d/`), que le code suit »). Preuve : la page à part existe au commit.
 
@@ -373,11 +369,35 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-07/E7.9-identite-de-la-societe-mediateur.html` → `images-module-1d/images-module-07-E7.9-identite-de-la-societe-mediateur.html`
 - `images-module-07/E7.9-tableau-de-bord-de-la-societe-a-faire.html` → `images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html`
 - `images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html` → `images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html`
+- `images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html` → `images-module-1d/images-module-08-E8.1-caisse-hebergement-mettre-sur-la-chambre.html`
+- `images-module-08/E8.1-caisse-hebergement-nuitee.html` → `images-module-1d/images-module-08-E8.1-caisse-hebergement-nuitee.html`
+- `images-module-08/E8.1-caisse-location-depots.html` → `images-module-1d/images-module-08-E8.1-caisse-location-depots.html`
+- `images-module-08/E8.1-caisse-restauration-a-emporter.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-a-emporter.html`
+- `images-module-08/E8.1-caisse-restauration-sur-place.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html`
+- `images-module-08/E8.1-caisse-restauration-tables.html` → `images-module-1d/images-module-08-E8.1-caisse-restauration-tables.html`
+- `images-module-08/E8.10-tableau-de-bord-hebergement.html` → `images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html`
 - `images-module-08/E8.10-tableau-de-bord-location.html` → `images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html`
+- `images-module-08/E8.11-telecharger-hebergement.html` → `images-module-1d/images-module-08-E8.11-telecharger-hebergement.html`
+- `images-module-08/E8.11-telecharger-location.html` → `images-module-1d/images-module-08-E8.11-telecharger-location.html`
+- `images-module-08/E8.3-facture-meuble.html` → `images-module-1d/images-module-08-E8.3-facture-meuble.html`
+- `images-module-08/E8.3-facture-reservation-non-honoree.html` → `images-module-1d/images-module-08-E8.3-facture-reservation-non-honoree.html`
+- `images-module-08/E8.3-facture-restauration.html` → `images-module-1d/images-module-08-E8.3-facture-restauration.html`
+- `images-module-08/E8.3-facture-sejour.html` → `images-module-1d/images-module-08-E8.3-facture-sejour.html`
+- `images-module-08/E8.4-fiche-facture-sejour-signale.html` → `images-module-1d/images-module-08-E8.4-fiche-facture-sejour-signale.html`
+- `images-module-08/E8.4-fiche-facture-sejour.html` → `images-module-1d/images-module-08-E8.4-fiche-facture-sejour.html`
+- `images-module-08/E8.4-fiche-ticket-sejour.html` → `images-module-1d/images-module-08-E8.4-fiche-ticket-sejour.html`
+- `images-module-08/E8.5-produit-formule-hebergement.html` → `images-module-1d/images-module-08-E8.5-produit-formule-hebergement.html`
+- `images-module-08/E8.6-service-location-moyen-de-transport.html` → `images-module-1d/images-module-08-E8.6-service-location-moyen-de-transport.html`
+- `images-module-08/E8.6-service-nuitee.html` → `images-module-1d/images-module-08-E8.6-service-nuitee.html`
 - `images-module-08/E8.7-identite-attestations.html` → `images-module-1d/images-module-08-E8.7-identite-attestations.html`
 - `images-module-08/E8.9-clotures-hebergement.html` → `images-module-1d/images-module-08-E8.9-clotures-hebergement.html`
 - `images-module-08/E8.9-clotures-location.html` → `images-module-1d/images-module-08-E8.9-clotures-location.html`
 - `images-module-08/E8.9-clotures-restauration.html` → `images-module-1d/images-module-08-E8.9-clotures-restauration.html`
+- `images-module-08/E8.9-releves-location.html` → `images-module-1d/images-module-08-E8.9-releves-location.html`
+- `images-module-09/E9.1-e-reporting-lyon.html` → `images-module-1d/images-module-09-E9.1-e-reporting-lyon.html`
+- `images-module-09/E9.1-e-reporting-montreuil-journees-transmises.html` → `images-module-1d/images-module-09-E9.1-e-reporting-montreuil-journees-transmises.html`
+- `images-module-09/E9.1-e-reporting-montreuil.html` → `images-module-1d/images-module-09-E9.1-e-reporting-montreuil.html`
+- `images-module-09/E9.1-e-reporting-paiements.html` → `images-module-1d/images-module-09-E9.1-e-reporting-paiements.html`
 - `images-module-09/E9.10-comptes-autorisations-facture-electronique.html` → `images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html`
 - `images-module-09/E9.11-journal-d-audit-facture-electronique.html` → `images-module-1d/images-module-09-E9.11-journal-d-audit-facture-electronique.html`
 - `images-module-09/E9.12-etablissements-adresse-de-reception.html` → `images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html`
@@ -388,6 +408,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-09/E9.15-verification-connexion-a-la-plateforme.html` → `images-module-1d/images-module-09-E9.15-verification-connexion-a-la-plateforme.html`
 - `images-module-09/E9.2-fiche-d-une-journee-marge-et-non-soumis.html` → `images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html`
 - `images-module-09/E9.2-fiche-d-une-journee.html` → `images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html`
+- `images-module-09/E9.3-fiche-facture-deposee.html` → `images-module-1d/images-module-09-E9.3-fiche-facture-deposee.html`
+- `images-module-09/E9.3-liste-des-factures-transmission.html` → `images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html`
 - `images-module-09/E9.3-ventes-de-la-societe-transmission.html` → `images-module-1d/images-module-09-E9.3-ventes-de-la-societe-transmission.html`
 - `images-module-09/E9.4-fiche-d-une-cloture.html` → `images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html`
 - `images-module-09/E9.7-achats-et-depenses-origine.html` → `images-module-1d/images-module-09-E9.7-achats-et-depenses-origine.html`
@@ -560,16 +582,38 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-1b/E1.2-identite-societe-en-liquidation.html` → `images-module-1d/images-module-1b-E1.2-identite-societe-en-liquidation.html`
 - `images-module-1b/E1.3-fiche-etablissement-exploitation-du-fonds.html` → `images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html`
 - `images-module-2/D5-2fa-obligatoire.html` → `images-module-1d/images-module-2-D5-2fa-obligatoire.html`
+- `images-module-2/P1-profil-proprietaire.html` → `images-module-1d/images-module-2-P1-profil-proprietaire.html`
 - `images-module-2/P10-profil-expert-comptable.html` → `images-module-1d/images-module-2-P10-profil-expert-comptable.html`
+- `images-module-2/P2-profil-adresse-en-attente.html` → `images-module-1d/images-module-2-P2-profil-adresse-en-attente.html`
+- `images-module-2/P3-profil-adresse-lien-envoye.html` → `images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html`
+- `images-module-2/P3-profil-changer-adresse.html` → `images-module-1d/images-module-2-P3-profil-changer-adresse.html`
+- `images-module-2/P3-profil-inscription-close.html` → `images-module-1d/images-module-2-P3-profil-inscription-close.html`
+- `images-module-2/P4-profil-mot-de-passe.html` → `images-module-1d/images-module-2-P4-profil-mot-de-passe.html`
+- `images-module-2/P5-profil-2fa-activer.html` → `images-module-1d/images-module-2-P5-profil-2fa-activer.html`
+- `images-module-2/P6-profil-codes-de-secours.html` → `images-module-1d/images-module-2-P6-profil-codes-de-secours.html`
+- `images-module-2/P7-profil-2fa-en-service.html` → `images-module-1d/images-module-2-P7-profil-2fa-en-service.html`
+- `images-module-2/P8-profil-2fa-desactiver.html` → `images-module-1d/images-module-2-P8-profil-2fa-desactiver.html`
 - `images-module-2/S1-societe-suspendue.html` → `images-module-1d/images-module-2-S1-societe-suspendue.html`
 - `images-module-2/S2-societe-resiliee.html` → `images-module-1d/images-module-2-S2-societe-resiliee.html`
 - `images-module-2/T1-transmission-proposition.html` → `images-module-1d/images-module-2-T1-transmission-proposition.html`
 - `images-module-2/T2-transmission-refus.html` → `images-module-1d/images-module-2-T2-transmission-refus.html`
+- `images-module-2/T3-transmission-acceptee.html` → `images-module-1d/images-module-2-T3-transmission-acceptee.html`
 - `images-module-2/T5-transmission-adresse-changee.html` → `images-module-1d/images-module-2-T5-transmission-adresse-changee.html`
 - `images-module-2/T5-transmission-adresse-prise.html` → `images-module-1d/images-module-2-T5-transmission-adresse-prise.html`
 - `images-module-2/T5-transmission-mot-de-passe.html` → `images-module-1d/images-module-2-T5-transmission-mot-de-passe.html`
 - `images-module-2/T6-transmission-mot-de-passe-identifiant.html` → `images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html`
 - `images-module-2/T7-transmission-caisse-ouverte.html` → `images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html`
+- `images-module-2/T8-transmission-proposer-refus.html` → `images-module-1d/images-module-2-T8-transmission-proposer-refus.html`
+- `images-module-2/T8-transmission-proposer.html` → `images-module-1d/images-module-2-T8-transmission-proposer.html`
+- `images-module-2/T9-transmission-en-attente.html` → `images-module-1d/images-module-2-T9-transmission-en-attente.html`
+- `images-module-2/V1-premieres-etapes.html` → `images-module-1d/images-module-2-V1-premieres-etapes.html`
+- `images-module-2/V2-verification-attente.html` → `images-module-1d/images-module-2-V2-verification-attente.html`
+- `images-module-2/V3-verification-valide.html` → `images-module-1d/images-module-2-V3-verification-valide.html`
+- `images-module-2/V4-verification-expire-bientot.html` → `images-module-1d/images-module-2-V4-verification-expire-bientot.html`
+- `images-module-2/V5-nouveau-courrier.html` → `images-module-1d/images-module-2-V5-nouveau-courrier.html`
+- `images-module-2/V6-courrier-epuise.html` → `images-module-1d/images-module-2-V6-courrier-epuise.html`
+- `images-module-2/V7-depot-de-pieces.html` → `images-module-1d/images-module-2-V7-depot-de-pieces.html`
+- `images-module-2/V8-piece-deposee.html` → `images-module-1d/images-module-2-V8-piece-deposee.html`
 - `images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html` → `images-module-1d/images-module-20-E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html`
 - `images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html` → `images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html`
 - `images-module-20/E20.8-facture-recue-compte-de-paiement.html` → `images-module-1d/images-module-20-E20.8-facture-recue-compte-de-paiement.html`
@@ -596,6 +640,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-23/E23.8-rembourser-prerempli-depuis-la-facture.html` → `images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html`
 - `images-module-23/E23.9-a-faire-societe.html` → `images-module-1d/images-module-23-E23.9-a-faire-societe.html`
 - `images-module-24/E24.1-verification-validee-abonnement-administrateur.html` → `images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html`
+- `images-module-24/E24.1-verification-validee-abonnement-proprietaire.html` → `images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html`
 - `images-module-24/E24.10-apres-votre-depart-factures-de-piliqi.html` → `images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html`
 - `images-module-24/E24.11-journal-d-audit-abonnement.html` → `images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html`
 - `images-module-24/E24.2-societe-suspendue-par-l-editeur.html` → `images-module-1d/images-module-24-E24.2-societe-suspendue-par-l-editeur.html`
@@ -641,7 +686,34 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-26c/E18.3-remunerations-correction-acces.html` → `images-module-1d/images-module-26c-E18.3-remunerations-correction-acces.html`
 - `images-module-26c/E18.3-remunerations-pieces-et-dsn.html` → `images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html`
 - `images-module-2b/D6-2fa-plus-de-code-cabinet.html` → `images-module-1d/images-module-2b-D6-2fa-plus-de-code-cabinet.html`
+- `images-module-2b/N14-confirmer-double-authentification-attente.html` → `images-module-1d/images-module-2b-N14-confirmer-double-authentification-attente.html`
+- `images-module-2b/N14-confirmer-double-authentification-refus.html` → `images-module-1d/images-module-2b-N14-confirmer-double-authentification-refus.html`
+- `images-module-2b/N14-confirmer-double-authentification.html` → `images-module-1d/images-module-2b-N14-confirmer-double-authentification.html`
+- `images-module-2b/P1-profil-proprietaire-v2.html` → `images-module-1d/images-module-2b-P1-profil-proprietaire-v2.html`
 - `images-module-2b/P10-profil-expert-comptable-v2.html` → `images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html`
+- `images-module-2b/P13-profil-application-changee.html` → `images-module-1d/images-module-2b-P13-profil-application-changee.html`
+- `images-module-2b/P13-profil-changer-application-attente.html` → `images-module-1d/images-module-2b-P13-profil-changer-application-attente.html`
+- `images-module-2b/P13-profil-changer-application-code-refuse.html` → `images-module-1d/images-module-2b-P13-profil-changer-application-code-refuse.html`
+- `images-module-2b/P13-profil-changer-application-mot-de-passe-refuse.html` → `images-module-1d/images-module-2b-P13-profil-changer-application-mot-de-passe-refuse.html`
+- `images-module-2b/P13-profil-changer-application.html` → `images-module-1d/images-module-2b-P13-profil-changer-application.html`
+- `images-module-2b/P14-profil-nouveaux-codes-etape-1.html` → `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html`
+- `images-module-2b/P14-profil-nouveaux-codes-etape-2-gardes.html` → `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2-gardes.html`
+- `images-module-2b/P14-profil-nouveaux-codes-etape-2.html` → `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html`
+- `images-module-2b/P14-profil-nouveaux-codes-refus.html` → `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-refus.html`
+- `images-module-2b/P15-profil-appareils-connexions-vide.html` → `images-module-1d/images-module-2b-P15-profil-appareils-connexions-vide.html`
+- `images-module-2b/P15-profil-appareils-connexions.html` → `images-module-1d/images-module-2b-P15-profil-appareils-connexions.html`
+- `images-module-2b/P15-profil-deconnecter-tous-refus.html` → `images-module-1d/images-module-2b-P15-profil-deconnecter-tous-refus.html`
+- `images-module-2b/P15-profil-deconnecter-tous.html` → `images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html`
+- `images-module-2b/P16-profil-telecharger-mes-donnees.html` → `images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html`
+- `images-module-2b/P2-profil-adresse-en-attente-v2.html` → `images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html`
+- `images-module-2b/P4-profil-mot-de-passe-v2.html` → `images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html`
+- `images-module-2b/P5-profil-2fa-activer-v2.html` → `images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html`
+- `images-module-2b/P6-profil-codes-de-secours-v2.html` → `images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html`
+- `images-module-2b/P7-profil-2fa-en-service-v2.html` → `images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html`
+- `images-module-2b/P7-profil-2fa-peu-de-codes.html` → `images-module-1d/images-module-2b-P7-profil-2fa-peu-de-codes.html`
+- `images-module-2b/T8-transmission-proposer-refus-v2.html` → `images-module-1d/images-module-2b-T8-transmission-proposer-refus-v2.html`
+- `images-module-2b/T9-transmission-en-attente-v2.html` → `images-module-1d/images-module-2b-T9-transmission-en-attente-v2.html`
+- `images-module-2b/V1-premieres-etapes-v2.html` → `images-module-1d/images-module-2b-V1-premieres-etapes-v2.html`
 - `images-remises-p1-p2/A-creation-bulle.html` → `images-module-1d/images-remises-p1-p2-A-creation-bulle.html`
 - `images-remises-p1-p2/A-creation-etape-1.html` → `images-module-1d/images-remises-p1-p2-A-creation-etape-1.html`
 - `images-remises-p1-p2/A-creation-etape-3.html` → `images-module-1d/images-remises-p1-p2-A-creation-etape-3.html`
@@ -841,22 +913,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-2/M3-expert-comptable-lien.html` : une version « -v2 » existe (images-module-2b/M3-expert-comptable-lien-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
 - `images-module-2/M4-mot-de-passe-refus.html` : une version « -v2 » existe (images-module-2b/M4-mot-de-passe-refus-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
 - `images-module-2/M4-premier-mot-de-passe.html` : une version « -v2 » existe (images-module-2b/M4-premier-mot-de-passe-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P1-profil-proprietaire.html` : une version « -v2 » existe (images-module-2b/P1-profil-proprietaire-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
 - `images-module-2/P11-adresse-confirmee.html` : une version « -v2 » existe (images-module-2b/P11-adresse-confirmee-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P2-profil-adresse-en-attente.html` : une version « -v2 » existe (images-module-2b/P2-profil-adresse-en-attente-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P4-profil-mot-de-passe.html` : une version « -v2 » existe (images-module-2b/P4-profil-mot-de-passe-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P5-profil-2fa-activer.html` : une version « -v2 » existe (images-module-2b/P5-profil-2fa-activer-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P6-profil-codes-de-secours.html` : une version « -v2 » existe (images-module-2b/P6-profil-codes-de-secours-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P7-profil-2fa-en-service.html` : une version « -v2 » existe (images-module-2b/P7-profil-2fa-en-service-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/P8-profil-2fa-desactiver.html` : une version « -v2 » existe (images-module-2b/P8-profil-2fa-desactiver-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
 - `images-module-2/P9-profil-membre.html` : une version « -v2 » existe (images-module-2b/P9-profil-membre-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/T8-transmission-proposer-refus.html` : une version « -v2 » existe (images-module-2b/T8-transmission-proposer-refus-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/T9-transmission-en-attente.html` : une version « -v2 » existe (images-module-2b/T9-transmission-en-attente-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/V1-premieres-etapes.html` : une version « -v2 » existe (images-module-2b/V1-premieres-etapes-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/V5-nouveau-courrier.html` : une version « -v2 » existe (images-module-2b/V5-nouveau-courrier-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/V7-depot-de-pieces.html` : une version « -v2 » existe (images-module-2b/V7-depot-de-pieces-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/V5-nouveau-courrier.html` : une version « -v2 » existe (images-remises-p1-p2/V5-nouveau-courrier-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
-- `images-module-2/V7-depot-de-pieces.html` : une version « -v2 » existe (images-remises-p1-p2/V7-depot-de-pieces-v2.html) ; aucun LISEZMOI, ni PARTIES-ET-ECRANS.md, ni ligne de bande ne dit que celle-ci est remplacée : elle reste suivie
 
 ## Liste des pages suivies
 
@@ -1332,17 +1390,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-08/C8.7-hebergements-prestations.html` | 8 | C8.7 · Taxe de séjour | — | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html` | 8 | C8.7 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/C8.7-sejour-refuse-sans-motif.html` | 8 | C8.7 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.1-caisse-hebergement-nuitee.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.1-caisse-location-depots.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
-| `images-module-08/E8.1-caisse-restauration-a-emporter.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
-| `images-module-08/E8.1-caisse-restauration-sur-place.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
-| `images-module-08/E8.1-caisse-restauration-tables.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
 | `images-module-08/E8.10-tableau-de-bord-chantiers.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.10-tableau-de-bord-hebergement.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/E8.11-telecharger-chantiers.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.11-telecharger-hebergement.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.11-telecharger-location.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
 | `images-module-08/E8.12-factures-et-devis-chantiers.html` | 8 | E8.12 · Factures et devis | 025 Factures et devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.2-devis-avenant.html` | 8 | E8.2 · Créer Devis | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.2-devis-chantier.html` | 8 | E8.2 · Créer Devis | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
@@ -1350,25 +1399,14 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-08/E8.2-devis-sans-attestation.html` | 8 | E8.2 · Créer Devis | 006 Devis · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.3-facture-certification-manquante.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.3-facture-chantier-situation.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.3-facture-meuble.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.3-facture-reservation-non-honoree.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.3-facture-restauration.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
 | `images-module-08/E8.3-facture-sans-attestation.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.3-facture-sejour.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/E8.4-fiche-avoir-situation.html` | 8 | E8.4 · Fiche d’un avoir | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.4-fiche-facture-chantier.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.4-fiche-facture-retenue-echue.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
-| `images-module-08/E8.4-fiche-facture-sejour-signale.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.4-fiche-facture-sejour.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.4-fiche-ticket-sejour.html` | 8 | E8.4 · Fiche d’un ticket | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.5-produit-formule-hebergement.html` | 8 | E8.5 · Nouveau produit | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
-| `images-module-08/E8.6-service-location-moyen-de-transport.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
-| `images-module-08/E8.6-service-nuitee.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-08/E8.6-service-travaux-decennale.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Rennes · Rénovation |
 | `images-module-08/E8.8-creation-code-68-20-logements.html` | 8 | E8.8 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-08/E8.8-creation-limites-connues.html` | 8 | E8.8 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-08/E8.8-creation-premier-hebergement.html` | 8 | E8.8 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-08/E8.9-releves-location.html` | 8 | E8.9 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
 | `images-module-08/F8.1-identite-assurance-professionnelle.html` | 8 | F8.1 · Identité de la société | 100 Identité et paramètres fiscaux | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-08/F8.2-creation-code-55-restauration.html` | 8 | F8.2 · Créer un établissement | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-08/N8.1-taxe-de-sejour-ajouter-un-hebergement.html` | 8 | N8.1 · Taxe de séjour | — | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
@@ -1510,15 +1548,9 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html` | 9 | C9.1 · Facture FAC-MTR-2027-000394 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html` | 9 | C9.3 · Facture électronique | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-09/C9.3-tout-rattraper.html` | 9 | C9.3 · Facture électronique | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-09/E9.1-e-reporting-lyon.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |
-| `images-module-09/E9.1-e-reporting-montreuil-journees-transmises.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.1-e-reporting-montreuil.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.1-e-reporting-paiements.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.3-fiche-facture-deposee.html` | 9 | E9.3 · Facture FAC-MTR-2027-000393 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.3-fiche-facture-non-transmise-incident.html` | 9 | E9.3 · Facture FAC-MTR-2027-000396 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html` | 9 | E9.3 · Facture FAC-MTR-2027-000391 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html` | 9 | E9.3 · Facture FAC-MTR-2027-000394 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-09/E9.3-liste-des-factures-transmission.html` | 9 | E9.3 · Factures | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-e-reporting.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-entite-publique-par-la-plateforme.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-09/E9.5-creer-facture-entite-publique.html` | 9 | E9.5 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -2384,11 +2416,35 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-07-E7.9-identite-de-la-societe-mediateur.html` | 7 | E7.9 · Identité de la société | 100 Identité et paramètres fiscaux | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html` | 7 | E7.9 · Tableau de bord de la société | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html` | 7 | E7.9 · TVA de la société | 081 TVA | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-08-E8.1-caisse-hebergement-mettre-sur-la-chambre.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.1-caisse-hebergement-nuitee.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.1-caisse-location-depots.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
+| `images-module-1d/images-module-08-E8.1-caisse-restauration-a-emporter.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.1-caisse-restauration-tables.html` | 8 | E8.1 · Caisse | 004 Caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html` | 8 | E8.10 · Tableau de bord | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
+| `images-module-1d/images-module-08-E8.11-telecharger-hebergement.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.11-telecharger-location.html` | 8 | E8.11 · Télécharger les documents | 014 Télécharger les documents · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
+| `images-module-1d/images-module-08-E8.3-facture-meuble.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.3-facture-reservation-non-honoree.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.3-facture-restauration.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.3-facture-sejour.html` | 8 | E8.3 · Créer Facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.4-fiche-facture-sejour-signale.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.4-fiche-facture-sejour.html` | 8 | E8.4 · Fiche d’une facture | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.4-fiche-ticket-sejour.html` | 8 | E8.4 · Fiche d’un ticket | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.5-produit-formule-hebergement.html` | 8 | E8.5 · Nouveau produit | 015 Produits · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
+| `images-module-1d/images-module-08-E8.6-service-location-moyen-de-transport.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
+| `images-module-1d/images-module-08-E8.6-service-nuitee.html` | 8 | E8.6 · Nouveau service | 016 Services · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.7-identite-attestations.html` | 8 | E8.7 · Identité de la société | 100 Identité et paramètres fiscaux | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-08-E8.9-clotures-hebergement.html` | 8 | E8.9 · Clôtures de caisse | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Vannes · Hôtel du Golfe |
 | `images-module-1d/images-module-08-E8.9-clotures-location.html` | 8 | E8.9 · Clôtures de caisse | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
 | `images-module-1d/images-module-08-E8.9-clotures-restauration.html` | 8 | E8.9 · Clôtures de caisse | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Lyon · Presqu’île |
+| `images-module-1d/images-module-08-E8.9-releves-location.html` | 8 | E8.9 · Les caisses | 010 Les caisses · établissement MTR | H. Perrin · Responsable de l’établissement Lorient · Location |
+| `images-module-1d/images-module-09-E9.1-e-reporting-lyon.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |
+| `images-module-1d/images-module-09-E9.1-e-reporting-montreuil-journees-transmises.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.1-e-reporting-montreuil.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.1-e-reporting-paiements.html` | 9 | E9.1 · E-reporting | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html` | 9 | E9.10 · Comptes et rôles | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-09-E9.11-journal-d-audit-facture-electronique.html` | 9 | E9.11 · Journal d’audit | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html` | 9 | E9.12 · Établissements | 105 Établissements | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2399,6 +2455,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-09-E9.15-verification-connexion-a-la-plateforme.html` | 9 | E9.15 · Vérification de la société | 104 Vérification de la société | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html` | 9 | E9.2 · E-reporting du 02/12/2027 | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html` | 9 | E9.2 · E-reporting du 02/12/2027 | 012 E-reporting · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.3-fiche-facture-deposee.html` | 9 | E9.3 · Facture FAC-MTR-2027-000393 | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
+| `images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html` | 9 | E9.3 · Factures | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.3-ventes-de-la-societe-transmission.html` | 9 | E9.3 · Ventes | — | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html` | 9 | E9.4 · Clôture Z-MTR-2027-000258 | 011 Clôtures de caisse · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-09-E9.7-achats-et-depenses-origine.html` | 9 | E9.7 · Achats et dépenses | — | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2510,6 +2568,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html` | 13 | E13.2 · Cabinet comptable · déclarer un autre expert-comptable | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
 | `images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html` | 13 | E13.2 · Cabinet comptable · désigner un autre cabinet | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
 | `images-module-1d/images-module-13-E13.2-fin-du-lien.html` | 13 | E13.2 · Cabinet comptable · fin du lien | 103 Cabinet comptable | N. Lebrun · Propriétaire · SAS Lebrun Mobile |
+| `images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html` | 13 | R13.1 · Accueil du cabinet · pas encore actif | — | Claire D. · Propriétaire du cabinet |
+| `images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html` | 13 | R13.1 · Accueil du cabinet · aucun dossier | — | Claire D. · Propriétaire du cabinet |
 | `images-module-1d/images-module-14-E14.1-charges-expert-comptable.html` | 14 | E14.1 · Charges · expert-comptable déclaré | — | Jean P. · Expert-comptable · Cabinet Voisin |
 | `images-module-1d/images-module-14-E14.2-noter-une-ca3.html` | 14 | E14.2 · TVA · noter une CA3 | — | Jean P. · Expert-comptable · Cabinet Voisin |
 | `images-module-1d/images-module-14-E14.2-tva-credit-a-verifier.html` | 14 | E14.2 · TVA · crédit de départ à vérifier | — | Jean P. · Expert-comptable · Cabinet Voisin |
@@ -2580,16 +2640,38 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-1b-E1.2-identite-societe-en-liquidation.html` | 1 | E1.2 · Identité et paramètres fiscaux | 100 Identité et paramètres fiscaux | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html` | 1 | E1.3 · Fiche d’un établissement · Lyon · Les Halles | 105 Établissements | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-1d/images-module-2-D5-2fa-obligatoire.html` | 2 | D5 · Double authentification exigée | — | L. Garnier · Membre du cabinet · Cabinet Exemple |
+| `images-module-1d/images-module-2-P1-profil-proprietaire.html` | 2 | P1 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-1d/images-module-2-P10-profil-expert-comptable.html` | 2 | P10 · Profil | — | S. Marchetti · Expert-comptable · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P2-profil-adresse-en-attente.html` | 2 | P2 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html` | 2 | P3 · Profil enregistré | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P3-profil-changer-adresse.html` | 2 | P3 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P3-profil-inscription-close.html` | 2 | P3 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P4-profil-mot-de-passe.html` | 2 | P4 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P5-profil-2fa-activer.html` | 2 | P5 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P6-profil-codes-de-secours.html` | 2 | P6 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P7-profil-2fa-en-service.html` | 2 | P7 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2-P8-profil-2fa-desactiver.html` | 2 | P8 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-1d/images-module-2-S1-societe-suspendue.html` | 2 | S1 · Société suspendue | 075 Bonjour J. Morel | J. Morel · Propriétaire · SAS Atelier Morel |
 | `images-module-1d/images-module-2-S2-societe-resiliee.html` | 2 | S2 · Société résiliée | 075 Bonjour J. Morel | J. Morel · Propriétaire · SAS Atelier Morel |
 | `images-module-1d/images-module-2-T1-transmission-proposition.html` | 2 | T1 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
 | `images-module-1d/images-module-2-T2-transmission-refus.html` | 2 | T2 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
+| `images-module-1d/images-module-2-T3-transmission-acceptee.html` | 2 | T3 · Propriété acceptée | 075 Bonjour J. Morel | L. Fontaine · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-2-T5-transmission-adresse-changee.html` | 2 | T5 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
 | `images-module-1d/images-module-2-T5-transmission-adresse-prise.html` | 2 | T5 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
 | `images-module-1d/images-module-2-T5-transmission-mot-de-passe.html` | 2 | T5 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
 | `images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html` | 2 | T6 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
 | `images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html` | 2 | T7 · Transmission de la propriété | — | L. Fontaine · Administrateur · SAS Mobile Express |
+| `images-module-1d/images-module-2-T8-transmission-proposer-refus.html` | 2 | T8 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2-T8-transmission-proposer.html` | 2 | T8 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2-T9-transmission-en-attente.html` | 2 | T9 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2-V1-premieres-etapes.html` | 2 | V1 · Premières étapes | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
+| `images-module-1d/images-module-2-V2-verification-attente.html` | 2 | V2 · Vérification de la société | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
+| `images-module-1d/images-module-2-V3-verification-valide.html` | 2 | V3 · Vérification de la société | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
+| `images-module-1d/images-module-2-V4-verification-expire-bientot.html` | 2 | V4 · Vérification de la société | 104 Vérification de la société | J. Lambert · Propriétaire · SARL Garage Lambert |
+| `images-module-1d/images-module-2-V5-nouveau-courrier.html` | 2 | V5 · Vérification de la société | 104 Vérification de la société | J. Lambert · Propriétaire · SARL Garage Lambert |
+| `images-module-1d/images-module-2-V6-courrier-epuise.html` | 2 | V6 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
+| `images-module-1d/images-module-2-V7-depot-de-pieces.html` | 2 | V7 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
+| `images-module-1d/images-module-2-V8-piece-deposee.html` | 2 | V8 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
 | `images-module-1d/images-module-20-E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html` | 20 | E20.10 · Pièce ouverte d’un expert-comptable déclaré : fichiers reçus et documents joints | — | Jean P. · Expert-comptable · Cabinet Voisin |
 | `images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html` | 20 | E20.12 · Journal d’audit : événements des fichiers, des contacts et des comptes | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-20-E20.8-facture-recue-compte-de-paiement.html` | 20 | E20.8 · Facture reçue : compte de paiement lu dans la facture | 018 Factures d’achat · établissement MTR | S. Haddad · Propriétaire · SAS Mobile Express |
@@ -2616,6 +2698,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html` | 23 | E23.8 · Rembourser : prérempli depuis la facture | 008 Avoirs · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.9-a-faire-societe.html` | 23 | E23.9 · « À faire » de la société : paiement en ligne | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html` | 24 | E24.1 · Vérification de la société, validée : « Votre abonnement commence », administrateur | 104 Vérification de la société | M. Bailly · Administrateur de tous les établissements |
+| `images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html` | 24 | E24.1 · Vérification de la société, validée : « Votre abonnement commence », propriétaire | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html` | 24 | E24.10 · Après votre départ : les factures de PILIQI | — | J. Masson · Propriétaire · SARL Troc Multimédia |
 | `images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html` | 24 | E24.11 · Journal d’audit : l’abonnement | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-24-E24.2-societe-suspendue-par-l-editeur.html` | 24 | E24.2 · Société suspendue par l’éditeur | 075 Bonjour J. Morel | J. Morel · Propriétaire · SAS Atelier Morel |
@@ -2658,7 +2741,34 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-26-E26.5-liste-registre-telephone.html` | 26 | E26.5 · « Caisse sécurisée » sur téléphone, en cartes | 013 Caisse sécurisée · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html` | 26 | E26.6 · Journal d’audit : l’heure répétée | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-2b-D6-2fa-plus-de-code-cabinet.html` | 2 | D6 · Double authentification · vous n’avez plus de code (cabinet) | — |  |
+| `images-module-1d/images-module-2b-N14-confirmer-double-authentification-attente.html` | 2 | N14 · Confirmez avec la double authentification · attente | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-N14-confirmer-double-authentification-refus.html` | 2 | N14 · Confirmez avec la double authentification · code refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-N14-confirmer-double-authentification.html` | 2 | N14 · Confirmez avec la double authentification | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P1-profil-proprietaire-v2.html` | 2 | P1 · Votre profil · propriétaire (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html` | 2 | P10 · Votre profil · expert-comptable (v2) | — | S. Marchetti · Expert-comptable · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P13-profil-application-changee.html` | 2 | P13 · Changer d’application · réussite | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P13-profil-changer-application-attente.html` | 2 | P13 · Changer d’application · attente | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P13-profil-changer-application-code-refuse.html` | 2 | P13 · Changer d’application · code refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P13-profil-changer-application-mot-de-passe-refuse.html` | 2 | P13 · Changer d’application · mot de passe refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P13-profil-changer-application.html` | 2 | P13 · Changer d’application d’authentification | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html` | 2 | P14 · Nouveaux codes de secours · étape 1 | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2-gardes.html` | 2 | P14 · Nouveaux codes de secours · codes gardés | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html` | 2 | P14 · Nouveaux codes de secours · étape 2 | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P14-profil-nouveaux-codes-refus.html` | 2 | P14 · Nouveaux codes de secours · mot de passe refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P15-profil-appareils-connexions-vide.html` | 2 | P15 · Vos appareils et connexions · aucun autre appareil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P15-profil-appareils-connexions.html` | 2 | P15 · Vos appareils et connexions | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P15-profil-deconnecter-tous-refus.html` | 2 | P15 · Déconnecter tous les autres appareils · refus | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html` | 2 | P15 · Déconnecter tous les autres appareils | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html` | 2 | P16 · Télécharger mes données | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html` | 2 | P2 · Votre profil · adresse en attente (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html` | 2 | P4 · Votre profil · changer le mot de passe (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html` | 2 | P5 · Votre profil · mettre en service la double authentification (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html` | 2 | P6 · Vos codes de secours · propriétaire (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html` | 2 | P7 · Votre profil · double authentification en service (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-P7-profil-2fa-peu-de-codes.html` | 2 | P7 · Votre profil · il reste trois codes de secours | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
+| `images-module-1d/images-module-2b-T8-transmission-proposer-refus-v2.html` | 2 | T8 · Transmettre la propriété · refus (v2) | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2b-T9-transmission-en-attente-v2.html` | 2 | T9 · Transmission de la propriété · en attente (v2) | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
+| `images-module-1d/images-module-2b-V1-premieres-etapes-v2.html` | 2 | V1 · Premières étapes (v2) | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-1d/images-module-2c-VC7-membre-a-declarer.html` | 2 | VC7 · Vérification du cabinet · membre, inscription à déclarer | — | Paul R. · Membre du cabinet |
 | `images-module-1d/images-module-2c-VC7-membre-verifiee.html` | 2 | VC7 · Vérification du cabinet · membre du cabinet | — | Paul R. · Membre du cabinet |
 | `images-module-1d/images-remises-p1-p2-A-creation-bulle.html` | 1 | Créer un établissement · bulle du territoire | 105 Établissements | C. Ferrand · Propriétaire · SAS Maison Ferrand |
@@ -2748,33 +2858,11 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-2/M3-expert-comptable-lien.html` | 2 | M3 · Choisir son mot de passe | — |  |
 | `images-module-2/M4-mot-de-passe-refus.html` | 2 | M4 · Mot de passe refusé | — | M. Joseph · Responsable · Lyon · Les Halles |
 | `images-module-2/M4-premier-mot-de-passe.html` | 2 | M4 · Choisir son mot de passe | — | M. Joseph · Responsable · Lyon · Les Halles |
-| `images-module-2/P1-profil-proprietaire.html` | 2 | P1 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2/P11-adresse-confirmee.html` | 2 | P11 · Adresse confirmée | — |  |
 | `images-module-2/P11-adresse-connexion-requise.html` | 2 | P11 · Confirmer la nouvelle adresse | — |  |
 | `images-module-2/P12-adresse-expert-confirmee.html` | 2 | P12 · Adresse professionnelle confirmée | — |  |
-| `images-module-2/P2-profil-adresse-en-attente.html` | 2 | P2 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P3-profil-adresse-lien-envoye.html` | 2 | P3 · Profil enregistré | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P3-profil-changer-adresse.html` | 2 | P3 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P3-profil-inscription-close.html` | 2 | P3 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P4-profil-mot-de-passe.html` | 2 | P4 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P5-profil-2fa-activer.html` | 2 | P5 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P6-profil-codes-de-secours.html` | 2 | P6 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P7-profil-2fa-en-service.html` | 2 | P7 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2/P8-profil-2fa-desactiver.html` | 2 | P8 · Profil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2/P9-profil-membre.html` | 2 | P9 · Profil | — | M. Joseph · Responsable · Lyon · Les Halles |
-| `images-module-2/T3-transmission-acceptee.html` | 2 | T3 · Propriété acceptée | 075 Bonjour J. Morel | L. Fontaine · Propriétaire · SAS Mobile Express |
 | `images-module-2/T4-transmission-expiree.html` | 2 | T4 · Lien de transmission invalide | — | L. Fontaine · Administrateur · SAS Mobile Express |
-| `images-module-2/T8-transmission-proposer-refus.html` | 2 | T8 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-2/T8-transmission-proposer.html` | 2 | T8 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-2/T9-transmission-en-attente.html` | 2 | T9 · Transmission de la propriété | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-2/V1-premieres-etapes.html` | 2 | V1 · Premières étapes | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
-| `images-module-2/V2-verification-attente.html` | 2 | V2 · Vérification de la société | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
-| `images-module-2/V3-verification-valide.html` | 2 | V3 · Vérification de la société | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
-| `images-module-2/V4-verification-expire-bientot.html` | 2 | V4 · Vérification de la société | 104 Vérification de la société | J. Lambert · Propriétaire · SARL Garage Lambert |
-| `images-module-2/V5-nouveau-courrier.html` | 2 | V5 · Vérification de la société | 104 Vérification de la société | J. Lambert · Propriétaire · SARL Garage Lambert |
-| `images-module-2/V6-courrier-epuise.html` | 2 | V6 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
-| `images-module-2/V7-depot-de-pieces.html` | 2 | V7 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
-| `images-module-2/V8-piece-deposee.html` | 2 | V8 · Vérification de la société | 104 Vérification de la société | M. Vasseur · Propriétaire · SAS Librairie Vasseur |
 | `images-module-2/X1-inscription-close.html` | 2 | X1 · Inscription close | — | J. Lambert · Inscription close · SARL Garage Lambert |
 | `images-module-20/E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints.html` | 20 | E20.1 · Nouvelle facture d’achat : fichiers acceptés et documents joints | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-20/E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle.html` | 20 | E20.1 · Nouvelle facture d’achat : fichiers en contrôle | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -3118,7 +3206,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html` | 23 | R23.1 · Ventes et achats : encaissements en ligne | — | Inès B. · Membre du cabinet |
 | `images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html` | 23 | R23.2 · Banque du dossier : versement du prestataire à affecter | — | Inès B. · Membre du cabinet |
 | `images-module-23/R23.2-banque-versement-du-prestataire-affecte.html` | 23 | R23.2 · Banque du dossier : versement du prestataire affecté | — | Inès B. · Membre du cabinet |
-| `images-module-24/E24.1-verification-validee-abonnement-proprietaire.html` | 24 | E24.1 · Vérification de la société, validée : « Votre abonnement commence », propriétaire | 104 Vérification de la société | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html` | 24 | E24.8 · Premières étapes : « Rien n’est facturé avant la validation » | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-24/E24.9-conditions-changent-prix.html` | 24 | E24.9 · Les conditions changent : le prix | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-24/E24.9-conditions-generales-abonnement.html` | 24 | E24.9 · Conditions générales : la partie « Abonnement » | — |  |
@@ -3451,6 +3538,8 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : ouverture de session | — | Claire D. · Propriétaire du cabinet |
 | `images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : trois cartes | — | Claire D. · Propriétaire du cabinet |
 | `images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html` | 26 | R26.2 · Carte de notification de la cloche, cabinet : une carte | — | Claire D. · Propriétaire du cabinet |
+| `images-module-26b/F14.11a-R17.1-tva-preparee.html` | 26 | F14.11a · TVA · préparée | — | Paul R. · Membre du cabinet |
+| `images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html` | 26 | F26.22 · Échéancier · chef de mission | — | Paul R. · Membre du cabinet |
 | `images-module-2b/A2-diffusion-partielle-v2.html` | 2 | A2 · Inscription · diffusion partielle (v2) | — |  |
 | `images-module-2b/A3-inscription-anti-robot-echec.html` | 2 | A3 · Inscription · anti-robot refusé | — |  |
 | `images-module-2b/A3-inscription-anti-robot-en-cours.html` | 2 | A3 · Inscription · anti-robot en cours | — |  |
@@ -3516,40 +3605,13 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-2b/N12-cookies-et-traceurs.html` | 2 | N12 · Cookies et traceurs | — |  |
 | `images-module-2b/N13-aide-et-contact-recuperation.html` | 2 | N13 · Aide et contact · récupération de l’accès | — |  |
 | `images-module-2b/N13-aide-et-contact.html` | 2 | N13 · Aide et contact | — |  |
-| `images-module-2b/N14-confirmer-double-authentification-attente.html` | 2 | N14 · Confirmez avec la double authentification · attente | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/N14-confirmer-double-authentification-refus.html` | 2 | N14 · Confirmez avec la double authentification · code refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/N14-confirmer-double-authentification.html` | 2 | N14 · Confirmez avec la double authentification | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2b/N8-courrier-recommande-recuperation.html` | 2 | N8 · Le courrier recommandé · récupération de l’accès | — |  |
 | `images-module-2b/N8-courrier-recommande.html` | 2 | N8 · Le courrier recommandé | — |  |
 | `images-module-2b/N9-mentions-legales.html` | 2 | N9 · Mentions légales | — |  |
-| `images-module-2b/P1-profil-proprietaire-v2.html` | 2 | P1 · Votre profil · propriétaire (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2b/P11-adresse-confirmee-v2.html` | 2 | P11 · Votre adresse est confirmée (v2) | — |  |
-| `images-module-2b/P13-profil-application-changee.html` | 2 | P13 · Changer d’application · réussite | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P13-profil-changer-application-attente.html` | 2 | P13 · Changer d’application · attente | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P13-profil-changer-application-code-refuse.html` | 2 | P13 · Changer d’application · code refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P13-profil-changer-application-mot-de-passe-refuse.html` | 2 | P13 · Changer d’application · mot de passe refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P13-profil-changer-application.html` | 2 | P13 · Changer d’application d’authentification | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P14-profil-nouveaux-codes-etape-1.html` | 2 | P14 · Nouveaux codes de secours · étape 1 | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P14-profil-nouveaux-codes-etape-2-gardes.html` | 2 | P14 · Nouveaux codes de secours · codes gardés | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P14-profil-nouveaux-codes-etape-2.html` | 2 | P14 · Nouveaux codes de secours · étape 2 | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P14-profil-nouveaux-codes-refus.html` | 2 | P14 · Nouveaux codes de secours · mot de passe refusé | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P15-profil-appareils-connexions-vide.html` | 2 | P15 · Vos appareils et connexions · aucun autre appareil | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P15-profil-appareils-connexions.html` | 2 | P15 · Vos appareils et connexions | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P15-profil-deconnecter-tous-refus.html` | 2 | P15 · Déconnecter tous les autres appareils · refus | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P15-profil-deconnecter-tous.html` | 2 | P15 · Déconnecter tous les autres appareils | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P16-profil-telecharger-mes-donnees.html` | 2 | P16 · Télécharger mes données | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P2-profil-adresse-en-attente-v2.html` | 2 | P2 · Votre profil · adresse en attente (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P4-profil-mot-de-passe-v2.html` | 2 | P4 · Votre profil · changer le mot de passe (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P5-profil-2fa-activer-v2.html` | 2 | P5 · Votre profil · mettre en service la double authentification (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2b/P6-profil-codes-de-secours-autre-compte.html` | 2 | P6 · Vos codes de secours · responsable (v2) | — | M. Joseph · Responsable · Lyon · Les Halles |
-| `images-module-2b/P6-profil-codes-de-secours-v2.html` | 2 | P6 · Vos codes de secours · propriétaire (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P7-profil-2fa-en-service-v2.html` | 2 | P7 · Votre profil · double authentification en service (v2) | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-2b/P7-profil-2fa-peu-de-codes.html` | 2 | P7 · Votre profil · il reste trois codes de secours | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-2b/P8-profil-2fa-desactiver-v2.html` | 2 | P8 · Votre profil · désactiver la double authentification (v2) | — | M. Joseph · Responsable · Lyon · Les Halles |
 | `images-module-2b/P9-profil-membre-v2.html` | 2 | P9 · Votre profil · membre (v2) | — | M. Joseph · Responsable · Lyon · Les Halles |
-| `images-module-2b/T8-transmission-proposer-refus-v2.html` | 2 | T8 · Transmettre la propriété · refus (v2) | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-2b/T9-transmission-en-attente-v2.html` | 2 | T9 · Transmission de la propriété · en attente (v2) | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-2b/V1-premieres-etapes-v2.html` | 2 | V1 · Premières étapes (v2) | 075 Bonjour J. Morel | É. Garnier · Propriétaire · SAS Brasserie du Quai |
 | `images-module-2c/PR3-reconnaitre-bulle.html` | 2 | PR3 · Reconnaître ce navigateur · bulle ouverte | 024 Postes reconnus · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |
 | `images-module-2c/PR3-reconnaitre-refus-deja-pris.html` | 2 | PR3 · Reconnaître ce navigateur · nom déjà pris | 024 Postes reconnus · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |
 | `images-module-2c/PR3-reconnaitre-refus-long.html` | 2 | PR3 · Reconnaître ce navigateur · nom trop long | 024 Postes reconnus · établissement MTR | M. Joseph · Responsable de l’établissement Lyon · Les Halles |

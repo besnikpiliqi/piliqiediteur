@@ -1,0 +1,151 @@
+{
+ "sorte": "personnes",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html",
+   "ecran": "xpert-comptable : Claire D. · chef de mission : Paul R. Ce que vous partagez Compte b (dossier 0641)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-15/F15.7-088-administrateur.html",
+   "ecran": "Claire D. Expert-comptable signataire · propriétaire du cabinet (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Claire D. : chef de mission dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Claire D.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-088-administrateur.html",
+   "ecran": "Paul R. Chef de mission (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-090-administrateur.html",
+   "ecran": "Claire D. Expert-comptable signataire · propriétaire du cabinet (dossier 0641, carte « Votre équipe »)",
+   "attendu": "Claire D. : chef de mission dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Claire D.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-090-administrateur.html",
+   "ecran": "Paul R. Chef de mission (dossier 0641, carte « Votre équipe »)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-088-administrateur.html",
+   "ecran": "Claire D. Expert-comptable signataire · propriétaire du cabinet (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Claire D. : chef de mission dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Claire D.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-088-administrateur.html",
+   "ecran": "Paul R. Chef de mission (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+   "ecran": "Claire D. Expert-comptable signataire · propriétaire du cabinet (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Claire D. : chef de mission dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Claire D.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+   "ecran": "Paul R. Chef de mission (dossier 0641, carte « Votre équipe au cabinet »)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-090-administrateur-bande.html",
+   "ecran": "Claire D. Expert-comptable signataire · propriétaire du cabinet (dossier 0641, carte « Votre équipe »)",
+   "attendu": "Claire D. : chef de mission dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Claire D.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-090-administrateur-bande.html",
+   "ecran": "Paul R. Chef de mission (dossier 0641, carte « Votre équipe »)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  }
+ ],
+ "nombre": 14,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "ecran": "0427 : CD IB SV ML",
+   "attendu": "équipe du dossier 0427 : CD IB ML PR SV ; manque PR",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0427",
+   "exception": "X06"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T3-transmission-acceptee.html",
+   "ecran": "L. Fontaine · Propriétaire · SAS Mobile Express",
+   "attendu": "Administrateur",
+   "source": "m01.js l. 124, donnees-fixes-des-images.md l. 45",
+   "genre": "rôle (en-tête)",
+   "personne": "L. Fontaine",
+   "exception": "X01"
+  }
+ ],
+ "notes": []
+}

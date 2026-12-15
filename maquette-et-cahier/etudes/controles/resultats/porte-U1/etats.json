@@ -1,0 +1,3156 @@
+{
+ "sorte": "etats",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html",
+   "ecran": "Validée (6 lignes ; ex. : LEBRUN MOBILE | 004459954 | Validée | Décembre | 1 | 11 · 8 041,13 €, dont 3 013,45 € en retard | 2 charges à valider | 10/01/2027 | Ouvrir)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 3, 4, 5, 6",
+   "etat": "Validée",
+   "lignes": 6
+  },
+  {
+   "page": "images-module-05/N5.8-etat-du-stock-societe.html",
+   "ecran": "En stockdepuis 7 jours (18 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 6, 9, 10, 18, 19, 25, 34, 35, 36, 39…",
+   "etat": "En stock",
+   "lignes": 18
+  },
+  {
+   "page": "images-module-05/N5.8-etat-du-stock-societe.html",
+   "ecran": "Réservédepuis 47 jours (1 ligne ; ex. : iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185 | Particulier · livre de police n° PAR-042 | 17/10160,00 € | Paris 11e · Oberkampf | T)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 42",
+   "etat": "Réservé",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-05/N5.8-etat-du-stock-societe.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (27 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 17…",
+   "etat": "Vendu",
+   "lignes": 27
+  },
+  {
+   "page": "images-module-05/N5.9-achats-a-verifier-cest-verifie.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-05/N5.9-achats-a-verifier-liste.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-05/N5.9-carte-achats-a-verifier.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-09-exemples/X9.1-facture-recue-loyer.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 25/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.1-facture-recue-loyer.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 25/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.10-facture-recue-cadeaux.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 29/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.10-facture-recue-cadeaux.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 29/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 26/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html",
+   "ecran": "Contestée (1 ligne ; ex. : 27/11/2027 | Contestée | statut 207 · En litige · consommation estimée contestée)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 3",
+   "etat": "Contestée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.2-facture-recue-electricite-en-litige.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 26/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.2-facture-recue-electricite.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 08/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.2-facture-recue-electricite.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 08/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.3-facture-recue-telephone.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 04/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.3-facture-recue-telephone.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 04/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.4-facture-recue-honoraires.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 19/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.4-facture-recue-honoraires.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 19/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.5-facture-recue-gazole.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 27/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.5-facture-recue-gazole.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 27/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.6-facture-recue-hotel.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 23/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.6-facture-recue-hotel.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 23/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 22/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 22/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures-doublon.html",
+   "ecran": "Refusée (1 ligne ; ex. : 23/11/2027 | Refusée | statut 210 · DOUBLON · Facture en doublon (déjà émise / reçue))",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 3",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 17/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 17/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-facture-recue-fournitures.html",
+   "ecran": "Importée en charge (1 ligne ; ex. : 18/11/2027 | Importée en charge | Charge à valider)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 3",
+   "etat": "Importée en charge",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-refuser-doublon.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 22/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.7-refuser-doublon.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 22/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.8-facture-recue-sous-traitance.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 24/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.8-facture-recue-sous-traitance.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 24/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.9-facture-recue-transport.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 24/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09-exemples/X9.9-facture-recue-transport.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 24/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+   "ecran": "En préparation (1 ligne ; ex. : 19/11/2027 à 11:23 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+   "ecran": "Rejetée (1 ligne ; ex. : 19/11/2027 à 11:24 | Rejetée | statut 213 · Le code de routage du client n’est pas à l’annuaire de la plateforme.)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 2",
+   "etat": "Rejetée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+   "ecran": "Déposée (1 ligne ; ex. : 22/11/2027 à 11:42 | Déposée | statut 200 · référence de dépôt reçue)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 2",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+   "ecran": "En préparation (1 ligne ; ex. : 22/11/2027 à 11:41 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+   "ecran": "Refusée par le client (1 ligne ; ex. : 23/11/2027 à 09:40 | Refusée par le client | statut 210 · Taux de TVA erroné)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 3",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
+   "ecran": "En préparation (1 ligne ; ex. : 19/11/2027 à 11:23 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
+   "ecran": "Rejetée (1 ligne ; ex. : 19/11/2027 à 11:24 | Rejetée | statut 213 · Le code de routage du client n’est pas à l’annuaire de la plateforme.)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 2",
+   "etat": "Rejetée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-deposee.html",
+   "ecran": "Déposée (1 ligne ; ex. : 06/11/2027 à 11:38 | Déposée | statut 200 · référence de dépôt reçue)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 2",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-deposee.html",
+   "ecran": "En préparation (1 ligne ; ex. : 06/11/2027 à 11:37 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+   "ecran": "En préparation (1 ligne ; ex. : 24/11/2027 à 11:11 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+   "ecran": "Non transmise (1 ligne ; ex. : 24/11/2027 à 11:31 | Non transmise | incident technique · tentatives automatiques épuisées)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 2",
+   "etat": "Non transmise",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+   "ecran": "Relance automatique (1 ligne ; ex. : 03/12/2027 à 08:31 | Relance automatique | chaque heure, sous la même référence de dépôt)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 3",
+   "etat": "Relance automatique",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "ecran": "Déposée (1 ligne ; ex. : 23/10/2027 à 11:47 | Déposée | statut 200 · référence de dépôt reçue)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 2",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "ecran": "En préparation (1 ligne ; ex. : 23/10/2027 à 11:46 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "ecran": "Refusée par le client (1 ligne ; ex. : 24/10/2027 à 09:40 | Refusée par le client | statut 210 · Erreur de routage)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 3",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "ecran": "En préparation (1 ligne ; ex. : 19/11/2027 à 11:23 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "ecran": "Refusée par la conversion (1 ligne ; ex. : 19/11/2027 à 11:24 | Refusée par la conversion | Rapport de validation en erreur : le code de routage du client n’a pas le format attendu.)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 2",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+   "ecran": "En préparation (1 ligne ; ex. : 19/11/2027 à 11:23 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+   "ecran": "Refusée par la conversion (1 ligne ; ex. : 19/11/2027 à 11:24 | Refusée par la conversion | Rapport de validation en erreur : le code de routage du client n’a pas le format attendu.)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 2",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+   "ecran": "En préparation (1 ligne ; ex. : 19/11/2027 à 11:23 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+   "ecran": "Refusée par la conversion (1 ligne ; ex. : 19/11/2027 à 11:24 | Refusée par la conversion | Rapport de validation en erreur : le code de routage du client n’a pas le format attendu.)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 4, colonne « État », lignes 2",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+   "ecran": "Déposée (1 ligne ; ex. : 23/10/2027 à 11:47 | Déposée | statut 200 · référence de dépôt reçue)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 2",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+   "ecran": "En préparation (1 ligne ; ex. : 23/10/2027 à 11:46 | En préparation | Conversion en Factur-X)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 1",
+   "etat": "En préparation",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+   "ecran": "Refusée par le client (1 ligne ; ex. : 24/10/2027 à 09:40 | Refusée par le client | statut 210 · Erreur de routage)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « État », lignes 3",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "ecran": "ouvert (2 lignes ; ex. : Montreuil · Croix-de-Chavaux (MTR) | 00556990000029 · établissement vérifié | ouvert | 10 | 611,15 € | 1 · 185,45 € | 2 brouillons de factur)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2",
+   "etat": "ouvert",
+   "lignes": 2
+  },
+  {
+   "page": "images-module-11/F11.5-valeur-negative-des-graphiques.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-11/F11.6-achats-ht-du-mois.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-12/F12.10-registre.html",
+   "ecran": "En stockdepuis 7 jours (5 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 6, 9, 10",
+   "etat": "En stock",
+   "lignes": 5
+  },
+  {
+   "page": "images-module-12/F12.10-registre.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (7 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12",
+   "etat": "Vendu",
+   "lignes": 7
+  },
+  {
+   "page": "images-module-12/F12.11-registre.html",
+   "ecran": "En stock depuis 7 joursDans l’établissement (2 lignes ; ex. : Galaxy A54 · 128 Go · noir Grade B IMEI 353912113045412 | Professionnel · Reconditionneur Atlantiquelivre de police n° VIN-036 | 26/11120,00)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4",
+   "etat": "En stock",
+   "lignes": 2
+  },
+  {
+   "page": "images-module-12/F12.11-registre.html",
+   "ecran": "Vendu le 27/11Dans l’établissement (2 lignes ; ex. : Pixel 7 · 128 Go · bleu Grade A IMEI 352609734667787 | Particulierlivre de police n° VIN-034 | 16/11170,00 € | Vincennes · Château | TVA sur)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2",
+   "etat": "Vendu",
+   "lignes": 2
+  },
+  {
+   "page": "images-module-12/F12.14-menu-societe.html",
+   "ecran": "En stockdepuis 7 jours (18 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 6, 9, 10, 18, 19, 25, 34, 35, 36, 39…",
+   "etat": "En stock",
+   "lignes": 18
+  },
+  {
+   "page": "images-module-12/F12.14-menu-societe.html",
+   "ecran": "Réservédepuis 47 jours (1 ligne ; ex. : iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185 | Particulier · livre de police n° PAR-042 | 17/10160,00 € | Paris 11e · Oberkampf | T)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 42",
+   "etat": "Réservé",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-12/F12.14-menu-societe.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (27 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 17…",
+   "etat": "Vendu",
+   "lignes": 27
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html",
+   "ecran": "ouvert (1 ligne ; ex. : Lyon 3e · Guillotière (LYN) | 00445995400014 · établissement vérifié | ouvert | 2 | 3 052,60 € | 0 · 0,00 € | 2 brouillons de facture · 1 de)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1",
+   "etat": "ouvert",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html",
+   "ecran": "ouvert (1 ligne ; ex. : Lyon 3e · Guillotière (LYN) | 00445995400014 · établissement vérifié | ouvert | 2 | 3 052,60 € | 0 · 0,00 € | 2 brouillons de facture · 1 de)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1",
+   "etat": "ouvert",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html",
+   "ecran": "ouvert (1 ligne ; ex. : Lyon 3e · Guillotière (LYN) | 00445995400014 · établissement vérifié | ouvert | 2 | 3 052,60 € | 0 · 0,00 € | 2 brouillons de facture · 1 de)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1",
+   "etat": "ouvert",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html",
+   "ecran": "En stockdepuis 7 jours (18 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 3, 4, 6, 9, 10, 18, 19, 25, 34, 35, 36, 39…",
+   "etat": "En stock",
+   "lignes": 18
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html",
+   "ecran": "Réservédepuis 47 jours (1 ligne ; ex. : iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185 | Particulier · livre de police n° PAR-042 | 17/10160,00 € | Paris 11e · Oberkampf | T)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 42",
+   "etat": "Réservé",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-05-E5.14-stock-et-occasions-valeur-du-stock.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (27 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 17…",
+   "etat": "Vendu",
+   "lignes": 27
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-contester-la-facture.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-contester-la-facture.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-a-traiter.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-a-traiter.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-achat-valide.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 26/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-achat-valide.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 26/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-achat-valide.html",
+   "ecran": "Importée (1 ligne ; ex. : 27/11/2027 | Importée | Brouillon de facture d’achat)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 3",
+   "etat": "Importée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-charge.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 30/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-charge.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 30/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-en-litige.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 22/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-en-litige.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 22/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-en-litige.html",
+   "ecran": "En litige (1 ligne ; ex. : 24/11/2027 | En litige | statut 207 · « Index estimé : le relevé réel du compteur est plus bas. »)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 3",
+   "etat": "En litige",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-importee.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 26/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-importee.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 26/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-importee.html",
+   "ecran": "Importée (1 ligne ; ex. : 27/11/2027 | Importée | Brouillon de facture d’achat)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 3",
+   "etat": "Importée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-refusee.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 13/11/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-refusee.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 13/11/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-facture-recue-refusee.html",
+   "ecran": "Refusée (1 ligne ; ex. : 13/11/2027 | Refusée | statut 210 · DOUBLON, Facture en doublon (déjà émise / reçue) · « Déjà reçue le 12/11/2027. »)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 3",
+   "etat": "Refusée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-refuser-la-facture.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-refuser-la-facture.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-refuser-sans-motif.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-refuser-sans-motif.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-janvier.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (9 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14",
+   "etat": "Vendu",
+   "lignes": 9
+  },
+  {
+   "page": "images-module-1d/images-module-12-E12.6-a-faire-demenagement.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.7-075-administrateur.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html",
+   "ecran": "ouvert (1 ligne ; ex. : Nantes · Talensac (NTE) | 00667931000018 · établissement vérifié | ouvert | 9 | 576,94 € | 2 · 487,80 € | 2 brouillons de facture · 1 devis )",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1",
+   "etat": "ouvert",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html",
+   "ecran": "En stockdepuis 7 jours (18 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 6, 9, 10, 18, 19, 25, 34, 35, 36, 39…",
+   "etat": "En stock",
+   "lignes": 18
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html",
+   "ecran": "Réservédepuis 47 jours (1 ligne ; ex. : iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185 | Particulier · livre de police n° PAR-042 | 17/10160,00 € | Paris 11e · Oberkampf | T)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 42",
+   "etat": "Réservé",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.12-etat-du-stock-societe.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (27 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 17…",
+   "etat": "Vendu",
+   "lignes": 27
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.8-stock-et-occasions-societe.html",
+   "ecran": "En stockdepuis 7 jours (18 lignes ; ex. : iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744 | Particulier · livre de police n° PAR-046 | 26/11150,00 € | Paris 11e · Ob)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 3, 4, 6, 9, 10, 18, 19, 25, 34, 35, 36, 39…",
+   "etat": "En stock",
+   "lignes": 18
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.8-stock-et-occasions-societe.html",
+   "ecran": "Réservédepuis 47 jours (1 ligne ; ex. : iPhone 11 · 64 Go · noir Grade A IMEI 352086141415185 | Particulier · livre de police n° PAR-042 | 17/10160,00 € | Paris 11e · Oberkampf | T)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 42",
+   "etat": "Réservé",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.8-stock-et-occasions-societe.html",
+   "ecran": "Vendu le 29/11Dans l’établissement (27 lignes ; ex. : iPhone 13 · 128 Go · graphite Grade A IMEI 864751047242139 | Reconditionneur Atlantique · RA-27-0910 | 21/11310,00 € | Vincennes · Château |)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 2, colonne « Statut », lignes 1, 2, 5, 7, 8, 11, 12, 13, 14, 15, 16, 17…",
+   "etat": "Vendu",
+   "lignes": 27
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.8-facture-recue-compte-de-paiement.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.8-facture-recue-compte-de-paiement.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.10-menu-societe-integrations.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.9-a-faire-societe.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-remises-p1-p2-A-etablissements.html",
+   "ecran": "Ouvert (2 lignes ; ex. : Lyon · Les Halles | LYO | 00778899500012 | Lyon | Métropole | vérifié | établissement principal | Ouvert | Gérer)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2",
+   "etat": "Ouvert",
+   "lignes": 2
+  },
+  {
+   "page": "images-module-20/F20.5-N9.4-facture-recue-a-traiter-document-lu.html",
+   "ecran": "Attribuée à l’établissement (1 ligne ; ex. : 02/12/2027 | Attribuée à l’établissement | adresse de réception exacte)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 2",
+   "etat": "Attribuée à l’établissement",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-20/F20.5-N9.4-facture-recue-a-traiter-document-lu.html",
+   "ecran": "Déposée par le fournisseur (1 ligne ; ex. : 02/12/2027 | Déposée par le fournisseur | statut 200)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 3, colonne « Statut », lignes 1",
+   "etat": "Déposée",
+   "lignes": 1
+  },
+  {
+   "page": "images-module-20/N20.4-aucun-compte-a-verifier.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-proprietaire.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-22/F21b.4-stock-et-occasions-phrase-du-cabinet.html",
+   "ecran": "En stockdepuis 3 jours (3 lignes ; ex. : iPhone XR · 64 Go · rouge Grade C IMEI 353912115816703 | Particulier · livre de police n° 2027-150 | 30/1190,00 € | TVA sur marge | En stock)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 2, 4, 7",
+   "etat": "En stock",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-22/F21b.4-stock-et-occasions-phrase-du-cabinet.html",
+   "ecran": "Vendu le 30/11Dans l’établissement (4 lignes ; ex. : Galaxy A53 · 128 Go · bleu Grade B IMEI 354670111679272 | Particulier · livre de police n° 2027-146 | 19/11110,00 € | TVA sur marge | Vendu )",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 3, 5, 6",
+   "etat": "Vendu",
+   "lignes": 4
+  },
+  {
+   "page": "images-module-24/N24.8-changement-de-prix.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-24/N24.8-prelevement-rejete.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-24/N24.8-sans-moyen.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-24/N24.8-suspension-annoncee.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/N26.2-maintenance-bandeau-societe.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/N26.3-trop-de-demandes-societe.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/N26.4-connexion-societe-perdue.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/N26.5-carte-de-notification-societe-une-carte.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-26/N26.6-impression-liste-des-factures.html",
+   "ecran": "Brouillon (2 lignes ; ex. : Brouillon | SAS Nettoyage Pro Est | Brouillon | 45,70 € | — | —)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 1, 2",
+   "etat": "Brouillon",
+   "lignes": 2
+  },
+  {
+   "page": "images-module-26/N26.6-impression-liste-des-factures.html",
+   "ecran": "Payée (22 lignes ; ex. : TK-MTR-2027-008192 | Client comptoir | Payée | 39,80 € | 0,00 € | —)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « Statut », lignes 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14…",
+   "etat": "Payée",
+   "lignes": 22
+  },
+  {
+   "page": "images-module-19/N19.1-comptages-et-casses-lecture-seule.html",
+   "ecran": "« Brouillon » en orange",
+   "attendu": "en neutre (pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Brouillon"
+  },
+  {
+   "page": "images-module-19/N19.1-comptages-et-casses-sans-valeur.html",
+   "ecran": "« Brouillon » en orange",
+   "attendu": "en neutre (pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Brouillon"
+  },
+  {
+   "page": "images-module-19/N19.1-comptages-et-casses.html",
+   "ecran": "« Brouillon » en orange",
+   "attendu": "en neutre (pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Brouillon"
+  },
+  {
+   "page": "images-module-08/N8.4-chantier-caution-bancaire.html",
+   "ecran": "« Caution » en bleu",
+   "attendu": "en neutre (la caution bancaire remplace la retenue : rien à encaisser)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Caution"
+  },
+  {
+   "page": "images-module-08/N8.6-retenues-a-encaisser-lecture-seule.html",
+   "ecran": "« Caution » en bleu",
+   "attendu": "en neutre (la caution bancaire remplace la retenue : rien à encaisser)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Caution"
+  },
+  {
+   "page": "images-module-08/N8.6-retenues-a-encaisser.html",
+   "ecran": "« Caution » en bleu",
+   "attendu": "en neutre (la caution bancaire remplace la retenue : rien à encaisser)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Caution"
+  },
+  {
+   "page": "images-module-09/E9.1-e-reporting-lyon.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/E9.1-e-reporting-montreuil-journees-transmises.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/E9.1-e-reporting-montreuil.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/E9.1-e-reporting-paiements.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-deposee.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-e-reporting-detail-de-la-periode.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-e-reporting-paiements.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-e-reporting-periode-en-retard.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-e-reporting-periode-rejetee.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-e-reporting-transactions.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-09/N9.6-rectifier-la-periode.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-10/N10.4-deposer-une-note.html",
+   "ecran": "« Déposée » (partie 10)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 10,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-10/N10.4-lecture-seule.html",
+   "ecran": "« Déposée » (partie 10)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 10,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-10/N10.4-mes-notes-de-frais.html",
+   "ecran": "« Déposée » (partie 10)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 10,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-10/N10.4-piece-deja-deposee.html",
+   "ecran": "« Déposée » (partie 10)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 10,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-10/N10.4-remplacer-la-piece.html",
+   "ecran": "« Déposée » (partie 10)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 10,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html",
+   "ecran": "« Déposée » en bleu",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-20/F20.6-N10.4-piece-deja-deposee-message.html",
+   "ecran": "« Déposée » (partie 20)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 20,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-20/F20.6-N10.4-remplacer-la-piece-ancienne-gardee.html",
+   "ecran": "« Déposée » (partie 20)",
+   "attendu": "« À valider », mot de cet état dans cette partie (orange)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 20,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+   "ecran": "« Déposée » en neutre",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+   "ecran": "« Déposée » en neutre",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-17/N17.2-liasse-deposee-et-notee.html",
+   "ecran": "« Déposée » en orange",
+   "attendu": "en vert (déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Déposée"
+  },
+  {
+   "page": "images-module-25/N25.14-operateurs-liste.html",
+   "ecran": "« Désactivé » en neutre",
+   "attendu": "en rouge (coupé, comme « Révoqué » et « Désactivée »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Désactivé"
+  },
+  {
+   "page": "images-module-2b/A3-inscription-anti-robot-en-cours.html",
+   "ecran": "« En cours » en neutre",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-06/N6.5-clotures-du-mois.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-09/N9.1-plateforme-en-attente-de-l-accord.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-dossier-non-lie.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/R18.1-onglets-societe-suspendue.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-26/N26.8-maintenances-en-cours.html",
+   "ecran": "« En cours » en orange",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 26,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-25/N25.19-assistance-en-cours.html",
+   "ecran": "« En cours » en vert",
+   "attendu": "en bleu (commencé, pas fini, rien à faire tout de suite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "En cours"
+  },
+  {
+   "page": "images-module-18/F18.9-E15.7-075-mon-cabinet.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 18,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-en-retard.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-choix.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-virement.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.6-avoir-de-piliqi.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-25/N25.16-facture-de-piliqi.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-25/N25.16-vue-du-mois.html",
+   "ecran": "« En retard » en orange",
+   "attendu": "en rouge (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64))",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "En retard"
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-webhooks.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-avec-identifiant.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-reseau-interne.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-sans-https.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-ajouter-une-adresse.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-le-secret-de-l-adresse.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-secret-non-copie.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-07/N7.2-envois-lecture-seule.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-07/N7.2-envois.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-un-avoir.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.1-devis-colonne-envoi.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.2-devis-noter-une-retractation.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.2-devis-retractation-en-ligne-recue.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.2-fiche-devis-retracte.html",
+   "ecran": "« Envoyé » en neutre",
+   "attendu": "en bleu (parti, la réponse du destinataire reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 7,
+   "etat": "Envoyé"
+  },
+  {
+   "page": "images-module-08/N8.10-attestations-d-assurance-expiree.html",
+   "ecran": "« Expirée » en rouge",
+   "attendu": "en neutre (n’est plus valable, comme « Expiré »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Expirée"
+  },
+  {
+   "page": "images-module-08/N8.10-attestations-d-assurance.html",
+   "ecran": "« Expirée » en rouge",
+   "attendu": "en neutre (n’est plus valable, comme « Expiré »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Expirée"
+  },
+  {
+   "page": "images-module-08/N8.10-deposer-une-attestation-fichier-refuse.html",
+   "ecran": "« Expirée » en rouge",
+   "attendu": "en neutre (n’est plus valable, comme « Expiré »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Expirée"
+  },
+  {
+   "page": "images-module-08/N8.10-deposer-une-attestation.html",
+   "ecran": "« Expirée » en rouge",
+   "attendu": "en neutre (n’est plus valable, comme « Expiré »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Expirée"
+  },
+  {
+   "page": "images-module-08/N8.10-etablissements-couverts.html",
+   "ecran": "« Expirée » en rouge",
+   "attendu": "en neutre (n’est plus valable, comme « Expiré »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 8,
+   "etat": "Expirée"
+  },
+  {
+   "page": "images-module-10/N10.5-banque-comptes-et-operations.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-banque-sans-cabinet.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-fichier-illisible.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-importer-un-releve.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-operations-ecartees.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-partager-avec-mon-cabinet.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-10/N10.5-releve-deja-importe.html",
+   "ecran": "« Importée » en neutre",
+   "attendu": "en vert (entrée dans PILIQI : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Importée"
+  },
+  {
+   "page": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-19/F19.1-ceder-etablissement-champs.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-19/N19.10-documents-de-la-cession.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-adresse-de-reception.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.12-etablissements-ceder-adresse-retiree.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cedee.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.10-carte-cession-en-cours.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-dernier-etablissement.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.9-ceder-etablissement.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 19,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.7-etablissements-suspendu-par-l-editeur.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-25/N25.4-fiche-societe-validee-etablissements.html",
+   "ecran": "« Ouvert » en vert",
+   "attendu": "en bleu (pas encore clos)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouvert"
+  },
+  {
+   "page": "images-module-25/N25.17-violation-fiche.html",
+   "ecran": "« Ouverte » en orange",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-25/N25.17-violations-registre.html",
+   "ecran": "« Ouverte » en orange",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/E6.6-ma-caisse-especes-a-part.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-compter-et-ecart.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-especes-a-part.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/E6.6-releves-lecture-seule.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/F6.14-ma-caisse-fermee-automatiquement.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-06/N6.10-compter-la-caisse.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 6,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-25/N25.11-etat-ouverte.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-25/N25.11-ouvertures-liste.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-26/E26.5-liste-releves-telephone.html",
+   "ecran": "« Ouverte » en vert",
+   "attendu": "en bleu (pas encore close)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 26,
+   "etat": "Ouverte"
+  },
+  {
+   "page": "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "« Pièce manquante » en rouge",
+   "attendu": "en orange (une pièce reste à déposer)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Pièce manquante"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+   "ecran": "« Préparée » en orange",
+   "attendu": "en bleu (prête, la validation ou le dépôt reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Préparée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-preparee.html",
+   "ecran": "« Préparée » en orange",
+   "attendu": "en bleu (prête, la validation ou le dépôt reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Préparée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "ecran": "« Préparée » en orange",
+   "attendu": "en bleu (prête, la validation ou le dépôt reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Préparée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-sans-signataire.html",
+   "ecran": "« Préparée » en orange",
+   "attendu": "en bleu (prête, la validation ou le dépôt reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Préparée"
+  },
+  {
+   "page": "images-module-11/N11.11-liasse-preparee.html",
+   "ecran": "« Préparée » en vert",
+   "attendu": "en bleu (prête, la validation ou le dépôt reste à venir)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 11,
+   "etat": "Préparée"
+  },
+  {
+   "page": "images-module-21/N21.1-donnees-personnelles-demandes-refusees.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.1-donnees-personnelles-demandes.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.1-donnees-personnelles-societe-en-lecture-seule.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-aucune-nature.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-reception-a-venir.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-reception-le-31-janvier-2028.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-remplie.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-transmise-par-piliqi.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-vide.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-21/N21.3-demande-refusee.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-25/N25.9-recuperation-refusee.html",
+   "ecran": "« Refusée » en neutre",
+   "attendu": "en rouge (refusée : un refus, comme « Refusé »)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Refusée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+   "ecran": "« Rejetée » en orange",
+   "attendu": "en rouge (rejetée par l’administration ou la plateforme (declaration-de-tva.md, facture-el)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Rejetée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee.html",
+   "ecran": "« Rejetée » en orange",
+   "attendu": "en rouge (rejetée par l’administration ou la plateforme (declaration-de-tva.md, facture-el)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Rejetée"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.6-achats-et-depenses-charges.html",
+   "ecran": "« Renvoyée » en rouge",
+   "attendu": "en orange (renvoyée pour être refaite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Renvoyée"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.6-achats-et-depenses-sans-cabinet.html",
+   "ecran": "« Renvoyée » en rouge",
+   "attendu": "en orange (renvoyée pour être refaite)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "Renvoyée"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html",
+   "ecran": "« Retiré » en rouge",
+   "attendu": "en neutre (retiré : n’a plus d’accès, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 9,
+   "etat": "Retiré"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+   "ecran": "« Retiré » en rouge",
+   "attendu": "en neutre (retiré : n’a plus d’accès, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "Retiré"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-cabinet-comptable-expert-comptable-declare.html",
+   "ecran": "« Retiré » en rouge",
+   "attendu": "en neutre (retiré : n’a plus d’accès, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "Retiré"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection.html",
+   "ecran": "« Retiré » en rouge",
+   "attendu": "en neutre (retiré : n’a plus d’accès, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Retiré"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html",
+   "ecran": "« Retiré » en rouge",
+   "attendu": "en neutre (retiré : n’a plus d’accès, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 21,
+   "etat": "Retiré"
+  },
+  {
+   "page": "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/N15.2-nouvelle-demande-refus.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/N15.2-nouvelle-demande.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-annuler-une-demande.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-echanges-consultation.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-echanges-du-dossier.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-echanges-gestionnaire-de-paie.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-echanges-sans-paie.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-joindre-des-fichiers.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-nouveau-fil.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-passer-en-paie.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-15/R15.1-redemander.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 15,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html",
+   "ecran": "« Reçue » en vert",
+   "attendu": "en bleu (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnel)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 20,
+   "etat": "Reçue"
+  },
+  {
+   "page": "images-module-13/N13.1-fiche-membre-suspendu.html",
+   "ecran": "« Suspendu » en neutre",
+   "attendu": "en orange (arrêté pour un temps)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "Suspendu"
+  },
+  {
+   "page": "images-module-2c/VC6-cabinet-suspendu.html",
+   "ecran": "« Suspendu » en rouge",
+   "attendu": "en orange (arrêté pour un temps)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "Suspendu"
+  },
+  {
+   "page": "images-module-26/N26.8-maintenances-en-cours.html",
+   "ecran": "« Terminée » en vert",
+   "attendu": "en neutre (finie, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 26,
+   "etat": "Terminée"
+  },
+  {
+   "page": "images-module-26/N26.8-maintenances-terminee.html",
+   "ecran": "« Terminée » en vert",
+   "attendu": "en neutre (finie, rien à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 26,
+   "etat": "Terminée"
+  },
+  {
+   "page": "images-module-25/N25.17-demandes-liste.html",
+   "ecran": "« Transmise » en bleu",
+   "attendu": "en vert (transmise : fait de notre côté)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 25,
+   "etat": "Transmise"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-dossier-non-lie.html",
+   "ecran": "« Validée » en orange",
+   "attendu": "en vert (validée : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Validée"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-noter-le-depot.html",
+   "ecran": "« Validée » en orange",
+   "attendu": "en vert (validée : fait)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "Validée"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-13/R13.1-accueil-sans-dossier.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 13,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/N17.1-cloture-etape-4-revision-visee.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/N17.2-liasse-preparee.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/R17.2-controles.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/R17.5-echeancier-chef-de-mission.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/R17.5-echeancier-juriste.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-janvier.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 10,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-1d/images-module-2c-VC7-membre-a-declarer.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 24,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC3-courrier-attente.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC3-courrier-epuise.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC4-declarer.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC4-ordre-a-declarer.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC4-ordre-a-reverifier.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2c/VC5-code-en-attente.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2d/VC3-code-expire-bientot.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2d/VC3-depot-de-pieces.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2d/VC3-nouveau-courrier.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-2d/VC3-piece-deposee.html",
+   "ecran": "« À faire » en neutre",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 2,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-17/R17.2-controles.html",
+   "ecran": "« À faire » en rouge",
+   "attendu": "en orange (reste à faire)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 17,
+   "etat": "À faire"
+  },
+  {
+   "page": "images-module-11/N11.10-cloture-etapes.html",
+   "ecran": "« À venir » en neutre",
+   "attendu": "en bleu (prévu, pas encore commencé)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 11,
+   "etat": "À venir"
+  },
+  {
+   "page": "images-module-11/N11.10-mois-non-figes.html",
+   "ecran": "« À venir » en neutre",
+   "attendu": "en bleu (prévu, pas encore commencé)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 11,
+   "etat": "À venir"
+  },
+  {
+   "page": "images-module-16/F16.17-cloture-compte-4711-et-etats.html",
+   "ecran": "« À venir » en neutre",
+   "attendu": "en bleu (prévu, pas encore commencé)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 16,
+   "etat": "À venir"
+  },
+  {
+   "page": "images-module-25/N25.11-etat-expiree.html",
+   "ecran": "« Échue » (partie 25)",
+   "attendu": "« Expirée », mot de cet état dans cette partie (neutre)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 25,
+   "etat": "Échue"
+  },
+  {
+   "page": "images-module-25/N25.11-ouvertures-liste.html",
+   "ecran": "« Échue » (partie 25)",
+   "attendu": "« Expirée », mot de cet état dans cette partie (neutre)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 25,
+   "etat": "Échue"
+  },
+  {
+   "page": "images-module-25/N25.19-assistance-echue.html",
+   "ecran": "« Échue » (partie 25)",
+   "attendu": "« Expirée », mot de cet état dans cette partie (neutre)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 25,
+   "etat": "Échue"
+  },
+  {
+   "page": "images-module-25/N25.4-fiche-societe-validee-ouvertures.html",
+   "ecran": "« Échue » (partie 25)",
+   "attendu": "« Expirée », mot de cet état dans cette partie (neutre)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+   "genre": "mot",
+   "partie": 25,
+   "etat": "Échue"
+  }
+ ],
+ "nombre": 333,
+ "couvertes_par_exception": [],
+ "notes": [
+  "1 cellules « État » écrites en phrase (sept mots ou plus, sans mot du tableau au début) : pas des états sans pastille",
+  "231 pastilles de barres de filtres (« Tous », « Toutes ») écartées : pas des états",
+  "142 mots d’état lus dans les colonnes « État » et « Statut » ; tableau : 145 mots (etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160)"
+ ]
+}

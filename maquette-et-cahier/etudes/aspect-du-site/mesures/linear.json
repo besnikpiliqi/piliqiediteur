@@ -1,0 +1,222 @@
+{
+ "id": "linear",
+ "nom": "Linear",
+ "groupe": "design",
+ "url": "https://linear.app/",
+ "lu": "2026-12-14T23:39:34.751Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://linear.app/",
+  "duree": 11907,
+  "sonde": {
+   "titre": "Linear – Plan, build, and review software",
+   "lang": "en",
+   "hauteur": 8731,
+   "largeurDefile": false,
+   "sections": 18,
+   "h1": {
+    "police": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+    "taille": "44px",
+    "graisse": "590",
+    "interlettre": "-0.44px",
+    "couleur": "rgb(247, 248, 248)",
+    "longueur": 49
+   },
+   "corps": {
+    "police": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(247, 248, 248)",
+    "fondHtml": "rgb(255, 255, 255)"
+   },
+   "bouton": {
+    "fond": "rgb(229, 229, 230)",
+    "couleur": "rgb(8, 9, 10)",
+    "rayon": "9999px"
+   },
+   "familles": [
+    "Inter Variable",
+    "Berkeley Mono"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 34,
+   "imagesLazy": 16,
+   "picture": 0,
+   "srcset": 3,
+   "animations": 4,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://linear.app/pricing",
+    "https://linear.app/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 224290,
+   "nInline": 11,
+   "inlineCss": 19976,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 263,
+    "dcl": 1179,
+    "load": 1510,
+    "fcp": 1528
+   },
+   "mesure": {
+    "lcp": 3684,
+    "lcpEl": {
+     "tag": "DIV",
+     "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/cd9c3c96-fbba-4687-8e50-da703a608000/f=auto,fit=scale-down,metadata=none",
+     "size": 98806,
+     "cls": "SPbJba_grain SPbJba_grainSubtle YX15kq_grainOverlay YX15kq_g"
+    },
+    "shifts": []
+   },
+   "texteLong": 4030,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 373,
+   "octets": 3733295,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 158671
+    },
+    "Font": {
+     "n": 3,
+     "octets": 537412
+    },
+    "Stylesheet": {
+     "n": 59,
+     "octets": 202845
+    },
+    "Image": {
+     "n": 19,
+     "octets": 821553
+    },
+    "Script": {
+     "n": 272,
+     "octets": 1527340
+    },
+    "Fetch": {
+     "n": 12,
+     "octets": 481067
+    },
+    "Other": {
+     "n": 7,
+     "octets": 4407
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 373,
+    "octets": 3733295,
+    "hotes": [
+     "linear.app",
+     "static.linear.app",
+     "webassets.linear.app",
+     "e.linear.app",
+     "api.linear.app",
+     "constellation.linear.app"
+    ]
+   },
+   "imagesParFormat": {
+    "image/avif": 16,
+    "image/png": 1,
+    "image/webp": 2
+   }
+  },
+  "lcp": 3684,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 25,
+   "sombre": 5,
+   "feuilles": 59,
+   "scripts": 272,
+   "lus": 332
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://linear.app/pricing",
+  "hauteur": 6392,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 2,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Inter Variable\", \"SF Pro Display\", -apple-system, BlinkMacSystemFont, \"Segoe UI",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(247, 248, 248)",
+   "fondHtml": "rgb(255, 255, 255)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 20332,
+  "requetes": 370,
+  "octets": 3118515,
+  "largeurDefile": false,
+  "hauteur": 9474,
+  "perf": {
+   "ttfb": 202,
+   "dcl": 3167,
+   "load": 9237,
+   "fcp": 2808
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "https://linear.app/cdn-cgi/imagedelivery/fO02fVwohEs9s9UHFwon6A/cd9c3c96-fbba-4687-8e50-da703a608000/f=auto,fit=scale-down,metadata=none",
+   "size": 89027,
+   "cls": "SPbJba_grain SPbJba_grainSubtle YX15kq_grainOverlay YX15kq_g"
+  },
+  "lcp": 4676,
+  "cls": 0.001,
+  "clsTotal": 0.001,
+  "capEcran": true,
+  "capPage": true
+ }
+}

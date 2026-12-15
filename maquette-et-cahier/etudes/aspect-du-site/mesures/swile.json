@@ -1,0 +1,293 @@
+{
+ "id": "swile",
+ "nom": "Swile",
+ "groupe": "design",
+ "url": "https://www.swile.co/fr-fr",
+ "lu": "2026-12-14T23:45:40.144Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.swile.co/",
+  "duree": 16519,
+  "sonde": {
+   "titre": "Let's smile at work | Swile",
+   "lang": "fr",
+   "hauteur": 6587,
+   "largeurDefile": false,
+   "sections": 8,
+   "h1": {
+    "police": "swileNova, \"swileNova Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Co",
+    "taille": "72px",
+    "graisse": "400",
+    "interlettre": "normal",
+    "couleur": "rgb(255, 255, 255)",
+    "longueur": 10
+   },
+   "corps": {
+    "police": "graphik, \"graphik Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color ",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 0, 0)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "8px"
+   },
+   "familles": [
+    "graphik",
+    "swileNova",
+    "Axeptio Source Sans 3"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 22,
+   "imagesLazy": 20,
+   "picture": 0,
+   "srcset": 15,
+   "animations": 4,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 125074,
+   "nInline": 10,
+   "inlineCss": 1977,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 484,
+    "dcl": 734,
+    "load": 1496,
+    "fcp": 920
+   },
+   "mesure": {
+    "lcp": 1320,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.swile.co/_next/image?url=https%3A%2F%2Fpublic-files.swile.co%2Fmarketing-website%2Fimages%2Fpages%2Fhome%2Fhero.png&w=2048&q=100",
+     "size": 864000,
+     "cls": "hidden max-h-188 w-full object-cover object-top lg:block"
+    },
+    "shifts": [
+     [
+      964.5,
+      2.0177364349365233e-7
+     ],
+     [
+      4588,
+      0.004141845703125
+     ]
+    ]
+   },
+   "texteLong": 3556,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 87,
+   "octets": 2449619,
+   "parType": {
+    "Document": {
+     "n": 4,
+     "octets": 41521
+    },
+    "Font": {
+     "n": 28,
+     "octets": 953604
+    },
+    "Stylesheet": {
+     "n": 3,
+     "octets": 28234
+    },
+    "Image": {
+     "n": 11,
+     "octets": 197943
+    },
+    "Script": {
+     "n": 28,
+     "octets": 1185545
+    },
+    "XHR": {
+     "n": 1,
+     "octets": 4742
+    },
+    "Fetch": {
+     "n": 9,
+     "octets": 36763
+    },
+    "Ping": {
+     "n": 3,
+     "octets": 1267
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "axept.io",
+     "n": 15,
+     "octets": 539227,
+     "categorie": "autre",
+     "hotes": [
+      "static.axept.io",
+      "client.axept.io",
+      "api.axept.io",
+      "fonts.axept.io"
+     ]
+    },
+    {
+     "domaine": "vimeo.com",
+     "n": 4,
+     "octets": 37478,
+     "categorie": "video",
+     "hotes": [
+      "player.vimeo.com"
+     ]
+    },
+    {
+     "domaine": "cloudflare.com",
+     "n": 3,
+     "octets": 28670,
+     "categorie": "autre",
+     "hotes": [
+      "challenges.cloudflare.com"
+     ]
+    },
+    {
+     "domaine": "piwik.pro",
+     "n": 2,
+     "octets": 27790,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "swile.piwik.pro"
+     ]
+    },
+    {
+     "domaine": "imgix.net",
+     "n": 1,
+     "octets": 2413,
+     "categorie": "consentement",
+     "hotes": [
+      "axeptio.imgix.net"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 3,
+     "octets": 495,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 58,
+    "octets": 1813546,
+    "hotes": [
+     "www.swile.co",
+     "public-files.swile.co",
+     "tss.swile.co",
+     "tss.swile.com.br",
+     "marketing.swile.co"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 3,
+    "image/svg+xml": 7,
+    "image/avif": 1
+   }
+  },
+  "lcp": 1320,
+  "cls": 0.004,
+  "clsTotal": 0.004,
+  "corps": {
+   "reduit": 2,
+   "sombre": 1,
+   "feuilles": 3,
+   "scripts": 25,
+   "lus": 30
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 4,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "graphik, \"graphik Fallback\", ui-sans-serif, system-ui, sans-serif, \"Apple Color ",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 20117,
+  "requetes": 80,
+  "octets": 2435736,
+  "largeurDefile": false,
+  "hauteur": 9888,
+  "perf": {
+   "ttfb": 402,
+   "dcl": 1042,
+   "load": 9081,
+   "fcp": 1252
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://www.swile.co/_next/image?url=https%3A%2F%2Fpublic-files.swile.co%2Fmarketing-website%2Fimages%2Fpages%2Fhome%2Fhero-mobile.png&w=384&q=75",
+   "size": 284069,
+   "cls": "w-full object-cover lg:hidden"
+  },
+  "lcp": 6188,
+  "cls": 0.025,
+  "clsTotal": 0.025,
+  "capEcran": true,
+  "capPage": true
+ }
+}

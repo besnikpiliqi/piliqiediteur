@@ -1,0 +1,280 @@
+{
+ "id": "alan",
+ "nom": "Alan",
+ "groupe": "design",
+ "url": "https://alan.com/fr-fr",
+ "lu": "2026-12-14T23:44:03.203Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://alan.com/",
+  "duree": 10604,
+  "sonde": {
+   "titre": "Alan | Le nouveau standard de l’assurance prévention : la santé n’attend pas",
+   "lang": "fr-FR",
+   "hauteur": 13147,
+   "largeurDefile": false,
+   "sections": 9,
+   "h1": {
+    "police": "AlanSans, Helvetica, Arial, sans-serif",
+    "taille": "64px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgb(40, 40, 48)",
+    "longueur": 38
+   },
+   "corps": {
+    "police": "AlanSans, Helvetica, Arial, sans-serif",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(240, 243, 255)",
+    "couleur": "rgb(0, 0, 0)",
+    "rayon": "16px"
+   },
+   "familles": [
+    "AlanSans"
+   ],
+   "videos": 3,
+   "videosAuto": 2,
+   "videosEnLecture": 1,
+   "canvas": 1,
+   "iframes": 0,
+   "images": 198,
+   "imagesLazy": 0,
+   "picture": 2,
+   "srcset": 2,
+   "animations": 42,
+   "premierEcran": {
+    "img": 2,
+    "video": 1,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://alan.com/fr-company-discovery-dispatch",
+    "https://alan.com/fr-company-discovery-dispatch"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 77565,
+   "nInline": 104,
+   "inlineCss": 892850,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 865,
+    "dcl": 2048,
+    "load": 4579,
+    "fcp": 980
+   },
+   "mesure": {
+    "lcp": 1464,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://6vvt7k9n.twic.pics/v1/image:website-assets/alan-alan-website:a73bda43b7a72caca7d7fc315c3391a08c7b1c07/hero-poster-568c8670efa15780.png",
+     "size": 408320,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      1032.7000000029802,
+      0.0169189453125
+     ],
+     [
+      1141.2000000029802,
+      0.001721295619010925
+     ],
+     [
+      3274.300000011921,
+      0.002173828125
+     ],
+     [
+      3757.800000011921,
+      0.0015988677978515625
+     ]
+    ]
+   },
+   "texteLong": 10185,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 154,
+   "octets": 6116756,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 182464
+    },
+    "Script": {
+     "n": 48,
+     "octets": 2021673
+    },
+    "Image": {
+     "n": 95,
+     "octets": 1256734
+    },
+    "Font": {
+     "n": 1,
+     "octets": 84292
+    },
+    "Media": {
+     "n": 3,
+     "octets": 2467506
+    },
+    "Other": {
+     "n": 2,
+     "octets": 48202
+    },
+    "XHR": {
+     "n": 2,
+     "octets": 55196
+    },
+    "Fetch": {
+     "n": 1,
+     "octets": 689
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 0
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "twic.pics",
+     "n": 88,
+     "octets": 793989,
+     "categorie": "autre",
+     "hotes": [
+      "6vvt7k9n.twic.pics"
+     ]
+    },
+    {
+     "domaine": "piwik.pro",
+     "n": 4,
+     "octets": 156285,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "alan.containers.piwik.pro",
+      "alan.piwik.pro"
+     ]
+    },
+    {
+     "domaine": "cloudflareinsights.com",
+     "n": 1,
+     "octets": 10700,
+     "categorie": "autre",
+     "hotes": [
+      "static.cloudflareinsights.com"
+     ]
+    },
+    {
+     "domaine": "sentry.io",
+     "n": 1,
+     "octets": 689,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "o518737.ingest.sentry.io"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 60,
+    "octets": 5155093,
+    "hotes": [
+     "alan.com",
+     "static.alan.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/png": 2,
+    "image/svg+xml": 52,
+    "image/webp": 41
+   }
+  },
+  "lcp": 1464,
+  "cls": 0.019,
+  "clsTotal": 0.022,
+  "corps": {
+   "reduit": 3,
+   "sombre": 0,
+   "feuilles": 0,
+   "scripts": 48,
+   "lus": 49
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://alan.com/fr-company-discovery/customer-type?id=0837b47e-8238-4250-be7f-bea4bf10ed45",
+  "hauteur": 964,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "AlanSans, Helvetica, Arial, sans-serif",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 20526,
+  "requetes": 91,
+  "octets": 3007021,
+  "largeurDefile": false,
+  "hauteur": 11238,
+  "perf": {
+   "ttfb": 461,
+   "dcl": 15794,
+   "load": 15820,
+   "fcp": 1104
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://6vvt7k9n.twic.pics/v1/image:website-assets/alan-alan-website:a73bda43b7a72caca7d7fc315c3391a08c7b1c07/hero-poster-mobile-04ef67646773c24b.png",
+   "size": 152100,
+   "cls": ""
+  },
+  "lcp": 7392,
+  "cls": 0.026,
+  "clsTotal": 0.026,
+  "capEcran": true,
+  "capPage": true
+ }
+}

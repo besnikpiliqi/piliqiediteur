@@ -1,0 +1,233 @@
+{
+ "id": "vercel",
+ "nom": "Vercel",
+ "groupe": "design",
+ "url": "https://vercel.com/",
+ "lu": "2026-12-14T23:40:25.865Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://vercel.com/",
+  "duree": 8567,
+  "sonde": {
+   "titre": "Agentic Infrastructure - Vercel",
+   "lang": "en",
+   "hauteur": 5127,
+   "largeurDefile": false,
+   "sections": 10,
+   "h1": {
+    "police": "GeistSans, \"GeistSans Fallback\"",
+    "taille": "64px",
+    "graisse": "400",
+    "interlettre": "-3.84px",
+    "couleur": "rgb(23, 23, 23)",
+    "longueur": 22
+   },
+   "corps": {
+    "police": "GeistSans, \"GeistSans Fallback\"",
+    "taille": "16px",
+    "fond": "rgb(250, 250, 250)",
+    "couleur": "rgb(23, 23, 23)",
+    "fondHtml": "rgb(250, 250, 250)"
+   },
+   "bouton": {
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(23, 23, 23)",
+    "rayon": "6px"
+   },
+   "familles": [
+    "Geist Mono",
+    "GeistSans"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 1,
+   "iframes": 0,
+   "images": 23,
+   "imagesLazy": 12,
+   "picture": 0,
+   "srcset": 14,
+   "animations": 0,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 1,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://vercel.com/pricing",
+    "https://vercel.com/pricing",
+    "https://vercel.com/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 370645,
+   "nInline": 132,
+   "inlineCss": 261,
+   "metaColorScheme": "dark light",
+   "perf": {
+    "ttfb": 231,
+    "dcl": 426,
+    "load": 1287,
+    "fcp": 564
+   },
+   "mesure": {
+    "lcp": 564,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 51303,
+     "cls": "mb-0 mt-0 @[608px]:@max-lg:mt-4 @xl:mt-0 text-balance font-n"
+    },
+    "shifts": []
+   },
+   "texteLong": 892,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 137,
+   "octets": 3177556,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 60711
+    },
+    "Font": {
+     "n": 7,
+     "octets": 258355
+    },
+    "Image": {
+     "n": 12,
+     "octets": 128947
+    },
+    "Stylesheet": {
+     "n": 6,
+     "octets": 220244
+    },
+    "Script": {
+     "n": 90,
+     "octets": 1894055
+    },
+    "Fetch": {
+     "n": 14,
+     "octets": 251157
+    },
+    "Ping": {
+     "n": 2,
+     "octets": 7598
+    },
+    "Prefetch": {
+     "n": 5,
+     "octets": 356489
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "sentry.io",
+     "n": 1,
+     "octets": 664,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "o205439.ingest.us.sentry.io"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 136,
+    "octets": 3176892,
+    "hotes": [
+     "vercel.com",
+     "lishhsx6kmthaacj.public.blob.vercel-storage.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 8,
+    "image/avif": 2,
+    "image/webp": 2
+   }
+  },
+  "lcp": 564,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 13,
+   "sombre": 7,
+   "feuilles": 6,
+   "scripts": 88,
+   "lus": 95
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://vercel.com/pricing",
+  "hauteur": 16066,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "GeistSans, \"GeistSans Fallback\"",
+   "taille": "16px",
+   "fond": "rgb(0, 0, 0)",
+   "couleur": "rgb(237, 237, 237)",
+   "fondHtml": "rgb(0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 11769,
+  "requetes": 107,
+  "octets": 1838256,
+  "largeurDefile": false,
+  "hauteur": 4997,
+  "perf": {
+   "ttfb": 380,
+   "dcl": 3273,
+   "load": 8093,
+   "fcp": 3160
+  },
+  "lcpEl": {
+   "tag": "H1",
+   "url": "",
+   "size": 31034,
+   "cls": "mb-0 mt-0 @[608px]:@max-lg:mt-4 @xl:mt-0 text-balance font-n"
+  },
+  "lcp": 3252,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

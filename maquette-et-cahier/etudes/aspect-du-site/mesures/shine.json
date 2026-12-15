@@ -1,0 +1,231 @@
+{
+ "id": "shine",
+ "nom": "Shine",
+ "groupe": "gestion",
+ "url": "https://www.shine.fr/",
+ "lu": "2026-12-14T23:33:50.311Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.shine.fr/",
+  "duree": 7217,
+  "sonde": {
+   "titre": "Le Compte Pro en ligne qui simplifie votre quotidien | Shine",
+   "lang": "fr",
+   "hauteur": 7896,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "\"Shine Spectra\", Georgia, serif, -apple-system, BlinkMacSystemFont, \"Segoe UI\", ",
+    "taille": "40px",
+    "graisse": "400",
+    "interlettre": "-0.8px",
+    "couleur": "rgb(0, 55, 37)",
+    "longueur": 55
+   },
+   "corps": {
+    "police": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-ser",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(38, 38, 38)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "Shine Spectra",
+    "Inter"
+   ],
+   "videos": 1,
+   "videosAuto": 1,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 16,
+   "imagesLazy": 1,
+   "picture": 0,
+   "srcset": 5,
+   "animations": 0,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.shine.fr/tarifs/",
+    "https://www.shine.fr/partenaire/",
+    "https://www.shine.fr/tarifs/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": true,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 8631,
+   "nInline": 7,
+   "inlineCss": 199691,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 261,
+    "dcl": 409,
+    "load": 1700,
+    "fcp": 324
+   },
+   "mesure": {
+    "lcp": 324,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 109335,
+     "cls": "chakra-heading css-tb5pxp"
+    },
+    "shifts": [
+     [
+      833.8999999910593,
+      0.014438964843749999
+     ]
+    ]
+   },
+   "texteLong": 4645,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 48,
+   "octets": 1249794,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 49009
+    },
+    "Script": {
+     "n": 16,
+     "octets": 678073
+    },
+    "Other": {
+     "n": 8,
+     "octets": 32729
+    },
+    "Font": {
+     "n": 1,
+     "octets": 27956
+    },
+    "Image": {
+     "n": 22,
+     "octets": 462027
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "prismic.io",
+     "n": 20,
+     "octets": 432904,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "shine.cdn.prismic.io",
+      "images.prismic.io"
+     ]
+    },
+    {
+     "domaine": "privacy-center.org",
+     "n": 4,
+     "octets": 207438,
+     "categorie": "consentement",
+     "hotes": [
+      "sdk.privacy-center.org"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 24,
+    "octets": 609452,
+    "hotes": [
+     "www.shine.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 5,
+    "image/avif": 14,
+    "image/png": 2
+   }
+  },
+  "lcp": 324,
+  "cls": 0.014,
+  "clsTotal": 0.014,
+  "corps": {
+   "reduit": 0,
+   "sombre": 2,
+   "feuilles": 0,
+   "scripts": 16,
+   "lus": 17
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.shine.fr/tarifs/?cycle=mensuel",
+  "hauteur": 11988,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-ser",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(38, 38, 38)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 12510,
+  "requetes": 49,
+  "octets": 1261971,
+  "largeurDefile": false,
+  "hauteur": 9600,
+  "perf": {
+   "ttfb": 169,
+   "dcl": 750,
+   "load": 8977,
+   "fcp": 300
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "https://images.prismic.io/shine/agGePaYofJOwHDib_Card3.webp?ixlib=gatsbyFP&auto=format%2Ccompress&w=1029&h=753",
+   "size": 85920,
+   "cls": "css-1hydvxb"
+  },
+  "lcp": 1956,
+  "cls": 0.001,
+  "clsTotal": 0.001,
+  "capEcran": true,
+  "capPage": true
+ }
+}

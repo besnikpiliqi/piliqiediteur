@@ -1,0 +1,370 @@
+{
+ "id": "laddition",
+ "nom": "L'Addition",
+ "groupe": "caisse",
+ "url": "https://www.laddition.com/",
+ "lu": "2026-12-14T23:27:35.317Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.laddition.com/fr",
+  "duree": 23687,
+  "sonde": {
+   "titre": "L’Addition - La caisse enregistreuse pour restaurants et bars",
+   "lang": "fr",
+   "hauteur": 4856,
+   "largeurDefile": true,
+   "sections": 0,
+   "h1": {
+    "police": "\"Futura STD\", sans-serif",
+    "taille": "20px",
+    "graisse": "999",
+    "interlettre": "normal",
+    "couleur": "rgb(38, 41, 87)",
+    "longueur": 66
+   },
+   "corps": {
+    "police": "\"Nunito Sans\", BlinkMacSystemFont, -apple-system, \"Segoe UI\", Roboto, Oxygen, Ub",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(38, 41, 87)",
+    "fondHtml": "rgb(255, 255, 255)"
+   },
+   "bouton": {
+    "fond": "rgb(232, 66, 73)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "9999px"
+   },
+   "familles": [
+    "Nunito Sans",
+    "Futura STD"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 3,
+   "images": 118,
+   "imagesLazy": 49,
+   "picture": 23,
+   "srcset": 39,
+   "animations": 2,
+   "premierEcran": {
+    "img": 5,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 4
+   },
+   "bandeau": "CybotCookiebotDialog",
+   "prix": [
+    "https://www.laddition.com/fr/prix-logiciel-caisse",
+    "https://www.laddition.com/fr/prix-logiciel-caisse"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": true,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 5155,
+   "nInline": 8,
+   "inlineCss": 346,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 4643,
+    "dcl": 7764,
+    "load": 8661,
+    "fcp": 6240
+   },
+   "mesure": {
+    "lcp": 7192,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.laddition.com/sites/default/files/2026-12/laddition-packshot-simple-studio-2_2.png",
+     "size": 136800,
+     "cls": "t-mt-4"
+    },
+    "shifts": [
+     [
+      6485.0999999940395,
+      0.000142724609375
+     ],
+     [
+      6603.199999988079,
+      0.00008318481445312501
+     ],
+     [
+      7144.199999988079,
+      0.013055282592773436
+     ]
+    ]
+   },
+   "texteLong": 4066,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 119,
+   "octets": 3094536,
+   "parType": {
+    "Document": {
+     "n": 5,
+     "octets": 45824
+    },
+    "Stylesheet": {
+     "n": 9,
+     "octets": 83538
+    },
+    "Font": {
+     "n": 9,
+     "octets": 585937
+    },
+    "Script": {
+     "n": 25,
+     "octets": 782943
+    },
+    "Image": {
+     "n": 60,
+     "octets": 1588419
+    },
+    "Fetch": {
+     "n": 8,
+     "octets": 1674
+    },
+    "XHR": {
+     "n": 2,
+     "octets": 5644
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 557
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 2,
+     "octets": 361844,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "cookiebot.com",
+     "n": 4,
+     "octets": 167679,
+     "categorie": "consentement",
+     "hotes": [
+      "consent.cookiebot.com",
+      "consentcdn.cookiebot.com"
+     ]
+    },
+    {
+     "domaine": "cloudflare.com",
+     "n": 6,
+     "octets": 47904,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdnjs.cloudflare.com",
+      "challenges.cloudflare.com"
+     ]
+    },
+    {
+     "domaine": "vimeo.com",
+     "n": 5,
+     "octets": 46486,
+     "categorie": "video",
+     "hotes": [
+      "player.vimeo.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39387,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 2,
+     "octets": 33406,
+     "categorie": "autre",
+     "hotes": [
+      "ajax.googleapis.com",
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 1,
+     "octets": 21679,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "outbrain.com",
+     "n": 4,
+     "octets": 20233,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "amplify.outbrain.com",
+      "wave.outbrain.com",
+      "tr.outbrain.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 3,
+     "octets": 19321,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 2,
+     "octets": 3859,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "googleads.g.doubleclick.net",
+      "ad.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 3,
+     "octets": 577,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com"
+     ]
+    },
+    {
+     "domaine": "tawk.to",
+     "n": 1,
+     "octets": 0,
+     "categorie": "discussion",
+     "hotes": [
+      "embed.tawk.to"
+     ]
+    },
+    {
+     "domaine": "appvizer.one",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "appvizer.one"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 2,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 80,
+    "octets": 2332161,
+    "hotes": [
+     "www.laddition.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 23,
+    "image/png": 28,
+    "image/jpeg": 7,
+    "image/gif": 1,
+    "text/plain": 1
+   }
+  },
+  "lcp": 7192,
+  "cls": 0.013,
+  "clsTotal": 0.013,
+  "corps": {
+   "reduit": 2,
+   "sombre": 0,
+   "feuilles": 9,
+   "scripts": 23,
+   "lus": 35
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.laddition.com/fr/prix-logiciel-caisse",
+  "hauteur": 4435,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Nunito Sans\", BlinkMacSystemFont, -apple-system, \"Segoe UI\", Roboto, Oxygen, Ub",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(38, 41, 87)",
+   "fondHtml": "rgb(255, 255, 255)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 28305,
+  "requetes": 103,
+  "octets": 2392374,
+  "largeurDefile": true,
+  "hauteur": 4702,
+  "perf": {
+   "ttfb": 3837,
+   "dcl": 6514,
+   "load": 17240,
+   "fcp": 5764
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "",
+   "size": 66225,
+   "cls": ""
+  },
+  "lcp": 17040,
+  "cls": 0.006,
+  "clsTotal": 0.006,
+  "capEcran": true,
+  "capPage": true
+ }
+}

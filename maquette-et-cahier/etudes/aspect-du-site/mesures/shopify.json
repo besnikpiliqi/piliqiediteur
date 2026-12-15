@@ -1,0 +1,310 @@
+{
+ "id": "shopify",
+ "nom": "Shopify POS",
+ "groupe": "caisse",
+ "url": "https://www.shopify.com/fr/pdv",
+ "lu": "2026-12-14T23:30:37.256Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.shopify.com/fr/pdv",
+  "duree": 9490,
+  "sonde": {
+   "titre": "Point de vente (PDV) pour les entreprises - Shopify France",
+   "lang": "fr",
+   "hauteur": 10731,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "Shopify-Inter, Helvetica, Arial, sans-serif",
+    "taille": "16px",
+    "graisse": "550",
+    "interlettre": "-0.16px",
+    "couleur": "rgb(121, 145, 2)",
+    "longueur": 11
+   },
+   "corps": {
+    "police": "Shopify-Inter, Helvetica, Arial, sans-serif",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 0, 0)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "9999px"
+   },
+   "familles": [
+    "Shopify-Inter"
+   ],
+   "videos": 3,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 28,
+   "imagesLazy": 8,
+   "picture": 20,
+   "srcset": 11,
+   "animations": 2,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.shopify.com/fr/pricing",
+    "https://www.shopify.com/fr/pdv/tarification",
+    "https://apps.shopify.com/collections/key-apps-for-retail?app_integration_pos=off&app_integration_shopify_checkout=off&category=all&pricing=all&requirements=off&sort_by=installed&locale=fr"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 420748,
+   "nInline": 14,
+   "inlineCss": 462,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 183,
+    "dcl": 292,
+    "load": 1534,
+    "fcp": 400
+   },
+   "mesure": {
+    "lcp": 588,
+    "lcpEl": {
+     "tag": "DIV",
+     "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/2d8007208794002df93418ffbba0c06d.png?originalWidth=2300&originalHeight=2300&width=1920",
+     "size": 839680,
+     "cls": "sm:-mt-hero-top pt-8 bg-no-repeat bg-cover w-full"
+    },
+    "shifts": []
+   },
+   "texteLong": 7619,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 250,
+   "octets": 2306889,
+   "parType": {
+    "Document": {
+     "n": 2,
+     "octets": 133007
+    },
+    "Font": {
+     "n": 1,
+     "octets": 57325
+    },
+    "Stylesheet": {
+     "n": 2,
+     "octets": 46672
+    },
+    "Image": {
+     "n": 41,
+     "octets": 498108
+    },
+    "Script": {
+     "n": 179,
+     "octets": 1547335
+    },
+    "Fetch": {
+     "n": 19,
+     "octets": 17412
+    },
+    "Ping": {
+     "n": 6,
+     "octets": 7030
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 263212,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 6,
+     "octets": 166362,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 5,
+     "octets": 6033,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 18,
+     "octets": 4373,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 1,
+     "octets": 1462,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 1,
+     "octets": 991,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "c.bing.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 2,
+     "octets": 712,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "stats.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 1,
+     "octets": 495,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 212,
+    "octets": 1841057,
+    "hotes": [
+     "www.shopify.com",
+     "shopify-assets.shopifycdn.com",
+     "cdn.shopify.com",
+     "gtm.shopify.com",
+     "gtm3.shopify.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 10,
+    "image/avif": 13,
+    "image/png": 1,
+    "image/webp": 1,
+    "application/javascript": 4,
+    "text/html": 1,
+    "image/gif": 9,
+    "text/plain": 2
+   }
+  },
+  "lcp": 588,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 4,
+   "sombre": 0,
+   "feuilles": 2,
+   "scripts": 179,
+   "lus": 183
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.shopify.com/fr/tarifs",
+  "hauteur": 14509,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 2,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Shopify-Inter, Helvetica, Arial, sans-serif",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 12278,
+  "requetes": 210,
+  "octets": 1654701,
+  "largeurDefile": false,
+  "hauteur": 12480,
+  "perf": {
+   "ttfb": 195,
+   "dcl": 3459,
+   "load": 8827,
+   "fcp": 1664
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/2d8007208794002df93418ffbba0c06d.png?originalWidth=2300&originalHeight=2300&width=1920",
+   "size": 273000,
+   "cls": "sm:-mt-hero-top pt-8 bg-no-repeat bg-cover w-full"
+  },
+  "lcp": 6136,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

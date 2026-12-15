@@ -1,0 +1,427 @@
+{
+ "id": "spendesk",
+ "nom": "Spendesk",
+ "groupe": "design",
+ "url": "https://www.spendesk.com/fr/",
+ "lu": "2026-12-14T23:46:33.754Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.spendesk.com/fr/",
+  "duree": 11463,
+  "sonde": {
+   "titre": "La finance, connectée | Spendesk",
+   "lang": "fr",
+   "hauteur": 11178,
+   "largeurDefile": false,
+   "sections": 11,
+   "h1": {
+    "police": "\"Twemoji Country Flags\", Roobert, \"Roobert Fallback\"",
+    "taille": "64px",
+    "graisse": "500",
+    "interlettre": "-0.27px",
+    "couleur": "rgb(25, 27, 27)",
+    "longueur": 38
+   },
+   "corps": {
+    "police": "\"Twemoji Country Flags\", Inter, \"Inter Fallback\"",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgb(255, 255, 255)"
+   },
+   "bouton": {
+    "fond": "rgb(243, 244, 239)",
+    "couleur": "rgb(25, 27, 27)",
+    "rayon": "8px"
+   },
+   "familles": [
+    "Roobert",
+    "Inter",
+    "icomoon"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 2,
+   "images": 79,
+   "imagesLazy": 69,
+   "picture": 39,
+   "srcset": 97,
+   "animations": 5,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.spendesk.com/fr/pricing/",
+    "https://www.spendesk.com/fr/pricing/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": true,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 89280,
+   "nInline": 16,
+   "inlineCss": 179807,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 301,
+    "dcl": 775,
+    "load": 5206,
+    "fcp": 724
+   },
+   "mesure": {
+    "lcp": 724,
+    "lcpEl": {
+     "tag": "SECTION",
+     "url": "https://a.storyblok.com/f/146026/4320x1116/618cfa232b/line_homepage.png/m/filters:format(webp)",
+     "size": 423680,
+     "cls": "header first-section background-image background-image-cente"
+    },
+    "shifts": [
+     [
+      753.6000000089407,
+      0.050179654073715205
+     ],
+     [
+      911.6000000089407,
+      0.0000286102294921875
+     ],
+     [
+      2477.4000000059605,
+      0.00018452789783477786
+     ]
+    ]
+   },
+   "texteLong": 14019,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 249,
+   "octets": 3667329,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 79831
+    },
+    "Font": {
+     "n": 4,
+     "octets": 129039
+    },
+    "Image": {
+     "n": 56,
+     "octets": 494228
+    },
+    "Other": {
+     "n": 1,
+     "octets": 38117
+    },
+    "Script": {
+     "n": 103,
+     "octets": 2542116
+    },
+    "Fetch": {
+     "n": 37,
+     "octets": 315273
+    },
+    "Stylesheet": {
+     "n": 38,
+     "octets": 66623
+    },
+    "Preflight": {
+     "n": 2,
+     "octets": 0
+    },
+    "Ping": {
+     "n": 2,
+     "octets": 0
+    },
+    "XHR": {
+     "n": 3,
+     "octets": 2102
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 7,
+     "octets": 965256,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "netlify.app",
+     "n": 115,
+     "octets": 837456,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "6b2004aeacd7d4a60944bcab--spendesk.netlify.app"
+     ]
+    },
+    {
+     "domaine": "storyblok.com",
+     "n": 30,
+     "octets": 474065,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "a.storyblok.com"
+     ]
+    },
+    {
+     "domaine": "sequelvideo.com",
+     "n": 1,
+     "octets": 263443,
+     "categorie": "autre",
+     "hotes": [
+      "prod-assets.sequelvideo.com"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 2,
+     "octets": 213038,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "usercentrics.eu",
+     "n": 8,
+     "octets": 104081,
+     "categorie": "consentement",
+     "hotes": [
+      "web.cmp.usercentrics.eu",
+      "v1.api.service.cmp.usercentrics.eu",
+      "consent-api.service.consent.usercentrics.eu"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39377,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 6,
+     "octets": 37991,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "nrich.ai",
+     "n": 14,
+     "octets": 31170,
+     "categorie": "autre",
+     "hotes": [
+      "j.nrich.ai",
+      "audience.nrich.ai",
+      "tag.nrich.ai",
+      "dsp.nrich.ai"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 7,
+     "octets": 23028,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "googleads.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "lfeeder.com",
+     "n": 2,
+     "octets": 13194,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "sc.lfeeder.com",
+      "tr.lfeeder.com"
+     ]
+    },
+    {
+     "domaine": "stackadapt.com",
+     "n": 4,
+     "octets": 12000,
+     "categorie": "autre",
+     "hotes": [
+      "tags.srv.stackadapt.com"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 7951,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d34r8q7sht0t9k.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 24,
+     "octets": 3462,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com"
+     ]
+    },
+    {
+     "domaine": "g2.com",
+     "n": 3,
+     "octets": 3023,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "tracking-api.g2.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2009,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "pdscrb.com",
+     "n": 2,
+     "octets": 751,
+     "categorie": "autre",
+     "hotes": [
+      "ipv4.pdscrb.com",
+      "verifi.pdscrb.com"
+     ]
+    },
+    {
+     "domaine": "sequel.io",
+     "n": 2,
+     "octets": 718,
+     "categorie": "autre",
+     "hotes": [
+      "data.sequel.io"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 15,
+    "octets": 613124,
+    "hotes": [
+     "www.spendesk.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 12,
+    "image/svg+xml": 16,
+    "image/png": 7,
+    "application/javascript": 1,
+    "image/gif": 17,
+    "text/plain": 3
+   }
+  },
+  "lcp": 724,
+  "cls": 0.05,
+  "clsTotal": 0.05,
+  "corps": {
+   "reduit": 4,
+   "sombre": 1,
+   "feuilles": 38,
+   "scripts": 103,
+   "lus": 144
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.spendesk.com/fr/pricing/",
+  "hauteur": 4254,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 4,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Twemoji Country Flags\", Inter, \"Inter Fallback\"",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgb(255, 255, 255)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 21956,
+  "requetes": 231,
+  "octets": 3229136,
+  "largeurDefile": false,
+  "hauteur": 18246,
+  "perf": {
+   "ttfb": 176,
+   "dcl": 7149,
+   "load": 18159,
+   "fcp": 680
+  },
+  "lcpEl": {
+   "tag": "SECTION",
+   "url": "https://a.storyblok.com/f/146026/4320x1116/618cfa232b/line_homepage.png/m/filters:format(webp)",
+   "size": 39390,
+   "cls": "header first-section background-image background-image-cente"
+  },
+  "lcp": 2852,
+  "cls": 0.279,
+  "clsTotal": 0.314,
+  "capEcran": true,
+  "capPage": true
+ }
+}

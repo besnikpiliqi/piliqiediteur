@@ -1,0 +1,736 @@
+{
+ "id": "qonto",
+ "nom": "Qonto",
+ "groupe": "gestion",
+ "url": "https://qonto.com/fr",
+ "lu": "2026-12-14T23:32:35.212Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://qonto.com/fr",
+  "duree": 13679,
+  "sonde": {
+   "titre": "Gérez toutes vos finances depuis votre compte pro | Qonto",
+   "lang": "fr",
+   "hauteur": 11213,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "QontoSans, sans-serif",
+    "taille": "56px",
+    "graisse": "700",
+    "interlettre": "normal",
+    "couleur": "rgb(5, 5, 5)",
+    "longueur": 45
+   },
+   "corps": {
+    "police": "QontoSans, sans-serif",
+    "taille": "18px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(5, 5, 5)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(5, 5, 5)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "8px"
+   },
+   "familles": [
+    "QontoSans"
+   ],
+   "videos": 9,
+   "videosAuto": 0,
+   "videosEnLecture": 2,
+   "canvas": 1,
+   "iframes": 2,
+   "images": 86,
+   "imagesLazy": 71,
+   "picture": 56,
+   "srcset": 110,
+   "animations": 1,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 1,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://qonto.com/fr/financing",
+    "https://qonto.com/fr/pricing?select-toggle=solo&periodicity=yearly&website_addon_period=yearly&highlight=smart",
+    "https://qonto.com/fr/pricing?select-toggle=team&periodicity=yearly&website_addon_period=yearly&highlight=essential"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": true,
+    "slick": false,
+    "splide": false,
+    "framerMotion": true
+   },
+   "inlineJs": 82913,
+   "nInline": 26,
+   "inlineCss": 11144,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 247,
+    "dcl": 1931,
+    "load": 2022,
+    "fcp": 1088
+   },
+   "mesure": {
+    "lcp": 1088,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://qonto.com/blog/images/asset/44278/image/md_avif-75e497b6f904202674531d5e166a7a8d.avif",
+     "size": 552960,
+     "cls": "absolute left-0 top-0 w-full h-auto max-w-none object-cover "
+    },
+    "shifts": [
+     [
+      1111.199999988079,
+      0.000140350341796875
+     ],
+     [
+      1991.5999999940395,
+      0.15
+     ],
+     [
+      2024.5999999940395,
+      0.001953125
+     ],
+     [
+      2046.199999988079,
+      0.0009580078125000001
+     ],
+     [
+      2061.8999999910593,
+      0.001037109375
+     ],
+     [
+      2071.5,
+      0.0011162109375
+     ],
+     [
+      2092.5999999940395,
+      0.0010546875
+     ],
+     [
+      2105.0999999940395,
+      0.0009228515625
+     ],
+     [
+      2121.8999999910593,
+      0.0010625
+     ],
+     [
+      2183.3999999910593,
+      0.0027275390624999997
+     ],
+     [
+      2217.3999999910593,
+      0.00134765625
+     ],
+     [
+      2234.7999999970198,
+      0.0006494140625
+     ],
+     [
+      2257.0999999940395,
+      0.0003837890625
+     ],
+     [
+      2262.199999988079,
+      0.0003837890625
+     ]
+    ]
+   },
+   "texteLong": 6699,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 283,
+   "octets": 5044270,
+   "parType": {
+    "Document": {
+     "n": 9,
+     "octets": 133523
+    },
+    "Script": {
+     "n": 133,
+     "octets": 3625091
+    },
+    "Font": {
+     "n": 4,
+     "octets": 109060
+    },
+    "Stylesheet": {
+     "n": 3,
+     "octets": 92361
+    },
+    "Image": {
+     "n": 45,
+     "octets": 365727
+    },
+    "Fetch": {
+     "n": 40,
+     "octets": 139258
+    },
+    "Ping": {
+     "n": 10,
+     "octets": 9038
+    },
+    "XHR": {
+     "n": 26,
+     "octets": 353869
+    },
+    "Preflight": {
+     "n": 6,
+     "octets": 0
+    },
+    "Media": {
+     "n": 7,
+     "octets": 216343
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "privacy-center.org",
+     "n": 4,
+     "octets": 333725,
+     "categorie": "consentement",
+     "hotes": [
+      "sdk.privacy-center.org"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 2,
+     "octets": 248182,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "contentsquare.net",
+     "n": 5,
+     "octets": 216619,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.contentsquare.net",
+      "c.contentsquare.net",
+      "static.hj.contentsquare.net"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 7,
+     "octets": 179742,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "jspm.io",
+     "n": 13,
+     "octets": 102422,
+     "categorie": "autre",
+     "hotes": [
+      "ga.jspm.io"
+     ]
+    },
+    {
+     "domaine": "heap-api.com",
+     "n": 8,
+     "octets": 90435,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.us.heap-api.com",
+      "cdn.eu.heap-api.com",
+      "c.eu.heap-api.com"
+     ]
+    },
+    {
+     "domaine": "jsdelivr.net",
+     "n": 2,
+     "octets": 82143,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "abtasty.com",
+     "n": 10,
+     "octets": 74799,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "try.abtasty.com",
+      "dcinfos-cache.abtasty.com",
+      "ariane.abtasty.com"
+     ]
+    },
+    {
+     "domaine": "sc-static.net",
+     "n": 2,
+     "octets": 51403,
+     "categorie": "autre",
+     "hotes": [
+      "sc-static.net"
+     ]
+    },
+    {
+     "domaine": "pinimg.com",
+     "n": 2,
+     "octets": 43227,
+     "categorie": "autre",
+     "hotes": [
+      "s.pinimg.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39278,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 7,
+     "octets": 38696,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "redditstatic.com",
+     "n": 1,
+     "octets": 29497,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.redditstatic.com"
+     ]
+    },
+    {
+     "domaine": "outbrain.com",
+     "n": 8,
+     "octets": 27073,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "amplify.outbrain.com",
+      "wave.outbrain.com",
+      "tr.outbrain.com"
+     ]
+    },
+    {
+     "domaine": "googleadservices.com",
+     "n": 1,
+     "octets": 23797,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googleadservices.com"
+     ]
+    },
+    {
+     "domaine": "demandbase.com",
+     "n": 2,
+     "octets": 23287,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "tag.demandbase.com",
+      "tag-logger.demandbase.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "r66net.net",
+     "n": 1,
+     "octets": 21111,
+     "categorie": "autre",
+     "hotes": [
+      "static.r66net.net"
+     ]
+    },
+    {
+     "domaine": "teads.tv",
+     "n": 4,
+     "octets": 20369,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "p.teads.tv",
+      "cm.teads.tv",
+      "t.teads.tv"
+     ]
+    },
+    {
+     "domaine": "adsrvr.org",
+     "n": 7,
+     "octets": 19983,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.adsrvr.org",
+      "match.adsrvr.org",
+      "insight.adsrvr.org"
+     ]
+    },
+    {
+     "domaine": "dwin1.com",
+     "n": 1,
+     "octets": 15835,
+     "categorie": "autre",
+     "hotes": [
+      "www.dwin1.com"
+     ]
+    },
+    {
+     "domaine": "affilae.com",
+     "n": 1,
+     "octets": 15437,
+     "categorie": "autre",
+     "hotes": [
+      "static.affilae.com"
+     ]
+    },
+    {
+     "domaine": "vimeo.com",
+     "n": 1,
+     "octets": 9295,
+     "categorie": "video",
+     "hotes": [
+      "player.vimeo.com"
+     ]
+    },
+    {
+     "domaine": "app-us1.com",
+     "n": 2,
+     "octets": 9112,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "diffuser-cdn.app-us1.com",
+      "prism.app-us1.com"
+     ]
+    },
+    {
+     "domaine": "stackadapt.com",
+     "n": 2,
+     "octets": 9074,
+     "categorie": "autre",
+     "hotes": [
+      "tags.srv.stackadapt.com"
+     ]
+    },
+    {
+     "domaine": "plyr.io",
+     "n": 1,
+     "octets": 6957,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.plyr.io"
+     ]
+    },
+    {
+     "domaine": "pinterest.com",
+     "n": 6,
+     "octets": 5125,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ct.pinterest.com",
+      "a6.pinterest.com"
+     ]
+    },
+    {
+     "domaine": "snapchat.com",
+     "n": 6,
+     "octets": 4113,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "tr.snapchat.com",
+      "tr6.snapchat.com"
+     ]
+    },
+    {
+     "domaine": "sentry-cdn.com",
+     "n": 1,
+     "octets": 4101,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.sentry-cdn.com"
+     ]
+    },
+    {
+     "domaine": "lemrock.com",
+     "n": 1,
+     "octets": 4025,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.lemrock.com"
+     ]
+    },
+    {
+     "domaine": "company-target.com",
+     "n": 3,
+     "octets": 3113,
+     "categorie": "autre",
+     "hotes": [
+      "s.company-target.com",
+      "segments.company-target.com",
+      "api.company-target.com"
+     ]
+    },
+    {
+     "domaine": "veritonic.com",
+     "n": 1,
+     "octets": 3018,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.veritonic.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2002,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "financeads.net",
+     "n": 1,
+     "octets": 1535,
+     "categorie": "autre",
+     "hotes": [
+      "fat.financeads.net"
+     ]
+    },
+    {
+     "domaine": "rubiconproject.com",
+     "n": 1,
+     "octets": 1487,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pixel.rubiconproject.com"
+     ]
+    },
+    {
+     "domaine": "videostep.com",
+     "n": 3,
+     "octets": 1482,
+     "categorie": "autre",
+     "hotes": [
+      "s1.videostep.com"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 1,
+     "octets": 1243,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "reddit.com",
+     "n": 1,
+     "octets": 1132,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "alb.reddit.com"
+     ]
+    },
+    {
+     "domaine": "veritonicmetrics.com",
+     "n": 3,
+     "octets": 1077,
+     "categorie": "autre",
+     "hotes": [
+      "ip.veritonicmetrics.com",
+      "atr-eu.veritonicmetrics.com"
+     ]
+    },
+    {
+     "domaine": "casalemedia.com",
+     "n": 1,
+     "octets": 1059,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "dsum-sec.casalemedia.com"
+     ]
+    },
+    {
+     "domaine": "pubmatic.com",
+     "n": 1,
+     "octets": 876,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "image2.pubmatic.com"
+     ]
+    },
+    {
+     "domaine": "r66net.com",
+     "n": 1,
+     "octets": 843,
+     "categorie": "autre",
+     "hotes": [
+      "static1.r66net.com"
+     ]
+    },
+    {
+     "domaine": "adnxs.com",
+     "n": 1,
+     "octets": 828,
+     "categorie": "autre",
+     "hotes": [
+      "ib.adnxs.com"
+     ]
+    },
+    {
+     "domaine": "tremorhub.com",
+     "n": 1,
+     "octets": 591,
+     "categorie": "autre",
+     "hotes": [
+      "partners.tremorhub.com"
+     ]
+    },
+    {
+     "domaine": "bing.net",
+     "n": 1,
+     "octets": 547,
+     "categorie": "autre",
+     "hotes": [
+      "bat.bing.net"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 1,
+     "octets": 495,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "b26net.com",
+     "n": 1,
+     "octets": 474,
+     "categorie": "autre",
+     "hotes": [
+      "ks1.b26net.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 147,
+    "octets": 3251414,
+    "hotes": [
+     "qonto.com",
+     "b2s.qonto.com",
+     "sgmt-cdn.qonto.com",
+     "sgmt-api.qonto.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/avif": 22,
+    "image/png": 3,
+    "image/svg+xml": 2,
+    "text/plain": 2,
+    "image/gif": 15,
+    "application/javascript": 1
+   }
+  },
+  "lcp": 1088,
+  "cls": 0.164,
+  "clsTotal": 0.164,
+  "corps": {
+   "reduit": 11,
+   "sombre": 1,
+   "feuilles": 3,
+   "scripts": 133,
+   "lus": 145
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://qonto.com/fr/financing",
+  "hauteur": 10531,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 1,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "QontoSans, sans-serif",
+   "taille": "18px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(5, 5, 5)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 29797,
+  "requetes": 269,
+  "octets": 4282987,
+  "largeurDefile": false,
+  "hauteur": 13075,
+  "perf": {
+   "ttfb": 169,
+   "dcl": 3311,
+   "load": 18705,
+   "fcp": 2048
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://qonto.com/blog/images/asset/44277/image/xs_avif-80680f6bf4b69bdddddc993dcd483263.avif",
+   "size": 89376,
+   "cls": "absolute inset-0 w-full h-full object-cover"
+  },
+  "lcp": 8676,
+  "cls": 0.151,
+  "clsTotal": 0.151,
+  "capEcran": true,
+  "capPage": true
+ }
+}

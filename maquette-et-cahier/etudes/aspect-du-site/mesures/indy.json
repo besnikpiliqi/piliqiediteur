@@ -1,0 +1,421 @@
+{
+ "id": "indy",
+ "nom": "Indy",
+ "groupe": "gestion",
+ "url": "https://www.indy.fr/",
+ "lu": "2026-12-14T23:35:32.533Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.indy.fr/",
+  "duree": 10399,
+  "sonde": {
+   "titre": "Indy : Comptabilité en ligne, compte pro et facturation",
+   "lang": "fr-FR",
+   "hauteur": 8541,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "\"Martina Plantijn\", sans-serif",
+    "taille": "64px",
+    "graisse": "400",
+    "interlettre": "-1.68px",
+    "couleur": "rgb(23, 21, 20)",
+    "longueur": 43
+   },
+   "corps": {
+    "police": "\"Suisse Int’l\", sans-serif",
+    "taille": "14px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(34, 44, 54)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgba(255, 255, 255, 0)",
+    "couleur": "rgb(34, 34, 34)",
+    "rayon": "24px"
+   },
+   "familles": [
+    "Suisse Int’l",
+    "Martina Plantijn"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 3,
+   "images": 62,
+   "imagesLazy": 11,
+   "picture": 0,
+   "srcset": 3,
+   "animations": 2,
+   "premierEcran": {
+    "img": 2,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "sc-idOiZg jrsFRa axeptio_widget ax-widget",
+   "prix": [
+    "https://www.indy.fr/prix/?type=societe",
+    "https://www.indy.fr/prix/?type=sci",
+    "https://www.indy.fr/prix/?type=bnc"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": true,
+    "hubspotCms": false,
+    "react": false,
+    "vue": true,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 42939,
+   "nInline": 40,
+   "inlineCss": 60145,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 549,
+    "dcl": 2909,
+    "load": 4139,
+    "fcp": 1972
+   },
+   "mesure": {
+    "lcp": 2048,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.indy.fr/wp-content/uploads/2026/05/hero_img_gauche.webp",
+     "size": 135604,
+     "cls": "indy-hero-image no-lazy skip-lazy"
+    },
+    "shifts": [
+     [
+      2106.3999999910593,
+      0.0007384103178977965
+     ],
+     [
+      2122.8999999910593,
+      0.00006193523406982421
+     ],
+     [
+      2149.8999999910593,
+      0.0068629875183105465
+     ],
+     [
+      4733,
+      0.0025375946044921874
+     ]
+    ]
+   },
+   "texteLong": 8644,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 208,
+   "octets": 3864392,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 88323
+    },
+    "Stylesheet": {
+     "n": 50,
+     "octets": 128961
+    },
+    "Script": {
+     "n": 76,
+     "octets": 1688174
+    },
+    "Image": {
+     "n": 51,
+     "octets": 1054702
+    },
+    "Font": {
+     "n": 8,
+     "octets": 178667
+    },
+    "Fetch": {
+     "n": 12,
+     "octets": 717572
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 695
+    },
+    "XHR": {
+     "n": 7,
+     "octets": 7298
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "axept.io",
+     "n": 12,
+     "octets": 419483,
+     "categorie": "autre",
+     "hotes": [
+      "static.axept.io",
+      "client.axept.io",
+      "api.axept.io",
+      "fonts.axept.io"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 2,
+     "octets": 389839,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "jsdelivr.net",
+     "n": 1,
+     "octets": 386361,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "visualwebsiteoptimizer.com",
+     "n": 7,
+     "octets": 173188,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "dev.visualwebsiteoptimizer.com"
+     ]
+    },
+    {
+     "domaine": "trustpilot.com",
+     "n": 15,
+     "octets": 127231,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "widget.trustpilot.com"
+     ]
+    },
+    {
+     "domaine": "unpkg.com",
+     "n": 2,
+     "octets": 85684,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "unpkg.com"
+     ]
+    },
+    {
+     "domaine": "ubembed.com",
+     "n": 2,
+     "octets": 61261,
+     "categorie": "autre",
+     "hotes": [
+      "c61dec4ed5ce49f6b9c51a8e409d4d89.js.ubembed.com",
+      "assets.ubembed.com"
+     ]
+    },
+    {
+     "domaine": "wisepops.net",
+     "n": 3,
+     "octets": 56511,
+     "categorie": "autre",
+     "hotes": [
+      "wisepops.net"
+     ]
+    },
+    {
+     "domaine": "gist.build",
+     "n": 1,
+     "octets": 37842,
+     "categorie": "autre",
+     "hotes": [
+      "code.gist.build"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 5,
+     "octets": 28760,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "j.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "affilae.com",
+     "n": 1,
+     "octets": 15437,
+     "categorie": "autre",
+     "hotes": [
+      "static.affilae.com"
+     ]
+    },
+    {
+     "domaine": "calendly.com",
+     "n": 2,
+     "octets": 8820,
+     "categorie": "autre",
+     "hotes": [
+      "assets.calendly.com"
+     ]
+    },
+    {
+     "domaine": "customer.io",
+     "n": 3,
+     "octets": 5631,
+     "categorie": "autre",
+     "hotes": [
+      "assets.customer.io",
+      "track-eu.customer.io"
+     ]
+    },
+    {
+     "domaine": "customerioforms.com",
+     "n": 1,
+     "octets": 3306,
+     "categorie": "autre",
+     "hotes": [
+      "eu.customerioforms.com"
+     ]
+    },
+    {
+     "domaine": "intercom.io",
+     "n": 1,
+     "octets": 2736,
+     "categorie": "discussion",
+     "hotes": [
+      "widget.intercom.io"
+     ]
+    },
+    {
+     "domaine": "imgix.net",
+     "n": 1,
+     "octets": 2224,
+     "categorie": "consentement",
+     "hotes": [
+      "axeptio.imgix.net"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 1,
+     "octets": 789,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "livecall.io",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "assets.livecall.io"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 146,
+    "octets": 2059289,
+    "hotes": [
+     "www.indy.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 28,
+    "image/webp": 16,
+    "image/png": 3,
+    "image/gif": 3,
+    "image/avif": 1
+   }
+  },
+  "lcp": 2048,
+  "cls": 0.008,
+  "clsTotal": 0.01,
+  "corps": {
+   "reduit": 13,
+   "sombre": 1,
+   "feuilles": 50,
+   "scripts": 75,
+   "lus": 128
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.indy.fr/prix-b/?type=societe",
+  "hauteur": 9078,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 2,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Suisse Int’l\", sans-serif",
+   "taille": "14px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(34, 44, 54)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 22606,
+  "requetes": 208,
+  "octets": 3469195,
+  "largeurDefile": false,
+  "hauteur": 16410,
+  "perf": {
+   "ttfb": 239,
+   "dcl": 8534,
+   "load": 15708,
+   "fcp": 2972
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://www.indy.fr/wp-content/uploads/2026/05/hero_img_gauche.webp",
+   "size": 114202,
+   "cls": "indy-hero-image no-lazy skip-lazy"
+  },
+  "lcp": 4960,
+  "cls": 0.009,
+  "clsTotal": 0.01,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,319 @@
+{
+ "id": "payfit",
+ "nom": "PayFit",
+ "groupe": "design",
+ "url": "https://payfit.com/fr/",
+ "lu": "2026-12-14T23:44:54.867Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://payfit.com/fr/",
+  "duree": 9705,
+  "sonde": {
+   "titre": "Logiciel de paie & service de paie en ligne | Payfit",
+   "lang": "fr",
+   "hauteur": 10454,
+   "largeurDefile": false,
+   "sections": 12,
+   "h1": {
+    "police": "\"Restart Soft Variable-7e86effd5c622fbe\", \"Restart Soft Variable-7e86effd5c622fb",
+    "taille": "14px",
+    "graisse": "500",
+    "interlettre": "1.4px",
+    "couleur": "rgb(51, 51, 50)",
+    "longueur": 48
+   },
+   "corps": {
+    "police": "\"Restart Soft Variable-7e86effd5c622fbe\", \"Restart Soft Variable-7e86effd5c622fb",
+    "taille": "18px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(92, 89, 87)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(13, 13, 12)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "8px"
+   },
+   "familles": [
+    "Heartbreak Eighties-11513217fbb20d79",
+    "Restart Soft Variable-7e86effd5c622fbe",
+    "Axeptio Source Sans 3"
+   ],
+   "videos": 5,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 223,
+   "imagesLazy": 102,
+   "picture": 55,
+   "srcset": 95,
+   "animations": 4,
+   "premierEcran": {
+    "img": 1,
+    "video": 1,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": "sc-bSFUlv lksyZQ axeptio_widget ax-widget ax-widge",
+   "prix": [
+    "https://payfit.com/fr/nos-offres/?firstPayroll=true&nbEmployee=1",
+    "https://payfit.com/fr/nos-offres/?firstPayroll=false&nbEmployee=3",
+    "https://payfit.com/fr/nos-offres/?firstPayroll=false&nbEmployee=10"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": true,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 29924,
+   "nInline": 17,
+   "inlineCss": 28500,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 224,
+    "dcl": 1221,
+    "load": 3239,
+    "fcp": 604
+   },
+   "mesure": {
+    "lcp": 604,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.datocms-assets.com/50397/1795542715-florence-cadrage-original-visage-restaure-3840px.png?auto=compress%2Cformat&dpr=0.5&fit=max&w=1600",
+     "size": 340175,
+     "cls": "uy:size-full! uy:max-w-none! uy:object-cover uy:[object-posi"
+    },
+    "shifts": [
+     [
+      2136.7999999970198,
+      0.005643814086914062
+     ],
+     [
+      2326.2000000029802,
+      0.00197589111328125
+     ]
+    ]
+   },
+   "texteLong": 9343,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 157,
+   "octets": 3281591,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 76145
+    },
+    "Script": {
+     "n": 69,
+     "octets": 2255779
+    },
+    "Font": {
+     "n": 4,
+     "octets": 216249
+    },
+    "Stylesheet": {
+     "n": 3,
+     "octets": 57567
+    },
+    "Image": {
+     "n": 65,
+     "octets": 377633
+    },
+    "Fetch": {
+     "n": 6,
+     "octets": 23462
+    },
+    "XHR": {
+     "n": 6,
+     "octets": 274068
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 688
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "axept.io",
+     "n": 11,
+     "octets": 397067,
+     "categorie": "autre",
+     "hotes": [
+      "static.axept.io",
+      "client.axept.io",
+      "api.axept.io",
+      "fonts.axept.io"
+     ]
+    },
+    {
+     "domaine": "datocms-assets.com",
+     "n": 63,
+     "octets": 372696,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "www.datocms-assets.com"
+     ]
+    },
+    {
+     "domaine": "mux.com",
+     "n": 3,
+     "octets": 271955,
+     "categorie": "video",
+     "hotes": [
+      "stream.mux.com",
+      "manifest-oci-us-ashburn-1-vop1.fastly.mux.com",
+      "chunk-oci-us-ashburn-1-vop1.fastly.mux.com"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 2,
+     "octets": 174028,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "datadoghq-browser-agent.com",
+     "n": 1,
+     "octets": 64616,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.datadoghq-browser-agent.com"
+     ]
+    },
+    {
+     "domaine": "kameleoon.eu",
+     "n": 1,
+     "octets": 61533,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "quwlnfez1y.kameleoon.eu"
+     ]
+    },
+    {
+     "domaine": "trustpilot.com",
+     "n": 6,
+     "octets": 41851,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "widget.trustpilot.com"
+     ]
+    },
+    {
+     "domaine": "imgix.net",
+     "n": 2,
+     "octets": 4937,
+     "categorie": "consentement",
+     "hotes": [
+      "axeptio.imgix.net"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 2,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 66,
+    "octets": 1892908,
+    "hotes": [
+     "payfit.com",
+     "metrics.payfit.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 52,
+    "image/avif": 13
+   }
+  },
+  "lcp": 604,
+  "cls": 0.008,
+  "clsTotal": 0.008,
+  "corps": {
+   "reduit": 10,
+   "sombre": 0,
+   "feuilles": 3,
+   "scripts": 69,
+   "lus": 75
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://payfit.com/fr/nos-offres/?firstPayroll=true&nbEmployee=1",
+  "hauteur": 11050,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Restart Soft Variable-7e86effd5c622fbe\", \"Restart Soft Variable-7e86effd5c622fb",
+   "taille": "18px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(92, 89, 87)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 21294,
+  "requetes": 157,
+  "octets": 3225985,
+  "largeurDefile": false,
+  "hauteur": 16112,
+  "perf": {
+   "ttfb": 169,
+   "dcl": 4268,
+   "load": 16793,
+   "fcp": 2396
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 25628,
+   "cls": ""
+  },
+  "lcp": 11388,
+  "cls": 0.026,
+  "clsTotal": 0.026,
+  "capEcran": true,
+  "capPage": true
+ }
+}

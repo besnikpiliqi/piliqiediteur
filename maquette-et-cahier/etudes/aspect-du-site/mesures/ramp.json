@@ -1,0 +1,626 @@
+{
+ "id": "ramp",
+ "nom": "Ramp",
+ "groupe": "design",
+ "url": "https://ramp.com/",
+ "lu": "2026-12-14T23:42:53.996Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://ramp.com/",
+  "duree": 9578,
+  "sonde": {
+   "titre": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp",
+   "lang": "en-us",
+   "hauteur": 14834,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "Lausanne, Arial, sans-serif",
+    "taille": "64px",
+    "graisse": "400",
+    "interlettre": "-0.01px",
+    "couleur": "lab(2.83994 0.367254 0.969091)",
+    "longueur": 25
+   },
+   "corps": {
+    "police": "Lausanne, Arial, sans-serif",
+    "taille": "16px",
+    "fond": "lab(100 0 0)",
+    "couleur": "lab(2.83994 0.367254 0.969091)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgba(255, 255, 255, 0.05)",
+    "couleur": "lab(2.83994 0.367254 0.969091)",
+    "rayon": "6px"
+   },
+   "familles": [
+    "Lausanne",
+    "IBM Plex Mono",
+    "Material Icons",
+    "Material Icons Outlined"
+   ],
+   "videos": 1,
+   "videosAuto": 1,
+   "videosEnLecture": 1,
+   "canvas": 1,
+   "iframes": 8,
+   "images": 94,
+   "imagesLazy": 64,
+   "picture": 0,
+   "srcset": 14,
+   "animations": 11,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://ramp.com/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": true
+   },
+   "inlineJs": 812428,
+   "nInline": 31,
+   "inlineCss": 14429,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 419,
+    "dcl": 2258,
+    "load": 2406,
+    "fcp": 1320
+   },
+   "mesure": {
+    "lcp": 1320,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 54144,
+     "cls": "leading-trim headline-xl text-primary text-balance"
+    },
+    "shifts": [
+     [
+      2109.4000000059605,
+      0.000745845079421997
+     ],
+     [
+      2926.7999999970198,
+      0.0012812011718750002
+     ]
+    ]
+   },
+   "texteLong": 15741,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 237,
+   "octets": 7338945,
+   "parType": {
+    "Document": {
+     "n": 9,
+     "octets": 139505
+    },
+    "Font": {
+     "n": 9,
+     "octets": 507272
+    },
+    "Stylesheet": {
+     "n": 5,
+     "octets": 123527
+    },
+    "Image": {
+     "n": 65,
+     "octets": 777196
+    },
+    "Script": {
+     "n": 98,
+     "octets": 3089568
+    },
+    "Media": {
+     "n": 1,
+     "octets": 2020247
+    },
+    "Fetch": {
+     "n": 25,
+     "octets": 654648
+    },
+    "Ping": {
+     "n": 15,
+     "octets": 10570
+    },
+    "XHR": {
+     "n": 5,
+     "octets": 16412
+    },
+    "Other": {
+     "n": 2,
+     "octets": 0
+    },
+    "Preflight": {
+     "n": 3,
+     "octets": 0
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "jsdelivr.net",
+     "n": 1,
+     "octets": 513794,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 499844,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "air.inc",
+     "n": 15,
+     "octets": 433125,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.air.inc"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 3,
+     "octets": 359816,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 6,
+     "octets": 272415,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    },
+    {
+     "domaine": "chilipiper.com",
+     "n": 7,
+     "octets": 217982,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ramp-com.chilipiper.com"
+     ]
+    },
+    {
+     "domaine": "hotjar.com",
+     "n": 3,
+     "octets": 206332,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.hotjar.com"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 15,
+     "octets": 170265,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "vector.co",
+     "n": 3,
+     "octets": 74495,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.vector.co",
+      "api.vector.co"
+     ]
+    },
+    {
+     "domaine": "isstarsbuilding.com",
+     "n": 2,
+     "octets": 66919,
+     "categorie": "autre",
+     "hotes": [
+      "ob.isstarsbuilding.com",
+      "obs.isstarsbuilding.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39389,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "userledclient.io",
+     "n": 1,
+     "octets": 33369,
+     "categorie": "autre",
+     "hotes": [
+      "sdk.userledclient.io"
+     ]
+    },
+    {
+     "domaine": "adroll.com",
+     "n": 2,
+     "octets": 31787,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "s.adroll.com",
+      "d.adroll.com"
+     ]
+    },
+    {
+     "domaine": "adtrafficquality.google",
+     "n": 3,
+     "octets": 29521,
+     "categorie": "autre",
+     "hotes": [
+      "ep1.adtrafficquality.google",
+      "ep2.adtrafficquality.google"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 3,
+     "octets": 28134,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "6sc.co",
+     "n": 6,
+     "octets": 22362,
+     "categorie": "autre",
+     "hotes": [
+      "j.6sc.co",
+      "c.6sc.co",
+      "ipv6.6sc.co",
+      "b.6sc.co"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "ads-twitter.com",
+     "n": 1,
+     "octets": 20328,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.ads-twitter.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 3,
+     "octets": 19321,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "pdst.fm",
+     "n": 1,
+     "octets": 16741,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.pdst.fm"
+     ]
+    },
+    {
+     "domaine": "adsrvr.org",
+     "n": 5,
+     "octets": 15684,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.adsrvr.org",
+      "match.adsrvr.org",
+      "insight.adsrvr.org"
+     ]
+    },
+    {
+     "domaine": "amazonaws.com",
+     "n": 1,
+     "octets": 10502,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "s3-us-west-2.amazonaws.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 5,
+     "octets": 9851,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "googleads.g.doubleclick.net",
+      "ad.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 7951,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d34r8q7sht0t9k.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 4,
+     "octets": 2417,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com"
+     ]
+    },
+    {
+     "domaine": "googleadservices.com",
+     "n": 2,
+     "octets": 1948,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googleadservices.com"
+     ]
+    },
+    {
+     "domaine": "o11.tech",
+     "n": 2,
+     "octets": 1747,
+     "categorie": "autre",
+     "hotes": [
+      "analytics.o11.tech"
+     ]
+    },
+    {
+     "domaine": "bidr.io",
+     "n": 2,
+     "octets": 1630,
+     "categorie": "autre",
+     "hotes": [
+      "cnv.event.prod.bidr.io"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 1,
+     "octets": 1530,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "twitter.com",
+     "n": 1,
+     "octets": 1509,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.twitter.com"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 1,
+     "octets": 1464,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "spotify.com",
+     "n": 3,
+     "octets": 1337,
+     "categorie": "autre",
+     "hotes": [
+      "pixels.spotify.com"
+     ]
+    },
+    {
+     "domaine": "blisspointmedia.com",
+     "n": 1,
+     "octets": 1313,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.blisspointmedia.com"
+     ]
+    },
+    {
+     "domaine": "tapad.com",
+     "n": 1,
+     "octets": 1184,
+     "categorie": "autre",
+     "hotes": [
+      "pixel.tapad.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 1127,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "t.co",
+     "n": 1,
+     "octets": 1010,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.co"
+     ]
+    },
+    {
+     "domaine": "6sense.com",
+     "n": 2,
+     "octets": 809,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "epsilon.6sense.com"
+     ]
+    },
+    {
+     "domaine": "trkn.us",
+     "n": 1,
+     "octets": 740,
+     "categorie": "autre",
+     "hotes": [
+      "trkn.us"
+     ]
+    },
+    {
+     "domaine": "podscribe.com",
+     "n": 2,
+     "octets": 370,
+     "categorie": "autre",
+     "hotes": [
+      "ipv4.podscribe.com",
+      "verifi.podscribe.com"
+     ]
+    },
+    {
+     "domaine": "withgoogle.com",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "csp.withgoogle.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 116,
+    "octets": 4196691,
+    "hotes": [
+     "ramp.com",
+     "assets.ramp.com",
+     "next.ramp.com",
+     "privacycenter.ramp.com",
+     "sgmnt-a.ramp.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 20,
+    "image/svg+xml": 27,
+    "image/gif": 13,
+    "image/png": 1,
+    "application/javascript": 1,
+    "image/": 1,
+    "text/plain": 1
+   }
+  },
+  "lcp": 1320,
+  "cls": 0.002,
+  "clsTotal": 0.002,
+  "corps": {
+   "reduit": 9,
+   "sombre": 5,
+   "feuilles": 5,
+   "scripts": 135,
+   "lus": 153
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://ramp.com/pricing",
+  "hauteur": 12814,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 1,
+  "fond": {
+   "police": "Lausanne, Arial, sans-serif",
+   "taille": "16px",
+   "fond": "lab(100 0 0)",
+   "couleur": "lab(2.83994 0.367254 0.969091)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 24622,
+  "requetes": 128,
+  "octets": 4845603,
+  "largeurDefile": false,
+  "hauteur": 18506,
+  "perf": {
+   "ttfb": 488,
+   "dcl": 4142,
+   "load": 13412,
+   "fcp": 3672
+  },
+  "lcpEl": {
+   "tag": "H2",
+   "url": "",
+   "size": 30800,
+   "cls": "headline-l max-w-[891px] text-primary"
+  },
+  "lcp": 3672,
+  "cls": 0.015,
+  "clsTotal": 0.016,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "id": "zettle",
+ "nom": "Zettle (PayPal POS)",
+ "groupe": "caisse",
+ "url": "https://www.zettle.com/fr",
+ "lu": "2026-12-14T23:24:32.970Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.zettle.com/fr",
+  "duree": 16063,
+  "sonde": {
+   "titre": "Checkout et Solution Point de Vente | PayPal FR",
+   "lang": "fr-FR",
+   "hauteur": 5847,
+   "largeurDefile": false,
+   "sections": 9,
+   "h1": {
+    "police": "PayPalOpen, Arial, sans-serif",
+    "taille": "56.5713px",
+    "graisse": "700",
+    "interlettre": "-2.26285px",
+    "couleur": "rgb(0, 28, 100)",
+    "longueur": 15
+   },
+   "corps": {
+    "police": "PayPalOpen, Arial, sans-serif",
+    "taille": "15.2457px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(0, 28, 100)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 48, 135)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "24px"
+   },
+   "familles": [
+    "PayPalOpen"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 4,
+   "imagesLazy": 2,
+   "picture": 2,
+   "srcset": 10,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "onetrust-banner-sdk",
+   "prix": [
+    "https://www.zettle.com/fr/tarifs",
+    "https://www.zettle.com/fr/tarifs",
+    "https://www.paypal.com/fr/business/pos-system/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 96208,
+   "nInline": 6,
+   "inlineCss": 115572,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 472,
+    "dcl": 1037,
+    "load": 1038,
+    "fcp": 736
+   },
+   "mesure": {
+    "lcp": 1844,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://a.storyblok.com/f/86596/2280x1238/398d350295/home_hero_fr.jpg/m/1440x782/smart/",
+     "size": 288424,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      776.5,
+      0.00025068409442901613
+     ],
+     [
+      905.7000000029802,
+      0.0006674244880676269
+     ]
+    ]
+   },
+   "texteLong": 4358,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 27,
+   "octets": 1420331,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 28804
+    },
+    "Stylesheet": {
+     "n": 1,
+     "octets": 47671
+    },
+    "Script": {
+     "n": 11,
+     "octets": 1053984
+    },
+    "Font": {
+     "n": 2,
+     "octets": 55637
+    },
+    "Image": {
+     "n": 4,
+     "octets": 186885
+    },
+    "XHR": {
+     "n": 2,
+     "octets": 3519
+    },
+    "Fetch": {
+     "n": 6,
+     "octets": 43831
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "cookielaw.org",
+     "n": 10,
+     "octets": 229005,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.cookielaw.org"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 1,
+     "octets": 173084,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "storyblok.com",
+     "n": 2,
+     "octets": 148595,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "a.storyblok.com"
+     ]
+    },
+    {
+     "domaine": "onetrust.com",
+     "n": 1,
+     "octets": 512,
+     "categorie": "consentement",
+     "hotes": [
+      "geolocation.onetrust.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 13,
+    "octets": 869135,
+    "hotes": [
+     "www.zettle.com",
+     "cdn.izettle.com",
+     "www.paypalobjects.com",
+     "t.zettle.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 2,
+    "image/png": 1,
+    "image/svg+xml": 1
+   }
+  },
+  "lcp": 1844,
+  "cls": 0.001,
+  "clsTotal": 0.001,
+  "corps": {
+   "reduit": 1,
+   "sombre": 1,
+   "feuilles": 1,
+   "scripts": 11,
+   "lus": 13
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.zettle.com/fr/tarifs",
+  "hauteur": 7197,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "PayPalOpen, Arial, sans-serif",
+   "taille": "15.2457px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(0, 28, 100)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 8692,
+  "requetes": 20,
+  "octets": 1085428,
+  "largeurDefile": false,
+  "hauteur": 6711,
+  "perf": {
+   "ttfb": 819,
+   "dcl": 5651,
+   "load": 5656,
+   "fcp": 2120
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://a.storyblok.com/f/86596/2280x1238/398d350295/home_hero_fr.jpg/m/440x239/smart/",
+   "size": 57539,
+   "cls": ""
+  },
+  "lcp": 7016,
+  "cls": 0.001,
+  "clsTotal": 0.001,
+  "capEcran": true,
+  "capPage": true
+ }
+}

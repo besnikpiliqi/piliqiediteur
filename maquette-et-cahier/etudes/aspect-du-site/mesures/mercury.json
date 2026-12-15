@@ -1,0 +1,273 @@
+{
+ "id": "mercury",
+ "nom": "Mercury",
+ "groupe": "design",
+ "url": "https://mercury.com/",
+ "lu": "2026-12-14T23:41:52.179Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://mercury.com/",
+  "duree": 16336,
+  "sonde": {
+   "titre": "Online Business Banking For Startups, Small Businesses & Scaling Companies",
+   "lang": "en",
+   "hauteur": 12507,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "arcadiaDisplay, \"arcadiaDisplay Fallback\"",
+    "taille": "45.0784px",
+    "graisse": "480",
+    "interlettre": "normal",
+    "couleur": "rgb(237, 237, 243)",
+    "longueur": 27
+   },
+   "corps": {
+    "police": "arcadia, \"arcadia Fallback\"",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(82, 102, 235)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "32px"
+   },
+   "familles": [
+    "arcadia",
+    "arcadiaDisplay"
+   ],
+   "videos": 1,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 1,
+   "iframes": 0,
+   "images": 35,
+   "imagesLazy": 24,
+   "picture": 27,
+   "srcset": 35,
+   "animations": 2,
+   "premierEcran": {
+    "img": 1,
+    "video": 1,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": "block arcadia-body-5-strong group/inverted relativ",
+   "prix": [
+    "https://mercury.com/pricing",
+    "https://mercury.com/pricing",
+    "https://mercury.com/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 301480,
+   "nInline": 109,
+   "inlineCss": 0,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 184,
+    "dcl": 506,
+    "load": 1283,
+    "fcp": 764
+   },
+   "mesure": {
+    "lcp": 764,
+    "lcpEl": {
+     "tag": "DIV",
+     "url": "",
+     "size": 28302,
+     "cls": "text-text-default"
+    },
+    "shifts": [
+     [
+      1592.5,
+      0.09614978790283203
+     ],
+     [
+      1970.199999988079,
+      0.0034449386596679694
+     ],
+     [
+      1994.0999999940395,
+      0.0006088256835937501
+     ],
+     [
+      2166.199999988079,
+      0.002816543579101562
+     ]
+    ]
+   },
+   "texteLong": 11494,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 84,
+   "octets": 7295683,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 102963
+    },
+    "Font": {
+     "n": 7,
+     "octets": 252213
+    },
+    "Stylesheet": {
+     "n": 5,
+     "octets": 60870
+    },
+    "Script": {
+     "n": 51,
+     "octets": 1484615
+    },
+    "Image": {
+     "n": 6,
+     "octets": 435788
+    },
+    "Media": {
+     "n": 1,
+     "octets": 4793807
+    },
+    "Fetch": {
+     "n": 13,
+     "octets": 165427
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "datocms-assets.com",
+     "n": 3,
+     "octets": 198030,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "www.datocms-assets.com"
+     ]
+    },
+    {
+     "domaine": "transcend-cdn.com",
+     "n": 3,
+     "octets": 161937,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "transcend-cdn.com"
+     ]
+    },
+    {
+     "domaine": "segment.com",
+     "n": 3,
+     "octets": 79421,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.segment.com"
+     ]
+    },
+    {
+     "domaine": "unpkg.com",
+     "n": 1,
+     "octets": 1106,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "unpkg.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 74,
+    "octets": 6855189,
+    "hotes": [
+     "mercury.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 1,
+    "image/jpeg": 1,
+    "image/avif": 3,
+    "image/png": 1
+   }
+  },
+  "lcp": 764,
+  "cls": 0.103,
+  "clsTotal": 0.103,
+  "corps": {
+   "reduit": 7,
+   "sombre": 1,
+   "feuilles": 5,
+   "scripts": 51,
+   "lus": 57
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://mercury.com/pricing",
+  "hauteur": 7327,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 2,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "arcadia, \"arcadia Fallback\"",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 19968,
+  "requetes": 70,
+  "octets": 4071032,
+  "largeurDefile": false,
+  "hauteur": 16458,
+  "perf": {
+   "ttfb": 176,
+   "dcl": 2587,
+   "load": 8848,
+   "fcp": 2220
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "",
+   "size": 12880,
+   "cls": "text-text-default"
+  },
+  "lcp": 2340,
+  "cls": 0.199,
+  "clsTotal": 0.199,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "id": "hiboutik",
+ "nom": "Hiboutik",
+ "groupe": "caisse",
+ "url": "https://www.hiboutik.com/",
+ "lu": "2026-12-14T23:22:19.456Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.hiboutik.com/",
+  "duree": 9111,
+  "sonde": {
+   "titre": "Hiboutik : Logiciel de caisse enregistreuse gratuit - fr",
+   "lang": "fr",
+   "hauteur": 7448,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "\"Source Sans Pro\", arial, sans, helvetica",
+    "taille": "22px",
+    "graisse": "400",
+    "interlettre": "normal",
+    "couleur": "rgb(255, 255, 255)",
+    "longueur": 27
+   },
+   "corps": {
+    "police": "\"Source Sans Pro\", arial, sans, helvetica",
+    "taille": "18px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(60, 90, 154)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "Source Sans Pro",
+    "Didact Gothic"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 30,
+   "imagesLazy": 0,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "cookie_alert",
+   "prix": [
+    "https://www.hiboutik.com/fr/options/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 2652,
+   "nInline": 2,
+   "inlineCss": 0,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 973,
+    "dcl": 2653,
+    "load": 3592,
+    "fcp": 2096
+   },
+   "mesure": {
+    "lcp": 2232,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.hiboutik.com/images/logiciel-caisse-enregistreuse-hiboutik-accueil.png?v=2",
+     "size": 217560,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      2128.2000000029802,
+      0.0000457763671875
+     ],
+     [
+      2145,
+      0.0000457763671875
+     ],
+     [
+      2163.2000000029802,
+      0.0000457763671875
+     ],
+     [
+      2177.9000000059605,
+      0.0000457763671875
+     ],
+     [
+      2200.4000000059605,
+      0.006146558284759521
+     ],
+     [
+      2345,
+      0.0006706054687500001
+     ],
+     [
+      2428,
+      0.0006685546875000001
+     ],
+     [
+      2478.1000000089407,
+      0.0006706054687500001
+     ],
+     [
+      2544.9000000059605,
+      0.00016619861125946044
+     ],
+     [
+      2661.9000000059605,
+      0.021642730712890624
+     ],
+     [
+      2895.300000011921,
+      0.011980092000961303
+     ]
+    ]
+   },
+   "texteLong": 4788,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 56,
+   "octets": 7897980,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 8086
+    },
+    "Stylesheet": {
+     "n": 7,
+     "octets": 21119
+    },
+    "Script": {
+     "n": 5,
+     "octets": 36337
+    },
+    "Image": {
+     "n": 41,
+     "octets": 7757750
+    },
+    "Font": {
+     "n": 2,
+     "octets": 74688
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 56,
+    "octets": 7897980,
+    "hotes": [
+     "www.hiboutik.com",
+     "static.hiboutik.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/png": 33,
+    "image/jpeg": 8
+   }
+  },
+  "lcp": 2232,
+  "cls": 0.042,
+  "clsTotal": 0.042,
+  "corps": {
+   "reduit": 0,
+   "sombre": 0,
+   "feuilles": 7,
+   "scripts": 5,
+   "lus": 13
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.hiboutik.com/fr/options/",
+  "hauteur": 2151,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Source Sans Pro\", arial, sans, helvetica",
+   "taille": "18px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(60, 90, 154)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 41925,
+  "requetes": 56,
+  "octets": 7898141,
+  "largeurDefile": false,
+  "hauteur": 11735,
+  "perf": {
+   "ttfb": 170,
+   "dcl": 1217,
+   "load": 38398,
+   "fcp": 1036
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://www.hiboutik.com/images/logiciel-caisse-enregistreuse-hiboutik-accueil.png?v=2",
+   "size": 137670,
+   "cls": ""
+  },
+  "lcp": 5340,
+  "cls": 0.047,
+  "clsTotal": 0.047,
+  "capEcran": true,
+  "capPage": true
+ }
+}

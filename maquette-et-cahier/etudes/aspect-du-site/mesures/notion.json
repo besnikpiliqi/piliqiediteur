@@ -1,0 +1,487 @@
+{
+ "id": "notion",
+ "nom": "Notion",
+ "groupe": "design",
+ "url": "https://www.notion.com/fr",
+ "lu": "2026-12-14T23:41:00.036Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.notion.com/fr",
+  "duree": 10936,
+  "sonde": {
+   "titre": "Un cerveau partagé pour votre équipe et vos agents | Notion",
+   "lang": "fr",
+   "hauteur": 4952,
+   "largeurDefile": false,
+   "sections": 4,
+   "h1": {
+    "police": "\"Die Grotesk\", Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, ",
+    "taille": "80px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgba(0, 0, 0, 0.95)",
+    "longueur": 51
+   },
+   "corps": {
+    "police": "NotionInter, Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"A",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgba(0, 0, 0, 0.95)",
+    "fondHtml": "rgb(255, 255, 255)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 0, 0)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "9999.01px"
+   },
+   "familles": [
+    "NotionInter",
+    "Die Grotesk",
+    "Termoli"
+   ],
+   "videos": 1,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 81,
+   "imagesLazy": 66,
+   "picture": 0,
+   "srcset": 26,
+   "animations": 7,
+   "premierEcran": {
+    "img": 2,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.notion.com/fr/pricing",
+    "https://www.notion.com/fr/pricing"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 15884,
+   "nInline": 11,
+   "inlineCss": 25,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 265,
+    "dcl": 1635,
+    "load": 2501,
+    "fcp": 1044
+   },
+   "mesure": {
+    "lcp": 1044,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fpages%2Fproduct%2Fdollywood%2Fdesktop-wallpaper.jpg&w=1920&q=75",
+     "size": 372960,
+     "cls": "next-image xZDADW_wallpaper"
+    },
+    "shifts": [
+     [
+      2105.5999999940395,
+      0.03162500000000001
+     ],
+     [
+      3172.5999999940395,
+      0.0000014337144792079924
+     ],
+     [
+      3307.0999999940395,
+      0.0000023236077278852463
+     ],
+     [
+      3324.699999988079,
+      0.0000011370856314897538
+     ],
+     [
+      4068.5999999940395,
+      8.404534310102462e-7
+     ],
+     [
+      4105.5,
+      4.4494494795799253e-7
+     ],
+     [
+      10038.199999988079,
+      0.00009314211616292595
+     ]
+    ]
+   },
+   "texteLong": 4882,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 265,
+   "octets": 4546167,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 146314
+    },
+    "Font": {
+     "n": 6,
+     "octets": 282799
+    },
+    "Stylesheet": {
+     "n": 48,
+     "octets": 284543
+    },
+    "Image": {
+     "n": 75,
+     "octets": 734447
+    },
+    "Script": {
+     "n": 96,
+     "octets": 2830142
+    },
+    "Preflight": {
+     "n": 2,
+     "octets": 0
+    },
+    "Fetch": {
+     "n": 32,
+     "octets": 264053
+    },
+    "Other": {
+     "n": 1,
+     "octets": 1522
+    },
+    "Ping": {
+     "n": 3,
+     "octets": 1882
+    },
+    "XHR": {
+     "n": 1,
+     "octets": 465
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 5,
+     "octets": 918208,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "ctfassets.net",
+     "n": 16,
+     "octets": 470769,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "images.ctfassets.net"
+     ]
+    },
+    {
+     "domaine": "tailorhq.ai",
+     "n": 2,
+     "octets": 287744,
+     "categorie": "autre",
+     "hotes": [
+      "app.tailorhq.ai",
+      "cached-api.tailorhq.ai"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 2,
+     "octets": 217562,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "transcend-cdn.com",
+     "n": 3,
+     "octets": 162623,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "transcend-cdn.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39389,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 10,
+     "octets": 34496,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "googleads.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 4,
+     "octets": 21934,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "ads-twitter.com",
+     "n": 1,
+     "octets": 20328,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.ads-twitter.com"
+     ]
+    },
+    {
+     "domaine": "pstatic.net",
+     "n": 1,
+     "octets": 18846,
+     "categorie": "autre",
+     "hotes": [
+      "ssl.pstatic.net"
+     ]
+    },
+    {
+     "domaine": "naver.net",
+     "n": 1,
+     "octets": 9803,
+     "categorie": "autre",
+     "hotes": [
+      "wcs.naver.net"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 7951,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d34r8q7sht0t9k.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 25,
+     "octets": 6777,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "metadata.io",
+     "n": 3,
+     "octets": 4741,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.metadata.io"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 1673,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "splunkcloud.com",
+     "n": 5,
+     "octets": 1636,
+     "categorie": "autre",
+     "hotes": [
+      "http-inputs-notion.splunkcloud.com"
+     ]
+    },
+    {
+     "domaine": "twitter.com",
+     "n": 1,
+     "octets": 1508,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.twitter.com"
+     ]
+    },
+    {
+     "domaine": "naver.com",
+     "n": 2,
+     "octets": 1387,
+     "categorie": "autre",
+     "hotes": [
+      "wcs.naver.com",
+      "nam.veta.naver.com"
+     ]
+    },
+    {
+     "domaine": "t.co",
+     "n": 1,
+     "octets": 1010,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.co"
+     ]
+    },
+    {
+     "domaine": "pdscrb.com",
+     "n": 2,
+     "octets": 751,
+     "categorie": "autre",
+     "hotes": [
+      "ipv4.pdscrb.com",
+      "verifi.pdscrb.com"
+     ]
+    },
+    {
+     "domaine": "trkn.us",
+     "n": 1,
+     "octets": 740,
+     "categorie": "autre",
+     "hotes": [
+      "trkn.us"
+     ]
+    },
+    {
+     "domaine": "sentry.io",
+     "n": 1,
+     "octets": 664,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "o324374.ingest.sentry.io"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 171,
+    "octets": 2293435,
+    "hotes": [
+     "www.notion.com",
+     "app.notion.com",
+     "exp.notion.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 22,
+    "image/png": 12,
+    "image/svg+xml": 23,
+    "image/gif": 12,
+    "application/javascript": 1,
+    "text/plain": 1
+   }
+  },
+  "lcp": 1044,
+  "cls": 0.032,
+  "clsTotal": 0.032,
+  "corps": {
+   "reduit": 29,
+   "sombre": 3,
+   "feuilles": 48,
+   "scripts": 95,
+   "lus": 144
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.notion.com/fr/pricing",
+  "hauteur": 7954,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "NotionInter, Inter, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Helvetica, \"A",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgba(0, 0, 0, 0.95)",
+   "fondHtml": "rgb(255, 255, 255)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 23255,
+  "requetes": 239,
+  "octets": 3965236,
+  "largeurDefile": false,
+  "hauteur": 4981,
+  "perf": {
+   "ttfb": 307,
+   "dcl": 8041,
+   "load": 11646,
+   "fcp": 3088
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://www.notion.com/_next/image?url=%2Ffront-static%2Fpages%2Fproduct%2Fdollywood%2Fdesktop-wallpaper.jpg&w=1080&q=75",
+   "size": 116708,
+   "cls": "next-image xZDADW_wallpaper"
+  },
+  "lcp": 3388,
+  "cls": 0.102,
+  "clsTotal": 0.166,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "id": "stripe",
+ "nom": "Stripe",
+ "groupe": "design",
+ "url": "https://stripe.com/fr",
+ "lu": "2026-12-14T23:38:46.916Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://stripe.com/fr",
+  "duree": 11392,
+  "sonde": {
+   "titre": "Stripe | Plateforme et solution de paiement en ligne",
+   "lang": "fr-FR",
+   "hauteur": 15159,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "sohne-var, \"SF Pro Display\", sans-serif",
+    "taille": "40px",
+    "graisse": "300",
+    "interlettre": "-0.8px",
+    "couleur": "rgb(129, 184, 26)",
+    "longueur": 201
+   },
+   "corps": {
+    "police": "sohne-var, \"SF Pro Display\", sans-serif",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(83, 58, 253)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "4px"
+   },
+   "familles": [
+    "sohne-var",
+    "SourceCodePro"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 2,
+   "iframes": 2,
+   "images": 34,
+   "imagesLazy": 33,
+   "picture": 34,
+   "srcset": 69,
+   "animations": 5,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 1,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": null,
+   "prix": [
+    "https://stripe.com/fr/pricing",
+    "https://stripe.com/fr/pricing",
+    "https://stripe.com/fr/pricing"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 7272,
+   "nInline": 2,
+   "inlineCss": 0,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 284,
+    "dcl": 820,
+    "load": 831,
+    "fcp": 804
+   },
+   "mesure": {
+    "lcp": 804,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/wave-fallback-desktop-1x-nl5gjr11.webp",
+     "size": 708939,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      2830.2999999970198,
+      0.0119697265625
+     ]
+    ]
+   },
+   "texteLong": 15344,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 255,
+   "octets": 3023161,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 135235
+    },
+    "Stylesheet": {
+     "n": 42,
+     "octets": 125898
+    },
+    "Font": {
+     "n": 2,
+     "octets": 72764
+    },
+    "Image": {
+     "n": 20,
+     "octets": 288972
+    },
+    "Script": {
+     "n": 164,
+     "octets": 2374388
+    },
+    "Fetch": {
+     "n": 18,
+     "octets": 22699
+    },
+    "XHR": {
+     "n": 3,
+     "octets": 2412
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 793
+    },
+    "Preflight": {
+     "n": 2,
+     "octets": 0
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 4,
+     "octets": 716566,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "redditstatic.com",
+     "n": 1,
+     "octets": 28840,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.redditstatic.com"
+     ]
+    },
+    {
+     "domaine": "demandbase.com",
+     "n": 2,
+     "octets": 23289,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "tag.demandbase.com",
+      "tag-logger.demandbase.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "ads-twitter.com",
+     "n": 1,
+     "octets": 20328,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.ads-twitter.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 3,
+     "octets": 19321,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "flvcdn.net",
+     "n": 1,
+     "octets": 12811,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "tag.flvcdn.net"
+     ]
+    },
+    {
+     "domaine": "yimg.jp",
+     "n": 1,
+     "octets": 12291,
+     "categorie": "autre",
+     "hotes": [
+      "s.yimg.jp"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 7951,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d34r8q7sht0t9k.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "zi-scripts.com",
+     "n": 3,
+     "octets": 7368,
+     "categorie": "autre",
+     "hotes": [
+      "js.zi-scripts.com"
+     ]
+    },
+    {
+     "domaine": "marketo.net",
+     "n": 1,
+     "octets": 4713,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "munchkin.marketo.net"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 2,
+     "octets": 4682,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "stats.g.doubleclick.net",
+      "googleads.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 7,
+     "octets": 2677,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "zoominfo.com",
+     "n": 2,
+     "octets": 2597,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ws.zoominfo.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2354,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "yahoo.co.jp",
+     "n": 2,
+     "octets": 2118,
+     "categorie": "autre",
+     "hotes": [
+      "b91.yahoo.co.jp",
+      "apm.yahoo.co.jp"
+     ]
+    },
+    {
+     "domaine": "company-target.com",
+     "n": 2,
+     "octets": 1650,
+     "categorie": "autre",
+     "hotes": [
+      "segments.company-target.com",
+      "api.company-target.com"
+     ]
+    },
+    {
+     "domaine": "reddit.com",
+     "n": 2,
+     "octets": 1611,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pixel-config.reddit.com",
+      "alb.reddit.com"
+     ]
+    },
+    {
+     "domaine": "twitter.com",
+     "n": 1,
+     "octets": 1508,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.twitter.com"
+     ]
+    },
+    {
+     "domaine": "t.co",
+     "n": 1,
+     "octets": 1010,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.co"
+     ]
+    },
+    {
+     "domaine": "pdscrb.com",
+     "n": 2,
+     "octets": 751,
+     "categorie": "autre",
+     "hotes": [
+      "ipv4.pdscrb.com",
+      "verifi.pdscrb.com"
+     ]
+    },
+    {
+     "domaine": "facebook.com",
+     "n": 1,
+     "octets": 507,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.facebook.com"
+     ]
+    },
+    {
+     "domaine": "ml-api.io",
+     "n": 1,
+     "octets": 473,
+     "categorie": "autre",
+     "hotes": [
+      "attr-td.ml-api.io"
+     ]
+    },
+    {
+     "domaine": "ml-attr.com",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "s.ml-attr.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 210,
+    "octets": 2125553,
+    "hotes": [
+     "stripe.com",
+     "b.stripecdn.com",
+     "images.stripeassets.com",
+     "r.stripe.com",
+     "ext.stripe.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 7,
+    "image/png": 3,
+    "image/gif": 6,
+    "text/plain": 2,
+    "application/javascript": 1
+   }
+  },
+  "lcp": 804,
+  "cls": 0.012,
+  "clsTotal": 0.012,
+  "corps": {
+   "reduit": 10,
+   "sombre": 0,
+   "feuilles": 42,
+   "scripts": 162,
+   "lus": 207
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://stripe.com/fr/pricing",
+  "hauteur": 14495,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 4,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "sohne-var, \"SF Pro Display\", sans-serif",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 16667,
+  "requetes": 206,
+  "octets": 2040409,
+  "largeurDefile": false,
+  "hauteur": 21395,
+  "perf": {
+   "ttfb": 179,
+   "dcl": 5530,
+   "load": 5568,
+   "fcp": 2576
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://b.stripecdn.com/mkt-ssr-statics/assets/wave-fallback-mobile-1x-j4vndh4f.webp",
+   "size": 228168,
+   "cls": ""
+  },
+  "lcp": 2576,
+  "cls": 0.017,
+  "clsTotal": 0.017,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,460 @@
+{
+ "id": "tactill",
+ "nom": "Tactill",
+ "groupe": "caisse",
+ "url": "https://www.tactill.com/",
+ "lu": "2026-12-14T23:29:56.776Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.tactill.com/",
+  "duree": 8552,
+  "sonde": {
+   "titre": "La caisse enregistreuse iPad tactile certifiée",
+   "lang": "fr",
+   "hauteur": 6673,
+   "largeurDefile": false,
+   "sections": 11,
+   "h1": {
+    "police": "Roboto, sans-serif",
+    "taille": "32px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgb(82, 95, 126)",
+    "longueur": 89
+   },
+   "corps": {
+    "police": "Roboto, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(126, 136, 165)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "Roboto",
+    "Font Awesome 5 Brands",
+    "Font Awesome 5 Free",
+    "Axeptio Source Sans 3"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 3,
+   "images": 27,
+   "imagesLazy": 0,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 0,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.tactill.com/prix-caisse-enregistreuse/",
+    "https://www.tactill.com/prix-caisse-enregistreuse/",
+    "https://www.tactill.com/prix-caisse-enregistreuse/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": true,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 1958,
+   "nInline": 7,
+   "inlineCss": 1977,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 246,
+    "dcl": 941,
+    "load": 1265,
+    "fcp": 656
+   },
+   "mesure": {
+    "lcp": 1188,
+    "lcpEl": {
+     "tag": "SECTION",
+     "url": "https://tactill-images.imgix.net/illustrations/header-isometrique.png",
+     "size": 382080,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      1551.5999999940395,
+      0.000026355719566345217
+     ],
+     [
+      1660.5999999940395,
+      0.000012221813201904297
+     ]
+    ]
+   },
+   "texteLong": 4471,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 92,
+   "octets": 2474840,
+   "parType": {
+    "Document": {
+     "n": 2,
+     "octets": 24128
+    },
+    "Stylesheet": {
+     "n": 7,
+     "octets": 154943
+    },
+    "Script": {
+     "n": 45,
+     "octets": 1588604
+    },
+    "Image": {
+     "n": 14,
+     "octets": 369932
+    },
+    "Font": {
+     "n": 9,
+     "octets": 322772
+    },
+    "XHR": {
+     "n": 5,
+     "octets": 2450
+    },
+    "Fetch": {
+     "n": 8,
+     "octets": 11314
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 697
+    },
+    "Preflight": {
+     "n": 1,
+     "octets": 0
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 3,
+     "octets": 514900,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "axept.io",
+     "n": 13,
+     "octets": 501107,
+     "categorie": "autre",
+     "hotes": [
+      "static.axept.io",
+      "client.axept.io",
+      "api.axept.io",
+      "fonts.axept.io"
+     ]
+    },
+    {
+     "domaine": "imgix.net",
+     "n": 10,
+     "octets": 362895,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "tactill-images.imgix.net",
+      "axeptio.imgix.net"
+     ]
+    },
+    {
+     "domaine": "stripe.com",
+     "n": 2,
+     "octets": 285456,
+     "categorie": "autre",
+     "hotes": [
+      "js.stripe.com"
+     ]
+    },
+    {
+     "domaine": "fontawesome.com",
+     "n": 4,
+     "octets": 181611,
+     "categorie": "polices",
+     "hotes": [
+      "use.fontawesome.com"
+     ]
+    },
+    {
+     "domaine": "foxycart.com",
+     "n": 4,
+     "octets": 158512,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.foxycart.com",
+      "tactill.foxycart.com"
+     ]
+    },
+    {
+     "domaine": "segment.com",
+     "n": 10,
+     "octets": 74433,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.segment.com"
+     ]
+    },
+    {
+     "domaine": "hs-analytics.net",
+     "n": 1,
+     "octets": 44915,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hs-analytics.net"
+     ]
+    },
+    {
+     "domaine": "mxpnl.com",
+     "n": 1,
+     "octets": 42619,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.mxpnl.com"
+     ]
+    },
+    {
+     "domaine": "bootstrapcdn.com",
+     "n": 2,
+     "octets": 40826,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "stackpath.bootstrapcdn.com",
+      "maxcdn.bootstrapcdn.com"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 2,
+     "octets": 36684,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com",
+      "ajax.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 2,
+     "octets": 34178,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 6,
+     "octets": 29120,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "b.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "hs-banner.com",
+     "n": 1,
+     "octets": 25558,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hs-banner.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 3,
+     "octets": 23352,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "hotjar.com",
+     "n": 1,
+     "octets": 7119,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.hotjar.com"
+     ]
+    },
+    {
+     "domaine": "plausible.io",
+     "n": 1,
+     "octets": 3133,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "plausible.io"
+     ]
+    },
+    {
+     "domaine": "intercom.io",
+     "n": 1,
+     "octets": 2736,
+     "categorie": "discussion",
+     "hotes": [
+      "widget.intercom.io"
+     ]
+    },
+    {
+     "domaine": "hs-scripts.com",
+     "n": 1,
+     "octets": 1956,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-na1.hs-scripts.com"
+     ]
+    },
+    {
+     "domaine": "hubspot.com",
+     "n": 1,
+     "octets": 1354,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "track.hubspot.com"
+     ]
+    },
+    {
+     "domaine": "mixpanel.com",
+     "n": 1,
+     "octets": 619,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "api-js.mixpanel.com"
+     ]
+    },
+    {
+     "domaine": "segment.io",
+     "n": 2,
+     "octets": 285,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "api.segment.io"
+     ]
+    },
+    {
+     "domaine": "appvizer.one",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "appvizer.one"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 2,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 17,
+    "octets": 101472,
+    "hotes": [
+     "www.tactill.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 1,
+    "image/png": 11,
+    "image/gif": 2
+   }
+  },
+  "lcp": 1188,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 4,
+   "sombre": 1,
+   "feuilles": 7,
+   "scripts": 44,
+   "lus": 52
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.tactill.com/prix-caisse-enregistreuse/",
+  "hauteur": 4913,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Roboto, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(126, 136, 165)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 18720,
+  "requetes": 90,
+  "octets": 2399203,
+  "largeurDefile": false,
+  "hauteur": 9648,
+  "perf": {
+   "ttfb": 165,
+   "dcl": 2088,
+   "load": 10630,
+   "fcp": 868
+  },
+  "lcpEl": {
+   "tag": "SECTION",
+   "url": "https://tactill-images.imgix.net/illustrations/header-devis.png",
+   "size": 283920,
+   "cls": ""
+  },
+  "lcp": 1172,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

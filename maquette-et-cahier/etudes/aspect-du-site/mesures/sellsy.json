@@ -1,0 +1,537 @@
+{
+ "id": "sellsy",
+ "nom": "Sellsy",
+ "groupe": "gestion",
+ "url": "https://go.sellsy.com/",
+ "lu": "2026-12-14T23:37:01.310Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://go.sellsy.com/",
+  "duree": 19354,
+  "sonde": {
+   "titre": "Suite CRM Sellsy : Logiciel CRM, facturation, pré-comptabilité",
+   "lang": "fr-FR",
+   "hauteur": 9392,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "Patronweb, sans-serif",
+    "taille": "48px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgb(2, 1, 111)",
+    "longueur": 50
+   },
+   "corps": {
+    "police": "Patronweb, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(2, 1, 111)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(230, 233, 255)",
+    "couleur": "rgb(2, 1, 111)",
+    "rayon": "8px"
+   },
+   "familles": [
+    "webflow-icons",
+    "Patronweb",
+    "Bricolage Grotesque"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 8,
+   "images": 106,
+   "imagesLazy": 105,
+   "picture": 0,
+   "srcset": 10,
+   "animations": 0,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 1,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://go.sellsy.com/offres"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": true,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": true,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 88538,
+   "nInline": 25,
+   "inlineCss": 76674,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 276,
+    "dcl": 788,
+    "load": 4334,
+    "fcp": 472
+   },
+   "mesure": {
+    "lcp": 472,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 63825,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      581.2999999970198,
+      0.08045931434631347
+     ],
+     [
+      727,
+      0.0011563877111300826
+     ]
+    ]
+   },
+   "texteLong": 6668,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 148,
+   "octets": 2775536,
+   "parType": {
+    "Document": {
+     "n": 8,
+     "octets": 56619
+    },
+    "Stylesheet": {
+     "n": 5,
+     "octets": 68984
+    },
+    "Script": {
+     "n": 57,
+     "octets": 2210560
+    },
+    "Image": {
+     "n": 46,
+     "octets": 243961
+    },
+    "Font": {
+     "n": 4,
+     "octets": 151536
+    },
+    "Fetch": {
+     "n": 12,
+     "octets": 23531
+    },
+    "XHR": {
+     "n": 12,
+     "octets": 19114
+    },
+    "Ping": {
+     "n": 3,
+     "octets": 1231
+    },
+    "Preflight": {
+     "n": 1,
+     "octets": 0
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 6,
+     "octets": 1062045,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "website-files.com",
+     "n": 46,
+     "octets": 608230,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.prod.website-files.com"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 193544,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "privacy-center.org",
+     "n": 4,
+     "octets": 191014,
+     "categorie": "consentement",
+     "hotes": [
+      "sdk.privacy-center.org"
+     ]
+    },
+    {
+     "domaine": "hubspotusercontent-eu1.net",
+     "n": 3,
+     "octets": 144045,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn1.hubspotusercontent-eu1.net",
+      "145747460.fs1.hubspotusercontent-eu1.net"
+     ]
+    },
+    {
+     "domaine": "hsappstatic.net",
+     "n": 4,
+     "octets": 54283,
+     "categorie": "autre",
+     "hotes": [
+      "static.hsappstatic.net"
+     ]
+    },
+    {
+     "domaine": "hubspot.com",
+     "n": 10,
+     "octets": 52016,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hubspot.com",
+      "api-eu1.hubspot.com",
+      "cta-eu1.hubspot.com",
+      "track-eu1.hubspot.com"
+     ]
+    },
+    {
+     "domaine": "hs-analytics.net",
+     "n": 1,
+     "octets": 46178,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hs-analytics.net"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39387,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "vimeo.com",
+     "n": 5,
+     "octets": 37701,
+     "categorie": "video",
+     "hotes": [
+      "player.vimeo.com"
+     ]
+    },
+    {
+     "domaine": "usemessages.com",
+     "n": 1,
+     "octets": 34115,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.usemessages.com"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 32142,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d3e54v103j8qbb.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 9,
+     "octets": 30726,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "f.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "cloudflare.com",
+     "n": 3,
+     "octets": 28670,
+     "categorie": "autre",
+     "hotes": [
+      "challenges.cloudflare.com"
+     ]
+    },
+    {
+     "domaine": "beyable.com",
+     "n": 4,
+     "octets": 27868,
+     "categorie": "autre",
+     "hotes": [
+      "tag.beyable.com",
+      "front.activation.beyable.com"
+     ]
+    },
+    {
+     "domaine": "hs-banner.com",
+     "n": 2,
+     "octets": 26359,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hs-banner.com"
+     ]
+    },
+    {
+     "domaine": "hs-sites-eu1.com",
+     "n": 12,
+     "octets": 23495,
+     "categorie": "autre",
+     "hotes": [
+      "145726791.hs-sites-eu1.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 2,
+     "octets": 22470,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "hsforms.com",
+     "n": 6,
+     "octets": 20804,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "forms-eu1.hsforms.com",
+      "perf-eu1.hsforms.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 3,
+     "octets": 19321,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "hsadspixel.net",
+     "n": 1,
+     "octets": 6721,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hsadspixel.net"
+     ]
+    },
+    {
+     "domaine": "hsforms.net",
+     "n": 1,
+     "octets": 3195,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hsforms.net"
+     ]
+    },
+    {
+     "domaine": "intercom.io",
+     "n": 1,
+     "octets": 2735,
+     "categorie": "discussion",
+     "hotes": [
+      "widget.intercom.io"
+     ]
+    },
+    {
+     "domaine": "lemlist.com",
+     "n": 2,
+     "octets": 2673,
+     "categorie": "autre",
+     "hotes": [
+      "visitors.lemlist.com"
+     ]
+    },
+    {
+     "domaine": "jsdelivr.net",
+     "n": 1,
+     "octets": 2111,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "hs-scripts.com",
+     "n": 1,
+     "octets": 2095,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hs-scripts.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2005,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "hubapi.com",
+     "n": 1,
+     "octets": 1847,
+     "categorie": "autre",
+     "hotes": [
+      "api-eu1.hubapi.com"
+     ]
+    },
+    {
+     "domaine": "hubspotusercontent-na1.net",
+     "n": 4,
+     "octets": 1412,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "7052064.fs1.hubspotusercontent-na1.net"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 3,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    },
+    {
+     "domaine": "appvizer.one",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "appvizer.one"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 1,
+    "octets": 34137,
+    "hotes": [
+     "go.sellsy.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 10,
+    "image/avif": 10,
+    "image/png": 1,
+    "image/webp": 15,
+    "text/plain": 1,
+    "application/javascript": 1,
+    "image/gif": 8
+   }
+  },
+  "lcp": 472,
+  "cls": 0.082,
+  "clsTotal": 0.082,
+  "corps": {
+   "reduit": 3,
+   "sombre": 0,
+   "feuilles": 5,
+   "scripts": 56,
+   "lus": 67
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://go.sellsy.com/offres",
+  "hauteur": 6299,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Patronweb, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(2, 1, 111)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 25936,
+  "requetes": 138,
+  "octets": 2678298,
+  "largeurDefile": false,
+  "hauteur": 14279,
+  "perf": {
+   "ttfb": 230,
+   "dcl": 4283,
+   "load": 14858,
+   "fcp": 1536
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 34692,
+   "cls": "text-medium-2"
+  },
+  "lcp": 1536,
+  "cls": 0.066,
+  "clsTotal": 0.066,
+  "capEcran": true,
+  "capPage": true
+ }
+}

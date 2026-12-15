@@ -1,0 +1,199 @@
+{
+ "id": "prototype",
+ "nom": "Prototype de l'accueil (cette étude)",
+ "groupe": "piliqi",
+ "url": "http://127.0.0.1:8765/comparaison/site/prototype/SP1-accueil-prototype.html",
+ "lu": "2026-12-15T00:14:58.388Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "http://127.0.0.1:8765/comparaison/site/prototype/SP1-accueil-prototype.html",
+  "duree": 5590,
+  "sonde": {
+   "titre": "PILIQI · Accueil",
+   "lang": "fr",
+   "hauteur": 7755,
+   "largeurDefile": false,
+   "sections": 10,
+   "h1": {
+    "police": "\"PILIQI Inter\", \"PILIQI repli\", system-ui, -apple-system, \"Segoe UI\", Roboto, sa",
+    "taille": "68px",
+    "graisse": "750",
+    "interlettre": "-2.38px",
+    "couleur": "rgb(17, 24, 39)",
+    "longueur": 84
+   },
+   "corps": {
+    "police": "\"PILIQI Inter\", \"PILIQI repli\", system-ui, -apple-system, \"Segoe UI\", Roboto, sa",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(17, 24, 39)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(17, 24, 39)",
+    "rayon": "10px"
+   },
+   "familles": [
+    "PILIQI Inter"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 7,
+   "imagesLazy": 6,
+   "picture": 7,
+   "srcset": 18,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": null,
+   "prix": [
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 0,
+   "nInline": 0,
+   "inlineCss": 20840,
+   "metaColorScheme": "light dark",
+   "perf": {
+    "ttfb": 3,
+    "dcl": 21,
+    "load": 26,
+    "fcp": 168
+   },
+   "mesure": {
+    "lcp": 168,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 215418,
+     "cls": ""
+    },
+    "shifts": []
+   },
+   "texteLong": 7008,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 4,
+   "octets": 184269,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 59271
+    },
+    "Font": {
+     "n": 1,
+     "octets": 48446
+    },
+    "Image": {
+     "n": 2,
+     "octets": 76552
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 4,
+    "octets": 184269,
+    "hotes": [
+     "127.0.0.1"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 2
+   }
+  },
+  "lcp": 168,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 1,
+   "sombre": 1,
+   "feuilles": 0,
+   "scripts": 0,
+   "lus": 1
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+  "hauteur": 4951,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"PILIQI Inter\", \"PILIQI repli\", system-ui, -apple-system, \"Segoe UI\", Roboto, sa",
+   "taille": "16px",
+   "fond": "rgb(3, 7, 18)",
+   "couleur": "rgb(249, 250, 251)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 4341,
+  "requetes": 3,
+  "octets": 131699,
+  "largeurDefile": false,
+  "hauteur": 10445,
+  "perf": {
+   "ttfb": 152,
+   "dcl": 561,
+   "load": 794,
+   "fcp": 468
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 54621,
+   "cls": "chapeau"
+  },
+  "lcp": 468,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

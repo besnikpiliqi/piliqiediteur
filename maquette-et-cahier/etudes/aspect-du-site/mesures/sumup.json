@@ -1,0 +1,504 @@
+{
+ "id": "sumup",
+ "nom": "SumUp",
+ "groupe": "caisse",
+ "url": "https://www.sumup.com/fr-fr/",
+ "lu": "2026-12-14T23:23:28.467Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.sumup.com/fr-fr/",
+  "duree": 16369,
+  "sonde": {
+   "titre": "Découvrez nos solutions de paiement pour business",
+   "lang": "fr-fr",
+   "hauteur": 13560,
+   "largeurDefile": false,
+   "sections": 13,
+   "h1": {
+    "police": "\"SumUp Black\", \"SumUp Black fallback\", Arial, system-ui, sans-serif, \"Segoe UI\",",
+    "taille": "76.8px",
+    "graisse": "650",
+    "interlettre": "normal",
+    "couleur": "rgb(30, 28, 28)",
+    "longueur": 28
+   },
+   "corps": {
+    "police": "\"SumUp Narrow\", \"SumUp Narrow fallback\", Arial, system-ui, sans-serif, \"Segoe UI",
+    "taille": "17px",
+    "fond": "rgb(251, 251, 249)",
+    "couleur": "rgb(30, 28, 28)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(30, 28, 28)",
+    "couleur": "rgb(251, 251, 249)",
+    "rayon": "12px"
+   },
+   "familles": [
+    "SumUp Narrow",
+    "SumUp Black"
+   ],
+   "videos": 5,
+   "videosAuto": 5,
+   "videosEnLecture": 1,
+   "canvas": 0,
+   "iframes": 2,
+   "images": 146,
+   "imagesLazy": 104,
+   "picture": 2,
+   "srcset": 68,
+   "animations": 6,
+   "premierEcran": {
+    "img": 1,
+    "video": 1,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.sumup.com/fr-fr/tarifs/",
+    "https://www.sumup.com/careers/",
+    "https://www.sumup.com/fr-fr/tarifs/"
+   ],
+   "cadres": {
+    "next": true,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 968215,
+   "nInline": 122,
+   "inlineCss": 193777,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 794,
+    "dcl": 1423,
+    "load": 8675,
+    "fcp": 1308
+   },
+   "mesure": {
+    "lcp": 1376,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.sumup.com/_next/image/?url=https%3A%2F%2Fcdn.builder.io%2Fapi%2Fv1%2Fimage%2Fassets%252F970aa68ef5444888893ac22df7f024eb%252Ff4f18b866a754a1aa952039f04467139%3Fquality%3D65%26format%3Dwebp&w=1920&q=65",
+     "size": 902400,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      1362.1000000089407,
+      0.88125
+     ]
+    ]
+   },
+   "texteLong": 4860,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 203,
+   "octets": 5238997,
+   "parType": {
+    "Document": {
+     "n": 5,
+     "octets": 186744
+    },
+    "Image": {
+     "n": 33,
+     "octets": 279815
+    },
+    "Stylesheet": {
+     "n": 6,
+     "octets": 66297
+    },
+    "Script": {
+     "n": 73,
+     "octets": 3088918
+    },
+    "Font": {
+     "n": 2,
+     "octets": 124681
+    },
+    "Media": {
+     "n": 2,
+     "octets": 1363409
+    },
+    "XHR": {
+     "n": 15,
+     "octets": 13998
+    },
+    "Preflight": {
+     "n": 4,
+     "octets": 0
+    },
+    "Fetch": {
+     "n": 48,
+     "octets": 102669
+    },
+    "Ping": {
+     "n": 15,
+     "octets": 12466
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "builder.io",
+     "n": 11,
+     "octets": 1370745,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.builder.io"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 4,
+     "octets": 320572,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "onetrust.com",
+     "n": 12,
+     "octets": 230257,
+     "categorie": "consentement",
+     "hotes": [
+      "cdn-ukwest.onetrust.com",
+      "geolocation.onetrust.com"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 6,
+     "octets": 166588,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "sc-static.net",
+     "n": 2,
+     "octets": 51402,
+     "categorie": "autre",
+     "hotes": [
+      "sc-static.net"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 11,
+     "octets": 43757,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "pinimg.com",
+     "n": 2,
+     "octets": 43226,
+     "categorie": "autre",
+     "hotes": [
+      "s.pinimg.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39380,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 6,
+     "octets": 29079,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "h.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "wisepops.net",
+     "n": 2,
+     "octets": 28270,
+     "categorie": "autre",
+     "hotes": [
+      "wisepops.net"
+     ]
+    },
+    {
+     "domaine": "ads-twitter.com",
+     "n": 1,
+     "octets": 20328,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.ads-twitter.com"
+     ]
+    },
+    {
+     "domaine": "amazon-adsystem.com",
+     "n": 5,
+     "octets": 19364,
+     "categorie": "autre",
+     "hotes": [
+      "c.amazon-adsystem.com",
+      "aax-eu.amazon-adsystem.com"
+     ]
+    },
+    {
+     "domaine": "appsflyer.com",
+     "n": 1,
+     "octets": 17573,
+     "categorie": "autre",
+     "hotes": [
+      "websdk.appsflyer.com"
+     ]
+    },
+    {
+     "domaine": "cloudflareinsights.com",
+     "n": 2,
+     "octets": 10700,
+     "categorie": "autre",
+     "hotes": [
+      "static.cloudflareinsights.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 5,
+     "octets": 9548,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "googleads.g.doubleclick.net",
+      "stats.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "du467gdu34.com",
+     "n": 4,
+     "octets": 5236,
+     "categorie": "autre",
+     "hotes": [
+      "du467gdu34.com"
+     ]
+    },
+    {
+     "domaine": "pinterest.com",
+     "n": 6,
+     "octets": 5126,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ct.pinterest.com",
+      "a6.pinterest.com"
+     ]
+    },
+    {
+     "domaine": "sentry.io",
+     "n": 6,
+     "octets": 4179,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "o153781.ingest.us.sentry.io"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 16,
+     "octets": 3890,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "snapchat.com",
+     "n": 6,
+     "octets": 3777,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "tr.snapchat.com",
+      "tr6.snapchat.com"
+     ]
+    },
+    {
+     "domaine": "reanalyticshub.com",
+     "n": 4,
+     "octets": 2969,
+     "categorie": "autre",
+     "hotes": [
+      "reanalyticshub.com"
+     ]
+    },
+    {
+     "domaine": "twitter.com",
+     "n": 2,
+     "octets": 1886,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.twitter.com"
+     ]
+    },
+    {
+     "domaine": "t.co",
+     "n": 2,
+     "octets": 1860,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.co"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 1,
+     "octets": 1458,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "trackier.com",
+     "n": 1,
+     "octets": 1387,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "static-cdn.trackier.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 1,
+     "octets": 1226,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 1,
+     "octets": 791,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 1,
+     "octets": 495,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 79,
+    "octets": 2803928,
+    "hotes": [
+     "www.sumup.com",
+     "static.sumup.com",
+     "collect.sumup.com",
+     "6f74656c.sumup.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 17,
+    "image/gif": 12,
+    "image/png": 1,
+    "image/svg+xml": 1,
+    "text/plain": 2
+   }
+  },
+  "lcp": 1376,
+  "cls": 0.881,
+  "clsTotal": 0.881,
+  "corps": {
+   "reduit": 5,
+   "sombre": 4,
+   "feuilles": 6,
+   "scripts": 73,
+   "lus": 84
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.sumup.com/fr-fr/tarifs/",
+  "hauteur": 7016,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 6,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"SumUp Narrow\", \"SumUp Narrow fallback\", Arial, system-ui, sans-serif, \"Segoe UI",
+   "taille": "17px",
+   "fond": "rgb(251, 251, 249)",
+   "couleur": "rgb(30, 28, 28)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 25168,
+  "requetes": 158,
+  "octets": 4035450,
+  "largeurDefile": false,
+  "hauteur": 13670,
+  "perf": {
+   "ttfb": 237,
+   "dcl": 5635,
+   "load": 14061,
+   "fcp": 1732
+  },
+  "lcpEl": {
+   "tag": "VIDEO",
+   "url": "https://cdn.builder.io/o/assets%2F970aa68ef5444888893ac22df7f024eb%2F8388ac118ef2479187762c5659fd51cc%2Fcompressed?apiKey=970aa68ef5444888893ac22df7f024eb&token=8388ac118ef2479187762c5659fd51cc&alt=media&optimized=true",
+   "size": 279240,
+   "cls": ""
+  },
+  "lcp": 4288,
+  "cls": 0.002,
+  "clsTotal": 0.002,
+  "capEcran": true,
+  "capPage": true
+ }
+}

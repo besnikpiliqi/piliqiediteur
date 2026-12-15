@@ -1,0 +1,478 @@
+{
+ "id": "tiime",
+ "nom": "Tiime",
+ "groupe": "gestion",
+ "url": "https://www.tiime.fr/",
+ "lu": "2026-12-14T23:34:21.831Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.tiime.fr/",
+  "duree": 11478,
+  "sonde": {
+   "titre": "Logiciel Facturation électronique & compta pour entrepreneurs | Tiime",
+   "lang": "fr",
+   "hauteur": 8613,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "Poppins, sans-serif",
+    "taille": "60px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgb(22, 35, 81)",
+    "longueur": 34
+   },
+   "corps": {
+    "police": "Nunito, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(22, 35, 81)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(49, 195, 102)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "50px"
+   },
+   "familles": [
+    "Poppins",
+    "Nunito"
+   ],
+   "videos": 6,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 3,
+   "images": 67,
+   "imagesLazy": 24,
+   "picture": 0,
+   "srcset": 17,
+   "animations": 7,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "sc-idOiZg eXCcan axeptio_widget ax-widget",
+   "prix": [
+    "https://www.tiime.fr/tarifs",
+    "https://www.tiime.fr/tarifs"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": true,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": true,
+    "framerMotion": false
+   },
+   "inlineJs": 22814,
+   "nInline": 15,
+   "inlineCss": 265276,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 579,
+    "dcl": 2797,
+    "load": 5010,
+    "fcp": 1740
+   },
+   "mesure": {
+    "lcp": 3204,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.tiime.fr/hubfs/Tiime%202026/Photos/tiime-homepage-hero.svg",
+     "size": 267289,
+     "cls": "hs-image-widget "
+    },
+    "shifts": [
+     [
+      1890,
+      0.2749857849597931
+     ],
+     [
+      1986.2000000029802,
+      0.009077301025390625
+     ],
+     [
+      2589.1000000089407,
+      0.00003698444366455078
+     ],
+     [
+      2976.2000000029802,
+      0.0006897669792175293
+     ]
+    ]
+   },
+   "texteLong": 11658,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 154,
+   "octets": 5678801,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 127490
+    },
+    "Stylesheet": {
+     "n": 22,
+     "octets": 148117
+    },
+    "Script": {
+     "n": 44,
+     "octets": 2755351
+    },
+    "Image": {
+     "n": 46,
+     "octets": 2520529
+    },
+    "Other": {
+     "n": 8,
+     "octets": 2373
+    },
+    "Font": {
+     "n": 3,
+     "octets": 89415
+    },
+    "XHR": {
+     "n": 11,
+     "octets": 9491
+    },
+    "Preflight": {
+     "n": 1,
+     "octets": 0
+    },
+    "Fetch": {
+     "n": 13,
+     "octets": 23866
+    },
+    "Ping": {
+     "n": 3,
+     "octets": 2169
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "youtube.com",
+     "n": 9,
+     "octets": 1211544,
+     "categorie": "video",
+     "hotes": [
+      "www.youtube.com"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 4,
+     "octets": 704990,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "axept.io",
+     "n": 8,
+     "octets": 383290,
+     "categorie": "autre",
+     "hotes": [
+      "static.axept.io",
+      "client.axept.io",
+      "api.axept.io"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 255336,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 3,
+     "octets": 89415,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "hubspotusercontent-eu1.net",
+     "n": 16,
+     "octets": 72608,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "4059422.fs1.hubspotusercontent-eu1.net"
+     ]
+    },
+    {
+     "domaine": "hs-analytics.net",
+     "n": 1,
+     "octets": 44897,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hs-analytics.net"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39337,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "hubspot.com",
+     "n": 4,
+     "octets": 37551,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hubspot.com",
+      "app-eu1.hubspot.com",
+      "cta-eu1.hubspot.com",
+      "track-eu1.hubspot.com"
+     ]
+    },
+    {
+     "domaine": "usemessages.com",
+     "n": 1,
+     "octets": 34115,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.usemessages.com"
+     ]
+    },
+    {
+     "domaine": "hscollectedforms.net",
+     "n": 2,
+     "octets": 29799,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hscollectedforms.net",
+      "forms-eu1.hscollectedforms.net"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 7,
+     "octets": 29589,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "f.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 7,
+     "octets": 26928,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com"
+     ]
+    },
+    {
+     "domaine": "ytimg.com",
+     "n": 1,
+     "octets": 26732,
+     "categorie": "video",
+     "hotes": [
+      "i.ytimg.com"
+     ]
+    },
+    {
+     "domaine": "hs-banner.com",
+     "n": 2,
+     "octets": 25886,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hs-banner.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 4,
+     "octets": 21932,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "jsdelivr.net",
+     "n": 2,
+     "octets": 15037,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "edi5on.com",
+     "n": 2,
+     "octets": 8796,
+     "categorie": "autre",
+     "hotes": [
+      "edi5on.com"
+     ]
+    },
+    {
+     "domaine": "hsadspixel.net",
+     "n": 1,
+     "octets": 6720,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js-eu1.hsadspixel.net"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 4,
+     "octets": 5463,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "googleads.g.doubleclick.net",
+      "static.doubleclick.net",
+      "ad.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 4,
+     "octets": 3214,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com",
+      "jnn-pa.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "intercom.io",
+     "n": 1,
+     "octets": 2736,
+     "categorie": "discussion",
+     "hotes": [
+      "widget.intercom.io"
+     ]
+    },
+    {
+     "domaine": "hubapi.com",
+     "n": 1,
+     "octets": 1709,
+     "categorie": "autre",
+     "hotes": [
+      "api-eu1.hubapi.com"
+     ]
+    },
+    {
+     "domaine": "hsforms.com",
+     "n": 1,
+     "octets": 1055,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "perf-eu1.hsforms.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 63,
+    "octets": 2600122,
+    "hotes": [
+     "www.tiime.fr",
+     "perf.tiime.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 9,
+    "image/webp": 27,
+    "text/plain": 2,
+    "image/gif": 8
+   }
+  },
+  "lcp": 3204,
+  "cls": 0.285,
+  "clsTotal": 0.285,
+  "corps": {
+   "reduit": 5,
+   "sombre": 2,
+   "feuilles": 22,
+   "scripts": 44,
+   "lus": 69
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.tiime.fr/tarifs",
+  "hauteur": 6735,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 12,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Nunito, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(22, 35, 81)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 32302,
+  "requetes": 168,
+  "octets": 5667843,
+  "largeurDefile": false,
+  "hauteur": 11640,
+  "perf": {
+   "ttfb": 471,
+   "dcl": 6234,
+   "load": 25569,
+   "fcp": 1768
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://www.tiime.fr/hubfs/Tiime%202026/Photos/tiime-homepage-hero.svg",
+   "size": 72450,
+   "cls": "hs-image-widget "
+  },
+  "lcp": 28736,
+  "cls": 0.001,
+  "clsTotal": 0.001,
+  "capEcran": true,
+  "capPage": true
+ }
+}

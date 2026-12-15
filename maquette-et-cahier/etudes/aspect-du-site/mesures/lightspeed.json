@@ -1,0 +1,457 @@
+{
+ "id": "lightspeed",
+ "nom": "Lightspeed",
+ "groupe": "caisse",
+ "url": "https://www.lightspeedhq.fr/",
+ "lu": "2026-12-14T23:25:53.622Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.lightspeedhq.com/fr/",
+  "duree": 17911,
+  "sonde": {
+   "titre": "Lightspeed Restaurant — Le système de caisse conçu pour les restaurateurs",
+   "lang": "fr-fr",
+   "hauteur": 8882,
+   "largeurDefile": false,
+   "sections": 18,
+   "h1": {
+    "police": "lsBold, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, \"sans-serif\"",
+    "taille": "15px",
+    "graisse": "400",
+    "interlettre": "3.9px",
+    "couleur": "rgb(255, 255, 255)",
+    "longueur": 19
+   },
+   "corps": {
+    "police": "lsRegular, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(25, 21, 19)",
+    "rayon": "50px"
+   },
+   "familles": [
+    "lsRegular",
+    "lsMedium",
+    "lsBold"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 1,
+   "iframes": 5,
+   "images": 49,
+   "imagesLazy": 20,
+   "picture": 0,
+   "srcset": 1,
+   "animations": 5,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "cookie-notification-message",
+   "prix": [
+    "https://www.lightspeedhq.com/fr/caisse/restaurant/pricing/",
+    "https://www.lightspeedhq.com/fr/caisse/restaurant/pricing/",
+    "https://www.lightspeedhq.com/fr/caisse/restaurant/pricing/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": true,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": true,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 620458,
+   "nInline": 27,
+   "inlineCss": 148195,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 667,
+    "dcl": 1096,
+    "load": 2885,
+    "fcp": 1056
+   },
+   "mesure": {
+    "lcp": 1328,
+    "lcpEl": {
+     "tag": "DIV",
+     "url": "https://assets.lightspeedhq.fr/img/6455304f-1-hero.webp",
+     "size": 1004800,
+     "cls": "tw:absolute tw:inset-0 tw:bg-surface-inverse-primary tw:bg-c"
+    },
+    "shifts": [
+     [
+      1143.0999999940395,
+      0.00021538460254669187
+     ],
+     [
+      1746.5999999940395,
+      0.001171875
+     ],
+     [
+      1771.7000000029802,
+      0.0625
+     ],
+     [
+      2384.2999999970198,
+      0.00068359375
+     ],
+     [
+      2388.0999999940395,
+      0.00015234375000000003
+     ],
+     [
+      2399.8999999910593,
+      0.00016796875000000001
+     ],
+     [
+      2422.8999999910593,
+      0.000134765625
+     ],
+     [
+      2491,
+      0.0001435546875
+     ],
+     [
+      2499.7999999970198,
+      0.0003828125
+     ],
+     [
+      2522.0999999940395,
+      0.0001728515625
+     ],
+     [
+      2908,
+      0.0625
+     ],
+     [
+      2935.7999999970198,
+      0.0625
+     ],
+     [
+      3403.2000000029802,
+      0.0625
+     ],
+     [
+      3418.0999999940395,
+      0.0625
+     ]
+    ]
+   },
+   "texteLong": 6331,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 135,
+   "octets": 4054094,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 69287
+    },
+    "Script": {
+     "n": 52,
+     "octets": 2183585
+    },
+    "Stylesheet": {
+     "n": 4,
+     "octets": 121116
+    },
+    "Image": {
+     "n": 36,
+     "octets": 1123188
+    },
+    "XHR": {
+     "n": 12,
+     "octets": 245148
+    },
+    "Font": {
+     "n": 4,
+     "octets": 244308
+    },
+    "Fetch": {
+     "n": 19,
+     "octets": 65207
+    },
+    "Ping": {
+     "n": 5,
+     "octets": 2255
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 5,
+     "octets": 912285,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 5,
+     "octets": 449275,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "www.gstatic.com",
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "visualwebsiteoptimizer.com",
+     "n": 11,
+     "octets": 249752,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "dev.visualwebsiteoptimizer.com"
+     ]
+    },
+    {
+     "domaine": "cookielaw.org",
+     "n": 10,
+     "octets": 231002,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.cookielaw.org"
+     ]
+    },
+    {
+     "domaine": "wistia.com",
+     "n": 2,
+     "octets": 159638,
+     "categorie": "video",
+     "hotes": [
+      "fast.wistia.com"
+     ]
+    },
+    {
+     "domaine": "datadoghq-browser-agent.com",
+     "n": 1,
+     "octets": 56562,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.datadoghq-browser-agent.com"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 3,
+     "octets": 31875,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com"
+     ]
+    },
+    {
+     "domaine": "redditstatic.com",
+     "n": 1,
+     "octets": 28840,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.redditstatic.com"
+     ]
+    },
+    {
+     "domaine": "bizible.com",
+     "n": 3,
+     "octets": 27074,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.bizible.com"
+     ]
+    },
+    {
+     "domaine": "referralrock.com",
+     "n": 3,
+     "octets": 14042,
+     "categorie": "autre",
+     "hotes": [
+      "lightspeedhq.referralrock.com"
+     ]
+    },
+    {
+     "domaine": "cloudflareinsights.com",
+     "n": 1,
+     "octets": 10700,
+     "categorie": "autre",
+     "hotes": [
+      "static.cloudflareinsights.com"
+     ]
+    },
+    {
+     "domaine": "trustpilot.com",
+     "n": 1,
+     "octets": 9168,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "widget.trustpilot.com"
+     ]
+    },
+    {
+     "domaine": "browser-intake-us5-datadoghq.com",
+     "n": 10,
+     "octets": 4500,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "browser-intake-us5-datadoghq.com"
+     ]
+    },
+    {
+     "domaine": "intercom.io",
+     "n": 1,
+     "octets": 2735,
+     "categorie": "discussion",
+     "hotes": [
+      "widget.intercom.io"
+     ]
+    },
+    {
+     "domaine": "reddit.com",
+     "n": 2,
+     "octets": 1604,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pixel-config.reddit.com",
+      "alb.reddit.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 2,
+     "octets": 1596,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "bizibly.com",
+     "n": 1,
+     "octets": 588,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.bizibly.com"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 4,
+     "octets": 514,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com",
+      "ade.googlesyndication.com"
+     ]
+    },
+    {
+     "domaine": "onetrust.com",
+     "n": 1,
+     "octets": 512,
+     "categorie": "consentement",
+     "hotes": [
+      "geolocation.onetrust.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 68,
+    "octets": 1861832,
+    "hotes": [
+     "www.lightspeedhq.com",
+     "assets.lightspeedhq.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 17,
+    "image/svg+xml": 13,
+    "image/gif": 4,
+    "image/png": 2
+   }
+  },
+  "lcp": 1328,
+  "cls": 0.316,
+  "clsTotal": 0.316,
+  "corps": {
+   "reduit": 11,
+   "sombre": 1,
+   "feuilles": 4,
+   "scripts": 51,
+   "lus": 58
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.lightspeedhq.com/fr/caisse/restaurant/pricing/",
+  "hauteur": 8768,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 3,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "lsRegular, HelveticaNeue, \"Helvetica Neue\", Helvetica, Arial, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 27475,
+  "requetes": 129,
+  "octets": 4000059,
+  "largeurDefile": false,
+  "hauteur": 11496,
+  "perf": {
+   "ttfb": 486,
+   "dcl": 4258,
+   "load": 21303,
+   "fcp": 1944
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "https://www.lightspeedhq.com/fr/wp-content/themes/ls/prod/img/modals/region-alert__bg.png",
+   "size": 38032,
+   "cls": "modal-region__box text-center"
+  },
+  "lcp": 22908,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

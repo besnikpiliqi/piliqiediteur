@@ -1,0 +1,432 @@
+{
+ "id": "pennylane",
+ "nom": "Pennylane",
+ "groupe": "gestion",
+ "url": "https://www.pennylane.com/fr",
+ "lu": "2026-12-14T23:31:44.230Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.pennylane.com/fr",
+  "duree": 13848,
+  "sonde": {
+   "titre": "Pennylane | Plateforme tout-en-un de gestion financière et comptabilité. | Pennylane",
+   "lang": "fr-FR",
+   "hauteur": 5510,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "Manrope, sans-serif",
+    "taille": "52px",
+    "graisse": "600",
+    "interlettre": "-3%",
+    "couleur": "rgb(0, 61, 61)",
+    "longueur": 71
+   },
+   "corps": {
+    "police": "Manrope, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(0, 61, 61)",
+    "fondHtml": "rgb(248, 244, 241)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 248, 114)",
+    "couleur": "rgb(0, 61, 61)",
+    "rayon": "6px"
+   },
+   "familles": [
+    "Manrope",
+    "DM Sans Variable"
+   ],
+   "videos": 1,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 54,
+   "imagesLazy": 43,
+   "picture": 40,
+   "srcset": 67,
+   "animations": 1,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 13
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.pennylane.com/fr/tarifs/capital-deposit",
+    "https://www.pennylane.com/fr/tarifs/small",
+    "https://www.pennylane.com/fr/tarifs/medium"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": true,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": true,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 7964,
+   "nInline": 11,
+   "inlineCss": 126858,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 287,
+    "dcl": 1004,
+    "load": 1174,
+    "fcp": 720
+   },
+   "mesure": {
+    "lcp": 720,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://images.ctfassets.net/b76knntgaaiu/4MbxjFTWKGnZKksCDqWN39/7ad3ef2fd7b71e363963133dcbe878db/homepage-hero.png?w=600&fm=avif&q=75",
+     "size": 244800,
+     "cls": "w-full h-full lg:max-h-[var(--hero-fold-space)] object-conta"
+    },
+    "shifts": [
+     [
+      943.7000000029802,
+      0.0016056475639343263
+     ],
+     [
+      1436.1000000089407,
+      0.3966552734375
+     ],
+     [
+      11823.5,
+      0.0009765625
+     ],
+     [
+      11858.40000000596,
+      0.0003916168212890625
+     ],
+     [
+      11875,
+      0.00040878295898437504
+     ],
+     [
+      11891.60000000894,
+      0.00043151855468749996
+     ],
+     [
+      11908.20000000298,
+      0.00046142578125
+     ],
+     [
+      11924.29999999702,
+      0.0004913330078124999
+     ],
+     [
+      11941.10000000894,
+      0.000521240234375
+     ],
+     [
+      11957.90000000596,
+      0.0005004882812500001
+     ],
+     [
+      11977.20000000298,
+      0.00051116943359375
+     ],
+     [
+      11992.29999999702,
+      0.0005313873291015624
+     ],
+     [
+      12007.90000000596,
+      0.00053466796875
+     ],
+     [
+      12024.5,
+      0.000556640625
+     ],
+     [
+      12041.29999999702,
+      0.00057861328125
+     ]
+    ]
+   },
+   "texteLong": 2452,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 105,
+   "octets": 3317834,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 86357
+    },
+    "Script": {
+     "n": 28,
+     "octets": 2347436
+    },
+    "Stylesheet": {
+     "n": 2,
+     "octets": 64539
+    },
+    "Image": {
+     "n": 31,
+     "octets": 559016
+    },
+    "Other": {
+     "n": 3,
+     "octets": 12867
+    },
+    "Fetch": {
+     "n": 26,
+     "octets": 113125
+    },
+    "Font": {
+     "n": 2,
+     "octets": 132423
+    },
+    "Preflight": {
+     "n": 7,
+     "octets": 0
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 795
+    },
+    "XHR": {
+     "n": 4,
+     "octets": 1276
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "userose.ai",
+     "n": 12,
+     "octets": 608505,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.userose.ai",
+      "api.userose.ai"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 3,
+     "octets": 545597,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "privacy-center.org",
+     "n": 2,
+     "octets": 189935,
+     "categorie": "consentement",
+     "hotes": [
+      "sdk.privacy-center.org"
+     ]
+    },
+    {
+     "domaine": "ctfassets.net",
+     "n": 24,
+     "octets": 182509,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "images.ctfassets.net"
+     ]
+    },
+    {
+     "domaine": "abtasty.com",
+     "n": 6,
+     "octets": 73200,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "try.abtasty.com",
+      "dcinfos-cache.abtasty.com"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 7,
+     "octets": 29428,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "c.clarity.ms",
+      "b.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 1,
+     "octets": 25311,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "affilae.com",
+     "n": 1,
+     "octets": 15437,
+     "categorie": "autre",
+     "hotes": [
+      "static.affilae.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 4,
+     "octets": 8606,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "stats.g.doubleclick.net",
+      "googleads.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 8,
+     "octets": 1949,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "amplitude.com",
+     "n": 7,
+     "octets": 1692,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "sr-client-cfg.eu.amplitude.com",
+      "api.eu.amplitude.com"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 1,
+     "octets": 1539,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "tapad.com",
+     "n": 1,
+     "octets": 1184,
+     "categorie": "autre",
+     "hotes": [
+      "pixel.tapad.com"
+     ]
+    },
+    {
+     "domaine": "appvizer.one",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "appvizer.one"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 27,
+    "octets": 1632942,
+    "hotes": [
+     "www.pennylane.com",
+     "evs.data-intake.pennylane.com",
+     "api.data-intake.pennylane.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/avif": 12,
+    "image/svg+xml": 8,
+    "image/png": 5,
+    "image/webp": 1,
+    "image/jpeg": 2,
+    "image/gif": 3
+   }
+  },
+  "lcp": 720,
+  "cls": 0.398,
+  "clsTotal": 0.405,
+  "corps": {
+   "reduit": 3,
+   "sombre": 1,
+   "feuilles": 2,
+   "scripts": 27,
+   "lus": 30
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.pennylane.com/fr/tarifs/capital-deposit",
+  "hauteur": 6459,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Manrope, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(0, 61, 61)",
+   "fondHtml": "rgb(248, 244, 241)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 17259,
+  "requetes": 72,
+  "octets": 2205519,
+  "largeurDefile": false,
+  "hauteur": 9139,
+  "perf": {
+   "ttfb": 217,
+   "dcl": 6192,
+   "load": 6193,
+   "fcp": 2008
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://images.ctfassets.net/b76knntgaaiu/4MbxjFTWKGnZKksCDqWN39/7ad3ef2fd7b71e363963133dcbe878db/homepage-hero.png?w=400&fm=avif&q=75",
+   "size": 86994,
+   "cls": "w-full h-full object-contain"
+  },
+  "lcp": 2008,
+  "cls": 0.208,
+  "clsTotal": 0.209,
+  "capEcran": true,
+  "capPage": true
+ }
+}

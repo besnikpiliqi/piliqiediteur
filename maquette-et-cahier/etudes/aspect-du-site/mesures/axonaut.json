@@ -1,0 +1,423 @@
+{
+ "id": "axonaut",
+ "nom": "Axonaut",
+ "groupe": "gestion",
+ "url": "https://axonaut.com/",
+ "lu": "2026-12-14T23:36:21.750Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://axonaut.com/",
+  "duree": 9734,
+  "sonde": {
+   "titre": "Axonaut - Le Logiciel de Gestion Conforme, Complet et Français.",
+   "lang": "fr",
+   "hauteur": 13556,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "Montserrat, \"Montserrat Fallback\", Arial, sans-serif",
+    "taille": "43.2px",
+    "graisse": "800",
+    "interlettre": "normal",
+    "couleur": "rgb(255, 255, 255)",
+    "longueur": 48
+   },
+   "corps": {
+    "police": "\"Open Sans\", \"Open Sans Fallback\", Arial, sans-serif",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "Montserrat",
+    "Open Sans"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 2,
+   "images": 42,
+   "imagesLazy": 37,
+   "picture": 0,
+   "srcset": 1,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://axonaut.com/content/logiciel-factures-recurrentes-abonnements",
+    "https://axonaut.com/content/prix",
+    "https://axonaut.com/content/prix"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 86331,
+   "nInline": 30,
+   "inlineCss": 74043,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 509,
+    "dcl": 1202,
+    "load": 3532,
+    "fcp": 988
+   },
+   "mesure": {
+    "lcp": 1316,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://axonaut.com/content/uploaded_images/20488_4e1e-d6a1-86a2-a18c-d4d6/axonaut-header-lightjpg.webp",
+     "size": 600848,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      1384.5999999940395,
+      0.0069137084960937505
+     ]
+    ]
+   },
+   "texteLong": 8028,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 97,
+   "octets": 2025752,
+   "parType": {
+    "Document": {
+     "n": 4,
+     "octets": 116382
+    },
+    "Script": {
+     "n": 31,
+     "octets": 1484487
+    },
+    "Stylesheet": {
+     "n": 3,
+     "octets": 14804
+    },
+    "Image": {
+     "n": 17,
+     "octets": 197629
+    },
+    "XHR": {
+     "n": 17,
+     "octets": 32115
+    },
+    "Font": {
+     "n": 4,
+     "octets": 166203
+    },
+    "Fetch": {
+     "n": 11,
+     "octets": 5282
+    },
+    "Ping": {
+     "n": 10,
+     "octets": 8850
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 231728,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "googletagmanager.com",
+     "n": 3,
+     "octets": 175285,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 6,
+     "octets": 166267,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 4,
+     "octets": 166203,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "trustpilot.com",
+     "n": 9,
+     "octets": 81375,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "widget.trustpilot.com"
+     ]
+    },
+    {
+     "domaine": "pinimg.com",
+     "n": 2,
+     "octets": 43178,
+     "categorie": "autre",
+     "hotes": [
+      "s.pinimg.com"
+     ]
+    },
+    {
+     "domaine": "ytimg.com",
+     "n": 1,
+     "octets": 39870,
+     "categorie": "video",
+     "hotes": [
+      "i.ytimg.com"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39379,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "clarity.ms",
+     "n": 6,
+     "octets": 29658,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.clarity.ms",
+      "scripts.clarity.ms",
+      "t.clarity.ms",
+      "c.clarity.ms"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "ads-twitter.com",
+     "n": 1,
+     "octets": 20328,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "static.ads-twitter.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 2,
+     "octets": 20108,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "lemlist.com",
+     "n": 2,
+     "octets": 2671,
+     "categorie": "autre",
+     "hotes": [
+      "visitors.lemlist.com"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 1,
+     "octets": 2651,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 2,
+     "octets": 2484,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "pinterest.com",
+     "n": 4,
+     "octets": 2475,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ct.pinterest.com",
+      "a6.pinterest.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2003,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "bing.net",
+     "n": 3,
+     "octets": 1622,
+     "categorie": "autre",
+     "hotes": [
+      "bat.bing.net"
+     ]
+    },
+    {
+     "domaine": "twitter.com",
+     "n": 1,
+     "octets": 1509,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.twitter.com"
+     ]
+    },
+    {
+     "domaine": "t.co",
+     "n": 1,
+     "octets": 1010,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "t.co"
+     ]
+    },
+    {
+     "domaine": "googlesyndication.com",
+     "n": 3,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "pagead2.googlesyndication.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 37,
+    "octets": 973756,
+    "hotes": [
+     "axonaut.com",
+     "dd.axonaut.com",
+     "tss.axonaut.com",
+     "prvc.axonaut.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 11,
+    "image/svg+xml": 1,
+    "image/gif": 3,
+    "application/javascript": 1,
+    "text/plain": 1
+   }
+  },
+  "lcp": 1316,
+  "cls": 0.007,
+  "clsTotal": 0.007,
+  "corps": {
+   "reduit": 0,
+   "sombre": 0,
+   "feuilles": 3,
+   "scripts": 30,
+   "lus": 37
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://axonaut.com/content/logiciel-factures-recurrentes-abonnements",
+  "hauteur": 8230,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Open Sans\", \"Open Sans Fallback\", Arial, sans-serif",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 15159,
+  "requetes": 93,
+  "octets": 2003853,
+  "largeurDefile": false,
+  "hauteur": 21037,
+  "perf": {
+   "ttfb": 366,
+   "dcl": 3459,
+   "load": 11078,
+   "fcp": 948
+  },
+  "lcpEl": {
+   "tag": "IMG",
+   "url": "https://axonaut.com/content/uploaded_images/20492_1f29-fdea-ef4f-bce7-1e74/axonaut-header-light-480jpg.webp",
+   "size": 109482,
+   "cls": ""
+  },
+  "lcp": 2040,
+  "cls": 0.008,
+  "clsTotal": 0.008,
+  "capEcran": true,
+  "capPage": true
+ }
+}

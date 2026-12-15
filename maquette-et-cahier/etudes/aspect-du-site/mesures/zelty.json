@@ -1,0 +1,467 @@
+{
+ "id": "zelty",
+ "nom": "Zelty",
+ "groupe": "caisse",
+ "url": "https://www.zelty.fr/",
+ "lu": "2026-12-14T23:27:01.706Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.zelty.fr/",
+  "duree": 8104,
+  "sonde": {
+   "titre": "Zelty : commandes et encaissements pour la restauration",
+   "lang": "fr",
+   "hauteur": 6636,
+   "largeurDefile": false,
+   "sections": 8,
+   "h1": {
+    "police": "\"Open Sans\", sans-serif",
+    "taille": "55.8px",
+    "graisse": "700",
+    "interlettre": "-1px",
+    "couleur": "rgb(8, 44, 73)",
+    "longueur": 50
+   },
+   "corps": {
+    "police": "\"Open Sans\", sans-serif",
+    "taille": "12.4px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(8, 44, 73)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(8, 44, 73)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "14px"
+   },
+   "familles": [
+    "webflow-icons",
+    "Open Sans"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 71,
+   "imagesLazy": 62,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.zelty.fr/besoins/zelty-caisse-connectee-restaurant"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": true,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": true,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": true
+   },
+   "inlineJs": 13304,
+   "nInline": 23,
+   "inlineCss": 980,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 320,
+    "dcl": 796,
+    "load": 2229,
+    "fcp": 516
+   },
+   "mesure": {
+    "lcp": 840,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://cdn.prod.website-files.com/60a36e8b1bb8de262d076ecf/61f86adb7eb9e945c0f237bc_ZELTY-ILLUSTRATIONS_VISUEL-2.svg",
+     "size": 259500,
+     "cls": "hero-img2"
+    },
+    "shifts": [
+     [
+      530.7000000029802,
+      0.00074920654296875
+     ],
+     [
+      548.5999999940395,
+      0.0013653173804283143
+     ],
+     [
+      588.2999999970198,
+      0.06845777950286865
+     ],
+     [
+      801.2999999970198,
+      0.0012255069017410279
+     ]
+    ]
+   },
+   "texteLong": 6832,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 85,
+   "octets": 1872513,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 19656
+    },
+    "Stylesheet": {
+     "n": 3,
+     "octets": 33653
+    },
+    "Script": {
+     "n": 31,
+     "octets": 1605916
+    },
+    "Image": {
+     "n": 26,
+     "octets": 102421
+    },
+    "Font": {
+     "n": 2,
+     "octets": 100093
+    },
+    "Fetch": {
+     "n": 14,
+     "octets": 6079
+    },
+    "Ping": {
+     "n": 3,
+     "octets": 1917
+    },
+    "Preflight": {
+     "n": 3,
+     "octets": 0
+    },
+    "XHR": {
+     "n": 2,
+     "octets": 2778
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 5,
+     "octets": 728785,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 2,
+     "octets": 220035,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "website-files.com",
+     "n": 24,
+     "octets": 193136,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.prod.website-files.com"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 2,
+     "octets": 100093,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "weglot.com",
+     "n": 2,
+     "octets": 82841,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.weglot.com"
+     ]
+    },
+    {
+     "domaine": "hs-analytics.net",
+     "n": 1,
+     "octets": 44903,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hs-analytics.net"
+     ]
+    },
+    {
+     "domaine": "openai.com",
+     "n": 3,
+     "octets": 39386,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "bzrcdn.openai.com",
+      "bzr.openai.com"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 32194,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d3e54v103j8qbb.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "snitcher.com",
+     "n": 6,
+     "octets": 29947,
+     "categorie": "autre",
+     "hotes": [
+      "snid.snitcher.com",
+      "cdn.snitcher.com",
+      "radar.snitcher.com"
+     ]
+    },
+    {
+     "domaine": "hscollectedforms.net",
+     "n": 2,
+     "octets": 29734,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hscollectedforms.net",
+      "forms.hscollectedforms.net"
+     ]
+    },
+    {
+     "domaine": "cloudflare.com",
+     "n": 1,
+     "octets": 28728,
+     "categorie": "autre",
+     "hotes": [
+      "challenges.cloudflare.com"
+     ]
+    },
+    {
+     "domaine": "hs-banner.com",
+     "n": 1,
+     "octets": 25582,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hs-banner.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 2,
+     "octets": 17198,
+     "categorie": "autre",
+     "hotes": [
+      "ajax.googleapis.com",
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 5,
+     "octets": 12450,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "stats.g.doubleclick.net",
+      "googleads.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "jsdelivr.net",
+     "n": 2,
+     "octets": 11260,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.jsdelivr.net"
+     ]
+    },
+    {
+     "domaine": "referly.io",
+     "n": 3,
+     "octets": 7851,
+     "categorie": "autre",
+     "hotes": [
+      "sonar.referly.io"
+     ]
+    },
+    {
+     "domaine": "hsadspixel.net",
+     "n": 1,
+     "octets": 6686,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hsadspixel.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 11,
+     "octets": 2521,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2207,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "hs-scripts.com",
+     "n": 2,
+     "octets": 2056,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.hs-scripts.com"
+     ]
+    },
+    {
+     "domaine": "hubapi.com",
+     "n": 1,
+     "octets": 1584,
+     "categorie": "autre",
+     "hotes": [
+      "api.hubapi.com"
+     ]
+    },
+    {
+     "domaine": "hubspot.com",
+     "n": 1,
+     "octets": 1352,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "track.hubspot.com"
+     ]
+    },
+    {
+     "domaine": "hsforms.com",
+     "n": 1,
+     "octets": 1055,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "forms.hsforms.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 3,
+    "octets": 228737,
+    "hotes": [
+     "www.zelty.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 15,
+    "image/png": 5,
+    "application/javascript": 1,
+    "image/gif": 5
+   }
+  },
+  "lcp": 840,
+  "cls": 0.072,
+  "clsTotal": 0.072,
+  "corps": {
+   "reduit": 3,
+   "sombre": 0,
+   "feuilles": 3,
+   "scripts": 30,
+   "lus": 34
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.zelty.fr/besoins/zelty-caisse-connectee-restaurant",
+  "hauteur": 6357,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Open Sans\", sans-serif",
+   "taille": "12.4px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(8, 44, 73)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 14235,
+  "requetes": 80,
+  "octets": 1828073,
+  "largeurDefile": false,
+  "hauteur": 8550,
+  "perf": {
+   "ttfb": 344,
+   "dcl": 3440,
+   "load": 9868,
+   "fcp": 1672
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 61088,
+   "cls": "hero-p"
+  },
+  "lcp": 2048,
+  "cls": 0.007,
+  "clsTotal": 0.007,
+  "capEcran": true,
+  "capPage": true
+ }
+}

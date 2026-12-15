@@ -1,0 +1,543 @@
+{
+ "id": "tiller",
+ "nom": "Tiller",
+ "groupe": "caisse",
+ "url": "https://www.tillersystems.com/",
+ "lu": "2026-12-14T23:28:59.165Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.tillersystems.com/fr/",
+  "duree": 11131,
+  "sonde": {
+   "titre": "Tiller Systems : la solution de caisse tactile n°1 en France",
+   "lang": "fr-FR",
+   "hauteur": 4880,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "\"Open Sans\"",
+    "taille": "30px",
+    "graisse": "300",
+    "interlettre": "normal",
+    "couleur": "rgb(45, 52, 141)",
+    "longueur": 57
+   },
+   "corps": {
+    "police": "\"Open Sans\"",
+    "taille": "16px",
+    "fond": "rgb(249, 250, 253)",
+    "couleur": "rgb(43, 51, 61)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "FontAwesome",
+    "Open Sans",
+    "icomoon",
+    "iconsmind"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 1,
+   "images": 21,
+   "imagesLazy": 0,
+   "picture": 0,
+   "srcset": 1,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [
+    "https://www.tillersystems.com/fr/prix-caisse-enregistreuse/",
+    "https://www.tillersystems.com/fr/prix-caisse-enregistreuse/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": true,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 6742,
+   "nInline": 20,
+   "inlineCss": 295873,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 1920,
+    "dcl": 4952,
+    "load": 5347,
+    "fcp": 3336
+   },
+   "mesure": {
+    "lcp": 4192,
+    "lcpEl": {
+     "tag": "DIV",
+     "url": "https://www.tillersystems.com/wp-content/uploads/2019/10/Tiller-family-min-2.jpg",
+     "size": 480000,
+     "cls": "row-bg using-image using-bg-color  "
+    },
+    "shifts": [
+     [
+      3295.5,
+      0.0256977596282959
+     ],
+     [
+      3369.0999999940395,
+      0.0382765625
+     ],
+     [
+      3525,
+      0.0018565692901611327
+     ],
+     [
+      3609.7000000029802,
+      0.0000018373489379882811
+     ],
+     [
+      3693.2999999970198,
+      0.004468229770660401
+     ],
+     [
+      4243.0999999940395,
+      0.0067023446559906
+     ],
+     [
+      4299.29999999702,
+      0.0067023446559906
+     ],
+     [
+      4386,
+      0.05093385243415832
+     ],
+     [
+      4475.20000000298,
+      0.0625552167892456
+     ],
+     [
+      5076.70000000298,
+      0.0120684814453125
+     ],
+     [
+      7850.79999999702,
+      0.00035513563156127926
+     ],
+     [
+      7867.20000000298,
+      0.00024848499298095705
+     ],
+     [
+      7884.0999999940395,
+      0.00030455904006958007
+     ],
+     [
+      7900.5999999940395,
+      0.000797131061553955
+     ],
+     [
+      7917.29999999702,
+      0.0005035669326782226
+     ],
+     [
+      7934.29999999702,
+      0.0005805313110351562
+     ],
+     [
+      7950.899999991059,
+      0.0006629931449890136
+     ],
+     [
+      7967.29999999702,
+      0.0015975605964660645
+     ],
+     [
+      7984.20000000298,
+      0.0009455623626708985
+     ],
+     [
+      8000.70000000298,
+      0.0009873430252075196
+     ],
+     [
+      8017.5,
+      0.0008905878067016602
+     ],
+     [
+      8034.0999999940395,
+      0.0014975069046020506
+     ],
+     [
+      8050.5999999940395,
+      0.0006179140090942383
+     ],
+     [
+      8067.5999999940395,
+      0.0005387506484985352
+     ],
+     [
+      8084.399999991059,
+      0.0008587025642395018
+     ],
+     [
+      8100.79999999702,
+      0.0003320463180541992
+     ],
+     [
+      8120.70000000298,
+      0.0003485386848449707
+     ],
+     [
+      8150.399999991059,
+      0.0003034595489501953
+     ],
+     [
+      8250.79999999702,
+      0.013087242794036865
+     ],
+     [
+      11083.89999999106,
+      0.0005530440330505371
+     ],
+     [
+      11100.59999999404,
+      0.0003661305427551269
+     ],
+     [
+      11117.29999999702,
+      0.00043100051879882813
+     ]
+    ]
+   },
+   "texteLong": 3308,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 114,
+   "octets": 5517305,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 39710
+    },
+    "Stylesheet": {
+     "n": 14,
+     "octets": 234447
+    },
+    "Script": {
+     "n": 43,
+     "octets": 1686322
+    },
+    "Image": {
+     "n": 21,
+     "octets": 2280259
+    },
+    "XHR": {
+     "n": 6,
+     "octets": 7061
+    },
+    "Font": {
+     "n": 8,
+     "octets": 1210262
+    },
+    "Fetch": {
+     "n": 19,
+     "octets": 58445
+    },
+    "Preflight": {
+     "n": 1,
+     "octets": 0
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 799
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 5,
+     "octets": 838366,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 3,
+     "octets": 315076,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "onetrust.com",
+     "n": 12,
+     "octets": 208710,
+     "categorie": "consentement",
+     "hotes": [
+      "cdn-ukwest.onetrust.com",
+      "geolocation.onetrust.com"
+     ]
+    },
+    {
+     "domaine": "gstatic.com",
+     "n": 4,
+     "octets": 149236,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.gstatic.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 6,
+     "octets": 37994,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "segment.com",
+     "n": 2,
+     "octets": 32870,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.segment.com"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 3,
+     "octets": 23364,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "outbrain.com",
+     "n": 4,
+     "octets": 20233,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "amplify.outbrain.com",
+      "wave.outbrain.com",
+      "tr.outbrain.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 4,
+     "octets": 8680,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "googleads.g.doubleclick.net",
+      "ad.doubleclick.net",
+      "stats.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "googleapis.com",
+     "n": 2,
+     "octets": 5135,
+     "categorie": "polices",
+     "hotes": [
+      "fonts.googleapis.com"
+     ]
+    },
+    {
+     "domaine": "growsumo.com",
+     "n": 1,
+     "octets": 4025,
+     "categorie": "autre",
+     "hotes": [
+      "snippet.growsumo.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 2,
+     "octets": 2015,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 9,
+     "octets": 1953,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com"
+     ]
+    },
+    {
+     "domaine": "convertflow.co",
+     "n": 1,
+     "octets": 997,
+     "categorie": "autre",
+     "hotes": [
+      "js.convertflow.co"
+     ]
+    },
+    {
+     "domaine": "partnerlinks.io",
+     "n": 1,
+     "octets": 848,
+     "categorie": "autre",
+     "hotes": [
+      "partnerlinks.io"
+     ]
+    },
+    {
+     "domaine": "grsm.io",
+     "n": 1,
+     "octets": 760,
+     "categorie": "autre",
+     "hotes": [
+      "grsm.io"
+     ]
+    },
+    {
+     "domaine": "segment.io",
+     "n": 2,
+     "octets": 291,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "api.segment.io"
+     ]
+    },
+    {
+     "domaine": "metomic.io",
+     "n": 2,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "config.metomic.io",
+      "consent-manager.metomic.io"
+     ]
+    },
+    {
+     "domaine": "nimblebird.co",
+     "n": 1,
+     "octets": 0,
+     "categorie": "autre",
+     "hotes": [
+      "nimblebird.co"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 48,
+    "octets": 3844560,
+    "hotes": [
+     "www.tillersystems.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/png": 10,
+    "image/jpeg": 6,
+    "image/gif": 2,
+    "application/javascript": 1,
+    "image/svg+xml": 1,
+    "text/plain": 1
+   }
+  },
+  "lcp": 4192,
+  "cls": 0.209,
+  "clsTotal": 0.236,
+  "corps": {
+   "reduit": 0,
+   "sombre": 0,
+   "feuilles": 14,
+   "scripts": 40,
+   "lus": 55
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.tillersystems.com/fr/prix-caisse-enregistreuse/",
+  "hauteur": 4286,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Open Sans\"",
+   "taille": "16px",
+   "fond": "rgb(249, 250, 253)",
+   "couleur": "rgb(43, 51, 61)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 32295,
+  "requetes": 124,
+  "octets": 5518846,
+  "largeurDefile": false,
+  "hauteur": 7556,
+  "perf": {
+   "ttfb": 1116,
+   "dcl": 12339,
+   "load": 28048,
+   "fcp": 3864
+  },
+  "lcpEl": {
+   "tag": "DIV",
+   "url": "https://www.tillersystems.com/wp-content/uploads/2019/10/Tiller-family-min-2.jpg",
+   "size": 148821,
+   "cls": "row-bg using-image using-bg-color   translate"
+  },
+  "lcp": 20992,
+  "cls": 0.378,
+  "clsTotal": 0.642,
+  "capEcran": true,
+  "capPage": true
+ }
+}

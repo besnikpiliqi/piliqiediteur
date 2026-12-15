@@ -1,0 +1,194 @@
+{
+ "id": "inqom",
+ "nom": "Inqom",
+ "groupe": "gestion",
+ "url": "https://www.inqom.com/",
+ "lu": "2026-12-14T23:38:26.648Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.inqom.com/",
+  "duree": 7523,
+  "sonde": {
+   "titre": "Inqom by Visma - La plateforme comptable qui place le cabinet au centre",
+   "lang": "fr",
+   "hauteur": 8609,
+   "largeurDefile": false,
+   "sections": 9,
+   "h1": {
+    "police": "Matter-c9582c6533106090, \"Matter-c9582c6533106090 fallback: Arial\", system-ui, -",
+    "taille": "40px",
+    "graisse": "500",
+    "interlettre": "normal",
+    "couleur": "rgb(255, 255, 255)",
+    "longueur": 44
+   },
+   "corps": {
+    "police": "Matter-c9582c6533106090, \"Matter-c9582c6533106090 fallback: Arial\", system-ui, -",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(30, 29, 29)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [
+    "Matter-c9582c6533106090"
+   ],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 110,
+   "imagesLazy": 57,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 2,
+   "premierEcran": {
+    "img": 24,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "lm-consent",
+   "prix": [],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": true,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 3251,
+   "nInline": 3,
+   "inlineCss": 557,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 499,
+    "dcl": 1390,
+    "load": 1599,
+    "fcp": 1148
+   },
+   "mesure": {
+    "lcp": 1540,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://www.inqom.com/figma2/bb3beb236c.webp",
+     "size": 218400,
+     "cls": "hero-slide"
+    },
+    "shifts": []
+   },
+   "texteLong": 4086,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 29,
+   "octets": 1043410,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 13586
+    },
+    "Font": {
+     "n": 1,
+     "octets": 178752
+    },
+    "Script": {
+     "n": 3,
+     "octets": 4669
+    },
+    "Stylesheet": {
+     "n": 1,
+     "octets": 13499
+    },
+    "Image": {
+     "n": 23,
+     "octets": 832904
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 29,
+    "octets": 1043410,
+    "hotes": [
+     "www.inqom.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/svg+xml": 9,
+    "image/webp": 14
+   }
+  },
+  "lcp": 1540,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 1,
+   "sombre": 0,
+   "feuilles": 1,
+   "scripts": 3,
+   "lus": 5
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "Matter-c9582c6533106090, \"Matter-c9582c6533106090 fallback: Arial\", system-ui, -",
+   "taille": "16px",
+   "fond": "rgb(255, 255, 255)",
+   "couleur": "rgb(30, 29, 29)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 7113,
+  "requetes": 20,
+  "octets": 671280,
+  "largeurDefile": false,
+  "hauteur": 10326,
+  "perf": {
+   "ttfb": 164,
+   "dcl": 813,
+   "load": 3565,
+   "fcp": 792
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 42059,
+   "cls": "mt-2 text-[14px] leading-[20px] text-text"
+  },
+  "lcp": 792,
+  "cls": 0.174,
+  "clsTotal": 0.174,
+  "capEcran": true,
+  "capPage": true
+ }
+}

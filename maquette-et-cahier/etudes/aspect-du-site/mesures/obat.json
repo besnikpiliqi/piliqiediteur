@@ -1,0 +1,243 @@
+{
+ "id": "obat",
+ "nom": "Obat",
+ "groupe": "caisse",
+ "url": "https://www.obat.fr/",
+ "lu": "2026-12-14T23:31:13.637Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://www.obat.fr/",
+  "duree": 7957,
+  "sonde": {
+   "titre": "Logiciel de devis et factures en ligne pour le bâtiment | Obat",
+   "lang": "fr-FR",
+   "hauteur": 6095,
+   "largeurDefile": false,
+   "sections": 18,
+   "h1": {
+    "police": "Aeonik, sans-serif",
+    "taille": "28px",
+    "graisse": "500",
+    "interlettre": "0.28px",
+    "couleur": "rgb(44, 47, 61)",
+    "longueur": 76
+   },
+   "corps": {
+    "police": "Poppins, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(245, 246, 249)",
+    "couleur": "rgb(30, 35, 47)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(21, 145, 240)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "60px"
+   },
+   "familles": [
+    "Poppins",
+    "Aeonik"
+   ],
+   "videos": 8,
+   "videosAuto": 1,
+   "videosEnLecture": 1,
+   "canvas": 0,
+   "iframes": 2,
+   "images": 458,
+   "imagesLazy": 0,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 1,
+   "premierEcran": {
+    "img": 0,
+    "video": 1,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": "cookie-not-present",
+   "prix": [
+    "https://www.obat.fr/devis-factures/bibliotheques/",
+    "https://www.obat.fr/devis-factures/bibliotheques/",
+    "https://www.obat.fr/devis-factures/devis-vocal-ia/"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": true,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": true,
+    "framerMotion": false
+   },
+   "inlineJs": 52310,
+   "nInline": 42,
+   "inlineCss": 21692,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 723,
+    "dcl": 1945,
+    "load": 2222,
+    "fcp": 1540
+   },
+   "mesure": {
+    "lcp": 1540,
+    "lcpEl": {
+     "tag": "VIDEO",
+     "url": "https://www.obat.fr/www/wp-content/uploads/2025/12/Hero-Bagde-768x483.webp",
+     "size": 204523,
+     "cls": "no-lazy hero-short-video"
+    },
+    "shifts": [
+     [
+      1563.3999999910593,
+      0.000833831787109375
+     ],
+     [
+      1629.8999999910593,
+      0.01687862548828125
+     ]
+    ]
+   },
+   "texteLong": 2104,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 42,
+   "octets": 1481490,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 70926
+    },
+    "Font": {
+     "n": 5,
+     "octets": 133255
+    },
+    "Script": {
+     "n": 6,
+     "octets": 83722
+    },
+    "Image": {
+     "n": 19,
+     "octets": 305110
+    },
+    "Stylesheet": {
+     "n": 5,
+     "octets": 28101
+    },
+    "Fetch": {
+     "n": 4,
+     "octets": 7536
+    },
+    "Media": {
+     "n": 1,
+     "octets": 852463
+    },
+    "Ping": {
+     "n": 1,
+     "octets": 377
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "abtasty.com",
+     "n": 10,
+     "octets": 83048,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "try.abtasty.com",
+      "dcinfos-cache.abtasty.com",
+      "ariane.abtasty.com"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 32,
+    "octets": 1398442,
+    "hotes": [
+     "www.obat.fr"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 8,
+    "image/svg+xml": 10,
+    "image/png": 1
+   }
+  },
+  "lcp": 1540,
+  "cls": 0.018,
+  "clsTotal": 0.018,
+  "corps": {
+   "reduit": 1,
+   "sombre": 1,
+   "feuilles": 5,
+   "scripts": 6,
+   "lus": 12
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://www.obat.fr/devis-factures/bibliotheques/",
+  "hauteur": 6401,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 1,
+  "fond": {
+   "police": "Poppins, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(245, 246, 249)",
+   "couleur": "rgb(30, 35, 47)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 11181,
+  "requetes": 42,
+  "octets": 1481540,
+  "largeurDefile": false,
+  "hauteur": 6105,
+  "perf": {
+   "ttfb": 291,
+   "dcl": 3057,
+   "load": 3939,
+   "fcp": 1600
+  },
+  "lcpEl": {
+   "tag": "VIDEO",
+   "url": "https://www.obat.fr/www/wp-content/uploads/2025/12/Hero-Bagde-768x483.webp",
+   "size": 80678,
+   "cls": "no-lazy hero-short-video"
+  },
+  "lcp": 1844,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

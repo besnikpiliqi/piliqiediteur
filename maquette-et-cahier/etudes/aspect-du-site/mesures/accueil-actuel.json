@@ -1,0 +1,193 @@
+{
+ "id": "accueil-actuel",
+ "nom": "Accueil actuel du site (en-cours)",
+ "groupe": "piliqi",
+ "url": "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP1-accueil.html",
+ "lu": "2026-12-14T23:47:54.483Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP1-accueil.html",
+  "duree": 5585,
+  "sonde": {
+   "titre": "PILIQI · Accueil",
+   "lang": "fr",
+   "hauteur": 6963,
+   "largeurDefile": false,
+   "sections": 10,
+   "h1": {
+    "police": "Archivo, \"Arial Narrow\", system-ui, sans-serif",
+    "taille": "50px",
+    "graisse": "700",
+    "interlettre": "-0.5px",
+    "couleur": "rgb(20, 32, 28)",
+    "longueur": 84
+   },
+   "corps": {
+    "police": "\"IBM Plex Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "taille": "16px",
+    "fond": "rgb(237, 242, 239)",
+    "couleur": "rgb(20, 32, 28)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": {
+    "fond": "rgb(23, 105, 79)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "11px"
+   },
+   "familles": [],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 6,
+   "imagesLazy": 0,
+   "picture": 6,
+   "srcset": 18,
+   "animations": 0,
+   "premierEcran": {
+    "img": 1,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 1
+   },
+   "bandeau": null,
+   "prix": [
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+    "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/images-module-24/N24.1-abonnement-actif-clair-1280.webp"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 0,
+   "nInline": 0,
+   "inlineCss": 16086,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 2,
+    "dcl": 18,
+    "load": 197,
+    "fcp": 204
+   },
+   "mesure": {
+    "lcp": 204,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/images-module-07/E7.9-tableau-de-bord-a-faire-clair-1280.webp",
+     "size": 170486,
+     "cls": ""
+    },
+    "shifts": []
+   },
+   "texteLong": 11847,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 7,
+   "octets": 1704057,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 41425
+    },
+    "Image": {
+     "n": 6,
+     "octets": 1662632
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 7,
+    "octets": 1704057,
+    "hotes": [
+     "127.0.0.1"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 6
+   }
+  },
+  "lcp": 204,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 1,
+   "sombre": 1,
+   "feuilles": 0,
+   "scripts": 0,
+   "lus": 1
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "http://127.0.0.1:8765/maquette/maquette-et-cahier/en-cours/site-public/SP8-abonnements.html",
+  "hauteur": 4951,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 200,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"IBM Plex Sans\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+   "taille": "16px",
+   "fond": "rgb(12, 21, 18)",
+   "couleur": "rgb(227, 237, 233)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 200,
+  "erreur": null,
+  "duree": 9627,
+  "requetes": 7,
+  "octets": 1227865,
+  "largeurDefile": false,
+  "hauteur": 13186,
+  "perf": {
+   "ttfb": 151,
+   "dcl": 380,
+   "load": 6092,
+   "fcp": 324
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 53454,
+   "cls": "lead"
+  },
+  "lcp": 324,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

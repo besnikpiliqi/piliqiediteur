@@ -1,0 +1,560 @@
+{
+ "id": "square",
+ "nom": "Square",
+ "groupe": "caisse",
+ "url": "https://squareup.com/fr/fr",
+ "lu": "2026-12-14T23:25:22.575Z",
+ "A": {
+  "statut": 200,
+  "erreur": null,
+  "urlFinale": "https://squareup.com/fr/fr",
+  "duree": 18763,
+  "sonde": {
+   "titre": "Square : Des solutions et des outils pour développer votre entreprise",
+   "lang": "fr-FR",
+   "hauteur": 10967,
+   "largeurDefile": false,
+   "sections": 26,
+   "h1": {
+    "police": "\"Square Sans Display VF\", \"Square Sans Display\", Helvetica, Arial, \"Hiragino San",
+    "taille": "86px",
+    "graisse": "500",
+    "interlettre": "-1px",
+    "couleur": "rgb(26, 26, 26)",
+    "longueur": 39
+   },
+   "corps": {
+    "police": "\"Square Sans Text VF\", \"Square Sans Text\", Helvetica, Arial, \"Hiragino Sans\", \"ヒ",
+    "taille": "16px",
+    "fond": "rgb(255, 255, 255)",
+    "couleur": "rgb(26, 26, 26)",
+    "fondHtml": "rgb(255, 255, 255)"
+   },
+   "bouton": {
+    "fond": "rgb(0, 106, 255)",
+    "couleur": "rgb(255, 255, 255)",
+    "rayon": "5px"
+   },
+   "familles": [
+    "Square Sans Text",
+    "Square Sans Text VF",
+    "Square Sans Display",
+    "Square Sans Display VF",
+    "Cash Sans"
+   ],
+   "videos": 1,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 3,
+   "images": 52,
+   "imagesLazy": 39,
+   "picture": 45,
+   "srcset": 94,
+   "animations": 0,
+   "premierEcran": {
+    "img": 4,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 4
+   },
+   "bandeau": null,
+   "prix": [
+    "https://squareup.com/fr/fr/pricing",
+    "https://block.xyz/careers/jobs",
+    "https://squareup.com/fr/fr/pricing"
+   ],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": true,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 26572,
+   "nInline": 13,
+   "inlineCss": 760267,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 526,
+    "dcl": 1090,
+    "load": 3738,
+    "fcp": 896
+   },
+   "mesure": {
+    "lcp": 1296,
+    "lcpEl": {
+     "tag": "IMG",
+     "url": "https://images.ctfassets.net/2d5q1td6cyxq/1xvhukrqyo4udMkcLy5e7r/b22c70b292544a2aaa1e12b4c524f5ee/PD03866_-_base_FRFR_fluid_hero_x2c.png?w=1291&fm=webp&q=85&fit=fill",
+     "size": 332800,
+     "cls": ""
+    },
+    "shifts": [
+     [
+      1283.2000000029802,
+      0.0015321396231651305
+     ]
+    ]
+   },
+   "texteLong": 7950,
+   "refus": false
+  },
+  "reseau": {
+   "requetes": 185,
+   "octets": 5698103,
+   "parType": {
+    "Document": {
+     "n": 3,
+     "octets": 111243
+    },
+    "Font": {
+     "n": 5,
+     "octets": 222606
+    },
+    "Stylesheet": {
+     "n": 1,
+     "octets": 133446
+    },
+    "Script": {
+     "n": 50,
+     "octets": 3334678
+    },
+    "Image": {
+     "n": 42,
+     "octets": 1725666
+    },
+    "Media": {
+     "n": 1,
+     "octets": 31986
+    },
+    "Fetch": {
+     "n": 60,
+     "octets": 111550
+    },
+    "Preflight": {
+     "n": 3,
+     "octets": 0
+    },
+    "XHR": {
+     "n": 12,
+     "octets": 19129
+    },
+    "Ping": {
+     "n": 8,
+     "octets": 7799
+    }
+   },
+   "tiers": [
+    {
+     "domaine": "googletagmanager.com",
+     "n": 12,
+     "octets": 2061229,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googletagmanager.com"
+     ]
+    },
+    {
+     "domaine": "ctfassets.net",
+     "n": 17,
+     "octets": 1707279,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "images.ctfassets.net",
+      "videos.ctfassets.net"
+     ]
+    },
+    {
+     "domaine": "cookielaw.org",
+     "n": 10,
+     "octets": 257720,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "cdn.cookielaw.org"
+     ]
+    },
+    {
+     "domaine": "facebook.net",
+     "n": 2,
+     "octets": 255057,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "connect.facebook.net"
+     ]
+    },
+    {
+     "domaine": "tiktok.com",
+     "n": 7,
+     "octets": 168032,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics.tiktok.com"
+     ]
+    },
+    {
+     "domaine": "fullstory.com",
+     "n": 3,
+     "octets": 88047,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "edge.fullstory.com",
+      "rs.fullstory.com"
+     ]
+    },
+    {
+     "domaine": "knotch-cdn.com",
+     "n": 4,
+     "octets": 75914,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "www.knotch-cdn.com"
+     ]
+    },
+    {
+     "domaine": "bing.com",
+     "n": 7,
+     "octets": 38597,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "bat.bing.com"
+     ]
+    },
+    {
+     "domaine": "adroll.com",
+     "n": 5,
+     "octets": 35564,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "s.adroll.com",
+      "d.adroll.com"
+     ]
+    },
+    {
+     "domaine": "sprig.com",
+     "n": 5,
+     "octets": 33539,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.sprig.com",
+      "api.sprig.com"
+     ]
+    },
+    {
+     "domaine": "doubleclick.net",
+     "n": 10,
+     "octets": 25083,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "ad.doubleclick.net",
+      "googleads.g.doubleclick.net",
+      "9628652.fls.doubleclick.net",
+      "stats.g.doubleclick.net"
+     ]
+    },
+    {
+     "domaine": "google-analytics.com",
+     "n": 2,
+     "octets": 22543,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google-analytics.com"
+     ]
+    },
+    {
+     "domaine": "licdn.com",
+     "n": 1,
+     "octets": 22192,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "snap.licdn.com"
+     ]
+    },
+    {
+     "domaine": "redditstatic.com",
+     "n": 1,
+     "octets": 21051,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.redditstatic.com"
+     ]
+    },
+    {
+     "domaine": "quora.com",
+     "n": 3,
+     "octets": 16567,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "a.quora.com",
+      "q.quora.com"
+     ]
+    },
+    {
+     "domaine": "amazon-adsystem.com",
+     "n": 5,
+     "octets": 16374,
+     "categorie": "autre",
+     "hotes": [
+      "c.amazon-adsystem.com",
+      "s.amazon-adsystem.com"
+     ]
+    },
+    {
+     "domaine": "quantserve.com",
+     "n": 4,
+     "octets": 12685,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "secure.quantserve.com",
+      "pixel.quantserve.com"
+     ]
+    },
+    {
+     "domaine": "cloudfront.net",
+     "n": 1,
+     "octets": 7951,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "d34r8q7sht0t9k.cloudfront.net"
+     ]
+    },
+    {
+     "domaine": "google.com",
+     "n": 30,
+     "octets": 5794,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.google.com",
+      "analytics.google.com",
+      "adservice.google.com"
+     ]
+    },
+    {
+     "domaine": "quantcount.com",
+     "n": 1,
+     "octets": 3612,
+     "categorie": "autre",
+     "hotes": [
+      "rules.quantcount.com"
+     ]
+    },
+    {
+     "domaine": "linkedin.com",
+     "n": 3,
+     "octets": 3172,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "px.ads.linkedin.com"
+     ]
+    },
+    {
+     "domaine": "googleadservices.com",
+     "n": 2,
+     "octets": 2858,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "www.googleadservices.com"
+     ]
+    },
+    {
+     "domaine": "reddit.com",
+     "n": 2,
+     "octets": 2270,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "alb.reddit.com"
+     ]
+    },
+    {
+     "domaine": "browser-intake-datadoghq.com",
+     "n": 4,
+     "octets": 2000,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "browser-intake-datadoghq.com"
+     ]
+    },
+    {
+     "domaine": "podscribe.com",
+     "n": 4,
+     "octets": 1502,
+     "categorie": "autre",
+     "hotes": [
+      "ipv4.podscribe.com",
+      "verifi.podscribe.com"
+     ]
+    },
+    {
+     "domaine": "trkn.us",
+     "n": 2,
+     "octets": 1480,
+     "categorie": "autre",
+     "hotes": [
+      "trkn.us"
+     ]
+    },
+    {
+     "domaine": "tiktokw.us",
+     "n": 1,
+     "octets": 1459,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "analytics-ipv6.tiktokw.us"
+     ]
+    },
+    {
+     "domaine": "blisspointmedia.com",
+     "n": 2,
+     "octets": 1313,
+     "categorie": "cms-cdn",
+     "hotes": [
+      "cdn.blisspointmedia.com"
+     ]
+    },
+    {
+     "domaine": "knotch.com",
+     "n": 1,
+     "octets": 1301,
+     "categorie": "autre",
+     "hotes": [
+      "configs.knotch.com"
+     ]
+    },
+    {
+     "domaine": "turn.com",
+     "n": 1,
+     "octets": 482,
+     "categorie": "autre",
+     "hotes": [
+      "r.turn.com"
+     ]
+    },
+    {
+     "domaine": "mktoresp.com",
+     "n": 1,
+     "octets": 337,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "424-iab-218.mktoresp.com"
+     ]
+    },
+    {
+     "domaine": "qualified.com",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "js.qualified.com"
+     ]
+    },
+    {
+     "domaine": "adsrvr.org",
+     "n": 1,
+     "octets": 0,
+     "categorie": "mesure-pub",
+     "hotes": [
+      "insight.adsrvr.org"
+     ]
+    }
+   ],
+   "propre": {
+    "n": 30,
+    "octets": 805099,
+    "hotes": [
+     "squareup.com",
+     "square-fonts-production-f.squarecdn.com",
+     "xms-production-f.squarecdn.com",
+     "cash-f.squarecdn.com",
+     "api.squareup.com",
+     "martech-production-c.squarecdn.com",
+     "capi.squareup.com",
+     "tealium-f.squarecdn.com"
+    ]
+   },
+   "imagesParFormat": {
+    "image/webp": 5,
+    "image/svg+xml": 2,
+    "image/gif": 17,
+    "image/jpeg": 10,
+    "image/png": 3,
+    "application/javascript": 2,
+    "text/plain": 2
+   }
+  },
+  "lcp": 1296,
+  "cls": 0.002,
+  "clsTotal": 0.002,
+  "corps": {
+   "reduit": 2,
+   "sombre": 2,
+   "feuilles": 1,
+   "scripts": 48,
+   "lus": 52
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "prix": {
+  "url": "https://squareup.com/fr/fr/pricing",
+  "hauteur": 800,
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 429,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neu",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(64, 64, 64)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 429,
+  "erreur": null,
+  "duree": 3970,
+  "requetes": 3,
+  "octets": 11386,
+  "largeurDefile": false,
+  "hauteur": 844,
+  "perf": {
+   "ttfb": 171,
+   "dcl": 446,
+   "load": 447,
+   "fcp": 440
+  },
+  "lcpEl": {
+   "tag": "P",
+   "url": "",
+   "size": 19968,
+   "cls": ""
+  },
+  "lcp": 440,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

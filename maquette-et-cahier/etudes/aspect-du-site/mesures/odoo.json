@@ -1,0 +1,173 @@
+{
+ "id": "odoo",
+ "nom": "Odoo",
+ "groupe": "gestion",
+ "url": "https://www.odoo.com/fr_FR",
+ "lu": "2026-12-14T23:38:11.768Z",
+ "A": {
+  "statut": 403,
+  "erreur": null,
+  "urlFinale": "https://www.odoo.com/fr_FR",
+  "duree": 6210,
+  "sonde": {
+   "titre": "",
+   "lang": "",
+   "hauteur": 800,
+   "largeurDefile": false,
+   "sections": 0,
+   "h1": {
+    "police": "\"Times New Roman\"",
+    "taille": "32px",
+    "graisse": "700",
+    "interlettre": "normal",
+    "couleur": "rgb(0, 0, 0)",
+    "longueur": 13
+   },
+   "corps": {
+    "police": "\"Times New Roman\"",
+    "taille": "16px",
+    "fond": "rgba(0, 0, 0, 0)",
+    "couleur": "rgb(0, 0, 0)",
+    "fondHtml": "rgba(0, 0, 0, 0)"
+   },
+   "bouton": null,
+   "familles": [],
+   "videos": 0,
+   "videosAuto": 0,
+   "videosEnLecture": 0,
+   "canvas": 0,
+   "iframes": 0,
+   "images": 0,
+   "imagesLazy": 0,
+   "picture": 0,
+   "srcset": 0,
+   "animations": 0,
+   "premierEcran": {
+    "img": 0,
+    "video": 0,
+    "canvas": 0,
+    "svgGrand": 0,
+    "iframe": 0,
+    "lottie": 0
+   },
+   "bandeau": null,
+   "prix": [],
+   "cadres": {
+    "next": false,
+    "nuxt": false,
+    "gatsby": false,
+    "astro": false,
+    "webflow": false,
+    "framer": false,
+    "wordpress": false,
+    "hubspotCms": false,
+    "react": false,
+    "vue": false,
+    "jquery": false,
+    "gsap": false,
+    "lenis": false,
+    "lottie": false,
+    "three": false,
+    "rive": false,
+    "aos": false,
+    "swiper": false,
+    "slick": false,
+    "splide": false,
+    "framerMotion": false
+   },
+   "inlineJs": 0,
+   "nInline": 0,
+   "inlineCss": 0,
+   "metaColorScheme": "",
+   "perf": {
+    "ttfb": 684,
+    "dcl": 693,
+    "load": 693,
+    "fcp": 704
+   },
+   "mesure": {
+    "lcp": 704,
+    "lcpEl": {
+     "tag": "H1",
+     "url": "",
+     "size": 7236,
+     "cls": ""
+    },
+    "shifts": []
+   },
+   "texteLong": 56,
+   "refus": true
+  },
+  "reseau": {
+   "requetes": 1,
+   "octets": 189,
+   "parType": {
+    "Document": {
+     "n": 1,
+     "octets": 189
+    }
+   },
+   "tiers": [],
+   "propre": {
+    "n": 1,
+    "octets": 189,
+    "hotes": [
+     "www.odoo.com"
+    ]
+   },
+   "imagesParFormat": {}
+  },
+  "lcp": 704,
+  "cls": 0,
+  "clsTotal": 0,
+  "corps": {
+   "reduit": 0,
+   "sombre": 0,
+   "feuilles": 0,
+   "scripts": 0,
+   "lus": 1
+  },
+  "capEcran": true,
+  "capPage": true
+ },
+ "B": {
+  "statut": 403,
+  "erreur": null,
+  "animations": 0,
+  "videosEnLecture": 0,
+  "fond": {
+   "police": "\"Times New Roman\"",
+   "taille": "16px",
+   "fond": "rgba(0, 0, 0, 0)",
+   "couleur": "rgb(0, 0, 0)",
+   "fondHtml": "rgba(0, 0, 0, 0)"
+  },
+  "capEcran": true
+ },
+ "C": {
+  "statut": 403,
+  "erreur": null,
+  "duree": 4138,
+  "requetes": 1,
+  "octets": 189,
+  "largeurDefile": false,
+  "hauteur": 2120,
+  "perf": {
+   "ttfb": 570,
+   "dcl": 626,
+   "load": 626,
+   "fcp": 628
+  },
+  "lcpEl": {
+   "tag": "H1",
+   "url": "",
+   "size": 7236,
+   "cls": ""
+  },
+  "lcp": 628,
+  "cls": 0,
+  "clsTotal": 0,
+  "capEcran": true,
+  "capPage": true
+ }
+}

@@ -1,0 +1,13 @@
+pages qui changent : 62 ; montrent 49 € : 50 ; changent sans montrer 49 € : 12
+   images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html ['abonnement', 'prix par établissement']
+   images-module-1d/images-module-25-E25.3-societe-revoquee.html ['prix TTC de 49 €', 'factures de PILIQI']
+   images-module-24/E24.6-a-faire-changement-de-prix.html ['abonnement', 'prix par établissement']
+   images-module-24/E24.9-conditions-changent-prix.html ['abonnement', 'prix par établissement']
+   images-module-24/EM24.2-email-paiement-refuse.html ['exemple chiffré', 'abonnement']
+   images-module-24/EM24.3-email-facture-en-retard.html ['exemple chiffré', 'abonnement']
+   images-module-24/EM24.4-email-rappel-facture-carte.html ['exemple chiffré', 'abonnement']
+   images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html ['prix TTC de 49 €', 'abonnement']
+   images-module-24/N24.8-changement-de-prix.html ['abonnement', 'prix par établissement']
+   images-module-25/E25.3-societe-revoquee.html ['prix TTC de 49 €', 'factures de PILIQI']
+   images-module-25/N25.16-facture-de-piliqi.html ['exemple chiffré', 'abonnement', 'factures de PILIQI']
+   images-module-25/N25.16-vue-du-mois.html ['exemple chiffré', 'abonnement', 'factures de PILIQI']

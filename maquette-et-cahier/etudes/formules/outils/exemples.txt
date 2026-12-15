@@ -1,0 +1,37 @@
+Prix TTC d'un mois entier, TVA de la ligne arrondie une fois :
+  Légère : 15,00 € HT ; 20 % : 18,00 € ; 8,5 % : 16,28 € ; sans TVA : 15,00 € ; limite 50
+  Étendue : 29,00 € HT ; 20 % : 34,80 € ; 8,5 % : 31,47 € ; sans TVA : 29,00 € ; limite 300
+  Complète : 49,00 € HT ; 20 % : 58,80 € ; 8,5 % : 53,17 € ; sans TVA : 49,00 € ; limite None
+
+Un établissement compté 31 jours sur 31 :
+  Légère, 40 factures : ligne 15,00 € + supplément 0,00 € (0 au-delà) = 15,00 €
+  Légère, 50 factures : ligne 15,00 € + supplément 0,00 € (0 au-delà) = 15,00 €
+  Légère, 51 factures : ligne 15,00 € + supplément 0,20 € (1 au-delà) = 15,20 €
+  Légère, 80 factures : ligne 15,00 € + supplément 6,00 € (30 au-delà) = 21,00 €
+  Légère, 100 factures : ligne 15,00 € + supplément 10,00 € (50 au-delà) = 25,00 €
+  Légère, 120 factures : ligne 15,00 € + supplément 14,00 € (70 au-delà) = 29,00 €
+  Légère, 150 factures : ligne 15,00 € + supplément 14,00 € (100 au-delà) = 29,00 €
+  Légère, 300 factures : ligne 15,00 € + supplément 14,00 € (250 au-delà) = 29,00 €
+  Légère, 301 factures : ligne 15,00 € + supplément 14,20 € (251 au-delà) = 29,20 €
+  Légère, 400 factures : ligne 15,00 € + supplément 34,00 € (350 au-delà) = 49,00 €
+  Légère, 500 factures : ligne 15,00 € + supplément 34,00 € (450 au-delà) = 49,00 €
+  Légère, 1000 factures : ligne 15,00 € + supplément 34,00 € (950 au-delà) = 49,00 €
+  Étendue, 40 factures : ligne 29,00 € + supplément 0,00 € (0 au-delà) = 29,00 €
+  Étendue, 300 factures : ligne 29,00 € + supplément 0,00 € (0 au-delà) = 29,00 €
+  Étendue, 301 factures : ligne 29,00 € + supplément 0,20 € (1 au-delà) = 29,20 €
+  Étendue, 400 factures : ligne 29,00 € + supplément 20,00 € (100 au-delà) = 49,00 €
+  Étendue, 500 factures : ligne 29,00 € + supplément 20,00 € (200 au-delà) = 49,00 €
+  Étendue, 1000 factures : ligne 29,00 € + supplément 20,00 € (700 au-delà) = 49,00 €
+
+Vérification au centime : 118118 cas (mois de 28 à 31 jours, chaque nombre de jours comptés, de 0 à 1 000 factures) ; aucune formule ne coûte jamais plus qu'une formule plus haute.
+
+Un établissement compté 4 jours sur 31 en Légère, 60 factures (le cas qui demande le plafond en centimes arrondis) :
+  ligne 1,94 € + supplément 1,80 € = 3,74 € ; Étendue, mêmes jours : 3,74 €
+
+Un établissement compté 12 jours sur 30 (ouvert le 19) en Légère, 90 factures :
+  ligne 6,00 € (15,00 × 12 ÷ 30) + supplément 5,60 € (40 × 0,20 € = 8,00 €, plafonné à l'Étendue sur 12 jours, 11,60 €) = 11,60 €
+
+Changement de formule le 20 d'un mois de 31 jours (Légère du 1er au 19, Étendue du 20 au 31) :
+  ligne : (15,00 × 19 + 29,00 × 12) ÷ 31 = 633,00 € ÷ 31, arrondi une fois : 20,42 €
+  passage à une formule plus petite le 20 (Étendue jusqu'au 20 inclus, Légère dès le 21) :
+  ligne : (29,00 × 20 + 15,00 × 11) ÷ 31 = 745,00 € ÷ 31, arrondi une fois : 24,03 €

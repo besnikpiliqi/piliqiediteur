@@ -1,0 +1,613 @@
+[
+ {
+  "page": "images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html",
+  "montre_49": true,
+  "marqueurs": [
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html",
+  "montre_49": false,
+  "marqueurs": [
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "prix TTC de 49 €",
+   "abonnement",
+   "factures de PILIQI",
+   "espace du cabinet",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "abonnement",
+   "factures de PILIQI",
+   "espace du cabinet",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-1d/images-module-25-E25.3-societe-revoquee.html",
+  "montre_49": false,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+  "montre_49": true,
+  "marqueurs": [
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.6-a-faire-changement-de-prix.html",
+  "montre_49": false,
+  "marqueurs": [
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.9-conditions-changent-prix.html",
+  "montre_49": false,
+  "marqueurs": [
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/E24.9-conditions-generales-abonnement.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/EM24.11-email-le-prix-change.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/EM24.2-email-paiement-refuse.html",
+  "montre_49": false,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/EM24.3-email-facture-en-retard.html",
+  "montre_49": false,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/EM24.4-email-rappel-facture-carte.html",
+  "montre_49": false,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+  "montre_49": false,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "abonnement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-actif.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "prix TTC de 49 €",
+   "abonnement",
+   "factures de PILIQI",
+   "espace du cabinet",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-cabinet.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "abonnement",
+   "factures de PILIQI",
+   "espace du cabinet",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-en-retard.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-resiliee.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-fenetre-carte.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-regler-maintenant-choix.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.3-regler-maintenant-virement.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.4-resilier-date-future.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.4-resilier-fenetre.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.4-resilier-refus-code.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.4-resilier-refus-nom.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.5-reactiver-fenetre.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.6-avoir-de-piliqi.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-24/N24.8-changement-de-prix.html",
+  "montre_49": false,
+  "marqueurs": [
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "images-module-25/E25.3-societe-revoquee.html",
+  "montre_49": false,
+  "marqueurs": [
+   "prix TTC de 49 €",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-25/N25.16-avoir-de-piliqi.html",
+  "montre_49": true,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-25/N25.16-facture-de-piliqi.html",
+  "montre_49": false,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "images-module-25/N25.16-vue-du-mois.html",
+  "montre_49": false,
+  "marqueurs": [
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI"
+  ]
+ },
+ {
+  "page": "site-public/SP1-accueil.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "abonnement",
+   "prix par établissement"
+  ]
+ },
+ {
+  "page": "site-public/SP8-abonnements.html",
+  "montre_49": true,
+  "marqueurs": [
+   "prix unique",
+   "prix TTC de 49 €",
+   "exemple chiffré",
+   "abonnement",
+   "factures de PILIQI",
+   "prix par établissement"
+  ]
+ }
+]

@@ -1,0 +1,98 @@
+### QA1 · Les formules, leurs prix et leurs limites
+
+L'éditeur a décidé le 14/12/2026 qu'il y aurait plusieurs formules, de la base à la complète, qui a toutes les fonctions de PILIQI. Son exemple pour la base : 15 € par mois et 50 factures (abonnements.md l. 25). Les prix et les limites attendent son accord écrit (Q24.1).
+
+L'étude a lu 39 fiches de logiciels vendus en France (etude-formules.md, § 1). La seule limite qui ne bloque rien de ce que PILIQI protège est le nombre de factures émises par mois (§ 4). Les comptes, les caisses, les produits, le stockage, les clients et les devis ne se limitent pas : abonnements.md l. 67 et societe-et-etablissements.md l. 117 l'interdisent. Les formules diffèrent donc par leur limite de factures, plus quatre fonctions de confort : chiffres clés et graphiques (P11-02), page « Trésorerie » (P10-10), API (P22-01) et paiement en ligne (P23-01). Les 181 autres fonctions sont dans chaque formule. Les onze fonctions proposées par l'étude des logiciels (QL1 à QL10 et QL16) sont rangées en QA10.
+
+Les noms ne reprennent aucun nom de formule lu : le script compare sans accents ni majuscules.
+
+- **a (décision de Claude, option recommandée)** : trois formules, prix HT par établissement compté et par mois. Légère : 15 €, 50 factures. Étendue : 29 €, 300 factures, plus les chiffres clés, les graphiques et la « Trésorerie ». Complète : 49 €, sans limite, avec toutes les fonctions, dont l'API et le paiement en ligne si l'éditeur les accepte. Au-delà de la limite : 0,20 € HT par facture, plafonné (QA3). Aucune formule n'est mise en avant. La Complète garde les 49 € des images déjà dessinées.
+- **b** : deux formules seulement. Légère : 15 €, 50 factures. Complète : 49 €, sans limite. Les chiffres clés, les graphiques et la « Trésorerie » vont dans la Complète.
+- **c** : les trois formules de a, mais sans aucune fonction réservée : elles ne diffèrent que par leur limite de factures. La Complète n'est alors qu'une Légère sans limite, et le plafond de QA3 rend le choix sans enjeu pour qui ne regarde que le prix.
+
+### QA2 · Ce que comptent les « 50 factures »
+
+La limite compte des factures. Il reste à dire lesquelles, et sur quelle durée. Un compte qui ferait payer une correction ou un document exigé par la loi pousserait la société à ne pas le faire. Exemples : la facture d'acompte (CGI, art. 289, I, 1, c) ; l'avoir qui vaut facture (art. 289, I, 5) ; la facture qui remplace une facture annulée par un avoir (facture rectificative). À l'inverse, un compte qui laisserait une vente échapper à la limite inviterait à la contourner : par exemple, vendre en ticket puis transformer chaque ticket en facture.
+
+- **a (décision de Claude, option recommandée)** : chaque facture de vente de la série « FAC » compte une fois, le jour de son émission, au calendrier de son établissement, par établissement et par mois civil. Les factures aux particuliers et les factures de situation comptent. Ne comptent jamais : les tickets ; les avoirs ; les devis et les reçus ; les factures d'acompte ; la facture qui remplace une facture de la série « FAC » annulée par un avoir (facture rectificative). La facture faite d'un ticket payé compte une fois, puisque le ticket ne comptait pas : le ticket, facture simplifiée, n'est pas de la série « FAC », et son avoir d'annulation ne compte pas. Le compte ne baisse jamais.
+- **b** : toutes les factures de la série « FAC » comptent, sans exception, puisque c'est le plus simple à lire.
+- **c** : comme a, mais par société : 50 factures par établissement compté, mises en commun dans toute la société.
+
+### QA3 · Ce qui se passe au-delà de la limite
+
+Rien ne se bloque. Une facture due à un professionnel ne se refuse pas et ne se repousse pas au mois suivant : CGI, art. 289, I, 1, a et I, 3 ; art. 1737, I, 3, amende de 50 % du montant, 5 % si la transaction est comptabilisée. Une vente à la caisse ne se bloque pas non plus. Il reste à dire ce que paie la société.
+
+Deux règles pèsent sur le choix. « L'abonnement suit la formule en vigueur chaque jour » (abonnements.md l. 24) : un seul établissement ne peut pas changer de formule seul. Une ligne de prix en plus « ne naît qu'avec la formule acceptée » (l. 24) : elle doit être écrite dans la formule datée. Un supplément sans plafond ressemblerait à une pénalité (C. com., L. 442-1, I, 2° ; C. civ., art. 1171). Le seul tarif lu au-delà d'un quota, Facilia, demande 1 € HT par facture, sans plafond.
+
+- **a (décision de Claude, option recommandée)** : 0,20 € HT par facture au-delà de la limite de la formule du jour de son émission, sur la facture de PILIQI, sous la ligne de son établissement. Le mois de cet établissement ne coûte jamais plus que ses mêmes jours et ses mêmes factures dans une seule formule plus haute que la plus basse du mois. Par exemple, en Légère : 80 factures, 21,00 € ; de 120 à 300 factures, 29,00 €, le prix de l'Étendue ; puis 0,20 € de plus par facture, jusqu'à 49,00 €, le prix de la Complète, dès 400 factures.
+- **b** : la limite n'est qu'un avertissement. Rien ne s'ajoute, et le propriétaire reçoit seulement une invitation à monter.
+- **c** : à la première facture au-delà, toute la société passe à la formule du dessus jusqu'à la fin du mois. La règle du jour reste vraie, mais les autres établissements paient l'activité d'un seul.
+- **d** : à la première facture au-delà, la seule ligne de cet établissement passe à la formule du dessus jusqu'à la fin du mois. Il faut alors changer l. 24 : chaque jour, chaque établissement suit une formule.
+
+### QA4 · Qui est prévenu avant la limite, et comment
+
+Aucun écran d'un établissement ne montre l'abonnement (abonnements.md l. 34). L'« À faire » de l'espace de la société parle au propriétaire et à l'administrateur qui a accès à tous les établissements (l. 36). Un e-mail de l'abonnement ne nomme un établissement qu'à qui voit toute la société (l. 68).
+
+- **a (décision de Claude, option recommandée)** : le propriétaire et l'administrateur de tous les établissements sont prévenus à 80 % de la limite, à la limite, puis à la première facture au-delà. Ils le lisent dans l'« À faire », sur un bandeau de la page « Abonnement » et dans un e-mail par seuil, par établissement et par mois. Le vendeur, le responsable et le comptable ne voient rien. Aucune facture n'attend une confirmation.
+- **b** : comme a, mais le responsable de l'établissement est aussi prévenu, dans l'« À faire » de son établissement, sans montant. Il faut changer l. 34.
+- **c** : seulement à la première facture au-delà, sans prévenir avant.
+
+### QA5 · L'unité payée
+
+La règle compte par établissement (abonnements.md l. 24 et l. 40), comme les logiciels de caisse lus : Square, Lightspeed, Tactill, Innovorder, Cashpad. Les logiciels de facturation comptent par utilisateur ou par société. Les logiciels de comptabilité comptent par société, selon sa taille ou sa forme.
+
+- **a (décision de Claude, option recommandée)** : garder le prix par établissement compté. Un prix par utilisateur ferait payer chaque vendeur, et sa limite bloquerait la gestion de l'équipe (l. 67).
+- **b** : un prix par société, qui comprend un établissement, puis 10 € HT par établissement compté en plus, quelle que soit la formule. Il faut changer l. 24 (« par établissement compté »), l. 28 (« Espace du cabinet ») et l. 40 (« une ligne par établissement compté »).
+
+### QA6 · Le cabinet
+
+Un cabinet est une société. Il paie ses établissements, et chaque client paie le sien (abonnements.md l. 29). Sans établissement ouvert mais avec un lien actif, il paie une ligne « Espace du cabinet » au prix d'un établissement de sa formule (l. 28). Les logiciels des cabinets lus font payer par dossier : Pennylane 8 € HT, Tiime Expert 6,99 € (prix de 2024), Dext selon le nombre de dossiers. Les dossiers non liés ne paient rien chez PILIQI, mais l'éditeur les garde dix ans.
+
+- **a (décision de Claude, option recommandée)** : aucune formule à part. Le cabinet choisit la Légère, l'Étendue ou la Complète. Toutes ses fonctions sont dans chaque formule : espace, dossiers liés et non liés, production, échanges, paie, livrables, honoraires. Sa limite porte sur les factures d'honoraires de ses établissements. L'« Espace du cabinet » coûte 15, 29 ou 49 € selon sa formule. Il n'y a aucun prix par dossier. La formule d'un client ne change jamais ce que lisent ou font son cabinet lié et son expert-comptable déclaré.
+- **b** : comme a, plus 2 € HT par dossier non lié et par mois au-delà de dix, sur la facture du cabinet. C'est une ligne de prix de sa formule (l. 24).
+- **c** : une formule « Cabinet » à 49 €, réservée aux cabinets, sans limite de factures, et l'« Espace du cabinet » au même prix.
+
+### QA7 · Le passage d'une formule à l'autre dans le mois
+
+La règle demande quatre choses. Une nouvelle formule datée pour tout nouveau prix (l. 24). Une seule formule par jour (l. 24). Une facture faite une fois, ligne par ligne, chaque ligne arrondie une fois (l. 40). Aucune hausse dans les douze mois qui suivent la validation (l. 75).
+
+- **a (décision de Claude, option recommandée)** : le propriétaire seul change de formule, avec la double authentification, jamais depuis un poste reconnu (l. 58). Pour monter, le changement prend effet aujourd'hui et ce jour compte déjà à la nouvelle formule. Pour descendre, il prend effet à la fin du jour choisi et s'annule jusque-là. Le jour du changement compte donc toujours à la plus haute des deux. La ligne additionne les jours de chaque formule et s'arrondit une fois : Légère du 1er au 19, Étendue du 20 au 31, 20,42 € HT. Le compte du mois continue après le changement. Pendant ses douze premiers mois, la société garde, pour chaque formule, le prix, la limite et le supplément en vigueur à sa validation. Une nouvelle limite ou un nouveau supplément s'annonce trois mois avant, comme un nouveau prix (l. 75). En descendant, rien ne s'efface : les graphiques se cachent, les jetons de l'API se suspendent, un lien de paiement déjà envoyé reste payable.
+- **b** : un changement prend effet le 1er du mois suivant, dans les deux sens. Plus simple, mais la société qui monte attend ses fonctions jusqu'à trois semaines.
+- **c** : monter, oui, à tout moment ; descendre, une fois par trimestre au plus.
+
+### QA8 · La remise à l'année
+
+Plusieurs logiciels lus offrent deux mois sur un paiement à l'année (Sellsy, Evoliz, Hiboutik), ou de 20 à 25 % (Abby, SumUp, Indy). Tiime et Qonto n'en font aucune. PILIQI facture chaque mois les jours comptés (l. 39 et l. 40), et la société résilie à tout moment sans frais (l. 71).
+
+- **a (décision de Claude, option recommandée)** : aucune remise à l'année. Un paiement d'avance demanderait de rembourser les jours non comptés : établissement fermé, formule plus petite, résiliation.
+- **b** : deux mois offerts pour douze mois payés d'avance, les jours non comptés rendus par un avoir de PILIQI. Il faut changer l. 39 (une facture par mois civil) et l. 71.
+
+### QA9 · Le compte des factures et sa lecture hors de l'établissement
+
+La tâche de facturation ne lit que les périodes d'activité, « jamais un document » (abonnements.md l. 84). Graphiques et chiffres clés lisent des tables de totaux (rappel « Vitesse »). Le compte des factures doit donc s'écrire ailleurs que dans les documents.
+
+- **a (décision de Claude, option recommandée)** : une table de totaux de l'établissement, BelongsToEtablissement : le compte des factures par jour, avec une clé composée (etablissement_id, …). Il s'écrit dans la transaction qui émet la facture, sous le verrou de la série, et ne change jamais. La tâche de facturation le lit, une société à la fois, avec les périodes d'activité. On ajoute cette lecture à l. 84, et la table à app:verifier-isolation.
+- **b** : la tâche compte les factures du mois dans les documents de chaque établissement. Il faut changer l. 84, et l'écran lirait plus que ce qu'il montre.
+
+### QA10 · Les fonctions réservées
+
+Vingt fonctions pourraient se réserver sans changer de règle. Claude en réserve quatre et laisse les seize autres partout : elles aident l'arrivée d'une société, la loi (affichage des prix) ou le lien avec le comptable. Cinq autres ne se réservent qu'en changeant une règle : le devis par lien, les relances, l'import de la banque, la comptabilité générale, la clôture de l'exercice (etude-formules.md, § 10).
+
+- **a (décision de Claude, option recommandée)** : ne réserver que les chiffres clés et les graphiques (P11-02), la « Trésorerie » (P10-10), l'API (P22-01) et le paiement en ligne (P23-01). Les cinq fonctions protégées par une règle restent dans chaque formule. Des onze fonctions proposées par l'étude des logiciels, chacune si l'éditeur retient son option a : les semaines à venir de la « Trésorerie » (QL3), les quantités proposées depuis le stock bas (QL4, le bon de commande restant partout) et la remise de fidélité (QL8) vont à l'Étendue et à la Complète ; les factures récurrentes (QL1), les variantes (QL2), le logo (QL5), les indemnités kilométriques (QL6), le bon de livraison (QL7), « Écrire à l'éditeur » (QL10) et « Lien ouvert le … » (QL16) vont dans chaque formule ; l'aide publique (QL9) est pour tous, même sans compte. En descendant, rien ne se perd : une commande faite se reprend, une remise faite reste sur son document.
+- **b** : réserver aussi à l'Étendue l'import des relevés de banque et le rapprochement (P10-09). Il faut changer comptabilite.md l. 12 (« rapprochement bancaire ») et l. 90.
+- **c** : ne rien réserver (QA1 c).
+- **d** : comme a, et réserver aussi les variantes d'un produit (QL2) à l'Étendue et à la Complète, comme Sellsy. Après une descente, chaque déclinaison resterait un produit qui se vend et se reçoit, mais sans grille ni regroupement.
+
+### QA11 · Ce qui reste ouvert, et la page publique
+
+Les prix et les limites restent soumis à l'accord écrit de l'éditeur (Q24.1). Sans réponse, les images suivent les options a, et le code de l'abonnement attend. La page publique interdit « dès », « à partir de », les prix barrés, les comptes à rebours et l'essai gratuit (annotation de SP8). Avec trois prix, « dès 15 € » serait la tentation.
+
+- **a (décision de Claude, option recommandée)** : les images passent aux options a, la société des exemples en Complète. Les idées 114 a et 117 a sont remplacées par les idées 400 à 409. Sur le site, les trois prix s'écrivent toujours ensemble (« 15 €, 29 € ou 49 € HT »), jamais « dès », sans badge « populaire ». Q24.1 reste ouverte jusqu'à l'accord écrit.
+- **b** : attendre l'accord écrit avant de toucher une seule image.
+
+### QA12 · La suspension pour impayé et les factures dues
+
+Une société suspendue est en lecture seule et ne vend plus rien (décision de l'éditeur du 10/12/2026, societe-et-etablissements.md l. 18). Or la facture d'une livraison ou d'une prestation faite pour un professionnel est due dès sa réalisation (CGI, art. 289, I, 3). Une limite de formule ne bloque jamais rien (l. 67) : seule la suspension pour impayé, au trentième jour, arrête les factures.
+
+- **a (décision de Claude, option recommandée)** : la décision de l'éditeur reste telle quelle. La mise en demeure, au quinzième jour, et le bandeau de la lecture seule disent : « Pendant la suspension, PILIQI n'émet plus vos factures. Une facture due pour une vente faite avant se fait hors de PILIQI. Réglez le reste dû : tout reprend le jour même. » La réception des factures, la clôture de caisse et l'e-reporting continuent (l. 67).
+- **b** : pendant une suspension pour impayé, le propriétaire peut encore émettre la facture d'une vente enregistrée avant la date de la suspension (bon de livraison, devis accepté, situation de chantier), jamais une nouvelle vente. Il faut changer une décision de l'éditeur (societe-et-etablissements.md l. 18).

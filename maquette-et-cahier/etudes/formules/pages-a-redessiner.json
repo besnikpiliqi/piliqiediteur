@@ -1,0 +1,478 @@
+{
+ "etude": "Étude des formules d'abonnement, Claude, 14/12/2026",
+ "methode": "outils/relever_49.py lit le texte visible de chaque page HTML de en-cours/ (hors depart-* et index), garde « 49 € » quand un mot de l'abonnement est à moins de 160 caractères avant ou 80 après ; outils/relever_pages.py ajoute les pages qui montrent le prix unique, son TTC (58,80 €, 53,17 €), un exemple chiffré, un prix par établissement ou le prix de l'abonnement, en écartant les relevés de banque. Un relevé large de « 49 € » trouve 184 fichiers, parce qu'il prend aussi 126,49 € ou 1 249,00 € : ce chiffre ne compte pas.",
+ "comptes": {
+  "pages_existantes_touchees": 62,
+  "qui_montrent_49_euros": 50,
+  "dont_le_prix_dans_la_page": 48,
+  "dont_le_prix_dans_l_annotation_seule": 2,
+  "a_redessiner": 56,
+  "a_relire_seulement": 6,
+  "nouvelles_pages": 14,
+  "ecrans_existants": 22
+ },
+ "hypothese": "La société des exemples déjà dessinés passe en Complète (49 € HT) : ses montants, factures et TTC restent justes ; seuls le nom de la formule et l'en-tête du prix unique changent.",
+ "fonctions_proposees": "Hors de ces comptes : les écrans des fonctions proposées par l'étude des logiciels (QL1 à QL10 et QL16) se dessinent avec elles, si l'éditeur les retient. Trois ont un état de plus, en Légère, où leur part réservée ne paraît pas : l'onglet « Semaines à venir » de la « Trésorerie » (QL3), le bouton « Proposer depuis le stock bas » des commandes (QL4), la remise de fidélité proposée à la caisse et à la facture (QL8).",
+ "ecrans": [
+  {
+   "ecran": "E24.1",
+   "action": "redessiner",
+   "ce_qui_change": "« Votre abonnement commence » nomme la formule choisie, sa limite, le supplément et son plafond, le prix HT et TTC par établissement ; le propriétaire voit « Changer de formule » jusqu'à la validation ; l'administrateur lit sans bouton.",
+   "pages": [
+    {
+     "page": "images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "E24.3",
+   "action": "redessiner",
+   "ce_qui_change": "L'annotation seule : le prix de 49 € devient celui de la formule Complète, nommée ; la réactivation propose la dernière formule.",
+   "pages": [
+    {
+     "page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "E24.5",
+   "action": "redessiner",
+   "ce_qui_change": "« Dès son ouverture, cet établissement est compté » dit le prix de la formule de la société et sa limite de factures.",
+   "pages": [
+    {
+     "page": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "E24.6",
+   "action": "redessiner",
+   "ce_qui_change": "L'« À faire » du changement de prix nomme la formule dont le prix change.",
+   "pages": [
+    {
+     "page": "images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html",
+     "montre_49": false
+    },
+    {
+     "page": "images-module-24/E24.6-a-faire-changement-de-prix.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "E24.8",
+   "action": "redessiner",
+   "ce_qui_change": "« Premières étapes » : « Rien n'est facturé avant la validation » ; une étape « Choisir votre formule » (Légère choisie si rien n'est choisi).",
+   "pages": [
+    {
+     "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "E24.9",
+   "action": "redessiner",
+   "ce_qui_change": "Les conditions générales, partie « Abonnement » : les trois formules, leurs limites, le supplément et son plafond, le passage d'une formule à l'autre, la garantie de prix des douze premiers mois pour chaque formule.",
+   "pages": [
+    {
+     "page": "images-module-24/E24.9-conditions-changent-prix.html",
+     "montre_49": false
+    },
+    {
+     "page": "images-module-24/E24.9-conditions-generales-abonnement.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "E25.3",
+   "action": "relire",
+   "ce_qui_change": "« 58,80 € TTC restent dus » reste juste en Complète ; rien d'autre ne change.",
+   "pages": [
+    {
+     "page": "images-module-1d/images-module-25-E25.3-societe-revoquee.html",
+     "montre_49": false
+    },
+    {
+     "page": "images-module-25/E25.3-societe-revoquee.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "EM24.11",
+   "action": "redessiner",
+   "ce_qui_change": "« Le prix de votre abonnement change » nomme la formule et dit les prix des autres formules.",
+   "pages": [
+    {
+     "page": "images-module-24/EM24.11-email-le-prix-change.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "EM24.2",
+   "action": "relire",
+   "ce_qui_change": "Les montants restent justes si la société de l'exemple est en Complète (49 €) ; rien d'autre ne change.",
+   "pages": [
+    {
+     "page": "images-module-24/EM24.2-email-paiement-refuse.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "EM24.3",
+   "action": "relire",
+   "ce_qui_change": "Même raison.",
+   "pages": [
+    {
+     "page": "images-module-24/EM24.3-email-facture-en-retard.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "EM24.4",
+   "action": "relire",
+   "ce_qui_change": "Même raison.",
+   "pages": [
+    {
+     "page": "images-module-24/EM24.4-email-rappel-facture-carte.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "EM24.6",
+   "action": "relire",
+   "ce_qui_change": "Même raison.",
+   "pages": [
+    {
+     "page": "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "N24.1",
+   "action": "redessiner",
+   "ce_qui_change": "L'en-tête « Un seul prix, sans limite : caisses, comptes, documents, plateforme agréée et export au départ » devient la carte de la formule : nom, prix HT et TTC, limite, supplément ; sous elle, le compte du mois de chaque établissement (« 32 factures sur 50 ») ; « Changer de formule » pour le propriétaire seul ; « Comptes et caisses sans limite » reste. Pour le cabinet, la ligne « Espace du cabinet » dit le prix de sa formule.",
+   "pages": [
+    {
+     "page": "images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-actif.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-cabinet.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-en-retard.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-resiliee.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.2",
+   "action": "redessiner",
+   "ce_qui_change": "Chaque ligne de la facture nomme la formule ; la liste montre un supplément quand il y en a un.",
+   "pages": [
+    {
+     "page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.3",
+   "action": "redessiner",
+   "ce_qui_change": "La page « Abonnement » derrière la fenêtre prend la carte de la formule.",
+   "pages": [
+    {
+     "page": "images-module-24/N24.3-fenetre-carte.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.3-regler-maintenant-choix.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.3-regler-maintenant-virement.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.4",
+   "action": "redessiner",
+   "ce_qui_change": "Même chose ; la fenêtre de la résiliation ne change pas.",
+   "pages": [
+    {
+     "page": "images-module-24/N24.4-resilier-date-future.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.4-resilier-fenetre.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.4-resilier-refus-code.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.4-resilier-refus-nom.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.5",
+   "action": "redessiner",
+   "ce_qui_change": "La réactivation propose la dernière formule et laisse en choisir une autre.",
+   "pages": [
+    {
+     "page": "images-module-24/N24.5-reactiver-fenetre.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.6",
+   "action": "redessiner",
+   "ce_qui_change": "La facture et l'avoir de PILIQI : la ligne de chaque établissement nomme sa formule (« Complète, 31 jours sur 31 ») ; la ligne « Factures au-delà de la limite » quand il y en a.",
+   "pages": [
+    {
+     "page": "images-module-24/N24.6-avoir-de-piliqi.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "N24.8",
+   "action": "redessiner",
+   "ce_qui_change": "Le bandeau du changement de prix nomme la formule (« Le prix de la formule Complète passe à … »).",
+   "pages": [
+    {
+     "page": "images-module-24/N24.8-changement-de-prix.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "N25.16",
+   "action": "redessiner",
+   "ce_qui_change": "Côté éditeur : la facture, l'avoir et la vue du mois nomment la formule de chaque ligne et montrent le supplément.",
+   "pages": [
+    {
+     "page": "images-module-25/N25.16-avoir-de-piliqi.html",
+     "montre_49": true
+    },
+    {
+     "page": "images-module-25/N25.16-facture-de-piliqi.html",
+     "montre_49": false
+    },
+    {
+     "page": "images-module-25/N25.16-vue-du-mois.html",
+     "montre_49": false
+    }
+   ]
+  },
+  {
+   "ecran": "SP1",
+   "action": "redessiner",
+   "ce_qui_change": "Le prix unique devient « Trois formules : 15 €, 29 € ou 49 € HT par établissement et par mois », avec le lien vers « Abonnements » ; jamais « dès ».",
+   "pages": [
+    {
+     "page": "site-public/SP1-accueil.html",
+     "montre_49": true
+    }
+   ]
+  },
+  {
+   "ecran": "SP8",
+   "action": "redessiner",
+   "ce_qui_change": "La phrase « 49 € HT par établissement ouvert et par mois, tout compris » devient le tableau des trois formules (Légère 15 €, Étendue 29 €, Complète 49 € HT par établissement compté et par mois), chacune avec son TTC à 20 %, à 8,5 % et sans TVA, sa limite de factures, le supplément de 0,20 € HT et son plafond, et ses fonctions en plus. Le calculateur demande aussi les factures du mois et donne le prix de chaque formule, sans appeler le serveur. « Tout est dans le prix » devient « Dans chaque formule » (caisse sécurisée et clôtures, factures et facture électronique, comptabilité, courrier recommandé, comptes et caisses sans limite, export complet au départ). L'exemple de trois établissements montre les trois formules. Pas de « dès », pas de badge « populaire ».",
+   "pages": [
+    {
+     "page": "site-public/SP8-abonnements.html",
+     "montre_49": true
+    }
+   ]
+  }
+ ],
+ "nouvelles_pages": [
+  {
+   "page": "E24.8-premieres-etapes-choisir-votre-formule",
+   "ce_qu_elle_montre": "Premières étapes, avec l'étape « Choisir votre formule » ouverte : les trois formules, leurs limites, le supplément."
+  },
+  {
+   "page": "N24.10-fenetre-choisir-la-formule-avant-la-validation",
+   "ce_qu_elle_montre": "La fenêtre du choix avant la validation, sans double authentification puisque rien n'est facturé."
+  },
+  {
+   "page": "N24.10-fenetre-changer-de-formule-monter",
+   "ce_qu_elle_montre": "Monter : effet aujourd'hui, ce jour à la nouvelle formule, fonctions ouvertes aussitôt ; double authentification."
+  },
+  {
+   "page": "N24.10-fenetre-changer-de-formule-descendre",
+   "ce_qu_elle_montre": "Descendre : date d'effet (fin du jour choisi), ce que coûtera le mois en cours d'après les factures déjà émises, ce qui se cache ; double authentification."
+  },
+  {
+   "page": "N24.10-refus-poste-reconnu",
+   "ce_qu_elle_montre": "« L'abonnement ne se gère pas depuis un poste reconnu. »"
+  },
+  {
+   "page": "N24.1-abonnement-changement-de-formule-a-venir",
+   "ce_qu_elle_montre": "La descente programmée, annulable jusqu'à sa date."
+  },
+  {
+   "page": "N24.1-abonnement-limite-proche",
+   "ce_qu_elle_montre": "Le bandeau « Boutique du port a émis 40 des 50 factures de la formule Légère ce mois-ci » et le compte de chaque établissement."
+  },
+  {
+   "page": "N24.1-abonnement-au-dela-de-la-limite",
+   "ce_qu_elle_montre": "Le compte au-delà de la limite, le supplément prévu à ce jour et le plafond atteint ou non."
+  },
+  {
+   "page": "E24.6-a-faire-limite-proche-et-depassee",
+   "ce_qu_elle_montre": "Les deux lignes de l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur de tous les établissements."
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-avec-supplement",
+   "ce_qu_elle_montre": "Une ligne d'établissement en Légère, puis « Factures au-delà de la limite : 30 × 0,20 € = 6,00 € HT », et le plafond quand il joue."
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-formules-dans-le-mois",
+   "ce_qu_elle_montre": "Une ligne « Légère du 01 au 19, Étendue du 20 au 31 » arrondie une fois (20,42 € HT)."
+  },
+  {
+   "page": "EM24.13-email-limite-proche",
+   "ce_qu_elle_montre": "L'e-mail du seuil de 80 %, un par établissement et par mois, au propriétaire et à l'administrateur de tous les établissements."
+  },
+  {
+   "page": "EM24.14-email-limite-depassee",
+   "ce_qu_elle_montre": "L'e-mail de la première facture au-delà, avec le supplément et son plafond."
+  },
+  {
+   "page": "EM24.15-email-formule-changee",
+   "ce_qu_elle_montre": "La confirmation du changement de formule, avec sa date d'effet et le prix."
+  }
+ ]
+}

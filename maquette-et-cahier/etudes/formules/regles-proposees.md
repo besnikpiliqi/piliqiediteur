@@ -1,0 +1,31 @@
+# Lignes à ajouter à `abonnements.md` si l'éditeur retient les options a
+
+Étude des formules du 14/12/2026 (`etude-formules.md`, `questions.txt`). Ces lignes ne s'écrivent dans `.claude/rules/abonnements.md` qu'après le oui de l'éditeur. Aucune ligne existante ne change ; chaque bloc dit où il se place. La ligne datée du 15/12/2026 ne s'écrit que pour les fonctions de l'étude des logiciels (QL1 à QL10 et QL16) que l'éditeur retient, sans celles qu'il écarte. Taille : `abonnements.md` compte 22 616 caractères (`wc -m` en UTF-8 ; 23 537 si `wc -m` compte les octets) ; les quatorze lignes ci-dessous en ajoutent 4 842 avec leur retrait (5 015 octets) ; le total, 27 458 (28 552 en octets), reste sous 40 000.
+
+Hors de `abonnements.md`, la même décision demande, au moment du code : la nouvelle table du compte dans `php artisan app:verifier-isolation` (`developpement.md`) ; l'index de cette table dans la liste des lectures de la page « Abonnement » (`developpement.md` l. 117) ; « changer de formule » dans les gestes du propriétaire (`comptes-et-equipe.md`). Ces lignes s'écrivent avec le lot qui crée la table.
+
+## Sous « Formule », après la ligne « Plusieurs formules » (l. 25)
+
+    - Les trois formules, prix HT par établissement compté et par mois : Légère, 15 €, 50 factures ; Étendue, 29 €, 300 factures, avec les chiffres clés, les graphiques et la page « Trésorerie » ; Complète, 49 €, sans limite, avec toutes les fonctions, l'API et le paiement en ligne compris si l'éditeur les accepte ; toute autre fonction est dans chaque formule, et aucune formule n'est mise en avant (décision de Claude, option recommandée, 14/12/2026).
+    - Factures comptées : chaque facture de la série « FAC » d'un établissement compte une fois, le jour de son émission, au calendrier de l'établissement, par mois civil ; ne comptent jamais les tickets, les avoirs, les devis, les reçus, les factures d'acompte ni la facture qui remplace une facture de la série « FAC » annulée par un avoir ; la facture faite d'un ticket payé compte une fois ; le compte ne baisse jamais (décision de Claude, option recommandée, 14/12/2026).
+    - Une limite de formule ne bloque jamais rien, ni une facture, ni une vente à la caisse : chaque facture au-delà de la limite de la formule du jour de son émission ajoute 0,20 € HT au mois de son établissement, sans que ce mois coûte jamais plus que ses jours comptés et ses factures dans une seule formule plus haute que la plus basse du mois ; ce supplément est une ligne de prix de la formule datée (décision de Claude, option recommandée, 14/12/2026).
+    - Le compte s'écrit dans la transaction qui émet la facture, sous le verrou de sa série, dans une table de totaux de l'établissement, par jour ; il ne change jamais (décision de Claude, option recommandée, 14/12/2026).
+    - À 80 % de la limite, à la limite et à la première facture au-delà, l'« À faire » de l'espace de la société, un bandeau de la page « Abonnement » et un e-mail par seuil, par établissement et par mois le disent au propriétaire et à l'administrateur qui a accès à tous les établissements, et à eux seuls ; aucune facture n'attend de confirmation (décision de Claude, option recommandée, 14/12/2026).
+    - Le propriétaire choisit la formule pendant les premières étapes, la Légère sans choix, et en change jusqu'à la validation ; ensuite, il en change seul, comme il résilie (voir « Paiement ») : monter prend effet le jour même, descendre à la fin du jour qu'il choisit, annulable jusque-là ; le jour du changement compte à la plus haute des deux formules, et le compte du mois continue (décision de Claude, option recommandée, 14/12/2026).
+    - Descendre n'efface rien : les chiffres clés, les graphiques et la « Trésorerie » se cachent, les jetons de l'API se suspendent, un lien de paiement déjà envoyé reste payable (décision de Claude, option recommandée, 14/12/2026).
+    - Fonctions nées de l'étude des logiciels : les semaines à venir de la « Trésorerie », les quantités proposées depuis le stock bas et la remise de fidélité sont dans l'Étendue et la Complète ; les factures récurrentes, les variantes, le bon de commande, le logo, les indemnités kilométriques, le bon de livraison, « Lien ouvert le … » et « Écrire à l'éditeur » sont dans chaque formule, l'aide publique pour tous ; en descendant, une commande déjà faite reste lisible et se reprend dans une facture d'achat, et les remises faites restent sur leurs documents (décision de Claude, option recommandée, 15/12/2026).
+    - Pendant les douze mois qui suivent sa validation, la société garde, pour chaque formule, le prix, la limite et le supplément en vigueur à sa validation, même si elle change de formule (décision de Claude, option recommandée, 14/12/2026).
+    - Une nouvelle limite ou un nouveau supplément est une nouvelle formule datée, annoncée comme un changement de prix (voir « Changement de prix ») ; une limite plus basse ou un supplément plus haut est une hausse (décision de Claude, option recommandée, 14/12/2026).
+    - Aucune remise à l'année : PILIQI facture chaque mois les jours comptés (décision de Claude, option recommandée, 14/12/2026).
+
+## Après la ligne « Espace du cabinet » (l. 28)
+
+  - Un cabinet choisit sa formule comme toute société ; chacune a toutes ses fonctions, sans prix par dossier, et sa ligne « Espace du cabinet » n'a pas de supplément ; la formule d'une société ne change jamais ce que lisent ou font son cabinet lié et son expert-comptable déclaré (décision de Claude, option recommandée, 14/12/2026).
+
+## Sous « Factures de PILIQI », après la ligne « Une ligne par établissement compté » (l. 40)
+
+  - La ligne d'un établissement qui a eu deux formules dans le mois additionne leurs jours (prix de chaque formule × ses jours ÷ jours du mois) et s'arrondit une fois ; le supplément s'imprime sous elle, avec le nombre de factures au-delà et le plafond appliqué, à la TVA de son territoire (décision de Claude, option recommandée, 14/12/2026).
+
+## Sous « Lectures permises hors portée », après la ligne de la tâche de facturation (l. 84)
+
+- La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements, par jour, jamais une facture (décision de Claude, option recommandée, 14/12/2026).

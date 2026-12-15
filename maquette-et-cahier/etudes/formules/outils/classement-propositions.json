@@ -1,0 +1,90 @@
+[
+ {
+  "n": "QL1",
+  "fonction": "Factures récurrentes",
+  "classe": "réservable",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL1 : a",
+  "raison": "Chaque facture préparée compte dans la limite : le prix suit déjà l'usage. Réservée, elle laisserait après une descente des brouillons déjà préparés, qui devraient rester émissibles, car une facture due ne se retient pas (CGI, art. 289, I, 3)."
+ },
+ {
+  "n": "QL2",
+  "fonction": "Variantes d'un produit (taille, couleur)",
+  "classe": "réservable",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL2 : a",
+  "raison": "Le catalogue ne dépend pas de la formule : une descente changerait la recherche à la caisse des produits déjà regroupés et la saisie en grille des factures d'achat, dont la réception ne se gêne jamais (`abonnements.md` l. 67). Sellsy la réserve à ses formules supérieures : option d de QA10."
+ },
+ {
+  "n": "QL3",
+  "fonction": "Trésorerie des semaines à venir",
+  "classe": "réservable",
+  "formules": "Étendue et Complète",
+  "condition": "si l'éditeur retient QL3 : a",
+  "raison": "Onglet de la page « Trésorerie » (P10-10), qu'il suit. Après une descente, il se cache avec la page, et sa table de totaux continue."
+ },
+ {
+  "n": "QL4",
+  "fonction": "Commande au fournisseur, proposée depuis le stock bas",
+  "classe": "réservable en partie",
+  "formules": "le bon de commande : toutes ; « Proposer depuis le stock bas » : Étendue et Complète",
+  "condition": "si l'éditeur retient QL4 : a",
+  "raison": "Une commande déjà faite reste lisible et se reprend dans une facture d'achat après une descente (`abonnements.md` l. 67 : réception des factures, consultation de tout document). Seules les quantités proposées, lues dans les totaux de ventes, se réservent ; Square réserve de même ses commandes automatiques à sa formule supérieure."
+ },
+ {
+  "n": "QL5",
+  "fonction": "Logo sur les documents",
+  "classe": "règle",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL5 : a",
+  "raison": "Aucune règle ne fige le PDF d'une facture à son émission ; seul le PDF envoyé se garde (`emails-audit-fichiers.md` l. 23). Un logo réservé changerait donc, après une descente, une facture émise, qui ne change plus jamais (`documents-de-vente.md` l. 16)."
+ },
+ {
+  "n": "QL6",
+  "fonction": "Indemnités kilométriques dans les notes de frais",
+  "classe": "réservable",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL6 : a",
+  "raison": "Le calcul suit le cumul des kilomètres de l'année : une descente en cours d'année le couperait et fausserait les trajets suivants, alors qu'un montant enregistré ne se recalcule pas."
+ },
+ {
+  "n": "QL7",
+  "fonction": "Bon de livraison imprimé pour le client",
+  "classe": "réservable",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL7 : a",
+  "raison": "Une simple impression d'un document existant, sans donnée gardée : la réserver fâcherait sans rien rapporter."
+ },
+ {
+  "n": "QL8",
+  "fonction": "Fidélité par une remise",
+  "classe": "réservable",
+  "formules": "Étendue et Complète",
+  "condition": "si l'éditeur retient QL8 : a",
+  "raison": "Ni `abonnements.md` l. 67 ni `societe-et-etablissements.md` l. 117 ne la protègent. Une descente ne perd rien : aucun point, aucun champ sur la fiche, les remises faites restent sur leurs documents ; la caisse cesse seulement de la proposer. Elle donne aux boutiques qui vendent au ticket une raison de monter ; Lightspeed Restaurant ajoute la fidélité d'une formule à l'autre."
+ },
+ {
+  "n": "QL9",
+  "fonction": "Centre d'aide public",
+  "classe": "pour tous",
+  "formules": "pour tous, même sans compte",
+  "condition": "si l'éditeur retient QL9 : a",
+  "raison": "Pages publiques, sans donnée de société : l'aide est pour tous (demande de Claude, 14/12/2026)."
+ },
+ {
+  "n": "QL10",
+  "fonction": "Joindre l'éditeur",
+  "classe": "pour tous",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL10 : a",
+  "raison": "Joindre l'éditeur est pour tous, comme l'aide (demande de Claude, 14/12/2026) ; l'assistance est à la demande du propriétaire (`administration-de-l-editeur.md` l. 39)."
+ },
+ {
+  "n": "QL16",
+  "fonction": "Savoir quand le client a ouvert son devis",
+  "classe": "règle",
+  "formules": "toutes",
+  "condition": "si l'éditeur retient QL16 : a",
+  "raison": "Une date sur la fiche du devis, née de la première visite de son lien (`devis.md` l. 39) : elle suit le devis par lien (P07-01), qui reste dans chaque formule."
+ }
+]

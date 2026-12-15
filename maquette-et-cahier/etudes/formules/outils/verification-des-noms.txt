@@ -1,0 +1,5 @@
+Légère: noms pris semblables = aucun ; mot présent dans les formules lues = non
+Étendue: noms pris semblables = aucun ; mot présent dans les formules lues = non
+Complète: noms pris semblables = aucun ; mot présent dans les formules lues = non
+Simple: noms pris semblables = aucun ; mot présent dans les formules lues = non
+RESULTAT : aucun nom repris

@@ -1,0 +1,1482 @@
+[
+ {
+  "n": "P01-01",
+  "qui": "Société",
+  "fonction": "Chaque établissement vend, facture, encaisse, achète et suit son stock selon les activités qu'il coche.",
+  "regle": "`societe-et-etablissements.md` l. 32 (« Toute société, quel que soit son métier, fait tout dans ses établissements »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-02",
+  "qui": "Société",
+  "fonction": "Le propriétaire crée ses administrateurs, leur ouvre tous les établissements ou une sélection et coche leurs autorisations.",
+  "regle": "`comptes-et-equipe.md` l. 37 (« il choisit l'accès de chacun à tous les établissements, présents et futurs, ou à une sélection d'établissements, et coche ses autorisations »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-03",
+  "qui": "Société",
+  "fonction": "Le propriétaire et le responsable créent les vendeurs et les observateurs de l'établissement et cochent leurs autorisations.",
+  "regle": "`comptes-et-equipe.md` l. 54 (« seuls le propriétaire et un responsable de l'établissement les créent pour cet établissement »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-04",
+  "qui": "Société",
+  "fonction": "Le propriétaire ne vend que dans les établissements où il coche « Je vends moi-même ici ».",
+  "regle": "`tableau-de-bord.md` l. 13 (« et par le propriétaire seulement dans les établissements où il a coché »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-05",
+  "qui": "Société",
+  "fonction": "Le propriétaire et les administrateurs suivent, depuis l'espace de la société, les totaux et ce qui reste à faire de chaque établissement.",
+  "regle": "`tableau-de-bord.md` l. 41 (« voient ces totaux établissement par établissement »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-06",
+  "qui": "Société",
+  "fonction": "Le journal d'audit, en ajout seul et chaîné, se consulte par le propriétaire seul.",
+  "regle": "`emails-audit-fichiers.md` l. 36 (« consultable par le propriétaire seul »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-07",
+  "qui": "Comptable",
+  "fonction": "Ni le cabinet lié ni l'expert-comptable déclaré n'ouvrent le panneau d'un établissement ; le serveur le refuse.",
+  "regle": "`cabinets.md` l. 17 (« aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement d'un client, et le serveur le refuse »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P01-08",
+  "qui": "Comptable",
+  "fonction": "Chaque geste du comptable chez le client se fait à son nom ; dans un établissement, il se nomme « votre comptable » suivi du nom de la personne.",
+  "regle": "`cabinets.md` l. 89 (« l'auteur se nomme « votre comptable » suivi du nom de la personne »)",
+  "partie": 1,
+  "titre_partie": "Socle : moteur, session, sociétés, établissements, comptes, autorisations"
+ },
+ {
+  "n": "P02-01",
+  "qui": "Société",
+  "fonction": "La société s'inscrit avec son SIREN, son type, l'adresse et le mot de passe de son propriétaire.",
+  "regle": "`inscription-et-verification.md` l. 19 (« Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et le mot de passe de son propriétaire, rien de plus. »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-02",
+  "qui": "Société",
+  "fonction": "Un courrier recommandé part au représentant légal, au siège ; son code valide la société.",
+  "regle": "`inscription-et-verification.md` l. 25 (« lit au registre national des entreprises (INPI) le nom de son représentant légal et l'adresse officielle du siège »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-03",
+  "qui": "Société",
+  "fonction": "Avant la validation, la société prépare tout, sans aucune opération réelle.",
+  "regle": "`inscription-et-verification.md` l. 48 (« Avant la validation, aucune opération commerciale réelle »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-04",
+  "qui": "Société",
+  "fonction": "Chaque compte a un identifiant de 8 chiffres tiré au hasard.",
+  "regle": "`connexion-et-securite.md` l. 15 (« a un identifiant de 8 chiffres tiré au hasard par PILIQI »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-05",
+  "qui": "Société",
+  "fonction": "La double authentification par application, avec dix codes de secours.",
+  "regle": "`connexion-et-securite.md` l. 33 (« avec dix codes de secours à usage unique »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-06",
+  "qui": "Comptable",
+  "fonction": "Le cabinet vérifié invite une entreprise : elle naît validée, sans courrier.",
+  "regle": "`cabinets.md` l. 76 (« qui est validée sans courrier ni QR code »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-07",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré reçoit un lien de 7 jours pour choisir son mot de passe.",
+  "regle": "`cabinets.md` l. 109 (« PILIQI envoie à cette adresse un lien valable 7 jours, où la personne choisit son mot de passe et découvre son identifiant. »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P02-08",
+  "qui": "Comptable",
+  "fonction": "La double authentification est obligatoire pour tout compte d'un cabinet, proposée à l'expert-comptable déclaré.",
+  "regle": "`cabinets.md` l. 15 (« obligatoire pour tout compte d'un cabinet, proposée au compte de l'expert-comptable déclaré »)",
+  "partie": 2,
+  "titre_partie": "Inscription, vérification, connexion et double authentification"
+ },
+ {
+  "n": "P03-01",
+  "qui": "Société",
+  "fonction": "La société choisit son régime de TVA, exigé avant toute opération réelle d'un établissement d'un territoire de la TVA.",
+  "regle": "`societe-et-etablissements.md` l. 59 (« Tant que le régime de TVA de la société n'est pas choisi, PILIQI refuse de même toute opération commerciale réelle »)",
+  "partie": 3,
+  "titre_partie": "Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles"
+ },
+ {
+  "n": "P03-02",
+  "qui": "Société",
+  "fonction": "Une loi publiée s'applique d'elle-même à sa date.",
+  "regle": "`prix-et-tva.md` l. 18 (« Une loi à venir déjà publiée s'applique d'elle-même à sa date (table datée). »)",
+  "partie": 3,
+  "titre_partie": "Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles"
+ },
+ {
+  "n": "P03-03",
+  "qui": "Société",
+  "fonction": "Chaque établissement prend les taux de son territoire.",
+  "regle": "`territoires-et-ventes-hors-de-france.md` l. 16 (« la métropole, Corse comprise, la Guadeloupe, la Martinique et La Réunion »)",
+  "partie": 3,
+  "titre_partie": "Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles"
+ },
+ {
+  "n": "P03-04",
+  "qui": "Comptable",
+  "fonction": "Chaque réglage fiscal que le client enregistre se signale de lui-même dans le fil du dossier et l'« À faire » du comptable.",
+  "regle": "`cabinets.md` l. 90 (« Chaque réglage fiscal commun que le client enregistre se signale par un message de PILIQI dans le fil de son dossier »)",
+  "partie": 3,
+  "titre_partie": "Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles"
+ },
+ {
+  "n": "P03-05",
+  "qui": "Comptable",
+  "fonction": "Le cabinet lit l'identité légale, le type et les réglages fiscaux communs de son client.",
+  "regle": "`isolation-cabinets.md` l. 20 (« l'identité légale, le type d'activité et les réglages fiscaux communs de chacun »)",
+  "partie": 3,
+  "titre_partie": "Paramètres fiscaux, régime de TVA, taux par territoire, versions des règles"
+ },
+ {
+  "n": "P04-01",
+  "qui": "Société",
+  "fonction": "L'équipe crée un client depuis la vente, sans la quitter.",
+  "regle": "`catalogue.md` l. 74 (« crée un client depuis la vente, dans une fenêtre, sans la quitter »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P04-02",
+  "qui": "Société",
+  "fonction": "Clients et services s'importent par un fichier CSV dans un établissement, les fournisseurs dans l'espace de la société.",
+  "regle": "`catalogue.md` l. 75 (« les clients et les services s'importent par un fichier CSV dans un établissement, les fournisseurs dans l'espace de la société »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P04-03",
+  "qui": "Société",
+  "fonction": "Les fournisseurs sont ceux de la société et se proposent dans chaque établissement.",
+  "regle": "`catalogue.md` l. 82 (« jamais à un établissement, et se propose de lui-même dans chacun »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P04-04",
+  "qui": "Société",
+  "fonction": "Tout établissement crée ses services et ses articles fabriqués, sans stock.",
+  "regle": "`catalogue.md` l. 38 (« tout établissement en crée au catalogue, à côté des produits et des services »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P04-05",
+  "qui": "Société",
+  "fonction": "Le n° de TVA d'un client de l'Union se vérifie sur VIES à l'émission d'une facture exonérée.",
+  "regle": "`territoires-et-ventes-hors-de-france.md` l. 51 (« À l'émission d'une facture dont la nature exonère par un n° de TVA de l'Union »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P04-06",
+  "qui": "Comptable",
+  "fonction": "Le comptable ne voit ni les fiches des clients, des fournisseurs, des produits ou des services, ni les devis.",
+  "regle": "`cabinets.md` l. 19 (« Ils ne voient ni les fiches des clients, des fournisseurs, des produits ou des services, ni les devis »)",
+  "partie": 4,
+  "titre_partie": "Catalogue : clients, fournisseurs de la société, services, VIES"
+ },
+ {
+  "n": "P05-01",
+  "qui": "Société",
+  "fonction": "Une facture d'achat saisie à la main porte la pièce du fournisseur, PDF ou photo.",
+  "regle": "`achats-et-stock.md` l. 25 (« Une facture d'achat ou un avoir fournisseur saisi à la main porte la pièce du fournisseur (PDF ou photo) »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-02",
+  "qui": "Société",
+  "fonction": "Un produit suivi en stock naît de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police.",
+  "regle": "`achats-et-stock.md` l. 22 (« Un produit suivi en stock y naît seulement de la validation d'une facture d'achat ou d'un inventaire d'ouverture »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-03",
+  "qui": "Société",
+  "fonction": "Le prix de vente se calcule une fois, quand l'achat ou l'inventaire enregistre le produit, et s'arrondit selon le barème.",
+  "regle": "`prix-et-tva.md` l. 22 (« quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-04",
+  "qui": "Société",
+  "fonction": "L'inventaire d'ouverture reprend le stock existant avec son coût.",
+  "regle": "`achats-et-stock.md` l. 37 (« sa validation crée ses produits, entre leur stock au coût saisi »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-05",
+  "qui": "Société",
+  "fonction": "Le grand livre du stock garde chaque mouvement avec son document.",
+  "regle": "`achats-et-stock.md` l. 61 (« Le grand livre du stock est en ajout seul et le stock d'un produit en est la somme »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-06",
+  "qui": "Société",
+  "fonction": "L'état du stock à une date se donne en PDF et en Excel.",
+  "regle": "`achats-et-stock.md` l. 83 (« donne en PDF et en Excel, à la date choisie »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-07",
+  "qui": "Société",
+  "fonction": "La carte « Achats à vérifier » montre les pièces en double d'un même fournisseur.",
+  "regle": "`tableau-de-bord.md` l. 42 (« la carte « Achats à vérifier » montre au propriétaire et à l'administrateur de tous les établissements chaque paire de pièces »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-08",
+  "qui": "Société",
+  "fonction": "« Achats et dépenses » réunit dans l'espace de la société les achats et les charges que la personne voit.",
+  "regle": "`isolation-espace-de-la-societe.md` l. 72 (« l'écran « Achats et dépenses » ne réunit que ce que la personne voit déjà »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-09",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les factures d'achat et les avoirs fournisseur, avec le fichier reçu du fournisseur.",
+  "regle": "`isolation-cabinets.md` l. 23 (« avec le PDF émis ou le fichier reçu du fournisseur »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P05-10",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit le stock de chaque établissement ouvert à toute date, sans jamais le compter ni le changer.",
+  "regle": "`cabinets.md` l. 20 (« ils ne comptent ni ne changent jamais le stock »)",
+  "partie": 5,
+  "titre_partie": "Produits, achats et stock"
+ },
+ {
+  "n": "P06-01",
+  "qui": "Société",
+  "fonction": "Une vente se règle en un ou plusieurs modes.",
+  "regle": "`paiements-et-avoirs.md` l. 16 (« Une vente se règle en un ou plusieurs modes »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-02",
+  "qui": "Société",
+  "fonction": "Une facture émise ne change plus et se corrige par un avoir.",
+  "regle": "`documents-de-vente.md` l. 16 (« une facture émise ne change plus jamais et se corrige par un avoir »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-03",
+  "qui": "Société",
+  "fonction": "Toute vente se calcule une seule fois, ligne par ligne.",
+  "regle": "`prix-et-tva.md` l. 72 (« se calcule une seule fois, à son enregistrement, depuis les prix TTC, ligne par ligne »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-04",
+  "qui": "Société",
+  "fonction": "Un ticket payé devient une facture d'un seul geste.",
+  "regle": "`documents-de-vente.md` l. 115 (« se transforme en facture d'un seul geste, où l'on ne saisit que le client »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-05",
+  "qui": "Société",
+  "fonction": "Un acompte reçu se déduit de la facture finale.",
+  "regle": "`paiements-et-avoirs.md` l. 42 (« la facture finale le déduit de son net à payer »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-06",
+  "qui": "Société",
+  "fonction": "Un retour donne un avoir ; pour le reste, le vendeur coche « Avoir » ou « Remboursement », que PILIQI note sans opération de banque.",
+  "regle": "`paiements-et-avoirs.md` l. 58 (« le vendeur coche comment il rend la somme au client : « Avoir » ou « Remboursement », avec son mode »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-07",
+  "qui": "Société",
+  "fonction": "L'établissement clôture sa journée par un bouton : ticket Z, même à zéro.",
+  "regle": "`caisse-et-clotures.md` l. 38 (« L'établissement clôture sa journée par un bouton »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-08",
+  "qui": "Société",
+  "fonction": "Chaque mois et chaque exercice ont leur clôture signée.",
+  "regle": "`caisse-et-clotures.md` l. 63 (« Chaque mois et chaque exercice de l'établissement ont une clôture signée »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-09",
+  "qui": "Société",
+  "fonction": "Chaque établissement reçoit l'attestation individuelle de l'éditeur.",
+  "regle": "`caisse-et-clotures.md` l. 150 (« Une attestation de l'éditeur par établissement et par version majeure de PILIQI »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-10",
+  "qui": "Société",
+  "fonction": "« Ventes » et « Recettes » de l'espace de la société résument les documents des établissements de la personne.",
+  "regle": "`isolation-espace-de-la-societe.md` l. 39 (« les écrans « Ventes » et « Recettes », qui résument les documents des établissements de la portée de la personne »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P06-11",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit factures, tickets, paiements, avoirs et clôtures, sous les cases que le client coche.",
+  "regle": "`cabinets.md` l. 18 (« « Factures : voir toutes celles de l'établissement » (tickets compris) »)",
+  "partie": 6,
+  "titre_partie": "Ventes, paiements, avoirs, caisse sécurisée et clôtures"
+ },
+ {
+  "n": "P07-01",
+  "qui": "Société",
+  "fonction": "Le client reçoit son devis par un lien et y répond.",
+  "regle": "`devis.md` l. 38 (« Par un lien secret propre à cet envoi »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-02",
+  "qui": "Société",
+  "fonction": "Un devis accepté devient une facture, une seule fois.",
+  "regle": "`devis.md` l. 70 (« Un devis accepté se transforme en facture, une seule fois »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-03",
+  "qui": "Société",
+  "fonction": "Chaque envoi d'un document par e-mail se garde, avec son PDF et son état de remise.",
+  "regle": "`emails-audit-fichiers.md` l. 23 (« Chaque envoi d'un document garde le destinataire, l'objet, le message, l'instant, le membre, le PDF joint »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-04",
+  "qui": "Société",
+  "fonction": "Les relances partent d'elles-mêmes aux professionnels, aux particuliers seulement si on le coche.",
+  "regle": "`emails-audit-fichiers.md` l. 16 (« Les relances automatiques ne partent qu'aux clients professionnels »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-05",
+  "qui": "Société",
+  "fonction": "Les preuves d'export et de livraison qui manquent sont rappelées.",
+  "regle": "`territoires-et-ventes-hors-de-france.md` l. 81 (« celles qui manquent sont rappelées »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-06",
+  "qui": "Société",
+  "fonction": "La détaxe : le n° du bordereau se note sur le ticket.",
+  "regle": "`territoires-et-ventes-hors-de-france.md` l. 100 (« on note le n° du bordereau »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-07",
+  "qui": "Société",
+  "fonction": "« Ventes dans l'Union » prépare chaque mois la liste à déclarer.",
+  "regle": "`territoires-et-ventes-hors-de-france.md` l. 115 (« prépare, pour un mois, deux listes »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P07-08",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit « Ventes dans l'Union » quand il voit la TVA de la société.",
+  "regle": "`isolation-espace-de-la-societe.md` l. 38 (« l'expert-comptable déclaré seulement s'il la voit »)",
+  "partie": 7,
+  "titre_partie": "Devis, envois, preuves d'opération, ventes hors de France"
+ },
+ {
+  "n": "P08-01",
+  "qui": "Société",
+  "fonction": "Restauration : chaque vente est « Sur place » ou « À emporter », chaque ligne garde ses deux taux.",
+  "regle": "`prix-et-tva.md` l. 50 (« choisit « Sur place » ou « À emporter » »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P08-02",
+  "qui": "Société",
+  "fonction": "Hébergement : la taxe de séjour au réel, son état et son reversement.",
+  "regle": "`hebergement-chantiers-location.md` l. 42 (« État de la taxe de séjour et reversement »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P08-03",
+  "qui": "Société",
+  "fonction": "Chantiers : un chantier réunit un client, une adresse et un devis accepté ; ses situations s'y rattachent.",
+  "regle": "`hebergement-chantiers-location.md` l. 65 (« Un chantier réunit un client, une adresse et un devis accepté »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P08-04",
+  "qui": "Société",
+  "fonction": "Location : les dépôts de garantie restent hors chiffre d'affaires et hors TVA.",
+  "regle": "`hebergement-chantiers-location.md` l. 101 (« hors chiffre d'affaires et hors TVA »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P08-05",
+  "qui": "Société",
+  "fonction": "Hébergement ou restauration : la réservation non honorée se facture.",
+  "regle": "`hebergement-chantiers-location.md` l. 60 (« « Facturer la réservation non honorée », depuis un devis, un acompte ou sans eux »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P08-06",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les pièces de ces activités comme toutes les autres, dans le suivi des pièces.",
+  "regle": "`cabinets.md` l. 25 (« chaque pièce y est « À traiter », « Question » ou « Traitée » »)",
+  "partie": 8,
+  "titre_partie": "Activités des établissements : restauration, hébergement, chantiers, location"
+ },
+ {
+  "n": "P09-01",
+  "qui": "Société",
+  "fonction": "Le propriétaire connecte la plateforme agréée.",
+  "regle": "`comptes-et-equipe.md` l. 91 (« Gestes réservés au propriétaire : connecter la plateforme agréée »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-02",
+  "qui": "Société",
+  "fonction": "La société reçoit ses factures électroniques depuis le 01/09/2026.",
+  "regle": "`facture-electronique.md` l. 15 (« reçoit ses factures électroniques depuis le 01/09/2026 »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-03",
+  "qui": "Société",
+  "fonction": "Une facture reçue au destinataire incertain attend dans « À attribuer ».",
+  "regle": "`facture-electronique.md` l. 31 (« entre dans la liste « À attribuer » de la société »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-04",
+  "qui": "Société",
+  "fonction": "Une facture reçue de marchandises s'importe en brouillon de facture d'achat ; sa validation fait l'entrée en stock et crée les produits inconnus.",
+  "regle": "`facture-electronique.md` l. 39 (« s'importe en brouillon de facture d'achat : l'entrée en stock reste une validation manuelle, un produit inconnu est créé »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-05",
+  "qui": "Société",
+  "fonction": "Une facture reçue de frais s'importe en charge « à valider ».",
+  "regle": "`facture-electronique.md` l. 46 (« crée dans « Charges » une charge « à valider » de l'établissement auquel la facture est attribuée »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-06",
+  "qui": "Société",
+  "fonction": "L'e-reporting des ventes aux particuliers part à chaque clôture du jour.",
+  "regle": "`facture-electronique.md` l. 101 (« Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-07",
+  "qui": "Société",
+  "fonction": "Une transmission coupée reprend d'elle-même, sans doublon.",
+  "regle": "`facture-electronique.md` l. 112 (« sans jamais déposer deux fois la même facture »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-08",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les factures électroniques reçues que le client lui partage.",
+  "regle": "`cabinets.md` l. 39 (« justificatifs déposés, factures électroniques reçues »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P09-09",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit l'e-reporting de la société quand il voit sa TVA.",
+  "regle": "`isolation-espace-de-la-societe.md` l. 47 (« l'expert-comptable déclaré seulement s'il la voit »)",
+  "partie": 9,
+  "titre_partie": "Facture électronique et e-reporting (SUPER PDP)"
+ },
+ {
+  "n": "P10-01",
+  "qui": "Société",
+  "fonction": "Une page « Charges » dans l'espace de la société, la même chez le comptable.",
+  "regle": "`charges-et-tva.md` l. 12 (« une page « Charges » dans l'espace de la société, que l'expert-comptable déclaré y ouvre aussi »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-02",
+  "qui": "Société",
+  "fonction": "Une charge se dépose avec sa pièce, obligatoire pour la valider.",
+  "regle": "`charges-et-tva.md` l. 29 (« facultative au dépôt, obligatoire pour valider »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-03",
+  "qui": "Société",
+  "fonction": "Chaque ligne reçoit sa TVA déductible proposée, avec une phrase grise qui dit pourquoi.",
+  "regle": "`charges-et-tva.md` l. 56 (« donne sa TVA déductible proposée, chaque fois avec une phrase grise qui dit pourquoi »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-04",
+  "qui": "Société",
+  "fonction": "Le mois de TVA d'une charge est proposé et suivi en direct jusqu'à ce que qui valide le fixe.",
+  "regle": "`charges-et-tva.md` l. 36 (« Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-05",
+  "qui": "Société",
+  "fonction": "Un vendeur dépose ses notes de frais dans son établissement.",
+  "regle": "`comptes-et-equipe.md` l. 60 (« « Charges : déposer mes notes de frais » »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-06",
+  "qui": "Société",
+  "fonction": "La TVA de chaque période : estimation jusqu'à la déclaration, puis le montant de la CA3.",
+  "regle": "`tva-exigible-et-regimes.md` l. 15 (« l'estimation tant que la période n'est pas déclarée, puis le montant de sa CA3 déposée »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-07",
+  "qui": "Société",
+  "fonction": "Sans cabinet lié, la société note la CA3 qu'elle a déposée hors de PILIQI.",
+  "regle": "`declaration-de-tva.md` l. 52 (« note chaque CA3 qu'elle a déposée hors de PILIQI »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-08",
+  "qui": "Société",
+  "fonction": "La société indique le crédit de TVA d'une déclaration déposée ; PILIQI en part.",
+  "regle": "`charges-et-tva.md` l. 101 (« La société indique le crédit de TVA de l'une de ses déclarations déposées »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-09",
+  "qui": "Société",
+  "fonction": "La banque entre par l'import des relevés, sans service extérieur ; PILIQI propose chaque rapprochement.",
+  "regle": "`comptabilite.md` l. 90 (« La banque de la société entre dans PILIQI par l'import de ses relevés, sans aucun service extérieur ni clé de banque »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-10",
+  "qui": "Société",
+  "fonction": "La page « Trésorerie » réunit banque, espèces, factures à encaisser et TVA estimée.",
+  "regle": "`comptabilite.md` l. 103 (« ne montre que ce que PILIQI tient »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-11",
+  "qui": "Comptable",
+  "fonction": "Le cabinet lié et l'expert-comptable déclaré voient, ajoutent et valident les charges ; le propriétaire ne valide que sans comptable.",
+  "regle": "`charges-et-tva.md` l. 19 (« Le cabinet lié et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider » »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-12",
+  "qui": "Comptable",
+  "fonction": "Le comptable renvoie une charge au client avec un mot obligatoire.",
+  "regle": "`charges-et-tva.md` l. 45 (« Renvoyée au client avec un mot obligatoire »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-13",
+  "qui": "Comptable",
+  "fonction": "Le comptable voit la TVA de la société quand il voit tous ses établissements et ses charges.",
+  "regle": "`declaration-de-tva.md` l. 23 (« voit la TVA de la société quand son lien ou sa déclaration couvre tous les établissements de la société »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-14",
+  "qui": "Comptable",
+  "fonction": "Le cabinet lié prépare la CA3, la valide, l'envoie au client pour accord ; elle se télétransmet après l'accord.",
+  "regle": "`declaration-de-tva.md` l. 27 (« Le cabinet lié prépare la CA3 de la société dans le dossier de ce client »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-15",
+  "qui": "Société",
+  "fonction": "Seul le propriétaire donne l'accord sur la CA3, avec la double authentification.",
+  "regle": "`declaration-de-tva.md` l. 36 (« Seul le propriétaire donne l'accord de la société sur une CA3 préparée par le cabinet lié »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-16",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré qui voit la TVA note la CA3 qu'il dépose hors de PILIQI.",
+  "regle": "`declaration-de-tva.md` l. 53 (« Seuls le propriétaire et l'expert-comptable déclaré qui voit la TVA de la société la notent »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-17",
+  "qui": "Comptable",
+  "fonction": "Le crédit de départ saisi par le propriétaire est « à vérifier par votre comptable ».",
+  "regle": "`charges-et-tva.md` l. 109 (« il est « à vérifier par votre comptable » quand la société en a un »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P10-18",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit la banque de la société sous le partage « banque en lecture seule ».",
+  "regle": "`isolation-espace-de-la-societe.md` l. 51 (« sous le partage « banque en lecture seule » »)",
+  "partie": 10,
+  "titre_partie": "Charges, TVA de la société, crédit de TVA, banque de la société"
+ },
+ {
+  "n": "P11-01",
+  "qui": "Société",
+  "fonction": "Le tableau de bord réunit, calculé à chaque affichage, ce qui reste à faire, chaque ligne menant d'un clic aux documents.",
+  "regle": "`tableau-de-bord.md` l. 16 (« calculé à chaque affichage, tout ce qui reste en attente »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-02",
+  "qui": "Société",
+  "fonction": "Chiffres clés et graphiques, pour le propriétaire et ceux à qui il les coche.",
+  "regle": "`tableau-de-bord.md` l. 84 (« Les graphiques se montrent au propriétaire »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-03",
+  "qui": "Société",
+  "fonction": "Les documents d'une période se téléchargent en ZIP ou en CSV.",
+  "regle": "`emails-audit-fichiers.md` l. 53 (« Téléchargement des documents par période »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-04",
+  "qui": "Société",
+  "fonction": "PILIQI tient toute la comptabilité générale, même sans cabinet.",
+  "regle": "`comptabilite.md` l. 12 (« PILIQI tient toute la comptabilité générale de chaque société, même sans cabinet lié »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-05",
+  "qui": "Société",
+  "fonction": "Une écriture générée naît validée, dans la transaction du document qui la fait (émission, validation, paiement, clôture du jour…).",
+  "regle": "`comptabilite.md` l. 25 (« Une écriture générée naît validée, dans la transaction du document ou de l'événement qui la fait »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-06",
+  "qui": "Société",
+  "fonction": "Le propriétaire choisit la tenue de chaque exercice.",
+  "regle": "`comptabilite.md` l. 14 (« Le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-07",
+  "qui": "Société",
+  "fonction": "Le FEC se produit et se télécharge par le propriétaire ou l'expert-comptable de la société.",
+  "regle": "`comptabilite.md` l. 13 (« Le FEC de la société se produit et se télécharge par le propriétaire ou par l'expert-comptable de la société »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-08",
+  "qui": "Société",
+  "fonction": "Clôture de l'exercice et comptes annuels dans PILIQI.",
+  "regle": "`comptabilite.md` l. 68 (« Comptes annuels »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-09",
+  "qui": "Société",
+  "fonction": "Micro-entrepreneur : PILIQI produit de lui-même son livre des recettes.",
+  "regle": "`emails-audit-fichiers.md` l. 61 (« PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-10",
+  "qui": "Comptable",
+  "fonction": "En « Tenue dans PILIQI », le comptable tient la même comptabilité que le propriétaire, celle de la société.",
+  "regle": "`comptabilite.md` l. 18 (« le propriétaire et l'expert-comptable de la société, déclaré ou cabinet »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-11",
+  "qui": "Comptable",
+  "fonction": "Le comptable ne voit jamais les chiffres clés ni les graphiques du client.",
+  "regle": "`cabinets.md` l. 24 (« Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques du tableau de bord de leur client »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P11-12",
+  "qui": "Comptable",
+  "fonction": "Le comptable télécharge les documents par période seulement si le propriétaire le lui coche.",
+  "regle": "`cabinets.md` l. 82 (« Le téléchargement des documents par période ne lui est jamais accordé par défaut »)",
+  "partie": 11,
+  "titre_partie": "Tableaux de bord, graphiques, téléchargements par période, comptabilité de la société"
+ },
+ {
+  "n": "P12-01",
+  "qui": "Société",
+  "fonction": "Le livre de police se tient dans PILIQI ; chaque rachat s'inscrit le jour même.",
+  "regle": "`livre-de-police-et-occasion.md` l. 29 (« il s'inscrit le jour même, au moment où il a lieu »)",
+  "partie": 12,
+  "titre_partie": "Livre de police et objets d'occasion"
+ },
+ {
+  "n": "P12-02",
+  "qui": "Société",
+  "fonction": "Le récépissé de la déclaration préalable se saisit avant le premier livre.",
+  "regle": "`livre-de-police-et-occasion.md` l. 16 (« la déclaration préalable à la préfecture appartient à la société »)",
+  "partie": 12,
+  "titre_partie": "Livre de police et objets d'occasion"
+ },
+ {
+  "n": "P12-03",
+  "qui": "Société",
+  "fonction": "Chaque objet racheté devient un produit d'occasion suivi en stock.",
+  "regle": "`livre-de-police-et-occasion.md` l. 72 (« chaque objet racheté devient un produit d'occasion »)",
+  "partie": 12,
+  "titre_partie": "Livre de police et objets d'occasion"
+ },
+ {
+  "n": "P12-04",
+  "qui": "Société",
+  "fonction": "La TVA sur la marge se calcule objet par objet.",
+  "regle": "`prix-et-tva.md` l. 140 (« se taxent de plein droit sur la marge »)",
+  "partie": 12,
+  "titre_partie": "Livre de police et objets d'occasion"
+ },
+ {
+  "n": "P12-05",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit un rachat comme une pièce d'achat, jamais le livre.",
+  "regle": "`cabinets.md` l. 21 (« Un rachat au livre de police est une pièce du journal des achats »)",
+  "partie": 12,
+  "titre_partie": "Livre de police et objets d'occasion"
+ },
+ {
+  "n": "P13-01",
+  "qui": "Société",
+  "fonction": "Le propriétaire désigne lui-même un cabinet vérifié.",
+  "regle": "`cabinets.md` l. 79 (« Le propriétaire d'une société inscrite peut aussi désigner lui-même un cabinet vérifié »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-02",
+  "qui": "Société",
+  "fonction": "Le propriétaire déclare son expert-comptable qui n'est pas encore sur PILIQI.",
+  "regle": "`cabinets.md` l. 96 (« Une société dont l'expert-comptable n'a pas encore d'espace l'invite par e-mail à en créer un ou, une fois validée, le déclare »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-03",
+  "qui": "Société",
+  "fonction": "Un seul cabinet à la fois, lié ou déclaré.",
+  "regle": "`cabinets.md` l. 68 (« n'a qu'un cabinet à la fois, lié ou déclaré »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-04",
+  "qui": "Société",
+  "fonction": "Le propriétaire coche et décoche à son gré chacune des huit cases.",
+  "regle": "`cabinets.md` l. 84 (« Le propriétaire du client coche et décoche à son gré chacune des huit cases »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-05",
+  "qui": "Société",
+  "fonction": "Le propriétaire choisit les établissements que voit son comptable.",
+  "regle": "`cabinets.md` l. 86 (« « Tous les établissements, présents et futurs » (par défaut) ou une sélection »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-06",
+  "qui": "Société",
+  "fonction": "Le propriétaire met fin au lien quand il veut ; l'accès s'arrête aussitôt.",
+  "regle": "`cabinets.md` l. 91 (« met fin au lien quand il veut : l'accès s'arrête aussitôt »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-07",
+  "qui": "Comptable",
+  "fonction": "Le cabinet est vérifié au tableau de l'Ordre avant tout lien.",
+  "regle": "`cabinets.md` l. 49 (« Son inscription au tableau de l'Ordre des experts-comptables est vérifiée »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-08",
+  "qui": "Comptable",
+  "fonction": "Le cabinet invite un client par son SIREN et choisit ses établissements.",
+  "regle": "`cabinets.md` l. 74 (« ceux que la société gérera dans PILIQI (au moins un) et leurs activités »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-09",
+  "qui": "Comptable",
+  "fonction": "Le cabinet a son espace, distinct de ceux de ses clients.",
+  "regle": "`cabinets.md` l. 66 (« L'espace du cabinet est un panneau à lui »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-10",
+  "qui": "Comptable",
+  "fonction": "Les rôles d'un dossier : signataire, chef de mission, collaborateur, assistant, consultation.",
+  "regle": "`equipe-du-cabinet.md` l. 25 (« Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assistant et consultation »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P13-11",
+  "qui": "Comptable",
+  "fonction": "Le jour où le cabinet déclaré est vérifié dans PILIQI, la déclaration devient d'elle-même son lien.",
+  "regle": "`cabinets.md` l. 112 (« la déclaration devient d'elle-même son lien avec la société »)",
+  "partie": 13,
+  "titre_partie": "Cabinets, équipe du cabinet et lien avec le client"
+ },
+ {
+  "n": "P14-01",
+  "qui": "Comptable",
+  "fonction": "« Ventes et achats » : trois vues, « Journaux », « Mois par mois », « Suivi des pièces ».",
+  "regle": "`cabinets.md` l. 25 (« a trois vues (« Journaux », « Mois par mois », « Suivi des pièces ») »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-02",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré lit les mêmes pièces sur la même page, dans l'espace de la société.",
+  "regle": "`cabinets.md` l. 38 (« lit les pièces sur une page « Ventes et achats » de l'espace de la société »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-03",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les chiffres du client par mois et par année.",
+  "regle": "`cabinets.md` l. 20 (« les chiffres de leur client par mois et par année (ventes, achats, charges, TVA, stock) »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-04",
+  "qui": "Comptable",
+  "fonction": "Le comptable exporte chaque journal en CSV, chaque export inscrit au journal d'audit du client.",
+  "regle": "`cabinets.md` l. 25 (« exporte chaque journal en CSV, chaque export inscrit au journal d'audit du client »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-05",
+  "qui": "Société",
+  "fonction": "Le propriétaire règle aussi les partages : banque en lecture seule, justificatifs, factures reçues, paie, juridique.",
+  "regle": "`cabinets.md` l. 39 (« Le client règle aussi, à part des huit cases, les partages de son dossier »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-06",
+  "qui": "Société",
+  "fonction": "Le propriétaire lit dans son journal d'audit chaque export de son comptable.",
+  "regle": "`emails-audit-fichiers.md` l. 77 (« Chaque export s'inscrit au journal d'audit de la société dont il sort les données »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-07",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré arrive sur sa page « Bonjour » et son « À faire ».",
+  "regle": "`cabinets.md` l. 103 (« Sa page « Bonjour », où il arrive, montre son « À faire » »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P14-08",
+  "qui": "Comptable",
+  "fonction": "Une case fermée laisse le journal visible, grisé, sans ses pièces.",
+  "regle": "`cabinets.md` l. 33 (« Une case fermée laisse son journal visible, grisé »)",
+  "partie": 14,
+  "titre_partie": "Ce que le lien ouvre : lectures du cabinet et de l'expert-comptable déclaré"
+ },
+ {
+  "n": "P15-01",
+  "qui": "Comptable",
+  "fonction": "Le comptable marque une pièce « Traitée » ou pose une question au client sur elle.",
+  "regle": "`cabinets.md` l. 25 (« le cabinet y marque une pièce « Traitée » ou y pose une question au client »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-02",
+  "qui": "Société",
+  "fonction": "Dans l'établissement, qui voit la pièce lit la question sur sa fiche et y répond, par un texte ou des pièces jointes.",
+  "regle": "`echanges-cabinet-client.md` l. 24 (« lit, sur la fiche de cette pièce, la question du comptable qui la vise et y répond, par un texte ou des pièces jointes »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-03",
+  "qui": "Société",
+  "fonction": "L'« À faire » de l'établissement dit les questions du comptable sur les pièces.",
+  "regle": "`echanges-cabinet-client.md` l. 24 (« Comptable · [N] questions de votre comptable sur vos pièces »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-04",
+  "qui": "Comptable",
+  "fonction": "Le comptable demande un document, pour une pièce, une opération ou une période, avec une date attendue.",
+  "regle": "`echanges-cabinet-client.md` l. 17 (« une demande de documents vise une pièce, une opération ou une période, avec un texte et une date attendue »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-05",
+  "qui": "Société",
+  "fonction": "Chaque échange prévient par la cloche et par un e-mail sans texte ni pièce ; la relance se fait à la main.",
+  "regle": "`echanges-cabinet-client.md` l. 18 (« par un e-mail sans texte ni pièce »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-06",
+  "qui": "Société",
+  "fonction": "La société répond sur « Mon cabinet » ou « Mon expert-comptable ».",
+  "regle": "`echanges-cabinet-client.md` l. 22 (« la société lui répond sur « Mon expert-comptable », fait comme « Mon cabinet » »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-07",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré a les mêmes échanges que le cabinet lié, depuis la page « Échanges ».",
+  "regle": "`echanges-cabinet-client.md` l. 22 (« L'expert-comptable déclaré a les mêmes échanges que le cabinet lié »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-08",
+  "qui": "Société",
+  "fonction": "La société retire un dépôt tant que le comptable n'en a rien fait.",
+  "regle": "`echanges-cabinet-client.md` l. 26 (« Un dépôt se retire, « Retirer », tant que le comptable n'en a rien fait »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P15-09",
+  "qui": "Société",
+  "fonction": "À la fin du lien, la société reçoit une copie figée de ses échanges.",
+  "regle": "`echanges-cabinet-client.md` l. 27 (« remet à la société une copie figée de ses échanges »)",
+  "partie": 15,
+  "titre_partie": "Échanges entre le cabinet et le client lié (M18) et « Mon cabinet »"
+ },
+ {
+  "n": "P16-01",
+  "qui": "Comptable",
+  "fonction": "En « Tenue par mon cabinet », chaque document ouvert donne une proposition d'écriture, que le cabinet valide.",
+  "regle": "`production-comptable-du-cabinet.md` l. 23 (« une proposition d'écriture bâtie depuis le document lui-même »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P16-02",
+  "qui": "Comptable",
+  "fonction": "En « Tenue dans PILIQI », le cabinet tient la comptabilité de la société, sans copie de travail.",
+  "regle": "`production-comptable-du-cabinet.md` l. 16 (« il tient la comptabilité de la société, sans copie de travail dans le dossier »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P16-03",
+  "qui": "Comptable",
+  "fonction": "Le cabinet tient aussi la comptabilité de ses dossiers non liés.",
+  "regle": "`production-comptable-du-cabinet.md` l. 16 (« Le cabinet tient dans le dossier la comptabilité d'un client non lié »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P16-04",
+  "qui": "Société",
+  "fonction": "Le client lié lit la production de son cabinet en lecture seule, sur les mêmes écrans.",
+  "regle": "`cabinets.md` l. 40 (« le client lié la lit en lecture seule, sur les mêmes écrans (vue miroir) »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P16-05",
+  "qui": "Comptable",
+  "fonction": "Le cabinet rapproche la banque et lettre les comptes.",
+  "regle": "`production-comptable-du-cabinet.md` l. 17 (« rapprochement et lettrage »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P16-06",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré qui tient la comptabilité ouvre la page « Pièces », la même que celle du dossier d'un cabinet.",
+  "regle": "`cabinets.md` l. 105 (« il ouvre aussi la page « Pièces » de cette comptabilité, la même que celle du dossier d'un cabinet lié »)",
+  "partie": 16,
+  "titre_partie": "Production comptable du cabinet, première partie (M01 à M07)"
+ },
+ {
+  "n": "P17-01",
+  "qui": "Comptable",
+  "fonction": "Chaque dossier a ses échéances fiscales et juridiques, datées par le calendrier fiscal.",
+  "regle": "`production-comptable-du-cabinet.md` l. 30 (« chaque dossier a ses échéances fiscales et juridiques »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-02",
+  "qui": "Société",
+  "fonction": "La société lit ses échéances dans « Impôts et taxes ».",
+  "regle": "`production-comptable-du-cabinet.md` l. 32 (« celles d'un client lié se remettent à sa société, qui les lit dans « Impôts et taxes » »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-03",
+  "qui": "Comptable",
+  "fonction": "Le cabinet remet ses livrables, copiés dans la société.",
+  "regle": "`production-comptable-du-cabinet.md` l. 36 (« copie dans la société chaque livrable choisi de l'exercice »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-04",
+  "qui": "Comptable",
+  "fonction": "PILIQI ne dépose ni la liasse ni les comptes : le dépôt fait ailleurs se note.",
+  "regle": "`production-comptable-du-cabinet.md` l. 38 (« PILIQI ne dépose ni la liasse »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-05",
+  "qui": "Comptable",
+  "fonction": "« Honoraires à facturer » propose les honoraires de chaque lettre de mission signée.",
+  "regle": "`production-comptable-du-cabinet.md` l. 27 (« la page « Honoraires à facturer » de l'espace du cabinet propose, depuis chaque lettre de mission signée »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-06",
+  "qui": "Comptable",
+  "fonction": "L'expert-comptable déclaré ouvre « Impôts et taxes » et, quand il tient la comptabilité, « Contrôles ».",
+  "regle": "`cabinets.md` l. 106 (« Il ouvre aussi « Impôts et taxes », où il lit et note les échéances de la société et ses dépôts »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P17-07",
+  "qui": "Société",
+  "fonction": "Le propriétaire signe la lettre de mission depuis sa société.",
+  "regle": "`isolation-cabinets.md` l. 59 (« la signature de la lettre de mission par le propriétaire d'un client lié »)",
+  "partie": 17,
+  "titre_partie": "Production comptable du cabinet, seconde partie (déclarations, révision, clôture, livrables, honoraires)"
+ },
+ {
+  "n": "P18-01",
+  "qui": "Société",
+  "fonction": "La société garde sous « Paie » ses pièces de paie, mois par mois.",
+  "regle": "`missions-du-cabinet.md` l. 20 (« la société garde sous « Paie » ses pièces de paie »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P18-02",
+  "qui": "Comptable",
+  "fonction": "Le comptable dépose les pièces de paie et note les DSN, sous le partage « paie ».",
+  "regle": "`missions-du-cabinet.md` l. 21 (« Déposent : le propriétaire, l'expert-comptable déclaré sous le partage « paie » »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P18-03",
+  "qui": "Comptable",
+  "fonction": "PILIQI ne calcule aucun bulletin : la paie se fait dans le logiciel du comptable.",
+  "regle": "`missions-du-cabinet.md` l. 19 (« PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P18-04",
+  "qui": "Comptable",
+  "fonction": "Les variables du mois se demandent et se reçoivent par un échange « Paie ».",
+  "regle": "`missions-du-cabinet.md` l. 23 (« Les variables du mois se demandent et se reçoivent par un échange « Paie » »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P18-05",
+  "qui": "Comptable",
+  "fonction": "Les décisions des associés signées se déposent en PDF ; PILIQI ne tient pas les registres légaux.",
+  "regle": "`missions-du-cabinet.md` l. 34 (« PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P18-06",
+  "qui": "Comptable",
+  "fonction": "L'estimation de l'impôt sur les sociétés est un travail du comptable, remise au client.",
+  "regle": "`missions-du-cabinet.md` l. 43 (« l'estimation de l'impôt et de ses acomptes est un travail du comptable, jamais un calcul de PILIQI pour la société »)",
+  "partie": 18,
+  "titre_partie": "Autres missions du cabinet (M19 à M25) : paie, juridique, conseil, patrimoine"
+ },
+ {
+  "n": "P19-01",
+  "qui": "Société",
+  "fonction": "Un ajustement du stock passe par une fiche de comptage ou de casse numérotée, avec son motif.",
+  "regle": "`achats-et-stock.md` l. 72 (« passe toujours par un document numéroté (fiche de comptage ou de casse) avec son motif »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P19-02",
+  "qui": "Société",
+  "fonction": "Un transfert entre établissements de la société se fait par deux documents.",
+  "regle": "`achats-et-stock.md` l. 89 (« Transfert entre établissements de la société »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P19-03",
+  "qui": "Société",
+  "fonction": "Un inventaire d'ouverture s'importe d'un fichier, en brouillon.",
+  "regle": "`achats-et-stock.md` l. 41 (« un fichier crée un brouillon d'inventaire d'ouverture de l'établissement actif »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P19-04",
+  "qui": "Société",
+  "fonction": "Les étiquettes de prix s'impriment depuis le navigateur.",
+  "regle": "`catalogue.md` l. 81 (« PILIQI imprime depuis le navigateur, sans appeler le serveur »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P19-05",
+  "qui": "Société",
+  "fonction": "La cession d'un établissement montre ce qui sort, stock compris.",
+  "regle": "`achats-et-stock.md` l. 93 (« la fenêtre de cession montre la valeur HT du stock qui sortira au coût moyen »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P19-06",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les fiches de comptage, de casse et de transfert validées.",
+  "regle": "`isolation-cabinets.md` l. 26 (« les fiches de comptage, de casse et de transfert validées de ces établissements »)",
+  "partie": 19,
+  "titre_partie": "Stock avancé : comptage, casse, catégories, unités, import, cession d'un établissement"
+ },
+ {
+  "n": "P20-01",
+  "qui": "Société",
+  "fonction": "Une pièce compte jusqu'à dix fichiers, photo d'iPhone comprise.",
+  "regle": "`charges-et-tva.md` l. 30 (« la pièce compte jusqu'à dix fichiers dans leur ordre »)",
+  "partie": 20,
+  "titre_partie": "Pièces jointes, contacts et coordonnées bancaires des fournisseurs"
+ },
+ {
+  "n": "P20-02",
+  "qui": "Société",
+  "fonction": "Toute pièce reçue est contrôlée avant d'être enregistrée.",
+  "regle": "`emails-audit-fichiers.md` l. 81 (« toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée »)",
+  "partie": 20,
+  "titre_partie": "Pièces jointes, contacts et coordonnées bancaires des fournisseurs"
+ },
+ {
+  "n": "P20-03",
+  "qui": "Société",
+  "fonction": "Les comptes bancaires des fournisseurs « À confirmer » se vérifient dans l'« À faire ».",
+  "regle": "`tableau-de-bord.md` l. 43 (« la carte « Comptes bancaires à vérifier » montre les comptes de fournisseurs « À confirmer » »)",
+  "partie": 20,
+  "titre_partie": "Pièces jointes, contacts et coordonnées bancaires des fournisseurs"
+ },
+ {
+  "n": "P20-04",
+  "qui": "Comptable",
+  "fonction": "Le comptable lit les fichiers reçus et les documents joints, jamais le compte bancaire du fournisseur.",
+  "regle": "`isolation-cabinets.md` l. 24 (« ni le contact, le compte bancaire ou les documents de la fiche du fournisseur »)",
+  "partie": 20,
+  "titre_partie": "Pièces jointes, contacts et coordonnées bancaires des fournisseurs"
+ },
+ {
+  "n": "P21-01",
+  "qui": "Société",
+  "fonction": "Le propriétaire accepte le contrat de sous-traitance avec les conditions générales.",
+  "regle": "`donnees-personnelles.md` l. 37 (« annexe des conditions générales, acceptée avec elles par le propriétaire »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P21-02",
+  "qui": "Société",
+  "fonction": "Une demande d'une personne (accès, effacement…) se note et se suit dans « Données personnelles ».",
+  "regle": "`donnees-personnelles.md` l. 18 (« se note dans « Données personnelles » de l'espace de la société »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P21-03",
+  "qui": "Société",
+  "fonction": "Au départ, l'export complet est livré, puis une attestation.",
+  "regle": "`donnees-personnelles.md` l. 50 (« l'export complet livré »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P21-04",
+  "qui": "Société",
+  "fonction": "Documents, registres et journaux se gardent dix ans, sans purge.",
+  "regle": "`caisse-et-clotures.md` l. 110 (« se conservent 10 ans, sans aucune purge, même après la résiliation »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P21-05",
+  "qui": "Comptable",
+  "fonction": "Le comptable de la paie prépare l'export des pièces de paie d'un salarié.",
+  "regle": "`donnees-personnelles.md` l. 60 (« l'export des pièces de paie d'un salari »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P21-06",
+  "qui": "Comptable",
+  "fonction": "Les échanges se gardent dix ans, sans purge, même après la fin du lien.",
+  "regle": "`echanges-cabinet-client.md` l. 25 (« se gardent dix ans à compter de leur écriture, sans purge »)",
+  "partie": 21,
+  "titre_partie": "Données personnelles, conservation et effacements"
+ },
+ {
+  "n": "P22-01",
+  "qui": "Société",
+  "fonction": "Si l'éditeur accepte l'API : un jeton agit au nom du compte qui le crée, dans une seule portée.",
+  "regle": "`api-et-webhooks.md` l. 21 (« il agit au nom du compte qui le crée, dans une seule portée »)",
+  "partie": 22,
+  "titre_partie": "API v1 et webhooks"
+ },
+ {
+  "n": "P22-02",
+  "qui": "Comptable",
+  "fonction": "Ni le cabinet lié ni l'expert-comptable déclaré n'ont de jeton sur la société cliente.",
+  "regle": "`api-et-webhooks.md` l. 36 (« Ni le cabinet lié ni l'expert-comptable déclaré n'ont de jeton ni d'adresse sur la société cliente »)",
+  "partie": 22,
+  "titre_partie": "API v1 et webhooks"
+ },
+ {
+  "n": "P23-01",
+  "qui": "Société",
+  "fonction": "Si l'éditeur accepte le prestataire : le client paie une facture par un lien.",
+  "regle": "`integrations-et-paiement-en-ligne.md` l. 29 (« Le lien de paiement »)",
+  "partie": 23,
+  "titre_partie": "Intégrations externes et paiement en ligne"
+ },
+ {
+  "n": "P23-02",
+  "qui": "Comptable",
+  "fonction": "Le comptable ne branche ni ne voit aucun compte de paiement ; il lit le paiement en ligne comme tout paiement.",
+  "regle": "`integrations-et-paiement-en-ligne.md` l. 51 (« ils ne branchent, ne coupent ni ne voient aucun compte »)",
+  "partie": 23,
+  "titre_partie": "Intégrations externes et paiement en ligne"
+ },
+ {
+  "n": "P24-01",
+  "qui": "Société",
+  "fonction": "L'abonnement compte les établissements, jour par jour.",
+  "regle": "`abonnements.md` l. 39 (« Une ligne par établissement compté »)",
+  "partie": 24,
+  "titre_partie": "Abonnements et facturation des sociétés par l'éditeur"
+ },
+ {
+  "n": "P24-02",
+  "qui": "Société",
+  "fonction": "Rien n'est facturé avant la validation, et il n'y a pas de période d'essai.",
+  "regle": "`abonnements.md` l. 23 (« rien n'est facturé avant la validation, et il n'y a pas de période d'essai »)",
+  "partie": 24,
+  "titre_partie": "Abonnements et facturation des sociétés par l'éditeur"
+ },
+ {
+  "n": "P24-03",
+  "qui": "Société",
+  "fonction": "La société résilie à tout moment, en ligne, sans frais ni préavis.",
+  "regle": "`abonnements.md` l. 70 (« La société résilie à tout moment, en ligne, sans frais ni préavis »)",
+  "partie": 24,
+  "titre_partie": "Abonnements et facturation des sociétés par l'éditeur"
+ },
+ {
+  "n": "P24-04",
+  "qui": "Société",
+  "fonction": "La facture de PILIQI arrive par la plateforme agréée, dans « À attribuer ».",
+  "regle": "`abonnements.md` l. 47 (« sa facture de PILIQI arrive dans « À attribuer » »)",
+  "partie": 24,
+  "titre_partie": "Abonnements et facturation des sociétés par l'éditeur"
+ },
+ {
+  "n": "P24-05",
+  "qui": "Comptable",
+  "fonction": "Le cabinet paie ses établissements ; chaque client paie les siens.",
+  "regle": "`abonnements.md` l. 28 (« Chaque société paie son propre abonnement : un cabinet paie ses établissements »)",
+  "partie": 24,
+  "titre_partie": "Abonnements et facturation des sociétés par l'éditeur"
+ },
+ {
+  "n": "P25-01",
+  "qui": "Société",
+  "fonction": "Chaque acte de l'éditeur sur la société s'inscrit à son journal d'audit.",
+  "regle": "`emails-audit-fichiers.md` l. 48 (« S'inscrivent aussi au journal d'audit de la société chaque acte de l'éditeur sur elle »)",
+  "partie": 25,
+  "titre_partie": "Administration de l'éditeur"
+ },
+ {
+  "n": "P25-02",
+  "qui": "Société",
+  "fonction": "Le propriétaire qui a perdu son accès le retrouve par un courrier au siège.",
+  "regle": "`administration-de-l-editeur.md` l. 45 (« Récupération de l'accès du propriétaire »)",
+  "partie": 25,
+  "titre_partie": "Administration de l'éditeur"
+ },
+ {
+  "n": "P25-03",
+  "qui": "Comptable",
+  "fonction": "Le comptable voit l'état « Suspendue » de la société, jamais le motif.",
+  "regle": "`administration-de-l-editeur.md` l. 57 (« l'état « Suspendue » de la société, jamais le motif d'une suspension »)",
+  "partie": 25,
+  "titre_partie": "Administration de l'éditeur"
+ },
+ {
+  "n": "P26-01",
+  "qui": "Société",
+  "fonction": "Une erreur métier s'affiche en alerte claire, en français, qui dit pourquoi.",
+  "regle": "`ecrans.md` l. 24 (« une erreur métier s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé »)",
+  "partie": 26,
+  "titre_partie": "Écrans communs et finition"
+ },
+ {
+  "n": "P26-02",
+  "qui": "Société",
+  "fonction": "Une notification arrivée pendant le travail se montre en carte.",
+  "regle": "`ecrans.md` l. 47 (« Une notification de la cloche arrivée pendant qu'une page est ouverte s'y montre toute seule en carte »)",
+  "partie": 26,
+  "titre_partie": "Écrans communs et finition"
+ },
+ {
+  "n": "P26-03",
+  "qui": "Société",
+  "fonction": "Sur un téléphone, les listes s'affichent en cartes.",
+  "regle": "`ecrans.md` l. 36 (« Sur un téléphone, les listes de l'établissement s'affichent en cartes »)",
+  "partie": 26,
+  "titre_partie": "Écrans communs et finition"
+ },
+ {
+  "n": "P26-04",
+  "qui": "Comptable",
+  "fonction": "Le propriétaire du cabinet passe de l'espace du cabinet à l'administration de sa société par le menu du compte.",
+  "regle": "`ecrans.md` l. 101 (« le menu du compte de l'espace du cabinet propose à son propriétaire »)",
+  "partie": 26,
+  "titre_partie": "Écrans communs et finition"
+ }
+]

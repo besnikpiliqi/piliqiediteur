@@ -1,0 +1,11 @@
+{
+ "sorte": "etats",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "0 pastilles de barres de filtres (« Tous », « Toutes ») écartées : pas des états",
+  "0 mots d’état lus dans les colonnes « État » et « Statut » ; tableau : 145 mots (etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160)"
+ ]
+}

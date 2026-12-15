@@ -3,8 +3,8 @@
 Écrit par `pages.py` (commit `dossier de travail`, 2026-12-15). Une page suivie est une page que le code suivra : tous les contrôles portent sur elles, et sur elles seules ; une page écartée se contrôle par la page qui la remplace, par sa page à part ou par sa source.
 
 - Pages lues : 3649 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
-- Pages suivies : **2702**.
-- Pages écartées : **947** : copie identique 297 ; page à part 487 ; pas un écran 39 ; version remplacée 124.
+- Pages suivies : **2661**.
+- Pages écartées : **988** : copie identique 294 ; page à part 487 ; pas un écran 39 ; version remplacée 168.
 
 ## Règles de l’écart
 
@@ -38,7 +38,7 @@
 | 19 | 98 |
 | 20 | 119 |
 | 21 | 92 |
-| 22 | 59 |
+| 22 | 18 |
 | 23 | 76 |
 | 24 | 90 |
 | 25 | 208 |
@@ -46,9 +46,9 @@
 
 ## Pages écartées
 
-### Copie identique (297)
+### Copie identique (294)
 
-Groupes (source, puis ses copies) : 247 groupes.
+Groupes (source, puis ses copies) : 245 groupes.
 
 - `images-module-03/F3.8-la-societe-regime-hors-territoire-de-la-tva.html` : `images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html`
 - `images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html` : `images-module-1d/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`, `images-module-1c/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`
@@ -237,8 +237,6 @@ Groupes (source, puis ses copies) : 247 groupes.
 - `images-module-22/C21b.2-menu-de-l-administrateur-d-une-selection.html` : `images-module-1d/images-module-22-C21b.2-menu-de-l-administrateur-d-une-selection.html`
 - `images-module-22/F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html` : `images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html`
 - `images-module-22/F21b.2-F15.7-098-administrateur-bande.html` : `images-module-1d/images-module-22-F21b.2-F15.7-098-administrateur-bande.html`, `images-module-1c/images-module-22-F21b.2-F15.7-098-administrateur-bande.html`
-- `images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html` : `images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`, `images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`
-- `images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html` : `images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html`
 - `images-module-23/N23.1-compte-a-reconnecter.html` : `images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html`
 - `images-module-23/N23.1-compte-branche.html` : `images-module-1d/images-module-23-N23.1-compte-branche.html`
 - `images-module-23/N23.1-compte-coupe-d-office.html` : `images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html`
@@ -832,7 +830,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-2c/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2c · propositions » ; ni bande d’annotation ni espace (`data-sp`) : oui
 - `images-module-2d/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2d · images » ; ni bande d’annotation ni espace (`data-sp`) : oui
 
-### Version remplacée (124)
+### Version remplacée (168)
 
 - Preuve : `en-cours/essai-factures-recues/LISEZMOI.md` l. 10 : « - N9.3 et N9.4 (images-module-09) montrent encore « Factures reçues » comme page à part : remplacées par la décision du 12/12/2026, à redessiner. »
 
@@ -911,6 +909,10 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`
   - `images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`
 
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1c/LISEZMOI.md` l. 105
+
+  - `images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`
+
 - Preuve : copie de 1c non identique à sa source corrigée : copie périmée ; preuve : `en-cours/images-module-1c/LISEZMOI.md` l. 103
 
   - `images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html` → `images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-attente.html`
@@ -955,6 +957,14 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`
   - `images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`
 
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1d/LISEZMOI-ECH-U26.md` l. 45
+
+  - `images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1d/LISEZMOI-ECH-U27.md` l. 45
+
+  - `images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html`
+
 - Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-22/LISEZMOI.md` l. 444
 
   - `images-module-22/E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`
@@ -987,6 +997,53 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-22/N22.1-api-et-webhooks-webhooks.html`
   - `images-module-22/N22.10-console-creer-un-client.html`
   - `images-module-22/N22.10-console-limite-atteinte.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-22/LISEZMOI.md` l. 446
+
+  - `images-module-22/N22.10-console-lister-les-factures.html`
+  - `images-module-22/N22.10-console-paiement-en-especes-refuse.html`
+  - `images-module-22/N22.10-console-simuler-un-webhook.html`
+  - `images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html`
+  - `images-module-22/N22.2-api-et-webhooks-etablissement-jetons.html`
+  - `images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html`
+  - `images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html`
+  - `images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html`
+  - `images-module-22/N22.3-creer-un-jeton-aucune-case.html`
+  - `images-module-22/N22.3-creer-un-jeton-cases-grisees.html`
+  - `images-module-22/N22.3-creer-un-jeton-premier-jeton.html`
+  - `images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html`
+  - `images-module-22/N22.3-creer-un-jeton-refus-du-nom.html`
+  - `images-module-22/N22.4-jeton-perdu.html`
+  - `images-module-22/N22.4-votre-jeton-fermer-sans-copier.html`
+  - `images-module-22/N22.4-votre-jeton.html`
+  - `images-module-22/N22.5-fiche-d-un-jeton-actif.html`
+  - `images-module-22/N22.5-fiche-d-un-jeton-expire.html`
+  - `images-module-22/N22.5-fiche-d-un-jeton-pres-d-expirer.html`
+  - `images-module-22/N22.5-fiche-d-un-jeton-revoque.html`
+  - `images-module-22/N22.5-fiche-d-un-jeton-societe-suspendue.html`
+  - `images-module-22/N22.5-jeton-introuvable.html`
+  - `images-module-22/N22.6-revoquer-tous-les-jetons-rempli.html`
+  - `images-module-22/N22.6-revoquer-tous-les-jetons.html`
+  - `images-module-22/N22.6-revoquer-un-jeton.html`
+  - `images-module-22/N22.7-adresse-avec-identifiant.html`
+  - `images-module-22/N22.7-adresse-reseau-interne.html`
+  - `images-module-22/N22.7-adresse-sans-https.html`
+  - `images-module-22/N22.7-ajouter-une-adresse.html`
+  - `images-module-22/N22.7-changer-le-secret.html`
+  - `images-module-22/N22.7-le-secret-de-l-adresse.html`
+  - `images-module-22/N22.7-nouveau-secret.html`
+  - `images-module-22/N22.7-secret-non-copie.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-22/LISEZMOI.md` l. 447
+
+  - `images-module-22/N22.8-fiche-d-une-adresse-active.html`
+  - `images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html`
+  - `images-module-22/N22.8-fiche-d-une-adresse-desactivee.html`
+  - `images-module-22/N22.8-fiche-d-une-adresse-en-echec.html`
+  - `images-module-22/N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`
+  - `images-module-22/N22.9-documentation-de-l-api-v1.html`
+  - `images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html`
+  - `images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html`
 
 ## Candidats sans preuve (restent suivis)
 
@@ -3197,47 +3254,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-22/F22.1-liste-d-achats-de-l-etablissement-origine.html` | 22 | F22.1 · Liste des factures d’achat de l’établissement : origine corrigée | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-22/F22.2-P1-profil-vos-donnees-phrase.html` | 22 | F22.2 · Votre profil : phrase de « Vos données » | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html` | 22 | F22.2 · Télécharger mes données : phrase de la fenêtre | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/N22.10-console-lister-les-factures.html` | 22 | N22.10 · Console de l’API : lister les factures | — |  |
-| `images-module-22/N22.10-console-paiement-en-especes-refuse.html` | 22 | N22.10 · Console de l’API : paiement en espèces refusé | — |  |
-| `images-module-22/N22.10-console-simuler-un-webhook.html` | 22 | N22.10 · Console de l’API : simuler un webhook | — |  |
-| `images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html` | 22 | N22.2 · API et webhooks d’un établissement : aucun jeton | — | L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux |
-| `images-module-22/N22.2-api-et-webhooks-etablissement-jetons.html` | 22 | N22.2 · API et webhooks d’un établissement : les jetons | — | L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux |
-| `images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html` | 22 | N22.2 · API et webhooks d’un établissement : compte sans accès | 001 Tableau de bord · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html` | 22 | N22.2 · API et webhooks d’un établissement : les adresses | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html` | 22 | N22.3 · Créer un jeton : un administrateur, 365 jours | — | L. Fontaine · Administrateur · SAS Mobile Express |
-| `images-module-22/N22.3-creer-un-jeton-aucune-case.html` | 22 | N22.3 · Créer un jeton : aucune case cochée | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.3-creer-un-jeton-cases-grisees.html` | 22 | N22.3 · Créer un jeton : cases grisées | — | C. Lemoine · Administrateur · Montreuil · Croix-de-Chavaux |
-| `images-module-22/N22.3-creer-un-jeton-premier-jeton.html` | 22 | N22.3 · Créer un jeton : le premier de la société | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html` | 22 | N22.3 · Créer un jeton : le propriétaire, sans vente dans l’établissement | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.3-creer-un-jeton-refus-du-nom.html` | 22 | N22.3 · Créer un jeton : le nom est déjà pris | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.4-jeton-perdu.html` | 22 | N22.4 · Jeton non copié : le message | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.4-votre-jeton-fermer-sans-copier.html` | 22 | N22.4 · Votre jeton : fermer sans l’avoir copié | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.4-votre-jeton.html` | 22 | N22.4 · Votre jeton : montré une seule fois | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-fiche-d-un-jeton-actif.html` | 22 | N22.5 · Fiche d’un jeton actif | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-fiche-d-un-jeton-expire.html` | 22 | N22.5 · Fiche d’un jeton expiré | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-fiche-d-un-jeton-pres-d-expirer.html` | 22 | N22.5 · Fiche d’un jeton près d’expirer | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-fiche-d-un-jeton-revoque.html` | 22 | N22.5 · Fiche d’un jeton révoqué | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-fiche-d-un-jeton-societe-suspendue.html` | 22 | N22.5 · Fiche d’un jeton, société suspendue | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.5-jeton-introuvable.html` | 22 | N22.5 · Jeton introuvable | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.6-revoquer-tous-les-jetons-rempli.html` | 22 | N22.6 · Révoquer tous les jetons : prêt à confirmer | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.6-revoquer-tous-les-jetons.html` | 22 | N22.6 · Révoquer tous les jetons | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.6-revoquer-un-jeton.html` | 22 | N22.6 · Révoquer un jeton | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-adresse-avec-identifiant.html` | 22 | N22.7 · Ajouter une adresse : avec identifiant | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-adresse-reseau-interne.html` | 22 | N22.7 · Ajouter une adresse : réseau interne | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-adresse-sans-https.html` | 22 | N22.7 · Ajouter une adresse : sans https | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-ajouter-une-adresse.html` | 22 | N22.7 · Ajouter une adresse de webhook | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-changer-le-secret.html` | 22 | N22.7 · Changer le secret | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-le-secret-de-l-adresse.html` | 22 | N22.7 · Le secret de l’adresse : montré une seule fois | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-nouveau-secret.html` | 22 | N22.7 · Le nouveau secret | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.7-secret-non-copie.html` | 22 | N22.7 · Secret non copié : le message | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.8-fiche-d-une-adresse-active.html` | 22 | N22.8 · Fiche d’une adresse active | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html` | 22 | N22.8 · Fiche d’une adresse désactivée par une réponse 410 | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.8-fiche-d-une-adresse-desactivee.html` | 22 | N22.8 · Fiche d’une adresse désactivée | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.8-fiche-d-une-adresse-en-echec.html` | 22 | N22.8 · Fiche d’une adresse en échec | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html` | 22 | N22.9 · Documentation de l’API v1 : erreurs et webhooks | — |  |
-| `images-module-22/N22.9-documentation-de-l-api-v1.html` | 22 | N22.9 · Documentation de l’API v1 | — |  |
-| `images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html` | 22 | R22.1 · Menu du cabinet : « API et webhooks » | — | Claire D. · Propriétaire du cabinet |
-| `images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html` | 22 | R22.1 · Page « API et webhooks » du cabinet | — | Claire D. · Propriétaire du cabinet |
 | `images-module-23/EM23.1-email-paiement-en-ligne-conteste.html` | 23 | EM23.1 · E-mail : paiement en ligne contesté | — |  |
 | `images-module-23/EM23.2-email-compte-a-reconnecter.html` | 23 | EM23.2 · E-mail : compte à reconnecter | — |  |
 | `images-module-23/EM23.3-email-alerte-de-securite-branche.html` | 23 | EM23.3 · E-mail : alerte de sécurité, compte branché | — |  |

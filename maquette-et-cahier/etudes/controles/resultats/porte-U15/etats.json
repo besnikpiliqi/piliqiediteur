@@ -1,0 +1,22 @@
+{
+ "sorte": "etats",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  }
+ ],
+ "nombre": 1,
+ "couvertes_par_exception": [],
+ "notes": [
+  "1 cellules « État » écrites en phrase (sept mots ou plus, sans mot du tableau au début) : pas des états sans pastille",
+  "235 pastilles de barres de filtres (« Tous », « Toutes ») écartées : pas des états",
+  "142 mots d’état lus dans les colonnes « État » et « Statut » ; tableau : 145 mots (etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160)"
+ ]
+}

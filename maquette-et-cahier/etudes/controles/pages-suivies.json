@@ -2,13 +2,13 @@
  "commit": "dossier de travail",
  "genere_le": "2026-12-15",
  "nombre_pages": 3649,
- "nombre_suivies": 2702,
- "nombre_ecartees": 947,
+ "nombre_suivies": 2661,
+ "nombre_ecartees": 988,
  "ecartees_par_raison": {
   "pas un écran": 39,
-  "version remplacée": 124,
+  "version remplacée": 168,
   "page à part": 487,
-  "copie identique": 297
+  "copie identique": 294
  },
  "suivies": [
   {
@@ -28248,539 +28248,6 @@
    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
   },
   {
-   "page": "images-module-22/N22.10-console-lister-les-factures.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Console de l’API : lister les factures",
-    "repere": "N22.10",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/N22.10-console-paiement-en-especes-refuse.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Console de l’API : paiement en espèces refusé",
-    "repere": "N22.10",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/N22.10-console-simuler-un-webhook.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Console de l’API : simuler un webhook",
-    "repere": "N22.10",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks d’un établissement : aucun jeton",
-    "repere": "N22.2",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Établissement",
-   "compte": "L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks d’un établissement : les jetons",
-    "repere": "N22.2",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Établissement",
-   "compte": "L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks d’un établissement : compte sans accès",
-    "repere": "N22.2",
-    "numero_229": "001",
-    "titre_229": "Tableau de bord · établissement MTR",
-    "partie_229": 11
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks d’un établissement : les adresses",
-    "repere": "N22.2",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Établissement",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : un administrateur, 365 jours",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "L. Fontaine · Administrateur · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-aucune-case.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : aucune case cochée",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-cases-grisees.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : cases grisées",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Établissement",
-   "compte": "C. Lemoine · Administrateur · Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-premier-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : le premier de la société",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : le propriétaire, sans vente dans l’établissement",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.3-creer-un-jeton-refus-du-nom.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Créer un jeton : le nom est déjà pris",
-    "repere": "N22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.4-jeton-perdu.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Jeton non copié : le message",
-    "repere": "N22.4",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.4-votre-jeton-fermer-sans-copier.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Votre jeton : fermer sans l’avoir copié",
-    "repere": "N22.4",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.4-votre-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Votre jeton : montré une seule fois",
-    "repere": "N22.4",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-fiche-d-un-jeton-actif.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’un jeton actif",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-fiche-d-un-jeton-expire.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’un jeton expiré",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-fiche-d-un-jeton-pres-d-expirer.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’un jeton près d’expirer",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-fiche-d-un-jeton-revoque.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’un jeton révoqué",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-fiche-d-un-jeton-societe-suspendue.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’un jeton, société suspendue",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.5-jeton-introuvable.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Jeton introuvable",
-    "repere": "N22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.6-revoquer-tous-les-jetons-rempli.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Révoquer tous les jetons : prêt à confirmer",
-    "repere": "N22.6",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.6-revoquer-tous-les-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Révoquer tous les jetons",
-    "repere": "N22.6",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.6-revoquer-un-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Révoquer un jeton",
-    "repere": "N22.6",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-adresse-avec-identifiant.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Ajouter une adresse : avec identifiant",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-adresse-reseau-interne.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Ajouter une adresse : réseau interne",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-adresse-sans-https.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Ajouter une adresse : sans https",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-ajouter-une-adresse.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Ajouter une adresse de webhook",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-changer-le-secret.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Changer le secret",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-le-secret-de-l-adresse.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Le secret de l’adresse : montré une seule fois",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-nouveau-secret.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Le nouveau secret",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.7-secret-non-copie.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Secret non copié : le message",
-    "repere": "N22.7",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.8-fiche-d-une-adresse-active.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’une adresse active",
-    "repere": "N22.8",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’une adresse désactivée par une réponse 410",
-    "repere": "N22.8",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.8-fiche-d-une-adresse-desactivee.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’une adresse désactivée",
-    "repere": "N22.8",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’une adresse en échec",
-    "repere": "N22.8",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Documentation de l’API v1 : erreurs et webhooks",
-    "repere": "N22.9",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/N22.9-documentation-de-l-api-v1.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Documentation de l’API v1",
-    "repere": "N22.9",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Menu du cabinet : « API et webhooks »",
-    "repere": "R22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Claire D. · Propriétaire du cabinet"
-  },
-  {
-   "page": "images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Page « API et webhooks » du cabinet",
-    "repere": "R22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Espace du cabinet",
-   "compte": "Claire D. · Propriétaire du cabinet"
-  },
-  {
    "page": "images-module-23/EM23.1-email-paiement-en-ligne-conteste.html",
    "partie": 23,
    "ecran": {
@@ -35570,21 +35037,11 @@
    "se_controle_par": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
   },
   {
-   "page": "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
-    "empreinte_ecran": "f24f465c938d",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html"
-  },
-  {
    "page": "images-module-1c/images-module-23-N23.5-integrations-administrateur.html",
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.5-integrations-administrateur.html",
-    "empreinte_ecran": "18cc3bb27f2f",
+    "empreinte_ecran": "9d48cac315f2",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.5-integrations-administrateur.html"
@@ -35644,7 +35101,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
-    "empreinte_ecran": "5b73f803105c",
+    "empreinte_ecran": "ce336423bda0",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html"
@@ -37050,26 +36507,6 @@
    "se_controle_par": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
   },
   {
-   "page": "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
-    "empreinte_ecran": "f24f465c938d",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html"
-  },
-  {
-   "page": "images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
-    "empreinte_ecran": "91db41a41021",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html"
-  },
-  {
    "page": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
    "raison": "copie identique",
    "preuve": {
@@ -37294,7 +36731,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
-    "empreinte_ecran": "5b73f803105c",
+    "empreinte_ecran": "ce336423bda0",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html"
@@ -44553,6 +43990,22 @@
    "se_controle_par": null
   },
   {
+   "page": "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1c/LISEZMOI.md",
+      "ligne": 105,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
    "page": "images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html",
    "raison": "version remplacée",
    "preuve": {
@@ -45125,6 +44578,38 @@
       "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
       "ligne": 45,
       "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U26.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U27.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
      }
     ],
     "remplacee_par": null,
@@ -45774,6 +45259,662 @@
       "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
       "ligne": 445,
       "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.10-console-lister-les-factures.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.10-console-paiement-en-especes-refuse.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.10-console-simuler-un-webhook.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-aucune-case.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-cases-grisees.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-premier-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-refus-du-nom.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.4-jeton-perdu.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.4-votre-jeton-fermer-sans-copier.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.4-votre-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-fiche-d-un-jeton-actif.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-fiche-d-un-jeton-expire.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-fiche-d-un-jeton-pres-d-expirer.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-fiche-d-un-jeton-revoque.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-fiche-d-un-jeton-societe-suspendue.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.5-jeton-introuvable.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.6-revoquer-tous-les-jetons-rempli.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.6-revoquer-tous-les-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.6-revoquer-un-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-avec-identifiant.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-reseau-interne.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-sans-https.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-ajouter-une-adresse.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-changer-le-secret.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-le-secret-de-l-adresse.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-nouveau-secret.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.7-secret-non-copie.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 446,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.10-console-lister-les-factures.html`, `N22.10-console-paiement-en-especes-refuse.html`, `N22.10-console-simuler-un-webhook.html`, `N22.2-api-et-webhooks-etablissement-aucun-jeton.html`, `N22.2-api-et-webhooks-etablissement-jetons.html`, `N22.2-api-et-webhooks-etablissement-responsable.html`, `N22.2-api-et-webhooks-etablissement-webhooks.html`, `N22.3-creer-un-jeton-administrateur-365-jours.html`, `N22.3-creer-un-jeton-aucune-case.html`, `N22.3-creer-un-jeton-cases-grisees.html`, `N22.3-creer-un-jeton-premier-jeton.html`, `"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-active.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-desactivee.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.9-documentation-de-l-api-v1.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 447,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `N22.8-fiche-d-une-adresse-active.html`, `N22.8-fiche-d-une-adresse-desactivee-410.html`, `N22.8-fiche-d-une-adresse-desactivee.html`, `N22.8-fiche-d-une-adresse-en-echec.html`, `N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html`, `N22.9-documentation-de-l-api-v1.html`, `R22.1-menu-du-cabinet-api-et-webhooks.html`, `R22.1-page-api-et-webhooks-du-cabinet.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
      }
     ],
     "remplacee_par": null,
@@ -47667,19 +47808,6 @@
    "copies": [
     "images-module-1d/images-module-22-F21b.2-F15.7-098-administrateur-bande.html",
     "images-module-1c/images-module-22-F21b.2-F15.7-098-administrateur-bande.html"
-   ]
-  },
-  {
-   "source": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
-   "copies": [
-    "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
-    "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html"
-   ]
-  },
-  {
-   "source": "images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html",
-   "copies": [
-    "images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html"
    ]
   },
   {

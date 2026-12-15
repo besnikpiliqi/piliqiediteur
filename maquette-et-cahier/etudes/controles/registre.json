@@ -2232,7 +2232,7 @@
   "ECO-BT": {
    "reference": "ECO-BT",
    "sources": [
-    "pages concordantes (18)"
+    "pages concordantes (17)"
    ],
    "nom": "Écouteurs Bluetooth"
   },
@@ -2261,7 +2261,7 @@
   "CHG-USBC20": {
    "reference": "CHG-USBC20",
    "sources": [
-    "pages concordantes (7)"
+    "pages concordantes (6)"
    ],
    "nom": "Chargeur USB-C 20 W",
    "code_barres": "2711952099049"
@@ -2269,7 +2269,7 @@
   "CAB-USBC1": {
    "reference": "CAB-USBC1",
    "sources": [
-    "pages concordantes (42)"
+    "pages concordantes (41)"
    ],
    "nom": "Câble USB-C 1 m",
    "code_barres": "2713831339468"
@@ -3617,7 +3617,7 @@
    "type": "facture d’achat",
    "sources": [
     "donnees-fixes-des-images.md l. 126",
-    "pages concordantes (13)"
+    "pages concordantes (12)"
    ],
    "fournisseur": "Reconditionneur Atlantique",
    "ttc": 214397,
@@ -4070,7 +4070,7 @@
    "num": "ACH-MTR-2027-000086",
    "type": "facture d’achat",
    "sources": [
-    "pages concordantes (13)"
+    "pages concordantes (12)"
    ],
    "date": "18/10/2027",
    "ttc": 37036
@@ -4079,8 +4079,8 @@
    "num": "ACH-MTR-2027-000087",
    "type": "facture d’achat",
    "sources": [
+    "pages concordantes (25)",
     "pages concordantes (26)",
-    "pages concordantes (28)",
     "pages concordantes (13)"
    ],
    "date": "01/11/2027",
@@ -4091,8 +4091,8 @@
    "num": "ACH-MTR-2027-000088",
    "type": "facture d’achat",
    "sources": [
-    "pages concordantes (16)",
-    "pages concordantes (26)"
+    "pages concordantes (15)",
+    "pages concordantes (25)"
    ],
    "date": "13/11/2027",
    "ttc": 111194
@@ -5970,14 +5970,12 @@
   },
   "MAISON FERRAND": {
    "avatars": {
-    "MA": 59,
-    "MF": 4
-   },
-   "conflit": "réglé par donnees-fixes-des-images.md l. 156"
+    "MA": 59
+   }
   },
   "MOBILE EXPRESS": {
    "avatars": {
-    "MO": 590
+    "MO": 577
    }
   },
   "Marigot · Rue de la République": {
@@ -5987,7 +5985,7 @@
   },
   "Montreuil · Croix-de-Chavaux": {
    "avatars": {
-    "MT": 725
+    "MT": 722
    }
   },
   "Nantes · Commerce": {
@@ -6857,21 +6855,6 @@
   },
   {
    "id": "R15",
-   "sujet": "Avatar du sélecteur de MAISON FERRAND (MA/MF)",
-   "montre": [
-    {
-     "ou": "MAISON FERRAND : images-module-03/N3.6-tgca-de-saint-martin-changer.html, images-module-03/N3.6-tgca-de-saint-martin.html, images-module-1b/F1.4-a-modification.html (+56 pages)",
-     "valeur": "« MA » (59 pages)"
-    },
-    {
-     "ou": "MAISON FERRAND : images-module-22/E22.3-profil-aucun-jeton.html, images-module-22/E22.3-profil-vos-jetons-de-l-api.html, images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html (+1 pages)",
-     "valeur": "« MF » (4 pages)"
-    }
-   ],
-   "regle": "donnees-fixes-des-images.md l. 156"
-  },
-  {
-   "id": "R16",
    "sujet": "Graphie des raisons sociales",
    "montre": [
     {
@@ -7024,9 +7007,9 @@
   }
  ],
  "observations_pages": {
-  "ACH-MTR-2027-000088": 32,
+  "ACH-MTR-2027-000088": 31,
   "FAC-CAB-2027-000293": 44,
-  "ACH-MTR-2027-000089": 22,
+  "ACH-MTR-2027-000089": 21,
   "TK-MTR-2027-008191": 20,
   "TK-MTR-2027-008192": 34,
   "TK-MTR-2027-008173": 7,
@@ -7045,8 +7028,8 @@
   "ACH-MTR-2027-000092": 3,
   "AVF-MTR-2027-000009": 9,
   "AVF-MTR-2027-000008": 13,
-  "ACH-MTR-2027-000087": 28,
-  "ACH-MTR-2027-000086": 13,
+  "ACH-MTR-2027-000087": 26,
+  "ACH-MTR-2027-000086": 12,
   "TK-MTR-2027-008098": 1,
   "FAC-MTR-2027-000394": 59,
   "FAC-MTR-2027-000391": 26,
@@ -7256,7 +7239,7 @@
   "FAC-CAB-2027-000183": 6,
   "FAC-MTR-2027-000413": 1,
   "ACH-MTR-2027-000093": 1,
-  "ACH-MTR-2027-000091": 2,
+  "ACH-MTR-2027-000091": 1,
   "ACH-MTR-2027-000090": 1,
   "AVF-MTR-2027-000010": 1,
   "RAC-MTR-2027-000009": 2,
@@ -7350,9 +7333,9 @@
   "FAC-ATM-2027-000192": 3,
   "FAC-ATM-2027-000193": 3,
   "ACH-MTR-2027-000079": 1,
-  "FAC-MTR-2027-000412": 11,
   "AV-MTR-2027-000041": 1,
   "FAC-PAR-2027-000211": 1,
+  "FAC-MTR-2027-000412": 10,
   "FAC-MTR-2027-000409": 5,
   "TK-MTR-2027-008183": 1,
   "TK-MTR-2027-008182": 1,

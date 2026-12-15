@@ -1,0 +1,357 @@
+{
+ "sorte": "etablissements",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-23/N23.5-integrations-administrateur.html",
+   "ecran": "versé · 64,00 € En erreur PF Mobile Express · Lyon 0 paiement pas encore versé Coupé d’office PL Plateforme agréée C",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-23/N23.5-integrations-proprietaire.html",
+   "ecran": "· 64,00 € En erreur Ouvrir PF Mobile Express · Lyon 0 paiement pas encore versé Coupé d’office PL Plateforme agréée C",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-actif.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-actif.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-actif.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-carte-expire.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+   "ecran": "30 jours sur 30 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 30 jours sur 30 49,00 € 20 % Mobile Express · For",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+   "ecran": "30 jours sur 30 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 30 jours sur 30 49,00 € 20 % Mobile Express · For",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+   "ecran": "30 jours sur 30 49,00 € 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 19 jours sur 30 31,03 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-prix-annonce.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-carte.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-carte.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-carte.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-code-incorrect.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-date-future.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-date-future.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-date-future.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-fenetre.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-fenetre.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-fenetre.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-code.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le nom entier de l’établissement (« Lyon » est le début du nom de « Lyon · Les Halles », « Lyon · Presqu’île »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom court ambigu"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-code.html",
+   "ecran": "31 jours sur 31 49,00 € 20 % Mobile Express · Lyon LYO · Métropole 0 jour · fermé le 30/11/2027 — 20 % Mobile Expres",
+   "attendu": "le code LYO est celui d’un établissement de SAS Maison Ferrand",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "code d’une autre société"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-code.html",
+   "ecran": "· fermé le 30/11/2027 — 20 % Mobile Express · Fort-de-France · Centre FDF · Martinique 31 jours sur 31 49,00 € 8,5 %",
+   "attendu": "« Fort-de-France » est le début du nom d’un établissement de SAS Maison Ferrand, pas de SAS Mobile Express",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "autre société"
+  }
+ ],
+ "nombre": 47,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-08/E8.8-creation-code-68-20-logements.html",
+   "ecran": "ablissement Répertoire Sirene Vannes · Locations du Golfe · LGM 2 Activités Ce qu’il fait",
+   "attendu": "un établissement du registre (« Vannes · Hôtel du Golfe »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom inconnu",
+   "exception": "X07"
+  },
+  {
+   "page": "images-module-08/E8.8-creation-code-68-20-logements.html",
+   "ecran": "tés Ensuite : Votre vente LGM Vannes · Locations du Golfe 8 rue de l’Exemple, 56000 Vanne",
+   "attendu": "un établissement du registre (« Vannes · Hôtel du Golfe »)",
+   "source": "m01.js l. 93 à l. 107 ; donnees-fixes-des-images.md l. 21 à l. 29, l. 35 et l. 174 (QM100)",
+   "genre": "nom inconnu",
+   "exception": "X07"
+  }
+ ],
+ "notes": [
+  "Établissements du registre : 25, plus CRS (donnees-fixes-des-images.md l. 174)."
+ ]
+}

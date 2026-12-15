@@ -3,8 +3,8 @@
 Écrit par `pages.py` (commit `dossier de travail`, 2026-12-15). Une page suivie est une page que le code suivra : tous les contrôles portent sur elles, et sur elles seules ; une page écartée se contrôle par la page qui la remplace, par sa page à part ou par sa source.
 
 - Pages lues : 3649 (hors `depart-*`, `essai-factures-recues/`, `__pycache__` et `site-public/`).
-- Pages suivies : **2729**.
-- Pages écartées : **920** : copie identique 301 ; page à part 487 ; pas un écran 39 ; version remplacée 93.
+- Pages suivies : **2702**.
+- Pages écartées : **947** : copie identique 297 ; page à part 487 ; pas un écran 39 ; version remplacée 124.
 
 ## Règles de l’écart
 
@@ -38,7 +38,7 @@
 | 19 | 98 |
 | 20 | 119 |
 | 21 | 92 |
-| 22 | 86 |
+| 22 | 59 |
 | 23 | 76 |
 | 24 | 90 |
 | 25 | 208 |
@@ -46,9 +46,9 @@
 
 ## Pages écartées
 
-### Copie identique (301)
+### Copie identique (297)
 
-Groupes (source, puis ses copies) : 249 groupes.
+Groupes (source, puis ses copies) : 247 groupes.
 
 - `images-module-03/F3.8-la-societe-regime-hors-territoire-de-la-tva.html` : `images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html`
 - `images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html` : `images-module-1d/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`, `images-module-1c/images-module-04-N4.1-fournisseurs-de-la-societe-administrateur.html`
@@ -237,8 +237,6 @@ Groupes (source, puis ses copies) : 249 groupes.
 - `images-module-22/C21b.2-menu-de-l-administrateur-d-une-selection.html` : `images-module-1d/images-module-22-C21b.2-menu-de-l-administrateur-d-une-selection.html`
 - `images-module-22/F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html` : `images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html`
 - `images-module-22/F21b.2-F15.7-098-administrateur-bande.html` : `images-module-1d/images-module-22-F21b.2-F15.7-098-administrateur-bande.html`, `images-module-1c/images-module-22-F21b.2-F15.7-098-administrateur-bande.html`
-- `images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html` : `images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`
-- `images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html` : `images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`, `images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`
 - `images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html` : `images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`, `images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html`
 - `images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html` : `images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html`
 - `images-module-23/N23.1-compte-a-reconnecter.html` : `images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html`
@@ -834,7 +832,7 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 - `images-module-2c/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2c · propositions » ; ni bande d’annotation ni espace (`data-sp`) : oui
 - `images-module-2d/index.html` : galerie des images du dossier (`index.html`) ; titre « Module 2d · images » ; ni bande d’annotation ni espace (`data-sp`) : oui
 
-### Version remplacée (93)
+### Version remplacée (124)
 
 - Preuve : `en-cours/essai-factures-recues/LISEZMOI.md` l. 10 : « - N9.3 et N9.4 (images-module-09) montrent encore « Factures reçues » comme page à part : remplacées par la décision du 12/12/2026, à redessiner. »
 
@@ -908,6 +906,11 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-19/N19.9-entree-transfert-validee.html`
   - `images-module-19/N19.9-entree-transfert.html`
 
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1c/LISEZMOI.md` l. 104
+
+  - `images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`
+  - `images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`
+
 - Preuve : copie de 1c non identique à sa source corrigée : copie périmée ; preuve : `en-cours/images-module-1c/LISEZMOI.md` l. 103
 
   - `images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html` → `images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-attente.html`
@@ -938,6 +941,20 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-1d/images-module-2c-VS1-verification-administrateur-piece-deposee.html` → `images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-piece-deposee.html`
   - `images-module-1d/images-module-2c-VS1-verification-administrateur-valide.html` → `images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-valide.html`
 
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1d/LISEZMOI-ECH-U24.md` l. 45
+
+  - `images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`
+  - `images-module-1d/images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-1d/LISEZMOI-ECH-U25.md` l. 45
+
+  - `images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`
+  - `images-module-1d/images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`
+  - `images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`
+  - `images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`
+  - `images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`
+  - `images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html`
+
 - Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-22/LISEZMOI.md` l. 444
 
   - `images-module-22/E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`
@@ -946,6 +963,30 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
   - `images-module-22/E22.8-101-comptes-retirer-un-compte-jetons.html`
   - `images-module-22/E22.8-101-comptes-suspendre-un-compte-jetons.html`
   - `images-module-22/E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`
+
+- Preuve : page retirée, sans écran qui la remplace ; preuve : `en-cours/images-module-22/LISEZMOI.md` l. 445
+
+  - `images-module-22/E22.3-profil-aucun-jeton.html`
+  - `images-module-22/E22.3-profil-vos-jetons-de-l-api.html`
+  - `images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`
+  - `images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html`
+  - `images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`
+  - `images-module-22/E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`
+  - `images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html`
+  - `images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html`
+  - `images-module-22/EM22.2-email-webhook-desactive.html`
+  - `images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html`
+  - `images-module-22/EM22.4-email-jeton-revoque.html`
+  - `images-module-22/N22.1-api-et-webhooks-aucun-jeton.html`
+  - `images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html`
+  - `images-module-22/N22.1-api-et-webhooks-conditions.html`
+  - `images-module-22/N22.1-api-et-webhooks-jetons.html`
+  - `images-module-22/N22.1-api-et-webhooks-poste-reconnu.html`
+  - `images-module-22/N22.1-api-et-webhooks-societe-suspendue.html`
+  - `images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html`
+  - `images-module-22/N22.1-api-et-webhooks-webhooks.html`
+  - `images-module-22/N22.10-console-creer-un-client.html`
+  - `images-module-22/N22.10-console-limite-atteinte.html`
 
 ## Candidats sans preuve (restent suivis)
 
@@ -2741,12 +2782,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html` | 21 | E21.3 · Rémunérations : pièces d’un salarié | 084 Rémunérations | J. Masson · Propriétaire · SARL Troc Multimédia |
 | `images-module-1d/images-module-21-E21.4-fiche-client-entrepreneur-individuel-anonymiser.html` | 21 | E21.4 · Fiche d’un client entrepreneur individuel : anonymisation confirmée | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-21-E21.4-fiche-client-entrepreneur-individuel-menu.html` | 21 | E21.4 · Fiche d’un client entrepreneur individuel : menu « ⋯ » | 005 Clients · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html` | 22 | E22.1 · Tableau de bord : entrée « API et webhooks » du menu | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-1d/images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html` | 22 | E22.2 · Menu d’un établissement : « API et webhooks » | 001 Tableau de bord · établissement MTR | L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux |
-| `images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html` | 22 | E22.6 · Journal d’audit : jetons, adresses et gestes de l’API | 102 Journal d’audit | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-1d/images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html` | 22 | E22.8 · Comptes et rôles : retirer un compte qui a des jetons | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html` | 22 | E22.8 · Comptes et rôles : suspendre un compte qui a des jetons | 101 Comptes et rôles | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html` | 22 | E22.9 · Tableau de bord : « À faire » du jeton et du webhook | 075 Bonjour J. Morel | S. Haddad · Propriétaire · SAS Mobile Express |
 | `images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html` | 22 | E22.9 · Tableau de bord d’un établissement : « À faire » | 001 Tableau de bord · établissement MTR | L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html` | 23 | E23.1 · Fiche d’une facture : paiement en ligne contesté | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html` | 23 | E23.1 · Fiche d’une facture : lien créé | 007 Factures · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
@@ -3149,17 +3184,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-22/C21b.2-menu-de-l-administrateur-d-une-selection.html` | 22 | C21 · Menu de l’administrateur d’une sélection d’établissements | — | A. Morel · Administrateur · SAS Mobile Express |
 | `images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html` | 22 | C21 · Données personnelles du cabinet : conservation | — | Claire D. · Propriétaire du cabinet |
 | `images-module-22/C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html` | 22 | C21 · PDF « Attestation de départ » : garder jusqu’aux délais légaux | — | J. Masson · Propriétaire · SARL Troc Multimédia |
-| `images-module-22/E22.3-profil-aucun-jeton.html` | 22 | E22.3 · Votre profil : aucun jeton à votre nom | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/E22.3-profil-vos-jetons-de-l-api.html` | 22 | E22.3 · Votre profil : « Vos jetons de l’API » | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html` | 22 | E22.4 · Déconnecter tous les appareils : révoquer aussi les jetons | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html` | 22 | E22.5 · Télécharger mes données : jetons et adresses | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html` | 22 | E22.7 · Factures d’achat : origine « Saisie par l’API » | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-22/E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html` | 22 | E22.7 · Fiche d’une facture d’achat : saisie par l’API | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
-| `images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html` | 22 | EM22.1 · E-mail : un jeton de l’API expire (14 jours) | — |  |
-| `images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html` | 22 | EM22.1 · E-mail : un jeton de l’API expire (3 jours) | — |  |
-| `images-module-22/EM22.2-email-webhook-desactive.html` | 22 | EM22.2 · E-mail : un webhook est désactivé | — |  |
-| `images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html` | 22 | EM22.3 · E-mail : un jeton de l’API a été créé à votre nom | — |  |
-| `images-module-22/EM22.4-email-jeton-revoque.html` | 22 | EM22.4 · E-mail : un jeton de l’API a été révoqué | — |  |
 | `images-module-22/F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html` | 22 | F21 · N18.4 : bande corrigée, compte « Paie » en lecture seule | — | C. Perrin · Administrateur · SARL Troc Multimédia |
 | `images-module-22/F21b.2-F15.7-088-administrateur-bande.html` | 22 | F21 · F15.7 vue d’ensemble · administrateur : bande précisée | 088 Vue d’ensemble | L. Fontaine · Administrateur, tous les établissements · SAS Mobile Express |
 | `images-module-22/F21b.2-F15.7-089-administrateur-bande.html` | 22 | F21 · F15.7 à faire · administrateur : bande précisée | 075 Bonjour J. Morel | L. Fontaine · Administrateur, tous les établissements · SAS Mobile Express |
@@ -3173,16 +3197,6 @@ Règle : `nouveau-piliqi.md`, « Zéro erreur » (« un écran venu de la maquet
 | `images-module-22/F22.1-liste-d-achats-de-l-etablissement-origine.html` | 22 | F22.1 · Liste des factures d’achat de l’établissement : origine corrigée | 018 Factures d’achat · établissement MTR | H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux |
 | `images-module-22/F22.2-P1-profil-vos-donnees-phrase.html` | 22 | F22.2 · Votre profil : phrase de « Vos données » | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
 | `images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html` | 22 | F22.2 · Télécharger mes données : phrase de la fenêtre | — | C. Ferrand · Propriétaire · SAS Maison Ferrand |
-| `images-module-22/N22.1-api-et-webhooks-aucun-jeton.html` | 22 | N22.1 · API et webhooks : aucun jeton | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html` | 22 | N22.1 · API et webhooks : compte sans accès | 075 Bonjour J. Morel | C. Lemoine · Administrateur · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-conditions.html` | 22 | N22.1 · API et webhooks : conditions d’utilisation | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-jetons.html` | 22 | N22.1 · API et webhooks : les jetons | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-poste-reconnu.html` | 22 | N22.1 · API et webhooks : poste reconnu | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-societe-suspendue.html` | 22 | N22.1 · API et webhooks : société suspendue | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html` | 22 | N22.1 · API et webhooks : vue de l’administrateur | — | L. Fontaine · Administrateur · SAS Mobile Express |
-| `images-module-22/N22.1-api-et-webhooks-webhooks.html` | 22 | N22.1 · API et webhooks : les adresses de webhook | — | S. Haddad · Propriétaire · SAS Mobile Express |
-| `images-module-22/N22.10-console-creer-un-client.html` | 22 | N22.10 · Console de l’API : créer un client | — |  |
-| `images-module-22/N22.10-console-limite-atteinte.html` | 22 | N22.10 · Console de l’API : limite atteinte | — |  |
 | `images-module-22/N22.10-console-lister-les-factures.html` | 22 | N22.10 · Console de l’API : lister les factures | — |  |
 | `images-module-22/N22.10-console-paiement-en-especes-refuse.html` | 22 | N22.10 · Console de l’API : paiement en espèces refusé | — |  |
 | `images-module-22/N22.10-console-simuler-un-webhook.html` | 22 | N22.10 · Console de l’API : simuler un webhook | — |  |

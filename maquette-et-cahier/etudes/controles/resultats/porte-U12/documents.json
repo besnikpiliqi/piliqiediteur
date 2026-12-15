@@ -1,0 +1,38 @@
+{
+ "sorte": "documents",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "29/11/2027",
+   "attendu": "05/11/2027",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "date",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 276,91 €",
+   "attendu": "2 087,32 €",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "montant TTC",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : SCI Oberkampf",
+   "attendu": "Shenzhen Accessoires Ltd",
+   "source": "donnees-fixes-des-images.md l. 153",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "client",
+   "ou": "tableau 1, ligne 1"
+  }
+ ],
+ "nombre": 3,
+ "couvertes_par_exception": [],
+ "notes": [
+  "342 numéros lus dans des tableaux, titres de fiches ou phrases « <numéro> du <date> » ; 318 au registre"
+ ]
+}

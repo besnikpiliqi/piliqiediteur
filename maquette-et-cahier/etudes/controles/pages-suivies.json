@@ -2,13 +2,13 @@
  "commit": "dossier de travail",
  "genere_le": "2026-12-15",
  "nombre_pages": 3649,
- "nombre_suivies": 2729,
- "nombre_ecartees": 920,
+ "nombre_suivies": 2702,
+ "nombre_ecartees": 947,
  "ecartees_par_raison": {
   "pas un écran": 39,
-  "version remplacée": 93,
+  "version remplacée": 124,
   "page à part": 487,
-  "copie identique": 301
+  "copie identique": 297
  },
  "suivies": [
   {
@@ -22853,84 +22853,6 @@
    "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
   },
   {
-   "page": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Tableau de bord : entrée « API et webhooks » du menu",
-    "repere": "E22.1",
-    "numero_229": "075",
-    "titre_229": "Bonjour J. Morel",
-    "partie_229": 11
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-1d/images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Menu d’un établissement : « API et webhooks »",
-    "repere": "E22.2",
-    "numero_229": "001",
-    "titre_229": "Tableau de bord · établissement MTR",
-    "partie_229": 11
-   },
-   "espace": "Établissement",
-   "compte": "L. Fontaine · Administrateur · Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Journal d’audit : jetons, adresses et gestes de l’API",
-    "repere": "E22.6",
-    "numero_229": "102",
-    "titre_229": "Journal d’audit",
-    "partie_229": 1
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-1d/images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Comptes et rôles : retirer un compte qui a des jetons",
-    "repere": "E22.8",
-    "numero_229": "101",
-    "titre_229": "Comptes et rôles",
-    "partie_229": 1
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Comptes et rôles : suspendre un compte qui a des jetons",
-    "repere": "E22.8",
-    "numero_229": "101",
-    "titre_229": "Comptes et rôles",
-    "partie_229": 1
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Tableau de bord : « À faire » du jeton et du webhook",
-    "repere": "E22.9",
-    "numero_229": "075",
-    "titre_229": "Bonjour J. Morel",
-    "partie_229": 11
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
    "page": "images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html",
    "partie": 22,
    "ecran": {
@@ -28157,149 +28079,6 @@
    "compte": "J. Masson · Propriétaire · SARL Troc Multimédia"
   },
   {
-   "page": "images-module-22/E22.3-profil-aucun-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Votre profil : aucun jeton à votre nom",
-    "repere": "E22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
-  },
-  {
-   "page": "images-module-22/E22.3-profil-vos-jetons-de-l-api.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Votre profil : « Vos jetons de l’API »",
-    "repere": "E22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
-  },
-  {
-   "page": "images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Déconnecter tous les appareils : révoquer aussi les jetons",
-    "repere": "E22.4",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
-  },
-  {
-   "page": "images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Télécharger mes données : jetons et adresses",
-    "repere": "E22.5",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
-  },
-  {
-   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Factures d’achat : origine « Saisie par l’API »",
-    "repere": "E22.7",
-    "numero_229": "018",
-    "titre_229": "Factures d’achat · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Fiche d’une facture d’achat : saisie par l’API",
-    "repere": "E22.7",
-    "numero_229": "018",
-    "titre_229": "Factures d’achat · établissement MTR",
-    "partie_229": 5
-   },
-   "espace": "Établissement",
-   "compte": "H. Perrin · Responsable de l’établissement Montreuil · Croix-de-Chavaux"
-  },
-  {
-   "page": "images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "E-mail : un jeton de l’API expire (14 jours)",
-    "repere": "EM22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "etab",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "E-mail : un jeton de l’API expire (3 jours)",
-    "repere": "EM22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "etab",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/EM22.2-email-webhook-desactive.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "E-mail : un webhook est désactivé",
-    "repere": "EM22.2",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "etab",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "E-mail : un jeton de l’API a été créé à votre nom",
-    "repere": "EM22.3",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "etab",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/EM22.4-email-jeton-revoque.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "E-mail : un jeton de l’API a été révoqué",
-    "repere": "EM22.4",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "etab",
-   "compte": ""
-  },
-  {
    "page": "images-module-22/F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html",
    "partie": 22,
    "ecran": {
@@ -28467,136 +28246,6 @@
    },
    "espace": "Administration de la société",
    "compte": "C. Ferrand · Propriétaire · SAS Maison Ferrand"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-aucun-jeton.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : aucun jeton",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : compte sans accès",
-    "repere": "N22.1",
-    "numero_229": "075",
-    "titre_229": "Bonjour J. Morel",
-    "partie_229": 11
-   },
-   "espace": "Administration de la société",
-   "compte": "C. Lemoine · Administrateur · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-conditions.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : conditions d’utilisation",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-jetons.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : les jetons",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-poste-reconnu.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : poste reconnu",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-societe-suspendue.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : société suspendue",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : vue de l’administrateur",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "L. Fontaine · Administrateur · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.1-api-et-webhooks-webhooks.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "API et webhooks : les adresses de webhook",
-    "repere": "N22.1",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "Administration de la société",
-   "compte": "S. Haddad · Propriétaire · SAS Mobile Express"
-  },
-  {
-   "page": "images-module-22/N22.10-console-creer-un-client.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Console de l’API : créer un client",
-    "repere": "N22.10",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
-  },
-  {
-   "page": "images-module-22/N22.10-console-limite-atteinte.html",
-   "partie": 22,
-   "ecran": {
-    "titre": "Console de l’API : limite atteinte",
-    "repere": "N22.10",
-    "numero_229": null,
-    "titre_229": null,
-    "partie_229": null
-   },
-   "espace": "soc",
-   "compte": ""
   },
   {
    "page": "images-module-22/N22.10-console-lister-les-factures.html",
@@ -35921,26 +35570,6 @@
    "se_controle_par": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
   },
   {
-   "page": "images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html",
-    "empreinte_ecran": "05024d90b831",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html"
-  },
-  {
-   "page": "images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-    "empreinte_ecran": "d01d1cf66cbc",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html"
-  },
-  {
    "page": "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
    "raison": "copie identique",
    "preuve": {
@@ -37419,26 +37048,6 @@
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
-  },
-  {
-   "page": "images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html",
-    "empreinte_ecran": "05024d90b831",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html"
-  },
-  {
-   "page": "images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-   "raison": "copie identique",
-   "preuve": {
-    "source": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-    "empreinte_ecran": "d01d1cf66cbc",
-    "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
-   },
-   "se_controle_par": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html"
   },
   {
    "page": "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
@@ -44912,6 +44521,38 @@
    "se_controle_par": null
   },
   {
+   "page": "images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1c/LISEZMOI.md",
+      "ligne": 104,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1c/LISEZMOI.md",
+      "ligne": 104,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
    "page": "images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html",
    "raison": "version remplacée",
    "preuve": {
@@ -45364,6 +45005,134 @@
    "se_controle_par": "images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html"
   },
   {
+   "page": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U24.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`, `images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U24.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`, `images-module-22-E22.2-menu-d-un-etablissement-api-et-webhooks.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-1d/LISEZMOI-ECH-U25.md",
+      "ligne": 45,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html`, `images-module-22-E22.8-101-comptes-retirer-un-compte-jetons.html`, `images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html`, `images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html`, `images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html`, `images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier,"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
    "page": "images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html",
    "raison": "version remplacée",
    "preuve": {
@@ -45613,6 +45382,70 @@
    "se_controle_par": null
   },
   {
+   "page": "images-module-22/E22.3-profil-aucun-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/E22.3-profil-vos-jetons-de-l-api.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
    "page": "images-module-22/E22.6-102-journal-d-audit-jetons-et-api.html",
    "raison": "version remplacée",
    "preuve": {
@@ -45621,6 +45454,38 @@
       "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
       "ligne": 444,
       "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`, `E22.2-menu-d-un-etablissement-api-et-webhooks.html`, `E22.6-102-journal-d-audit-jetons-et-api.html`, `E22.8-101-comptes-retirer-un-compte-jetons.html`, `E22.8-101-comptes-suspendre-un-compte-jetons.html`, `E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
      }
     ],
     "remplacee_par": null,
@@ -45669,6 +45534,246 @@
       "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
       "ligne": 444,
       "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.1-075-tableau-de-bord-menu-api-et-webhooks.html`, `E22.2-menu-d-un-etablissement-api-et-webhooks.html`, `E22.6-102-journal-d-audit-jetons-et-api.html`, `E22.8-101-comptes-retirer-un-compte-jetons.html`, `E22.8-101-comptes-suspendre-un-compte-jetons.html`, `E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html` : l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026) ; ces pages restent dans le dossier, ne se suivent plus et ne se codent pas."
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/EM22.2-email-webhook-desactive.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/EM22.4-email-jeton-revoque.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-aucun-jeton.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-conditions.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-jetons.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-poste-reconnu.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-societe-suspendue.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-webhooks.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.10-console-creer-un-client.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
+     }
+    ],
+    "remplacee_par": null,
+    "pourquoi": "page retirée, sans écran qui la remplace"
+   },
+   "se_controle_par": null
+  },
+  {
+   "page": "images-module-22/N22.10-console-limite-atteinte.html",
+   "raison": "version remplacée",
+   "preuve": {
+    "citations": [
+     {
+      "fichier": "maquette-et-cahier/en-cours/images-module-22/LISEZMOI.md",
+      "ligne": 445,
+      "texte": "- Pages retirées (api-et-webhooks.md l. 21 ; outillage.md l. 30) : `E22.3-profil-aucun-jeton.html`, `E22.3-profil-vos-jetons-de-l-api.html`, `E22.4-profil-deconnecter-tous-revoquer-les-jetons.html`, `E22.5-profil-telecharger-mes-donnees-jetons.html`, `E22.7-E9.6-factures-d-achat-saisie-par-l-api.html`, `E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html`, `EM22.1-email-jeton-qui-expire-14-jours.html`, `EM22.1-email-jeton-qui-expire-3-jours.html`, `EM22.2-email-webhook-desactive.html`, `EM22.3-email-alerte-un-jeton-a-ete-cree.html`, `EM22.4-email-jeton-revoque.html`, `N22.1-api-et-webhooks"
      }
     ],
     "remplacee_par": null,
@@ -47562,20 +47667,6 @@
    "copies": [
     "images-module-1d/images-module-22-F21b.2-F15.7-098-administrateur-bande.html",
     "images-module-1c/images-module-22-F21b.2-F15.7-098-administrateur-bande.html"
-   ]
-  },
-  {
-   "source": "images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html",
-   "copies": [
-    "images-module-1d/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html",
-    "images-module-1c/images-module-22-N22.1-api-et-webhooks-compte-sans-acces.html"
-   ]
-  },
-  {
-   "source": "images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-   "copies": [
-    "images-module-1d/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html",
-    "images-module-1c/images-module-22-N22.1-api-et-webhooks-vue-de-l-administrateur.html"
    ]
   },
   {

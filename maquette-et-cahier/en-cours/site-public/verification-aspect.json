@@ -1,0 +1,743 @@
+{
+ "SP1-accueil.html": {
+  "page": "SP1-accueil.html",
+  "light-1280": {
+   "textes": 349,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 349,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 349,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 349,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 59,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP2-ce-que-fait-piliqi.html": {
+  "page": "SP2-ce-que-fait-piliqi.html",
+  "light-1280": {
+   "textes": 497,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 497,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 497,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 497,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 45,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP3-facture-electronique.html": {
+  "page": "SP3-facture-electronique.html",
+  "light-1280": {
+   "textes": 182,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 182,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 182,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 182,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 32,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP4-caisse-securisee.html": {
+  "page": "SP4-caisse-securisee.html",
+  "light-1280": {
+   "textes": 147,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 147,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 147,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 147,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 29,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP5-pour-votre-activite.html": {
+  "page": "SP5-pour-votre-activite.html",
+  "light-1280": {
+   "textes": 364,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 364,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 364,
+   "min": 5.7,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 364,
+   "min": 5.7,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 51,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP6-cabinets.html": {
+  "page": "SP6-cabinets.html",
+  "light-1280": {
+   "textes": 193,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 193,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 193,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 193,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 30,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP7-securite-et-donnees.html": {
+  "page": "SP7-securite-et-donnees.html",
+  "light-1280": {
+   "textes": 214,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 214,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 214,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 214,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 32,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP8-abonnements.html": {
+  "page": "SP8-abonnements.html",
+  "light-1280": {
+   "textes": 324,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 324,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 324,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 324,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 34,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP9-commencer.html": {
+  "page": "SP9-commencer.html",
+  "light-1280": {
+   "textes": 202,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 202,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 202,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 202,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 27,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP10-aide-et-contact.html": {
+  "page": "SP10-aide-et-contact.html",
+  "light-1280": {
+   "textes": 164,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 164,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 164,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 164,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 37,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP11-demonstration.html": {
+  "page": "SP11-demonstration.html",
+  "light-1280": {
+   "textes": 117,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 117,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 117,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 117,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 27,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP12-etat-du-service.html": {
+  "page": "SP12-etat-du-service.html",
+  "light-1280": {
+   "textes": 147,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 147,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 147,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 147,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 28,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP13-avec-votre-comptable.html": {
+  "page": "SP13-avec-votre-comptable.html",
+  "light-1280": {
+   "textes": 279,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 279,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 279,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 279,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 35,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ }
+}

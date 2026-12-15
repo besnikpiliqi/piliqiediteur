@@ -1,0 +1,116 @@
+{
+ "SP1-accueil.html": {
+  "page": "SP1-accueil.html",
+  "light-1280": {
+   "textes": 349,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 349,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 349,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 349,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 0,
+   "360": 0,
+   "390": 0,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 0,
+   "texte200-390": 0,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 59,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ },
+ "SP8-abonnements.html": {
+  "page": "SP8-abonnements.html",
+  "light-1280": {
+   "textes": 320,
+   "min": 4.72,
+   "echecs": []
+  },
+  "light-390": {
+   "textes": 320,
+   "min": 4.72,
+   "echecs": []
+  },
+  "dark-1280": {
+   "textes": 320,
+   "min": 6.13,
+   "echecs": []
+  },
+  "dark-390": {
+   "textes": 320,
+   "min": 6.13,
+   "echecs": []
+  },
+  "debordement": {
+   "320": 104,
+   "360": 64,
+   "390": 34,
+   "640": 0,
+   "760": 0,
+   "1024": 0,
+   "1280": 0,
+   "1440": 0,
+   "texte200-320": 447,
+   "texte200-390": 377,
+   "texte200-1280": 0
+  },
+  "reduit-1280": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "reduit-390": {
+   "animations": 0,
+   "transitions": 0
+  },
+  "clavier": {
+   "arrets": 33,
+   "premiers": [
+    "Aller au contenu",
+    "Cabinets d’expertise comptable",
+    "Se connecter",
+    "PPILIQI",
+    "Ce que fait PILIQI",
+    "Pour votre activité"
+   ],
+   "sansContour": 0
+  },
+  "requetesRefusees": []
+ }
+}

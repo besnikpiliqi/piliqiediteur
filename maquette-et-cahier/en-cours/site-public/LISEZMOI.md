@@ -6,21 +6,92 @@ Treize pages HTML complètes, styles dans la page, aucune police, image ni scrip
 
 | Lot | Page | Fichier | Idées appliquées |
 |---|---|---|---|
-| SP1 | Accueil | `SP1-accueil.html` | 1, 2, 3, 4, 7, 8 à 12, 13, 32, 40, 41, 46, 57, 61, 99 à 100, 110, 111, 112, 124, 156, 157 ; nouvelles : 158, 160, 161, 206 |
-| SP1 | Ce que fait PILIQI | `SP2-ce-que-fait-piliqi.html` | 14 à 44 (43 remplacée par 178), 46, 57, 156, 157 ; nouvelles : 158 à 180, 181, 206 |
-| SP1 | Facture électronique | `SP3-facture-electronique.html` | 45 à 55 (52 remplacée) ; nouvelle : 159 |
-| SP1 | Caisse sécurisée | `SP4-caisse-securisee.html` | 56 à 62 ; 158 (affichage seul) |
-| SP1 | Pour votre activité (une seule page, huit sections de métier) | `SP5-pour-votre-activite.html` | 63 à 89 (76 remplacée, 87 gardée), 10, 44 (reprise partielle) ; nouvelles : 182 à 185 |
-| SP1 | Cabinets d’expertise comptable | `SP6-cabinets.html` | 32, 90 à 97 ; nouvelles : 186 à 189, 206 |
-| SP2 | Sécurité et données | `SP7-securite-et-donnees.html` | 98 à 111 ; nouvelles : 207 à 209 |
-| SP2 | Abonnements (avec calculateur d’affichage) | `SP8-abonnements.html` | 110, 111, 112 à 119, A24.1 à A24.12 ; nouvelles : 210, 212 |
-| SP2 | Commencer | `SP9-commencer.html` | 120 à 131 ; nouvelles : 211, 212 |
-| SP2 | Aide et contact | `SP10-aide-et-contact.html` | 124, 126, 132 à 135, 23, 46, 61, 111, 112 ; 213 (option a : rien de plus) |
-| SP2 | Démonstration | `SP11-demonstration.html` | 136 à 140 |
-| Suite | État du service (état du jour, disponibilité sur 90 jours, incidents, délais de reprise) | `SP12-etat-du-service.html` | 101, 102 (option a) ; règle `outillage.md`, dernière ligne |
-| Tout | Avec votre comptable (page nouvelle) | `SP13-avec-votre-comptable.html` | 158, 159, 190 à 206 |
+| SP1 | Accueil | `SP1-accueil.html` | 1, 2, 3, 4, 7, 8 à 12, 13, 32, 40, 41, 46, 57, 61, 99 à 100, 110, 111, 112, 124, 156, 157 ; nouvelles : 158, 160, 161, 206 ; nouvel aspect (15/12/2026) : 214 à 235, 238 (option a), 410 |
+| SP1 | Ce que fait PILIQI | `SP2-ce-que-fait-piliqi.html` | 14 à 44 (43 remplacée par 178), 46, 57, 156, 157 ; nouvelles : 158 à 180, 181, 206 ; nouvel aspect (15/12/2026) : 214 à 218, 221 à 223, 229 à 235 ; 22 (phrase Stripe) ; 300 à 303 ; 304 (option a, déjà placée) |
+| SP1 | Facture électronique | `SP3-facture-electronique.html` | 45 à 55 (52 remplacée) ; nouvelle : 159 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 |
+| SP1 | Caisse sécurisée | `SP4-caisse-securisee.html` | 56 à 62 ; 158 (affichage seul) ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 |
+| SP1 | Pour votre activité (une seule page, huit sections de métier) | `SP5-pour-votre-activite.html` | 63 à 89 (76 remplacée, 87 gardée), 10, 44 (reprise partielle) ; nouvelles : 182 à 185 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 |
+| SP1 | Cabinets d’expertise comptable | `SP6-cabinets.html` | 32, 90 à 97 ; nouvelles : 186 à 189, 206 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 ; 306 |
+| SP2 | Sécurité et données | `SP7-securite-et-donnees.html` | 98 à 111 ; nouvelles : 207 à 209 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 ; 305 |
+| SP2 | Abonnements (avec calculateur d’affichage) | `SP8-abonnements.html` | 110, 111, 112 à 119, A24.1 à A24.12 ; nouvelles : 210, 212 ; nouvel aspect (15/12/2026) : 214 à 218, 229 à 233, 235, 236, 238 ; 400 à 410 (117 et 114 remplacées) |
+| SP2 | Commencer | `SP9-commencer.html` | 120 à 131 ; nouvelles : 211, 212 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 ; 307 |
+| SP2 | Aide et contact | `SP10-aide-et-contact.html` | 124, 126, 132 à 135, 23, 46, 61, 111, 112 ; 213 (option a : rien de plus) ; nouvel aspect (15/12/2026) : 214 à 218, 229 à 233, 235, 237 ; 22 et 112 (phrases Stripe) |
+| SP2 | Démonstration | `SP11-demonstration.html` | 136 à 140 ; nouvel aspect (15/12/2026) : 214 à 218, 229 à 233, 235 |
+| Suite | État du service (état du jour, disponibilité sur 90 jours, incidents, délais de reprise) | `SP12-etat-du-service.html` | 101, 102 (option a) ; règle `outillage.md`, dernière ligne ; nouvel aspect (15/12/2026) : 214 à 218, 229 à 233, 235 |
+| Tout | Avec votre comptable (page nouvelle) | `SP13-avec-votre-comptable.html` | 158, 159, 190 à 206 ; nouvel aspect (15/12/2026) : 214 à 218, 221, 223, 229 à 235 |
 
-Chaque page a ses quatre captures `.webp` à côté d'elle (`<page>-clair-1280`, `-clair-390`, `-sombre-1280`, `-sombre-390`), sauf les pages trop hautes, qui sont faites en morceaux (voir plus bas).
+Chaque page a ses quatre captures `.webp` à côté d'elle, refaites le 15/12/2026 après le nouvel aspect (`<page>-clair-1280`, `-clair-390`, `-sombre-1280`, `-sombre-390`), sauf les pages trop hautes, qui sont faites en morceaux (voir plus bas).
+
+## Nouvel aspect (15/12/2026)
+
+Les treize pages sont redessinées avec l'aspect du prototype (`comparaison/site/prototype/SP1-accueil-prototype.html` et ses règles `comparaison/site/principes.md`) : mêmes jetons de couleur, une seule police (Inter, servie par la page, 47 Ko), trois couleurs pour les trois espaces (indigo pour l'établissement, émeraude pour la société, bleu ciel pour le comptable), en-tête fixe avec menu sans script sous 1 220 px, pied en trois colonnes, bande finale verte, clair et sombre. Aucune idée déjà placée n'a changé de texte ni de section (dix sections au plus par page) ; chaque bande d'annotation garde toutes ses lignes et reçoit, à la fin, une ligne par changement, qui cite l'idée et la règle relue (« fichier.md l. N ») ou « affichage seul ».
+
+### Ce qui change
+
+- **Aspect (idées 214 à 218, 229 à 235 ; question 215 option a, appliquée sans réponse).** Inter seule, servie depuis `polices/` ; aucun script de cadre, aucune requête vers un autre site ; images recadrées sans bande d'annotation ni marque « Ajout » (idées 221, 223, 234, option a, voir plus bas).
+- **Fil sur l'accueil (idée 222, option a), boutons du milieu (idée 225, option a), prix de l'accueil (idée 238, option a).** Les neuf étapes du fil sont dessinées sur l'accueil, en colonne sur téléphone ; les boutons sont dans un encadré vert pâle après les quatre cartes, avec la phrase de l'idée 136 ; l'accueil dit « 15 €, 29 € ou 49 € HT par établissement et par mois », sans « dès », sans « à partir de », sans « tout compris » et sans formule mise en avant, avec le lien vers la page « Abonnements ».
+- **Page « Abonnements » (SP8 ; idées 236, 400 à 410).** Titre de l'idée 410, phrase d'ouverture de l'idée 401. Trois formules côte à côte, sans aucune mise en avant : Légère 15 € HT, 50 factures par mois ; Étendue 29 € HT, 300 factures, chiffres clés, graphiques et « Trésorerie » ; Complète 49 € HT, sans limite, toutes les fonctions et le paiement des factures par Stripe. Le prix est toujours « par établissement et par mois, HT », et la ligne TTC suit (18,00 / 34,80 / 58,80 € en métropole, 16,28 / 31,47 / 53,17 € à 8,5 %, le prix HT sans TVA là où il n'y en a pas ; TVA arrondie une fois au centime : `abonnements.md`, ligne « arrondi une fois au centime »). Tableau de comparaison ; calculateur « Quelle formule pour vous ? », d'affichage seul : il ne calcule que le prix de chaque formule pour le nombre d'établissements et de factures saisis (prix + 0,20 € HT par facture au-delà de la limite, jamais plus que la formule au-dessus) et repère la moins chère, sans rien envoyer. Section « Dans chaque formule » (idée 405) ; « Au-delà de la limite » (403, avertissement à 80 %) ; prix gardé douze mois, descendre n'efface rien, aucune remise à l'année, aucun essai gratuit, aucun prix barré, aucun compte à rebours, aucun badge « populaire ». L'API n'est dans aucune formule : la page ne la nomme pas.
+- **Paiement en ligne (idées 22 et 112, partout où il en est parlé : SP1, SP2, SP8, SP10).** Une seule formulation, d'après `integrations-et-paiement-en-ligne.md` l. 17 à 19 : le client paie la facture par carte bancaire (Apple Pay et Google Pay compris) avec un lien envoyé avec la facture, sur le compte Stripe de la société ; la société paie ses commissions à Stripe et y reçoit son argent ; PILIQI ne touche jamais l'argent ; formule Complète seulement ; aucun autre moyen.
+- **Cartes ajoutées, texte des idées mot pour mot :** 300, 301 et 302 (SP2, « Acheter »), 303 (SP2, « Plusieurs établissements »), 305 (SP7), 306 (SP6), 307 (SP9). L'idée 304 (question, option a) est déjà placée : l'idée 21 est complétée par l'idée 169, rien de plus à dessiner.
+- **Mesures de vitesse (idée 232).** Voir « Mesures » plus bas.
+
+### Phrases remplacées (avant → après)
+
+- **Idée 22 (SP2, carte « Au comptoir comme à distance »).** Avant : « Votre client paie une facture à distance, par un lien, par carte ou depuis sa banque : l'argent va directement sur votre compte chez votre prestataire de paiement, et la facture est payée aussitôt. » Après : « Votre client paie une facture à distance, par carte bancaire (Apple Pay et Google Pay compris), avec un lien envoyé avec la facture : l'argent va directement sur votre compte chez Stripe, et la facture est payée aussitôt. Ce paiement est dans la formule Complète. »
+- **Idée 112 (SP1 section de l'abonnement, SP8, SP10).** Avant : « L'abonnement compte vos établissements, et PILIQI ne prend rien sur les paiements en ligne de vos clients : seul votre prestataire de paiement prend ses frais, sur votre compte chez lui. » Après : « L'abonnement compte vos établissements, et PILIQI ne touche jamais l'argent des paiements en ligne de vos clients : vous payez vos commissions à Stripe, qui vous verse votre argent sur votre compte chez lui. »
+- **SP1, prix de l'accueil.** Avant : « 49 € HT par établissement ouvert et par mois, tout compris. » (QS1, option a de l'ancienne revue). Après : l'idée 410 et l'option a de l'idée 238. QS1 reste dans la revue, marquée remplacée.
+- **SP8, tout le haut de la page.** Avant : une seule ligne de prix, « 49 € HT par établissement ouvert et par mois, tout compris », avec trois lignes TTC. Après : trois formules (idées 400 à 410).
+- **SP8, les lignes TTC de l'ancien prix unique.** Les trois phrases TTC d'un seul prix (« France métropolitaine et Corse : 58,80 € TTC (TVA 20 %). », « Guadeloupe, Martinique et La Réunion : 53,17 € TTC (TVA 8,5 %). », « Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon : 49,00 €, sans TVA. ») ne sont plus écrites ; chaque formule a ses lignes TTC.
+- **SP8, carte « Tout le mois, en métropole » et exemple chiffré.** Avant : « Une société de trois établissements ouverts tout le mois, en métropole, paie 147,00 € HT, soit 176,40 € TTC. » Après : la même société, dite « dans la formule Complète » (147,00 € HT, 176,40 € TTC) : la phrase reste vraie, le prix n'est plus le seul.
+- **SP8, ancien calculateur « Votre mois, ligne par ligne ».** Le tableau « Établissements (1 à 20) », ses zones (France métropolitaine et Corse, Guadeloupe…), « Février 2027 : 28 jours », « Février 2028 : 29 jours », « Jours d'ouverture », « Jours comptés » et la note « Chaque ligne : 49,00 € HT au prorata des jours d'ouverture du mois, arrondi au centime ; la TVA se calcule sur le total hors taxes du mois. » sont remplacés par « Quelle formule pour vous ? » (idée 117 remplacée, voir sa ligne de bande). Le prorata au jour près reste dit, dans « Au jour près ».
+- **SP8, « Quand, comment, et ce qui se passe en cas d'impayé ».** Titre remplacé par « Changer, payer, partir » ; ses cartes gardent leurs phrases (le paiement, l'impayé, le nouveau prix).
+- **SP8, phrase des cabinets.** Avant : « Vous êtes un cabinet d'expertise comptable ? Votre cabinet paie ses propres établissements ; chacun de vos clients paie son abonnement. » Après : idée 408 (« Cabinets : vous choisissez votre formule comme toute société… »).
+- **SP8, liste « Tout est dans le prix ».** Devient « Dans chaque formule » (idée 405).
+- **Pieds de page.** « Texte à jour au 14/12/2026 » devient « Texte à jour au 03/12/2027 » (plan U, voir plus bas).
+- **Légendes d'images.** Chaque légende d'une image recadrée de nouveau dit l'espace (Établissement, Société, Votre comptable) et la même chose qu'avant sur l'écran montré ; la légende de SP2 « La caisse : plusieurs modes de paiement sur une même vente. » devient « La caisse : le client, les produits et le total de la vente. » parce que le nouveau recadrage de la caisse (sans marque « Ajout ») ne montre plus la zone des modes de paiement ; la phrase de l'idée 20 sur les modes de paiement reste dans le texte.
+
+### Phrases retirées (avec leur page)
+
+- **SP5, bâtiment :** « PILIQI ne fait ni bibliothèque d'ouvrages et de prix, ni métré, ni planning des équipes. » → « PILIQI ne fait ni bibliothèque d'ouvrages et de prix, ni métré. » (« planning et pointage » : fonction écartée, `nouveau-piliqi.md` l. 40).
+- **SP5, restauration :** « PILIQI ne fait ni plan de salle, ni envoi en cuisine, ni réservation de tables, ni vente à emporter en ligne. » → « PILIQI ne fait pas de réservation de tables. » (plan de salle, envoi en cuisine et boutique en ligne : fonctions écartées, `nouveau-piliqi.md` l. 40 ; la ligne reste vraie : la réservation de tables n'est pas une fonction de PILIQI).
+- **SP2, SP8, SP10, SP1 :** aucune phrase sur l'API, un webhook, un connecteur ou la lecture automatique des pièces n'existait déjà dans le texte visible (vérifié par script sur le texte visible des treize pages) ; seule la phrase « L'API n'est dans aucune formule » est écrite dans les bandes (règle), jamais dans le texte visible. Aucun « bientôt », aucun bouton grisé.
+- **SP2, carte « Acheter » :** aucun transfert de marchandises entre établissements (déjà retiré le 14/12/2026, `achats-et-stock.md` l. 118).
+- **Mots interdits :** vérifié par script sur le texte visible des treize pages : aucun « API », « webhook », « connecteur », « bientôt », « essai gratuit », « tout compris » (hors la Complète, où il n'est pas écrit non plus), « à partir de » ; « dès » n'apparaît que pour une date (« dès le retour », « dès votre accord »), jamais devant un prix ; aucun « 49 € » seul.
+
+### Images (idées 221, 223, 234 ; question 234 option a)
+
+- 41 recadrages des captures de la maquette (`recadrages.json` : cadre d'origine, taille, largeurs, poids), sans la bande d'annotation, sans cadres en pointillés « Ajout » ni leurs étiquettes, sans ligne d'en-tête de tableau restée claire en mode sombre ; chaque recadrage en WebP, clair et sombre, 640 et 1 280 px de large, avec `srcset` et `sizes` ; 164 fichiers, 4,9 Mo en tout, le plus gros 85,7 Ko (limite 150 Ko). Les images sous le premier écran sont paresseuses (`loading="lazy"`), la première image du haut de page est chargée tout de suite ; largeur et hauteur écrites (aucun saut de mise en page).
+- Les images viennent des captures de la maquette (`maquette/modeles/ecrans/`, `images-module-*`), recadrées, jamais refaites. À la mise en production, la question 234 option a dit : refaire les captures depuis la démonstration publique.
+- Recadrages corrigés après essai : la caisse (E6.1, Client / Produits / Totaux, sans marque « Ajout »), l'équipe et les établissements (sans la ligne d'en-tête du tableau), l'abonnement (seulement « Ce mois-ci » : le recadrage évite « Un seul prix… tout compris » et le menu de l'API de l'ancienne capture), la facture reçue, l'accord TVA et les messages (strictement dans leurs cadres « Ajout »).
+
+### Mesures (idée 232 ; ordinateur 1 280 px, avant → après)
+
+| Page | Octets avant | Octets après | Requêtes | Téléphone, octets après | HTML gzip après | LCP après |
+|---|---:|---:|---|---:|---:|---:|
+| SP1 | 1 703 932 | 217 412 | 7 → 4 | 161 070 | 18 997 | 88 ms |
+| SP2 | 2 360 499 | 194 519 | 12 → 6 | 165 443 | 21 620 | 144 ms |
+| SP3 | 216 587 | 119 249 | 2 → 3 | 136 861 | 15 327 | 104 ms |
+| SP4 | 317 634 | 138 973 | 3 → 4 | 148 389 | 13 915 | 108 ms |
+| SP5 | 1 735 100 | 182 359 | 10 → 6 | 124 417 | 18 942 | 96 ms |
+| SP6 | 1 446 479 | 157 103 | 4 → 5 | 137 713 | 15 149 | 76 ms |
+| SP7 | 669 653 | 175 324 | 4 → 5 | 107 184 | 15 382 | 76 ms |
+| SP8 | 323 161 | 133 782 | 2 → 3 | 160 580 | 18 258 | 60 ms |
+| SP9 | 762 151 | 192 046 | 4 → 5 | 169 128 | 15 084 | 56 ms |
+| SP10 | 26 411 | 101 497 | 1 → 2 | 101 497 | 14 225 | 72 ms |
+| SP11 | 22 472 | 96 811 | 1 → 2 | 96 811 | 12 895 | 52 ms |
+| SP12 | 34 465 | 108 682 | 1 → 2 | 108 682 | 14 411 | 80 ms |
+| SP13 | 2 291 734 | 197 195 | 10 → 7 | 161 749 | 17 156 | 140 ms |
+
+Les pages sans image (SP3, SP4, SP10, SP11, SP12) pèsent plus qu'avant parce que la police Inter (47 Ko) est maintenant servie par la page : avant, les polices nommées n'étaient pas servies et un appareil qui ne les avait pas montrait une police de remplacement ; le nombre de requêtes de SP3, SP4, SP6, SP7, SP8, SP9, SP10, SP11, SP12 monte d'une ou deux (la police, et les images paresseuses du haut de page). Aucune requête vers un autre site (0 sur les treize pages) ; une seule police chargée (Inter, 47 Ko) ; saut de mise en page (CLS) 0 sur toutes les pages ; chaque page pèse moins de 100 Ko de HTML et de style compressés (le plus lourd : 21,6 Ko de HTML compressé) ; moins de 15 requêtes (au plus 7) et moins de 500 Ko sur ordinateur (le plus lourd : 217 Ko), moins de 300 Ko sur téléphone (le plus lourd : 169 Ko). Mesures : `site-public/outils-aspect/mesure-poids.js` (Chromium, téléphone avec réseau 4G ralenti) ; contrôle d'aspect : `verification-aspect.json` (contraste AA clair et sombre à 1 280 et 390 px : le plus bas 4,72 sur toutes les pages ; aucun défilement de côté de 320 à 1 440 px, ni avec le texte à 200 % ; mouvement réduit respecté ; contour visible au clavier ; aucune requête vers un autre site), produit par une adaptation de `verifier-prototype.js` aux treize pages.
+
+### Plan U (erreurs listées dans `etude-u/site-public-erreurs.md`)
+
+Le fichier existe (créé le 15/12/2026). Il liste 13 erreurs du contrôle « dates » (J09), une par page : « Texte à jour au 15/12/2026 » doit dire « Texte à jour au 03/12/2027 », le jour des images (`donnees-fixes-des-images.md`), comme « État au 03/12/2027 » de SP12. Corrigé sur les treize pages (une seule source, le pied commun et le haut de page) ; ligne ajoutée à la fin de chaque bande. Point douteux du même fichier : « Texte à jour au » peut vouloir dire le jour réel de relecture ; si l'éditeur le veut ainsi, le contrôle J09 se retire et la date se remet au jour de mise en ligne.
+
+### Écarts avec la consigne
+
+- Outil de capture : `cap-lot.sh` ne charge pas les images paresseuses et refuse la police « PILIQI Inter » ; remplacé par `site-public/outils-aspect/cap-aspect.js` (même facteur d'échelle 2, mêmes morceaux de 4 000 px, images paresseuses chargées avant la capture, aucune requête externe).
+- Le paiement de l'abonnement lui-même (« Prélèvement SEPA ou carte, le 15 de chaque mois… ») est gardé : c'est la facturation de l'éditeur (`abonnements.md`), pas un paiement en ligne des clients de la société.
 
 ## Tout PILIQI, relié (décision de l'éditeur du 14/12/2026 ; idées 158 à 213)
 
@@ -56,32 +127,29 @@ La dernière ligne de `outillage.md` (l. 78, décision de Claude du 14/12/2026) 
 - 157 : « Ce que fait PILIQI » montre l'écran « Veille et mises à jour » (`../images-module-03/N3.9-veille-et-mises-a-jour`, quatre variantes) ; le pied commun de chaque page dit « Fondé sur les lois en vigueur, suivies à leur date. » ; chaque bande porte sa ligne « Idée 156 » ou « Idée 157 ».
 - Pas appliqué : la « version des règles fiscales au bas du menu » est une partie de l'écran N3.9 (elle est visible sur la capture), pas un menu du site.
 
-## Écrans du logiciel montrés
+## Captures des pages (refaites le 15/12/2026)
 
-Aucune capture n'est refaite. Les captures numérotées de la maquette unique (`maquette/modeles/ecrans/` : 001, 004, 012, 013, 018, 026, 067, 105, 110, 170…) portent encore l'ancien mot de vocabulaire (« magasin ») et d'anciens bandeaux « Écran proposé » : elles ne sont pas utilisées. Chaque écran est montré par la capture existante de son image de module (`.webp`, clair, sombre, 390 px), la bande d'annotation du haut étant masquée à l'affichage (rognage par la page) ; un clic ouvre la capture entière. Correspondances : tableau de bord = module 7 E7.9 ; facture = module 6 E6.9 ; caisse = E6.1 ; achats = n'est plus montré : l'écran « Achats et dépenses » (module 5 E5.13) a été remplacé sur « Ce que fait PILIQI » par l'écran « Facture reçue » (module 9 N9.4), et l'écran 018 n'est montré nulle part ; la ligne « Écran · 018 » de la bande de cette page, écrite avant, reste et la ligne « Écran · Facture reçue » est ajoutée à la fin ; prix de vente = E5.9 ; TVA = module 10 E10.3 ; téléchargement des documents = module 9 E9.13 ; équipe, établissements = remises p1-p2 B et A ; e-reporting = module 9 E9.1 ; caisse sécurisée = module 6 E6.8 ; attestation = N6.7 ; veille = module 3 N3.9 ; accueil du cabinet = module 13 R13.1 ; synthèse d'un dossier = module 16 R16.1 ; restauration, hébergement, location = module 8 E8.1 ; chantier = E8.3 ; livre de police = module 12 E12.1 ; livre des recettes = N11.13 ; Saint-Martin = E3.3 ; agricole = E10.3 ; inscription = module 2 A2, L1, V2 ; abonnement = module 24 N24.1 ; double authentification = module 2 P7 ; journal d'audit = module 1 b E1.1.
+Les captures sont faites par `site-public/outils-aspect/cap-aspect.js` (Chromium, échelle 2, images paresseuses chargées avant la capture) : `<page>-clair-1280`, `<page>-sombre-1280`, `<page>-clair-390`, `<page>-sombre-390`, en `.webp` sans perte à côté de la page. Une page de plus de 8 190 px CSS de haut se coupe en morceaux de 4 000 px au plus, nommés `<page>-<variante>-1.webp`, `-2.webp`… ; les anciens morceaux sont supprimés. Aucune alerte de requête externe, de débordement ni d'image non chargée.
 
-Pages sans capture du logiciel : État du service, Aide et contact (aucune idée n'en demande), Démonstration (le bouton ouvre la maquette `../../maquette/piliqi-demo-publique.html`, aucune capture à ce format).
-
-## Pages trop hautes (captures en morceaux)
-
-L'outil refuse une capture de plus de 8 190 px de haut ; ces pages ne se coupent pas et n'ont aucune hauteur limite : leurs captures sont faites en morceaux de 4 000 px CSS de haut au plus (Playwright, même largeur, même facteur d'échelle 2, même thème que l'outil), en `.webp` sans perte nommés `<page>-<variante>-1.webp`, `-2.webp`… Les morceaux mis bout à bout font la page entière (vérifié contre une capture entière, écart de teinte de 2 niveaux au plus). Les anciennes captures des pages dont le découpage change ont été supprimées avant la recapture : aucune image périmée ne reste.
-
-- `SP1-accueil` : clair-390 en 4 morceaux (les variantes sombres ont les mêmes morceaux).
-- `SP2-ce-que-fait-piliqi` : clair-1280 en 4 morceaux ; clair-390 en 6 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP1-accueil` : clair-1280 en 3 morceaux ; clair-390 en 4 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP2-ce-que-fait-piliqi` : clair-1280 en 4 morceaux ; clair-390 en 7 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP3-facture-electronique` : clair-390 en 3 morceaux (les variantes sombres ont les mêmes morceaux).
 - `SP5-pour-votre-activite` : clair-1280 en 3 morceaux ; clair-390 en 5 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP6-cabinets` : clair-390 en 3 morceaux (les variantes sombres ont les mêmes morceaux).
 - `SP7-securite-et-donnees` : clair-390 en 3 morceaux (les variantes sombres ont les mêmes morceaux).
-- `SP8-abonnements` : clair-390 en 3 morceaux (les variantes sombres ont les mêmes morceaux).
-- `SP13-avec-votre-comptable` : clair-390 en 4 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP8-abonnements` : clair-1280 en 3 morceaux ; clair-390 en 4 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP9-commencer` : clair-390 en 3 morceaux (les variantes sombres ont les mêmes morceaux).
+- `SP13-avec-votre-comptable` : clair-1280 en 3 morceaux ; clair-390 en 4 morceaux (les variantes sombres ont les mêmes morceaux).
 
-Les autres pages ont leurs quatre captures entières. Aucune alerte de contraste, de débordement ni de requête externe.
+Pages sans capture du logiciel : État du service, Aide et contact (aucune idée n'en demande), Démonstration (le bouton ouvre la maquette `../../maquette/piliqi-demo-publique.html`).
 
 ## Doutes à trancher
 
-1. Prix : « 49 € HT par établissement ouvert et par mois, tout compris. » est l'option a de Q24.1, qui « ne vaut que pour les images » ; à confirmer par l'éditeur avant le code. Les TTC sont calculés (58,80 € ; 53,17 € à 8,5 % : 416,5 arrondi à 417 centimes ; 49,00 € sans TVA) ; l'exemple de trois établissements fait 147,00 € HT, 176,40 € TTC.
+1. (Remplacé le 15/12/2026 par les trois formules, idées 400 à 410, et la question 238 option a : les chiffres 15, 29 et 49 € attendent l'accord écrit de l'éditeur, Q24.1.) Ancien doute : « 49 € HT par établissement ouvert et par mois, tout compris. » est l'option a de Q24.1, qui « ne vaut que pour les images » ; à confirmer par l'éditeur avant le code. Les TTC sont calculés (58,80 € ; 53,17 € à 8,5 % : 416,5 arrondi à 417 centimes ; 49,00 € sans TVA) ; l'exemple de trois établissements fait 147,00 € HT, 176,40 € TTC.
 2. Idées 101a et 102a : les deux délais de reprise et la page de l'état du service sont dans la dernière ligne de `outillage.md` (décision de Claude, option recommandée, du 13/12/2026) : à confirmer par l'éditeur. L'engagement « dans les conditions générales » est dit sur SP7 et SP12 ; les conditions générales (N11) ne sont pas de ce travail. La question de la page d'état servie par PILIQI même est réglée par la règle du 14/12/2026 (serveur à part). L'incident d'exemple et les cases des 90 jours sont fictifs.
 3. Aide et contact : l'adresse e-mail, l'adresse postale et le délai de réponse de l'éditeur ne sont écrits nulle part ; ils restent entre crochets jaunes, rien d'inventé. Seul « dans le mois » est écrit, pour les droits sur les données.
 4. Lien officiel des plateformes agréées (idée 45) : `https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees`, trouvé le 14/12/2026 ; à revérifier avant la mise en ligne. C'est un lien, pas une ressource chargée.
-5. « Texte à jour au 14/12/2026 » est la date du dessin : à refaire à la mise en ligne.
+5. « Texte à jour au 03/12/2027 » est le jour des images (plan U) : si l'éditeur veut le jour réel de relecture, le contrôle J09 se retire et la date se refait à la mise en ligne.
 6. Bouton principal « Essayer la démonstration » (idées 2a et 139) au lieu de l'exemple « Voir la démonstration » des consignes ; « Inscrire ma société » à côté, moins visible.
 7. Quelques captures de modules gardent des marques en pointillés « Ajout » (dont plusieurs de « Avec votre comptable ») : elles sont dans les images acceptées et ne se retouchent pas. La capture de l'attestation (N6.7) ne porte pas « Démonstration — sans valeur » à elle seule.
 8. Import CSV (page Commencer) : la phrase vient maintenant de l'idée 211, conditionnelle (idée 212, option a), et de `catalogue.md` l. 75 et `achats-et-stock.md` l. 41 (décisions de Claude du 13/12/2026, non de l'éditeur) : à confirmer. « Vos factures déjà émises restent dans votre ancien logiciel : conservez-les. » vient de l'option a de l'idée 131.
@@ -92,7 +160,11 @@ Les autres pages ont leurs quatre captures entières. Aucune alerte de contraste
 13. Idée 76 : « Au réel » est le mot des règles ; la page ne l'explique pas. Le forfait, où la facture n'a pas de ligne de taxe, n'est pas dit, ni le cas de la plateforme qui collecte la taxe (l. 47) : la phrase les écarte par « dont vous percevez la taxe ».
 14. Idées 162 et 163 : « un geste » pour l'import en brouillon : la validation reste un second geste, dit dans la phrase (« Vous la vérifiez, et sa validation… »). Seule une facture de marchandises d'un établissement de revente d'articles s'importe (`facture-electronique.md` l. 39) : la phrase de l'idée ne le dit pas.
 15. Les idées 191 à 205 reprennent des règles de `cabinets.md` et de ses fichiers voisins dont certaines sont des décisions de Claude ; la page « Avec votre comptable » ne nomme aucun cabinet, aucune personne, aucun chiffre.
+16. (15/12/2026) Les prix 15 €, 29 € et 49 € HT, les limites de 50 et 300 factures et le supplément de 0,20 € HT viennent de `abonnements.md` ; la question 238 option a et l'idée 410 attendent l'accord écrit de l'éditeur (Q24.1). Aucune formule n'est mise en avant : si l'éditeur veut un badge ou une formule pré-choisie, il le dit.
+17. (15/12/2026) Les bandes d'annotation gardent leurs anciennes lignes, mot pour mot, y compris celles qui citent « API », « dès », « à partir de » ou « tout compris » pour dire qu'elles sont interdites ou remplacées : ces mots ne sont écrits que dans les bandes (qui ne se codent pas), jamais dans le texte visible de la page.
+18. (15/12/2026) Le calculateur de SP8 prend 0,20 € HT par facture au-delà de la limite, jamais plus que le prix de la formule au-dessus (`abonnements.md`) ; il ne tient pas compte des jours d'ouverture (mois complet) : le prorata se dit dans « Au jour près ».
+19. (15/12/2026) « Texte à jour au 03/12/2027 » : voir le plan U plus haut ; ce n'est pas la date de relecture réelle.
 
 ## Refaire les pages
 
-Générateur (hors du dossier du cahier) : `/tmp/claude-0/s/776445562285/scratchpad/dessin-1d/SP1/gen/` (`p1.py` pour SP1 à SP6, `p2.py` pour SP7 à SP11, `p3.py` pour SP12, `p4.py` pour SP13, `lib.py` pour l'en-tête, le pied, les styles et le fil, `lignes158.json` pour les lignes de règles citées dans les bandes, `verif.py` pour la vérification) ; à lancer avec `python3 -I`. `dessin-1d/SP1/gen/outils/tout-capturer.py` (avec `lignes.py`, les sauvegardes `gen-avant/` et `bandes-avant.json`, et `gen-lisezmoi.py` qui refait ce fichier ; les captures se font dans le dossier de lot `dessin-1d/SPT/`, que `cap-lot.sh` exige, avec ses morceaux) régénère les pages, les recapture et refait les morceaux ; `verif.py` contrôle les phrases des idées 1 à 213, les images, les liens et les ancres, les dix sections au plus, l'absence de « transfert », l'ancienne phrase de SP12 et que chaque ligne de bande d'avant est toujours là, au même rang ; chaque ligne d'idée ajoutée à une bande porte une ligne de règle (`fichier.md l. N`) ou « affichage seul ».
+Générateur (hors du dossier du cahier) : `/tmp/claude-0/s/776445562285/scratchpad/site-public/gen-aspect/` : `p1.py` (SP1 à SP6), `p2.py` (SP7 à SP11), `p3.py` (SP12), `p4.py` (SP13), `lib.py` (en-tête, pied, styles, fil, images), `css-proto.css` et `css-compat.css` (l'aspect), `imgs.py`, `recadrages_def.py` et `recadrer_aspect.py` (les images recadrées), `aspect.py` (les lignes ajoutées aux bandes), `lignes158.json` (lignes de règles des bandes), `verif_aspect.py` (contrôle des phrases des idées, de l'ordre des lignes de bande, des images, des liens, des dix sections au plus, des mots interdits et des attributs `style`) ; à lancer avec `python3 -I`. Outils dans `/tmp/claude-0/s/776445562285/scratchpad/site-public/outils-aspect/` : `cap-aspect.js` (captures), `mesure-poids.js` (poids, requêtes, LCP, CLS), `verifier-aspect.js` (contraste, débordement, mouvement réduit, clavier, requêtes externes) et `maj-lisezmoi.py` (ce fichier). La page de revue se refait avec `/tmp/claude-0/s/776445562285/scratchpad/site-public/generer-revue.py`. L'ancien générateur est gardé en `lib-ancien.py` et dans `dessin-1d/SP1/gen/`. Chaque ligne d'idée ajoutée à une bande porte une ligne de règle (`fichier.md l. N`) ou « affichage seul ».

@@ -1,0 +1,288 @@
+{
+ "SP1-accueil": {
+  "ordinateur": {
+   "requetes": 4,
+   "octets": 217412,
+   "autresSites": 0,
+   "htmlGzip": 18997,
+   "lcp": 88,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 9862
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 161070,
+   "autresSites": 0,
+   "htmlGzip": 18997,
+   "lcp": 524,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 14914
+  }
+ },
+ "SP10-aide-et-contact": {
+  "ordinateur": {
+   "requetes": 2,
+   "octets": 101497,
+   "autresSites": 0,
+   "htmlGzip": 14225,
+   "lcp": 72,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 4255
+  },
+  "telephone": {
+   "requetes": 2,
+   "octets": 101497,
+   "autresSites": 0,
+   "htmlGzip": 14225,
+   "lcp": 532,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 6861
+  }
+ },
+ "SP11-demonstration": {
+  "ordinateur": {
+   "requetes": 2,
+   "octets": 96811,
+   "autresSites": 0,
+   "htmlGzip": 12895,
+   "lcp": 52,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 2801
+  },
+  "telephone": {
+   "requetes": 2,
+   "octets": 96811,
+   "autresSites": 0,
+   "htmlGzip": 12895,
+   "lcp": 524,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 3971
+  }
+ },
+ "SP12-etat-du-service": {
+  "ordinateur": {
+   "requetes": 2,
+   "octets": 108682,
+   "autresSites": 0,
+   "htmlGzip": 14411,
+   "lcp": 80,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 3975
+  },
+  "telephone": {
+   "requetes": 2,
+   "octets": 108682,
+   "autresSites": 0,
+   "htmlGzip": 14411,
+   "lcp": 516,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 5587
+  }
+ },
+ "SP13-avec-votre-comptable": {
+  "ordinateur": {
+   "requetes": 7,
+   "octets": 197195,
+   "autresSites": 0,
+   "htmlGzip": 17156,
+   "lcp": 140,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 8925
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 161749,
+   "autresSites": 0,
+   "htmlGzip": 17156,
+   "lcp": 588,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 14932
+  }
+ },
+ "SP2-ce-que-fait-piliqi": {
+  "ordinateur": {
+   "requetes": 6,
+   "octets": 194519,
+   "autresSites": 0,
+   "htmlGzip": 21620,
+   "lcp": 144,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 14694
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 165443,
+   "autresSites": 0,
+   "htmlGzip": 21620,
+   "lcp": 504,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 24276
+  }
+ },
+ "SP3-facture-electronique": {
+  "ordinateur": {
+   "requetes": 3,
+   "octets": 119249,
+   "autresSites": 0,
+   "htmlGzip": 15327,
+   "lcp": 104,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 5310
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 136861,
+   "autresSites": 0,
+   "htmlGzip": 15327,
+   "lcp": 916,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 8380
+  }
+ },
+ "SP4-caisse-securisee": {
+  "ordinateur": {
+   "requetes": 4,
+   "octets": 138973,
+   "autresSites": 0,
+   "htmlGzip": 13915,
+   "lcp": 108,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 3816
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 148389,
+   "autresSites": 0,
+   "htmlGzip": 13915,
+   "lcp": 884,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 5906
+  }
+ },
+ "SP5-pour-votre-activite": {
+  "ordinateur": {
+   "requetes": 6,
+   "octets": 182359,
+   "autresSites": 0,
+   "htmlGzip": 18942,
+   "lcp": 96,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 10723
+  },
+  "telephone": {
+   "requetes": 2,
+   "octets": 124417,
+   "autresSites": 0,
+   "htmlGzip": 18942,
+   "lcp": 548,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 19087
+  }
+ },
+ "SP6-cabinets": {
+  "ordinateur": {
+   "requetes": 5,
+   "octets": 157103,
+   "autresSites": 0,
+   "htmlGzip": 15149,
+   "lcp": 76,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 5702
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 137713,
+   "autresSites": 0,
+   "htmlGzip": 15149,
+   "lcp": 884,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 8977
+  }
+ },
+ "SP7-securite-et-donnees": {
+  "ordinateur": {
+   "requetes": 5,
+   "octets": 175324,
+   "autresSites": 0,
+   "htmlGzip": 15382,
+   "lcp": 76,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 6719
+  },
+  "telephone": {
+   "requetes": 2,
+   "octets": 107184,
+   "autresSites": 0,
+   "htmlGzip": 15382,
+   "lcp": 524,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 10053
+  }
+ },
+ "SP8-abonnements": {
+  "ordinateur": {
+   "requetes": 3,
+   "octets": 133782,
+   "autresSites": 0,
+   "htmlGzip": 18258,
+   "lcp": 60,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 8318
+  },
+  "telephone": {
+   "requetes": 3,
+   "octets": 160580,
+   "autresSites": 0,
+   "htmlGzip": 18258,
+   "lcp": 956,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 14387
+  }
+ },
+ "SP9-commencer": {
+  "ordinateur": {
+   "requetes": 5,
+   "octets": 192046,
+   "autresSites": 0,
+   "htmlGzip": 15084,
+   "lcp": 56,
+   "cls": 0,
+   "polices": 1,
+   "hauteur": 6931
+  },
+  "telephone": {
+   "requetes": 4,
+   "octets": 169128,
+   "autresSites": 0,
+   "htmlGzip": 15084,
+   "lcp": 532,
+   "cls": 0,
+   "polices": 2,
+   "hauteur": 9166
+  }
+ }
+}

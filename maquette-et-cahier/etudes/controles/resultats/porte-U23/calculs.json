@@ -1,0 +1,10 @@
+{
+ "sorte": "calculs",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "vérifiés : lignes HT+TVA 310, lignes TVA 225, lignes qté 425, totaux 80, blocs 150"
+ ]
+}

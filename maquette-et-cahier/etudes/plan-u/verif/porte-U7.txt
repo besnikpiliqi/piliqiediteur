@@ -1,0 +1,8 @@
+U7 : 35 pages ; 0 problèmes ; 7 avertissements ; comptes documents 3, personnes 0, dossiers 0, compteurs 18, calculs 0, ordre 2, etats 10, identifiants 4, dates 0, etablissements 53 (avant : porte-U6)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.2-notifications-vide.html (copie de images-module-23/N23.2-notifications-vide.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.2-notifications.html (copie de images-module-23/N23.2-notifications.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html (copie de images-module-23/N23.6-fenetre-brancher-le-compte.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html (copie de images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html (copie de images-module-23/N23.6-fenetre-changer-le-secret.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html (copie de images-module-23/N23.6-fenetre-couper-le-compte.html)
+  à relire groupe de copies d’un lot plus loin (U30), pas encore identique : images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html (copie de images-module-23/N23.6-fenetre-double-authentification.html)

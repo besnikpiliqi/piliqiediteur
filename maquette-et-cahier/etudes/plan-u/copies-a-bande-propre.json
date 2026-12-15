@@ -1,0 +1,35 @@
+{
+ "U9": [
+  "images-module-1d/images-module-2d-VC7-membre-a-declarer.html",
+  "images-module-2d/VC7-membre-a-declarer.html",
+  "images-module-1c/images-module-2d-VC7-membre-a-declarer.html",
+  "images-module-2d/VC3-courrier-attente.html",
+  "images-module-2d/VC3-courrier-epuise.html",
+  "images-module-2d/VC4-declarer.html",
+  "images-module-2d/VC4-ordre-a-declarer.html",
+  "images-module-2d/VC4-ordre-a-reverifier.html",
+  "images-module-2d/VC5-code-en-attente.html"
+ ],
+ "U10": [
+  "images-module-2d/VC6-cabinet-suspendu.html"
+ ],
+ "U15": [
+  "images-module-09/E9.3-fiche-facture-refusee-par-le-client.html",
+  "images-module-09/E9.3-fiche-facture-rejetee.html"
+ ],
+ "U19": [
+  "images-module-09/N9.8-a-rattraper.html"
+ ],
+ "U23": [
+  "images-module-2d/VC1-verification-cabinet-v2.html",
+  "images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html",
+  "images-module-2d/VC2-verification-cabinet-verifiee.html",
+  "images-module-2d/VC4-ordre-en-attente.html",
+  "images-module-2d/VC4-ordre-introuvable.html",
+  "images-module-2d/VC4-ordre-radiee.html",
+  "images-module-2d/VC6-cabinet-resilie.html"
+ ],
+ "U24": [
+  "images-module-2d/VC6-cabinet-revoque.html"
+ ]
+}

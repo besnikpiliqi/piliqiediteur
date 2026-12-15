@@ -1,0 +1,4 @@
+U8 : 35 pages ; 0 problèmes ; 3 avertissements ; comptes documents 3, personnes 0, dossiers 0, compteurs 18, calculs 0, ordre 2, etats 10, identifiants 4, dates 0, etablissements 47 (avant : porte-U7)
+  à relire groupe de copies d’un lot plus loin (U28), pas encore identique : images-module-1d/images-module-25-N25.19-assistance-administrateur.html (copie de images-module-25/N25.19-assistance-administrateur.html)
+  à relire groupe de copies d’un lot plus loin (U28), pas encore identique : images-module-1d/images-module-25-N25.20-opposition-arretee-par-un-autre-compte.html (copie de images-module-25/N25.20-opposition-arretee-par-un-autre-compte.html)
+  à relire groupe de copies d’un lot plus loin (U28), pas encore identique : images-module-1d/images-module-25-N25.20-opposition-en-cours-administrateur.html (copie de images-module-25/N25.20-opposition-en-cours-administrateur.html)

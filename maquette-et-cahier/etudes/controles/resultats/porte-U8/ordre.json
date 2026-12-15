@@ -1,0 +1,25 @@
+{
+ "sorte": "ordre",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 6 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 26",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 23 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 26",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  }
+ ],
+ "nombre": 2,
+ "couvertes_par_exception": [],
+ "notes": []
+}

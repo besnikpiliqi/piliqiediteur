@@ -127,7 +127,8 @@ def main():
             for coul, ps in sorted(cs.items()):
                 for p in sorted(ps):
                     pa = str(partie(p))
-                    if e.get('nouveau') and pa in e.get('parties_nouveau', []):
+                    # « Déposée » d'une facture reçue (statut 200, dépôt sur la plateforme) n'est pas une note de frais : pas de mot nouveau (J23)
+                    if e.get('nouveau') and pa in e.get('parties_nouveau', []) and 'facture-recue' not in p:
                         cn = (tab.get(e['nouveau']) or {}).get('couleur', e['couleur'])
                         err.append(c.erreur(p, '« %s » (partie %s)' % (k, pa), '« %s », mot de cet état dans cette partie (%s)' % (e['nouveau'], cn), src_tab,
                                             genre='mot', partie=partie(p), etat=k))

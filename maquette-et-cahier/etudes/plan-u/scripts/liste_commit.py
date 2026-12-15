@@ -45,6 +45,20 @@ COPIES = [
     ('controles/pages-suivies.md', 'controles/pages-suivies.md'),
     ('controles/conflits.md', 'controles/conflits.md'),
     ('revue-menus/generer-u.py', 'plan-u/revue/generer-u.py'),
+    # plan et consignes corrigés pendant le dessin (plan.md, « Corrections du plan pendant le dessin »)
+    ('etude-u/plan.json', 'plan-u/plan.json'),
+    ('etude-u/plan.md', 'plan-u/plan.md'),
+    ('etude-u/consignes-dessin-u.md', 'plan-u/consignes-dessin-u.md'),
+    ('etude-u/copies-a-bande-propre.json', 'plan-u/copies-a-bande-propre.json'),
+    ('etude-u/scripts/copies_bande_propre.py', 'plan-u/scripts/copies_bande_propre.py'),
+    ('etude-u/suites-apres-u.md', 'plan-u/suites-apres-u.md'),
+    ('etude-u/verif/porte-lot.avant-copies-bande-propre.py', 'plan-u/verif/porte-lot.avant-copies-bande-propre.py'),
+    ('etude-u/verif/porte-lot.avant-image-a4.py', 'plan-u/verif/porte-lot.avant-image-a4.py'),
+    ('etude-u/verif/porte-lot.avant-mots-entiers.py', 'plan-u/verif/porte-lot.avant-mots-entiers.py'),
+    ('controles/c-etats.py', 'controles/c-etats.py'),
+    ('controles/c-etats.avant-J23.py', 'controles/c-etats.avant-J23.py'),
+    ('controles/c-etablissements.py', 'controles/c-etablissements.py'),
+    ('controles/c-etablissements.avant-nom-inconnu.py', 'controles/c-etablissements.avant-nom-inconnu.py'),
 ]
 for lot in lots:
     COPIES.append(('etude-u/o-porte-%s-officielle.txt' % lot, 'plan-u/verif/porte-%s.txt' % lot))

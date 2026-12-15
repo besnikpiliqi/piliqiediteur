@@ -1,0 +1,105 @@
+{
+ "sorte": "etats",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "ecran": "ouvert (3 lignes ; ex. : Paris 11e · Oberkampf (PAR) | 00556990000011 · établissement vérifié | ouvert | 10 | 1 343,62 € | 3 · 165,32 € | 2 brouillons de facture · 1)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 1, 2, 3",
+   "etat": "ouvert",
+   "lignes": 3
+  },
+  {
+   "page": "images-module-22/N22.1-api-et-webhooks-webhooks.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-avec-identifiant.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-reseau-interne.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-sans-https.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-ajouter-une-adresse.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-le-secret-de-l-adresse.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.7-secret-non-copie.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  },
+  {
+   "page": "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+   "ecran": "« En échec » en orange",
+   "attendu": "en rouge (l’envoi ou l’appel a échoué)",
+   "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160 ; ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "couleur",
+   "partie": 22,
+   "etat": "En échec"
+  }
+ ],
+ "nombre": 10,
+ "couvertes_par_exception": [],
+ "notes": [
+  "1 cellules « État » écrites en phrase (sept mots ou plus, sans mot du tableau au début) : pas des états sans pastille",
+  "235 pastilles de barres de filtres (« Tous », « Toutes ») écartées : pas des états",
+  "147 mots d’état lus dans les colonnes « État » et « Statut » ; tableau : 145 mots (etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160)"
+ ]
+}

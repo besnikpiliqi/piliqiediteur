@@ -259,15 +259,18 @@ for x in pages_lot:
         if 'Correction proposée' not in txt:
             pb.append('sans ligne « Correction proposée » ' + pg)
     # textes d'avant partis, textes d'après présents (paires « a » → « b ») ; pour « Retiré · », tout texte cité avant « → » est parti
+    # un texte d'avant se cherche en mots entiers : « Établissement » n'est pas dans « Établissements » (lot U30)
+    def present(a, e):
+        return re.search(r'(?<!\w)' + re.escape(a) + r'(?!\w)', e) is not None
     e = ecran(txt)
     for ch in x['changements']:
         if ch['texte'].startswith('Retiré · ') and not ch['texte'].startswith('Retiré · page retirée'):
             for a in avant_fleches(ch['texte']):
-                if len(a) >= 8 and a in e:
+                if len(a) >= 8 and present(a, e):
                     pb.append('%s : « %s » (texte retiré) encore à l’écran' % (pg, a[:80]))
         for a, b in re.findall(r'«\s*([^«»]+?)\s*»\s*→\s*«\s*([^«»]+?)\s*»', ch['texte']):
             a, b = ns(a), ns(b)
-            if len(a) >= 8 and a not in b and a in e:
+            if len(a) >= 8 and a not in b and present(a, e):
                 pb.append('%s : « %s » (texte d’avant) encore à l’écran' % (pg, a[:80]))
             if len(b) >= 8 and b not in e:
                 (av if 'recompter' in ch['texte'] else pb).append('%s : « %s » (texte d’après) absent de l’écran' % (pg, b[:80]))

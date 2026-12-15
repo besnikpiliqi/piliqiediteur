@@ -11884,17 +11884,9 @@
      "U06"
     ],
     "ids": [
-     "W91",
      "W92"
     ],
     "changements": [
-     {
-      "texte": "Changé · « Fort-de-France Martinique » → « Fort-de-France · Martinique » (nom de l’établissement FDF de SAS Maison Ferrand (m01.js l. 102))",
-      "regles": "registre.json (nom du registre : données fixes, m01.js)",
-      "erreurs": [
-       "IDE-48a4b1"
-      ]
-     },
      {
       "texte": "Changé · colonne « État » : « Ouvert », écrit sans pastille (2 lignes) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page)",
       "regles": "ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
@@ -14127,7 +14119,7 @@
       ]
      },
      {
-      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → « À valider », dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page)",
+      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) : dans l’historique d’une facture reçue, « Déposée » est le dépôt sur la plateforme (statut 200), un fait ; le reste de la cellule (« par le fournisseur ») reste à côté de la pastille, en texte",
       "regles": "ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
       "erreurs": [
        "ETA-185473"
@@ -14159,7 +14151,7 @@
       ]
      },
      {
-      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → « À valider », dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page)",
+      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) : dans l’historique d’une facture reçue, « Déposée » est le dépôt sur la plateforme (statut 200), un fait ; le reste de la cellule (« par le fournisseur ») reste à côté de la pastille, en texte",
       "regles": "ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
       "erreurs": [
        "ETA-3f9129"
@@ -14187,7 +14179,7 @@
       "erreurs": []
      },
      {
-      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → « À valider », dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page)",
+      "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) : dans l’historique d’une facture reçue, « Déposée » est le dépôt sur la plateforme (statut 200), un fait ; le reste de la cellule (« par le fournisseur ») reste à côté de la pastille, en texte",
       "regles": "ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
       "erreurs": []
      }
@@ -28340,7 +28332,7 @@
    "id": "W87",
    "point": "U03",
    "etiquette": "Changé",
-   "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → « À valider », dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page)",
+   "texte": "Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) : dans l’historique d’une facture reçue, « Déposée » est le dépôt sur la plateforme (statut 200), un fait ; le reste de la cellule (« par le fournisseur ») reste à côté de la pastille, en texte",
    "regles": "ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
    "pages": 2,
    "erreurs": [

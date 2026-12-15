@@ -173,12 +173,14 @@ for lot in LOTS:
             ap = EC + rel[:-5] + '-clair-1280.webp'
             if not os.path.exists(ap):
                 ap = EC + rel[:-5] + '-clair-390.webp'
+            if not os.path.exists(ap):
+                ap = EC + rel[:-5] + '-clair-a4.webp'
             if not os.path.exists(ap) or os.path.getmtime(ap) < os.path.getmtime(EC + rel):
                 manquants.append('image après absente ou plus vieille que la page : ' + rel)
                 continue
             reduire(Image.open(ap).convert('RGB')).save(IMG + cle + '-apres.webp', 'WEBP', quality=68, method=5)
         if a_avant:
-            img = au_commit(av_rel[:-5] + '-clair-1280.webp') or au_commit(av_rel[:-5] + '-clair-390.webp')
+            img = au_commit(av_rel[:-5] + '-clair-1280.webp') or au_commit(av_rel[:-5] + '-clair-390.webp') or au_commit(av_rel[:-5] + '-clair-a4.webp')  # page d'impression : image A4 seule au commit
             if img is None:
                 manquants.append('image avant absente au commit : ' + av_rel)
                 continue

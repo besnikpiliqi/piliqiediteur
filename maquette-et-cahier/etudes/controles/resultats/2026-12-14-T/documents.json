@@ -1,0 +1,173 @@
+{
+ "sorte": "documents",
+ "commit": "0d41c96e",
+ "erreurs": [
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 29/11/2027",
+   "attendu": "une seule valeur partout ; autres pages : 05/11/2027 (1 pages)",
+   "source": "conflit C11 de conflits.md (aucune source ne tranche)",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "date (conflit)",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 276,91 €",
+   "attendu": "une seule valeur partout ; autres pages : 2 087,32 € (1 pages)",
+   "source": "conflit C12 de conflits.md (aucune source ne tranche)",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "montant TTC (conflit)",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-05/F5.9-mouvements-grand-livre.html",
+   "ecran": "AVF-MTR-2027-000008 : 26/11/2027",
+   "attendu": "une seule valeur partout ; autres pages : 26/10/2027 (7 pages)",
+   "source": "conflit C13 de conflits.md (aucune source ne tranche)",
+   "numero": "AVF-MTR-2027-000008",
+   "genre": "date (conflit)",
+   "ou": "tableau 1, ligne 16"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-particulier.html",
+   "ecran": "FAC-MTR-2027-000391 du 22/10/2027",
+   "attendu": "23/10/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000391",
+   "genre": "date",
+   "ou": "texte"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+   "ecran": "FAC-MTR-2027-000391 du 22/10/2027",
+   "attendu": "23/10/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000391",
+   "genre": "date",
+   "ou": "texte"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "Émise le : 29/10/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.5-preuves-et-visas-a-suivre.html",
+   "ecran": "TK-MTR-2027-008124 : Voyageur hors de l’Union",
+   "attendu": "une seule valeur partout ; autres pages : Client comptoir (10 pages)",
+   "source": "conflit C14 de conflits.md (aucune source ne tranche)",
+   "numero": "TK-MTR-2027-008124",
+   "genre": "client (conflit)",
+   "ou": "tableau 3, ligne 1"
+  }
+ ],
+ "nombre": 18,
+ "couvertes_par_exception": [],
+ "notes": [
+  "341 numéros lus dans des tableaux, titres de fiches ou phrases « <numéro> du <date> » ; 312 au registre"
+ ]
+}

@@ -1,0 +1,79 @@
+### QM92 · Lettres de l'avatar du sélecteur
+
+Le sélecteur de l'en-tête montre un avatar de deux lettres. Les pages n'écrivent pas ces lettres de la même façon. Pour SAS Maison Ferrand, 42 pages écrivent « MF » et 21 pages « MA ». Pour SAS Mobile Express, des pages écrivent « MO » et d'autres « ME ». SAS Atelier Morel est « AM » sur 97 pages. Vannes · Hôtel du Golfe, Lorient · Location et Lyon · Presqu'île ont aussi des lettres qui varient. Le contrôle `identifiants` compte 276 erreurs « sélecteur avatar ».
+
+Le code de la maquette unique prend les deux premières lettres du nom, en capitales (`maquette/demo/app-m1.js` l. 1121, `app-cabr.js` l. 163), et pour un établissement les deux premières lettres de son code (`app-etab.js` l. 276). L'image acceptée `modeles/ecrans/etablissement/001-tableau-de-bord-etablissement-mtr.webp` montre « MT » pour Montreuil · Croix-de-Chavaux (code MTR). Aucune ligne de `.claude/rules/` ne fixe ces lettres. Le code suit les images (nouveau-piliqi.md l. 35).
+
+- **a (décision de Claude, option recommandée)** : les lettres suivent le code de la maquette unique. Société ou cabinet : les deux premières lettres de la raison sociale, sans sa forme (SAS, SARL, EI). Établissement : les deux premières lettres de son code. L'espace de l'éditeur garde les initiales de l'opérateur. La liste complète est à la ligne 156 des données fixes (donnees-fixes-des-images.md l. 156). 296 pages changent (point U01 du plan U).
+- **b** : pour une société ou un cabinet, les initiales des deux premiers mots du nom, sans sa forme (« AM » pour Atelier Morel, « MF » pour Maison Ferrand, « ME » pour Mobile Express, « BQ » pour Brasserie du Quai) ; pour un établissement, les deux premières lettres de son code, comme a. Moins de pages changent, mais le code de la maquette unique (`app-m1.js` l. 1121, `app-cabr.js` l. 163) ne suit plus les images et change lui aussi. Avec a, les quatre sociétés Atelier Colin, Atelier Lemoine, Atelier Morel et Atelier Rey ont toutes « AT » ; avec b, chacune a ses propres lettres.
+
+### QM93 · Chantiers de Rennes · Rénovation d'avant la société
+
+SAS Mobile Express est créée le 06/01/2027 et validée le 08/01/2027 (donnees-fixes-des-images.md l. 111 ; `m01.js` l. 70). Ses premières ventes sont du 20/03/2027 (l. 112). Aucune opération commerciale réelle ne se fait avant la validation de la société (inscription-et-verification.md l. 48).
+
+Pourtant, les pages des chantiers de Rennes · Rénovation (N8.3, N8.4, N8.6, E8.4, E8.10 et leurs pages à part) montrent quatre devis de 2026 : DEV-RRN-2026-000040 (M. Kerven, accepté le 07/01/2026), 000058 (SARL Bati Ouest, 20/01/2026), 000064 (Mme Dubreuil, 11/02/2026) et 000071 (M. et Mme Guéguen, 02/03/2026) (l. 126). Leurs réceptions sont de 2026, et au 03/12/2027 leurs retenues sont « Échue », l'une est « Soldé ». Un chantier réunit un devis accepté (hebergement-chantiers-location.md l. 65), et sa retenue échoit un an après la réception (l. 97 du même fichier).
+
+- **a (décision de Claude, option recommandée)** : les quatre chantiers passent en 2027, montants inchangés : DEV-RRN-2027-000050, 000051, 000053 et 000054, acceptés du 22/03 au 29/03/2027, réceptions du 26/04 au 12/05/2027, retenues dues du 26/04 au 12/05/2028 (donnees-fixes-des-images.md l. 157). Au 03/12/2027, aucune retenue de Rennes n'est échue : « Retenues échues 0,00 € » et « Retenues à encaisser 5 140,00 € » (600,00 + 1 240,00 + 1 850,00 + 700,00 + 750,00 ; celle de Mme Dubreuil, sous opposition, n'est plus à encaisser). Les écrans qui existent pour montrer une retenue échue ou encaissée montrent l'état illustratif du mardi 16/05/2028 (l. 158). 18 pages changent (point U07).
+- **b** : les quatre chantiers restent de 2026, et SAS Mobile Express est validée avant le 07/01/2026. Les l. 111 et 112 changent, avec toutes les pages qui datent la validation, l'abonnement, les premières ventes et les numéros des tickets Z de la société.
+
+### QM94 · Une couleur par état
+
+`ecrans.md` l. 64 dit : « chaque état a une couleur et un mot ». Les pages montrent pourtant un même mot en plusieurs couleurs. Par exemple, « Brouillon » est neutre sur 32 pages et orange sur 3. « Caution » est neutre sur 4 pages et bleu sur 3. « Expirée » est rouge sur 5 pages et neutre sur 2. Des états sont aussi écrits sans pastille. Le contrôle `etats` compte 337 erreurs : 180 « couleur », 146 « sans pastille », 11 « mot ».
+
+Deux mots veulent dire autre chose selon la partie. « Déposée » veut dire déposée auprès de l'administration ou de la plateforme (un fait), mais aussi une note de frais déposée par un salarié et pas encore validée (reste à faire). « Échue » veut dire « reste à encaisser » pour une retenue de garantie (tableau-de-bord.md l. 38), mais « n'est plus valable » dans la partie 25 (ouverture de l'éditeur arrivée à son terme, demande d'assistance pas prise dans les sept jours).
+
+- **a (décision de Claude, option recommandée)** : chaque mot a une seule couleur dans tout PILIQI, celle du tableau `etude-u/etats-et-couleurs.md` (145 mots : 48 orange, 36 vert, 23 bleu, 22 neutre, 16 rouge). Familles : vert = fait ; orange = à faire ; rouge = refus, échec, retard ; bleu = en cours, attente d'un tiers ; neutre = brouillon, fini sans suite. Un état s'écrit toujours dans sa pastille. Une note de frais déposée et pas encore validée devient « À valider » (orange). « Échue » devient « Expirée » (neutre) dans la partie 25 (donnees-fixes-des-images.md l. 160). 301 pages changent (points U02, U03 et U04).
+- **b** : la couleur d'un mot peut changer selon la partie, quand le sens change ; le tableau donne alors une couleur par mot et par partie. Moins de pages changent, mais un même mot n'a plus une seule couleur, ce que `ecrans.md` l. 64 ne permet pas.
+
+### QM95 · Compteurs et ordre des listes complétées sur les écrans de la maquette unique
+
+Les écrans venus avec la maquette unique ne se touchent pas : ce qu'une règle exige et qui leur manque les complète, à leur aspect, sans jamais en retirer ni en changer une partie, compteurs compris (ecrans.md l. 17, décision de l'éditeur du 13/12/2026). Un tel écran se vérifie par sa page à part (`images-module-1d/`), que le code suit, et la maquette ne doit plus avoir aucune erreur, compteurs et ordre des listes compris (nouveau-piliqi.md l. 35, décision de l'éditeur du 14/12/2026). Un défaut trouvé sur un écran existant se propose avec l'image corrigée dessinée à part ; la correction s'applique sans réponse (nouveau-piliqi.md l. 20).
+
+Sur 20 pages à part, la liste ne tient pas avec son compteur ou avec son ordre. Les deux cas viennent des ajouts des lots d'avant (pages « E… », dont la bande dit « seule la partie encadrée est nouvelle »), pas de l'écran de la maquette unique lui-même :
+
+- un état dessiné en plus garde le compteur de l'écran de base : E5.1-liste-produits-archives (tuile « Archivés ») dit « Affichage de 1 à 10 sur 10 » au-dessus de 2 fiches archivées ;
+- des lignes exigées par une règle s'ajoutent sous un compteur resté le même : E5.1-liste-produits, E5.1-liste-produits-sans-valeur et les trois E19.1 (11 lignes sous « 1 à 10 sur 10 »), E5.4 (9 lignes sous « 1 à 5 sur 5 »), E5.7 (3 lignes sous « 1 à 1 sur 1 »), E12.1 (onglet « Tous 6 » pour 7 lignes), E14.5 (8 lignes sous « 1 à 6 sur 6 »), et les journaux d'audit E9.11, E20.12, E23.11, E24.11, E25.1 et E26.6 (de 18 à 51 lignes sous « 1 à 9 sur 9 ») ; dans ces journaux et dans les trois E1.1, les lignes ajoutées ne sont pas à leur place dans l'ordre des dates, du plus récent au plus ancien, que le journal annonce.
+
+- **a (décision de Claude, option recommandée)** : l'écran de la maquette unique ne change pas (son image de `modeles/ecrans/` et sa page d'origine). Sur la page à part, le compteur garde sa place, sa forme et ses mots ; seul son nombre compte les lignes que la liste montre, et les lignes ajoutées prennent leur place dans l'ordre des dates. Le compteur reste le même élément, qui compte ce qu'il a sous lui : ce n'est ni le retirer ni le changer au sens de ecrans.md l. 17. Laisser « 9 » au-dessus de 49 lignes ferait de l'ajout exigé par une règle un défaut de l'écran (nouveau-piliqi.md l. 20 et l. 35). 27 changements sur 20 pages (points U10 et U11).
+- **b** : lecture stricte de ecrans.md l. 17 : les nombres des compteurs ne changent pas et les lignes ajoutées restent où elles sont. Les 27 erreurs restent, et les contrôles `compteurs` et `ordre` ne reviennent pas à zéro, contre nouveau-piliqi.md l. 35. Ajouter des fiches jusqu'au nombre du compteur (8 fiches archivées de plus sur E5.1) ne règlerait que le premier cas.
+
+### QM96 · Caisses de SAS Mobile Express : chiffres et listes que le plan U ne fixe pas
+
+Seize pages de caisse de SAS Mobile Express montrent une liste plus courte que son compteur : douze de Montreuil · Croix-de-Chavaux, trois de Vincennes · Château, une de Lorient · Location. Exemples : E6.6-releves-* et N6.10 (Montreuil) et E8.9-releves-location (Lorient) disent « Affichage de 1 à 14 sur 14 » et montrent de 2 à 8 lignes ; E6.6-ma-caisse-especes-a-part, F6.8 et F6.14 (Vincennes) disent « 1 à 7 sur 7 » et montrent 3 ou 4 lignes ; E6.2-factures-* et F6.12 ont l'onglet « Tout 872 » au-dessus de 6 ou 8 lignes ; les pages à part de E6.8 (registre) disent « 1 à 100 sur 100 » et montrent 6 lignes. Le contrôle `compteurs` compte 16 erreurs.
+
+Recompter ces listes demande les chiffres des caisses depuis le 20/03/2027 : tickets, clôtures, relevés, factures. La maquette ne les a pas, et une étude qui ne dessine rien ne les invente pas page par page.
+
+Les options a de QM88 et QM91 (étude T, appliquées) confiaient au plan U d'autres restes du même genre (donnees-fixes-des-images.md l. 149 et l. 150 ; `etude-t/restes-apres-t.md`) :
+
+- les six charges de novembre 2027 qui manquent à la liste des charges, et les lignes des grands livres N11.4 et C11.1 (l. 149) ;
+- le contenu du Z du 02/12/2027 de Montreuil : « Avoirs » à 0, mais « Avoirs à 20 % 1 − 199,00 € » dans le contenu, et des lignes qui ne font ni 23 tickets ni 2 657,71 € (F6.16, F6.9 et les pages à part de E6.7) ;
+- les listes des clôtures : pieds, « Total TTC 105 993,81 € », « Clôtures automatiques 11 » ;
+- la fiche de l'exercice et la fin anticipée de N6.5 ;
+- l'e-reporting (« 17 ventes », 1 640,00 €) ;
+- les avoirs aux professionnels dans les Z, AV-MTR-2027-000037 compris (l. 131) ;
+- le total du jour de F23.1-cloture-du-jour-paiement-en-ligne (2 834,77 €, avec un paiement en ligne de 177,06 €), quand le grand total de la l. 150 n'ajoute que 2 657,71 € pour le Z du 02/12 ;
+- « Clôtures 54 » et « Clôtures automatiques 11 » des pages E8.9 (Vannes, Lorient, Lyon · Presqu'île), qu'aucune ligne des données fixes ne date.
+
+- **a (décision de Claude, option recommandée)** : ces restes sortent du plan U, qui les laisse tels quels. Un plan à part, après le plan U et avant tout autre lot des caisses, les fixe par script depuis le 20/03/2027, avec une ligne des données fixes, ajoute les lignes qui manquent et recompte. Pour ces restes, cela remplace ce que les options a de QM88 et QM91 confiaient au plan U ; la l. 171 des données fixes le dit (donnees-fixes-des-images.md l. 171 ; la l. 149 ne se réécrit pas). Jusque-là, les 16 erreurs de compteur restent : `etude-u/plan.json` les range sous QM96, et `etude-u/verif/porte-lot.py` ne les compte pas comme un échec d'un lot. Les contrôles ne seront à zéro qu'après ce plan à part.
+- **b** : le plan U fait suivre chaque compteur aux lignes montrées, comme QM95 a (« Affichage de 1 à 5 sur 5 », « Tout 6 »). Il n'y a plus d'erreur de compteur, mais ces écrans comptent alors moins de lignes que leurs totaux (Z, clôtures, nombre de factures) ; les autres restes vont au plan à part, comme a.
+
+### QM97 · Date du bordereau de détaxe PABLO-2027-1182
+
+Sur N7.5-preuves-et-visas-a-suivre, le bordereau PABLO-2027-1182 réunit TK-MTR-2027-008124 du 29/11/2027 et TK-MTR-2027-008139 du 30/11/2027 (QM86, option a ; donnees-fixes-des-images.md l. 146 et l. 155). Sa colonne « Date » dit 29/11/2027 : c'est le jour du premier achat, pas le jour du second. Aucune ligne de `.claude/rules/` ne dit quelle date montrer pour un bordereau qui réunit les achats de deux jours. C'est une question de droit (CGI, art. 262-0 bis ; BOFiP) : Claude ne la tranche pas.
+
+- **a (décision de Claude, option recommandée)** : la colonne « Date » montre le jour du premier achat, le 29/11/2027 ; rien ne change dans la maquette (donnees-fixes-des-images.md l. 168). Le lot qui codera la détaxe cherchera au BOFiP la date d'un bordereau qui réunit les achats de plusieurs jours.
+- **b** : la colonne « Date » montre le jour où le bordereau est fait, au plus tôt le 30/11/2027 ; N7.5 et les pages N7.6-detaxe-* qui datent le bordereau changent.
+
+### QM98 · Honoraires du dossier 0388
+
+Le dossier 0388 (Dr A. K., BNC, sans salarié) montre trois honoraires différents. R16.1-synthese-client-non-lie et sa copie F17.20 disent « 180 € HT par mois (forfait annuel de 2 160 €) ». R17.4-mission-signee-hors-de-piliqi dit, dans « Lettre 2027 », « Honoraires 220,00 € HT par mois », mais son bloc « Lettre de mission » dit « 890,00 € HT par mois (comptabilité, paie, juridique) ». Un dossier sans salarié n'a pas de paie. Le contrôle `dossiers` compte 4 erreurs.
+
+- **a (décision de Claude, option recommandée)** : les honoraires 2027 du dossier 0388 sont ceux de sa lettre signée hors de PILIQI le 14/03/2027 : 220,00 € HT par mois, forfait annuel de 2 640,00 € HT, pour la tenue des recettes et dépenses (BNC), la déclaration 2035 et ses annexes et l'aide à la déclaration de revenus, sans paie (donnees-fixes-des-images.md l. 168). R16.1, F17.20 et le bloc « Lettre de mission » de R17.4 changent : 3 pages (point U13).
+- **b** : 180,00 € HT par mois (forfait annuel de 2 160,00 € HT), comme R16.1 ; « Lettre 2027 » et le bloc « Lettre de mission » de R17.4 changent.
+
+### QM99 · Quels établissements se servent du compte Stripe de la société
+
+Le compte Stripe de la société se branche une fois, dans « Intégrations » de l'espace de la société. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société (integrations-et-paiement-en-ligne.md l. 19 ; QP1, option a). La maquette ne montre que des comptes d'établissement : toutes les pages N23.1 et N23.2 montrent le compte de Montreuil · Croix-de-Chavaux (acct_…7Q2F, branché le 15/11/2027) ; N23.5 montre aussi Mobile Express · Vincennes (« En erreur ») et Mobile Express · Lyon (« Coupé d'office », établissement fermé). La fermeture d'un établissement ne ferme que ses liens, sans couper le compte de la société (l. 20) : un compte « Coupé d'office » ne peut donc être que le compte propre d'un établissement.
+
+- **a (décision de Claude, option recommandée)** : le compte Stripe de la société (acct_…4K9D) est branché par S. Haddad le 22/11/2027 à 10:05 ; Paris 11e · Oberkampf, Rennes · Rénovation et les autres établissements d'exemple s'en servent. Montreuil, Vincennes et Lyon ont chacun leur propre compte : leurs lignes de N23.5 et les pages N23.1 et N23.2 ne changent pas de sens. Six écrans nouveaux montrent le compte de la société (N23.8 à N23.10) (donnees-fixes-des-images.md l. 170 ; point U17).
+- **b** : Montreuil se sert du compte de la société, qui est alors acct_…7Q2F, branché le 15/11/2027 ; Vincennes et Lyon gardent leur propre compte. Toutes les pages N23.1 et N23.2 se redessinent pour le compte de la société, et la ligne 170 change.

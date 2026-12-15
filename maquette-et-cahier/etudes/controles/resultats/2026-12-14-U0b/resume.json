@@ -1,0 +1,236 @@
+{
+ "commit": "dossier de travail",
+ "date": "2026-12-14-U0b",
+ "pages": {
+  "en_tout": 3518,
+  "suivies": 2728,
+  "ecartees": 790,
+  "ecartees_par_raison": {
+   "pas un écran": 39,
+   "version remplacée": 82,
+   "page à part": 368,
+   "copie identique": 301
+  },
+  "groupes_de_copies": 249,
+  "candidats_sans_preuve": 44
+ },
+ "registre": {
+  "societes": 14,
+  "etablissements": 25,
+  "personnes": 49,
+  "dossiers": 9,
+  "clients": 33,
+  "fournisseurs": 16,
+  "produits": 19,
+  "documents": 315,
+  "series": 11,
+  "selecteurs": 33,
+  "avatars": 5,
+  "etats": 2,
+  "observations_pages": 341
+ },
+ "conflits": [],
+ "controles": [
+  {
+   "sorte": "documents",
+   "script": "c-documents.py",
+   "couvre": "un numéro a partout un seul type, une date, un client, un montant et un état possible ; forme et série des numéros",
+   "erreurs": 53,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "numéro remplacé": 35,
+    "date": 8,
+    "montant TTC": 5,
+    "client": 5
+   },
+   "pages_touchees": 25,
+   "notes": 1
+  },
+  {
+   "sorte": "personnes",
+   "script": "c-personnes.py",
+   "couvre": "nom, initiales, rôle par société et par dossier ; piles d’avatars et équipe du registre",
+   "erreurs": 4,
+   "couvertes_par_exception": 2,
+   "par_genre": {
+    "rôle (en-tête)": 3,
+    "rôle (dossier)": 1
+   },
+   "pages_touchees": 4,
+   "notes": 0
+  },
+  {
+   "sorte": "dossiers",
+   "script": "c-dossiers.py",
+   "couvre": "client, missions (paie), honoraires et DSN d’un dossier ; ce que la société dit de sa paie",
+   "erreurs": 16,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "paie société": 13,
+    "honoraires": 2,
+    "paie": 1
+   },
+   "pages_touchees": 14,
+   "notes": 0
+  },
+  {
+   "sorte": "compteurs",
+   "script": "c-compteurs.py",
+   "couvre": "pagination, onglets et lignes montrées des listes entières",
+   "erreurs": 38,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "pied": 32,
+    "onglet": 4,
+    "liste entière": 2
+   },
+   "pages_touchees": 38,
+   "notes": 0
+  },
+  {
+   "sorte": "calculs",
+   "script": "c-calculs.py",
+   "couvre": "HT + TVA = TTC, TVA d’une ligne, quantité × prix, totaux de colonne, écritures équilibrées",
+   "erreurs": 0,
+   "couvertes_par_exception": 0,
+   "par_genre": {},
+   "pages_touchees": 0,
+   "notes": 1
+  },
+  {
+   "sorte": "ordre",
+   "script": "c-ordre.py",
+   "couvre": "listes rangées par date, numéros d’une série croissant avec les dates, rang des Z",
+   "erreurs": 46,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "liste": 35,
+    "série (registre)": 11
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  },
+  {
+   "sorte": "etats",
+   "script": "c-etats.py",
+   "couvre": "pastille de chaque état, même couleur pour un même état",
+   "erreurs": 337,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "couleur": 184,
+    "sans pastille": 146,
+    "mot": 7
+   },
+   "pages_touchees": 272,
+   "notes": 3
+  },
+  {
+   "sorte": "identifiants",
+   "script": "c-identifiants.py",
+   "couvre": "graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu",
+   "erreurs": 318,
+   "couvertes_par_exception": 3,
+   "par_genre": {
+    "sélecteur avatar": 276,
+    "SIRET du registre": 28,
+    "SIREN du registre": 4,
+    "sélecteur écriture": 3,
+    "TVA du registre": 2,
+    "clé SIREN": 2,
+    "SIREN réel possible": 2,
+    "graphie": 1
+   },
+   "pages_touchees": 316,
+   "notes": 0
+  },
+  {
+   "sorte": "dates",
+   "script": "c-dates.py",
+   "couvre": "dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation",
+   "erreurs": 19,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "fait passé après le jour des images": 18,
+    "avant la validation": 1
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  }
+ ],
+ "erreurs_en_tout": 831,
+ "site_public": {
+  "pages": 13,
+  "controles": [
+   {
+    "sorte": "documents",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "compteurs",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "calculs",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "ordre",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "etats",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "identifiants",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   },
+   {
+    "sorte": "dates",
+    "erreurs": 0,
+    "couvertes_par_exception": 0,
+    "par_genre": {},
+    "pages_touchees": 0
+   }
+  ],
+  "erreurs_en_tout": 0
+ },
+ "durees_s": {
+  "pages.py": 32.5,
+  "registre.py": 9.1,
+  "c-documents.py": 9.3,
+  "c-personnes.py": 14.5,
+  "c-dossiers.py": 14.1,
+  "c-compteurs.py": 6.1,
+  "c-calculs.py": 6.5,
+  "c-ordre.py": 7.4,
+  "c-etats.py": 6.0,
+  "c-identifiants.py": 17.9,
+  "c-dates.py": 8.2,
+  "c-documents.py (site public)": 4.5,
+  "c-compteurs.py (site public)": 1.1,
+  "c-calculs.py (site public)": 1.1,
+  "c-ordre.py (site public)": 1.2,
+  "c-etats.py (site public)": 1.1,
+  "c-identifiants.py (site public)": 1.3,
+  "c-dates.py (site public)": 1.2
+ }
+}

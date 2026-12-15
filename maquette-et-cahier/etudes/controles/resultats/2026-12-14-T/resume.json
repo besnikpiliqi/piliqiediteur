@@ -1,0 +1,194 @@
+{
+ "commit": "0d41c96e",
+ "date": "2026-12-14-T",
+ "pages": {
+  "en_tout": 3518,
+  "suivies": 2728,
+  "ecartees": 790,
+  "ecartees_par_raison": {
+   "pas un écran": 39,
+   "version remplacée": 82,
+   "page à part": 368,
+   "copie identique": 301
+  },
+  "groupes_de_copies": 249,
+  "candidats_sans_preuve": 44
+ },
+ "registre": {
+  "societes": 14,
+  "etablissements": 25,
+  "personnes": 49,
+  "dossiers": 9,
+  "clients": 33,
+  "fournisseurs": 16,
+  "produits": 19,
+  "documents": 312,
+  "series": 11,
+  "selecteurs": 33,
+  "observations_pages": 341
+ },
+ "conflits": [
+  "C01 · Représentant légal de Cabinet Exemple",
+  "C02 · Activités de Montreuil · Croix-de-Chavaux (MTR)",
+  "C03 · Code MAR porté par deux établissements",
+  "C04 · Cases cochées de H. Perrin",
+  "C05 · Cases cochées de T. Girard",
+  "C06 · Cases cochées de R. Diallo",
+  "C07 · Cases cochées de L. Robin",
+  "C08 · Cases cochées de L. Fontaine",
+  "C09 · Cases cochées de M. Joseph",
+  "C10 · Cases cochées de Claire D.",
+  "C11 · Date de ACH-MTR-2027-000091",
+  "C12 · Montant TTC de ACH-MTR-2027-000091",
+  "C13 · Date de AVF-MTR-2027-000008",
+  "C14 · Client de TK-MTR-2027-008124",
+  "C15 · Avatar du sélecteur de MAISON FERRAND (MF/MA) et de MOBILE EXPRESS (MO/ME)",
+  "C16 · Documents de 2026 de SAS Mobile Express (Rennes · Rénovation)",
+  "C17 · Graphie des raisons sociales"
+ ],
+ "controles": [
+  {
+   "sorte": "documents",
+   "script": "c-documents.py",
+   "couvre": "un numéro a partout un seul type, une date, un client, un montant et un état possible ; forme et série des numéros",
+   "erreurs": 18,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "date": 6,
+    "montant TTC": 4,
+    "client": 4,
+    "date (conflit)": 2,
+    "montant TTC (conflit)": 1,
+    "client (conflit)": 1
+   },
+   "pages_touchees": 9,
+   "notes": 1
+  },
+  {
+   "sorte": "personnes",
+   "script": "c-personnes.py",
+   "couvre": "nom, initiales, rôle par société et par dossier ; piles d’avatars et équipe du registre",
+   "erreurs": 5,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "rôle (en-tête)": 3,
+    "pile": 1,
+    "rôle (dossier)": 1
+   },
+   "pages_touchees": 5,
+   "notes": 0
+  },
+  {
+   "sorte": "dossiers",
+   "script": "c-dossiers.py",
+   "couvre": "client, missions (paie), honoraires et DSN d’un dossier ; ce que la société dit de sa paie",
+   "erreurs": 24,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "paie société": 17,
+    "DSN": 4,
+    "honoraires": 2,
+    "paie": 1
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  },
+  {
+   "sorte": "compteurs",
+   "script": "c-compteurs.py",
+   "couvre": "pagination, onglets et lignes montrées des listes entières",
+   "erreurs": 43,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "pied": 37,
+    "onglet": 4,
+    "liste entière": 2
+   },
+   "pages_touchees": 43,
+   "notes": 0
+  },
+  {
+   "sorte": "calculs",
+   "script": "c-calculs.py",
+   "couvre": "HT + TVA = TTC, TVA d’une ligne, quantité × prix, totaux de colonne, écritures équilibrées",
+   "erreurs": 0,
+   "couvertes_par_exception": 0,
+   "par_genre": {},
+   "pages_touchees": 0,
+   "notes": 1
+  },
+  {
+   "sorte": "ordre",
+   "script": "c-ordre.py",
+   "couvre": "listes rangées par date, numéros d’une série croissant avec les dates, rang des Z",
+   "erreurs": 46,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "liste": 35,
+    "série (registre)": 11
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  },
+  {
+   "sorte": "etats",
+   "script": "c-etats.py",
+   "couvre": "pastille de chaque état, même couleur pour un même état",
+   "erreurs": 355,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "sans pastille": 147,
+    "couleur (mot partagé)": 142,
+    "couleur": 66
+   },
+   "pages_touchees": 253,
+   "notes": 4
+  },
+  {
+   "sorte": "identifiants",
+   "script": "c-identifiants.py",
+   "couvre": "graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu",
+   "erreurs": 78,
+   "couvertes_par_exception": 3,
+   "par_genre": {
+    "sélecteur avatar": 36,
+    "SIRET du registre": 28,
+    "SIREN du registre": 4,
+    "sélecteur écriture": 3,
+    "TVA du registre": 2,
+    "clé SIREN": 2,
+    "SIREN réel possible": 2,
+    "graphie": 1
+   },
+   "pages_touchees": 75,
+   "notes": 0
+  },
+  {
+   "sorte": "dates",
+   "script": "c-dates.py",
+   "couvre": "dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation",
+   "erreurs": 54,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "fait passé après le jour des images": 53,
+    "avant la validation": 1
+   },
+   "pages_touchees": 49,
+   "notes": 0
+  }
+ ],
+ "erreurs_en_tout": 623,
+ "durees_s": {
+  "pages.py": 41.1,
+  "registre.py": 3.1,
+  "c-documents.py": 3.1,
+  "c-personnes.py": 9.3,
+  "c-dossiers.py": 9.3,
+  "c-compteurs.py": 1.1,
+  "c-calculs.py": 1.5,
+  "c-ordre.py": 2.5,
+  "c-etats.py": 1.1,
+  "c-identifiants.py": 12.9,
+  "c-dates.py": 3.0
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "sorte": "dates",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "site-public/SP1-accueil.html",
+   "ecran": "tise comptable. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Tableau de bord d’un établissement : ce qui reste à faire,",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP10-aide-et-contact.html",
+   "ecran": "e dans le mois. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Écrire à l’éditeur Une adresse e-mail et une adresse posta",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP11-demonstration.html",
+   "ecran": "r ne vous suit. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Ce qu’on y trouve En trois lignes Ce que vous trouvez Chan",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP12-etat-du-service.html",
+   "ecran": "aleway. Fondé sur les lois en vigueur, suivies à leur date. Texte à jour au 14/12/2026.",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP13-avec-votre-comptable.html",
+   "ecran": "u mois 4 La CA3 Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. « Mon cabinet » : la vue d’ensemble de ce que votre compta",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP2-ce-que-fait-piliqi.html",
+   "ecran": "uis vos pièces. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. « Veille et mises à jour » : la version des règles fiscale",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP3-facture-electronique.html",
+   "ecran": "établissements. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. E-reporting : les journées déposées à la plateforme agréée",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP4-caisse-securisee.html",
+   "ecran": "ne l'exige pas. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Registre de la caisse sécurisée : chaque ligne signée. Cha",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP5-pour-votre-activite.html",
+   "ecran": "se ou outre-mer Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Commerce Vendre mieux, sans rien oublier de la loi Vos cli",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP6-cabinets.html",
+   "ecran": "oire pour tous. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. L’accueil de l’espace du cabinet : priorités, échéances, a",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP7-securite-et-donnees.html",
+   "ecran": "chez Scaleway. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Où sont vos données Hébergées en France, sauvegardées aill",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP8-abonnements.html",
+   "ecran": "ompte chez lui. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. L’abonnement d’une société : un prix par établissement, jo",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  },
+  {
+   "page": "site-public/SP9-commencer.html",
+   "ecran": "que vous gérez. Essayer la démonstrationInscrire ma société Texte à jour au 14/12/2026. Les trois étapes Du SIREN à la validation 1 Le SIREN Votre",
+   "attendu": "Texte à jour au 03/12/2027 (jour de l’écran)",
+   "source": "m01.js (jourAncre : 03/12/2027) ; SP12 (« État au 03/12/2027 »)",
+   "genre": "jour de référence"
+  }
+ ],
+ "nombre": 13,
+ "couvertes_par_exception": [],
+ "notes": []
+}

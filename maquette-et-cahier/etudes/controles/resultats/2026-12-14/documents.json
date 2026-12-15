@@ -1,0 +1,389 @@
+{
+ "sorte": "documents",
+ "commit": "4f55a495",
+ "erreurs": [
+  {
+   "page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html",
+   "ecran": "t du déposant Étienne Gaillard 360,00 € Papier lu À traiter T-NTE-2027-2041 Encaissement Ventes au comptoir 189,00 € Pièce seule Traité",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-NTE-2027-2041",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-avant-votre-lien.html",
+   "ecran": "Hôtelier Pro 618,00 € Pièce seule Traitée Avant votre lien T-HTL-2026-9001 Encaissement CA-CB-HTL Ventes au comptoir 2 145,00 € Pièce",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-HTL-2026-9001",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-clotures.html",
+   "ecran": "PAR-2027-000228 · 52 tickets du 02/11/2027 (les 4 premiers) T-PAR-2027-5101 09:12 24,90 € Ouvrir le ticket T-PAR-2027-5102 09:40 149,00",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5101",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-clotures.html",
+   "ecran": "4 premiers) T-PAR-2027-5101 09:12 24,90 € Ouvrir le ticket T-PAR-2027-5102 09:40 149,00 € Ouvrir le ticket T-PAR-2027-5103 10:05 9,90",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5102",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-clotures.html",
+   "ecran": "r le ticket T-PAR-2027-5102 09:40 149,00 € Ouvrir le ticket T-PAR-2027-5103 10:05 9,90 € Ouvrir le ticket T-PAR-2027-5104 10:31 89,00 €",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5103",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-clotures.html",
+   "ecran": "rir le ticket T-PAR-2027-5103 10:05 9,90 € Ouvrir le ticket T-PAR-2027-5104 10:31 89,00 € Ouvrir le ticket Un ticket s’ouvre en lecture",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5104",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "du mois Date Pièce Journal Mode Libellé Montant 01/11/2027 T-LYN-2027-5012 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5012",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 249,00 € 01/11/2027 T-LYN-2027-5013 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5013",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "ière CA-VIR-LYN Virement Facture réglée 890,00 € 02/11/2027 T-LYN-2027-5021 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5021",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 129,00 € 03/11/2027 T-LYN-2027-5030 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5030",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "re CA-ESP-LYN Espèces Ticket au comptoir 19,90 € 03/11/2027 T-LYN-2027-5031 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5031",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 319,00 € 04/11/2027 T-LYN-2027-5044 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5044",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-encaissements.html",
+   "ecran": "re CA-ESP-LYN Espèces Ticket au comptoir 49,00 € 04/11/2027 T-LYN-2027-5046 Lyon 3e · Guillotière CA-CHQ-LYN Chèque Facture réglée 460,",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5046",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-suivi-des-pieces.html",
+   "ecran": "nt CA-VIR-NTE Étienne Gaillard 360,00 € Papier lu À traiter T-NTE-2027-2041 Encaissement CA-CB-NTE Ventes au comptoir 189,00 € Pièce se",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-NTE-2027-2041",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-ticket-ouvert.html",
+   "ecran": "isseurs. i Journaux Mois par mois Suivi des pièces23 Ticket T-PAR-2027-5101 Clôture Z-PAR-2027-0301 · lecture seule SAS Mobile Express",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5101",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-14/R14.1-ticket-ouvert.html",
+   "ecran": "par mois Suivi des pièces23 Ticket T-PAR-2027-5101 Clôture Z-PAR-2027-0301 · lecture seule SAS Mobile Express · Paris 11e · Oberkampf",
+   "attendu": "ticket Z numéroté dans l’année sur six chiffres",
+   "source": "donnees-fixes-des-images.md l. 105",
+   "numero": "Z-PAR-2027-0301",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "ecran": "PAR-2027-000228 · 52 tickets du 02/11/2027 (les 4 premiers) T-PAR-2027-5101 09:12 24,90 € Ouvrir le ticket T-PAR-2027-5102 09:40 149,00",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5101",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "ecran": "4 premiers) T-PAR-2027-5101 09:12 24,90 € Ouvrir le ticket T-PAR-2027-5102 09:40 149,00 € Ouvrir le ticket T-PAR-2027-5103 10:05 9,90",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5102",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "ecran": "r le ticket T-PAR-2027-5102 09:40 149,00 € Ouvrir le ticket T-PAR-2027-5103 10:05 9,90 € Ouvrir le ticket T-PAR-2027-5104 10:31 89,00 €",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5103",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "ecran": "rir le ticket T-PAR-2027-5103 10:05 9,90 € Ouvrir le ticket T-PAR-2027-5104 10:31 89,00 € Ouvrir le ticket Un ticket s’ouvre en lecture",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-PAR-2027-5104",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "du mois Date Pièce Journal Mode Libellé Montant 01/11/2027 T-LYN-2027-5012 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5012",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 249,00 € 01/11/2027 T-LYN-2027-5013 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5013",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "ière CA-VIR-LYN Virement Facture réglée 890,00 € 02/11/2027 T-LYN-2027-5021 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5021",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 129,00 € 03/11/2027 T-LYN-2027-5030 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5030",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "re CA-ESP-LYN Espèces Ticket au comptoir 19,90 € 03/11/2027 T-LYN-2027-5031 Lyon 3e · Guillotière CA-CB-LYN Carte bancaire Ticket au co",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5031",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "B-LYN Carte bancaire Ticket au comptoir 319,00 € 04/11/2027 T-LYN-2027-5044 Lyon 3e · Guillotière CA-ESP-LYN Espèces Ticket au comptoir",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5044",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "ecran": "re CA-ESP-LYN Espèces Ticket au comptoir 49,00 € 04/11/2027 T-LYN-2027-5046 Lyon 3e · Guillotière CA-CHQ-LYN Chèque Facture réglée 460,",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33",
+   "numero": "T-LYN-2027-5046",
+   "genre": "forme"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 29/11/2027",
+   "attendu": "une seule valeur partout ; autres pages : 05/11/2027 (1 pages)",
+   "source": "conflit C11 de conflits.md (aucune source ne tranche)",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "date (conflit)",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html",
+   "ecran": "ACH-MTR-2027-000091 : 276,91 €",
+   "attendu": "une seule valeur partout ; autres pages : 2 087,32 € (1 pages)",
+   "source": "conflit C12 de conflits.md (aucune source ne tranche)",
+   "numero": "ACH-MTR-2027-000091",
+   "genre": "montant TTC (conflit)",
+   "ou": "tableau 1, ligne 1"
+  },
+  {
+   "page": "images-module-05/F5.9-mouvements-grand-livre.html",
+   "ecran": "AVF-MTR-2027-000008 : 26/11/2027",
+   "attendu": "une seule valeur partout ; autres pages : 26/10/2027 (7 pages)",
+   "source": "conflit C13 de conflits.md (aucune source ne tranche)",
+   "numero": "AVF-MTR-2027-000008",
+   "genre": "date (conflit)",
+   "ou": "tableau 1, ligne 16"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-particulier.html",
+   "ecran": "FAC-MTR-2027-000391 du 22/10/2027",
+   "attendu": "23/10/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000391",
+   "genre": "date",
+   "ou": "texte"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+   "ecran": "FAC-MTR-2027-000391 du 22/10/2027",
+   "attendu": "23/10/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000391",
+   "genre": "date",
+   "ou": "texte"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-noter-une-preuve-export.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-a-fournir.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "Émise le : 29/10/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-en-retard.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "Émise le : 15/11/2027 à 10:40",
+   "attendu": "15/09/2027",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "date",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Total TTC : 600,00 €",
+   "attendu": "842,00 €",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "montant TTC",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.4-preuves-export-prouve.html",
+   "ecran": "FAC-MTR-2027-000385 : Sunrise Trading Ltd · Royaume-Uni",
+   "attendu": "Opérateur Mobile Exemple",
+   "source": "donnees-fixes-des-images.md l. 124",
+   "numero": "FAC-MTR-2027-000385",
+   "genre": "client",
+   "ou": "titre de la fiche"
+  },
+  {
+   "page": "images-module-07/N7.5-preuves-et-visas-a-suivre.html",
+   "ecran": "TK-MTR-2027-008171 : Voyageur hors de l’Union",
+   "attendu": "une seule valeur partout ; autres pages : Client comptoir (10 pages)",
+   "source": "conflit C14 de conflits.md (aucune source ne tranche)",
+   "numero": "TK-MTR-2027-008171",
+   "genre": "client (conflit)",
+   "ou": "tableau 3, ligne 1"
+  }
+ ],
+ "nombre": 45,
+ "couvertes_par_exception": [],
+ "notes": [
+  "339 numéros lus dans des tableaux, titres de fiches ou phrases « <numéro> du <date> » ; 311 au registre"
+ ]
+}

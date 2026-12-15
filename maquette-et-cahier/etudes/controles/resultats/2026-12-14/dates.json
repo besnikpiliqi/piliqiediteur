@@ -1,0 +1,397 @@
+{
+ "sorte": "dates",
+ "commit": "4f55a495",
+ "erreurs": [
+  {
+   "page": "images-module-06/E6.6-releves-aucune-caisse.html",
+   "ecran": "a journée. Aucune caisse ce jour-là : personne n’a vendu ni encaissé le 05/12/2027.",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-06/N6.8-acompte-sans-devis.html",
+   "ecran": "urd’hui. Client Camille Roux Montant reçu (€) Mode Virement Reçu le 28/02/2028 AnnulerCréer le devis",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "ecran": "FAC-RRN-2026-000188 du 30/10/2026",
+   "attendu": "après la validation de SAS Mobile Express, le 08/01/2027",
+   "source": "m01.js l. 68, m01.js l. 50 (validée « age » jours avant le 03/12/2027) ; societe-et-etablissements.md (aucune opération réelle avant la validation)",
+   "genre": "avant la validation",
+   "numero": "FAC-RRN-2026-000188"
+  },
+  {
+   "page": "images-module-17/N17.10-impots-et-taxes-depot-note.html",
+   "ecran": "Planifié 03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Déposée le 12/05/2028 par J. Masson · accusé en pièce jointe Faite Noter un dépôt",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/N17.3-remettre-au-client.html",
+   "ecran": "ette Empreinte 41be…77c0 Remise Attestation de présentation Signée le 04/05/2028 par Claire D. · empreinte c2a8…0d19, qui cite celle des com",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-dossier-non-lie.html",
+   "ecran": "Préparée le 10/12/2027 dans le dossier 3 Envoyée au client Validée le 14/12/2027 par Claire D. 4 Accord du client 5 Télétransmise 6 Accusé D",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-noter-le-depot.html",
+   "ecran": "parer 2 Préparée Préparée le 10/12/2027 3 Envoyée au client Validée le 14/12/2027 par Claire D. 4 Accord du client 5 Télétransmise 6 Accusé D",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+   "ecran": "nt Accord de J. Morel le 20/12/2027 : tombé 5 Télétransmise Rejetée le 22/12/2027 à 08:55 6 Accusé DGFiP Rejetée par la DGFiP le 22/12/2027 :",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-rejetee.html",
+   "ecran": "d de J. Morel le 14/12/2027 à 09:14 : tombé 5 Télétransmise Rejetée le 14/12/2027 à 10:07 6 Accusé DGFiP Rejetée par la DGFiP le 14/12/2027 :",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-remplace-un-depot.html",
+   "ecran": "HT Collectée Déductible Payée ou crédit État novembre 2027 Déposée le 17/12/2027 · remplace le dépôt du 14/12/2027 71 430 € 14 286 € 6 431 €",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-teletransmise.html",
+   "ecran": "Accusé DGFiP Accusé n° 2712-0427-0093 le 14/12/2027 à 10:31 Déposée le 14/12/2027 et copiée dans la société : sa comptabilité en tire l’écrit",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-17/R17.3-declaration-2035-deposee-et-notee.html",
+   "ecran": "e cabinet, hors de PILIQI · accusé de dépôt en pièce jointe Déposée le 29/04/2028 Échéance : date légale : deuxième jour ouvré après le 1er a",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+   "ecran": "able inscrite au tableau de l’Ordre de Lyon, n° 14-0042871. Déposée le 17/12/2027 · accusé n° 2712-0427-0101 Prélèvement prévu : 7 855 € sur",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html",
+   "ecran": "5 Télétransmise 6 Accusé DGFiP En attente de votre accord. Envoyée le 13/12/2027 à 11:20 par Paul R., chef de mission. Préparée le 10/12/202",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-rejetee-par-la-dgfip.html",
+   "ecran": "t 4 Accord du client 5 Télétransmise 6 Accusé DGFiP Rejetée Rejetée le 14/12/2027 : le compte •••• 4821 n’est pas déclaré dans votre espace p",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+   "ecran": "utre cabinet que celui qui les a déposées). novembre 2027 : déposée le 14/12/2027 par Cabinet Exemple. Autres échéances 15 déc. DSN de novemb",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/N18.3-cabinet-noter-le-paiement-et-la-2777.html",
+   "ecran": "ultimédia · distribution du 03/12/2027 Paiement à J. Masson Payé le 15/12/2027 · 10 000,00 € Dispense de prélèvement demandée le La dispen",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/N18.3-societe-noter-le-paiement-et-la-2777.html",
+   "ecran": "ultimédia · distribution du 03/12/2027 Paiement à J. Masson Payé le 15/12/2027 · 10 000,00 € Dispense de prélèvement demandée le La dispen",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+   "ecran": "Titres Dividende Paiement 2777 J. Masson 100 % 10 000,00 € Payé le 15/12/2027 2777 déposée le 12/01/2028 Pour J. Masson Pour J. Masson, t",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+   "ecran": "nt 2777 J. Masson 100 % 10 000,00 € Payé le 15/12/2027 2777 déposée le 12/01/2028 Pour J. Masson Pour J. Masson, travailleur indépendant, la",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+   "ecran": "t du journal DSN de novembre · échéance le 15/12/2027i État Déposée le 13/12/2027 Cotisations Urssaf 9 473,24 € Retraite complémentaire et pr",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+   "ecran": "en et ne déplace aucun fonds. DSN déposée hors de PILIQI et notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire (",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+   "ecran": "t du journal DSN de novembre · échéance le 15/12/2027i État Rejetée le 06/12/2027 Cotisations Urssaf 9 473,24 € Retraite complémentaire et pr",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+   "ecran": "e À déposer avant le 15/12/2027 DSN de novembre · Montreuil Déposée le 10/12/2027 Le propriétaire du cabinet, sans rôle de gestionnaire de pa",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-autres-echeances.html",
+   "ecran": "mple Passée 15 déc. DSN de novembre et cotisations sociales Déposée le 14/12/2027 par le cabinet · prélèvement automatique remise par Cabinet",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+   "ecran": "able inscrite au tableau de l’Ordre de Lyon, n° 14-0042871. Déposée le 17/12/2027 · accusé n° 2712-0427-0101 Prélèvement prévu : 7 855 € sur",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-en-attente-de-votre-accord.html",
+   "ecran": "5 Télétransmise 6 Accusé DGFiP En attente de votre accord. Envoyée le 13/12/2027 à 11:20 par Paul R., chef de mission. Préparée le 10/12/202",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html",
+   "ecran": "mple Passée 15 déc. DSN de novembre et cotisations sociales Déposée le 14/12/2027 par le cabinet · prélèvement automatique remise par Cabinet",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html",
+   "ecran": "Planifié 03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Déposée le 12/05/2028 par le cabinet · accusé en pièce jointe remise par Cabinet",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html",
+   "ecran": "scal 2028 Planifié — juil. 2028 Dépôt des comptes au greffe Déposés le 20/07/2028 · récépissé en pièce jointe remise par Cabinet Exemple Fait",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-rejetee-par-la-dgfip.html",
+   "ecran": "t 4 Accord du client 5 Télétransmise 6 Accusé DGFiP Rejetée Rejetée le 14/12/2027 : le compte •••• 4821 n’est pas déclaré dans votre espace p",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+   "ecran": "utre cabinet que celui qui les a déposées). novembre 2027 : déposée le 14/12/2027 par Cabinet Exemple. Autres échéances 15 déc. DSN de novemb",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-dsn-deposee-et-historique.html",
+   "ecran": "pte rendu Ouvrir Déposer les pièces de paie DSN de novembre Déposée le 13/12/2027 Notée le 13/12/2027 par Sarah V., au titre du mandat de Cla",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-dsn-deposee-et-historique.html",
+   "ecran": "er les pièces de paie DSN de novembre Déposée le 13/12/2027 Notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire d",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "ecran": "ication de la société Brasserie du Quai · SIREN 006 371 298 Validée le 06/12/2027 Votre courrier Inscription confirmée 03/12/2027 à 09:41 Cou",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-2/V3-verification-valide.html",
+   "ecran": "ication de la société Brasserie du Quai · SIREN 006 371 298 Validée le 06/12/2027 Votre courrier Inscription confirmée 03/12/2027 à 09:41 Cou",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/N21.2-noter-une-demande-reception-le-31-janvier-2028.html",
+   "ecran": "Rectification Effacement Limitation Opposition Portabilité Reçue le 31/01/2028 Le jour où la société a reçu la demande. Par quel canal E-m",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+   "ecran": "SN de novembretotal prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027 Vincennes Établissement non ouvert au cabinet par Mobile Ex",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+   "ecran": "ication de la société Brasserie du Quai · SIREN 006 371 298 Validée le 06/12/2027 Votre courrier Inscription confirmée 03/12/2027 à 09:41 Cou",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-24/EM24.5-email-mise-en-demeure-resolution.html",
+   "ecran": "E-mail envoyé le 15/02/2028 à la propriétaire d’une société suspendue pour impayé depui",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-24/EM24.7-email-societe-de-nouveau-active.html",
+   "ecran": "re société est de nouveau active Bonjour H. Morel, Paiement reçu le 06/12/2027 : 143,08 € TTC. Votre société est de nouveau active : ses é",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.6-email-la-procedure-est-arretee-par-une-opposition.html",
+   "ecran": "E-mail envoyé le 05/12/2027 aux mêmes comptes et au demandeur De : PILIQI <ne-pas-repon",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.7-email-confirmez-votre-adresse-de-connexion.html",
+   "ecran": "E-mail envoyé le 10/12/2027 à la nouvelle adresse du propriétaire De : PILIQI <ne-pas-r",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.7-email-l-acces-du-proprietaire-a-ete-rendu.html",
+   "ecran": "E-mail envoyé le 10/12/2027 à tous les comptes prévenus De : PILIQI <ne-pas-repondre@pi",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.7-email-la-propriete-de-la-societe-a-change.html",
+   "ecran": "E-mail envoyé le 10/12/2027 à tous les comptes prévenus De : PILIQI <ne-pas-repondre@pi",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.9-email-l-etablissement-est-suspendu.html",
+   "ecran": "E-mail envoyé le 11/12/2027 au propriétaire et aux administrateurs de tous les établiss",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.9-email-la-suspension-est-levee.html",
+   "ecran": "E-mail envoyé le 15/12/2027 au propriétaire et aux administrateurs de tous les établiss",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  },
+  {
+   "page": "images-module-25/EM25.9-email-votre-societe-est-suspendue-par-l-editeur.html",
+   "ecran": "E-mail envoyé le 11/12/2027 au propriétaire et aux administrateurs de tous les établiss",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images"
+  }
+ ],
+ "nombre": 54,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-18/N18.5-expert-comptable-dsn-notee.html",
+   "ecran": "de paie : PILIQI ne calcule aucun bulletin. DSN de novembre Déposée le 13/12/2027 Noté par Jean P., expert-comptable déclaré, le 13/12/2027.",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images",
+   "exception": "X02"
+  }
+ ],
+ "notes": []
+}

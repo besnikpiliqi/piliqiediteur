@@ -1,0 +1,2302 @@
+{
+ "sorte": "identifiants",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html",
+   "ecran": "ucune Cabinet Exemple Vincennes FR 00289883118175 FR67002898831 factures@cabinetexemple.example 0,00 € Aucune Cai",
+   "attendu": "FR36009900119, numéro de TVA de la société CAB",
+   "source": "registre.json, société CAB",
+   "genre": "TVA du registre",
+   "numero": "FR67002898831"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-accepte.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-email-en-echec.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-expire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-particulier.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-professionnel.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-recapitulatif.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-refuse.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-remplace-par-un-envoi.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-reponse-incomplete.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-retire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-lien-devis-societe-suspendue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-adresse-invalide.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-delai-passe.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-formulaire.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-pas-de-droit.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-recue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.1-retractation-societe-suspendue.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example SAS Mobile Exp",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-un-avoir.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-rappel-d-un-devis.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-cheque-rejete.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-relance-particulier.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-09-exemples/X9.4-charge-honoraires.html",
+   "ecran": "Fournisseur Cabinet Exemple SIREN du fournisseur 000 996 538 N° de la pièce FAC-CAB-2027-000294 Date de la piè",
+   "attendu": "SIREN 009 900 119 de la société CAB",
+   "source": "registre.json, société CAB (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "000996538"
+  },
+  {
+   "page": "images-module-13/R13.3-dossiers-proprietaire.html",
+   "ecran": "envoyée le 12/11/2027 Close Garage Lemoine SIREN 527 340 910 · expirée le 20/11/2027 Expirée Demandes de ratta",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "527340910"
+  },
+  {
+   "page": "images-module-13/R13.3-dossiers-proprietaire.html",
+   "ecran": "envoyée le 12/11/2027 Close Garage Lemoine SIREN 527 340 910 · expirée le 20/11/2027 Expirée Demandes de ratta",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "527340910"
+  },
+  {
+   "page": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Présentation des comptes annuels",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Présentation des comptes annuels",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "ecran": "de Lyon Remplie Client SAS Atelier Morel · SIREN 009 900 028 Remplie Missions Juridique annuel · conseil. Une",
+   "attendu": "SIREN 001 122 332 de la société 0427",
+   "source": "registre.json, société 0427 (m01.js, numeros-fictifs.json)",
+   "genre": "SIREN du registre",
+   "numero": "009900028"
+  },
+  {
+   "page": "images-module-1d/images-remises-p1-p2-A-etablissements.html",
+   "ecran": "-France · Martinique FDF 00778899500020 Fort-de-France Martinique vérifié Ouvert Gérer Affichage de 1 à 2",
+   "attendu": "Fort-de-France · Martinique",
+   "source": "registre.json (nom du registre : données fixes, m01.js)",
+   "genre": "graphie",
+   "nom": "Fort-de-France · Martinique"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+   "ecran": "ace de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 67341 · montreuil@mobile-express.example Cet e-mail est",
+   "attendu": "SIRET 005 569 900 00029 de MTR",
+   "source": "registre.json, établissement MTR (m01.js, numeros-fictifs.json)",
+   "genre": "SIRET du registre",
+   "numero": "00556990067341"
+  },
+  {
+   "page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+   "ecran": "11/2027 Non activée Retirer Atelier du Port SIREN 402 118 530 · refusée le 27/11/2027 · vous pourrez l’inviter",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "402118530"
+  },
+  {
+   "page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+   "ecran": "11/2027 Non activée Retirer Atelier du Port SIREN 402 118 530 · refusée le 27/11/2027 · vous pourrez l’inviter",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "402118530"
+  },
+  {
+   "page": "images-module-26/E26.5-liste-fournisseurs-telephone.html",
+   "ecran": "binet Exemple Lyon FR SIRET 00808555768411 N° TVA FR87008085557 E-mail factures@cabinetexemple.example Achats en",
+   "attendu": "FR36009900119, numéro de TVA de la société CAB",
+   "source": "registre.json, société CAB",
+   "genre": "TVA du registre",
+   "numero": "FR87008085557"
+  },
+  {
+   "page": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "sélecteur : Cabinet Exemple / SIREN 009900119",
+   "attendu": "« SIREN 009 900 119 », comme 390 autres pages",
+   "source": "pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (390 pages), SIREN 009900119 (3 pages)",
+   "genre": "sélecteur écriture"
+  },
+  {
+   "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "sélecteur : Cabinet Exemple / SIREN 009900119",
+   "attendu": "« SIREN 009 900 119 », comme 390 autres pages",
+   "source": "pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (390 pages), SIREN 009900119 (3 pages)",
+   "genre": "sélecteur écriture"
+  },
+  {
+   "page": "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "sélecteur : Cabinet Exemple / SIREN 009900119",
+   "attendu": "« SIREN 009 900 119 », comme 390 autres pages",
+   "source": "pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (390 pages), SIREN 009900119 (3 pages)",
+   "genre": "sélecteur écriture"
+  },
+  {
+   "page": "images-module-05/N5.1-article-fabrique-restauration.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-05/N5.1-menu-sans-composant.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/C8.1-garder-une-part-remise-en-etat.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/C8.7-hebergements-prestations.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/C8.7-sejour-refuse-sans-motif.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-hebergement-nuitee.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-location-depots.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-restauration-a-emporter.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-restauration-sur-place.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.1-caisse-restauration-tables.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.10-tableau-de-bord-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.3-facture-meuble.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.3-facture-reservation-non-honoree.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.3-facture-restauration.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.3-facture-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-sejour-signale.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-ticket-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.5-produit-formule-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.6-service-location-moyen-de-transport.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.6-service-nuitee.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/E8.9-releves-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-refuse.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-ajouter-un-taux-refuse.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-aucun-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-catalogue-non-publie.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-etat-etabli.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-etats-et-reversements.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-forfait.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-hebergements.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-lecture-seule.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-noter-le-reversement-en-retard.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-noter-le-reversement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-reglages.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-tarif-hors-bareme-confirme.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-tarifs-2028-a-saisir.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-tarifs.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-ajouter-a-la-note.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-annuler-une-ligne-sans-motif.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-annuler-une-ligne.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-facturer-le-sejour-en-facture.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-facturer-le-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-ouvrir-un-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-sejour-depart-passe.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-sejour-en-cours.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-sejour-facture.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-sejours-en-cours-vide.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.11-sejours-en-cours.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-addition-provisoire.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-nouvelle-table-numero-deja-ouvert.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-nouvelle-table.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-table-modifiee.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-tables-aucune.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.12-tables.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-exoneres-et-domicilie.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-formule-petit-dejeuner.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-meuble-sans-numero.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-non-classe.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-plafond.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-plateforme.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-refus-aucun-tarif.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-refus-depart-avant-arrivee.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour-refus-exoneres.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.2-sejour.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.7-contrats-de-location-lecture-seule.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.7-contrats-de-location-vide.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.7-contrats-de-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.8-contrat-de-location-depot-a-rendre.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.8-contrat-de-location-lecture-seule.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.8-contrat-de-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.8-nouveau-contrat-moyen-de-transport-refus.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.8-nouveau-contrat.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-garder-une-part-au-dela-du-reste.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-garder-une-part-dommage.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-garder-une-part-facture-due.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-recevoir-un-depot-au-dela-du-prix.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-recevoir-un-depot-caisse-fermee.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-recevoir-un-depot.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-rendre-le-depot-au-dela-du-reste.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-rendre-le-depot-lecture-seule.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-08/N8.9-rendre-le-depot.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/C11.6-micro-entrepreneur-livres-seulement.html",
+   "ecran": "sélecteur : ATELIER LEMOINE / avatar AL",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.11-entrepreneur-individuel.html",
+   "ecran": "sélecteur : ATELIER COLIN / avatar AC",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.11-societe-micro-entreprise.html",
+   "ecran": "sélecteur : ATELIER REY / avatar AR",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.13-livre-des-recettes.html",
+   "ecran": "sélecteur : ATELIER LEMOINE / avatar AL",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.13-livre-sans-recette.html",
+   "ecran": "sélecteur : ATELIER LEMOINE / avatar AL",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.13-registre-des-achats.html",
+   "ecran": "sélecteur : ATELIER LEMOINE / avatar AL",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-11/N11.13-registre-non-demande.html",
+   "ecran": "sélecteur : ATELIER LEMOINE / avatar AL",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-13/F13.16-dossier-sans-signataire.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-13/F13.16-equipe-lue-par-le-lien.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/F15.11-090-phrase-d-en-tete.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/F15.6-098-poser-une-question.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/F15.7-098-administrateur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/F15.7-098-echanges-lecture-seule.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-controle.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-envoyee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-fichiers.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-photos.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-refus-fichiers.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre-sans-document.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-15/N15.3-repondre.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.10-F17.22-097-mission-et-honoraires-equipe.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.12-F17.13-097-mission-et-honoraires-factures.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.2-F17.3-F17.4-081-tva-du-mois.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.20-083-impots-et-taxes.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.20-094-declarations.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.22-E15.1-088-cabinet-non-verifie.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.22-E15.1-088-vue-d-ensemble.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.6-098-poser-une-question.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-098-administrateur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.7-lettre-de-mission-lecture-par-un-administrateur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-compte-et-montant.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-paiement-partiel.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-sans-compte.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-rejetee-par-la-dgfip.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.14-F17.20-094-declarations.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.8-F17.20-083-impots-et-taxes.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.9-E15.7-075-mon-cabinet.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.9-F17.22-E15.1-088-cabinet-non-verifie.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.9-F17.22-E15.1-088-vue-d-ensemble.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-18/F18.9-F17.22-F15.7-098-administrateur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "ecran": "sélecteur : Vannes · Hôtel du Golfe / avatar VH",
+   "attendu": "avatar « VG » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "ecran": "sélecteur : Lorient · Location / avatar LL",
+   "attendu": "avatar « LO » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "ecran": "sélecteur : Lyon · Presqu’île / avatar LP",
+   "attendu": "avatar « LY » (deux premières lettres du code de l’établissement)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-tva-remboursement-forfaitaire-agricole.html",
+   "ecran": "sélecteur : FERME DU VAL / avatar FD",
+   "attendu": "avatar « FE » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-tva-simplifie-agricole.html",
+   "ecran": "sélecteur : DOMAINE DES CÈDRES / avatar DD",
+   "attendu": "avatar « DO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.1-liaison-et-partage-cabinet-lie.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.1-liaison-et-partage-code-de-double-authentification.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.1-088-cabinet-non-verifie.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.1-088-vue-d-ensemble.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.2-089-a-faire.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.3-090-fil-paie.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.3-090-fil-vide.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.3-090-messages.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.4-091-copie-des-echanges.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.4-091-depots-retirer.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.7-075-mon-cabinet.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-fec-remis.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-fin-du-lien.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-tenue-par-mon-cabinet.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-accord-donne-et-prelevement-prevu.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-autres-echeances.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-en-attente-de-votre-accord.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-rejetee-par-la-dgfip.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-tva-de-la-societe-en-attente-de-votre-accord.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.1-tva-de-la-societe-rejetee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-17-E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-correction.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-dsn-deposee-et-historique.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-pieces-deposees-et-dsn-a-deposer.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.1-paie-variables-absences-entrees-sorties.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.2-juridique-correction.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.2-juridique-decision-deposee-et-formalites.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.2-juridique-delai-passe.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.3-remunerations-correction-acces.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html",
+   "ecran": "sélecteur : HOTEL DES TILLEULS / avatar HT",
+   "attendu": "avatar « HO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-P10-profil-expert-comptable.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-S1-societe-suspendue.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-S2-societe-resiliee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T1-transmission-proposition.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T2-transmission-refus.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T5-transmission-adresse-prise.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T5-transmission-mot-de-passe.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.2-societe-suspendue-par-l-editeur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.6-a-faire-plateforme-a-designer.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.2-societe-suspendue-par-l-editeur-motif-proprietaire.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.3-societe-revoquee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P1-profil-proprietaire.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P2-profil-adresse-en-attente.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P3-profil-adresse-lien-envoye.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P3-profil-changer-adresse.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P3-profil-inscription-close.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P4-profil-mot-de-passe.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P5-profil-2fa-activer.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P6-profil-codes-de-secours.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P7-profil-2fa-en-service.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/P8-profil-2fa-desactiver.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/T3-transmission-acceptee.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/T8-transmission-proposer-refus.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/T8-transmission-proposer.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/T9-transmission-en-attente.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V1-premieres-etapes.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V2-verification-attente.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V3-verification-valide.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V4-verification-expire-bientot.html",
+   "ecran": "sélecteur : GARAGE LAMBERT / avatar GL",
+   "attendu": "avatar « GA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V5-nouveau-courrier.html",
+   "ecran": "sélecteur : GARAGE LAMBERT / avatar GL",
+   "attendu": "avatar « GA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V6-courrier-epuise.html",
+   "ecran": "sélecteur : LIBRAIRIE VASSEUR / avatar LV",
+   "attendu": "avatar « LI » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V7-depot-de-pieces.html",
+   "ecran": "sélecteur : LIBRAIRIE VASSEUR / avatar LV",
+   "attendu": "avatar « LI » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2/V8-piece-deposee.html",
+   "ecran": "sélecteur : LIBRAIRIE VASSEUR / avatar LV",
+   "attendu": "avatar « LI » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-20/F20.1-N15.3-repondre-refus-fichiers-trop-lourd.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-21/F21.3-E18.3-remunerations-correction-acces.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.3-profil-aucun-jeton.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.3-profil-vos-jetons-de-l-api.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/F24.1-societe-suspendue-declaration-de-tva.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-resiliee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.2-factures-de-piliqi-vide.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.5-reactiver-fenetre.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-24/N24.8-plateforme-a-designer.html",
+   "ecran": "sélecteur : ATELIER MOREL / avatar AM",
+   "attendu": "avatar « AT » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-25/N25.11-ouverte-cadre-rouge.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-25/N25.11-page-interdite.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/N14-confirmer-double-authentification-attente.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/N14-confirmer-double-authentification-refus.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/N14-confirmer-double-authentification.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P1-profil-proprietaire-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P13-profil-application-changee.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P13-profil-changer-application-attente.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P13-profil-changer-application-code-refuse.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P13-profil-changer-application-mot-de-passe-refuse.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P13-profil-changer-application.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P14-profil-nouveaux-codes-etape-1.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P14-profil-nouveaux-codes-etape-2-gardes.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P14-profil-nouveaux-codes-etape-2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P14-profil-nouveaux-codes-refus.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P15-profil-appareils-connexions-vide.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P15-profil-appareils-connexions.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P15-profil-deconnecter-tous-refus.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P15-profil-deconnecter-tous.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P16-profil-telecharger-mes-donnees.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P2-profil-adresse-en-attente-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P4-profil-mot-de-passe-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P5-profil-2fa-activer-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P6-profil-codes-de-secours-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P7-profil-2fa-en-service-v2.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/P7-profil-2fa-peu-de-codes.html",
+   "ecran": "sélecteur : MAISON FERRAND / avatar MF",
+   "attendu": "avatar « MA » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/T8-transmission-proposer-refus-v2.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/T9-transmission-en-attente-v2.html",
+   "ecran": "sélecteur : MOBILE EXPRESS / avatar ME",
+   "attendu": "avatar « MO » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  },
+  {
+   "page": "images-module-2b/V1-premieres-etapes-v2.html",
+   "ecran": "sélecteur : BRASSERIE DU QUAI / avatar BD",
+   "attendu": "avatar « BR » (deux premières lettres de la raison sociale sans sa forme, en capitales)",
+   "source": "donnees-fixes-des-images.md l. 156 (QM92)",
+   "genre": "sélecteur avatar"
+  }
+ ],
+ "nombre": 318,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-04/E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-04/E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-20/N20.3-enregistrer-un-compte-iban-invalide.html",
+   "ecran": "SAS Écrivez-le exactement comme sur le RIB. IBAN FR76 9999 9001 0104 1200 0567 869 Cet IBAN n’est pas valide : vérifiez ses caractèr",
+   "attendu": "un IBAN dont la clé est juste",
+   "source": "catalogue.md l. 101 (IBAN : reste de la division par 97 égal à 1) ; demonstration.md l. 35",
+   "genre": "clé IBAN",
+   "numero": "FR76 9999 9001 0104 1200 0567 869",
+   "exception": "X05"
+  }
+ ],
+ "notes": []
+}

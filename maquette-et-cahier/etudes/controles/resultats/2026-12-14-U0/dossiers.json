@@ -1,0 +1,121 @@
+{
+ "sorte": "dossiers",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-11/N11.2-mois-fige-de-lui-meme.html",
+   "ecran": "027 PAIE-2027-10 Paie de octobre 2027 · journal de paie du prestataireOpérations diverses 26 767,54 26 767,54",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-088-administrateur.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-090-administrateur.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-client-non-lie.html",
+   "ecran": "Mission 2027 Tenue BNC (recettes et dépenses) Déclaration 2035 et annexes Aide à la déclaration de revenus 180 € HT par mois (forfait annuel de 2 160 €)",
+   "attendu": "220 € HT par mois (dossier 0388)",
+   "source": "donnees-fixes-des-images.md l. 168 ; donnees-fixes-des-images.md l. 120 et l. 123 (honoraires mensuels des dossiers)",
+   "genre": "honoraires",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-17/F17.20-R16.1-synthese-client-non-lie.html",
+   "ecran": "Mission 2027 Tenue BNC (recettes et dépenses) Déclaration 2035 et annexes Aide à la déclaration de revenus 180 € HT par mois (forfait annuel de 2 160 €)",
+   "attendu": "220 € HT par mois (dossier 0388)",
+   "source": "donnees-fixes-des-images.md l. 168 ; donnees-fixes-des-images.md l. 120 et l. 123 (honoraires mensuels des dossiers)",
+   "genre": "honoraires",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-088-administrateur.html",
+   "ecran": "aboratrice comptable ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "ecran": "Lettre de mission Déclaration 2035 des revenus Comptabilité de recettes et dépenses Honoraires890,00 € HT par mois (comptabilité, paie, juridique)",
+   "attendu": "dossier 0388 : mission sans la paie (la lettre de mission ne prévoit pas la paie)",
+   "source": "donnees-fixes-des-images.md l. 168 ; donnees-fixes-des-images.md l. 81 (la lettre de mission de 0427, 0641, 0655 et 0702 prévoit la paie ; celle de 0633 ne la prévoit pas)",
+   "genre": "paie",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "ecran": "Lettre de mission Déclaration 2035 des revenus Comptabilité de recettes et dépenses Honoraires890,00 € HT par mois (comptabilité, paie, juridique)",
+   "attendu": "220 € HT par mois (dossier 0388)",
+   "source": "donnees-fixes-des-images.md l. 168 ; donnees-fixes-des-images.md l. 120 et l. 123 (honoraires mensuels des dossiers)",
+   "genre": "honoraires",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "ecran": "5,64 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (7 salariés, primes de fin d’année) Com",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-tenue-dans-piliqi.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-090-administrateur-bande.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  }
+ ],
+ "nombre": 14,
+ "couvertes_par_exception": [],
+ "notes": []
+}

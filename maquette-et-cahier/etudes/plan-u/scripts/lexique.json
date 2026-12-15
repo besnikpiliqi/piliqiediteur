@@ -1,0 +1,2329 @@
+{
+ "En vigueur": {
+  "vert": {
+   "pages": 28,
+   "parties": [
+    "17",
+    "2",
+    "21",
+    "24",
+    "25",
+    "3",
+    "8"
+   ],
+   "ex": [
+    "images-module-03/E3.4-veille-du-cabinet-aucune-version-a-venir.html",
+    "2027.4 Publiée le 20/11/2027 · en vigueur le 01/12/2027 En vigueur Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle E-reporting "
+   ]
+  }
+ },
+ "À venir": {
+  "bleu": {
+   "pages": 4,
+   "parties": [
+    "3",
+    "8"
+   ],
+   "ex": [
+    "images-module-03/E3.4-veille-du-cabinet-versions.html",
+    "2028.1 Publiée le 15/11/2027 · en vigueur le 01/07/2028 À venir Mention de franchise : article L. 233-3 du CIBS seul, sans l’ancien article du CGI"
+   ]
+  },
+  "neutre": {
+   "pages": 3,
+   "parties": [
+    "11",
+    "16"
+   ],
+   "ex": [
+    "images-module-11/N11.10-cloture-etapes.html",
+    "3 Travaux d’inventaire validés Stocks, factures non parvenues et à établir, charges constatées d’avance, dotations. À venir"
+   ]
+  }
+ },
+ "À faire": {
+  "orange": {
+   "pages": 52,
+   "parties": [
+    "11",
+    "17",
+    "18",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "3",
+    "5"
+   ],
+   "ex": [
+    "images-module-03/E3.8-tableau-de-bord-etablissement-regime-non-choisi.html",
+    ""
+   ]
+  },
+  "neutre": {
+   "pages": 24,
+   "parties": [
+    "10",
+    "13",
+    "17",
+    "2",
+    "24"
+   ],
+   "ex": [
+    "images-module-13/R13.1-accueil-cabinet-non-actif.html",
+    "À faire Faire vérifier votre inscription au tableau de l’Ordre Se déclare une fois le code contrôlé."
+   ]
+  },
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.2-controles.html",
+    "Clôture de l’exercice 2027 Contrôles bloquantsCompte d’attente 4711 : 2 opérations à classer. À faire Cycles visés au niveau 26 cycles sur 8. 2 à viser Visa de "
+   ]
+  }
+ },
+ "Payée": {
+  "vert": {
+   "pages": 130,
+   "parties": [
+    "10",
+    "11",
+    "12",
+    "15",
+    "17",
+    "18",
+    "19",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-03/E3.8-tableau-de-bord-etablissement-regime-non-choisi.html",
+    "TK-MTR-2027-008192 Client comptoir · Aujourd’hui à 09:07 · R. Diallo 39,80 € Payée"
+   ]
+  }
+ },
+ "Validée": {
+  "vert": {
+   "pages": 111,
+   "parties": [
+    "11",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "2",
+    "20",
+    "22",
+    "24",
+    "25",
+    "26",
+    "4",
+    "5",
+    "9"
+   ],
+   "ex": [
+    "images-module-04/E4.8-fiche-fournisseur-de-l-etablissement.html",
+    "ACH-MTR-2027-000088 F93283 Validée 1 111,94 € Afficher"
+   ]
+  },
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.1-tva-dossier-non-lie.html",
+    "Déclarations de TVA 2027 Période Ventes HT Collectée Déductible Payée ou crédit État novembre 2027 Déclaration de la période en cours 71 430 € 14 286 € 6 431 € "
+   ]
+  }
+ },
+ "Reçu": {
+  "vert": {
+   "pages": 12,
+   "parties": [
+    "21",
+    "23",
+    "4",
+    "8"
+   ],
+   "ex": [
+    "images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+    "Paiement virement 27/11/2027 118,04 € Reçu"
+   ]
+  }
+ },
+ "Envoyé": {
+  "bleu": {
+   "pages": 29,
+   "parties": [
+    "21",
+    "23",
+    "26",
+    "4",
+    "7",
+    "8"
+   ],
+   "ex": [
+    "images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+    "Devis DEV-MTR-2027-000074 23/11/2027 488,80 € Envoyé"
+   ]
+  },
+  "neutre": {
+   "pages": 9,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois-lecture-seule.html",
+    "29/11/2027 à 15:20R. Diallo DEV-MTR-2027-000079 Envoi camille.roux@courriel.example Envoyé Voir le message envoyé"
+   ]
+  }
+ },
+ "Transformé en facture": {
+  "bleu": {
+   "pages": 16,
+   "parties": [
+    "21",
+    "26",
+    "4",
+    "7",
+    "8"
+   ],
+   "ex": [
+    "images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+    "Devis DEV-MTR-2027-000069 14/10/2027 223,90 € Transformé en facture"
+   ]
+  }
+ },
+ "Valide": {
+  "vert": {
+   "pages": 7,
+   "parties": [
+    "4"
+   ],
+   "ex": [
+    "images-module-04/N4.3-vies-avant.html",
+    "14/09/2027 à 10:41 BE0412345678 Valide WAPIAAAAW0SEMIS —"
+   ]
+  }
+ },
+ "Partiellement payée": {
+  "orange": {
+   "pages": 29,
+   "parties": [
+    "21",
+    "23",
+    "4",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-04/N4.4-tgca-annuler-un-engagement.html",
+    "FAC-MAR-2027-000033 Émise le 19/11/2027 · échéance 03/01/2028 177,06 € Partiellement payée"
+   ]
+  }
+ },
+ "Brouillon": {
+  "neutre": {
+   "pages": 32,
+   "parties": [
+    "15",
+    "17",
+    "22",
+    "26",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats-lecture-seule.html",
+    "Brouillon SCI Oberkampf F24282 Brouillon 276,91 € 29/11/2027"
+   ]
+  },
+  "orange": {
+   "pages": 3,
+   "parties": [
+    "19"
+   ],
+   "ex": [
+    "images-module-19/N19.1-comptages-et-casses-lecture-seule.html",
+    "— Comptage · partiel · Accessoires 5 produits 03/12/2027 H. Perrin −3 / +1 23,72 € 4,75 € Brouillon"
+   ]
+  }
+ },
+ "Pièce manquante": {
+  "orange": {
+   "pages": 37,
+   "parties": [
+    "11",
+    "14",
+    "15",
+    "19",
+    "20",
+    "22",
+    "26",
+    "5",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats-lecture-seule.html",
+    "ACH-MTR-2027-000088 Mobilteile Großhandel GmbH F93283 Validée Pièce manquante 1 111,94 € 13/11/2027"
+   ]
+  },
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "21"
+   ],
+   "ex": [
+    "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+    "2027-147 26/1116:42 Smartphone iPhone 13 mini · 128 Go · rose IMEI 352086140812713 · Bon état (rayures légères) 280,00 € Virement Bon signé MULLER Gabriel Parti"
+   ]
+  }
+ },
+ "TVA à vérifier": {
+  "orange": {
+   "pages": 3,
+   "parties": [
+    "20",
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats.html",
+    "ACH-MTR-2027-000093 Accessoires Pro Distribution EI-93810 Validée TVA à vérifier 719,82 € 20/11/2027"
+   ]
+  }
+ },
+ "Facture à recevoir": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats.html",
+    "ACH-MTR-2027-000092 Distrimobile France BL-4471 Validée Facture à recevoir 2 143,97 € 01/12/2027"
+   ]
+  }
+ },
+ "Dédouanement à compléter": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats.html",
+    "ACH-MTR-2027-000091 Importation · USD Shenzhen Accessoires Ltd SZ-271105 Validée Dédouanement à compléter 2 087,32 € 05/11/2027"
+   ]
+  }
+ },
+ "TVA étrangère à régulariser": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats.html",
+    "ACH-MTR-2027-000090 Acquisition UE · EUR Mobilteile Großhandel GmbH GM-DE-78110 Validée TVA étrangère à régulariser 385,56 € 10/11/2027"
+   ]
+  }
+ },
+ "Contestée": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.4-liste-achats.html",
+    "ACH-MTR-2027-000087 Récupérée par API Accessoires Pro Distribution EI-92276 Validée Contestée 585,49 € 01/11/2027"
+   ]
+  }
+ },
+ "Validé": {
+  "vert": {
+   "pages": 39,
+   "parties": [
+    "11",
+    "19",
+    "2",
+    "26",
+    "5"
+   ],
+   "ex": [
+    "images-module-05/E5.8-fiche-inventaire.html",
+    ""
+   ]
+  }
+ },
+ "À émettre": {
+  "orange": {
+   "pages": 10,
+   "parties": [
+    "26",
+    "6",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-06/E6.2-factures-lecture-seule.html",
+    "Brouillon Facture SAS Nettoyage Pro Est Brouillon 45,70 € — — R. Diallo À émettre"
+   ]
+  }
+ },
+ "Transformé": {
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "6"
+   ],
+   "ex": [
+    "images-module-06/E6.2-factures-puces-transforme-et-cheque-impaye.html",
+    "TK-MTR-2027-008192 Ticket 03/12/2027 à 09:07 Client comptoir Payée Transformé 39,80 € 0,00 € — R. Diallo"
+   ]
+  }
+ },
+ "Chèque impayé": {
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "6"
+   ],
+   "ex": [
+    "images-module-06/E6.2-factures-puces-transforme-et-cheque-impaye.html",
+    "TK-MTR-2027-008190 Ticket 02/12/2027 à 18:52 Client comptoir Payée Chèque impayé 268,00 € 0,00 € — R. Diallo"
+   ]
+  }
+ },
+ "En retard": {
+  "rouge": {
+   "pages": 27,
+   "parties": [
+    "15",
+    "20",
+    "23",
+    "6",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-06/E6.3-encaisser-refus-especes.html",
+    ""
+   ]
+  },
+  "orange": {
+   "pages": 11,
+   "parties": [
+    "15",
+    "18",
+    "24",
+    "25"
+   ],
+   "ex": [
+    "images-module-18/F18.9-E15.7-075-mon-cabinet.html",
+    "En retard Justificatif bancaire Relevé de novembre du compte Crédit MutuelPaul R. · avant le 01/12 Répondre"
+   ]
+  }
+ },
+ "Ouverte": {
+  "vert": {
+   "pages": 11,
+   "parties": [
+    "25",
+    "26",
+    "6",
+    "8"
+   ],
+   "ex": [
+    "images-module-06/E6.6-ma-caisse-especes-a-part.html",
+    "T. Girard 03/12/2027 à 09:04 — Ouverte 2 27,41 € CB27,41 € 0,00 € 0,00 €"
+   ]
+  },
+  "bleu": {
+   "pages": 6,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+    "01/12/2027 au 10/12/2027 20/12/2027 11 651,84 € 1 852,93 € Ouverte — Voir"
+   ]
+  },
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.17-violation-fiche.html",
+    ""
+   ]
+  }
+ },
+ "Transmis": {
+  "vert": {
+   "pages": 6,
+   "parties": [
+    "14",
+    "17",
+    "6",
+    "9"
+   ],
+   "ex": [
+    "images-module-06/F6.3-ventes-de-la-societe.html",
+    "Z-11-5-MTR 30/11/2027 Montreuil · Croix-de-Chavaux 2 974,00 € Transmis Reçu · en cours"
+   ]
+  }
+ },
+ "Signée": {
+  "vert": {
+   "pages": 6,
+   "parties": [
+    "17",
+    "6"
+   ],
+   "ex": [
+    "images-module-06/N6.5-clotures-de-l-exercice.html",
+    "CLE-MTR-2027-000001 20/03/2027 au 31/12/2027 CLM-MTR-2027-000001 CLM-MTR-2027-000010 287 398 245,60 € Signée"
+   ]
+  }
+ },
+ "En cours": {
+  "orange": {
+   "pages": 9,
+   "parties": [
+    "18",
+    "26",
+    "6",
+    "9"
+   ],
+   "ex": [
+    "images-module-06/N6.5-clotures-du-mois.html",
+    "Décembre 2027 01/12/2027 au 31/12/2027 Z-MTR-2027-000257 — 2 — En cours"
+   ]
+  },
+  "bleu": {
+   "pages": 14,
+   "parties": [
+    "11",
+    "17",
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.11-ajouter-a-la-note.html",
+    "Séjour En cours Client Mme Sophie Le Goff Hébergement Hôtel du Golfe · Chambre 12 Arrivée 01/12/2027 Départ prévu 04/12/2027 Personnes 2"
+   ]
+  },
+  "neutre": {
+   "pages": 5,
+   "parties": [
+    "2",
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.11-ouvrir-un-sejour.html",
+    ""
+   ]
+  },
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.19-assistance-en-cours.html",
+    ""
+   ]
+  }
+ },
+ "Signé": {
+  "vert": {
+   "pages": 6,
+   "parties": [
+    "6",
+    "8"
+   ],
+   "ex": [
+    "images-module-06/N6.7-attestation-signee.html",
+    "Volet 2 · signature du représentant légal Signataire S. Haddad, représentant légal Signé le 15/01/2027 à 10:42 État Signé Télécharger le volet 2 signé"
+   ]
+  }
+ },
+ "Remis au serveur du destinataire": {
+  "vert": {
+   "pages": 24,
+   "parties": [
+    "23",
+    "7"
+   ],
+   "ex": [
+    "images-module-07/E7.2-fiche-devis-envoye-envois.html",
+    "27/11/2027 à 09:30 Rappel compta@sasnettoyagepr.example Remis au serveur du destinataire Voir le message envoyé"
+   ]
+  }
+ },
+ "Remplacé": {
+  "neutre": {
+   "pages": 7,
+   "parties": [
+    "17",
+    "26",
+    "7"
+   ],
+   "ex": [
+    "images-module-07/F7.8-devis-tuile-a-relancer.html",
+    "DEV-MTR-2027-000074 Créé le 23/11/2027 SAS Nettoyage Pro Est Remplacé par DEV-MTR-2027-000082 488,80 € 23/12/2027encore 20 j"
+   ]
+  }
+ },
+ "Accepté": {
+  "vert": {
+   "pages": 16,
+   "parties": [
+    "20",
+    "26",
+    "7"
+   ],
+   "ex": [
+    "images-module-07/F7.8-devis-tuile-a-relancer.html",
+    "DEV-MTR-2027-000073 Créé le 21/11/2027 Éco-organisme (bonus réparation) Accepté 59,80 € 21/12/2027 À transformer en facture"
+   ]
+  }
+ },
+ "Expire": {
+  "orange": {
+   "pages": 22,
+   "parties": [
+    "2",
+    "22",
+    "26",
+    "7"
+   ],
+   "ex": [
+    "images-module-07/F7.8-devis-tuile-a-relancer.html",
+    "DEV-MTR-2027-000072 Créé le 07/11/2027 Opérateur Mobile Exemple Envoyé 205,90 € 07/12/2027encore 4 j Expire le 07/12/2027"
+   ]
+  }
+ },
+ "Refusé": {
+  "rouge": {
+   "pages": 18,
+   "parties": [
+    "2",
+    "23",
+    "25",
+    "26",
+    "7"
+   ],
+   "ex": [
+    "images-module-07/F7.8-devis-tuile-a-relancer.html",
+    "DEV-MTR-2027-000070 Créé le 24/10/2027 Place de marché en ligne Refusé 248,80 € 23/11/2027"
+   ]
+  }
+ },
+ "En échec": {
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois-en-echec.html",
+    ""
+   ]
+  },
+  "rouge": {
+   "pages": 5,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois-en-echec.html",
+    "02/12/2027 à 11:02R. Diallo AV-MTR-2027-000038 Envoi compta@sasnettoyagepr.example En échec Le serveur du destinataire n’a pas répondu après trois essais. Renvo"
+   ]
+  },
+  "neutre": {
+   "pages": 3,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois.html",
+    ""
+   ]
+  },
+  "orange": {
+   "pages": 8,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.1-api-et-webhooks-webhooks.html",
+    "compta.example Clôture du jour faite · Facture d’achat validée Toute la société S. Haddad 01/12/2027 à 21:05 En échec"
+   ]
+  }
+ },
+ "Refusé : adresse inconnue": {
+  "rouge": {
+   "pages": 5,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois-en-echec.html",
+    "02/12/2027 à 14:30H. Perrin FAC-MTR-2027-000384 Relance 1 compta@sasnettoyagepr.example Refusé : adresse inconnue Adresse inconnue : corrigez l’adresse sur la f"
+   ]
+  }
+ },
+ "En attente de 15:": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-07/N7.2-envois-plafond-atteint.html",
+    "03/12/2027 à 14:12H. Perrin FAC-MTR-2027-000416 Envoi compta@sasnettoyagepr.example En attente de 15:00 Voir le PDF envoyé"
+   ]
+  }
+ },
+ "Dépôt à rendre": {
+  "orange": {
+   "pages": 13,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html",
+    "Contrat Dépôt à rendre Client M. Yann Kerjean Objet Échafaudage roulant Début 15/10/2027 Fin 15/11/2027 Prix TTC 900,00 € Périodicité Une seule échéance Moyen d"
+   ]
+  },
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html",
+    ""
+   ]
+  },
+  "neutre": {
+   "pages": 1,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.7-contrats-de-location.html",
+    ""
+   ]
+  }
+ },
+ "Due": {
+  "orange": {
+   "pages": 9,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/C8.1-garder-une-part-perte-ou-destruction.html",
+    "FAC-LOR-2027-000187 Frais de nettoyage 16/11/2027 120,00 € Due"
+   ]
+  }
+ },
+ "Actif": {
+  "vert": {
+   "pages": 83,
+   "parties": [
+    "1",
+    "13",
+    "2",
+    "21",
+    "22",
+    "24",
+    "25",
+    "8",
+    "9"
+   ],
+   "ex": [
+    "images-module-08/C8.7-hebergements-prestations.html",
+    "Hôtel du Golfe Actif Nature Hôtel de tourisme Catégorie 3 étoiles Adresse 14 quai de l’Exemple, 56000 Vannes Prestations offertes à tout client Petit-déjeuner, "
+   ]
+  }
+ },
+ "Dans le barème": {
+  "vert": {
+   "pages": 7,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html",
+    "Hôtel de tourisme · 3 étoiles 0,90 € par personne et par nuit 0,50 € à 1,70 € Catalogue de la DGFiP, confirmé le 02/11/2026 Dans le barème"
+   ]
+  }
+ },
+ "Hors barème, confirmé": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.1-taxe-de-sejour-tarif-hors-bareme-confirme.html",
+    "Hôtel de tourisme · 3 étoiles 1,70 € par personne et par nuit (voté : 1,80 €) 0,50 € à 1,70 € Saisi le 02/11/2026 Hors barème, confirmé"
+   ]
+  }
+ },
+ "Proposée pour le Morbihan": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer.html",
+    "Taxe additionnelle départementale 10 % À saisir Proposée pour le Morbihan Confirmer"
+   ]
+  }
+ },
+ "Confirmée": {
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles.html",
+    "Taxe additionnelle départementale 10 % 01/01/2024 Confirmée Le 02/11/2026"
+   ]
+  }
+ },
+ "Finit dans 30 jours": {
+  "orange": {
+   "pages": 6,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.10-attestation-de-l-etablissement.html",
+    "Attestation d’assurance décennale Finit dans 30 jours Assureur Mutuelle du Bâtiment de l’Ouest Contrat DEC-2027-48120 Période 01/01/2027 au 31/12/2027 Activités"
+   ]
+  }
+ },
+ "Expirée": {
+  "rouge": {
+   "pages": 5,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.10-attestations-d-assurance-expiree.html",
+    "Mutuelle du Bâtiment de l’Ouest Contrat DEC-2026-31877 01/01/2026 au 31/12/2026 Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerieFrance métropo"
+   ]
+  },
+  "neutre": {
+   "pages": 2,
+   "parties": [
+    "13",
+    "24"
+   ],
+   "ex": [
+    "images-module-13/R13.3-dossiers-proprietaire.html",
+    "Garage Lemoine SIREN 527 340 910 · expirée le 20/11/2027 Expirée"
+   ]
+  }
+ },
+ "Départ passé": {
+  "neutre": {
+   "pages": 2,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.11-ouvrir-un-sejour.html",
+    ""
+   ]
+  },
+  "orange": {
+   "pages": 3,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.11-ouvrir-un-sejour.html",
+    "M. et Mme Cadoret Hôtel du Golfe · Chambre 3 28/11/2027 02/12/2027 2 484,42 € Départ passé"
+   ]
+  }
+ },
+ "Ouvert": {
+  "bleu": {
+   "pages": 29,
+   "parties": [
+    "11",
+    "15",
+    "20",
+    "23",
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.3-chantiers-lecture-seule.html",
+    "M. et Mme Le Bihan 8 rue de l’Exemple, 35000 Rennes DEV-RRN-2027-000058 60 % 12 000,00 € 11 400,00 € 600,00 € — Ouvert"
+   ]
+  },
+  "vert": {
+   "pages": 17,
+   "parties": [
+    "13",
+    "19",
+    "24",
+    "25",
+    "9"
+   ],
+   "ex": [
+    "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
+    ""
+   ]
+  }
+ },
+ "Réceptionné": {
+  "vert": {
+   "pages": 11,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.3-chantiers-lecture-seule.html",
+    "M. et Mme Guéguen 2 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000071 100 % 24 800,00 € 23 560,00 € 1 240,00 € 12/11/2026 Réceptionné"
+   ]
+  }
+ },
+ "Opposition": {
+  "rouge": {
+   "pages": 6,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.3-chantiers-lecture-seule.html",
+    "Mme Dubreuil 5 impasse de l’Exemple, 35200 Rennes DEV-RRN-2026-000064 100 % 9 600,00 € 9 120,00 € 480,00 € 10/09/2026 Opposition"
+   ]
+  },
+  "neutre": {
+   "pages": 6,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.3-chantiers-receptionnes.html",
+    ""
+   ]
+  }
+ },
+ "Soldé": {
+  "neutre": {
+   "pages": 4,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.3-chantiers-lecture-seule.html",
+    "M. Kerven 4 rue de l’Exemple, 35000 Rennes DEV-RRN-2026-000040 100 % 15 000,00 € 15 000,00 € 750,00 € 15/03/2026 Soldé"
+   ]
+  }
+ },
+ "Pas encore due": {
+  "neutre": {
+   "pages": 8,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.4-chantier-ajouter-un-avenant.html",
+    "Réception et retenue Réception Pas encore notée Échéance de la retenue Fixée à la réception Un an après la réception des travaux, la retenue de garantie devient"
+   ]
+  }
+ },
+ "Caution": {
+  "bleu": {
+   "pages": 3,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.4-chantier-caution-bancaire.html",
+    "Réception et retenue Réception 04/06/2027, sans réserve Retenue Remplacée par une caution bancaire Retenue de garantie 900,00 € remplacés par une caution Situat"
+   ]
+  },
+  "neutre": {
+   "pages": 4,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+    ""
+   ]
+  }
+ },
+ "Échue": {
+  "orange": {
+   "pages": 10,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.4-chantier-consignation.html",
+    "Réception et retenue Réception 05/11/2026, sans réserve Retenue Consignée auprès de Étude notariale Prigent, Rennes Échéance de la retenue 05/11/2027 Retenue de"
+   ]
+  },
+  "neutre": {
+   "pages": 4,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.11-etat-expiree.html",
+    ""
+   ]
+  }
+ },
+ "Consignée": {
+  "bleu": {
+   "pages": 5,
+   "parties": [
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+    "SARL Bati Ouest Entrepôt, dalle et bardage FAC-RRN-2026-000177 700,00 € 05/11/2027 Étude notariale Prigent, Rennes Échue Consignée Encaisser"
+   ]
+  }
+ },
+ "Clos": {
+  "neutre": {
+   "pages": 5,
+   "parties": [
+    "11",
+    "8"
+   ],
+   "ex": [
+    "images-module-08/N8.7-contrats-de-location-depot-a-rendre.html",
+    ""
+   ]
+  }
+ },
+ "À traiter": {
+  "orange": {
+   "pages": 22,
+   "parties": [
+    "1",
+    "14",
+    "20",
+    "9"
+   ],
+   "ex": [
+    "images-module-09-exemples/X9.0-factures-recues-exemples.html",
+    "FC-2027-1342 Fleurs et Coffrets À traiter — 350,00 € 29/11/2027"
+   ]
+  }
+ },
+ "En litige": {
+  "orange": {
+   "pages": 6,
+   "parties": [
+    "22",
+    "9"
+   ],
+   "ex": [
+    "images-module-09-exemples/X9.0-factures-recues-exemples.html",
+    "EL-2027-11-47983 Énergie Locale En litige Rien : non importable tant que le litige dure 387,04 € 26/11/2027"
+   ]
+  }
+ },
+ "Refusée": {
+  "rouge": {
+   "pages": 8,
+   "parties": [
+    "13",
+    "22",
+    "24",
+    "9"
+   ],
+   "ex": [
+    "images-module-09-exemples/X9.0-factures-recues-exemples.html",
+    "IR-2027-04418 Imprimerie Rapide Refusée Rien : refusée, jamais importée 89,90 € 22/11/2027"
+   ]
+  },
+  "neutre": {
+   "pages": 11,
+   "parties": [
+    "21",
+    "25"
+   ],
+   "ex": [
+    "images-module-21/N21.1-donnees-personnelles-demandes-refusees.html",
+    "Thibault Renard E-mail Limitation 02/11/2027 02/12/2027 Répondue le 25/11/2027 Refusée Vincennes · Château"
+   ]
+  }
+ },
+ "Importée en charge": {
+  "vert": {
+   "pages": 2,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09-exemples/X9.0-factures-recues-exemples.html",
+    "IR-2027-04418 Imprimerie Rapide Importée en charge Charge à valider 89,90 € 17/11/2027"
+   ]
+  }
+ },
+ "Rejetée": {
+  "rouge": {
+   "pages": 8,
+   "parties": [
+    "17",
+    "18",
+    "25",
+    "9"
+   ],
+   "ex": [
+    "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+    ""
+   ]
+  },
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+    "Déclarations de TVA 2027 Période Ventes HT Collectée Déductible Payée ou crédit État novembre 2027 Déclaration de la période en cours 71 430 € 14 286 € 6 431 € "
+   ]
+  }
+ },
+ "Envoyée": {
+  "bleu": {
+   "pages": 11,
+   "parties": [
+    "10",
+    "12",
+    "13",
+    "24",
+    "9"
+   ],
+   "ex": [
+    "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+    ""
+   ]
+  }
+ },
+ "Non transmise": {
+  "orange": {
+   "pages": 5,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html",
+    "Montreuil · Croix-de-Chavaux FAC-MTR-2027-000384 SAS Nettoyage Pro Est 08/09/2027 1 184,40 € Non transmise émise avant la connexion Transmettre"
+   ]
+  }
+ },
+ "Déposée": {
+  "bleu": {
+   "pages": 22,
+   "parties": [
+    "10",
+    "20",
+    "9"
+   ],
+   "ex": [
+    "images-module-09/E9.1-e-reporting-lyon.html",
+    "02/12/2027 ER-LYO-2027-0054 1 953,98 € 316,86 € Déposée"
+   ]
+  },
+  "vert": {
+   "pages": 38,
+   "parties": [
+    "17",
+    "18",
+    "21"
+   ],
+   "ex": [
+    "images-module-17/N17.2-liasse-deposee-et-notee.html",
+    "Les imprimés de la liasse 2026 Imprimé Libellé État 2065 Impôt sur les sociétés Comptes : résultat fiscal Déposée 2033-A Bilan simplifié, actif Comptes : 20 à 2"
+   ]
+  },
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/N17.2-liasse-deposee-et-notee.html",
+    "Les imprimés de la liasse 2026 Imprimé Libellé État 2065 Impôt sur les sociétés Comptes : résultat fiscal Déposée 2033-A Bilan simplifié, actif Comptes : 20 à 2"
+   ]
+  },
+  "neutre": {
+   "pages": 2,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+    "Rectificative de septembre 2027 CA3 déposée le 19/10/2027TVA nette due : 4 495 € · payée 4 495 € Déposée Rectificative de la CA3 du 19/10/2027Toutes les lignes "
+   ]
+  }
+ },
+ "Transmise": {
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/E9.1-e-reporting-montreuil-journees-transmises.html",
+    "20/11/2027 ER-MTR-2027-0041 1 691,99 € 338,43 € Transmise"
+   ]
+  },
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.17-demandes-liste.html",
+    "SAS Mobile Express Accès aux données 30/11/2027 Transmise"
+   ]
+  }
+ },
+ "Importée": {
+  "vert": {
+   "pages": 5,
+   "parties": [
+    "22",
+    "9"
+   ],
+   "ex": [
+    "images-module-09/E9.6-factures-d-achat-origine.html",
+    "Brouillon Reçue par la plateforme agréée Distrimobile France DM-2027-117980 Brouillon Importée 660,00 € 26/11/2027"
+   ]
+  },
+  "neutre": {
+   "pages": 7,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.5-banque-comptes-et-operations.html",
+    "02/12/2027 VIR SEPA Encaissement cartes 30/11 + 4 320,50 € Importée"
+   ]
+  }
+ },
+ "Inscrite": {
+  "vert": {
+   "pages": 19,
+   "parties": [
+    "19",
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.1-ajouter-un-code-de-routage.html",
+    "Montreuil · Croix-de-Chavaux 005 569 900 00029 005569900_00556990000029 COMPTA-MTR Inscrite"
+   ]
+  }
+ },
+ "Retirée": {
+  "neutre": {
+   "pages": 1,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.1-plateforme-adresse-retiree.html",
+    "Lorient · Location 005 569 900 02405 005569900_00556990002405 Aucun Retirée Établissement cédé le 15/11/2027"
+   ]
+  }
+ },
+ "À transmettre": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+    "21/11/2027 au 30/11/2027 10/12/2027 32 484,81 € 4 815,00 € À transmettre En attente de la clôture du 30/11/2027 — Voir"
+   ]
+  }
+ },
+ "Acceptée": {
+  "vert": {
+   "pages": 6,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+    "11/11/2027 au 20/11/2027 30/11/2027 38 001,34 € 5 950,55 € Acceptée TR-005569900-20271120-T1 le 21/11/2027 Voir"
+   ]
+  }
+ },
+ "Rectifiée": {
+  "vert": {
+   "pages": 5,
+   "parties": [
+    "9"
+   ],
+   "ex": [
+    "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+    "01/11/2027 au 10/11/2027 20/11/2027 37 398,56 € 5 719,17 € Rectifiée TR-005569900-20271110-T2 le 26/11/2027 Voir"
+   ]
+  }
+ },
+ "Vérifié par le comptable": {
+  "vert": {
+   "pages": 10,
+   "parties": [
+    "10",
+    "7"
+   ],
+   "ex": [
+    "images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html",
+    "Septembre 2027 point de départ du report Aucun crédit (0,00 €) Vérifié par le comptable Saisi par Paul R. le 21/10/2027. Vérifié par Paul R. le 21/10/2027. Modi"
+   ]
+  }
+ },
+ "Annulé": {
+  "neutre": {
+   "pages": 6,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.2-decision-notee.html",
+    "2 000,00 € 19/10/2027 Annulé La ligne 26 de septembre a changé (note remplacée) : 1 800 €. Aucune décision."
+   ]
+  }
+ },
+ "Renvoyée": {
+  "orange": {
+   "pages": 7,
+   "parties": [
+    "10",
+    "20"
+   ],
+   "ex": [
+    "images-module-10/N10.4-deposer-une-note.html",
+    "28/11/2027 Billet de train Paris-Lyon La date du voyage ne figure pas sur la pièce. 86,00 € billet-train-2811.pdf Renvoyée Remplacer la pièce"
+   ]
+  },
+  "rouge": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-1d/images-module-10-E10.6-achats-et-depenses-charges.html",
+    "28/11/2027 Billet de train Paris-Lyon N. Roux 86,00 € Note de frais · Montreuil Renvoyée"
+   ]
+  }
+ },
+ "Marquée · dans « Recettes »": {
+  "vert": {
+   "pages": 3,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.6-recettes-documents-et-banque.html",
+    "30/11/2027 VIR SEPA CPAM 93 · remboursement Assurance maladie 1 184,60 € Marquée · dans « Recettes »"
+   ]
+  }
+ },
+ "À marquer": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.6-recettes-documents-et-banque.html",
+    "26/11/2027 VIR SEPA Région Île-de-France · aide — 1 500,00 € À marquer Marquer comme recette"
+   ]
+  }
+ },
+ "Encaissé": {
+  "vert": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.6-ventes-documents.html",
+    "TK-MTR-2027-008136 Ouvrir dans Montreuil 30/11/2027 Montreuil · Croix-de-Chavaux — 59,90 € — Encaissé"
+   ]
+  }
+ },
+ "Émis": {
+  "neutre": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-10/N10.6-ventes-documents.html",
+    "AV-MTR-2027-000036 Ouvrir dans Montreuil 25/11/2027 Montreuil · Croix-de-Chavaux Opérateur Mobile Exemple − 118,04 € — Émis"
+   ]
+  }
+ },
+ "Terminée": {
+  "neutre": {
+   "pages": 6,
+   "parties": [
+    "11",
+    "16",
+    "25"
+   ],
+   "ex": [
+    "images-module-11/N11.10-cloture-etapes.html",
+    "Tous les mois figés, aucun brouillard Janvier à décembre 2027 sont figés ; aucun brouillard ne reste. Terminée"
+   ]
+  },
+  "vert": {
+   "pages": 2,
+   "parties": [
+    "26"
+   ],
+   "ex": [
+    "images-module-26/N26.8-maintenances-en-cours.html",
+    "21/11/2027 01:00 21/11/2027 03:00 Changement du certificat du serveur. Terminée –"
+   ]
+  }
+ },
+ "À saisir": {
+  "orange": {
+   "pages": 7,
+   "parties": [
+    "11",
+    "17"
+   ],
+   "ex": [
+    "images-module-11/N11.11-arreter-les-comptes.html",
+    "Annexe Les mentions de l’annexe (règles et méthodes comptables, engagements, effectif) : PILIQI remplit ce qu’il sait, le reste est à saisir. Méthodes comptable"
+   ]
+  }
+ },
+ "Préparée": {
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "11"
+   ],
+   "ex": [
+    "images-module-11/N11.11-liasse-preparee.html",
+    "Liasse fiscale de 2027 Préparée Tableau Case Comptes Montant État 2050 · bilan actif Matériel et outillage, amortissements 2154, 2815 18 900,00 € Préparée 2050 "
+   ]
+  },
+  "orange": {
+   "pages": 4,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+    "Déclarations de TVA 2027 Période Ventes HT Collectée Déductible Payée ou crédit État novembre 2027 Déclaration de la période en cours 71 430 € 14 286 € 6 431 € "
+   ]
+  },
+  "bleu": {
+   "pages": 2,
+   "parties": [
+    "17"
+   ],
+   "ex": [
+    "images-module-17/R17.3-declaration-2035-noter-le-depot.html",
+    "Déclaration 2035 des revenus 2027 ÉtatPréparée le 30/03/2028 Préparée Échéance : date légale : deuxième jour ouvré après le 1er avril, prorogée chaque année ; à"
+   ]
+  }
+ },
+ "Extournée": {
+  "neutre": {
+   "pages": 8,
+   "parties": [
+    "11",
+    "13",
+    "16",
+    "17"
+   ],
+   "ex": [
+    "images-module-11/N11.2-mois-fige-de-lui-meme.html",
+    "OD 000010 18/10/2027 RGL-2027-004 Reclassement d’un dépôt reçu en caisse de VincennesOpérations diverses · Vincennes · Château 200,00 200,00 Extournée"
+   ]
+  }
+ },
+ "À affecter": {
+  "neutre": {
+   "pages": 11,
+   "parties": [
+    "11",
+    "16",
+    "23"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-a-classer.html",
+    "Opérations Toutes À affecter Affectées À classer Date Libellé Montant État Affectée à Gestes 02/12/2027 VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 "
+   ]
+  },
+  "orange": {
+   "pages": 12,
+   "parties": [
+    "11",
+    "16",
+    "23"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-a-classer.html",
+    "02/12/2027 VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301 + 4 353,20 € À affecter – Affecter"
+   ]
+  }
+ },
+ "À classer": {
+  "bleu": {
+   "pages": 2,
+   "parties": [
+    "11",
+    "16"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-a-classer.html",
+    "Opérations Toutes À affecter Affectées À classer Date Libellé Montant État Affectée à Gestes 02/12/2027 VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 "
+   ]
+  },
+  "orange": {
+   "pages": 11,
+   "parties": [
+    "11",
+    "16",
+    "23"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-a-classer.html",
+    "30/11/2027 CB Fournitures Bureau Express − 200,00 € À classer Compte 4711 Affecter"
+   ]
+  },
+  "neutre": {
+   "pages": 9,
+   "parties": [
+    "11",
+    "23"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-parts-differentes.html",
+    "Opérations Toutes À affecter Affectées À classer Date Libellé Montant État Affectée à Gestes 02/12/2027 VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 "
+   ]
+  }
+ },
+ "Affectée": {
+  "vert": {
+   "pages": 11,
+   "parties": [
+    "11",
+    "16",
+    "23"
+   ],
+   "ex": [
+    "images-module-11/N11.7-affecter-a-classer.html",
+    "30/11/2027 VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098 − 1 750,22 € Affectée ACH-MTR-2027-000098"
+   ]
+  }
+ },
+ "Sans objet": {
+  "neutre": {
+   "pages": 23,
+   "parties": [
+    "1",
+    "11",
+    "17"
+   ],
+   "ex": [
+    "images-module-11/N11.9-ajouter-un-travail.html",
+    "Produits constatés d’avance Comptes 487 · Aucun produit encaissé ne couvre une période après le 31/12/2027. – Sans objet –"
+   ]
+  }
+ },
+ "Réglé le 02/": {
+  "vert": {
+   "pages": 8,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-12/F12.12-depot-vente.html",
+    "2027-827 Console PlayStation 4 Pro et 2 manettes MEUNIER Ilyes 180,00 € 126,00 € 54,00 € 9,00 € Réglé le 02/12"
+   ]
+  }
+ },
+ "Vendu, à régler": {
+  "orange": {
+   "pages": 8,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-12/F12.12-depot-vente.html",
+    "2027-830 Enceinte connectée haut de gamme AUBERT Sami 150,00 € 105,00 € 45,00 € 7,50 € Vendu, à régler"
+   ]
+  }
+ },
+ "Prix à fixer": {
+  "orange": {
+   "pages": 4,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-12/F12.9-fiche-produit.html",
+    ""
+   ]
+  }
+ },
+ "Retiré": {
+  "neutre": {
+   "pages": 22,
+   "parties": [
+    "13",
+    "15",
+    "2",
+    "20"
+   ],
+   "ex": [
+    "images-module-13/N13.1-fiche-membre-retire.html",
+    "RB R. Blanc Identifiant 93051746 r.blanc@cabinet-exemple.example Rappel du secret lu le 03/12/2027 à 08:55 Retiré Double authentification en service"
+   ]
+  },
+  "rouge": {
+   "pages": 5,
+   "parties": [
+    "13",
+    "21",
+    "9"
+   ],
+   "ex": [
+    "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html",
+    "B. Lemaire 19573640 Vendeur Paris 11e · Oberkampf Retiré — Fiche"
+   ]
+  }
+ },
+ "Suspendu": {
+  "neutre": {
+   "pages": 1,
+   "parties": [
+    "13"
+   ],
+   "ex": [
+    "images-module-13/N13.1-fiche-membre-suspendu.html",
+    "IB Inès B. Identifiant 61937205 ines.b@cabinet-exemple.example Rappel du secret lu le 03/12/2027 à 08:55 Suspendu Double authentification en service"
+   ]
+  },
+  "orange": {
+   "pages": 6,
+   "parties": [
+    "1",
+    "13",
+    "21",
+    "9"
+   ],
+   "ex": [
+    "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html",
+    "E. Caron 62905318 Observateur Vincennes · Château Suspendu — Fiche"
+   ]
+  },
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "2"
+   ],
+   "ex": [
+    "images-module-2c/VC6-cabinet-suspendu.html",
+    ""
+   ]
+  }
+ },
+ "Active": {
+  "vert": {
+   "pages": 21,
+   "parties": [
+    "13",
+    "18",
+    "19",
+    "21",
+    "22",
+    "24",
+    "25",
+    "26"
+   ],
+   "ex": [
+    "images-module-13/R13.1-accueil-proprietaire.html",
+    "Vos dossiers 9 dossiers Tous9 Liés6 Non liés1 Invitations envoyées1 Liens terminés1 Établissement de facturation : tous Dossier État de la société Mon rôle Fact"
+   ]
+  }
+ },
+ "Close": {
+  "neutre": {
+   "pages": 3,
+   "parties": [
+    "13",
+    "24",
+    "25"
+   ],
+   "ex": [
+    "images-module-13/R13.3-dossiers-proprietaire.html",
+    "Atelier Berthier SIREN 001 929 116 · envoyée le 12/11/2027 Close"
+   ]
+  }
+ },
+ "À transmettre avant le 10/": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "14"
+   ],
+   "ex": [
+    "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+    "E-reporting du mois Flux Période Montant HT État Ventes à des particuliers novembre 2027 43 821,00 € Transmis le 03/12/2027 Ventes dans l’Union novembre 2027 13"
+   ]
+  }
+ },
+ "À valider": {
+  "orange": {
+   "pages": 9,
+   "parties": [
+    "10",
+    "14",
+    "17"
+   ],
+   "ex": [
+    "images-module-14/R14.2-charges-assistante.html",
+    "Charges de novembre 2027 État Type et date Fournisseur et n° TTC TVA déductible Gestes Validée Validée par le cabinet Loyer Pièce du 01/11/2027 SCI du Commerce "
+   ]
+  }
+ },
+ "Expiré": {
+  "neutre": {
+   "pages": 11,
+   "parties": [
+    "14",
+    "22"
+   ],
+   "ex": [
+    "images-module-14/R14.4-telechargement-pret-et-expire.html",
+    "Vos téléchargements Téléchargement État Mobile Express · exercice 2027 · ZIP de documents Demandé le 03/12/2027 Prêt Expire le 10/12/2027 Télécharger Maison Fer"
+   ]
+  }
+ },
+ "Question du comptable": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "15"
+   ],
+   "ex": [
+    "images-module-15/E15.6-018-factures-d-achat-puce-du-comptable.html",
+    "ACH-MTR-2027-000088 Mobilteile Großhandel GmbH F93283 Validée Pièce manquante Question du comptable 1 111,94 € 13/11/2027"
+   ]
+  }
+ },
+ "Demandée": {
+  "bleu": {
+   "pages": 20,
+   "parties": [
+    "15",
+    "20",
+    "25"
+   ],
+   "ex": [
+    "images-module-15/N15.1-echanges-expert-comptable.html",
+    "Demandes et questions Nouvelle demande Document Demandée avant le 10/12/2027 JP Jean P. · 02/12/2027 à 14:30 Contrat de dépôt n° 32 signé Le contrat de dépôt du"
+   ]
+  }
+ },
+ "Reçue": {
+  "vert": {
+   "pages": 13,
+   "parties": [
+    "15",
+    "20"
+   ],
+   "ex": [
+    "images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html",
+    "Demandes au client Nouvelle demande Question Demandée avant le 10/12/2027 IB Inès B. · 30/11/2027 à 11:05 Avenant au crédit-bail du fourgon Loc’Utilitaires a mo"
+   ]
+  },
+  "bleu": {
+   "pages": 24,
+   "parties": [
+    "21",
+    "25"
+   ],
+   "ex": [
+    "images-module-21/E21.4-fiche-client-demandes-de-cette-personne.html",
+    "Demandes de cette personne Accès · Portabilité · reçue le 11/11/2027 E-mail · échéance 11/12/2027 Dans 8 jours Reçue Noter une demande"
+   ]
+  }
+ },
+ "Avoir": {
+  "neutre": {
+   "pages": 6,
+   "parties": [
+    "16",
+    "24"
+   ],
+   "ex": [
+    "images-module-16/R16.3-pieces-assistante.html",
+    "Scierie Durand AV-27-0091 30/11 · Facture électronique −312,00 € Avoir"
+   ]
+  }
+ },
+ "À vérifier par votre comptable": {
+  "bleu": {
+   "pages": 5,
+   "parties": [
+    "14",
+    "17"
+   ],
+   "ex": [
+    "images-module-17/F17.4-E14.2-noter-une-ca3.html",
+    "3e trimestre 2027 point de départ du report -600,00 € À vérifier par votre comptable Saisi par J. Masson (propriétaire) le 04/10/2027. Modifier"
+   ]
+  }
+ },
+ "Faite": {
+  "vert": {
+   "pages": 26,
+   "parties": [
+    "17",
+    "18",
+    "2",
+    "21"
+   ],
+   "ex": [
+    "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html",
+    "Extournes de l’exercice précédent 2 écritures d’inventaire de 2026 extournées au 01/01/2027. Faite"
+   ]
+  }
+ },
+ "Attestation attendue": {
+  "orange": {
+   "pages": 5,
+   "parties": [
+    "19"
+   ],
+   "ex": [
+    "images-module-19/N19.1-comptages-et-casses-expert-comptable.html",
+    "CAS-MTR-2027-0003 Casse · don 1 produit 20/11/2027 H. Perrin −6 51,72 € 0,00 € Attestation attendue"
+   ]
+  }
+ },
+ "Archivée": {
+  "neutre": {
+   "pages": 3,
+   "parties": [
+    "19"
+   ],
+   "ex": [
+    "images-module-19/N19.6-categorie-nom-en-double.html",
+    "Soldes 2026 Ne se choisit plus ; reste sur ses fiches. 0 0 0 Archivée Restaurer"
+   ]
+  }
+ },
+ "Non valide": {
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "4"
+   ],
+   "ex": [
+    "images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html",
+    "02/12/2027 à 16:02 BE0412345678 Non valide FR07005569900 WAPIAAAAZ3nK9rTd Aucun"
+   ]
+  }
+ },
+ "Indisponible": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "4"
+   ],
+   "ex": [
+    "images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html",
+    "01/12/2027 à 11:30 BE0412345678 Indisponible FR07005569900 Non communiqué Aucun"
+   ]
+  }
+ },
+ "En cours de traitement": {
+  "bleu": {
+   "pages": 4,
+   "parties": [
+    "10",
+    "5",
+    "9"
+   ],
+   "ex": [
+    "images-module-1d/images-module-05-E5.13-achats-et-depenses-factures-d-achat.html",
+    "24/11/2027 Distrimobile France DM-2027-11-0488 9 120,00 € Facture électronique En cours de traitement"
+   ]
+  }
+ },
+ "Rétracté": {
+  "rouge": {
+   "pages": 3,
+   "parties": [
+    "7"
+   ],
+   "ex": [
+    "images-module-1d/images-module-07-E7.1-devis-etat-retracte.html",
+    "DEV-MTR-2027-000079 Créé le 29/11/2027 Camille Roux Rétracté 132,90 € 29/12/2027"
+   ]
+  }
+ },
+ "Validée par Paul R.": {
+  "vert": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-1d/images-module-10-E10.6-achats-et-depenses-charges.html",
+    "26/11/2027 Énergie Locale EL-11-MTR 246,00 € Charge · Électricité · Montreuil Validée par Paul R."
+   ]
+  }
+ },
+ "Validé par Paul R.": {
+  "vert": {
+   "pages": 2,
+   "parties": [
+    "10"
+   ],
+   "ex": [
+    "images-module-1d/images-module-10-E10.6-achats-et-depenses-charges.html",
+    "02/12/2027 Énergie Locale AV-11-MTR − 60,00 € Avoir fournisseur · rattaché à EL-11-MTR Validé par Paul R."
+   ]
+  }
+ },
+ "En dépôt": {
+  "bleu": {
+   "pages": 7,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-1d/images-module-12-E12.4-contrat-de-depot.html",
+    "2027-828 23/11 Guitare électrique et petit ampli AUBERT Rose 260,00 € 182,00 €70 % 21/02/2028 En dépôt Prolonger Rendre l’objet"
+   ]
+  }
+ },
+ "À l’échéance": {
+  "orange": {
+   "pages": 8,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-1d/images-module-12-E12.4-contrat-de-depot.html",
+    "2027-829 24/11 Casque de réalité virtuelle BLANCHARD Théo 210,00 € 147,00 €70 % 02/12/2027 À l’échéance Rendre l’objet Prolonger"
+   ]
+  }
+ },
+ "Rendu le 02/": {
+  "neutre": {
+   "pages": 7,
+   "parties": [
+    "12"
+   ],
+   "ex": [
+    "images-module-1d/images-module-12-E12.4-contrat-de-depot.html",
+    "2027-831 26/11 Tablette graphique et stylet BARRE Lina 90,00 € 63,00 €70 % — Rendu le 02/12 Imprimer la restitution"
+   ]
+  }
+ },
+ "Résiliée": {
+  "neutre": {
+   "pages": 6,
+   "parties": [
+    "2",
+    "24",
+    "25"
+   ],
+   "ex": [
+    "images-module-1d/images-module-2-S2-societe-resiliee.html",
+    ""
+   ]
+  }
+ },
+ "Désactivé": {
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+    ""
+   ]
+  },
+  "neutre": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.14-operateurs-liste.html",
+    "Opérateur E ed-ancien Opérateur Désactivé 12/08/2027 10:20 01/04/2027 Désactivé le 30/10/2027"
+   ]
+  }
+ },
+ "Suspendue par l’éditeur": {
+  "rouge": {
+   "pages": 5,
+   "parties": [
+    "24",
+    "25"
+   ],
+   "ex": [
+    "images-module-1d/images-module-24-E24.2-societe-suspendue-par-l-editeur.html",
+    ""
+   ]
+  }
+ },
+ "Prolongée": {
+  "orange": {
+   "pages": 10,
+   "parties": [
+    "21"
+   ],
+   "ex": [
+    "images-module-21/N21.1-donnees-personnelles-demandes-ouvertes.html",
+    "Julien Faure E-mail Accès 04/11/2027 04/02/2028 Dans 63 jours Prolongée Trois établissements"
+   ]
+  }
+ },
+ "Faite en partie": {
+  "orange": {
+   "pages": 10,
+   "parties": [
+    "21"
+   ],
+   "ex": [
+    "images-module-21/N21.1-donnees-personnelles-demandes.html",
+    "Élodie Marchand E-mail Effacement 20/10/2027 20/11/2027 Répondue le 12/11/2027 Faite en partie Paris 11e · Oberkampf"
+   ]
+  }
+ },
+ "Non lu": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "21"
+   ],
+   "ex": [
+    "images-module-21/N21.7-violations-signalees-liste.html",
+    "02/12/2027 Accès non autorisé à des sauvegardes d’un hébergeur Non lu"
+   ]
+  }
+ },
+ "Lu": {
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "21"
+   ],
+   "ex": [
+    "images-module-21/N21.7-violations-signalees-liste.html",
+    "14/05/2027 Message envoyé par erreur à des propriétaires Lu"
+   ]
+  }
+ },
+ "Révoqué": {
+  "rouge": {
+   "pages": 8,
+   "parties": [
+    "2",
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.1-api-et-webhooks-jetons.html",
+    "Ancien site pq1_5a0d… · Clients, factures Paris 11e · Oberkampf S. Haddad 01/03/2028 20/11/2027 à 17:32 Révoqué le 21/11/2027"
+   ]
+  }
+ },
+ "Suspendu avec la société": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.1-api-et-webhooks-societe-suspendue.html",
+    "Boutique en ligne pq1_3f9c… · Clients, devis, factures, paiements Montreuil · Croix-de-Chavaux L. Fontaine 01/05/2028 03/12/2027 à 09:07 Suspendu avec la sociét"
+   ]
+  }
+ },
+ "Désactivée": {
+  "rouge": {
+   "pages": 9,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.1-api-et-webhooks-webhooks.html",
+    "stock.example Facture d’achat validée Vincennes · Château L. Fontaine 24/11/2027 à 16:20 Désactivée"
+   ]
+  }
+ },
+ "Réussi": {
+  "vert": {
+   "pages": 6,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.7-changer-le-secret.html",
+    "03/12/2027 09:07 Facture émise facture · 0b52e9c1… Réussi 200 312 ms"
+   ]
+  }
+ },
+ "Abandonné": {
+  "rouge": {
+   "pages": 2,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html",
+    "26/11/2027 08:40 Facture d’achat validée facture d’achat · 5b19d7a2… Abandonné 410 10 s"
+   ]
+  }
+ },
+ "Nouvel essai à 07:50 (essai 6 sur": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+    "03/12/2027 06:50 Facture d’achat validée facture d’achat · 71ab03de… Nouvel essai à 07:50 (essai 6 sur 7) 503 10 s"
+   ]
+  }
+ },
+ "Nouvel essai à 04/12 06:50 (essai 7 sur": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "22"
+   ],
+   "ex": [
+    "images-module-22/N22.8-fiche-d-une-adresse-en-echec.html",
+    "02/12/2027 22:14 Clôture du jour faite clôture · c04e91b7… Nouvel essai à 04/12 06:50 (essai 7 sur 7) 503 10 s"
+   ]
+  }
+ },
+ "Contesté": {
+  "rouge": {
+   "pages": 1,
+   "parties": [
+    "23"
+   ],
+   "ex": [
+    "images-module-23/E23.1-fiche-facture-contestation.html",
+    "02/12/2027 à 14:05 177,06 € Carte Contesté"
+   ]
+  }
+ },
+ "En attente de confirmation": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "23"
+   ],
+   "ex": [
+    "images-module-23/E23.1-fiche-facture-paiement-en-attente.html",
+    "02/12/2027 à 14:05 177,06 € Depuis sa banque En attente de confirmation"
+   ]
+  }
+ },
+ "Prélèvement prévu": {
+  "bleu": {
+   "pages": 4,
+   "parties": [
+    "24",
+    "25"
+   ],
+   "ex": [
+    "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+    "K7Q2XD9M4PTH8WRC-000012 Novembre 2027 Télécharger le PDF 01/12/2027 274,40 €316,24 € TTC 15/12/2027 Prélèvement prévu le 15/12/2027 Déposée sur la plateforme le"
+   ]
+  }
+ },
+ "Fermée par le propriétaire": {
+  "neutre": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.11-etat-refermee.html",
+    ""
+   ]
+  }
+ },
+ "Cachée à la société": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.11-ouvertures-liste.html",
+    "SAS Garage Delmas Espace de la société Réquisition Demande d’une autorité Cachée à la société Opérateur A Cachée jusqu’au 03/12/2028"
+   ]
+  }
+ },
+ "À revoir": {
+  "orange": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.14-operateurs-liste.html",
+    "Opérateur C ed-aide Opérateur À revoir 17/11/2027 16:02 01/07/2027 Revoir"
+   ]
+  }
+ },
+ "Invité": {
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.14-operateurs-liste.html",
+    "Opérateur D ed-nouveau Opérateur Invité – – Invitation valable jusqu’au 04/12/2027"
+   ]
+  }
+ },
+ "Traitée par la société": {
+  "vert": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.17-demandes-liste.html",
+    "Brasserie du Quai Opposition 22/11/2027 Traitée par la société"
+   ]
+  }
+ },
+ "Sociétés prévenues": {
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.17-violations-registre.html",
+    "V-2027-001 Accès à un document par un lien mal fermé 14/09/2027 3 personnes · 1 société Sociétés prévenues Ouvrir"
+   ]
+  }
+ },
+ "En attente de code": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.3-societes-liste.html",
+    "SARL Atelier Nord 3f6b36bb-1b31… 004 118 220 Entreprise En attente de code 2 –"
+   ]
+  }
+ },
+ "Envoyé · code valable 30 jours": {
+  "bleu": {
+   "pages": 1,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.4-fiche-societe-validee-verification.html",
+    "28/11/2027 Vérification de la société Envoyé · code valable 30 jours"
+   ]
+  }
+ },
+ "Courrier envoyé": {
+  "bleu": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.9-recuperation-courrier-envoye.html",
+    ""
+   ]
+  }
+ },
+ "Opposition en cours": {
+  "orange": {
+   "pages": 2,
+   "parties": [
+    "25"
+   ],
+   "ex": [
+    "images-module-25/N25.9-recuperation-opposition-en-cours.html",
+    ""
+   ]
+  }
+ },
+ "Annoncée": {
+  "bleu": {
+   "pages": 3,
+   "parties": [
+    "26"
+   ],
+   "ex": [
+    "images-module-26/N26.8-annulation-confirmation.html",
+    "05/12/2027 02:00 05/12/2027 04:00 Mise à jour de la base de données. Annoncée Annuler"
+   ]
+  }
+ }
+}

@@ -1,0 +1,176 @@
+{
+ "commit": "dossier de travail",
+ "date": "2026-12-14-U0a",
+ "pages": {
+  "en_tout": 3518,
+  "suivies": 2728,
+  "ecartees": 790,
+  "ecartees_par_raison": {
+   "pas un écran": 39,
+   "version remplacée": 82,
+   "page à part": 368,
+   "copie identique": 301
+  },
+  "groupes_de_copies": 249,
+  "candidats_sans_preuve": 44
+ },
+ "registre": {
+  "societes": 14,
+  "etablissements": 25,
+  "personnes": 49,
+  "dossiers": 9,
+  "clients": 33,
+  "fournisseurs": 16,
+  "produits": 19,
+  "documents": 315,
+  "series": 11,
+  "selecteurs": 33,
+  "avatars": 5,
+  "etats": 2,
+  "observations_pages": 341
+ },
+ "conflits": [],
+ "controles": [
+  {
+   "sorte": "documents",
+   "script": "c-documents.py",
+   "couvre": "un numéro a partout un seul type, une date, un client, un montant et un état possible ; forme et série des numéros",
+   "erreurs": 53,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "numéro remplacé": 35,
+    "date": 8,
+    "montant TTC": 5,
+    "client": 5
+   },
+   "pages_touchees": 25,
+   "notes": 1
+  },
+  {
+   "sorte": "personnes",
+   "script": "c-personnes.py",
+   "couvre": "nom, initiales, rôle par société et par dossier ; piles d’avatars et équipe du registre",
+   "erreurs": 5,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "rôle (en-tête)": 3,
+    "pile": 1,
+    "rôle (dossier)": 1
+   },
+   "pages_touchees": 5,
+   "notes": 0
+  },
+  {
+   "sorte": "dossiers",
+   "script": "c-dossiers.py",
+   "couvre": "client, missions (paie), honoraires et DSN d’un dossier ; ce que la société dit de sa paie",
+   "erreurs": 24,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "paie société": 17,
+    "DSN": 4,
+    "honoraires": 2,
+    "paie": 1
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  },
+  {
+   "sorte": "compteurs",
+   "script": "c-compteurs.py",
+   "couvre": "pagination, onglets et lignes montrées des listes entières",
+   "erreurs": 43,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "pied": 37,
+    "onglet": 4,
+    "liste entière": 2
+   },
+   "pages_touchees": 43,
+   "notes": 0
+  },
+  {
+   "sorte": "calculs",
+   "script": "c-calculs.py",
+   "couvre": "HT + TVA = TTC, TVA d’une ligne, quantité × prix, totaux de colonne, écritures équilibrées",
+   "erreurs": 0,
+   "couvertes_par_exception": 0,
+   "par_genre": {},
+   "pages_touchees": 0,
+   "notes": 1
+  },
+  {
+   "sorte": "ordre",
+   "script": "c-ordre.py",
+   "couvre": "listes rangées par date, numéros d’une série croissant avec les dates, rang des Z",
+   "erreurs": 46,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "liste": 35,
+    "série (registre)": 11
+   },
+   "pages_touchees": 18,
+   "notes": 0
+  },
+  {
+   "sorte": "etats",
+   "script": "c-etats.py",
+   "couvre": "pastille de chaque état, même couleur pour un même état",
+   "erreurs": 337,
+   "couvertes_par_exception": 0,
+   "par_genre": {
+    "couleur": 184,
+    "sans pastille": 146,
+    "mot": 7
+   },
+   "pages_touchees": 272,
+   "notes": 3
+  },
+  {
+   "sorte": "identifiants",
+   "script": "c-identifiants.py",
+   "couvre": "graphie des noms, clés des SIREN, SIRET, TVA, IBAN, EAN, numéros du registre, sélecteur du menu",
+   "erreurs": 462,
+   "couvertes_par_exception": 3,
+   "par_genre": {
+    "sélecteur avatar": 420,
+    "SIRET du registre": 28,
+    "SIREN du registre": 4,
+    "sélecteur écriture": 3,
+    "TVA du registre": 2,
+    "clé SIREN": 2,
+    "SIREN réel possible": 2,
+    "graphie": 1
+   },
+   "pages_touchees": 460,
+   "notes": 0
+  },
+  {
+   "sorte": "dates",
+   "script": "c-dates.py",
+   "couvre": "dates qui existent, jour de la semaine, échéance après émission, faits passés après le 03/12/2027, documents avant la validation",
+   "erreurs": 22,
+   "couvertes_par_exception": 1,
+   "par_genre": {
+    "fait passé après le jour des images": 21,
+    "avant la validation": 1
+   },
+   "pages_touchees": 20,
+   "notes": 0
+  }
+ ],
+ "erreurs_en_tout": 992,
+ "durees_s": {
+  "pages.py": 62.8,
+  "registre.py": 10.2,
+  "c-documents.py": 9.4,
+  "c-personnes.py": 14.9,
+  "c-dossiers.py": 14.5,
+  "c-compteurs.py": 6.0,
+  "c-calculs.py": 6.3,
+  "c-ordre.py": 7.2,
+  "c-etats.py": 5.7,
+  "c-identifiants.py": 17.3,
+  "c-dates.py": 8.0
+ }
+}

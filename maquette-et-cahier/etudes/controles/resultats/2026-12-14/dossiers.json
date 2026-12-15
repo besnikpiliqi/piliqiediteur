@@ -1,0 +1,441 @@
+{
+ "sorte": "dossiers",
+ "commit": "4f55a495",
+ "erreurs": [
+  {
+   "page": "images-module-11/N11.2-mois-fige-de-lui-meme.html",
+   "ecran": "027 PAIE-2027-10 Paie de octobre 2027 · journal de paie du prestataireOpérations diverses 26 767,54 26 767,54",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-088-administrateur.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-090-administrateur.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/F16.11-comptabilite-sous-titre-tenue-dans-piliqi.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "ecran": "Mission 2027 Tenue de la comptabilité et TVA Registre des téléphones et livre de police contrôlés chaque mois Comptes annuels et liasse Juridique annuel 780 € HT par mois (tenue, TVA, comptes annuels)",
+   "attendu": "dossier 0641 : la mission comprend la paie (« Paie et DSN »)",
+   "source": "donnees-fixes-des-images.md l. 81 (la lettre de mission de 0427, 0641, 0655 et 0702 prévoit la paie ; celle de 0633 ne la prévoit pas)",
+   "genre": "paie",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "ecran": " TVA Registre des téléphones et livre de police contrôlés chaque mois Comptes annuels et liasse Juridique annuel 780 € HT par mois (tenue, TVA, comptes annuels)",
+   "attendu": "1100 € HT par mois (dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 120 et l. 123 (honoraires mensuels des dossiers)",
+   "genre": "honoraires",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-088-administrateur.html",
+   "ecran": "aboratrice comptable ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-lettre-non-signee.html",
+   "ecran": "Lettre de mission Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires890,00 € HT par mois (comptabilité, paie, juridique)",
+   "attendu": "1100 € HT par mois (dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 120 et l. 123 (honoraires mensuels des dossiers)",
+   "genre": "honoraires",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "ecran": "Lettre de mission Déclaration 2035 des revenus Comptabilité de recettes et dépenses Honoraires890,00 € HT par mois (comptabilité, paie, juridique)",
+   "attendu": "dossier 0388 : mission sans la paie (le dossier est « sans salarié »)",
+   "source": "en-tête de la même page (« sans salarié »)",
+   "genre": "paie",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-18/N18.1-expert-comptable-deposer-les-pieces-de-paie.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.1-societe-deposer-les-pieces-de-paie.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.2-expert-comptable-noter-le-depot-de-la-dsn.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.2-societe-noter-le-depot-de-la-dsn.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.5-expert-comptable-dsn-notee.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.5-expert-comptable-remunerations.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "ecran": "5,64 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (7 salariés, primes de fin d’année) Com",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-1d/images-module-14-E14.4-comptabilite-lecture-seule.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-apres-retrait-de-la-declaration.html",
+   "ecran": "0,99 € 31/12 OD Paie de décembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 3",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-expert-comptable-declare.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-16-E16.1-comptabilite-tenue-dans-piliqi.html",
+   "ecran": "0,99 € 30/11 OD Paie de novembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 € 2",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.3-remunerations-correction.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/F21.3-E18.3-remunerations-pieces-et-dsn.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-expire-societe.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-societe.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-preparation-societe.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-pret-societe.html",
+   "ecran": "Rémunérations 2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabin … atique 1 836 € Dans 12 jours La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0655)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-090-administrateur-bande.html",
+   "ecran": "mptable au quotidien ML Marc L. Juriste Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois l",
+   "attendu": "paie tenue par le cabinet (lettre de mission du dossier 0641)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "paie société",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "ecran": "Lettre de mission Déclaration 2035 des revenus Comptabilité de recettes et dépenses Honoraires890,00 € HT par mois (comptabilité, paie, juridique)",
+   "attendu": "180 € HT par mois, comme 2 autres pages (aucune donnée fixe ne chiffre ce dossier)",
+   "source": "pages du dossier 0388 : 180 € (2 pages), 890 € (1 pages), 220 € (1 pages)",
+   "genre": "honoraires",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "ecran": "Lettre 2027Signée hors de PILIQI le 14/03/2027 ; PDF déposé par Claire D. le 15/03/2027. Honoraires 220,00 € HT par mois",
+   "attendu": "180 € HT par mois, comme 2 autres pages (aucune donnée fixe ne chiffre ce dossier)",
+   "source": "pages du dossier 0388 : 180 € (2 pages), 890 € (1 pages), 220 € (1 pages)",
+   "genre": "honoraires",
+   "dossier": "0388"
+  },
+  {
+   "page": "images-module-10/F10.3-tresorerie-estimation-unique.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-15/F15.7-088-administrateur.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 4 120 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-17/F17.22-F15.7-088-administrateur.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-18/N18.1-expert-comptable-deposer-les-pieces-de-paie.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.1-societe-deposer-les-pieces-de-paie.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.2-expert-comptable-noter-le-depot-de-la-dsn.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.2-societe-noter-le-depot-de-la-dsn.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.5-expert-comptable-dsn-notee.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.5-expert-comptable-remunerations.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/F21.3-E18.3-remunerations-pieces-et-dsn.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-expire-societe.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-societe.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-preparation-societe.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/N21.11-pieces-d-un-salarie-pret-societe.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+   "ecran": "DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 €",
+   "attendu": "À déposer avant le 15/12 · PILIQI ne paie rien (paie tenue par le cabinet)",
+   "source": "donnees-fixes-des-images.md l. 137 (0641 et 0655 : paie tenue par le cabinet ; DSN de novembre « À déposer avant le 15/12 · PILIQI ne paie rien » ; les pages qui la disent « Déposée par le prestataire de paie » restent à revoir)",
+   "genre": "DSN",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "ecran": "DSN de novembre 4 120 €",
+   "attendu": "un seul montant partout (autres pages : 8 710 € (6 pages))",
+   "source": "conflit C15 de conflits.md (aucune donnée fixe ne donne le montant)",
+   "genre": "DSN montant",
+   "dossier": "0641"
+  }
+ ],
+ "nombre": 54,
+ "couvertes_par_exception": [],
+ "notes": []
+}

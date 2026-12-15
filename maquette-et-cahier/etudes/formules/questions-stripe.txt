@@ -1,18 +1,18 @@
-### QS1 · Un compte Stripe pour la société, ou un par établissement
+### QP1 · Un compte Stripe pour la société, ou un par établissement
 
 Le 15/12/2026, vous avez écrit : « chaque société doit avoir son Stripe ». La règle du 13/12 donnait un compte de paiement par établissement. Chaque société paie elle-même ses commissions à Stripe et reçoit son argent sur son compte Stripe ; PILIQI ne touche jamais l'argent.
 
 - **a (décision de Claude, option recommandée)** : le propriétaire branche le compte Stripe de la société une fois, dans « Intégrations » de l'espace de la société, et chaque établissement s'en sert. Pour un établissement, il peut brancher un autre compte Stripe, toujours au nom de la société. Un versement de Stripe qui porte les paiements de plusieurs établissements ne se montre qu'à qui voit tous ces établissements, et aucun écran d'un établissement ne dit que le compte sert aux autres.
 - **b** : un compte Stripe par établissement, toujours, comme la règle du 13/12 : une société de trois établissements ouvre trois comptes Stripe.
 
-### QS2 · Les moyens de paiement sur la page de Stripe
+### QP2 · Les moyens de paiement sur la page de Stripe
 
 Le 02/11/2026, vous aviez retenu la carte bancaire, le paiement depuis la banque et PayPal. Le 15/12/2026, vous écrivez : « les clients payent par carte bancaire avec Stripe ».
 
 - **a (décision de Claude, option recommandée)** : la carte bancaire seule, Apple Pay et Google Pay compris. Le paiement est confirmé tout de suite, sans attente de plusieurs jours.
 - **b** : la carte bancaire, le paiement depuis la banque et PayPal, quand Stripe les offre, comme le 02/11. Un paiement depuis la banque peut rester « en attente » quelques jours.
 
-### QS3 · Le paiement par Stripe dans quelles formules
+### QP3 · Le paiement par Stripe dans quelles formules
 
 L'API étant écartée, la Complète se distingue de l'Étendue par l'absence de limite de factures et par le paiement des factures par un lien.
 

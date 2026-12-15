@@ -1,0 +1,316 @@
+{
+ "sorte": "personnes",
+ "commit": "4f55a495",
+ "erreurs": [
+  {
+   "page": "images-module-13/R13.3-dossiers-membre.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-13/R13.3-dossiers-membre.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-14/R14.1-case-close.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-achats.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-14/R14.1-journal-clotures.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-14/R14.1-piece-et-questions.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-14/R14.1-suivi-des-pieces.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-14/R14.1-ticket-ouvert.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-14/R14.2-charges-sans-report-du-credit.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-16/R16.2-fiche-collaboratrice.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-16/R16.5-ecritures-copie-au-rattachement.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "ecran": "0427 : CD IB SV ML",
+   "attendu": "équipe du dossier 0427 : CD IB ML PR SV ; manque PR",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0427"
+  },
+  {
+   "page": "images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-17/R17.4-mission-lettre-non-signee.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/N18.3-cabinet-noter-le-paiement-et-la-2777.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-comptes-a-approuver.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-18/R18.3-juridique-fenetre-programmer.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.14-liaison-et-partage-facture-electronique.html",
+   "ecran": "xpert-comptable : Claire D. · chef de mission : Paul R. Ce que vous partagez Compte b (dossier 0641)",
+   "attendu": "Paul R. : signataire dans le dossier 0641",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "rôle (dossier)",
+   "personne": "Paul R.",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "0641 : CD PR IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  },
+  {
+   "page": "images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "ecran": "Claire D. · Expert-comptable associée",
+   "attendu": "Propriétaire",
+   "source": "m01.js l. 143, donnees-fixes-des-images.md l. 47",
+   "genre": "rôle (en-tête)",
+   "personne": "Claire D."
+  },
+  {
+   "page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "ecran": "0641 : PR CD IB ML",
+   "attendu": "équipe du dossier 0641 : CD IB ML PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0641"
+  },
+  {
+   "page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+   "ecran": "0655 : CD PR IB",
+   "attendu": "équipe du dossier 0655 : CD IB PR SV ; manque SV",
+   "source": "images-module-13/R13.4-equipes-des-dossiers.html (page de référence) ; données fixes l. 66, l. 81 et l. 123",
+   "genre": "pile",
+   "dossier": "0655"
+  }
+ ],
+ "nombre": 37,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-2/T3-transmission-acceptee.html",
+   "ecran": "L. Fontaine · Propriétaire · SAS Mobile Express",
+   "attendu": "Administrateur",
+   "source": "m01.js l. 124, donnees-fixes-des-images.md l. 45",
+   "genre": "rôle (en-tête)",
+   "personne": "L. Fontaine",
+   "exception": "X01"
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,377 @@
+{
+ "sorte": "ordre",
+ "commit": "0d41c96e",
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-09-E9.11-journal-d-audit-facture-electronique.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 4 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 13 lignes sur 17",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.11-journal-d-audit-facture-electronique.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 14 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 13 lignes sur 17",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-export-en-preparation.html",
+   "ecran": "01/12/2027 10:02 puis 03/12/2027 10:52 (ligne 6 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-export-en-preparation.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 18 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-export-en-preparation.html",
+   "ecran": "03/12/2027 08:15 puis 03/12/2027 10:05 (ligne 21 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-menu-d-export.html",
+   "ecran": "01/12/2027 10:02 puis 03/12/2027 10:52 (ligne 6 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-menu-d-export.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 18 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-menu-d-export.html",
+   "ecran": "03/12/2027 08:15 puis 03/12/2027 10:05 (ligne 21 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-periode-et-export.html",
+   "ecran": "01/12/2027 10:02 puis 03/12/2027 10:52 (ligne 6 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-periode-et-export.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 18 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-1b-E1.1-journal-d-audit-periode-et-export.html",
+   "ecran": "03/12/2027 08:15 puis 03/12/2027 10:05 (ligne 21 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 20 lignes sur 23",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 12 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 27",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 14 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 27",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 24 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 27",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 6 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 26",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.6-102-journal-d-audit-jetons-et-api.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 23 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 22 lignes sur 26",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 12 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 27 lignes sur 32",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 14 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 27 lignes sur 32",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 29 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 27 lignes sur 32",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 14 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 36 lignes sur 41",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 16 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 36 lignes sur 41",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 38 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 36 lignes sur 41",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "20/11/2027 11:00 puis 03/12/2027 10:52 (ligne 9 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 21 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 23 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 45 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "20/11/2027 11:00 puis 03/12/2027 10:52 (ligne 9 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 21 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 23 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 45 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 42 lignes sur 48",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "20/11/2027 11:00 puis 03/12/2027 10:52 (ligne 9 : 03/12/2027 10:52 | Opérations | Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412 | Montreuil · Croix-de-Chavaux | H. Perrin | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 43 lignes sur 50",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "02/12/2027 08:50 puis 03/12/2027 09:12 (ligne 21 : 03/12/2027 09:12 | Accès | Connexion depuis « Qui regarde » | La société (hors établissement) | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 43 lignes sur 50",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "03/12/2027 08:58 puis 03/12/2027 10:05 (ligne 23 : 03/12/2027 10:05 | Facture électronique | Facture rejetée redéposée | Montreuil · Croix-de-Chavaux | L. Fontaine | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 43 lignes sur 50",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "13/01/2027 12:00 puis 15/01/2027 12:00 (ligne 47 : 15/01/2027 12:00 | Accès | Compte créé | Vincennes · Château | S. Haddad | Afficher)",
+   "attendu": "liste du plus récent au plus ancien : sens de 43 lignes sur 50",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html",
+   "ecran": "02/12/2027 puis 03/12/2027 (ligne 5 : 03/12/2027 | Client comptoir | Carte bancaire | 19,90 € | TK-MTR-2027-008191 | En cours | — |  | H. Perrin | )",
+   "attendu": "liste du plus récent au plus ancien : flèche de la colonne « Reçu le↓ »",
+   "source": "ecrans.md (une liste suit l’ordre qu’elle annonce) ; sens lu sur la page",
+   "genre": "liste",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007736 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007736 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007736"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007737 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007737 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007737"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007738 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007738 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007738"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007739 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007739 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007739"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007740 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007740 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007740"
+  },
+  {
+   "page": "images-module-08/E8.11-telecharger-hebergement.html",
+   "ecran": "TK-VGO-2027-007741 du 01/11/2027",
+   "attendu": "TK-VGO-2027-005198 est du 30/11/2027 au registre : TK-VGO-2027-007741 ne peut pas être plus ancien",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-007741"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-chantier.html",
+   "ecran": "FAC-RRN-2027-000131 du 15/09/2027",
+   "attendu": "FAC-RRN-2027-000124 est du 17/09/2027 au registre : FAC-RRN-2027-000131 ne peut pas être plus ancien",
+   "source": "pages concordantes (3)",
+   "genre": "série (registre)",
+   "numero": "FAC-RRN-2027-000131"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-ticket-sejour.html",
+   "ecran": "TK-VGO-2027-005198 du 30/11/2027",
+   "attendu": "TK-VGO-2027-007736 est du 01/11/2027 au registre : TK-VGO-2027-005198 ne peut pas être plus récent",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "TK-VGO-2027-005198"
+  },
+  {
+   "page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html",
+   "ecran": "FAC-RRN-2027-000124 du 17/09/2027",
+   "attendu": "FAC-RRN-2027-000131 est du 15/09/2027 au registre : FAC-RRN-2027-000124 ne peut pas être plus récent",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "FAC-RRN-2027-000124"
+  },
+  {
+   "page": "images-module-09/C9.3-tout-rattraper.html",
+   "ecran": "FAC-RRN-2027-000124 du 17/09/2027",
+   "attendu": "FAC-RRN-2027-000131 est du 15/09/2027 au registre : FAC-RRN-2027-000124 ne peut pas être plus récent",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "FAC-RRN-2027-000124"
+  },
+  {
+   "page": "images-module-09/N9.8-tout-transmettre.html",
+   "ecran": "FAC-RRN-2027-000124 du 17/09/2027",
+   "attendu": "FAC-RRN-2027-000131 est du 15/09/2027 au registre : FAC-RRN-2027-000124 ne peut pas être plus récent",
+   "source": "pages concordantes (1)",
+   "genre": "série (registre)",
+   "numero": "FAC-RRN-2027-000124"
+  }
+ ],
+ "nombre": 46,
+ "couvertes_par_exception": [],
+ "notes": []
+}

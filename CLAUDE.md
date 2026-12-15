@@ -39,8 +39,10 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
 | Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
+| Activités de l'établissement et limites connues, suite de « Société et établissements » | `activites-et-limites.md` |
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
 | Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
+| Le cabinet hors des établissements de son client, suite de « Cabinets d'expertise comptable » | `cabinet-hors-des-etablissements.md` |
 | Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
 | Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |

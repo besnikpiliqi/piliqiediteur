@@ -1,0 +1,10 @@
+{
+ "sorte": "etablissements",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "Établissements du registre : 25, plus CRS (donnees-fixes-des-images.md l. 174)."
+ ]
+}

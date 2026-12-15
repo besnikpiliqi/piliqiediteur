@@ -1,0 +1,17 @@
+{
+ "sorte": "dates",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-18/N18.5-expert-comptable-dsn-notee.html",
+   "ecran": "de paie : PILIQI ne calcule aucun bulletin. DSN de novembre Déposée le 13/12/2027 Noté par Jean P., expert-comptable déclaré, le 13/12/2027.",
+   "attendu": "une date au plus tard le 03/12/2027 (jour des images)",
+   "source": "données fixes l. 103 et l. 121 (« au 03/12/2027 ») ; m01.js (jourAncre)",
+   "genre": "fait passé après le jour des images",
+   "exception": "X02"
+  }
+ ],
+ "notes": []
+}

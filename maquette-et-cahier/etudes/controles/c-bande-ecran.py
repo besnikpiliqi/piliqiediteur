@@ -16,7 +16,8 @@ plus bas dans la même bande (son « après » est l'« avant » d'une paire sui
 « Retiré » ou autre, le cite encore : la bande garde l'historique) ; un modèle de numéro (« FAC-ATM-2027-000NNN ») ; pour
 « avant resté », un « avant » de moins de 10 caractères (« Paie » se lit aussi dans « Paie et DSN ») ou contenu dans
 l'« après » d'une autre paire ; une paire de code (style ou balise : un côté qui contient « { », « } », « < », « > »,
-« var( », « class= » ou commence par un point), qui ne se lit pas à l'écran (les lignes de style du plan V, X24 à X35).
+« var( », « class= », un modificateur de classe comme « chiffre--attention », ou commence par un point), qui ne se lit pas à
+l'écran (les lignes de style du plan V, X15 et X24 à X35).
 Chaque erreur porte, comme celles des autres contrôles, « ecran » (la paire de la bande, « « X » → « Y » », que les
 exceptions de exceptions.json visent) et « attendu ».
 La comparaison se fait sans les balises, sur des textes aux espaces et aux apostrophes ramenés à une seule forme, sans
@@ -94,7 +95,7 @@ def main():
                 contexte = ligne[max(0, m.start() - 160):m.start()] + ligne[m.end():m.end() + 60]
                 if len(x) < 4 or len(y) < 4 or '…' in x or '…' in y or '[' in x or '[' in y:
                     continue
-                if any(re.search(r'[{}<>]|var\(|class=|^\.', s) for s in (m.group(1).strip(), m.group(2).strip())):
+                if any(re.search(r'[{}<>]|var\(|class=|^\.|\w--\w', s) for s in (m.group(1).strip(), m.group(2).strip())):
                     continue
                 if AUTRE_PAGE.search(contexte) or 'retir' in contexte.lower():
                     continue

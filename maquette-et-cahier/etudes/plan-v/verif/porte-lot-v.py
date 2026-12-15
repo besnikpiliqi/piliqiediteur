@@ -106,6 +106,70 @@ def ecran(txt):
     return ns(H.unescape(t))
 
 
+ATTRIBUTS_VISES = re.compile(r'<title>|\bdescription\b|aria-label|\bvaleur\b|\bvalue\b|\balt\b|placeholder|\battribut|\bchamps?\b')
+# paire de code (style) : se compare au texte des balises <style> de la page, pas à l'écran
+CODE = re.compile(r'[{}]|var\(|:root|^@media|^\.')
+# changement qui ne vise qu'une ligne d'une liste (« ligne du fournisseur … ») : le texte d'avant peut rester sur les autres lignes
+LIGNE_VISEE = re.compile(r'\bligne\b')
+# paire de balisage (« bandeau bandeau--attention », « <span class="filtre__point …"></span>Ouverts ») : se compare au code de
+# la page hors de la bande, des styles et des scripts, comme le filtre des paires de code de controles/c-bande-ecran.py
+BALISAGE = re.compile(r'<|class=|\w--\w')
+
+
+def sep(s):
+    """Le plan écrit « · » entre deux éléments de l'écran (« Ce mois-ci 2 143,97 € · 1 facture ») : il se lit comme un espace,
+    comme dans controles/c-bande-ecran.py."""
+    return re.sub(r'\s+', ' ', (s or '').replace('·', ' ')).strip()
+
+
+def styles(txt):
+    return ns(' '.join(re.findall(r'<style\b[^>]*>(.*?)</style>', txt, flags=re.S)))
+
+
+def balisage(txt):
+    """Code de la page hors de la bande, sans les balises <style> ni <script> (espaces réduits)."""
+    t = re.sub(r'<aside\b[^>]*\bclass="annotation[^"]*"[^>]*>.*?</aside>', ' ', txt, flags=re.S)
+    t = re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S)
+    return ns(t)
+
+
+# côté d'une paire écrit en liste (lignes séparées par « ; » ou « · », auteurs entre parenthèses : « 008140 (R. Diallo) ·
+# 008137 (H. Perrin) ») : un tableau ne le montre pas d'un seul tenant ; ses éléments se lisent à l'écran dans cet ordre
+LISTE = re.compile(r'[;·]')
+
+
+def jetons(s):
+    return re.findall(r'[^\s()·;«»]+', s)
+
+
+def en_ordre(js, e):
+    i = 0
+    for j in js:
+        k = e.find(j, i)
+        if k < 0:
+            return False
+        i = k + len(j)
+    return True
+
+
+def compte(a, e):
+    return len(re.findall(r'(?<!\w)' + re.escape(a) + r'(?!\w)', e))
+
+
+def attributs(txt):
+    """Titre de la page, description et textes d'attributs (aria-label, alt, title, value, placeholder, data-tip) hors de la
+    bande."""
+    t = re.sub(r'<aside\b[^>]*\bclass="annotation[^"]*"[^>]*>.*?</aside>', ' ', txt, flags=re.S)
+    out = [m.group(1) for m in re.finditer(r'<title>(.*?)</title>', t, flags=re.S)]
+    for m in re.finditer(r'<meta\b[^>]*>', t):
+        if re.search(r'name="description"', m.group(0)):
+            c = re.search(r'content="([^"]*)"', m.group(0))
+            if c:
+                out.append(c.group(1))
+    out += [m.group(1) for m in re.finditer(r'\b(?:aria-label|alt|title|value|placeholder|data-tip)="([^"]*)"', t)]
+    return ns(H.unescape(' '.join(out)))
+
+
 def origine(pg):
     m = re.match(r'images-module-1d/(images-remises-p1-p2|images-(?:module|remises)-[0-9a-z]+(?:-exemples)?)-(.*)$', pg)
     return (m.group(1) + '/' + m.group(2)) if m else None
@@ -254,17 +318,56 @@ for x in pages_lot:
 
     def present(a, e):
         return re.search(r'(?<!\w)' + re.escape(a) + r'(?!\w)', e) is not None
-    e = ecran(txt)
+    e_seul = ecran(txt)
+    e_attr = e_seul + ' ' + attributs(txt)
+    e_style = styles(txt)
+    ob = avant if avant is not None else (base(origine(pg)) if origine(pg) else None)
+    e_base_seul = ecran(ob) if ob else None
+    e_base_attr = (e_base_seul + ' ' + attributs(ob)) if ob else None
     for ch in x['changements']:
+        # un changement qui vise le titre de la page, sa description ou un attribut (aria-label, valeur d'un champ…) se lit
+        # aussi dans ces textes-là, que l'écran ne montre pas en texte
+        vise_attr = bool(ATTRIBUTS_VISES.search(ch['texte']))
+        e = e_attr if vise_attr else e_seul
+        e_base = e_base_attr if vise_attr else e_base_seul
         if ch['texte'].startswith('Retiré · ') and not ch['texte'].startswith('Retiré · page retirée'):
             for a in avant_fleches(ch['texte']):
                 if len(a) >= 8 and present(a, e):
                     pb.append('%s : « %s » (texte retiré) encore à l’écran' % (pg, a[:80]))
         for a, b in re.findall(r'«\s*([^«»]+?)\s*»\s*→\s*«\s*([^«»]+?)\s*»', ch['texte']):
             a, b = ns(a), ns(b)
-            if len(a) >= 8 and a not in b and present(a, e):
-                pb.append('%s : « %s » (texte d’avant) encore à l’écran' % (pg, a[:80]))
-            if len(b) >= 8 and b not in e:
+            # un côté qui finit par « … » est un modèle (« Retour de Stripe : … ») : seul son début se compare
+            a, b = a.rstrip('… ').strip() if a.endswith('…') else a, b.rstrip('… ').strip() if b.endswith('…') else b
+            # un côté qui commence par « … » (« … signalé par Stripe ») : seule sa fin se compare
+            a, b = a.lstrip('… ').strip() if a.startswith('…') else a, b.lstrip('… ').strip() if b.startswith('…') else b
+            if CODE.search(a) or CODE.search(b):
+                # paire de style : texte d'avant parti des balises <style>, texte d'après présent
+                if len(a) >= 8 and a not in b and a in e_style:
+                    pb.append('%s : « %s » (style d’avant) encore dans le style de la page' % (pg, a[:80]))
+                if len(b) >= 8 and b not in e_style:
+                    pb.append('%s : « %s » (style d’après) absent du style de la page' % (pg, b[:80]))
+                continue
+            if BALISAGE.search(a) or BALISAGE.search(b):
+                # paire de balisage : texte d'après présent dans le code de la page ; texte d'avant parti, ou au moins une fois de
+                # moins qu'au départ (la même classe peut rester sur un autre élément)
+                e_bal = balisage(txt)
+                if len(a) >= 8 and a not in b and present(a, e_bal):
+                    if ob is None or compte(a, e_bal) >= compte(a, balisage(ob)):
+                        pb.append('%s : « %s » (balisage d’avant) encore dans le code de la page' % (pg, a[:80]))
+                if len(b) >= 8 and not present(b, e_bal):
+                    pb.append('%s : « %s » (balisage d’après) absent du code de la page' % (pg, b[:80]))
+                continue
+            a_s, b_s, e_s = sep(a), sep(b), sep(e)
+            if len(a) >= 8 and a not in b and present(a_s, e_s):
+                # changement d'une seule ligne d'une liste : le texte d'avant peut rester ailleurs, s'il a disparu au moins une fois
+                une_ligne = LIGNE_VISEE.search(ch['texte']) and e_base is not None and compte(a_s, e_s) < compte(a_s, sep(e_base))
+                if not une_ligne:
+                    pb.append('%s : « %s » (texte d’avant) encore à l’écran' % (pg, a[:80]))
+            if len(a) >= 8 and LISTE.search(a) and a not in b and sorted(jetons(a)) == sorted(jetons(b)) and jetons(a) != jetons(b) \
+                    and en_ordre(jetons(a), e_s) and not en_ordre(jetons(b), e_s):
+                # nouvel ordre d'une liste : l'ordre d'avant ne se lit plus, celui d'après se lit
+                pb.append('%s : « %s » (ordre d’avant) encore à l’écran' % (pg, a[:80]))
+            if len(b) >= 8 and b_s not in e_s and not (LISTE.search(b) and en_ordre(jetons(b), e_s)):
                 (av if 'recompter' in ch['texte'] else pb).append('%s : « %s » (texte d’après) absent de l’écran' % (pg, b[:80]))
 if lot:
     lz = EC + 'images-module-1d/LISEZMOI-ECH-%s.md' % lot

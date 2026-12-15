@@ -10,7 +10,8 @@ Erreurs :
    (moins de lignes sans pagination ne prouve rien : l'image peut couper la liste ; les filtres des cartes « À faire », qui
    comptent des cartes et non les lignes d'un tableau d'aperçu, sont laissés) ;
  - somme : un onglet « Tout » (« Tous », « Toutes ») qui ne vaut pas la somme des autres onglets du même groupe, quand ceux-ci
-   se partagent la liste (chaque ligne est d'un seul onglet : types de documents).
+   se partagent la liste (chaque ligne est d'un seul onglet : types de documents) ;
+ - en-tête : un en-tête « N entrées » (journal d'audit) qui ne dit pas le même nombre que le pied de la liste (« sur N »).
 Règle : nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; aucun écran ne lit plus que ce qu'il
 montre (developpement.md).
 """
@@ -23,6 +24,8 @@ import commun as c
 
 PIED = re.compile(r'(?:de\s+)?(\d[\d ]*)\s*(?:à|–|-)\s*(\d[\d ]*)\s+sur\s+(\d[\d ]*)')
 SRC = 'nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette'
+# en-tête d'un journal : « Journal d'audit 18 entrées. »
+ENTREES = re.compile(r'(?<![\d,])(\d{1,3}(?:[ \u202f\u00a0]\d{3})*)\s+entrées?\b')
 
 
 # Lignes qui ne sont pas des lignes de la liste : solde d'ouverture ou de clôture, report, totaux de la période (grand livre,
@@ -70,6 +73,11 @@ def main():
             for k in actifs:
                 if nb > k['n'] and not re.search(r'(retard|attente|traiter|non lus?|nouveau|à faire)', k['l'], re.I):
                     err.append(c.erreur(p, '« %s » %d ; lignes montrées : %d' % (k['l'], k['n'], nb), 'liste entière : l’onglet actif compte %d' % nb, SRC, genre='liste entière'))
+        # en-tête « N entrées » : le même nombre que le pied de la liste
+        if pieds:
+            for m in ENTREES.finditer(c.ns(v.get('main', ''))):
+                if entier(m.group(1)) != pieds[0][2]:
+                    err.append(c.erreur(p, '« %s » ; %s' % (m.group(0).strip(), pieds[0][3]), 'l’en-tête compte les lignes de la liste : %d' % pieds[0][2], SRC, genre='en-tête'))
         # « Tout » = somme des autres onglets quand ils sont des types de documents
         comp = v.get('compteurs', [])
         for i, k in enumerate(comp):

@@ -2827,7 +2827,7 @@
     ],
     "changements": [
      {
-      "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 26 autres se lisent aux pages suivantes ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 1 à 25 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 », « 3 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+      "texte": "Changé · le journal montre 25 lignes par page, comme son pied « par page 25 » (QM102, option a) ; l’écran montre la page 2 (lignes 26 à 50), où se trouvent les deux « Connexion » de 02:30 qui font l’objet de la page ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 26 à 50 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « Précédent », « 1 », « 2 », « 3 » et « Suivant », « 2 » en cours ; une ligne que la bande cite et qui n’est pas sur la page montrée reçoit une ligne « Changé · … se lit en page N »",
       "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
       "erreurs": [
        "c-par-page"
@@ -3370,7 +3370,7 @@
    "id": "X32f",
    "point": "P21",
    "etiquette": "Changé",
-   "texte": "Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 26 autres se lisent aux pages suivantes ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 1 à 25 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « 1 », « 2 », « 3 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N »",
+   "texte": "Changé · le journal montre 25 lignes par page, comme son pied « par page 25 » (QM102, option a) ; l’écran montre la page 2 (lignes 26 à 50), où se trouvent les deux « Connexion » de 02:30 qui font l’objet de la page ; « Affichage de 1 à 51 sur 51 résultats » → « Affichage de 26 à 50 sur 51 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label=\"Pages\" class=\"cx-pg\"> », boutons « Précédent », « 1 », « 2 », « 3 » et « Suivant », « 2 » en cours ; une ligne que la bande cite et qui n’est pas sur la page montrée reçoit une ligne « Changé · … se lit en page N »",
    "regles": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l’aspect de la maquette : pagination) ; etude-u/questions.txt QM95 (option a)",
    "pages": 1,
    "erreurs": [
@@ -3682,6 +3682,11 @@
    "page": "images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html",
    "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses ; page à part de images-module-06/E6.5-paiements-motif-de-la-contre-passation.html créée par la passe P, qui écarte son origine : l’erreur la suit",
    "creee_par": "passe P"
+  },
+  {
+   "controle": "compteurs",
+   "page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+   "raison": "QM96 (option a) : chiffres des caisses, plan à part après U, avant tout lot des caisses (erreur déjà là à la porte de la passe P ; X35 du lot V5 ne touche que la couleur du bouton « Écart »)"
   }
  ],
  "passe_palette": {

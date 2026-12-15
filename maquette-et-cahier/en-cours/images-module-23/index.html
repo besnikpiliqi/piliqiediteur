@@ -62,7 +62,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 <body>
 <main class="page">
   <h1>Partie 23 · intégrations et paiement en ligne</h1>
-  <p class="chapeau">70 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (280 images, au facteur 2, plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 38 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
+  <p class="chapeau">76 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (304 images, au facteur 2, plus 64 images « Tel qu’il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 44 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
   <ul class="sommaire">
     <li class="sommaire__groupe">Ajouts aux écrans existants</li>
     <li><a href="#sec-E-E23.1">E23.1 · Fiche d’une facture</a></li>
@@ -86,7 +86,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <li><a href="#sec-N-N23.10">N23.10 · « Banque » : versement du compte de la société</a></li>
     <li><a href="#sec-N-N23.2">N23.2 · Onglet « Notifications »</a></li>
     <li><a href="#sec-N-N23.3">N23.3 · Page publique du lien de paiement</a></li>
-    <li><a href="#sec-N-N23.4">N23.4 · Pages de retour du prestataire</a></li>
+    <li><a href="#sec-N-N23.4">N23.4 · Pages de retour de Stripe</a></li>
     <li><a href="#sec-N-N23.5">N23.5 · Page « Intégrations » de la société</a></li>
     <li><a href="#sec-N-N23.6">N23.6 · Fenêtres du compte</a></li>
     <li><a href="#sec-N-EM23.1">EM23.1 · E-mail : paiement en ligne contesté</a></li>
@@ -176,7 +176,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="E23.1-fiche-facture-remboursement-a-noter">
     <div class="ecran__tete"><h3>Fiche d’une facture : remboursement à noter</h3><span class="etiquette">Ajout</span><span class="fichier">E23.1-fiche-facture-remboursement-a-noter</span></div>
-    <p>Le remboursement signalé par le prestataire : la ligne « à noter », « Noter le remboursement » et l’alerte sans avoir. <a href="E23.1-fiche-facture-remboursement-a-noter.html">Ouvrir la page</a></p>
+    <p>Le remboursement signalé par Stripe : la ligne « à noter », « Noter le remboursement » et l’alerte sans avoir. <a href="E23.1-fiche-facture-remboursement-a-noter.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-clair-1280.webp" alt="Fiche d’une facture : remboursement à noter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E23.1-fiche-facture-remboursement-a-noter-sombre-1280.webp" alt="Fiche d’une facture : remboursement à noter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -294,10 +294,10 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     </div>
     <div class="depart" id="depart-E23.6-menu-etablissement-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-E23.6-menu-etablissement-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-E23.6-menu-etablissement-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.6-menu-etablissement-paiement-en-ligne-clair-1280.webp" alt="Menu d’un établissement : « Paiement en ligne », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.6-menu-etablissement-paiement-en-ligne-clair-390.webp" alt="Menu d’un établissement : « Paiement en ligne », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
-  <h3 id="sec-E-E23.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.7 · « Banque » de la société et « Affecter une opération » : Les versements du prestataire à affecter et les paiements pas encore versés.</h3>
+  <h3 id="sec-E-E23.7" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.7 · « Banque » de la société et « Affecter une opération » : Les versements de Stripe à affecter et les paiements pas encore versés.</h3>
   <section class="ecran" id="E23.7-affecter-versement-du-prestataire-attente">
     <div class="ecran__tete"><h3>Affecter une opération : frais en attente</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-attente</span></div>
-    <p>Les frais du prestataire mis en attente en 4711, motif « Frais du prestataire, facture attendue ». <a href="E23.7-affecter-versement-du-prestataire-attente.html">Ouvrir la page</a></p>
+    <p>Les frais de Stripe mis en attente en 4711, motif « Frais de Stripe, facture attendue ». <a href="E23.7-affecter-versement-du-prestataire-attente.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-clair-1280.webp" alt="Affecter une opération : frais en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-attente-sombre-1280.webp" alt="Affecter une opération : frais en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -309,43 +309,43 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-attente"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-attente.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-attente</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-attente-clair-1280.webp" alt="Affecter une opération : frais en attente, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-attente-clair-390.webp" alt="Affecter une opération : frais en attente, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
   <section class="ecran" id="E23.7-affecter-versement-du-prestataire-charge">
-    <div class="ecran__tete"><h3>Affecter une opération : frais vers la charge du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-charge</span></div>
-    <p>Les parts remplies d’un versement du prestataire, les frais vers la charge saisie. <a href="E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a></p>
+    <div class="ecran__tete"><h3>Affecter une opération : frais vers la charge de Stripe</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-charge</span></div>
+    <p>Les parts remplies d’un versement de Stripe, les frais vers la charge saisie. <a href="E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge de Stripe, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-1280.webp" alt="Affecter une opération : frais vers la charge de Stripe, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge de Stripe, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-charge-sombre-390.webp" alt="Affecter une opération : frais vers la charge de Stripe, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
-    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-charge"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-charge</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-charge"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-charge.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-charge</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-1280.webp" alt="Affecter une opération : frais vers la charge de Stripe, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-charge-clair-390.webp" alt="Affecter une opération : frais vers la charge de Stripe, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
   <section class="ecran" id="E23.7-affecter-versement-du-prestataire-choix">
-    <div class="ecran__tete"><h3>Affecter une opération : versement du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-choix</span></div>
-    <p>La part « Versement du prestataire de paiement en ligne » et la proposition « même montant ». <a href="E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a></p>
+    <div class="ecran__tete"><h3>Affecter une opération : versement de Stripe</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-affecter-versement-du-prestataire-choix</span></div>
+    <p>La part « Versement de Stripe » et la proposition « même montant ». <a href="E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-1280.webp" alt="Affecter une opération : versement du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement de Stripe, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-1280.webp" alt="Affecter une opération : versement de Stripe, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-390.webp" alt="Affecter une opération : versement du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement de Stripe, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-affecter-versement-du-prestataire-choix-sombre-390.webp" alt="Affecter une opération : versement de Stripe, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
-    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-choix"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-choix</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+    <div class="depart" id="depart-E23.7-affecter-versement-du-prestataire-choix"><h4>Tel qu’il est <a href="depart-E23.7-affecter-versement-du-prestataire-choix.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-affecter-versement-du-prestataire-choix</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-1280.webp" alt="Affecter une opération : versement de Stripe, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-affecter-versement-du-prestataire-choix-clair-390.webp" alt="Affecter une opération : versement de Stripe, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
   <section class="ecran" id="E23.7-banque-versements-du-prestataire">
-    <div class="ecran__tete"><h3>Banque : versements du prestataire</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-banque-versements-du-prestataire</span></div>
-    <p>Les versements du prestataire à affecter et les paiements en ligne pas encore versés, dans « Banque ». <a href="E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a></p>
+    <div class="ecran__tete"><h3>Banque : versements de Stripe</h3><span class="etiquette">Ajout</span><span class="fichier">E23.7-banque-versements-du-prestataire</span></div>
+    <p>Les versements de Stripe à affecter et les paiements en ligne pas encore versés, dans « Banque ». <a href="E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements du prestataire, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-1280.webp" alt="Banque : versements du prestataire, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements de Stripe, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-1280.webp" alt="Banque : versements de Stripe, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements du prestataire, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-390.webp" alt="Banque : versements du prestataire, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements de Stripe, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="E23.7-banque-versements-du-prestataire-sombre-390.webp" alt="Banque : versements de Stripe, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
-    <div class="depart" id="depart-E23.7-banque-versements-du-prestataire"><h4>Tel qu’il est <a href="depart-E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-banque-versements-du-prestataire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements du prestataire, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements du prestataire, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+    <div class="depart" id="depart-E23.7-banque-versements-du-prestataire"><h4>Tel qu’il est <a href="depart-E23.7-banque-versements-du-prestataire.html">Ouvrir la page</a> <span class="fichier">depart-E23.7-banque-versements-du-prestataire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-1280.webp" alt="Banque : versements de Stripe, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E23.7-banque-versements-du-prestataire-clair-390.webp" alt="Banque : versements de Stripe, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
   <h3 id="sec-E-E23.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E23.8 · Fenêtre « Rembourser » : La bulle du mode « Paiement en ligne » et la fenêtre préremplie par la note du remboursement.</h3>
   <section class="ecran" id="E23.8-rembourser-paiement-en-ligne">
@@ -500,39 +500,39 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     </div>
     <div class="depart" id="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne"><h4>Tel qu’il est <a href="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html">Ouvrir la page</a> <span class="fichier">depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-1280.webp" alt="Ventes et achats : encaissements en ligne, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne-clair-390.webp" alt="Ventes et achats : encaissements en ligne, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
-  <h3 id="sec-R-R23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R23.2 · « Banque » du dossier : Le versement du prestataire proposé à l’affectation, puis affecté.</h3>
+  <h3 id="sec-R-R23.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">R23.2 · « Banque » du dossier : Le versement de Stripe proposé à l’affectation, puis affecté.</h3>
   <section class="ecran" id="R23.2-banque-versement-du-prestataire-a-affecter">
-    <div class="ecran__tete"><h3>Banque du dossier : versement du prestataire à affecter</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-a-affecter</span></div>
-    <p>Le versement du prestataire proposé à l’affectation dans la banque d’un dossier tenu par le cabinet. <a href="R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a></p>
+    <div class="ecran__tete"><h3>Banque du dossier : versement de Stripe à affecter</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-a-affecter</span></div>
+    <p>Le versement de Stripe proposé à l’affectation dans la banque d’un dossier tenu par le cabinet. <a href="R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement de Stripe à affecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-1280.webp" alt="Banque du dossier : versement de Stripe à affecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement du prestataire à affecter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-390.webp" alt="Banque du dossier : versement du prestataire à affecter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement de Stripe à affecter, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-a-affecter-sombre-390.webp" alt="Banque du dossier : versement de Stripe à affecter, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
-    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-a-affecter"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-a-affecter</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-a-affecter"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-a-affecter.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-a-affecter</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-1280.webp" alt="Banque du dossier : versement de Stripe à affecter, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-a-affecter-clair-390.webp" alt="Banque du dossier : versement de Stripe à affecter, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
   <section class="ecran" id="R23.2-banque-versement-du-prestataire-affecte">
-    <div class="ecran__tete"><h3>Banque du dossier : versement du prestataire affecté</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-affecte</span></div>
-    <p>L’opération affectée à un versement du prestataire, avec ses parts, dans la banque d’un dossier. <a href="R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a></p>
+    <div class="ecran__tete"><h3>Banque du dossier : versement de Stripe affecté</h3><span class="etiquette">Modernisé</span><span class="fichier">R23.2-banque-versement-du-prestataire-affecte</span></div>
+    <p>L’opération affectée à un versement de Stripe, avec ses parts, dans la banque d’un dossier. <a href="R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement du prestataire affecté, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-1280.webp" alt="Banque du dossier : versement du prestataire affecté, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement de Stripe affecté, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-1280.webp" alt="Banque du dossier : versement de Stripe affecté, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement du prestataire affecté, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-390.webp" alt="Banque du dossier : versement du prestataire affecté, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement de Stripe affecté, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="R23.2-banque-versement-du-prestataire-affecte-sombre-390.webp" alt="Banque du dossier : versement de Stripe affecté, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
-    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-affecte"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-affecte</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
+    <div class="depart" id="depart-R23.2-banque-versement-du-prestataire-affecte"><h4>Tel qu’il est <a href="depart-R23.2-banque-versement-du-prestataire-affecte.html">Ouvrir la page</a> <span class="fichier">depart-R23.2-banque-versement-du-prestataire-affecte</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-1280.webp" alt="Banque du dossier : versement de Stripe affecté, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-R23.2-banque-versement-du-prestataire-affecte-clair-390.webp" alt="Banque du dossier : versement de Stripe affecté, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
   </section>
 <h2 class="groupe">Écrans nouveaux</h2>
   <p class="groupe__chapeau">Écrans, fenêtres, PDF, pages publiques et e-mails qui n’existent pas encore : marque « Nouvel écran ».</p>
   <h3 id="sec-N-N23.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.1 · Page « Paiement en ligne » d’un établissement : Les états du compte, la vue du responsable, la société suspendue, un poste reconnu, les versements.</h3>
   <section class="ecran" id="N23.1-compte-a-reconnecter">
     <div class="ecran__tete"><h3>Paiement en ligne : compte à reconnecter</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-a-reconnecter</span></div>
-    <p>La carte « Compte chez le prestataire » : compte à reconnecter. <a href="N23.1-compte-a-reconnecter.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : compte à reconnecter. <a href="N23.1-compte-a-reconnecter.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-clair-1280.webp" alt="Paiement en ligne : compte à reconnecter, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-a-reconnecter-sombre-1280.webp" alt="Paiement en ligne : compte à reconnecter, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -544,7 +544,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N23.1-compte-branche">
     <div class="ecran__tete"><h3>Paiement en ligne : compte branché</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-branche</span></div>
-    <p>La carte « Compte chez le prestataire » : compte branché. <a href="N23.1-compte-branche.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : compte branché. <a href="N23.1-compte-branche.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-branche-clair-1280.webp" alt="Paiement en ligne : compte branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-branche-sombre-1280.webp" alt="Paiement en ligne : compte branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -556,7 +556,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N23.1-compte-coupe">
     <div class="ecran__tete"><h3>Paiement en ligne : compte coupé</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-coupe</span></div>
-    <p>La carte « Compte chez le prestataire » : compte coupé. <a href="N23.1-compte-coupe.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : compte coupé. <a href="N23.1-compte-coupe.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-coupe-clair-1280.webp" alt="Paiement en ligne : compte coupé, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-coupe-sombre-1280.webp" alt="Paiement en ligne : compte coupé, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -580,7 +580,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N23.1-compte-en-attente-de-verification">
     <div class="ecran__tete"><h3>Paiement en ligne : en attente de vérification</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-en-attente-de-verification</span></div>
-    <p>La carte « Compte chez le prestataire » : en attente de vérification. <a href="N23.1-compte-en-attente-de-verification.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : en attente de vérification. <a href="N23.1-compte-en-attente-de-verification.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-clair-1280.webp" alt="Paiement en ligne : en attente de vérification, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-en-attente-de-verification-sombre-1280.webp" alt="Paiement en ligne : en attente de vérification, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -592,7 +592,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N23.1-compte-en-erreur">
     <div class="ecran__tete"><h3>Paiement en ligne : compte en erreur</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-en-erreur</span></div>
-    <p>La carte « Compte chez le prestataire » : compte en erreur. <a href="N23.1-compte-en-erreur.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : compte en erreur. <a href="N23.1-compte-en-erreur.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-en-erreur-clair-1280.webp" alt="Paiement en ligne : compte en erreur, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-en-erreur-sombre-1280.webp" alt="Paiement en ligne : compte en erreur, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -604,7 +604,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N23.1-compte-non-branche">
     <div class="ecran__tete"><h3>Paiement en ligne : compte non branché</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.1-compte-non-branche</span></div>
-    <p>La carte « Compte chez le prestataire » : compte non branché. <a href="N23.1-compte-non-branche.html">Ouvrir la page</a></p>
+    <p>La carte « Compte chez Stripe » : compte non branché. <a href="N23.1-compte-non-branche.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N23.1-compte-non-branche-clair-1280.webp" alt="Paiement en ligne : compte non branché, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N23.1-compte-non-branche-sombre-1280.webp" alt="Paiement en ligne : compte non branché, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -895,41 +895,41 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="N23.3-page-publique-sept-jours-sombre-390.webp" alt="Lien de paiement : devis signé hors de l’établissement, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
-  <h3 id="sec-N-N23.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.4 · Pages de retour du prestataire : Paiement réussi, en attente, non fait.</h3>
+  <h3 id="sec-N-N23.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.4 · Pages de retour de Stripe : Paiement réussi, en attente, non fait.</h3>
   <section class="ecran" id="N23.4-retour-en-attente">
-    <div class="ecran__tete"><h3>Retour du prestataire : paiement en attente</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-en-attente</span></div>
+    <div class="ecran__tete"><h3>Retour de Stripe : paiement en attente</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-en-attente</span></div>
     <p>Le retour d’un paiement en attente de confirmation. <a href="N23.4-retour-en-attente.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-1280.webp" alt="Retour du prestataire : paiement en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-1280.webp" alt="Retour du prestataire : paiement en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-1280.webp" alt="Retour de Stripe : paiement en attente, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-1280.webp" alt="Retour de Stripe : paiement en attente, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-390.webp" alt="Retour du prestataire : paiement en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-390.webp" alt="Retour du prestataire : paiement en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-clair-390.webp" alt="Retour de Stripe : paiement en attente, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-en-attente-sombre-390.webp" alt="Retour de Stripe : paiement en attente, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="N23.4-retour-refuse">
-    <div class="ecran__tete"><h3>Retour du prestataire : paiement non fait</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-refuse</span></div>
+    <div class="ecran__tete"><h3>Retour de Stripe : paiement non fait</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-refuse</span></div>
     <p>Le retour d’un paiement non fait. <a href="N23.4-retour-refuse.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-1280.webp" alt="Retour du prestataire : paiement non fait, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-1280.webp" alt="Retour du prestataire : paiement non fait, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-1280.webp" alt="Retour de Stripe : paiement non fait, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-1280.webp" alt="Retour de Stripe : paiement non fait, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-390.webp" alt="Retour du prestataire : paiement non fait, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-390.webp" alt="Retour du prestataire : paiement non fait, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-clair-390.webp" alt="Retour de Stripe : paiement non fait, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-refuse-sombre-390.webp" alt="Retour de Stripe : paiement non fait, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="N23.4-retour-reussi">
-    <div class="ecran__tete"><h3>Retour du prestataire : paiement réussi</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-reussi</span></div>
+    <div class="ecran__tete"><h3>Retour de Stripe : paiement réussi</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N23.4-retour-reussi</span></div>
     <p>Le retour après un paiement fait. <a href="N23.4-retour-reussi.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-1280.webp" alt="Retour du prestataire : paiement réussi, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-1280.webp" alt="Retour du prestataire : paiement réussi, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-1280.webp" alt="Retour de Stripe : paiement réussi, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-1280.webp" alt="Retour de Stripe : paiement réussi, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-390.webp" alt="Retour du prestataire : paiement réussi, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-390.webp" alt="Retour du prestataire : paiement réussi, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-clair-390.webp" alt="Retour de Stripe : paiement réussi, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N23.4-retour-reussi-sombre-390.webp" alt="Retour de Stripe : paiement réussi, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <h3 id="sec-N-N23.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N23.5 · Page « Intégrations » de la société : Les cartes du paiement en ligne, de la plateforme agréée et de la banque.</h3>

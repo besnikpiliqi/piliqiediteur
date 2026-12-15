@@ -125,7 +125,20 @@ COPIES = [
     ('controles/pages-suivies.json', 'controles/pages-suivies.json'),
     ('controles/pages-suivies.md', 'controles/pages-suivies.md'),
     ('controles/conflits.md', 'controles/conflits.md'),
+    # lots V1 à V6 : consignes des dessinateurs, copies d'avant des outils changés pendant les lots, variantes de capture
+    ('etude-v/consignes-dessin-v.md', 'plan-v/consignes-dessin-v.md'),
+    ('etude-v/plan.avant-e66-compteurs.json', 'plan-v/plan.avant-e66-compteurs.json'),
+    ('etude-v/plan.avant-x32f-page-2.json', 'plan-v/plan.avant-x32f-page-2.json'),
+    ('etude-v/plan.avant-x32f-page-2.md', 'plan-v/plan.avant-x32f-page-2.md'),
+    ('etude-v/questions.avant-passe-reelle.txt', 'plan-v/questions.avant-passe-reelle.txt'),
+    ('controles/c-bande-ecran.avant-classes.py', 'controles/c-bande-ecran.avant-classes.py'),
+    ('controles/c-compteurs.avant-entrees.py', 'controles/c-compteurs.avant-entrees.py'),
+    ('controles/LISEZMOI.avant-j30.md', 'controles/LISEZMOI.avant-j30.md'),
+    ('controles/LISEZMOI.avant-j31.md', 'controles/LISEZMOI.avant-j31.md'),
+    ('dessin-26b/variantes.json', 'plan-v/dessin-26b-variantes.json'),
 ]
+for f in ('avant-rapport-contraste', 'avant-titres', 'avant-v3', 'avant-ellipse-initiale', 'avant-balisage', 'avant-listes'):
+    COPIES.append(('etude-v/verif/porte-lot-v.%s.py' % f, 'plan-v/verif/porte-lot-v.%s.py' % f))
 for c in ('c-totaux', 'c-ordre-annonce', 'c-par-page', 'c-cellule-etat', 'c-filtre-couleur', 'c-stripe', 'c-dates-calculees',
           'c-bande-ecran', 'c-api', 'c-contraste'):
     COPIES.append(('controles/%s.py' % c, 'controles/%s.py' % c))

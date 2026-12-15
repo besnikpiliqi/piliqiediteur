@@ -142,6 +142,7 @@ Sur une page de 0655 où paraît Jean P., la société est dans l'état sans cab
 - **onglet** : l'onglet actif ne vaut pas le « sur N » du pied.
 - **liste entière** : sans pied ni pagination, la seule liste de la page montre plus de lignes que n'en compte l'onglet actif. Moins de lignes ne prouve rien, car l'image peut couper la liste. Les filtres des cartes « À faire » (Tout · Urgent · En attente · Pour information) comptent des cartes, pas les lignes d'un aperçu : ils sont laissés.
 - **somme** : un onglet « Tout » ne vaut pas la somme des onglets de type.
+- **en-tête** (depuis J31) : l'en-tête « N entrées » d'un journal ne dit pas le même nombre que le « sur N » du pied de la liste.
 
 Les lignes « Solde d'ouverture », « Solde de clôture », « Report », « Total », « Totaux », « Totaux de la période » et « Sous-total » ne sont pas des lignes de la liste : elles ne se comptent pas.
 
@@ -300,6 +301,8 @@ Copies d'avant : `tout.avant-v.py`, `LISEZMOI.avant-v.md`, `exceptions.avant-v.j
 | J27 | `exceptions.json` | X09 à X13 (voir « Exceptions »). Le compte de bande-ecran passe de 7 à 2. | Les cinq erreurs sans suite de l'étude V : l'écran est juste, la ligne de bande est d'avant et ne se réécrit pas. |
 | J28 | `c-compteurs.py` | La source citée devient `nouveau-piliqi.md` l. 35 au lieu de `ecrans.md` l. 65 (P18). Aucun compte ne change. | `ecrans.md` l. 65 parle des états et du WCAG, pas des compteurs ; l. 35 de `nouveau-piliqi.md` dit « zéro erreur » pour les compteurs, totaux et ordre des listes. |
 | J29 | `exceptions.json` | X04 (E4.2-creer-client-siren-inexistant) couvre aussi sa page à part, `images-module-1d/images-module-04-E4.2-…`, que crée la passe P (copie d'avant : `exceptions.avant-v.json`). X07 ne change pas : E8.8 est un des écrans sans page à part (`etude-v/scripts/passe-p-sans-page-a-part.json`). | Même écran, même justification, comme J21 pour X01. Sans cela, la passe déplace ces deux erreurs couvertes de l'origine, écartée, vers la page à part, suivie : « identifiants » monterait de 0 à 2 et la porte de la passe refuserait. |
+| J30 | `c-bande-ecran.py` | Une paire dont un côté contient un modificateur de classe (« chiffre--attention ») ne se compte plus, comme les autres paires de code (copie d'avant : `c-bande-ecran.avant-classes.py`). Aucune erreur d'avant ne disparaît : 0 paire de ce genre à V0 et à la porte P. | X15 du plan V (tuiles N8.3) écrit « « chiffre chiffre--attention » → « chiffre » » : un nom de classe, qui ne se lit pas à l'écran. |
+| J31 | `c-compteurs.py` | Nouvelle erreur « en-tête » : l'en-tête « N entrées » d'un journal d'audit doit dire le même nombre que le pied de la liste (copie d'avant : `c-compteurs.avant-entrees.py`). Au commit 9d3c173b, elle trouvait 7 pages (E14.5, E20.12, E23.11, E24.11, E25.1 ×2, E26.6, pages à part de 1d), corrigées avec le lot V6 : le compte ne change pas (16). | Vu à la relecture du lot V6 : « 18 entrées » au-dessus de « Affichage de 1 à 25 sur 28 résultats ». `nouveau-piliqi.md` l. 35 (zéro erreur : compteurs). |
 
 ## Ce qu'aucun contrôle ne couvre (à relire à la main)
 

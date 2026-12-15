@@ -23298,7 +23298,7 @@
    "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
    "partie": 23,
    "ecran": {
-    "titre": "Affecter une opération : frais vers la charge du prestataire",
+    "titre": "Affecter une opération : frais vers la charge de Stripe",
     "repere": "E23.7",
     "numero_229": null,
     "titre_229": null,
@@ -23311,7 +23311,7 @@
    "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
    "partie": 23,
    "ecran": {
-    "titre": "Affecter une opération : versement du prestataire",
+    "titre": "Affecter une opération : versement de Stripe",
     "repere": "E23.7",
     "numero_229": null,
     "titre_229": null,
@@ -23324,7 +23324,7 @@
    "page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
    "partie": 23,
    "ecran": {
-    "titre": "Banque : versements du prestataire",
+    "titre": "Banque : versements de Stripe",
     "repere": "E23.7",
     "numero_229": null,
     "titre_229": null,
@@ -28914,7 +28914,7 @@
    "page": "images-module-23/N23.3-page-du-prestataire.html",
    "partie": 23,
    "ecran": {
-    "titre": "Page du prestataire de paiement (fictif)",
+    "titre": "Page de paiement de Stripe (fictive)",
     "repere": "N23.3",
     "numero_229": null,
     "titre_229": null,
@@ -29031,7 +29031,7 @@
    "page": "images-module-23/N23.4-retour-en-attente.html",
    "partie": 23,
    "ecran": {
-    "titre": "Retour du prestataire : paiement en attente",
+    "titre": "Retour de Stripe : paiement en attente et description « Retour du prestataire : paiement en attente » → « Retour de Stripe : paiement en attente » (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)).</li></ul></aside><div id=\"app\"><div class=\"lp\"><header class=\"lp-haut\"><div class=\"lp-haut__in\"><span aria-hidden=\"true\" class=\"lp-mono\">ME</span><div class=\"lp-id\"><b>Mobile Express · Montreuil · Croix-de-Chavaux</b><span>4 place de la Croix-de-Chavaux, 93100 Montreuil</span></div><div class=\"lp-doc-ref\"><b>Facture n° FAC-MTR-2027-000394</b>du 19/11/2027</div></div></header><main class=\"lp-corps\" id=\"main\"><section class=\"lp-carte\"><h1 class=\"lp-titre\">Votre facture</h1></section><div class=\"lp-msg lp-msg--att\" role=\"status\"><div><b>Votre paiement de 177,06 € attend la confirmation de Stripe.</b></div></div></main><footer class=\"lp-pied\"><div class=\"lp-pied__in\"><a href=\"#\">Mentions légales</a><a href=\"#\">Politique de confidentialité</a><a href=\"#\">Conditions générales d’utilisation</a><a href=\"#\">Aide</a><span class=\"lp-gris\">Page du lien de paiement, en français.</span></div></footer></div></div></body></html>",
     "repere": "N23.4",
     "numero_229": null,
     "titre_229": null,
@@ -29044,7 +29044,7 @@
    "page": "images-module-23/N23.4-retour-refuse.html",
    "partie": 23,
    "ecran": {
-    "titre": "Retour du prestataire : paiement non fait",
+    "titre": "Retour de Stripe : paiement non fait et description « Retour du prestataire : paiement non fait » → « Retour de Stripe : paiement non fait » (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)).</li></ul></aside><div id=\"app\"><div class=\"lp\"><header class=\"lp-haut\"><div class=\"lp-haut__in\"><span aria-hidden=\"true\" class=\"lp-mono\">ME</span><div class=\"lp-id\"><b>Mobile Express · Montreuil · Croix-de-Chavaux</b><span>4 place de la Croix-de-Chavaux, 93100 Montreuil</span></div><div class=\"lp-doc-ref\"><b>Facture n° FAC-MTR-2027-000394</b>du 19/11/2027</div></div></header><main class=\"lp-corps\" id=\"main\"><section class=\"lp-carte\"><h1 class=\"lp-titre\">Votre facture</h1></section><div class=\"lp-msg lp-msg--dan\" role=\"status\"><div><b>Le paiement n’a pas été fait. Vous pouvez réessayer.</b></div></div><section class=\"lp-carte\"><div class=\"lp-btns\"><a class=\"lp-btn\" href=\"#\">Revenir à la facture</a></div></section></main><footer class=\"lp-pied\"><div class=\"lp-pied__in\"><a href=\"#\">Mentions légales</a><a href=\"#\">Politique de confidentialité</a><a href=\"#\">Conditions générales d’utilisation</a><a href=\"#\">Aide</a><span class=\"lp-gris\">Page du lien de paiement, en français.</span></div></footer></div></div></body></html>",
     "repere": "N23.4",
     "numero_229": null,
     "titre_229": null,
@@ -29057,7 +29057,7 @@
    "page": "images-module-23/N23.4-retour-reussi.html",
    "partie": 23,
    "ecran": {
-    "titre": "Retour du prestataire : paiement réussi",
+    "titre": "Retour de Stripe : paiement réussi et description « Retour du prestataire : paiement réussi » → « Retour de Stripe : paiement réussi » (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)).</li></ul></aside><div id=\"app\"><div class=\"lp\"><header class=\"lp-haut\"><div class=\"lp-haut__in\"><span aria-hidden=\"true\" class=\"lp-mono\">ME</span><div class=\"lp-id\"><b>Mobile Express · Montreuil · Croix-de-Chavaux</b><span>4 place de la Croix-de-Chavaux, 93100 Montreuil</span></div><div class=\"lp-doc-ref\"><b>Facture n° FAC-MTR-2027-000394</b>du 19/11/2027</div></div></header><main class=\"lp-corps\" id=\"main\"><section class=\"lp-carte\"><h1 class=\"lp-titre\">Votre facture</h1></section><div class=\"lp-msg lp-msg--ok\" role=\"status\"><div><b>Merci. Stripe a reçu votre paiement pour Mobile Express · Montreuil · Croix-de-Chavaux ; la facture se met à jour dès sa confirmation.</b></div></div></main><footer class=\"lp-pied\"><div class=\"lp-pied__in\"><a href=\"#\">Mentions légales</a><a href=\"#\">Politique de confidentialité</a><a href=\"#\">Conditions générales d’utilisation</a><a href=\"#\">Aide</a><span class=\"lp-gris\">Page du lien de paiement, en français.</span></div></footer></div></div></body></html>",
     "repere": "N23.4",
     "numero_229": null,
     "titre_229": null,
@@ -29278,7 +29278,7 @@
    "page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
    "partie": 23,
    "ecran": {
-    "titre": "Banque du dossier : versement du prestataire à affecter",
+    "titre": "Banque du dossier : versement de Stripe à affecter",
     "repere": "R23.2",
     "numero_229": null,
     "titre_229": null,
@@ -29291,7 +29291,7 @@
    "page": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
    "partie": 23,
    "ecran": {
-    "titre": "Banque du dossier : versement du prestataire affecté",
+    "titre": "Banque du dossier : versement de Stripe affecté",
     "repere": "R23.2",
     "numero_229": null,
     "titre_229": null,
@@ -35041,7 +35041,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.5-integrations-administrateur.html",
-    "empreinte_ecran": "9d48cac315f2",
+    "empreinte_ecran": "af6d52f29049",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.5-integrations-administrateur.html"
@@ -36301,7 +36301,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html",
-    "empreinte_ecran": "e467fc817074",
+    "empreinte_ecran": "21b03bd82ad4",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/C19.12-documents-de-la-cession-deux-documents.html"
@@ -36311,7 +36311,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/F19.1-ceder-etablissement-champs.html",
-    "empreinte_ecran": "fa2102d760cd",
+    "empreinte_ecran": "9c853c212634",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/F19.1-ceder-etablissement-champs.html"
@@ -36331,7 +36331,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession-en-cours.html",
-    "empreinte_ecran": "0d5ad9578b57",
+    "empreinte_ecran": "07045b64c90d",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession-en-cours.html"
@@ -36341,7 +36341,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html",
-    "empreinte_ecran": "343c135a774f",
+    "empreinte_ecran": "25e30dcebf67",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession-sans-stock.html"
@@ -36351,7 +36351,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-19/N19.10-documents-de-la-cession.html",
-    "empreinte_ecran": "e0b9561080c4",
+    "empreinte_ecran": "9a9399e0cb99",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-19/N19.10-documents-de-la-cession.html"
@@ -36511,7 +36511,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-a-reconnecter.html",
-    "empreinte_ecran": "23135c4085ee",
+    "empreinte_ecran": "4574ed316bcb",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-a-reconnecter.html"
@@ -36521,7 +36521,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-branche.html",
-    "empreinte_ecran": "c9e685dfd2ad",
+    "empreinte_ecran": "14e2edd14d53",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-branche.html"
@@ -36531,7 +36531,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-coupe-d-office.html",
-    "empreinte_ecran": "1cf5f59c4a34",
+    "empreinte_ecran": "6e573e235784",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-coupe-d-office.html"
@@ -36541,7 +36541,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-coupe.html",
-    "empreinte_ecran": "6fb529c2c624",
+    "empreinte_ecran": "30a4cf6a17ca",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-coupe.html"
@@ -36551,7 +36551,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-en-attente-de-verification.html",
-    "empreinte_ecran": "b1400be040e0",
+    "empreinte_ecran": "e7a627ebffdc",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-en-attente-de-verification.html"
@@ -36561,7 +36561,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-en-erreur.html",
-    "empreinte_ecran": "8cc203f3005b",
+    "empreinte_ecran": "3418b7c16174",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-en-erreur.html"
@@ -36571,7 +36571,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-non-branche.html",
-    "empreinte_ecran": "b50ca8b6677b",
+    "empreinte_ecran": "764323e903dc",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-non-branche.html"
@@ -36581,7 +36581,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-poste-reconnu.html",
-    "empreinte_ecran": "a195a1191ae0",
+    "empreinte_ecran": "9d76774246bb",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-poste-reconnu.html"
@@ -36591,7 +36591,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.1-compte-societe-suspendue.html",
-    "empreinte_ecran": "c5c92b14614b",
+    "empreinte_ecran": "4d67005f2671",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.1-compte-societe-suspendue.html"
@@ -36631,7 +36631,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.6-fenetre-brancher-le-compte.html",
-    "empreinte_ecran": "8faad6ab5d6a",
+    "empreinte_ecran": "6d4c2fb30a5d",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.6-fenetre-brancher-le-compte.html"
@@ -36641,7 +36641,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html",
-    "empreinte_ecran": "1766513ac1a0",
+    "empreinte_ecran": "741bbda0c234",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html"
@@ -36651,7 +36651,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.6-fenetre-changer-le-secret.html",
-    "empreinte_ecran": "1185d411e1f5",
+    "empreinte_ecran": "3b01c2fbdd1b",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.6-fenetre-changer-le-secret.html"
@@ -36661,7 +36661,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.6-fenetre-couper-le-compte.html",
-    "empreinte_ecran": "bf12759161af",
+    "empreinte_ecran": "4d426d2cafe8",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.6-fenetre-couper-le-compte.html"
@@ -36671,7 +36671,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/N23.6-fenetre-double-authentification.html",
-    "empreinte_ecran": "a3b485d46f26",
+    "empreinte_ecran": "15867717164f",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/N23.6-fenetre-double-authentification.html"
@@ -37051,7 +37051,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
-    "empreinte_ecran": "3b616b7bc321",
+    "empreinte_ecran": "bb10f7fb3b6b",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html"
@@ -37521,7 +37521,7 @@
    "raison": "copie identique",
    "preuve": {
     "source": "images-module-2c/VC6-cabinet-suspendu.html",
-    "empreinte_ecran": "5e64eea9c8d9",
+    "empreinte_ecran": "888e07caa9da",
     "pourquoi": "même écran octet pour octet, bande, titre et description ôtés"
    },
    "se_controle_par": "images-module-2c/VC6-cabinet-suspendu.html"
@@ -38311,7 +38311,7 @@
    "preuve": {
     "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
     "page_a_part": "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html",
-    "ecran_identique": true,
+    "ecran_identique": false,
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html"
@@ -38322,7 +38322,7 @@
    "preuve": {
     "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
     "page_a_part": "images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html",
-    "ecran_identique": true,
+    "ecran_identique": false,
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html"
@@ -38344,7 +38344,7 @@
    "preuve": {
     "regle": "nouveau-piliqi.md, « Zéro erreur » : un écran venu de la maquette unique, gardé tel quel, se vérifie par sa page à part (images-module-1d/), que le code suit",
     "page_a_part": "images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html",
-    "ecran_identique": true,
+    "ecran_identique": false,
     "pourquoi": "page « E » (ajout à un écran existant de la maquette unique)"
    },
    "se_controle_par": "images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html"

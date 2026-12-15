@@ -1,0 +1,1420 @@
+{
+ "N16.2-saisie-ecriture-desequilibree": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.2-saisie-ecriture-mois-fige": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.2-saisie-ecriture-prete": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.2-saisie-ecriture-sans-piece": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.3-balance-agee-et-relance": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.3-lettrage-partiel": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.3-lettrage-total": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.5-edition-livre-journal": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.5-editions-du-dossier": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.6-fiche-ecriture-brouillard": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.6-fiche-ecriture-validee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "Q16.2-tuiles-et-graphique-de-la-synthese": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-a-faire-de-la-comptabilite": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-tenue-par-mon-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.2-fiche-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.3-pieces-assistante": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.3-pieces-tenue-par-mon-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.4-banque-tenue-par-mon-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.5-ecritures-brouillards": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.5-ecritures-exercice-clos": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.5-ecritures-validees-et-extourne": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.6-comptes-balance": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.6-comptes-clients": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.6-comptes-fournisseurs": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.6-comptes-grand-livre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.6-comptes-grand-livre-sans-mouvement": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-1-controles-bloquants": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-2-rapprochements-et-lettrages": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-3-inventaire-et-extournes": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-4-revision-visee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-5-comptes-arretes": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-etape-6-cloture-definitive": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-exercice-clos": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-role-refuse": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.2-liasse-deposee-et-notee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.2-liasse-preparee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.2-noter-le-depot-de-la-liasse": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.3-attestation-refusee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.3-livrables-composer-et-attestation": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.3-livrables-remis-et-remplaces": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.3-remettre-au-client": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.4-temps-passe-du-dossier-par-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.6-lettre-de-mission-envoyer-au-client-et-versions": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.6-lettre-de-mission-modele-et-rubriques": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.6-lettre-de-mission-signer-pour-le-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-a-preparer": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-accord-donne": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-collaboratrice-prepare-sans-valider": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-envoyee-pour-accord": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-lettre-de-mission-non-signee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-preparee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-rectificative-a-la-baisse": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-rectificative-apres-la-date-limite": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-rejetee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-rejetee-apres-l-echeance": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-remplace-un-depot": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-sans-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-teletransmise": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-controles": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-controles-assistante-lecture": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-controles-collaboratrice-comptable": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-controles-exercice-clos": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-revision-cycles-et-visas": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.4-mission-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.4-mission-collaboratrice-son-temps": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.4-mission-signataire-lettre-a-signer": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.4-mission-temps-au-dela-du-budget": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.2-R16.2-fiche-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.9-R16.1-synthese-tenue-par-mon-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-conseil-et-is-estimation-preparee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-conseil-et-is-estimation-remise": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-conseil-et-is-taux-normal-conditions-non-cochees": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-onglets-partage-ferme-paie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.2-paie-et-dsn-depot-remplace": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.2-paie-et-dsn-dsn-a-deposer": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.2-paie-et-dsn-dsn-deposee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.2-paie-et-dsn-dsn-rejetee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R23.2-banque-versement-du-prestataire-a-affecter": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R23.2-banque-versement-du-prestataire-affecte": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F26.2-fiche-chef-de-mission-atelier-morel": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.4-importer-un-releve": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.4-importer-un-releve-deja-importe": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N16.4-releves-et-continuite": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-lien-insuffisant": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.4-banque-non-partagee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-societe-suspendue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-societe-suspendue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-onglets-societe-suspendue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.3-juridique-distribution": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.3-juridique-fenetre-distribution": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "E14.4-identite-en-lecture-seule": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "E7.9-identite-de-la-societe-mediateur": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "E8.7-identite-attestations": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F8.1-identite-assurance-professionnelle": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "E9.9-identite-taille-de-l-entreprise": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F14.11b-identite-type-d-activite": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R15.1-echanges-dossier-non-relie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.1-cabinet-deposer-les-pieces-de-paie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.8-saisie-ecriture-de-paie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.4-equipes-des-dossiers": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.2-equipe-du-dossier": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.2-equipe-du-dossier-deja-un-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.2-equipe-du-dossier-qualite-perdue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F26.2-fiche-collaboratrice-troc-multimedia": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-tenue-dans-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.2-fiche-collaboratrice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.2-R16.2-fiche-collaboratrice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.4-membres": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.4-designer-responsable": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.4-nouveau-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.1-accueil-proprietaire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.1-accueil-cabinet-suspendu": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.3-dossiers-proprietaire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.3-nouveau-dossier": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R24.1-dossiers-invitations-envoyees-qui-paie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.2-R13.1-accueil-proprietaire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R21.1-menu-du-cabinet-donnees-personnelles": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R22.1-menu-du-cabinet-api-et-webhooks": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R24.2-accueil-du-cabinet-espace-du-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R24.2-accueil-du-cabinet-menu-et-a-faire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R25.2-menu-du-cabinet-assistance-de-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N26.2-maintenance-bandeau-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N26.3-trop-de-demandes-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N26.4-connexion-cabinet-perdue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R26.1-menu-du-compte-du-cabinet-informations-legales": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R26.1-menu-du-compte-du-cabinet-ouvert": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R26.2-carte-de-notification-cabinet-ouverture-de-session": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R26.2-carte-de-notification-cabinet-trois-cartes": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R26.2-carte-de-notification-cabinet-une-carte": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.4-juridique-portefeuille-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.1-cabinet-le-depot-remplace-le-precedent": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.3-cabinet-noter-le-paiement-et-la-2777": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.3-juridique-associe-unique-dirigeant": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.1-fiche-d-un-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.1-fiche-membre-qualite-radiee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.3-retirer-un-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.2-dossier-sans-signataire-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-double-authentification": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-exercice-clos": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-lien-insuffisant": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-remise-du-fec": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-tenue-dans-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-tenue-par-le-cabinet-ecritures": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.2-accueil-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.5-identite-du-cabinet-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N14.4-lien-sans-tous-les-etablissements": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-export": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-journal-ventes": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-societe-suspendue": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-zip-du-mois": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.2-charges-sans-report-du-credit": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.2-charges-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.4-clients-du-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.4-telechargement-pret-et-expire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R15.1-echanges-membre-retire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R15.1-echanges-sans-paie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R15.2-a-faire-borne-au-role": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "Q16.1-tenue-hors-de-piliqi-d-un-client-lie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.1-synthese-tenue-hors-de-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.3-pieces-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.7-journal-des-dossiers-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.7-journal-des-dossiers-periode-vide": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-N13.4-comptabilite-double-authentification": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-N13.4-comptabilite-remise-du-fec": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-N13.4-comptabilite-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-N13.4-comptabilite-tenue-dans-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.5-honoraires-lecture-sans-droit-de-vendre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-dossier-non-lie": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-lien-partiel": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-noter-le-depot": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.2-controles-dossier-bnc": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.3-declaration-2035-a-preparer": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.3-declaration-2035-deposee-et-notee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.3-declaration-2035-noter-le-depot": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.3-declaration-2035-preparee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.5-echeancier-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.5-echeancier-dates-2028-a-confirmer": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.5-echeancier-etats-et-natures": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F18.2-R13.2-accueil-chef-de-mission": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-conseil-et-is-dispense-du-4e-acompte": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-onglets-lettre-de-mission-sans-conseil": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.3-dossiers-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-case-close": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-journal-achats": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-piece-et-questions": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-suivi-des-pieces": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.3-pieces-tenue-dans-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.4-banque-tenue-dans-piliqi": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R16.5-ecritures-copie-au-rattachement": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.1-cabinet-ecart-entre-le-brut-et-le-net": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.2-cabinet-dossier-sans-signataire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.2-cabinet-dsn-rejetee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.2-cabinet-noter-le-depot-de-la-dsn": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.4-cabinet-demander-les-variables-du-mois": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "Q18.2-dsn-qui-depose-option-a": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.2-geste-refuse-par-le-role": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-tenue-par-le-cabinet-banque": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-tenue-par-le-cabinet-comptes": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-tenue-par-le-cabinet-controles": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.4-membres-vue-membre": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N14.2-etat-du-stock-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N14.4-tva-sur-la-marge-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N14.4-ventes-dans-l-union-et-e-reporting-cabinet": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-avant-votre-lien": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-huit-cases-fermees": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-journal-encaissements": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-mois-par-mois-exercice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-mois-par-mois": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.1-mois-sans-piece": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.2-charges-collaboratrice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.2-renvoyer-une-charge": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R14.3-stock-et-occasions-retire": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-R14.2-charges-collaboratrice": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.12-R14.2-renvoyer-une-charge": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.4-mon-temps-duree-refusee": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.4-mon-temps-saisie-et-semaine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.7-foyer-fiscal-deposer-une-piece": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N18.7-foyer-fiscal-pieces": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N13.4-comptabilite-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R15.1-echanges-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N17.1-cloture-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R18.1-onglets-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "R13.3-dossier-lien-termine": [
+  "clair-1280",
+  "clair-390",
+  "sombre-1280",
+  "sombre-390"
+ ],
+ "N26.6-impression-liste-des-factures": [
+  "clair-1280",
+  "sombre-1280"
+ ],
+ "N26.6-impression-fiche-d-une-facture": [
+  "clair-1280",
+  "sombre-1280"
+ ]
+}

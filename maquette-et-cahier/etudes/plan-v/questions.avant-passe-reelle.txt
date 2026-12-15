@@ -1,0 +1,39 @@
+### QM101 · Palette des pastilles, boutons et liens sous le contraste AA, et écrans de la maquette unique
+
+Le texte des pastilles « fi-badge » est sous 4,5:1 en clair (vert 3,15, orange 3,07, rouge 4,41, primaire 3,58), comme les boutons pleins (3,77 en émeraude, 3,30 vert, 2,15 orange) et les liens (3,77 ; 4,10). ecrans.md l. 64 exige l’AA ; l. 17 garde tels quels les écrans de la maquette unique, « seules les règles s’y appliquent ». La palette est écrite dans le style de chaque page (3 603 pages).
+
+- **a (décision de Claude, option recommandée)** : passe P, un script (etude-v/scripts/palette_v.py) avant les lots : couleur 700 de la même famille pour le texte des pastilles, le fond des boutons et les liens en clair (4,79 à 6,16 ; boutons 5,02 à 5,93), nombre des filtres sans transparence, « Parcourir » des champs de fichier en 700 en clair et en 400 en sombre (2,62 → 5,53), fond 700 sous tout texte blanc posé sur la couleur 600 (boutons, page en cours de la barre de pages, avatars, logo) ; sur les 2 553 pages de Claude, pages à part, écrans du cabinet et copies, chaque page recevant une ligne nouvelle à la fin de sa bande ; pour les 400 écrans de la maquette unique qui n'ont pas encore de page à part, une page à part créée dans images-module-1d avec la même palette, l'écran d'origine restant tel quel (décision de l'éditeur du 13/12/2026 : les originaux se gardent, leurs corrections vont sur une page à part ; zéro erreur avant le code, décision du 14/12/2026 ; comme QM95 a pour les compteurs) ; les 2 copies de ces écrans se recopient de leur page à part ; une seule recapture à la fin du plan V
+- **b** : comme a, mais les 400 écrans de la maquette unique sans page à part restent sans correction dans la maquette, et le code leur applique la palette AA
+- **c** : aucune page ne change ; la palette AA s'écrit seulement comme règle du code
+
+### QM102 · Journaux plus longs que leur « par page 25 »
+
+Six journaux (E20.12, E23.11, E24.11, E25.1 ×2, E26.6) montrent 28 à 51 lignes sous un pied « par page 25 ». Aucune règle ne fixe la taille de page du journal d’audit ; QM95 (option a) veut qu’un compteur suive ses lignes.
+
+- **a (décision de Claude, option recommandée)** : 25 lignes par page, pied « Affichage de 1 à 25 sur N résultats », barre de pages de la maquette (1, 2…, Suivant) ajoutée avant « par page » (ecrans.md l. 17 : la pagination qui manque se complète à l’aspect de la maquette)
+- **b** : couper à 25 lignes sans barre de pages
+- **c** : garder toutes les lignes et écrire « par page 50 » ou plus
+
+### QM103 · N7.4 : facture en retard de preuve de sortie
+
+N7.4-preuves-export-en-retard montre FAC-MTR-2027-000262 du 06/07/2027 (donnees-fixes-des-images.md l. 167) : au 03/12/2027 elle est à 150 jours, donc « à régulariser » (territoires-et-ventes-hors-de-france.md l. 86 ; N7.5 et N7.7 la montrent ainsi), pas « en retard ». N7.5 montre en retard FAC-MTR-2027-000370 du 29/08/2027, Pacific Gadgets Pty, 96 jours.
+
+- **a (décision de Claude, option recommandée)** : la page montre FAC-MTR-2027-000370 (Pacific Gadgets Pty · Australie, 29/08/2027 à 10:40, mêmes lignes et montants que la page) : « Facture du 29/08/2027 : 96 jours. Régularisation possible à partir du 150e jour (26/01/2028). » ; ligne V2 des données fixes
+- **b** : la page garde FAC-MTR-2027-000262 à 150 jours et devient un état « à régulariser » (bouton « Régulariser la vente », comme N7.7)
+- **c** : la page garde FAC-MTR-2027-000262 et prend un jour illustratif où la facture a de 31 à 149 jours
+
+### QM104 · Capture et contrôle d’une page d’impression (N26.6)
+
+N26.6-impression-liste-des-factures (et N26.6-impression-fiche-d-une-facture, faite de même) est une feuille A4 de 794 px. Capturée à 390 px, elle défile de côté ; en sombre, sa bande tombe à 1,04–1,14 sur le gris clair qui entoure la feuille. ecrans.md l. 64 veut chaque écran lisible en clair et en sombre ; aucune règle ne dit à quelle largeur une page d’impression se capture.
+
+- **a (décision de Claude, option recommandée)** : une page d’impression se capture à 1 280 px seulement, en clair et en sombre (deux images ; la feuille de 794 px y tient sans défiler), jamais à 390 px ; en sombre, le tour de la feuille prend le fond du mode sombre (X36 ; mesuré : plus aucune alerte, o-mesures-navigateur.txt, 6 et 7) ; le lot V3 écrit pour les deux pages N26.6 la ligne de variantes « clair-1280 », « sombre-1280 » dans le fichier des variantes de capture (dessin-26b/variantes.json, lu par cap.js), et la porte du plan V attend deux images pour elles au lieu de quatre ; la carte de la galerie 26 le dit
+- **b** : garder les quatre images standard et réduire la feuille à 390 px pour le téléphone
+- **c** : ne plus capturer les pages d’impression (texte seul)
+
+### QM105 · Ajouts hors plan des pages N23.8 et N23.9 (lot U30)
+
+Le dessinateur du lot U30 a ajouté hors plan, sur N23.8 et N23.9 : le titre « Compte Stripe de la société » et le sous-titre « SAS Mobile Express » ; dans les fenêtres « Brancher le compte » et « Couper le compte », « Stripe de … » en sous-titre ; dans le menu de N23.9, des cibles cachées « MTR » → « PAR ». Aucune règle ne les demande ni ne les interdit.
+
+- **a (décision de Claude, option recommandée)** : les garder : ils nomment Stripe comme l. 28 le demande et ne contredisent aucune règle ni donnée fixe
+- **b** : les retirer et revenir au texte du plan U
+- **c** : les soumettre un à un à l’éditeur

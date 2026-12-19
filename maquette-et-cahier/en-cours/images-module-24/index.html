@@ -57,12 +57,15 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 .sommaire__groupe a{display:none}
 .depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
 .depart h4{margin:0 0 10px;font-size:15px}
+
+/* liens en sombre : bleu 300 au lieu du bleu du navigateur (#0000EE), sous le contraste AA sur le fond sombre (ecrans.md l. 64 ; passe C du plan V) */
+@media (prefers-color-scheme:dark){a{color:#93C5FD}}
 </style>
 </head>
 <body>
 <main class="page">
   <h1>Partie 24 · abonnements et facturation des sociétés par l’éditeur</h1>
-  <p class="chapeau">90 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (360 images, au facteur 2, plus 60 images « Tel qu’il est ») : 25 ajouts aux écrans existants, 1 corrections proposées, 4 écrans modernisés et 60 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
+  <p class="chapeau">112 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (448 images, au facteur 2, plus 60 images « Tel qu’il est ») : 25 ajouts aux écrans existants, 1 corrections proposées, 4 écrans modernisés et 82 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
   <ul class="sommaire">
     <li class="sommaire__groupe">Ajouts aux écrans existants</li>
     <li><a href="#sec-E-E24.1">E24.1 · Vérification de la société, validée</a></li>
@@ -90,6 +93,10 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <li><a href="#sec-N-N24.6">N24.6 · Facture et avoir de PILIQI (PDF)</a></li>
     <li><a href="#sec-N-N24.8">N24.8 · Bandeaux de l’abonnement</a></li>
     <li><a href="#sec-N-N24.9">N24.9 · Pages de retour du prestataire</a></li>
+    <li><a href="#sec-N-N24.10">N24.10 · Changer votre formule et vos options</a></li>
+    <li><a href="#sec-N-N24.11">N24.11 · Premières étapes : votre formule</a></li>
+    <li><a href="#sec-N-N24.12">N24.12 · « À faire » : nombre de factures</a></li>
+    <li><a href="#sec-N-N24.13">N24.13 · Passer à l’année, revenir au mois</a></li>
     <li><a href="#sec-N-EM24.1">EM24.1 · E-mail : Votre facture</a></li>
     <li><a href="#sec-N-EM24.2">EM24.2 · E-mail : Paiement refusé</a></li>
     <li><a href="#sec-N-EM24.3">EM24.3 · E-mail : Facture en retard</a></li>
@@ -102,6 +109,10 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <li><a href="#sec-N-EM24.10">EM24.10 · E-mail : Résiliation</a></li>
     <li><a href="#sec-N-EM24.11">EM24.11 · E-mail : Le prix change</a></li>
     <li><a href="#sec-N-EM24.12">EM24.12 · E-mail : Alerte de sécurité</a></li>
+    <li><a href="#sec-N-EM24.13">EM24.13 · E-mail : Nombre de factures proche</a></li>
+    <li><a href="#sec-N-EM24.14">EM24.14 · E-mail : Première facture au-delà du nombre</a></li>
+    <li><a href="#sec-N-EM24.15">EM24.15 · E-mail : Formule ou options changées</a></li>
+    <li><a href="#sec-N-EM24.16">EM24.16 · E-mail : L’année se renouvelle</a></li>
   </ul>
 <h2 class="groupe">Ajouts aux écrans existants</h2>
   <p class="groupe__chapeau">Écran existant, ou déjà complété par une partie précédente, gardé tel qu’il est ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu’il est ».</p>
@@ -708,6 +719,66 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="N24.1-abonnement-vue-de-l-administrateur-sombre-390.webp" alt="Abonnement : vue de l’administrateur, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
+  <section class="ecran" id="N24.1-abonnement-a-l-annee">
+    <div class="ecran__tete"><h3>Abonnement : payé à l’année</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.1-abonnement-a-l-annee</span></div>
+    <p>La page « Abonnement » d’une société payée à l’année, après la hausse à 40 factures du jour. <a href="N24.1-abonnement-a-l-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.1-abonnement-a-l-annee-clair-1280.webp" alt="Abonnement : payé à l’année, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-a-l-annee-sombre-1280.webp" alt="Abonnement : payé à l’année, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.1-abonnement-a-l-annee-clair-390.webp" alt="Abonnement : payé à l’année, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-a-l-annee-sombre-390.webp" alt="Abonnement : payé à l’année, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.1-abonnement-nombre-de-factures-proche">
+    <div class="ecran__tete"><h3>Abonnement : nombre de factures proche</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.1-abonnement-nombre-de-factures-proche</span></div>
+    <p>La page « Abonnement » à 80 % du nombre de factures choisi : 16 factures sur 20. <a href="N24.1-abonnement-nombre-de-factures-proche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.1-abonnement-nombre-de-factures-proche-clair-1280.webp" alt="Abonnement : nombre de factures proche, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-nombre-de-factures-proche-sombre-1280.webp" alt="Abonnement : nombre de factures proche, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.1-abonnement-nombre-de-factures-proche-clair-390.webp" alt="Abonnement : nombre de factures proche, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-nombre-de-factures-proche-sombre-390.webp" alt="Abonnement : nombre de factures proche, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.1-abonnement-au-dela-du-nombre">
+    <div class="ecran__tete"><h3>Abonnement : au-delà du nombre choisi</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.1-abonnement-au-dela-du-nombre</span></div>
+    <p>La page « Abonnement » au-delà du nombre de factures choisi : 27 factures sur 20, 7 au-delà. <a href="N24.1-abonnement-au-dela-du-nombre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.1-abonnement-au-dela-du-nombre-clair-1280.webp" alt="Abonnement : au-delà du nombre choisi, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-au-dela-du-nombre-sombre-1280.webp" alt="Abonnement : au-delà du nombre choisi, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.1-abonnement-au-dela-du-nombre-clair-390.webp" alt="Abonnement : au-delà du nombre choisi, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-au-dela-du-nombre-sombre-390.webp" alt="Abonnement : au-delà du nombre choisi, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.1-abonnement-baisse-a-venir">
+    <div class="ecran__tete"><h3>Abonnement : baisse à venir</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.1-abonnement-baisse-a-venir</span></div>
+    <p>La page « Abonnement » avec une baisse du nombre de factures enregistrée, à venir, qu’on peut annuler. <a href="N24.1-abonnement-baisse-a-venir.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.1-abonnement-baisse-a-venir-clair-1280.webp" alt="Abonnement : baisse à venir, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-baisse-a-venir-sombre-1280.webp" alt="Abonnement : baisse à venir, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.1-abonnement-baisse-a-venir-clair-390.webp" alt="Abonnement : baisse à venir, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-baisse-a-venir-sombre-390.webp" alt="Abonnement : baisse à venir, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.1-abonnement-annee-qui-se-renouvelle">
+    <div class="ecran__tete"><h3>Abonnement : année qui se renouvelle</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.1-abonnement-annee-qui-se-renouvelle</span></div>
+    <p>La page « Abonnement » trente jours avant le renouvellement de l’année payée. <a href="N24.1-abonnement-annee-qui-se-renouvelle.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.1-abonnement-annee-qui-se-renouvelle-clair-1280.webp" alt="Abonnement : année qui se renouvelle, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-annee-qui-se-renouvelle-sombre-1280.webp" alt="Abonnement : année qui se renouvelle, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.1-abonnement-annee-qui-se-renouvelle-clair-390.webp" alt="Abonnement : année qui se renouvelle, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.1-abonnement-annee-qui-se-renouvelle-sombre-390.webp" alt="Abonnement : année qui se renouvelle, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
   <h3 id="sec-N-N24.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.2 · Onglet « Factures de PILIQI » : Factures, avoir, reste dû, et l’état vide.</h3>
   <section class="ecran" id="N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du">
     <div class="ecran__tete"><h3>Factures de PILIQI : avec factures, avoir et reste dû</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du</span></div>
@@ -867,6 +938,18 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="N24.4-resilier-refus-poste-reconnu-sombre-390.webp" alt="Résilier l’abonnement : poste reconnu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
+  <section class="ecran" id="N24.4-resilier-a-l-annee">
+    <div class="ecran__tete"><h3>Résilier l’abonnement : payé à l’année</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.4-resilier-a-l-annee</span></div>
+    <p>La fenêtre « Résilier l’abonnement » d’une société payée à l’année. <a href="N24.4-resilier-a-l-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.4-resilier-a-l-annee-clair-1280.webp" alt="Résilier l’abonnement : payé à l’année, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.4-resilier-a-l-annee-sombre-1280.webp" alt="Résilier l’abonnement : payé à l’année, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.4-resilier-a-l-annee-clair-390.webp" alt="Résilier l’abonnement : payé à l’année, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.4-resilier-a-l-annee-sombre-390.webp" alt="Résilier l’abonnement : payé à l’année, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
   <h3 id="sec-N-N24.5" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.5 · « Réactiver l’abonnement » : La fenêtre et les refus (société révoquée ou effacée).</h3>
   <section class="ecran" id="N24.5-reactiver-fenetre">
     <div class="ecran__tete"><h3>Réactiver l’abonnement : fenêtre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.5-reactiver-fenetre</span></div>
@@ -929,10 +1012,46 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="N24.6-facture-de-piliqi-deux-territoires-sombre-390.webp" alt="Facture de PILIQI : deux territoires, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
+  <section class="ecran" id="N24.6-facture-de-l-annee">
+    <div class="ecran__tete"><h3>Facture de l’année (PDF)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.6-facture-de-l-annee</span></div>
+    <p>L’aperçu de la facture de l’année de PILIQI, payée d’avance pour douze mois. <a href="N24.6-facture-de-l-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.6-facture-de-l-annee-clair-1280.webp" alt="Facture de l’année (PDF), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-de-l-annee-sombre-1280.webp" alt="Facture de l’année (PDF), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.6-facture-de-l-annee-clair-390.webp" alt="Facture de l’année (PDF), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-de-l-annee-sombre-390.webp" alt="Facture de l’année (PDF), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.6-facture-factures-au-dela">
+    <div class="ecran__tete"><h3>Facture des factures au-delà (PDF)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.6-facture-factures-au-dela</span></div>
+    <p>L’aperçu de la facture des factures au-delà du nombre choisi, du mois écoulé. <a href="N24.6-facture-factures-au-dela.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.6-facture-factures-au-dela-clair-1280.webp" alt="Facture des factures au-delà (PDF), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-factures-au-dela-sombre-1280.webp" alt="Facture des factures au-delà (PDF), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.6-facture-factures-au-dela-clair-390.webp" alt="Facture des factures au-delà (PDF), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-factures-au-dela-sombre-390.webp" alt="Facture des factures au-delà (PDF), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.6-facture-hausse-en-cours-d-annee">
+    <div class="ecran__tete"><h3>Facture d’une hausse en cours d’année (PDF)</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.6-facture-hausse-en-cours-d-annee</span></div>
+    <p>L’aperçu de la facture d’une hausse en cours d’année, pour les jours qui restent. <a href="N24.6-facture-hausse-en-cours-d-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.6-facture-hausse-en-cours-d-annee-clair-1280.webp" alt="Facture d’une hausse en cours d’année (PDF), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-hausse-en-cours-d-annee-sombre-1280.webp" alt="Facture d’une hausse en cours d’année (PDF), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.6-facture-hausse-en-cours-d-annee-clair-390.webp" alt="Facture d’une hausse en cours d’année (PDF), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.6-facture-hausse-en-cours-d-annee-sombre-390.webp" alt="Facture d’une hausse en cours d’année (PDF), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
   <h3 id="sec-N-N24.8" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.8 · Bandeaux de l’abonnement : Sans moyen de paiement, prélèvement rejeté, suspension annoncée, changement de prix, plateforme à désigner.</h3>
   <section class="ecran" id="N24.8-changement-de-prix">
     <div class="ecran__tete"><h3>Bandeau : changement de prix</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.8-changement-de-prix</span></div>
-    <p>Le bandeau « Le prix de l’abonnement passe à 54,00 € HT le 01/04/2028. Prix fictif ». <a href="N24.8-changement-de-prix.html">Ouvrir la page</a></p>
+    <p>Le bandeau « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028. Prix fictif ». <a href="N24.8-changement-de-prix.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N24.8-changement-de-prix-clair-1280.webp" alt="Bandeau : changement de prix, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N24.8-changement-de-prix-sombre-1280.webp" alt="Bandeau : changement de prix, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -980,7 +1099,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="N24.8-suspension-annoncee">
     <div class="ecran__tete"><h3>Bandeau : suspension annoncée</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.8-suspension-annoncee</span></div>
-    <p>Le bandeau « Votre société sera suspendue le 15/12/2027 faute de paiement de 235,20 ». <a href="N24.8-suspension-annoncee.html">Ouvrir la page</a></p>
+    <p>Le bandeau « Votre société sera suspendue le 15/12/2027 faute de paiement de 270,00 ». <a href="N24.8-suspension-annoncee.html">Ouvrir la page</a></p>
     <div class="grille">
       <figure><div class="cadre"><img src="N24.8-suspension-annoncee-clair-1280.webp" alt="Bandeau : suspension annoncée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
       <figure><div class="cadre"><img src="N24.8-suspension-annoncee-sombre-1280.webp" alt="Bandeau : suspension annoncée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
@@ -1049,6 +1168,118 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <div class="grille grille--telephone">
       <figure><div class="cadre"><img src="N24.9-rien-enregistre-clair-390.webp" alt="Retour du prestataire : rien enregistré, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
       <figure><div class="cadre"><img src="N24.9-rien-enregistre-sombre-390.webp" alt="Retour du prestataire : rien enregistré, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N24.10" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.10 · Changer votre formule et vos options : La fenêtre de changement, ce que perd une société qui descend de la Complète, le refus depuis un poste reconnu, la hausse en cours d’année.</h3>
+  <section class="ecran" id="N24.10-changer-votre-formule-fenetre">
+    <div class="ecran__tete"><h3>Changer votre formule et vos options</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.10-changer-votre-formule-fenetre</span></div>
+    <p>La fenêtre « Changer votre formule et vos options » : une baisse du nombre de factures, qui prend effet le 1er du mois suivant. <a href="N24.10-changer-votre-formule-fenetre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-fenetre-clair-1280.webp" alt="Changer votre formule et vos options, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-fenetre-sombre-1280.webp" alt="Changer votre formule et vos options, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-fenetre-clair-390.webp" alt="Changer votre formule et vos options, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-fenetre-sombre-390.webp" alt="Changer votre formule et vos options, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.10-changer-votre-formule-sous-la-complete">
+    <div class="ecran__tete"><h3>Changer votre formule : ce que vous perdez de la Complète</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.10-changer-votre-formule-sous-la-complete</span></div>
+    <p>La même fenêtre avec l’Étendue choisie : ce que la société perd de la Complète, et la fin du lien avec son cabinet. <a href="N24.10-changer-votre-formule-sous-la-complete.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-sous-la-complete-clair-1280.webp" alt="Changer votre formule : ce que vous perdez de la Complète, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-sous-la-complete-sombre-1280.webp" alt="Changer votre formule : ce que vous perdez de la Complète, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-sous-la-complete-clair-390.webp" alt="Changer votre formule : ce que vous perdez de la Complète, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-sous-la-complete-sombre-390.webp" alt="Changer votre formule : ce que vous perdez de la Complète, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.10-changer-votre-formule-refus-poste-reconnu">
+    <div class="ecran__tete"><h3>Changer votre formule : refus depuis un poste reconnu</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.10-changer-votre-formule-refus-poste-reconnu</span></div>
+    <p>Le refus de « Changer votre formule et vos options » depuis un poste reconnu. <a href="N24.10-changer-votre-formule-refus-poste-reconnu.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-refus-poste-reconnu-clair-1280.webp" alt="Changer votre formule : refus depuis un poste reconnu, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-refus-poste-reconnu-sombre-1280.webp" alt="Changer votre formule : refus depuis un poste reconnu, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-refus-poste-reconnu-clair-390.webp" alt="Changer votre formule : refus depuis un poste reconnu, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-changer-votre-formule-refus-poste-reconnu-sombre-390.webp" alt="Changer votre formule : refus depuis un poste reconnu, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.10-prendre-plus-de-factures-a-l-annee">
+    <div class="ecran__tete"><h3>Prendre plus de factures, payé à l’année</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.10-prendre-plus-de-factures-a-l-annee</span></div>
+    <p>La hausse en cours d’année, de 20 à 40 factures par mois : prise le jour même, payée pour les jours qui restent. <a href="N24.10-prendre-plus-de-factures-a-l-annee.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.10-prendre-plus-de-factures-a-l-annee-clair-1280.webp" alt="Prendre plus de factures, payé à l’année, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-prendre-plus-de-factures-a-l-annee-sombre-1280.webp" alt="Prendre plus de factures, payé à l’année, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.10-prendre-plus-de-factures-a-l-annee-clair-390.webp" alt="Prendre plus de factures, payé à l’année, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.10-prendre-plus-de-factures-a-l-annee-sombre-390.webp" alt="Prendre plus de factures, payé à l’année, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N24.11" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.11 · Premières étapes : votre formule : Le choix de la formule, du paiement et du nombre de factures, rempli et pour une société invitée par son cabinet.</h3>
+  <section class="ecran" id="N24.11-premieres-etapes-votre-formule">
+    <div class="ecran__tete"><h3>Premières étapes : votre formule</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.11-premieres-etapes-votre-formule</span></div>
+    <p>Les premières étapes avec « Votre formule » : la Complète choisie, le paiement, le nombre de factures, les conditions de l’abonnement. <a href="N24.11-premieres-etapes-votre-formule.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.11-premieres-etapes-votre-formule-clair-1280.webp" alt="Premières étapes : votre formule, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.11-premieres-etapes-votre-formule-sombre-1280.webp" alt="Premières étapes : votre formule, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.11-premieres-etapes-votre-formule-clair-390.webp" alt="Premières étapes : votre formule, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.11-premieres-etapes-votre-formule-sombre-390.webp" alt="Premières étapes : votre formule, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.11-societe-invitee-par-son-cabinet">
+    <div class="ecran__tete"><h3>Premières étapes : société invitée par son cabinet</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.11-societe-invitee-par-son-cabinet</span></div>
+    <p>Les premières étapes d’une société invitée par son cabinet : la Complète choisie d’office. <a href="N24.11-societe-invitee-par-son-cabinet.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.11-societe-invitee-par-son-cabinet-clair-1280.webp" alt="Premières étapes : société invitée par son cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.11-societe-invitee-par-son-cabinet-sombre-1280.webp" alt="Premières étapes : société invitée par son cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.11-societe-invitee-par-son-cabinet-clair-390.webp" alt="Premières étapes : société invitée par son cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.11-societe-invitee-par-son-cabinet-sombre-390.webp" alt="Premières étapes : société invitée par son cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N24.12" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.12 · « À faire » : nombre de factures : L’alerte à 80 % du nombre de factures choisi.</h3>
+  <section class="ecran" id="N24.12-a-faire-nombre-de-factures">
+    <div class="ecran__tete"><h3>« À faire » : nombre de factures</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.12-a-faire-nombre-de-factures</span></div>
+    <p>L’« À faire » à 80 % du nombre de factures choisi : 16 factures sur 20. <a href="N24.12-a-faire-nombre-de-factures.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.12-a-faire-nombre-de-factures-clair-1280.webp" alt="« À faire » : nombre de factures, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.12-a-faire-nombre-de-factures-sombre-1280.webp" alt="« À faire » : nombre de factures, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.12-a-faire-nombre-de-factures-clair-390.webp" alt="« À faire » : nombre de factures, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.12-a-faire-nombre-de-factures-sombre-390.webp" alt="« À faire » : nombre de factures, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-N24.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">N24.13 · Passer à l’année, revenir au mois : Les deux fenêtres du paiement chaque mois ou à l’année.</h3>
+  <section class="ecran" id="N24.13-passer-a-l-annee-fenetre">
+    <div class="ecran__tete"><h3>Passer à l’année</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.13-passer-a-l-annee-fenetre</span></div>
+    <p>La fenêtre « Passer à l’année » : 15 % de moins, payé d’avance, dès le 1er du mois suivant. <a href="N24.13-passer-a-l-annee-fenetre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.13-passer-a-l-annee-fenetre-clair-1280.webp" alt="Passer à l’année, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.13-passer-a-l-annee-fenetre-sombre-1280.webp" alt="Passer à l’année, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.13-passer-a-l-annee-fenetre-clair-390.webp" alt="Passer à l’année, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.13-passer-a-l-annee-fenetre-sombre-390.webp" alt="Passer à l’année, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <section class="ecran" id="N24.13-revenir-au-mois-fenetre">
+    <div class="ecran__tete"><h3>Revenir au paiement chaque mois</h3><span class="etiquette">Nouvel écran</span><span class="fichier">N24.13-revenir-au-mois-fenetre</span></div>
+    <p>La fenêtre « Revenir au paiement chaque mois », à la fin de l’année payée. <a href="N24.13-revenir-au-mois-fenetre.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="N24.13-revenir-au-mois-fenetre-clair-1280.webp" alt="Revenir au paiement chaque mois, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.13-revenir-au-mois-fenetre-sombre-1280.webp" alt="Revenir au paiement chaque mois, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="N24.13-revenir-au-mois-fenetre-clair-390.webp" alt="Revenir au paiement chaque mois, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="N24.13-revenir-au-mois-fenetre-sombre-390.webp" alt="Revenir au paiement chaque mois, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <h3 id="sec-N-EM24.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM24.1 · E-mail : Votre facture : Prélèvement SEPA et carte.</h3>
@@ -1253,6 +1484,58 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <div class="grille grille--telephone">
       <figure><div class="cadre"><img src="EM24.12-email-alerte-moyen-de-paiement-change-clair-390.webp" alt="E-mail : alerte de sécurité, moyen de paiement changé, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
       <figure><div class="cadre"><img src="EM24.12-email-alerte-moyen-de-paiement-change-sombre-390.webp" alt="E-mail : alerte de sécurité, moyen de paiement changé, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM24.13" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM24.13 · E-mail : Nombre de factures proche : L’e-mail à 80 % du nombre de factures choisi.</h3>
+  <section class="ecran" id="EM24.13-email-nombre-de-factures-proche">
+    <div class="ecran__tete"><h3>E-mail : nombre de factures proche</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM24.13-email-nombre-de-factures-proche</span></div>
+    <p>L’e-mail du propriétaire à 80 % du nombre de factures choisi : 16 factures sur 20. <a href="EM24.13-email-nombre-de-factures-proche.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM24.13-email-nombre-de-factures-proche-clair-1280.webp" alt="E-mail : nombre de factures proche, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.13-email-nombre-de-factures-proche-sombre-1280.webp" alt="E-mail : nombre de factures proche, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM24.13-email-nombre-de-factures-proche-clair-390.webp" alt="E-mail : nombre de factures proche, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.13-email-nombre-de-factures-proche-sombre-390.webp" alt="E-mail : nombre de factures proche, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM24.14" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM24.14 · E-mail : Première facture au-delà du nombre : L’e-mail de la première facture au-delà du nombre choisi.</h3>
+  <section class="ecran" id="EM24.14-email-premiere-facture-au-dela">
+    <div class="ecran__tete"><h3>E-mail : première facture au-delà du nombre</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM24.14-email-premiere-facture-au-dela</span></div>
+    <p>L’e-mail de la première facture au-delà du nombre choisi. <a href="EM24.14-email-premiere-facture-au-dela.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM24.14-email-premiere-facture-au-dela-clair-1280.webp" alt="E-mail : première facture au-delà du nombre, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.14-email-premiere-facture-au-dela-sombre-1280.webp" alt="E-mail : première facture au-delà du nombre, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM24.14-email-premiere-facture-au-dela-clair-390.webp" alt="E-mail : première facture au-delà du nombre, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.14-email-premiere-facture-au-dela-sombre-390.webp" alt="E-mail : première facture au-delà du nombre, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM24.15" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM24.15 · E-mail : Formule ou options changées : L’e-mail qui confirme le changement.</h3>
+  <section class="ecran" id="EM24.15-email-formule-ou-options-changees">
+    <div class="ecran__tete"><h3>E-mail : formule ou options changées</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM24.15-email-formule-ou-options-changees</span></div>
+    <p>L’e-mail qui confirme au propriétaire le changement de formule ou d’options : 150 factures par mois dès le 01/01/2028. <a href="EM24.15-email-formule-ou-options-changees.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM24.15-email-formule-ou-options-changees-clair-1280.webp" alt="E-mail : formule ou options changées, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.15-email-formule-ou-options-changees-sombre-1280.webp" alt="E-mail : formule ou options changées, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM24.15-email-formule-ou-options-changees-clair-390.webp" alt="E-mail : formule ou options changées, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.15-email-formule-ou-options-changees-sombre-390.webp" alt="E-mail : formule ou options changées, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+    </div>
+  </section>
+  <h3 id="sec-N-EM24.16" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">EM24.16 · E-mail : L’année se renouvelle : L’e-mail du renouvellement de l’année.</h3>
+  <section class="ecran" id="EM24.16-email-annee-qui-se-renouvelle">
+    <div class="ecran__tete"><h3>E-mail : l’année se renouvelle</h3><span class="etiquette">Nouvel écran</span><span class="fichier">EM24.16-email-annee-qui-se-renouvelle</span></div>
+    <p>L’e-mail qui annonce le renouvellement de l’année, avec son montant HT et TTC. <a href="EM24.16-email-annee-qui-se-renouvelle.html">Ouvrir la page</a></p>
+    <div class="grille">
+      <figure><div class="cadre"><img src="EM24.16-email-annee-qui-se-renouvelle-clair-1280.webp" alt="E-mail : l’année se renouvelle, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.16-email-annee-qui-se-renouvelle-sombre-1280.webp" alt="E-mail : l’année se renouvelle, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+    </div>
+    <div class="grille grille--telephone">
+      <figure><div class="cadre"><img src="EM24.16-email-annee-qui-se-renouvelle-clair-390.webp" alt="E-mail : l’année se renouvelle, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="EM24.16-email-annee-qui-se-renouvelle-sombre-390.webp" alt="E-mail : l’année se renouvelle, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
 </main>

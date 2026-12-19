@@ -122,3 +122,4 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - « E-reporting » : les périodes du SIREN, leurs totaux, leurs états et leurs rejets, pour qui voit la TVA de la société ;
     - « À rattraper » : les factures émises avant la connexion et, pour qui voit la TVA de la société, les périodes d'e-reporting en retard, pour qui suit la plateforme agréée ;
     - les factures rejetées, refusées par le client ou non transmises y sont comptées pour chaque établissement de la portée de la personne où elle voit ces factures, chaque ligne menant à l'établissement, sans rien montrer d'un établissement hors de sa portée (voir « Isolation des sociétés et des établissements, lectures permises hors portée »).
+- « Importer en charge » est dans l'Étendue et la Complète (voir « Abonnements ») ; dans la Simple et l'Essentielle, une facture reçue de frais se range, se lit et se télécharge, sans import (décision de l'éditeur du 16/12/2026).

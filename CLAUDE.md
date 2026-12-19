@@ -58,6 +58,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
 | Abonnements : formule et prix, établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension, résiliation, réactivation, changement de prix | `abonnements.md` |
+| Abonnements, suite : les quatre formules et leurs fonctions, options (établissements, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule, ce que cache une baisse, prix gardés, paiement à l'année ; ses lignes remplacent celles d'« Abonnements » qu'elles nomment | `abonnements-formules.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
 | Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |

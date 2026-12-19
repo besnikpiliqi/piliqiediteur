@@ -129,3 +129,4 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Il se sert en pièce jointe et s'inscrit au journal d'audit de la société (période, vue, établissement, format, jamais son contenu).
     - Le droit est celui de voir la page, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document.
   - L'état de TVA officiel reste à l'étape 5.
+- Les charges, leur tableau, leurs exports, les notes de frais, les indemnités kilométriques et « Importer en charge » sont dans l'Étendue et la Complète (voir « Abonnements ») ; dans l'Étendue, sans comptable, le propriétaire valide (l. 17) ; dans la Complète, le cabinet lié ou l'expert-comptable déclaré valide (décision de l'éditeur du 16/12/2026).

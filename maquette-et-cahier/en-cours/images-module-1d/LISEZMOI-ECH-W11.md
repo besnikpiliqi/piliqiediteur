@@ -1,0 +1,11 @@
+# Lot W11 : rappel des formules au passage au réel (partie 11)
+
+Une page : un écran nouveau, l’« À faire » de l’espace de la société d’EI Atelier Lemoine (formule Essentielle), lu par son propriétaire R. Lemoine le lendemain de l’enregistrement du régime réel pour le 01/01/2028. Il part de `N11.15-a-faire-plafond-du-micro` (même société, même en-tête, même menu). Quatre images (clair et sombre, 1 280 et 390 px). La galerie `images-module-11/index.html` reçoit sa carte juste après celle de N11.15 (125 écrans, 500 images, 99 pages d’écrans nouveaux) ; sa copie d’avant est gardée hors du dossier.
+
+Ce que l’écran montre : en tête de la liste, l’entrée marquée « Important » (pastille rouge, mot et icône), le message de la règle tel quel, « Votre entreprise passe au régime réel : la loi lui demande une comptabilité. Dans PILIQI, la Complète la tient avec votre comptable. Choisissez la formule qui vous convient. », les boutons « Changer votre formule et vos options » et « J’ai compris », aucun montant, rien dans la cloche. À 390 px : une colonne.
+
+Texte d’exemple que la règle ne fixe pas : l’aspect de l’entrée (pastille « Important » en rouge, icône d’avertissement, bouton « J’ai compris » en bouton secondaire), le lien « Changer votre formule et vos options » qui ne mène nulle part dans la maquette (`#`), et le fait que l’entrée « Régime micro » de N11.15 ne se montre plus ici (la règle ne dit pas ce que deviennent les alertes du micro une fois le régime réel enregistré). La date de lecture n’est pas écrite à l’écran.
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-11 | N11.15-a-faire-passage-au-reel-formule | R. Lemoine · Propriétaire · espace de la société (EI Atelier Lemoine, formule Essentielle) | nouveau | « À faire » de l’espace de la société, régime réel enregistré pour le 01/01/2028 : message « Important » en tête, « Changer votre formule et vos options », « J’ai compris », sans montant ; état « réel à venir, hors de la Complète » | comptabilite.md, « Régime réel, ce qui se tient dès cette date » (second point : « dans les autres formules… », message : remarque de l'éditeur du 19/12/2026 sur S067-4) ; comptabilite.md, « Régime micro, alertes » ; comptabilite.md, « Régime réel, avant la date d'effet » ; donnees-fixes-des-images.md, « / R. Lemoine / EI Atelier Lemoine » |

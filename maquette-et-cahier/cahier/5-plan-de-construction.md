@@ -614,7 +614,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : chaque geste de 024 et 062 ; connexion, déconnexion, profil.
 - **Types d'activité (TA)** : « Se souvenir de moi » ne se propose jamais sur un poste reconnu d'un établissement : le propriétaire qui vend s'y connecte à chaque fois (TA, partie 6.4). Entrée : la règle reportée dans `comptes-et-equipe.md`. Tests : sur un poste reconnu d'un établissement, la case n'apparaît pas ; sur un autre poste, elle apparaît.
 - **Marques** :
-  - « Attend l'écran de la maquette : connexion, profil, mot de passe oublié, premier mot de passe (S139) ; double authentification (S79) ».
+  - La marque « Attend l'écran de la maquette : connexion, profil, mot de passe oublié, premier mot de passe (S139) ; double authentification (S79) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-2/` (C1, C2, C3, C4, C5, P1, P2, P3, P4, P9, P10, M1, M2, M4, M3, D1, D2, D3, D4, D5, P5, P6, P7, P8) ; `images-module-2b/` (C1, P1, P15, M4, D6) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
   - « À revoir après une étude : S79 (double authentification par application, obligatoire pour les comptes d'un cabinet) ». Aujourd'hui, la feuille de route la place à l'étape 15 pour les propriétaires et les administrateurs : le lot l'écrit ici, pour ces comptes.
 - **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
@@ -647,7 +647,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : ouvrir la cloche, ouvrir une notification, la carte qui apparaît et disparaît (zéro requête pour l'ouverture de la cloche déjà chargée ; « Voir » ouvre la page).
 - **Marques** :
   - « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) ».
-  - « Attend l'écran de la maquette : carte de notification du modèle A dans les trois espaces (S139) ».
+  - La marque « Attend l'écran de la maquette : carte de notification du modèle A dans les trois espaces (S139) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-26/` (N26.5, R26.2) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
   - « Point ouvert (étude de la partie 26) : une notification « déjà montrée à ce compte » ne revient pas en carte (`ecrans.md`) ; la page tient son curseur, sans rien écrire à l'affichage, mais rien ne le tient d'un onglet, d'une session ou d'un appareil à l'autre ; le lot propose la façon de le tenir sans écrire à l'affichage, ou la question va à l'éditeur ».
   - « À revoir après une étude : S103, S113, S114 ; S26 (point de loi) ; anciennes maquettes n° 29 ».
 - **Fait** : CI verte.
@@ -719,7 +719,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : chaque geste de 104 et de 100 (partie identité), et des pages publiques.
 - **Marques** :
   - « Entrée : TA reporté dans `societe-et-etablissements.md` (deux types, société née avec au moins un établissement, personnes publiques, NAF 2025) et dans `cahier/2`, partie 1 ». Le lot code les deux types de TA, partie 3.2, dans un menu sans valeur par défaut, définitif, la base refusant tout changement.
-  - « Attend l'écran de la maquette : inscription (SIREN, type à deux choix, adresse, mot de passe), page du lien (type confirmé, établissements du répertoire à cocher, code et activités de chacun, « Je vends moi-même ici »), code du courrier, société suspendue ou close (S139 ; TA, partie 7.1) ».
+  - La marque « Attend l'écran de la maquette : inscription (SIREN, type à deux choix, adresse, mot de passe), page du lien (type confirmé, établissements du répertoire à cocher, code et activités de chacun, « Je vends moi-même ici »), code du courrier, société suspendue ou close (S139 ; TA, partie 7.1) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-2/` (A2, A1, A3, A4, L3, L1, L2, K1, K2, K3, K4, K5, K6, V2, S1, S2, X1) ; `images-module-2b/` (A3) ; la page X1 « Inscription close », dessinée avant S151, se corrige sur une page à part (lot W13) : le code suit S151 (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Relevé des lots (19/12/2026)** : le choix de la formule aux premières étapes (N24.11) écrit la formule de la société par L90 ; L90 se code avant L09, sans attendre Q24.5 (décision de l'éditeur du 19/12/2026, L90 ; écart 1 de 4.3).
 - **Questions ouvertes (relevé des lots)** : S152 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
@@ -749,7 +749,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : les réglages d'une société ne se lisent jamais d'une autre ;
   - navigateur : chaque geste de 106 et de 100 (partie fiscale).
 - **Types d'activité (TA)** : les motifs d'exonération que la société déclare, pris dans le référentiel des motifs, chacun avec son article du CIBS (TA, D7) ; une société qui n'en déclare aucun ne voit jamais la case « exonérée » ; la société mixte et son prorata de déduction, calculé en L35 (TA, D3). Entrée : TA reporté dans `societe-et-etablissements.md` et `charges-et-tva.md`, et dans `cahier/2` (régime à cinq valeurs, `motifs_exoneration_societe`, `referentiel_motifs_exoneration`). Tests : chaque régime choisi, avec sa date d'effet ; « Aucune TVA à déclarer » : aucune ligne de TVA, chaque ligne avec son motif (vérifié en L21) ; un motif non déclaré n'est jamais proposé.
-- **Marques** : « Attend l'écran de la maquette : cinq régimes, motifs d'exonération et prorata dans 100 et 106 (TA, partie 7.1) ». « À revoir après une étude : S101 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 et 2 (coefficient de déduction, doublon d'une facture d'achat, carburant) ».
+- **Marques** : La marque « Attend l'écran de la maquette : cinq régimes, motifs d'exonération et prorata dans 100 et 106 (TA, partie 7.1) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-03/` (F3.1, N3.1, E3.1, N3.4) ; `images-module-10/` (N10.3) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : S101 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 et 2 (coefficient de déduction, doublon d'une facture d'achat, carburant) ».
 - **Questions ouvertes (relevé des lots)** : S067 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
@@ -917,7 +917,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : chaque geste de 017, 056, 072 et de la page de la société.
 - **Types d'activité (TA)** : une société naît avec au moins un établissement (TA, partie 4) : le cas d'une société sans établissement disparaît, ici comme dans `charges-et-tva.md`.
 - **Marques** :
-  - « Attend l'écran de la maquette : page « Fournisseurs » de l'espace de la société et sa case (S124) ».
+  - « Attend l'écran de la maquette : la case « Gérer les fournisseurs de la société » dans la fenêtre d'un compte de 101, sous le libellé de la règle (S124) » ; la page « Fournisseurs » de l'espace de la société est dessinée : `images-module-04/` (N4.1, N4.2) ; `images-module-20/` (E20.7) ; `images-module-1d/` (REF-4-menu-administrateur-d-une-selection) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
   - « À revoir après une étude : correction S124 ».
 - **Fait** : CI verte.
 
@@ -1044,7 +1044,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : chaque geste de 018, 057, 073, 015, 037, 054 ; ajouter un produit choisi une deuxième fois ajoute sa quantité (zéro requête s'il est déjà chargé).
 - **Vérification de l'isolation** : rapprochement chaque nuit du stock, du coût moyen et du fournisseur de chaque produit avec son grand livre et ses achats ; un écart prévient l'éditeur et le propriétaire, sans rien bloquer.
 - **Types d'activité (TA)** : l'article fabriqué ou préparé par l'entreprise (pain, plat, meuble, légumes) se crée au catalogue par qui gère le catalogue, se vend comme un bien et n'a jamais de stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (réponse de l'éditeur du 8 décembre 2026 ; TA, partie 3.2). Entrée : TA reporté dans `achats-et-stock.md`, `catalogue.md` et le rappel de `CLAUDE.md` (« Un produit naît seulement… », limité aux produits suivis en stock), et dans `cahier/2`, partie 5. Tests : un article fabriqué créé sans achat ; tout mouvement de stock d'un article fabriqué refusé par la base ; une facture d'achat refusée dans un établissement sans « Revente d'articles ».
-- **Marques** : « Attend l'écran de la maquette : « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) ». « À revoir après une étude : corrections S148, S149 ; anciennes maquettes n° 2 (doublon d'une facture d'achat) ».
+- **Marques** : La marque « Attend l'écran de la maquette : « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-05/` (E5.1, F5.1, N5.1, E5.5, E5.6, N5.4, N5.5, E5.4, N5.6) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : corrections S148, S149 ; anciennes maquettes n° 2 (doublon d'une facture d'achat) ».
 - **Fait** : CI verte.
 
 #### L18 · Avoirs fournisseur et modification d'un achat
@@ -1318,7 +1318,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux ventes simultanées du dernier article : l'une passe, l'autre est refusée ou avertie selon le droit, le stock reste cohérent ; même panier au même jeton, un seul ticket ;
   - navigateur : chaque geste de 004, 030, 043, 010, 049, 036, 107 ; ajouter un produit au panier, changer une quantité, calculer le rendu (zéro requête) ; douchette (saisie du code-barres).
 - **Types d'activité (TA)** : le propriétaire qui a coché « Je vends moi-même ici » a sa caisse personnelle, ouverte dans un seul établissement à la fois ; ses ventes sont à son nom et comptent au tableau « Vendeurs » (TA, partie 6.4). Entrée : TA reporté dans `comptes-et-equipe.md`, « Caisse », et dans `achats-et-stock.md` (vendre sans stock et le propriétaire). Tests : le propriétaire encaisse dans un établissement où sa case est cochée, est refusé dans un autre ; sa caisse ouverte dans un établissement l'empêche d'encaisser ailleurs.
-- **Marques** : « À revoir après une étude : correction S147 ; anciennes maquettes n° 17 (« Fermer ma caisse ») ». « Attend l'écran de la maquette : « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur ».
+- **Marques** : « À revoir après une étude : correction S147 ; anciennes maquettes n° 17 (« Fermer ma caisse ») ». La marque « Attend l'écran de la maquette : « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-06/` (E6.3, N6.1, E6.1, N6.2) ; `images-module-07/` (N7.6) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L94 · Éco-contribution et copie privée
@@ -1526,7 +1526,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - une cellule qui commence par `=`, `+`, `-` ou `@` est désamorcée ;
   - isolation : un administrateur d'une sélection ne reçoit aucun document hors de sa portée ;
   - navigateur : chaque geste de 014, 053, 108.
-- **Types d'activité (TA)** : le livre des recettes et le registre des achats du micro-entrepreneur, produits par PILIQI depuis ses ventes et ses achats, par période, en PDF et en tableur (TA, D12) ; l'état de la taxe de séjour vient en L31. Entrée : `emails-audit-fichiers.md` complété (TA, partie 7.2). « Attend l'écran de la maquette : livre des recettes et registre des achats dans les téléchargements (TA, partie 7.1) ».
+- **Types d'activité (TA)** : le livre des recettes et le registre des achats du micro-entrepreneur, produits par PILIQI depuis ses ventes et ses achats, par période, en PDF et en tableur (TA, D12) ; l'état de la taxe de séjour vient en L31. Entrée : `emails-audit-fichiers.md` complété (TA, partie 7.2). « Attend l'écran de la maquette : « Livre des recettes » et « Registre des achats » parmi les types de « Télécharger les documents » (TA, partie 7.1) » ; les deux livres sont dessinés : `images-module-11/` (N11.13, C11.6) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Marques** : « À revoir après une étude : corrections S133, S162 ».
 - **Fait** : CI verte.
 
@@ -1563,7 +1563,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Dépend de** : L17, L24.
 - **Entrée** : TA, D4 et parties 3.2 et 7.2, reporté dans `prix-et-tva.md` et `catalogue.md` (deux taux en restauration) ; `cahier/2`, partie 5 (`produits`, `taux_a_emporter`) et partie 6 (`mode_consommation` des lignes de ticket et de facture), complétées d'après TA, partie 7.3, et validées.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L30) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : le choix « Sur place / À emporter » sur l'écran de la caisse et dans « Créer Facture » d'un établissement « Restauration » ; les deux taux sur la fiche d'un article et dans « Nouvel article fabriqué » (L17). Aucun n'est encore dans la maquette.
+- **Écrans** : le choix « Sur place / À emporter » sur l'écran de la caisse et dans « Créer Facture » d'un établissement « Restauration » ; les deux taux sur la fiche d'un article et dans « Nouvel article fabriqué » (L17). Dessinés depuis : `images-module-08/` (E8.1, N8.12, E8.3) ; `images-module-05/` (N5.1) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md` ; la marque dit ce qui reste).
 - **Tables** : `produits` et les lignes de ticket et de facture, colonnes de TA, partie 7.3 (portée établissement).
 - **Ce que le lot écrit** :
   - dans un établissement « Restauration », chaque ticket et chaque facture porte « Sur place » ou « À emporter » ;
@@ -1585,7 +1585,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux émissions au même jeton ne font qu'un ticket ;
   - navigateur : chaque geste du choix et des deux taux.
 - **Vérification de l'isolation** : les colonnes nouvelles entrent dans les contrôles des tables existantes.
-- **Marques** : « Attend l'écran de la maquette : choix « Sur place / À emporter » à la caisse et dans « Créer Facture », deux taux sur la fiche d'un article (TA, partie 7.1) ».
+- **Marques** : « Attend l'écran de la maquette : deux taux, sur place et à emporter, sur la fiche d'un produit d'un établissement « Restauration » et à sa création depuis la ligne d'achat (TA, partie 7.1) » ; le choix « Sur place / À emporter » et les deux taux d'un article fabriqué sont dessinés : `images-module-08/` (E8.1, N8.12, E8.3) ; `images-module-05/` (N5.1) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L31 · Hébergement et taxe de séjour
@@ -1594,7 +1594,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Dépend de** : L30, L21, L24, L28.
 - **Entrée** : TA, D5 et partie 7.2, reporté dans `hebergement-chantiers-location.md` (ligne de taxe de séjour, état et reversement), `caisse-et-clotures.md` (taxe de séjour montrée à part dans la clôture) et `emails-audit-fichiers.md` (état de la taxe de séjour dans les téléchargements) ; les autorisations de saisir les tarifs et de reverser, écrites dans `comptes-et-equipe.md` avec ce report ; `cahier/2`, partie 6, complétée de `tarifs_taxe_sejour`, `taxes_sejour` et `etats_taxe_sejour` (TA, partie 7.3), et validée.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L31) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : « Taxe de séjour » de l'établissement (tarifs par catégorie et par période, taxe collectée par jour, états et reversements) ; la nuitée dans 067 « Créer Facture ». Aucun n'est encore dans la maquette.
+- **Écrans** : « Taxe de séjour » de l'établissement (tarifs par catégorie et par période, taxe collectée par jour, états et reversements) ; la nuitée dans 067 « Créer Facture ». Dessinés depuis : `images-module-08/` (N8.1, E8.9, E8.3, N8.2) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md` ; la marque dit ce qui reste).
 - **Tables** : `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour` (portée établissement).
 - **Ce que le lot écrit** :
   - la nuitée, au taux de 10 % ; le petit-déjeuner suit la restauration (L30) ;
@@ -1616,7 +1616,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux reversements du même état en même temps n'en font qu'un ;
   - navigateur : chaque geste de « Taxe de séjour » et de la nuitée ; filtrer les jours déjà chargés (zéro requête).
 - **Vérification de l'isolation** : les trois tables, leurs clés composées et la garde des périodes.
-- **Marques** : « Attend l'écran de la maquette : « Taxe de séjour » et la nuitée dans « Créer Facture » (TA, partie 7.1) ».
+- **Marques** : La marque « Attend l'écran de la maquette : « Taxe de séjour » et la nuitée dans « Créer Facture » (TA, partie 7.1) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-08/` (N8.1, E8.9, E8.3, N8.2) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur de l'isolation.
 
 #### L99 · Réservation non honorée
@@ -1639,7 +1639,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Dépend de** : L21, L22, L25, L27.
 - **Entrée** : TA, D6 et partie 7.2, reporté dans `hebergement-chantiers-location.md` (situations, retenue de garantie, mention de certification du client, attestation d'assurance décennale, avenants, réception, opposition), `paiements-et-avoirs.md` (encaissement de la retenue de garantie) et `prix-et-tva.md` (autoliquidation de la sous-traitance, taux de 10 % et 5,5 % des travaux) ; ce qui se passe au-delà du devis initial (avenant, travaux supplémentaires), écrit dans `documents-de-vente.md` ; le texte exact de la mention de certification, recopié sur le modèle publié par l'administration (TA, D6, « Reste incertain ») ; `cahier/2`, partie 6, complétée de `chantiers`, `retenues_garantie` et des colonnes de chantier de `factures` (TA, partie 7.3), et validée.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L32) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : « Chantiers » (liste, fiche avec son devis, ses situations et ses retenues à encaisser) ; « Nouvelle situation » ; dans 067 « Créer Facture » et 066 « Créer Devis », l'autoliquidation, la retenue de garantie, la mention de certification du client et les mentions d'assurance. Aucun n'est encore dans la maquette.
+- **Écrans** : « Chantiers » (liste, fiche avec son devis, ses situations et ses retenues à encaisser) ; « Nouvelle situation » ; dans 067 « Créer Facture » et 066 « Créer Devis », l'autoliquidation, la retenue de garantie, la mention de certification du client et les mentions d'assurance. Dessinés depuis : `images-module-08/` (N8.3, N8.4, N8.6, N8.5, E8.2, E8.3, C8.2, N8.10) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md` ; la marque dit ce qui reste).
 - **Tables** : `chantiers`, `retenues_garantie` ; `factures` gagne le chantier, le numéro de situation et la mention de certification (portée établissement).
 - **Ce que le lot écrit** :
   - le chantier : un client, une adresse, un devis accepté ; ses factures s'y rattachent ;
@@ -1663,7 +1663,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux situations du même chantier en même temps gardent un avancement cohérent ; deux encaissements de la même retenue n'en font qu'un ;
   - navigateur : chaque geste de « Chantiers », de « Nouvelle situation » et des lignes nouvelles de 067 et 066 ; le pourcentage tapé recalcule la situation dans la page (zéro requête).
 - **Vérification de l'isolation** : les deux tables nouvelles, la colonne de chantier de `factures` et leurs clés composées.
-- **Marques** : « Attend l'écran de la maquette : « Chantiers », « Nouvelle situation », et les lignes et mentions nouvelles de « Créer Facture » et « Créer Devis » (TA, partie 7.1) ».
+- **Marques** : « Attend l'écran de la maquette : la sous-traitance en autoliquidation dans « Créer Facture » et « Créer Devis » d'un établissement « Chantiers » (TA, partie 7.1) » ; « Chantiers », « Nouvelle situation », la retenue de garantie et les mentions sont dessinés : `images-module-08/` (N8.3, N8.4, N8.6, N8.5, E8.2, E8.3, C8.2, N8.10) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur de l'isolation.
 
 #### L33 · Location et dépôts de garantie
@@ -1672,7 +1672,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Dépend de** : L13, L22, L24.
 - **Entrée** : TA, parties 3.2 et 7.2, reporté dans `paiements-et-avoirs.md` (un dépôt de garantie n'est ni une vente ni le paiement d'une facture), `caisse-et-clotures.md` (dépôts de garantie montrés à part dans la clôture) et `hebergement-chantiers-location.md` (la part gardée pour un dommage traitée comme une indemnité) ; `cahier/2`, partie 6, complétée de `depots_garantie` (TA, partie 7.3) et de la table des contrats de location à durée, que TA, partie 7.3, ne décrit pas, et validée.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L33) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : « Dépôts de garantie » (reçus, rendus, gardés) et le contrat de location. Aucun n'est encore dans la maquette.
+- **Écrans** : « Dépôts de garantie » (reçus, rendus, gardés) et le contrat de location. Dessinés depuis : `images-module-08/` (N8.7, N8.9, C8.1, E8.1, E8.9, N8.8, E8.11) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md` ; la marque dit ce qui reste).
 - **Tables** : `depots_garantie` et la table des contrats (portée établissement).
 - **Ce que le lot écrit** :
   - le dépôt reçu, rendu en tout ou en partie, ou gardé avec son motif ; hors chiffre d'affaires et hors TVA ;
@@ -1690,7 +1690,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux rendus du même dépôt en même temps ne dépassent jamais le reçu ;
   - navigateur : chaque geste de « Dépôts de garantie » et du contrat ; filtrer les dépôts déjà chargés (zéro requête).
 - **Vérification de l'isolation** : les tables nouvelles et leurs clés composées.
-- **Marques** : « Attend l'écran de la maquette : « Dépôts de garantie » et le contrat de location (TA, partie 7.1) ».
+- **Marques** : La marque « Attend l'écran de la maquette : « Dépôts de garantie » et le contrat de location (TA, partie 7.1) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-08/` (N8.7, N8.9, C8.1, E8.1, E8.9, N8.8, E8.11) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### CT1 · Campagne de tests initiale
@@ -1825,7 +1825,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - « Voir les chiffres » des graphiques de la société : aucun bouton ni aucune route d'export (S260) ;
   - isolation : aucun chiffre d'une autre société ;
   - navigateur : chaque geste de 075, 086, 087, 082 ; choisir un mois, déplier : zéro requête.
-- **Types d'activité (TA)** : 086 « Ventes » et 087 « Achats et dépenses » deviennent un résumé de tous les établissements de la portée du compte, chaque ligne menant au document dans son établissement ; les recettes arrivées par la banque sans document PILIQI restent dans « Recettes » ; `jmorel`, `srenaud` et `drak` ont chacun leur établissement (TA, partie 4). « Attend l'écran de la maquette : 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) ».
+- **Types d'activité (TA)** : 086 « Ventes » et 087 « Achats et dépenses » deviennent un résumé de tous les établissements de la portée du compte, chaque ligne menant au document dans son établissement ; les recettes arrivées par la banque sans document PILIQI restent dans « Recettes » ; `jmorel`, `srenaud` et `drak` ont chacun leur établissement (TA, partie 4). La marque « Attend l'écran de la maquette : 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) » est levée le 19/12/2026 : 086 et 087 sont dessinés (`images-module-10/` (N10.6) ; `images-module-06/` (E6.12) ; `images-module-05/` (E5.13) ; `images-module-09/` (E9.7) ; `images-module-15/` (E15.2) ; `images-module-18/` (E18.4) ; `images-module-24/` (N24.1) ; `images-module-2/` (L1)) ; les comptes de démonstration `jmorel`, `srenaud` et `drak` ne changent pas le code : le panneau de chaque établissement montre ce que ses activités ouvrent, comme pour tout compte (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Marques** : « À revoir après une étude : S81, S112 ; anciennes maquettes n° 3 (trésorerie), n° 12 (« À payer »), n° 15, n° 16, n° 22 ».
 - **Relevé des lots (19/12/2026)** : les rapports exportables, que L101 devait faire, ne se font pas (décision de l'éditeur du 19/12/2026, S260 ; L101 retiré) ; S112 (listes en XLSX) reste ici ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute (écart 17 de 4.3).
 - **Fait** : CI verte.
@@ -1860,7 +1860,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : aucun document d'une autre société ; un administrateur d'une sélection n'exporte rien ;
   - navigateur : chaque geste ajouté à 108.
 - **Marques** :
-  - « Attend l'écran de la maquette : export comptable de la société dans 108 ».
+  - La marque « Attend l'écran de la maquette : export comptable de la société dans 108 » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-11/` (E11.4, N11.12) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
   - « À revoir après une étude : S76 ».
 - **Relevé des lots (19/12/2026)** : la comptabilité générale de la société (tenue, écritures saisies, banque, clôture, comptes annuels, régime micro) est dans L102 à L105.
 - **Questions ouvertes (relevé des lots)** : S042, S054, S065, S067, S191 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
@@ -1889,7 +1889,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - retour OAuth : état vérifié, retour forgé refusé ;
   - isolation : la connexion d'une société ne sert jamais une autre ;
   - navigateur : chaque geste de l'écran de connexion (la plateforme est remplacée par sa fausse implémentation).
-- **Marques** : « Attend l'écran de la maquette : connexion à la plateforme agréée et adresses de réception ». « À revoir après une étude : S90 ».
+- **Marques** : La marque « Attend l'écran de la maquette : connexion à la plateforme agréée et adresses de réception » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-09/` (N9.1, N9.2, E9.10, E9.12) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : S90 ».
 - **Fait** : CI verte.
 
 #### L39 · Factures électroniques émises
@@ -1935,7 +1935,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux réceptions de la même facture n'en gardent qu'une ;
   - navigateur : chaque geste de la liste et de la fiche.
 - **Types d'activité (TA)** : toute entreprise reçoit les factures électroniques, type et activités confondus, même celle qui ne fait que des opérations exonérées (TA, D2).
-- **Marques** : « Attend l'écran de la maquette : liste « À attribuer » et factures reçues ». « À revoir après une étude : S91 ».
+- **Marques** : La marque « Attend l'écran de la maquette : liste « À attribuer » et factures reçues » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-09/` (N9.5, N9.3, N9.4) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : S91 ».
 - **Relevé des lots (19/12/2026)** : le compte des factures reçues de chaque jour (factures comptées, L83) s'écrit ici, dans la transaction de la réception (écart 2 de 4.3).
 - **Fait** : CI verte.
 
@@ -2190,7 +2190,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - navigateur : chaque geste de 110, 209, 213, 103, 099 et des pages d'activation et de rattachement.
 - **Types d'activité (TA)** : une société invitée est de type « Entreprise » et choisit ses établissements sur la page de son invitation, comme à l'inscription (TA, parties 4 et 5). Entrée : `cabinets.md` (type d'un client invité) et, dans `cahier/2`, la colonne `type_activite` et sa contrainte `invitations_cabinet_type_connu` retirées, les établissements choisis dans `invitations_cabinet_etablissements` (étude de la partie 13, C13.4).
 - **Marques** :
-  - « Attend l'écran de la maquette : page d'activation du client invité et fenêtre « Inviter sur PILIQI » (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, partie « Où en est la maquette ») ».
+  - « Attend l'écran de la maquette : page d'activation du client invité, et ses états lien expiré et déjà utilisé (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, point 7) » ; la fenêtre « Inviter sur PILIQI » est dessinée : `images-module-13/` (R13.3) ; `images-module-24/` (R24.1) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
   - « À revoir après une étude : client pas sur PILIQI (en cours) ; S71, S72, S74, S75 ; corrections S126 à S129, S132 ».
 - **Relevé des lots (19/12/2026)** : le lien avec un cabinet et l'expert-comptable déclaré n'existent que dans la Complète : garde de L90 ; leur fin par une baisse de formule : L83.
 - **Questions ouvertes (relevé des lots)** : S095, S190, S192, S198, S202, S205 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
@@ -2260,7 +2260,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - jamais de vente ni d'encaissement (garde en base) ;
   - isolation : un expert-comptable déclaré ne voit que la société qui l'a déclaré ;
   - navigateur : chaque geste des écrans du lot.
-- **Marques** : « Attend l'écran de la maquette : comptes de l'expert-comptable déclaré et sa page « Ventes et achats » (S139, `cabinets.md`, « Nouveau PILIQI ») ». « Entrée : le code 69.20Y avec 69.20Z, reporté dans `cabinets.md` (TA, D14) ». « À revoir après une étude : S77 ».
+- **Marques** : La marque « Attend l'écran de la maquette : comptes de l'expert-comptable déclaré et sa page « Ventes et achats » (S139, `cabinets.md`, « Nouveau PILIQI ») » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-13/` (E13.2, E13.1) ; `images-module-2/` (M3) ; `images-module-1d/` (REF-5-menu-expert-comptable-declare) ; `images-module-14/` (N14.3, N14.1, R14.1, E14.1) ; `images-module-17/` (E17.1) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « Entrée : le code 69.20Y avec 69.20Z, reporté dans `cabinets.md` (TA, D14) ». « À revoir après une étude : S77 ».
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
 #### L51 · Journaux d'audit du cabinet et des dossiers
@@ -2406,7 +2406,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 5, EF-M01-01 à EF-M01-18, RG-M01-01 à RG-M01-06 ; E-M01-01 à E-M01-03.
 - **Recette** : R21, pour les paramètres fiscaux datés du dossier repris (le calcul de la déclaration se rejoue en L60).
 - **Tests propres** : un dossier par SIREN dans le cabinet ; exercices consécutifs sans trou ; la fiche d'un dossier lié lit l'identité légale, le type d'activité et les réglages fiscaux communs dans la société par le lien actif (`isolation-cabinets.md` ; C16.4 de l'étude de la partie 16) ; une période ou un exercice du dossier ne se rouvre jamais (C16.7).
-- **Marques** : « Attend l'écran de la maquette : assistant de création (E-M01-03) ». « À revoir après une étude : client pas sur PILIQI (en cours) ».
+- **Marques** : La marque « Attend l'écran de la maquette : assistant de création (E-M01-03) » est levée le 19/12/2026 : la fenêtre « Nouveau dossier » (`images-module-13/` R13.3) remplace l'assistant, depuis l'étude de la partie 13 ; ni modèle de dossier ni choix des exercices à la création : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : client pas sur PILIQI (en cours) ».
 
 #### L54 · Plan comptable, tiers et journaux (M02)
 
@@ -2427,7 +2427,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 8, EF-M04-01 à EF-M04-13, RG-M04-01 à RG-M04-07 ; E-M04-01 à E-M04-04.
 - **Recette** : R08 (3 factures de 312 000, 18 650 et 300 000 HT à 20 % : débit = crédit = 756 780) ; R22 et R23, scénarios de M02 joués ici : R22 (facture du 15/09/2027 saisie le 01/12/2027, septembre clôturé : écriture au 01/10/2027, date de survenance 15/09/2027) ; R23 (écriture validée : modification refusée, contre-passation proposée et liée).
 - **Tests propres** : une écriture déséquilibrée ne se valide pas ; totaux et écart en pied calculés dans la page sans appel au serveur.
-- **Marques** : « Attend l'écran de la maquette : modèles et abonnements, import (E-M04-03, E-M04-04) ».
+- **Marques** : « Attend l'écran de la maquette : modèles d'écritures du cabinet (`equipe-du-cabinet.md`, méthodes du cabinet) » ; les abonnements d'écritures et l'import d'écritures (E-M04-03, E-M04-04) ne se codent pas : aucune règle ne les demande (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L56 · Collecte et pré-comptabilisation (M03)
 
@@ -2461,7 +2461,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : dans « Comptes » (L54) ; la balance âgée.
 - **Exigences** : `cahier/1` § 10, EF-M06-01 à EF-M06-10, RG-M06-01 à RG-M06-03 ; E-M06-01 à E-M06-03.
 - **Recette** : R12 (client C0108, 3 factures, 3 règlements dont un acompte : lettres A et B soldées, c partiel, solde 328 000 au débit) ; R13 (5 clients au 30/11/2027 : total 2 196 200, plus de 90 jours 298 000).
-- **Marques** : « Attend l'écran de la maquette : balance âgée et lettrage automatique (E-M06-02, E-M06-03) ».
+- **Marques** : La marque « Attend l'écran de la maquette : balance âgée et lettrage automatique (E-M06-02, E-M06-03) » est levée le 19/12/2026 : la balance âgée et les propositions de lettrage sont dessinées (`images-module-16/` (N16.3, R16.6, N16.5) ; `images-module-11/` (N11.6)) ; ni acceptation par lot ni refus d'une proposition : la règle ne les demande pas (`comptabilite-cloture-banque-et-tresorerie.md`, « tout autre lettrage est proposé, jamais créé seul »), ils ne se codent pas (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L59 · Éditions (M07)
 
@@ -2493,17 +2493,17 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : le fichier, la fiche et la génération des dotations (E-M09-01 à E-M09-03).
 - **Exigences** : `cahier/1` § 13, EF-M09-01 à EF-M09-12, RG-M09-01 à RG-M09-04.
 - **Recette** : R14 (1 850 000 HT, mise en service le 01/04/2026, linéaire sur 7 ans : 2026 198 214 ; 2027 264 286 ; VNC au 31/12/2027 1 387 500 ; dernière annuité en 2033 66 070) ; R15 (dotations 2027 : 264 286 + 100 000 + 640 000 + 73 333 = 1 077 619).
-- **Marques** : « Attend l'écran de la maquette : E-M09-01 à E-M09-03 ». « À revoir après une étude : anciennes maquettes n° 8 (immobilisations) ».
+- **Marques** : « Attend l'écran de la maquette : immobilisations du dossier du cabinet (client non lié, « Tenue par mon cabinet ») et aperçu de l'écriture des dotations (E-M09-01 à E-M09-03) » ; celles de la société sont dessinées : `images-module-11/` (N11.8, N11.17, N11.9) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : anciennes maquettes n° 8 (immobilisations) ».
 
 #### L62 · Travaux d'inventaire (M10)
 
 - **But** : charges et produits à rattacher, provisions, extournes.
 - **Dépend de** : L61.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L62) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : dans « Écritures » et « Contrôles ».
+- **Écrans** : dans « Écritures » et « Contrôles » ; la maquette montre les travaux d'inventaire à l'étape 3 de la clôture (`images-module-17/` N17.1), et le code les y met.
 - **Exigences** : `cahier/1` § 14, EF-M10-01 à EF-M10-09, RG-M10-01 à RG-M10-03.
 - **Recette** : R16 (au 31/12/2027 : 418 débit 648 000, 486 débit 360 000, 487 crédit 200 000, extournes au 01/01/2028) ; R17 (créance de 298 000 TTC, risque 50 % : reclassement en 416 de 298 000, base HT 248 333, dotation 124 167).
-- **Marques** : « Attend l'écran de la maquette : travaux d'inventaire ».
+- **Marques** : La marque « Attend l'écran de la maquette : travaux d'inventaire » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-17/` (N17.1) ; `images-module-11/` (N11.9) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L63 · Révision et supervision (M11)
 
@@ -2513,7 +2513,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`, fondu dans l'« À faire » de l'accueil du cabinet (R15.2 de l'étude de la partie 15).
 - **Exigences** : `cahier/1` § 15, EF-M11-01 à EF-M11-13, RG-M11-01 à RG-M11-03 ; E-M11-01 à E-M11-04.
 - **Recette** : R19 (601000 : 28 600 000 en 2026 contre 25 100 000 en 2025, +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire) ; R20 (84 200 000 HT comptabilisés, 83 850 000 déclarés : écart de 350 000 expliqué par la hausse des créances de 420 000 TTC ÷ 1,2).
-- **Marques** : « Attend l'écran de la maquette : revue analytique et supervision (E-M11-03, E-M11-04) ».
+- **Marques** : La marque « Attend l'écran de la maquette : revue analytique et supervision (E-M11-03, E-M11-04) » est levée le 19/12/2026 : la revue analytique (variations) et la supervision (visas) sont dessinées (`images-module-17/` (R17.2, N17.1)) ; ni ratios ni notes au superviseur : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L64 · Clôture de l'exercice (M12)
 
@@ -2524,7 +2524,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 16, EF-M12-01 à EF-M12-08, RG-M12-01 à RG-M12-04.
 - **Recette** : R04 (120 crédité de 9 815 000, à-nouveaux 2027 équilibrés à 34 777 000) ; R05 (assemblée du 25/06/2027, dividendes de 4 000 000 : 120 débit 9 815 000, 457 crédit 4 000 000, 110 crédit 5 815 000, 1061 inchangé, déjà à 10 % du capital de 2 000 000) ; R24 (compte 471 à 45 000 : clôture refusée, motif affiché, lien vers l'opération en attente).
 - **Tests propres** : une étape irréversible demande une confirmation et se trace ; les à-nouveaux sont équilibrés au centime.
-- **Marques** : « Attend l'écran de la maquette : assistant de clôture (E-M12-01) ». « À revoir après une étude : anciennes maquettes n° 8 (clôture de l'exercice en six étapes) ».
+- **Marques** : « Attend l'écran de la maquette : aperçu des écritures de clôture, des à-nouveaux et de l'affectation du résultat (E-M12-01) » ; les étapes de la clôture sont dessinées : `images-module-17/` (N17.1) ; `images-module-11/` (N11.10) ; `images-module-18/` (R18.3) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : anciennes maquettes n° 8 (clôture de l'exercice en six étapes) ».
 
 #### L65 · FEC du dossier (M13)
 
@@ -2546,7 +2546,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Calculs** : IS au taux réduit de 15 % jusqu'au plafond de la loi, puis 25 %, d'après les textes en vigueur pour l'exercice.
 - **Recette** : R03 (résultat fiscal 12 520 000, soit 9 815 000 plus l'IS réintégré : 637 500 à 15 % de 4 250 000 et 2 067 500 à 25 % de 8 270 000, IS 2 705 000) ; R06 (bilan 2026 : actif = passif = 28 792 000, capitaux propres 19 715 000).
 - **Règles** : `comptabilite.md`, « Liasse fiscale » (PILIQI ne la transmet jamais) ; `declaration-de-tva.md`, « Déclaration de TVA (CA3) » (la liasse, les déclarations de résultats, les relevés de l'impôt sur les sociétés et les comptes ne passent jamais par le partenaire EDI) ; `production-comptable-du-cabinet.md`, « Échéances d'un dossier » et « Livrables de fin d'exercice » (dépôt noté, remis au client) ; R171, R262, R265.
-- **Marques** : « Attend l'écran de la maquette : liasse fiscale (E-M14-01) ». La marque « Attend le choix de l'éditeur : partenaire EDI-TDFC (S116) » est retirée : PILIQI ne transmet pas la liasse (étude de la partie 17, Q17.4, option recommandée, et C17.2).
+- **Marques** : « Attend l'écran de la maquette : contrôles de la liasse et comptes d'origine case par case dans le dossier (E-M14-01) » ; la liasse, ses imprimés et son dépôt noté sont dessinés : `images-module-17/` (N17.2, E17.1) ; `images-module-11/` (N11.11) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). La marque « Attend le choix de l'éditeur : partenaire EDI-TDFC (S116) » est retirée : PILIQI ne transmet pas la liasse (étude de la partie 17, Q17.4, option recommandée, et C17.2).
 
 #### L67 · Plaquette et attestation (M15)
 
@@ -2557,7 +2557,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 19, EF-M15-01 à EF-M15-09, RG-M15-01 à RG-M15-03.
 - **Recette** : R07 (soldes intermédiaires 2026 : valeur ajoutée 49 850 000, 59,2 % ; EBE 14 880 000, 17,7 % ; résultat d'exploitation 12 735 000 ; résultat net 9 815 000, 11,7 % ; CAF 11 960 000). L'attestation de présentation (EF-M15-04) ne se signe qu'après le visa de la révision (RG-M15-02).
 - **Règles** : S40 (un livrable remis au client se copie dans la société du client et lui reste à la fin du lien).
-- **Marques** : « Attend l'écran de la maquette : E-M15-01 et E-M15-02 ». « Attend le choix de l'éditeur : signature électronique eIDAS (S116) ».
+- **Marques** : « Attend l'écran de la maquette : fenêtre « Composer » de la plaquette et son aperçu paginé (E-M15-01, E-M15-02) » ; la plaquette et sa remise sont dessinées : `images-module-17/` (N17.3) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « Attend le choix de l'éditeur : signature électronique eIDAS (S116) ».
 
 #### L68 · Approbation et dépôt au greffe (M16)
 
@@ -2566,7 +2566,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L68) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : dans « Conseil et IS » et « Juridique ».
 - **Exigences** : `cahier/1` § 20, EF-M16-01 à EF-M16-05, RG-M16-01 à RG-M16-02.
-- **Marques** : « Attend le choix de l'éditeur : signature eIDAS (`cahier/1` § 30, S116) ». « Attend l'écran de la maquette : approbation et dépôt ». Le dépôt au guichet unique et au greffe n'attend plus de choix : PILIQI ne dépose pas les comptes, le dépôt fait hors de PILIQI se note (`comptabilite.md`, « Comptes annuels » ; `production-comptable-du-cabinet.md`, « Livrables de fin d'exercice » ; étude de la partie 17, D6).
+- **Marques** : « Attend le choix de l'éditeur : signature eIDAS (`cahier/1` § 30, S116) ». La marque « Attend l'écran de la maquette : approbation et dépôt » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-18/` (R18.3, R18.4, N18.3, E18.2) ; `images-module-17/` (E17.1, N17.10) ; `images-module-11/` (N11.11) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). Le dépôt au guichet unique et au greffe n'attend plus de choix : PILIQI ne dépose pas les comptes, le dépôt fait hors de PILIQI se note (`comptabilite.md`, « Comptes annuels » ; `production-comptable-du-cabinet.md`, « Livrables de fin d'exercice » ; étude de la partie 17, D6).
 
 #### L69 · Gestion interne du cabinet (M17)
 
@@ -2578,7 +2578,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 21, EF-M17-01 à EF-M17-09, RG-M17-01 à RG-M17-02 ; E-M17-01 à E-M17-03 ; la vigilance contre le blanchiment, jamais visible de la société (R29, joué en L70).
 - **Règles** : `cabinets.md` ; l'abonnement d'un cabinet et celui de ses clients, chacun payant le sien : `abonnements.md` (renvoi à L83) ; S106.
 - **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, créées depuis la lettre de mission avec l'identité du client lié, ou tapées pour un client qui n'est pas sur PILIQI ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` est une table du cabinet, et non du lien, ses clés composées allant au dossier, à la lettre de mission, à l'établissement de facturation et à la facture émise, aucune vers la société du client ni vers un de ses établissements (RG-BD-05 ; étude de la partie 17, C17.9). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
-- **Marques** : « Attend l'écran de la maquette : temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) ». « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) ».
+- **Marques** : La marque « Attend l'écran de la maquette : temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) » est levée le 19/12/2026 : le temps, la facturation et « Honoraires à facturer » sont dessinés (`images-module-17/` (N17.4, R17.4, F17.12, N17.5) ; `images-module-1d/` (REF-13-menu-proprietaire-panneau-du-cabinet, E4.3) ; `images-module-2c/` (PR6)) ; l'établissement du cabinet a les écrans de tout établissement (REF-13), lus selon ses activités (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) ».
 
 #### L70 · Vue miroir et fin de liaison (M18)
 
@@ -2617,7 +2617,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Calculs** : les totaux d'un dépôt s'établissent au dépôt depuis ses lignes, puis ne se recalculent jamais ; le total des nets à payer du mois égale le virement des salaires en banque, sinon une alerte (RG-M19-04) ; l'écriture du journal PA est équilibrée ; l'échéance de la DSN au 5 ou au 15 du mois suivant, reportée au jour ouvrable suivant.
 - **Recette** : R30 (journal de paie et 8 bulletins établis hors de PILIQI et déposés pour l'établissement employeur, brut total 2 805 000, cotisations patronales 729 300 : totaux du dépôt égaux à ses 8 lignes ; nets à payer 2 146 000, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard, équilibrée à 3 534 300 ; DSN « à déposer », échéance le 15/12/2027) ; R31 (variables du 25/11 envoyées par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat, prime de chantier de 15 000 pour T. Bernard, 6 heures supplémentaires de E. Masson, sortie de E. Masson le 30/11 à la fin de son CDD : variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de PILIQI, puis déposés et notés).
 - **Tests propres** : un dépôt ne se modifie plus ; un nouveau dépôt du même mois et du même établissement le remplace après confirmation, le précédent restant lisible (RG-M19-01) ; un dépôt ou une note du cabinet refusé après la fin du lien ; un compte sans la case Paie ne voit aucun salaire, ni dans la page, ni dans un export, ni dans une recherche, ni dans l'« À faire » ; un compte « Paie » ne lit que les établissements employeurs de sa portée ; un collaborateur, un chef de mission ou un juriste sans rôle de paie dans le dossier non plus ; le propriétaire du cabinet sans ce rôle ne lit que les totaux et l'état des DSN ; une absence avec un motif médical ou un certificat refusée ; aucune DSN ne part de PILIQI.
-- **Marques** : « Attend le choix de l'éditeur : canal de dépôt des DSN (étude de la partie 18, Q18.2, ouverte), import des logiciels de paie (`cahier/1` § 30, S116) » ; la DPAE et le coffre-fort électronique du salarié en sortent : PILIQI ne fait aucune DPAE et ne remet aucun bulletin (étude de la partie 18, Q18.1, option recommandée, et C18.8). « Attend l'écran de la maquette : 222, 095 et 084 corrigés selon l'étude de la partie 18 (dépôt des pièces, DSN notée, lecture par la portée) » ; la fiche salarié et les entrées et sorties (E-M19-02, E-M19-04) n'ont plus d'écran à elles. « À revoir après une étude : équipe et rôles du cabinet, dont le gestionnaire de paie (Q2) ; S84 ; anciennes maquettes n° 9 (dirigeant non salarié, Urssaf) ».
+- **Marques** : « Attend le choix de l'éditeur : canal de dépôt des DSN (étude de la partie 18, Q18.2, ouverte), import des logiciels de paie (`cahier/1` § 30, S116) » ; la DPAE et le coffre-fort électronique du salarié en sortent : PILIQI ne fait aucune DPAE et ne remet aucun bulletin (étude de la partie 18, Q18.1, option recommandée, et C18.8). La marque « Attend l'écran de la maquette : 222, 095 et 084 corrigés selon l'étude de la partie 18 (dépôt des pièces, DSN notée, lecture par la portée) » est levée le 19/12/2026 : les écrans 222, 095 et 084 sont corrigés selon l'étude de la partie 18 et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-18/` (R18.2, N18.1, N18.2, E18.1, E18.3, N18.5) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`) ; la fiche salarié et les entrées et sorties (E-M19-02, E-M19-04) n'ont plus d'écran à elles. « À revoir après une étude : équipe et rôles du cabinet, dont le gestionnaire de paie (Q2) ; S84 ; anciennes maquettes n° 9 (dirigeant non salarié, Urssaf) ».
 
 #### L72 · Juridique des sociétés (M20)
 
@@ -2644,7 +2644,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Exigences** : `cahier/1` § 25, EF-M21-01 à EF-M21-10, RG-M21-01 à RG-M21-03 ; E-M21-01 à E-M21-04.
 - **Recette** : R33, après le premier PILIQI (prévisionnel 2028, trésorerie de 1 840 000 au 01/01/2028 : fin avril −1 100 000, mois en rouge et alerte ; fin juin 2 304 500 ; aucune écriture comptable créée).
 - **Tests propres** : le taux réduit de l'impôt sur les sociétés seulement avec ses trois conditions cochées ; la limitation du dernier acompte, case « minoration » cochée, proposée seulement quand il dépasserait ce qui reste dû, jamais à 250 millions d'euros de chiffre d'affaires ou plus ; une estimation remise ne change plus, une nouvelle la remplace ; une simulation ne crée jamais d'écriture (RG-M21-02) ; changer une hypothèse déjà chargée recalcule le plan dans la page, sans appel au serveur (test en navigateur : zéro requête) ; enregistrer les hypothèses appelle le serveur et retient le prévisionnel.
-- **Marques** : « Attend l'écran de la maquette : prévisionnel, simulations, pilotage, dossiers (E-M21-01 à E-M21-04) ».
+- **Marques** : La marque « Attend l'écran de la maquette : prévisionnel, simulations, pilotage, dossiers (E-M21-01 à E-M21-04) » est levée le 19/12/2026 : le prévisionnel, les simulations, le pilotage et les dossiers (E-M21-01 à E-M21-04) sont hors du premier PILIQI (étude de la partie 18, Q18.6, option recommandée, 13/12/2026 ; `missions-du-cabinet.md`, « Conseil, missions particulières et déclarations complémentaires ») : ni ces écrans, ni leurs exigences, ni la recette R33, ni les tests des simulations et des hypothèses ne se codent ; ce que le lot garde, l'estimation de l'impôt sur les sociétés et les notes de conseil, est dessiné (`images-module-18/` R18.1) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L74 · Fiscalité personnelle du dirigeant (M22)
 
@@ -2656,7 +2656,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Isolation** : le foyer est un dossier du cabinet, à part de celui de la société ; il ne se lit que par le dirigeant concerné, l'équipe du dossier du foyer selon ses rôles et le propriétaire du cabinet, chaque consultation au journal d'audit du cabinet ; les autres associés n'y ont pas accès (RG-M22-01) ; rien de la société ne s'y lit (RG-M22-02).
 - **Recette** : R34 (IFU 2027 de J. Morel remis par la société, dividendes 3 200 000, prélèvement déjà versé 409 600 : IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par PILIQI ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée).
 - **Tests propres** : l'associée d'une même société, le propriétaire d'une autre société et un collaborateur sans rôle sur le foyer sont chacun refusés, sans message qui révèle l'existence du foyer.
-- **Marques** : la marque « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus » est retirée : PILIQI ne télétransmet aucune déclaration de revenus (étude de la partie 18, Q18.5, option recommandée). « Attend l'écran de la maquette : foyer fiscal (E-M22-01 à E-M22-03) ». « À revoir après une étude : S84 ; ce que le dirigeant lit de son foyer dans l'espace de la société (étude de la partie 18, Q18.4, ouverte) ».
+- **Marques** : la marque « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus » est retirée : PILIQI ne télétransmet aucune déclaration de revenus (étude de la partie 18, Q18.5, option recommandée). La marque « Attend l'écran de la maquette : foyer fiscal (E-M22-01 à E-M22-03) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-18/` (N18.7) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : S84 ; ce que le dirigeant lit de son foyer dans l'espace de la société (étude de la partie 18, Q18.4, ouverte) ».
 
 #### L75 · Missions particulières (M23)
 
@@ -2667,7 +2667,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Exigences** : `cahier/1` § 27, EF-M23-01 à EF-M23-07, RG-M23-01 à RG-M23-03.
 - **Recette** : R35 (attestation de chiffre d'affaires 2026, exercice clôturé définitivement : 84 200 000 repris des écritures validées, avec la date d'extraction ; une fois signée, l'attestation est figée et publiée dans l'espace de la société).
 - **Tests propres** : une attestation ne reprend que des écritures validées (RG-M23-01) ; un rapport signé est figé, une nouvelle version porte une nouvelle date et garde la précédente (RG-M23-02) ; chaque remise de FEC à l'administration se trace avec sa date, sa version et l'empreinte du fichier (RG-M23-03).
-- **Marques** : « Attend l'écran de la maquette : missions, attestation, contrôle fiscal (E-M23-01 à E-M23-03) ». « Attend le choix de l'éditeur : signature électronique eIDAS (S116) ».
+- **Marques** : La marque « Attend l'écran de la maquette : missions, attestation, contrôle fiscal (E-M23-01 à E-M23-03) » est levée le 19/12/2026 : les missions d'assurance, l'assistance au contrôle fiscal et la liste des missions (E-M23-01, E-M23-03) sont hors du premier PILIQI (étude de la partie 18, Q18.6, option recommandée, 13/12/2026) et ne se codent pas ; l'attestation particulière se remet comme un livrable de L68, dont la remise est dessinée (`images-module-17/` N17.3) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « Attend le choix de l'éditeur : signature électronique eIDAS (S116) ».
 
 #### L76 · Secteurs particuliers (M24)
 
@@ -2694,11 +2694,11 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Exigences** : `cahier/1` § 29, EF-M25-01 à EF-M25-04, RG-M25-01 à RG-M25-02.
 - **Recette** : R37 (dividendes de 4 000 000 versés le 09/07/2027, un fourgon utilitaire, aucune vente de biens dans l'Union, assujettie à la TVA : IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de PILIQI et notée avec ses montants, base 4 000 000, prélèvement 512 000 et prélèvements sociaux 744 000, et sa pièce, aucun montant calculé par PILIQI ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison ; étude de la partie 18, C18.5, 13/12/2026).
 - **Tests propres** : une déclaration non due est marquée « sans objet » avec sa raison et jamais supprimée (RG-M25-01) ; la limite de chaque seuil, de part et d'autre.
-- **Marques** : la marque « Attend le choix de l'éditeur : partenaire EDI et portail de la douane » est retirée : PILIQI ne transmet aucune déclaration complémentaire (étude de la partie 18, Q18.6, option recommandée). « Attend l'écran de la maquette : déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) ». « À revoir après une étude : anciennes maquettes n° 9 (associés, dividendes, 2777 et IFU) ».
+- **Marques** : la marque « Attend le choix de l'éditeur : partenaire EDI et portail de la douane » est retirée : PILIQI ne transmet aucune déclaration complémentaire (étude de la partie 18, Q18.6, option recommandée). La marque « Attend l'écran de la maquette : déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) » est levée le 19/12/2026 : l'échéancier du dossier, ses échéances IFU et 2777 et leurs états « faite » et « sans objet » sont dessinés (`images-module-17/` (R17.5, E17.1, R17.1, F17.20) ; `images-module-18/` (R18.3, N18.3, E18.4)) ; la taxe sur les salaires, l'état récapitulatif et l'enquête statistique des échanges de biens en sont d'autres lignes ; les taxes sur les véhicules ne sont pas dans la règle (`missions-du-cabinet.md`, Q18.6 a) et ne se codent pas (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). « À revoir après une étude : anciennes maquettes n° 9 (associés, dividendes, 2777 et IFU) ».
 
 ### 3.11 Étapes 7 à 13 de la feuille de route
 
-La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture (L19), et `cahier/2` n'en décrit pas encore les tables, hors celles du stock avancé (L78), décrites le 13/12/2026 par l'étude de la partie 19. Chaque lot porte donc la marque « Attend l'écran de la maquette » pour ses écrans, et ses tables en « Entrée ». Relevé des lots (19/12/2026) : depuis, les études des parties 23 à 25 ont dessiné les écrans de L82, L83, L84 et L107, que leur « Écrans » cite ; L82 attend encore celui de la connexion du compte Stripe par Stripe Connect.
+La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture (L19), et `cahier/2` n'en décrit pas encore les tables, hors celles du stock avancé (L78), décrites le 13/12/2026 par l'étude de la partie 19. Chaque lot porte donc la marque « Attend l'écran de la maquette » pour ses écrans, et ses tables en « Entrée ». Relevé des lots (19/12/2026) : depuis, les études des parties 23 à 25 ont dessiné les écrans de L82, L83, L84 et L107, que leur « Écrans » cite, et les lots W7, W8 et W9 la connexion du compte Stripe par Stripe Connect ; L78, L79 et L80 ont aussi leurs écrans dessinés (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L78 · Stock avancé (étape 7)
 
@@ -2726,7 +2726,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
   - étude de la partie 19 (M19.56) : chaque cas de D1 à D6, la limite de douze mois du rappel de part et d'autre, deux comptes qui comptent la même fiche en même temps (groupe `concurrence`), deux validations simultanées, un import repris après une erreur, le même fichier importé deux fois, une formule dans une cellule, un fichier exécutable nommé `.csv`, une cession de 10 000 produits, chaque refus d'isolation (produit, catégorie, unité, pièce d'un autre établissement ; fournisseur d'une autre société), et chaque geste de chaque écran en navigateur.
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées vers l'établissement, la garde du grand livre.
 - **Types d'activité (TA)** : seuls les établissements « Revente d'articles » ont un stock ; un article fabriqué n'entre dans aucune fiche de comptage ni de casse (TA, parties 3.2 et 7.3).
-- **Marques** : « Attend l'écran de la maquette : comptage, casse, transfert, don, catégories, unités, étiquettes, import, cession ». La marque « À revoir après une étude » sur le comptage par un compte du cabinet est retirée : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement, comme S70 ; le cabinet lié et l'expert-comptable déclaré lisent les fiches validées (étude de la partie 19, C19.4).
+- **Marques** : La marque « Attend l'écran de la maquette : comptage, casse, transfert, don, catégories, unités, étiquettes, import, cession » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-19/` (N19.1, N19.2, N19.3, N19.5, N19.4, N19.9, E19.5, N19.6, N19.8, N19.7, E19.11, E19.9, E19.10, N19.10, C19.12) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). La marque « À revoir après une étude » sur le comptage par un compte du cabinet est retirée : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement, comme S70 ; le cabinet lié et l'expert-comptable déclaré lisent les fiches validées (étude de la partie 19, C19.4).
 - **Relevé des lots (19/12/2026)** : aucune fiche de transfert : `achats-et-stock.md` et `societe-et-etablissements.md` refusent tout transfert de marchandises entre établissements (Q19.2 bis) ; le lot fait la fiche de comptage et la fiche de casse, pas celle de transfert (écart 5 de 4.3).
 - **Fait** : CI verte ; étape 7 cochée.
 
@@ -2758,7 +2758,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
   - concurrence (groupe `concurrence`) : deux onglets qui enregistrent un nouveau compte pour le même fournisseur, un seul « À confirmer » ; deux confirmations simultanées ; un dépôt accepté pendant la validation de l'achat ; deux dépôts du même fichier sur le même achat ;
   - navigateur : chaque geste de N20.1 à N20.6 et des écrans cités ; le refus de taille sans appel au serveur ; la relecture des seuls envois en cours ; l'ouverture d'un bloc déjà chargé sans appel ; « Copier l'IBAN » sans appel.
 - **Vérification de l'isolation** : chaque nouvelle table et chaque table changée, ses clés composées, ses déclencheurs et ses contrôles de la nuit (`0-controle-verifier-isolation.md`, « Tables connues »).
-- **Marques** : « Attend l'écran de la maquette : fenêtre « Joindre des fichiers », bloc de la pièce, compte bancaire, « Comptes bancaires à vérifier », documents d'une fiche, e-mail au propriétaire (N20.1 à N20.6) ». La marque « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) » est retirée : la règle la tranche, une bibliothèque libre ajoutée selon la règle des paquets (`emails-audit-fichiers.md`, « Fichiers reçus » ; étude de la partie 20, C20.8).
+- **Marques** : La marque « Attend l'écran de la maquette : fenêtre « Joindre des fichiers », bloc de la pièce, compte bancaire, « Comptes bancaires à vérifier », documents d'une fiche, e-mail au propriétaire (N20.1 à N20.6) » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-20/` (N20.1, N20.2, N20.3, N20.4, N20.5, N20.6) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). La marque « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) » est retirée : la règle la tranche, une bibliothèque libre ajoutée selon la règle des paquets (`emails-audit-fichiers.md`, « Fichiers reçus » ; étude de la partie 20, C20.8).
 - **Relevé des lots (19/12/2026)** : la fonction unique des effacements vient de L05 (écart 4 de 4.3).
 - **Fait** : CI verte ; étape 8 cochée.
 
@@ -2782,7 +2782,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **Calculs** : échéances en jours du calendrier de l'établissement, ou de la société pour une demande ; une demande reçue le 31/01/2027 échoit le 28/02/2027, reçue le 31/01/2028 le 29/02/2028, reçue le 15/03/2027 le 15/04/2027 ; une ligne du livre de police inscrite le 26/11/2027 perd l'identité du vendeur le 26/11/2037, jamais le 25/11/2037 ni le 2038-01-01 (C21.1 de l'étude de la partie 21).
 - **Tests** : chaque effacement la veille de son échéance (rien ne s'efface) et le jour même (l'effacement se fait) ; aucune autre suppression permise par la base ; un exercice clos depuis dix ans jamais effacé sans l'accord du propriétaire, et, effacé, chaque ligne restant, ses données remplacées ; un document émis jamais modifié par l'anonymisation de son client ; l'anonymisation refusée la veille du dernier paiement, permise le jour même ; une prolongation refusée après l'échéance ; un export qui ne contient que les établissements choisis et la personne demandée, effacé au septième jour, pas au sixième, refusé à un responsable pour un autre établissement ; une demande d'un autre établissement jamais lue depuis un établissement ; une recherche qui ne trouve rien dans une autre société ; un avis de violation qui ne nomme aucune autre société ; l'administrateur d'une sélection qui ne lit dans « Rémunérations » que ses établissements employeurs ; chaque ligne du livre lue par la recherche inscrite au journal des consultations ; concurrence : un effacement et une lecture de la même fiche, deux réponses à la même demande, deux instructions de départ ; navigateur : chaque geste de chaque écran, en clair et en sombre.
 - **Vérification de l'isolation** : chaque commande planifiée filtre par établissement ou par société, et `app:verifier-isolation` le contrôle.
-- **Marques** : « Attend l'écran de la maquette : N21.1 à N21.11, E21.1 à E21.6, R21.1 et R21.2 ». La marque « À revoir après une étude : S11, S22 (points de loi), S161 » est levée par l'étude de la partie 21 (C21.1, C21.2).
+- **Marques** : La marque « Attend l'écran de la maquette : N21.1 à N21.11, E21.1 à E21.6, R21.1 et R21.2 » est levée le 19/12/2026 : ses écrans sont dessinés et acceptés par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-21/` (N21.1, N21.2, N21.3, N21.4, N21.5, N21.6, N21.7, N21.8, N21.9, N21.10, N21.11, E21.1, E21.2, E21.3, E21.4, E21.5, E21.6, R21.1, R21.2) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). La marque « À revoir après une étude : S11, S22 (points de loi), S161 » est levée par l'étude de la partie 21 (C21.1, C21.2).
 - **Questions ouvertes (relevé des lots)** : S251, S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; étape 9 cochée après CT3.
 
@@ -3021,7 +3021,7 @@ La maquette ne montre aucun écran de ces étapes, hors l'inventaire d'ouverture
 - **Règles appliquées** : `abonnements.md` : « La page publique des abonnements ne lit que les … » (§56) ; `ecrans.md` : « Les mentions légales donnent les mentions de la loi … » (§23.1) ; `nouveau-piliqi.md` : « Le site public de PILIQI » (§6), « Site public » (§16), « Site public » (§17), « Site public » (§18), « Site public » (§19) ; `outillage.md` : « Le site public le dit pour rassurer les sociétés » (§27) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §17 ; `abonnements-formules.md` §35 ; `donnees-personnelles.md` §5, §11 ; `ecrans.md` §23, §23.4 ; `nouveau-piliqi.md` §4 ; et ce qui vaut dans chaque lot (4.2, « * »).
 - **Tests** : chaque page s'ouvre sans compte, sans témoin, sans appel à un autre site ; la page des abonnements ne lit aucune formule propre à une société ; chaque lien du pied ; navigateur : chaque geste de chaque page.
 - **Vérification de l'isolation** : la page des abonnements lit `formules_abonnement` sans aucune formule propre à une société ; aucune autre lecture.
-- **Marques** : « Attend l'écran de la maquette : pages légales ».
+- **Marques** : La marque « Attend l'écran de la maquette : pages légales » est levée le 19/12/2026 : les pages légales N9 « Mentions légales », N10 « Politique de confidentialité », N11 « Conditions générales » et N12 « Cookies et traceurs » de `images-module-2b/` sont acceptées par l'éditeur (« oui » à chacune sur la page de revue de la partie 2, le 10/12/2026), et le menu du compte y mène (`images-module-26/` E26.1, E26.2) ; leur texte suit les règles, dont `donnees-personnelles.md` pour la politique de confidentialité (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 - **Questions ouvertes (relevé des lots)** : aucune. S257-Q7 est tranchée (décision de l'éditeur du 19/12/2026) : le lot code sa décision.
 - **Fait** : CI verte ; chaque page acceptée par l'éditeur.
 
@@ -5291,13 +5291,13 @@ Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit d
 | 228 | Maison Ferrand · Juridique | L72 |
 | 229 | Juridique | L72 |
 
-Les lots ajoutés par le relevé citent, dans leur « Écrans », leurs images de `en-cours/` (études des parties et des logiciels comparables, site public). Reste à dessiner : les pages légales (L110) ; la connexion du compte Stripe par Stripe Connect et le choix des traceurs de Stripe (L82), et la sortie du micro (L105), sont dessinés par les lots W7, W8 et W9 de l'étude.
+Les lots ajoutés par le relevé citent, dans leur « Écrans », leurs images de `en-cours/` (études des parties et des logiciels comparables, site public). Les pages légales (L110) sont dessinées et acceptées (N9 à N12 de `images-module-2b/`) ; la connexion du compte Stripe par Stripe Connect et le choix des traceurs de Stripe (L82), et la sortie du micro (L105), sont dessinés par les lots W7, W8, W9 et W11 de l'étude.
 
 ### 4.8 Ce que la couverture a trouvé, et ce que le plan en fait
 
 - **Écrans** : aucun des 229 écrans n'est sans lot. Seul 070 « Nouveau produit » ne se code pas : un produit suivi en stock naît d'un achat, d'un inventaire d'ouverture ou du livre de police (S148) ; l'article fabriqué a son propre écran, qui attend la maquette (TA, partie 7.1) ; L17 le dit.
 - **Étapes, modules, fichiers de règles** : aucun sans lot ; chaque section des règles a son lot (4.1, relevé des lots du 19/12/2026).
-- **Écrans nécessaires que la maquette ne montre pas** : 42 lots portent « Attend l'écran de la maquette » : L07, L08, L09, L10, L11, L12, L14, L17, L21, L24, L28, L30, L31, L32, L33, L36, L37, L38, L40, L45, L48, L50, L53, L55, L58, L61, L62, L63, L64, L66, L67, L68, L69, L71, L73, L74, L75, L77, L78, L79, L80, L110. Aucun écran des étapes 7 à 13 n'est dans la maquette, ni aucun écran que TA ajoute ou change (TA, partie 7.1). Relevé des lots : L81, retiré, n'attend plus rien ; L82 et L105 n'attendent plus rien, leurs écrans dessinés par les lots W7, W8, W9 et W11 de l'étude ; L84 non plus, ses écrans dessinés par l'étude de la partie 25 et par le lot W10 ; L110 attend les pages légales.
+- **Écrans nécessaires que la maquette ne montre pas** : 12 lots portent « Attend l'écran de la maquette » : L14, L21, L28, L30, L32, L45, L48, L55, L61, L64, L66, L67 ; chaque marque dit l'écran qui manque, à dessiner par le lot W13 de l'étude, hors L45, dont les règles manquent aussi. Les autres lots ont leurs écrans dessinés : leur marque est levée, ou réduite à ce qui manque (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`). Relevé des lots : L81, retiré, n'attend plus rien ; L82 et L105 n'attendent plus rien, leurs écrans dessinés par les lots W7, W8, W9 et W11 de l'étude ; L84 non plus, ses écrans dessinés par l'étude de la partie 25 et par le lot W10.
 - **Règles qui manquent**, mises en « Entrée » du lot qui en a besoin :
   - la lecture de la vue miroir par la société (S40), à écrire dans `isolation-et-lectures.md` : L70 ;
   - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 ; écrite depuis (l'ouverture : `administration-de-l-editeur.md`, « Ouverture », « Lectures permises hors portée », étude de la partie 25) ;

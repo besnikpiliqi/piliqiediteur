@@ -29,6 +29,9 @@ ol.points li::before{content:counter(pt);display:grid;place-items:center;width:2
 .question__ecrans{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:13px}.question a,.ecran a{color:var(--ac)}
 a:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 @media (max-width:820px){.paire{grid-template-columns:minmax(0,1fr)}ol.points li{grid-template-columns:28px minmax(0,1fr)}.oui-non{grid-column:2}}
+
+/* liens en sombre : bleu 300 au lieu du bleu du navigateur (#0000EE), sous le contraste AA sur le fond sombre (ecrans.md l. 64 ; passe C du plan V) */
+@media (prefers-color-scheme:dark){a{color:#93C5FD}}
 </style></head>
 <body><header class="page"><h1>Module 2b · propositions à accepter ou refuser</h1>
 <p>107 écrans et e-mails, chacun en clair et en sombre, à 1 280 et à 390 px. Aucun écran accepté n’est modifié : chaque page « v2 » est une proposition, marquée <span class="chip chip--ajout">Ajout</span> (une fonction s’ajoute, le reste est inchangé) ou <span class="chip chip--correction">Correction proposée</span> (quelque chose est faux sur l’image acceptée). Les écrans de la partie 2 sont marqués <span class="chip chip--nouveau">Nouvel écran</span>. Pour chaque point numéroté, répondez Oui ou Non. Les images de gauche sont les images acceptées (<code>../images-module-2/</code>).</p></header>

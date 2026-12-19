@@ -98,7 +98,7 @@ body.tour-open .shell{margin-right:384px}
 .ni:hover{background:var(--sf3);color:var(--tx)}
 .ni.on{background:var(--ac-s);color:var(--ac-t)}
 .nl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nd{font:600 11px var(--f-m);color:var(--tx3)}
+.nd{font:600 11px var(--f-m);color:var(--tx2)}
 .nb{min-width:20px;height:20px;border-radius:10px;background:var(--ac);color:var(--on-ac);font-size:11px;font-weight:600;display:grid;place-items:center;padding:0 6px}
 .ng{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--tx3);padding:18px 10px 6px}
 .mc-h{display:flex;align-items:center;gap:6px;color:var(--ac-t);border-top:1px solid var(--ln);margin-top:12px;padding-top:16px}
@@ -516,7 +516,7 @@ select.cat{width:auto;min-width:200px;max-width:270px;min-height:32px;padding:3p
 .palres{display:flex;flex-direction:column;gap:2px;margin-top:10px;max-height:52vh;overflow-y:auto}
 .palres .pr{display:flex;flex-direction:column;align-items:flex-start;padding:8px 10px;border:0;border-radius:9px;background:none;cursor:pointer;text-align:left}
 .palres .pr:hover,.palres .pr.on{background:var(--sf3)}
-.palres .pr small{color:var(--tx3)}
+.palres .pr small{color:var(--tx2)}
 #toasts{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;align-items:center;width:min(540px,calc(100% - 32px));pointer-events:none}
 .toast{background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:11px;box-shadow:0 10px 28px rgba(0,0,0,.22);font-size:13.5px;animation:tin .2s ease-out;transition:opacity .4s,transform .4s;border-left:4px solid var(--tx3)}
 .toast.ok{border-left-color:var(--live)} .toast.warn{border-left-color:#F2B45C}
@@ -718,7 +718,7 @@ h1,h2,h3,h4{font-family:var(--f-d);font-stretch:normal;font-weight:700;letter-sp
 .pr2{border:0;box-shadow:var(--ring);border-radius:10px}
 .pr2.on{box-shadow:0 0 0 2px var(--ac)}
 .b{border-radius:8px;font-weight:600;font-size:13.5px}
-.b.p{box-shadow:var(--sh)}
+.b.p{box-shadow:var(--sh);background:var(--p700);border-color:var(--p700)}:where(:root[data-theme="dark"]) .b.p{background:var(--ac);border-color:var(--ac)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .b.p{background:var(--ac);border-color:var(--ac)}}:where(:root[data-theme="dark"]) .b.p:hover{background:var(--ac-h);border-color:var(--ac-h)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .b.p:hover{background:var(--ac-h);border-color:var(--ac-h)}}
 .b.s{font-size:12.5px;border-radius:7px}
 .chip{border-radius:6px;font-weight:500;box-shadow:inset 0 0 0 1px rgba(9,9,11,.07)}
 .chip.ok{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 22%,transparent)}
@@ -772,7 +772,7 @@ input,select,textarea{border-radius:8px;border-color:var(--ln2)}
 .circl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .circl li{display:flex;gap:10px;align-items:flex-start;font-size:13px}
 .circl .chip{min-width:28px;justify-content:center;font-weight:700}
-.chip.gray{color:var(--tx3)}
+.chip.gray{color:var(--tx2)}
 .rl{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:0}
 .rl li{position:relative;padding:8px 0 8px 18px;font-size:13px;line-height:1.5;color:var(--tx2);border-bottom:1px solid var(--ln)}
 .rl li:last-child{border-bottom:0}
@@ -901,7 +901,7 @@ body[data-sp="soc"],body[data-sp="etab"],body[data-sp="cab"]{--ac:var(--p600); -
     --ring:rgba(255,255,255,.10); --ring2:rgba(255,255,255,.20);
     --ok:var(--ok400); --ok-s:rgba(34,197,94,.10); --warn:var(--wa400); --warn-s:rgba(245,158,11,.10); --bad:var(--da400); --bad-s:rgba(239,68,68,.10); --info:var(--in400); --info-s:rgba(59,130,246,.10);
   }
-  :root:not([data-theme="light"]) body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:#FFFFFF}
+  :root:not([data-theme="light"]) body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:var(--g950)}
 }
 :root[data-theme="dark"]{
   --bg:var(--g950); --sf:var(--g900); --sf2:#0B1120; --sf3:rgba(255,255,255,.05);
@@ -910,7 +910,7 @@ body[data-sp="soc"],body[data-sp="etab"],body[data-sp="cab"]{--ac:var(--p600); -
   --ring:rgba(255,255,255,.10); --ring2:rgba(255,255,255,.20);
   --ok:var(--ok400); --ok-s:rgba(34,197,94,.10); --warn:var(--wa400); --warn-s:rgba(245,158,11,.10); --bad:var(--da400); --bad-s:rgba(239,68,68,.10); --info:var(--in400); --info-s:rgba(59,130,246,.10);
 }
-:root[data-theme="dark"] body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:#FFFFFF}
+:root[data-theme="dark"] body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:var(--g950)}
 body{background:var(--bg);font-family:var(--f-b)}
 h1,h2,h3,h4{font-family:var(--f-d)}
 
@@ -930,8 +930,8 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 .ni{min-height:36px;gap:12px;padding:0 8px;border-radius:8px;color:var(--g700);font-size:14px;font-weight:500}
 .ni .i{width:24px;height:24px;color:var(--g400);stroke-width:1.5}
 .ni:hover{background:var(--sf3);color:var(--g700)}
-.ni.on{background:var(--sf3);color:var(--p600)}
-.ni.on .i{color:var(--p600)}
+.ni.on{background:var(--sf3);color:var(--p700)}
+.ni.on .i{color:var(--p700)}
 :root[data-theme="dark"] .ni{color:var(--g200)} :root[data-theme="dark"] .ni.on,:root[data-theme="dark"] .ni.on .i{color:var(--p400)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ni{color:var(--g200)} :root:not([data-theme="light"]) .ni.on,:root:not([data-theme="light"]) .ni.on .i{color:var(--p400)}}
 .ng{font-size:14px;font-weight:500;text-transform:none;letter-spacing:0;color:var(--tx3);padding:20px 8px 6px}
@@ -1003,9 +1003,9 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 @media (max-width:760px){.fi-grid{grid-template-columns:minmax(0,1fr)}}
 .fi-fld{display:grid;gap:8px;min-width:0;align-content:start}
 .fi-fld>.lb{font-size:14px;line-height:24px;font-weight:500;color:var(--tx)}
-.fi-fld>.lb sup{color:var(--da600);font-weight:500;margin-left:2px;top:0}
+.fi-fld>.lb sup{color:var(--da600);font-weight:500;margin-left:2px;top:0}:where(:root[data-theme="dark"]) .fi-fld>.lb sup{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-fld>.lb sup{color:var(--da400)}}:where(:root[data-theme="dark"]) sup[style="color:var(--da600)"]{color:var(--da400)!important}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) sup[style="color:var(--da600)"]{color:var(--da400)!important}}
 .fi-fld .hp{font-size:14px;line-height:20px;color:var(--tx3)}
-.fi-fld .er{font-size:14px;color:var(--da600)}
+.fi-fld .er{font-size:14px;color:var(--da600)}:where(:root[data-theme="dark"]) .fi-fld .er{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-fld .er{color:var(--da400)}}
 .fi-in{display:flex;align-items:stretch;border-radius:8px;background:var(--sf);box-shadow:var(--sh),0 0 0 1px var(--ring2);overflow:hidden}
 .fi-in:focus-within{box-shadow:0 0 0 2px var(--p600)}
 .fi-in input,.fi-in select,.fi-in textarea{flex:1;min-width:0;border:0;background:transparent;padding:6px 12px;font:400 14px/24px var(--f-b);color:var(--tx);outline:none;box-shadow:none}
@@ -1118,7 +1118,7 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 .fi-banner .i{flex:none;margin-top:1px}
 :root[data-theme="dark"] .fi-banner{background:rgba(245,158,11,.1);color:var(--wa400)}
 .fi-prop{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-radius:10px;border:1px dashed var(--p400);background:var(--p50);color:var(--tx);font-size:13.5px;margin:0 0 20px}
-.fi-prop b{color:var(--p700)}
+.fi-prop b{color:var(--p700)}:where(:root[data-theme="dark"]) .fi-prop b{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-prop b{color:var(--ac-t)}}
 :root[data-theme="dark"] .fi-prop{background:rgba(255,255,255,.03)}
 
 /* ---------------------------------------------------------- page Charges (modèle C1, resources/css/charges.css) */
@@ -1136,13 +1136,13 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 .piliqi-charges__case--piece_sans_chiffres{background:var(--g100);color:var(--g700)}
 .piliqi-charges__case--renvoyee{background:var(--da100);color:var(--da700)}
 .piliqi-charges__case--choisie{box-shadow:0 0 0 2px var(--p600)}
-.piliqi-charges__rien{color:var(--g300);display:inline-block;font-weight:700;min-width:30px;text-align:center}
+.piliqi-charges__rien{color:var(--g500);display:inline-block;font-weight:700;min-width:30px;text-align:center}
 :root[data-theme="dark"] .piliqi-charges__case--validee{background:rgba(34,197,94,.2);color:var(--ok400)}
 :root[data-theme="dark"] .piliqi-charges__case--a_valider{background:rgba(245,158,11,.2);color:var(--wa400)}
 :root[data-theme="dark"] .piliqi-charges__case--piece_sans_chiffres{background:rgba(255,255,255,.1);color:var(--g300)}
 :root[data-theme="dark"] .piliqi-charges__case--renvoyee{background:rgba(239,68,68,.2);color:var(--da400)}
-:root[data-theme="dark"] .piliqi-charges__rien{color:var(--g600)}
-.piliqi-charges__legende{color:var(--g600);display:flex;flex-wrap:wrap;font-size:13px;gap:12px;margin-top:12px}
+:root[data-theme="dark"] .piliqi-charges__rien{color:var(--g400)}
+.piliqi-charges__legende{color:var(--g600);display:flex;flex-wrap:wrap;font-size:13px;gap:12px;margin-top:12px}:where(:root[data-theme="dark"]) .piliqi-charges__legende{color:var(--g400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .piliqi-charges__legende{color:var(--g400)}}
 .piliqi-charges__legende>span,.piliqi-charges__etat{align-items:center;display:inline-flex;gap:6px;white-space:nowrap}
 .piliqi-charges__avertissement{background:var(--wa50);border-left:3px solid var(--wa500);border-radius:0 8px 8px 0;color:var(--g950);font-size:14px;padding:8px 12px}
 .piliqi-charges__avertissement ul{list-style:disc;margin:4px 0 0;padding-inline-start:20px}
@@ -1373,7 +1373,7 @@ input[type=checkbox],input[type=radio]{min-height:0;padding:0}
 @media (max-width:959px){.fi-ta .tb .srch{width:auto;min-width:0;flex:1 1 200px;margin-left:0;padding:0 8px 0 10px;justify-content:flex-start;box-shadow:0 0 0 1px var(--ln2);background:var(--sf)}.fi-ta .tb .srch input{width:100%;min-width:0}}
 /* espace du cabinet : actions d'une ligne, groupe « proposé » du menu */
 .pg-ra{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:flex-end}
-.pg-ng-prop{display:flex;align-items:center;gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ln);color:var(--wa600)}
+.pg-ng-prop{display:flex;align-items:center;gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ln);color:var(--wa700)}
 :root[data-theme="dark"] .pg-ng-prop{color:var(--wa400,#fbbf24)}
 .pg-client-dl label{font-size:14px}
 .pg-client-dl .fi-in{min-width:min(100%,320px)}
@@ -1484,7 +1484,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-seg button{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:8px;background:none;font:500 14px var(--f-b);color:var(--tx2);cursor:pointer;white-space:nowrap}
 .cx-seg button:hover{color:var(--tx)}
 .cx-seg button.on{background:var(--sf);color:var(--tx);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--ring)}
-.cx-seg .n{font-size:12px;font-weight:500;color:var(--tx3);font-variant-numeric:tabular-nums}
+.cx-seg .n{font-size:12px;font-weight:500;color:var(--tx2);font-variant-numeric:tabular-nums}
 .cx-chip{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 4px 0 12px;border-radius:999px;background:var(--ac-s);color:var(--ac-t);font-size:13px;font-weight:600}
 .cx-chip button{display:grid;place-items:center;width:24px;height:24px;border:0;border-radius:999px;background:none;color:inherit;cursor:pointer}
 .cx-chip button:hover{background:color-mix(in srgb,var(--p600) 14%,transparent)}
@@ -1518,7 +1518,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-nm{padding:0;border:0;background:none;font:600 14px/20px var(--f-b);color:var(--tx);text-align:left;cursor:pointer}
 .cx-nm:hover{color:var(--p600);text-decoration:underline}
 .cx-sub{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:3px;font-size:12px;line-height:16px;color:var(--tx3)}
-.cx-ct a{color:var(--p600);text-decoration:none} .cx-ct a:hover{text-decoration:underline}
+.cx-ct a{color:var(--p600);text-decoration:none}:where(:root[data-theme="dark"]) .cx-ct a{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-ct a{color:var(--ac-t)}} .cx-ct a:hover{text-decoration:underline}
 .cx-av{--s:36px;flex:none;display:grid;place-items:center;width:var(--s);height:var(--s);border-radius:999px;background:color-mix(in srgb,var(--h) 16%,var(--sf));color:color-mix(in srgb,var(--h) 80%,var(--tx));font-weight:700;font-size:calc(var(--s) * .36);letter-spacing:.01em}
 .cx-tag{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:6px;font-size:12px;line-height:18px;font-weight:600;white-space:nowrap}
 .cx-tag.pro{background:var(--info-s);color:var(--info)}
@@ -1559,7 +1559,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ln)}
 .cx-tabs button{display:inline-flex;align-items:center;gap:8px;margin-bottom:-1px;padding:10px 14px;border:0;border-bottom:2px solid transparent;background:none;font:600 14px var(--f-b);color:var(--tx3);white-space:nowrap;cursor:pointer}
 .cx-tabs button:hover{color:var(--tx)}
-.cx-tabs button.on{color:var(--p600);border-bottom-color:var(--p600)}
+.cx-tabs button.on{color:var(--p600);border-bottom-color:var(--p600)}:where(:root[data-theme="dark"]) .cx-tabs button.on{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-tabs button.on{color:var(--ac-t)}}
 .cx-tabs .n{padding:0 7px;border-radius:999px;background:var(--sf3);font-size:12px;line-height:18px;color:var(--tx2)}
 .cx-cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);gap:20px;align-items:start}
 .cx-colm,.cx-cols2,.cx-stack{display:grid;gap:20px;min-width:0}
@@ -1575,7 +1575,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-dl>div{min-width:0} .cx-dl>div.full{grid-column:1/-1}
 .cx-dl dt{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--tx3)}
 .cx-dl dd{margin:3px 0 0;font-size:14px;line-height:20px;color:var(--tx);overflow-wrap:anywhere}
-.cx-dl dd a{color:var(--p600);text-decoration:none}
+.cx-dl dd a{color:var(--p600);text-decoration:none}:where(:root[data-theme="dark"]) .cx-dl dd a{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-dl dd a{color:var(--ac-t)}}
 @media (max-width:640px){.cx-dl{grid-template-columns:minmax(0,1fr)}}
 .cx-due,.cx-tl{list-style:none;margin:0;padding:0}
 .cx-due li,.cx-tl li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px solid var(--ln)}
@@ -1607,7 +1607,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-f.full{grid-column:1/-1}
 .cx-f[hidden]{display:none}
 .cx-f .lb{display:block;margin-bottom:6px;padding:0;font-size:14px;line-height:20px;font-weight:500;color:var(--tx)}
-.cx-f .req{color:var(--da600)} .cx-f .req[hidden]{display:none}
+.cx-f .req{color:var(--da600)}:where(:root[data-theme="dark"]) .cx-f .req{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-f .req{color:var(--da400)}} .cx-f .req[hidden]{display:none}
 .cx-f .hp{display:block;margin-top:6px;font-size:13px;line-height:18px;color:var(--tx3)}
 .cx-f .er{border:0;display:block;margin-top:6px;font-size:13px;line-height:18px;font-weight:500;color:var(--bad)}
 .cx-f .er:empty{display:none}
@@ -1622,7 +1622,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-type.on{background:var(--ac-s);box-shadow:0 0 0 2px var(--p600)}
 .cx-type input{flex:none;width:16px;height:16px;min-height:0;margin-top:3px;padding:0;accent-color:var(--p600)}
 .cx-type b{display:block;font-size:14px;line-height:20px;color:var(--tx)}
-.cx-type small{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--tx3)}
+.cx-type small{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--tx2)}
 .cx-fside{display:grid;gap:16px;position:sticky;top:116px}
 @media (max-width:1180px){.cx-fside{position:static}}
 .cx-som{display:grid;gap:2px}
@@ -1668,7 +1668,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .chx-nw{white-space:nowrap}
 .chx-ph{color:var(--tx3);font-weight:400}
 .chx-wa{color:var(--wa800)!important;font-weight:500!important}
-.chx-bad{color:var(--da600)!important}
+.chx-bad{color:var(--da600)!important}:where(:root[data-theme="dark"]) .chx-bad{color:var(--da400)!important}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .chx-bad{color:var(--da400)!important}}
 :root[data-theme="dark"] .chx-wa{color:var(--wa400)!important}
 .chx-pcc{max-width:150px}
 .chx-pc{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:2px 0;border:0;background:none;font:500 13px/18px var(--f-b);color:var(--p600);cursor:pointer;text-align:left}
@@ -1882,7 +1882,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .ccl-eqa p{margin:0;flex:1 1 220px}
 .ccl-orig{margin:8px 0;font-size:13px;line-height:20px;color:var(--tx2)}
 .ccl-aut{margin:8px 0 0;font-size:13px}
-.ccl-aut summary{cursor:pointer;color:var(--p700);font-weight:500}
+.ccl-aut summary{cursor:pointer;color:var(--p700);font-weight:500}:where(:root[data-theme="dark"]) .ccl-aut summary{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .ccl-aut summary{color:var(--ac-t)}}
 .ccl-aut ul{margin:8px 0 0;padding-left:18px;color:var(--tx2);line-height:22px}
 .ccl-fin{margin-top:12px;padding-top:12px;border-top:1px solid var(--ln)}
 /* « Gérer l'équipe » */
@@ -1904,7 +1904,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lpb-i span{display:flex;flex-direction:column;line-height:18px}
 .lpb-i b{color:var(--tx);font-weight:600;font-size:14px}
 .lpb-i small{font-size:12px;color:var(--tx3)}
-.lpb-i.on{background:var(--p50);box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p700)}
+.lpb-i.on{background:var(--p50);box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p700)}:where(:root[data-theme="dark"]) .lpb-i.on{background:var(--ac-s);box-shadow:inset 0 0 0 1.5px var(--ac);color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lpb-i.on{background:var(--ac-s);box-shadow:inset 0 0 0 1.5px var(--ac);color:var(--ac-t)}}
 .lpb-i.vide{box-shadow:inset 0 0 0 1px var(--ln);border:1px dashed var(--ln2);background:transparent}
 .lph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 20px;margin:0 0 16px;padding:16px 20px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ln)}
 .lph h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:16px}
@@ -2012,7 +2012,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 }
 
 .aut-tt{display:inline-flex;gap:10px;margin-left:12px;font-weight:500}
-.aut-mx thead .aut-tt button{padding:2px 6px;color:var(--p600);font-size:12px}
+.aut-mx thead .aut-tt button{padding:2px 6px;color:var(--p600);font-size:12px}:where(:root[data-theme="dark"]) .aut-mx thead .aut-tt button{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .aut-mx thead .aut-tt button{color:var(--ac-t)}}
 .aut-cl{display:none}
 @container (max-width:620px){
   .aut-c .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -2208,7 +2208,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lp-faits small{font-size:12px}
 .lp-manque{color:var(--da600);font-weight:500}
 .lp-comment{margin-top:10px;font-size:13px;color:var(--tx2)}
-.lp-comment summary{cursor:pointer;color:var(--p600);font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.lp-comment summary{cursor:pointer;color:var(--p700);font-weight:500;display:inline-flex;align-items:center;gap:6px}:where(:root[data-theme="dark"]) .lp-comment summary{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-comment summary{color:var(--ac-t)}}
 .lp-comment ul{margin:8px 0 0;padding-left:18px;line-height:20px;max-width:760px}
 .lp-comment li+li{margin-top:4px}
 .lp-hist{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13px;color:var(--tx2)}
@@ -2222,7 +2222,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lp-o{padding:12px 14px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--ln);background:var(--sf)}
 .lp-oh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
 .lp-oh b{font-size:14px}
-.lp-on{font-size:12px;color:var(--tx3);padding:1px 8px;border-radius:999px;background:var(--g50)}
+.lp-on{font-size:12px;color:var(--tx3);padding:1px 8px;border-radius:999px;background:var(--g50)}:where(:root[data-theme="dark"]) .lp-on{background:var(--sf3)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-on{background:var(--sf3)}}
 .lp-odel{margin-left:auto}
 form:not(.lp-enlot) .lp-po{display:none}
 .lp-lotbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:4px 0}
@@ -2320,7 +2320,7 @@ form:not(.lp-enlot) .lp-po{display:none}
 .lp-bonp>small{display:block;margin-top:12px;color:#6B7280;font-size:11.5px;line-height:16px}
 .lp-bonp-vide{color:#9CA3AF;font-weight:400;font-style:italic}
 .lp-t-bon,.lp-bonlk{display:inline-flex}
-.lk.lp-bonlk{align-items:center;gap:4px;margin-top:4px;padding:0;border:0;background:none;box-shadow:none;font-size:12.5px;font-weight:500;color:var(--p600);cursor:pointer;text-decoration:none}
+.lk.lp-bonlk{align-items:center;gap:4px;margin-top:4px;padding:0;border:0;background:none;box-shadow:none;font-size:12.5px;font-weight:500;color:var(--p700);cursor:pointer;text-decoration:none}:where(:root[data-theme="dark"]) .lk.lp-bonlk{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lk.lp-bonlk{color:var(--ac-t)}}
 .lk.lp-bonlk:hover{text-decoration:underline}
 .lk.lp-bonlk svg{color:currentColor}
 .lp-bonko{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
@@ -2357,7 +2357,7 @@ form:not(.lp-enlot) .lp-po{display:none}
 .lp-fiche .blk{display:block;font-weight:400;color:#4B5563}
 /* au livre : le n° ouvre la fiche, et la colonne « Fiche » */
 .lp-nc{white-space:nowrap}
-.lk.lp-nlk{padding:0;border:0;background:none;box-shadow:none;font-family:var(--f-m);font-size:inherit;font-weight:500;color:var(--p600);cursor:pointer;text-decoration:none}
+.lk.lp-nlk{padding:0;border:0;background:none;box-shadow:none;font-family:var(--f-m);font-size:inherit;font-weight:500;color:var(--p700);cursor:pointer;text-decoration:none}:where(:root[data-theme="dark"]) .lk.lp-nlk{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lk.lp-nlk{color:var(--ac-t)}}
 .lk.lp-nlk:hover{text-decoration:underline}
 td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-fib{margin:-4px auto}
@@ -2388,8 +2388,8 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-ph img,.lp-ph-vide{width:88px;height:88px;border-radius:10px;object-fit:cover;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);display:grid;place-items:center;color:var(--tx3)}
 .lp-ph figcaption{font-size:11px;line-height:14px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lp-ph-x{position:absolute;top:4px;right:4px;width:24px;height:24px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(17,24,39,.72);color:#fff;cursor:pointer}
-.lp-ph-add{height:88px;place-items:center;align-content:center;border-radius:10px;border:1.5px dashed var(--ln2);color:var(--p600);font-size:13px;font-weight:500;cursor:pointer;background:var(--sf)}
-.lp-ph-add:hover{border-color:var(--p600);background:var(--p50,#EEF2FF)}
+.lp-ph-add{height:88px;place-items:center;align-content:center;border-radius:10px;border:1.5px dashed var(--ln2);color:var(--p600);font-size:13px;font-weight:500;cursor:pointer;background:var(--sf)}:where(:root[data-theme="dark"]) .lp-ph-add{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ph-add{color:var(--ac-t)}}
+.lp-ph-add:hover{border-color:var(--p600);background:var(--p50,#EEF2FF)}:where(:root[data-theme="dark"]) .lp-ph-add:hover{background:var(--ac-s)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ph-add:hover{background:var(--ac-s)}}
 .lp-ph-add:has(input:focus-visible){outline:2px solid var(--p600);outline-offset:2px}
 .lp-ph-add input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
 .lp-ph-voir .lp-ph,.lp-ph-voir .lp-ph img,.lp-ph-voir .lp-ph-vide{width:132px}
@@ -2401,7 +2401,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 /* une fenêtre : ce qui est masqué l'est vraiment (certains blocs ont leur propre display) */
 #modal [hidden]{display:none!important}
 /* le vendeur : particulier ou professionnel */
-.lp-seg{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px;border-radius:10px;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);width:fit-content;max-width:100%}
+.lp-seg{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px;border-radius:10px;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);width:fit-content;max-width:100%}:where(:root[data-theme="dark"]) .lp-seg{background:var(--sf3)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-seg{background:var(--sf3)}}
 .lp-segi{position:relative;display:inline-flex;align-items:center;min-height:34px;padding:6px 14px;border-radius:8px;font-size:14px;font-weight:500;color:var(--tx2);cursor:pointer}
 .lp-segi input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0}
 .lp-segi.on{background:var(--sf);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.08),inset 0 0 0 1px var(--ln2)}
@@ -2425,7 +2425,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
   .lx-t thead th:not([aria-sort]){display:none}
   .lx-t thead th button{padding:6px 10px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ln2);font-size:11.5px}
   .lx-t thead th.r button{flex-direction:row}
-  .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p600)}
+  .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p600)}:where(:root[data-theme="dark"]) .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--ac-t);color:var(--ac-t)}
   .lx-t tbody{display:block}
   .lx-t tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;padding:12px 16px;border-bottom:1px solid var(--ln)}
   .lx-t tbody tr:last-child{border-bottom:0}
@@ -2438,7 +2438,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
   .lx-t td .lx-v{min-width:0;overflow-wrap:anywhere}
   .lx-t td .lx-v .lx-stock{justify-content:flex-end}
   .lx-t tbody tr.lx-clic:active{background:var(--sf2)}
-}
+}@media (prefers-color-scheme:dark) and (max-width:640px){:where(:root:not([data-theme="light"])) .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--ac-t);color:var(--ac-t)}}
 /* le récépissé de la déclaration préalable */
 .lp-recep-img{margin:12px 0 0}
 .lp-recep-img img{display:block;max-width:100%;max-height:900px;margin:0 auto;border:1px solid #E5E7EB;border-radius:6px}
@@ -2448,7 +2448,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-recep-doc small{font-size:12px}
 .lp-faits .lp-chg svg{vertical-align:-2px;margin-right:3px}
 /* « Présenter le livre » : l'exemple du document */
-.lp-ex{display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:10px;background:var(--p50,#EEF2FF);color:var(--tx2);font-size:13.5px;line-height:20px}
+.lp-ex{display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:10px;background:var(--p50,#EEF2FF);color:var(--tx2);font-size:13.5px;line-height:20px}:where(:root[data-theme="dark"]) .lp-ex{background:var(--ac-s)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ex{background:var(--ac-s)}}
 .lp-ex svg{flex:none;margin-top:2px;color:var(--p600)}
 .lp-livrep-g{margin-top:12px!important}
 .lp-livrep-g>div{grid-template-columns:170px 1fr!important}
@@ -2503,7 +2503,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .db-hi{display:flex;align-items:center;gap:16px;min-width:0;flex:1 1 320px}
 .db-hi .av{width:52px;height:52px;font-size:17px;background:var(--p700);color:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--p600) 16%,transparent)}
 .db-hi .t{min-width:0}
-.db-date{margin:0;font-size:13px;font-weight:500;color:var(--p600);letter-spacing:.01em}
+.db-date{margin:0;font-size:13px;font-weight:500;color:var(--p600);letter-spacing:.01em}:where(:root[data-theme="dark"]) .db-date{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .db-date{color:var(--ac-t)}}
 .db-hi h2{margin:2px 0 0;font-size:24px;line-height:30px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
 .db-role{margin:2px 0 0;font-size:14px;color:var(--tx2)}
 .db-ro{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:500;background:var(--info-s);color:var(--info)}
@@ -4072,4 +4072,5 @@ body.document{background:var(--m1-fond-gris);background-color:var(--bg)}
 
 </style>
 </head><body data-sp="soc" class="pub"><aside class="annotation" aria-label="Annotation de maquette"><p class="annotation__titre"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li><b class="marque marque--correction">Correction proposée</b> · <b>A3</b> · La pastille « En cours » du test anti-robot est en bleu, sa couleur dans tout PILIQI (commencé, pas fini, rien à faire tout de suite). Aujourd’hui : en neutre. Proposé : en bleu. Elle s’applique, sauf si vous dites non ; si vous dites non, l’écran reste tel qu’il est et la règle se revoit (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).</li><li><b style="display:inline-block;padding:0 9px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor">Ajout</b> · Deux états de l’anti-robot de l’inscription, sur l’écran v2.</li><li><b>Q7</b>, choix par défaut <b>a</b> : Le test anti-robot tourne : le bouton attend. (M22). Le bouton « Recevoir le lien d’inscription » reste inactif tant que le test n’est pas fait.</li><li><b>Changé</b> · pastille « En cours », en neutre → en bleu, sa couleur dans tout PILIQI (commencé, pas fini, rien à faire tout de suite) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).</li><li>
-<b>Changé</b> · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).</li></ul></aside><div id="app"><header class="pub-haut"><a class="pub-marque" href="#" aria-label="PILIQI, accueil"><span class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span></span></a><p class="pub-haut__lien">Déjà inscrit ? <a href="#">Se connecter</a></p></header><main class="pub-centre pub-centre--parcours" id="main"><nav class="parcours" aria-label="Étapes de l’inscription"><div class="parcours__temps"><p class="parcours__temps-nom">Votre demande</p><p class="parcours__temps-nom">Après votre e-mail</p></div><ol class="parcours__liste"><li class="parcours__etape parcours__etape--faite"><span class="parcours__rond"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></span><span class="parcours__nom">Activité</span></li><li class="parcours__etape parcours__etape--faite"><span class="parcours__rond"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></span><span class="parcours__nom">Entreprise</span></li><li class="parcours__etape parcours__etape--en-cours" aria-current="step"><span class="parcours__rond">3</span><span class="parcours__nom">Propriétaire</span></li><li class="parcours__etape"><span class="parcours__rond">4</span><span class="parcours__nom">Établissements</span></li><li class="parcours__etape"><span class="parcours__rond">5</span><span class="parcours__nom">Votre vente</span></li><li class="parcours__etape"><span class="parcours__rond">6</span><span class="parcours__nom">Confirmation</span></li></ol><div class="parcours-court"><p class="parcours-court__ligne"><span class="parcours-court__etape">Étape 3 sur 6</span><span class="parcours-court__temps">Demande</span></p><span class="parcours-court__nom">Propriétaire</span><div class="parcours-court__barre" aria-hidden="true"><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait"></span><span class="parcours-court__trait"></span><span class="parcours-court__trait"></span></div></div></nav><section class="pub-carte"><header class="pub-entete"><span class="pub-pastille"><svg class="i" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/></svg></span><h1 class="pub-titre" id="titre-etape">Le propriétaire</h1><p class="pub-sous-titre">Vous serez le seul propriétaire de la société dans PILIQI : les autres personnes ont des comptes d’administrateur, de responsable, de vendeur ou d’observateur.</p></header><form class="pub-formulaire" aria-labelledby="titre-etape" onsubmit="return false"><div class="champ champ--large"><label class="champ__libelle" for="email"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>Votre adresse e-mail</label><input class="champ__saisie" id="email" name="email" type="email" value="gerance.brasserie@exemple.fr" autocomplete="email" aria-describedby="email-aide"><p class="champ__aide" id="email-aide">Elle reçoit le lien d’inscription, puis sert à vous connecter une fois confirmée. Vous pourrez aussi vous connecter avec votre identifiant de 8 chiffres.</p></div><div class="champ champ--large"><label class="champ__libelle" for="mdp"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg>Votre mot de passe</label><div class="champ__rangee"><input class="champ__saisie" id="mdp" name="mdp" type="password" value="••••••••••" autocomplete="new-password"><button type="button" class="champ__oeil" aria-label="Afficher le mot de passe"><svg class="i" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"/><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button></div></div><div class="champ champ--large"><label class="champ__libelle" for="mdp2"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg>Confirmez-le</label><div class="champ__rangee"><input class="champ__saisie" id="mdp2" name="mdp2" type="password" value="••••••••••" autocomplete="new-password"><button type="button" class="champ__oeil" aria-label="Afficher le mot de passe"><svg class="i" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"/><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button></div></div><div class="regles-voies" role="group" aria-label="Règles du mot de passe"><div class="regles-voies__titre">Choisissez l’une des deux voies<details class="bulle-i bulle-i--vers-la-gauche"><summary class="bulle-i__bouton" aria-label="Explication : règles du mot de passe">i</summary><div class="bulle-i__texte" role="note"><p>La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n’est interrogé.</p></div></details></div><div class="regles-voies__corps"><section class="regles-voie regles-voie--ok"><h3 class="regles-voie__nom">Voie courte</h3><ul class="regles-mdp"><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Au moins 8 caractères</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux</span></li></ul></section><span class="regles-voies__ou" aria-hidden="true">ou</span><section class="regles-voie"><h3 class="regles-voie__nom">Voie longue</h3><ul class="regles-mdp"><li><span class="regles-mdp__vide" aria-hidden="true"></span><span>Au moins 15 caractères</span></li><li><span class="regles-mdp__vide" aria-hidden="true"></span><span>Aucune autre règle de composition</span></li></ul></section></div><ul class="regles-mdp"><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas un seul caractère répété</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas une suite de chiffres</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas un mot de passe courant</span></li></ul><p class="regles-voies__note">Jusqu’à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.</p></div><fieldset class="choix-groupe"><legend class="choix-groupe__legende">Ce que vous acceptez</legend><label class="choix choix--case" for="cgu"><input type="checkbox" name="accord" id="cgu" value="cgu" checked><span class="choix__marque" aria-hidden="true"></span><span class="choix__corps"><span class="choix__nom">J’accepte les <a class="lien" href="#">conditions générales d’utilisation</a> de PILIQI.</span><span class="choix__detail">Version du 03/12/2027 · <a class="lien" href="#">Télécharger (PDF)</a> · la date et la version de votre acceptation sont conservées.</span></span></label><label class="choix choix--case" for="mandat"><input type="checkbox" name="accord" id="mandat" value="mandat" checked><span class="choix__marque" aria-hidden="true"></span><span class="choix__corps"><span class="choix__nom">Je déclare agir pour cette entreprise.</span><span class="choix__detail">Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société.</span></span></label></fieldset><div class="info-courte"><p><b>Vos données.</b> L’éditeur de PILIQI, <span class="a-remplir">[dénomination de l’éditeur]</span>, est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l’adresse IP de votre demande pour créer votre compte, vérifier votre entreprise par courrier recommandé, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l’adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l’usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la <a href="#">politique de confidentialité</a>. Contact : <span class="a-remplir">[adresse e-mail]</span>.</p></div><div class="alerte alerte--info" role="alert"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg><div class="alerte__texte"><p>Une société membre d’un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) ne peut pas encore vendre dans PILIQI : elle peut s’inscrire, mais aucune vente, facture, avoir, encaissement ni devis numéroté réel n’y sera possible.</p></div></div><div class="antirobot" role="status"><span class="antirobot__icone"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m-6 4.5h12a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5.5a2 2 0 0 1 2-2Z"/><path d="M9 14.5h.01M15 14.5h.01M9.5 17.5h5" stroke-width="2"/></svg></span><div class="antirobot__textes"><span class="antirobot__nom">Vérification anti-robot en cours…</span><span class="antirobot__detail">Votre navigateur fait un petit calcul, sans rien vous demander : quelques secondes.</span></div><span class="pastille pastille--info"><span class="pastille__point"></span>En cours</span><div class="antirobot__barre" aria-hidden="true"><span></span></div></div></form><div class="pub-actions"><a class="bouton bouton--principal bouton--large" href="#" aria-disabled="true">Recevoir le lien d’inscription<svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5"/></svg></a><a class="bouton bouton--discret bouton--large" href="#"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>Retour</a></div></section></main><footer class="pub-pied"><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a><a href="#">Conditions générales d’utilisation</a><a href="#">Aide</a></footer></div></body></html>
+<b>Changé</b> · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).</li><li>
+<b>Changé</b> · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).</li></ul></aside><div id="app"><header class="pub-haut"><a class="pub-marque" href="#" aria-label="PILIQI, accueil"><span class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span></span></a><p class="pub-haut__lien">Déjà inscrit ? <a href="#">Se connecter</a></p></header><main class="pub-centre pub-centre--parcours" id="main"><nav class="parcours" aria-label="Étapes de l’inscription"><div class="parcours__temps"><p class="parcours__temps-nom">Votre demande</p><p class="parcours__temps-nom">Après votre e-mail</p></div><ol class="parcours__liste"><li class="parcours__etape parcours__etape--faite"><span class="parcours__rond"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></span><span class="parcours__nom">Activité</span></li><li class="parcours__etape parcours__etape--faite"><span class="parcours__rond"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg></span><span class="parcours__nom">Entreprise</span></li><li class="parcours__etape parcours__etape--en-cours" aria-current="step"><span class="parcours__rond">3</span><span class="parcours__nom">Propriétaire</span></li><li class="parcours__etape"><span class="parcours__rond">4</span><span class="parcours__nom">Établissements</span></li><li class="parcours__etape"><span class="parcours__rond">5</span><span class="parcours__nom">Votre vente</span></li><li class="parcours__etape"><span class="parcours__rond">6</span><span class="parcours__nom">Confirmation</span></li></ol><div class="parcours-court"><p class="parcours-court__ligne"><span class="parcours-court__etape">Étape 3 sur 6</span><span class="parcours-court__temps">Demande</span></p><span class="parcours-court__nom">Propriétaire</span><div class="parcours-court__barre" aria-hidden="true"><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait parcours-court__trait--fait"></span><span class="parcours-court__trait"></span><span class="parcours-court__trait"></span><span class="parcours-court__trait"></span></div></div></nav><section class="pub-carte"><header class="pub-entete"><span class="pub-pastille"><svg class="i" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"/></svg></span><h1 class="pub-titre" id="titre-etape">Le propriétaire</h1><p class="pub-sous-titre">Vous serez le seul propriétaire de la société dans PILIQI : les autres personnes ont des comptes d’administrateur, de responsable, de vendeur ou d’observateur.</p></header><form class="pub-formulaire" aria-labelledby="titre-etape" onsubmit="return false"><div class="champ champ--large"><label class="champ__libelle" for="email"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>Votre adresse e-mail</label><input class="champ__saisie" id="email" name="email" type="email" value="gerance.brasserie@exemple.fr" autocomplete="email" aria-describedby="email-aide"><p class="champ__aide" id="email-aide">Elle reçoit le lien d’inscription, puis sert à vous connecter une fois confirmée. Vous pourrez aussi vous connecter avec votre identifiant de 8 chiffres.</p></div><div class="champ champ--large"><label class="champ__libelle" for="mdp"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg>Votre mot de passe</label><div class="champ__rangee"><input class="champ__saisie" id="mdp" name="mdp" type="password" value="••••••••••" autocomplete="new-password"><button type="button" class="champ__oeil" aria-label="Afficher le mot de passe"><svg class="i" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"/><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button></div></div><div class="champ champ--large"><label class="champ__libelle" for="mdp2"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg>Confirmez-le</label><div class="champ__rangee"><input class="champ__saisie" id="mdp2" name="mdp2" type="password" value="••••••••••" autocomplete="new-password"><button type="button" class="champ__oeil" aria-label="Afficher le mot de passe"><svg class="i" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z"/><path d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg></button></div></div><div class="regles-voies" role="group" aria-label="Règles du mot de passe"><div class="regles-voies__titre">Choisissez l’une des deux voies<details class="bulle-i bulle-i--vers-la-gauche"><summary class="bulle-i__bouton" aria-label="Explication : règles du mot de passe">i</summary><div class="bulle-i__texte" role="note"><p>La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n’est interrogé.</p></div></details></div><div class="regles-voies__corps"><section class="regles-voie regles-voie--ok"><h3 class="regles-voie__nom">Voie courte</h3><ul class="regles-mdp"><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Au moins 8 caractères</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux</span></li></ul></section><span class="regles-voies__ou" aria-hidden="true">ou</span><section class="regles-voie"><h3 class="regles-voie__nom">Voie longue</h3><ul class="regles-mdp"><li><span class="regles-mdp__vide" aria-hidden="true"></span><span>Au moins 15 caractères</span></li><li><span class="regles-mdp__vide" aria-hidden="true"></span><span>Aucune autre règle de composition</span></li></ul></section></div><ul class="regles-mdp"><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas un seul caractère répété</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas une suite de chiffres</span></li><li class="regles-mdp__ok"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4.5 12.75 6 6 9-13.5"/></svg><span>Pas un mot de passe courant</span></li></ul><p class="regles-voies__note">Jusqu’à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.</p></div><fieldset class="choix-groupe"><legend class="choix-groupe__legende">Ce que vous acceptez</legend><label class="choix choix--case" for="cgu"><input type="checkbox" name="accord" id="cgu" value="cgu" checked><span class="choix__marque" aria-hidden="true"></span><span class="choix__corps"><span class="choix__nom">J’accepte les <a class="lien" href="#">conditions générales d’utilisation</a> de PILIQI.</span><span class="choix__detail">Version du 03/12/2027 · <a class="lien" href="#">Télécharger (PDF)</a> · la date et la version de votre acceptation sont conservées.</span></span></label><label class="choix choix--case" for="mandat"><input type="checkbox" name="accord" id="mandat" value="mandat" checked><span class="choix__marque" aria-hidden="true"></span><span class="choix__corps"><span class="choix__nom">Je déclare agir pour cette entreprise.</span><span class="choix__detail">Un courrier recommandé partira au représentant légal : seule la saisie de son code valide la société.</span></span></label></fieldset><div class="info-courte"><p><b>Vos données.</b> L’éditeur de PILIQI, <span class="a-remplir">[dénomination de l’éditeur]</span>, est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l’adresse IP de votre demande pour créer votre compte, vérifier votre entreprise par courrier recommandé, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l’adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l’usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la <a href="#">politique de confidentialité</a>. Contact : <span class="a-remplir">[adresse e-mail]</span>.</p></div><div class="alerte alerte--info" role="alert"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg><div class="alerte__texte"><p>Une société membre d’un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) ne peut pas encore vendre dans PILIQI : elle peut s’inscrire, mais aucune vente, facture, avoir, encaissement ni devis numéroté réel n’y sera possible.</p></div></div><div class="antirobot" role="status"><span class="antirobot__icone"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3m-6 4.5h12a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-5.5a2 2 0 0 1 2-2Z"/><path d="M9 14.5h.01M15 14.5h.01M9.5 17.5h5" stroke-width="2"/></svg></span><div class="antirobot__textes"><span class="antirobot__nom">Vérification anti-robot en cours…</span><span class="antirobot__detail">Votre navigateur fait un petit calcul, sans rien vous demander : quelques secondes.</span></div><span class="pastille pastille--info"><span class="pastille__point"></span>En cours</span><div class="antirobot__barre" aria-hidden="true"><span></span></div></div></form><div class="pub-actions"><a class="bouton bouton--principal bouton--large" href="#" aria-disabled="true">Recevoir le lien d’inscription<svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5"/></svg></a><a class="bouton bouton--discret bouton--large" href="#"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"/></svg>Retour</a></div></section></main><footer class="pub-pied"><a href="#">Mentions légales</a><a href="#">Politique de confidentialité</a><a href="#">Conditions générales d’utilisation</a><a href="#">Aide</a></footer></div></body></html>

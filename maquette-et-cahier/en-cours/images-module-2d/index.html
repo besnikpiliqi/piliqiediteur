@@ -61,6 +61,9 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 .etiquette--ajout{background:var(--indigo-fond);color:var(--indigo)}
 .ecran .etiquette+.etiquette{margin-left:0}
 @media (max-width:760px){.grille--trois,.grille--trois.grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* liens en sombre : bleu 300 au lieu du bleu du navigateur (#0000EE), sous le contraste AA sur le fond sombre (ecrans.md l. 64 ; passe C du plan V) */
+@media (prefers-color-scheme:dark){a{color:#93C5FD}}
 </style>
 </head>
 <body>

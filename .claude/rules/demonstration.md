@@ -19,7 +19,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - le premier lot du code supprime ce site : son code, ses commandes et ses tâches, son réglage `PILIQI_SITE`, ses tables, ses tests et ses lignes de la matrice des décisions.
 - Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire : un simple lien y mène, depuis les pages publiques du site de PILIQI comme depuis l'espace d'une société.
 - Elle ne montre que ce que PILIQI fait en production :
-  - elle se construit depuis la version de la maquette que réalise entièrement le code mis en production, notée dans le plan de construction, et se remplace à chaque mise en production ;
+  - elle se construit depuis la version de la maquette que réalise entièrement le code mis en production, notée dans la note de reprise et dans le compte rendu de chaque mise en production, et se remplace à chaque mise en production (décision de Claude, option recommandée, 19/12/2026, S272) ;
   - la maquette de travail, plus avancée, reste privée ; avant la mise en production, il n'y a pas de démonstration publique ;
   - elle n'a ni les annotations de travail (menus « Proposé · cahier des charges », encadré « Écran proposé »), ni l'administration de l'éditeur ;
   - elle garde ce qui n'existe que pour la démonstration, que PILIQI ne reproduit pas (`ecrans.md`) : bandeau « Démonstration », sélecteur « Qui regarde » (tous les comptes de ses sociétés fictives, des deux types, avec des établissements de chaque activité, dont une personne seule qui vend elle-même dans son établissement ; il ne lit de chaque compte que ce qu'il affiche, jamais son identifiant ni l'état de son mot de passe), « Parcours guidé » et « Réinitialiser ».

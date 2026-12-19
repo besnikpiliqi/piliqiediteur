@@ -1,0 +1,166 @@
+===== S129 option-a remplacee ['G3-43', 'G4-14']
+RESUME: cabinets.md l. 92 (abonnement d'un cabinet) remplacée par abonnements-formules.md l. 66 et l. 50 : les deux rapports proposent un texte différent.
+OPTION_A: L'abonnement d'un cabinet suit sa formule, ses membres comptant comme ses comptes. Chaque client, invité ou venu par la déclaration de son expert-comptable, paie le sien. Le lien avec un cabinet et la déclaration d'un expert-comptable ne valent que dans la Complète du client (voir G3-2 pour l'invitation). Un client qui quitte la Complète voit le lien finir le jour où la baisse prend effet.
+DISPARAIT: « compte ses établissements comme ceux de toute société ».
+NOTE: Choix : le texte de G4-14, parce que abonnements-formules.md l. 27 et l. 50 comptent les établissements d'un cabinet comme ceux de toute société ; le texte de G3-43 les retire sans décision.
+  -- OU cabinets.md remplacer 92 section= 
+     ACTUELLE:   - L'abonnement d'un cabinet compte ses établissements comme ceux de toute société ; chaque client, invité ou venu par la déclaration de son expert-comptable, paie le sien (voir « Abonnements ») (déc
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 66 section= retirer « Elle remplace cabinets.md l. 92 »
+     ACTUELLE: - Le lien avec un cabinet et la déclaration d'un expert-comptable ne valent que dans la Complète du client (voir « Abonnements ») ; un client invité qui choisit une autre formule laisse l'invitation «
+     CONSOLIDE: - Le lien avec un cabinet et la déclaration d'un expert-comptable ne valent que dans la Complète du client (voir « Abonnements ») ; un client invité qui choisit une autre formule laisse l'invitation « En attente », sans la raison ; un client qui quitte la Complète voit le lien finir le jour où la baisse prend effet ; l'abonnement d'un cabinet suit sa formule, ses membres comptant comme ses comptes (décision de Claude, option recommandée, 19/12/2026, QM156, QM164, QM165).
+     MENTION: None
+===== S130 option-a remplacee ['G3-44']
+RESUME: `activites-et-limites.md` l. 27, précisée par formules l. 67, et en fait aussi par formules l. 23 et l. 25
+OPTION_A: Ce qu'a tout établissement, sans case :
+- services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi ;
+- devis (dans la Simple, émis par « Émettre » seulement ; « Envoyer par e-mail » et le lien du devis dans l'Essentielle et au-dessus), acomptes, factures, avoirs, paiements, relances ;
+- caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ;
+- lignes exonérées avec leur motif, si la société en a déclaré ;
+- ventes hors de France ;
+- facture électronique et e-reporting ;
+- équipe, postes reconnus, téléchargements, archivage dix ans ;
+- charges dans l'Étendue et la Complète seulement ; paiement d'une facture par un lien avec Stripe dans la Complète seulement.
+
+**Mécanisme de remplacement** : formules l. 17 laisse les lignes remplacées écrites, « pour que leurs renvois ne bougent pas ». Mais les renvois sont des numéros de ligne. Toute ligne ajoutée avant la l. 96 d'abonnements (par exemple sous « Factures de PILIQI ») décale les l. 101 et 104 visées, et le remplacement pointe alors une autre ligne. Voir G3-93.
+DISPARAIT: 
+NOTE: 
+  -- OU activites-et-limites.md remplacer 27 section= 
+     ACTUELLE:   - Ce qu'a tout établissement, sans case : services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi (voir « Clients, produits, fournisseurs ») ; devis, acomptes, factures, avoirs,
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md supprimer 67 section= son texte passe dans activites-et-limites.md l. 27 réécrite
+     ACTUELLE: - Dans ce qu'a tout établissement, sans case (activites-et-limites.md l. 27), les charges ne sont que dans les formules qui les ont, l'Étendue et la Complète (décision de l'éditeur du 16/12/2026). Ell
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 16/12/2026"]
+===== S131 option-a trou ['G3-45']
+RESUME: Changer de formule, d'options ou de paiement : quelles gardes ?
+OPTION_A: à écrire à la fin de formules et à ajouter aux quatre listes :
+
+Changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annuler une baisse à venir : le propriétaire seul, la double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu, sans nom retapé. Chaque geste porte son jeton, s'inscrit au journal d'audit de la société avec l'avant et l'après, et un e-mail le confirme au propriétaire.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md ajouter None section= à la fin du fichier
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU connexion-et-securite.md ajouter None section= liste des gestes qui redemandent la double authentification
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU connexion-et-securite.md ajouter None section= liste des gestes refusés depuis un poste reconnu
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU demandes-repetees.md ajouter None section= liste des gestes qui portent un jeton
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU emails-audit-fichiers.md ajouter None section= liste du journal d'audit de la société
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S132 option-a trou ['G3-46']
+RESUME: La formule contrôlée par le serveur, et les autorisations hors formule
+OPTION_A: à écrire à la fin de formules :
+
+Chaque route, chaque action et chaque tâche d'une fonction lit la formule de la société en vigueur ce jour-là, dans la transaction de son écriture.
+- Hors formule, une page rend « Cette fonction est dans la formule [nom]. ». Le propriétaire y voit aussi « Changer votre formule et vos options ».
+- Un geste hors formule est refusé avec le même message, sans rien écrire.
+- Une tâche en file s'arrête sans rien envoyer.
+- Ce qu'une baisse laisse lisible reste ouvert en lecture.
+
+Les autorisations d'une fonction hors formule restent enregistrées, sans effet. La fenêtre des autorisations les montre grisées, « Hors de votre formule », et elles reprennent effet à la hausse.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md ajouter None section= à la fin du fichier
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S136 option-a trou ['G3-50']
+RESUME: Établissement compris : chaque jour, et s'il est suspendu par l'éditeur
+OPTION_A: à la suite de formules l. 29 :
+
+L'établissement compris se fixe chaque jour. C'est le siège s'il a été dans une période d'activité ce jour-là et n'était pas suspendu par l'éditeur ; sinon, l'établissement ouvert et non suspendu le plus ancien par sa date de création dans PILIQI. Un établissement en plus ne se paie que les jours où il n'est pas l'établissement compris. La ligne de la formule nomme chaque établissement compris du mois avec ses jours.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md ajouter 29 section= après la l. 29
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S137 option-a trou ['G3-51']
+RESUME: Factures émises ou reçues un jour non compté
+OPTION_A: abonnements-formules.md l. 31 devient :
+- Factures comptées, pour toute la société, par mois civil, quel que soit le territoire : chaque facture émise (série « FAC », facture faite d'un ticket payé, facture d'acompte) le jour de son émission, au calendrier de son établissement, et chaque facture reçue par la plateforme le jour de sa réception, au calendrier du siège ; ne comptent jamais les avoirs émis ou reçus, la facture qui remplace une facture annulée par un avoir, les tickets, les devis, les reçus ni les factures de PILIQI ; le compte ne baisse jamais (décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM155). Elle remplace abonnements.md l. 27. Une facture émise ou reçue un jour où la société est suspendue ou résiliée, ou un jour qui ne compte pas selon G3-3, ne compte pas.
+
+(texte du rapport : à la fin de formules l. 31 :
+
+Une facture émise ou reçue un jour où la société est suspendue ou résiliée, ou un jour qui ne compte pas selon G3-3, ne compte pas.)
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md remplacer 31 section= 
+     ACTUELLE: - Factures comptées, pour toute la société, par mois civil, quel que soit le territoire : chaque facture émise (série « FAC », facture faite d'un ticket payé, facture d'acompte) le jour de son émissio
+     CONSOLIDE: - Factures comptées, pour toute la société, par mois civil, quel que soit le territoire : chaque facture émise (série « FAC », facture faite d'un ticket payé, facture d'acompte) le jour de son émission, au calendrier de son établissement, et chaque facture reçue par la plateforme le jour de sa réception, au calendrier du siège ; ne comptent jamais les avoirs émis ou reçus, la facture qui remplace une facture annulée par un avoir, les tickets, les devis, les reçus ni les factures de PILIQI ; le compte ne baisse jamais (décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM155). Elle remplace abonnements.md l. 27. Une facture émise ou reçue un jour où la société est suspendue ou résiliée, ou un jour qui ne compte pas selon G3-3, ne compte pas.
+     MENTION: ["décision de l'éditeur du 16/12/2026"]
+===== S138 editeur trou ['G3-52', 'G3-94']
+RESUME: Comptes du forfait (abonnements-formules.md l. 30, décision de l'éditeur du 16/12/2026) : « chaque membre » exclut-il les administrateurs (comptes-et-equipe.md l. 73) ? et les comptes des seuls établissements fermés, ou créés par un responsable, comptent-ils ?
+OPTION_A: à la place du début de l. 30 :
+
+Comptes du forfait : le propriétaire et chaque compte de la société non retiré, actif ou suspendu (administrateur, responsable, vendeur, observateur, et membre du cabinet pour un cabinet), avec ou sans e-mail. Chaque compte compte une fois, même s'il a accès à plusieurs établissements ; une personne qui a deux comptes compte deux fois.
+
+Puis à la suite de formules l. 30 :
+
+Les comptes d'un établissement cédé ou fermé pour cessation ne comptent plus dès le lendemain de sa fermeture. Ceux d'un établissement fermé temporairement comptent.
+
+La création d'un compte ne montre aucun prix et ne se bloque jamais. Quand elle dépasse les comptes compris, le propriétaire en est prévenu dans sa cloche et dans l'« À faire » de l'espace de la société : « Un compte de plus : [n] comptes, dont [m] en plus de ceux compris. ».
+DISPARAIT: 
+NOTE: G3-94 précise qui compte (administrateurs compris ; une personne qui a deux comptes compte deux fois) ; G3-52 dit les établissements fermés et l'alerte au propriétaire. Les deux options a se complètent.
+  -- OU abonnements-formules.md remplacer 30 section= début de la ligne remplacé par le texte de G3-94 ; la suite de la ligne et la mention de l'éditeur du 16/12/2026 gardées
+     ACTUELLE: - Comptes du forfait : le propriétaire et chaque membre non retiré, actif ou suspendu, avec ou sans e-mail, une fois pour toute la société ; ni un poste reconnu, ni le cabinet lié, ni l'expert-comptab
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 16/12/2026"]
+  -- OU abonnements-formules.md ajouter 30 section= texte de G3-52, à la suite de l. 30
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S139 option-a trou ['G3-53']
+RESUME: Paiement à l'année : places payées, début et heure
+OPTION_A: à la suite de formules l. 41 :
+
+À l'année, l'abonnement paie pour l'année le plus grand nombre de comptes en plus et d'établissements en plus atteint. Un compte créé ou un établissement ouvert qui ne dépasse pas ce nombre ne fait aucune facture ; seul un dépassement fait la facture d'une hausse.
+
+Choisi avant la validation, le paiement à l'année commence le jour de la validation, sa facture partant ce jour-là, après l'écran « Votre abonnement commence ». Toute autre année commence un 1er du mois. La facture de l'année part à 7 h, heure de Paris.
+
+L'année payée finit la veille du même quantième douze mois plus tard ; ses jours (365 ou 366) sont ceux du calcul d'une hausse.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md ajouter 41 section= après la l. 41
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S140 option-a trou ['G4-30', 'G3-54', 'G3-96', 'G4-65']
+RESUME: Fin du lien avec le cabinet à une baisse sous la Complète : « le jour de la baisse » (abonnements-formules.md l. 35) ou « le jour où la baisse prend effet », et avec quels effets.
+OPTION_A: Texte prêt à écrire à la fin de abonnements-formules.md :
+« La fin du lien ou de la déclaration par une baisse se fait dans la transaction de la tâche qui applique la baisse, à 00:00 du jour où elle prend effet, au calendrier du siège de la société, avec tous les effets d'une fin décidée du côté du client (copie des échanges, téléchargements « Expiré », comptes de la déclaration retirés, événement du journal des établissements, journaux d'audit, message au cabinet) ; la confirmation de la baisse le dit : « Le lien avec [cabinet] prendra fin le JJ/MM/AAAA. » ; annuler la baisse avant ce jour garde le lien. »
+DISPARAIT: 
+NOTE: Choix : G4-30, qui dit l'heure (00:00 du jour où la baisse prend effet, au calendrier du siège), la transaction et tous les effets ; G3-54 dit la fin du dernier jour de la Complète.
+  -- OU abonnements-formules.md ajouter None section= à la fin du fichier
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements-formules.md remplacer 35 section= « le jour de la baisse » devient « le jour où la baisse prend effet »
+     ACTUELLE: - Baisser n'efface rien : ce que la nouvelle formule n'a pas se lit, se télécharge et s'exporte, sans geste nouveau ; un devis ou un contrat de location déjà envoyé par son lien reste acceptable jusqu
+     CONSOLIDE: None
+     MENTION: None
+===== S141 option-a trou ['G3-55']
+RESUME: Franchise en base et réglages de la TVA dans la Simple et l'Essentielle
+OPTION_A: à la fin de « Plafonds de la franchise en base » et dans formules l. 22 :
+
+Les cumuls de la franchise en base, leurs alertes, la certification et les déclarations de dépassement, la liste des documents émis en franchise après la date de fin, le rythme de la CA3 et son alerte font partie des réglages fiscaux et sont dans chaque formule. Ils se lisent dans l'espace de la société par le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, même sans la page « TVA ».
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md remplacer 22 section= 
+     ACTUELLE: - Dans chaque formule : tout ce que la page des formules range « dans chaque formule » (vendre, relances comprises, devis, acomptes et chantiers, encaisser, acheter et stocker, facture électronique, é
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026"]

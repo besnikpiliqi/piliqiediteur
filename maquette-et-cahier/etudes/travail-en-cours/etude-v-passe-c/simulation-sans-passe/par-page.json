@@ -1,0 +1,101 @@
+{
+ "sorte": "par-page",
+ "commit": "9d3c173b",
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+   "ecran": "28 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 28 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-20-E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+   "ecran": "Affichage de 1 à 28 sur 28 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+   "ecran": "33 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 33 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.11-journal-d-audit-paiement-en-ligne.html",
+   "ecran": "Affichage de 1 à 33 sur 33 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+   "ecran": "42 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 42 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html",
+   "ecran": "Affichage de 1 à 42 sur 42 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "49 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 49 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-actes-de-l-editeur.html",
+   "ecran": "Affichage de 1 à 49 sur 49 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "49 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 49 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-25-E25.1-journal-d-audit-intervention-de-l-editeur.html",
+   "ecran": "Affichage de 1 à 49 sur 49 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "51 lignes montrées ; « par page 25 »",
+   "attendu": "au plus 25 lignes ; pied « de 1 à 25 sur 51 »",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "lignes",
+   "ou": "tableau 1"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "ecran": "Affichage de 1 à 51 sur 51 ; « par page 25 »",
+   "attendu": "au plus 25 lignes par page",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; ecrans.md l. 33 ; QM95, option a",
+   "genre": "pied"
+  }
+ ],
+ "nombre": 12,
+ "couvertes_par_exception": [],
+ "notes": [
+  "137 pages avec un « par page » lues"
+ ]
+}

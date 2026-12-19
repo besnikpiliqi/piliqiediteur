@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/776445562285/scratchpad/consolidation/relecture/F/outils/diff.py", line 9, in <module>
+    vieux=lignes(DEPOT+f)
+  File "/tmp/claude-0/s/776445562285/scratchpad/consolidation/relecture/F/outils/diff.py", line 5, in lignes
+    t=open(p,encoding='utf-8').read()
+      ~~~~^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/user/piliqiediteur/.claude/rules/tva-sur-la-marge.md'

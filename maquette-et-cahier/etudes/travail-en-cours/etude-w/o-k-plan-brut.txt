@@ -1,0 +1,52 @@
+Pages des lots K : liste provisoire de l’étude W (scripts/liste_k.py) et plan-brut.json de l’étude des caisses (lu le 15/12/2026 à 11:18, pas encore son plan.json)
+liste provisoire : 118 ; plan-brut : 93 ; communes : 53 ; réunion : 158
+
+Pages du plan W dans la réunion (toutes au lot W6) :
+ - images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html | plan-brut | W6
+
+Pages de départ des écrans nouveaux dans la réunion (écrans au lot W6) :
+ - N19.14 choix-de-la-declinaison-a-la-caisse | images-module-1d/images-module-06-E6.1-caisse-remise-et-attente.html | liste provisoire seule | W6
+ - N10.11 trajet-dans-les-charges | images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html | plan-brut | W6
+ - N6.16 remise-de-fidelite-proposee | images-module-1d/images-module-06-E6.1-caisse-remise-et-attente.html | liste provisoire seule | W6
+
+Pages du plan-brut hors de la liste provisoire :
+ - images-module-04/F4.12-charges-aide-du-fournisseur.html
+ - images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html
+ - images-module-06/F6.9-fiche-cloture-pour-information.html
+ - images-module-10/C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html
+ - images-module-10/F10.13-ajouter-une-charge-autoliquidation.html
+ - images-module-10/F10.5-charges-sans-les-remboursements.html
+ - images-module-10/F10.6-banque-releves-importes.html
+ - images-module-10/F10.7-banque-sous-mon-cabinet.html
+ - images-module-10/F10.8-ajouter-une-charge-taux.html
+ - images-module-10/F10.9-ajouter-une-charge-nature-de-la-ligne.html
+ - images-module-11/C11.1-grand-livre-de-l-expert-comptable-declare.html
+ - images-module-11/N11.4-grand-livre-telecharger.html
+ - images-module-11/N11.4-grand-livre-un-etablissement.html
+ - images-module-11/N11.4-grand-livre.html
+ - images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html
+ - images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html
+ - images-module-1d/images-module-06-E6.7-fiche-cloture-documents-et-ereporting.html
+ - images-module-1d/images-module-09-E9.4-fiche-d-une-cloture.html
+ - images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html
+ - images-module-1d/images-module-10-E10.7-banque-du-cabinet-plusieurs-comptes.html
+ - images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html
+ - images-module-1d/images-module-26-E26.5-liste-factures-telephone.html
+ - images-module-1d/images-module-26-E26.5-liste-paiements-telephone.html
+ - images-module-20/F20.2-E10.1-ajouter-une-charge-carburant-pieces.html
+ - images-module-20/F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html
+ - images-module-20b/F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-article-283-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-bien-union-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-cadeau-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces.html
+ - images-module-20b/F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces.html
+ - images-module-20b/F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces.html
+ - images-module-20b/F20b.1-F10.8-ajouter-une-charge-taux-pieces.html
+ - images-module-20b/F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces.html
+ - images-module-20b/F20b.1-F4.12-charges-aide-du-fournisseur-pieces.html
+ - images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html

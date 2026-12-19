@@ -1,0 +1,7254 @@
+{
+"mesure": "mesure-9d3c173b.json",
+"pages_mesurees": 3003,
+"pages_mesurees_par_groupe": {
+"suivie": 2379,
+"maquette unique": 182,
+"lot V3": 21,
+"lot V4": 12,
+"galerie": 31,
+"copie": 269,
+"lot V5": 26,
+"lot V6": 18,
+"lot V2": 17,
+"lot V1": 33,
+"copie d’un écran de la maquette unique": 2,
+"site-public": 13
+},
+"pages_avec_alerte_par_groupe": {
+"copie": 31,
+"copie d’un écran de la maquette unique": 1,
+"galerie": 22,
+"lot V1": 1,
+"lot V2": 3,
+"lot V3": 10,
+"lot V4": 4,
+"lot V5": 4,
+"lot V6": 4,
+"maquette unique": 6,
+"site-public": 13,
+"suivie": 293
+},
+"alertes_par_groupe": {
+"suivie": 5780,
+"lot V3": 40,
+"maquette unique": 611,
+"galerie": 1544,
+"lot V4": 90,
+"copie": 611,
+"lot V5": 114,
+"lot V6": 118,
+"lot V2": 100,
+"copie d’un écran de la maquette unique": 6,
+"lot V1": 4,
+"site-public": 54
+},
+"erreurs_de_mesure": [
+[
+"images-module-06/index.html",
+"sombre-1280",
+"TimeoutError: page.goto: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"file:///tmp/claude-0/s/776445562285/scratchpad/etude-v/passe-c/tmp/tmprlrg4ub8/p/images-module-06/index.html\", waiti"
+]
+],
+"styles": [
+{
+"mode": "clair",
+"couleur_sel": ".b.p",
+"couleur_val": "var(--on-ac)",
+"fond": "button .b.p",
+"fond_val": "var(--ac)",
+"fg": "#FFFFFF",
+"bg": "#059669",
+"opacite": "",
+"ratio": 3.77,
+"cap": {
+"b p": 116,
+"SPAN": 9,
+"b p s": 166
+},
+"alertes": 291,
+"pages": {
+"suivie": [
+"images-module-14/N14.1-ventes-et-achats-case-fermee.html",
+"images-module-14/N14.1-ventes-et-achats-journaux.html",
+"images-module-14/N14.1-ventes-et-achats-mois-par-mois.html",
+"images-module-14/N14.1-ventes-et-achats-piece-ouverte.html",
+"images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html",
+"images-module-14/N14.2-etat-du-stock-expert-comptable.html",
+"images-module-15/F15.11-090-phrase-d-en-tete.html",
+"images-module-15/F15.7-089-administrateur.html",
+"images-module-15/F15.7-098-echanges-lecture-seule.html",
+"images-module-15/N15.4-mon-expert-comptable-a-faire.html",
+"images-module-15/N15.4-mon-expert-comptable-messages.html",
+"images-module-16/N16.1-pieces-acces-incomplets.html",
+"images-module-16/N16.1-pieces-expert-comptable-declare.html",
+"images-module-17/F17.10-F17.22-097-mission-et-honoraires-equipe.html",
+"images-module-17/F17.12-F17.13-097-mission-et-honoraires-factures.html",
+"images-module-17/F17.22-E15.1-088-cabinet-non-verifie.html",
+"images-module-17/F17.22-E15.1-088-vue-d-ensemble.html",
+"images-module-17/F17.4-E14.2-noter-une-ca3.html",
+"images-module-17/F17.4-E14.2-tva-credit-a-verifier.html",
+"images-module-17/N17.10-impots-et-taxes-depot-note.html",
+"images-module-17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+"images-module-17/N17.10-impots-et-taxes-noter-un-depot-proprietaire.html",
+"images-module-17/N17.8-accord-sur-la-ca3-sans-compte.html",
+"images-module-17/N17.8-reglages-fiscaux-comptes-de-paiement-des-impots.html",
+"images-module-17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html",
+"images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html",
+"images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html",
+"images-module-18/F18.9-F17.22-E15.1-088-cabinet-non-verifie.html",
+"images-module-18/F18.9-F17.22-E15.1-088-vue-d-ensemble.html",
+"images-module-18/N18.4-expert-comptable-variables-du-mois.html",
+"images-module-18/N18.4-societe-variables-du-mois.html",
+"images-module-18/N18.5-expert-comptable-remunerations.html",
+"images-module-18/N18.6-expert-comptable-associes-et-reglages.html",
+"images-module-1d/images-module-10-E10.6-achats-et-depenses-charges.html",
+"images-module-1d/images-module-10-E10.6-achats-et-depenses-sans-cabinet.html",
+"images-module-1d/images-module-14-E14.2-noter-une-ca3.html",
+"images-module-1d/images-module-14-E14.2-tva-credit-a-verifier.html",
+"images-module-1d/images-module-14-E14.3-telechargement-expire.html",
+"images-module-1d/images-module-15-E15.1-088-cabinet-non-verifie.html",
+"images-module-1d/images-module-15-E15.1-088-vue-d-ensemble.html",
+"images-module-1d/images-module-15-E15.2-089-a-faire.html",
+"images-module-1d/images-module-15-E15.3-090-fil-paie.html",
+"images-module-1d/images-module-15-E15.3-090-fil-vide.html",
+"images-module-1d/images-module-15-E15.3-090-messages.html",
+"images-module-1d/images-module-15-E15.4-091-copie-des-echanges.html",
+"images-module-1d/images-module-15-E15.4-091-depots-retirer.html",
+"images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html",
+"images-module-1d/images-module-17-E17.1-declarations-en-attente-de-votre-accord.html",
+"images-module-1d/images-module-17-E17.1-tva-de-la-societe-en-attente-de-votre-accord.html",
+"images-module-1d/images-module-17-E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes.html",
+"images-module-1d/images-module-17-E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre.html",
+"images-module-1d/images-module-18-E18.1-paie-correction.html",
+"images-module-1d/images-module-18-E18.1-paie-dsn-deposee-et-historique.html",
+"images-module-1d/images-module-18-E18.1-paie-pieces-deposees-et-dsn-a-deposer.html",
+"images-module-1d/images-module-18-E18.1-paie-variables-absences-entrees-sorties.html",
+"images-module-1d/images-module-18-E18.2-juridique-decision-deposee-et-formalites.html",
+"images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html",
+"images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html",
+"images-module-1d/images-module-18-E18.4-associes-et-dividendes-associe-unique.html",
+"images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html",
+"images-module-1d/images-module-18-E18.4-associes-et-dividendes-reglages-et-decisions.html",
+"images-module-1d/images-module-19-E19.13-etat-du-stock-expert-comptable.html",
+"images-module-1d/images-module-20-E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+"images-module-1d/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html",
+"images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html",
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
+"images-module-21/F21.3-E18.3-remunerations-pieces-et-dsn.html",
+"images-module-22/F21b.2-F15.7-089-administrateur-bande.html",
+"images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+],
+"copie": [
+"images-module-18/F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html",
+"images-module-1b/F1.1-menu-espace-client-administrateur.html",
+"images-module-1c/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html",
+"images-module-1d/images-module-14-N14.1-ventes-et-achats-case-fermee.html",
+"images-module-1d/images-module-14-N14.1-ventes-et-achats-journaux.html",
+"images-module-1d/images-module-14-N14.1-ventes-et-achats-mois-par-mois.html",
+"images-module-1d/images-module-14-N14.1-ventes-et-achats-piece-ouverte.html",
+"images-module-1d/images-module-14-N14.1-ventes-et-achats-suivi-des-pieces.html",
+"images-module-1d/images-module-14-N14.2-etat-du-stock-expert-comptable.html",
+"images-module-1d/images-module-16-N16.1-pieces-acces-incomplets.html",
+"images-module-1d/images-module-16-N16.1-pieces-expert-comptable-declare.html",
+"images-module-1d/images-module-17-F17.4-E14.2-noter-une-ca3.html",
+"images-module-1d/images-module-17-F17.4-E14.2-tva-credit-a-verifier.html",
+"images-module-1d/images-module-17-N17.10-impots-et-taxes-depot-note.html",
+"images-module-1d/images-module-17-N17.10-impots-et-taxes-expert-comptable-declare.html",
+"images-module-1d/images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire.html",
+"images-module-1d/images-module-17-N17.9-controles-de-la-comptabilite-expert-comptable-declare.html",
+"images-module-1d/images-module-18-F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html",
+"images-module-1d/images-module-18-N18.4-expert-comptable-variables-du-mois.html",
+"images-module-1d/images-module-18-N18.5-expert-comptable-remunerations.html",
+"images-module-1d/images-module-18-N18.6-expert-comptable-associes-et-reglages.html",
+"images-module-1d/images-module-21-F21.3-E18.3-remunerations-pieces-et-dsn.html",
+"images-module-1d/images-module-26c-E18.3-remunerations-atelier-morel.html",
+"images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html"
+],
+"lot V5": [
+"images-module-18/F18.9-E15.7-075-mon-cabinet.html",
+"images-module-1d/images-module-15-E15.7-075-mon-cabinet.html"
+],
+"lot V6": [
+"images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+"images-module-1d/images-module-18-N18.6-expert-comptable-distribution-et-2777.html"
+],
+"lot V3": [
+"images-module-1d/images-module-05-E5.13-achats-et-depenses-factures-d-achat.html",
+"images-module-1d/images-module-09-E9.7-achats-et-depenses-origine.html"
+]
+},
+"exemples": [
+[
+"images-module-14/N14.1-ventes-et-achats-case-fermee.html",
+"clair-1280",
+"Journaux",
+"button.b.p",
+"div.pst"
+],
+[
+"images-module-14/N14.1-ventes-et-achats-journaux.html",
+"clair-1280",
+"Journaux",
+"button.b.p",
+"div.pst"
+],
+[
+"images-module-14/N14.1-ventes-et-achats-mois-par-mois.html",
+"clair-1280",
+"Mois par mois",
+"button.b.p",
+"div.pst"
+],
+[
+"images-module-14/N14.1-ventes-et-achats-piece-ouverte.html",
+"clair-1280",
+"Marquer traitée",
+"button.b.p",
+"div.mf"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 101
+},
+{
+"mode": "sombre",
+"couleur_sel": ".badge",
+"couleur_val": "rgb(255, 255, 255)",
+"fond": "span .badge",
+"fond_val": "var(--bad)",
+"fg": "#FFFFFF",
+"bg": "#F87171",
+"opacite": "",
+"ratio": 2.77,
+"cap": {
+"badge": 86
+},
+"alertes": 86,
+"pages": {
+"suivie": [
+"images-module-1b/F1.4-a-modification.html",
+"images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+"images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-3.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-4.html",
+"images-module-1d/images-remises-p1-p2-A-creation-guyane.html",
+"images-module-1d/images-remises-p1-p2-A-creation.html",
+"images-module-1d/images-remises-p1-p2-A-etablissements.html",
+"images-module-1d/images-remises-p1-p2-A-modification-decocher-occasion.html",
+"images-module-1d/images-remises-p1-p2-A-modification-decocher-revente.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+"images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html",
+"images-module-1d/images-remises-p1-p2-B-equipe.html",
+"images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html",
+"images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html",
+"images-module-1d/images-remises-p1-p2-C3-refus-activite-utilisee.html",
+"images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html",
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-administrateur.html",
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-vide.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer-ce-navigateur.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer-deja-retire.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer.html",
+"images-module-1d/images-remises-p1-p2-PR5-lecture-seule-cede.html",
+"images-module-1d/images-remises-p1-p2-PR5-lecture-seule-suspendu.html",
+"images-module-1d/images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html",
+"images-module-1d/images-remises-p1-p2-V2-verification-attente-diffusion-partielle.html",
+"images-module-1d/images-remises-p1-p2-V2-verification-courrier-impossible.html",
+"images-module-1d/images-remises-p1-p2-V5-nouveau-courrier-diffusion-partielle.html",
+"images-module-1d/images-remises-p1-p2-V5-nouveau-courrier-v2.html",
+"images-module-1d/images-remises-p1-p2-V7-depot-de-pieces-v2.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-attente.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-courrier-epuise.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-expire-bientot.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-piece-deposee.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-valide.html",
+"images-module-1d/images-remises-p1-p2-VS2-verification-invitation-cabinet.html",
+"images-module-1d/images-remises-p1-p2-VS3-verification-propriete-transmise.html"
+],
+"copie": [
+"images-module-1d/images-remises-p1-p2-A-modification.html"
+],
+"copie d’un écran de la maquette unique": [
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-bulle.html"
+],
+"maquette unique": [
+"images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html"
+]
+},
+"exemples": [
+[
+"images-module-1b/F1.4-a-modification.html",
+"sombre-1280",
+"1",
+"span.badge",
+"button.ib.bell"
+],
+[
+"images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+"sombre-1280",
+"1",
+"span.badge",
+"button.ib.bell"
+],
+[
+"images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+"sombre-1280",
+"1",
+"span.badge",
+"button.ib.bell"
+],
+[
+"images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+"sombre-1280",
+"1",
+"span.badge",
+"button.ib.bell"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 10.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 43
+},
+{
+"mode": "sombre",
+"couleur_sel": ".db-date",
+"couleur_val": "var(--p600)",
+"fond": "body body",
+"fond_val": "var(--bg)",
+"fg": "#4F46E5",
+"bg": "#030712",
+"opacite": "",
+"ratio": 3.2,
+"cap": {
+"db-date": 84
+},
+"alertes": 84,
+"pages": {
+"suivie": [
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-lyon.html",
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-montreuil.html",
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-vendeur.html",
+"images-module-11/F11.10-sans-vue-du-cabinet-dans-un-etablissement.html",
+"images-module-11/F11.2-a-faire-et-a-surveiller-montreuil.html",
+"images-module-11/F11.2-a-faire-et-a-surveiller-vendeur.html",
+"images-module-11/F11.3-chiffres-lus-des-totaux-du-jour.html",
+"images-module-12/F12.14-menu-etablissement.html",
+"images-module-1d/images-module-03-E3.8-tableau-de-bord-etablissement-regime-non-choisi.html",
+"images-module-1d/images-module-04-E4.1-a-faire-fiches-a-anonymiser.html",
+"images-module-1d/images-module-05-E5.11-tableau-de-bord-stock-a-surveiller.html",
+"images-module-1d/images-module-07-E7.9-a-faire-rendre-ce-qui-a-ete-recu.html",
+"images-module-1d/images-module-07-E7.9-tableau-de-bord-a-faire.html",
+"images-module-1d/images-module-08-E8.10-tableau-de-bord-chantiers.html",
+"images-module-1d/images-module-08-E8.10-tableau-de-bord-hebergement.html",
+"images-module-1d/images-module-08-E8.10-tableau-de-bord-location.html",
+"images-module-1d/images-module-09-E9.8-a-faire-de-l-etablissement.html",
+"images-module-1d/images-module-11-E11.1-tableau-de-bord-d-un-etablissement.html",
+"images-module-1d/images-module-11-E11.1-tableau-de-bord-de-lyon.html",
+"images-module-1d/images-module-11-E11.1-tableau-de-bord-du-proprietaire.html",
+"images-module-1d/images-module-11-E11.2-tableau-de-bord-d-un-vendeur.html",
+"images-module-1d/images-module-12-E12.6-a-faire-depots.html",
+"images-module-1d/images-module-15-E15.6-001-a-faire-question-du-comptable.html",
+"images-module-1d/images-module-19-E19.5-a-faire-inventaire-douze-mois.html",
+"images-module-1d/images-module-19-E19.5-a-faire-inventaire-onze-mois.html",
+"images-module-1d/images-module-19-E19.5-a-faire.html",
+"images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html",
+"images-module-1d/images-module-23-E23.9-a-faire-etablissement-responsable.html",
+"images-module-1d/images-module-26-E26.1-menu-du-compte-etablissement-ferme.html",
+"images-module-1d/images-module-26-E26.1-menu-du-compte-etablissement-informations-legales.html",
+"images-module-1d/images-module-26-E26.1-menu-du-compte-etablissement-ouvert.html",
+"images-module-22/C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html",
+"images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+"images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+"images-module-26/N26.2-maintenance-bandeau-etablissement-metropole.html",
+"images-module-26/N26.3-trop-de-demandes-etab.html",
+"images-module-26/N26.4-connexion-etablissement-perdue.html",
+"images-module-26/N26.4-connexion-etablissement-revenue.html",
+"images-module-26/N26.5-carte-de-notification-etablissement-ouverture-de-session.html",
+"images-module-26/N26.5-carte-de-notification-etablissement-trois-cartes.html",
+"images-module-26/N26.5-carte-de-notification-etablissement-une-carte.html"
+],
+"lot V2": [
+"images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html"
+]
+},
+"exemples": [
+[
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-lyon.html",
+"sombre-1280",
+"Vendredi 3 décembre 2027",
+"p.db-date",
+"div.t"
+],
+[
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-montreuil.html",
+"sombre-1280",
+"Vendredi 3 décembre 2027",
+"p.db-date",
+"div.t"
+],
+[
+"images-module-11/F11.1-deconnexion-hors-des-raccourcis-vendeur.html",
+"sombre-1280",
+"Vendredi 3 décembre 2027",
+"p.db-date",
+"div.t"
+],
+[
+"images-module-11/F11.10-sans-vue-du-cabinet-dans-un-etablissement.html",
+"sombre-1280",
+"Vendredi 3 décembre 2027",
+"p.db-date",
+"div.t"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 42
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lx-t thead th button.on",
+"couleur_val": "var(--p600)",
+"fond": "button .lx-t thead th button",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"on": 35
+},
+"alertes": 35,
+"pages": {
+"suivie": [
+"images-module-04/F4.3-fournisseurs-sans-tuile-archives.html",
+"images-module-04/F4.4-fournisseurs-hors-de-france-et-de-monaco.html",
+"images-module-04/F4.5-fournisseur-allemand-donnees-coherentes.html",
+"images-module-04/F4.8-services-bouton-selon-l-autorisation.html",
+"images-module-05/F5.1-liste-nouvel-article-fabrique.html",
+"images-module-06/F6.1-clotures-chaque-jour.html",
+"images-module-06/F6.12-clotures-sans-encadre-propose.html",
+"images-module-06/F6.12-paiements-sans-encadre-propose.html",
+"images-module-12/F12.9-liste-des-produits.html",
+"images-module-1d/images-module-04-E4.5-services-exporter-importer-et-categories.html",
+"images-module-1d/images-module-04-E4.7-fournisseurs-colonne-siren-et-pays.html",
+"images-module-1d/images-module-05-E5.1-liste-produits-archives.html",
+"images-module-1d/images-module-05-E5.1-liste-produits-menu-ouvert.html",
+"images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html",
+"images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html",
+"images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html",
+"images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+"images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+"images-module-1d/images-module-08-E8.9-clotures-location.html",
+"images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+"images-module-1d/images-module-09-E9.1-e-reporting-lyon.html",
+"images-module-1d/images-module-09-E9.1-e-reporting-montreuil-journees-transmises.html",
+"images-module-1d/images-module-09-E9.1-e-reporting-montreuil.html",
+"images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html",
+"images-module-1d/images-module-19-E19.7-services.html",
+"images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html"
+],
+"lot V3": [
+"images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html",
+"images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html",
+"images-module-1d/images-module-05-E5.1-liste-produits.html",
+"images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html",
+"images-module-1d/images-module-19-E19.1-produits-sans-valeur.html",
+"images-module-1d/images-module-19-E19.1-produits.html"
+],
+"maquette unique": [
+"images-module-05/E5.1-liste-produits-lecture-seule.html",
+"images-module-19/E19.1-produits-lecture-seule.html",
+"images-module-19/E19.10-bandeau-cession-en-cours.html"
+]
+},
+"exemples": [
+[
+"images-module-04/F4.3-fournisseurs-sans-tuile-archives.html",
+"sombre-390",
+"Fournisseur",
+"button.on",
+"th"
+],
+[
+"images-module-04/F4.4-fournisseurs-hors-de-france-et-de-monaco.html",
+"sombre-390",
+"Fournisseur",
+"button.on",
+"th"
+],
+[
+"images-module-04/F4.5-fournisseur-allemand-donnees-coherentes.html",
+"sombre-390",
+"Fournisseur",
+"button.on",
+"th"
+],
+[
+"images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html",
+"sombre-390",
+"Fournisseur",
+"button.on",
+"th"
+]
+],
+"bande": false,
+"largeurs": [
+"390"
+],
+"taille": 11.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 35
+},
+{
+"mode": "clair",
+"couleur_sel": ".cx-seg .n",
+"couleur_val": "var(--tx3)",
+"fond": "div .cx-seg",
+"fond_val": "var(--sf3)",
+"fg": "#6B7280",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 4.39,
+"cap": {
+"n": 108
+},
+"alertes": 108,
+"pages": {
+"suivie": [
+"images-module-06/F6.12-factures-sans-encadre-propose.html",
+"images-module-12/C12.1-ligne-du-livre.html",
+"images-module-12/F12.1-controle-du-cabinet.html",
+"images-module-12/F12.2-piece-manquante.html",
+"images-module-12/F12.7-vendeur-autorise.html",
+"images-module-12/F12.8-conservation.html",
+"images-module-1d/images-module-04-E4.1-clients-exporter-importer-et-statut.html",
+"images-module-1d/images-module-04-E4.1-clients-societe-non-validee.html",
+"images-module-1d/images-module-06-E6.2-factures-lecture-seule.html",
+"images-module-1d/images-module-06-E6.2-factures-liste-vide.html",
+"images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+"images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html",
+"images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html",
+"images-module-1d/images-module-12-E12.1-livre-vendeur-autorise.html",
+"images-module-1d/images-module-12-E12.1-livre.html",
+"images-module-1d/images-module-12-E12.2-livre-societe.html",
+"images-module-1d/images-module-12-E12.4-depot-vente-echeance.html",
+"images-module-1d/images-module-12-E12.4-depot-vente.html",
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"images-module-1d/images-module-26-E26.5-liste-clients-telephone.html",
+"images-module-1d/images-module-26-E26.5-liste-factures-telephone.html",
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-06/F6.12-factures-sans-encadre-propose.html",
+"clair-1280",
+"12",
+"span.n",
+"button"
+],
+[
+"images-module-12/C12.1-ligne-du-livre.html",
+"clair-1280",
+"9",
+"span.n",
+"button"
+],
+[
+"images-module-12/F12.1-controle-du-cabinet.html",
+"clair-1280",
+"9",
+"span.n",
+"button"
+],
+[
+"images-module-12/F12.2-piece-manquante.html",
+"clair-1280",
+"9",
+"span.n",
+"button"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 27
+},
+{
+"mode": "clair",
+"couleur_sel": ".ni.on",
+"couleur_val": "var(--p600)",
+"fond": "button .ni.on",
+"fond_val": "var(--sf3)",
+"fg": "#059669",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 3.42,
+"cap": {
+"nl": 27
+},
+"alertes": 27,
+"pages": {
+"suivie": [
+"images-module-1b/F1.4-a-modification.html",
+"images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+"images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-3.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-4.html",
+"images-module-1d/images-remises-p1-p2-A-creation-guyane.html",
+"images-module-1d/images-remises-p1-p2-A-creation.html",
+"images-module-1d/images-remises-p1-p2-A-etablissements.html",
+"images-module-1d/images-remises-p1-p2-A-modification-decocher-occasion.html",
+"images-module-1d/images-remises-p1-p2-A-modification-decocher-revente.html",
+"images-module-1d/images-remises-p1-p2-C3-refus-activite-utilisee.html",
+"images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html",
+"images-module-1d/images-remises-p1-p2-C5-refus-activites-administrateur.html",
+"images-module-1d/images-remises-p1-p2-V2-verification-attente-diffusion-partielle.html",
+"images-module-1d/images-remises-p1-p2-V2-verification-courrier-impossible.html",
+"images-module-1d/images-remises-p1-p2-V5-nouveau-courrier-diffusion-partielle.html",
+"images-module-1d/images-remises-p1-p2-V5-nouveau-courrier-v2.html",
+"images-module-1d/images-remises-p1-p2-V7-depot-de-pieces-v2.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-attente.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-courrier-epuise.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-expire-bientot.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-piece-deposee.html",
+"images-module-1d/images-remises-p1-p2-VS1-verification-administrateur-valide.html",
+"images-module-1d/images-remises-p1-p2-VS2-verification-invitation-cabinet.html",
+"images-module-1d/images-remises-p1-p2-VS3-verification-propriete-transmise.html"
+],
+"copie": [
+"images-module-1d/images-remises-p1-p2-A-modification.html"
+]
+},
+"exemples": [
+[
+"images-module-1b/F1.4-a-modification.html",
+"clair-1280",
+"Établissements",
+"span.nl",
+"button.ni.on"
+],
+[
+"images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+"clair-1280",
+"Établissements",
+"span.nl",
+"button.ni.on"
+],
+[
+"images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+"clair-1280",
+"Établissements",
+"span.nl",
+"button.ni.on"
+],
+[
+"images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+"clair-1280",
+"Établissements",
+"span.nl",
+"button.ni.on"
+]
+],
+"bande": false,
+"largeurs": [
+"1280"
+],
+"taille": 14,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 27
+},
+{
+"mode": "clair",
+"couleur_sel": ".piliqi-charges__rien",
+"couleur_val": "var(--g300)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#D1D5DB",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 1.47,
+"cap": {
+"piliqi-charges__rien piliqi-charges__rien--ajout": 2468
+},
+"alertes": 2468,
+"pages": {
+"maquette unique": [
+"images-module-10/E10.2-charges-etablissement-ferme.html"
+],
+"suivie": [
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-17/F17.12-E14.1-charges-expert-comptable.html",
+"images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+"images-module-1d/images-module-10-E10.1-charges-avoir-fournisseur.html",
+"images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+"images-module-1d/images-module-10-E10.1-charges-franchise-ou-forfait-agricole.html",
+"images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-mixte-sans-prorata.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-suspendue.html",
+"images-module-1d/images-module-10-E10.1-charges-tva-du-mois-remboursement-demande.html",
+"images-module-1d/images-module-10-E10.2-charges-etablissement-ligne-mixte.html",
+"images-module-1d/images-module-14-E14.1-charges-expert-comptable.html"
+],
+"copie": [
+"images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html",
+"images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html"
+]
+},
+"exemples": [
+[
+"images-module-10/E10.2-charges-etablissement-ferme.html",
+"clair-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"clair-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"clair-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"clair-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 22
+},
+{
+"mode": "sombre",
+"couleur_sel": ".piliqi-charges__legende",
+"couleur_val": "var(--g600)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#4B5563",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.35,
+"cap": {
+"SPAN": 220
+},
+"alertes": 220,
+"pages": {
+"maquette unique": [
+"images-module-10/E10.2-charges-etablissement-ferme.html"
+],
+"suivie": [
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-17/F17.12-E14.1-charges-expert-comptable.html",
+"images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+"images-module-1d/images-module-10-E10.1-charges-avoir-fournisseur.html",
+"images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+"images-module-1d/images-module-10-E10.1-charges-franchise-ou-forfait-agricole.html",
+"images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-mixte-sans-prorata.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-suspendue.html",
+"images-module-1d/images-module-10-E10.1-charges-tva-du-mois-remboursement-demande.html",
+"images-module-1d/images-module-10-E10.2-charges-etablissement-ligne-mixte.html",
+"images-module-1d/images-module-14-E14.1-charges-expert-comptable.html"
+],
+"copie": [
+"images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html",
+"images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html"
+]
+},
+"exemples": [
+[
+"images-module-10/E10.2-charges-etablissement-ferme.html",
+"sombre-1280",
+"Pièce sans chiffres",
+"span",
+"div.piliqi-charges__legende"
+],
+[
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"sombre-1280",
+"Pièce sans chiffres",
+"span",
+"div.piliqi-charges__legende"
+],
+[
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"sombre-1280",
+"Pièce sans chiffres",
+"span",
+"div.piliqi-charges__legende"
+],
+[
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"sombre-1280",
+"Pièce sans chiffres",
+"span",
+"div.piliqi-charges__legende"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 22
+},
+{
+"mode": "sombre",
+"couleur_sel": ":root:not([data-theme=\"light\"]) .piliqi-charges__rien",
+"couleur_val": "var(--g600)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#4B5563",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.35,
+"cap": {
+"piliqi-charges__rien piliqi-charges__rien--ajout": 2468
+},
+"alertes": 2468,
+"pages": {
+"maquette unique": [
+"images-module-10/E10.2-charges-etablissement-ferme.html"
+],
+"suivie": [
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-17/F17.12-E14.1-charges-expert-comptable.html",
+"images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+"images-module-1d/images-module-10-E10.1-charges-avoir-fournisseur.html",
+"images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+"images-module-1d/images-module-10-E10.1-charges-franchise-ou-forfait-agricole.html",
+"images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-mixte-sans-prorata.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-suspendue.html",
+"images-module-1d/images-module-10-E10.1-charges-tva-du-mois-remboursement-demande.html",
+"images-module-1d/images-module-10-E10.2-charges-etablissement-ligne-mixte.html",
+"images-module-1d/images-module-14-E14.1-charges-expert-comptable.html"
+],
+"copie": [
+"images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html",
+"images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html",
+"images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html"
+]
+},
+"exemples": [
+[
+"images-module-10/E10.2-charges-etablissement-ferme.html",
+"sombre-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"sombre-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+"sombre-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+],
+[
+"images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+"sombre-1280",
+"·",
+"button.piliqi-charges__rien.piliqi-charges__rien--ajout",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 22
+},
+{
+"mode": "sombre",
+"couleur_sel": ".fi-ta th",
+"couleur_val": "var(--tx3)",
+"fond": "th .fi-ta th",
+"fond_val": "var(--g50)",
+"fg": "#9CA3AF",
+"bg": "#F9FAFB",
+"opacite": "",
+"ratio": 2.43,
+"cap": {
+"rf-tri": 94,
+"num rf-auto rf-tri": 12,
+"TH": 4
+},
+"alertes": 110,
+"pages": {
+"suivie": [
+"images-module-1d/images-remises-p1-p2-A-etablissements.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+"images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html",
+"images-module-1d/images-remises-p1-p2-B-equipe.html",
+"images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html",
+"images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html",
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-administrateur.html",
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-responsable.html",
+"images-module-1d/images-remises-p1-p2-PR2-postes-reconnus-telephone-v2.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer-ce-navigateur.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer-deja-retire.html",
+"images-module-1d/images-remises-p1-p2-PR4-retirer.html",
+"images-module-1d/images-remises-p1-p2-PR5-lecture-seule-cede.html",
+"images-module-1d/images-remises-p1-p2-PR5-lecture-seule-suspendu.html",
+"images-module-1d/images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html"
+],
+"copie d’un écran de la maquette unique": [
+"images-module-1d/images-remises-p1-p2-PR1-postes-reconnus-bulle.html"
+],
+"maquette unique": [
+"images-remises-p1-p2/PR1-postes-reconnus-proprietaire.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-remises-p1-p2-A-etablissements.html",
+"sombre-1280",
+"Nom",
+"th.rf-tri",
+"tr"
+],
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+"sombre-1280",
+"Nom",
+"th.rf-tri",
+"tr"
+],
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+"sombre-1280",
+"Nom",
+"th.rf-tri",
+"tr"
+],
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+"sombre-1280",
+"Nom",
+"th.rf-tri",
+"tr"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 19
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-on",
+"couleur_val": "var(--tx3)",
+"fond": "span .lp-on",
+"fond_val": "var(--g50)",
+"fg": "#9CA3AF",
+"bg": "#F9FAFB",
+"opacite": "",
+"ratio": 2.43,
+"cap": {
+"mono lp-on": 38
+},
+"alertes": 38,
+"pages": {
+"suivie": [
+"images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+"images-module-12/F12.3-copie-de-la-piece.html",
+"images-module-12/F12.4-imei.html",
+"images-module-12/F12.5-plafond-du-lot.html",
+"images-module-12/F12.6-lot-heterogene.html",
+"images-module-12/F12.6-partage-du-prix.html",
+"images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html",
+"images-module-1d/images-module-12-E12.1-nouveau-depot.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-don.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-etat-neuf.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-matiere.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-mineur.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-reprise.html",
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+"sombre-1280",
+"MTR-086",
+"span.mono.lp-on",
+"div.lp-oh"
+],
+[
+"images-module-12/F12.3-copie-de-la-piece.html",
+"sombre-1280",
+"MTR-086",
+"span.mono.lp-on",
+"div.lp-oh"
+],
+[
+"images-module-12/F12.4-imei.html",
+"sombre-1280",
+"MTR-086",
+"span.mono.lp-on",
+"div.lp-oh"
+],
+[
+"images-module-12/F12.5-plafond-du-lot.html",
+"sombre-1280",
+"MTR-086",
+"span.mono.lp-on",
+"div.lp-oh"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 15
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-ph-add",
+"couleur_val": "var(--p600)",
+"fond": "label .lp-ph-add",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"SPAN": 38
+},
+"alertes": 38,
+"pages": {
+"suivie": [
+"images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+"images-module-12/F12.3-copie-de-la-piece.html",
+"images-module-12/F12.4-imei.html",
+"images-module-12/F12.5-plafond-du-lot.html",
+"images-module-12/F12.6-lot-heterogene.html",
+"images-module-12/F12.6-partage-du-prix.html",
+"images-module-1d/images-module-12-E12.1-nouveau-depot-estimation.html",
+"images-module-1d/images-module-12-E12.1-nouveau-depot.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-achat.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-don.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-etat-neuf.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-matiere.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-mineur.html",
+"images-module-1d/images-module-12-E12.1-nouveau-rachat-reprise.html",
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+"sombre-1280",
+"Ajouter",
+"span",
+"label.lp-ph-add"
+],
+[
+"images-module-12/F12.3-copie-de-la-piece.html",
+"sombre-1280",
+"Ajouter",
+"span",
+"label.lp-ph-add"
+],
+[
+"images-module-12/F12.4-imei.html",
+"sombre-1280",
+"Ajouter",
+"span",
+"label.lp-ph-add"
+],
+[
+"images-module-12/F12.5-plafond-du-lot.html",
+"sombre-1280",
+"Ajouter",
+"span",
+"label.lp-ph-add"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 15
+},
+{
+"mode": "clair",
+"couleur_sel": ".appel .btn-sec",
+"couleur_val": "var(--appel-texte)",
+"fond": "body body",
+"fond_val": "var(--fond)",
+"fg": "#ECFDF5",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 1.05,
+"cap": {
+"btn btn-sec": 26
+},
+"alertes": 26,
+"pages": {
+"site-public": [
+"site-public/SP1-accueil.html",
+"site-public/SP10-aide-et-contact.html",
+"site-public/SP11-demonstration.html",
+"site-public/SP12-etat-du-service.html",
+"site-public/SP13-avec-votre-comptable.html",
+"site-public/SP2-ce-que-fait-piliqi.html",
+"site-public/SP3-facture-electronique.html",
+"site-public/SP4-caisse-securisee.html",
+"site-public/SP5-pour-votre-activite.html",
+"site-public/SP6-cabinets.html",
+"site-public/SP7-securite-et-donnees.html",
+"site-public/SP8-abonnements.html",
+"site-public/SP9-commencer.html"
+]
+},
+"exemples": [
+[
+"site-public/SP1-accueil.html",
+"clair-1280",
+"Inscrire ma société",
+"a.btn.btn-sec",
+"div.boutons"
+],
+[
+"site-public/SP10-aide-et-contact.html",
+"clair-1280",
+"Inscrire ma société",
+"a.btn.btn-sec",
+"div.boutons"
+],
+[
+"site-public/SP11-demonstration.html",
+"clair-1280",
+"Inscrire ma société",
+"a.btn.btn-sec",
+"div.boutons"
+],
+[
+"site-public/SP12-etat-du-service.html",
+"clair-1280",
+"Inscrire ma société",
+"a.btn.btn-sec",
+"div.boutons"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 13
+},
+{
+"mode": "clair",
+"couleur_sel": ".appel h2",
+"couleur_val": "var(--appel-texte)",
+"fond": "body body",
+"fond_val": "var(--fond)",
+"fg": "#ECFDF5",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 1.05,
+"cap": {
+"H2": 26
+},
+"alertes": 26,
+"pages": {
+"site-public": [
+"site-public/SP1-accueil.html",
+"site-public/SP10-aide-et-contact.html",
+"site-public/SP11-demonstration.html",
+"site-public/SP12-etat-du-service.html",
+"site-public/SP13-avec-votre-comptable.html",
+"site-public/SP2-ce-que-fait-piliqi.html",
+"site-public/SP3-facture-electronique.html",
+"site-public/SP4-caisse-securisee.html",
+"site-public/SP5-pour-votre-activite.html",
+"site-public/SP6-cabinets.html",
+"site-public/SP7-securite-et-donnees.html",
+"site-public/SP8-abonnements.html",
+"site-public/SP9-commencer.html"
+]
+},
+"exemples": [
+[
+"site-public/SP1-accueil.html",
+"clair-1280",
+"Voyez PILIQI à l’œuvre, sans inscription",
+"h2#t-appel",
+"div.conteneur"
+],
+[
+"site-public/SP10-aide-et-contact.html",
+"clair-1280",
+"Essayez PILIQI sans inscription.",
+"h2",
+"div.conteneur"
+],
+[
+"site-public/SP11-demonstration.html",
+"clair-1280",
+"Ouvrez la démonstration.",
+"h2",
+"div.conteneur"
+],
+[
+"site-public/SP12-etat-du-service.html",
+"clair-1280",
+"Essayez PILIQI sans inscription.",
+"h2",
+"div.conteneur"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 44,
+"graisse": "720",
+"grand": true,
+"nombre_pages": 13
+},
+{
+"mode": "sombre",
+"couleur_sel": ".cx-tabs button.on",
+"couleur_val": "var(--p600)",
+"fond": "body body",
+"fond_val": "var(--bg)",
+"fg": "#4F46E5",
+"bg": "#030712",
+"opacite": "",
+"ratio": 3.2,
+"cap": {
+"on": 24
+},
+"alertes": 24,
+"pages": {
+"suivie": [
+"images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+"images-module-08/C8.2-fiche-client-attestation-annuelle.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-anonymisee.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-archivee.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-doublon-archive.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-particulier-menu.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-professionnel.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-demandes-de-cette-personne.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-entrepreneur-individuel-menu.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-menu-noter-une-demande-et-limiter.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-utilisation-limitee.html"
+],
+"lot V6": [
+"images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html"
+]
+},
+"exemples": [
+[
+"images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+"sombre-1280",
+"Synthèse",
+"button.on",
+"div.cx-tabs"
+],
+[
+"images-module-08/C8.2-fiche-client-attestation-annuelle.html",
+"sombre-1280",
+"Synthèse",
+"button.on",
+"div.cx-tabs"
+],
+[
+"images-module-1d/images-module-04-E4.3-fiche-client-anonymisee.html",
+"sombre-1280",
+"Synthèse",
+"button.on",
+"div.cx-tabs"
+],
+[
+"images-module-1d/images-module-04-E4.3-fiche-client-archivee.html",
+"sombre-1280",
+"Synthèse",
+"button.on",
+"div.cx-tabs"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 12
+},
+{
+"mode": "sombre",
+"couleur_sel": ".fi-fld > .lb sup",
+"couleur_val": "var(--da600)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"SUP": 32
+},
+"alertes": 32,
+"pages": {
+"maquette unique": [
+"images-module-06/E6.11-paiement-lecture-seule.html"
+],
+"suivie": [
+"images-module-06/F6.6-paiement-tous-les-clients.html",
+"images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html",
+"images-module-1d/images-module-06-E6.11-paiement-refus-especes.html",
+"images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+"images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-3.html",
+"images-module-1d/images-remises-p1-p2-A-creation-etape-4.html",
+"images-module-1d/images-remises-p1-p2-A-creation-guyane.html",
+"images-module-1d/images-remises-p1-p2-A-creation.html",
+"images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html"
+]
+},
+"exemples": [
+[
+"images-module-06/E6.11-paiement-lecture-seule.html",
+"sombre-1280",
+"*",
+"sup",
+"span.lb"
+],
+[
+"images-module-06/F6.6-paiement-tous-les-clients.html",
+"sombre-1280",
+"*",
+"sup",
+"span.lb"
+],
+[
+"images-module-1d/images-module-06-E6.11-paiement-aucun-document-du.html",
+"sombre-1280",
+"*",
+"sup",
+"span.lb"
+],
+[
+"images-module-1d/images-module-06-E6.11-paiement-refus-especes.html",
+"sombre-1280",
+"*",
+"sup",
+"span.lb"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 11.6667,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 12
+},
+{
+"mode": "sombre",
+"couleur_sel": ".cx-dl dd a",
+"couleur_val": "var(--p600)",
+"fond": "section .cx-card",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"A": 20
+},
+"alertes": 20,
+"pages": {
+"suivie": [
+"images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+"images-module-08/C8.2-fiche-client-attestation-annuelle.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-archivee.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-doublon-archive.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-particulier-menu.html",
+"images-module-1d/images-module-04-E4.3-fiche-client-professionnel.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-demandes-de-cette-personne.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-entrepreneur-individuel-menu.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-menu-noter-une-demande-et-limiter.html",
+"images-module-1d/images-module-21-E21.4-fiche-client-utilisation-limitee.html"
+]
+},
+"exemples": [
+[
+"images-module-04/F4.7-client-modifier-selon-l-autorisation.html",
+"sombre-1280",
+"compta@sasnettoyagepr.example",
+"a",
+"dd"
+],
+[
+"images-module-08/C8.2-fiche-client-attestation-annuelle.html",
+"sombre-1280",
+"compta@sasnettoyagepr.example",
+"a",
+"dd"
+],
+[
+"images-module-1d/images-module-04-E4.3-fiche-client-archivee.html",
+"sombre-1280",
+"compta@sasnettoyagepr.example",
+"a",
+"dd"
+],
+[
+"images-module-1d/images-module-04-E4.3-fiche-client-doublon-archive.html",
+"sombre-1280",
+"compta@sasnettoyagepr.example",
+"a",
+"dd"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 10
+},
+{
+"mode": "clair",
+"couleur_sel": ".cx-type small",
+"couleur_val": "var(--tx3)",
+"fond": "label .cx-type.on",
+"fond_val": "var(--ac-s)",
+"fg": "#6B7280",
+"bg": "#EEF2FF",
+"opacite": "",
+"ratio": 4.32,
+"cap": {
+"SMALL": 18
+},
+"alertes": 18,
+"pages": {
+"suivie": [
+"images-module-04/F4.11-client-numero-xi-et-grece.html",
+"images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html",
+"images-module-1d/images-module-04-E4.2-creer-client-particulier.html",
+"images-module-1d/images-module-04-E4.2-creer-client-refus.html",
+"images-module-1d/images-module-04-E4.2-creer-client-saint-martin.html",
+"images-module-1d/images-module-04-E4.2-creer-client-siren-inexistant.html",
+"images-module-1d/images-module-04-E4.2-creer-client-union-europeenne.html",
+"images-module-1d/images-module-07-E7.3-fiche-client-cinq-salaries.html",
+"images-module-1d/images-module-07-E7.9-fiche-client-prefere-le-papier.html"
+]
+},
+"exemples": [
+[
+"images-module-04/F4.11-client-numero-xi-et-grece.html",
+"clair-1280",
+"Ses identifiants et son adresse dès la c",
+"small",
+"span"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html",
+"clair-1280",
+"Ses identifiants et son adresse dès la c",
+"small",
+"span"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-particulier.html",
+"clair-1280",
+"Nom, téléphone et e-mail suffisent.",
+"small",
+"span"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-refus.html",
+"clair-1280",
+"Ses identifiants et son adresse dès la c",
+"small",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 9
+},
+{
+"mode": "sombre",
+"couleur_sel": ".chx-bad",
+"couleur_val": "var(--da600)",
+"fond": "section#liste-des-charges .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"chx-bad": 18
+},
+"alertes": 18,
+"pages": {
+"suivie": [
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+"images-module-1d/images-module-10-E10.1-charges-avoir-fournisseur.html",
+"images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+"images-module-1d/images-module-10-E10.1-charges-franchise-ou-forfait-agricole.html",
+"images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-mixte-sans-prorata.html",
+"images-module-1d/images-module-10-E10.1-charges-societe-suspendue.html",
+"images-module-1d/images-module-10-E10.1-charges-tva-du-mois-remboursement-demande.html"
+]
+},
+"exemples": [
+[
+"images-module-10/F10.5-charges-sans-les-remboursements.html",
+"sombre-1280",
+"Mot du comptable : La facture est au nom",
+"small.chx-bad",
+"td.chx-et"
+],
+[
+"images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html",
+"sombre-1280",
+"Mot du comptable : La facture est au nom",
+"small.chx-bad",
+"td.chx-et"
+],
+[
+"images-module-1d/images-module-10-E10.1-charges-avoir-fournisseur.html",
+"sombre-1280",
+"Mot du comptable : La facture est au nom",
+"small.chx-bad",
+"td.chx-et"
+],
+[
+"images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+"sombre-1280",
+"Mot du comptable : La facture est au nom",
+"small.chx-bad",
+"td.chx-et"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 9
+},
+{
+"mode": "sombre",
+"couleur_sel": ".cx-f .req",
+"couleur_val": "var(--da600)",
+"fond": "section#cx-s1 .cx-card",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"req": 54
+},
+"alertes": 54,
+"pages": {
+"suivie": [
+"images-module-04/F4.11-client-numero-xi-et-grece.html",
+"images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html",
+"images-module-1d/images-module-04-E4.2-creer-client-particulier.html",
+"images-module-1d/images-module-04-E4.2-creer-client-refus.html",
+"images-module-1d/images-module-04-E4.2-creer-client-saint-martin.html",
+"images-module-1d/images-module-04-E4.2-creer-client-siren-inexistant.html",
+"images-module-1d/images-module-04-E4.2-creer-client-union-europeenne.html",
+"images-module-1d/images-module-07-E7.3-fiche-client-cinq-salaries.html",
+"images-module-1d/images-module-07-E7.9-fiche-client-prefere-le-papier.html"
+]
+},
+"exemples": [
+[
+"images-module-04/F4.11-client-numero-xi-et-grece.html",
+"sombre-1280",
+"*",
+"span.req",
+"label.lb"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-entite-publique.html",
+"sombre-1280",
+"*",
+"span.req",
+"label.lb"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-particulier.html",
+"sombre-1280",
+"*",
+"span.req",
+"label.lb"
+],
+[
+"images-module-1d/images-module-04-E4.2-creer-client-refus.html",
+"sombre-1280",
+"*",
+"span.req",
+"label.lb"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 9
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "body body",
+"fond_val": "var(--fond)",
+"fg": "#0000EE",
+"bg": "#0B0F17",
+"opacite": "",
+"ratio": 2.04,
+"cap": {
+"A": 426
+},
+"alertes": 426,
+"pages": {
+"galerie": [
+"images-module-06/index.html",
+"images-module-07/index.html",
+"images-module-08/index.html",
+"images-module-09/index.html",
+"images-module-10/index.html",
+"images-module-11/index.html",
+"images-module-12/index.html",
+"images-module-13/index.html",
+"images-module-14/index.html"
+]
+},
+"exemples": [
+[
+"images-module-06/index.html",
+"sombre-390",
+"Ouvrir la page",
+"a",
+"h3"
+],
+[
+"images-module-07/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+],
+[
+"images-module-08/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+],
+[
+"images-module-09/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 17.55,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 9
+},
+{
+"mode": "sombre",
+"couleur_sel": "style=\"color:var(--da600)\"",
+"couleur_val": "var(--da600)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"SUP": 14
+},
+"alertes": 14,
+"pages": {
+"suivie": [
+"images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"images-module-13/F13.17-ont-acces-equipe-du-dossier.html",
+"images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html",
+"images-module-1d/images-module-07-E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html",
+"images-module-1d/images-module-13-E13.2-cabinet-comptable-expert-comptable-declare.html"
+]
+},
+"exemples": [
+[
+"images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"sombre-1280",
+"*",
+"sup",
+"legend.lb"
+],
+[
+"images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"sombre-1280",
+"*",
+"sup",
+"legend.lb"
+],
+[
+"images-module-13/F13.17-ont-acces-equipe-du-dossier.html",
+"sombre-1280",
+"*",
+"sup",
+"legend.lb"
+],
+[
+"images-module-13/F13.19-code-avant-enregistrer-et-fin-du-lien.html",
+"sombre-1280",
+"*",
+"sup",
+"legend.lb"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 11.6667,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 7
+},
+{
+"mode": "sombre",
+"couleur_sel": ".fi-prop b",
+"couleur_val": "var(--p700)",
+"fond": "body body",
+"fond_val": "var(--bg)",
+"fg": "#4338CA",
+"bg": "#0B0E19",
+"opacite": "",
+"ratio": 2.43,
+"cap": {
+"B": 12
+},
+"alertes": 12,
+"pages": {
+"suivie": [
+"images-module-06/F6.12-avoirs-sans-encadre-propose.html",
+"images-module-06/F6.12-clotures-sans-encadre-propose.html",
+"images-module-06/F6.12-factures-sans-encadre-propose.html",
+"images-module-06/F6.12-paiements-sans-encadre-propose.html",
+"images-module-09-exemples/X9.0-factures-recues-exemples.html"
+],
+"copie": [
+"images-module-1d/images-module-09-exemples-X9.0-factures-recues-exemples.html"
+]
+},
+"exemples": [
+[
+"images-module-06/F6.12-avoirs-sans-encadre-propose.html",
+"sombre-1280",
+"Proposé",
+"b",
+"div"
+],
+[
+"images-module-06/F6.12-clotures-sans-encadre-propose.html",
+"sombre-1280",
+"Proposé",
+"b",
+"div"
+],
+[
+"images-module-06/F6.12-factures-sans-encadre-propose.html",
+"sombre-1280",
+"Proposé",
+"b",
+"div"
+],
+[
+"images-module-06/F6.12-paiements-sans-encadre-propose.html",
+"sombre-1280",
+"Proposé",
+"b",
+"div"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 6
+},
+{
+"mode": "clair",
+"couleur_sel": ".chip.gray",
+"couleur_val": "var(--tx3)",
+"fond": "span .chip",
+"fond_val": "var(--sf3)",
+"fg": "#6B7280",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 4.39,
+"cap": {
+"chip gray s": 144
+},
+"alertes": 144,
+"pages": {
+"lot V4": [
+"images-module-12/F12.10-registre.html",
+"images-module-12/F12.11-registre.html",
+"images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+"images-module-1d/images-module-19-E19.8-stock-et-occasions-societe.html"
+],
+"suivie": [
+"images-module-12/F12.14-menu-societe.html"
+]
+},
+"exemples": [
+[
+"images-module-12/F12.10-registre.html",
+"clair-1280",
+"Vendu",
+"span.chip.gray.s",
+"td"
+],
+[
+"images-module-12/F12.11-registre.html",
+"clair-1280",
+"Vendu",
+"span.chip.gray.s",
+"td"
+],
+[
+"images-module-12/F12.14-menu-societe.html",
+"clair-1280",
+"Vendu",
+"span.chip.gray.s",
+"td"
+],
+[
+"images-module-1d/images-module-12-E12.3-registre-des-objets.html",
+"clair-1280",
+"Vendu",
+"span.chip.gray.s",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 11.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 5
+},
+{
+"mode": "clair",
+"couleur_sel": ".nd",
+"couleur_val": "var(--tx3)",
+"fond": "button .ni.on",
+"fond_val": "var(--sf3)",
+"fg": "#6B7280",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 4.39,
+"cap": {
+"nd": 5
+},
+"alertes": 5,
+"pages": {
+"suivie": [
+"images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+"images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+"images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html"
+]
+},
+"exemples": [
+[
+"images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+"clair-1280",
+"0702",
+"span.nd",
+"span.nl"
+],
+[
+"images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+"clair-1280",
+"0702",
+"span.nd",
+"span.nl"
+],
+[
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"clair-1280",
+"0719",
+"span.nd",
+"span.nl"
+],
+[
+"images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+"clair-1280",
+"0702",
+"span.nd",
+"span.nl"
+]
+],
+"bande": false,
+"largeurs": [
+"1280"
+],
+"taille": 11,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 5
+},
+{
+"mode": "sombre",
+"couleur_sel": ".fi-fld .er",
+"couleur_val": "var(--da600)",
+"fond": "div .mod",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"er": 10
+},
+"alertes": 10,
+"pages": {
+"suivie": [
+"images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"images-module-07/N7.4-noter-une-preuve-date-future.html",
+"images-module-07/N7.4-noter-une-preuve-deja-notee.html",
+"images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"images-module-07/N7.6-detaxe-visa-hors-delai.html"
+]
+},
+"exemples": [
+[
+"images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"sombre-1280",
+"Indiquez le motif de l’annulation.",
+"span.er",
+"label.fi-fld"
+],
+[
+"images-module-07/N7.4-noter-une-preuve-date-future.html",
+"sombre-1280",
+"La date du document ne peut pas être apr",
+"span.er",
+"label.fi-fld"
+],
+[
+"images-module-07/N7.4-noter-une-preuve-deja-notee.html",
+"sombre-1280",
+"Cette preuve est déjà notée.",
+"span.er",
+"label.fi-fld"
+],
+[
+"images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"sombre-1280",
+"Ce numéro de bordereau est déjà noté.",
+"span.er",
+"label.fi-fld"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 5
+},
+{
+"mode": "clair",
+"couleur_sel": ".b.p",
+"couleur_val": "var(--on-ac)",
+"fond": "button .b.p",
+"fond_val": "var(--ac)",
+"fg": "#FFFFFF",
+"bg": "#0284C7",
+"opacite": "",
+"ratio": 4.1,
+"cap": {
+"b p s": 6,
+"b p": 6
+},
+"alertes": 12,
+"pages": {
+"suivie": [
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"clair-1280",
+"Vérifier l’identité",
+"button.b.p.s",
+"div.oba"
+],
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 4
+},
+{
+"mode": "clair",
+"couleur_sel": ".lp-etape span",
+"couleur_val": "var(--lp-tx2)",
+"fond": "span .lp-etape__n",
+"fond_val": "var(--lp-ac)",
+"fg": "#4B5563",
+"bg": "#1F2937",
+"opacite": "",
+"ratio": 1.94,
+"cap": {
+"lp-etape__n": 16
+},
+"alertes": 16,
+"pages": {
+"suivie": [
+"images-module-07/N7.1-lien-devis-particulier.html",
+"images-module-07/N7.1-lien-devis-professionnel.html",
+"images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+"images-module-07/N7.1-retractation-pas-de-droit.html"
+]
+},
+"exemples": [
+[
+"images-module-07/N7.1-lien-devis-particulier.html",
+"clair-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-lien-devis-professionnel.html",
+"clair-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+"clair-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-retractation-pas-de-droit.html",
+"clair-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14.5,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 4
+},
+{
+"mode": "sombre",
+"couleur_sel": ".b.p",
+"couleur_val": "var(--on-ac)",
+"fond": "button .b.p",
+"fond_val": "var(--ac)",
+"fg": "#FFFFFF",
+"bg": "#38BDF8",
+"opacite": "",
+"ratio": 2.14,
+"cap": {
+"b p s": 6,
+"b p": 6
+},
+"alertes": 12,
+"pages": {
+"suivie": [
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+"sombre-1280",
+"Vérifier l’identité",
+"button.b.p.s",
+"div.oba"
+],
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Enregistrer",
+"button.b.p",
+"div.mf"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 4
+},
+{
+"mode": "sombre",
+"couleur_sel": ".ccl-aut summary",
+"couleur_val": "var(--p700)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#0369A1",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.99,
+"cap": {
+"SUMMARY": 8
+},
+"alertes": 8,
+"pages": {
+"suivie": [
+"images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+"images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+"images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+"images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html"
+]
+},
+"exemples": [
+[
+"images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+"sombre-1280",
+"7 autorisations accordées à votre cabine",
+"summary",
+"details.ccl-aut"
+],
+[
+"images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+"sombre-1280",
+"7 autorisations accordées à votre cabine",
+"summary",
+"details.ccl-aut"
+],
+[
+"images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+"sombre-1280",
+"7 autorisations accordées à votre cabine",
+"summary",
+"details.ccl-aut"
+],
+[
+"images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+"sombre-1280",
+"7 autorisations accordées à votre cabine",
+"summary",
+"details.ccl-aut"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 4
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-etape span",
+"couleur_val": "var(--lp-tx2)",
+"fond": "span .lp-etape__n",
+"fond_val": "var(--lp-ac)",
+"fg": "#B6C2D0",
+"bg": "#E5E7EB",
+"opacite": "",
+"ratio": 1.46,
+"cap": {
+"lp-etape__n": 16
+},
+"alertes": 16,
+"pages": {
+"suivie": [
+"images-module-07/N7.1-lien-devis-particulier.html",
+"images-module-07/N7.1-lien-devis-professionnel.html",
+"images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+"images-module-07/N7.1-retractation-pas-de-droit.html"
+]
+},
+"exemples": [
+[
+"images-module-07/N7.1-lien-devis-particulier.html",
+"sombre-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-lien-devis-professionnel.html",
+"sombre-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-pdf-des-la-premiere-visite.html",
+"sombre-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+],
+[
+"images-module-07/N7.1-retractation-pas-de-droit.html",
+"sombre-1280",
+"1",
+"span.lp-etape__n",
+"div.lp-etape"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14.5,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 4
+},
+{
+"mode": "clair",
+"couleur_sel": ".lk.lp-bonlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 4.1,
+"cap": {
+"lk lp-bonlk": 112
+},
+"alertes": 112,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "clair",
+"couleur_sel": ".lk.lp-nlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 4.1,
+"cap": {
+"lk mono lp-nlk": 112
+},
+"alertes": 112,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"PAR-046",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"2027-826",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"2027-150",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "clair",
+"couleur_sel": ".lp-comment summary",
+"couleur_val": "var(--p600)",
+"fond": "div .lph",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 4.1,
+"cap": {
+"SUMMARY": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "clair",
+"couleur_sel": ".ni__petit",
+"couleur_val": "var(--tx3)",
+"fond": "button .ni.on",
+"fond_val": "var(--sf3)",
+"fg": "#6B7280",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 4.39,
+"cap": {
+"ni__petit": 3
+},
+"alertes": 3,
+"pages": {
+"suivie": [
+"images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html",
+"images-module-03/N3.9-veille-et-mises-a-jour-sans-version-a-venir.html",
+"images-module-03/N3.9-veille-et-mises-a-jour.html"
+]
+},
+"exemples": [
+[
+"images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html",
+"clair-1280",
+"Veille et mises à jour",
+"small.ni__petit",
+"span.nl"
+],
+[
+"images-module-03/N3.9-veille-et-mises-a-jour-sans-version-a-venir.html",
+"clair-1280",
+"Veille et mises à jour",
+"small.ni__petit",
+"span.nl"
+],
+[
+"images-module-03/N3.9-veille-et-mises-a-jour.html",
+"clair-1280",
+"Veille et mises à jour",
+"small.ni__petit",
+"span.nl"
+]
+],
+"bande": false,
+"largeurs": [
+"1280"
+],
+"taille": 12,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "clair",
+"couleur_sel": ".pg-ng-prop",
+"couleur_val": "var(--wa600)",
+"fond": "body body",
+"fond_val": "var(--bg)",
+"fg": "#D97706",
+"bg": "#F9FAFB",
+"opacite": "",
+"ratio": 3.05,
+"cap": {
+"ng pg-ng-prop": 3
+},
+"alertes": 3,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Proposé · cahier des charges",
+"div.ng.pg-ng-prop",
+"nav#side.side"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Proposé · cahier des charges",
+"div.ng.pg-ng-prop",
+"nav#side.side"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Proposé · cahier des charges",
+"div.ng.pg-ng-prop",
+"nav#side.side"
+]
+],
+"bande": false,
+"largeurs": [
+"1280"
+],
+"taille": 14,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".aut-mx thead .aut-tt button",
+"couleur_val": "var(--p600)",
+"fond": "th .aut-mx thead th",
+"fond_val": "var(--sf2)",
+"fg": "#4F46E5",
+"bg": "#0B1120",
+"opacite": "",
+"ratio": 2.99,
+"cap": {
+"BUTTON": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+"sombre-1280",
+"Tout cocher",
+"button",
+"span.aut-tt"
+],
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+"sombre-1280",
+"Tout cocher",
+"button",
+"span.aut-tt"
+],
+[
+"images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+"sombre-1280",
+"Tout cocher",
+"button",
+"span.aut-tt"
+]
+],
+"bande": false,
+"largeurs": [
+"1280"
+],
+"taille": 12,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-bonlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#111827",
+"opacite": "",
+"ratio": 4.33,
+"cap": {
+"lk lp-bonlk": 112
+},
+"alertes": 112,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-nlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#111827",
+"opacite": "",
+"ratio": 4.33,
+"cap": {
+"lk mono lp-nlk": 112
+},
+"alertes": 112,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"PAR-046",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"2027-826",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"2027-150",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-comment summary",
+"couleur_val": "var(--p600)",
+"fond": "div .lph",
+"fond_val": "var(--sf)",
+"fg": "#0284C7",
+"bg": "#111827",
+"opacite": "",
+"ratio": 4.33,
+"cap": {
+"SUMMARY": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lpb-i b",
+"couleur_val": "var(--tx)",
+"fond": "button .lpb-i.on",
+"fond_val": "var(--p50)",
+"fg": "#FFFFFF",
+"bg": "#ECFDF5",
+"opacite": "",
+"ratio": 1.05,
+"cap": {
+"B": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-12-E12.2-livre-societe.html",
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-12-E12.2-livre-societe.html",
+"sombre-1280",
+"Paris 11e · Oberkampf",
+"b",
+"span"
+],
+[
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Lyon 3e · Guillotière",
+"b",
+"span"
+],
+[
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+"sombre-1280",
+"Lyon 3e · Guillotière",
+"b",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lpb-i b",
+"couleur_val": "var(--tx)",
+"fond": "button .lpb-i.on",
+"fond_val": "var(--p50)",
+"fg": "#FFFFFF",
+"bg": "#F0F9FF",
+"opacite": "",
+"ratio": 1.07,
+"cap": {
+"B": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Paris 11e · Oberkampf",
+"b",
+"span"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Nantes · Talensac",
+"b",
+"span"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"Lyon 3e · Guillotière",
+"b",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lpb-i small",
+"couleur_val": "var(--tx3)",
+"fond": "button .lpb-i.on",
+"fond_val": "var(--p50)",
+"fg": "#9CA3AF",
+"bg": "#ECFDF5",
+"opacite": "",
+"ratio": 2.41,
+"cap": {
+"SMALL": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-12-E12.2-livre-societe.html",
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-12-E12.2-livre-societe.html",
+"sombre-1280",
+"6 lignes",
+"small",
+"span"
+],
+[
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"24 lignes",
+"small",
+"span"
+],
+[
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+"sombre-1280",
+"24 lignes",
+"small",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lpb-i small",
+"couleur_val": "var(--tx3)",
+"fond": "button .lpb-i.on",
+"fond_val": "var(--p50)",
+"fg": "#9CA3AF",
+"bg": "#F0F9FF",
+"opacite": "",
+"ratio": 2.38,
+"cap": {
+"SMALL": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"6 lignes",
+"small",
+"span"
+],
+[
+"images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"26 lignes",
+"small",
+"span"
+],
+[
+"images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+"sombre-1280",
+"24 lignes",
+"small",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 3
+},
+{
+"mode": "clair",
+"couleur_sel": ".lk.lp-bonlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#059669",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 3.77,
+"cap": {
+"lk lp-bonlk": 62
+},
+"alertes": 62,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+],
+[
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+"clair-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "clair",
+"couleur_sel": ".lk.lp-nlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#059669",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 3.77,
+"cap": {
+"lk mono lp-nlk": 62
+},
+"alertes": 62,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"2027-150",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+],
+[
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+"clair-1280",
+"2027-150",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "clair",
+"couleur_sel": ".lp-comment summary",
+"couleur_val": "var(--p600)",
+"fond": "div .lph",
+"fond_val": "var(--sf)",
+"fg": "#059669",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 3.77,
+"cap": {
+"SUMMARY": 4
+},
+"alertes": 4,
+"pages": {
+"suivie": [
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html"
+]
+},
+"exemples": [
+[
+"images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+"clair-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+"clair-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "clair",
+"couleur_sel": ".palres .pr small",
+"couleur_val": "var(--tx3)",
+"fond": "button .palres .pr:hover, .palres .pr.on",
+"fond_val": "var(--sf3)",
+"fg": "#6B7280",
+"bg": "#F3F4F6",
+"opacite": "",
+"ratio": 4.39,
+"cap": {
+"SMALL": 4
+},
+"alertes": 4,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.11-palette-ouverte.html",
+"images-module-1d/images-module-26-E26.11-palette-saisie.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.11-palette-ouverte.html",
+"clair-1280",
+"Montreuil · Croix-de-Chavaux",
+"small",
+"button.pr.on"
+],
+[
+"images-module-1d/images-module-26-E26.11-palette-saisie.html",
+"clair-1280",
+"Ventes · Montreuil · Croix-de-Chavaux",
+"small",
+"button.pr.on"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 11.6667,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".annotation",
+"couleur_val": "var(--m1-inf-texte)",
+"fond": "body body.p26-a4",
+"fond_val": "rgb(217, 221, 227) ; rgb(217, 221, 227)",
+"fg": "#93C5FD",
+"bg": "#C0CEE6",
+"opacite": "",
+"ratio": 1.14,
+"cap": {
+"annotation__titre": 2,
+"LI": 14,
+"B": 12
+},
+"alertes": 28,
+"pages": {
+"lot V3": [
+"images-module-26/N26.6-impression-fiche-d-une-facture.html",
+"images-module-26/N26.6-impression-liste-des-factures.html"
+]
+},
+"exemples": [
+[
+"images-module-26/N26.6-impression-fiche-d-une-facture.html",
+"sombre-1280",
+"Annotation de maquette · ne se code pas",
+"p.annotation__titre",
+"aside.annotation"
+],
+[
+"images-module-26/N26.6-impression-liste-des-factures.html",
+"sombre-1280",
+"Annotation de maquette · ne se code pas",
+"p.annotation__titre",
+"aside.annotation"
+]
+],
+"bande": true,
+"largeurs": [
+"1280"
+],
+"taille": 12,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".apercu__raison",
+"couleur_val": "var(--tx2)",
+"fond": "section .fenetre",
+"fond_val": "var(--sf)",
+"fg": "#9CA3AF",
+"bg": "#4C3B20",
+"opacite": "",
+"ratio": 4.23,
+"cap": {
+"apercu__raison": 4
+},
+"alertes": 4,
+"pages": {
+"suivie": [
+"images-module-19/N19.7-import-inventaire-apercu.html",
+"images-module-1d/images-module-19-E19.11-articles-fabriques-apercu.html"
+]
+},
+"exemples": [
+[
+"images-module-19/N19.7-import-inventaire-apercu.html",
+"sombre-1280",
+"Référence déjà sur un produit de l’établ",
+"span.apercu__raison",
+"td"
+],
+[
+"images-module-1d/images-module-19-E19.11-articles-fabriques-apercu.html",
+"sombre-1280",
+"Doublon possible : ce nom existe déjà",
+"span.apercu__raison",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".b.p",
+"couleur_val": "var(--on-ac)",
+"fond": "button .b.p",
+"fond_val": "var(--ac)",
+"fg": "#FFFFFF",
+"bg": "#818CF8",
+"opacite": "",
+"ratio": 2.98,
+"cap": {
+"b p": 6
+},
+"alertes": 6,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"Nouveau rachat",
+"button.b.p",
+"div.acts"
+],
+[
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+"sombre-1280",
+"Nouveau rachat",
+"button.b.p",
+"div.acts"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".cx-ct a",
+"couleur_val": "var(--p600)",
+"fond": "section#cx-clients .cx-panel",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"A": 32
+},
+"alertes": 32,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-04-E4.1-clients-exporter-importer-et-statut.html",
+"images-module-1d/images-module-04-E4.1-clients-societe-non-validee.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-04-E4.1-clients-exporter-importer-et-statut.html",
+"sombre-1280",
+"achats@ateliermobile.example",
+"a",
+"td.cx-ct"
+],
+[
+"images-module-1d/images-module-04-E4.1-clients-societe-non-validee.html",
+"sombre-1280",
+"achats@ateliermobile.example",
+"a",
+"td.cx-ct"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-comment summary",
+"couleur_val": "var(--p600)",
+"fond": "div .lph",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"SUMMARY": 4
+},
+"alertes": 4,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+],
+[
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+"sombre-1280",
+"D’où viennent ces informations ?",
+"summary",
+"details.lp-comment"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": ".marque--nouveau",
+"couleur_val": "var(--m1-accent-texte)",
+"fond": "body body.p26-a4",
+"fond_val": "rgb(217, 221, 227) ; rgb(217, 221, 227)",
+"fg": "#6EE7B7",
+"bg": "#C0CEE6",
+"opacite": "",
+"ratio": 1.04,
+"cap": {
+"marque marque--nouveau": 2
+},
+"alertes": 2,
+"pages": {
+"lot V3": [
+"images-module-26/N26.6-impression-fiche-d-une-facture.html",
+"images-module-26/N26.6-impression-liste-des-factures.html"
+]
+},
+"exemples": [
+[
+"images-module-26/N26.6-impression-fiche-d-une-facture.html",
+"sombre-1280",
+"Nouvel écran",
+"b.marque.marque--nouveau",
+"li"
+],
+[
+"images-module-26/N26.6-impression-liste-des-factures.html",
+"sombre-1280",
+"Nouvel écran",
+"b.marque.marque--nouveau",
+"li"
+]
+],
+"bande": true,
+"largeurs": [
+"1280"
+],
+"taille": 13.5,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F16 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 28
+},
+"alertes": 28,
+"pages": {
+"galerie": [
+"images-module-16/index.html",
+"images-module-26b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-16/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E18 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 34
+},
+"alertes": 34,
+"pages": {
+"galerie": [
+"images-module-18/index.html",
+"images-module-26c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-18/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F18 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 50
+},
+"alertes": 50,
+"pages": {
+"galerie": [
+"images-module-18/index.html",
+"images-module-26b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-18/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#N20 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 52
+},
+"alertes": 52,
+"pages": {
+"galerie": [
+"images-module-20/index.html",
+"images-module-26c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-20/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#N21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 18
+},
+"alertes": 18,
+"pages": {
+"galerie": [
+"images-module-21/index.html",
+"images-module-26c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-21/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F26 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 60
+},
+"alertes": 60,
+"pages": {
+"galerie": [
+"images-module-26/index.html",
+"images-module-26b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-26/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+],
+[
+"images-module-26b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 2
+},
+{
+"mode": "clair",
+"couleur_sel": ".appel-t",
+"couleur_val": "var(--appel-texte-2)",
+"fond": "body body",
+"fond_val": "var(--fond)",
+"fg": "#D1FAE5",
+"bg": "#FFFFFF",
+"opacite": "",
+"ratio": 1.13,
+"cap": {
+"appel-t": 2
+},
+"alertes": 2,
+"pages": {
+"site-public": [
+"site-public/SP5-pour-votre-activite.html"
+]
+},
+"exemples": [
+[
+"site-public/SP5-pour-votre-activite.html",
+"clair-1280",
+"La démonstration est ouverte sans inscri",
+"p.appel-t",
+"div.conteneur"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 16,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "clair",
+"couleur_sel": "button",
+"couleur_val": "inherit",
+"fond": "button —",
+"fond_val": "—",
+"fg": "#6B7280",
+"bg": "#EFEFEF",
+"opacite": "",
+"ratio": 4.2,
+"cap": {
+"BUTTON": 2
+},
+"alertes": 2,
+"pages": {
+"lot V5": [
+"images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+"clair-1280",
+"Écart",
+"button",
+"th.ajout-col.r"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".fi-fld .er",
+"couleur_val": "var(--da600)",
+"fond": "section .fi-sec",
+"fond_val": "var(--sf)",
+"fg": "#DC2626",
+"bg": "#111827",
+"opacite": "",
+"ratio": 3.67,
+"cap": {
+"er": 2
+},
+"alertes": 2,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-07-E7.3-creer-devis-particulier-execution-manquante.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-07-E7.3-creer-devis-particulier-execution-manquante.html",
+"sombre-1280",
+"Indiquez une date prévue ou un délai apr",
+"span.er",
+"label.fi-fld"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".groupe__chapeau",
+"couleur_val": "var(--texte-2)",
+"fond": "body body",
+"fond_val": "var(--fond)",
+"fg": "#0000EE",
+"bg": "#0B0F17",
+"opacite": "",
+"ratio": 2.04,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"N20.4-carte-comptes-bancaires-a-verifier",
+"a",
+"p.groupe__chapeau"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-bonlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"lk lp-bonlk": 16
+},
+"alertes": 16,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"td"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-bonlk",
+"couleur_val": "var(--p600)",
+"fond": "article .p26-c",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"lk lp-bonlk": 14
+},
+"alertes": 14,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+"sombre-1280",
+"Bon signé",
+"button.lk.lp-bonlk",
+"dd"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-nlk",
+"couleur_val": "var(--p600)",
+"fond": "section .card",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"lk mono lp-nlk": 18
+},
+"alertes": 18,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"MTR-085",
+"button.lk.mono.lp-nlk",
+"td.lp-nc"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lk.lp-nlk",
+"couleur_val": "var(--p600)",
+"fond": "article .p26-c",
+"fond_val": "var(--sf)",
+"fg": "#4F46E5",
+"bg": "#111827",
+"opacite": "",
+"ratio": 2.82,
+"cap": {
+"lk mono lp-nlk": 16
+},
+"alertes": 16,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.5-liste-police-telephone.html",
+"sombre-1280",
+"MTR-085",
+"button.lk.mono.lp-nlk",
+"div"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-ex",
+"couleur_val": "var(--tx2)",
+"fond": "p .lp-ex",
+"fond_val": "var(--p50,#EEF2FF)",
+"fg": "#9CA3AF",
+"bg": "#EEF2FF",
+"opacite": "",
+"ratio": 2.27,
+"cap": {
+"B": 2,
+"SPAN": 2
+},
+"alertes": 4,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-12-E12.1-presenter-le-livre.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-12-E12.1-presenter-le-livre.html",
+"sombre-1280",
+"Exemple du document produit.",
+"b",
+"span"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".lp-segi",
+"couleur_val": "var(--tx2)",
+"fond": "div .lp-seg",
+"fond_val": "var(--g50)",
+"fg": "#9CA3AF",
+"bg": "#F9FAFB",
+"opacite": "",
+"ratio": 2.43,
+"cap": {
+"lp-segi": 2
+},
+"alertes": 2,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"Professionnel",
+"label.lp-segi",
+"div.lp-seg"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "500",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".p26-sys div.l:last-child",
+"couleur_val": "var(--in700,#1d4ed8)",
+"fond": "div .p26-sys",
+"fond_val": "var(--sf2)",
+"fg": "#1D4ED8",
+"bg": "#0B1120",
+"opacite": "",
+"ratio": 2.81,
+"cap": {
+"l": 2
+},
+"alertes": 2,
+"pages": {
+"suivie": [
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-26-E26.10-photo-de-l-objet-telephone.html",
+"sombre-1280",
+"Choisir un fichier",
+"div.l",
+"div.p26-sys"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 16,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".pf-tete div span",
+"couleur_val": "rgb(74, 85, 104)",
+"fond": "div .pf-carte",
+"fond_val": "rgb(22, 33, 45) ; rgb(22, 33, 45)",
+"fg": "#4A5568",
+"bg": "#16212D",
+"opacite": "",
+"ratio": 2.16,
+"cap": {
+"SPAN": 2
+},
+"alertes": 2,
+"pages": {
+"lot V1": [
+"images-module-23/N23.3-page-du-prestataire.html"
+]
+},
+"exemples": [
+[
+"images-module-23/N23.3-page-du-prestataire.html",
+"sombre-1280",
+"Vous payez Mobile Express · Montreuil · ",
+"span",
+"div"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 13.5,
+"graisse": "400",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": ".pf-tete span, .pf-note, .pf-pied, .pf-champ",
+"couleur_val": "rgb(183, 195, 211)",
+"fond": "span .pf-logo",
+"fond_val": "rgb(20, 184, 166) ; rgb(20, 184, 166)",
+"fg": "#B7C3D3",
+"bg": "#14B8A6",
+"opacite": "",
+"ratio": 1.39,
+"cap": {
+"pf-logo": 2
+},
+"alertes": 2,
+"pages": {
+"lot V1": [
+"images-module-23/N23.3-page-du-prestataire.html"
+]
+},
+"exemples": [
+[
+"images-module-23/N23.3-page-du-prestataire.html",
+"sombre-1280",
+"ST",
+"span.pf-logo",
+"div.pf-tete"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 14,
+"graisse": "800",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R15 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 52
+},
+"alertes": 52,
+"pages": {
+"galerie": [
+"images-module-15/index.html"
+]
+},
+"exemples": [
+[
+"images-module-15/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E15 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 26
+},
+"alertes": 26,
+"pages": {
+"galerie": [
+"images-module-15/index.html"
+]
+},
+"exemples": [
+[
+"images-module-15/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F15 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 14
+},
+"alertes": 14,
+"pages": {
+"galerie": [
+"images-module-15/index.html"
+]
+},
+"exemples": [
+[
+"images-module-15/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#N15 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 26
+},
+"alertes": 26,
+"pages": {
+"galerie": [
+"images-module-15/index.html"
+]
+},
+"exemples": [
+[
+"images-module-15/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h3"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R16 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 62
+},
+"alertes": 62,
+"pages": {
+"galerie": [
+"images-module-16/index.html"
+]
+},
+"exemples": [
+[
+"images-module-16/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E16 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 12
+},
+"alertes": 12,
+"pages": {
+"galerie": [
+"images-module-16/index.html"
+]
+},
+"exemples": [
+[
+"images-module-16/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 82
+},
+"alertes": 82,
+"pages": {
+"galerie": [
+"images-module-17/index.html"
+]
+},
+"exemples": [
+[
+"images-module-17/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 24
+},
+"alertes": 24,
+"pages": {
+"galerie": [
+"images-module-17/index.html"
+]
+},
+"exemples": [
+[
+"images-module-17/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 60
+},
+"alertes": 60,
+"pages": {
+"galerie": [
+"images-module-17/index.html"
+]
+},
+"exemples": [
+[
+"images-module-17/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#N17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 36
+},
+"alertes": 36,
+"pages": {
+"galerie": [
+"images-module-17/index.html"
+]
+},
+"exemples": [
+[
+"images-module-17/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#Q17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"galerie": [
+"images-module-17/index.html"
+]
+},
+"exemples": [
+[
+"images-module-17/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R18 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 64
+},
+"alertes": 64,
+"pages": {
+"galerie": [
+"images-module-18/index.html"
+]
+},
+"exemples": [
+[
+"images-module-18/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E19 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 82
+},
+"alertes": 82,
+"pages": {
+"lot V5": [
+"images-module-19/index.html"
+]
+},
+"exemples": [
+[
+"images-module-19/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F19 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 8
+},
+"alertes": 8,
+"pages": {
+"lot V5": [
+"images-module-19/index.html"
+]
+},
+"exemples": [
+[
+"images-module-19/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E1 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 14
+},
+"alertes": 14,
+"pages": {
+"galerie": [
+"images-module-1b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#D1 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"galerie": [
+"images-module-1b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F1 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"galerie": [
+"images-module-1b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-P10-profil-expert-comptable .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T1-transmission-proposition .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T2-transmission-refus .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T5-transmission-adresse-changee .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T5-transmission-adresse-prise .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T5-transmission-mot-de-passe .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T6-transmission-mot-de-passe-identifiant .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2-T7-transmission-caisse-ouverte .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2b-P10-profil-expert-comptable-v2 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2c-VS1-verification-administrateur-attente .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2c-VS1-verification-administrateur-courrier-epuise .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2c-VS1-verification-administrateur-expire-bientot .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2c-VS1-verification-administrateur-piece-deposee .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2c-VS1-verification-administrateur-valide .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2d-VC7-membre-a-declarer .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-2d-VC7-membre-verifiee .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-04-N4 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-09-N9 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-10-N10 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-11-F11 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-11-N11 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 20
+},
+"alertes": 20,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-15-F15 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-17-F17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-17-N17 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-18-F18 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-18-N18 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-20-N20 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-21-E21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-21-N21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-22-F21b .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-23-N23 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-24-E24 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 8
+},
+"alertes": 8,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-24-N24 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-25-E25 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#images-module-25-N25 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 6
+},
+"alertes": 6,
+"pages": {
+"lot V6": [
+"images-module-1c/index.html"
+]
+},
+"exemples": [
+[
+"images-module-1c/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E20 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 38
+},
+"alertes": 38,
+"pages": {
+"galerie": [
+"images-module-20/index.html"
+]
+},
+"exemples": [
+[
+"images-module-20/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F20 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 20
+},
+"alertes": 20,
+"pages": {
+"galerie": [
+"images-module-20/index.html"
+]
+},
+"exemples": [
+[
+"images-module-20/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F20b .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 96
+},
+"alertes": 96,
+"pages": {
+"galerie": [
+"images-module-20b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-20b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 34
+},
+"alertes": 34,
+"pages": {
+"galerie": [
+"images-module-21/index.html"
+]
+},
+"exemples": [
+[
+"images-module-21/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 14
+},
+"alertes": 14,
+"pages": {
+"galerie": [
+"images-module-21/index.html"
+]
+},
+"exemples": [
+[
+"images-module-21/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R21 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 6
+},
+"alertes": 6,
+"pages": {
+"galerie": [
+"images-module-21/index.html"
+]
+},
+"exemples": [
+[
+"images-module-21/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E22 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"lot V2": [
+"images-module-22/index.html"
+]
+},
+"exemples": [
+[
+"images-module-22/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F21b .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 16
+},
+"alertes": 16,
+"pages": {
+"lot V2": [
+"images-module-22/index.html"
+]
+},
+"exemples": [
+[
+"images-module-22/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F22 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 10
+},
+"alertes": 10,
+"pages": {
+"lot V2": [
+"images-module-22/index.html"
+]
+},
+"exemples": [
+[
+"images-module-22/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#C21b .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 6
+},
+"alertes": 6,
+"pages": {
+"lot V2": [
+"images-module-22/index.html"
+]
+},
+"exemples": [
+[
+"images-module-22/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E23 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 52
+},
+"alertes": 52,
+"pages": {
+"lot V2": [
+"images-module-23/index.html"
+]
+},
+"exemples": [
+[
+"images-module-23/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F23 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"lot V2": [
+"images-module-23/index.html"
+]
+},
+"exemples": [
+[
+"images-module-23/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R23 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 8
+},
+"alertes": 8,
+"pages": {
+"lot V2": [
+"images-module-23/index.html"
+]
+},
+"exemples": [
+[
+"images-module-23/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E24 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 50
+},
+"alertes": 50,
+"pages": {
+"galerie": [
+"images-module-24/index.html"
+]
+},
+"exemples": [
+[
+"images-module-24/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F24 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 2
+},
+"alertes": 2,
+"pages": {
+"galerie": [
+"images-module-24/index.html"
+]
+},
+"exemples": [
+[
+"images-module-24/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R24 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 8
+},
+"alertes": 8,
+"pages": {
+"galerie": [
+"images-module-24/index.html"
+]
+},
+"exemples": [
+[
+"images-module-24/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E25 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 30
+},
+"alertes": 30,
+"pages": {
+"galerie": [
+"images-module-25/index.html"
+]
+},
+"exemples": [
+[
+"images-module-25/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F25 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 6
+},
+"alertes": 6,
+"pages": {
+"galerie": [
+"images-module-25/index.html"
+]
+},
+"exemples": [
+[
+"images-module-25/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R25 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 4
+},
+"alertes": 4,
+"pages": {
+"galerie": [
+"images-module-25/index.html"
+]
+},
+"exemples": [
+[
+"images-module-25/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#E26 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 58
+},
+"alertes": 58,
+"pages": {
+"galerie": [
+"images-module-26/index.html"
+]
+},
+"exemples": [
+[
+"images-module-26/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#R26 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 10
+},
+"alertes": 10,
+"pages": {
+"galerie": [
+"images-module-26/index.html"
+]
+},
+"exemples": [
+[
+"images-module-26/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#N26 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 8
+},
+"alertes": 8,
+"pages": {
+"galerie": [
+"images-module-26/index.html"
+]
+},
+"exemples": [
+[
+"images-module-26/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "body",
+"couleur_val": "var(--texte)",
+"fond": "section#F14 .ecran",
+"fond_val": "var(--surface)",
+"fg": "#0000EE",
+"bg": "#131A26",
+"opacite": "",
+"ratio": 1.86,
+"cap": {
+"A": 12
+},
+"alertes": 12,
+"pages": {
+"galerie": [
+"images-module-26b/index.html"
+]
+},
+"exemples": [
+[
+"images-module-26b/index.html",
+"sombre-1280",
+"Ouvrir la page",
+"a",
+"h4"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 15,
+"graisse": "700",
+"grand": false,
+"nombre_pages": 1
+},
+{
+"mode": "sombre",
+"couleur_sel": "button",
+"couleur_val": "inherit",
+"fond": "button —",
+"fond_val": "—",
+"fg": "#9CA3AF",
+"bg": "#6B6B6B",
+"opacite": "",
+"ratio": 2.1,
+"cap": {
+"BUTTON": 2
+},
+"alertes": 2,
+"pages": {
+"lot V5": [
+"images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html"
+]
+},
+"exemples": [
+[
+"images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+"sombre-1280",
+"Écart",
+"button",
+"th.ajout-col.r"
+]
+],
+"bande": false,
+"largeurs": [
+"1280",
+"390"
+],
+"taille": 12,
+"graisse": "600",
+"grand": false,
+"nombre_pages": 1
+}
+]
+}

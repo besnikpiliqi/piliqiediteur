@@ -1,0 +1,10 @@
+{
+ "sorte": "ordre-annonce",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "32 listes datées à ordre annoncé lues"
+ ]
+}

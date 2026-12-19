@@ -1,0 +1,570 @@
+{
+ "fichier": "api-et-webhooks.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "api-et-webhooks.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "réécrite",
+   "nouvelle": "api-et-webhooks.md:16",
+   "S": [
+    "S250"
+   ],
+   "disparait": "« tout ce fichier ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte) », « ses écrans se dessinent dans la maquette » et la liste de ce que d'autres thèmes tiennent"
+  },
+  {
+   "ligne": 17,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "ligne vide"
+  },
+  {
+   "ligne": 18,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "titre de section : ## Décisions de l'éditeur"
+  },
+  {
+   "ligne": 19,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "ligne vide"
+  },
+  {
+   "ligne": 20,
+   "etat": "supprimée",
+   "nouvelle": "api-et-webhooks.md:16",
+   "S": [
+    "S250"
+   ],
+   "disparait": "l'accord écrit attendu de l'éditeur, qui a refusé l'API le 15/12/2026"
+  },
+  {
+   "ligne": 21,
+   "etat": "réécrite",
+   "nouvelle": "api-et-webhooks.md:16",
+   "S": [
+    "S250"
+   ],
+   "disparait": "« ce fichier se garde seulement pour le cas où l'éditeur reviendrait sur sa décision » : il se réécrit alors depuis l'étude de la partie 22"
+  },
+  {
+   "ligne": 22,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 23,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 24,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 25,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 26,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 27,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 28,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 29,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 30,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 31,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 32,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 33,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 34,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 35,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 36,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 37,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 38,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 39,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 40,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 41,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 42,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 43,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 44,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 45,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 46,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 47,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 48,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 49,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 50,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 51,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 52,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 53,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 54,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 55,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 56,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 57,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "ligne vide"
+  },
+  {
+   "ligne": 58,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "titre de section : ## Lectures permises hors portée"
+  },
+  {
+   "ligne": 59,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "ligne vide"
+  },
+  {
+   "ligne": 60,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 61,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "ligne vide"
+  },
+  {
+   "ligne": 62,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 63,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 64,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 65,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  },
+  {
+   "ligne": 66,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "règle de l'API refusée le 15/12/2026 (jetons, ressources, forme, limites, journaux, webhooks et leurs envois, lectures hors portée)"
+  }
+ ],
+ "nouvelles_sans_ancienne": []
+}

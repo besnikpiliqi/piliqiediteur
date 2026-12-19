@@ -1,0 +1,119 @@
+W1 : 35 pages ; 117 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-19-E19.1-produits.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-19-E19.1-produits.html
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits.html : ligne de bande du plan absente (champ « bande ») : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun m
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit » (catalogue.md l. 52 (le modèle se gère par qui
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-prix-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-prix-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-prix-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-prix-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.2-fiche-produit-prix.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.2-fiche-produit-prix.html
+  PROBLÈME images-module-1d/images-module-05-E5.2-fiche-produit-prix.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-19/N19.8-etiquettes-de-prix.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-19/N19.8-etiquettes-de-prix.html
+  PROBLÈME images-module-19/N19.8-etiquettes-de-prix.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « 
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.4-liste-achats.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.4-liste-achats.html
+  PROBLÈME images-module-1d/images-module-05-E5.4-liste-achats.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, v
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-par-taux-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-par-taux-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-par-taux-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.5-totaux-par-taux-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.5-totaux-par-taux.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.5-totaux-par-taux.html
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-par-taux.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date 
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-par-taux.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-sto
+  PROBLÈME images-module-1d/images-module-05-E5.5-totaux-par-taux.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.6-fiche-achat.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.6-fiche-achat.html
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 » (prix-et-tva-
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat.html : ligne de bande du plan absente (champ « bande ») : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.9-prix-de-vente.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.9-prix-de-vente.html
+  PROBLÈME images-module-1d/images-module-05-E5.9-prix-de-vente.html : ligne de bande du plan absente (champ « bande ») : Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vi
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html
+  PROBLÈME images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html
+  PROBLÈME images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-vide-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-vide-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-vide-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.4-liste-achats-vide-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.4-liste-achats-vide.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.4-liste-achats-vide.html
+  PROBLÈME images-module-1d/images-module-05-E5.4-liste-achats-vide.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, v
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html : ligne de bande du plan absente (champ « bande ») : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun m
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit » (catalogue.md l. 52 (le modèle se gère par qui
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-menu-ouvert-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-menu-ouvert-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-menu-ouvert-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-menu-ouvert-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html : ligne de bande du plan absente (champ « bande ») : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun m
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit » (catalogue.md l. 52 (le modèle se gère par qui
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-19-E19.1-produits-sans-valeur.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-19-E19.1-produits-sans-valeur.html
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-sans-valeur.html : ligne de bande du plan absente (champ « bande ») : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun m
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-lecture-seule-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-lecture-seule-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-lecture-seule-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-19-E19.1-produits-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-19-E19.1-produits-lecture-seule.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-19-E19.1-produits-lecture-seule.html
+  PROBLÈME images-module-1d/images-module-19-E19.1-produits-lecture-seule.html : ligne de bande du plan absente (champ « bande ») : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun m
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-achats-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-achats-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-achats-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.2-fiche-produit-achats-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.2-fiche-produit-achats.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.2-fiche-produit-achats.html
+  PROBLÈME images-module-1d/images-module-05-E5.2-fiche-produit-achats.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Support voiture magnét
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html
+  PROBLÈME images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Couleur — », la ligne « Modèle — », sans lien (Carte microSD 128 Go n’a ni taille, ni couleur, 
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-planche-40-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-planche-40-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-planche-40-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-19/N19.8-etiquettes-de-prix-planche-40-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W1/rapport-cumule.json (page images-module-19/N19.8-etiquettes-de-prix-planche-40.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-19/N19.8-etiquettes-de-prix-planche-40.html
+  PROBLÈME images-module-19/N19.8-etiquettes-de-prix-planche-40.html : ligne de bande du plan absente (champ « bande ») : Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « 
+  PROBLÈME absente images-module-19/N19.11-produits-groupes-par-modele-vide.html
+  PROBLÈME absente images-module-19/N19.11-produits-groupes-par-modele.html
+  PROBLÈME absente images-module-19/N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele.html
+  PROBLÈME absente images-module-19/N19.12-fiche-modele-vide.html
+  PROBLÈME absente images-module-19/N19.12-fiche-modele.html
+  PROBLÈME absente images-module-19/N19.12-fiche-modele-detacher.html
+  PROBLÈME absente images-module-19/N19.13-saisie-en-grille-achat-vide.html
+  PROBLÈME absente images-module-19/N19.13-saisie-en-grille-achat.html
+  PROBLÈME absente images-module-19/N19.13-saisie-en-grille-achat-refus-quantite.html
+  PROBLÈME absente images-module-05/N5.10-noter-le-paiement-vide.html
+  PROBLÈME absente images-module-05/N5.10-noter-le-paiement.html
+  PROBLÈME absente images-module-05/N5.10-noter-le-paiement-refus-date.html
+  PROBLÈME absente images-module-05/N5.11-commandes-vide.html
+  PROBLÈME absente images-module-05/N5.11-commandes.html
+  PROBLÈME absente images-module-05/N5.11-commandes-refus-vendeur.html
+  PROBLÈME absente images-module-05/N5.12-nouvelle-commande-vide.html
+  PROBLÈME absente images-module-05/N5.12-nouvelle-commande.html
+  PROBLÈME absente images-module-05/N5.12-nouvelle-commande-refus-sans-fournisseur.html
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-W1.md
+  à relire fichiers changés des lots AB1 (159), AB2 (151), AB3 (135), dessinés en même temps (leur porte les vérifie)

@@ -1,0 +1,11 @@
+K3 : 1 pages ; 7 problèmes ; 3 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 1, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve-sombre-390.webp
+  PROBLÈME bande du nouvel écran : « Nouvel écran · … » en première ligne, puis une ligne par changement images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve.html
+  PROBLÈME page hors plan changée ou ajoutée : images-module-26/E26.5-essai-hors-plan.html
+  PROBLÈME page hors plan changée ou ajoutée : images-module-26/E26.5-liste-registre-telephone.html
+  à relire essai sur 1 page(s) du lot seulement (--pages)
+  à relire 1 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : bande-ecran 0 → 1

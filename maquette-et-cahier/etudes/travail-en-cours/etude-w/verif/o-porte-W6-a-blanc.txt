@@ -1,0 +1,12 @@
+W6 : 9 pages ; 10 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME absente images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html
+  PROBLÈME absente images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html
+  PROBLÈME absente images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock.html
+  PROBLÈME absente images-module-10/N10.11-trajet-dans-les-charges-sans-trajet.html
+  PROBLÈME absente images-module-10/N10.11-trajet-dans-les-charges.html
+  PROBLÈME absente images-module-10/N10.11-trajet-dans-les-charges-refus-carte-grise.html
+  PROBLÈME absente images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil.html
+  PROBLÈME absente images-module-06/N6.16-remise-de-fidelite-proposee.html
+  PROBLÈME absente images-module-06/N6.16-remise-de-fidelite-proposee-vendeur.html
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-W6.md
+  à relire fichiers changés des lots AB1 (159), AB2 (151), AB3 (135), dessinés en même temps (leur porte les vérifie)

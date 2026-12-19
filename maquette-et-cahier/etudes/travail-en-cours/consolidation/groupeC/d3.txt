@@ -1,0 +1,155 @@
+====================================================================================================
+S048 option-a contradiction ['G2-7'] loi
+RESUME: Chiffre d'affaires du seuil du rythme de la CA3
+FICHIERS: [{"fichier": "isolation-espace-de-la-societe.md", "lignes": [28], "verif_lignes": "ok"}, {"fichier": "tva-exigible-et-regimes.md", "lignes": [79], "verif_lignes": "ok"}, {"fichier": "societe-et-etablissements.md", "lignes": [63], "verif_lignes": "ok"}]
+OPTION_A: isolation-espace-de-la-societe.md l. 28 devient :
+    - dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, au trimestriel, le seul fait que le chiffre d'affaires HT de ses établissements situés dans un territoire de la TVA (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 »), ventes nettes des avoirs, dépasse 1 000 000 € sur l'année civile précédente ou 1 100 000 € sur l'année en cours, avec le mois du dépassement, sans aucun montant ;
+
+(texte du rapport : les territoires de la TVA, comme le dit la règle du thème. Texte qui remplace, dans `isolation-espace-de-la-societe.md` l. 28, « de tous les établissements de la société » :
+
+« de ses établissements situés dans un territoire de la TVA (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 ») ».)
+DISPARAIT: 
+OPTION_B: tous les établissements. Faux en droit : les ventes de Guyane ou de Mayotte ne sont pas soumises à la TVA et ne comptent pas pour ce seuil.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-espace-de-la-societe.md",
+ "mode": "remplacer",
+ "ligne": 28,
+ "section": "",
+ "ligne_actuelle": "    - dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, au trimestriel, le seul fait que le chiffre d'affaires HT de tous les établissements de la société, ventes nettes des avoirs, dépasse 1 000 000 € sur l'année civile précédente ou 1 100 000 € sur l'année en cours, avec le mois du dépassement, sans aucun montant ;",
+ "texte_consolide": "    - dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, au trimestriel, le seul fait que le chiffre d'affaires HT de ses établissements situés dans un territoire de la TVA (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 »), ventes nettes des avoirs, dépasse 1 000 000 € sur l'année civile précédente ou 1 100 000 € sur l'année en cours, avec le mois du dépassement, sans aucun montant ;"
+}
+====================================================================================================
+S186 option-a contradiction ['G4-5'] isolation
+RESUME: Pièces de paie : ligne de la société ou livrable, et qui les lit
+FICHIERS: [{"fichier": "missions-du-cabinet.md", "lignes": [18, 20, 21], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [54], "verif_lignes": "ok"}, {"fichier": "comptes-et-equipe.md", "lignes": [66], "verif_lignes": "ok"}]
+OPTION_A: isolation-cabinets.md l. 54 devient :
+      - les pièces de paie ne se remettent pas comme un livrable : ce sont les lignes de la société que le cabinet dépose sous le partage « paie » (voir « Autres missions du cabinet »), lues dans « Rémunérations » par les comptes que désigne « Comptes et équipe », un administrateur d'une sélection pour les seuls établissements employeurs de sa portée ; un échange « Paie » et ses pièces jointes, qui peuvent viser tout établissement, ne se lisent que par le propriétaire et les comptes qui ont « Paie » et l'accès à tous les établissements ;
+
+(texte du rapport : Texte prêt à écrire dans isolation-cabinets.md, à la place de l. 54 :
+« les pièces de paie ne se remettent pas comme un livrable : ce sont les lignes de la société que le cabinet dépose sous le partage « paie » (voir « Autres missions du cabinet »), lues dans « Rémunérations » par les comptes que désigne « Comptes et équipe », un administrateur d'une sélection pour les seuls établissements employeurs de sa portée ; un échange « Paie » et ses pièces jointes, qui peuvent viser tout établissement, ne se lisent que par le propriétaire et les comptes qui ont « Paie » et l'accès à tous les établissements ; »)
+DISPARAIT: 
+OPTION_B: Garder en plus une copie « livrable » dans « Mon cabinet », lue seulement par les comptes « Paie » de tous les établissements.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 54,
+ "section": "",
+ "ligne_actuelle": "      - une pièce de paie remise par le cabinet comme un livrable (bulletin, DSN et son compte rendu), comme un échange « Paie », pour le propriétaire et les seuls comptes qui ont l'autorisation « Paie » et l'accès à tous les établissements (décision de Claude du 13/12/2026) ;",
+ "texte_consolide": "      - les pièces de paie ne se remettent pas comme un livrable : ce sont les lignes de la société que le cabinet dépose sous le partage « paie » (voir « Autres missions du cabinet »), lues dans « Rémunérations » par les comptes que désigne « Comptes et équipe », un administrateur d'une sélection pour les seuls établissements employeurs de sa portée ; un échange « Paie » et ses pièces jointes, qui peuvent viser tout établissement, ne se lisent que par le propriétaire et les comptes qui ont « Paie » et l'accès à tous les établissements ;"
+}
+====================================================================================================
+S189 option-a contradiction ['G4-8'] isolation
+RESUME: Établissements d'un client lié montrés au cabinet
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [19], "verif_lignes": "ok"}, {"fichier": "cabinets.md", "lignes": [19, 58], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire, à la place de la fin de isolation-cabinets l. 19 :
+« … et des seuls établissements que le lien de chacun ouvre (nom, code, ville, statut), jamais un établissement non choisi ni le nombre des établissements du client ; »
+DISPARAIT: 
+OPTION_B: Lister tous les établissements, ceux qui ne sont pas choisis marqués « non ouvert ». cabinets l. 58 le refuse.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 19,
+ "section": "",
+ "ligne_actuelle": "    - la liste de ses clients liés (dénomination, SIREN, ville du siège, date du lien) et de leurs établissements (nom, code, ville, statut) ;",
+ "texte_consolide": null
+}
+====================================================================================================
+S202 option-a trou ['G4-24'] isolation
+RESUME: Table des invitations et des demandes de lien
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [43, 44, 45, 46, 47, 48, 49, 50, 51, 91], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [42, 43, 64], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [65], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de isolation-cabinets.md :
+« Les invitations et demandes de lien sont une table du cabinet (`BelongsToSociete` sur le cabinet) : SIREN invité, `client_societe_id` quand ce SIREN est inscrit (nul sinon), sens, état, dates ; la société lit et répond aux siennes par une requête filtrée explicitement par `client_societe_id` égal à la société active, limitée aux colonnes de « Pour le propriétaire d'une société » ; au plus une demande ouverte par (cabinet, SIREN), par un index unique partiel. »
+DISPARAIT: 
+OPTION_B: Une table hors de toute portée, que chaque côté lit par un filtre explicite.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S204 option-a trou ['G4-26'] argent
+RESUME: Compte de paiement des impôts changé après l'accord sur la CA3
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [58, 74], "verif_lignes": "ok"}]
+OPTION_A: isolation-cabinets.md l. 74 devient :
+    - au moment de télétransmettre une CA3, le compte de paiement des impôts que le propriétaire a choisi dans son accord (titulaire, IBAN, BIC), lu dans la société par la tâche du partenaire EDI, depuis son contexte, filtré par la société du lien actif et l'uuid du compte, jamais gardé dans le cabinet, l'équipe du dossier n'en lisant que les quatre derniers chiffres ; ni les réglages fiscaux communs que lit le cabinet, ni leur note au dossier ne portent ces comptes, dont un changement ne s'y dit que par « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres, écrit par une tâche de PILIQI comme la note d'un réglage fiscal commun (décision de Claude du 13/12/2026) ; Un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte, avec un nouvel uuid, l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; la tâche du partenaire EDI refuse de télétransmettre si le compte de l'accord est retiré, l'accord tombant, avec « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. » dans l'« À faire » du propriétaire et du chef de mission.
+
+(texte du rapport : Texte prêt à écrire dans isolation-cabinets.md, à la fin de l. 74 :
+« Un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte, avec un nouvel uuid, l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; la tâche du partenaire EDI refuse de télétransmettre si le compte de l'accord est retiré, l'accord tombant, avec « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. » dans l'« À faire » du propriétaire et du chef de mission. »)
+DISPARAIT: 
+OPTION_B: Copier l'IBAN dans l'accord. l. 74 l'interdit (« jamais gardé dans le cabinet »).
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 74,
+ "section": "",
+ "ligne_actuelle": "    - au moment de télétransmettre une CA3, le compte de paiement des impôts que le propriétaire a choisi dans son accord (titulaire, IBAN, BIC), lu dans la société par la tâche du partenaire EDI, depuis son contexte, filtré par la société du lien actif et l'uuid du compte, jamais gardé dans le cabinet, l'équipe du dossier n'en lisant que les quatre derniers chiffres ; ni les réglages fiscaux communs que lit le cabinet, ni leur note au dossier ne portent ces comptes, dont un changement ne s'y dit que par « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres, écrit par une tâche de PILIQI comme la note d'un réglage fiscal commun (décision de Claude du 13/12/2026) ;",
+ "texte_consolide": "    - au moment de télétransmettre une CA3, le compte de paiement des impôts que le propriétaire a choisi dans son accord (titulaire, IBAN, BIC), lu dans la société par la tâche du partenaire EDI, depuis son contexte, filtré par la société du lien actif et l'uuid du compte, jamais gardé dans le cabinet, l'équipe du dossier n'en lisant que les quatre derniers chiffres ; ni les réglages fiscaux communs que lit le cabinet, ni leur note au dossier ne portent ces comptes, dont un changement ne s'y dit que par « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres, écrit par une tâche de PILIQI comme la note d'un réglage fiscal commun (décision de Claude du 13/12/2026) ; Un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte, avec un nouvel uuid, l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; la tâche du partenaire EDI refuse de télétransmettre si le compte de l'accord est retiré, l'accord tombant, avec « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. » dans l'« À faire » du propriétaire et du chef de mission."
+}
+====================================================================================================
+S236 option-a texte ['G4-63'] isolation
+RESUME: « Établissements ouverts »
+FICHIERS: [{"fichier": "isolation-cabinets.md", "lignes": [23, 27, 35], "verif_lignes": "ok"}, {"fichier": "abonnements-formules.md", "lignes": [50], "verif_lignes": "ok"}]
+OPTION_A: dans les fichiers du groupe, écrire « établissements que le lien ouvre » ; garder « ouvert » pour l'état d'un établissement.
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 23,
+ "section": "",
+ "ligne_actuelle": "    - dans « Ventes et achats » du dossier d'un client lié, pour le propriétaire et les membres de l'équipe dont le rôle lit les pièces (signataire, chef de mission, collaborateur comptable, assistant, consultation), les pièces des établissements que le lien ouvre, sous chaque case accordée : factures et tickets, paiements, avoirs, clôtures de caisse, factures d'achat (rachats du livre de police compris, avec leur bon signé) et avoirs fournisseur, avec le PDF émis ou le fichier reçu du fournisseur, et, sans case, le stock de chacun de ces établissements (quantités et valeur à toute date) et les chiffres du client par mois et par année (ventes, achats, charges, TVA, stock) (décision du 09/12/2026) ; filtrées dans la requête comme dans la politique par le lien actif, la case et les établissements ouverts (tous, ou la sélection du lien), limitées aux champs de la pièce, un nom de client ou de fournisseur seulement tel qu'il est écrit sur elle ; jamais une fiche, un devis, le registre ni le journal des événements de la caisse, le livre de police, le registre des objets ni la pièce d'identité d'un vendeur ;",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 27,
+ "section": "",
+ "ligne_actuelle": "    - dans l'onglet « TVA » du dossier d'un client lié, pour le propriétaire et les membres de l'équipe du dossier qui préparent la TVA, la TVA sur la marge de chaque mois et de chaque taux des établissements ouverts situés dans un territoire de la TVA, et, seulement quand le cabinet voit la TVA de la société (voir « Déclaration de TVA »), la liste mensuelle des ventes dans l'Union et les journées et périodes d'e-reporting de la société, chacune aux colonnes et aux conditions de « Isolation des sociétés et des établissements, lectures permises hors portée », lues dans les mêmes totaux par le lien actif (décision de Claude du 13/12/2026) ;",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 35,
+ "section": "",
+ "ligne_actuelle": "    - à l'accueil, pour le propriétaire et les membres de l'équipe du dossier qui lisent les charges, le nombre de charges à valider d'un client lié qui lui accorde « Charges : voir, ajouter, saisir et valider », par établissement ouvert et pour « Toute la société », compté sur l'index des seules charges à valider, par le lien actif (décision de Claude du 13/12/2026) ;",
+ "texte_consolide": null
+}
+====================================================================================================
+S238 option-a texte ['G4-67'] isolation
+RESUME: « Rien d'autre du cabinet » (isolation-cabinets.md l. 57)
+FICHIERS: []
+OPTION_A: « il n'y écrit rien d'autre du cabinet, et n'en lit que ce que nomment les lignes de « Mon cabinet » ».
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "isolation-cabinets.md",
+ "mode": "remplacer",
+ "ligne": 57,
+ "section": "",
+ "ligne_actuelle": "    - le propriétaire y écrit dans le dossier de son cabinet lié, par le lien actif, ses messages, ses réponses aux demandes et aux questions du dossier et ses dépôts à l'endroit d'une demande, les comptes qui lisent la paie y lisant un échange « Paie » sans y écrire (voir « Échanges entre le comptable et la société ») : chaque ligne vise le dossier par (cabinet_id, dossier_id) et le lien par (cabinet_id, lien_id), son auteur par (societe_id, user_id) de la société cliente, la base exigeant exactement un auteur, compte du cabinet ou compte de la société du lien ; il n'y lit et n'y écrit rien d'autre du cabinet hors l'accord et la signature des deux lignes qui suivent (décision de Claude du 13/12/2026) ;",
+ "texte_consolide": null
+}

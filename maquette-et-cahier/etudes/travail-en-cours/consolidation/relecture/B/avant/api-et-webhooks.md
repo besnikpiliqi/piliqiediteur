@@ -1,0 +1,15 @@
+---
+paths:
+  - "routes/api.php"
+  - "app/Domain/Api/**"
+  - "app/Http/Controllers/Api/**"
+  - "app/Http/Requests/Api/**"
+  - "app/Filament/**/Api/**"
+  - "tests/Feature/Api/**"
+  - "tests/Browser/Api/**"
+  - "**/*{JetonApi,AdresseWebhook,EnvoiWebhook,AppelApi}*"
+  - "**/*{JetonApi,AdresseWebhook,EnvoiWebhook,AppelApi}*/**"
+---
+# API et webhooks
+
+- L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, d'une notification de Stripe, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22 (décision de Claude, option recommandée, 19/12/2026, S250).

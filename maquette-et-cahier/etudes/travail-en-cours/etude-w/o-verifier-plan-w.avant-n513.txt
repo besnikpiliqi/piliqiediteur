@@ -1,0 +1,402 @@
+Vérification du plan W, 15/12/2026, arbre de travail
+Pages changées : 130 ; écrans nouveaux : 39 ; pages nouvelles : 83 ; par lot : W1 35, W1b 32, W2 32, W3 33, W4 30, W5 33, W6 18
+
+== Problèmes (0)
+
+== Calculs en centimes
+- juste : Légère, 80 factures en novembre : 1 500 + 30 × 20
+- juste : plafond : Étendue pour 80 factures, 2 900 ; 2 100 < 2 900
+- juste : TVA 20 % de 2 100 = 420 ; TTC 2 520
+- juste : décembre, deux formules : (1 500 × 2 + 2 900 × 29) ÷ 31 = 2 810
+- juste : TVA 20 % de 2 810 = 562 ; TTC 3 372
+- juste : 51e facture : 1 500 + 20 = 1 520 ; TVA 304 ; TTC 1 824
+- juste : Légère 1 500 : TVA 300, TTC 1 800
+- juste : Étendue 2 900 : TTC 3 480 ; Complète 4 900 : TTC 5 880
+- juste : trésorerie : départ 20 177 413 ; soldes 19 987 153, 19 684 153, 19 196 733, 18 104 460, 18 003 760
+- juste : entrées 231 000 + 345 000 + 198 000 + 195 300 = 962 400 + 6 900
+- juste : sorties d’achats 421 260 + 648 000 + 391 420 + 296 000 = 1 756 680
+- juste : restant à payer de ACH-MTR-2027-000088 : 92 662 − 6 186 = 86 476
+- juste : achats de la semaine du 13 au 19/12/2027 (QM153, option a) : 86 476 + 214 397 + 90 547 = 391 420
+- juste : ACH-MTR-2027-000089 : 178 664 HT + 35 733 TVA = 214 397 TTC
+- juste : fidélité : 5 % de 5 980 = 299 ; 5 681
+- juste : fidélité : 50 000 − 48 250 = 1 750
+- juste : trajet : B(5 120) = 512 000 × 0,357 + 139 500 = 322 284 ; B(4 800) = 305 280 ; 17 004
+- juste : Troc : 4 900 ÷ 2 = 2 450 ; TTC 2 940
+- juste : février 2027 : 23 jours sur 28 : 1 500 × 23 ÷ 28 = 1 232
+
+== Notes
+- Ajout images-module-19-E19.1-produits.html : repères ['Colonnes', 'Affichage de 1 à 11 sur 11'] ; nouveaux ['Grouper par modèle']
+- Ajout images-module-19-E19.1-produits.html : repères ['Nouveau produit'] ; nouveaux ['Nouveau modèle']
+- Ajout images-module-05-E5.2-fiche-produit-prix.html : repères ['Couleur —'] ; nouveaux ['Modèle —', 'Rattacher à un modèle']
+- Ajout N19.8-etiquettes-de-prix.html : repères ['Étiquettes de prix'] ; nouveaux ['Ajouter les déclinaisons d’un modèle', 'Aucun modèle dans cet établissement']
+- Ajout images-module-05-E5.4-liste-achats.html : repères ['Nouvelle facture d’achat'] ; nouveaux ['Commandes']
+- Ajout images-module-05-E5.5-totaux-par-taux.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-totaux-par-taux.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-totaux-par-taux.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-totaux-par-taux.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.6-fiche-achat.html : repères ['Date de la facture du fournisseur 13/11/2027'] ; nouveaux ['Échéance 13/12/2027']
+- Ajout images-module-05-E5.6-fiche-achat.html : repères ['Total après avoirs fournisseur 1 037,71 €'] ; nouveaux ['Restant à payer 864,76 €', 'Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €).']
+- Ajout images-module-05-E5.6-fiche-achat.html : repères ['Créer un avoir fournisseur'] ; nouveaux ['Noter le paiement']
+- Ajout images-module-05-E5.9-prix-de-vente.html : repères ['Enregistrer'] ; nouveaux ['Remise de fidélité', 'Seuil 500,00 € HT', 'Remise 5 %', 'En vigueur depuis le 01/11/2027', 'Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche.']
+- Ajout images-module-07-E7.4-factures-et-devis-validite-et-conditions.html : repères ['Enregistrer'] ; nouveaux ['Logo', 'Aucun logo', 'Déposer un logo', 'PNG ou JPEG, 1 Mo au plus. Il s’imprime en tête de vos factures, devis et avoirs en PDF, à gauche du nom de l’établissement.']
+- Ajout images-module-07-E7.6-fiche-facture-envois.html : repères ['Envoyer par e-mail'] ; nouveaux ['Imprimer un bon de livraison']
+- Ajout images-module-07-E7.2-fiche-devis-accepte-envois.html : repères ['Transformer en facture'] ; nouveaux ['Imprimer un bon de livraison']
+- Ajout N10.4-mes-notes-de-frais.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout N10.4-deposer-une-note.html : repères ['Déposer une note de frais'] ; nouveaux ['C’est un trajet avec mon véhicule ? Ajouter un trajet']
+- Ajout images-module-2b-P15-profil-appareils-connexions.html : repères ['Vos appareils et connexions'] ; nouveaux ['Mes véhicules', 'Aucun véhicule', 'Ajouter un véhicule']
+- Ajout SP10-aide-et-contact.html : repères ['Une question ? Écrivez à l’éditeur.'] ; nouveaux ['L’aide, geste par geste']
+- Ajout N24.1-abonnement-actif.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-carte-expire.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-en-retard.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-mandat-revoque.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-paiement-echoue.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-poste-reconnu.html : repères ['L’abonnement ne se gère pas depuis un poste reconnu.'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-prix-annonce.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-suspension-annoncee.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-cabinet.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.1-abonnement-cabinet-espace-du-cabinet.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.4-resilier-date-future.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.4-resilier-fenetre.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.4-resilier-refus-code.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.4-resilier-refus-nom.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.4-resilier-refus-poste-reconnu.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-fenetre-carte.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-fenetre-code-incorrect.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-fenetre-prelevement-sepa.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-regler-maintenant-choix.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-regler-maintenant-rien-a-payer.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout N24.3-regler-maintenant-virement.html : repères ['Résilier l’abonnement'] ; nouveaux ['Changer de formule']
+- Ajout images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html : repères ['Choisir le régime de TVA de la société', 'À faire'] ; nouveaux ['Choisir votre formule', 'La Légère s’applique tant que vous n’en choisissez pas une autre ; vous en changez jusqu’à la validation.']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html : Ajout · à la fin du paragraphe 1 : « Seules les factures comptent, une fois, le jour de le
+- Ajout images-module-24-E24.9-conditions-generales-abonnement.html : repères [] ; nouveaux ['Seules les factures comptent, une fois, le jour de leur émission. Au-delà de la limite, rien ne s’arrête : chaque facture en plus coûte 0,20 € HT, sans que le mois coûte jamais plus que dans une formule plus haute. Vous changez de formule quand vous voulez : monter prend effet le jour même, descendre à la fin du jour que vous choisissez, et le jour du changement compte à la plus haute des deux.']
+- Ajout N25.16-facture-de-piliqi.html : repères ['Société SAS Mobile Express'] ; nouveaux ['Formule Complète']
+- Ajout N25.4-fiche-societe-validee-abonnement.html : repères ['État Actif'] ; nouveaux ['Formule Complète']
+- Ajout sans repère présent (placement dit en mots) : site-public/SP8-abonnements.html : Ajout · dans la carte Étendue, sous la ligne de ses chiffres clés, la ligne cochée « Les c
+- Ajout SP8-abonnements.html : repères [] ; nouveaux ['Les commandes proposées depuis le stock bas et la remise de fidélité']
+- Ajout SP8-abonnements.html : repères ['Les formules, ligne par ligne', 'Non', 'Oui', 'Oui'] ; nouveaux ['Semaines à venir de la trésorerie, commandes proposées depuis le stock bas, remise de fidélité']
+- Ajout SP8-abonnements.html : repères ['Ce qui est compris dans chaque formule', 'Export complet au départ'] ; nouveaux ['Factures répétées, déclinaisons, commandes aux fournisseurs, logo, indemnités kilométriques et bons de livraison', 'Écrire à l’éditeur, et l’aide, geste par geste']
+- Ajout images-module-06-E6.2-factures-nature-et-recherche.html : repères ['Nouvelle facture', 'À émettre 2'] ; nouveaux ['Modèles répétés']
+- Ajout images-module-10-E10.4-tresorerie.html : repères ['Trésorerie'] ; nouveaux ['Aujourd’hui', 'Semaines à venir']
+- Ajout images-module-10-E10.4-tresorerie.html : repères ['Fournisseurs à payer 17 566,80 €'] ; nouveaux ['Restant à payer des achats validés, net de leurs avoirs fournisseur']
+- Ajout images-module-10-E10.4-tresorerie-sans-releve.html : repères ['Trésorerie'] ; nouveaux ['Aujourd’hui', 'Semaines à venir']
+- Ajout images-module-10-E10.4-tresorerie-sans-releve.html : repères ['Fournisseurs à payer'] ; nouveaux ['Restant à payer des achats validés, net de leurs avoirs fournisseur']
+- Ajout images-module-05-E5.2-fiche-produit-mouvements.html : repères ['Couleur —'] ; nouveaux ['Modèle —', 'Rattacher à un modèle']
+- Ajout images-module-05-E5.2-fiche-produit-prix-a-revoir.html : repères ['Couleur —'] ; nouveaux ['Modèle —', 'Rattacher à un modèle']
+- Ajout images-module-05-E5.4-liste-achats-vide.html : repères ['Nouvelle facture d’achat'] ; nouveaux ['Commandes']
+- Ajout images-module-05-E5.5-acquisition-ue.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-acquisition-ue.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-acquisition-ue.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-acquisition-ue.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-code-barres.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-code-barres.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-code-barres.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-code-barres.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-creer-produit-prix-impose.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-creer-produit-prix-impose.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-creer-produit-prix-impose.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-creer-produit.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-creer-produit.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-creer-produit.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-creer-produit.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-doublon-averti.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-doublon-averti.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-doublon-averti.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-doublon-averti.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-doublon-refuse.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-doublon-refuse.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-doublon-refuse.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-doublon-refuse.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-escompte-franchise.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-escompte-franchise.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-escompte-franchise.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-escompte-franchise.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-importation-usd.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-importation-usd.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-importation-usd.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-importation-usd.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-mentions-et-refus.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-mentions-et-refus.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-mentions-et-refus.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-mentions-et-refus.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-totaux-tva-a-verifier.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-totaux-tva-a-verifier.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-totaux-tva-a-verifier.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout images-module-05-E5.5-tva-a-la-main.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.5-tva-a-la-main.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-tva-a-la-main.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-tva-a-la-main.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-acquisition-ue-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-acquisition-ue-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-acquisition-ue-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-code-barres-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-code-barres-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-code-barres-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-code-barres-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-creer-produit-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-creer-produit-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-creer-produit-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-creer-produit-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-creer-produit-prix-impose-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-creer-produit-prix-impose-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-creer-produit-prix-impose-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-doublon-averti-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-doublon-averti-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-doublon-averti-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-doublon-averti-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-doublon-refuse-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-doublon-refuse-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-doublon-refuse-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-escompte-franchise-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-escompte-franchise-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-escompte-franchise-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-importation-usd-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-importation-usd-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-importation-usd-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-importation-usd-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-mentions-et-refus-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-mentions-et-refus-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-mentions-et-refus-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-totaux-tva-a-verifier-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-totaux-tva-a-verifier-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-totaux-tva-a-verifier-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-tva-a-la-main-piece.html : repères ['Date de la facture du fournisseur *'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout F20b.2-E5.5-tva-a-la-main-piece.html : repères ['N° de facture du fournisseur *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-tva-a-la-main-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout N10.4-aucune-note.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout N10.4-piece-deja-deposee.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout N10.4-remplacer-la-piece.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout F20.6-N10.4-piece-deja-deposee-message.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout F20.6-N10.4-remplacer-la-piece-ancienne-gardee.html : repères ['Déposer une note de frais'] ; nouveaux ['Ajouter un trajet']
+- Ajout images-module-06-E6.2-factures-liste-vide.html : repères ['Nouvelle facture', 'À émettre 2'] ; nouveaux ['Modèles répétés']
+- Ajout images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : repères ['Nouvelle facture', 'À émettre 2'] ; nouveaux ['Modèles répétés']
+- Ajout images-module-19-E19.1-produits-aucun-inventaire.html : repères ['Colonnes', 'Affichage de 1 à 11 sur 11'] ; nouveaux ['Grouper par modèle']
+- Ajout images-module-19-E19.1-produits-aucun-inventaire.html : repères ['Nouveau produit'] ; nouveaux ['Nouveau modèle']
+- Ajout images-module-19-E19.1-produits-menu-ouvert.html : repères ['Colonnes', 'Affichage de 1 à 10 sur 10'] ; nouveaux ['Grouper par modèle']
+- Ajout images-module-19-E19.1-produits-menu-ouvert.html : repères ['Nouveau produit'] ; nouveaux ['Nouveau modèle']
+- Ajout images-module-19-E19.1-produits-sans-valeur.html : repères ['Colonnes', 'Affichage de 1 à 11 sur 11'] ; nouveaux ['Grouper par modèle']
+- page de la passe C pas encore créée, lue sur son origine images-module-19/E19.1-produits-lecture-seule.html : images-module-1d/images-module-19-E19.1-produits-lecture-seule.html
+- Ajout images-module-19-E19.1-produits-lecture-seule.html : repères ['Colonnes', 'Affichage de 1 à 10 sur 10'] ; nouveaux ['Grouper par modèle']
+- Ajout images-module-05-E5.2-fiche-produit-achats.html : repères ['Couleur —'] ; nouveaux ['Modèle —', 'Rattacher à un modèle']
+- Ajout images-module-05-E5.2-fiche-produit-sans-valeur.html : repères ['Couleur —'] ; nouveaux ['Modèle —']
+- Ajout N19.8-etiquettes-de-prix-planche-40.html : repères ['Étiquettes de prix'] ; nouveaux ['Ajouter les déclinaisons d’un modèle', 'Aucun modèle dans cet établissement']
+- Ajout images-module-05-E5.4-liste-achats-lecture-seule.html : repères ['Factures d’achat'] ; nouveaux ['Commandes']
+- Ajout images-module-05-E5.5-facture-a-recevoir.html : repères ['N° du bon de livraison *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-1d/images-module-05-E5.5-facture-a-recevoir.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout images-module-05-E5.5-facture-a-recevoir.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20b.2-E5.5-facture-a-recevoir-piece.html : repères ['N° du bon de livraison *'] ; nouveaux ['N° du bon de commande']
+- Ajout sans repère présent (placement dit en mots) : images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+- Ajout F20b.2-E5.5-facture-a-recevoir-piece.html : repères [] ; nouveaux ['Reprendre une commande']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-comptable.html : repères ['Date de la facture du fournisseur 13/11/2027'] ; nouveaux ['Échéance 13/12/2027']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-comptable.html : repères ['Total après avoirs fournisseur 1 037,71 €'] ; nouveaux ['Restant à payer 864,76 €', 'Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €).']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-comptable.html : repères ['Créer un avoir fournisseur'] ; nouveaux ['Noter le paiement']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : repères ['Date de la facture du fournisseur 13/11/2027'] ; nouveaux ['Échéance 13/12/2027']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : repères ['Total après avoirs fournisseur 1 037,71 €'] ; nouveaux ['Restant à payer 864,76 €', 'Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €).']
+- Ajout F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html : repères ['Créer un avoir fournisseur'] ; nouveaux ['Noter le paiement']
+- Ajout images-module-05-E5.6-fiche-achat-frais.html : repères ['Date de la facture du fournisseur 22/11/2027'] ; nouveaux ['Échéance 15/12/2027']
+- Ajout images-module-05-E5.6-fiche-achat-frais.html : repères ['Total après avoirs fournisseur 2 143,97 €'] ; nouveaux ['Restant à payer 2 143,97 €', 'Ce que demande la facture du fournisseur : son TTC, qu’aucun avoir fournisseur ne réduit.']
+- Ajout images-module-05-E5.6-fiche-achat-frais.html : repères ['Créer un avoir fournisseur'] ; nouveaux ['Noter le paiement']
+- Ajout F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : repères ['Date de la facture du fournisseur 22/11/2027'] ; nouveaux ['Échéance 15/12/2027']
+- Ajout F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : repères ['Total après avoirs fournisseur 2 143,97 €'] ; nouveaux ['Restant à payer 2 143,97 €', 'Ce que demande la facture du fournisseur : son TTC, qu’aucun avoir fournisseur ne réduit.']
+- Ajout F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html : repères ['Créer un avoir fournisseur'] ; nouveaux ['Noter le paiement']
+- Ajout images-module-05-E5.6-joindre-la-facture.html : repères ['Joindre la facture', 'Date de la facture du fournisseur'] ; nouveaux ['Échéance', 'La date d’échéance écrite sur la facture du fournisseur, s’il en a une.']
+- Ajout images-module-05-E5.9-essai-arrondi-au-dessus.html : repères ['Enregistrer'] ; nouveaux ['Remise de fidélité', 'Seuil 500,00 € HT', 'Remise 5 %', 'En vigueur depuis le 01/11/2027', 'Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche.']
+- Ajout images-module-05-E5.9-prix-de-vente-lecture-seule.html : repères ['Enregistrer'] ; nouveaux ['Remise de fidélité', 'Seuil 500,00 € HT', 'Remise 5 %', 'En vigueur depuis le 01/11/2027', 'Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche.']
+- Ajout images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html : repères ['Envoyer par e-mail'] ; nouveaux ['Imprimer un bon de livraison']
+- Ajout images-module-07-E7.2-fiche-devis-accepte-retractation.html : repères ['Transformer en facture'] ; nouveaux ['Imprimer un bon de livraison']
+- Ajout images-module-06-E6.2-factures-lecture-seule.html : repères ['Factures', 'À émettre 2'] ; nouveaux ['Modèles répétés']
+- bouton « Changer de formule » : N24.1-abonnement-actif.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-carte-expire.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-en-retard.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-mandat-revoque.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-paiement-echoue.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-poste-reconnu.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.1-abonnement-prix-annonce.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-resiliation-a-venir.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.1-abonnement-resiliee.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.1-abonnement-suspendue-par-l-editeur.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-suspendue-pour-impaye.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-suspension-annoncee.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-vue-de-l-administrateur.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.1-abonnement-cabinet.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.1-abonnement-cabinet-espace-du-cabinet.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.4-resilier-date-future.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.4-resilier-fenetre.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.4-resilier-refus-code.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.4-resilier-refus-nom.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.4-resilier-refus-poste-reconnu.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-fenetre-carte.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-fenetre-code-incorrect.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-fenetre-prelevement-sepa.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-regler-maintenant-choix.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-regler-maintenant-rien-a-payer.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.3-regler-maintenant-virement.html · plan True · « Durée Sans terme fixé Résilier l’abonnement » à l’écran True
+- bouton « Changer de formule » : N24.5-reactiver-fenetre.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.5-reactiver-refus-societe-effacee.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.5-reactiver-refus-societe-revoquee.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.6-facture-de-piliqi-deux-territoires.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.6-avoir-de-piliqi.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- bouton « Changer de formule » : N24.8-changement-de-prix.html · plan False · « Durée Sans terme fixé Résilier l’abonnement » à l’écran False
+- numéro EM24.13 : libre
+- numéro EM24.14 : libre
+- numéro EM24.15 : libre
+- numéro N10.10 : libre
+- numéro N10.11 : libre
+- numéro N10.7 : libre
+- numéro N10.8 : libre
+- numéro N10.9 : libre
+- numéro N19.11 : libre
+- numéro N19.12 : libre
+- numéro N19.13 : libre
+- numéro N19.14 : libre
+- numéro N24.1 : écran existant, états ajoutés (16 pages)
+- numéro N24.10 : libre
+- numéro N24.11 : libre
+- numéro N24.12 : libre
+- numéro N24.6 : écran existant, états ajoutés (2 pages)
+- numéro N5.10 : libre
+- numéro N5.11 : libre
+- numéro N5.12 : libre
+- numéro N5.13 : libre
+- numéro N5.14 : libre
+- numéro N5.15 : libre
+- numéro N6.13 : libre
+- numéro N6.14 : libre
+- numéro N6.15 : libre
+- numéro N6.16 : libre
+- numéro N7.10 : libre
+- numéro N7.11 : libre
+- numéro N7.12 : libre
+- numéro N7.13 : libre
+- numéro SP14 : libre
+- numéro SP15 : libre
+- copies des pages changées, toutes dans le plan et dans le lot de leur source : 16
+- plan-brut.json des caisses : 101 pages, 46 hors de la liste K provisoire ; réunies à elle
+- couleur : N5.11 « Envoyée » bleu (tableau : bleu)
+- couleur : N5.14 « Brouillon » neutre (tableau : neutre)
+- couleur : N5.14 « Envoyée » bleu (tableau : bleu)
+- couleur : N6.13 « Actif » vert (tableau : vert)
+- couleur : N6.13 « À revoir » orange (tableau : orange)
+- couleur : N6.14 « Actif » vert (tableau : vert)
+- couleur : N10.11 « À valider » orange (tableau : orange)
+- couleur : N24.1 « Actif » vert (tableau : vert)
+- SARL Hôtel des Tilleuls validée le 06/02/2027 (m01.js l. 58, age 300 ; ancrage 03/12/2027 = 08/01/2027 + 329 jours, l. 70)
+- lignes « Retiré » ou « Changé » des écrans nouveaux vérifiées contre leur page de départ : 184
+
+== Lignes citées, relues aujourd’hui (108)
+- abonnements.md l. 15 : Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui 
+- abonnements.md l. 24 : - Formule (décision de Claude du 13/12/2026) : une ou plusieurs formules, celles que l'éditeur accepte (Q24.1, ouverte), chacune avec son prix mensuel
+- abonnements.md l. 25 : - Plusieurs formules (décision de l'éditeur du 14/12/2026) : de la formule de base à la formule complète, qui a toutes les fonctions de PILIQI ; la ba
+- abonnements.md l. 26 : - Les trois formules, prix HT par établissement compté et par mois : Légère, 15 €, 50 factures ; Étendue, 29 €, 300 factures, avec les chiffres clés, 
+- abonnements.md l. 27 : - Factures comptées : chaque facture de la série « FAC » d'un établissement compte une fois, le jour de son émission, au calendrier de l'établissement
+- abonnements.md l. 28 : - Une limite de formule ne bloque jamais rien, ni une facture, ni une vente à la caisse : chaque facture au-delà de la limite de la formule du jour de
+- abonnements.md l. 29 : - Le compte s'écrit dans la transaction qui émet la facture, sous le verrou de sa série, dans une table de totaux de l'établissement, par jour ; il ne
+- abonnements.md l. 30 : - À 80 % de la limite, à la limite et à la première facture au-delà, l'« À faire » de l'espace de la société, un bandeau de la page « Abonnement » et 
+- abonnements.md l. 31 : - Le propriétaire choisit la formule pendant les premières étapes, la Légère sans choix, et en change jusqu'à la validation ; ensuite, il en change se
+- abonnements.md l. 32 : - Descendre n'efface rien : les chiffres clés, les graphiques et la « Trésorerie » se cachent, les jetons de l'API se suspendent, un lien de paiement 
+- abonnements.md l. 33 : - Fonctions nées de l'étude des logiciels : les semaines à venir de la « Trésorerie », les quantités proposées depuis le stock bas et la remise de fid
+- abonnements.md l. 34 : - « Lien ouvert le … » ne se fait dans aucune formule : la page du lien d'un devis ne relève pas l'ouverture du lien pour le vendeur, PILIQI ne mesura
+- abonnements.md l. 35 : - L'API n'est dans aucune formule, l'éditeur ne la retenant pas ; le paiement d'une facture par un lien avec Stripe, que l'éditeur accepte, est dans l
+- abonnements.md l. 36 : - Pendant les douze mois qui suivent sa validation, la société garde, pour chaque formule, le prix, la limite et le supplément en vigueur à sa validat
+- abonnements.md l. 41 : - Un cabinet d'expertise comptable dont aucun établissement n'est ouvert compte, tant qu'il a au moins un lien actif avec un client, une ligne « Espac
+- abonnements.md l. 42 : - Un cabinet choisit sa formule comme toute société ; chacune a toutes ses fonctions, sans prix par dossier, et sa ligne « Espace du cabinet » n'a pas
+- abonnements.md l. 44 : - L'abonnement commence à la validation, après l'écran « Votre abonnement commence », qui en montre la formule, le prix HT et TTC par établissement et
+- abonnements.md l. 47 : - le propriétaire seul ajoute, change ou retire le moyen de paiement, règle une facture due, résilie, annule une résiliation à venir et réactive (voir
+- abonnements.md l. 48 : - aucun autre compte n'en voit la page ni le menu (« Cette page n'est pas ouverte à votre compte. ») ; aucun écran d'un établissement ne montre l'abon
+- abonnements.md l. 54 : - Une ligne par établissement compté (nom et code figés, du … au …, « n jours sur N ») : prix mensuel HT de la formule × jours comptés ÷ jours du mois
+- abonnements.md l. 55 : - La ligne d'un établissement qui a eu deux formules dans le mois additionne leurs jours (prix de chaque formule × ses jours ÷ jours du mois) et s'arr
+- abonnements.md l. 73 : - Ajouter, changer ou retirer le moyen de paiement, régler une facture due, résilier, annuler une résiliation à venir et réactiver : le propriétaire s
+- abonnements.md l. 84 : - Les e-mails de l'abonnement vont aux comptes de la société, jamais à ses clients : ils partent même d'une société en lecture seule ; ils ne nomment 
+- abonnements.md l. 90 : - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû payé, reprend son abonnement le jour même, ses éta
+- abonnements.md l. 94 : - Gestes de l'éditeur sur l'abonnement : l'avoir de PILIQI, la suspension par l'éditeur, la mise en demeure qui la précède et sa levée se font dans so
+- achats-et-stock.md l. 28 : - Facture à recevoir (décision de Claude, option recommandée, 13/12/2026) : un achat dont la marchandise arrive avant la facture se valide « Facture à
+- achats-et-stock.md l. 31 : - Documents joints : un bon de commande, un bon de livraison, un procès-verbal de réception ou un échange avec le fournisseur se joignent à un achat o
+- achats-et-stock.md l. 32 : - Un document joint est un fichier reçu de la piste d'audit : il se garde dix ans comme la pièce, ne se retire plus après la validation, se lit et ent
+- achats-et-stock.md l. 117 : - Commande au fournisseur : dans un établissement « Revente d'articles », qui peut créer une facture d'achat prépare une commande, donnée de l'établis
+- administration-de-l-editeur.md l. 44 : - Hors d'une ouverture, rien de l'activité d'une société ne se lit : la fiche d'une société ne montre que son identité, ses établissements (nom, code,
+- caisse-et-clotures.md l. 27 : - Comptage de la caisse (décision de Claude, option recommandée, 13/12/2026) : à la fermeture d'une caisse personnelle, « Compter », facultatif, montr
+- catalogue.md l. 26 : - La fiche ne recueille que le nom, les adresses, le nom de contact, le téléphone, l'e-mail, les identifiants professionnels, le statut, la case « Cin
+- catalogue.md l. 51 : - Chaque taille et chaque couleur d'un même modèle est une fiche de produit à part, avec sa taille et sa couleur ; la liste des produits se filtre par
+- catalogue.md l. 52 : - Déclinaisons (le regroupement par modèle qu'attendait la partie 19, dont les écrans viennent avec elle) : un modèle de l'établissement regroupe les 
+- catalogue.md l. 60 : - PILIQI ne vend ni carte cadeau ni bon d'achat, pas même comme un produit ordinaire : aucun produit, aucun mode de paiement ni aucun écran ne sert à 
+- catalogue.md l. 83 : - Remise de fidélité : dans les formules qui l'ont (voir « Abonnements »), l'établissement fixe dans ses paramètres « Prix de vente » un seuil en euro
+- charges-et-tva.md l. 22 : - Le vendeur à qui « Charges : déposer mes notes de frais » est cochée ne dépose que ses notes de frais et ne voit que les siennes, sans TVA ni valida
+- charges-et-tva.md l. 46 : - Validée, elle ne se modifie ni ne s'efface jamais, ni sa pièce (la base le garantit) ; « Corriger », par qui valide et avec un motif, crée une extou
+- charges-et-tva.md l. 50 : - Indemnités kilométriques : un compte de la société qui se déplace pour elle avec un véhicule personnel, ni acheté ni loué par la société, dépose un 
+- charges-et-tva.md l. 51 : - Véhicule : « Mes véhicules », dans le profil, garde pour le compte le type (automobile, deux-roues de plus de 50 cm³, cyclomoteur), la puissance adm
+- charges-et-tva.md l. 52 : - Trajet : date, départ, arrivée, motif, aller et retour ou non, kilomètres entiers et véhicule, visé par (societe_id, vehicule_id), sa charge par (so
+- charges-et-tva.md l. 53 : - Montant, calculé une seule fois, à la validation : B(cumul après le trajet) − B(cumul avant), au dernier barème publié à la date du trajet, chaque B
+- charges-et-tva.md l. 54 : - « Corriger » un trajet validé l'extourne et crée un trajet nouveau, comme pour toute charge, sans recalculer les trajets validés après lui ; l'état 
+- comptabilite.md l. 48 : - indemnités kilométriques validées : `6251` au débit, sans TVA déductible faute de facture (CGI, art. 271, II, 1, a, relu avec le CIBS au lot qui le 
+- comptabilite.md l. 94 : - Une opération se propose aussi contre une facture d'achat validée et son restant à payer, ou dite payée par « Noter le paiement » sans opération de 
+- comptabilite.md l. 105 : - La page « Trésorerie », pour qui voit les finances de la société (voir « Comptes et équipe »), ne montre que ce que PILIQI tient : le solde de la ba
+- comptabilite.md l. 106 : - Son onglet « Semaines à venir », dans les formules qui l'ont (voir « Abonnements »), montre treize semaines du lundi au dimanche, la semaine en cour
+- connexion-et-securite.md l. 61 : - « Mes véhicules », dans le profil, et les trajets du compte entrent aussi dans ce téléchargement (voir « Charges et TVA », « Indemnités kilométrique
+- demandes-repetees.md l. 34 : - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la création, la modificatio
+- developpement.md l. 37 : - Graphiques, chiffres clés et résumés lisent des tables de totaux, jamais tous les documents : des totaux en centimes entiers, par établissement et p
+- devis.md l. 39 : - Il y lit le devis en entier, avec tout ce que son PDF imprime (sauf le « PU HT exact », que seul le PDF écrit), et « Télécharger le devis (PDF) » lu
+- documents-de-vente.md l. 19 : - Le document reprend de la fiche l'adresse de livraison et l'adresse de facturation, modifiables jusqu'à l'émission ; le PDF les imprime sous le bloc
+- documents-de-vente.md l. 25 : - Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un brouillon se modifie, et se supprime en entier d'un seul geste.
+- documents-de-vente.md l. 39 : - Une facture ou un ticket fait hors de la caisse la porte : un jour ou, pour une prestation de plusieurs jours, une période (« du … au … »).
+- documents-de-vente.md l. 61 : - En tête, l'établissement qui vend (nom, adresse, SIRET, coordonnées). Dans un pied fixé en bas de chaque page, avec « Page x sur y » : l'identité de
+- documents-de-vente.md l. 62 : - Logo : l'établissement peut déposer un logo, imprimé en tête, à gauche de son nom, sur chaque PDF A4 de ce bloc et montré en tête de la page du lien
+- documents-de-vente.md l. 115 : - Factures répétées : un modèle répété prépare, à chaque date prévue, le brouillon d'une facture qui revient (abonnement, entretien, forfait), que l'é
+- documents-de-vente.md l. 116 : - Le modèle est une donnée de l'établissement (`BelongsToEtablissement`), désignée par son uuid et contrôlée par `app:verifier-isolation` : un client 
+- documents-de-vente.md l. 117 : - Le crée et le modifie qui peut émettre une facture dans l'établissement ; un prix de ligne différent de sa fiche, ou une remise, ne s'y fixe qu'avec
+- documents-de-vente.md l. 118 : - Une tâche planifiée, toutes les heures comme les tâches du calendrier des établissements (voir « Outillage », « Planificateur »), depuis le contexte
+- documents-de-vente.md l. 119 : - Un modèle dont le client est archivé, anonymisé ou en « Utilisation limitée », dont une fiche est archivée ou retirée de la vente, ou dont l'auteur 
+- documents-de-vente.md l. 120 : - Le brouillon, au nom de l'auteur du modèle, se relit, se modifie, se supprime et s'émet comme tout brouillon, calculé une seule fois à son émission 
+- documents-de-vente.md l. 129 : - Bon de livraison : depuis une facture émise ou un devis accepté qui porte des biens, « Imprimer un bon de livraison » imprime par le navigateur, san
+- donnees-fixes-des-images.md l. 57 : | C. Lemoine | SAS Mobile Express | Administrateur d'une sélection : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux | « Paie », « Charges : ajout
+- donnees-fixes-des-images.md l. 156 : - Lettres de l’avatar du sélecteur (QM92, décision de Claude, option recommandée ; étude U, conflit C15) : elles suivent le code de la maquette unique
+- donnees-fixes-des-images.md l. 175 : - Factures répétées de Paris 11e · Oberkampf (QL1) : K. Benali, responsable, crée le 02/11/2027 le modèle répété de SAS Nettoyage Pro Est (fiche de Pa
+- donnees-fixes-des-images.md l. 176 : - Modèle répété à revoir de Paris 11e (QL1) : SARL Café Oberkampf, fiche de Paris 11e archivée le 26/11/2027 par K. Benali, a un modèle trimestriel « 
+- donnees-fixes-des-images.md l. 177 : - Déclinaisons de Paris 11e (QL2) : le modèle « Coque cuir iPhone 15 » (référence CCU-IP15, catégorie Protection, 29,90 € TTC, 20 %) a trois déclinais
+- donnees-fixes-des-images.md l. 178 : - Trésorerie à venir de SAS Mobile Express (QL3), vue par S. Haddad le 03/12/2027, semaines du lundi au dimanche, la première du 29/11 au 05/12/2027 :
+- donnees-fixes-des-images.md l. 179 : - Échéance d'un achat de Montreuil (QL3) : ACH-MTR-2027-000088 (Mobilteile Großhandel GmbH, n° F93283 du 13/11/2027, acquisition intracommunautaire, E
+- donnees-fixes-des-images.md l. 180 : - Commande de Montreuil (QL4) : BC-MTR-2027-000001, première commande de Montreuil, préparée et envoyée le 03/12/2027 à 16:05 par H. Perrin à Caisse P
+- donnees-fixes-des-images.md l. 181 : - Logo de Montreuil (QL5) : H. Perrin dépose le 03/12/2027 à 17:50 logo-mobile-express.png (PNG, 600 × 180 px, 24 Ko), après la dernière émission du j
+- donnees-fixes-des-images.md l. 182 : - Indemnités kilométriques de N. Roux (QL6), vendeur de Montreuil · Croix-de-Chavaux (celui de N10.4) : son véhicule est une Peugeot 208, automobile, 
+- donnees-fixes-des-images.md l. 183 : - Barème kilométrique des images (QL6) : les images prennent le barème des automobiles du BOFiP BOI-BAREME-000001 en vigueur au 15/12/2026 (5 CV : d ×
+- donnees-fixes-des-images.md l. 184 : - Bon de livraison de Montreuil (QL7) : N7.12 et N7.13 partent de FAC-MTR-2027-000394 (SAS Nettoyage Pro Est, 19/11/2027, E7.6) : Câble USB-C 1 m 10 e
+- donnees-fixes-des-images.md l. 185 : - Remise de fidélité de Montreuil (QL8) : réglage de H. Perrin, en vigueur depuis le 01/11/2027 : seuil 500,00 € HT, 5 %. Lucas Bernard, particulier, 
+- donnees-fixes-des-images.md l. 186 : - Aide publique (QL9) : SP14 range ses rubriques comme les menus de l'établissement (Ventes, Achats, Catalogue, Charges, Paramètres) et de l'espace de
+- donnees-fixes-des-images.md l. 187 : - « Écrire à l'éditeur » (QL10) : l'adresse est celle de SP10 (« [adresse e-mail] ») ; le sujet est « Question de SAS Mobile Express » (E26.1, E26.2),
+- donnees-fixes-des-images.md l. 188 : - Formule de SAS Mobile Express (QL3, QL4, QL8) : la Complète, choisie avant sa validation du 08/01/2027 (`abonnements.md` l. 31), ce qui ouvre les se
+- donnees-fixes-des-images.md l. 189 : - Compte que la base n'a pas (QL6) : N. Roux, SAS Mobile Express, vendeur de Montreuil · Croix-de-Chavaux, modèle du vendeur, pages N10.4 et N10.8 à N
+- ecrans.md l. 40 : - Chaque page publique (inscription, connexion, mot de passe oublié, code du courrier, liens reçus par e-mail) porte en pied : Mentions légales, Polit
+- ecrans.md l. 42 : - Le lien « Aide » du pied ouvre la page publique « Aide et contact » (décision de Claude du 13/12/2026).
+- ecrans.md l. 43 : - « Aide et contact » mène à l'aide de PILIQI : une page publique par geste, rangée comme les menus, servie par PILIQI, sans traceur, avec une recherc
+- ecrans.md l. 64 : - Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaque pastille se lit aussi bien en mode clair qu'en mode sombre : aucu
+- ecrans.md l. 65 : - Tout se fait au clavier ; les montants s'alignent à droite, en chiffres de largeur fixe ; chaque état a une couleur et un mot ; tout geste irréversi
+- ecrans.md l. 71 : - Un écran de l'espace courant que le compte n'a pas ouvre une page en français : « Cette page n'est pas ouverte à votre compte. » Une fiche ou un pan
+- ecrans.md l. 76 : - Dans les trois espaces, « Écrire à l'éditeur » suit « Aide et contact » : elle ouvre la messagerie de l'appareil vers l'adresse e-mail de la page « 
+- emails-audit-fichiers.md l. 86 : - Est aussi un fichier reçu, contrôlé de même, le logo d'un établissement : PNG ou JPEG seulement, jamais un SVG, 1 Mo au plus, réenregistré sans ses 
+- emails-audit-fichiers.md l. 87 : - Est aussi un fichier reçu, contrôlé de même, la carte grise d'un véhicule, pièce de chacun de ses trajets (voir « Charges et TVA », « Indemnités kil
+- emails-audit-fichiers.md l. 98 : - Un fichier refusé dit sa raison : « Ce fichier n'est pas un PDF, un JPEG, un PNG ou une photo d'iPhone : il n'a pas été envoyé. », le message du PDF
+- hebergement-chantiers-location.md l. 114 : - À chaque échéance, une tâche planifiée prépare en brouillon, dans l'établissement du contrat, la facture du loyer ; la liste « À émettre » de l'étab
+- isolation-espace-de-la-societe.md l. 51 : - dans l'espace de la société, sa banque, pour qui y voit les finances (voir « Comptes et équipe ») et, sous le partage « banque en lecture seule », p
+- isolation-espace-de-la-societe.md l. 73 : - Dans l'espace de la société, pour qui y voit la banque (voir plus haut), une opération se propose aussi contre une facture d'achat validée et son re
+- isolation-et-lectures.md l. 51 : - Le barème kilométrique est aussi un référentiel du site : celui qu'applique un trajet se copie dans son calcul, sans clé vers lui (voir « Charges et
+- nouveau-piliqi.md l. 27 : - Le site public de PILIQI (accueil, ce que fait PILIQI et pour qui, abonnements, sécurité et conformité, aide, Mentions légales, Politique de confide
+- nouveau-piliqi.md l. 35 : - Zéro erreur (décision de l'éditeur du 14/12/2026) : le code suit les images, donc la maquette se corrige, avant le code, jusqu'à n'avoir plus aucune
+- nouveau-piliqi.md l. 36 : - Site public (décision de l'éditeur du 14/12/2026) : il n'a ni droits ni rôles à montrer, seulement des textes, les formules d'abonnement et la prése
+- outillage.md l. 61 : - Ils tiennent aussi le barème kilométrique, par date de publication et par année de revenus qu'il vise : pour chaque type de véhicule et chaque puiss
+- outillage.md l. 64 : - Planificateur : il suit l'heure de Paris, sans tâche quotidienne entre 2 h et 3 h ; les tâches du calendrier des établissements (clôture du jour et 
+- prix-et-tva-des-achats.md l. 22 : - Échéance et paiement d'un achat : une facture d'achat porte, facultative, la date d'échéance qu'écrit la facture du fournisseur ; son restant à paye
+- prix-et-tva.md l. 36 : - à la vente, une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser : « Ce prix est sous votre prix d'achat. »
+- prix-et-tva.md l. 65 : - Accorder une remise, fixer le prix d'un service (son prix de référence au catalogue comme celui d'une ligne) et fixer le prix d'une ligne de produit
+- prix-et-tva.md l. 74 : - Remise sur le total, en % ou en €, sous la même autorisation que la remise d'une ligne : elle se répartit sur les lignes de vente au prorata de leur
+- prix-et-tva.md l. 79 : - La TVA de chaque ligne est son TTC × taux ÷ (1 + taux), arrondie une fois au centime le plus proche (un demi-centime exact s'arrondit au centime sup
+- societe-et-etablissements.md l. 18 : - Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plus aucune vente ni aucun e-mail au
+- tableau-de-bord.md l. 20 : - un brouillon (facture, devis, facture d'achat, avoir fournisseur, inventaire d'ouverture) y entre dès sa création, un devis envoyé 7 jours avant la 
+- tableau-de-bord.md l. 22 : - y entre aussi, dès sa date prévue, chaque modèle répété qui n'a pas pu préparer son brouillon, « Modèle répété à revoir », avec sa raison, pour qui 
+- tableau-de-bord.md l. 43 : - Dans l'« À faire » de l'espace de la société, la carte « Achats à vérifier » montre au propriétaire et à l'administrateur de tous les établissements

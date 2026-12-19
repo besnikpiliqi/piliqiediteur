@@ -1,0 +1,655 @@
+{
+ "fichier": "paiements-et-avoirs.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:20",
+   "S": [
+    "S251"
+   ],
+   "disparait": "la condition « Si le paiement en ligne est accepté », levée par la décision de l'éditeur du 15/12/2026 (Stripe)"
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:26",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:28",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:31",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:34",
+   "S": [
+    "S248",
+    "S252"
+   ],
+   "disparait": "le paiement depuis la banque et par PayPal (QP2, 15/12/2026) ; « le compte de l'établissement chez son prestataire » (QP1, 15/12/2026)"
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:38",
+   "S": [
+    "S252"
+   ],
+   "disparait": "« L'établissement paie les frais du prestataire sur son propre compte chez lui » (compte par établissement, remplacé par le compte Stripe de la société, QP1, 15/12/2026) ; ligne oubliée par la synthèse"
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:40",
+   "S": [
+    "S252"
+   ],
+   "disparait": "« Le compte de l'établissement chez son prestataire » (QP1, 15/12/2026) ; ligne oubliée par la synthèse, de même objet que l. 34"
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 45,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:45",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:50",
+   "S": [
+    "S009"
+   ],
+   "disparait": "l'imputation d'un bon d'avoir par son seul numéro"
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:55",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:58",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:59",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:64",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "réécrite",
+   "nouvelle": "paiements-et-avoirs.md:69",
+   "S": [
+    "S009"
+   ],
+   "disparait": "l'imputation d'un bon d'avoir par son seul numéro"
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:84",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:86",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:89",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:90",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "paiements-et-avoirs.md:91",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "paiements-et-avoirs.md:48",
+   "S": [
+    "S012"
+   ]
+  },
+  {
+   "nouvelle": "paiements-et-avoirs.md:72",
+   "S": [
+    "S009"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "sorte": "bande-ecran",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-16/R16.2-fiche-chef-de-mission.html",
+   "genre": "après manquant",
+   "ecran": "« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "attendu": "l’écran montre « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "bande": "Données fixes « Plan standard du cabinet (six chiffres), tenu par le cabinet » → « Plan standard du cabinet, tenu par le cabinet » : le plan de Cabinet Exemple a aussi le compte d'attente 4711 dans ses dossiers (R16.1, R16.4, R17.2, N17.1) ; journaux, ceux de la règle (mêmes règles que la société, p",
+   "avant": "VT Ventes AC Achats BQ Banque OD",
+   "apres": "VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17",
+   "exception": "X09"
+  },
+  {
+   "page": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+   "genre": "après manquant",
+   "ecran": "« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "attendu": "l’écran montre « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "bande": "Données fixes « Plan standard du cabinet (six chiffres), tenu par le cabinet » → « Plan standard du cabinet, tenu par le cabinet » : le plan de Cabinet Exemple a aussi le compte d'attente 4711 dans ses dossiers (R16.1, R16.4, R17.2, N17.1) ; journaux, ceux de la règle (mêmes règles que la société, p",
+   "avant": "VT Ventes AC Achats BQ Banque OD",
+   "apres": "VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17",
+   "exception": "X10"
+  },
+  {
+   "page": "images-module-18/N18.8-saisie-ecriture-de-paie.html",
+   "genre": "après manquant",
+   "ecran": "« F2027-0188 » → « FAC-ATM-2027-000188 »",
+   "attendu": "l’écran montre « FAC-ATM-2027-000188 »",
+   "bande": "Changé Forme des numéros de facture d'Atelier Morel Grands Champs : chaque « F2027-0NNN » → « FAC-ATM-2027-000NNN » (par exemple « F2027-0214 » → « FAC-ATM-2027-000214 », « F2027-0188 » → « FAC-ATM-2027-000188 ») et chaque pièce « 2027-VT-ATM-0NNN » → « FAC-ATM-2027-000NNN », partout sur la page (do",
+   "avant": "F2027-0188",
+   "apres": "FAC-ATM-2027-000188",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17",
+   "exception": "X12"
+  },
+  {
+   "page": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+   "genre": "après manquant",
+   "ecran": "« VT Ventes AC Achats BQ Banque OD » → « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "attendu": "l’écran montre « VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux »",
+   "bande": "Données fixes « Plan standard du cabinet (six chiffres), tenu par le cabinet » → « Plan standard du cabinet, tenu par le cabinet » : le plan de Cabinet Exemple a aussi le compte d'attente 4711 dans ses dossiers (R16.1, R16.4, R17.2, N17.1) ; journaux, ceux de la règle (mêmes règles que la société, p",
+   "avant": "VT Ventes AC Achats BQ Banque OD",
+   "apres": "VT-ATM Ventes AC-ATM Achats CH Charges BQ01 Banque TV TVA OD Opérations diverses IN Inventaire AN À-nouveaux",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17",
+   "exception": "X11"
+  },
+  {
+   "page": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+   "genre": "après manquant",
+   "ecran": "« Comptes annuels et liasse CD Claire D. Signataire » → « Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire »",
+   "attendu": "l’écran montre « Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire »",
+   "bande": "Données fixes Fiche du dossier 0655 : « Comptes annuels et liasse CD Claire D. Signataire » → « Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire » ; « IB Inès B. Collaboratrice comptable Social » → « IB Inès B. Collaboratrice comptable SV Sarah V. Gestionnaire de paie Socia",
+   "avant": "Comptes annuels et liasse CD Claire D. Signataire",
+   "apres": "Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire",
+   "source": "nouveau-piliqi.md l. 35 ; ecrans.md l. 17",
+   "exception": "X13"
+  }
+ ],
+ "notes": [
+  "2661 pages lues, 1241 paires « avant » → « après » comparées"
+ ]
+}

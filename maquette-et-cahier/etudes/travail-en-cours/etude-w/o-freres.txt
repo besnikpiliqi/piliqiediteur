@@ -1,0 +1,311 @@
+Pages sœurs des pages du plan, dédoublonnées : 86 (change (tranchée) 20, exclue par la règle 15, même ajout 32, ne change pas (tranchée) 19)
+Tri par script : exclue par la règle 15, même ajout 32, à trancher 39 ; les pages « à trancher » du tri sont tranchées page par page (soeurs_tranchees.py)
+Façons : claude 37, copie 2, part 45, part (créée par la passe C du plan V : corriger la page à part existante) 1, part-a-creer 1
+
+change (tranchée) · images-module-1d/images-module-19-E19.1-produits-aucun-inventaire.html · part (écran E19.1, comme images-module-1d/images-module-19-E19.1-produits.html, lot W1)
+    - tri : à trancher (nombre propre à la page du plan) : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+    => change, lot W1 ; même liste que la page du plan (11 produits, « Affichage de 1 à 11 sur 11 »), seule la tuile de l’inventaire diffère
+       · Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas (catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e))
+       · Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit » (catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches))
+change (tranchée) · images-module-1d/images-module-19-E19.1-produits-lecture-seule.html · part (créée par la passe C du plan V : corriger la page à part existante) (écran E19.1, comme images-module-1d/images-module-19-E19.1-produits.html, lot W1) · EN ATTENTE : créée par la passe C du plan V, pas encore là : elle se corrige dans le lot W1, après la passe C, façon « corriger la page à part existante »
+    - tri : à trancher (texte de la page du plan absent ici : Affichage de 1 à 11 sur 11) : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+    - tri : exclue par la règle (lecture seule : societe-et-etablissements.md l. 18) : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+    => change, lot W1 ; sans « Nouveau modèle » : société suspendue, lecture seule (societe-et-etablissements.md l. 18) ; la bascule ne change que l’affichage
+       · Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 10 produits, ses tuiles et « Affichage de 1 à 10 sur 10 » ne changent pas (catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e))
+change (tranchée) · images-module-1d/images-module-19-E19.1-produits-menu-ouvert.html · part (écran E19.1, comme images-module-1d/images-module-19-E19.1-produits.html, lot W1)
+    - tri : à trancher (texte de la page du plan absent ici : Affichage de 1 à 11 sur 11) : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+    => change, lot W1 ; liste de 10 produits (« Affichage de 1 à 10 sur 10 »), menu ouvert par-dessus
+       · Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 10 produits, ses tuiles et « Affichage de 1 à 10 sur 10 » ne changent pas (catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e))
+       · Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit » (catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches))
+change (tranchée) · images-module-1d/images-module-19-E19.1-produits-sans-valeur.html · part (écran E19.1, comme images-module-1d/images-module-19-E19.1-produits.html, lot W1)
+    - tri : à trancher (autre compte que la page du plan : le geste lui est-il ouvert ?) : Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas
+    - tri : à trancher (repère absent : Nouveau produit) : Ajout · bouton « Nouveau modèle » à côté de « Nouveau produit »
+    => change, lot W1 ; sans « Nouveau modèle » : R. Diallo, vendeur, ne crée ni ne modifie les fiches de produit (catalogue.md l. 52), et la page n’a pas « Nouveau produit »
+       · Ajout · bascule « Grouper par modèle » au-dessus de la liste, à gauche de « Colonnes » ; Montreuil n’a aucun modèle : la liste, ses 11 produits, ses tuiles et « Affichage de 1 à 11 sur 11 » ne changent pas (catalogue.md l. 52 ; donnees-fixes-des-images.md l. 177 (le modèle est à Paris 11e))
+change (tranchée) · images-module-1d/images-module-05-E5.2-fiche-produit-achats.html · part (écran E5.2, comme images-module-1d/images-module-05-E5.2-fiche-produit-prix.html, lot W1)
+    - tri : à trancher (la parenthèse nomme ce que la page du plan montre, pas celle-ci) : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+    => change, lot W1 ; fiche de SUP-VOIT, onglet « Achats »
+       · Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Support voiture magnétique n’a ni taille, ni couleur, ni modèle) (catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s’en détache sans rien changer de ses documents ni de son stock))
+même ajout · images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html · part (écran E5.2, comme images-module-1d/images-module-05-E5.2-fiche-produit-prix.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+même ajout · images-module-1d/images-module-05-E5.2-fiche-produit-prix-a-revoir.html · part (écran E5.2, comme images-module-1d/images-module-05-E5.2-fiche-produit-prix.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+change (tranchée) · images-module-1d/images-module-05-E5.2-fiche-produit-sans-valeur.html · part (écran E5.2, comme images-module-1d/images-module-05-E5.2-fiche-produit-prix.html, lot W1)
+    - tri : à trancher (autre compte que la page du plan : le geste lui est-il ouvert ?) : Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle)
+    => change, lot W1 ; sans le lien de rattachement à un modèle : la page de R. Diallo n’a pas de bouton de modification de la fiche (catalogue.md l. 52)
+       · Ajout · sous « Couleur — », la ligne « Modèle — », sans lien (Carte microSD 128 Go n’a ni taille, ni couleur, ni modèle ; R. Diallo, vendeur, ne modifie pas les fiches de produit) (catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches de produit))
+change (tranchée) · images-module-19/N19.8-etiquettes-de-prix-planche-40.html · claude (écran N19.8, comme images-module-19/N19.8-etiquettes-de-prix.html, lot W1)
+    - tri : à trancher (nombre propre à la page du plan) : Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « Aucun modèle dans cet établissement » : Montreuil n’a aucun modèle, la liste de ses quatre produits ne change pas
+    => change, lot W1 ; mêmes quatre produits que la page du plan, format 40 étiquettes
+       · Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d’un modèle », vide, avec la bulle « Aucun modèle dans cet établissement » : Montreuil n’a aucun modèle, la liste de ses quatre produits ne change pas (catalogue.md l. 52 (le modèle sert à imprimer les étiquettes) ; ecrans.md l. 64 et l. 65 (contraste du champ vide))
+change (tranchée) · images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html · part (écran E5.4, comme images-module-1d/images-module-05-E5.4-liste-achats.html, lot W1)
+    - tri : à trancher (repère absent : Nouvelle facture d’achat) : Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, voir les questions)
+    => change, lot W1b ; la page n’a pas « Nouvelle facture d’achat » (lecture seule) : le bouton se place à côté du titre
+       · Ajout · bouton « Commandes » à droite du titre « Factures d’achat », au-dessus du bandeau de la lecture seule ; il ouvre la liste des commandes, en consultation (QM149 : pas de colonne des échéances, voir les questions) (achats-et-stock.md l. 117 ; societe-et-etablissements.md l. 18 (consultation et téléchargements) ; abonnements.md l. 33 (le bon de commande est dans chaque formule))
+même ajout · images-module-1d/images-module-05-E5.4-liste-achats-vide.html · part (écran E5.4, comme images-module-1d/images-module-05-E5.4-liste-achats.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Commandes » à gauche de « Nouvelle facture d’achat » (QM149 : pas de colonne des échéances, voir les questions)
+même ajout · images-module-1d/images-module-05-E5.5-acquisition-ue.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-code-barres.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-creer-produit-prix-impose.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-creer-produit.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-doublon-averti.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-doublon-refuse.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-escompte-franchise.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+change (tranchée) · images-module-1d/images-module-05-E5.5-facture-a-recevoir.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur *) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : à trancher (repère absent : N° de facture du fournisseur *) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+    => change, lot W1b ; sans le champ « Échéance » : la facture du fournisseur, qui l’écrit, n’est pas encore là (prix-et-tva-des-achats.md l. 22 ; QM154)
+       · Ajout · après « N° du bon de livraison * », le champ facultatif « N° du bon de commande » (achats-et-stock.md l. 117 (« Reprendre une commande » recopie son numéro dans le champ du bon de commande) ; achats-et-stock.md l. 28 (la facture à recevoir se valide sur le numéro et la date du bon de livraison))
+       · Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 117)
+même ajout · images-module-1d/images-module-05-E5.5-importation-usd.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-mentions-et-refus.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-totaux-tva-a-verifier.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-1d/images-module-05-E5.5-tva-a-la-main.html · part (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-code-barres-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-creer-produit-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-creer-produit-prix-impose-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-doublon-averti-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-doublon-refuse-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-escompte-franchise-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+change (tranchée) · images-module-20b/F20b.2-E5.5-facture-a-recevoir-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur *) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : à trancher (repère absent : N° de facture du fournisseur *) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+    => change, lot W1b ; même formulaire que images-module-1d/images-module-05-E5.5-facture-a-recevoir.html, pièce déposée ; sans le champ « Échéance » (prix-et-tva-des-achats.md l. 22 ; QM154)
+       · Ajout · après « N° du bon de livraison * », le champ facultatif « N° du bon de commande » (achats-et-stock.md l. 117 (« Reprendre une commande » recopie son numéro dans le champ du bon de commande) ; achats-et-stock.md l. 28 (la facture à recevoir se valide sur le numéro et la date du bon de livraison))
+       · Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 117)
+même ajout · images-module-20b/F20b.2-E5.5-importation-usd-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-mentions-et-refus-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-totaux-tva-a-verifier-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+même ajout · images-module-20b/F20b.2-E5.5-tva-a-la-main-piece.html · claude (écran E5.5, comme images-module-1d/images-module-05-E5.5-totaux-par-taux.html, lot W1)
+    - tri : même ajout (repères à l’écran) : Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. »
+    - tri : même ajout (repères à l’écran) : Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande »
+    - tri : même ajout (sans repère nommé) : Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur
+ne change pas (tranchée) · images-module-1d/images-module-05-E5.6-fiche-achat-a-recevoir.html · part (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur 13/11/2027) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (repère absent : Total après avoirs fournisseur 1 037,71 €) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => ne change pas : facture à recevoir ACH-MTR-2027-000092 : ni échéance (aucune facture du fournisseur ne l’écrit encore), ni restant à payer, ni « Noter le paiement » avant « Joindre la facture » (prix-et-tva-des-achats.md l. 22 ; achats-et-stock.md l. 28 ; QM154, option a)
+change (tranchée) · images-module-1d/images-module-05-E5.6-fiche-achat-frais.html · part (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur 13/11/2027) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (repère absent : Total après avoirs fournisseur 1 037,71 €) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => change, lot W1b ; achat ACH-MTR-2027-000089 de Reconditionneur Atlantique, en France, sans avoir fournisseur
+       · Ajout · après « Date de la facture du fournisseur 22/11/2027 », la ligne « Échéance 15/12/2027 » (QM153) (prix-et-tva-des-achats.md l. 22 ; données fixes proposées W1b)
+       · Ajout · après « Total après avoirs fournisseur 2 143,97 € », la ligne « Restant à payer 2 143,97 € » et sa bulle « Ce que demande la facture du fournisseur : son TTC, qu’aucun avoir fournisseur ne réduit. » (QM153) (prix-et-tva-des-achats.md l. 22 (le restant à payer part du TTC, net des avoirs fournisseur) ; données fixes proposées W1b)
+       · Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22)
+change (tranchée) · images-module-1d/images-module-05-E5.6-joindre-la-facture.html · part (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur 13/11/2027) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (repère absent : Total après avoirs fournisseur 1 037,71 €) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => change, lot W1b ; la fiche de ACH-MTR-2027-000092, derrière la fenêtre, ne reçoit ni échéance, ni restant à payer, ni « Noter le paiement » : facture à recevoir (QM154)
+       · Ajout · dans la fenêtre « Joindre la facture », après « Date de la facture du fournisseur », le champ facultatif « Échéance » et son aide « La date d’échéance écrite sur la facture du fournisseur, s’il en a une. » (QM154) (prix-et-tva-des-achats.md l. 22 (échéance facultative, celle qu’écrit la facture du fournisseur) ; achats-et-stock.md l. 28 (« Joindre la facture » recopie le numéro, la date et les montants de la facture))
+change (tranchée) · images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html · claude (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (données propres à la page de départ) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (données propres à la page de départ) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => change, lot W1b ; même achat ACH-MTR-2027-000088 que la page du plan, bandeau du cabinet
+       · Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 » (prix-et-tva-des-achats.md l. 22 ; donnees-fixes-des-images.md l. 179)
+       · Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). » (prix-et-tva-des-achats.md l. 22 (le restant à payer part du HT quand la TVA est autoliquidée, net des avoirs) ; donnees-fixes-des-images.md l. 179 ; calcul en centimes : 92 662 − 6 186 = 86 476)
+       · Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22)
+change (tranchée) · images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html · claude (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (données propres à la page de départ) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (données propres à la page de départ) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => change, lot W1b ; même achat ACH-MTR-2027-000088 que la page du plan, bandeau sans comptable
+       · Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 » (prix-et-tva-des-achats.md l. 22 ; donnees-fixes-des-images.md l. 179)
+       · Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). » (prix-et-tva-des-achats.md l. 22 (le restant à payer part du HT quand la TVA est autoliquidée, net des avoirs) ; donnees-fixes-des-images.md l. 179 ; calcul en centimes : 92 662 − 6 186 = 86 476)
+       · Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22)
+change (tranchée) · images-module-20b/F20b.3-E5.6-fiche-achat-frais-piece-ouvrable.html · claude (écran E5.6, comme images-module-1d/images-module-05-E5.6-fiche-achat.html, lot W1)
+    - tri : à trancher (repère absent : Date de la facture du fournisseur 13/11/2027) : Ajout · après « Date de la facture du fournisseur 13/11/2027 », la ligne « Échéance 13/12/2027 »
+    - tri : à trancher (repère absent : Total après avoirs fournisseur 1 037,71 €) : Ajout · après « Total après avoirs fournisseur 1 037,71 € », la ligne « Restant à payer 864,76 € » et sa bulle « Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €). »
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur »
+    => change, lot W1b ; même achat ACH-MTR-2027-000089 que images-module-1d/images-module-05-E5.6-fiche-achat-frais.html, pièce ouvrable
+       · Ajout · après « Date de la facture du fournisseur 22/11/2027 », la ligne « Échéance 15/12/2027 » (QM153) (prix-et-tva-des-achats.md l. 22 ; données fixes proposées W1b)
+       · Ajout · après « Total après avoirs fournisseur 2 143,97 € », la ligne « Restant à payer 2 143,97 € » et sa bulle « Ce que demande la facture du fournisseur : son TTC, qu’aucun avoir fournisseur ne réduit. » (QM153) (prix-et-tva-des-achats.md l. 22 (le restant à payer part du TTC, net des avoirs fournisseur) ; données fixes proposées W1b)
+       · Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22)
+change (tranchée) · images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html · part (écran E5.9, comme images-module-1d/images-module-05-E5.9-prix-de-vente.html, lot W1)
+    - tri : à trancher (données propres à la page de départ) : Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vigueur depuis le 01/11/2027 » et la phrase « Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche. »
+    => change, lot W1b ; mêmes paramètres de Montreuil que la page du plan, essai du barème arrondi au-dessus
+       · Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vigueur depuis le 01/11/2027 » et la phrase « Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche. » (catalogue.md l. 83 ; abonnements.md l. 33 (Étendue et Complète ; SAS Mobile Express est dans la Complète, donnees-fixes-des-images.md l. 188) ; donnees-fixes-des-images.md l. 185)
+change (tranchée) · images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html · part-a-creer (écran E5.9, comme images-module-1d/images-module-05-E5.9-prix-de-vente.html, lot W1)
+    - tri : à trancher (données propres à la page de départ) : Ajout · avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vigueur depuis le 01/11/2027 » et la phrase « Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche. »
+    => change, lot W1b ; le compte consulte le barème sans le régler (bandeau de la page) : le réglage de la remise de fidélité, dans les mêmes paramètres, se montre en lecture
+       · Ajout · en lecture, comme le reste du barème que la page montre, avant « Enregistrer », le bloc « Remise de fidélité » : « Seuil 500,00 € HT », « Remise 5 % », « En vigueur depuis le 01/11/2027 » et la phrase « Le cumul HT des ventes d’un client identifié, net des avoirs, se compte depuis sa dernière remise de fidélité ; rien ne s’écrit sur sa fiche. » (catalogue.md l. 83 ; abonnements.md l. 33 (Étendue et Complète ; SAS Mobile Express est dans la Complète, donnees-fixes-des-images.md l. 188) ; donnees-fixes-des-images.md l. 185)
+ne change pas (tranchée) · images-module-1d/images-module-07-E7.6-facture-encaisser-intervention-urgente.html · part (écran E7.6, comme images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+    => ne change pas : FAC-MTR-2027-000410 : Dépannage : remplacement du connecteur de charge : la facture ne porte qu’une ligne de service : aucun bien, donc pas de bon de livraison (documents-de-vente.md l. 129)
+ne change pas (tranchée) · images-module-1d/images-module-07-E7.6-facture-encaisser-refuse-sept-jours.html · part (écran E7.6, comme images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+    => ne change pas : FAC-MTR-2027-000415 : Remplacement de batterie : la facture ne porte qu’une ligne de service : aucun bien, donc pas de bon de livraison (documents-de-vente.md l. 129)
+change (tranchée) · images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html · part (écran E7.6, comme images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+    => change, lot W2 ; même facture FAC-MTR-2027-000394 que la page du plan (CAB-USBC1, COQ-IP15 : des biens), fenêtre « Envoyer par e-mail » par-dessus
+       · Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail » (documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184)
+ne change pas (tranchée) · images-module-1d/images-module-07-E7.6-facture-envoyer-prefere-le-papier.html · part (écran E7.6, comme images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+    => ne change pas : FAC-MTR-2027-000415 : Remplacement de batterie : la facture ne porte qu’une ligne de service : aucun bien, donc pas de bon de livraison (documents-de-vente.md l. 129)
+ne change pas (tranchée) · images-module-1d/images-module-07-E7.6-fiche-facture-devis-signe-hors-etablissement.html · part (écran E7.6, comme images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+    => ne change pas : FAC-MTR-2027-000415 : Remplacement de batterie : la facture ne porte qu’une ligne de service : aucun bien, donc pas de bon de livraison (documents-de-vente.md l. 129)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-envoyer-par-e-mail-message-trop-long.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-modifier-confirmation.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-noter-le-refus.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-noter-une-retractation.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-rappeler-au-client.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-retirer-le-lien-confirmation.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-devis-retractation-en-ligne-recue.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+change (tranchée) · images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : à trancher (le document porte-t-il des biens ? (documents-de-vente.md l. 129)) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+    => change, lot W2 ; devis accepté, délai de rétractation en cours : la règle n’attend pas la fin du délai
+       · Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté DEV-MTR-2027-000079 porte deux produits, ECR-A15 et FILM-A15, et un service, que le bon n’imprime pas) (documents-de-vente.md l. 129)
+exclue par la règle · images-module-1d/images-module-07-E7.2-fiche-devis-brouillon.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-fiche-devis-envoye-envois.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+exclue par la règle · images-module-1d/images-module-07-E7.2-fiche-devis-retracte.html · part (écran E7.2, comme images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, lot W2)
+    - tri : exclue par la règle (devis qui n’est pas accepté : documents-de-vente.md l. 129) : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+même ajout · images-module-10/N10.4-aucune-note.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+exclue par la règle · images-module-10/N10.4-lecture-seule.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : exclue par la règle (lecture seule : societe-et-etablissements.md l. 18) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+même ajout · images-module-10/N10.4-piece-deja-deposee.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+même ajout · images-module-10/N10.4-remplacer-la-piece.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+même ajout · images-module-20/F20.6-N10.4-piece-deja-deposee-message.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+même ajout · images-module-20/F20.6-N10.4-remplacer-la-piece-ancienne-gardee.html · claude (écran N10.4, comme images-module-10/N10.4-mes-notes-de-frais.html, lot W3)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Ajouter un trajet » à côté de « Déposer une note de frais »
+exclue par la règle · images-module-1c/images-module-24-N24.1-abonnement-compte-sans-acces.html · copie (écran N24.1, comme images-module-24/N24.1-abonnement-actif.html, lot W4)
+    - tri : exclue par la règle (page de refus : abonnements.md l. 48 (aucun autre compte n’en voit la page)) : Ajout · bouton « Changer de formule » sous le prix, pour le propriétaire seul, comme « Résilier l’abonnement »
+exclue par la règle · images-module-1d/images-module-24-N24.1-abonnement-compte-sans-acces.html · copie (écran N24.1, comme images-module-24/N24.1-abonnement-actif.html, lot W4)
+    - tri : exclue par la règle (page de refus : abonnements.md l. 48 (aucun autre compte n’en voit la page)) : Ajout · bouton « Changer de formule » sous le prix, pour le propriétaire seul, comme « Résilier l’abonnement »
+exclue par la règle · images-module-24/N24.1-abonnement-compte-sans-acces.html · claude (écran N24.1, comme images-module-24/N24.1-abonnement-actif.html, lot W4)
+    - tri : exclue par la règle (page de refus : abonnements.md l. 48 (aucun autre compte n’en voit la page)) : Ajout · bouton « Changer de formule » sous le prix, pour le propriétaire seul, comme « Résilier l’abonnement »
+ne change pas (tranchée) · images-module-25/N25.16-virement-recu.html · claude (écran N25.16, comme images-module-25/N25.16-facture-de-piliqi.html, lot W5)
+    - tri : à trancher (repère absent : Société SAS Mobile Express) : Ajout · après « Société SAS Mobile Express », la ligne « Formule Complète »
+    => ne change pas : la fenêtre « Noter un virement reçu » ne montre que le numéro de la facture, la date, le montant et la référence, ni la société ni les lignes : la formule se lit sur la facture (N25.16-facture-de-piliqi) (abonnements.md l. 54 et l. 94 (la formule est celle des lignes de la facture ; la note d’un virement reçu, par un seul opérateur))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-attente.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-close.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-mise-en-demeure.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-resiliee.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-revoquee.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-suspendue-editeur.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-suspendue-impaye.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee-comptes.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Comptes » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee-etablissements.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Établissements » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee-ouvertures.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Ouvertures » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee-procedures.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Procédures » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee-verification.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Vérification » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+ne change pas (tranchée) · images-module-25/N25.4-fiche-societe-validee.html · claude (écran N25.4, comme images-module-25/N25.4-fiche-societe-validee-abonnement.html, lot W5)
+    - tri : à trancher (repère absent : État Actif) : Ajout · après « État Actif », la ligne « Formule Complète », sans prix : la fiche d’une société ne montre aucun montant
+    => ne change pas : onglet « Identité et état » : la page montre un autre onglet de la fiche ; la formule va dans l’onglet « Abonnement », après « État Actif » (N25.4-fiche-societe-validee-abonnement) (administration-de-l-editeur.md l. 44 (la fiche montre à part identité, établissements, comptes, vérification, abonnement, procédures et ouvertures))
+change (tranchée) · images-module-1d/images-module-06-E6.2-factures-lecture-seule.html · part · K (écran E6.2, comme images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html, lot W6)
+    - tri : à trancher (repère absent : Nouvelle facture) : Ajout · bouton « Modèles répétés » à gauche de « Nouvelle facture » ; Montreuil n’a aucun modèle répété : la tuile « À émettre 2 », la liste et ses compteurs ne changent pas (QM150)
+    => change, lot W6 ; établissement fermé, lecture seule : la page n’a pas « Nouvelle facture », le bouton se place à côté du titre
+       · Ajout · bouton « Modèles répétés » à droite du titre « Factures », au-dessus du bandeau de la lecture seule ; il ouvre la liste des modèles, en consultation ; Montreuil n’a aucun modèle répété : la tuile « À émettre 2 », la liste et ses compteurs ne changent pas (QM150) (documents-de-vente.md l. 115 à l. 120 ; societe-et-etablissements.md l. 18 (consultation et téléchargements) ; abonnements.md l. 33)
+même ajout · images-module-1d/images-module-06-E6.2-factures-liste-vide.html · part · K (écran E6.2, comme images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html, lot W6)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Modèles répétés » à gauche de « Nouvelle facture » ; Montreuil n’a aucun modèle répété : la tuile « À émettre 2 », la liste et ses compteurs ne changent pas (QM150)
+même ajout · images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html · part · K (écran E6.2, comme images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html, lot W6)
+    - tri : même ajout (repères à l’écran) : Ajout · bouton « Modèles répétés » à gauche de « Nouvelle facture » ; Montreuil n’a aucun modèle répété : la tuile « À émettre 2 », la liste et ses compteurs ne changent pas (QM150)

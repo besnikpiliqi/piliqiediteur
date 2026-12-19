@@ -1,0 +1,956 @@
+{
+ "ME_prix_mois_decembre": {
+  "lignes": [
+   [
+    "Formule Complète · Paris 11e · Oberkampf compris",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "Montreuil · Croix-de-Chavaux",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Vincennes · Château",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Saint-Denis · Centre",
+    "20,00 €",
+    "reunion"
+   ],
+   [
+    "Cayenne · Centre",
+    "20,00 €",
+    "guyane"
+   ],
+   [
+    "Comptes en plus : 10",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 180",
+    "36,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "205,00 €",
+   "850": "20,00 €",
+   "None": "20,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "41,00 €",
+   "850": "1,70 €",
+   "None": "0,00 €"
+  },
+  "ht": "245,00 €",
+  "tva": "42,70 €",
+  "ttc": "287,70 €"
+ },
+ "ME_novembre_prevu_au_25_11": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "CRS",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "SDE 19/30",
+    "12,67 €",
+    "reunion"
+   ],
+   [
+    "CAY 29/30",
+    "19,33 €",
+    "guyane"
+   ],
+   [
+    "Comptes",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "36,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "225,00 €",
+   "850": "12,67 €",
+   "None": "19,33 €"
+  },
+  "tva_par_taux": {
+   "2000": "45,00 €",
+   "850": "1,08 €",
+   "None": "0,00 €"
+  },
+  "ht": "257,00 €",
+  "tva": "46,08 €",
+  "ttc": "303,08 €"
+ },
+ "ME_novembre_000012": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "CRS",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "SDE 19/30",
+    "12,67 €",
+    "reunion"
+   ],
+   [
+    "CAY 29/30",
+    "19,33 €",
+    "guyane"
+   ],
+   [
+    "Comptes",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "36,00 €",
+    "metropole"
+   ],
+   [
+    "14 factures au-delà de 200",
+    "4,20 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "229,20 €",
+   "850": "12,67 €",
+   "None": "19,33 €"
+  },
+  "tva_par_taux": {
+   "2000": "45,84 €",
+   "850": "1,08 €",
+   "None": "0,00 €"
+  },
+  "ht": "261,20 €",
+  "tva": "46,92 €",
+  "ttc": "308,12 €"
+ },
+ "ME_juin_a_septembre": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "CRS",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "36,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "225,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "45,00 €"
+  },
+  "ht": "225,00 €",
+  "tva": "45,00 €",
+  "ttc": "270,00 €"
+ },
+ "ME_octobre_000010": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "CRS",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "CRS compté deux fois",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "36,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "245,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "49,00 €"
+  },
+  "ht": "245,00 €",
+  "tva": "49,00 €",
+  "ttc": "294,00 €"
+ },
+ "ME_avoir_000011": {
+  "lignes": [
+   [
+    "CRS compté deux fois",
+    "−20,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "−20,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "−4,00 €"
+  },
+  "ht": "−20,00 €",
+  "tva": "−4,00 €",
+  "ttc": "−24,00 €"
+ },
+ "ME_reste_du_000010": "270,00 €",
+ "ME_janvier_000001_du_08_au_31": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "61,16 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "15,48 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "15,48 €",
+    "metropole"
+   ],
+   [
+    "CRS",
+    "15,48 €",
+    "metropole"
+   ],
+   [
+    "Comptes",
+    "38,71 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "27,87 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "174,18 €"
+  },
+  "tva_par_taux": {
+   "2000": "34,84 €"
+  },
+  "ht": "174,18 €",
+  "tva": "34,84 €",
+  "ttc": "209,02 €"
+ },
+ "ME_a_l_annee_au_01_01_2028": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "805,80 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "204,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "204,00 €",
+    "metropole"
+   ],
+   [
+    "SDE",
+    "204,00 €",
+    "reunion"
+   ],
+   [
+    "CAY",
+    "204,00 €",
+    "guyane"
+   ],
+   [
+    "Comptes",
+    "510,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus",
+    "367,20 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "2 091,00 €",
+   "850": "204,00 €",
+   "None": "204,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "418,20 €",
+   "850": "17,34 €",
+   "None": "0,00 €"
+  },
+  "ht": "2 499,00 €",
+  "tva": "435,54 €",
+  "ttc": "2 934,54 €"
+ },
+ "ME_janvier_2028_apres_baisse_150": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "MTR",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "VIN",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "SDE",
+    "20,00 €",
+    "reunion"
+   ],
+   [
+    "CAY",
+    "20,00 €",
+    "guyane"
+   ],
+   [
+    "Comptes",
+    "50,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 130",
+    "26,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "195,00 €",
+   "850": "20,00 €",
+   "None": "20,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "39,00 €",
+   "850": "1,70 €",
+   "None": "0,00 €"
+  },
+  "ht": "235,00 €",
+  "tva": "40,70 €",
+  "ttc": "275,70 €"
+ },
+ "prix_annonce_complete": {
+  "avant_ht": "79,00 €",
+  "avant_ttc": "94,80 €",
+  "apres_ht": "84,00 €",
+  "apres_ttc": "100,80 €",
+  "ME_prix_mois_apres": {
+   "lignes": [
+    [
+     "Formule Complète",
+     "84,00 €",
+     "metropole"
+    ],
+    [
+     "MTR",
+     "20,00 €",
+     "metropole"
+    ],
+    [
+     "VIN",
+     "20,00 €",
+     "metropole"
+    ],
+    [
+     "SDE",
+     "20,00 €",
+     "reunion"
+    ],
+    [
+     "CAY",
+     "20,00 €",
+     "guyane"
+    ],
+    [
+     "Comptes",
+     "50,00 €",
+     "metropole"
+    ],
+    [
+     "Factures en plus",
+     "36,00 €",
+     "metropole"
+    ]
+   ],
+   "bases": {
+    "2000": "210,00 €",
+    "850": "20,00 €",
+    "None": "20,00 €"
+   },
+   "tva_par_taux": {
+    "2000": "42,00 €",
+    "850": "1,70 €",
+    "None": "0,00 €"
+   },
+   "ht": "250,00 €",
+   "tva": "43,70 €",
+   "ttc": "293,70 €"
+  }
+ },
+ "AM_mois": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes en plus : 1",
+    "5,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "84,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "16,80 €"
+  },
+  "ht": "84,00 €",
+  "tva": "16,80 €",
+  "ttc": "100,80 €"
+ },
+ "AM_novembre_1_au_13": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "34,23 €",
+    "metropole"
+   ],
+   [
+    "Comptes en plus : 1",
+    "2,17 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "36,40 €"
+  },
+  "tva_par_taux": {
+   "2000": "7,28 €"
+  },
+  "ht": "36,40 €",
+  "tva": "7,28 €",
+  "ttc": "43,68 €"
+ },
+ "AM_reste_du_000009_a_000011": "245,28 €",
+ "CAB_mois": {
+  "lignes": [
+   [
+    "Formule Étendue · Cabinet Exemple · Lyon 2e compris",
+    "45,00 €",
+    "metropole"
+   ],
+   [
+    "Cabinet Exemple · Lyon 7e",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes en plus : 3",
+    "15,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 30",
+    "6,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "86,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "17,20 €"
+  },
+  "ht": "86,00 €",
+  "tva": "17,20 €",
+  "ttc": "103,20 €"
+ },
+ "CAB_espace_du_cabinet_sans_etablissement": {
+  "lignes": [
+   [
+    "Formule Étendue · Espace du cabinet",
+    "45,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes en plus : 3",
+    "15,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 30",
+    "6,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "66,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "13,20 €"
+  },
+  "ht": "66,00 €",
+  "tva": "13,20 €",
+  "ttc": "79,20 €"
+ },
+ "HTL_validation": "06/02/2027",
+ "HTL_fin_annee_payee": "05/02/2028",
+ "HTL_jours_de_l_annee": 365,
+ "HTL_annee": {
+  "lignes": [
+   [
+    "Formule Complète, 12 mois, 15 % de moins",
+    "805,80 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "805,80 €"
+  },
+  "tva_par_taux": {
+   "2000": "161,16 €"
+  },
+  "ht": "805,80 €",
+  "tva": "161,16 €",
+  "ttc": "966,96 €"
+ },
+ "HTL_octobre_au_dela_4": {
+  "lignes": [
+   [
+    "4 factures au-delà de 20",
+    "1,20 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "1,20 €"
+  },
+  "tva_par_taux": {
+   "2000": "0,24 €"
+  },
+  "ht": "1,20 €",
+  "tva": "0,24 €",
+  "ttc": "1,44 €"
+ },
+ "HTL_novembre_au_dela_7": {
+  "lignes": [
+   [
+    "7 factures au-delà de 20",
+    "2,10 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "2,10 €"
+  },
+  "tva_par_taux": {
+   "2000": "0,42 €"
+  },
+  "ht": "2,10 €",
+  "tva": "0,42 €",
+  "ttc": "2,52 €"
+ },
+ "HTL_hausse_03_12_2027_de_20_a_40": {
+  "jours_restants": 65,
+  "prix_annuel_de_la_ligne": "40,80 €",
+  "facture": {
+   "lignes": [
+    [
+     "Factures en plus : 20, du 03/12/2027 au 05/02/2028",
+     "7,27 €",
+     "metropole"
+    ]
+   ],
+   "bases": {
+    "2000": "7,27 €"
+   },
+   "tva_par_taux": {
+    "2000": "1,45 €"
+   },
+   "ht": "7,27 €",
+   "tva": "1,45 €",
+   "ttc": "8,72 €"
+  }
+ },
+ "HTL_annee_suivante_avec_40": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "805,80 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 20",
+    "40,80 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "846,60 €"
+  },
+  "tva_par_taux": {
+   "2000": "169,32 €"
+  },
+  "ht": "846,60 €",
+  "tva": "169,32 €",
+  "ttc": "1 015,92 €"
+ },
+ "BQ_mois": {
+  "lignes": [
+   [
+    "Formule Essentielle · Brasserie du Quai compris",
+    "25,00 €",
+    "metropole"
+   ],
+   [
+    "Le Petit Quai",
+    "20,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "45,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "9,00 €"
+  },
+  "ht": "45,00 €",
+  "tva": "9,00 €",
+  "ttc": "54,00 €"
+ },
+ "BQ_premiere_facture_06_au_31_12": {
+  "lignes": [
+   [
+    "Formule Essentielle · Brasserie du Quai compris",
+    "20,97 €",
+    "metropole"
+   ],
+   [
+    "Le Petit Quai",
+    "16,77 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "37,74 €"
+  },
+  "tva_par_taux": {
+   "2000": "7,55 €"
+  },
+  "ht": "37,74 €",
+  "tva": "7,55 €",
+  "ttc": "45,29 €"
+ },
+ "MF_mois": {
+  "lignes": [
+   [
+    "Formule Complète · Lyon · Les Halles compris",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "Fort-de-France · Martinique",
+    "20,00 €",
+    "martinique"
+   ],
+   [
+    "Marigot · Boutique et location de voitures",
+    "20,00 €",
+    "saint_martin"
+   ],
+   [
+    "Saint-Pierre · Gîte",
+    "20,00 €",
+    "spm"
+   ],
+   [
+    "Comptes en plus : 4",
+    "20,00 €",
+    "metropole"
+   ],
+   [
+    "Factures en plus : 80",
+    "16,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "115,00 €",
+   "850": "20,00 €",
+   "None": "40,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "23,00 €",
+   "850": "1,70 €",
+   "None": "0,00 €"
+  },
+  "ht": "175,00 €",
+  "tva": "24,70 €",
+  "ttc": "199,70 €"
+ },
+ "MF_etablissement_cree_apres_validation": {
+  "metropole": "20,00 €",
+  "ttc_metropole": "24,00 €"
+ },
+ "BOU_simple_mois": {
+  "lignes": [
+   [
+    "Formule Simple",
+    "13,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "13,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "2,60 €"
+  },
+  "ht": "13,00 €",
+  "tva": "2,60 €",
+  "ttc": "15,60 €"
+ },
+ "LEBRUN_mois": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "79,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "15,80 €"
+  },
+  "ht": "79,00 €",
+  "tva": "15,80 €",
+  "ttc": "94,80 €"
+ },
+ "TROC_mois": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ],
+   [
+    "Comptes en plus : 1",
+    "5,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "84,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "16,80 €"
+  },
+  "ht": "84,00 €",
+  "tva": "16,80 €",
+  "ttc": "100,80 €"
+ },
+ "DRAK_mois": {
+  "lignes": [
+   [
+    "Formule Complète",
+    "79,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "79,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "15,80 €"
+  },
+  "ht": "79,00 €",
+  "tva": "15,80 €",
+  "ttc": "94,80 €"
+ },
+ "VASSEUR_mois": {
+  "lignes": [
+   [
+    "Formule Essentielle",
+    "25,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "25,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "5,00 €"
+  },
+  "ht": "25,00 €",
+  "tva": "5,00 €",
+  "ttc": "30,00 €"
+ },
+ "LEMOINE_mois": {
+  "lignes": [
+   [
+    "Formule Simple",
+    "13,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "13,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "2,60 €"
+  },
+  "ht": "13,00 €",
+  "tva": "2,60 €",
+  "ttc": "15,60 €"
+ },
+ "FERME_DU_VAL_mois": {
+  "lignes": [
+   [
+    "Formule Étendue",
+    "45,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "45,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "9,00 €"
+  },
+  "ht": "45,00 €",
+  "tva": "9,00 €",
+  "ttc": "54,00 €"
+ },
+ "CEDRES_mois": {
+  "lignes": [
+   [
+    "Formule Étendue",
+    "45,00 €",
+    "metropole"
+   ]
+  ],
+  "bases": {
+   "2000": "45,00 €"
+  },
+  "tva_par_taux": {
+   "2000": "9,00 €"
+  },
+  "ht": "45,00 €",
+  "tva": "9,00 €",
+  "ttc": "54,00 €"
+ },
+ "page_editeur_exemple": {
+  "Simple": "94,00 €",
+  "Essentielle": "101,00 €",
+  "Étendue": "116,00 €",
+  "Complète": "150,00 €"
+ },
+ "page_editeur_exemple_a_l_annee_par_mois": {
+  "Simple": "79,90 €",
+  "Essentielle": "85,85 €",
+  "Étendue": "98,60 €",
+  "Complète": "127,50 €"
+ }
+}

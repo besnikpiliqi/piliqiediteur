@@ -1,0 +1,12 @@
+{
+ "images-module-26-E26.5-liste-police-telephone": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[light 1280] contraste : 4.39 « 9 » n ; 4.39 « 0 » n",
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[light 390] contraste : 4.39 « 9 » n ; 4.39 « 0 » n",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 1280] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk"
+ ]
+}

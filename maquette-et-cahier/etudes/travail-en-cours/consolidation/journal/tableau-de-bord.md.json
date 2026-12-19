@@ -1,0 +1,667 @@
+{
+ "fichier": "tableau-de-bord.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:26",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:28",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:29",
+   "S": [
+    "S262"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:31",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 45,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:45",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:53",
+   "S": [
+    "citation"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:55",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les entrées de l'« À faire » sur les jetons de l'API qui expirent et les adresses de webhook désactivées (API refusée par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 59,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:58",
+   "S": [
+    "S251",
+    "S257"
+   ],
+   "disparait": "la condition « Si le paiement en ligne est accepté » (Stripe accepté par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 60,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:59",
+   "S": [
+    "citation"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:64",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:79",
+   "S": [
+    "S242"
+   ],
+   "disparait": "le coût moyen rejoué du grand livre"
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:84",
+   "S": [
+    "S274"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "réécrite",
+   "nouvelle": "tableau-de-bord.md:86",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:90",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 91,
+   "etat": "inchangée",
+   "nouvelle": "tableau-de-bord.md:91",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "tableau-de-bord.md:89",
+   "S": [
+    "S260"
+   ]
+  }
+ ]
+}

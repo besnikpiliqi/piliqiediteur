@@ -1,0 +1,448 @@
+===== S003 option-a points ['G1-3', 'G2-13', 'G1-30'] gravite argent
+RESUME: Le transfert de marchandises entre établissements est retiré (achats-et-stock.md l. 119, societe-et-etablissements.md l. 96) mais ses lignes restent écrites ailleurs, et l. 119 renvoie à une ligne qui n'existe pas (paiements-et-avoirs.md l. 104).
+OPTION_A: `achats-et-stock.md` l. 119 (décision de Claude du 14/12/2026) dit que `societe-et-etablissements.md` l. 96 (« aucun transfert de marchandises entre établissements ») prime et que « ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé », ni le transfert de quatre lignes d'autres fichiers. Les lignes neutralisées restent écrites telles quelles : un agent qui lit seulement `achats-et-stock.md` l. 89 à 91 coderait le transfert. Textes consolidés (ce qui doit valoir) :
+
+- `achats-et-stock.md` l. 62 :
+S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage ou de casse validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 70 :
+L'inventaire qui régularise une quantité négative est une fiche de comptage validée (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 75 :
+une fiche de stock est de comptage ou de casse ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;
+- `achats-et-stock.md` l. 79, la parenthèse de la TVA déduite moyenne devient :
+(entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde)
+- `demandes-repetees.md` l. 28, son début devient :
+Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage ou de casse, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; […la suite de la ligne sans changement]
+
+Disparaissent en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+DISPARAIT: en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 60, "section": "retirer « transfert »", "ligne_actuelle": "    - Pour un tel établissement, le téléchargement, dans l'établissement comme dans l'espace de la société, propose aussi la case « Fiches de stock » : chaque fiche de comptage, de casse et de transfert validée de la période, en PDF avec ses pièces jointes, jamais un brouillon ; elle ne se montre qu'à qui voit la valeur du stock, le PDF d'une fiche portant coûts et TVA (voir « Achats et stock ») (décision de Claude du 13/12/2026).", "texte_consolide": null}
+===== S094 editeur points ['G3-1', 'G3-40'] gravite isolation
+RESUME: Société effacée ou révoquée : elle garde son SIREN et ses SIRET, mais le message de la réactivation dit « inscrivez-la de nouveau », ce qu'aucun index unique ne permet.
+OPTION_A: à écrire à la fin de « Vérification de la société » (`inscription-et-verification.md`) :
+
+Le SIREN est unique parmi les sociétés qui ne sont ni effacées ni révoquées (index unique partiel). Une société effacée ou révoquée garde sa ligne, son SIREN, ses SIRET et ses codes d'établissement. Une nouvelle inscription du même SIREN crée une autre société, qui peut reprendre ces SIRET, mais jamais un code d'établissement déjà porté sous ce SIREN, pour qu'aucun numéro de document ne soit redonné.
+
+À corriger aussi :
+- `societe-et-etablissements.md` l. 28, ajouter : « … sauf à un établissement de la société qui inscrit de nouveau le même SIREN après l'effacement ou la révocation de la première » ;
+- `isolation-et-lectures.md` l. 82 : « révoquée, effacée ou dont l'éditeur a corrigé le SIREN ».
+DISPARAIT: 
+OPTION_B: une société effacée ne se réinscrit jamais. Le message devient « Une société effacée ne se réactive pas. », et son SIREN reste pris pour toujours. L'entreprise ne pourrait alors plus jamais utiliser PILIQI.
+NOTE: 
+  OU: {"fichier": "inscription-et-verification.md", "mode": "ajouter", "ligne": null, "section": "« Vérification de la société », à la fin"}
+  OU: {"fichier": "societe-et-etablissements.md", "mode": "remplacer", "ligne": 28, "section": "ajout de G3-1 : « … sauf à un établissement de la société qui inscrit de nouveau le même SIREN après l'effacement ou la révocation de la première »", "ligne_actuelle": "  - Une société et un établissement ne se suppriment jamais. Un SIRET réservé par un établissement d'une société validée ne sert jamais à un autre établissement, sauf libération par la procédure de l'éditeur d'un SIRET saisi par erreur ou usurpé, ou d'un établissement dont le territoire a été mal lu au répertoire ; le refus d'un SIRET réservé par un établissement de la société dit qu'il reste réservé à l'historique de cet établissement, jamais qu'une autre société l'a réservé.", "texte_consolide": null}
+===== S099 option-a points ['G3-7'] gravite loi
+RESUME: Pièces déposées pour l'éditeur : 30 jours après le dépôt ou après la décision ?
+OPTION_A: - `emails-audit-fichiers.md` l. 110 devient « Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éditeur, 30 jours au plus après le dépôt ».
+- Ajouter la ligne : « Pièces d'une demande de récupération ou de transfert forcé (extrait, pièce d'identité, mandat) : chiffrées, effacées 30 jours après la décision des deux opérateurs, l'abandon ou la clôture de la procédure. »
+- `donnees-personnelles.md` l. 46 : « … hors les pièces de la vérification de la société et celles d'une demande de récupération ou de transfert forcé, effacées à leur terme ».
+DISPARAIT: 
+OPTION_B: effacer aussi les pièces de la récupération 30 jours après leur dépôt. Ce n'est pas possible : la décision vient plus tard et a besoin des pièces.
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 110, "section": "", "ligne_actuelle": "  - Pièces déposées pour l'éditeur : jusqu'à sa décision, 30 jours au plus après le dépôt.", "texte_consolide": "  - Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éditeur, 30 jours au plus après le dépôt"}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "ajouter", "ligne": 110, "section": "après la l. 110 : pièces d'une demande de récupération ou de transfert forcé"}
+  OU: {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 46, "section": "", "ligne_actuelle": "  - PILIQI ne garde aucune copie d'une pièce d'identité, hors les pièces de la vérification de la société, effacées à la décision de l'éditeur (voir « Inscription et vérification de la société ») ; le livre de police n'en garde que la nature, le numéro, la date et l'autorité ;", "garder_mention": ["décision de l'éditeur"], "texte_consolide": null}
+===== S101 option-a points ['G3-9'] gravite autre
+RESUME: Fiche de l'éditeur : « jamais le nombre de factures d'un mois », et pourtant la facture de PILIQI l'imprime
+OPTION_A: administration-de-l-editeur.md l. 94 devient :
+- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178). Les factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture.
+
+(texte du rapport : à ajouter à la fin de l. 94 :
+
+Les factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture.)
+DISPARAIT: 
+OPTION_B: réserver « Factures de PILIQI » à l'administrateur de l'éditeur.
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 94, "section": "", "ligne_actuelle": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178).", "texte_consolide": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178). Les factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture."}
+===== S102 option-a points ['G3-10'] gravite securite
+RESUME: Compte retiré : « Ce compte ne peut pas se connecter » est impossible
+OPTION_A: connexion-et-securite.md l. 28 devient :
+    - Un compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu.
+
+(texte du rapport : qui remplace l. 28 :
+
+Un compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu.)
+DISPARAIT: 
+OPTION_B: garder l'empreinte d'un compte retiré jusqu'à sa réintégration. Cela contredit l. 118 et la minimisation.
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 28, "section": "", "ligne_actuelle": "    - « Ce compte ne peut pas se connecter. » ne s'affiche qu'après un mot de passe juste, à qui le connaît déjà ; avec un mot de passe faux, un compte suspendu ou retiré reçoit la réponse unique (décision de Claude du 09/12/2026).", "texte_consolide": "    - Un compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu."}
+===== S103 editeur points ['G3-11'] gravite argent
+RESUME: Suspension par l'éditeur : jamais facturée au mois, remboursée à l'année seulement « sans faute » (décision de l'éditeur du 17/12/2026) ; il faut dire qui juge la faute et ce qui se rembourse.
+OPTION_A: qui remplace abonnements l. 40, `administration-de-l-editeur.md` l. 55 (2ᵉ phrase) et formules l. 60 (2ᵉ partie) :
+
+Le motif « Fraude ou usage contraire aux conditions » est une faute de la société. Les autres motifs de la liste (sécurité, décision d'une autorité ou de justice, demande du représentant légal) ne le sont pas.
+- Chaque mois, un jour de suspension par l'éditeur pour faute compte ; pour un autre motif, il ne compte pas.
+- À l'année, l'éditeur rembourse par un avoir, à la levée, les jours entiers payés et non servis d'une suspension sans faute, pour la société ou pour le seul établissement suspendu (ligne de cet établissement en plus, ou part de la formule s'il est l'établissement compris).
+DISPARAIT: 
+OPTION_B: aucun jour de suspension par l'éditeur ne se facture ni ne reste payé, quel que soit le motif. À l'année, l'éditeur rembourse toujours.
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 55, "section": "2e phrase", "ligne_actuelle": "  - Seul l'éditeur la lève, par deux opérateurs, notifiée de même ; ni une réouverture ni un paiement ne la lèvent. Un jour où elle court ne compte pas dans l'abonnement de la société ou de l'établissement suspendu (voir « Abonnements »).", "texte_consolide": null}
+===== S130 option-a points ['G3-44'] gravite autre
+RESUME: `activites-et-limites.md` l. 27, précisée par formules l. 67, et en fait aussi par formules l. 23 et l. 25
+OPTION_A: Ce qu'a tout établissement, sans case :
+- services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi ;
+- devis (dans la Simple, émis par « Émettre » seulement ; « Envoyer par e-mail » et le lien du devis dans l'Essentielle et au-dessus), acomptes, factures, avoirs, paiements, relances ;
+- caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ;
+- lignes exonérées avec leur motif, si la société en a déclaré ;
+- ventes hors de France ;
+- facture électronique et e-reporting ;
+- équipe, postes reconnus, téléchargements, archivage dix ans ;
+- charges dans l'Étendue et la Complète seulement ; paiement d'une facture par un lien avec Stripe dans la Complète seulement.
+
+**Mécanisme de remplacement** : formules l. 17 laisse les lignes remplacées écrites, « pour que leurs renvois ne bougent pas ». Mais les renvois sont des numéros de ligne. Toute ligne ajoutée avant la l. 96 d'abonnements (par exemple sous « Factures de PILIQI ») décale les l. 101 et 104 visées, et le remplacement pointe alors une autre ligne. Voir G3-93.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "activites-et-limites.md", "mode": "remplacer", "ligne": 27, "section": "", "ligne_actuelle": "  - Ce qu'a tout établissement, sans case : services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi (voir « Clients, produits, fournisseurs ») ; devis, acomptes, factures, avoirs, paiements, relances ; caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ; lignes exonérées avec leur motif, si la société en a déclaré ; ventes hors de France, celles qui portent sur des biens dès qu'il vend des articles, achetés ou fabriqués ; facture électronique et e-reporting, charges, équipe, postes reconnus, téléchargements, archivage dix ans.", "texte_consolide": null}
+===== S131 option-a points ['G3-45'] gravite securite
+RESUME: Changer de formule, d'options ou de paiement : quelles gardes ?
+OPTION_A: à écrire à la fin de formules et à ajouter aux quatre listes :
+
+Changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annuler une baisse à venir : le propriétaire seul, la double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu, sans nom retapé. Chaque geste porte son jeton, s'inscrit au journal d'audit de la société avec l'avant et l'après, et un e-mail le confirme au propriétaire.
+DISPARAIT: 
+OPTION_B: le mot de passe redemandé seul.
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "ajouter", "ligne": null, "section": "liste des gestes qui redemandent la double authentification"}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "ajouter", "ligne": null, "section": "liste des gestes refusés depuis un poste reconnu"}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "ajouter", "ligne": null, "section": "liste du journal d'audit de la société"}
+===== S133 option-a points ['G3-47'] gravite isolation
+RESUME: Formule propre à une société (formules l. 64) : isolation et deux opérateurs
+OPTION_A: à la fin de formules et dans `administration-de-l-editeur.md` l. 30 :
+
+Une formule propre à une société porte l'identifiant de cette société. La page publique, l'écran « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais, par un filtre explicite et testé. Elle ne se lit que dans l'espace de sa société et dans la fiche de l'éditeur. L'écrire, la changer et la retirer sont des gestes à deux.
+DISPARAIT: 
+OPTION_B: pas de formule propre. Le devis accepté devient une remise datée de la société sur les factures au-delà, geste à deux.
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 30, "section": "", "ligne_actuelle": "- Gestes à deux personnes (décision de Claude du 13/12/2026) : révocation d'une société, correction d'un SIREN, libération d'un SIRET, annulation d'une cession si l'éditeur la garde (Q25.10, ouverte), retrait d'un ticket Z non signé, changement légal de fin d'exercice, mise en demeure, suspension et levée par l'éditeur, décision d'une récupération ou d'un transfert forcé, ouverture pour un incident ou une réquisition, avoir de PILIQI, liste d'adresses IP, invitation, changement de rôle et désactivation d'un opérateur.", "texte_consolide": null}
+===== S134 option-a points ['G3-48'] gravite securite
+RESUME: Gestes de l'éditeur dont le nombre d'opérateurs n'est pas dit
+OPTION_A: à ajouter après `administration-de-l-editeur.md` l. 30 :
+
+Sont aussi des gestes à deux : la résolution du contrat pour impayé, le remboursement d'un crédit, l'écriture d'une formule propre à une société, la correction du territoire d'un établissement, la clôture d'une inscription pour refus ou type choisi par erreur, et le refus d'une inscription après examen des pièces.
+
+Un seul opérateur suffit pour noter un virement reçu et pour faire partir un courrier après l'examen des pièces. « Factures de PILIQI » se lit par tout opérateur.
+DISPARAIT: 
+OPTION_B: tous ces gestes à deux, l'envoi du courrier compris.
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "ajouter", "ligne": 30, "section": "après la l. 30"}
+===== S135 option-a points ['G3-49'] gravite argent
+RESUME: Territoire et calendrier du siège : d'où se lisent-ils ?
+OPTION_A: à la fin de « Identité et réglages communs » (`societe-et-etablissements.md`) :
+
+Le territoire du siège se lit au répertoire Sirene, au code de la commune de l'établissement siège, comme celui d'un établissement (`inscription-et-verification.md` l. 52), à l'inscription puis à chaque revérification. Il se garde daté sur la société. Un transfert du siège vers un autre territoire prend effet à la date que donne le répertoire et s'inscrit au journal d'audit.
+
+Les lignes de la société d'une facture de PILIQI prennent le territoire du siège en vigueur le dernier jour de la période facturée ; leurs jours se comptent au calendrier de ce territoire.
+DISPARAIT: 
+OPTION_B: prendre le territoire de l'établissement compris.
+NOTE: 
+  OU: {"fichier": "societe-et-etablissements.md", "mode": "ajouter", "ligne": null, "section": "« Identité et réglages communs », à la fin"}
+===== S142 option-a points ['G4-29', 'G3-56'] gravite securite
+RESUME: Double authentification de l'expert-comptable déclaré : la règle la veut à un geste qui l'exige, sans dire ce qui se passe s'il ne l'a pas.
+OPTION_A: Texte prêt à écrire à la fin de connexion-et-securite.md :
+« Un compte sans double authentification qui fait un geste qui l'exige voit « Ce geste demande la double authentification : activez-la. », qui mène à son activation puis revient au geste, sans rien enregistrer avant. »
+DISPARAIT: 
+OPTION_B: Texte de G3-56 : rendre la double authentification obligatoire pour l'expert-comptable déclaré dès sa première connexion (il faut alors l'accord de l'éditeur, qui l'a réservée au propriétaire, aux administrateurs et aux comptes d'un cabinet le 10/12/2026, connexion-et-securite.md l. 33).
+NOTE: Choix : G4-29, qui garde la décision de l'éditeur du 10/12/2026 (connexion-et-securite.md l. 33) et ne fait qu'écrire le parcours.
+  OU: {"fichier": "connexion-et-securite.md", "mode": "ajouter", "ligne": null, "section": "à la fin du fichier"}
+===== S143 option-a points ['G3-57'] gravite securite
+RESUME: Entrée « Connexion » du journal d'audit : le délai trahit l'identifiant
+OPTION_A: à la suite de `connexion-et-securite.md` l. 49 :
+
+L'entrée « Connexion » du journal d'audit s'écrit, réussie ou non, par une tâche en file, jamais dans la requête de connexion. La requête fait le même travail, au même délai, que l'identifiant existe ou non, y compris la vérification d'une empreinte factice.
+DISPARAIT: 
+OPTION_B: écrire une ligne factice pour un identifiant inconnu dans une table hors de toute société. C'est plus fragile.
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "ajouter", "ligne": 49, "section": "après la l. 49"}
+===== S144 option-a points ['G3-58'] gravite securite
+RESUME: Hachage et longueur maximale du mot de passe
+OPTION_A: à la suite de l. 65 :
+
+Les mots de passe se hachent avec argon2id, jamais bcrypt. Un mot de passe compte au plus 256 caractères, refusé au-delà, avant tout hachage, par « 256 caractères au plus. ».
+DISPARAIT: 
+OPTION_B: bcrypt, avec un mot de passe passé d'abord par SHA-256 puis encodé. Cela demande une migration plus tard.
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "ajouter", "ligne": 65, "section": "après la l. 65"}
+===== S145 option-a points ['G3-59', 'G3-103', 'G3-110'] gravite securite
+RESUME: Plafonds d'e-mails : lesquels comptent, « dans les plafonds de la société », « par membre », et ce qui se passe au plafond.
+OPTION_A: à la suite de l. 14 :
+
+Comptent dans les plafonds les e-mails qu'un compte fait partir vers un client ou un tiers : documents, relances, rappels, copies cachées. Les e-mails de PILIQI aux comptes ne comptent jamais.
+
+Au plafond, l'envoi est refusé sans rien envoyer : « Plafond de 60 e-mails par heure atteint : le prochain part à partir de HH:MM. » ou « … de 200 e-mails par heure pour l'établissement … ». Une relance automatique qui l'atteindrait part l'heure suivante.
+
+Un e-mail fait depuis l'espace de la société compte dans le plafond du compte et dans un plafond de 200 par heure pour la société.
+DISPARAIT: 
+OPTION_B: mettre en file les e-mails au-delà du plafond, sans refus.
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "ajouter", "ligne": 14, "section": "après la l. 14"}
+===== S146 option-a points ['G3-60'] gravite securite
+RESUME: Taille des fichiers reçus qu'aucune règle ne borne
+OPTION_A: à la suite de l. 97 :
+
+Tout fichier reçu qu'aucune règle ne borne autrement pèse au plus 10 Mo, dix fichiers au plus par envoi, contrôlés par le navigateur puis par le serveur, avec les messages de la l. 97.
+DISPARAIT: 
+OPTION_B: une borne par type de pièce, à écrire une à une.
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "ajouter", "ligne": 97, "section": "après la l. 97"}
+===== S147 option-a points ['G3-61'] gravite securite
+RESUME: Transfert forcé : le « compte nouveau d'administrateur créé par une invitation »
+OPTION_A: à la suite de l. 49 :
+
+L'invitation part à l'adresse e-mail que donne le représentant légal et vaut 7 jours. La personne choisit son mot de passe par ce lien (jamais l'identifiant), met en service sa double authentification, puis accepte la propriété.
+
+Le compte naît administrateur de tous les établissements, sans autorisation de vente, et compte dans le forfait. Dans un cabinet, il naît membre du cabinet, sans rôle. Sans acceptation, il est retiré à l'expiration.
+DISPARAIT: 
+OPTION_B: deux opérateurs créent le compte, avec l'identifiant pour premier mot de passe, envoyé par courrier recommandé au siège.
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "ajouter", "ligne": 49, "section": "après la l. 49"}
+===== S148 option-a points ['G3-62'] gravite securite
+RESUME: Changement de rôle : quels passages sont permis ?
+OPTION_A: à la suite de l. 78 :
+
+Passages permis, et rien d'autre (la base refuse tout autre changement) :
+- par le propriétaire :
+- vendeur ou observateur vers l'autre rôle, vers responsable de son établissement ou vers administrateur ;
+- responsable vers vendeur ou observateur de son établissement, ou vers administrateur ;
+- administrateur vers responsable, vendeur ou observateur de l'établissement de son identifiant ;
+- par un responsable : vendeur vers observateur, et l'inverse, dans son établissement ;
+- par un administrateur autorisé à nommer les responsables : vendeur ou observateur d'un établissement de sa portée vers responsable.
+DISPARAIT: 
+OPTION_B: seulement les passages écrits aujourd'hui. Il faudrait recréer un compte pour tout autre passage, et l'historique serait perdu.
+NOTE: 
+  OU: {"fichier": "comptes-et-equipe.md", "mode": "ajouter", "ligne": 78, "section": "après la l. 78"}
+===== S149 option-a points ['G3-63'] gravite autre
+RESUME: Activités : « dès qu'un document de l'établissement en dépend »
+OPTION_A: à la suite de l. 19 (brouillons compris) :
+
+Une case ne se décoche plus dès que l'établissement a :
+- pour « Revente d'articles » : un produit suivi en stock, une facture d'achat, un avoir fournisseur ou un inventaire d'ouverture ;
+- pour « Objets d'occasion » : un livre de police ouvert ou une ligne du livre ;
+- pour « Restauration » : une ligne de vente « Sur place » ou « À emporter » ;
+- pour « Hébergement » : un séjour ou un état de la taxe de séjour ;
+- pour « Chantiers » : un chantier ;
+- pour « Location » : un contrat de location ou un dépôt de garantie.
+DISPARAIT: 
+OPTION_B: la case ne se décoche plus dès le premier document émis de l'établissement, quel qu'il soit.
+NOTE: 
+  OU: {"fichier": "activites-et-limites.md", "mode": "ajouter", "ligne": 19, "section": "après la l. 19"}
+===== S150 option-a points ['G3-64'] gravite isolation
+RESUME: Deux demandes d'inscription du même SIREN en même temps
+OPTION_A: à la suite de l. 38 :
+
+Tant qu'aucune société n'est créée, plusieurs demandes du même SIREN peuvent attendre leur lien. La première qui crée la société prend le SIREN, sous un verrou et l'index unique. Une autre reçoit, au bouton du récapitulatif, le seul refus du SIREN déjà pris (`isolation-et-lectures.md` l. 89), sans rien créer.
+DISPARAIT: 
+OPTION_B: une demande du même SIREN qui attend son lien fait refuser la seconde. Ce refus révèle l'existence d'une demande, ce qu'interdit `connexion-et-securite.md` l. 27.
+NOTE: 
+  OU: {"fichier": "inscription-et-verification.md", "mode": "ajouter", "ligne": 38, "section": "après la l. 38"}
+===== S151 option-a points ['G3-65'] gravite securite
+RESUME: Compte d'une inscription close : que voit-il une fois connecté ?
+OPTION_A: à la suite de l. 47 :
+
+Connecté, un compte d'une inscription close ne voit qu'une page « Inscription close le JJ/MM/AAAA », avec « Télécharger mes données », « Votre profil » et « Déconnexion ».
+DISPARAIT: 
+OPTION_B: il ne se connecte plus du tout et reçoit la réponse unique. Il exerce alors ses droits par « Aide et contact ».
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "ajouter", "ligne": 47, "section": "après la l. 47"}
+===== S152 option-a points ['G3-66'] gravite loi
+RESUME: Pièces de la vérification sans décision de l'éditeur au 30ᵉ jour
+OPTION_A: à la suite de l. 33 :
+
+La file « À traiter » de l'éditeur rappelle chaque dépôt au 20ᵉ jour. Au 30ᵉ jour sans décision, les pièces s'effacent, le propriétaire est invité à les déposer de nouveau, et le SIREN reste gardé 30 jours de plus pour ce nouveau dépôt. Ensuite, l'inscription se clôt comme sans code.
+DISPARAIT: 
+OPTION_B: au 30ᵉ jour sans décision, l'inscription se clôt et le SIREN se libère.
+NOTE: 
+  OU: {"fichier": "inscription-et-verification.md", "mode": "ajouter", "ligne": 33, "section": "après la l. 33"}
+===== S161 option-a points ['G3-79'] gravite loi
+RESUME: Livre des recettes et registre des achats du micro-entrepreneur (`emails-audit-fichiers.md` l. 61 et 62)
+OPTION_A: « les ventes au détail et services à des particuliers de moins de 76 € regroupées par jour ».
+- Le registre des achats est aussi dû par un micro-entrepreneur prestataire de services en franchise en base, d'après la page. La règle dit « s'il vend des marchandises ou de l'hébergement ».
+  - Option a : ajouter « ou s'il est en franchise en base ».
+- Les références : la page cite le CGI, art. 286, et le C. com., art. R. 123-203 à D. 123-208-01. La règle cite L. 123-28 et D. 123-205-1, à relire. Dès le 01/01/2027, l'art. 286 passe dans le CIBS (G3-75).
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 61, "section": "", "ligne_actuelle": "  - Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes (chronologique, les ventes de moins de 76 € regroupées par jour) et, s'il vend des marchandises ou de l'hébergement, son registre des achats, par période, en PDF et en tableur (décision du 08/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 62, "section": "", "ligne_actuelle": "    - Le livre des recettes distingue les règlements en espèces des autres règlements et donne la référence de chaque pièce ; le registre des achats reprend, dans l'ordre chronologique et récapitulé par année, les factures d'achat validées et leurs avoirs fournisseur, avec la date, le fournisseur, la référence de la pièce (numéro du fournisseur) et le montant (Code de commerce, L. 123-28 et D. 123-205-1) (décision de Claude du 10/12/2026).", "texte_consolide": null}
+===== S163 option-a points ['G3-82', 'G3-105'] gravite loi
+RESUME: Échéance d'une demande d'une personne : calcul du délai d'un mois et « en jours civils de la société ».
+OPTION_A: **Juste, plus strict que nécessaire.** Un mois de date à date, au dernier jour du mois qui n'en a pas (RGPD, art. 12, § 3).
+
+Le règlement n° 1182/71, que suivent les lignes directrices 01/2022 du CEPD, reporte une échéance tombant un samedi, un dimanche ou un jour férié au jour ouvré suivant. Je ne l'ai pas confirmé dans le texte des lignes directrices. La règle ne reporte pas, ce qui est plus sûr.
+
+« Jours civils de la société » est à définir (G3-105).
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 21, "section": "", "ligne_actuelle": "  - L'échéance est la réception plus un mois, au même quantième, ou au dernier jour du mois qui n'en a pas (reçue le 31/01/2027 : le 28/02/2027 ; reçue le 31/01/2028 : le 29/02/2028), en jours civils de la société ; une prolongation de deux mois au plus se note avant l'échéance, avec son motif, et la lettre qui l'annonce se prépare (RGPD, art. 12, § 3).", "texte_consolide": null}
+===== S164 option-a points ['G3-83'] gravite securite
+RESUME: Mots de passe : la CNIL et les 50 bits (`connexion-et-securite.md` l. 64 et l. 67)
+OPTION_A: **Juste, un détail à préciser.** Délibération n° 2022-100 du 21/07/2022, PDF lu sur cnil.fr le 19/12/2026 (https://www.cnil.fr/sites/cnil/files/atoms/files/deliberation-2022-100-du-21-juillet-2022_recommandation-aux-mots-de-passe.pdf), § 42, cas n° 2 (mot de passe et restriction d'accès au compte, 50 bits) :
+- « Exemple 1 : la taille du mot de passe doit être au minimum de 8 caractères et comporter 3 des 4 catégories de caractères (majuscules, minuscules, chiffres et caractères spéciaux), les caractères spéciaux devant être pris dans un ensemble d'au moins 11 caractères » ;
+- « Exemple 3 les mots de passe doivent être composés d'au minimum 16 chiffres ».
+
+La règle de l. 64 reprend donc l'exemple de la CNIL, et les 16 chiffres aussi. Le cas n° 2 suppose une restriction d'accès au compte, que donne l'attente de l. 26.
+
+Détail à préciser : la règle ne dit pas quels caractères spéciaux comptent. Option a, à ajouter dans la ligne l. 64 : « les caractères spéciaux qui comptent comme une sorte forment une liste fixe d'au moins 11 caractères, écrite ici, l'espace compris ; tout autre caractère est accepté sans compter comme une sorte ».
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 64, "section": "", "ligne_actuelle": "- Mot de passe choisi par la personne une fois son compte créé : au moins 8 caractères, dont trois au moins des quatre sortes (majuscules, minuscules, chiffres, caractères spéciaux ; décision du 09/12/2026, recommandation de la CNIL), ou au moins 15 caractères, sans règle de sortes (décision de l'éditeur du 10/12/2026) ; dans les deux voies, il n'est jamais son identifiant ni ne le contient, et n'est ni un seul caractère répété ni une suite de chiffres ; dans la seconde voie, un mot de passe fait de chiffres seuls en compte au moins 16, quinze chiffres restant sous les 50 bits (décision de Claude du 10/12/2026). À l'inscription, l'identifiant tiré pour le propriétaire n'est jamais le mot de passe qu'il a déjà choisi.", "garder_mention": ["décision de l'éditeur du 10/12/2026"], "texte_consolide": null}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 67, "section": "", "ligne_actuelle": "  - Deux écarts à l'ASVS 5.0.0, niveau 2, s'écrivent, justifiés, dans le rapport de l'audit de l'étape 15 : 6.2.5 (la règle de la CNIL gardée pour les mots de passe courts) et 6.4.1 (l'identifiant comme premier mot de passe, limité aux postes reconnus) (décision de l'éditeur du 10/12/2026).", "garder_mention": ["décision de l'éditeur du 10/12/2026"], "texte_consolide": null}
+===== S175 option-a points ['G3-97'] gravite autre
+RESUME: « Attestations » (`comptes-et-equipe.md` l. 104 et `cabinets.md` l. 48)
+OPTION_A: « Signer les attestations dans l'application reste réservé au propriétaire qui a validé la société… » : aucune règle ne dit quelle attestation un propriétaire de société signe dans PILIQI. Les attestations des règles sont celle de l'éditeur, celle du départ, celle du cabinet (son signataire) et celle d'un don.
+
+**Option a (recommandée)** : supprimer la ligne tant qu'aucune attestation de la société n'existe.
+DISPARAIT: 
+OPTION_B: nommer les attestations visées.
+NOTE: 
+  OU: {"fichier": "comptes-et-equipe.md", "mode": "supprimer", "ligne": 104, "section": "aucune attestation de la société n'existe dans les règles (attestations de l'éditeur, du départ, du cabinet et d'un don seulement)", "ligne_actuelle": "  - Attestations : signer les attestations dans l'application reste réservé au propriétaire qui a validé la société en saisissant le code du courrier envoyé au nom du représentant légal ; un propriétaire devenu propriétaire par transmission, ou dont la société a été validée par l'invitation d'un cabinet d'expertise comptable, signe à la main."}
+===== S176 option-a points ['G3-98'] gravite securite
+RESUME: « Geste grave » (`administration-de-l-editeur.md` l. 26 et 69)
+OPTION_A: Geste grave : chaque geste de la liste des gestes à deux, sa préparation comme son approbation, et la prise d'une ouverture.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 26, "section": "", "ligne_actuelle": "  - Session fermée après 15 minutes sans geste et 8 heures après la connexion ; double authentification redemandée pour chaque geste grave et chaque approbation.", "texte_consolide": null}
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 69, "section": "", "ligne_actuelle": "- Sécurité de l'espace (décision de Claude du 13/12/2026) : un sous-domaine propre, une adresse de l'éditeur ouverte sur le domaine des sociétés rendant « Page introuvable. » ; une liste d'adresses IP tenue par l'administrateur de l'éditeur, sans service extérieur, une adresse hors liste rendant « Page introuvable. » (décision de Claude, option recommandée, 13/12/2026) ; politique de sécurité du contenu stricte, sans script extérieur, sans cadre, transport sécurisé strict, aucune mise en cache, aucun référent ; dix gestes graves par heure et par opérateur ; alertes à chaque administrateur de l'éditeur (adresse IP nouvelle de la liste, cinq échecs de suite, rupture d'une chaîne, plus de 50 pages lues en une heure pendant une ouverture, geste préparé hors des heures ouvrées).", "texte_consolide": null}
+===== S177 option-a points ['G3-99'] gravite securite
+RESUME: Essais de connexion « jamais sur un poste où le compte s'est déjà connecté » (`connexion-et-securite.md` l. 26)
+OPTION_A: Un appareil où le compte s'est déjà connecté (témoin `postes_connus`) n'attend pas pour les échecs venus d'ailleurs. Ses propres échecs suivent le même régime, comptés pour ce témoin, au plus 25 par 24 heures.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 26, "section": "", "ligne_actuelle": "  - Les essais de connexion manqués font attendre, jamais bloquer pour de bon, jamais sur un poste où le compte s'est déjà connecté, et reçoivent la même réponse, au même délai, avec les mêmes compteurs, pour un identifiant qui n'existe pas ; l'attente est de deux minutes après cinq essais manqués et double à chaque nouvelle série de cinq, au plus 25 essais par 24 heures, et le code de l'application d'authentification suit le même régime (décision du 09/12/2026).", "texte_consolide": null}
+===== S178 option-a points ['G3-100'] gravite securite
+RESUME: « Liens envoyés par e-mail : chacun ne sert qu'une fois » (`connexion-et-securite.md` l. 63)
+OPTION_A: écrire « Liens d'un compte envoyés par e-mail (inscription, confirmation d'adresse, transmission, premier mot de passe, mot de passe oublié) : chacun ne sert qu'une fois ». L'attestation de départ se télécharge par son lien autant de fois qu'il le faut pendant 30 jours.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 63, "section": "", "ligne_actuelle": "- Liens envoyés par e-mail : chacun ne sert qu'une fois ; inscription, confirmation d'une nouvelle adresse (l'ancienne étant prévenue) et transmission de la propriété : 24 heures ; premier mot de passe d'un expert-comptable de la société : 7 jours ; « Mot de passe oublié » : 60 minutes, une demande par minute au plus, derrière le test anti-robot (voir « Inscription et vérification de la société », « Courrier recommandé » ; décision de l'éditeur du 10/12/2026). Un lien ne part vers une adresse pas encore confirmée que s'il la confirme (décision du 09/12/2026). Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus (décision de Claude du 09/12/2026).", "garder_mention": ["décision de l'éditeur du 10/12/2026"], "texte_consolide": null}
+===== S179 option-a points ['G3-101'] gravite securite
+RESUME: Comparaison du nom de la société retapé
+OPTION_A: à la fin de « Identité et réglages communs » (`societe-et-etablissements.md`) :
+
+Partout où le nom de la société est retapé, il se compare au nom tel qu'il est écrit, majuscules et accents compris, seuls les espaces de tête et de fin étant ôtés.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "societe-et-etablissements.md", "mode": "ajouter", "ligne": null, "section": "« Identité et réglages communs », à la fin"}
+===== S180 option-a points ['G3-104'] gravite autre
+RESUME: Quand part le courrier recommandé ? (`inscription-et-verification.md` l. 25)
+OPTION_A: écrire « À la création de la société, au bouton du récapitulatif, PILIQI contrôle […] et envoie aussitôt… ». Un lien suivi sans création n'envoie rien.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "inscription-et-verification.md", "mode": "remplacer", "ligne": 25, "section": "", "ligne_actuelle": "    - Une fois l'adresse confirmée par le lien d'inscription, PILIQI contrôle par API que l'entreprise existe et est active au répertoire Sirene, lit au registre national des entreprises (INPI) le nom de son représentant légal et l'adresse officielle du siège, et envoie aussitôt, par l'API de La Poste, une lettre recommandée avec avis de réception au nom du représentant légal (une personne morale dirigeante, à l'attention de son représentant), remise contre signature au destinataire en personne, toujours à l'adresse officielle du siège, entrepreneur individuel compris (décision de l'éditeur du 10/12/2026).", "garder_mention": ["décision de l'éditeur du 10/12/2026"], "texte_consolide": null}
+===== S181 option-a points ['G3-107'] gravite autre
+RESUME: « Lecture seule » d'une société révoquée (`societe-et-etablissements.md` l. 20)
+OPTION_A: Les l. 18 et l. 21 nomment « suspendue, résiliée ou révoquée », mais la l. 20 ne dit que « suspendue ou résiliée » : ses établissements en lecture seule, son espace consultable, son équipe gérable. On ne sait pas si une société révoquée garde son équipe gérable.
+
+**Option a (recommandée)** : l. 20, « Une société suspendue, résiliée ou révoquée… ».
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "societe-et-etablissements.md", "mode": "remplacer", "ligne": 20, "section": "", "ligne_actuelle": "  - Une société suspendue ou résiliée met tous ses établissements en lecture seule ; son espace d'administration reste consultable et son équipe gérable.", "texte_consolide": null}
+===== S183 option-a points ['G3-109'] gravite autre
+RESUME: « Journée ouvrée » de la maintenance (`administration-de-l-editeur.md` l. 74)
+OPTION_A: « du lundi au vendredi, jours fériés compris, de 7 h à 22 h, heure de Paris ». C'est le plus prudent pour les commerces ouverts ces jours-là.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "administration-de-l-editeur.md", "mode": "remplacer", "ligne": 74, "section": "", "ligne_actuelle": "  - Un administrateur de l'éditeur annonce chaque maintenance planifiée dans son espace, seul, au moins 48 heures avant son début, avec son début, sa fin et son texte, jamais en journée ouvrée (du lundi au vendredi, de 7 h à 22 h, heure de Paris), seulement la nuit ou le week-end, ni du 1er avril au 20 mai (campagne de la liasse) ; refus : « Une maintenance s'annonce au moins 48 heures avant. » ; « Pas de maintenance en journée ouvrée (la nuit ou le week-end seulement), ni du 1er avril au 20 mai. » ; elle s'annule de même tant qu'elle n'a pas commencé, un décalage étant une annulation suivie d'une nouvelle annonce ; ses états : « Annoncée », « En cours », « Terminée ».", "texte_consolide": null}
+===== S200 option-a points ['G4-22'] gravite isolation
+RESUME: Effacement d'une des deux sociétés et clés croisées
+OPTION_A: Texte prêt à écrire à la fin de donnees-personnelles.md :
+« Un compte ne se supprime jamais : à l'effacement de sa société, il se vide comme elle (nom remplacé par « Compte effacé »), sa ligne restant pour les clés des autres sociétés ; chaque ligne qui cite un compte d'une autre société garde aussi le nom et la qualité de son auteur, écrits au moment du geste, qui sont ceux qu'elle montre ; les clés entre deux sociétés refusent toute suppression (`ON DELETE RESTRICT`). »
+DISPARAIT: 
+OPTION_B: Des clés `ON DELETE SET NULL (user_id)`, avec la copie du nom.
+NOTE: 
+  OU: {"fichier": "donnees-personnelles.md", "mode": "ajouter", "ligne": null, "section": "à la fin du fichier"}
+===== S239 option-a points ['G4-68'] gravite isolation
+RESUME: Journal de la société pour une invitation à un SIREN libre (emails-audit-fichiers.md l. 41)
+OPTION_A: « … s'inscrit au journal du cabinet et, dès qu'elle existe, à celui de la société, l'acceptation d'une invitation y reprenant son envoi. »
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 41, "section": "", "ligne_actuelle": "  - Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet. Chaque événement de liaison (invitation, acceptation, changement de partage, fin) s'inscrit au journal de la société et à celui du cabinet.", "texte_consolide": null}
+===== S242 option-a points ['G5-4'] gravite argent
+RESUME: Marge brute : coût gardé ou « coût moyen rejoué » ?
+OPTION_A: à la place des mots de `tableau-de-bord.md` l. 80 : « marge brute des articles suivis, au coût de sortie que chaque mouvement du grand livre a gardé (lu dans `totaux_ventes_jour`) ».
+DISPARAIT: 
+OPTION_B: aucune. Rejouer le grand livre contredit `CLAUDE.md`.
+NOTE: 
+  OU: {"fichier": "tableau-de-bord.md", "mode": "remplacer", "ligne": 80, "section": "", "ligne_actuelle": "  - Puis les cartes, deux colonnes sur grand écran, chacune avec son type, « Monter », « Descendre », sa croix, sa ligne grise et « Voir les chiffres » au centime, parmi dix-neuf graphiques : ventes, achats, TVA, marge brute des articles suivis au coût moyen rejoué du grand livre, chiffre d'affaires par an ou par exercice, par établissement, par taux, particuliers et professionnels, encaissements par mode, meilleurs produits, clients et fournisseurs, factures à encaisser par ancienneté, valeur du stock, nombre de ventes et panier moyen, avoirs, jours de la semaine, articles et services, écart des prix d'achat.", "texte_consolide": null}
+===== S250 option-a points ['G5-12', 'G3-102', 'G5-35', 'G5-16'] gravite securite
+RESUME: API publique refusée par l'éditeur le 15/12/2026 : des lignes « si l'API est acceptée », la feuille de route (étape 10) et le chargement de api-et-webhooks.md la font encore coder.
+OPTION_A: de `api-et-webhooks.md` (tout le fichier) : « L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22. »
+- `outillage.md` l. 28 : retirer « API publique REST avec webhooks et OAuth 2.0 » de la liste.
+- `CLAUDE.md` l. 72 : « | API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` | ».
+- `catalogue.md` l. 70 : « … Elle est facultative : quand elle manque, elle se génère … » ; l. 71 : « … toute autre référence qui la prend est refusée ».
+DISPARAIT: les jetons, les ressources, les limites, les webhooks, leurs journaux, leurs lectures hors portée, l'en-tête `Idempotency-Key`, les entrées de l'« À faire » et du profil, et l'origine d'achat « Saisie par l'API ». À garder ailleurs : la règle « quel que soit l'écran » de `achats-et-stock.md` l. 46 et de `documents-de-vente.md` l. 142, qui protège aussi les écrans.
+
+Le fichier garde ses `paths`, dont `**/*{…,Webhook}*` et `app/Http/Resources/**` : voir G5-35.
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "comptes-et-equipe.md", "mode": "supprimer", "ligne": 53, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), il ne crée ni jeton de l'API ni adresse de webhook : il les demande au propriétaire ou à un administrateur de son établissement (décision de Claude, option recommandée, 13/12/2026)."}
+  OU: {"fichier": "comptes-et-equipe.md", "mode": "supprimer", "ligne": 81, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), la suspension et le retrait révoquent aussi ses jetons de l'API et désactivent ses adresses de webhook, et la fenêtre qui les confirme le dit : « Ses [n] jetons de l'API seront révoqués et ses [n] adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront. » (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 43, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), elle est aussi exigée, code redemandé même sur un appareil de confiance, pour créer un jeton de l'API ou une adresse de webhook, jamais depuis un poste reconnu (décision de Claude, option recommandée, 13/12/2026), et pour changer le secret d'une adresse (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 50, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), l'alerte part aussi quand un jeton de l'API est créé à son nom (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 59, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), le profil liste aussi les jetons de l'API du compte, chacun avec « Révoquer », et « Déconnecter tous les autres appareils » propose de les révoquer, case cochée, ses jetons n'étant pas des connexions (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 62, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), le téléchargement liste aussi les jetons de l'API et les adresses de webhook du compte (nom, portée, cases, événements, dates, état), jamais un jeton, un secret, une empreinte ni le journal des appels (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "donnees-personnelles.md", "mode": "supprimer", "ligne": 42, "section": "idem", "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), l'avis dit aussi les jetons de l'API révoqués et les adresses de webhook désactivées de la société par la procédure (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "supprimer", "ligne": 43, "section": "idem", "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), ses appels et les envois de ses webhooks n'entrent ni dans ce journal ni dans le journal d'audit : chacun a le sien, sans la réponse reçue, les appels gardés un an et les envois trente jours après leur événement ; seuls les gestes de l'API, comme ceux de l'écran, et la gestion des jetons et des adresses s'inscrivent au journal d'audit (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "tableau-de-bord.md", "mode": "supprimer", "ligne": 58, "section": "idem", "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), l'« À faire » dit à leur créateur et au propriétaire « Jeton « [nom] » : expire le JJ/MM/AAAA », dès 14 jours avant, et « Webhook désactivé : [domaine] », dans l'espace de la société, et dans le tableau de bord d'un établissement pour les seuls jetons et adresses de cet établissement (décision de Claude du 13/12/2026)."}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 81, "section": "retirer l'API", "ligne_actuelle": "- Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), copie de la mention de certification d'un client d'un établissement « Chantiers », pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.", "texte_consolide": null}
+===== S251 option-a points ['G5-13', 'G5-16'] gravite argent
+RESUME: Paiement en ligne accepté avec Stripe le 15/12/2026 : la feuille de route (étape 11) et des lignes plus anciennes le disent encore en attente d'accord.
+OPTION_A: de l'en-tête de `integrations-et-paiement-en-ligne.md` (l. 12 et 16, puis l. 17 sans changement) : « Ce que d'autres thèmes tiennent ne se répète pas ici : […]. Le paiement d'une facture émise par un lien se fait avec Stripe (décision de l'éditeur du 15/12/2026) ; partout où ce fichier dit « le prestataire », c'est Stripe. Les autres services extérieurs (connecteurs d'outils comptables, lecture automatique des pièces, API) ne se font pas (`outillage.md`, `nouveau-piliqi.md`). »
+- `CLAUDE.md` l. 73 : « | Paiement d'une facture par un lien Stripe : compte Stripe de la société, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` | ».
+- Chaque ligne conditionnelle commence directement par sa règle, par exemple `developpement.md` l. 110 : « Paiement en ligne (voir « Intégrations et paiement en ligne ») : … ».
+DISPARAIT: la question Q23.1 et son attente. Il reste « étape 11 » dans `paiements-et-avoirs.md`, à remplacer par le numéro du lot (voir G5-16).
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 39, "section": "idem", "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), le prestataire de paiement en ligne est, comme la plateforme agréée, un destinataire que la société choisit sous son propre contrat, responsable de ses traitements, jamais un sous-traitant de PILIQI ni sur leur liste ; la politique de confidentialité le dit (RGPD, art. 4, 7° à 9°, et 28) (décision de Claude du 13/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 43, "section": "idem", "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'avis dit aussi les comptes de paiement en ligne de la société passés « à reconnecter » par la procédure, dont le propriétaire change les secrets (décision de Claude du 13/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 44, "section": "idem", "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), une notification d'un prestataire de paiement en ligne s'y garde réduite (type, références, montant, état, dates), jamais son corps, qui peut nommer le payeur ou montrer une partie de sa carte (décision de Claude du 13/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "tableau-de-bord.md", "mode": "remplacer", "ligne": 59, "section": "idem", "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'« À faire » reçoit aussi ses entrées : contestation, trop-perçu, remboursement à noter, compte à reconnecter ou en erreur, versements à affecter, chacune pour qui ce fichier la nomme, dans l'établissement ou dans l'espace de la société (décision de Claude du 13/12/2026).", "texte_consolide": null}
+===== S252 option-a points ['G5-15', 'G5-23'] gravite isolation
+RESUME: Un compte Stripe par société, pas par établissement (QP1, 15/12/2026) : des lignes plus anciennes parlent encore du compte de chaque établissement ; isolation de la table du compte et compteur par établissement.
+OPTION_A: à la place de `integrations-et-paiement-en-ligne.md` l. 19 à 22 et 29 à 35 :
+  « Le compte Stripe (décision de Claude, option recommandée, 15/12/2026, QP1) : la société a un compte Stripe, à son nom et sous son contrat, que le propriétaire seul branche, coupe et reconnecte dans « Intégrations » de l'espace de la société, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui est alors le compte de cet établissement ; un même compte Stripe ne se branche qu'une fois dans la société.
+  – États du compte : en attente de vérification chez Stripe, branché, à reconnecter, en erreur, coupé ; seul un compte branché ouvre un lien ou un passage.
+  – Couper le compte de la société ferme les liens ouverts des établissements qui s'en servent ; couper le compte d'un établissement ferme ses seuls liens. La fermeture ou la cession d'un établissement ferme ses liens et coupe le compte propre à cet établissement, jamais celui de la société.
+  – Le paiement s'enregistre dans l'établissement de la facture ; Stripe ne reçoit que le nom de cet établissement, et aucun écran d'un établissement ne dit que le compte sert à d'autres.
+  – Une notification est protégée par l'identifiant de son événement, unique pour son compte Stripe (`compte_paiement_en_ligne`, `evenement`). »
+- **Lignes à réécrire en même temps** :
+  - `comptes-et-equipe.md` l. 94 et `connexion-et-securite.md` l. 44 : « … le compte Stripe de la société et celui d'un établissement… » ;
+  - `connexion-et-securite.md` l. 51 : « … quand le compte Stripe de la société ou celui d'un établissement est branché ou coupé… » ;
+  - `developpement.md` l. 111 et 114 : voir G5-23 (compteur par établissement).
+DISPARAIT: un compte obligatoire par établissement, et la coupure du compte de la société à la fermeture d'un de ses établissements.
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "comptes-et-equipe.md", "mode": "remplacer", "ligne": 94, "section": "idem", "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), lui sont aussi réservés, avec la double authentification, le branchement, la reconnexion et la coupure du compte de paiement en ligne de chaque établissement et le changement du secret de ses notifications : ni un administrateur ni un responsable ne les font ; les liens de paiement se créent et se retirent par les comptes autorisés à encaisser dans l'établissement (décision de Claude, option recommandée, 13/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 44, "section": "idem", "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), elle est aussi exigée, code redemandé même sur un appareil de confiance, pour brancher, reconnecter ou couper le compte de paiement en ligne d'un établissement et pour changer le secret de ses notifications, jamais depuis un poste reconnu (décision de Claude du 13/12/2026).", "texte_consolide": null}
+  OU: {"fichier": "connexion-et-securite.md", "mode": "remplacer", "ligne": 51, "section": "idem", "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'alerte part aussi au propriétaire quand un compte de paiement en ligne est branché ou coupé pour l'un des établissements de la société, avec le titulaire lu chez le prestataire (décision de Claude du 13/12/2026).", "texte_consolide": null}
+===== S260 option-a points ['G5-27'] gravite autre
+RESUME: « Rapports exportables » : aucune règle
+OPTION_A: à écrire à la fin de `tableau-de-bord.md` : « Rapports exportables : « Voir les chiffres » de chaque graphique s'exporte en CSV et en XLSX, avec les mêmes colonnes, la même période et les mêmes établissements, pour qui voit le graphique, sans appel au serveur pour la mise en forme (les totaux sont déjà dans la page), chaque export inscrit au journal d'audit ; aucun autre rapport ni aucun rapport construit à la demande. »
+DISPARAIT: 
+OPTION_B: retirer « rapports exportables » de l'étape 6.
+NOTE: 
+  OU: {"fichier": "tableau-de-bord.md", "mode": "ajouter", "ligne": null, "section": "à la fin du fichier"}
+===== S262 option-a points ['G5-29'] gravite autre
+RESUME: Comparaisons du tableau de bord : année, chiffre clé « sur un an », 29 février
+OPTION_A: à ajouter à la fin de l. 29 : « … ; l'année se compare à l'année précédente arrêtée au même jour, le 29/02 devenant le 28/02 ; le chiffre clé du mois en cours se compare au même mois de l'année précédente arrêté au même jour, de même. »
+DISPARAIT: 
+OPTION_B: comparer au mois entier de l'année précédente.
+NOTE: 
+  OU: {"fichier": "tableau-de-bord.md", "mode": "remplacer", "ligne": 29, "section": "", "ligne_actuelle": "    - le chiffre d'affaires, ou « Mes ventes », de la semaine, du mois et de l'année, avec l'écart avec la semaine ou le mois précédent arrêté au même jour (le 31 devenant le dernier jour d'un mois plus court) ;", "texte_consolide": null}
+===== S274 option-a points ['G5-42'] gravite autre
+RESUME: `tableau-de-bord.md` l. 85 : « au responsable à qui il coche la case »
+OPTION_A: « … à l'administrateur et au responsable à qui le propriétaire, ou l'administrateur qui gère les comptes, coche « Voir les graphiques » (voir « Comptes et équipe ») … ». Le nom exact de la case reste à reprendre de `comptes-et-equipe.md`.
+DISPARAIT: 
+OPTION_B: 
+NOTE: 
+  OU: {"fichier": "tableau-de-bord.md", "mode": "remplacer", "ligne": 85, "section": "", "ligne_actuelle": "  - Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsable à qui il coche la case, jamais à un vendeur, à un observateur, à un compte d'un cabinet ni à l'expert-comptable déclaré, qui ne voient pas non plus les chiffres clés de leur client (voir « Cabinets d'expertise comptable ») ; un graphique ne compte que les établissements où la personne voit tous ses documents, une phrase grise dit les autres sans les nommer.", "texte_consolide": null}

@@ -1,0 +1,1260 @@
+{
+ "fichier": "developpement.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:26",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:28",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:14",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:15",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:16",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:17",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:18",
+   "S": [
+    "S191",
+    "partage",
+    "S109"
+   ],
+   "disparait": "rien : seule l'exception de `totaux_temps_jour` s'ajoute"
+  },
+  {
+   "ligne": 40,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:19",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:20",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:21",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:22",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:23",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 45,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:24",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:25",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:26",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:27",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:28",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:29",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:30",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:31",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:32",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:33",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:34",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:35",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:36",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:37",
+   "S": [
+    "S236",
+    "partage"
+   ],
+   "disparait": "« les établissements ouverts » (ouverts au lien) devient « que le lien ouvre »"
+  },
+  {
+   "ligne": 59,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:38",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:39",
+   "S": [
+    "S191",
+    "partage"
+   ],
+   "disparait": "la colonne de l'établissement de facturation, le déplacement des lignes au changement de cet établissement, et la clé (societe_id, mission_id)"
+  },
+  {
+   "ligne": 61,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:40",
+   "S": [
+    "S236",
+    "partage"
+   ],
+   "disparait": "« les établissements ouverts » devient « que le lien ouvre »"
+  },
+  {
+   "ligne": 62,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:41",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:42",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:43",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:44",
+   "S": [
+    "S192",
+    "S198",
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:45",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:46",
+   "S": [
+    "S192",
+    "S198",
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:47",
+   "S": [
+    "S198",
+    "partage"
+   ],
+   "disparait": "la clé unique (cabinet_id, fil_id) pour toute ligne hors déclaration : une ligne d'un compte du cabinet vise le fil par (societe_id, fil_id)"
+  },
+  {
+   "ligne": 69,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:48",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:49",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:50",
+   "S": [
+    "S236",
+    "partage"
+   ],
+   "disparait": "« établissements ouverts » devient « que le lien ou la déclaration ouvre »"
+  },
+  {
+   "ligne": 72,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:51",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:52",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:53",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:54",
+   "S": [
+    "S236",
+    "partage"
+   ],
+   "disparait": "« établissements ouverts » devient « que le lien ou la déclaration ouvre »"
+  },
+  {
+   "ligne": 76,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:55",
+   "S": [
+    "S003",
+    "partage"
+   ],
+   "disparait": "le mot « transfert » : aucun transfert de marchandises entre établissements"
+  },
+  {
+   "ligne": 77,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:56",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:57",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:58",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:59",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:60",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:61",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:62",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:63",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:64",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:65",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:66",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:67",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:68",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:69",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 91,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:70",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 92,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:71",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 93,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:72",
+   "S": [
+    "S191",
+    "partage"
+   ],
+   "disparait": "rien : la table est nommée table de la société ou du cabinet (B-Q2, issue de la réécriture de S191)"
+  },
+  {
+   "ligne": 94,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:73",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 95,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:74",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 96,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:75",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 97,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:76",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 98,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:77",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 99,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:78",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 100,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:79",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 101,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:80",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 102,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:81",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 103,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 104,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 105,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 106,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 107,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 108,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 109,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "les index et lectures de l'API et des webhooks : l'API publique ne se fait pas (décision de l'éditeur du 15/12/2026)"
+  },
+  {
+   "ligne": 110,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:82",
+   "S": [
+    "S251",
+    "partage"
+   ],
+   "disparait": "« si le paiement en ligne est accepté »"
+  },
+  {
+   "ligne": 111,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:83",
+   "S": [
+    "S252",
+    "S257",
+    "partage"
+   ],
+   "disparait": "« le nombre et le total des paiements reçus pas encore versés de chaque établissement se tiennent sur la ligne de son compte »"
+  },
+  {
+   "ligne": 112,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:86",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 113,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:87",
+   "S": [
+    "S257",
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 114,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:88",
+   "S": [
+    "S252",
+    "partage",
+    "S257"
+   ],
+   "disparait": "« par l'établissement de son compte » : le compte est celui de la société"
+  },
+  {
+   "ligne": 115,
+   "etat": "réécrite",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:89",
+   "S": [
+    "partage",
+    "S109"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 116,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:90",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 117,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:91",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 118,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:92",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 119,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:93",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 120,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:94",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 121,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:95",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 122,
+   "etat": "déplacée",
+   "nouvelle": "vitesse-et-tables-de-totaux.md:96",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 123,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 124,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 125,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 126,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 127,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 128,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 129,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 130,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 131,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:45",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 132,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 133,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 134,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 135,
+   "etat": "réécrite",
+   "nouvelle": "developpement.md:49",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 136,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 137,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 138,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 139,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 140,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 141,
+   "etat": "réécrite",
+   "nouvelle": "developpement.md:55",
+   "S": [
+    "S067"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 142,
+   "etat": "inchangée",
+   "nouvelle": "developpement.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 143,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "la révocation des jetons de l'API et des adresses de webhook : l'API ne se fait pas"
+  },
+  {
+   "ligne": 144,
+   "etat": "réécrite",
+   "nouvelle": "developpement.md:57",
+   "S": [
+    "S251",
+    "S257"
+   ],
+   "disparait": "« Si le paiement en ligne est accepté »"
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "developpement.md:31",
+   "S": [
+    "S267"
+   ],
+   "repris_de": []
+  },
+  {
+   "nouvelle": "vitesse-et-tables-de-totaux.md:84",
+   "S": [
+    "S252",
+    "S257",
+    "partage"
+   ],
+   "repris_de": [
+    111
+   ]
+  },
+  {
+   "nouvelle": "vitesse-et-tables-de-totaux.md:85",
+   "S": [
+    "S252",
+    "partage"
+   ],
+   "repris_de": [
+    111
+   ]
+  },
+  {
+   "nouvelle": "developpement.md:36",
+   "S": [
+    "partage"
+   ],
+   "origine": "renvoi vers vitesse-et-tables-de-totaux.md, né du partage"
+  }
+ ],
+ "notes": [
+  "l. 39 (« Chaque table de totaux est une table d'établissement ») n'est visée par aucun élément, mais contredisait S191 (`totaux_temps_jour`, table du cabinet) : l'exception y est ajoutée, avec la mention S191 ; signalé dans le compte rendu.",
+  "S250 : l'élément ne visait que l. 103, 107 à 109 et 143 ; ses sous-lignes 104 à 106 tombent avec lui."
+ ]
+}

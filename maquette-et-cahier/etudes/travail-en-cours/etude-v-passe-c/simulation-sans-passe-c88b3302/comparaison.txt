@@ -1,0 +1,25 @@
+
+sorte            porte-P  sans-passe  simulation   (MONTÉ : plus haut que sans la passe)
+documents             0           0           0
+personnes             0           0           0
+dossiers              0           0           0
+compteurs            16          16          16
+calculs               0           0           0
+ordre                 0           0           0
+etats                 0           1           1
+identifiants          0           0           0
+dates                 0           0           0
+etablissements        0           0           0
+totaux               37          28          28
+ordre-annonce         2           0           0
+par-page             12           0           0
+cellule-etat          1           0           0
+filtre-couleur       30           0           0
+stripe              124           0           0
+dates-calculees       4           0           0
+bande-ecran           2           0           0
+api                   2           0           0
+contraste             0           0           0
+pages 3868 ; suivies 2661 ; écartées {'pas un écran': 39, 'version remplacée': 168, 'page à part': 706, 'copie identique': 294}
+conflits ouverts 0
+sortes montées : aucune

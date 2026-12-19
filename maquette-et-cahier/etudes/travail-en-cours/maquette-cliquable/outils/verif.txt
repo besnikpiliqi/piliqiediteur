@@ -1,0 +1,74 @@
+pages html (index compris) : 80
+éléments cliquables classés : 2259 = 105 affichage + 1819 hors + 301 lien + 34 manque
+atteignables depuis index.html : 80 / 80
+atteignables depuis « Commencer » (N23.8-compte-de-la-societe-non-branche.html) par les seuls liens des pages : 12 / 79
+pages que seul l'index mène à (information) : 67
+   - E23.1-fiche-facture-contestation.html
+   - E23.1-fiche-facture-fenetre-lien-cree.html
+   - E23.1-fiche-facture-fenetre-nouveau-lien.html
+   - E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html
+   - E23.1-fiche-facture-paiement-en-attente.html
+   - E23.1-fiche-facture-paiement-en-ligne-recu.html
+   - E23.1-fiche-facture-remboursement-a-noter.html
+   - E23.1-lien-de-paiement-refus-compte-non-branche.html
+   - E23.1-lien-de-paiement-refus-devis.html
+   - E23.1-lien-de-paiement-refus-rien-a-payer.html
+   - E23.10-menu-societe-integrations.html
+   - E23.2-modele-envoi-payer-en-ligne.html
+   - E23.2-modele-relance-payer-en-ligne.html
+   - E23.3-facture-envoyer-par-e-mail-lien.html
+   - E23.3-facture-relancer-lien.html
+   - E23.6-menu-etablissement-paiement-en-ligne.html
+   - E23.7-affecter-versement-du-prestataire-attente.html
+   - E23.7-affecter-versement-du-prestataire-charge.html
+   - E23.8-rembourser-paiement-en-ligne.html
+   - E23.8-rembourser-prerempli-depuis-la-facture.html
+   - E23.9-a-faire-etablissement-proprietaire.html
+   - E23.9-a-faire-etablissement-responsable.html
+   - EM23.1-email-paiement-en-ligne-conteste.html
+   - EM23.2-email-compte-a-reconnecter.html
+   - EM23.3-email-alerte-de-securite-branche.html
+   - EM23.3-email-alerte-de-securite-coupe.html
+   - EM23.3-email-alerte-de-securite-debranche.html
+   - F23.1-cloture-du-jour-paiement-en-ligne.html
+   - F23.1-paiements-liste-filtre-paiement-en-ligne.html
+   - N23.1-compte-a-reconnecter.html
+   - N23.1-compte-branche.html
+   - N23.1-compte-coupe-d-office.html
+   - N23.1-compte-coupe.html
+   - N23.1-compte-debranche.html
+   - N23.1-compte-en-attente-de-verification.html
+   - N23.1-compte-en-erreur.html
+   - N23.1-compte-non-branche.html
+   - N23.1-compte-vue-du-responsable.html
+   - N23.10-banque-versement-du-compte-de-la-societe.html
+   - N23.11-compte-stripe-refuse.html
+   - N23.11-confirmer-le-compte-stripe-nom-different.html
+   - N23.11-connexion-n-a-pas-abouti.html
+   - N23.13-contre-passer-un-paiement-en-ligne-fenetre.html
+   - N23.13-contre-passer-un-paiement-en-ligne.html
+   - N23.3-page-du-prestataire.html
+   - N23.3-page-publique-a-payer.html
+   - N23.3-page-publique-en-attente.html
+   - N23.3-page-publique-expiree.html
+   - N23.3-page-publique-indisponible.html
+   - N23.3-page-publique-introuvable.html
+   - N23.3-page-publique-payee.html
+   - N23.3-page-publique-reglee-autrement.html
+   - N23.3-page-publique-sept-jours.html
+   - N23.3-page-publique-traceurs-acceptes.html
+   - N23.3-page-publique-traceurs-refuses.html
+   - N23.4-retour-en-attente.html
+   - N23.4-retour-refuse.html
+   - N23.4-retour-reussi.html
+   - N23.5-integrations-administrateur.html
+   - N23.7-page-introuvable.html
+   - N23.7-page-non-ouverte-a-votre-compte.html
+   - N23.8-compte-de-la-societe-poste-reconnu.html
+   - N23.9-paiement-en-ligne-compte-de-la-societe.html
+   - R23.1-ventes-et-achats-clotures-paiement-en-ligne.html
+   - R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html
+   - R23.2-banque-versement-du-prestataire-a-affecter.html
+   - R23.2-banque-versement-du-prestataire-affecte.html
+
+RÉSULTAT : OK — tous les href/src/url() locaux existent, aucune adresse extérieure, aucune page hors de l'index, tous les éléments cliquables sont classés.

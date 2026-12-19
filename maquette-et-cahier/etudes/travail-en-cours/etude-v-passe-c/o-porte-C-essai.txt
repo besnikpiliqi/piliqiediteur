@@ -1,0 +1,1 @@
+passe C — essai (base c88b3302) : 2545 pages à leur place, 34 galeries, 5 pages à part, 0 copies ; 2584 pages changées vérifiées ; 0 pages de la liste sans rien à changer (aucune règle ne s’y applique) ; 108 pages d’abonnement exclues, telles qu’au commit de base ; 0 problèmes ; 0 avertissements

@@ -1,0 +1,121 @@
+# Questions des lots W7 et W8 de l’étude W (19/12/2026) : Stripe Connect et régime micro
+
+Décisions de l’éditeur du 19/12/2026 : S257 et S258 (chaque société connecte son propre compte Stripe par Stripe Connect, sans clé collée) ; S067 (au régime micro, PILIQI ne tient que les livres du micro ; après le micro, il suit le régime réel). Chaque option a est la décision de Claude, option recommandée : le plan l’applique tout de suite. Une question de droit se tranche par la règle écrite.
+
+### QM210 · Compte Stripe propre d’un établissement : où il se connecte, se coupe et se reconnecte
+
+La règle met la connexion, la coupure et la reconnexion de tout compte Stripe dans « Intégrations » de l’espace de la société, par le propriétaire seul (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision »), et ne laisse à un écran d’un établissement que l’état du compte (« Le paiement s'enregistre dans l'établissement de la facture » ; ecrans.md, « “Paiement en ligne” du panneau d'un établissement »). Les pages N23.1 et les fenêtres N23.6 montrent ces gestes sur la page « Paiement en ligne » de l’établissement.
+
+- **a (décision de Claude, option recommandée)** : dans « Intégrations » de l’espace de la société, par le propriétaire seul, avec la double authentification (nouvel écran N23.12-compte-d-un-etablissement) ; la page « Paiement en ligne » d’un établissement (N23.1, ses copies de images-module-1d/, N23.9) ne lit que l’état du compte, sans geste : pour le propriétaire, « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l’espace de la société. » et le lien « Ouvrir Intégrations » ; pour un autre compte, « Seul le propriétaire connecte, coupe et reconnecte ce compte. » ; les cinq fenêtres N23.6, dessinées sur le panneau de l’établissement, sont retirées (pages_retirees du plan) ; « Intégrations » (N23.5) ouvre la ligne de chaque compte.
+- **b** : garder sur la page « Paiement en ligne » de l’établissement les boutons du propriétaire, renommés « Connecter votre compte Stripe » et « Couper le compte », et redessiner les fenêtres N23.6 ; contraire à integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision », qui les met dans « Intégrations » de l’espace de la société.
+
+Dans le plan : N23.1 ×8 et leurs 7 copies de images-module-1d/, N23.9, N23.5 ×2 et la copie de images-module-1c/ (lot W7) ; N23.12 (lot W8) ; N23.6 ×5 et leurs copies retirées ; changements Z704, Z707, Z708, Z709, Z714, Z716, Z720, Z721, Z725, Z728, Z732, Z744, Z750, Z780.
+
+### QM211 · Onglets « Notifications » et « Versements » de la page « Paiement en ligne » d’un établissement
+
+Les onglets « Notifications » et « Versements » de N23.1 montrent les notifications de Stripe et les versements du compte, que la règle ne laisse pas lire à un écran d’un établissement (integrations-et-paiement-en-ligne.md, « Le paiement s'enregistre dans l'établissement de la facture »).
+
+- **a (décision de Claude, option recommandée)** : retirés, avec les pages N23.1-versements, N23.2-notifications et N23.2-notifications-vide (et leurs copies) : un écran d’un établissement ne lit que ses propres paiements pas encore versés et l’état du compte, jamais l’identifiant Stripe ni ce qui vient des autres établissements ; les versements et les notifications du compte se lisent dans le tableau de bord Stripe de la société, et une panne des notifications est un incident de l’éditeur.
+- **b** : garder un onglet « Versements » réduit aux paiements pas encore versés de l’établissement (une page nouvelle à dessiner).
+
+Dans le plan : N23.1 ×8 (lot W7) ; N23.1-versements, N23.2 ×2 et leurs copies retirées ; changements Z700.
+
+### QM212 · États « poste reconnu » et « société suspendue » de la page d’un établissement
+
+N23.1-compte-poste-reconnu montre le refus de brancher depuis un poste reconnu, et N23.1-compte-societe-suspendue la page pendant la suspension ; le geste refusé n’est plus sur la page de l’établissement (QM210).
+
+- **a (décision de Claude, option recommandée)** : retirés (N23.1-compte-poste-reconnu, N23.1-compte-societe-suspendue et leurs copies) : le refus d’un poste reconnu vient du geste de connexion, qui n’est plus sur cette page, et se redessine dans l’espace de la société (N23.8-compte-de-la-societe-poste-reconnu, lot W8) ; une société suspendue ne fait plus rien, et « Couper le compte » reste permis dans « Intégrations ».
+- **b** : garder N23.1-compte-societe-suspendue, en lecture seule, avec l’état du compte et le bandeau de la suspension.
+
+Dans le plan : N23.1-compte-poste-reconnu et N23.1-compte-societe-suspendue retirées ; N23.8-compte-de-la-societe-poste-reconnu (lot W8) ; changements Z788.
+
+### QM213 · Couleur des états du compte Stripe
+
+etude-u/etats-et-couleurs.md n’a aucune ligne pour les états du compte Stripe ; aujourd’hui « Branché » est vert, « À reconnecter » orange, « En attente de vérification » bleu, « En erreur » rouge, « Coupé », « Coupé d’office » et « Non branché » neutres. Familles du tableau : orange = à faire, à surveiller ; bleu = attente d’un tiers.
+
+- **a (décision de Claude, option recommandée)** : « Connecté » prend la couleur de « Branché » (vert) ; « À confirmer », « À compléter chez Stripe », « À reconnecter » et « Débranché » sont orange, car chacun va à l’« À faire » du propriétaire ; « En erreur » est rouge ; « Coupé » reste neutre ; « Non connecté » neutre ; « Abandonné » rouge, déjà au tableau. Les lignes proposées pour etude-u/etats-et-couleurs.md sont dans donnees-fixes-w7.md, sans être écrites.
+- **b** : « Débranché » neutre, comme « Coupé », dont il vient.
+- **c** : « À compléter chez Stripe » bleu, comme « En attente de vérification » aujourd’hui (attente d’un tiers).
+
+Dans le plan : N23.1 ×8, N23.8 ×2, N23.5 ×2 (lot W7) ; N23.1-compte-debranche, N23.11, N23.12 (lot W8) ; changements Z701, Z717, Z726, Z765, Z771.
+
+### QM214 · Pages qui montrent, dans une liste « À faire » sur un autre sujet, l’entrée « les notifications n’arrivent plus »
+
+Quinze pages d’autres parties (abonnement, suspension, actes de l’éditeur) montrent la liste « À faire » de l’espace de la société avec l’entrée « Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n’arrivent plus depuis le 01/12. », que la règle ne connaît plus : une panne des notifications est un incident de l’éditeur, jamais un état du compte (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »). Ces pages ne sont dans aucun lot en cours.
+
+- **a (décision de Claude, option recommandée)** : elles ne changent pas dans W7 ni W8 : l’entrée y est l’une des lignes d’une liste « À faire » dessinée pour un autre sujet (abonnement, suspension, actes de l’éditeur) ; l’écran qui la définit, E23.9-a-faire-societe, la corrige (« Compte Stripe de Mobile Express · Vincennes en erreur : Stripe refuse les appels de PILIQI depuis le 01/12. ») ; les quinze pages sont dans pages_relues du plan.
+- **b** : un lot W9 de ces quinze pages, chacune avec le seul changement Changé · « Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n’arrivent plus depuis le 01/12. » → « Compte Stripe de Mobile Express · Vincennes en erreur : Stripe refuse les appels de PILIQI depuis le 01/12. » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »), les deux copies de images-module-1c/ recopiées par script.
+
+Dans le plan : E24.6 ×4, E25.2 ×2, E25.7, E25.8 ×2 (pages à part de images-module-1d/) ; N24.8-changement-de-prix, N24.8-prelevement-rejete, N24.8-sans-moyen, N24.8-suspension-annoncee ; copies de images-module-1c/ de E24.6-a-faire-vue-de-l-administrateur et de E25.8-a-faire-actes-de-l-editeur-administrateur ; aucun changement du plan.
+
+### QM215 · Entrées périmées des journaux d’audit de la société (E23.11, E24.11, E26.6)
+
+Les journaux d’audit de la société (pages à part E23.11, E24.11, E26.6) ont les entrées « Secret des notifications changé » et « Compte de paiement en ligne branché » ; la règle n’a plus de secret à changer, et inscrit au journal la connexion, la confirmation et l’abandon (integrations-et-paiement-en-ligne.md, « Connexion, confirmation, abandon, coupure »).
+
+- **a (décision de Claude, option recommandée)** : chaque entrée périmée se remplace à sa place, à la même date, pour garder le nombre d’entrées et la pagination : « Secret des notifications changé » (20/11/2027 10:15) devient « Connexion d’un compte Stripe abandonnée, pas le bon compte », compte de la société ; « Compte de paiement en ligne branché » (15/11/2027 09:02) devient « Compte Stripe connecté et confirmé, nom lu SAS Mobile Express », compte de Montreuil · Croix-de-Chavaux.
+- **b** : retirer les entrées périmées et changer les nombres d’entrées et la pagination de chaque page.
+
+Dans le plan : pages à part E23.11, E24.11, E26.6 de images-module-1d/ (lot W7) ; changements Z754, Z755.
+
+### QM216 · Nom lu chez Stripe qui ne ressemble pas à la dénomination, et fenêtre du titulaire refusé
+
+La règle lit chez Stripe le nom légal, jamais le SIREN, et avertit en rouge sans bloquer quand le nom ne ressemble pas à la dénomination (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal ») ; N23.6-fenetre-brancher-titulaire-refuse refuse un titulaire au SIREN différent.
+
+- **a (décision de Claude, option recommandée)** : le nom lu différent avertit en rouge sans bloquer, la case de confirmation restant à cocher (N23.11-confirmer-le-compte-stripe-nom-different, lot W8) ; la fenêtre N23.6-fenetre-brancher-titulaire-refuse, qui refusait un titulaire au SIREN différent, est retirée : Stripe ne donne pas le SIREN, et aucun écran ne dit que PILIQI l’a lu.
+- **b** : redessiner la fenêtre du titulaire refusé dans l’espace de la société, avec l’avertissement à la place du refus.
+
+Dans le plan : N23.8 ×4 (lot W7) ; N23.11 ×2 (lot W8) ; N23.6-fenetre-brancher-titulaire-refuse retirée ; changements Z773.
+
+### QM217 · Sociétés des écrans du régime micro et de sa sortie
+
+Les écrans du régime micro demandent une entreprise individuelle au micro qui en sort, et un BNC à la déclaration contrôlée dans un exercice « Tenue dans PILIQI », donc dans la Complète (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »). EI Atelier Lemoine est déjà dans les données fixes (C11.6, N11.13), dans l’Essentielle.
+
+- **a (décision de Claude, option recommandée)** : EI Atelier Lemoine (R. Lemoine, SIREN 008 123 465, formule Essentielle, micro-BIC depuis le 01/01/2025, réel simplifié à venir au 01/01/2028) pour E3.1, N3.12, N11.15, N11.13, C11.6 et N11.1-tenue-sortie-du-micro ; la même EI, dans un état illustratif de la Complète, pour N11.14-bilan-d-ouverture-apres-le-micro ; EI Studio Marchal (A. Marchal, SIREN 009 245 630, graphiste, formule Complète, déclaration contrôlée depuis le 01/01/2027 sur option) pour N11.16 et N11.17 ; données dans donnees-fixes-w7.md.
+- **b** : montrer le bilan d’ouverture après le micro avec une seconde EI fictive, en Complète, au lieu de l’état illustratif.
+
+Dans le plan : lot W8, partie régime micro ; changements Z846.
+
+### QM218 · Page à part E3.1-parametres-fiscaux-micro-entrepreneur : de la SAS à l’entreprise individuelle
+
+La page à part E3.1-parametres-fiscaux-micro-entrepreneur montre SAS Lebrun Mobile avec la case « Micro-entrepreneur ». Le réglage « Régime d’imposition des bénéfices » n’existe que pour une entreprise individuelle à l’impôt sur le revenu (societe-et-etablissements.md, « Régime d'imposition des bénéfices »).
+
+- **a (décision de Claude, option recommandée)** : la page à part montre EI Atelier Lemoine au lieu de SAS Lebrun Mobile : le réglage « Régime d’imposition des bénéfices » n’existe que pour une entreprise individuelle à l’impôt sur le revenu, une SAS ne l’a jamais ; la case « Micro-entrepreneur » devient ce réglage daté, en ajout seul.
+- **b** : garder SAS Lebrun Mobile et retirer seulement la case (la page ne montrerait plus le réglage, à dessiner ailleurs).
+
+Dans le plan : images-module-1d/images-module-03-E3.1-parametres-fiscaux-micro-entrepreneur.html et N3.12 (lot W8) ; changements Z825.
+
+### QM219 · Alerte du plafond du micro : « À faire » seulement, sans la cloche
+
+La règle met l’alerte du plafond dans l’« À faire » de l’espace de la société (comptabilite.md, « Régime micro, alertes ») et ne dit rien de la cloche.
+
+- **a (décision de Claude, option recommandée)** : l’alerte va à l’« À faire » de l’espace de la société, au propriétaire et à l’administrateur qui peut modifier les réglages fiscaux, sans montant ; aucun état de la cloche ne se dessine, la règle ne l’y met pas.
+- **b** : dessiner aussi l’alerte dans la cloche (à faire trancher par l’éditeur : la règle ne le dit pas).
+
+Dans le plan : N11.15-a-faire-plafond-du-micro (lot W8) ; changements Z833.
+
+### QM220 · Livre des recettes : ventes et services, et totaux
+
+Le livre des recettes distingue les ventes de marchandises et les prestations de services quand l’entreprise fait les deux (emails-audit-fichiers.md, « Le livre des recettes distingue »). N11.13 montre la période du 01/11 au 30/11/2027.
+
+- **a (décision de Claude, option recommandée)** : le livre des recettes distingue, ligne par ligne, les ventes de marchandises et les prestations de services, et donne sous le tableau « Dont ventes » et « Dont services » de la période ; les totaux du trimestre et de l’année se lisent en changeant la période, comme le dit l’aide (la période de novembre montrée n’en a pas d’autre).
+- **b** : ajouter sous le tableau les totaux du trimestre et de l’année en cours.
+
+Dans le plan : N11.13-livre-des-recettes, C11.6-micro-entrepreneur-livres-seulement (lot W8) ; changements Z839.
+
+### QM221 · Ce qui ne se dessine pas dans W7 et W8
+
+Écrans que la règle décrit, mais que W7 et W8 ne dessinent pas.
+
+- **a (décision de Claude, option recommandée)** : ne se dessinent pas : l’état de « Recettes » (N10.6) d’un BNC hors de la Complète, « Cette liste ne remplace pas… », que la règle décrit en entier ; une fenêtre propre à la connexion du compte d’un établissement, la même que celle de la société (N23.8), au titre près ; le retour au régime micro après un régime réel ; les sœurs vides de N11.13 (livre-sans-recette, registre-des-achats, registre-non-demande), dont l’écran n’a pas de colonne à changer.
+- **b** : les dessiner dans un lot W9.
+
+Dans le plan : — ; aucun changement du plan.
+
+### QM222 · Galeries des parties 03, 11 et 23 dans le lot, et branche « galerie » de la porte
+
+verif/porte-lot-w.py n’a pas de façon « galerie » ; etude-abonnements/verif/porte-lot-ab.py l’a (lot AB4, images-module-24/index.html).
+
+- **a (décision de Claude, option recommandée)** : les trois galeries sont des pages du lot W8, de façon « galerie » : elles changent à leur place après les écrans (chapeau, nombres, cartes retirées, titres, cartes nouvelles), sans image, sans bande et sans capture ; verif/porte-lot-w.py reçoit la branche « galerie » de etude-abonnements/verif/porte-lot-ab.py (pas d’image, de rapport de capture ni de ligne de bande pour cette façon), sans rien changer pour les autres lots.
+- **b** : changer les galeries hors des lots, à la main, après la porte.
+
+Dans le plan : images-module-03/index.html, images-module-11/index.html, images-module-23/index.html (lot W8) ; changements Z804, Z805, Z806, Z807, Z808, Z809, Z810, Z811, Z812, Z813, Z814, Z815, Z816, Z817, Z818, Z819, Z820, Z821, Z822, Z823, Z824, Z860, Z861, Z862, Z863, Z864, Z865, Z866, Z867, Z868, Z869, Z870, Z871, Z872, Z873, Z874, Z875, Z876, Z877, Z878, Z879.

@@ -1,0 +1,18 @@
+W1 : 2 pages ; 15 problèmes ; 2 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-1d/images-module-05-E5.6-fiche-achat-sombre-390.webp
+  PROBLÈME bande : ligne d’avant n° 1 changée, retirée ou déplacée images-module-1d/images-module-05-E5.6-fiche-achat.html
+  PROBLÈME page d’origine modifiée images-module-05/E5.6-fiche-achat.html
+  PROBLÈME images-module-1d/images-module-05-E5.6-fiche-achat.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Noter le paiement » à côté de « Créer un avoir fournisseur » (comptabilite.md l. 94 ; prix-et
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-05/N5.10-noter-le-paiement-vide-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-05/N5.10-noter-le-paiement-vide-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-05/N5.10-noter-le-paiement-vide-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-w/essai-dessin/depot-negatif/maquette-et-cahier/en-cours/images-module-05/N5.10-noter-le-paiement-vide-sombre-390.webp
+  PROBLÈME bande du nouvel écran : « Nouvel écran · … » en première ligne, puis une ligne par changement images-module-05/N5.10-noter-le-paiement-vide.html
+  PROBLÈME images-module-05/N5.10-noter-le-paiement-vide.html : « Prélèvement » (texte de cet état) absent de l’écran
+  PROBLÈME page hors plan changée ou ajoutée : images-module-05/E5.6-fiche-achat-essai-hors-plan.html
+  PROBLÈME page hors plan changée ou ajoutée : images-module-05/E5.6-fiche-achat.html
+  à relire essai sur 2 page(s) du lot seulement (--pages)
+  à relire fichiers changés des lots AB1 (1), dessinés en même temps (leur porte les vérifie)

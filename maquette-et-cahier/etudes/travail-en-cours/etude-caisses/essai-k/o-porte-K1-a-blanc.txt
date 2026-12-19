@@ -1,0 +1,605 @@
+K1 : 35 pages ; 602 problèmes ; 2 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.1-clotures-chaque-jour-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.1-clotures-chaque-jour-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.1-clotures-chaque-jour-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.1-clotures-chaque-jour-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.1-clotures-chaque-jour.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.1-clotures-chaque-jour.html
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « Clôtures 258 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.1-clotures-chaque-jour.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-clotures-sans-encadre-propose-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-clotures-sans-encadre-propose-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-clotures-sans-encadre-propose-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-clotures-sans-encadre-propose-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.12-clotures-sans-encadre-propose.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.12-clotures-sans-encadre-propose.html
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Z-MTR-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Z-MTR-2027-000251 25/11/2027 16 tickets 0 1 989,02 € 1 989,02 € Automatique, à m » (texte retiré) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Clôtures 258 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Affichage de 1 à 9 sur 9 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-clotures-sans-encadre-propose.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.15-cloturer-la-journee-confirmation.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.15-cloturer-la-journee-confirmation.html
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Z-MTR-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Clôtures 258 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Affichage de 1 à 7 sur 7 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.15-cloturer-la-journee-confirmation.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Z-MTR-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Clôtures 258 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Affichage de 1 à 7 sur 7 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-hebergement-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-hebergement-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-hebergement-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-hebergement-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-08-E8.9-clotures-hebergement.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-08-E8.9-clotures-hebergement.html
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Z-VGO-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Z-VGO-2027-000251 25/11/2027 16 tickets 0 1 989,02 € 1 989,02 € Automatique, à m » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Clôtures 54 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Affichage de 1 à 9 sur 9 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-hebergement.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-location-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-location-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-location-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-location-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-08-E8.9-clotures-location.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-08-E8.9-clotures-location.html
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Z-LOR-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Z-LOR-2027-000251 25/11/2027 16 tickets 0 1 989,02 € 1 989,02 € Automatique, à m » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Clôtures 54 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Affichage de 1 à 9 sur 9 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-location.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-restauration-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-restauration-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-restauration-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-clotures-restauration-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-08-E8.9-clotures-restauration.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-08-E8.9-clotures-restauration.html
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Z-LYP-2027-000252 26/11/2027 10 tickets 0 2 405,21 € 2 577,41 € H. Perrin » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Z-LYP-2027-000251 25/11/2027 16 tickets 0 1 989,02 € 1 989,02 € Automatique, à m » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Clôtures 54 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Affichage de 1 à 9 sur 9 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-clotures-restauration.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-clotures-telephone-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-clotures-telephone-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-clotures-telephone-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-clotures-telephone-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « 7 derniers jours » seule
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Z-MTR-2027-000252 Journée 26/11/2027 Ventes 10 tickets Avoirs 0 Total TTC 2 405, » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Z-MTR-2027-000251 Journée 25/11/2027 Ventes 16 tickets Avoirs 0 Total TTC 1 989, » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Clôtures 258 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Clôtures 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Clôtures automatiques 11 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Clôtures automatiques 3 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Affichage de 1 à 25 sur 54 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Total TTC : 105 993,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « Total TTC : 11 446,65 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « 1 2 3 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-fiche-cloture-contenu-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-fiche-cloture-contenu-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-fiche-cloture-contenu-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.7-fiche-cloture-contenu-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Tickets 23 2 214,74 € 442,97 € 2 657,71 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Tickets 23 2 180,67 € 436,14 € 2 616,81 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Factures 0 0,00 € 0,00 € 0,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Factures 2 83,25 € 16,65 € 99,90 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Avoirs 0 0,00 € 0,00 € 0,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Avoirs 1 − 49,17 € − 9,83 € − 59,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Total de la journée 23 2 214,74 € 442,97 € 2 657,71 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Total de la journée 26 2 214,75 € 442,96 € 2 657,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Taux de 20 % 14 1 500,00 € 300,00 € 1 800,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Taux de 20 % 25 2 263,92 € 452,79 € 2 716,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Taux de 5,5 % 2 36,97 € 2,03 € 39,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Taux de 5,5 % 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Avoirs à 20 % 1 − 165,83 € − 33,17 € − 199,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Avoirs à 20 % 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Net des particuliers 17 1 371,14 € 268,86 € 1 640,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Net des particuliers 25 2 263,92 € 452,79 € 2 716,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Occasions (smartphones) 1 83,33 € 16,67 € 100,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Occasions (smartphones) 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Acomptes reçus, comptés à leur encaissement 1 100,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Acomptes reçus, comptés à leur encaissement 0 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Débours 12,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Débours 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Dépôts de garantie reçus 50,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Dépôts de garantie reçus 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Factures aux professionnels 2 500,00 € 100,00 € 600,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Factures aux professionnels 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Carte bancaire 15 0 1 550,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Carte bancaire 16 0 1 663,09 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Espèces 3 0 264,60 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Espèces 4 0 574,74 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Chèque 5 0 842,30 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Chèque 4 0 424,88 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Total 2 657,71 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Total 2 662,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Grand total perpétuel absolu 406 756,03 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html : « Grand total perpétuel absolu 408 074,03 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Tickets 23 2 214,74 € 442,97 € 2 657,71 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Tickets 23 2 180,67 € 436,14 € 2 616,81 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Factures 0 0,00 € 0,00 € 0,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Factures 2 83,25 € 16,65 € 99,90 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Avoirs 0 0,00 € 0,00 € 0,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Avoirs 1 − 49,17 € − 9,83 € − 59,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Total de la journée 23 2 214,74 € 442,97 € 2 657,71 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Total de la journée 26 2 214,75 € 442,96 € 2 657,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Taux de 20 % 14 1 500,00 € 300,00 € 1 800,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Taux de 20 % 25 2 263,92 € 452,79 € 2 716,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Taux de 5,5 % 2 36,97 € 2,03 € 39,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Taux de 5,5 % 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Avoirs à 20 % 1 − 165,83 € − 33,17 € − 199,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Avoirs à 20 % 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Net des particuliers 17 1 371,14 € 268,86 € 1 640,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Net des particuliers 25 2 263,92 € 452,79 € 2 716,71 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Occasions (smartphones) 1 83,33 € 16,67 € 100,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Occasions (smartphones) 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Acomptes reçus, comptés à leur encaissement 1 100,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Acomptes reçus, comptés à leur encaissement 0 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Débours 12,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Débours 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Dépôts de garantie reçus 50,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Dépôts de garantie reçus 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Factures aux professionnels 2 500,00 € 100,00 € 600,00 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Factures aux professionnels 0 0,00 € 0,00 € 0,00 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Carte bancaire 15 0 1 550,81 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Carte bancaire 16 0 1 663,09 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Espèces 3 0 264,60 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Espèces 4 0 574,74 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Chèque 5 0 842,30 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Chèque 4 0 424,88 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Total 2 834,77 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Total 2 839,77 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Grand total perpétuel absolu 406 756,03 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html : « Grand total perpétuel absolu 408 074,03 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-factures-sans-encadre-propose-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-factures-sans-encadre-propose-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-factures-sans-encadre-propose-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-factures-sans-encadre-propose-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.12-factures-sans-encadre-propose.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.12-factures-sans-encadre-propose.html
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « Ventes 872 12 factures 860 tickets » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « À encaisser 7 727,32 € 7 factures ouvertes » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « À encaisser 0,00 € Aucune facture ouverte » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « En retard 1 353,20 € 1 facture échue » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « En retard 0,00 € Aucune facture échue » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « Tout 872 Factures 12 Tickets 860 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « Tout 8 Factures 2 Tickets 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « Total TTC : 107 017,91 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « Total TTC : 945,90 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-factures-sans-encadre-propose.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-lecture-seule-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-lecture-seule-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-lecture-seule-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.2-factures-lecture-seule.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.2-factures-lecture-seule.html
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Ventes 872 12 factures 860 tickets » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Ventes 6 2 factures · 4 tickets » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « À encaisser 7 727,32 € 7 factures ouvertes » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « À encaisser 0,00 € Aucune facture ouverte » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « En retard 1 353,20 € 1 facture échue » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « En retard 0,00 € Aucune facture échue » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Tout 872 Factures 12 Tickets 860 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Tout 6 Factures 2 Tickets 4 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Total TTC : 107 017,91 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « Total TTC : 886,20 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-lecture-seule.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-liste-vide-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-liste-vide-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-liste-vide-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-liste-vide-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.2-factures-liste-vide.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.2-factures-liste-vide.html
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-nature-et-recherche-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-nature-et-recherche-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-nature-et-recherche-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-nature-et-recherche-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Ventes 872 12 factures 860 tickets » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Ventes 6 2 factures · 4 tickets » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « À encaisser 7 727,32 € 7 factures ouvertes » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « À encaisser 0,00 € Aucune facture ouverte » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « En retard 1 353,20 € 1 facture échue » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « En retard 0,00 € Aucune facture échue » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Tout 872 Factures 12 Tickets 860 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Tout 1 Factures 0 Tickets 1 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Brouillon Facture SAS Nettoyage Pro Est Brouillon 45,70 € — — R. Diallo À émettr » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Brouillon Facture Place de marché en ligne Brouillon 507,80 € — — H. Perrin À ém » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « TK-MTR-2027-008191 Ticket 03/12/2027 à 09:03 Client comptoir Payée 19,90 € 0,00  » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « TK-MTR-2027-008190 Ticket 02/12/2027 à 18:52 Client comptoir Payée 268,00 € 0,00 » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « TK-MTR-2027-008189 Ticket 02/12/2027 à 18:26 Client comptoir Payée 5,00 € 0,00 € » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Affichage de 1 à 1 sur 1 résultat » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Total TTC : 107 017,91 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « Total TTC : 39,80 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « <button aria-pressed="true" class="cx-tile on" data-a="lxt" data-k="" data-v=""  » (balisage d’avant) encore dans le code de la page
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html : « <button aria-pressed="false" class="cx-tile" data-a="lxt" data-k="" data-v="" ty » (balisage d’après) absent du code de la page
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « Ventes 872 12 factures 860 tickets » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « À encaisser 7 727,32 € 7 factures ouvertes » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « À encaisser 0,00 € Aucune facture ouverte » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « En retard 1 353,20 € 1 facture échue » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « En retard 0,00 € Aucune facture échue » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « Tout 872 Factures 12 Tickets 860 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « Tout 8 Factures 2 Tickets 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « Total TTC : 107 017,91 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « Total TTC : 945,90 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-09-E9.3-liste-des-factures-transmission-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-09-E9.3-liste-des-factures-transmission-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-09-E9.3-liste-des-factures-transmission-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-09-E9.3-liste-des-factures-transmission-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html
+  PROBLÈME images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html : « <button aria-pressed="true" class="cx-tile on" data-a="lxt" data-k="" data-v=""  » (balisage d’avant) encore dans le code de la page
+  PROBLÈME images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html : « <button aria-pressed="false" class="cx-tile" data-a="lxt" data-k="" data-v="" ty » (balisage d’après) absent du code de la page
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-26-E26.5-liste-factures-telephone.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-26-E26.5-liste-factures-telephone.html
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Ventes 872 12 factures 860 tickets » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « À encaisser 7 727,32 € 7 factures ouvertes » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « À encaisser 0,00 € Aucune facture ouverte » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « En retard 1 353,20 € 1 facture échue » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « En retard 0,00 € Aucune facture échue » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Tout 872 Factures 12 Tickets 860 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Tout 8 Factures 2 Tickets 6 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Affichage de 1 à 25 sur 872 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Affichage de 1 à 8 sur 8 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Total TTC : 107 017,91 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « Total TTC : 945,90 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-paiements-sans-encadre-propose-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-paiements-sans-encadre-propose-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-paiements-sans-encadre-propose-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.12-paiements-sans-encadre-propose-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.12-paiements-sans-encadre-propose.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.12-paiements-sans-encadre-propose.html
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Paiements 864 98 737,09 € reçus » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Paiements 8 432,20 € reçus » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Espèces 27 691,78 € 225 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Espèces 0,00 € Aucun paiement » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Total : 98 737,09 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « Total : 432,20 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.12-paiements-sans-encadre-propose.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Paiements 864 98 737,09 € reçus » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Paiements 6 392,40 € reçus » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Espèces 27 691,78 € 225 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Espèces 0,00 € Aucun paiement » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Total : 98 737,09 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « Total : 392,40 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Paiements 864 98 737,09 € reçus » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Paiements 6 392,40 € reçus » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Espèces 27 691,78 € 225 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Espèces 0,00 € Aucun paiement » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Total : 98 737,09 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « Total : 392,40 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Paiements 864 98 737,09 € reçus » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Paiements 6 392,40 € reçus » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Espèces 27 691,78 € 225 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Espèces 0,00 € Aucun paiement » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Total : 98 737,09 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « Total : 392,40 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : filtre « Période » : option choisie ['Toutes les dates'] au lieu de « Ce mois-ci » seule
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Paiements 864 98 737,09 € reçus » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Paiements 8 392,40 € reçus » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Aujourd’hui 59,70 € 2 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Aujourd’hui − 117,36 € 3 paiements » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Espèces 27 691,78 € 225 paiements » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Espèces 0,00 € Aucun paiement » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Contre-passations 0 Aucune correction » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Contre-passations 1 1 correction » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Total : 98 737,09 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « Total : 392,40 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « 1 2 … 35 Suivant » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html : « 1 Suivant » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-attestation-et-archives-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-attestation-et-archives-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-attestation-et-archives-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-attestation-et-archives-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : champ « Du » du filtre : valeur '' au lieu de 2027-12-03
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Paiements 862 PAIEMENT 02/12/2027 à 18:52:35 R. Diallo TK-MTR-2027-008190 d56d3e » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Paiements 864 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Paiements 8 603 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Tickets 860 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Tickets 8 192 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Paiements 863 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Paiements 8 602 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Tickets 859 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Tickets 8 191 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Clôtures 54 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Clôtures 267 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Affichage de 1 à 100 sur 100 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html : « Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code. » (texte retiré) encore à l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-chaine-rompue-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-chaine-rompue-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-chaine-rompue-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.8-registre-chaine-rompue-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : champ « Du » du filtre : valeur '' au lieu de 2027-12-03
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Paiements 862 PAIEMENT 02/12/2027 à 18:52:35 R. Diallo TK-MTR-2027-008190 d56d3e » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Paiements 864 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Paiements 8 603 PAIEMENT 03/12/2027 à 09:07:35 R. Diallo » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Tickets 860 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Tickets 8 192 TICKET_EMIS 03/12/2027 à 09:07:04 R. Diallo » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Paiements 863 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Paiements 8 602 PAIEMENT 03/12/2027 à 09:03:35 H. Perrin » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Tickets 859 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Tickets 8 191 TICKET_EMIS 03/12/2027 à 09:03:04 H. Perrin » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Clôtures 54 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Clôtures 267 CLOTURE_JOURNEE 03/12/2027 à 00:00:01 Automatique » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Affichage de 1 à 100 sur 100 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html : « Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code. » (texte retiré) encore à l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-26-E26.5-liste-registre-telephone.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-26-E26.5-liste-registre-telephone.html
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : champ « Du » du filtre : valeur '' au lieu de 2027-12-03
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 862 Type ou code PAIEMENT Horodatage 02/12/2027 à 18:52:35 Op » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Tickets Séquence 858 Type ou code TICKET_EMIS Horodatage 02/12/2027 à 18:52:04 O » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 861 Type ou code PAIEMENT Horodatage 02/12/2027 à 18:26:35 Op » (texte retiré) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 864 Type ou code PAIEMENT Horodatage 03/12/2027 à 09:07:35 Op » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 8 603 Type ou code PAIEMENT Horodatage 03/12/2027 à 09:07:35  » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Tickets Séquence 860 Type ou code TICKET_EMIS Horodatage 03/12/2027 à 09:07:04 O » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Tickets Séquence 8 192 Type ou code TICKET_EMIS Horodatage 03/12/2027 à 09:07:04 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 863 Type ou code PAIEMENT Horodatage 03/12/2027 à 09:03:35 Op » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Paiements Séquence 8 602 Type ou code PAIEMENT Horodatage 03/12/2027 à 09:03:35  » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Tickets Séquence 859 Type ou code TICKET_EMIS Horodatage 03/12/2027 à 09:03:04 O » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Tickets Séquence 8 191 Type ou code TICKET_EMIS Horodatage 03/12/2027 à 09:03:04 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Clôtures Séquence 54 Type ou code CLOTURE_JOURNEE Horodatage 03/12/2027 à 00:00: » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Clôtures Séquence 267 Type ou code CLOTURE_JOURNEE Horodatage 03/12/2027 à 00:00 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Affichage de 1 à 100 sur 100 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code. » (texte retiré) encore à l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.14-ma-caisse-fermee-automatiquement.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.14-ma-caisse-fermee-automatiquement.html
+  PROBLÈME images-module-06/F6.14-ma-caisse-fermee-automatiquement.html : « Affichage de 1 à 7 sur 7 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.14-ma-caisse-fermee-automatiquement.html : « Affichage de 1 à 4 sur 4 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html
+  PROBLÈME images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html : « Affichage de 1 à 7 sur 7 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html : « Affichage de 1 à 3 sur 3 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/N6.10-compter-la-caisse-sans-ecart.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/N6.10-compter-la-caisse-sans-ecart.html
+  PROBLÈME images-module-06/N6.10-compter-la-caisse-sans-ecart.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/N6.10-compter-la-caisse-sans-ecart.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-06/N6.10-compter-la-caisse-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-06/N6.10-compter-la-caisse.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-06/N6.10-compter-la-caisse.html
+  PROBLÈME images-module-06/N6.10-compter-la-caisse.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-06/N6.10-compter-la-caisse.html : « Affichage de 1 à 6 sur 6 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html
+  PROBLÈME images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html : « Affichage de 1 à 7 sur 7 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html : « Affichage de 1 à 4 sur 4 résultats » (texte d’après) absent de l’écran
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-especes-a-part-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-especes-a-part-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-especes-a-part-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-especes-a-part-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.6-releves-especes-a-part.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.6-releves-especes-a-part.html
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-especes-a-part.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-especes-a-part.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME absente images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-lecture-seule-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-lecture-seule-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-lecture-seule-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-06-E6.6-releves-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-06-E6.6-releves-lecture-seule.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-06-E6.6-releves-lecture-seule.html
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-lecture-seule.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-06-E6.6-releves-lecture-seule.html : « Affichage de 1 à 4 sur 4 résultats » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-releves-location-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-releves-location-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-releves-location-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-08-E8.9-releves-location-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K1/rapport-cumule.json (page images-module-1d/images-module-08-E8.9-releves-location.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-08-E8.9-releves-location.html
+  PROBLÈME images-module-1d/images-module-08-E8.9-releves-location.html : « Affichage de 1 à 14 sur 14 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-08-E8.9-releves-location.html : « Affichage de 1 à 8 sur 8 résultats » (texte d’après) absent de l’écran
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-K1.md
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-06/F6.12-factures-sans-encadre-propose.html · onglet · « Tout » 872 ; Affichage de 1 à 8 sur 8
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-06/F6.14-ma-caisse-fermee-automatiquement.html · pied · Affichage de 1 à 7 sur 7 ; lignes montrées : 4
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html · pied · Affichage de 1 à 7 sur 7 ; lignes montrées : 3
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-06/N6.10-compter-la-caisse-sans-ecart.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-06/N6.10-compter-la-caisse.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.2-factures-lecture-seule.html · onglet · « Tout » 872 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html · onglet · « Tout » 872 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html · onglet · « Tout » 872 ; Affichage de 1 à 8 sur 8
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html · pied · Affichage de 1 à 7 sur 7 ; lignes montrées : 4
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 5
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.6-releves-especes-a-part.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 5
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.6-releves-lecture-seule.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 4
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html · pied · Affichage de 1 à 100 sur 100 ; lignes montrées : 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html · pied · Affichage de 1 à 100 sur 100 ; lignes montrées : 6
+  PROBLÈME erreur restée sur une page du lot : compteurs · images-module-1d/images-module-08-E8.9-releves-location.html · pied · Affichage de 1 à 14 sur 14 ; lignes montrées : 8
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.1-clotures-chaque-jour.html · tuile active · tuile « Clôtures » 258 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.12-clotures-sans-encadre-propose.html · total du pied · « Total TTC : 105 993,81 € » sous 9 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.12-clotures-sans-encadre-propose.html · tuile active · tuile « Clôtures » 258 ; Affichage de 1 à 9 sur 9
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.12-factures-sans-encadre-propose.html · total du pied · « Total TTC : 107 017,91 € » sous 8 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.12-factures-sans-encadre-propose.html · tuile active · tuile « Ventes » 872 ; Affichage de 1 à 8 sur 8
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.12-paiements-sans-encadre-propose.html · tuile active · tuile « Paiements » 864 ; Affichage de 1 à 8 sur 8
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.15-cloturer-la-journee-confirmation.html · total du pied · « Total TTC : 105 993,81 € » sous 7 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-06/F6.15-cloturer-la-journee-confirmation.html · tuile active · tuile « Clôtures » 258 ; Affichage de 1 à 7 sur 7
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-lecture-seule.html · total du pied · « Total TTC : 107 017,91 € » sous 6 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-lecture-seule.html · tuile active · tuile « Ventes » 872 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html · total du pied · « Total TTC : 107 017,91 € » sous 6 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html · tuile active · tuile « Ventes » 872 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html · total du pied · « Total TTC : 107 017,91 € » sous 8 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html · tuile active · tuile « Ventes » 872 ; Affichage de 1 à 8 sur 8
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.5-paiements-encaisser-un-acompte.html · tuile active · tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.5-paiements-modes-et-cloture.html · tuile active · tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.5-paiements-motif-de-la-contre-passation.html · tuile active · tuile « Paiements » 864 ; Affichage de 1 à 6 sur 6
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html · total du pied · « Total TTC : 105 993,81 € » sous 7 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html · tuile active · tuile « Clôtures » 258 ; Affichage de 1 à 7 sur 7
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-hebergement.html · total du pied · « Total TTC : 105 993,81 € » sous 9 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-hebergement.html · tuile active · tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-location.html · total du pied · « Total TTC : 105 993,81 € » sous 9 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-location.html · tuile active · tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-restauration.html · total du pied · « Total TTC : 105 993,81 € » sous 9 lignes
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-08-E8.9-clotures-restauration.html · tuile active · tuile « Clôtures » 54 ; Affichage de 1 à 9 sur 9
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-09-E9.3-liste-des-factures-transmission.html · tuile active · tuile « Ventes » 872 ; Affichage de 1 à 12 sur 12
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html · tuile active · tuile « Clôtures » 258 ; Affichage de 1 à 25 sur 54
+  PROBLÈME erreur restée sur une page du lot : totaux · images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html · tuile active · tuile « Paiements » 864 ; Affichage de 1 à 8 sur 8
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)

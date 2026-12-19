@@ -1,0 +1,122 @@
+K3 : 18 pages ; 120 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-lecture-seule-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-lecture-seule-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-lecture-seule-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.2-lecture-seule.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-lecture-seule.html
+  PROBLÈME images-module-11/N11.2-lecture-seule.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-lecture-seule.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-11-N11.2-lecture-seule-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-11-N11.2-lecture-seule-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-11-N11.2-lecture-seule-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-11-N11.2-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-1d/images-module-11-N11.2-lecture-seule.html)
+  PROBLÈME copie : lignes nouvelles différentes de celles de sa source images-module-11/N11.2-lecture-seule.html images-module-1d/images-module-11-N11.2-lecture-seule.html
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1c/images-module-11-N11.2-lecture-seule-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1c/images-module-11-N11.2-lecture-seule-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1c/images-module-11-N11.2-lecture-seule-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1c/images-module-11-N11.2-lecture-seule-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-1c/images-module-11-N11.2-lecture-seule.html)
+  PROBLÈME copie : lignes nouvelles différentes de celles de sa source images-module-11/N11.2-lecture-seule.html images-module-1c/images-module-11-N11.2-lecture-seule.html
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-societe-suspendue-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-societe-suspendue-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-societe-suspendue-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-societe-suspendue-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.2-societe-suspendue.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-societe-suspendue.html
+  PROBLÈME images-module-11/N11.2-societe-suspendue.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-societe-suspendue.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-compte-hors-plan-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-compte-hors-plan-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-compte-hors-plan-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-compte-hors-plan-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-compte-hors-plan.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-compte-hors-plan.html
+  PROBLÈME images-module-11/N11.3-saisie-compte-hors-plan.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-compte-hors-plan.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-equilibree-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-equilibree-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-equilibree-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-equilibree-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-equilibree.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-equilibree.html
+  PROBLÈME images-module-11/N11.3-saisie-equilibree.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-equilibree.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-mois-fige-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-mois-fige-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-mois-fige-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-mois-fige-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-mois-fige.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-mois-fige.html
+  PROBLÈME images-module-11/N11.3-saisie-mois-fige.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-mois-fige.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-non-equilibree-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-non-equilibree-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-non-equilibree-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-non-equilibree-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-non-equilibree.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-non-equilibree.html
+  PROBLÈME images-module-11/N11.3-saisie-non-equilibree.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-non-equilibree.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-validee-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-validee-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-validee-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-validee-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-validee.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-validee.html
+  PROBLÈME images-module-11/N11.3-saisie-validee.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-validee.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-vide-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-vide-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-vide-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.3-saisie-vide-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-11/N11.3-saisie-vide.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.3-saisie-vide.html
+  PROBLÈME images-module-11/N11.3-saisie-vide.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.3-saisie-vide.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-desequilibree-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-desequilibree-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-desequilibree-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-desequilibree-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-16/F16.8-saisie-desequilibree.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-16/F16.8-saisie-desequilibree.html
+  PROBLÈME images-module-16/F16.8-saisie-desequilibree.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-16/F16.8-saisie-desequilibree.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-mois-fige-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-mois-fige-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-mois-fige-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-mois-fige-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-16/F16.8-saisie-mois-fige.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-16/F16.8-saisie-mois-fige.html
+  PROBLÈME images-module-16/F16.8-saisie-mois-fige.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-16/F16.8-saisie-mois-fige.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-piece-a-indiquer-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-piece-a-indiquer-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-piece-a-indiquer-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.8-saisie-piece-a-indiquer-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-16/F16.8-saisie-piece-a-indiquer.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-16/F16.8-saisie-piece-a-indiquer.html
+  PROBLÈME images-module-16/F16.8-saisie-piece-a-indiquer.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-16/F16.8-saisie-piece-a-indiquer.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-definitif-a-confirmer-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-definitif-a-confirmer-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-definitif-a-confirmer-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-definitif-a-confirmer-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-10/N10.3-prorata-definitif-a-confirmer.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.3-prorata-definitif-a-confirmer.html
+  PROBLÈME images-module-10/N10.3-prorata-definitif-a-confirmer.html : « Total des régularisations + 3,29 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.3-prorata-definitif-a-confirmer.html : « Total des régularisations + 2,61 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-regularisation-en-baisse-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-regularisation-en-baisse-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-regularisation-en-baisse-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.3-prorata-regularisation-en-baisse-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K3/rapport-cumule.json (page images-module-10/N10.3-prorata-regularisation-en-baisse.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.3-prorata-regularisation-en-baisse.html
+  PROBLÈME images-module-10/N10.3-prorata-regularisation-en-baisse.html : « Total des régularisations − 3,29 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.3-prorata-regularisation-en-baisse.html : « Total des régularisations − 2,61 € » (texte d’après) absent de l’écran
+  PROBLÈME absente images-module-10/N10.7-tresorerie-semaines-a-venir-refus-compte.html
+  PROBLÈME absente images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve.html
+  PROBLÈME absente images-module-10/N10.7-tresorerie-semaines-a-venir.html
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-K3.md
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)

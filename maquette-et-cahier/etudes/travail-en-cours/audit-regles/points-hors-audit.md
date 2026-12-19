@@ -1,0 +1,4 @@
+# Points relevés hors de l'audit, à joindre à la consolidation
+
+- H1 · Trajet « À valider » (lot W3, N10.8, N10.10) : `charges-et-tva.md` l. 52–53 calcule le montant une seule fois, à la validation. Trou : l'écran montre-t-il un montant avant ? Option a (décision de Claude) : non ; avant la validation, le trajet montre « Estimation, calculée à la validation » et aucun montant ; le montant naît à la validation, avec le barème de sa date. Option b : une estimation affichée, calculée dans le navigateur, jamais enregistrée.
+- H2 · Tuile « Ventes » et brouillons (lot K1, E6.2) : rien ne dit si une facture brouillon compte dans « Ventes ». Option a (décision de Claude) : un brouillon n'est pas une vente ; il ne compte ni dans les tuiles « Ventes », ni dans un total, ni dans un graphique ; il ne se compte que dans « À émettre ». Option b : il compte, marqué « brouillon ».

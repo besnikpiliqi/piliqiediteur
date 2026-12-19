@@ -1,0 +1,103 @@
+Vérifications de scripts/generer_caisses.py (centimes entiers) : 101, 0 échecs
+
+OK     AV-MTR-2027-000001 à 000036 : 1 437,40 € (l. 150) — 1 437,40 €
+OK     factures FAC-MTR-2027-000001 à 000383 non montrées : montants positifs — 382 factures, 65 294,67 €
+OK     ticket 7556 émis au plus tard le jour de son avoir (20/10/2027, l. 131) — (7541, 7560)
+OK     ticket 7583 émis au plus tard le jour de son avoir (21/10/2027, l. 131) — (7561, 7590)
+OK     ticket 7628 émis au plus tard le jour de son avoir (27/10/2027, l. 131) — (7662, 7673)
+OK     01/11 : TK-MTR-2027-007746 et 007747 (F11.7) — (7737, 7747)
+OK     tickets du 26/11/2027 : 10, de TK-MTR-2027-008095 à TK-MTR-2027-008104, somme 2 405,21 €
+OK     tickets du 26/11/2027 : heures dans l’ordre des numéros
+OK     tickets du 26/11/2027 : H. Perrin 5, R. Diallo 5
+OK     tickets du 27/11/2027 : 18, de TK-MTR-2027-008105 à TK-MTR-2027-008122, somme 2 246,79 €
+OK     tickets du 27/11/2027 : heures dans l’ordre des numéros
+OK     tickets du 27/11/2027 : H. Perrin 9, R. Diallo 9
+OK     tickets du 29/11/2027 : 4, de TK-MTR-2027-008123 à TK-MTR-2027-008126, somme 530,71 €
+OK     tickets du 29/11/2027 : heures dans l’ordre des numéros
+OK     tickets du 29/11/2027 : H. Perrin 2, R. Diallo 2
+OK     tickets du 30/11/2027 : 21, de TK-MTR-2027-008127 à TK-MTR-2027-008147, somme 1 092,21 €
+OK     tickets du 30/11/2027 : heures dans l’ordre des numéros
+OK     tickets du 30/11/2027 : H. Perrin 9, R. Diallo 12
+OK     tickets du 01/12/2027 : 20, de TK-MTR-2027-008148 à TK-MTR-2027-008167, somme 2 190,42 €
+OK     tickets du 01/12/2027 : heures dans l’ordre des numéros
+OK     tickets du 01/12/2027 : H. Perrin 11, R. Diallo 9
+OK     tickets du 02/12/2027 : 23, de TK-MTR-2027-008168 à TK-MTR-2027-008190, somme 2 616,81 €
+OK     tickets du 02/12/2027 : heures dans l’ordre des numéros
+OK     tickets du 02/12/2027 : H. Perrin 11, R. Diallo 12
+OK     Z du 01/11/2027 : total 2 382,30 € (E26.5, l. 150, F11.7, R14.1) — 2 382,30 €
+OK     Z du 02/11/2027 : total 1 919,00 € (E26.5, l. 150, F11.7, R14.1) — 1 919,00 €
+OK     Z du 24/11/2027 : total 1 995,70 € (E26.5, l. 150, F11.7, R14.1) — 1 995,70 €
+OK     Z du 25/11/2027 : total 1 989,02 € (E26.5, l. 150, F11.7, R14.1) — 1 989,02 €
+OK     Z du 26/11/2027 : total 2 405,21 € (E26.5, l. 150, F11.7, R14.1) — 2 405,21 €
+OK     Z du 27/11/2027 : total 2 404,30 € (E26.5, l. 150, F11.7, R14.1) — 2 404,30 €
+OK     Z du 28/11/2027 : total 0,00 € (E26.5, l. 150, F11.7, R14.1) — 0,00 €
+OK     Z du 29/11/2027 : total 1 430,71 € (E26.5, l. 150, F11.7, R14.1) — 1 430,71 €
+OK     Z du 30/11/2027 : total 1 976,01 € (E26.5, l. 150, F11.7, R14.1) — 1 976,01 €
+OK     Z du 01/12/2027 : total 2 977,92 € (E26.5, l. 150, F11.7, R14.1) — 2 977,92 €
+OK     Z du 02/12/2027 : total 2 657,71 € (E26.5, l. 150, F11.7, R14.1) — 2 657,71 €
+OK     Z-MTR-2027-000254 : réel 394 838,88 € (l. 150) — 394 838,88 €
+OK     Z-MTR-2027-000254 : absolu 397 713,68 € (l. 150) — 397 713,68 €
+OK     fin de novembre (Z-256) : réel 398 245,60 € (N6.5, l. 150) — 398 245,60 €
+OK     fin de novembre (Z-256) : absolu 401 120,40 € (N6.5, l. 150) — 401 120,40 €
+OK     fin de novembre : avoirs 1 437,40 € (l. 150) — 1 437,40 €
+OK     Z-MTR-2027-000258 : réel 403 881,23 € (l. 150) — 403 881,23 €
+OK     Z-MTR-2027-000258 : absolu = réel + 2 × avoirs (caisse-et-clotures.md l. 68) ; l. 150 disait 406 756,03 € (QM115) — 408 074,03 € (avoirs 2 096,40 €)
+OK     Z-MTR-2027-000258 : n° 258 le 02/12 (l. 112)
+OK     Z-MTR-2027-000287 le 31/12 (N6.5-fiche-d-un-exercice)
+OK     net des particuliers de 03/2027 : 12 480,00 € (N6.5) — 12 480,00 €
+OK     net des particuliers de 04/2027 : 31 260,00 € (N6.5) — 31 260,00 €
+OK     net des particuliers de 05/2027 : 34 115,60 € (N6.5) — 34 115,60 €
+OK     net des particuliers de 06/2027 : 36 861,20 € (N6.5) — 36 861,20 €
+OK     net des particuliers de 07/2027 : 37 171,40 € (N6.5) — 37 171,40 €
+OK     net des particuliers de 08/2027 : 37 481,60 € (N6.5) — 37 481,60 €
+OK     net des particuliers de 09/2027 : 37 791,80 € (N6.5) — 37 791,80 €
+OK     net des particuliers de 10/2027 : 38 102,00 € (N6.5) — 38 102,00 €
+OK     net des particuliers de 11/2027 : 40 850,10 € (N6.5) — 40 850,10 €
+OK     Clôtures automatiques au 02/12 : 11 (F6.1, F6.12, E26.5)
+OK     Z-MTR-2027-000228 (02/11) : espèces 284,00 €, carte 1 635,00 €, total 1 919,00 € (R14.1)
+OK     suite des Z : un par jour, du 000001 au 000287, sans trou
+OK     grand total réel = somme des totaux des Z, chaque jour
+OK     tickets TK-MTR-2027 : suite continue du 000001 au dernier, dans l’ordre des jours — dernier : 8775
+OK     total d’un Z = tickets + marge − avoirs aux particuliers + factures + acomptes − autres avoirs, chaque jour
+OK     tickets de chaque jour positifs
+OK     relevés de Montreuil au 03/12 : sept journées de vente, 14 lignes (« 1 à 14 sur 14 »)
+OK     relevés du 02/12/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (2 716,71 €) — 2 716,71 €
+OK     relevés du 01/12/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (2 190,42 €) — 2 190,42 €
+OK     relevés du 30/11/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (1 092,21 €) — 1 092,21 €
+OK     relevés du 29/11/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (530,71 €) — 530,71 €
+OK     relevés du 27/11/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (2 246,79 €) — 2 246,79 €
+OK     relevés du 26/11/2027 : TTC vendu = tickets (vente d’occasion comprise) et factures aux particuliers du Z (2 405,21 €) — 2 405,21 €
+OK     Montreuil, novembre : FAC-MTR-2027-000398 et 000399 à 0 % (1 200,00 €) hors des ventes à 20 % ; reste 47 364,47 €
+OK     occasions de novembre : marge HT 1 706,93 €, TVA 341,37 € objet par objet, prix d’achat 2 920,00 € (F10.1 : 08, E2)
+OK     occasions de novembre : toutes à Vincennes (Paris 11e n’a pas « Objets d’occasion »), un objet par jour
+OK     PAR : 01/11 finit à TK-PAR-2027-008970, 02/11 de 008971 à 009022, 52 tickets (l. 144)
+OK     PAR : nombre de tickets de chaque jour positif
+OK     PAR : Z-PAR-2027-000228 4 744,00 €, Z-PAR-2027-000229 4 241,00 € (R14.1)
+OK     QM139 a : écart de novembre de Paris 11e et de Vincennes par mode (espèces, carte, chèque) = 34 056,00 € TTC, le même que l’écart des ventes à 20 % — ESP 6 640,93 € ; CB 25 201,42 € ; CHQ 2 213,65 €
+OK     Paris 11e et Vincennes : le Z de chaque jour d’une facture de la l. 126 (ou de N11.4) vaut au moins le TTC de ses factures — Paris 11e le 23/11 : 3 674,87 € (FAC-PAR-2027-000321 2 123,50 €)
+OK     novembre : ventes à 20 % des trois établissements 131 724,00 € TTC, TVA 21 954,00 € (QM139 a), occasions à part — Montreuil 47 364,47 € (et 1 200,00 € à 0 %) ; Paris 11e 59 051,67 € ; Vincennes 30 276,16 € ; occasions 4 968,30 €
+OK     novembre : chaque jour de Paris 11e et de Vincennes a un total positif, au moins 3,00 € par ticket — plus petit : 577,53 €
+OK     novembre (QM139 a) : un jour fixé de Paris 11e (R14.1) ou de Vincennes (R14.1, F6.8) vaut au plus 3 fois la moyenne des autres jours de novembre de son établissement — Paris 11e : moyenne 1 788,09 €, plus haut jour fixé 265 % ; Vincennes : moyenne 967,35 €, plus haut jour fixé 173 %
+OK     N10.5 : cartes du 17/11 = 3 892,00 €, cartes du 30/11 = 4 320,50 € (trois établissements)
+OK     N11.2 : REL-BQ01-20271203 (opérations du 25/11 au 01/12, 33 391,70 €) contient les remises de carte des clôtures du 23/11 au 29/11 — cartes 17 456,27 € ; reste 15 935,43 € pour les espèces, les chèques et les virements reçus
+OK     VIN : Z-VIN-2027-000228 1 679,00 € (R14.1) ; relevés du 30/11 1 511,10 €, du 01/12 2 538,94 €, du 02/12 1 925,71 € (F6.8)
+OK     VIN : sept journées de vente au 02/12 (F6.8 : « 1 à 7 sur 7 »)
+OK     tickets émis au 03/12 à 09:08 : 8 192 (TK-MTR-2027-008192, l. 194) — 8192
+OK     factures émises au 03/12 à 09:08 : 411 (FAC-MTR-2027-000411 la dernière avant 09:07) — 411
+OK     liste des clôtures, « Toutes les dates » : Total TTC = réel du Z-258 (403 881,23 €)
+OK     « Ce mois-ci 5 635,63 € · 2 journées clôturées » (F6.12, E26.5)
+OK     registre : séquences de chaque chaîne décroissantes dans l’ordre des horodatages
+OK     CLM-MTR-2027-000009 (novembre) : net 40 850,10 € (l. 112), réel 398 245,60 €, absolu 401 120,40 €
+OK     CLM : la somme des nets des Z du mois (caisse-et-clotures.md l. 64)
+OK     fin anticipée au 30/11 : réel 398 245,60 € et absolu 401 120,40 € (N6.5, l. 150)
+OK     CLE : total de l’exercice = somme des CLM = grand total réel au 31/12
+OK     Z-258 : contenu = son total (net des particuliers − avoirs aux professionnels) — 2 716,71 € − 59,00 € = 2 657,71 €
+OK     Z-258 : encaissé par mode = relevés de H. Perrin et R. Diallo
+OK     Z-257 : total 2 977,92 € (l. 150) ; tickets = net − exportation + vente d’occasion
+OK     e-reporting du 01/12 : base + TVA = net des particuliers + marge TTC (l. 51, l. 52 ; facture-electronique.md l. 99)
+OK     six charges : TTC 10 164,80 € (16 104,70 − 5 939,90 des huit chiffrées montrées, l. 149)
+OK     six charges : TVA 1 625,80 € (2 508,29 − 882,49, l. 149)
+OK     six charges : TVA de chaque ligne à 20 % = arrondi(TTC × 20/120), assurance sans TVA (comme F4.12 ; aucune règle écrite)
+OK     grand livre 707 de Montreuil : solde = ouverture + crédits − débits
+OK     grand livre 707 de Montreuil : au plus 50 lignes, toutes montrées (developpement.md l. 94) — 29
+OK     grand livre 411 OPEX : solde = ouverture + débits − crédits

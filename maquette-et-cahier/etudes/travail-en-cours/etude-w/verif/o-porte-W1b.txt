@@ -1,0 +1,4 @@
+W1b : 33 pages ; 0 problèmes ; 3 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 2, cellule-etat 0, compteurs 2, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 10, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  à relire fichiers changés des lots AB1 (159), AB2 (151), AB3 (135), K1 (175), K2 (170), K3 (90), dessinés en même temps (leur porte les vérifie)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : calculs 0 → 2
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 0 → 10

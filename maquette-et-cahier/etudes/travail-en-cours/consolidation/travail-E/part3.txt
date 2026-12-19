@@ -1,0 +1,220 @@
+S070 option-a trou argent points=['G2-31']
+RESUME: Trésorerie : CA3 trimestrielle et CA3 notée
+FICHIERS: [{"fichier": "comptabilite.md", "lignes": [111], "verif_lignes": "ok"}]
+OPTION_A:
+texte qui remplace le début de l. 111 :
+
+« l'échéance « TVA de [mois] (CA3) », ou « TVA du [n]e trimestre [année] (CA3) » au trimestriel, montre la ligne 32 de la CA3 que le cabinet lié a préparée, dès qu'elle existe, ou la TVA nette due d'une CA3 notée, sinon l'estimation de `TvaDeLaPeriode` arrondie à l'euro ; »
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "comptabilite.md", "mode": "remplacer", "ligne": 111, "section": ""}  [MON GROUPE]
+  ACTUELLE: - Trésorerie et CA3 (décision de Claude, option recommandée, 19/12/2026) : l'échéance « TVA de [mois] (CA3) » montre la ligne 32 de la CA3 que le cabinet lié a préparée, dès qu'elle existe, sinon l'estimation de `TvaDeLaPeriode` arrondie à l'euro ; la ligne « TVA de [mois] (estimation) » montre toujours l'estimation, en centimes, charges à valider comprises.
+  CONSOLIDE: None
+====================================================================================================
+S071 option-a trou argent points=['G2-32']
+RESUME: Note de frais d'un dirigeant non salarié ou d'un associé
+FICHIERS: [{"fichier": "comptabilite.md", "lignes": [47, 48], "verif_lignes": "ok"}]
+OPTION_A:
+comptabilite.md l. 47 devient :
+  - charge validée : le compte de son type (table datée des types de charge), la TVA déductible en `44566`, la part non déductible dans la charge, `401` ou `4216` (note de frais) au crédit ; ; la note de frais d'un compte que la société déclare « dirigeant non salarié » va au crédit de `4682` « Notes de frais des dirigeants à rembourser » (subdivision de PILIQI sous `468`), jamais en `4216`.
+
+(texte du rapport : texte à ajouter à la fin de l. 47 :
+
+« ; la note de frais d'un compte que la société déclare « dirigeant non salarié » va au crédit de `4682` « Notes de frais des dirigeants à rembourser » (subdivision de PILIQI sous `468`), jamais en `4216`. »)
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "comptabilite.md", "mode": "remplacer", "ligne": 47, "section": ""}  [MON GROUPE]
+  ACTUELLE:   - charge validée : le compte de son type (table datée des types de charge), la TVA déductible en `44566`, la part non déductible dans la charge, `401` ou `4216` (note de frais) au crédit ;
+  CONSOLIDE:   - charge validée : le compte de son type (table datée des types de charge), la TVA déductible en `44566`, la part non déductible dans la charge, `401` ou `4216` (note de frais) au crédit ; ; la note de frais d'un compte que la société déclare « dirigeant non salarié » va au crédit de `4682` « Notes de frais des dirigeants à rembourser » (subdivision de PILIQI sous `468`), jamais en `4216`.
+====================================================================================================
+S076 option-a loi loi points=['G2-40']
+RESUME: Livre de police : conservation et consultations — juste (un ajout)
+FICHIERS: [{"fichier": "livre-de-police-et-occasion.md", "lignes": [21, 23, 45], "verif_lignes": "ok"}, {"fichier": "caisse-et-clotures.md", "lignes": [17, 144], "verif_lignes": "ok"}]
+OPTION_A:
+livre-de-police-et-occasion.md l. 17 devient :
+    - le livre, ses rachats et leurs objets appartiennent à un seul établissement, qui tient au plus un livre ouvert ; un livre clos ne reçoit plus de rachat et reste consultable ; l'ancien livre papier se note, avec sa date de clôture, au plus tard le jour d'ouverture du livre de PILIQI, et son lieu de rangement, obligatoire ; qui ouvre, clôt et saisit : voir « Comptes et équipe » ; ; PILIQI rappelle que l'ancien livre papier se garde cinq ans après sa clôture.
+
+(texte du rapport : service-public.gouv.fr, fiche F39552 (vérifiée le 24/04/2026, https://entreprendre.service-public.gouv.fr/vosdroits/F39552) : registre électronique gardé dix ans « à compter de leur enregistrement » (identité effacée dix ans après l'inscription : juste, `livre-de-police-et-occasion.md` l. 45) ; consultations gardées un an (l. 21, `caisse-et-clotures.md` l. 144 : juste) ; norme ISO 14641-1 ; sanctions de six mois et 30 000 € (l. 23 : juste). Ajout : un registre papier se garde cinq ans après sa clôture ; texte à ajouter à la fin de l. 17 : « ; PILIQI rappelle que l'ancien livre papier se garde cinq ans après sa clôture. »)
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "livre-de-police-et-occasion.md", "mode": "remplacer", "ligne": 17, "section": "ajout à la fin de la ligne"}  [MON GROUPE]
+  ACTUELLE:     - le livre, ses rachats et leurs objets appartiennent à un seul établissement, qui tient au plus un livre ouvert ; un livre clos ne reçoit plus de rachat et reste consultable ; l'ancien livre papier se note, avec sa date de clôture, au plus tard le jour d'ouverture du livre de PILIQI, et son lieu de rangement, obligatoire ; qui ouvre, clôt et saisit : voir « Comptes et équipe » ;
+  CONSOLIDE:     - le livre, ses rachats et leurs objets appartiennent à un seul établissement, qui tient au plus un livre ouvert ; un livre clos ne reçoit plus de rachat et reste consultable ; l'ancien livre papier se note, avec sa date de clôture, au plus tard le jour d'ouverture du livre de PILIQI, et son lieu de rangement, obligatoire ; qui ouvre, clôt et saisit : voir « Comptes et équipe » ; ; PILIQI rappelle que l'ancien livre papier se garde cinq ans après sa clôture.
+====================================================================================================
+S078 option-a loi argent points=['G2-42', 'G2-54']
+RESUME: Véhicules : exceptions à l'exclusion de déduction (« donné en location » à retirer, « dix places ou plus »), d'après le BOFiP ; ann. II art. 206 à noter.
+FICHIERS: [{"fichier": "charges-et-tva.md", "lignes": [62, 63], "verif_lignes": "ok"}]
+OPTION_A:
+`charges-et-tva.md` l. 62. BOFiP, BOI-TVA-DED-30-30-20 (version du 23/07/2025, https://bofip.impots.gouv.fr/bofip/1192-PGP.html) :
+
+- « aménagé pour les chevaux » : **juste** (§ 520, depuis le 01/01/2024) ;
+- transport du personnel : le BOFiP dit « plus de huit places assises hors conducteur » (catégories M2 et M3, § 110) ; « dix places ou plus » n'est juste qu'en comptant le conducteur (voir G2-54) ;
+- auto-école, revente à l'état neuf, transport public de personnes : **juste** (§ 70, § 120 à 140, § 260) ;
+- « donné en location » : **à préciser** ; le BOI lu n'a pas d'exception pour la location de véhicules de tourisme (seulement pour une auto-école qui loue, § 320). Option a : retirer « donné en location » des propositions, le comptable corrigeant au besoin ; option b : le garder après lecture de l'art. 206, IV, 2, 6° de l'annexe II au lot ;
+- pick-up : avec au moins deux rangs de places, il est exclu (§ 36) ; la nature « véhicule utilitaire » (l. 63) doit le dire.
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "charges-et-tva.md", "mode": "remplacer", "ligne": 62, "section": ""}  [MON GROUPE]
+  ACTUELLE:       - véhicule conçu pour transporter des personnes, ou des personnes et des marchandises (tourisme, mixte) : 0 € sur son achat, sa location, sa réparation, son entretien, ses pièces, ses accessoires et ses lubrifiants ; 100 % quand il est revendu neuf, donné en location, affecté au transport de personnes pour autrui ou à l'auto-école, de dix places ou plus pour transporter le personnel, ou aménagé pour les chevaux ;
+  CONSOLIDE: None
+====================================================================================================
+S081 option-a loi loi points=['G2-45']
+RESUME: Comptes de PILIQI dans le plan comptable 2025 — juste, un compte à préciser (mal rangé)
+FICHIERS: [{"fichier": "comptabilite.md", "lignes": [53, 59, 61], "verif_lignes": "ok"}]
+OPTION_A:
+ANC, « Plan de comptes PCG 2025 » (https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/Plan-de-comptes-PCG-2025.pdf) :
+
+- libres et bien rangés : `44582`, `44585` (le PCG n'a sous `4458` que `44581`, `44583`, `44584`, `44586`, `44587`) ; `44572`, `44573`, `44574` (sous `4457` : `44571`, `44578`) ; `5115` à `5118` (sous `511` : `5111` à `5114`) ; `530` (le PCG n'a que `53`) ;
+- intitulés justes : `658`, `758`, `657`, `757`, `609`/`6097`, `709`, `701`, `704`, `706`, `707`, `7085`, `4117`, `4191`, `1651`, `37`, `397`, `31`, `32`, `6031`, `6032`, `6037`, `6251`, `467`, `468`, `4711` (« 471 à 473 Comptes d'attente ») ;
+- **à préciser** : `4674` « Remboursements aux clients à rapprocher » a un solde créditeur ; le PCG met les créditeurs divers en `468` (`467` est « Divers comptes débiteurs et produits à recevoir »), et `comptabilite.md` l. 61 le dit lui-même. Texte : remplacer `4674` par `4684` dans `comptabilite.md` l. 53, l. 59.
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "comptabilite.md", "mode": "remplacer", "ligne": 53, "section": "`4674` devient `4684`"}  [MON GROUPE]
+  ACTUELLE:   - son écriture, à sa date : `411` du client (ou du client comptoir) au débit ; au crédit, `530` en espèces (journal `CA-ESP`), `5115` par carte et `5118` en ligne, que la remise de l'acquéreur ou du prestataire solde, ou `4674` « Remboursements aux clients à rapprocher » par chèque ou par virement (journaux `CA-CHQ`, `CA-VIR`), jamais `5112` ni `5116` ; l'opération de banque qui le paie solde le compte crédité, rapprochée comme le dit « Banque » ;
+  CONSOLIDE: None
+--- OU {"fichier": "comptabilite.md", "mode": "remplacer", "ligne": 59, "section": "`4674` devient `4684`"}  [MON GROUPE]
+  ACTUELLE:   - Tiers : `4216` notes de frais ; `4471` taxe de séjour ; `4671` débours ; `4672` produits à recevoir divers ; `4673` TVA étrangère à régulariser ; `4674` « Remboursements aux clients à rapprocher » ; `4681` charges à payer diverses ; `4711` opérations bancaires à classer.
+  CONSOLIDE: None
+====================================================================================================
+S090 option-a texte argent points=['G2-51']
+RESUME: Ligne 32 de la CA3
+FICHIERS: [{"fichier": "declaration-de-tva.md", "lignes": [66], "verif_lignes": "ok"}]
+OPTION_A:
+`declaration-de-tva.md` l. 66 : « 29, le total des lignes de l'annexe 3310 A que le cabinet saisit » puis « 32 = 28 tant que la société n'y ajoute rien ». Deux lectures : 32 = 28 toujours, ou 32 = 28 + 29. Le formulaire fait 32 = 28 + 29 (+ lignes d'accise, vides dans PILIQI). Texte qui remplace « 32 = 28 tant que la société n'y ajoute rien » :
+
+« 32 = 28 + 29, les autres lignes de ce total (accise, imputations d'un groupe) restant vides (l. 67) ».
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "declaration-de-tva.md", "mode": "remplacer", "ligne": 66, "section": ""}  [MON GROUPE]
+  ACTUELLE:       - résultat : 25 = 23 − 16 s'il est positif, 27 = 25 − 26 ; TD = 16 − 23 s'il est positif ou nul, 28 = TD ; 29, le total des lignes de l'annexe 3310 A que le cabinet saisit lui-même, montants qu'il justifie, gardées avec la CA3, PILIQI n'en calculant aucune, et vide sans elles, ce que dit une phrase grise (décision de Claude, option recommandée, 13/12/2026) ; 32 = 28 tant que la société n'y ajoute rien ;
+  CONSOLIDE: None
+====================================================================================================
+S091 option-a texte autre points=['G2-53']
+RESUME: `530` « caisse de chaque établissement »
+FICHIERS: [{"fichier": "comptabilite.md", "lignes": [38, 58], "verif_lignes": "ok"}]
+OPTION_A:
+`comptabilite.md` l. 58 : « `530` caisse de chaque établissement ». Deux lectures : un compte `530` commun, l'établissement se lisant dans le journal (`CA-ESP-MTR`), ou un compte par établissement, qu'interdit l. 38 (« ni compte ni subdivision propre à une société »). Texte qui remplace dans l. 58 :
+
+« `530` caisse, un seul compte pour tous les établissements, chaque écriture désignant son établissement par son journal (`CA-ESP-[code]`), le grand livre et la balance pouvant se filtrer par journal ; »
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "comptabilite.md", "mode": "remplacer", "ligne": 58, "section": ""}  [MON GROUPE]
+  ACTUELLE:   - Trésorerie : `530` caisse de chaque établissement ; `5115` cartes, `5116` virements et prélèvements, `5117` titres-restaurant et chèques-vacances, `5118` paiements en ligne, à encaisser (sous `511`).
+  CONSOLIDE: None
+====================================================================================================
+S093 option-a texte autre points=['G2-57']
+RESUME: « L'état de TVA officiel » et « l'étape 5 »
+FICHIERS: [{"fichier": "charges-et-tva.md", "lignes": [38, 131], "verif_lignes": "ok"}]
+OPTION_A:
+`charges-et-tva.md` l. 131 : « L'état de TVA officiel reste à l'étape 5. » Le mot « état de TVA officiel » n'est défini nulle part : la CA3 ? un état de la TVA de la comptabilité ? Option a : supprimer la ligne (la CA3 et la comptabilité ont leurs règles). Option b : la remplacer par ce qu'elle vise, par exemple « Le journal et le grand livre des comptes de TVA s'éditent dans la comptabilité (voir « Comptabilité de la société ») ». De même, « la comptabilité de l'étape 5 la reprend pour créer l'immobilisation » (l. 38) renvoie à une règle qui n'existe pas (voir G2-29).
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "charges-et-tva.md", "mode": "supprimer", "ligne": 131, "section": "la CA3 (declaration-de-tva.md) et la comptabilité (comptabilite.md) ont leurs règles"}  [MON GROUPE]
+  ACTUELLE:   - L'état de TVA officiel reste à l'étape 5.
+  CONSOLIDE: None
+====================================================================================================
+S237 option-a texte autre points=['G4-66']
+RESUME: « JET 130 » et « événement 130 » jamais définis
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [58], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [62], "verif_lignes": "ok"}]
+OPTION_A:
+à la fin de caisse-et-clotures.md :
+« 130 : ouverture ou retrait des pièces de l'établissement à l'expert-comptable de la société (lien ou déclaration), avec l'identifiant du lien. »
+
+  La source du code (le référentiel de la caisse) est à vérifier.
+DISPARAIT: 
+NOTE: 
+--- OU {"fichier": "caisse-et-clotures.md", "mode": "ajouter", "ligne": null, "section": "à la fin du fichier (liste des événements)"}  [MON GROUPE]
+  ACTUELLE: None
+  CONSOLIDE: None
+====================================================================================================
+S250 option-a remplacee securite points=['G5-12', 'G3-102', 'G5-35', 'G5-16']
+RESUME: API publique refusée par l'éditeur le 15/12/2026 : des lignes « si l'API est acceptée », la feuille de route (étape 10) et le chargement de api-et-webhooks.md la font encore coder.
+FICHIERS: [{"fichier": "api-et-webhooks.md", "lignes": [16, 20, 56], "verif_lignes": "ok"}, {"fichier": "outillage.md", "lignes": [28, 30], "verif_lignes": "ok"}, {"fichier": "CLAUDE.md", "lignes": [72], "verif_lignes": "ok"}, {"fichier": "feuille-de-route.md", "lignes": [25, 26], "verif_lignes": "ok"}, {"fichier": "caisse-et-clotures.md", "lignes": [30, 141], "verif_lignes": "ok"}, {"fichier": "comptes-et-equipe.md", "lignes": [53, 81], "verif_lignes": "ok"}, {"fichier": "connexion-et-securite.md", "lignes": [43, 50, 59, 62], "verif_lignes": "ok"}, {"fichier": "demandes-repetees.md", "lignes": [31], "verif_lignes": "ok"}, {"fichier": "developpement.md", "lignes": [103, 104, 105, 106, 107, 108, 109, 143], "verif_lignes": "ok"}, {"fichier": "donnees-personnelles.md", "lignes": [42], "verif_lignes": "ok"}, {"fichier": "emails-audit-fichiers.md", "lignes": [43, 81], "verif_lignes": "ok"}, {"fichier": "tableau-de-bord.md", "lignes": [58], "verif_lignes": "ok"}, {"fichier": "catalogue.md", "lignes": [70, 71], "verif_lignes": "ok"}, {"fichier": "achats-et-stock.md", "lignes": [25, 46, 48], "verif_lignes": "ok"}, {"fichier": "documents-de-vente.md", "lignes": [142], "verif_lignes": "ok"}, {"fichier": "isolation-et-lectures.md", "lignes": [74, 95], "verif_lignes": "ok"}, {"fichier": "integrations-et-paiement-en-ligne.md", "lignes": [57], "verif_lignes": "ok"}, {"fichier": "ecrans.md", "lignes": [102], "verif_lignes": "ok"}, {"fichier": "abonnements.md", "lignes": [26, 32, 35], "verif_lignes": "ok"}, {"fichier": "nouveau-piliqi.md", "lignes": [40], "verif_lignes": "ok"}]
+OPTION_A:
+de `api-et-webhooks.md` (tout le fichier) : « L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22. »
+- `outillage.md` l. 28 : retirer « API publique REST avec webhooks et OAuth 2.0 » de la liste.
+- `CLAUDE.md` l. 72 : « | API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` | ».
+- `catalogue.md` l. 70 : « … Elle est facultative : quand elle manque, elle se génère … » ; l. 71 : « … toute autre référence qui la prend est refusée ».
+DISPARAIT: les jetons, les ressources, les limites, les webhooks, leurs journaux, leurs lectures hors portée, l'en-tête `Idempotency-Key`, les entrées de l'« À faire » et du profil, et l'origine d'achat « Saisie par l'API ». À garder ailleurs : la règle « quel que soit l'écran » de `achats-et-stock.md` l. 46 et de `documents-de-vente.md` l. 142, qui protège aussi les écrans.
+
+Le fichier garde ses `paths`, dont `**/*{…,Webhook}*` et `app/Http/Resources/**` : voir G5-35.
+NOTE: 
+--- OU {"fichier": "api-et-webhooks.md", "mode": "remplacer", "ligne": null, "section": "tout le fichier sous son titre : la seule ligne de l'option a"}  [autre groupe]
+--- OU {"fichier": "caisse-et-clotures.md", "mode": "supprimer", "ligne": 30, "section": "dite par api-et-webhooks.md réécrit et nouveau-piliqi.md l. 40"}  [MON GROUPE]
+  ACTUELLE:   - Si l'API est acceptée (voir « API et webhooks »), elle ne fait ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture de caisse ; elle lit les tickets et les clôtures ; un paiement de facture qu'elle note entre dans la clôture du jour comme un paiement noté à l'écran ; l'attestation ne couvre que ce qui est enregistré dans PILIQI, un outil qui encaisse lui-même des particuliers ayant ses propres obligations (CGI, art. 286, I, 3° bis ; BOI-TVA-DECLA-30-10-30, § 40 et 280) (décision de Claude du 13/12/2026).
+  CONSOLIDE: None
+--- OU {"fichier": "caisse-et-clotures.md", "mode": "supprimer", "ligne": 141, "section": "idem"}  [MON GROUPE]
+  ACTUELLE:       - les appels de l'API, un an après chacun, et les envois de ses webhooks, trente jours après leur événement, si l'API est acceptée (voir « API et webhooks ») (décision de Claude du 13/12/2026) ;
+  CONSOLIDE: None
+--- OU {"fichier": "comptes-et-equipe.md", "mode": "supprimer", "ligne": 53, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "comptes-et-equipe.md", "mode": "supprimer", "ligne": 81, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 43, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 50, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 59, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "connexion-et-securite.md", "mode": "supprimer", "ligne": 62, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "demandes-repetees.md", "mode": "supprimer", "ligne": 31, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "supprimer", "ligne": 103, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "supprimer", "ligne": 107, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "supprimer", "ligne": 108, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "supprimer", "ligne": 109, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "supprimer", "ligne": 143, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "donnees-personnelles.md", "mode": "supprimer", "ligne": 42, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "emails-audit-fichiers.md", "mode": "supprimer", "ligne": 43, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "isolation-et-lectures.md", "mode": "supprimer", "ligne": 74, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "tableau-de-bord.md", "mode": "supprimer", "ligne": 58, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "achats-et-stock.md", "mode": "remplacer", "ligne": 46, "section": "retirer « ou l'API »"}  [autre groupe]
+--- OU {"fichier": "achats-et-stock.md", "mode": "remplacer", "ligne": 25, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "achats-et-stock.md", "mode": "remplacer", "ligne": 48, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "catalogue.md", "mode": "remplacer", "ligne": 70, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "documents-de-vente.md", "mode": "remplacer", "ligne": 142, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "isolation-et-lectures.md", "mode": "remplacer", "ligne": 95, "section": "retirer le jeton de l'API"}  [autre groupe]
+--- OU {"fichier": "ecrans.md", "mode": "remplacer", "ligne": 102, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 81, "section": "retirer l'API"}  [autre groupe]
+--- OU {"fichier": "feuille-de-route.md", "mode": "remplacer", "ligne": 25, "section": "étape 10 : « sans objet »"}  [autre groupe]
+--- OU {"fichier": "CLAUDE.md", "mode": "remplacer", "ligne": 72, "section": "ligne du tableau (sommaire)"}  [autre groupe]
+--- OU {"fichier": "api-et-webhooks.md", "mode": "remplacer", "ligne": null, "section": "chemins (paths) : retirer `**/*Webhook*` et ce qui touche les notifications de Stripe (G5-35)"}  [autre groupe]
+====================================================================================================
+S251 option-a remplacee argent points=['G5-13', 'G5-16']
+RESUME: Paiement en ligne accepté avec Stripe le 15/12/2026 : la feuille de route (étape 11) et des lignes plus anciennes le disent encore en attente d'accord.
+FICHIERS: [{"fichier": "integrations-et-paiement-en-ligne.md", "lignes": [12, 16, 17], "verif_lignes": "ok"}, {"fichier": "CLAUDE.md", "lignes": [73], "verif_lignes": "ok"}, {"fichier": "caisse-et-clotures.md", "lignes": [142], "verif_lignes": "ok"}, {"fichier": "comptabilite.md", "lignes": [93], "verif_lignes": "ok"}, {"fichier": "comptes-et-equipe.md", "lignes": [94], "verif_lignes": "ok"}, {"fichier": "connexion-et-securite.md", "lignes": [44, 51], "verif_lignes": "ok"}, {"fichier": "demandes-repetees.md", "lignes": [32], "verif_lignes": "ok"}, {"fichier": "developpement.md", "lignes": [110, 144], "verif_lignes": "ok"}, {"fichier": "donnees-personnelles.md", "lignes": [39, 43], "verif_lignes": "ok"}, {"fichier": "ecrans.md", "lignes": [96], "verif_lignes": "ok"}, {"fichier": "emails-audit-fichiers.md", "lignes": [44], "verif_lignes": "ok"}, {"fichier": "paiements-et-avoirs.md", "lignes": [20], "verif_lignes": "ok"}, {"fichier": "tableau-de-bord.md", "lignes": [59], "verif_lignes": "ok"}, {"fichier": "feuille-de-route.md", "lignes": [26], "verif_lignes": "ok"}, {"fichier": "outillage.md", "lignes": [30], "verif_lignes": "ok"}, {"fichier": "nouveau-piliqi.md", "lignes": [40], "verif_lignes": "ok"}]
+OPTION_A:
+de l'en-tête de `integrations-et-paiement-en-ligne.md` (l. 12 et 16, puis l. 17 sans changement) : « Ce que d'autres thèmes tiennent ne se répète pas ici : […]. Le paiement d'une facture émise par un lien se fait avec Stripe (décision de l'éditeur du 15/12/2026) ; partout où ce fichier dit « le prestataire », c'est Stripe. Les autres services extérieurs (connecteurs d'outils comptables, lecture automatique des pièces, API) ne se font pas (`outillage.md`, `nouveau-piliqi.md`). »
+- `CLAUDE.md` l. 73 : « | Paiement d'une facture par un lien Stripe : compte Stripe de la société, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` | ».
+- Chaque ligne conditionnelle commence directement par sa règle, par exemple `developpement.md` l. 110 : « Paiement en ligne (voir « Intégrations et paiement en ligne ») : … ».
+DISPARAIT: la question Q23.1 et son attente. Il reste « étape 11 » dans `paiements-et-avoirs.md`, à remplacer par le numéro du lot (voir G5-16).
+NOTE: 
+--- OU {"fichier": "integrations-et-paiement-en-ligne.md", "mode": "remplacer", "ligne": 12, "section": "en-tête : le paiement par un lien se fait avec Stripe"}  [autre groupe]
+--- OU {"fichier": "integrations-et-paiement-en-ligne.md", "mode": "remplacer", "ligne": 16, "section": "idem", "garder_mention": ["décision de l'éditeur"]}  [autre groupe]
+--- OU {"fichier": "feuille-de-route.md", "mode": "remplacer", "ligne": 26, "section": "étape 11"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "remplacer", "ligne": 110, "section": "« si le prestataire est accepté » retiré"}  [autre groupe]
+--- OU {"fichier": "developpement.md", "mode": "remplacer", "ligne": 144, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "caisse-et-clotures.md", "mode": "remplacer", "ligne": 142, "section": "idem"}  [MON GROUPE]
+  ACTUELLE:       - les notifications d'un prestataire de paiement en ligne qui n'ont fait ni changé aucun paiement, un an après leur réception, et les secrets d'un compte de paiement en ligne coupé, quinze mois après sa coupure, si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne ») (décision de Claude du 13/12/2026) ;
+  CONSOLIDE: None
+--- OU {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 39, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "donnees-personnelles.md", "mode": "remplacer", "ligne": 43, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "ecrans.md", "mode": "remplacer", "ligne": 96, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "emails-audit-fichiers.md", "mode": "remplacer", "ligne": 44, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "paiements-et-avoirs.md", "mode": "remplacer", "ligne": 20, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "tableau-de-bord.md", "mode": "remplacer", "ligne": 59, "section": "idem"}  [autre groupe]
+--- OU {"fichier": "CLAUDE.md", "mode": "remplacer", "ligne": 73, "section": "ligne du tableau (sommaire)"}  [autre groupe]
+====================================================================================================
+S252 option-a remplacee isolation points=['G5-15', 'G5-23']
+RESUME: Un compte Stripe par société, pas par établissement (QP1, 15/12/2026) : des lignes plus anciennes parlent encore du compte de chaque établissement ; isolation de la table du compte et compteur par établissement.
+FICHIERS: [{"fichier": "integrations-et-paiement-en-ligne.md", "lignes": [19, 20, 21, 22, 23, 29, 30, 31, 32, 33, 34, 35, 66, 71], "verif_lignes": "ok"}, {"fichier": "comptes-et-equipe.md", "lignes": [94], "verif_lignes": "ok"}, {"fichier": "connexion-et-securite.md", "lignes": [44, 51], "verif_lignes": "ok"}, {"fichier": "demandes-repetees.md", "lignes": [32], "verif_lignes": "ok"}, {"fichier": "developpement.md", "lignes": [111, 114], "verif_lignes": "ok"}, {"fichier": "comptabilite.md", "lignes": [93], "verif_lignes": "ok"}, {"fichier": "paiements-et-avoirs.md", "lignes": [34], "verif_lignes": "ok"}]
+OPTION_A:
+à la place de `integrations-et-paiement-en-ligne.md` l. 19 à 22 et 29 à 35 :
+  « Le compte Stripe (décision de Claude, option recommandée, 15/12/2026, QP1) : la société a un compte Stripe, à son nom et sous son contrat, que le propriétaire seul branche, coupe et reconnecte dans « Intégrations » de l'espace de la société, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui est alors le compte de cet établissement ; un même compte Stripe ne se branche qu'une fois dans la société.
+  – États du compte : en attente de vérification chez Stripe, branché, à reconnecter, en erreur, coupé ; seul un compte branché ouvre un lien ou un passage.
+  – Couper le compte de la société ferme les liens ouverts des établissements qui s'en servent ; couper le compte d'un établissement ferme ses seuls liens. La fermeture ou la cession d'un établissement ferme ses liens et coupe le compte propre à cet établissement, jamais celui de la société.
+  – Le paiement s'enregistre dans l'établissement de la facture ; Stripe ne reçoit que le nom de cet établissement, et aucun écran d'un établissement ne dit que le compte sert à d'autres.
+  – Une notification est protégée par l'identifiant de son événement, unique pour son compte Stripe (`compte_paiement_en_ligne`, `evenement`). »
+- **Lignes à réécrire en même temps** :
+  - `comptes-et-equipe.md` l. 94 et `connexion-et-securite.md` l. 44 : « … le compte Stripe de la société et celui d'un établissement… » ;
+  - `connexion-et-securite.md` l. 51 : « … quand le compte Stripe de la société ou celui d'un établissement est branché ou coupé… » ;
+  - `developpement.md` l. 111 et 114 : voir G5-23 (compteur par établissement).
+DISPARAIT: un compte obligatoire par établissement, et la coupure du compte de la société à la fermeture d'un de ses établissements.
+NOTE: 
+--- OU {"fichier": "integrations-et-paiement-en-ligne.md", "mode": "remplacer", "ligne": 19, "section": "texte consolidé du compte Stripe"}  [autre groupe]
+--- OU {"fichier": "integrations-et-paiement-en-ligne.md", "mode": "supprimer", "ligne": 20, "section": "dite par la l. 19 réécrite"}  [autre groupe]
+--- OU {"fichier": "integrations-et-paiement-en-ligne.md", "mode"

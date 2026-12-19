@@ -1,0 +1,30 @@
+Contrôle du relevé des lots · plan : 5-plan-de-construction.md · règles au commit b5f4453d
+
+[ok] fichiers de règles au commit b5f4453d : 52 (CLAUDE.md, feuille de route, .claude/rules/*.md hors laravel-boost/)
+[ok] sections rangées : 1385 au commit, 1385 rangées une seule fois
+[ok] chaque section rangée dans un lot de l'ordre de 3.1
+[ok] renvois plus loin dans l'ordre, appuis plus tôt, tous au plan
+[ok] lots cités par les règles (52 numéros différents) présents au plan
+[ok] chaque titre de lot une seule fois en partie 3
+[ok] numéros L01 à L110 tous présents, sans trou ni double
+[ok] lots ajoutés : L89 à L110, à la suite de L88
+[ok] titres des lots L01 à L88 et CT1 à CT5 inchangés, hors L81 à L83
+[ok] L81 gardé, marqué « retiré », hors de l'ordre
+[ok] L82 et L83 réécrits sous leur titre nouveau
+[ok] ordre de 3.1 : 114 lots, chacun une fois, tous ceux du plan hors L81
+[ok] le compte de 3.1 suit l'ordre
+[ok] tableau des phases : les lots de l'ordre, dans l'ordre
+[ok] les lots de la partie 3 se suivent dans l'ordre de 3.1
+[ok] « Dépend de » : chaque lot cité vient avant (aucune violation nouvelle)
+[ok] lots ajoutés et réécrits : chaque champ du format de la partie 3
+[ok] chaque lot ajouté code en premier au moins une section des règles
+[ok] L82 attend la réponse écrite de Stripe sur la clause « France » 9.1 (S257-Q2) et nomme l'écran de connexion à dessiner
+[ok] L105 nomme l'écran à dessiner de la sortie du micro (lot W7)
+[ok] L82 ne dépend plus de L81
+[ok] L83 ne dépend plus de L82
+[ok] questions ouvertes : 31 lots les nomment en 4.4 et dans leur texte
+[ok] tableau 4.2 : une ligne par lot, L81 compris
+[ok] aucune marque de travail restée dans le plan
+[ok] partie 5 : plus de renvoi à l'ancien tableau 4.4
+
+Tout est bon.

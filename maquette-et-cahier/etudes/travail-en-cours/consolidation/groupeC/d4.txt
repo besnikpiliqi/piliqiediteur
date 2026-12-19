@@ -1,0 +1,136 @@
+====================================================================================================
+S185 option-a contradiction ['G4-4'] isolation
+RESUME: Foyer fiscal du dirigeant : donnée du cabinet ou lue par la société ?
+FICHIERS: [{"fichier": "missions-du-cabinet.md", "lignes": [46, 47], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [55], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [53], "verif_lignes": "ok"}, {"fichier": "cabinet-hors-des-etablissements.md", "lignes": [38], "verif_lignes": "ok"}, {"fichier": "comptes-et-equipe.md", "lignes": [71], "verif_lignes": "ok"}]
+OPTION_A: Le foyer fiscal ne se lit jamais depuis une société. Textes prêts à écrire :
+  - isolation-cabinets.md l. 53 :
+« les données de paie, pour les seuls comptes que désigne « Comptes et équipe » ; jamais le foyer fiscal d'un dirigeant, dossier du cabinet sans lien avec la société (voir « Autres missions du cabinet ») ; »
+  - cabinet-hors-des-etablissements.md l. 38 : retirer « et le foyer fiscal » ;
+  - comptes-et-equipe.md l. 71 :
+« Paie : côté société, elle se lit par le propriétaire et par les comptes à qui il coche l'autorisation de société « Paie » ; côté cabinet, par les rôles du dossier que désigne « Cabinets d'expertise comptable ». Le foyer fiscal d'un dirigeant n'est jamais une donnée de la société. »
+DISPARAIT: 
+OPTION_B: Le dossier du foyer vise un lien et un seul compte de la société cliente, celui du dirigeant. Ce compte seul le lit dans « Mon cabinet », jamais les comptes « Paie » ni le propriétaire, sauf si le propriétaire est ce dirigeant.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "missions-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 46,
+ "section": "",
+ "ligne_actuelle": "- Foyer fiscal d'un dirigeant (décision de Claude du 13/12/2026 ; ce que tient son dossier : décision de Claude, option recommandée, 13/12/2026) : le dossier du foyer, que le cabinet tient à part de ses dossiers par SIREN, avec sa propre équipe (voir « Équipe et dossiers du cabinet », « Dossiers du cabinet »), est une donnée du cabinet ; il se lit par les membres de cette équipe selon leurs rôles et par le propriétaire du cabinet, chaque consultation inscrite au journal d'audit du cabinet, et rien de la société ne s'y lit.",
+ "texte_consolide": null
+}
+====================================================================================================
+S187 option-a contradiction ['G4-6'] isolation
+RESUME: Propriétaire du cabinet : onglets « Juridique » et « Conseil et IS »
+FICHIERS: [{"fichier": "missions-du-cabinet.md", "lignes": [15, 50], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [44], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [28], "verif_lignes": "ok"}, {"fichier": "isolation-et-lectures.md", "lignes": [45], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire, à la fin de missions l. 15 :
+« Le propriétaire du cabinet sans ces rôles lit les onglets « Juridique » et « Conseil et IS » de tout dossier, sans aucun geste ; de « Paie et DSN », seulement les totaux du mois et l'état des DSN. »
+
+  Et à la fin de l. 50 :
+« … des seuls dossiers où le membre est juriste ou signataire et, pour le propriétaire, de tous les dossiers qui ont la mission juridique, en lecture ; « Aucun dossier » à qui n'en a pas. »
+DISPARAIT: 
+OPTION_B: Sans rôle, le propriétaire ne lit rien de ces onglets. Il faut alors corriger equipe l. 44.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "missions-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 15,
+ "section": "",
+ "ligne_actuelle": "- Missions d'un dossier (décision de Claude du 13/12/2026) : les onglets « Paie et DSN », « Juridique » et « Conseil et IS » d'un dossier ne s'ouvrent qu'aux rôles qui les lisent (voir « Équipe et dossiers du cabinet ») : « Paie et DSN » au gestionnaire de paie et au signataire, « Juridique » au juriste et au signataire, « Conseil et IS » aux rôles qui tiennent la comptabilité du dossier ; et seulement quand la lettre de mission signée prévoit la mission et, pour un client lié, quand il accorde le partage correspondant (paie, juridique). Sinon l'onglet dit ce qui manque, sans rien lire du client : « La lettre de mission de ce dossier ne prévoit pas [la paie / le juridique / le conseil]. », « [Client] ne partage pas [sa paie / son juridique] avec le cabinet. Seul son propriétaire peut l'ouvrir. ». Le propriétaire du cabinet sans ces rôles ne lit de la paie que les totaux du mois et l'état des DSN, jamais une pièce ni une ligne d'un salarié.",
+ "texte_consolide": "- Missions d'un dossier (décision de Claude du 13/12/2026) : les onglets « Paie et DSN », « Juridique » et « Conseil et IS » d'un dossier ne s'ouvrent qu'aux rôles qui les lisent (voir « Équipe et dossiers du cabinet ») : « Paie et DSN » au gestionnaire de paie et au signataire, « Juridique » au juriste et au signataire, « Conseil et IS » aux rôles qui tiennent la comptabilité du dossier ; et seulement quand la lettre de mission signée prévoit la mission et, pour un client lié, quand il accorde le partage correspondant (paie, juridique). Sinon l'onglet dit ce qui manque, sans rien lire du client : « La lettre de mission de ce dossier ne prévoit pas [la paie / le juridique / le conseil]. », « [Client] ne partage pas [sa paie / son juridique] avec le cabinet. Seul son propriétaire peut l'ouvrir. ». Le propriétaire du cabinet sans ces rôles ne lit de la paie que les totaux du mois et l'état des DSN, jamais une pièce ni une ligne d'un salarié. Le propriétaire du cabinet sans ces rôles lit les onglets « Juridique » et « Conseil et IS » de tout dossier, sans aucun geste ; de « Paie et DSN », seulement les totaux du mois et l'état des DSN."
+}
+-- OU: {
+ "fichier": "missions-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 50,
+ "section": "",
+ "ligne_actuelle": "- Le menu de l'espace du cabinet a, après « Portefeuille », une entrée « Juridique », la même pour chaque membre : sa page réunit l'onglet « Juridique » des seuls dossiers où le membre est juriste ou signataire, et ne dit que « Aucun dossier » à qui n'en a pas (décision de Claude, option recommandée, 14/12/2026).",
+ "texte_consolide": null
+}
+====================================================================================================
+S188 option-a contradiction ['G4-7'] autre
+RESUME: Plan de comptes d'un dossier et propositions d'écritures
+FICHIERS: [{"fichier": "production-comptable-du-cabinet.md", "lignes": [18, 23, 24], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [48], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de production-comptable-du-cabinet.md :
+« Le plan standard d'un cabinet part de la liste datée des comptes de PILIQI, qu'il garde entière et complète de ses subdivisions ; pour chaque compte de PILIQI, le propriétaire peut désigner l'une de ses subdivisions comme compte des propositions, dans une table datée du cabinet, en ajout seul ; une proposition prend ce compte, sinon celui de PILIQI ; un compte de PILIQI ne se retire jamais d'un plan standard, ce que la base garantit ; dans un dossier, « la liste en vigueur » est le plan du dossier. »
+DISPARAIT: 
+OPTION_B: En « Tenue par mon cabinet », le plan du dossier est la liste de PILIQI, sans rien de propre au cabinet.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "production-comptable-du-cabinet.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S222 option-a loi ['G4-47'] loi
+RESUME: Taux réduit de l'impôt sur les sociétés (CGI, art. 219, I, b) : À PRÉCISER
+FICHIERS: [{"fichier": "missions-du-cabinet.md", "lignes": [43], "verif_lignes": "ok"}]
+OPTION_A: (missions-du-cabinet.md l. 43) : ajouter « apprécié, pour une société détenue par une société, sur le chiffre d'affaires de son groupe ».
+- Le seuil de 10 M€ et la part de 42 500 € à 15 % sont confirmés. Le capital libéré et les 75 % n'ont pas été relus.
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "officielle"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "missions-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 43,
+ "section": "",
+ "ligne_actuelle": "- Impôt sur les sociétés (décision de Claude du 13/12/2026) : l'estimation de l'impôt et de ses acomptes est un travail du comptable, jamais un calcul de PILIQI pour la société (voir « Comptabilité de la société », « Trésorerie, impôts et taxes »). Dans le dossier, le collaborateur comptable ou le chef de mission la prépare sur la comptabilité de l'exercice, ses réintégrations et déductions saisies, ou sur un résultat saisi quand la comptabilité n'est pas tenue dans PILIQI, aux taux de la table datée de l'exercice ; le taux réduit ne s'applique que si le cabinet coche ses trois conditions : chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros, capital entièrement libéré, détenu de manière continue pour 75 % au moins par des personnes physiques ou par une société qui remplit les mêmes conditions (CGI, art. 219, I, b).",
+ "texte_consolide": null
+}
+====================================================================================================
+S226 option-a loi ['G4-52'] loi
+RESUME: Ordonnance n° 45-2138, art. 18 : À PRÉCISER
+FICHIERS: [{"fichier": "production-comptable-du-cabinet.md", "lignes": [28], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [61], "verif_lignes": "ok"}]
+OPTION_A: s** :
+  - production-comptable-du-cabinet.md l. 28 : écrire « suivi de la mention du tableau de l'Ordre de sa circonscription (ordonnance n° 45-2138, art. 18) et de son n° d'inscription » ;
+  - equipe-du-cabinet.md l. 61 : citer l'art. 18 seulement pour la mention du tableau. Le contenu de la lettre de mission relève du décret n° 2012-432, art. 151.
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "officielle"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "production-comptable-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 28,
+ "section": "",
+ "ligne_actuelle": "  - La facture d'honoraires est une facture ordinaire de cet établissement (voir « Cabinets d'expertise comptable », « Établissement et honoraires ») : sa série « FAC », continue, jamais une série par dossier ni un numéro qui porte celui du dossier (voir « Documents de vente », « Numérotation »), ses mentions obligatoires, son calcul ligne par ligne et sa facture électronique ; le titre du cabinet y est suivi de la mention du tableau de l'Ordre de sa circonscription et de son n° d'inscription, dès que son inscription est vérifiée, comme sur ses lettres de mission et ses livrables (ordonnance n° 45-2138, art. 18) ; l'assureur et le numéro de police, mention permise, n'y figurent que si le cabinet les a saisis dans son identité (décret n° 2012-432, art. 154, 4°) (décision de Claude du 13/12/2026).",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 61,
+ "section": "",
+ "ligne_actuelle": "  - Lettre de mission (décision de Claude du 13/12/2026) : au modèle du cabinet, elle porte l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription, le client, chaque mission et ce qu'elle comprend, les droits et obligations de chacun (pièces à fournir, délais), le renvoi aux règles professionnelles de l'Ordre, le mandat et son étendue, dont la télétransmission des CA3 par le partenaire EDI de PILIQI, nommé, après l'accord du client, avec leur télérèglement, et les déclarations que le cabinet dépose hors de PILIQI, la durée et son renouvellement, les honoraires (forfait, temps passé, honoraires complémentaires, périodicité) et le budget de temps, la case de l'article 163 et, pour la paie, les clauses de l'article 28 du RGPD ; pour une présentation des comptes, aussi la nature et l'objectif de la mission, le référentiel comptable, la répartition des tâches et le fait qu'elle ne vise pas à déceler les fraudes ; un champ vide se signale avant la signature (ordonnance n° 45-2138, art. 18 ; décret n° 2012-432, art. 151 ; norme professionnelle NP 2300, § 8 et A4).",
+ "texte_consolide": null
+}
+====================================================================================================
+S231 option-a loi ['G4-57'] loi
+RESUME: Acomptes de l'impôt sur les sociétés (CGI, art. 1668, 4 bis, 1727 et 1731 ; BOI-IS-DECLA-20-10) : À PRÉCISER
+FICHIERS: [{"fichier": "missions-du-cabinet.md", "lignes": [44], "verif_lignes": "ok"}]
+OPTION_A: de la citation : « (CGI, art. 1727, 1731 et 1731 A) ».
+- La règle « jamais pour une entreprise dont le chiffre d'affaires atteint 250 millions d'euros » doit dire plutôt que, pour ces entreprises, le dernier acompte suit les § 280 et § 310, et que PILIQI n'en propose pas la limitation.
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "officielle"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "missions-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 44,
+ "section": "",
+ "ligne_actuelle": "  - Les acomptes sont ceux que le cabinet a calculés sur le dernier exercice clos, les acomptes versés lus dans la comptabilité ou notés ; quand les acomptes versés couvrent l'impôt estimé, la feuille propose de ne pas verser les suivants (« Les acomptes versés couvrent l'impôt estimé : le 4e acompte peut ne pas être versé. »), et quand le dernier acompte dépasserait ce qui reste dû, de le limiter à l'impôt estimé moins les acomptes versés, la case « minoration » du relevé d'acompte cochée (CGI, art. 1668, 4 bis ; BOI-IS-DECLA-20-10, § 400 à 440) ; jamais pour une entreprise dont le chiffre d'affaires atteint 250 millions d'euros (art. 1668, 1). La feuille dit, sans montant, que si l'impôt dû dépasse l'estimation, la différence non versée supporte l'intérêt de retard et la majoration (CGI, art. 1727 et 1731).",
+ "texte_consolide": null
+}

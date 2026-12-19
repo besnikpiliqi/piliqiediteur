@@ -1,0 +1,313 @@
+K2 : 34 pages ; 307 problèmes ; 5 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html
+  PROBLÈME images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « échéance le lundi 20 décembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « Échéance 20/12/2027 Dans 17 jours » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas encore validées » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.1-tva-lignes-de-la-ca3-en-euros.html : « Avec les pièces en attente 11 242,73 € À payer 12 pièces pas encore validées » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.10-tva-regles-appliquees-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.10-tva-regles-appliquees-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.10-tva-regles-appliquees-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.10-tva-regles-appliquees-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/F10.10-tva-regles-appliquees.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/F10.10-tva-regles-appliquees.html
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « échéance le lundi 20 décembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Échéance 20/12/2027 Dans 17 jours » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « A1 Ventes et prestations de services Le total hors taxes de ce que la société a  » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « A1 Ventes et prestations de services Le total hors taxes de ce que la société a  » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Montant à payer 11 262,57 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Montant à payer 11 262 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas encore validées » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.10-tva-regles-appliquees.html : « Avec les pièces en attente 11 242,73 € À payer 12 pièces pas encore validées » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « échéance le lundi 20 décembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « Échéance 20/12/2027 Dans 17 jours » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas encore validées » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html : « Avec les pièces en attente 11 242,73 € À payer 12 pièces pas encore validées » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.3-tva-estimation-unique-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.3-tva-estimation-unique-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.3-tva-estimation-unique-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/F10.3-tva-estimation-unique-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/F10.3-tva-estimation-unique.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/F10.3-tva-estimation-unique.html
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « échéance le lundi 20 décembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « Échéance 20/12/2027 Dans 17 jours » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/F10.3-tva-estimation-unique.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « échéance le lundi 20 décembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « Échéance 20/12/2027 Dans 17 jours » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas encore validées » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html : « Avec les pièces en attente 11 242,73 € À payer 12 pièces pas encore validées » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-copiee-du-cabinet.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-ligne-19-immobilisations.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html : « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html : « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (texte d’après) absent de l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-10-E10.3-tva-regularisation-et-retard.html : « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sans-releve-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sans-releve-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sans-releve-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sans-releve-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.4-tresorerie-sans-releve.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.4-tresorerie-sans-releve.html
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-10-E10.4-tresorerie-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-10-E10.4-tresorerie.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-10-E10.4-tresorerie.html
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-comptes-et-operations-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-comptes-et-operations-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-comptes-et-operations-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-comptes-et-operations-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-banque-comptes-et-operations.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-banque-comptes-et-operations.html
+  PROBLÈME images-module-10/N10.5-banque-comptes-et-operations.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-banque-comptes-et-operations.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-sans-cabinet-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-sans-cabinet-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-sans-cabinet-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-banque-sans-cabinet-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-banque-sans-cabinet.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-banque-sans-cabinet.html
+  PROBLÈME images-module-10/N10.5-banque-sans-cabinet.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-banque-sans-cabinet.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-fichier-illisible-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-fichier-illisible-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-fichier-illisible-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-fichier-illisible-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-fichier-illisible.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-fichier-illisible.html
+  PROBLÈME images-module-10/N10.5-fichier-illisible.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-fichier-illisible.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-importer-un-releve-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-importer-un-releve-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-importer-un-releve-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-importer-un-releve-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-importer-un-releve.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-importer-un-releve.html
+  PROBLÈME images-module-10/N10.5-importer-un-releve.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-importer-un-releve.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-operations-ecartees-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-operations-ecartees-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-operations-ecartees-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-operations-ecartees-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-operations-ecartees.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-operations-ecartees.html
+  PROBLÈME images-module-10/N10.5-operations-ecartees.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-operations-ecartees.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-partager-avec-mon-cabinet-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-partager-avec-mon-cabinet-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-partager-avec-mon-cabinet-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-partager-avec-mon-cabinet-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-partager-avec-mon-cabinet.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-partager-avec-mon-cabinet.html
+  PROBLÈME images-module-10/N10.5-partager-avec-mon-cabinet.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-partager-avec-mon-cabinet.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-releve-deja-importe-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-releve-deja-importe-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-releve-deja-importe-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-10/N10.5-releve-deja-importe-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-10/N10.5-releve-deja-importe.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-10/N10.5-releve-deja-importe.html
+  PROBLÈME images-module-10/N10.5-releve-deja-importe.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-10/N10.5-releve-deja-importe.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-a-classer-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-a-classer-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-a-classer-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-a-classer-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.7-affecter-a-classer.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.7-affecter-a-classer.html
+  PROBLÈME images-module-11/N11.7-affecter-a-classer.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.7-affecter-a-classer.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-parts-differentes-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-parts-differentes-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-parts-differentes-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-parts-differentes-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.7-affecter-parts-differentes.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.7-affecter-parts-differentes.html
+  PROBLÈME images-module-11/N11.7-affecter-parts-differentes.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.7-affecter-parts-differentes.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-une-operation-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-une-operation-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-une-operation-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-affecter-une-operation-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.7-affecter-une-operation.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.7-affecter-une-operation.html
+  PROBLÈME images-module-11/N11.7-affecter-une-operation.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.7-affecter-une-operation.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-banque-operations-a-affecter-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-banque-operations-a-affecter-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-banque-operations-a-affecter-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-banque-operations-a-affecter-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.7-banque-operations-a-affecter.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.7-banque-operations-a-affecter.html
+  PROBLÈME images-module-11/N11.7-banque-operations-a-affecter.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.7-banque-operations-a-affecter.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-contre-passer-l-affectation-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-contre-passer-l-affectation-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-contre-passer-l-affectation-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.7-contre-passer-l-affectation-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.7-contre-passer-l-affectation.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.7-contre-passer-l-affectation.html
+  PROBLÈME images-module-11/N11.7-contre-passer-l-affectation.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.7-contre-passer-l-affectation.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.12-affecter-mettre-en-attente-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.12-affecter-mettre-en-attente-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.12-affecter-mettre-en-attente-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-16/F16.12-affecter-mettre-en-attente-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-16/F16.12-affecter-mettre-en-attente.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-16/F16.12-affecter-mettre-en-attente.html
+  PROBLÈME images-module-16/F16.12-affecter-mettre-en-attente.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-16/F16.12-affecter-mettre-en-attente.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html
+  PROBLÈME images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/N23.10-banque-versement-du-compte-de-la-societe-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/N23.10-banque-versement-du-compte-de-la-societe-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/N23.10-banque-versement-du-compte-de-la-societe-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/N23.10-banque-versement-du-compte-de-la-societe-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html
+  PROBLÈME images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html : « 01/11/2027 – 30/11/2027 CAMT.053 86 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html : « 01/11/2027 – 02/12/2027 CAMT.053 86 » (texte d’après) absent de l’écran
+  PROBLÈME images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html : « 6411 170 553,73 € au dernier relevé, le 02/12/2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html : « 6411 172 048,60 € au dernier relevé, le 06/12/2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-autre-tenue-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-autre-tenue-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-autre-tenue-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-autre-tenue-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.2-autre-tenue.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-autre-tenue.html
+  PROBLÈME images-module-11/N11.2-autre-tenue.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-autre-tenue.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-ecritures-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-ecritures-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-ecritures-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-ecritures-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.2-ecritures.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-ecritures.html
+  PROBLÈME images-module-11/N11.2-ecritures.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-ecritures.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-extourner-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-extourner-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-extourner-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-extourner-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.2-extourner.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-extourner.html
+  PROBLÈME images-module-11/N11.2-extourner.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-extourner.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-figer-un-mois-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-figer-un-mois-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-figer-un-mois-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-11/N11.2-figer-un-mois-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-K2/rapport-cumule.json (page images-module-11/N11.2-figer-un-mois.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-11/N11.2-figer-un-mois.html
+  PROBLÈME images-module-11/N11.2-figer-un-mois.html : « Mois : Novembre 2027 » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-11/N11.2-figer-un-mois.html : « Mois : Décembre 2027 » (texte d’après) absent de l’écran
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-K2.md
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)

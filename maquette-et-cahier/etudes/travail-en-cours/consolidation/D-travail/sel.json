@@ -1,0 +1,3183 @@
+[
+ {
+  "id": "S003",
+  "points": [
+   "G1-3",
+   "G2-13",
+   "G1-30"
+  ],
+  "sorte": "remplacee",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "achats-et-stock.md",
+    "lignes": [
+     62,
+     70,
+     75,
+     79,
+     89,
+     90,
+     91,
+     98,
+     99,
+     119
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "societe-et-etablissements.md",
+    "lignes": [
+     96
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "lignes": [
+     28
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "developpement.md",
+    "lignes": [
+     76
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "lignes": [
+     114
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     60
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "livre-de-police-et-occasion.md",
+    "lignes": [
+     76
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "paiements-et-avoirs.md",
+    "lignes": [
+     104
+    ],
+    "verif_lignes": "l. 104 : corrigé : cette ligne n'existe pas (le fichier a 89 lignes) ; achats-et-stock.md l. 119 doit renvoyer à demandes-repetees.md l. 28"
+   }
+  ],
+  "resume": "Le transfert de marchandises entre établissements est retiré (achats-et-stock.md l. 119, societe-et-etablissements.md l. 96) mais ses lignes restent écrites ailleurs, et l. 119 renvoie à une ligne qui n'existe pas (paiements-et-avoirs.md l. 104).",
+  "option_a": "`achats-et-stock.md` l. 119 (décision de Claude du 14/12/2026) dit que `societe-et-etablissements.md` l. 96 (« aucun transfert de marchandises entre établissements ») prime et que « ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé », ni le transfert de quatre lignes d'autres fichiers. Les lignes neutralisées restent écrites telles quelles : un agent qui lit seulement `achats-et-stock.md` l. 89 à 91 coderait le transfert. Textes consolidés (ce qui doit valoir) :\n\n- `achats-et-stock.md` l. 62 :\nS'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage ou de casse validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026).\n- `achats-et-stock.md` l. 70 :\nL'inventaire qui régularise une quantité négative est une fiche de comptage validée (décision de Claude du 13/12/2026).\n- `achats-et-stock.md` l. 75 :\nune fiche de stock est de comptage ou de casse ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;\n- `achats-et-stock.md` l. 79, la parenthèse de la TVA déduite moyenne devient :\n(entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde)\n- `demandes-repetees.md` l. 28, son début devient :\nPortent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage ou de casse, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; […la suite de la ligne sans changement]\n\nDisparaissent en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.",
+  "disparait": "en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 62,
+    "section": "",
+    "ligne_actuelle": "    - S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage, de casse ou de transfert validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026 ; transfert : décision de Claude, option recommandée, 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 70,
+    "section": "",
+    "ligne_actuelle": "      - L'inventaire qui régularise une quantité négative est une fiche de comptage validée ; l'entrée d'un transfert validée la régularise aussi (décision de Claude du 13/12/2026 ; transfert : décision de Claude, option recommandée, 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 75,
+    "section": "",
+    "ligne_actuelle": "    - une fiche de stock est de comptage, de casse ou de transfert (voir « Transfert entre établissements de la société ») ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 79,
+    "section": "",
+    "ligne_actuelle": "    - TVA à reverser : la TVA déduite des unités sorties se reverse (CGI, ann. II, art. 207, VI), sauf destruction justifiée, vol avec plainte, don à une association ou une fondation reconnue d'utilité publique ou à une banque alimentaire (CGI, art. 273 septies D) et manquant d'un comptage noté « Démarque inconnue », sans plainte, dans un établissement qui vend au détail, avec un avertissement qui rappelle que la dispense ne vaut que dans les proportions habituelles et montre la démarque des douze derniers mois (BOI-TVA-DED-60-30, § 20 à 70) ; une ligne la vaut en unités sorties × TVA déduite moyenne de l'unité, arrondie au centime une fois, à la validation, en centimes entiers, et elle ne se recalcule jamais ; la TVA déduite moyenne se tient comme le coût moyen, sur les mêmes mouvements et avec le même arrondi (entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; entrée d'un transfert : celle de son bon ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde) ; elle va en ligne 15 de la CA3 (voir « Déclaration de TVA ») et fait son écriture (voir « Comptabilité de la société ») ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "supprimer",
+    "ligne": 89,
+    "section": "la règle est dite par achats-et-stock.md l. 119 réécrite et societe-et-etablissements.md l. 96",
+    "ligne_actuelle": "  - Transfert entre établissements de la société (décision de Claude, option recommandée, 13/12/2026) : deux documents, chacun dans son établissement, sans lien en base, aucun écran d'un établissement ne nommant l'autre ; un transfert ne fait naître aucun produit et ne vise jamais un objet d'occasion :"
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "supprimer",
+    "ligne": 90,
+    "section": "idem l. 89",
+    "ligne_actuelle": "    - au départ, une fiche de transfert en sortie, « Vers un autre établissement de la société », au coût moyen, sans TVA à reverser ; son bon imprimé porte, par produit, la quantité, le coût moyen et la TVA déduite moyenne de l'unité ; elle ne se valide qu'avec la confirmation « L'établissement qui reçoit est dans le même territoire que celui-ci », un envoi entre deux territoires étant une expédition, hors de ce transfert ;"
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "supprimer",
+    "ligne": 91,
+    "section": "idem l. 89",
+    "ligne_actuelle": "    - à l'arrivée, l'entrée se fait par l'inventaire d'ouverture avant la première vente, ou ensuite par une fiche de transfert en entrée, « Reçu d'un autre établissement de la société », sur un produit déjà né dans cet établissement, au coût et à la TVA déduite de l'unité recopiés du bon, qui entrent dans le coût moyen comme un achat ; un produit nouveau pour lui n'y entre que par une facture d'achat ou l'inventaire d'ouverture."
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "supprimer",
+    "ligne": 99,
+    "section": "idem l. 89 ; la l. 98 reste",
+    "ligne_actuelle": "    - Un transfert de marchandises entre deux établissements de la société se fait par deux documents, chacun dans son établissement, sans lien en base ; aucun écran d'un établissement ne nomme l'autre (décision de Claude, option recommandée, 13/12/2026)."
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 119,
+    "section": "« Aucun transfert de marchandises entre établissements (societe-et-etablissements.md, « aucun transfert ») ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » (référence cassée à paiements-et-avoirs.md l. 104 retirée)",
+    "ligne_actuelle": "- Transfert entre établissements (Q19.2 bis, décision de Claude, option recommandée, 14/12/2026) : `societe-et-etablissements.md` l. 96, venue des décisions de l'éditeur du 09/10/2026, dit « aucun transfert de marchandises entre établissements » et prime sur Q19.2 a. Tant que l'éditeur ne choisit pas le transfert, PILIQI n'en fait aucun : ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé, ni le transfert de `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60 et `paiements-et-avoirs.md` l. 104 ; les écrans du transfert se retirent de la maquette.",
+    "garder_mention": [
+     "décisions de l'éditeur du 09/10/2026"
+    ],
+    "texte_consolide": null
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "mode": "remplacer",
+    "ligne": 28,
+    "section": "",
+    "ligne_actuelle": "  - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage, de casse ou de transfert, en sortie comme en entrée, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; la validation d'un inventaire d'ouverture ; le dépôt d'un fichier d'import, son application et son abandon, de toute nature ; la cession d'un établissement, protégée aussi par l'unicité de sa période d'activité ; porte aussi le sien, sans entrée au journal d'audit, chaque ajout à une ligne de comptage, lecture d'un code-barres comprise ; la création d'une catégorie ou d'une unité est protégée par l'unicité de son nom dans l'établissement, son archivage par son état (voir « Clients, produits, fournisseurs », « Catégories et unités ») (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "mode": "remplacer",
+    "ligne": 114,
+    "section": "retirer le transfert (G2-13)",
+    "ligne_actuelle": "      - Les fiches de stock (comptage, casse, transfert), leurs lignes, leurs pièces et leurs événements, et chaque inventaire d'ouverture avec le fichier qui l'a importé, se gardent de même dix ans, sans altération (C. com., L. 123-22 et R. 123-177) (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "remplacer",
+    "ligne": 76,
+    "section": "retirer « transfert »",
+    "ligne_actuelle": "  - Stock avancé : comptage, casse, transfert, import et cession (décision de Claude du 13/12/2026) :",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 60,
+    "section": "retirer « transfert »",
+    "ligne_actuelle": "    - Pour un tel établissement, le téléchargement, dans l'établissement comme dans l'espace de la société, propose aussi la case « Fiches de stock » : chaque fiche de comptage, de casse et de transfert validée de la période, en PDF avec ses pièces jointes, jamais un brouillon ; elle ne se montre qu'à qui voit la valeur du stock, le PDF d'une fiche portant coûts et TVA (voir « Achats et stock ») (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "argent",
+  "note": ""
+ },
+ {
+  "id": "S086",
+  "points": [
+   "G2-50",
+   "G5-59"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "charges-et-tva.md",
+    "lignes": [
+     133
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "declaration-de-tva.md",
+    "lignes": [
+     74
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     46
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Intérêt de retard de 0,20 % par mois et majoration de 10 % (CGI, art. 1727 et 1728) non relus.",
+  "option_a": "À relire au lot qui les code : CGI, art. 1727 (0,20 % par mois) ; ann. II, art. 207 (cinq et vingt ans), 208, I (délai de deux ans de la ligne 21), 242-0 E et 242-0 G ; CIBS, L. 223-12 à L. 223-16, L. 226-7 ; code du travail, R. 3262-8 et R. 3262-10 ; code pénal, R. 321-2, R. 321-4, R. 321-5, R. 633-1, R. 633-2, R. 635-4 ; C. com., D. 123-200 ; BOI-TVA-SECT-90-20-20 (globalisation ; « prix de vente TTC ÷ (2 + taux) » d'un lot hétérogène, qui revient à un prix d'achat égal à la moitié du prix de vente hors taxe) ; numéros de lignes de la CA3 (notice n° 50449#29) ; GPL et gaz naturel à 50 %, électricité de recharge à 100 %.\n\nLignes ajoutées le 19/12/2026 (commit 23c780f5), relues : `charges-et-tva.md` l. 133 (assurances sans TVA) est **juste** : BOI-TVA-CHAMP-30-10-70 (version du 24/07/2024, https://bofip.impots.gouv.fr/bofip/14279-PGP.html/identifiant=BOI-TVA-CHAMP-30-10-70-20240724) traite de l'exonération des opérations d'assurance et de réassurance de l'art. 261 C, 2° ; l'art. 991 (taxe sur les conventions d'assurance) n'a pas été relu. `declaration-de-tva.md` l. 74 (CGI, art. 287, 1 : la CA3 déclare toutes les opérations de la période) : non relu (Légifrance refuse), à relire au lot.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 46,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "  - Dans l'« À faire » de l'espace de la société, au réel normal, qui y voit la TVA de la société lit, pour chaque période qui suit la dernière CA3 déposée, notée ou copiée, ou la déclaration de départ du crédit de TVA (sans elles, depuis l'arrivée de la société), une fois passé le jour habituel de dépôt saisi du mois qui la suit (voir « Déclaration de TVA », « Déclaration de TVA (CA3) ») : « CA3 de [période] : aucun dépôt n'est encore enregistré dans PILIQI. », suivi, quand l'estimation d'une période entière est une TVA à payer, de « Un dépôt après l'échéance peut entraîner une majoration de 10 % et un intérêt de retard de 0,20 % par mois (CGI, art. 1727 et 1728). » ; sans jour saisi, rien ; jamais pour une société en lecture seule ou membre d'un assujetti unique, ni pour une période sans déclaration (décision de Claude du 12/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "CGI, art. 1727 et 1728 ; tableau-de-bord.md l. 46. Avant L29 et L35.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S087",
+  "points": [
+   "G2-50",
+   "G3-91"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "charges-et-tva.md",
+    "lignes": [
+     133
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "declaration-de-tva.md",
+    "lignes": [
+     74
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Code pénal cité pour les revendeurs et le livre de police (R. 321-2, R. 321-4, R. 321-5, R. 633-1, R. 633-2, R. 635-4) non relu.",
+  "option_a": "À relire au lot qui les code : CGI, art. 1727 (0,20 % par mois) ; ann. II, art. 207 (cinq et vingt ans), 208, I (délai de deux ans de la ligne 21), 242-0 E et 242-0 G ; CIBS, L. 223-12 à L. 223-16, L. 226-7 ; code du travail, R. 3262-8 et R. 3262-10 ; code pénal, R. 321-2, R. 321-4, R. 321-5, R. 633-1, R. 633-2, R. 635-4 ; C. com., D. 123-200 ; BOI-TVA-SECT-90-20-20 (globalisation ; « prix de vente TTC ÷ (2 + taux) » d'un lot hétérogène, qui revient à un prix d'achat égal à la moitié du prix de vente hors taxe) ; numéros de lignes de la CA3 (notice n° 50449#29) ; GPL et gaz naturel à 50 %, électricité de recharge à 100 %.\n\nLignes ajoutées le 19/12/2026 (commit 23c780f5), relues : `charges-et-tva.md` l. 133 (assurances sans TVA) est **juste** : BOI-TVA-CHAMP-30-10-70 (version du 24/07/2024, https://bofip.impots.gouv.fr/bofip/14279-PGP.html/identifiant=BOI-TVA-CHAMP-30-10-70-20240724) traite de l'exonération des opérations d'assurance et de réassurance de l'art. 261 C, 2° ; l'art. 991 (taxe sur les conventions d'assurance) n'a pas été relu. `declaration-de-tva.md` l. 74 (CGI, art. 287, 1 : la CA3 déclare toutes les opérations de la période) : non relu (Légifrance refuse), à relire au lot.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 104,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "    - Dans un établissement « Objets d'occasion » qui a un livre de police ouvert, il appelle la déclaration du déménagement au commissariat de police ou à la mairie (code pénal, R. 321-2 ; voir « Livre de police et objets d'occasion », « Le livre ») (décision de Claude du 12/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "livre-de-police-et-occasion.md",
+    "mode": "remplacer",
+    "ligne": null,
+    "section": "après relecture, seulement si la loi lue le demande (ligne à trouver dans le fichier)"
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "Code pénal, R. 321-1 à R. 321-12, R. 633-1, R. 633-2, R. 635-4 ; societe-et-etablissements.md l. 104 et livre-de-police-et-occasion.md. Avant L42.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S094",
+  "points": [
+   "G3-1",
+   "G3-40"
+  ],
+  "sorte": "contradiction",
+  "classe": "editeur",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     90
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     63
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     50
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     18,
+     28,
+     56
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "societe-et-etablissements.md",
+    "lignes": [
+     28
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "isolation-et-lectures.md",
+    "lignes": [
+     82
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Société effacée ou révoquée : elle garde son SIREN et ses SIRET, mais le message de la réactivation dit « inscrivez-la de nouveau », ce qu'aucun index unique ne permet.",
+  "option_a": "à écrire à la fin de « Vérification de la société » (`inscription-et-verification.md`) :\n\nLe SIREN est unique parmi les sociétés qui ne sont ni effacées ni révoquées (index unique partiel). Une société effacée ou révoquée garde sa ligne, son SIREN, ses SIRET et ses codes d'établissement. Une nouvelle inscription du même SIREN crée une autre société, qui peut reprendre ces SIRET, mais jamais un code d'établissement déjà porté sous ce SIREN, pour qu'aucun numéro de document ne soit redonné.\n\nÀ corriger aussi :\n- `societe-et-etablissements.md` l. 28, ajouter : « … sauf à un établissement de la société qui inscrit de nouveau le même SIREN après l'effacement ou la révocation de la première » ;\n- `isolation-et-lectures.md` l. 82 : « révoquée, effacée ou dont l'éditeur a corrigé le SIREN ».",
+  "disparait": "",
+  "option_b": "une société effacée ne se réinscrit jamais. Le message devient « Une société effacée ne se réactive pas. », et son SIREN reste pris pour toujours. L'entreprise ne pourrait alors plus jamais utiliser PILIQI.",
+  "ou": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "« Vérification de la société », à la fin"
+   },
+   {
+    "fichier": "abonnements.md",
+    "mode": "remplacer",
+    "ligne": 90,
+    "section": "texte de abonnements-formules.md l. 63 avec le message corrigé, à sa place",
+    "ligne_actuelle": "  - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû payé, reprend son abonnement le jour même, ses établissements ouverts comptés dès ce jour ; une société révoquée ou effacée, jamais (« Une société révoquée ne se réactive pas. », « Une société effacée ne se réactive pas : inscrivez-la de nouveau. ») (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "mode": "supprimer",
+    "ligne": 63,
+    "section": "son texte passe dans abonnements.md l. 90 réécrite",
+    "ligne_actuelle": "- Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû payé, reprend son abonnement le jour même, dans la formule, avec les comptes et le nombre de factures qu'elle avait le dernier jour compté, payés chaque mois, au prix de la formule datée en vigueur ce jour-là, ses établissements ouverts comptés dès ce jour ; une société suspendue pour impayé à l'année reprend son année payée, sans la prolonger ; une société révoquée ou effacée, jamais (« Une société révoquée ne se réactive pas. », « Une société effacée ne se réactive pas : inscrivez-la de nouveau. ») (décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM180). Elle remplace abonnements.md l. 90."
+   },
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 28,
+    "section": "ajout de G3-1 : « … sauf à un établissement de la société qui inscrit de nouveau le même SIREN après l'effacement ou la révocation de la première »",
+    "ligne_actuelle": "  - Une société et un établissement ne se suppriment jamais. Un SIRET réservé par un établissement d'une société validée ne sert jamais à un autre établissement, sauf libération par la procédure de l'éditeur d'un SIRET saisi par erreur ou usurpé, ou d'un établissement dont le territoire a été mal lu au répertoire ; le refus d'un SIRET réservé par un établissement de la société dit qu'il reste réservé à l'historique de cet établissement, jamais qu'une autre société l'a réservé.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "isolation-et-lectures.md",
+    "mode": "remplacer",
+    "ligne": 82,
+    "section": "« révoquée, effacée ou dont l'éditeur a corrigé le SIREN »",
+    "ligne_actuelle": "    - l'existence d'un code d'établissement d'une autre société qui a porté un SIRET de ce SIREN, révoquée ou dont l'éditeur a corrigé le SIREN (pour ne jamais redonner un numéro déjà émis sous ce SIREN).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S099",
+  "points": [
+   "G3-7"
+  ],
+  "sorte": "contradiction",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     110
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     46
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     46
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Pièces déposées pour l'éditeur : 30 jours après le dépôt ou après la décision ?",
+  "option_a": "- `emails-audit-fichiers.md` l. 110 devient « Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éditeur, 30 jours au plus après le dépôt ».\n- Ajouter la ligne : « Pièces d'une demande de récupération ou de transfert forcé (extrait, pièce d'identité, mandat) : chiffrées, effacées 30 jours après la décision des deux opérateurs, l'abandon ou la clôture de la procédure. »\n- `donnees-personnelles.md` l. 46 : « … hors les pièces de la vérification de la société et celles d'une demande de récupération ou de transfert forcé, effacées à leur terme ».",
+  "disparait": "",
+  "option_b": "effacer aussi les pièces de la récupération 30 jours après leur dépôt. Ce n'est pas possible : la décision vient plus tard et a besoin des pièces.",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 110,
+    "section": "",
+    "ligne_actuelle": "  - Pièces déposées pour l'éditeur : jusqu'à sa décision, 30 jours au plus après le dépôt.",
+    "texte_consolide": "  - Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éditeur, 30 jours au plus après le dépôt"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "ajouter",
+    "ligne": 110,
+    "section": "après la l. 110 : pièces d'une demande de récupération ou de transfert forcé"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": 46,
+    "section": "",
+    "ligne_actuelle": "  - PILIQI ne garde aucune copie d'une pièce d'identité, hors les pièces de la vérification de la société, effacées à la décision de l'éditeur (voir « Inscription et vérification de la société ») ; le livre de police n'en garde que la nature, le numéro, la date et l'autorité ;",
+    "garder_mention": [
+     "décision de l'éditeur"
+    ],
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S101",
+  "points": [
+   "G3-9"
+  ],
+  "sorte": "contradiction",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     94
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     55,
+     56
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Fiche de l'éditeur : « jamais le nombre de factures d'un mois », et pourtant la facture de PILIQI l'imprime",
+  "option_a": "administration-de-l-editeur.md l. 94 devient :\n- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178). Les factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture.\n\n(texte du rapport : à ajouter à la fin de l. 94 :\n\nLes factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture.)",
+  "disparait": "",
+  "option_b": "réserver « Factures de PILIQI » à l'administrateur de l'éditeur.",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 94,
+    "section": "",
+    "ligne_actuelle": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178).",
+    "texte_consolide": "- De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses établissements, ses comptes et son nombre de factures choisis, ses dates et son état, jamais le nombre de factures d'un mois ni un montant ; ses factures de PILIQI se lisent dans « Factures de PILIQI » de l'espace de l'éditeur (décision de Claude, option recommandée, 19/12/2026, QM178). Les factures et avoirs de PILIQI sont des pièces de l'éditeur. Ils se lisent dans « Factures de PILIQI », par tout opérateur, avec leurs lignes, leurs montants et le nombre de factures au-delà qu'ils facturent. C'est la seule donnée de l'activité d'une société que l'éditeur lit hors d'une ouverture."
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S102",
+  "points": [
+   "G3-10"
+  ],
+  "sorte": "contradiction",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     28
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     28,
+     118
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Compte retiré : « Ce compte ne peut pas se connecter » est impossible",
+  "option_a": "connexion-et-securite.md l. 28 devient :\n    - Un compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu.\n\n(texte du rapport : qui remplace l. 28 :\n\nUn compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu.)",
+  "disparait": "",
+  "option_b": "garder l'empreinte d'un compte retiré jusqu'à sa réintégration. Cela contredit l. 118 et la minimisation.",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 28,
+    "section": "",
+    "ligne_actuelle": "    - « Ce compte ne peut pas se connecter. » ne s'affiche qu'après un mot de passe juste, à qui le connaît déjà ; avec un mot de passe faux, un compte suspendu ou retiré reçoit la réponse unique (décision de Claude du 09/12/2026).",
+    "texte_consolide": "    - Un compte suspendu qui donne son mot de passe juste lit « Ce compte ne peut pas se connecter. ». Un compte retiré, dont l'empreinte est effacée, reçoit toujours la réponse unique, au même délai : PILIQI vérifie une empreinte factice, comme pour un identifiant inconnu."
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S103",
+  "points": [
+   "G3-11"
+  ],
+  "sorte": "contradiction",
+  "classe": "editeur",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     40
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     52,
+     55
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     60
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Suspension par l'éditeur : jamais facturée au mois, remboursée à l'année seulement « sans faute » (décision de l'éditeur du 17/12/2026) ; il faut dire qui juge la faute et ce qui se rembourse.",
+  "option_a": "qui remplace abonnements l. 40, `administration-de-l-editeur.md` l. 55 (2ᵉ phrase) et formules l. 60 (2ᵉ partie) :\n\nLe motif « Fraude ou usage contraire aux conditions » est une faute de la société. Les autres motifs de la liste (sécurité, décision d'une autorité ou de justice, demande du représentant légal) ne le sont pas.\n- Chaque mois, un jour de suspension par l'éditeur pour faute compte ; pour un autre motif, il ne compte pas.\n- À l'année, l'éditeur rembourse par un avoir, à la levée, les jours entiers payés et non servis d'une suspension sans faute, pour la société ou pour le seul établissement suspendu (ligne de cet établissement en plus, ou part de la formule s'il est l'établissement compris).",
+  "disparait": "",
+  "option_b": "aucun jour de suspension par l'éditeur ne se facture ni ne reste payé, quel que soit le motif. À l'année, l'éditeur rembourse toujours.",
+  "ou": [
+   {
+    "fichier": "abonnements.md",
+    "mode": "remplacer",
+    "ligne": 40,
+    "section": "",
+    "ligne_actuelle": "    - Un jour où un seul établissement est suspendu par l'éditeur ne compte pas pour lui, les autres établissements de la société restant comptés (voir « Administration de l'éditeur ») (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 55,
+    "section": "2e phrase",
+    "ligne_actuelle": "  - Seul l'éditeur la lève, par deux opérateurs, notifiée de même ; ni une réouverture ni un paiement ne la lèvent. Un jour où elle court ne compte pas dans l'abonnement de la société ou de l'établissement suspendu (voir « Abonnements »).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "mode": "remplacer",
+    "ligne": 60,
+    "section": "2e partie",
+    "ligne_actuelle": "- À l'année, rien n'est remboursé quand la société baisse, résilie, ferme un établissement, retire un compte ou est suspendue pour impayé ; quand l'arrêt ou la suspension vient de l'éditeur sans faute de la société, il rembourse par un avoir les jours entiers payés et non servis ; l'année n'est jamais prolongée (C. civ., art. 1171 et 1229 ; C. com., L. 442-1, I, 2°) (décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM170).",
+    "garder_mention": [
+     "décision de l'éditeur du 17/12/2026"
+    ],
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "argent",
+  "note": ""
+ },
+ {
+  "id": "S130",
+  "points": [
+   "G3-44"
+  ],
+  "sorte": "remplacee",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     17
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     96,
+     101,
+     104
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "`activites-et-limites.md` l. 27, précisée par formules l. 67, et en fait aussi par formules l. 23 et l. 25",
+  "option_a": "Ce qu'a tout établissement, sans case :\n- services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi ;\n- devis (dans la Simple, émis par « Émettre » seulement ; « Envoyer par e-mail » et le lien du devis dans l'Essentielle et au-dessus), acomptes, factures, avoirs, paiements, relances ;\n- caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ;\n- lignes exonérées avec leur motif, si la société en a déclaré ;\n- ventes hors de France ;\n- facture électronique et e-reporting ;\n- équipe, postes reconnus, téléchargements, archivage dix ans ;\n- charges dans l'Étendue et la Complète seulement ; paiement d'une facture par un lien avec Stripe dans la Complète seulement.\n\n**Mécanisme de remplacement** : formules l. 17 laisse les lignes remplacées écrites, « pour que leurs renvois ne bougent pas ». Mais les renvois sont des numéros de ligne. Toute ligne ajoutée avant la l. 96 d'abonnements (par exemple sous « Factures de PILIQI ») décale les l. 101 et 104 visées, et le remplacement pointe alors une autre ligne. Voir G3-93.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "activites-et-limites.md",
+    "mode": "remplacer",
+    "ligne": 27,
+    "section": "",
+    "ligne_actuelle": "  - Ce qu'a tout établissement, sans case : services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi (voir « Clients, produits, fournisseurs ») ; devis, acomptes, factures, avoirs, paiements, relances ; caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ; lignes exonérées avec leur motif, si la société en a déclaré ; ventes hors de France, celles qui portent sur des biens dès qu'il vend des articles, achetés ou fabriqués ; facture électronique et e-reporting, charges, équipe, postes reconnus, téléchargements, archivage dix ans.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "mode": "supprimer",
+    "ligne": 67,
+    "section": "son texte passe dans activites-et-limites.md l. 27 réécrite",
+    "ligne_actuelle": "- Dans ce qu'a tout établissement, sans case (activites-et-limites.md l. 27), les charges ne sont que dans les formules qui les ont, l'Étendue et la Complète (décision de l'éditeur du 16/12/2026). Elle précise activites-et-limites.md l. 27.",
+    "garder_mention": [
+     "décision de l'éditeur du 16/12/2026"
+    ]
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S131",
+  "points": [
+   "G3-45"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     96
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     45
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     73
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     47
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     34
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Changer de formule, d'options ou de paiement : quelles gardes ?",
+  "option_a": "à écrire à la fin de formules et à ajouter aux quatre listes :\n\nChanger la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annuler une baisse à venir : le propriétaire seul, la double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu, sans nom retapé. Chaque geste porte son jeton, s'inscrit au journal d'audit de la société avec l'avant et l'après, et un e-mail le confirme au propriétaire.",
+  "disparait": "",
+  "option_b": "le mot de passe redemandé seul.",
+  "ou": [
+   {
+    "fichier": "abonnements-formules.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "à la fin du fichier"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "liste des gestes qui redemandent la double authentification"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "liste des gestes refusés depuis un poste reconnu"
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "liste des gestes qui portent un jeton"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "liste du journal d'audit de la société"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S133",
+  "points": [
+   "G3-47"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     30
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Formule propre à une société (formules l. 64) : isolation et deux opérateurs",
+  "option_a": "à la fin de formules et dans `administration-de-l-editeur.md` l. 30 :\n\nUne formule propre à une société porte l'identifiant de cette société. La page publique, l'écran « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais, par un filtre explicite et testé. Elle ne se lit que dans l'espace de sa société et dans la fiche de l'éditeur. L'écrire, la changer et la retirer sont des gestes à deux.",
+  "disparait": "",
+  "option_b": "pas de formule propre. Le devis accepté devient une remise datée de la société sur les factures au-delà, geste à deux.",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 30,
+    "section": "",
+    "ligne_actuelle": "- Gestes à deux personnes (décision de Claude du 13/12/2026) : révocation d'une société, correction d'un SIREN, libération d'un SIRET, annulation d'une cession si l'éditeur la garde (Q25.10, ouverte), retrait d'un ticket Z non signé, changement légal de fin d'exercice, mise en demeure, suspension et levée par l'éditeur, décision d'une récupération ou d'un transfert forcé, ouverture pour un incident ou une réquisition, avoir de PILIQI, liste d'adresses IP, invitation, changement de rôle et désactivation d'un opérateur.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S134",
+  "points": [
+   "G3-48"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     59,
+     81
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     33,
+     54
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     30,
+     94
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Gestes de l'éditeur dont le nombre d'opérateurs n'est pas dit",
+  "option_a": "à ajouter après `administration-de-l-editeur.md` l. 30 :\n\nSont aussi des gestes à deux : la résolution du contrat pour impayé, le remboursement d'un crédit, l'écriture d'une formule propre à une société, la correction du territoire d'un établissement, la clôture d'une inscription pour refus ou type choisi par erreur, et le refus d'une inscription après examen des pièces.\n\nUn seul opérateur suffit pour noter un virement reçu et pour faire partir un courrier après l'examen des pièces. « Factures de PILIQI » se lit par tout opérateur.",
+  "disparait": "",
+  "option_b": "tous ces gestes à deux, l'envoi du courrier compris.",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "ajouter",
+    "ligne": 30,
+    "section": "après la l. 30"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S135",
+  "points": [
+   "G3-49"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     29,
+     31,
+     56,
+     58
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     60
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "societe-et-etablissements.md",
+    "lignes": [
+     38
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Territoire et calendrier du siège : d'où se lisent-ils ?",
+  "option_a": "à la fin de « Identité et réglages communs » (`societe-et-etablissements.md`) :\n\nLe territoire du siège se lit au répertoire Sirene, au code de la commune de l'établissement siège, comme celui d'un établissement (`inscription-et-verification.md` l. 52), à l'inscription puis à chaque revérification. Il se garde daté sur la société. Un transfert du siège vers un autre territoire prend effet à la date que donne le répertoire et s'inscrit au journal d'audit.\n\nLes lignes de la société d'une facture de PILIQI prennent le territoire du siège en vigueur le dernier jour de la période facturée ; leurs jours se comptent au calendrier de ce territoire.",
+  "disparait": "",
+  "option_b": "prendre le territoire de l'établissement compris.",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "« Identité et réglages communs », à la fin"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "argent",
+  "note": ""
+ },
+ {
+  "id": "S142",
+  "points": [
+   "G4-29",
+   "G3-56"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "cabinets.md",
+    "lignes": [
+     15,
+     33
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     33
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Double authentification de l'expert-comptable déclaré : la règle la veut à un geste qui l'exige, sans dire ce qui se passe s'il ne l'a pas.",
+  "option_a": "Texte prêt à écrire à la fin de connexion-et-securite.md :\n« Un compte sans double authentification qui fait un geste qui l'exige voit « Ce geste demande la double authentification : activez-la. », qui mène à son activation puis revient au geste, sans rien enregistrer avant. »",
+  "disparait": "",
+  "option_b": "Texte de G3-56 : rendre la double authentification obligatoire pour l'expert-comptable déclaré dès sa première connexion (il faut alors l'accord de l'éditeur, qui l'a réservée au propriétaire, aux administrateurs et aux comptes d'un cabinet le 10/12/2026, connexion-et-securite.md l. 33).",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "à la fin du fichier"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": "Choix : G4-29, qui garde la décision de l'éditeur du 10/12/2026 (connexion-et-securite.md l. 33) et ne fait qu'écrire le parcours."
+ },
+ {
+  "id": "S143",
+  "points": [
+   "G3-57"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     40
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     27,
+     49
+    ],
+    "verif_lignes": "l. 27 : corrigé : « la même réponse, au même délai » est à la l. 26 (la l. 27 dit « Une seule réponse, qui ne révèle rien »)"
+   }
+  ],
+  "resume": "Entrée « Connexion » du journal d'audit : le délai trahit l'identifiant",
+  "option_a": "à la suite de `connexion-et-securite.md` l. 49 :\n\nL'entrée « Connexion » du journal d'audit s'écrit, réussie ou non, par une tâche en file, jamais dans la requête de connexion. La requête fait le même travail, au même délai, que l'identifiant existe ou non, y compris la vérification d'une empreinte factice.",
+  "disparait": "",
+  "option_b": "écrire une ligne factice pour un identifiant inconnu dans une table hors de toute société. C'est plus fragile.",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "ajouter",
+    "ligne": 49,
+    "section": "après la l. 49"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S144",
+  "points": [
+   "G3-58"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     37,
+     65
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Hachage et longueur maximale du mot de passe",
+  "option_a": "à la suite de l. 65 :\n\nLes mots de passe se hachent avec argon2id, jamais bcrypt. Un mot de passe compte au plus 256 caractères, refusé au-delà, avant tout hachage, par « 256 caractères au plus. ».",
+  "disparait": "",
+  "option_b": "bcrypt, avec un mot de passe passé d'abord par SHA-256 puis encodé. Cela demande une migration plus tard.",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "ajouter",
+    "ligne": 65,
+    "section": "après la l. 65"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S145",
+  "points": [
+   "G3-59",
+   "G3-103",
+   "G3-110"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     14,
+     29,
+     30
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     73
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Plafonds d'e-mails : lesquels comptent, « dans les plafonds de la société », « par membre », et ce qui se passe au plafond.",
+  "option_a": "à la suite de l. 14 :\n\nComptent dans les plafonds les e-mails qu'un compte fait partir vers un client ou un tiers : documents, relances, rappels, copies cachées. Les e-mails de PILIQI aux comptes ne comptent jamais.\n\nAu plafond, l'envoi est refusé sans rien envoyer : « Plafond de 60 e-mails par heure atteint : le prochain part à partir de HH:MM. » ou « … de 200 e-mails par heure pour l'établissement … ». Une relance automatique qui l'atteindrait part l'heure suivante.\n\nUn e-mail fait depuis l'espace de la société compte dans le plafond du compte et dans un plafond de 200 par heure pour la société.",
+  "disparait": "",
+  "option_b": "mettre en file les e-mails au-delà du plafond, sans refus.",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "ajouter",
+    "ligne": 14,
+    "section": "après la l. 14"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S146",
+  "points": [
+   "G3-60"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     86,
+     90,
+     97
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Taille des fichiers reçus qu'aucune règle ne borne",
+  "option_a": "à la suite de l. 97 :\n\nTout fichier reçu qu'aucune règle ne borne autrement pèse au plus 10 Mo, dix fichiers au plus par envoi, contrôlés par le navigateur puis par le serveur, avec les messages de la l. 97.",
+  "disparait": "",
+  "option_b": "une borne par type de pièce, à écrire une à une.",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "ajouter",
+    "ligne": 97,
+    "section": "après la l. 97"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S147",
+  "points": [
+   "G3-61"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "lignes": [
+     49
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Transfert forcé : le « compte nouveau d'administrateur créé par une invitation »",
+  "option_a": "à la suite de l. 49 :\n\nL'invitation part à l'adresse e-mail que donne le représentant légal et vaut 7 jours. La personne choisit son mot de passe par ce lien (jamais l'identifiant), met en service sa double authentification, puis accepte la propriété.\n\nLe compte naît administrateur de tous les établissements, sans autorisation de vente, et compte dans le forfait. Dans un cabinet, il naît membre du cabinet, sans rôle. Sans acceptation, il est retiré à l'expiration.",
+  "disparait": "",
+  "option_b": "deux opérateurs créent le compte, avec l'identifiant pour premier mot de passe, envoyé par courrier recommandé au siège.",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "ajouter",
+    "ligne": 49,
+    "section": "après la l. 49"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S148",
+  "points": [
+   "G3-62"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     47,
+     78
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Changement de rôle : quels passages sont permis ?",
+  "option_a": "à la suite de l. 78 :\n\nPassages permis, et rien d'autre (la base refuse tout autre changement) :\n- par le propriétaire :\n- vendeur ou observateur vers l'autre rôle, vers responsable de son établissement ou vers administrateur ;\n- responsable vers vendeur ou observateur de son établissement, ou vers administrateur ;\n- administrateur vers responsable, vendeur ou observateur de l'établissement de son identifiant ;\n- par un responsable : vendeur vers observateur, et l'inverse, dans son établissement ;\n- par un administrateur autorisé à nommer les responsables : vendeur ou observateur d'un établissement de sa portée vers responsable.",
+  "disparait": "",
+  "option_b": "seulement les passages écrits aujourd'hui. Il faudrait recréer un compte pour tout autre passage, et l'historique serait perdu.",
+  "ou": [
+   {
+    "fichier": "comptes-et-equipe.md",
+    "mode": "ajouter",
+    "ligne": 78,
+    "section": "après la l. 78"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S149",
+  "points": [
+   "G3-63"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "activites-et-limites.md",
+    "lignes": [
+     19,
+     27
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements-formules.md",
+    "lignes": [
+     67
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Activités : « dès qu'un document de l'établissement en dépend »",
+  "option_a": "à la suite de l. 19 (brouillons compris) :\n\nUne case ne se décoche plus dès que l'établissement a :\n- pour « Revente d'articles » : un produit suivi en stock, une facture d'achat, un avoir fournisseur ou un inventaire d'ouverture ;\n- pour « Objets d'occasion » : un livre de police ouvert ou une ligne du livre ;\n- pour « Restauration » : une ligne de vente « Sur place » ou « À emporter » ;\n- pour « Hébergement » : un séjour ou un état de la taxe de séjour ;\n- pour « Chantiers » : un chantier ;\n- pour « Location » : un contrat de location ou un dépôt de garantie.",
+  "disparait": "",
+  "option_b": "la case ne se décoche plus dès le premier document émis de l'établissement, quel qu'il soit.",
+  "ou": [
+   {
+    "fichier": "activites-et-limites.md",
+    "mode": "ajouter",
+    "ligne": 19,
+    "section": "après la l. 19"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S150",
+  "points": [
+   "G3-64"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     38
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     27
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Deux demandes d'inscription du même SIREN en même temps",
+  "option_a": "à la suite de l. 38 :\n\nTant qu'aucune société n'est créée, plusieurs demandes du même SIREN peuvent attendre leur lien. La première qui crée la société prend le SIREN, sous un verrou et l'index unique. Une autre reçoit, au bouton du récapitulatif, le seul refus du SIREN déjà pris (`isolation-et-lectures.md` l. 89), sans rien créer.",
+  "disparait": "",
+  "option_b": "une demande du même SIREN qui attend son lien fait refuser la seconde. Ce refus révèle l'existence d'une demande, ce qu'interdit `connexion-et-securite.md` l. 27.",
+  "ou": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "mode": "ajouter",
+    "ligne": 38,
+    "section": "après la l. 38"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S151",
+  "points": [
+   "G3-65"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     47
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     47,
+     107
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Compte d'une inscription close : que voit-il une fois connecté ?",
+  "option_a": "à la suite de l. 47 :\n\nConnecté, un compte d'une inscription close ne voit qu'une page « Inscription close le JJ/MM/AAAA », avec « Télécharger mes données », « Votre profil » et « Déconnexion ».",
+  "disparait": "",
+  "option_b": "il ne se connecte plus du tout et reçoit la réponse unique. Il exerce alors ses droits par « Aide et contact ».",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "ajouter",
+    "ligne": 47,
+    "section": "après la l. 47"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S152",
+  "points": [
+   "G3-66"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     33,
+     38
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Pièces de la vérification sans décision de l'éditeur au 30ᵉ jour",
+  "option_a": "à la suite de l. 33 :\n\nLa file « À traiter » de l'éditeur rappelle chaque dépôt au 20ᵉ jour. Au 30ᵉ jour sans décision, les pièces s'effacent, le propriétaire est invité à les déposer de nouveau, et le SIREN reste gardé 30 jours de plus pour ce nouveau dépôt. Ensuite, l'inscription se clôt comme sans code.",
+  "disparait": "",
+  "option_b": "au 30ᵉ jour sans décision, l'inscription se clôt et le SIREN se libère.",
+  "ou": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "mode": "ajouter",
+    "ligne": 33,
+    "section": "après la l. 33"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S153",
+  "points": [
+   "G3-69"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Plafonds de la franchise en base : 85 000 / 93 500 € et 37 500 / 41 250 € (`societe-et-etablissements.md` l. 82)",
+  "option_a": "**Juste pour 2026.** Source : BOI-TVA-DECLA-40-10-10, version publiée le 01/07/2026, qui cite le CGI, art. 293 B. https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-40-10-10\n\nD'après une source non officielle (Sage), la loi de finances pour 2026 a abandonné le seuil unique de 25 000 € ; le BOFiP du 01/07/2026, qui garde les seuils de 85 000 et 37 500 €, va dans le même sens. Aucune source officielle lue ne montre de seuil propre au bâtiment.\n\nLes plafonds des avocats, auteurs et artistes-interprètes (50 000 / 55 000 € et 35 000 / 38 500 €) n'ont pas été relus. Ils sont dans BOI-TVA-DECLA-40-20 et 40-30, à relire.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 82,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "      - Plafonds : 85 000 € l'année précédente et 93 500 € l'année en cours pour toutes les opérations, 37 500 € et 41 250 € pour ces services (L. 233-9) ; pour un avocat, un auteur ou un artiste-interprète, déclaré dans les réglages fiscaux, 50 000 € et 55 000 € pour ses opérations métier, 35 000 € et 38 500 € pour les autres (L. 233-10, L. 233-11).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "officielle",
+  "loi_a_relire": "Plafonds de la franchise des avocats, auteurs et artistes-interprètes (50 000 / 55 000 € et 35 000 / 38 500 €) : BOI-TVA-DECLA-40-20 et BOI-TVA-DECLA-40-30 ; les plafonds généraux sont justes (BOI-TVA-DECLA-40-10-10, version du 01/07/2026). Avant L10.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S154",
+  "points": [
+   "G3-70"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Proratisation de l'année du début d'activité (`societe-et-etablissements.md` l. 84)",
+  "option_a": "écrire « sur 365 jours, même dans une année bissextile ».\n   - Le BOFiP arrondit à l'euro dans ses exemples, la règle au centime. Arrondir au centime est plus strict d'un euro au plus : on peut le garder.\n2. Le § 295 dit que, la deuxième année, le plafond de « l'année précédente » est celui de la première année, proratisé (85 000 € / 365 × 203 = 47 274 €). La l. 85 cite 85 000 € sans le dire.\n   - Option a : ajouter à l. 85 « (la deuxième année, ce plafond est celui de l'année du début, proratisé) ».\n\nLes jours se comptent bien jour de début compris : 203 jours du 12 juin au 31 décembre dans le BOFiP, 184 jours du 1er juillet au 31 décembre dans la règle.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 84,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "      - L'année du début d'activité, chaque plafond se proratise au nombre de ses jours entre ce début et le 31 décembre, sur ceux de l'année, arrondi une fois au centime (L. 233-13 ; début le 01/07/2027, 184 jours sur 365 : 93 500 € deviennent 47 134,25 €, 85 000 € deviennent 42 849,32 €).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "officielle",
+  "loi_a_relire": "BOI-TVA-DECLA-40-10-10, § 290 et § 295 : l'ajustement au prorata des jours d'activité (sur 365 jours) est confirmé ; la deuxième affirmation du rapport n'est pas confirmée (§ 295 parle de la seconde année sans ajustement des plafonds). Relire avant L10.",
+  "gravite": "loi",
+  "note": "Relu le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-DECLA-40-10-10 (version du 01/07/2026), § 290 : « À titre de règle pratique, cet ajustement des plafonds est effectué en fonction du nombre de jours d'activité »."
+ },
+ {
+  "id": "S161",
+  "points": [
+   "G3-79"
+  ],
+  "sorte": "loi",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Livre des recettes et registre des achats du micro-entrepreneur (`emails-audit-fichiers.md` l. 61 et 62)",
+  "option_a": "« les ventes au détail et services à des particuliers de moins de 76 € regroupées par jour ».\n- Le registre des achats est aussi dû par un micro-entrepreneur prestataire de services en franchise en base, d'après la page. La règle dit « s'il vend des marchandises ou de l'hébergement ».\n  - Option a : ajouter « ou s'il est en franchise en base ».\n- Les références : la page cite le CGI, art. 286, et le C. com., art. R. 123-203 à D. 123-208-01. La règle cite L. 123-28 et D. 123-205-1, à relire. Dès le 01/01/2027, l'art. 286 passe dans le CIBS (G3-75).",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 61,
+    "section": "",
+    "ligne_actuelle": "  - Pour un micro-entrepreneur, PILIQI produit de lui-même, depuis ses ventes et ses achats, son livre des recettes (chronologique, les ventes de moins de 76 € regroupées par jour) et, s'il vend des marchandises ou de l'hébergement, son registre des achats, par période, en PDF et en tableur (décision du 08/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 62,
+    "section": "",
+    "ligne_actuelle": "    - Le livre des recettes distingue les règlements en espèces des autres règlements et donne la référence de chaque pièce ; le registre des achats reprend, dans l'ordre chronologique et récapitulé par année, les factures d'achat validées et leurs avoirs fournisseur, avec la date, le fournisseur, la référence de la pièce (numéro du fournisseur) et le montant (Code de commerce, L. 123-28 et D. 123-205-1) (décision de Claude du 10/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "officielle",
+  "loi_a_relire": "",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S162",
+  "points": [
+   "G3-80"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Registre des métaux précieux (`activites-et-limites.md` l. 46)",
+  "option_a": "**Juste.** C. com., L. 834-1 et L. 834-6, en vigueur depuis le 01/07/2025 (avant : CGI, art. 537). Sources secondaires : douane.gouv.fr et une réponse ministérielle.\n\nÀ noter : une réponse ministérielle admet que le livre de police (C. pén., art. 321-7) « vaut registre, au sens de celui prévu par l'article L. 834-6 ». La limite connue pourrait le dire : « le livre de police de PILIQI peut tenir lieu de ce registre ; les déclarations à la douane restent hors de PILIQI ». Option a, à relire au lot du livre de police.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "activites-et-limites.md",
+    "mode": "remplacer",
+    "ligne": 46,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "  - dans un établissement « Objets d'occasion », dits à la case et dans l'aide du livre de police : le registre des achats, ventes, réceptions et livraisons de qui détient de l'or, de l'argent ou du platine pour sa profession, et ses déclarations à la douane (code de commerce, L. 834-1 et L. 834-6) ; l'or d'investissement et la revente d'or ou de débris de métaux précieux à un affineur ; la vigilance contre le blanchiment des professions de l'article L. 561-2 du code monétaire et financier (identification, déclaration de soupçon, gel des avoirs), PILIQI gardant l'identité relevée au livre et les documents sans rien évaluer ni déclarer ; les véhicules d'occasion, les armes et munitions, le registre de l'organisateur d'une manifestation (code pénal, 321-7), la vérification d'un IMEI déclaré volé et le certificat qu'un acheteur d'une œuvre d'art ou d'un objet de collection peut demander ; une vente de 10 000 € ou plus d'un tel établissement fait dire, sans bloquer : « Vente de 10 000 € ou plus : vérifiez vos obligations contre le blanchiment (code monétaire et financier, L. 561-2). » (décision de Claude du 12/12/2026) ;",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "Code monétaire et financier et CGI ann. IV art. 56 J et suivants (registre des métaux précieux) ; activites-et-limites.md l. 46. Avant L42.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S163",
+  "points": [
+   "G3-82",
+   "G3-105"
+  ],
+  "sorte": "loi",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Échéance d'une demande d'une personne : calcul du délai d'un mois et « en jours civils de la société ».",
+  "option_a": "**Juste, plus strict que nécessaire.** Un mois de date à date, au dernier jour du mois qui n'en a pas (RGPD, art. 12, § 3).\n\nLe règlement n° 1182/71, que suivent les lignes directrices 01/2022 du CEPD, reporte une échéance tombant un samedi, un dimanche ou un jour férié au jour ouvré suivant. Je ne l'ai pas confirmé dans le texte des lignes directrices. La règle ne reporte pas, ce qui est plus sûr.\n\n« Jours civils de la société » est à définir (G3-105).",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": 21,
+    "section": "",
+    "ligne_actuelle": "  - L'échéance est la réception plus un mois, au même quantième, ou au dernier jour du mois qui n'en a pas (reçue le 31/01/2027 : le 28/02/2027 ; reçue le 31/01/2028 : le 29/02/2028), en jours civils de la société ; une prolongation de deux mois au plus se note avant l'échéance, avec son motif, et la lettre qui l'annonce se prépare (RGPD, art. 12, § 3).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "officielle",
+  "loi_a_relire": "",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S164",
+  "points": [
+   "G3-83"
+  ],
+  "sorte": "loi",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Mots de passe : la CNIL et les 50 bits (`connexion-et-securite.md` l. 64 et l. 67)",
+  "option_a": "**Juste, un détail à préciser.** Délibération n° 2022-100 du 21/07/2022, PDF lu sur cnil.fr le 19/12/2026 (https://www.cnil.fr/sites/cnil/files/atoms/files/deliberation-2022-100-du-21-juillet-2022_recommandation-aux-mots-de-passe.pdf), § 42, cas n° 2 (mot de passe et restriction d'accès au compte, 50 bits) :\n- « Exemple 1 : la taille du mot de passe doit être au minimum de 8 caractères et comporter 3 des 4 catégories de caractères (majuscules, minuscules, chiffres et caractères spéciaux), les caractères spéciaux devant être pris dans un ensemble d'au moins 11 caractères » ;\n- « Exemple 3 les mots de passe doivent être composés d'au minimum 16 chiffres ».\n\nLa règle de l. 64 reprend donc l'exemple de la CNIL, et les 16 chiffres aussi. Le cas n° 2 suppose une restriction d'accès au compte, que donne l'attente de l. 26.\n\nDétail à préciser : la règle ne dit pas quels caractères spéciaux comptent. Option a, à ajouter dans la ligne l. 64 : « les caractères spéciaux qui comptent comme une sorte forment une liste fixe d'au moins 11 caractères, écrite ici, l'espace compris ; tout autre caractère est accepté sans compter comme une sorte ».",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 64,
+    "section": "",
+    "ligne_actuelle": "- Mot de passe choisi par la personne une fois son compte créé : au moins 8 caractères, dont trois au moins des quatre sortes (majuscules, minuscules, chiffres, caractères spéciaux ; décision du 09/12/2026, recommandation de la CNIL), ou au moins 15 caractères, sans règle de sortes (décision de l'éditeur du 10/12/2026) ; dans les deux voies, il n'est jamais son identifiant ni ne le contient, et n'est ni un seul caractère répété ni une suite de chiffres ; dans la seconde voie, un mot de passe fait de chiffres seuls en compte au moins 16, quinze chiffres restant sous les 50 bits (décision de Claude du 10/12/2026). À l'inscription, l'identifiant tiré pour le propriétaire n'est jamais le mot de passe qu'il a déjà choisi.",
+    "garder_mention": [
+     "décision de l'éditeur du 10/12/2026"
+    ],
+    "texte_consolide": null
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 67,
+    "section": "",
+    "ligne_actuelle": "  - Deux écarts à l'ASVS 5.0.0, niveau 2, s'écrivent, justifiés, dans le rapport de l'audit de l'étape 15 : 6.2.5 (la règle de la CNIL gardée pour les mots de passe courts) et 6.4.1 (l'identifiant comme premier mot de passe, limité aux postes reconnus) (décision de l'éditeur du 10/12/2026).",
+    "garder_mention": [
+     "décision de l'éditeur du 10/12/2026"
+    ],
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "officielle",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S167",
+  "points": [
+   "G3-86"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "NIS 2 (`administration-de-l-editeur.md` l. 72)",
+  "option_a": "**Juste, mais l'échéance est là.** Le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité, qui transpose NIS 2, est définitivement adopté. L'Assemblée nationale a adopté les conclusions de la commission mixte paritaire le 14/12/2026, puis le Sénat le 15/12/2026. La promulgation est attendue dans les 15 jours, sauf saisine du Conseil constitutionnel. Source : https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-relatif-a-la-resilience-des-infrastructures-critiques-et-au-renforcement-de-la-cybersecurite.html (lue le 19/12/2026).\n\nLa règle dit « à revoir à la promulgation de la loi française » : la revue est à prévoir dans les semaines qui viennent. L'exclusion des petites entreprises suit l'art. 2 de la directive (UE) 2022/2555. Le seuil de la loi française, à relire dans son texte promulgué, n'a pas été vérifié.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 72,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "- NIS 2 ne s'applique pas tant que l'éditeur reste une petite entreprise (moins de 50 personnes, chiffre d'affaires ou total du bilan d'au plus 10 millions d'euros), sauf désignation ; PILIQI suit quand même les recommandations de l'ANSSI ; à revoir à la promulgation de la loi française (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "Directive (UE) 2022/2555 (NIS 2) et sa loi de transposition ; administration-de-l-editeur.md l. 72. Avant L84 et L87.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S168",
+  "points": [
+   "G3-87"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Option pour payer la TVA en franchise (`societe-et-etablissements.md` l. 90)",
+  "option_a": "écrire « dénoncée au service des impôts deux mois au moins avant son échéance », à relire au lot.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 90,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "      - Option d'une entreprise en franchise pour payer la TVA (décision de Claude du 09/12/2026) : choisir un régime taxé depuis la franchise demande pourquoi, « J'ai opté pour payer la TVA » ou « J'ai dépassé un plafond » ; l'option prend effet le premier jour du mois où elle a été déclarée (le jour du début d'activité pour une entreprise nouvelle) et engage la société jusqu'au 31 décembre de l'année qui suit : avant, le retour à la franchise est refusé (« Votre option pour payer la TVA vous engage jusqu'au 31/12/AAAA. ») ; ensuite, il se fait au 1er janvier, avec la case « J'ai dénoncé mon option au service des impôts avant son échéance » et la certification des plafonds, sans quoi l'option s'est renouvelée pour deux ans. Après une perte par dépassement, sans option, le retour se fait au 1er janvier d'une année dont l'année précédente, selon les cumuls de PILIQI, reste sous les plafonds de l'année précédente.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "CGI, art. 293 F (option pour payer la TVA en franchise, durée) ; societe-et-etablissements.md l. 90. Avant L10.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S170",
+  "points": [
+   "G3-89",
+   "G4-58"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "missions-du-cabinet.md",
+    "lignes": [
+     19
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "equipe-du-cabinet.md",
+    "lignes": [
+     61
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "production-comptable-du-cabinet.md",
+    "lignes": [
+     19,
+     26
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "RGPD (art. 28, sous-traitance, dont la paie) et clauses types non relus.",
+  "option_a": "**Non relus en source officielle.** Ils sont cohérents avec ce que je sais de ces textes :\n- RGPD, art. 5, 12, 14, 15, 17 à 21, 28, 30, 33, 37 et 87 ;\n- décision d'exécution (UE) 2021/915 : clause 7.7, option 2 ; clause 9.2 ; clause 10, d.\n\nL'art. 37 n'oblige pas PILIQI à désigner un délégué : la désignation est un choix, ce que la règle permet.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": null,
+    "section": "après relecture, seulement si la loi lue le demande (ligne à trouver dans le fichier)"
+   },
+   {
+    "fichier": "equipe-du-cabinet.md",
+    "mode": "remplacer",
+    "ligne": 61,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "  - Lettre de mission (décision de Claude du 13/12/2026) : au modèle du cabinet, elle porte l'identité du cabinet, son titre suivi de la mention du tableau de l'Ordre de sa circonscription, le client, chaque mission et ce qu'elle comprend, les droits et obligations de chacun (pièces à fournir, délais), le renvoi aux règles professionnelles de l'Ordre, le mandat et son étendue, dont la télétransmission des CA3 par le partenaire EDI de PILIQI, nommé, après l'accord du client, avec leur télérèglement, et les déclarations que le cabinet dépose hors de PILIQI, la durée et son renouvellement, les honoraires (forfait, temps passé, honoraires complémentaires, périodicité) et le budget de temps, la case de l'article 163 et, pour la paie, les clauses de l'article 28 du RGPD ; pour une présentation des comptes, aussi la nature et l'objectif de la mission, le référentiel comptable, la répartition des tâches et le fait qu'elle ne vise pas à déceler les fraudes ; un champ vide se signale avant la signature (ordonnance n° 45-2138, art. 18 ; décret n° 2012-432, art. 151 ; norme professionnelle NP 2300, § 8 et A4).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "Règlement (UE) 2016/679, art. 28 ; décision d'exécution (UE) 2021/915 (clauses types) ; donnees-personnelles.md et equipe-du-cabinet.md l. 61. Avant L80.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S171",
+  "points": [
+   "G3-90"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "CNIL, délibération n° 2021-122, § 8 (journaux d'un an) ; décret n° 2019-341 (NIR) ; ordonnance n° 45-2138, art. 21",
+  "option_a": "**Non relus.** Ils sont cohérents avec la pratique connue.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 67,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "  - Les journaux du système ne portent aucune donnée personnelle et s'effacent un an après leur écriture (CNIL, délibération n° 2021-122, § 8).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": 45,
+    "section": "idem",
+    "ligne_actuelle": "  - le numéro de sécurité sociale des salariés n'est que dans les fichiers de paie déposés : PILIQI ne le lit, ne l'extrait, ne l'affiche ni ne le cherche jamais, et aucune colonne, aucun index ni aucun journal ne le porte ; la recherche d'une personne ne lit que le nom et l'adresse e-mail (décret n° 2019-341, art. 2 ; RGPD, art. 87) ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 35,
+    "section": "idem",
+    "ligne_actuelle": "    - Chaque membre d'un cabinet voit une fois, juste après cette mise en service, le rappel du secret professionnel et de la discrétion : ce qu'il voit, ce qu'il ne transmet jamais, chaque lecture tracée ; « J'ai lu » s'inscrit au journal d'audit du cabinet, la fiche du membre en dit la date, et un texte changé par l'éditeur se remontre à chacun (ordonnance n° 45-2138, art. 21 ; RGPD, art. 28, § 3, b) (décision de Claude, option recommandée, 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "echanges-cabinet-client.md",
+    "mode": "remplacer",
+    "ligne": 25,
+    "section": "idem",
+    "ligne_actuelle": "  - Les échanges (questions, demandes, fils, messages, réponses, pièces jointes et dépôts) se gardent dix ans à compter de leur écriture, sans purge : la fin du lien, le retrait de la déclaration et le retrait d'un membre n'effacent rien, hors les effacements de « Caisse et clôtures » ; au terme, seule la fonction unique des effacements les efface, inscrite au journal d'audit de la société qui les tient, et aucun écran ne propose d'effacer un échange avant ; chacun garde ses lignes : le cabinet sa production (fils, messages, demandes, questions du dossier, ses pièces jointes), lue par l'équipe du dossier en lecture seule après la fin du lien, la société les tables de son lien ou de sa déclaration (questions sur ses pièces et leurs réponses, dépôts) ; un membre retiré ne lit plus rien, son nom restant sur ce qu'il a écrit, suivi de « ne fait plus partie de l'équipe du dossier » ; au retrait de la déclaration, le propriétaire de la société lit encore ses échanges, en lecture ; un nouveau cabinet ne lit jamais les échanges du précédent, et la société lui dépose ce qu'elle veut (C. com., L. 123-22 ; LPF, L. 102 B ; C. civ., 2224 ; ordonnance n° 45-2138, art. 21 ; décret n° 2012-432, art. 147, 148 et 163 ; RGPD, art. 5, § 1, e, et art. 17, § 3, b et e) (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "CNIL, délibération n° 2021-122, § 8 ; décret n° 2019-341 (NIR) ; ordonnance n° 45-2138, art. 21. Avant L05, L80 et L47.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S172",
+  "points": [
+   "G3-92"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Assujetti unique : entrée datée du 1er janvier (`societe-et-etablissements.md` l. 56)",
+  "option_a": "**Non relue.** De mémoire, CGI, art. 256 C : l'option prend effet le 1er janvier de l'année qui suit. Elle devient le CIBS, L. 234-2 d'après la règle, numéro non confirmé (G3-75).",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 56,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "  - Une société membre d'un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) le déclare dans ses réglages fiscaux communs, par une entrée datée du 1er janvier (une autre date seulement si l'administration l'a fixée) et, le cas échéant, une sortie datée, en ajout seul (décision de Claude du 09/12/2026) ; de l'entrée à la sortie, PILIQI refuse toute opération commerciale réelle (ticket, facture, avoir, encaissement, devis numéroté), et la page d'inscription le dit ; une entrée saisie en retard fait lister les documents émis depuis sa date, pour vérification.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "CGI, art. 256 C et ann. II (assujetti unique : entrée au 1er janvier) ; societe-et-etablissements.md l. 56. Avant L10.",
+  "gravite": "loi",
+  "note": ""
+ },
+ {
+  "id": "S175",
+  "points": [
+   "G3-97"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "« Attestations » (`comptes-et-equipe.md` l. 104 et `cabinets.md` l. 48)",
+  "option_a": "« Signer les attestations dans l'application reste réservé au propriétaire qui a validé la société… » : aucune règle ne dit quelle attestation un propriétaire de société signe dans PILIQI. Les attestations des règles sont celle de l'éditeur, celle du départ, celle du cabinet (son signataire) et celle d'un don.\n\n**Option a (recommandée)** : supprimer la ligne tant qu'aucune attestation de la société n'existe.",
+  "disparait": "",
+  "option_b": "nommer les attestations visées.",
+  "ou": [
+   {
+    "fichier": "comptes-et-equipe.md",
+    "mode": "supprimer",
+    "ligne": 104,
+    "section": "aucune attestation de la société n'existe dans les règles (attestations de l'éditeur, du départ, du cabinet et d'un don seulement)",
+    "ligne_actuelle": "  - Attestations : signer les attestations dans l'application reste réservé au propriétaire qui a validé la société en saisissant le code du courrier envoyé au nom du représentant légal ; un propriétaire devenu propriétaire par transmission, ou dont la société a été validée par l'invitation d'un cabinet d'expertise comptable, signe à la main."
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S176",
+  "points": [
+   "G3-98"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "« Geste grave » (`administration-de-l-editeur.md` l. 26 et 69)",
+  "option_a": "Geste grave : chaque geste de la liste des gestes à deux, sa préparation comme son approbation, et la prise d'une ouverture.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 26,
+    "section": "",
+    "ligne_actuelle": "  - Session fermée après 15 minutes sans geste et 8 heures après la connexion ; double authentification redemandée pour chaque geste grave et chaque approbation.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 69,
+    "section": "",
+    "ligne_actuelle": "- Sécurité de l'espace (décision de Claude du 13/12/2026) : un sous-domaine propre, une adresse de l'éditeur ouverte sur le domaine des sociétés rendant « Page introuvable. » ; une liste d'adresses IP tenue par l'administrateur de l'éditeur, sans service extérieur, une adresse hors liste rendant « Page introuvable. » (décision de Claude, option recommandée, 13/12/2026) ; politique de sécurité du contenu stricte, sans script extérieur, sans cadre, transport sécurisé strict, aucune mise en cache, aucun référent ; dix gestes graves par heure et par opérateur ; alertes à chaque administrateur de l'éditeur (adresse IP nouvelle de la liste, cinq échecs de suite, rupture d'une chaîne, plus de 50 pages lues en une heure pendant une ouverture, geste préparé hors des heures ouvrées).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S177",
+  "points": [
+   "G3-99"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Essais de connexion « jamais sur un poste où le compte s'est déjà connecté » (`connexion-et-securite.md` l. 26)",
+  "option_a": "Un appareil où le compte s'est déjà connecté (témoin `postes_connus`) n'attend pas pour les échecs venus d'ailleurs. Ses propres échecs suivent le même régime, comptés pour ce témoin, au plus 25 par 24 heures.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 26,
+    "section": "",
+    "ligne_actuelle": "  - Les essais de connexion manqués font attendre, jamais bloquer pour de bon, jamais sur un poste où le compte s'est déjà connecté, et reçoivent la même réponse, au même délai, avec les mêmes compteurs, pour un identifiant qui n'existe pas ; l'attente est de deux minutes après cinq essais manqués et double à chaque nouvelle série de cinq, au plus 25 essais par 24 heures, et le code de l'application d'authentification suit le même régime (décision du 09/12/2026).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S178",
+  "points": [
+   "G3-100"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     50
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     25
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "« Liens envoyés par e-mail : chacun ne sert qu'une fois » (`connexion-et-securite.md` l. 63)",
+  "option_a": "écrire « Liens d'un compte envoyés par e-mail (inscription, confirmation d'adresse, transmission, premier mot de passe, mot de passe oublié) : chacun ne sert qu'une fois ». L'attestation de départ se télécharge par son lien autant de fois qu'il le faut pendant 30 jours.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 63,
+    "section": "",
+    "ligne_actuelle": "- Liens envoyés par e-mail : chacun ne sert qu'une fois ; inscription, confirmation d'une nouvelle adresse (l'ancienne étant prévenue) et transmission de la propriété : 24 heures ; premier mot de passe d'un expert-comptable de la société : 7 jours ; « Mot de passe oublié » : 60 minutes, une demande par minute au plus, derrière le test anti-robot (voir « Inscription et vérification de la société », « Courrier recommandé » ; décision de l'éditeur du 10/12/2026). Un lien ne part vers une adresse pas encore confirmée que s'il la confirme (décision du 09/12/2026). Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus (décision de Claude du 09/12/2026).",
+    "garder_mention": [
+     "décision de l'éditeur du 10/12/2026"
+    ],
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S179",
+  "points": [
+   "G3-101"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     87
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     50
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     92
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "facture-electronique.md",
+    "lignes": [
+     26
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "api-et-webhooks.md",
+    "lignes": [
+     29
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Comparaison du nom de la société retapé",
+  "option_a": "à la fin de « Identité et réglages communs » (`societe-et-etablissements.md`) :\n\nPartout où le nom de la société est retapé, il se compare au nom tel qu'il est écrit, majuscules et accents compris, seuls les espaces de tête et de fin étant ôtés.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "« Identité et réglages communs », à la fin"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S180",
+  "points": [
+   "G3-104"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     29
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "inscription-et-verification.md",
+    "lignes": [
+     28
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Quand part le courrier recommandé ? (`inscription-et-verification.md` l. 25)",
+  "option_a": "écrire « À la création de la société, au bouton du récapitulatif, PILIQI contrôle […] et envoie aussitôt… ». Un lien suivi sans création n'envoie rien.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "inscription-et-verification.md",
+    "mode": "remplacer",
+    "ligne": 25,
+    "section": "",
+    "ligne_actuelle": "    - Une fois l'adresse confirmée par le lien d'inscription, PILIQI contrôle par API que l'entreprise existe et est active au répertoire Sirene, lit au registre national des entreprises (INPI) le nom de son représentant légal et l'adresse officielle du siège, et envoie aussitôt, par l'API de La Poste, une lettre recommandée avec avis de réception au nom du représentant légal (une personne morale dirigeante, à l'attention de son représentant), remise contre signature au destinataire en personne, toujours à l'adresse officielle du siège, entrepreneur individuel compris (décision de l'éditeur du 10/12/2026).",
+    "garder_mention": [
+     "décision de l'éditeur du 10/12/2026"
+    ],
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S181",
+  "points": [
+   "G3-107"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "« Lecture seule » d'une société révoquée (`societe-et-etablissements.md` l. 20)",
+  "option_a": "Les l. 18 et l. 21 nomment « suspendue, résiliée ou révoquée », mais la l. 20 ne dit que « suspendue ou résiliée » : ses établissements en lecture seule, son espace consultable, son équipe gérable. On ne sait pas si une société révoquée garde son équipe gérable.\n\n**Option a (recommandée)** : l. 20, « Une société suspendue, résiliée ou révoquée… ».",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "societe-et-etablissements.md",
+    "mode": "remplacer",
+    "ligne": 20,
+    "section": "",
+    "ligne_actuelle": "  - Une société suspendue ou résiliée met tous ses établissements en lecture seule ; son espace d'administration reste consultable et son équipe gérable.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S183",
+  "points": [
+   "G3-109"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "« Journée ouvrée » de la maintenance (`administration-de-l-editeur.md` l. 74)",
+  "option_a": "« du lundi au vendredi, jours fériés compris, de 7 h à 22 h, heure de Paris ». C'est le plus prudent pour les commerces ouverts ces jours-là.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "administration-de-l-editeur.md",
+    "mode": "remplacer",
+    "ligne": 74,
+    "section": "",
+    "ligne_actuelle": "  - Un administrateur de l'éditeur annonce chaque maintenance planifiée dans son espace, seul, au moins 48 heures avant son début, avec son début, sa fin et son texte, jamais en journée ouvrée (du lundi au vendredi, de 7 h à 22 h, heure de Paris), seulement la nuit ou le week-end, ni du 1er avril au 20 mai (campagne de la liasse) ; refus : « Une maintenance s'annonce au moins 48 heures avant. » ; « Pas de maintenance en journée ouvrée (la nuit ou le week-end seulement), ni du 1er avril au 20 mai. » ; elle s'annule de même tant qu'elle n'a pas commencé, un décalage étant une annulation suivie d'une nouvelle annonce ; ses états : « Annoncée », « En cours », « Terminée ».",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S200",
+  "points": [
+   "G4-22"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     50
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "isolation-cabinets.md",
+    "lignes": [
+     29,
+     57,
+     58
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "cabinets.md",
+    "lignes": [
+     64
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Effacement d'une des deux sociétés et clés croisées",
+  "option_a": "Texte prêt à écrire à la fin de donnees-personnelles.md :\n« Un compte ne se supprime jamais : à l'effacement de sa société, il se vide comme elle (nom remplacé par « Compte effacé »), sa ligne restant pour les clés des autres sociétés ; chaque ligne qui cite un compte d'une autre société garde aussi le nom et la qualité de son auteur, écrits au moment du geste, qui sont ceux qu'elle montre ; les clés entre deux sociétés refusent toute suppression (`ON DELETE RESTRICT`). »",
+  "disparait": "",
+  "option_b": "Des clés `ON DELETE SET NULL (user_id)`, avec la copie du nom.",
+  "ou": [
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "à la fin du fichier"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S239",
+  "points": [
+   "G4-68"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "Journal de la société pour une invitation à un SIREN libre (emails-audit-fichiers.md l. 41)",
+  "option_a": "« … s'inscrit au journal du cabinet et, dès qu'elle existe, à celui de la société, l'acceptation d'une invitation y reprenant son envoi. »",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 41,
+    "section": "",
+    "ligne_actuelle": "  - Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet. Chaque événement de liaison (invitation, acceptation, changement de partage, fin) s'inscrit au journal de la société et à celui du cabinet.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S242",
+  "points": [
+   "G5-4"
+  ],
+  "sorte": "contradiction",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     80
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "developpement.md",
+    "lignes": [
+     120
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Marge brute : coût gardé ou « coût moyen rejoué » ?",
+  "option_a": "à la place des mots de `tableau-de-bord.md` l. 80 : « marge brute des articles suivis, au coût de sortie que chaque mouvement du grand livre a gardé (lu dans `totaux_ventes_jour`) ».",
+  "disparait": "",
+  "option_b": "aucune. Rejouer le grand livre contredit `CLAUDE.md`.",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 80,
+    "section": "",
+    "ligne_actuelle": "  - Puis les cartes, deux colonnes sur grand écran, chacune avec son type, « Monter », « Descendre », sa croix, sa ligne grise et « Voir les chiffres » au centime, parmi dix-neuf graphiques : ventes, achats, TVA, marge brute des articles suivis au coût moyen rejoué du grand livre, chiffre d'affaires par an ou par exercice, par établissement, par taux, particuliers et professionnels, encaissements par mode, meilleurs produits, clients et fournisseurs, factures à encaisser par ancienneté, valeur du stock, nombre de ventes et panier moyen, avoirs, jours de la semaine, articles et services, écart des prix d'achat.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "argent",
+  "note": ""
+ },
+ {
+  "id": "S250",
+  "points": [
+   "G5-12",
+   "G3-102",
+   "G5-35",
+   "G5-16"
+  ],
+  "sorte": "remplacee",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "api-et-webhooks.md",
+    "lignes": [
+     16,
+     20,
+     56
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "outillage.md",
+    "lignes": [
+     28,
+     30
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "CLAUDE.md",
+    "lignes": [
+     72
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "feuille-de-route.md",
+    "lignes": [
+     25,
+     26
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "lignes": [
+     30,
+     141
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     53,
+     81
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     43,
+     50,
+     59,
+     62
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "lignes": [
+     31
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "developpement.md",
+    "lignes": [
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109,
+     143
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     42
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     43,
+     81
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     58
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "catalogue.md",
+    "lignes": [
+     70,
+     71
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "lignes": [
+     25,
+     46,
+     48
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "documents-de-vente.md",
+    "lignes": [
+     142
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "isolation-et-lectures.md",
+    "lignes": [
+     74,
+     95
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "lignes": [
+     57
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "ecrans.md",
+    "lignes": [
+     102
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "abonnements.md",
+    "lignes": [
+     26,
+     32,
+     35
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "nouveau-piliqi.md",
+    "lignes": [
+     40
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "API publique refusée par l'éditeur le 15/12/2026 : des lignes « si l'API est acceptée », la feuille de route (étape 10) et le chargement de api-et-webhooks.md la font encore coder.",
+  "option_a": "de `api-et-webhooks.md` (tout le fichier) : « L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22. »\n- `outillage.md` l. 28 : retirer « API publique REST avec webhooks et OAuth 2.0 » de la liste.\n- `CLAUDE.md` l. 72 : « | API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` | ».\n- `catalogue.md` l. 70 : « … Elle est facultative : quand elle manque, elle se génère … » ; l. 71 : « … toute autre référence qui la prend est refusée ».",
+  "disparait": "les jetons, les ressources, les limites, les webhooks, leurs journaux, leurs lectures hors portée, l'en-tête `Idempotency-Key`, les entrées de l'« À faire » et du profil, et l'origine d'achat « Saisie par l'API ». À garder ailleurs : la règle « quel que soit l'écran » de `achats-et-stock.md` l. 46 et de `documents-de-vente.md` l. 142, qui protège aussi les écrans.\n\nLe fichier garde ses `paths`, dont `**/*{…,Webhook}*` et `app/Http/Resources/**` : voir G5-35.",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "api-et-webhooks.md",
+    "mode": "remplacer",
+    "ligne": null,
+    "section": "tout le fichier sous son titre : la seule ligne de l'option a"
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "mode": "supprimer",
+    "ligne": 30,
+    "section": "dite par api-et-webhooks.md réécrit et nouveau-piliqi.md l. 40",
+    "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), elle ne fait ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture de caisse ; elle lit les tickets et les clôtures ; un paiement de facture qu'elle note entre dans la clôture du jour comme un paiement noté à l'écran ; l'attestation ne couvre que ce qui est enregistré dans PILIQI, un outil qui encaisse lui-même des particuliers ayant ses propres obligations (CGI, art. 286, I, 3° bis ; BOI-TVA-DECLA-30-10-30, § 40 et 280) (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "mode": "supprimer",
+    "ligne": 141,
+    "section": "idem",
+    "ligne_actuelle": "      - les appels de l'API, un an après chacun, et les envois de ses webhooks, trente jours après leur événement, si l'API est acceptée (voir « API et webhooks ») (décision de Claude du 13/12/2026) ;"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "mode": "supprimer",
+    "ligne": 53,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), il ne crée ni jeton de l'API ni adresse de webhook : il les demande au propriétaire ou à un administrateur de son établissement (décision de Claude, option recommandée, 13/12/2026)."
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "mode": "supprimer",
+    "ligne": 81,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), la suspension et le retrait révoquent aussi ses jetons de l'API et désactivent ses adresses de webhook, et la fenêtre qui les confirme le dit : « Ses [n] jetons de l'API seront révoqués et ses [n] adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront. » (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "supprimer",
+    "ligne": 43,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), elle est aussi exigée, code redemandé même sur un appareil de confiance, pour créer un jeton de l'API ou une adresse de webhook, jamais depuis un poste reconnu (décision de Claude, option recommandée, 13/12/2026), et pour changer le secret d'une adresse (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "supprimer",
+    "ligne": 50,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), l'alerte part aussi quand un jeton de l'API est créé à son nom (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "supprimer",
+    "ligne": 59,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), le profil liste aussi les jetons de l'API du compte, chacun avec « Révoquer », et « Déconnecter tous les autres appareils » propose de les révoquer, case cochée, ses jetons n'étant pas des connexions (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "supprimer",
+    "ligne": 62,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), le téléchargement liste aussi les jetons de l'API et les adresses de webhook du compte (nom, portée, cases, événements, dates, état), jamais un jeton, un secret, une empreinte ni le journal des appels (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "mode": "supprimer",
+    "ligne": 31,
+    "section": "idem",
+    "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), chaque écriture de l'API porte l'en-tête `Idempotency-Key`, un uuid, qui est le jeton de sa demande, lié au compte du jeton et au contenu, la création d'une fiche comprise (client, produit, service, fournisseur) ; portent aussi chacun leur jeton unique, lié au contenu de la demande : la création d'un jeton de l'API, avec l'acceptation de ses conditions, la création d'une adresse de webhook, le changement de son secret et « Essayer » ; répétées après une réponse perdue, elles ne refont rien et ne remontrent jamais le jeton ni le secret : « Ce jeton a été créé, mais il ne se montre qu'une fois : révoquez-le et créez-en un autre. », ou, pour une adresse, « Ce secret ne se montre qu'une fois : changez-le. » ; la révocation d'un jeton, la modification, la désactivation et la réactivation d'une adresse et « Renvoyer » sont protégés par leur état (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "supprimer",
+    "ligne": 103,
+    "section": "idem",
+    "ligne_actuelle": "  - API et webhooks, si l'API est acceptée (voir « API et webhooks ») (décision de Claude du 13/12/2026) : aucune table de totaux ; chaque lecture filtre par la société, et par l'établissement pour un jeton ou une adresse d'un établissement ;"
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "supprimer",
+    "ligne": 107,
+    "section": "idem",
+    "ligne_actuelle": "    - les listes de l'API se lisent par curseur, 100 lignes au plus, sur (etablissement_id, created_at, uuid) et (etablissement_id, updated_at, uuid), ou (societe_id, …) pour une ressource de la société, index ajoutés au lot de chaque ressource ; un appel ne lit que les colonnes qu'il rend ;"
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "supprimer",
+    "ligne": 108,
+    "section": "idem",
+    "ligne_actuelle": "    - les envois d'une adresse sur (societe_id, adresse_webhook_id, created_at) ; la file des envois dus sur un index partiel (prochaine_tentative_le) des seuls envois en attente ou en échec, traitée en tâche de fond, chaque envoi fait depuis le contexte de sa société, filtré par elle et par son établissement, après la validation de la transaction du geste, qui n'attend jamais un outil ;"
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "supprimer",
+    "ligne": 109,
+    "section": "idem",
+    "ligne_actuelle": "    - les jetons qui expirent sur un index partiel (expire_le) des seuls jetons non révoqués ; les adresses désactivées de l'« À faire » sur un index partiel (societe_id, etablissement_id) des seules adresses désactivées ; les appels et les envois à effacer sur (instant) de `appels_api` et (expire_le) de `envois_webhooks`, par paquets."
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "supprimer",
+    "ligne": 143,
+    "section": "idem",
+    "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), elle révoque aussi les jetons de l'API et désactive les adresses de webhook de chaque société touchée, une société à la fois, le propriétaire prévenu dans l'avis (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "supprimer",
+    "ligne": 42,
+    "section": "idem",
+    "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), l'avis dit aussi les jetons de l'API révoqués et les adresses de webhook désactivées de la société par la procédure (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "supprimer",
+    "ligne": 43,
+    "section": "idem",
+    "ligne_actuelle": "    - Si l'API est acceptée (voir « API et webhooks »), ses appels et les envois de ses webhooks n'entrent ni dans ce journal ni dans le journal d'audit : chacun a le sien, sans la réponse reçue, les appels gardés un an et les envois trente jours après leur événement ; seuls les gestes de l'API, comme ceux de l'écran, et la gestion des jetons et des adresses s'inscrivent au journal d'audit (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "isolation-et-lectures.md",
+    "mode": "supprimer",
+    "ligne": 74,
+    "section": "idem",
+    "ligne_actuelle": "  - API et webhooks (jeton, file des envois, échéances des jetons, plafond contre les abus, violation) : voir `api-et-webhooks.md`, dont chaque lecture fait partie de celles-ci (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "supprimer",
+    "ligne": 58,
+    "section": "idem",
+    "ligne_actuelle": "  - Si l'API est acceptée (voir « API et webhooks »), l'« À faire » dit à leur créateur et au propriétaire « Jeton « [nom] » : expire le JJ/MM/AAAA », dès 14 jours avant, et « Webhook désactivé : [domaine] », dans l'espace de la société, et dans le tableau de bord d'un établissement pour les seuls jetons et adresses de cet établissement (décision de Claude du 13/12/2026)."
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 46,
+    "section": "retirer « ou l'API »",
+    "ligne_actuelle": "    - PILIQI refuse, quel que soit l'écran ou l'API, un achat ou un inventaire qui porte deux lignes du même produit ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 25,
+    "section": "retirer l'API",
+    "ligne_actuelle": "  - Une facture d'achat ou un avoir fournisseur saisi à la main porte la pièce du fournisseur (PDF ou photo), jointe à la saisie, conservée comme un document et jamais retirée après la validation, et la date de la facture du fournisseur ; sans elle, il se valide mais reste marqué « pièce du fournisseur manquante » dans « À faire » jusqu'à ce qu'elle soit jointe. Un achat reçu par l'API ou par la plateforme agréée n'en exige pas.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "achats-et-stock.md",
+    "mode": "remplacer",
+    "ligne": 48,
+    "section": "retirer l'API",
+    "ligne_actuelle": "  - Un avoir fournisseur se crée à la main, depuis le menu « Avoirs fournisseur » ou depuis la fiche d'une facture d'achat (les avoirs reçus par la plateforme agréée ou par l'API y viendront aussi) :",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "catalogue.md",
+    "mode": "remplacer",
+    "ligne": 70,
+    "section": "retirer l'API",
+    "ligne_actuelle": "  - Une référence produit est unique dans l'établissement sans tenir compte de la casse (« ABC » et « abc » sont la même référence) et s'enregistre telle que saisie. Elle est facultative : quand elle manque, y compris pour un produit reçu par l'API, elle se génère comme une séquence de l'établissement, sans code d'établissement ni année.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "documents-de-vente.md",
+    "mode": "remplacer",
+    "ligne": 142,
+    "section": "retirer l'API",
+    "ligne_actuelle": "    - Aucun document ne s'enregistre avec deux lignes du même produit, ni du même service au même prix et au même taux, quel que soit l'écran ou l'API. Un brouillon rouvert garde ses lignes ; seul un nouvel ajout se réunit à une ligne.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "isolation-et-lectures.md",
+    "mode": "remplacer",
+    "ligne": 95,
+    "section": "retirer le jeton de l'API",
+    "ligne_actuelle": "- Un lien secret, un témoin ou un jeton qui désigne une ligne d'une société ou d'un établissement (réponse à un devis, invitation d'un cabinet, demande de rattachement, mot de passe d'un expert-comptable, transmission de la propriété, confirmation d'une nouvelle adresse, poste reconnu, lien de paiement en ligne, jeton de l'API) porte l'uuid public de cette ligne et un secret tiré au hasard, dont seule l'empreinte se garde, comparée en temps constant : ni le secret ni son empreinte ne portent aucune unicité dans tout le logiciel, et tout refus rend la même réponse (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "ecrans.md",
+    "mode": "remplacer",
+    "ligne": 102,
+    "section": "retirer l'API",
+    "ligne_actuelle": "  - Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son propriétaire, aucun membre du cabinet n'y entrant ; son menu est celui du propriétaire d'une société, sans « Cabinet comptable » ni « Mon cabinet », et sans « Vérification », « Identité », « Journal d'audit », « Données personnelles », « API et webhooks », « Abonnement » ni « Assistance de PILIQI », qui ne sont que dans l'espace du cabinet ; « Comptes » n'y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété », leurs comptes se gérant dans « Membres et équipes » (voir « Comptes et équipe », « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée, 14/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 81,
+    "section": "retirer l'API",
+    "ligne_actuelle": "- Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fournisseur, à l'écran ou par l'API, pièce de la vérification de la société, pièces du livre de police (photos, bon signé, récépissé), copie de la mention de certification d'un client d'un établissement « Chantiers », pièces du cabinet et de la société, pièces jointes des messages, e-mails reçus.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "feuille-de-route.md",
+    "mode": "remplacer",
+    "ligne": 25,
+    "section": "étape 10 : « sans objet »",
+    "ligne_actuelle": "10. [ ] API v1 (jetons, ressources, Form Requests, limitation de débit, pagination) et webhooks (`api-et-webhooks.md`). Attend l'accord écrit de l'éditeur sur l'API publique et ses webhooks, qui dit aussi si OAuth 2.0 entre dans la v1 (Q22.1, ouverte ; `outillage.md`) : ses écrans se dessinent dans la maquette, son code ne s'écrit qu'après l'accord.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "CLAUDE.md",
+    "mode": "remplacer",
+    "ligne": 72,
+    "section": "ligne du tableau (sommaire)",
+    "ligne_actuelle": "| API et webhooks : jetons, ressources et forme de l'API v1, limites, journaux, webhooks et leurs envois, lectures permises hors portée (si l'éditeur accepte l'API) | `api-et-webhooks.md` |",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "api-et-webhooks.md",
+    "mode": "remplacer",
+    "ligne": null,
+    "section": "chemins (paths) : retirer `**/*Webhook*` et ce qui touche les notifications de Stripe (G5-35)"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "securite",
+  "note": ""
+ },
+ {
+  "id": "S251",
+  "points": [
+   "G5-13",
+   "G5-16"
+  ],
+  "sorte": "remplacee",
+  "classe": "option-a",
+  "abonnements": true,
+  "fichiers": [
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "lignes": [
+     12,
+     16,
+     17
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "CLAUDE.md",
+    "lignes": [
+     73
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "lignes": [
+     142
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptabilite.md",
+    "lignes": [
+     93
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     94
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     44,
+     51
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "lignes": [
+     32
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "developpement.md",
+    "lignes": [
+     110,
+     144
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "lignes": [
+     39,
+     43
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "ecrans.md",
+    "lignes": [
+     96
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "lignes": [
+     44
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "paiements-et-avoirs.md",
+    "lignes": [
+     20
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     59
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "feuille-de-route.md",
+    "lignes": [
+     26
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "outillage.md",
+    "lignes": [
+     30
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "nouveau-piliqi.md",
+    "lignes": [
+     40
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Paiement en ligne accepté avec Stripe le 15/12/2026 : la feuille de route (étape 11) et des lignes plus anciennes le disent encore en attente d'accord.",
+  "option_a": "de l'en-tête de `integrations-et-paiement-en-ligne.md` (l. 12 et 16, puis l. 17 sans changement) : « Ce que d'autres thèmes tiennent ne se répète pas ici : […]. Le paiement d'une facture émise par un lien se fait avec Stripe (décision de l'éditeur du 15/12/2026) ; partout où ce fichier dit « le prestataire », c'est Stripe. Les autres services extérieurs (connecteurs d'outils comptables, lecture automatique des pièces, API) ne se font pas (`outillage.md`, `nouveau-piliqi.md`). »\n- `CLAUDE.md` l. 73 : « | Paiement d'une facture par un lien Stripe : compte Stripe de la société, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` | ».\n- Chaque ligne conditionnelle commence directement par sa règle, par exemple `developpement.md` l. 110 : « Paiement en ligne (voir « Intégrations et paiement en ligne ») : … ».",
+  "disparait": "la question Q23.1 et son attente. Il reste « étape 11 » dans `paiements-et-avoirs.md`, à remplacer par le numéro du lot (voir G5-16).",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 12,
+    "section": "en-tête : le paiement par un lien se fait avec Stripe",
+    "ligne_actuelle": "Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée. Tout ce fichier ne vaut que si l'éditeur accepte le prestataire de paiement en ligne (Q23.1, ouverte) : rien ne s'en code avant son accord (voir « Outillage ») ; d'ici là, ses écrans se dessinent seulement dans la maquette, et ses options recommandées (Q23.2 à Q23.5) ne valent qu'avec cet accord. Ce que d'autres thèmes tiennent ne se répète pas ici : le paiement lui-même (« Paiements et avoirs, demandes répétées », « Paiement en ligne »), jetons des demandes répétées (même fichier), double authentification et alertes (« Connexion et sécurité des comptes »), rôles (« Comptes et équipe »), lecture seule d'une société suspendue (« Société et établissements »), caisse sécurisée et liste fermée des effacements (« Caisse et clôtures »), banque, `5118` et `4711` (« Comptabilité de la société »), journal d'audit et journal des interfaces (« E-mails, journal d'audit, téléchargements, fichiers reçus »).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 16,
+    "section": "idem",
+    "ligne_actuelle": "- Accord de l'éditeur : le prestataire de paiement en ligne se soumet à l'éditeur avant le début du code, comme chaque service extérieur du cahier : rien de ce fichier ne se code avant son accord écrit, qui nomme le prestataire (décision de l'éditeur, voir « Outillage »).",
+    "garder_mention": [
+     "décision de l'éditeur"
+    ],
+    "texte_consolide": null
+   },
+   {
+    "fichier": "feuille-de-route.md",
+    "mode": "remplacer",
+    "ligne": 26,
+    "section": "étape 11",
+    "ligne_actuelle": "11. [ ] Couche d'intégrations externes (paiement en ligne, outils comptables), branchée sur les événements (`integrations-et-paiement-en-ligne.md`). Attend l'accord écrit de l'éditeur sur le prestataire de paiement en ligne (Q23.1, ouverte) et, pour les outils comptables, sur Q23.12 (`outillage.md`) : ses écrans se dessinent dans la maquette, son code ne s'écrit qu'après l'accord.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "remplacer",
+    "ligne": 110,
+    "section": "« si le prestataire est accepté » retiré",
+    "ligne_actuelle": "  - Paiement en ligne, si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne ») (décision de Claude du 13/12/2026) : chaque lecture filtre par l'établissement, ou dans l'espace de la société par les établissements de la portée de la personne ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "remplacer",
+    "ligne": 144,
+    "section": "idem",
+    "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), elle passe aussi « à reconnecter » les comptes de paiement en ligne de chaque société touchée, une société à la fois, pour que le propriétaire en change les secrets (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "caisse-et-clotures.md",
+    "mode": "remplacer",
+    "ligne": 142,
+    "section": "idem",
+    "ligne_actuelle": "      - les notifications d'un prestataire de paiement en ligne qui n'ont fait ni changé aucun paiement, un an après leur réception, et les secrets d'un compte de paiement en ligne coupé, quinze mois après sa coupure, si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne ») (décision de Claude du 13/12/2026) ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": 39,
+    "section": "idem",
+    "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), le prestataire de paiement en ligne est, comme la plateforme agréée, un destinataire que la société choisit sous son propre contrat, responsable de ses traitements, jamais un sous-traitant de PILIQI ni sur leur liste ; la politique de confidentialité le dit (RGPD, art. 4, 7° à 9°, et 28) (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "donnees-personnelles.md",
+    "mode": "remplacer",
+    "ligne": 43,
+    "section": "idem",
+    "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'avis dit aussi les comptes de paiement en ligne de la société passés « à reconnecter » par la procédure, dont le propriétaire change les secrets (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "ecrans.md",
+    "mode": "remplacer",
+    "ligne": 96,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté, « Paiement en ligne » du panneau d'un établissement se montre au propriétaire et au responsable, qui la lit sans brancher, couper ni changer le compte, jamais à un administrateur, qui lit l'état du compte à la page « Intégrations » quand il y a accès (voir « Intégrations et paiement en ligne ») (décision de Claude, option recommandée, 14/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "emails-audit-fichiers.md",
+    "mode": "remplacer",
+    "ligne": 44,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), une notification d'un prestataire de paiement en ligne s'y garde réduite (type, références, montant, état, dates), jamais son corps, qui peut nommer le payeur ou montrer une partie de sa carte (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "paiements-et-avoirs.md",
+    "mode": "remplacer",
+    "ligne": 20,
+    "section": "idem",
+    "ligne_actuelle": "      - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), seul un paiement en ligne confirmé au-delà du restant dû fait exception à cette ligne et au total imputé : il s'enregistre en entier, et « Intégrations et paiement en ligne » dit où va l'excédent (décision de Claude, option recommandée, 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 59,
+    "section": "idem",
+    "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'« À faire » reçoit aussi ses entrées : contestation, trop-perçu, remboursement à noter, compte à reconnecter ou en erreur, versements à affecter, chacune pour qui ce fichier la nomme, dans l'établissement ou dans l'espace de la société (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "CLAUDE.md",
+    "mode": "remplacer",
+    "ligne": 73,
+    "section": "ligne du tableau (sommaire)",
+    "ligne_actuelle": "| Intégrations et paiement en ligne : compte chez le prestataire, lien de paiement, notifications, contestations, versements, services extérieurs non acceptés (si l'éditeur accepte le prestataire) | `integrations-et-paiement-en-ligne.md` |",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "argent",
+  "note": ""
+ },
+ {
+  "id": "S252",
+  "points": [
+   "G5-15",
+   "G5-23"
+  ],
+  "sorte": "remplacee",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "lignes": [
+     19,
+     20,
+     21,
+     22,
+     23,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     66,
+     71
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "lignes": [
+     94
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "lignes": [
+     44,
+     51
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "lignes": [
+     32
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "developpement.md",
+    "lignes": [
+     111,
+     114
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "comptabilite.md",
+    "lignes": [
+     93
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "paiements-et-avoirs.md",
+    "lignes": [
+     34
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Un compte Stripe par société, pas par établissement (QP1, 15/12/2026) : des lignes plus anciennes parlent encore du compte de chaque établissement ; isolation de la table du compte et compteur par établissement.",
+  "option_a": "à la place de `integrations-et-paiement-en-ligne.md` l. 19 à 22 et 29 à 35 :\n  « Le compte Stripe (décision de Claude, option recommandée, 15/12/2026, QP1) : la société a un compte Stripe, à son nom et sous son contrat, que le propriétaire seul branche, coupe et reconnecte dans « Intégrations » de l'espace de la société, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui est alors le compte de cet établissement ; un même compte Stripe ne se branche qu'une fois dans la société.\n  – États du compte : en attente de vérification chez Stripe, branché, à reconnecter, en erreur, coupé ; seul un compte branché ouvre un lien ou un passage.\n  – Couper le compte de la société ferme les liens ouverts des établissements qui s'en servent ; couper le compte d'un établissement ferme ses seuls liens. La fermeture ou la cession d'un établissement ferme ses liens et coupe le compte propre à cet établissement, jamais celui de la société.\n  – Le paiement s'enregistre dans l'établissement de la facture ; Stripe ne reçoit que le nom de cet établissement, et aucun écran d'un établissement ne dit que le compte sert à d'autres.\n  – Une notification est protégée par l'identifiant de son événement, unique pour son compte Stripe (`compte_paiement_en_ligne`, `evenement`). »\n- **Lignes à réécrire en même temps** :\n  - `comptes-et-equipe.md` l. 94 et `connexion-et-securite.md` l. 44 : « … le compte Stripe de la société et celui d'un établissement… » ;\n  - `connexion-et-securite.md` l. 51 : « … quand le compte Stripe de la société ou celui d'un établissement est branché ou coupé… » ;\n  - `developpement.md` l. 111 et 114 : voir G5-23 (compteur par établissement).",
+  "disparait": "un compte obligatoire par établissement, et la coupure du compte de la société à la fermeture d'un de ses établissements.",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 19,
+    "section": "texte consolidé du compte Stripe",
+    "ligne_actuelle": "  - Compte de la société (QP1, décision de Claude, option recommandée, 15/12/2026) : le propriétaire branche le compte Stripe de la société une fois, dans « Intégrations » de l'espace de la société, aux conditions du compte d'un établissement (propriétaire seul, double authentification redemandée, jamais depuis un poste reconnu, société validée, SIREN du titulaire contrôlé, secrets chiffrés, mêmes états) ; chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui a alors le sien ; un même compte Stripe ne se branche qu'une fois dans la société.",
+    "texte_consolide": "  - Le compte Stripe (décision de Claude, option recommandée, 15/12/2026, QP1) : la société a un compte Stripe, à son nom et sous son contrat, que le propriétaire seul branche, coupe et reconnecte dans « Intégrations » de l'espace de la société, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré. Chaque établissement s'en sert, sauf celui pour lequel le propriétaire branche un autre compte Stripe au nom de la société, qui est alors le compte de cet établissement ; un même compte Stripe ne se branche qu'une fois dans la société.\n  – États du compte : en attente de vérification chez Stripe, branché, à reconnecter, en erreur, coupé ; seul un compte branché ouvre un lien ou un passage.\n  – Couper le compte de la société ferme les liens ouverts des établissements qui s'en servent ; couper le compte d'un établissement ferme ses seuls liens. La fermeture ou la cession d'un établissement ferme ses liens et coupe le compte propre à cet établissement, jamais celui de la société.\n  – Le paiement s'enregistre dans l'établissement de la facture ; Stripe ne reçoit que le nom de cet établissement, et aucun écran d'un établissement ne dit que le compte sert à d'autres.\n  – Une notification est protégée par l'identifiant de son événement, unique pour son compte Stripe (`compte_paiement_en_ligne`, `evenement`)."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 20,
+    "section": "dite par la l. 19 réécrite",
+    "ligne_actuelle": "    - Couper le compte de la société ferme les liens ouverts de tous les établissements qui s'en servent ; la fermeture ou la cession d'un établissement ne ferme que ses liens, sans couper le compte de la société."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 21,
+    "section": "idem",
+    "ligne_actuelle": "    - Le paiement s'enregistre dans l'établissement de la facture ; PILIQI n'envoie à Stripe que le nom de cet établissement, jamais celui d'un autre, et aucun écran d'un établissement ne dit que le compte sert à d'autres."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 22,
+    "section": "idem",
+    "ligne_actuelle": "    - Un versement du compte de la société porte les paiements de plusieurs établissements : il ne se propose, à « Banque », qu'à qui a accès à tous les établissements dont il porte des paiements."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 29,
+    "section": "idem",
+    "ligne_actuelle": "- Le compte chez le prestataire (décision de Claude du 13/12/2026) :"
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 30,
+    "section": "idem",
+    "ligne_actuelle": "  - Un par établissement, branché par le propriétaire seul, jamais depuis un poste reconnu, la double authentification redemandée, la société validée et son régime de TVA choisi, par le parcours d'autorisation du prestataire ou une clé aux droits restreints ; ni un administrateur, ni un responsable, ni le cabinet lié, ni l'expert-comptable déclaré : « Le compte de paiement en ligne ne se branche pas depuis un poste reconnu. » (décision de Claude, option recommandée, 13/12/2026)."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 31,
+    "section": "idem",
+    "ligne_actuelle": "  - Le SIREN du titulaire, lu chez le prestataire, est celui de la société, sinon : « Ce compte n'est pas au nom de [dénomination] : branchez le compte de votre entreprise. », sans aucune recherche dans les autres sociétés ; l'identifiant du compte chez le prestataire n'est unique que dans la société."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 32,
+    "section": "idem",
+    "ligne_actuelle": "  - Le jeton d'accès, la clé et le secret des notifications se gardent chiffrés, montrés une seule fois à la saisie, jamais dans un journal ; « Changer le secret des notifications » garde l'ancien vingt-quatre heures."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 33,
+    "section": "idem",
+    "ligne_actuelle": "  - États : en attente de vérification chez le prestataire, branché, à reconnecter (accès retiré ou expiré chez lui), en erreur (notifications refusées ou appels en échec, constatés par une tâche quotidienne), coupé ; seul un compte branché ouvre un lien ou un passage ; « à reconnecter » et « en erreur » vont à l'« À faire » du propriétaire, « à reconnecter » aussi par e-mail."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 34,
+    "section": "idem",
+    "ligne_actuelle": "  - « Couper le compte » (propriétaire, double authentification) ferme les liens ouverts (« Fermé ») et n'ouvre plus aucun passage ; il est coupé d'office à la fermeture et à la cession de l'établissement, à leur date, la société qui reprend l'établissement branchant son propre compte ; les notifications de ses paiements passés se lisent encore quinze mois, puis ses secrets s'effacent (voir « Caisse et clôtures », « Seules s'effacent ») (code monétaire et financier, L. 133-24 ; CNIL, délibération n° 2018-303, art. 4.2)."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "supprimer",
+    "ligne": 35,
+    "section": "idem",
+    "ligne_actuelle": "  - Branchement, coupure, changement de secret, création et retrait d'un lien s'inscrivent au journal d'audit de la société ; le branchement et la coupure envoient une alerte de sécurité au propriétaire (voir « Connexion et sécurité des comptes »)."
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 23,
+    "section": "le compte de la société",
+    "ligne_actuelle": "- Hors des services de paiement (décision de Claude du 13/12/2026) : l'argent va du client au compte de l'établissement chez son prestataire, ouvert au nom de sa société, jamais à un compte de l'éditeur ; le client choisit son moyen, saisit ses données, donne son ordre et son consentement sur la page du prestataire, jamais sur une page de PILIQI ; PILIQI n'initie aucun paiement, ne lit aucun compte bancaire, ne voit ni ne garde aucune donnée de carte, même tronquée, ni le nom du titulaire, ni l'IBAN, ni le mandat du payeur (code monétaire et financier, L. 314-1, III, 7°, et L. 521-2 ; directive (UE) 2015/2366, art. 3, j).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 66,
+    "section": "idem",
+    "ligne_actuelle": "- La réception des notifications d'un prestataire, à l'adresse propre de chaque compte : la ligne de ce compte (société, établissement, secrets, état), la signature vérifiée par son seul secret avant toute autre lecture, puis le travail depuis le contexte de son établissement ; un objet nommé qui n'est pas de cet établissement est ignoré, sans réponse qui le dise (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "integrations-et-paiement-en-ligne.md",
+    "mode": "remplacer",
+    "ligne": 71,
+    "section": "idem",
+    "ligne_actuelle": "- À la page « Intégrations » de l'espace de la société, pour le propriétaire et l'administrateur qui a accès à tous les établissements : l'état du compte de chaque établissement et ses paiements pas encore versés (nombre, total), jamais ses secrets (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "comptes-et-equipe.md",
+    "mode": "remplacer",
+    "ligne": 94,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), lui sont aussi réservés, avec la double authentification, le branchement, la reconnexion et la coupure du compte de paiement en ligne de chaque établissement et le changement du secret de ses notifications : ni un administrateur ni un responsable ne les font ; les liens de paiement se créent et se retirent par les comptes autorisés à encaisser dans l'établissement (décision de Claude, option recommandée, 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 44,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), elle est aussi exigée, code redemandé même sur un appareil de confiance, pour brancher, reconnecter ou couper le compte de paiement en ligne d'un établissement et pour changer le secret de ses notifications, jamais depuis un poste reconnu (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "connexion-et-securite.md",
+    "mode": "remplacer",
+    "ligne": 51,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), l'alerte part aussi au propriétaire quand un compte de paiement en ligne est branché ou coupé pour l'un des établissements de la société, avec le titulaire lu chez le prestataire (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "demandes-repetees.md",
+    "mode": "remplacer",
+    "ligne": 32,
+    "section": "unique pour son compte Stripe",
+    "ligne_actuelle": "  - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : brancher, reconnecter et couper le compte de paiement en ligne d'un établissement, changer le secret de ses notifications, créer un lien, « Nouveau lien » et retirer un lien ; un lien créé avec l'envoi d'une facture ou d'une relance l'est sous le jeton de cet envoi ; la note d'un remboursement signalé par le prestataire porte le jeton du remboursement, et l'affectation d'un versement du prestataire celui de l'affectation d'une opération de banque ; une notification est protégée par l'identifiant de son événement, unique dans l'établissement, et un passage par l'unicité d'un passage ouvert ou en attente par facture (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "remplacer",
+    "ligne": 111,
+    "section": "idem",
+    "ligne_actuelle": "    - les paiements en ligne et leurs contre-passations entrent dans `totaux_encaissements_jour`, mode « Paiement en ligne », vendeur vide, écrits par l'action de paiement et celle de la contre-passation ; le nombre et le total des paiements reçus pas encore versés de chaque établissement se tiennent sur la ligne de son compte (`comptes_paiement_en_ligne`), écrits dans la transaction de chaque paiement reçu, de chaque contestation et de chaque versement notifié, jamais recomptés ;",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "developpement.md",
+    "mode": "remplacer",
+    "ligne": 114,
+    "section": "idem",
+    "ligne_actuelle": "    - une notification se reçoit, se vérifie et se range sans attendre, puis se traite en tâche de fond, depuis le contexte de sa société, filtrée par elle et par l'établissement de son compte, après quoi l'écriture de son paiement ne dépend jamais d'un appel au prestataire ; les liens qui expirent sur un index partiel (expire_le) des seuls liens ouverts ; les notifications du journal des interfaces sur (societe_id, interface, survenu_le), effacées par paquets.",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "comptabilite.md",
+    "mode": "remplacer",
+    "ligne": 93,
+    "section": "idem",
+    "ligne_actuelle": "    - Si le paiement en ligne est accepté (voir « Intégrations et paiement en ligne »), une opération se propose aussi contre un versement du prestataire de paiement en ligne d'un établissement de la portée de la personne, ses parts remplies (`5118`, frais du prestataire ou `4711`) (décision de Claude du 13/12/2026).",
+    "texte_consolide": null
+   },
+   {
+    "fichier": "paiements-et-avoirs.md",
+    "mode": "remplacer",
+    "ligne": 34,
+    "section": "idem",
+    "ligne_actuelle": "    - À distance, le client paie une facture émise, par un lien, par carte bancaire (Apple Pay et Google Pay compris), depuis sa banque ou par PayPal, sur le compte de l'établissement chez son prestataire de paiement : l'argent va directement à l'établissement, jamais à l'éditeur ; le lien ne propose que le restant dû et cesse quand la facture est soldée (décision du 02/11/2026 ; le restant dû et la fin du lien : décision de Claude).",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "isolation",
+  "note": ""
+ },
+ {
+  "id": "S260",
+  "points": [
+   "G5-27"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "feuille-de-route.md",
+    "lignes": [
+     21
+    ],
+    "verif_lignes": "ok"
+   },
+   {
+    "fichier": "nouveau-piliqi.md",
+    "lignes": [
+     40
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "« Rapports exportables » : aucune règle",
+  "option_a": "à écrire à la fin de `tableau-de-bord.md` : « Rapports exportables : « Voir les chiffres » de chaque graphique s'exporte en CSV et en XLSX, avec les mêmes colonnes, la même période et les mêmes établissements, pour qui voit le graphique, sans appel au serveur pour la mise en forme (les totaux sont déjà dans la page), chaque export inscrit au journal d'audit ; aucun autre rapport ni aucun rapport construit à la demande. »",
+  "disparait": "",
+  "option_b": "retirer « rapports exportables » de l'étape 6.",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "ajouter",
+    "ligne": null,
+    "section": "à la fin du fichier"
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S262",
+  "points": [
+   "G5-29"
+  ],
+  "sorte": "trou",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     29,
+     71
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Comparaisons du tableau de bord : année, chiffre clé « sur un an », 29 février",
+  "option_a": "à ajouter à la fin de l. 29 : « … ; l'année se compare à l'année précédente arrêtée au même jour, le 29/02 devenant le 28/02 ; le chiffre clé du mois en cours se compare au même mois de l'année précédente arrêté au même jour, de même. »",
+  "disparait": "",
+  "option_b": "comparer au mois entier de l'année précédente.",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 29,
+    "section": "",
+    "ligne_actuelle": "    - le chiffre d'affaires, ou « Mes ventes », de la semaine, du mois et de l'année, avec l'écart avec la semaine ou le mois précédent arrêté au même jour (le 31 devenant le dernier jour d'un mois plus court) ;",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S274",
+  "points": [
+   "G5-42"
+  ],
+  "sorte": "texte",
+  "classe": "option-a",
+  "abonnements": false,
+  "fichiers": [],
+  "resume": "`tableau-de-bord.md` l. 85 : « au responsable à qui il coche la case »",
+  "option_a": "« … à l'administrateur et au responsable à qui le propriétaire, ou l'administrateur qui gère les comptes, coche « Voir les graphiques » (voir « Comptes et équipe ») … ». Le nom exact de la case reste à reprendre de `comptes-et-equipe.md`.",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 85,
+    "section": "",
+    "ligne_actuelle": "  - Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsable à qui il coche la case, jamais à un vendeur, à un observateur, à un compte d'un cabinet ni à l'expert-comptable déclaré, qui ne voient pas non plus les chiffres clés de leur client (voir « Cabinets d'expertise comptable ») ; un graphique ne compte que les établissements où la personne voit tous ses documents, une phrase grise dit les autres sans les nommer.",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "sans-objet",
+  "loi_a_relire": "",
+  "gravite": "autre",
+  "note": ""
+ },
+ {
+  "id": "S281",
+  "points": [
+   "G5-58"
+  ],
+  "sorte": "loi",
+  "classe": "loi-a-relire",
+  "abonnements": false,
+  "fichiers": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "lignes": [
+     21
+    ],
+    "verif_lignes": "ok"
+   }
+  ],
+  "resume": "Inventaire au moins tous les douze mois (C. com., L. 123-12) (`tableau-de-bord.md` l. 21)",
+  "option_a": "| G5-58 | Inventaire au moins tous les douze mois (C. com., L. 123-12) (`tableau-de-bord.md` l. 21) | **À préciser** (non relue : Légifrance refuse la lecture) ; conforme au texte connu | — |",
+  "disparait": "",
+  "option_b": "",
+  "ou": [
+   {
+    "fichier": "tableau-de-bord.md",
+    "mode": "remplacer",
+    "ligne": 21,
+    "section": "après relecture, seulement si la loi lue le demande",
+    "ligne_actuelle": "    - y entrent aussi, pour le propriétaire, les responsables de l'établissement et les comptes autorisés à ajuster le stock, une fiche de stock en brouillon dès sa création, l'inventaire onze mois après le dernier inventaire complet validé, ou après la première entrée en stock sans lui, urgent passé douze mois (« Dernier inventaire complet le JJ/MM/AAAA : la loi demande un inventaire au moins tous les douze mois. », C. com., L. 123-12), et un don validé qui attend l'attestation de son bénéficiaire (« Don n° [numéro] à [bénéficiaire] : joignez l'attestation du bénéficiaire. ») (décision de Claude du 13/12/2026) ;",
+    "texte_consolide": null
+   }
+  ],
+  "source_loi": "non-lue",
+  "loi_a_relire": "C. com., L. 123-12 (inventaire au moins une fois tous les douze mois) ; tableau-de-bord.md l. 21. Avant L29.",
+  "gravite": "loi",
+  "note": ""
+ }
+]

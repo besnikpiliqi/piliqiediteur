@@ -1,0 +1,6 @@
+K3 : 18 pages ; 0 problèmes ; 5 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, caisses 20, calculs 2, cellule-etat 0, compteurs 1, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 10, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)
+  à relire 130 fichiers changés de pages du plan W, dessiné en même temps (sa porte les vérifie)
+  à relire contrôle sans compte d’avant (porte-C) : caisses 20
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : calculs 0 → 2
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 0 → 10

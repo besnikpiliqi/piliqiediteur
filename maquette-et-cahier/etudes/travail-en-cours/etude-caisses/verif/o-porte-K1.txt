@@ -1,0 +1,18 @@
+K1 : 35 pages ; 0 problèmes ; 17 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, caisses 20, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 10, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html
+  à relire palette de la passe C absente de la page de base (page d’un lot V, exclue de la passe C) : rien à poser dans ce plan images-module-1d/images-module-06-E6.6-releves-journee-cloturee.html
+  à relire 445 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)
+  à relire 472 fichiers changés de pages du plan W, dessiné en même temps (sa porte les vérifie)
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-06/F6.12-clotures-sans-encadre-propose.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-06/F6.15-cloturer-la-journee-confirmation.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-06-E6.2-factures-lecture-seule.html · compteur · Ventes 6 2 factures 4 tickets
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html · compteur · Ventes 6 2 factures 4 tickets
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html · compteur · Ventes 8 2 factures 6 tickets
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-08-E8.9-clotures-hebergement.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-08-E8.9-clotures-location.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-08-E8.9-clotures-restauration.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html · compteur · Clôtures 6
+  à relire accord des données d’exemple, ne bloque pas : erreur restée sur une page du lot : caisses · images-module-1d/images-module-26-E26.5-liste-factures-telephone.html · compteur · Ventes 8 2 factures 6 tickets
+  à relire contrôle sans compte d’avant (porte-C) : caisses 20
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 0 → 10

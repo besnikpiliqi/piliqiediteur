@@ -1,0 +1,10 @@
+{
+ "sorte": "cellule-etat",
+ "commit": null,
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2204 cellules d’état avec au moins une pastille lues"
+ ]
+}

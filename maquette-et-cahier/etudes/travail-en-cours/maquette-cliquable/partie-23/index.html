@@ -1,0 +1,162 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maquette cliquable · partie 23 · essai</title><style>
+:root{--bg:#f7f8fa;--fg:#14202b;--mut:#5b6876;--card:#fff;--ln:#dde3ea;--ac:#0f6e56;--acbg:#e6f4ef;--warn:#b45309}
+@media (prefers-color-scheme:dark){:root{--bg:#0f151b;--fg:#e8edf2;--mut:#a3afbb;--card:#18212a;--ln:#2a3641;--ac:#5fd0ad;--acbg:#12342b;--warn:#f2a54a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.w{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 4px}h3{font-size:16px;margin:0}
+p{margin:6px 0}.m{color:var(--mut)}
+.go{display:inline-block;margin:14px 0 6px;padding:12px 22px;background:var(--ac);color:var(--bg);font-weight:700;border-radius:10px;text-decoration:none}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;margin:10px 0}
+.card .c{font-weight:700;color:var(--ac)}
+ul.s{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+ul.s a{display:inline-block;padding:4px 10px;border:1px solid var(--ln);border-radius:999px;background:var(--acbg);color:var(--fg);text-decoration:none;font-size:14px}
+ul.s a:hover{border-color:var(--ac)}
+a{color:var(--ac)}
+.leg{border-left:4px solid var(--ac);padding:4px 12px;margin:16px 0}
+.leg b.o{color:var(--warn)}
+</style></head><body><div class="w">
+<h1>Maquette cliquable · partie 23 · essai</h1>
+<p class="m">Paiement d’une facture par un lien Stripe : 26 écrans, 79 pages (état ou compte différent d’un même écran = une page). Les écrans sont ceux déjà dessinés et acceptés ; seuls les boutons sont devenus des liens.</p>
+<a class="go" href="N23.8-compte-de-la-societe-non-branche.html">Commencer</a>
+<p class="m">Début du parcours : le propriétaire n’a pas encore connecté son compte Stripe (« Compte Stripe de la société : non connecté »). Les autres points d’entrée sont dans la liste ci-dessous.</p>
+<div class="leg"><p><b>Comment lire les pages.</b> Un bouton qui mène à un écran dessiné de la partie 23 est un lien. <b class="o">Contour orange en tirets (« Écran à dessiner »)</b> : l’écran du résultat n’existe pas encore. <b>Grisé (« Hors de l’essai »)</b> : le résultat est un écran d’une autre partie de la maquette, ou une entrée de menu qui sort de la partie 23. Un geste qui ne change que l’affichage (onglet, filtre, copier) n’a pas de page. En bas à gauche de chaque page, « ← Index de l’essai » revient ici ; les notes du dessin sont dans un bloc fermé en bas de page.</p></div>
+<h2>Lien de paiement d’une facture (côté vendeur)</h2><p class="m">Le vendeur ouvre la fiche d’une facture, crée le lien, envoie la facture, note un remboursement ou conteste un paiement.</p>
+<div class="card"><h3><span class="c">E23.1</span> · Fiche d’une facture</h3><ul class="s">
+<li><a href="E23.1-fiche-facture-contestation.html">Fiche d’une facture : paiement en ligne contesté</a></li>
+<li><a href="E23.1-fiche-facture-fenetre-lien-cree.html">Fiche d’une facture : lien créé</a></li>
+<li><a href="E23.1-fiche-facture-fenetre-nouveau-lien.html">Fiche d’une facture : fenêtre « Nouveau lien »</a></li>
+<li><a href="E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html">Fiche d’une facture : lien refusé sous sept jours</a></li>
+<li><a href="E23.1-fiche-facture-paiement-en-attente.html">Fiche d’une facture : paiement en ligne en attente</a></li>
+<li><a href="E23.1-fiche-facture-paiement-en-ligne-recu.html">Fiche d’une facture : payée en ligne</a></li>
+<li><a href="E23.1-fiche-facture-remboursement-a-noter.html">Fiche d’une facture : remboursement à noter</a></li>
+<li><a href="E23.1-lien-de-paiement-refus-compte-non-branche.html">Lien de paiement refusé : compte non branché</a></li>
+<li><a href="E23.1-lien-de-paiement-refus-devis.html">Lien de paiement refusé : devis</a></li>
+<li><a href="E23.1-lien-de-paiement-refus-rien-a-payer.html">Lien de paiement refusé : facture soldée</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">E23.3</span> · Fenêtres « Envoyer par e-mail » et « Relancer »</h3><ul class="s">
+<li><a href="E23.3-facture-envoyer-par-e-mail-lien.html">Envoyer par e-mail : joindre le lien de paiement</a></li>
+<li><a href="E23.3-facture-relancer-lien.html">Relancer : joindre le lien de paiement</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">E23.2</span> · N7.3 · modèles d’e-mail « Envoi d’une facture » et « Relance »</h3><ul class="s">
+<li><a href="E23.2-modele-envoi-payer-en-ligne.html">E-mail : envoi d’une facture avec « Payer en ligne »</a></li>
+<li><a href="E23.2-modele-relance-payer-en-ligne.html">E-mail : relance avec « Payer en ligne »</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">E23.6</span> · Menu d’un établissement</h3><ul class="s">
+<li><a href="E23.6-menu-etablissement-paiement-en-ligne.html">Menu d’un établissement : « Paiement en ligne »</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.13</span> · Contre-passer un paiement en ligne</h3><ul class="s">
+<li><a href="N23.13-contre-passer-un-paiement-en-ligne.html">Contre-passer un paiement en ligne : la fiche</a></li>
+<li><a href="N23.13-contre-passer-un-paiement-en-ligne-fenetre.html">Contre-passer un paiement en ligne : la fenêtre</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">E23.8</span> · Fenêtre « Rembourser »</h3><ul class="s">
+<li><a href="E23.8-rembourser-paiement-en-ligne.html">Rembourser : mode « Paiement en ligne »</a></li>
+<li><a href="E23.8-rembourser-prerempli-depuis-la-facture.html">Rembourser : prérempli depuis la facture</a></li>
+</ul></div>
+<h2>Compte Stripe (Stripe Connect)</h2><p class="m">Le propriétaire connecte, confirme, coupe son compte Stripe ; l’état du compte se lit dans chaque établissement.</p>
+<div class="card"><h3><span class="c">E23.10</span> · Menu de la société</h3><ul class="s">
+<li><a href="E23.10-menu-societe-integrations.html">Menu de la société : « Intégrations »</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.5</span> · Page « Intégrations » de la société</h3><ul class="s">
+<li><a href="N23.5-integrations-administrateur.html">Intégrations : vue d’un administrateur</a></li>
+<li><a href="N23.5-integrations-proprietaire.html">Intégrations : vue du propriétaire</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.8</span> · Compte Stripe de la société</h3><ul class="s">
+<li><a href="N23.8-compte-de-la-societe-branche.html">Compte Stripe de la société : connecté</a></li>
+<li><a href="N23.8-compte-de-la-societe-non-branche.html">Compte Stripe de la société : non connecté</a></li>
+<li><a href="N23.8-compte-de-la-societe-poste-reconnu.html">Compte Stripe de la société : poste reconnu</a></li>
+<li><a href="N23.8-fenetre-brancher-le-compte-de-la-societe.html">Connecter votre compte Stripe : fenêtre</a></li>
+<li><a href="N23.8-fenetre-couper-le-compte-de-la-societe.html">Couper le compte : fenêtre</a></li>
+<li><a href="N23.8-fenetre-double-authentification.html">Compte Stripe de la société : double authentification</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.11</span> · Retour de Stripe</h3><ul class="s">
+<li><a href="N23.11-compte-stripe-refuse.html">Retour de Stripe : compte refusé</a></li>
+<li><a href="N23.11-confirmer-le-compte-stripe.html">Retour de Stripe : confirmer le compte</a></li>
+<li><a href="N23.11-confirmer-le-compte-stripe-nom-different.html">Retour de Stripe : nom lu différent</a></li>
+<li><a href="N23.11-connexion-n-a-pas-abouti.html">Retour de Stripe : connexion qui n’a pas abouti</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.12</span> · Compte Stripe d’un établissement</h3><ul class="s">
+<li><a href="N23.12-compte-d-un-etablissement.html">Compte Stripe d’un établissement : connecté</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.1</span> · Page « Paiement en ligne » d’un établissement</h3><ul class="s">
+<li><a href="N23.1-compte-a-reconnecter.html">Paiement en ligne : compte à reconnecter</a></li>
+<li><a href="N23.1-compte-branche.html">Paiement en ligne : compte connecté</a></li>
+<li><a href="N23.1-compte-coupe.html">Paiement en ligne : compte coupé</a></li>
+<li><a href="N23.1-compte-coupe-d-office.html">Paiement en ligne : compte coupé à la fermeture</a></li>
+<li><a href="N23.1-compte-debranche.html">Paiement en ligne : compte débranché</a></li>
+<li><a href="N23.1-compte-en-attente-de-verification.html">Paiement en ligne : à compléter chez Stripe</a></li>
+<li><a href="N23.1-compte-en-erreur.html">Paiement en ligne : compte en erreur</a></li>
+<li><a href="N23.1-compte-non-branche.html">Paiement en ligne : compte non connecté</a></li>
+<li><a href="N23.1-compte-vue-du-responsable.html">Paiement en ligne : vue du responsable</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.9</span> · Paiement en ligne avec le compte de la société</h3><ul class="s">
+<li><a href="N23.9-paiement-en-ligne-compte-de-la-societe.html">Paiement en ligne : compte de la société</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.7</span> · Pages d’erreur du serveur</h3><ul class="s">
+<li><a href="N23.7-page-introuvable.html">Page introuvable</a></li>
+<li><a href="N23.7-page-non-ouverte-a-votre-compte.html">Paiement en ligne : page non ouverte</a></li>
+</ul></div>
+<h2>Page publique du lien (côté client)</h2><p class="m">Ce que voit le client qui ouvre le lien : choix des traceurs, page de Stripe, retours de Stripe.</p>
+<div class="card"><h3><span class="c">N23.3</span> · Page publique du lien de paiement</h3><ul class="s">
+<li><a href="N23.3-page-du-prestataire.html">Page de Stripe</a></li>
+<li><a href="N23.3-page-publique-a-payer.html">Lien de paiement : à payer</a></li>
+<li><a href="N23.3-page-publique-en-attente.html">Lien de paiement : paiement en attente</a></li>
+<li><a href="N23.3-page-publique-expiree.html">Lien de paiement : lien expiré</a></li>
+<li><a href="N23.3-page-publique-indisponible.html">Lien de paiement : paiement indisponible</a></li>
+<li><a href="N23.3-page-publique-introuvable.html">Lien de paiement : lien introuvable</a></li>
+<li><a href="N23.3-page-publique-payee.html">Lien de paiement : facture payée</a></li>
+<li><a href="N23.3-page-publique-reglee-autrement.html">Lien de paiement : facture réglée autrement</a></li>
+<li><a href="N23.3-page-publique-sept-jours.html">Lien de paiement : devis signé hors de l’établissement</a></li>
+<li><a href="N23.3-page-publique-traceurs-acceptes.html">Lien de paiement : traceurs acceptés</a></li>
+<li><a href="N23.3-page-publique-traceurs-refuses.html">Lien de paiement : traceurs refusés</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.4</span> · Pages de retour de Stripe</h3><ul class="s">
+<li><a href="N23.4-retour-en-attente.html">Retour de Stripe : paiement en attente</a></li>
+<li><a href="N23.4-retour-refuse.html">Retour de Stripe : paiement non fait</a></li>
+<li><a href="N23.4-retour-reussi.html">Retour de Stripe : paiement réussi</a></li>
+</ul></div>
+<h2>Banque, versements et écritures</h2><p class="m">Les versements de Stripe à affecter, côté société et côté cabinet.</p>
+<div class="card"><h3><span class="c">E23.7</span> · « Banque » de la société et « Affecter une opération »</h3><ul class="s">
+<li><a href="E23.7-affecter-versement-du-prestataire-attente.html">Affecter une opération : frais en attente</a></li>
+<li><a href="E23.7-affecter-versement-du-prestataire-charge.html">Affecter une opération : frais vers la charge de Stripe</a></li>
+<li><a href="E23.7-affecter-versement-du-prestataire-choix.html">Affecter une opération : versement de Stripe</a></li>
+<li><a href="E23.7-banque-versements-du-prestataire.html">Banque : versements de Stripe</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">N23.10</span> · « Banque » : versement du compte de la société</h3><ul class="s">
+<li><a href="N23.10-banque-versement-du-compte-de-la-societe.html">Banque : versement du compte Stripe de la société</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">R23.1</span> · « Ventes et achats » du dossier</h3><ul class="s">
+<li><a href="R23.1-ventes-et-achats-clotures-paiement-en-ligne.html">Ventes et achats : clôtures avec paiement en ligne</a></li>
+<li><a href="R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html">Ventes et achats : encaissements en ligne</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">R23.2</span> · « Banque » du dossier</h3><ul class="s">
+<li><a href="R23.2-banque-versement-du-prestataire-a-affecter.html">Banque du dossier : versement de Stripe à affecter</a></li>
+<li><a href="R23.2-banque-versement-du-prestataire-affecte.html">Banque du dossier : versement de Stripe affecté</a></li>
+</ul></div>
+<h2>Tableaux de bord, listes et journal</h2><p class="m">« À faire », liste des paiements, clôture du jour, journal d’audit.</p>
+<div class="card"><h3><span class="c">E23.9</span> · Tableaux de bord : « À faire »</h3><ul class="s">
+<li><a href="E23.9-a-faire-etablissement-proprietaire.html">« À faire » de l’établissement : propriétaire</a></li>
+<li><a href="E23.9-a-faire-etablissement-responsable.html">« À faire » de l’établissement : responsable</a></li>
+<li><a href="E23.9-a-faire-societe.html">« À faire » de la société : paiement en ligne</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">F23.1</span> · Liste des paiements et clôture du jour</h3><ul class="s">
+<li><a href="F23.1-cloture-du-jour-paiement-en-ligne.html">Clôture du jour : ligne « Paiement en ligne »</a></li>
+<li><a href="F23.1-paiements-liste-filtre-paiement-en-ligne.html">Liste des paiements : filtre « Paiement en ligne »</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">E23.11</span> · Journal d’audit de la société</h3><ul class="s">
+<li><a href="E23.11-journal-d-audit-paiement-en-ligne.html">Journal d’audit : paiement en ligne</a></li>
+</ul></div>
+<h2>E-mails reçus</h2><p class="m">Alertes envoyées au propriétaire ou au vendeur.</p>
+<div class="card"><h3><span class="c">EM23.1</span> · E-mail : paiement en ligne contesté</h3><ul class="s">
+<li><a href="EM23.1-email-paiement-en-ligne-conteste.html">E-mail : paiement en ligne contesté</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">EM23.2</span> · E-mail : compte à reconnecter</h3><ul class="s">
+<li><a href="EM23.2-email-compte-a-reconnecter.html">E-mail : compte à reconnecter</a></li>
+</ul></div>
+<div class="card"><h3><span class="c">EM23.3</span> · E-mails : alerte de sécurité</h3><ul class="s">
+<li><a href="EM23.3-email-alerte-de-securite-branche.html">E-mail : alerte de sécurité, compte connecté</a></li>
+<li><a href="EM23.3-email-alerte-de-securite-coupe.html">E-mail : alerte de sécurité, compte coupé</a></li>
+<li><a href="EM23.3-email-alerte-de-securite-debranche.html">E-mail : alerte de sécurité, compte débranché</a></li>
+</ul></div>
+</div></body></html>

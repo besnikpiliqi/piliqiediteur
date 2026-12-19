@@ -1,0 +1,157 @@
+== avant images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe
+E3.11-dossier-fiche-fiscalite-reglages-de-la-societe 3 alerte(s)
+    [light 1280] contraste : 4.39 « 0702 » nd
+    [dark 1280] contraste : 2.99 « 7 autorisations accordées à votre cabine » SUMMARY
+    [dark 390] contraste : 2.99 « 7 autorisations accordées à votre cabine » SUMMARY
+== avant images-module-04/F4.11-client-numero-xi-et-grece
+F4.11-client-numero-xi-et-grece 6 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [light 1280] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    [light 390] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+    [dark 390] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+== avant images-module-04/F4.7-client-modifier-selon-l-autorisation
+F4.7-client-modifier-selon-l-autorisation 4 alerte(s)
+    [light 1280] texte coupé ? SMALL:295>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:295>210 | B:201>192
+    [dark 1280] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+    [dark 390] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+== avant images-module-06/F6.6-paiement-tous-les-clients
+F6.6-paiement-tous-les-clients 4 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] contraste : 3.67 « * » SUP
+    [dark 390] contraste : 3.67 « * » SUP
+== avant images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long
+F7.9-factures-et-devis-delai-fin-de-mois-trop-long 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== avant images-module-08/C8.7-sejour-refuse-sans-motif
+C8.7-sejour-refuse-sans-motif ok
+== avant images-module-12/C12.1-ligne-du-livre
+C12.1-ligne-du-livre 6 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [light 1280] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [light 390] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+== avant images-module-12/C12.1-nouveau-rachat-personne-morale
+C12.1-nouveau-rachat-personne-morale 6 alerte(s)
+    [light 1280] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [light 390] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [dark 1280] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [dark 1280] contraste : 2.43 « MTR-086 » mono lp-on ; 2.82 « Ajouter » SPAN
+    [dark 390] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [dark 390] contraste : 2.43 « MTR-086 » mono lp-on ; 2.82 « Ajouter » SPAN
+== avant images-module-19/N19.7-import-inventaire-apercu
+N19.7-import-inventaire-apercu 1 alerte(s)
+    [dark 1280] contraste : 4.23 « Référence déjà sur un produit de l’établ » apercu__raison ; 4.23 « Code-barres déjà sur un produit de l’éta » apercu__raison
+== avant images-module-1d/images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe
+images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== avant images-module-1d/images-module-23-N23.1-versements
+images-module-23-N23.1-versements 4 alerte(s)
+    [light 1280] texte coupé ? B:201>192
+    [light 390] élément hors de l'écran : pg-t | THEAD | TR
+    [dark 1280] texte coupé ? B:201>192
+    [dark 390] élément hors de l'écran : pg-t | THEAD | TR
+== avant images-module-1d/images-module-26-E26.5-liste-police-telephone
+images-module-26-E26.5-liste-police-telephone 8 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [light 1280] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [light 390] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk
+== avant images-module-1d/images-remises-p1-p2-B-autorisations-observateur
+images-remises-p1-p2-B-autorisations-observateur 10 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 1280] élément hors de l'écran : TABLE | THEAD | TR
+    [light 390] texte coupé ? fi-ta:360>358
+    [light 390] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 1280] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 1280] contraste : 2.77 « 1 » badge ; 2.43 « Nom » rf-tri ; 2.43 « Identifiant » num rf-auto rf-tri ; 2.43 « Rôle » rf-tri
+    [dark 390] texte coupé ? fi-ta:360>358
+== avant images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite
+F21.1-077-livre-de-police-completer-la-piece-d-identite 6 alerte(s)
+    [light 1280] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [light 390] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    [dark 1280] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL
+== apres images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe
+E3.11-dossier-fiche-fiscalite-reglages-de-la-societe ok
+== apres images-module-04/F4.11-client-numero-xi-et-grece
+F4.11-client-numero-xi-et-grece 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== apres images-module-04/F4.7-client-modifier-selon-l-autorisation
+F4.7-client-modifier-selon-l-autorisation 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:295>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:295>210 | B:201>192
+== apres images-module-06/F6.6-paiement-tous-les-clients
+F6.6-paiement-tous-les-clients 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== apres images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long
+F7.9-factures-et-devis-delai-fin-de-mois-trop-long 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== apres images-module-08/C8.7-sejour-refuse-sans-motif
+C8.7-sejour-refuse-sans-motif ok
+== apres images-module-12/C12.1-ligne-du-livre
+C12.1-ligne-du-livre 4 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+== apres images-module-12/C12.1-nouveau-rachat-personne-morale
+C12.1-nouveau-rachat-personne-morale 4 alerte(s)
+    [light 1280] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [light 390] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [dark 1280] texte coupé ? INPUT:208>20 | INPUT:200>20
+    [dark 390] texte coupé ? INPUT:208>20 | INPUT:200>20
+== apres images-module-19/N19.7-import-inventaire-apercu
+N19.7-import-inventaire-apercu ok
+== apres images-module-1d/images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe
+images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+== apres images-module-1d/images-module-23-N23.1-versements
+images-module-23-N23.1-versements 4 alerte(s)
+    [light 1280] texte coupé ? B:201>192
+    [light 390] élément hors de l'écran : pg-t | THEAD | TR
+    [dark 1280] texte coupé ? B:201>192
+    [dark 390] élément hors de l'écran : pg-t | THEAD | TR
+== apres images-module-1d/images-module-26-E26.5-liste-police-telephone
+images-module-26-E26.5-liste-police-telephone 4 alerte(s)
+    [light 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+== apres images-module-1d/images-remises-p1-p2-B-autorisations-observateur
+images-remises-p1-p2-B-autorisations-observateur 8 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 1280] élément hors de l'écran : TABLE | THEAD | TR
+    [light 390] texte coupé ? fi-ta:360>358
+    [light 390] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 1280] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 390] texte coupé ? fi-ta:360>358
+    [dark 390] élément hors de l'écran : TABLE | THEAD | TR
+== apres images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite
+F21.1-077-livre-de-police-completer-la-piece-d-identite 2 alerte(s)
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+fini-capture
+
+real	2m18.619s
+user	1m24.947s
+sys	0m10.610s

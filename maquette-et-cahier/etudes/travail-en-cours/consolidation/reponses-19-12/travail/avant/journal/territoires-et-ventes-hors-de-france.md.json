@@ -1,0 +1,832 @@
+{
+ "fichier": "territoires-et-ventes-hors-de-france.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:26",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:28",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:31",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:43",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:44",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 45,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:45",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:51",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:55",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:58",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:59",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:64",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:84",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:86",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:89",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:90",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 91,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:91",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 92,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:92",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 93,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:93",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 94,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:94",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 95,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:95",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 96,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:96",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 97,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:97",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 98,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:98",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 99,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:99",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 100,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:100",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 101,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:101",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 102,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:102",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 103,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:103",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 104,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:104",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 105,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:105",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 106,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:106",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 107,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:107",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 108,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:108",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 109,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:109",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 110,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:110",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 111,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:111",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 112,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:112",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 113,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:113",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 114,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:114",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 115,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:115",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 116,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:116",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 117,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:117",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 118,
+   "etat": "inchangée",
+   "nouvelle": "territoires-et-ventes-hors-de-france.md:118",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": []
+}

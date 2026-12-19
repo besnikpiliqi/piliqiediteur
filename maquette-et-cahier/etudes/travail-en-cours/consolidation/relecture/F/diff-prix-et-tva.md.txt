@@ -1,0 +1,171 @@
+### ancienne 22 [réécrite] -> prix-et-tva.md:22 S=['S004'] disparait="l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie"
+AVANT: - Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit.
+APRES: - Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi ; il s'arrondit quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit, puis seulement par « Appliquer le prix du barème » ou la saisie d'un prix sur sa fiche (voir « Arrondi du prix de vente ») ; un prix enregistré sur une ligne de vente ne se recalcule jamais (décision de Claude, option recommandée, 19/12/2026, S004).
+
+### ancienne 26 [réécrite] -> prix-et-tva.md:26 S=['S040'] disparait=''
+AVANT:     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + TVA), jamais sur le prix déjà arrondi au centime ; le milieu monte.
+APRES:     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché), jamais sur le prix déjà arrondi au centime ; le milieu monte (décision de Claude, option recommandée, 19/12/2026, S040).
+
+### ancienne 28 [réécrite] -> prix-et-tva.md:28 S=['S038'] disparait='« reste tel quel » (le prix exact non arrondi au centime)'
+AVANT:     - Un prix qui deviendrait 0 € (pour un prix en 9, un prix sous 5 €) reste tel quel.
+APRES:     - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite (décision de Claude, option recommandée, 19/12/2026, S038).
+
+### ancienne 30 [réécrite] -> prix-et-tva.md:30 S=['S039'] disparait=''
+AVANT:     - Le prix d'achat du barème est le coût d'entrée unitaire du produit, TVA non récupérable comprise (voir « Achats et stock ») : qui ne peut pas déduire la TVA de ses achats vend sans TVA, et rien ne compte deux fois (décision de Claude du 10/12/2026).
+APRES:     - Le prix d'achat du barème est le coût d'entrée unitaire de la dernière ligne d'achat validée du produit, ou, sans achat validé, le coût saisi à son inventaire d'ouverture, TVA non récupérable comprise, jamais le coût moyen (voir « Achats et stock ») : qui ne peut pas déduire la TVA de ses achats vend sans TVA, et rien ne compte deux fois (décision de Claude du 10/12/2026) (décision de Claude, option recommandée, 19/12/2026, S039).
+
+### ancienne 41 [réécrite] -> prix-et-tva.md:42 S=['S041'] disparait="« d'après l'établissement et l'adresse » sans ordre ; le renvoi « voir aussi la ligne sur les biens expédiés depuis la Corse » de l'option a n'est pas écrit (S010 est une loi à relire, sa ligne n'existe pas)"
+AVANT:       - Dans un établissement de la métropole, la vente porte la case « Livraison ou exécution en Corse », que PILIQI coche d'office d'après l'établissement et l'adresse de livraison ou du chantier (code postal qui commence par 20) et que l'établissement peut changer ; pour un bien expédié, l'établissement garde la preuve du transport.
+APRES:       - Dans un établissement de la métropole continentale ou de Corse, la vente porte la case « Livraison ou exécution en Corse » : PILIQI la coche d'office quand l'adresse de livraison ou du chantier a un code postal qui commence par 20, et, sans adresse (vente au comptoir), quand l'établissement est en Corse ; l'établissement peut la changer ; pour un bien expédié, l'établissement garde la preuve du transport (décision de Claude, option recommandée, 19/12/2026, S041).
+
+### ancienne 44 [réécrite] -> prix-et-tva.md:45 S=['S016'] disparait='« 0 % » dans la liste des taux des trois départements'
+AVANT:       - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 % et 0 %.
+APRES:       - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 % et 1,05 % (BOFiP, BOI-TVA-GEO-20-20, § 65 : le pain et le riz y sont exonérés).
+
+### ancienne 54 [réécrite] -> prix-et-tva.md:55 S=['S016'] disparait='« 0 % pour le pain et le riz à emporter »'
+AVANT:         - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, 0 % pour le pain et le riz à emporter, 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;
+APRES:         - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, le pain et le riz à emporter exonérés, avec leur motif imprimé (BOFiP, BOI-TVA-GEO-20-20, § 65 ; article du CIBS relu avant le code), 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;
+
+### ancienne 57 [réécrite] -> prix-et-tva.md:58 S=['S002'] disparait="« chaque part arrondie » (c'est chaque cumul qui s'arrondit)"
+AVANT:       - Un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas ; son TTC se partage au prorata de ces prix (BOI-TVA-LIQ-30-20-10-20, § 80, dont le rapport des prix hors taxe à la carte donne le même partage), en cumul dans l'ordre des taux croissants, chaque part arrondie au centime le plus proche (un demi-centime exact au centime supérieur), et chaque part est une ligne de son taux, calculée comme toute ligne (menu de 25,00 € sur place, plat à 20,00 € à 10 % et vin à 6,00 € à 20 % : 19,23 € à 10 %, TVA 1,75 €, et 5,77 € à 20 %, TVA 0,96 €).
+APRES:       - Un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas ; son TTC se partage au prorata de ces prix (BOI-TVA-LIQ-30-20-10-20, § 80, dont le rapport des prix hors taxe à la carte donne le même partage), par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), et chaque part est une ligne de son taux, calculée comme toute ligne (menu de 25,00 € sur place, plat à 20,00 € à 10 % et vin à 6,00 € à 20 % : 19,23 € à 10 %, TVA 1,75 €, et 5,77 € à 20 %, TVA 0,96 €) (décision de Claude, option recommandée, 19/12/2026, S002).
+
+### ancienne 61 [réécrite] -> prix-et-tva.md:63 S=['S001'] disparait='la clé du quart (restauration au quart du prix hors taxe, arrondi(TTC × 1 100 ÷ 4 163)) et sa décision de Claude'
+AVANT:       - En Corse, une pension ou une demi-pension à prix unique se partage entre l'hébergement et la restauration, la restauration valant le quart de son prix hors taxe : sa part à 10 % est arrondi(TTC × 1 100 ÷ 4 163), le reste à 2,1 % ; aucun texte en vigueur ne ventile une pension ; la clé du quart est une décision de Claude (méthode économiquement rationnelle, par analogie avec BOI-TVA-LIQ-30-20-10-20, § 80) (120,00 € : 31,71 € à 10 %, TVA 2,88 €, et 88,29 € à 2,1 %, TVA 1,82 €).
+APRES:       - En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €) (décision de Claude, option recommandée, 19/12/2026, S001).
+
+### ancienne 74 [réécrite] -> prix-et-tva.md:77 S=['S007'] disparait="« les lignes sur la marge et l'éco-contribution suivent leurs règles »"
+AVANT:     - Remise sur le total, en % ou en €, sous la même autorisation que la remise d'une ligne : elle se répartit sur les lignes de vente au prorata de leur TTC, par cumul, au centime, comme les frais d'approche ; la part de chaque ligne s'ajoute à sa remise, imprimée, et le calcul reste ligne par ligne ; les lignes sur la marge et l'éco-contribution suivent leurs règles (décision de Claude, option recommandée, 13/12/2026).
+APRES:     - Remise sur le total, en % ou en €, sous la même autorisation que la remise d'une ligne : elle se répartit sur toutes les lignes de vente, sur la marge et exonérées comprises, jamais sur les débours ni la taxe de séjour, au prorata de leur TTC, par cumul, au centime, comme les frais d'approche ; la part de chaque ligne s'ajoute à sa remise, imprimée, et le calcul reste ligne par ligne ; sur une ligne sur la marge, sa part baisse le TTC, donc la marge ; une remise sur le total dont une part laisserait une ligne sous la somme de son éco-contribution et de sa copie privée est refusée en entier, avec le message de la ligne « Éco-contribution DEEE et copie privée » ; elle ne dépasse jamais le TTC des lignes de vente (décision de Claude, option recommandée, 13/12/2026) (décision de Claude, option recommandée, 19/12/2026, S007).
+
+### ancienne 124 [réécrite] -> prix-et-tva.md:128 S=['S002'] disparait='« au centime, le dernier centime à la plus grosse part »'
+AVANT:     - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, au centime, le dernier centime à la plus grosse part ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026).
+APRES:     - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026) (décision de Claude, option recommandée, 19/12/2026, S002).
+
+### ancienne 139 [déplacée] -> tva-sur-la-marge.md:18 S=['partage'] disparait=''
+AVANT:   - TVA sur la marge (biens d'occasion)
+APRES:   - TVA sur la marge (biens d'occasion)
+
+### ancienne 140 [déplacée] -> tva-sur-la-marge.md:19 S=['partage'] disparait=''
+AVANT:     - Hors franchise en base, se taxent de plein droit sur la marge la revente d'un objet d'occasion acheté à un particulier, à un assujetti qui n'est pas redevable de la TVA ou à un assujetti-revendeur qui a lui-même appliqué la marge, et la vente d'un objet reçu en dépôt-vente.
+APRES:     - Hors franchise en base, se taxent de plein droit sur la marge la revente d'un objet d'occasion acheté à un particulier, à un assujetti qui n'est pas redevable de la TVA ou à un assujetti-revendeur qui a lui-même appliqué la marge, et la vente d'un objet reçu en dépôt-vente.
+
+### ancienne 141 [déplacée] -> tva-sur-la-marge.md:20 S=['partage'] disparait=''
+AVANT:     - Taux : celui que le bien aurait neuf dans le territoire de l'établissement, pris dans la liste des taux (le taux normal par défaut, 5,5 % pour un livre en métropole), jamais le taux réduit des objets d'art, qui ne vaut pas sur la marge.
+APRES:     - Taux : celui que le bien aurait neuf dans le territoire de l'établissement, pris dans la liste des taux (le taux normal par défaut, 5,5 % pour un livre en métropole), jamais le taux réduit des objets d'art, qui ne vaut pas sur la marge.
+
+### ancienne 142 [déplacée] -> tva-sur-la-marge.md:21 S=['partage'] disparait=''
+AVANT:     - Base, objet par objet : la marge d'une ligne est son TTC, remise déduite, moins le prix d'achat de l'objet.
+APRES:     - Base, objet par objet : la marge d'une ligne est son TTC, remise déduite, moins le prix d'achat de l'objet.
+
+### ancienne 143 [déplacée] -> tva-sur-la-marge.md:22 S=['partage'] disparait=''
+AVANT:       - Le prix d'achat est celui que facture le vendeur ou qu'inscrit le livre de police (pour un objet d'un lot, sa part du prix : voir « Achats et stock »), transport compris s'il est stipulé « franco » ; ni les frais de remise en état (qui portent leur propre TVA, déductible), ni les commissions, ni les frais financiers de l'achat ne s'en déduisent.
+APRES:       - Le prix d'achat est celui que facture le vendeur ou qu'inscrit le livre de police (pour un objet d'un lot, sa part du prix : voir « Achats et stock »), transport compris s'il est stipulé « franco » ; ni les frais de remise en état (qui portent leur propre TVA, déductible), ni les commissions, ni les frais financiers de l'achat ne s'en déduisent.
+
+### ancienne 144 [déplacée] -> tva-sur-la-marge.md:23 S=['partage'] disparait=''
+AVANT:       - Une marge négative donne une base nulle et ne réduit la marge d'aucune autre ligne.
+APRES:       - Une marge négative donne une base nulle et ne réduit la marge d'aucune autre ligne.
+
+### ancienne 145 [déplacée] -> tva-sur-la-marge.md:24 S=['partage'] disparait=''
+AVANT:       - Un objet dont le prix d'achat n'a aucune pièce justificative se vend au régime général, TVA sur le prix total.
+APRES:       - Un objet dont le prix d'achat n'a aucune pièce justificative se vend au régime général, TVA sur le prix total.
+
+### ancienne 146 [déplacée] -> tva-sur-la-marge.md:25 S=['partage'] disparait=''
+AVANT:     - Calcul : la ligne se calcule une seule fois, à son enregistrement, sur sa marge.
+APRES:     - Calcul : la ligne se calcule une seule fois, à son enregistrement, sur sa marge.
+
+### ancienne 147 [déplacée] -> tva-sur-la-marge.md:26 S=['partage'] disparait=''
+AVANT:       - Sa TVA est sa base (sa marge, zéro si elle est négative) × taux ÷ (1 + taux), division exacte, jamais les coefficients arrondis du BOFiP, arrondie une fois au centime le plus proche (un demi-centime exact au centime supérieur) ; son HT est cette base moins cette TVA ; sa part hors marge est son TTC moins cette base.
+APRES:       - Sa TVA est sa base (sa marge, zéro si elle est négative) × taux ÷ (1 + taux), division exacte, jamais les coefficients arrondis du BOFiP, arrondie une fois au centime le plus proche (un demi-centime exact au centime supérieur) ; son HT est cette base moins cette TVA ; sa part hors marge est son TTC moins cette base.
+
+### ancienne 148 [déplacée] -> tva-sur-la-marge.md:27 S=['partage'] disparait=''
+AVANT:       - Les lignes sur la marge se totalisent à part, par taux : elles n'entrent ni dans la TVA d'un taux des lignes au régime général, ni dans son ajustement d'un centime.
+APRES:       - Les lignes sur la marge se totalisent à part, par taux : elles n'entrent ni dans la TVA d'un taux des lignes au régime général, ni dans son ajustement d'un centime.
+
+### ancienne 149 [déplacée] -> tva-sur-la-marge.md:28 S=['partage'] disparait=''
+AVANT:       - Exemples à 20 % en métropole : acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 €, HT 50,00 €, hors marge 120,00 € ; acheté 100,00 €, vendu 127,03 € : TVA 4,51 € ; acheté 50,00 €, vendu 40,00 € : TVA 0, hors marge 40,00 €. Un livre acheté 3,00 €, vendu 8,00 € à 5,5 % : TVA 0,26 €. À La Réunion, 120,00 € puis 180,00 € à 8,5 % : TVA 4,70 €.
+APRES:       - Exemples à 20 % en métropole : acheté 120,00 €, vendu 180,00 € : marge 60,00 €, TVA 10,00 €, HT 50,00 €, hors marge 120,00 € ; acheté 100,00 €, vendu 127,03 € : TVA 4,51 € ; acheté 50,00 €, vendu 40,00 € : TVA 0, hors marge 40,00 €. Un livre acheté 3,00 €, vendu 8,00 € à 5,5 % : TVA 0,26 €. À La Réunion, 120,00 € puis 180,00 € à 8,5 % : TVA 4,70 €.
+
+### ancienne 150 [déplacée] -> tva-sur-la-marge.md:29 S=['partage'] disparait=''
+AVANT:     - La ligne garde sa marge, son taux, sa TVA, son HT et sa part hors marge. Un objet étant unique (quantité 1), un avoir rend sa ligne entière, ces montants à l'identique, sans les bornes ni le centime d'un retour partiel. Clôture, TVA à payer, CA3 et e-reporting additionnent ces montants enregistrés.
+APRES:     - La ligne garde sa marge, son taux, sa TVA, son HT et sa part hors marge. Un objet étant unique (quantité 1), un avoir rend sa ligne entière, ces montants à l'identique, sans les bornes ni le centime d'un retour partiel. Clôture, TVA à payer, CA3 et e-reporting additionnent ces montants enregistrés.
+
+### ancienne 151 [déplacée] -> tva-sur-la-marge.md:30 S=['partage'] disparait=''
+AVANT:     - Son chiffre d'affaires hors taxe est son TTC moins la TVA de sa marge, soit le HT de sa marge plus sa part hors marge, en centimes, gardé sur la ligne à son enregistrement et rendu à l'identique par un avoir ; il sert aux totaux des ventes, à la marge brute (ce chiffre d'affaires moins le prix d'achat de l'objet, négative quand la marge l'est), au compte de produit et au seuil du rythme de la CA3, jamais la seule marge, comme pour les plafonds de la franchise en base (BOI-TVA-DECLA-40-10-10, § 250) (décision de Claude du 12/12/2026).
+APRES:     - Son chiffre d'affaires hors taxe est son TTC moins la TVA de sa marge, soit le HT de sa marge plus sa part hors marge, en centimes, gardé sur la ligne à son enregistrement et rendu à l'identique par un avoir ; il sert aux totaux des ventes, à la marge brute (ce chiffre d'affaires moins le prix d'achat de l'objet, négative quand la marge l'est), au compte de produit et au seuil du rythme de la CA3, jamais la seule marge, comme pour les plafonds de la franchise en base (BOI-TVA-DECLA-40-10-10, § 250) (décision de Claude du 12/12/2026).
+
+### ancienne 152 [déplacée] -> tva-sur-la-marge.md:31 S=['partage'] disparait=''
+AVANT:     - Ne se vendent jamais sur la marge, et restent au régime général (voir « Livre de police et objets d'occasion ») : l'objet acheté pour sa matière, métal précieux ou objet qui ne garde que les propriétés de son métal ou de sa pierre, quand un bijou qui garde sa fonction reste un bien d'occasion (BOI-TVA-SECT-90-10, § 60 à 95) ; l'objet rénové ou transformé (§ 20 à 40) ; un bien neuf jamais utilisé n'étant pas non plus un bien d'occasion (§ 15), PILIQI avertit quand un objet est inscrit à cet état (décision de Claude du 12/12/2026).
+APRES:     - Ne se vendent jamais sur la marge, et restent au régime général (voir « Livre de police et objets d'occasion ») : l'objet acheté pour sa matière, métal précieux ou objet qui ne garde que les propriétés de son métal ou de sa pierre, quand un bijou qui garde sa fonction reste un bien d'occasion (BOI-TVA-SECT-90-10, § 60 à 95) ; l'objet rénové ou transformé (§ 20 à 40) ; un bien neuf jamais utilisé n'étant pas non plus un bien d'occasion (§ 15), PILIQI avertit quand un objet est inscrit à cet état (décision de Claude du 12/12/2026).
+
+### ancienne 153 [déplacée] -> tva-sur-la-marge.md:32 S=['partage'] disparait=''
+AVANT:     - Hors de France, voir « Territoires et ventes hors de France » : une ligne sur la marge vendue à un client d'un autre pays de l'Union reste une vente en France, taxée sur sa marge (BOI-TVA-SECT-90-60, § 10 et 30) (décision de Claude du 12/12/2026).
+APRES:     - Hors de France, voir « Territoires et ventes hors de France » : une ligne sur la marge vendue à un client d'un autre pays de l'Union reste une vente en France, taxée sur sa marge (BOI-TVA-SECT-90-60, § 10 et 30) (décision de Claude du 12/12/2026).
+
+### ancienne 154 [déplacée] -> tva-sur-la-marge.md:33 S=['partage'] disparait=''
+AVANT:     - Option pour le régime général : la case « TVA sur le prix total » d'une ligne de vente la sort de la marge, opération par opération ; la ligne suit alors le calcul ordinaire, depuis son TTC.
+APRES:     - Option pour le régime général : la case « TVA sur le prix total » d'une ligne de vente la sort de la marge, opération par opération ; la ligne suit alors le calcul ordinaire, depuis son TTC.
+
+### ancienne 155 [déplacée] -> tva-sur-la-marge.md:34 S=['partage'] disparait=''
+AVANT:     - Aucun document que voit le client ne montre la TVA ni le HT d'une ligne sur la marge (voir « Documents de vente »).
+APRES:     - Aucun document que voit le client ne montre la TVA ni le HT d'une ligne sur la marge (voir « Documents de vente »).
+
+### ancienne 156 [déplacée] -> tva-sur-la-marge.md:35 S=['partage'] disparait=''
+AVANT:     - Dépôt-vente : un objet déposé se vend seulement au nom de l'établissement, sur la marge, jamais au nom du déposant à la commission ; sa marge est le prix de vente moins la somme nette due au déposant, connue à la vente, même versée plus tard (vendu 100,00 €, 70,00 € dus : marge 30,00 €, TVA 5,00 €, HT 25,00 €, hors marge 70,00 €).
+APRES:     - Dépôt-vente : un objet déposé se vend seulement au nom de l'établissement, sur la marge, jamais au nom du déposant à la commission ; sa marge est le prix de vente moins la somme nette due au déposant, connue à la vente, même versée plus tard (vendu 100,00 €, 70,00 € dus : marge 30,00 €, TVA 5,00 €, HT 25,00 €, hors marge 70,00 €).
+
+### ancienne 157 [déplacée] -> tva-sur-la-marge.md:36 S=['partage'] disparait=''
+AVANT:       - La somme nette due au déposant, montant du contrat ou pourcentage du prix de vente calculé une fois à la vente au centime le plus proche, est le prix d'achat de l'objet, que porte la facture d'achat « Créée par le dépôt-vente » (voir « Livre de police et objets d'occasion » ; BOI-TVA-SECT-90-20-20, § 10 et 200) (décision de Claude du 12/12/2026).
+APRES:       - La somme nette due au déposant, montant du contrat ou pourcentage du prix de vente calculé une fois à la vente au centime le plus proche, est le prix d'achat de l'objet, que porte la facture d'achat « Créée par le dépôt-vente » (voir « Livre de police et objets d'occasion » ; BOI-TVA-SECT-90-20-20, § 10 et 200) (décision de Claude du 12/12/2026).
+
+### ancienne 158 [déplacée] -> tva-sur-la-marge.md:37 S=['partage'] disparait=''
+AVANT:     - Globalisation : un réglage daté de la société, facultatif, qui prend effet le premier jour d'une période de déclaration.
+APRES:     - Globalisation : un réglage daté de la société, facultatif, qui prend effet le premier jour d'une période de déclaration.
+
+### ancienne 159 [déplacée] -> tva-sur-la-marge.md:38 S=['partage'] disparait=''
+AVANT:       - La ligne n'a alors ni marge ni TVA propres.
+APRES:       - La ligne n'a alors ni marge ni TVA propres.
+
+### ancienne 160 [déplacée] -> tva-sur-la-marge.md:39 S=['partage'] disparait=''
+AVANT:       - À la clôture de la période, un relevé de la marge globale, document numéroté qui ne change plus, calcule une seule fois, par taux, (ventes TTC de la période − achats de la période − excédent reporté) × taux ÷ (1 + taux), arrondi une fois ; un résultat négatif donne zéro, et l'excédent d'achats passe à la période suivante.
+APRES:       - À la clôture de la période, un relevé de la marge globale, document numéroté qui ne change plus, calcule une seule fois, par taux, (ventes TTC de la période − achats de la période − excédent reporté) × taux ÷ (1 + taux), arrondi une fois ; un résultat négatif donne zéro, et l'excédent d'achats passe à la période suivante.
+
+### ancienne 161 [déplacée] -> tva-sur-la-marge.md:40 S=['partage'] disparait=''
+AVANT:       - Régularisation annuelle du stock : la variation de la valeur d'achat du stock sur la marge entre le début et la fin de l'année corrige les achats du premier relevé de l'année suivante, une baisse s'y ajoutant, une hausse les réduisant d'autant, sans rien changer à l'excédent reporté ; le relevé de décembre ne la comprend pas (BOI-TVA-SECT-90-20-20, § 320) (décision de Claude, option recommandée, 13/12/2026).
+APRES:       - Régularisation annuelle du stock : la variation de la valeur d'achat du stock sur la marge entre le début et la fin de l'année corrige les achats du premier relevé de l'année suivante, une baisse s'y ajoutant, une hausse les réduisant d'autant, sans rien changer à l'excédent reporté ; le relevé de décembre ne la comprend pas (BOI-TVA-SECT-90-20-20, § 320) (décision de Claude, option recommandée, 13/12/2026).
+
+### ancienne 162 [déplacée] -> tva-sur-la-marge.md:41 S=['partage'] disparait=''
+AVANT:       - C'est une des exceptions écrites à la règle qui interdit de recalculer la TVA d'un total (voir « Sommes enregistrées »).
+APRES:       - C'est une des exceptions écrites à la règle qui interdit de recalculer la TVA d'un total (voir « Sommes enregistrées »).
+
+### ancienne 163 [déplacée] -> tva-sur-la-marge.md:42 S=['partage'] disparait=''
+AVANT:       - Le réglage se tient dans les réglages fiscaux de la société (`BelongsToSociete`), en ajout seul, un par date d'effet, par le propriétaire ou l'administrateur qui modifie les réglages fiscaux, au journal d'audit ; il vaut pour tous les objets sur la marge de la société, quand la loi permet aussi de globaliser une partie seulement des ventes, ce que PILIQI n'offre pas (BOI-TVA-SECT-90-20-20, § 240, 250 et 260) (décision de Claude du 12/12/2026).
+APRES:       - Le réglage se tient dans les réglages fiscaux de la société (`BelongsToSociete`), en ajout seul, un par date d'effet, par le propriétaire ou l'administrateur qui modifie les réglages fiscaux, au journal d'audit ; il vaut pour tous les objets sur la marge de la société, quand la loi permet aussi de globaliser une partie seulement des ventes, ce que PILIQI n'offre pas (BOI-TVA-SECT-90-20-20, § 240, 250 et 260) (décision de Claude du 12/12/2026).
+
+### ancienne 164 [déplacée] -> tva-sur-la-marge.md:43 S=['partage'] disparait=''
+AVANT:       - La période du relevé est celle de la CA3 de la société, le mois ou le trimestre (§ 280 à 310) ; il compte, par taux du bien neuf, les ventes TTC sur la marge de tous les établissements de la société situés dans un territoire de la TVA, les prix d'achat des objets entrés sur la marge dans la période et l'excédent reporté ; la valeur d'achat d'un objet exporté, ou vendu « TVA sur le prix total », se retire des achats, pas celle d'un objet vendu sur sa marge dans l'Union (§ 340 et 370) ; un excédent d'achats ne donne jamais de restitution, même à la cessation (§ 330) ; un relevé par société et par période (`societe_id`, période) (décision de Claude du 12/12/2026).
+APRES:       - La période du relevé est celle de la CA3 de la société, le mois ou le trimestre (§ 280 à 310) ; il compte, par taux du bien neuf, les ventes TTC sur la marge de tous les établissements de la société situés dans un territoire de la TVA, les prix d'achat des objets entrés sur la marge dans la période et l'excédent reporté ; la valeur d'achat d'un objet exporté, ou vendu « TVA sur le prix total », se retire des achats, pas celle d'un objet vendu sur sa marge dans l'Union (§ 340 et 370) ; un excédent d'achats ne donne jamais de restitution, même à la cessation (§ 330) ; un relevé par société et par période (`societe_id`, période) (décision de Claude du 12/12/2026).
+
+### ancienne 165 [déplacée] -> tva-sur-la-marge.md:44 S=['partage'] disparait=''
+AVANT:       - Le relevé ne se voit que par qui voit la TVA de la société, et la CA3 de sa période le reprend comme une vente sur la marge (voir « Charges et TVA ») ; le calcul de la régularisation du stock, la sortie de la globalisation et l'e-reporting des ventes globalisées (TMA1) se relisent au lot qui les code (décision de Claude du 12/12/2026).
+APRES:       - Le relevé ne se voit que par qui voit la TVA de la société, et la CA3 de sa période le reprend comme une vente sur la marge (voir « Charges et TVA ») ; le calcul de la régularisation du stock, la sortie de la globalisation et l'e-reporting des ventes globalisées (TMA1) se relisent au lot qui les code (décision de Claude du 12/12/2026).
+
+### ancienne 166 [déplacée] -> tva-sur-la-marge.md:45 S=['partage'] disparait=''
+AVANT:     - L'option pour le régime général et la globalisation se codent avec le registre des objets et le dépôt-vente (partie 7 de la base de données) ; d'ici là, PILIQI calcule objet par objet.
+APRES:     - L'option pour le régime général et la globalisation se codent avec le registre des objets et le dépôt-vente (partie 7 de la base de données) ; d'ici là, PILIQI calcule objet par objet.
+
+### AJOUT prix-et-tva.md:38 S=['S005']
+APRES:     - Le bénéfice du barème est un pourcentage du prix d'achat du barème, saisi dans les paramètres « Prix de vente » de l'établissement, de 0 % à 1 000 % avec deux décimales, 0 % au départ, réglage daté en ajout seul, donnée de l'établissement ; une catégorie de produits peut porter le sien, qui prime ; le prix exact vaut prix d'achat × (1 + bénéfice) × (1 + taux de TVA de la vente), calculé en décimales exactes et jamais arrondi avant la formule (décision de Claude, option recommandée, 19/12/2026, S005).
+
+### AJOUT prix-et-tva.md:59 S=['S006']
+APRES:       - Un produit ou un article d'un établissement « Restauration » a un seul prix TTC, le même sur place et à emporter, sa TVA et son HT suivant le taux du mode de chaque vente ; le barème, « Essayer le barème » et le seuil de revente à perte de sa fiche prennent le plus haut de ses deux taux ; à la vente, le seuil prend le taux de la ligne (décision de Claude, option recommandée, 19/12/2026, S006).
+
+### AJOUT prix-et-tva.md:66 S=['S018']
+APRES:     - En Guadeloupe, en Martinique et à La Réunion, du 01/03/2025 au 31/12/2027, les produits de la liste de l'art. 50 duodecies de l'annexe IV au CGI (III pour La Réunion, IV pour la Guadeloupe et la Martinique) sont exonérés (loi n° 2025-127, art. 45 ; BOFiP, BOI-TVA-GEO-20-20, § 67) : la fiche du produit porte la case « Produit de première nécessité (liste de l'art. 50 duodecies) », que l'établissement coche ; sa vente prend alors ce motif d'exonération daté, sans TVA, jusqu'au 31/12/2027 inclus, puis le taux de sa fiche ; la liste se relit à chaque arrêté qui la change (décision de Claude, option recommandée, 19/12/2026, S018).
+
+### AJOUT prix-et-tva.md:92 S=['S002']
+APRES:     - Répartir « par cumul » un montant M sur des parts de poids b(1) … b(n), de somme B : les parts se prennent dans l'ordre des lignes du document (pour un partage entre taux, dans l'ordre des taux croissants) ; le cumul de k vaut arrondi(M × (b(1) + … + b(k)) ÷ B), au centime le plus proche, un demi-centime exact au centime supérieur, et la part de k est la différence de deux cumuls ; si B = 0, toutes les parts sont nulles. Cette règle vaut partout où une règle dit « par cumul », hors la répartition des encaissements, qui dit son propre ordre des parts (voir « TVA exigible et régimes de TVA », « Répartition des encaissements ») (décision de Claude, option recommandée, 19/12/2026, S002).
+
+### AJOUT prix-et-tva.md:143 S=['partage']
+APRES:   - TVA sur la marge (biens d'occasion) : voir « TVA sur la marge » (`tva-sur-la-marge.md`).
+

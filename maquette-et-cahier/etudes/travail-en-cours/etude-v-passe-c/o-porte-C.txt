@@ -1,0 +1,2 @@
+passe C (base c88b33027d3f) : 2545 pages à leur place, 34 galeries, 5 pages à part, 0 copies ; 2584 pages changées vérifiées ; 0 pages de la liste sans rien à changer (aucune règle ne s’y applique) ; 108 pages d’abonnement exclues, telles qu’au commit de base ; 0 problèmes ; 0 avertissements
+comptes : api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : avant-C)

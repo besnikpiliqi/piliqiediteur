@@ -1,0 +1,25 @@
+{
+ "sorte": "api",
+ "commit": "9d3c173b",
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html",
+   "ecran": "rrêté au 03/12/2027. Voir les chiffres Expire le 17/12/2027 Jeton « Tableau de stock » · expire le 17/12/2027 : créez un jeton ",
+   "mot": "Jeton «",
+   "attendu": "aucun mot de l’API, des jetons ou des webhooks",
+   "source": "api-et-webhooks.md l. 21 ; outillage.md l. 30 (API non retenue, décision du 15/12/2026)"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html",
+   "ecran": "2/2027 : créez un jeton pour le remplacer avant cette date. Ouvrir le jeton Demande reçue Demande sur des données personnelles · Camill",
+   "mot": "Ouvrir le jeton",
+   "attendu": "aucun mot de l’API, des jetons ou des webhooks",
+   "source": "api-et-webhooks.md l. 21 ; outillage.md l. 30 (API non retenue, décision du 15/12/2026)"
+  }
+ ],
+ "nombre": 2,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2661 pages suivies lues"
+ ]
+}

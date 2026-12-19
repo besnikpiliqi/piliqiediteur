@@ -1,0 +1,220 @@
+{
+ "commit": "c88b33027d3fe77080335001c365cabc3b058131",
+ "liste": "b35a6a159c1e3355",
+ "graine": 3573131873,
+ "pages": [
+  "images-module-04/N4.3-vies-avant.html",
+  "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+  "images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+  "images-module-07/N7.6-detaxe-rembourser-la-detaxe.html",
+  "images-module-08/N8.6-retenues-a-encaisser.html",
+  "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+  "images-module-10/F10.7-banque-sous-mon-cabinet.html",
+  "images-module-10/N10.1-noter-une-ca3-refus-date.html",
+  "images-module-10/N10.1-noter-une-ca3-refus-due-et-credit.html",
+  "images-module-10/N10.2-fenetre-noter-la-decision.html",
+  "images-module-10/N10.4-deposer-une-note.html",
+  "images-module-11/N11.11-arreter-les-comptes.html",
+  "images-module-11/N11.14-bilan-d-ouverture-deja-importe.html",
+  "images-module-11/N11.8-ajouter-sans-date.html",
+  "images-module-11/N11.8-sortir-ou-ceder.html",
+  "images-module-1d/images-module-04-E4.8-fiche-fournisseur-de-l-etablissement.html",
+  "images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html",
+  "images-module-1d/images-module-08-E8.2-devis-deux-taux.html",
+  "images-module-1d/images-module-09-N9.4-facture-recue-a-traiter.html",
+  "images-module-1d/images-module-09-exemples-X9.7-facture-recue-fournitures.html",
+  "images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html",
+  "images-module-1d/images-module-11-N11.9-lecture-seule.html",
+  "images-module-1d/images-module-12-E12.1-metaux.html",
+  "images-module-1d/images-module-12-E12.5-globalisation.html",
+  "images-module-1d/images-module-23-E23.3-facture-relancer-lien.html",
+  "images-module-1d/images-module-25-E25.7-etablissement-bandeau-suspendu.html",
+  "images-module-23/N23.3-page-publique-en-attente.html",
+  "images-module-25/N25.14-trop-de-gestes-graves.html",
+  "images-module-25/N25.4-fiche-societe-validee.html",
+  "images-module-26c/N20.2-piece-introuvable.html"
+ ],
+ "empreinte": "ccad545877e80140",
+ "resultats": {
+  "images-module-04/N4.3-vies-avant.html": {
+   "clair-1280": "taille 2560x2270 au lieu de 2560x1978",
+   "clair-390": "taille 780x3616 au lieu de 780x2604",
+   "sombre-1280": "taille 2560x2270 au lieu de 2560x1978",
+   "sombre-390": "taille 780x3616 au lieu de 780x2604"
+  },
+  "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html": {
+   "clair-1280": "taille 2560x3588 au lieu de 2560x3296",
+   "clair-390": "taille 780x5800 au lieu de 780x4788",
+   "sombre-1280": "taille 2560x3588 au lieu de 2560x3296",
+   "sombre-390": "taille 780x5800 au lieu de 780x4788"
+  },
+  "images-module-06/N6.10-compter-la-caisse-sans-ecart.html": {
+   "clair-1280": "taille 2560x3322 au lieu de 2560x3030",
+   "clair-390": "taille 780x3824 au lieu de 780x2812",
+   "sombre-1280": "taille 2560x3322 au lieu de 2560x3030",
+   "sombre-390": "taille 780x3824 au lieu de 780x2812"
+  },
+  "images-module-07/N7.6-detaxe-rembourser-la-detaxe.html": {
+   "clair-1280": "taille 2560x3434 au lieu de 2560x3142",
+   "clair-390": "taille 780x6006 au lieu de 780x4994",
+   "sombre-1280": "taille 2560x3434 au lieu de 2560x3142",
+   "sombre-390": "taille 780x6006 au lieu de 780x4994"
+  },
+  "images-module-08/N8.6-retenues-a-encaisser.html": {
+   "clair-1280": "taille 2560x3854 au lieu de 2560x3562",
+   "clair-390": "taille 780x6788 au lieu de 780x5776",
+   "sombre-1280": "taille 2560x3854 au lieu de 2560x3562",
+   "sombre-390": "taille 780x6788 au lieu de 780x5776"
+  },
+  "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html": {
+   "clair-1280": "taille 2560x5544 au lieu de 2560x5252",
+   "clair-390": "taille 780x9590 au lieu de 780x8578",
+   "sombre-1280": "taille 2560x5544 au lieu de 2560x5252",
+   "sombre-390": "taille 780x9590 au lieu de 780x8578"
+  },
+  "images-module-10/F10.7-banque-sous-mon-cabinet.html": {
+   "clair-1280": "taille 2560x4174 au lieu de 2560x3882",
+   "clair-390": "taille 780x8394 au lieu de 780x7382",
+   "sombre-1280": "taille 2560x4174 au lieu de 2560x3882",
+   "sombre-390": "taille 780x8394 au lieu de 780x7382"
+  },
+  "images-module-10/N10.1-noter-une-ca3-refus-date.html": {
+   "clair-1280": "taille 2560x4852 au lieu de 2560x4560",
+   "clair-390": "taille 780x7358 au lieu de 780x6346",
+   "sombre-1280": "taille 2560x4852 au lieu de 2560x4560",
+   "sombre-390": "taille 780x7358 au lieu de 780x6346"
+  },
+  "images-module-10/N10.1-noter-une-ca3-refus-due-et-credit.html": {
+   "clair-1280": "taille 2560x4852 au lieu de 2560x4560",
+   "clair-390": "taille 780x7358 au lieu de 780x6346",
+   "sombre-1280": "taille 2560x4852 au lieu de 2560x4560",
+   "sombre-390": "taille 780x7358 au lieu de 780x6346"
+  },
+  "images-module-10/N10.2-fenetre-noter-la-decision.html": {
+   "clair-1280": "taille 2560x2324 au lieu de 2560x2032",
+   "clair-390": "taille 780x3872 au lieu de 780x2860",
+   "sombre-1280": "taille 2560x2324 au lieu de 2560x2032",
+   "sombre-390": "taille 780x3872 au lieu de 780x2860"
+  },
+  "images-module-10/N10.4-deposer-une-note.html": {
+   "clair-1280": "taille 2560x2310 au lieu de 2560x2018",
+   "clair-390": "taille 780x3930 au lieu de 780x2918",
+   "sombre-1280": "taille 2560x2310 au lieu de 2560x2018",
+   "sombre-390": "taille 780x3930 au lieu de 780x2918"
+  },
+  "images-module-11/N11.11-arreter-les-comptes.html": {
+   "clair-1280": "taille 2560x4958 au lieu de 2560x4666",
+   "clair-390": "taille 780x7384 au lieu de 780x6372",
+   "sombre-1280": "taille 2560x4958 au lieu de 2560x4666",
+   "sombre-390": "taille 780x7384 au lieu de 780x6372"
+  },
+  "images-module-11/N11.14-bilan-d-ouverture-deja-importe.html": {
+   "clair-1280": "taille 2560x3086 au lieu de 2560x2794",
+   "clair-390": "taille 780x5078 au lieu de 780x4066",
+   "sombre-1280": "taille 2560x3086 au lieu de 2560x2794",
+   "sombre-390": "taille 780x5078 au lieu de 780x4066"
+  },
+  "images-module-11/N11.8-ajouter-sans-date.html": {
+   "clair-1280": "taille 2560x3148 au lieu de 2560x2856",
+   "clair-390": "taille 780x4900 au lieu de 780x3888",
+   "sombre-1280": "taille 2560x3148 au lieu de 2560x2856",
+   "sombre-390": "taille 780x4900 au lieu de 780x3888"
+  },
+  "images-module-11/N11.8-sortir-ou-ceder.html": {
+   "clair-1280": "taille 2560x3188 au lieu de 2560x2896",
+   "clair-390": "taille 780x4980 au lieu de 780x3968",
+   "sombre-1280": "taille 2560x3188 au lieu de 2560x2896",
+   "sombre-390": "taille 780x4980 au lieu de 780x3968"
+  },
+  "images-module-1d/images-module-04-E4.8-fiche-fournisseur-de-l-etablissement.html": {
+   "clair-1280": "image de la maquette absente",
+   "clair-390": "image de la maquette absente",
+   "sombre-1280": "image de la maquette absente",
+   "sombre-390": "image de la maquette absente"
+  },
+  "images-module-1d/images-module-08-E8.1-caisse-restauration-sur-place.html": {
+   "clair-1280": "taille 2560x4818 au lieu de 2560x4526",
+   "clair-390": "taille 780x8818 au lieu de 780x7806",
+   "sombre-1280": "taille 2560x4818 au lieu de 2560x4526",
+   "sombre-390": "taille 780x8818 au lieu de 780x7806"
+  },
+  "images-module-1d/images-module-08-E8.2-devis-deux-taux.html": {
+   "clair-1280": "image de la maquette absente",
+   "clair-390": "image de la maquette absente",
+   "sombre-1280": "image de la maquette absente",
+   "sombre-390": "image de la maquette absente"
+  },
+  "images-module-1d/images-module-09-N9.4-facture-recue-a-traiter.html": {
+   "clair-1280": "taille 2560x4248 au lieu de 2560x3956",
+   "clair-390": "taille 780x7710 au lieu de 780x6698",
+   "sombre-1280": "taille 2560x4248 au lieu de 2560x3956",
+   "sombre-390": "taille 780x7710 au lieu de 780x6698"
+  },
+  "images-module-1d/images-module-09-exemples-X9.7-facture-recue-fournitures.html": {
+   "clair-1280": "taille 2560x5164 au lieu de 2560x4872",
+   "clair-390": "taille 780x11258 au lieu de 780x10246",
+   "sombre-1280": "taille 2560x5164 au lieu de 2560x4872",
+   "sombre-390": "taille 780x11258 au lieu de 780x10246"
+  },
+  "images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html": {
+   "clair-1280": "taille 2560x7238 au lieu de 2560x6946",
+   "clair-390": "taille 780x16012 au lieu de 780x15000",
+   "sombre-1280": "taille 2560x7238 au lieu de 2560x6946",
+   "sombre-390": "taille 780x16012 au lieu de 780x15000"
+  },
+  "images-module-1d/images-module-11-N11.9-lecture-seule.html": {
+   "clair-1280": "taille 2560x3656 au lieu de 2560x3364",
+   "clair-390": "taille 780x6036 au lieu de 780x5024",
+   "sombre-1280": "taille 2560x3656 au lieu de 2560x3364",
+   "sombre-390": "taille 780x6036 au lieu de 780x5024"
+  },
+  "images-module-1d/images-module-12-E12.1-metaux.html": {
+   "clair-1280": "taille 2560x4898 au lieu de 2560x4606",
+   "clair-390": "taille 780x7296 au lieu de 780x6284",
+   "sombre-1280": "taille 2560x4898 au lieu de 2560x4606",
+   "sombre-390": "taille 780x7296 au lieu de 780x6284"
+  },
+  "images-module-1d/images-module-12-E12.5-globalisation.html": {
+   "clair-1280": "taille 2560x3992 au lieu de 2560x3700",
+   "clair-390": "taille 780x7362 au lieu de 780x6350",
+   "sombre-1280": "taille 2560x3992 au lieu de 2560x3700",
+   "sombre-390": "taille 780x7362 au lieu de 780x6350"
+  },
+  "images-module-1d/images-module-23-E23.3-facture-relancer-lien.html": {
+   "clair-1280": "taille 2560x4344 au lieu de 2560x4052",
+   "clair-390": "taille 780x6656 au lieu de 780x5940",
+   "sombre-1280": "taille 2560x4344 au lieu de 2560x4052",
+   "sombre-390": "taille 780x6656 au lieu de 780x5940"
+  },
+  "images-module-1d/images-module-25-E25.7-etablissement-bandeau-suspendu.html": {
+   "clair-1280": "taille 2560x6290 au lieu de 2560x5998",
+   "clair-390": "taille 780x11622 au lieu de 780x10610",
+   "sombre-1280": "taille 2560x6290 au lieu de 2560x5998",
+   "sombre-390": "taille 780x11622 au lieu de 780x10610"
+  },
+  "images-module-23/N23.3-page-publique-en-attente.html": {
+   "clair-1280": "taille 2560x2386 au lieu de 2560x2094",
+   "clair-390": "taille 780x4312 au lieu de 780x3300",
+   "sombre-1280": "taille 2560x2386 au lieu de 2560x2094",
+   "sombre-390": "taille 780x4312 au lieu de 780x3300"
+  },
+  "images-module-25/N25.14-trop-de-gestes-graves.html": {
+   "clair-1280": "taille 2560x2362 au lieu de 2560x2070",
+   "clair-390": "taille 780x3696 au lieu de 780x2684",
+   "sombre-1280": "taille 2560x2362 au lieu de 2560x2070",
+   "sombre-390": "taille 780x3696 au lieu de 780x2684"
+  },
+  "images-module-25/N25.4-fiche-societe-validee.html": {
+   "clair-1280": "taille 2560x3138 au lieu de 2560x2846",
+   "clair-390": "taille 780x6316 au lieu de 780x5304",
+   "sombre-1280": "taille 2560x3138 au lieu de 2560x2846",
+   "sombre-390": "taille 780x6316 au lieu de 780x5304"
+  },
+  "images-module-26c/N20.2-piece-introuvable.html": {
+   "clair-1280": "taille 2560x3454 au lieu de 2560x3162",
+   "clair-390": "taille 780x3728 au lieu de 780x2716",
+   "sombre-1280": "taille 2560x3454 au lieu de 2560x3162",
+   "sombre-390": "taille 780x3728 au lieu de 780x2716"
+  }
+ }
+}

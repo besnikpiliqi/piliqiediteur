@@ -291,16 +291,16 @@ Les cas de référence que les tests de PILIQI rejouent au centime près sont le
 
 ### 3.1 L'ordre
 
-114 lots : 109 lots de construction (L01 à L110, sans L81, retiré : API refusée le 15/12/2026, son numéro jamais repris) et 5 campagnes de tests (CT1 à CT5), dans cet ordre (relevé des lots du 19/12/2026 : L89 à L110 prennent leur place ici, leur numéro ne la dit pas) :
+113 lots : 108 lots de construction (L01 à L110, sans L81 ni L101, retirés : API refusée le 15/12/2026, pas d'export des chiffres des graphiques (décision de l'éditeur du 19/12/2026, S260), leur numéro jamais repris) et 5 campagnes de tests (CT1 à CT5), dans cet ordre (relevé des lots du 19/12/2026 : L89 à L110 prennent leur place ici, leur numéro ne la dit pas) :
 
-L01 → L02 → L89 → L03 → L04 → L05 → L06 → L07 → L08 → L90 → L09 → L10 → L11 → L12 → L91 → L92 → L13 → L14 → L15 → L16 → L17 → L18 → L19 → L20 → L21 → L22 → L23 → L24 → L94 → L95 → L96 → L25 → L26 → L27 → L97 → L98 → L93 → L28 → L29 → L30 → L31 → L99 → L32 → L33 → CT1 → L34 → L100 → L35 → L36 → L101 → L37 → L38 → L39 → L40 → L41 → CT2 → L42 → L43 → L44 → L106 → L45 → L46 → L47 → L48 → L49 → L50 → L51 → L52 → L102 → L103 → L104 → L105 → L53 → L54 → L55 → L56 → L57 → L58 → L59 → L60 → L61 → L62 → L63 → L64 → L65 → L66 → L67 → L68 → L69 → L70 → L71 → L72 → L73 → L74 → L75 → L76 → L77 → L78 → L79 → L80 → CT3 → L82 → L83 → L84 → L107 → CT4 → L85 → L86 → L108 → L87 → L109 → L110 → CT5 → L88
+L01 → L02 → L89 → L03 → L04 → L05 → L06 → L07 → L08 → L90 → L09 → L10 → L11 → L12 → L91 → L92 → L13 → L14 → L15 → L16 → L17 → L18 → L19 → L20 → L21 → L22 → L23 → L24 → L94 → L95 → L96 → L25 → L26 → L27 → L97 → L98 → L93 → L28 → L29 → L30 → L31 → L99 → L32 → L33 → CT1 → L34 → L100 → L35 → L36 → L37 → L38 → L39 → L40 → L41 → CT2 → L42 → L43 → L44 → L106 → L45 → L46 → L47 → L48 → L49 → L50 → L51 → L52 → L102 → L103 → L104 → L105 → L53 → L54 → L55 → L56 → L57 → L58 → L59 → L60 → L61 → L62 → L63 → L64 → L65 → L66 → L67 → L68 → L69 → L70 → L71 → L72 → L73 → L74 → L75 → L76 → L77 → L78 → L79 → L80 → CT3 → L82 → L83 → L84 → L107 → CT4 → L85 → L86 → L108 → L87 → L109 → L110 → CT5 → L88
 
 | Phase | Lots |
 | --- | --- |
 | Socle et fondations | L01, L02, L89, L03 à L08, L90, L09 à L12, L91, L92 |
 | Catalogue, achats et stock | L13 à L19 |
 | Ventes, caisse sécurisée et activités des établissements | L20 à L24, L94 à L96, L25 à L27, L97, L98, L93, L28 à L31, L99, L32, L33, CT1 |
-| Espace de la société, comptabilité et facture électronique | L34, L100, L35, L36, L101, L37 à L41, CT2 |
+| Espace de la société, comptabilité et facture électronique | L34, L100, L35, L36, L37 à L41, CT2 |
 | Occasion (étape 14) et guichet unique OSS | L42 à L44, L106, L45 |
 | Cabinets et lien avec le client | L46 à L52 |
 | Comptabilité de la société (étape 5) | L102 à L105 |
@@ -541,7 +541,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Vérification de l'isolation** : chaînes du journal.
 - **Marques** : « À revoir après une étude : anciennes maquettes n° 32 (heures en UTC, heure d'été et d'hiver) ».
 - **Étude de la partie 1 (E1.1 ; D1.2 et Q1.2 a, R461 et R463 ; M1.14, M1.19)** : 102 reçoit « Période » et « Exporter » (CSV ou XLSX, les seules entrées de la période et des filtres affichés, préparé en file, chaque export au journal) ; index (societe_id, created_at) et index partiel (societe_id, expire_le) de `journal_audit` ; chaque connexion d'un compte, réussie ou non, s'inscrit en entrée « Connexion », dans une catégorie à part, avec `expire_le` un an après et sa trace à part. Règles : `emails-audit-fichiers.md` (« La page « Journal d'audit » », « Chaque connexion d'un compte », « L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent »). Tests : la page ne lit que les entrées de la période, en une requête sur l'index ; l'export ne sort que la période et les filtres affichés, jamais une entrée d'une autre société, s'efface au septième jour et ne se télécharge plus par l'ancien propriétaire après une transmission de la propriété ; une connexion réussie ou manquée d'un identifiant connu s'inscrit au journal de la seule société du compte, un identifiant inconnu nulle part ; une entrée « Connexion » s'efface au bout d'un an jour pour jour, la chaîne de sa catégorie restant vérifiable et les entrées des opérations et de la gestion des accès restant ; deux connexions en même temps gardent une séquence sans trou (groupe `concurrence`) ; navigateur : changer de période, filtrer, exporter.
-- **Relevé des lots (19/12/2026)** : la fonction unique des effacements, liste fermée de `conservation-et-effacements.md`, naît ici, L79 et L80 y ajoutant leurs lignes (écart 4 de 4.3) ; l'outil des exports CSV et XLSX sert aussi aux rapports exportables (L101).
+- **Relevé des lots (19/12/2026)** : la fonction unique des effacements, liste fermée de `conservation-et-effacements.md`, naît ici, L79 et L80 y ajoutant leurs lignes (écart 4 de 4.3) ; l'outil des exports CSV et XLSX sert aux éditions et aux listes, jamais aux graphiques, dont « Voir les chiffres » se lit à l'écran (décision de l'éditeur du 19/12/2026, S260 ; L101 retiré).
 - **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
@@ -1543,13 +1543,14 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - tests : 33 fichiers de tests existants (28 gardés avec toutes leurs assertions, 5 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 001, 028 et 040 « Tableau de bord » (`{"v":"m","t":"dash"}`), vus par `hperrin`, `tgirard`, `mjoseph`.
-- **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les dix-neuf graphiques (S153).
+- **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les dix-neuf graphiques (S153) ; « Voir les chiffres » se lit à l'écran, sans export (`tableau-de-bord.md`, « Rapports exportables », S260).
 - **Règles appliquées** : `tableau-de-bord.md` en entier ; `isolation-espace-de-la-societe.md`, « Chiffres clés et graphiques du tableau de bord » ; S93 ; S153 ; S155 ; Q3 (ni le cabinet ni l'expert-comptable déclaré ne voient de graphiques).
 - **Calculs** : chiffre d'affaires net des avoirs, en HT avec le TTC à côté, par somme des montants enregistrés en centimes.
 - **Tests** :
   - chaque entrée de « À faire » et de « À surveiller », pour chaque rôle ; un clic mène à la fiche ou à la liste filtrée exacte ;
   - le propriétaire n'a les ventes qu'à surveiller ; le vendeur voit « Mes ventes » ;
   - graphiques : visibles seulement avec la case « voir les graphiques » ; choisir un mois, déplier, replier, ouvrir « Voir les chiffres », changer de forme : zéro requête ; changer la période ou l'établissement : appel au serveur, qui retient le choix du compte (protocole, point 8) et que le compte rendu du lot nomme ; changer l'ordre ou retirer un graphique : préférence retenue ;
+  - « Voir les chiffres » : aucun bouton d'export, et aucune route qui exporte un graphique, en CSV, en XLSX ou autrement, vérifié sur la liste des routes (`tableau-de-bord.md`, « Rapports exportables », S260) ;
   - isolation : aucun chiffre d'un autre établissement ; montants agrégés seulement là où la lecture permise le dit ;
   - navigateur : chaque geste de 001, 028, 040.
 - **Types d'activité (TA)** : les ventes du propriétaire qui vend comptent au tableau « Vendeurs » (TA, partie 6.4). Entrée : `tableau-de-bord.md` réécrit (TA, partie 7.2).
@@ -1815,32 +1816,26 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 075 « Bonjour » (`{"v":"acc"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `hperrin`, `tgirard`, `jmasson`, `cferrand`, `lferrand`, `mjoseph`, chacun selon ses droits ;
   - 086 « Ventes » (`{"v":"ventes"}`) et 087 « Achats et dépenses » (`{"v":"achats"}`), vus par `jmorel`, `srenaud`, `drak` ;
   - 082 « Trésorerie » (`{"v":"fin","t":"treso"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
-- **Ce que le lot écrit** : chiffres clés et graphiques de la société, établissement par établissement, sans nom de client ; « À faire » de la société ; rapports exportables (étape 6), en PDF et en XLSX (S112).
+- **Ce que le lot écrit** : chiffres clés et graphiques de la société, établissement par établissement, sans nom de client ; « À faire » de la société ; aucun export des graphiques : « Voir les chiffres » se lit à l'écran (`tableau-de-bord.md`, « Rapports exportables », S260) ; les listes s'exportent en CSV et en XLSX avec l'outil de L05 (S112).
 - **Règles appliquées** : `tableau-de-bord.md`, « Dans l'espace d'administration », « Le tableau de bord montre aussi, à qui voit les avoirs », « Graphiques du tableau de bord » ; `isolation-espace-de-la-societe.md`, « Chiffres clés et graphiques du tableau de bord » ; `isolation-et-lectures.md`, « Espace d'administration » ; S81 ; S112 ; Q3.
 - **Tests** :
   - chaque compte ne voit que les établissements de sa portée ;
   - les montants additionnent les montants enregistrés, jamais une TVA recalculée ;
-  - export : mêmes requêtes que l'écran, formules désamorcées ;
+  - export des listes : mêmes requêtes que l'écran, formules désamorcées ;
+  - « Voir les chiffres » des graphiques de la société : aucun bouton ni aucune route d'export (S260) ;
   - isolation : aucun chiffre d'une autre société ;
   - navigateur : chaque geste de 075, 086, 087, 082 ; choisir un mois, déplier : zéro requête.
 - **Types d'activité (TA)** : 086 « Ventes » et 087 « Achats et dépenses » deviennent un résumé de tous les établissements de la portée du compte, chaque ligne menant au document dans son établissement ; les recettes arrivées par la banque sans document PILIQI restent dans « Recettes » ; `jmorel`, `srenaud` et `drak` ont chacun leur établissement (TA, partie 4). « Attend l'écran de la maquette : 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) ».
 - **Marques** : « À revoir après une étude : S81, S112 ; anciennes maquettes n° 3 (trésorerie), n° 12 (« À payer »), n° 15, n° 16, n° 22 ».
-- **Relevé des lots (19/12/2026)** : les rapports exportables (S112) sont dans L101 ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute (écart 17 de 4.3).
+- **Relevé des lots (19/12/2026)** : les rapports exportables, que L101 devait faire, ne se font pas (décision de l'éditeur du 19/12/2026, S260 ; L101 retiré) ; S112 (listes en XLSX) reste ici ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute (écart 17 de 4.3).
 - **Fait** : CI verte.
 
-#### L101 · Rapports exportables
+#### L101 · Rapports exportables — retiré (pas d'export des chiffres des graphiques, décision de l'éditeur du 19/12/2026)
 
-- **But** : « Voir les chiffres » de chaque graphique, exporté en CSV et en XLSX, avec les mêmes colonnes, la même période et les mêmes établissements, pour qui voit le graphique, par le serveur, avec l'outil des exports (L05), qui relit les mêmes tables de totaux et inscrit l'export au journal d'audit dans la même requête ; aucun autre rapport (`tableau-de-bord.md`, « Rapports exportables »).
-- **Dépend de** : L05 (outil des exports), L29 et L36 (graphiques), L91.
-- **Entrée** : S260 (question posée à l'éditeur : fichier fait par le serveur) ; S112 (« Des exports XLSX », partie 5), qui marquait L36 et L59 et vient ici pour la société.
-- **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
-- **Écrans** : « Voir les chiffres » des graphiques de E11.1 (tableau de bord de l'établissement) et de 075 (accueil de la société).
-- **Ce que le lot écrit** : l'export de chaque graphique, ses colonnes, son nom de fichier, la neutralisation des formules (apostrophe), l'inscription au journal d'audit de la société dont il sort les données ; aucun rapport construit à la demande.
-- **Règles appliquées** : `tableau-de-bord.md` : « Rapports exportables » (§34) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §14 ; `emails-audit-fichiers.md` §45, §47 ; et ce qui vaut dans chaque lot (4.2, « * »).
-- **Tests** : chaque graphique, CSV et XLSX ; les chiffres exportés égaux à ceux de l'écran ; une cellule qui commence par « = » neutralisée ; qui ne voit pas le graphique ne l'exporte pas ; isolation : l'export d'un administrateur d'une sélection n'additionne que ses établissements ; navigateur : chaque bouton d'export.
-- **Vérification de l'isolation** : aucune table nouvelle ; les lectures des tables de totaux, filtrées comme l'écran.
-- **Questions ouvertes (relevé des lots)** : S260 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
-- **Fait** : CI verte.
+- **Retiré** : l'éditeur ne retient pas l'export des chiffres des graphiques : « Voir les chiffres » se lit à l'écran, sans export CSV ni XLSX, et aucun rapport ne se construit à la demande (décision de l'éditeur du 19/12/2026, S260, `tableau-de-bord.md`, « Rapports exportables »). Le numéro L101 ne se reprend jamais.
+- **Ce qui en reste** : L29 code la règle (`tableau-de-bord.md` §34) et son test : aucun bouton d'export sous « Voir les chiffres », aucune route qui exporte un graphique ; L36 l'applique aux graphiques de l'accueil de la société (075) ; les éditions et les listes gardent leurs exports CSV et XLSX, avec l'outil de L05 (`emails-audit-fichiers.md`, « Exports », S112) ; aucun écran n'annonce un export des graphiques.
+- **Dépend de** : sans objet.
+- **Fait** : sans objet.
 
 #### L37 · Écritures de la société et export comptable
 
@@ -3120,7 +3115,7 @@ Une section est un titre de thème et chaque puce de tête de son bloc (et, dans
 | 11 | Caisse sécurisée | L20 | L21, L24, L26 | — |
 | 12 | Journal d'audit des actions importantes | L05 | L51 | — |
 | 13 | Comptabilité | L37 | L102, L103, L104, L105 | — |
-| 14 | Tableau de bord et rapports | L29 | L36, L101 | L91 |
+| 14 | Tableau de bord et rapports | L29 | L36 | L91 |
 | 15 | Stock | L78 | — | — |
 | 16 | Pièces jointes isolées par établissement | L79 | — | — |
 | 17 | RGPD | L80 | CT3, L110, L88 | — |
@@ -4016,9 +4011,9 @@ Une section est un titre de thème et chaque puce de tête de son bloc (et, dans
 | 42 | L'autorisation « télécharger les documents par période » n'appartient … | L28 | — | L04 |
 | 43 | Chacun ne reçoit que les documents qu'il peut voir | L28 | — | L05 |
 | 44 | Les originaux des pièces reçues entrent dans le téléchargement | L28 | L40 | — |
-| 45 | Exports | L05 | L34, L101, chaque lot (*) | — |
+| 45 | Exports | L05 | L34, chaque lot (*) | — |
 | 46 | Tout CSV et tout tableur fait précéder d'une apostrophe … | L05 | chaque lot (*) | — |
-| 47 | Chaque export s'inscrit au journal d'audit de la société … | L05 | L101 | — |
+| 47 | Chaque export s'inscrit au journal d'audit de la société … | L05 | — | — |
 | 48 | Le téléchargement de l'état de la TGCA | L35 | — | L05 |
 | 49 | Fichiers reçus | L08 | L52, L79 | — |
 | 50 | Sont aussi des fichiers reçus | L08 | L52, L79 | — |
@@ -4616,7 +4611,7 @@ Une section est un titre de thème et chaque puce de tête de son bloc (et, dans
 | 31 | Les montants sont ceux des documents émis ou validés | L29 | — | L91 |
 | 32 | À l'ouverture | L29 | — | L91 |
 | 33 | Les graphiques affichés | L29 | — | L91 |
-| 34 | Rapports exportables | L101 | — | L05, L29 |
+| 34 | Rapports exportables | L29 | L36 | — |
 | 35 | Accueil de l'espace d'un cabinet d'expertise comptable | L46 | L48 | L36 |
 
 #### `territoires-et-ventes-hors-de-france.md` (16 sections)
@@ -4740,7 +4735,7 @@ Une section est un titre de thème et chaque puce de tête de son bloc (et, dans
 
 ### 4.2 Lots et sections
 
-Dans l'ordre de 3.1 ; L81, retiré, garde sa ligne.
+Dans l'ordre de 3.1 ; L81 et L101, retirés, gardent leur ligne.
 
 | Lot | Sections qu'il code le premier | Renvois : sections qu'il applique aussi |
 | --- | --- | --- |
@@ -4782,7 +4777,7 @@ Dans l'ordre de 3.1 ; L81, retiré, garde sa ligne.
 | L98 | `demandes-repetees.md` §20 ; `documents-de-vente.md` §16, §19 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 |
 | L93 | `achats-et-stock.md` §28 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 |
 | L28 | `conservation-et-effacements.md` §14 ; `emails-audit-fichiers.md` §34 à §36, §38 à §44 ; `isolation-espace-de-la-societe.md` §3 ; `lois-a-relire.md` §14 | `.claude/feuille-de-route.md` §8 |
-| L29 | `.claude/feuille-de-route.md` §14 ; `ecrans.md` §48 ; `isolation-espace-de-la-societe.md` §4 ; `lois-a-relire.md` §15 ; `tableau-de-bord.md` §4 à §9, §23 à §33 ; `vitesse-et-tables-de-totaux.md` §20 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §4 ; `comptes-et-equipe.md` §10 ; `tableau-de-bord.md` §1 ; `vitesse-et-tables-de-totaux.md` §9 |
+| L29 | `.claude/feuille-de-route.md` §14 ; `ecrans.md` §48 ; `isolation-espace-de-la-societe.md` §4 ; `lois-a-relire.md` §15 ; `tableau-de-bord.md` §4 à §9, §23 à §34 ; `vitesse-et-tables-de-totaux.md` §20 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §4 ; `comptes-et-equipe.md` §10 ; `tableau-de-bord.md` §1 ; `vitesse-et-tables-de-totaux.md` §9 |
 | L30 | `CLAUDE.md` §24 ; `caisse-et-clotures.md` §10 ; `catalogue.md` §7 | `.claude/feuille-de-route.md` §8 ; `prix-et-tva.md` §7 |
 | L31 | `activites-et-limites.md` §13 ; `catalogue.md` §8 ; `demandes-repetees.md` §4 ; `hebergement-chantiers-location.md` §1 à §7 ; `lois-a-relire.md` §16 | `.claude/feuille-de-route.md` §8 ; `isolation-et-lectures.md` §11 ; `prix-et-tva.md` §7 ; `tableau-de-bord.md` §9 |
 | L99 | `hebergement-chantiers-location.md` §8 à §12 | `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §4 |
@@ -4792,8 +4787,8 @@ Dans l'ordre de 3.1 ; L81, retiré, garde sa ligne.
 | L34 | `charges-et-tva.md` §1 à §5, §7, §8, §13 à §16 ; `isolation-espace-de-la-societe.md` §5 ; `lois-a-relire.md` §18 | `abonnements-formules.md` §4 ; `achats-et-stock.md` §4 ; `comptes-et-equipe.md` §11 ; `emails-audit-fichiers.md` §38, §39, §45 |
 | L100 | `charges-et-tva.md` §6 ; `emails-audit-fichiers.md` §55 | `abonnements-formules.md` §6 ; `charges-et-tva.md` §5, §15 ; `comptes-et-equipe.md` §12 |
 | L35 | `charges-et-tva.md` §9 à §12 ; `declaration-de-tva.md` §1 à §13, §24 à §29 ; `demandes-repetees.md` §6 ; `emails-audit-fichiers.md` §48 ; `isolation-espace-de-la-societe.md` §6 ; `lois-a-relire.md` §19 ; `territoires-et-ventes-hors-de-france.md` §16 ; `tva-exigible-et-regimes.md` §1 à §10, §23, §25, §27, §35 à §37, §39 à §45 | `abonnements-formules.md` §4 ; `achats-et-stock.md` §23, §24 ; `charges-et-tva.md` §13, §16 ; `comptes-et-equipe.md` §17 ; `demandes-repetees.md` §2 ; `documents-de-vente.md` §14 ; `emails-audit-fichiers.md` §52 ; `prix-et-tva-des-achats.md` §13 ; `prix-et-tva.md` §11 ; `societe-et-etablissements.md` §22 ; `tableau-de-bord.md` §30 ; `territoires-et-ventes-hors-de-france.md` §6 ; `tva-exigible-et-regimes.md` §11 à §20, §24, §28, §33, §38, §46 |
-| L36 | `comptabilite-cloture-banque-et-tresorerie.md` §9, §10 ; `isolation-espace-de-la-societe.md` §1, §8 ; `tableau-de-bord.md` §10, §11, §13 à §15 | `.claude/feuille-de-route.md` §14 ; `abonnements-formules.md` §4, §6 ; `caisse-et-clotures.md` §18 ; `comptes-et-equipe.md` §17 ; `emails-audit-fichiers.md` §4, §41 ; `isolation-espace-de-la-societe.md` §4 ; `prix-et-tva-des-achats.md` §9 ; `tableau-de-bord.md` §5, §24 ; `tva-exigible-et-regimes.md` §2, §37 |
-| L101 | `tableau-de-bord.md` §34 | `.claude/feuille-de-route.md` §14 ; `emails-audit-fichiers.md` §45, §47 |
+| L36 | `comptabilite-cloture-banque-et-tresorerie.md` §9, §10 ; `isolation-espace-de-la-societe.md` §1, §8 ; `tableau-de-bord.md` §10, §11, §13 à §15 | `.claude/feuille-de-route.md` §14 ; `abonnements-formules.md` §4, §6 ; `caisse-et-clotures.md` §18 ; `comptes-et-equipe.md` §17 ; `emails-audit-fichiers.md` §4, §41 ; `isolation-espace-de-la-societe.md` §4 ; `prix-et-tva-des-achats.md` §9 ; `tableau-de-bord.md` §5, §24, §34 ; `tva-exigible-et-regimes.md` §2, §37 |
+| L101 | retiré (pas d'export des chiffres des graphiques, décision de l'éditeur du 19/12/2026, S260) : aucune | — |
 | L37 | `.claude/feuille-de-route.md` §13 ; `comptabilite.md` §2, §5 à §10 ; `lois-a-relire.md` §20 ; `vitesse-et-tables-de-totaux.md` §15 | `emails-audit-fichiers.md` §24 |
 | L38 | `.claude/feuille-de-route.md` §10 ; `emails-audit-fichiers.md` §28 ; `facture-electronique.md` §1 à §5, §26, §27 ; `lois-a-relire.md` §21 ; `tableau-de-bord.md` §22 | `comptes-et-equipe.md` §29 ; `ecrans.md` §29 ; `emails-audit-fichiers.md` §27 |
 | L39 | `emails-audit-fichiers.md` §17 ; `facture-electronique.md` §11 à §13, §15 à §21, §23 à §25 | `.claude/feuille-de-route.md` §10 ; `facture-electronique.md` §1 ; `hebergement-chantiers-location.md` §27 ; `prix-et-tva.md` §8 ; `tableau-de-bord.md` §22 |
@@ -4862,7 +4857,7 @@ Dans l'ordre de 3.1 ; L81, retiré, garde sa ligne.
 
 Valent dans chaque lot (« * »), après leur premier lot : `CLAUDE.md` §1 à §19, §21 à §23, §26 à §35 ; `.claude/feuille-de-route.md` §7 ; `abonnements-formules.md` §2, §12, §13 ; `catalogue.md` §22 ; `comptabilite.md` §6 ; `comptes-et-equipe.md` §24 ; `conservation-et-effacements.md` §3, §9 ; `demandes-repetees.md` §1, §22 à §24 ; `developpement.md` §1 à §8, §10 à §18, §20, §22 à §28 ; `documents-de-vente.md` §1 ; `ecrans.md` §1 à §14, §16 à §22, §24 à §26, §28, §30 à §35, §39, §41, §42, §46, §23.4 ; `emails-audit-fichiers.md` §22, §23, §45, §46 ; `equipe-du-cabinet.md` §25 ; `inscription-et-verification.md` §13 ; `isolation-et-lectures.md` §1 à §6, §8, §12, §21 ; `lois-a-relire.md` §1 ; `nouveau-piliqi.md` §1 à §5, §9 à §15, §20 ; `organisation-du-travail.md` §1 à §3, §6 à §33 ; `outillage.md` §1 à §9, §11, §12, §15, §16, §18, §20, §23, §25, §30, §20.1 ; `paiements-et-avoirs.md` §14 ; `prix-et-tva.md` §1, §7, §17 ; `tva-exigible-et-regimes.md` §1 ; `vitesse-et-tables-de-totaux.md` §1 à §4, §6 à §8.
 
-### 4.3 Lots ajoutés, réécrits et retiré
+### 4.3 Lots ajoutés, réécrits et retirés
 
 Les numéros déjà cités ne changent jamais ; les lots ajoutés prennent L89 et la suite, sans que leur numéro dise leur place, que 3.1 donne.
 
@@ -4880,7 +4875,7 @@ Les numéros déjà cités ne changent jamais ; les lots ajoutés prennent L89 e
 | L98 | Factures répétées et bon de livraison | après L97 | Ventes, caisse sécurisée et activités des établissements |
 | L99 | Réservation non honorée | après L31 | Ventes, caisse sécurisée et activités des établissements |
 | L100 | Barème kilométrique et notes de frais | après L34 | Espace de la société, comptabilité et facture électronique |
-| L101 | Rapports exportables | après L36 | Espace de la société, comptabilité et facture électronique |
+| L101 | Rapports exportables — retiré (S260) | hors de l'ordre | — |
 | L102 | Comptabilité générale de la société | après L52 | Comptabilité de la société (étape 5) |
 | L103 | Banque de la société et rapprochement des achats et de la banque | après L102 | Comptabilité de la société (étape 5) |
 | L104 | Clôture, inventaire et comptes annuels de la société | après L103 | Comptabilité de la société (étape 5) |
@@ -4896,9 +4891,10 @@ Réécrits :
 - **L82** · Paiement d'une facture par un lien Stripe, sur le compte Stripe de la société (étape 11).
 - **L83** · Abonnements : quatre formules, options, factures comptées, paiement à l'année (étape 12).
 
-Retiré :
+Retirés :
 
 - **L81** · API v1 et webhooks (étape 10) — retiré (API refusée le 15/12/2026) : sa ligne reste en 3.11, son numéro ne se reprend jamais.
+- **L101** · Rapports exportables — retiré (pas d'export des chiffres des graphiques, décision de l'éditeur du 19/12/2026, S260) : sa ligne reste en 3.6, après L36, son numéro ne se reprend jamais.
 
 Écarts entre les règles et le plan, et ce que le relevé en fait (l'option a est appliquée, sauf à l'écart 1, où elle contredirait une décision écrite) :
 
@@ -4908,7 +4904,7 @@ Retiré :
 4. Effacements : L79 effaçait avec la fonction unique que L80 crée ensuite. — option a : L05 installe la fonction et sa liste fermée ; L79 et L80 y ajoutent leurs lignes.
 5. L78 prévoyait une fiche de transfert entre établissements, que `achats-et-stock.md` et `societe-et-etablissements.md` refusent (Q19.2 bis). — option a : L78 ne fait pas de fiche de transfert ; la règle prime (`nouveau-piliqi.md`).
 6. 3.2 rangeait la banque de la société (`connexions_bancaires`, `comptes_bancaires_societe`, `operations_bancaires`) dans L57, banque d'un dossier du cabinet ; la règle fait entrer la banque de la société par l'import de ses relevés, sans service extérieur. — option a : L103 crée `comptes_bancaires_societe` et `operations_bancaires` ; `connexions_bancaires` ne se crée pas tant que l'agrégateur bancaire, service ouvert (Q23.6), n'est pas accepté.
-7. Les rapports exportables étaient dans L36 ; la règle (S260) les fait sortir de chaque graphique, par le serveur, après les tables de totaux. — option a : L101, après L36.
+7. Les rapports exportables étaient dans L36 ; la règle (S260) les fait sortir de chaque graphique, par le serveur, après les tables de totaux. — option a : L101, après L36. Puis l'éditeur a choisi de ne rien exporter (décision de l'éditeur du 19/12/2026, S260) : L101 est retiré, la section rangée en L29, L36 en renvoi.
 8. Le site public et les pages légales (étape 15) n'avaient pas de lot. — option a : L110, avant CT5 ; chaque page attend l'accord de l'éditeur sur ses idées et son image.
 9. Les procédures de l'éditeur à l'écran étaient dans L84, déjà le plus gros lot. — option a : L107, juste après L84 et avant CT4.
 10. L82 dépendait de L81, retiré, et L83 de L82, alors que l'encaissement de l'éditeur n'est pas le paiement par Stripe des factures des sociétés. — option a : L82 dépend de L90, L97, L103 et des lots de vente ; L83 de L90 et des lots qu'il lit, plus de L82.
@@ -4920,7 +4916,7 @@ Retiré :
 16. `emails-audit-fichiers.md` renvoie l'adresse de collecte à un « lot à part », service encore soumis à l'éditeur. — option a : pas de lot nouveau ; L56 la porte comme attente de l'accord de l'éditeur.
 17. La « Trésorerie » de L36 montre le solde de la banque, qui vient de L103, plus tard. — option a : L36 code la page sans le solde ni « Semaines à venir », que L103 ajoute.
 18. L25 parlait de la rétractation, que la règle tient avec le devis signé hors de l'établissement. — option a : L97, après L27, qui l'envoie.
-19. Partie 5 : S92, S82 et S112 marquaient L13, L34, L36 et L59. — option a : S92 en L92, S82 en L100, S112 en L101 (et L59 pour le cabinet).
+19. Partie 5 : S92, S82 et S112 marquaient L13, L34, L36 et L59. — option a : S92 en L92, S82 en L100, S112 en L101 (et L59 pour le cabinet) ; L101 retiré (S260), S112 revient en L36.
 20. Services extérieurs (5.9) : Q23.1 est close (Stripe), Q23.8 et Q23.12 sont sans objet (refusés le 15/12/2026), Q22.1 aussi (API refusée) ; Q23.6, Q23.7, Q23.9 à Q23.11 restent ouvertes. — option a : 5.9 dit l'état de chaque service selon `outillage.md` ; aucun lot ne code un service ouvert.
 21. L'ancien 4.5 disait la formule « Q24.1 ouverte » ; elle est close (quatre formules du 19/12/2026). — option a : 4.8 le dit ; L90 et L83 suivent `abonnements-formules.md`.
 22. CT2 relance la campagne « après les étapes 2, 3 et 5 », mais la comptabilité générale de la société (étape 5 : L102 à L105) vient après les cabinets, dont elle a besoin (L48 à L50), donc après CT2 ; CT1, CT2 et CT3 disaient aussi « tout ce que L01 à L33, L41, L80 ont construit », alors que des lots ajoutés se placent entre eux. — option a : CT2 teste l'étape 5 de L35 et L37, CT3 teste L102 à L105 ; chaque campagne couvre « les lots d'avant elle dans l'ordre de 3.1 ».
@@ -4960,7 +4956,6 @@ Une question ouverte est nommée par le lot qui code sa règle, sans être tranc
 | L32 | — | S020, S031 |
 | L34 | S047 : `charges-et-tva.md` §15 ; S064 : `charges-et-tva.md` §15, `charges-et-tva.md` §2 ; S093 : `charges-et-tva.md` §4 ; S205 : `charges-et-tva.md` §15, `charges-et-tva.md` §2 | S077, S085, S289 |
 | L35 | S016 : `charges-et-tva.md` §9 ; S018 : `charges-et-tva.md` §9 | S061, S092 (voir sous le tableau) |
-| L101 | S260 : `tableau-de-bord.md` §34 | — |
 | L37 | S042 : `comptabilite.md` §6 ; S054 : `comptabilite.md` §6 ; S065 : `comptabilite.md` §6 ; S067 : `comptabilite.md` §5 ; S191 : `vitesse-et-tables-de-totaux.md` §15 | S083 |
 | L38 | — | S080 |
 | L42 | — | S087 (voir sous le tableau), S162 |
@@ -5009,7 +5004,7 @@ Une question ouverte est nommée par le lot qui code sa règle, sans être tranc
 | 3 · Caisse sécurisée, fin | L20, L21, L24, L26 |
 | 4 · Journal d'audit des actions importantes | L05, puis chaque lot qui ajoute une action importante ; L51 pour le cabinet |
 | 5 · Comptabilité | L35, L37, L49 ; la comptabilité générale de la société : L102 à L105 |
-| 6 · Tableau de bord et rapports | L29, L36 ; tables de totaux et vérification de chaque nuit : L91 ; compteurs des listes : L92 ; rapports exportables : L101 |
+| 6 · Tableau de bord et rapports | L29, L36 ; tables de totaux et vérification de chaque nuit : L91 ; compteurs des listes : L92 ; rapports exportables : aucun (S260 ; L101 retiré) |
 | 7 · Stock | L78 |
 | 8 · Pièces jointes, contacts, coordonnées bancaires | L79 |
 | 9 · Données personnelles, puis relance de la campagne | L80, CT3 |
@@ -5519,7 +5514,7 @@ Quarante-neuf règles. Chacune s'écrit dans son fichier de `.claude/rules/` ava
 | S109 | L'adresse IP des actions sensibles | L51 | marque « À revoir » en L51 |
 | S110 | Qui lit quel journal d'audit | L51 | marque « À revoir » en L51 |
 | S111 | De nouvelles entrées d'audit | L51, L79 (L81 retiré) | marque « À revoir » en L51 |
-| S112 | Des exports XLSX | L101, L59 | marque « À revoir » en L101, L59 (L36 avant le relevé des lots) |
+| S112 | Des exports XLSX | L36, L59 | écrit depuis (`emails-audit-fichiers.md`, « Exports ») ; marque « À revoir » en L36, L59 (L101, retiré, la portait au relevé des lots) |
 | S113 | Une pièce reçue affichée dans la page | L08, L56 | marque « À revoir » en L08, L56 |
 | S114 | De nouvelles sortes de pièces reçues | L08, L52, L56 | marque « À revoir » en L08, L56 |
 | S115 | E-mails du cabinet et adresse de collecte | L52, L56 | marque « À revoir » en L52, L56 |

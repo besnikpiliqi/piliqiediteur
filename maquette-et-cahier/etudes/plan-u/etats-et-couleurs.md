@@ -89,6 +89,8 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | Ouverte | pas encore close | bleu | 6, 8, 9, 25, 26 | — | aujourd’hui : vert 11, bleu 6, orange 2 |
 | Partiellement payée | payée en partie | orange | 4, 6, 7, 8, 9, 21, 23 | — | — |
 | Pas encore due | échéance pas encore arrivée | neutre | 8 | — | — |
+| Pas encore transmise | pas encore partie à la plateforme agréée : se transmet d’elle-même, rien à faire (facture-electronique.md l. 107, QW18-1) | bleu | 9, 14 | — | — |
+| Pas encore transmise · échéance le 10/ | pas encore partie, avec son échéance : se transmet d’elle-même, rien à faire (facture-electronique.md l. 107, QW18-1) | bleu | 14 | — | — |
 | Payée | payée | vert | 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 15, 17, 18, 19, 21, 22, 23, 24, 25, 26 | — | — |
 | Pièce manquante | une pièce reste à déposer | orange | 5, 8, 9, 11, 14, 15, 19, 20, 21, 22, 26 | — | aujourd’hui : orange 37, rouge 1 |
 | Prix à fixer | prix à fixer | orange | 12 | — | — |

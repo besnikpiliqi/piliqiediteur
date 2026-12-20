@@ -1,0 +1,8 @@
+# Lot W14a : l’invitation d’un cabinet, étape 2, sans la Complète
+
+Un écran nouveau, dessiné par Claude le 20/12/2026, façon « nouveau » : l’étape 2 de la page publique de l’invitation d’un cabinet quand la personne a choisi l’Étendue à l’étape 1. Il est copié de `images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence`, qui ne change pas. Quatre images (clair et sombre, 1 280 et 390 px) ; le rapport des captures n’a aucune alerte. La galerie de la partie 13 compte la nouvelle carte (72 écrans, 288 images, 33 écrans nouveaux).
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-13 | N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete | la personne invitée, pas encore connectée, qui a choisi l’Étendue à l’étape 1 | nouveau | depuis N13.5-invitation-du-cabinet-votre-abonnement-commence : chapeau « Le lien avec un cabinet est dans la Complète : l’invitation de Cabinet Exemple reste en attente, sans date de fin, jusqu’à ce que vous preniez la Complète, que vous la refusiez ou que Cabinet Exemple la retire. » ; carte « Formule Étendue, payée chaque mois » : 45,00 € HT (54,00 € TTC), total 65,00 € HT (78,00 € TTC) par mois, première facture 54,51 € HT (65,41 € TTC) ; « Formule Complète » retiré | cabinets.md l. 52 ; cabinets.md l. 45 ; cabinets.md l. 97 ; abonnements-formules.md l. 19, 23, 28, 33 ; abonnements.md l. 30, 33, 45 |
+| images-module-13 | index | galerie de la partie 13 | galerie | chapeau 72 écrans, 288 images, 33 écrans nouveaux ; titre de la section N13.5 ; carte « Invitation · abonnement sans la Complète » après la dernière carte de N13.5 | |

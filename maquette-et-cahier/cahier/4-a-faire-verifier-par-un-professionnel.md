@@ -5710,7 +5710,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément du 12/12/2026 (étude de la partie 11).**
 
-- **Ce que PILIQI fait, nouveau point :** « 7. Comptabilité, totaux et téléchargements : l'écriture `411` contre `530` en espèces, `5115` par carte, `5118` en ligne, ou `4674` « Remboursements aux clients à rapprocher » par chèque ou par virement, à la date du remboursement, et son écriture inverse s'il est contre-passé ; le remboursé du jour par mode dans `totaux_encaissements_jour`, à part de l'encaissé ; une ligne par remboursement dans le relevé des encaissements et son CSV, et en négatif au livre des recettes ; la liste « Remboursements à rapprocher » de qui voit la banque de la société (R96). »
+- **Ce que PILIQI fait, nouveau point :** « 7. Comptabilité, totaux et téléchargements : l'écriture `411` contre `530` en espèces, `5115` par carte, `5118` en ligne, ou `4684` « Remboursements aux clients à rapprocher » par chèque ou par virement, à la date du remboursement, et son écriture inverse s'il est contre-passé ; le remboursé du jour par mode dans `totaux_encaissements_jour`, à part de l'encaissé ; une ligne par remboursement dans le relevé des encaissements et son CSV, et en négatif au livre des recettes ; la liste « Remboursements à rapprocher » de qui voit la banque de la société (R96). »
 - **Règles, à compléter par :** « `comptabilite.md` (« Remboursement noté d'un avoir »), `developpement.md` (« Vitesse »), `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` (« Société »). »
 - **Ce sur quoi repose la décision, à compléter par :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5 (pas de compensation), 1214-46 et 1215-51, lus le 12/12/2026 ; code de commerce, L. 123-28 et D. 123-205-1 (D12). »
 - **État, à compléter par :** « Complétée le 12/12/2026 (étude de complétude de la partie 11). »
@@ -5920,7 +5920,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude.**
 - Une écriture par facture, avoir, paiement, contre-passation, utilisation d'un crédit d'avoir, remboursement noté, facture d'achat, avoir fournisseur, charge, déclaration de TVA et affectation bancaire ; une écriture par clôture du jour pour les tickets.
-- Les comptes du PCG en vigueur et la liste datée des subdivisions de PILIQI, `4674` compris (R96) ; aucun plan de comptes ne se personnalise (R170).
+- Les comptes du PCG en vigueur et la liste datée des subdivisions de PILIQI, `4684` compris (R96) ; aucun plan de comptes ne se personnalise (R170).
 
 **Pourquoi**
 
@@ -5960,7 +5960,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Quand le vendeur rend au client par un remboursement plutôt qu'en crédit (décision de l'éditeur du 12/12/2026, R89), comment PILIQI le compte-t-il, sans faire aucun paiement ?
 
 **Décision de Claude.**
-- L'avoir s'émet toujours ; le remboursement noté solde son crédit : `411` au débit, au crédit `530` en espèces, `5115` par carte, `5118` en ligne, ou `4674` « Remboursements aux clients à rapprocher » par chèque ou par virement.
+- L'avoir s'émet toujours ; le remboursement noté solde son crédit : `411` au débit, au crédit `530` en espèces, `5115` par carte, `5118` en ligne, ou `4684` « Remboursements aux clients à rapprocher » par chèque ou par virement.
 - Il se compte à part des encaissements partout, et attend son rapprochement avec la banque, sauf en espèces.
 
 **Pourquoi**
@@ -5968,11 +5968,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - L'avoir réduit le chiffre d'affaires et la TVA ; le remboursement n'est que la façon de rendre le crédit qu'il crée.
 - PILIQI ne fait aucun paiement bancaire : le chèque, le virement ou le remboursement par carte partent hors de PILIQI, et la banque seule dit quand.
 - « La compensation des comptes est interdite » (PCG, art. 1011-5) : un remboursement ne se déduit pas en silence des encaissements du même mode.
-- « Les opérations dont le solde peut être indifféremment soit débiteur, soit créditeur sont comptabilisées à des subdivisions ouvertes sous le compte 467 « Divers comptes débiteurs et produits à recevoir » ou le compte 468 « Divers comptes créditeurs et charges à payer » » (PCG, art. 1214-46) : selon que la banque passe avant ou après la note, `4674` est débiteur ou créditeur.
+- « Les opérations dont le solde peut être indifféremment soit débiteur, soit créditeur sont comptabilisées à des subdivisions ouvertes sous le compte 467 « Divers comptes débiteurs et produits à recevoir » ou le compte 468 « Divers comptes créditeurs et charges à payer » » (PCG, art. 1214-46) : selon que la banque passe avant ou après la note, `4684` est débiteur ou créditeur.
 
 **Ce que PILIQI fait**
 
-1. Écriture à la date du remboursement : `411` du client (ou du client comptoir) contre `530` (journal `CA-ESP`), `5115` ou `5118` (que la remise de l'acquéreur ou du prestataire solde), ou `4674` (journaux `CA-CHQ`, `CA-VIR`), jamais `5112` ni `5116` ; l'opération de banque qui le paie solde le compte crédité, selon la décision de l'éditeur sur la banque (Q10.2).
+1. Écriture à la date du remboursement : `411` du client (ou du client comptoir) contre `530` (journal `CA-ESP`), `5115` ou `5118` (que la remise de l'acquéreur ou du prestataire solde), ou `4684` (journaux `CA-CHQ`, `CA-VIR`), jamais `5112` ni `5116` ; l'opération de banque qui le paie solde le compte crédité, selon la décision de l'éditeur sur la banque (Q10.2).
 2. Un remboursement contre-passé donne l'écriture inverse, liée, jamais un effacement ; la clôture du jour ne reprend jamais le remboursement, qu'elle compte par mode.
 3. Totaux : le remboursé du jour par mode, à part de l'encaissé ; l'avoir remboursé ne compte plus dans les avoirs non utilisés ; « Aujourd'hui » dit « Remboursé : [montant] € · [mode] » sous l'encaissé ; le graphique des encaissements par mode montre les remboursements à part.
 4. Téléchargements : une ligne par remboursement au relevé des encaissements et à son CSV (date, établissement, avoir, reçu « RR », client, mode, référence, montant négatif, « À rapprocher » ou « Rapproché ») ; une ligne négative au livre des recettes du micro-entrepreneur ; le reçu « RR » avec son avoir.
@@ -5986,7 +5986,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- Un remboursement noté avant que la banque le paie laisse `4674` créditeur : la subdivision `4674`, sous `467`, convient-elle, ou faut-il l'ouvrir sous `468` (par exemple `4684`), le PCG modifié par le règlement n° 2022-06 rangeant sous `468` les divers comptes créditeurs ? Comment présenter au bilan un solde créditeur de `4674` à la clôture ?
+- Un remboursement noté avant que la banque le paie laisse `4684` créditeur : la subdivision est ouverte sous `468` (décision de Claude, option recommandée, 19/12/2026, S071, S081, `comptabilite.md`), le PCG modifié par le règlement n° 2022-06 rangeant sous `468` les divers comptes créditeurs ; ce choix convient-il ? Comment présenter au bilan un solde de `4684` à la clôture ?
 - Pour un remboursement par carte ou en ligne, le crédit du compte d'attente du mode (`5115`, `5118`), soldé par la remise nette de l'acquéreur ou du prestataire, convient-il ?
 
 **État.** Décision prise le 12/12/2026 (étude de complétude de la partie 11, repère D3 de `etudes/partie-11.md`), d'après la décision de l'éditeur du même jour ; le geste, la caisse et la TVA sont dans R89. Règles écrites le 12/12/2026, le rapprochement avec la banque laissé à l'éditeur (Q10.2). Maquette à mettre à jour (N11.7 ; l'avoir avec la partie 6, R89). Réponse d'un professionnel : en attente.
@@ -11646,7 +11646,7 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | `tableau-de-bord.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Décision prise le 10/12/2026, complétée le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; sans question de droit |
 | R94 | Écritures de la société | Ajout seul ; numérotées par journal et par exercice dans l'ordre de validation ; brouillard pour les saisies ; mois figé au plus tard le dernier jour du mois suivant ; opération tardive au premier jour ouvert avec sa date de survenance | `comptabilite.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; aucun plan personnalisable (R170) | `comptabilite.md` | Décision prise le 12/12/2026 ; règles écrites ; maquette à mettre à jour ; réponse en attente |
-| R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4674` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4674` sous `467` ou `468` en question ; réponse en attente |
+| R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4684` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Décision prise le 12/12/2026 d'après la décision de l'éditeur ; règles écrites ; `4684` sous `468` (décision de Claude, option recommandée, 19/12/2026, S071, S081) ; à confirmer par le professionnel |
 | R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | `comptabilite.md`, `cabinets.md`, `emails-audit-fichiers.md` | Décision prise le 12/12/2026, corrigée le 13/12/2026 (décision de l'éditeur du 12/12/2026 sur le cabinet lié) ; règles écrites ; 19e colonne en question ; réponse en attente ; complétée le 13/12/2026 (partie 16) |
 | R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Décision prise le 12/12/2026 ; règles écrites ; sans question de droit |
 | R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Décision prise le 12/12/2026 ; règles écrites ; L2 (arrêté par le propriétaire seul) ouverte ; réponse en attente ; complétée le 13/12/2026 (partie 17) ; complétée le 13/12/2026 (partie 18) |

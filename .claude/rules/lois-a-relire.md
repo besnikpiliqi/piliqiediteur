@@ -135,7 +135,7 @@ paths:
 
 ### L45 · Guichet unique OSS
 
-- **S035** · CIBS, L. 232-16 (ancien CGI, art. 258 A) : seuil de 10 000 € HT des ventes à distance dans l'Union et des services électroniques, apprécié sur deux années. Règle : `territoires-et-ventes-hors-de-france.md`, « Vente à distance dans l'Union (décision ».
+- **S035** · CIBS, L. 232-16 (ancien CGI, art. 258 A) : seuil de 10 000 € HT des ventes à distance dans l'Union et des services électroniques, apprécié sur deux années. Règle : `territoires-et-ventes-hors-de-france.md`, « Vente à distance dans l'Union (décision ». Les autres lois du lot sont dans `guichet-unique-oss.md`, « Lois à relire avant le lot ».
 
 ### L46 · Inscription et vérification du cabinet
 

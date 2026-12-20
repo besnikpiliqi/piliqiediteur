@@ -57,6 +57,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Prix et TVA des achats : montants de la facture du fournisseur, escompte, TVA non récupérable, TVA de l'avoir fournisseur | `prix-et-tva-des-achats.md` |
 | Hébergement (taxe de séjour, son état et son reversement, hébergements), réservation non honorée, chantiers (situations, retenue de garantie, avenants, réception, opposition, mention de certification, attestation d'assurance décennale), location (dépôts de garantie, moyen de transport) | `hebergement-chantiers-location.md` |
 | Territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) et ventes hors de France | `territoires-et-ventes-hors-de-france.md` |
+| Guichet unique OSS : champ, inscription notée et sa fin, taux des pays de l'Union, prix, pays et trimestre d'une ligne, avoirs, déclaration trimestrielle préparée, dépôt et paiement notés, retard, registre, comptes, lectures, CA3 et e-reporting | `guichet-unique-oss.md` |
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
 | Abonnements : formule de la société (Q24), jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |

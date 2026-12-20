@@ -2148,7 +2148,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
 
 - **But** : les comptes du cabinet, créés par son propriétaire, avec leurs rôles.
 - **Dépend de** : L46.
-- **Entrée** : `cahier/2`, partie 3 (`equipes_dossier`, ancien `clients_confies`, qui porte le rôle de chaque personne sur un dossier), validée.
+- **Entrée** : `cahier/2`, partie 3 (`equipes_dossier`, ancien `clients_confies`, qui porte le rôle de chaque personne sur un dossier), validée ; `methodes-du-cabinet.md` pour les méthodes du cabinet, que le propriétaire règle.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `database.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - adapte 5 fichiers : règles nouvelles (1 : `CreerCollaborateurAction.php`) ; écrans refaits comme la maquette (3 : `CollaborateurResource.php`, `FicheDuCollaborateur.php`, `ListCollaborateurs.php`) ; tables changées comme `cahier/2` (1 : `2026_10_02_100025_create_clients_confies_table.php`) ; renommages (1 : `2026_10_02_100025_create_clients_confies_table.php`) ;
   - remplace `ConfierDesClientsAction.php` par `ComposerLEquipeDuDossierAction.php`, `ClientConfie.php` par `EquipeDossier.php` ;
@@ -2450,14 +2450,14 @@ Ce qui vaut pour chaque lot de cette partie :
 
 #### L55 · Saisie des écritures (M04)
 
-- **But** : la saisie au kilomètre, la saisie guidée, les modèles et abonnements, l'import.
+- **But** : la saisie au kilomètre, la saisie guidée, les modèles d'écritures et les règles d'affectation du cabinet et des dossiers (`methodes-du-cabinet.md`).
 - **Dépend de** : L54.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L55) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : « Écritures » 116, 128, 148, 162, 176, 190 (`{"v":"dos","t":"ecr"}`).
 - **Exigences** : `cahier/1` § 8, EF-M04-01 à EF-M04-13, RG-M04-01 à RG-M04-07 ; E-M04-01 à E-M04-04.
 - **Recette** : R08 (3 factures de 312 000, 18 650 et 300 000 HT à 20 % : débit = crédit = 756 780) ; R22 et R23, scénarios de M02 joués ici : R22 (facture du 15/09/2027 saisie le 01/12/2027, septembre clôturé : écriture au 01/10/2027, date de survenance 15/09/2027) ; R23 (écriture validée : modification refusée, contre-passation proposée et liée).
 - **Tests propres** : une écriture déséquilibrée ne se valide pas ; totaux et écart en pied calculés dans la page sans appel au serveur.
-- **Marques** : La marque « Attend l'écran de la maquette : modèles d'écritures du cabinet (`equipe-du-cabinet.md`, méthodes du cabinet) » est levée le 20/12/2026 : les modèles d'écritures, les règles d'affectation, le réglage des cycles de révision et les modèles de lettres de mission ne se dessinent ni ne se codent tant que l'éditeur ne les a pas définis (`equipe-du-cabinet.md`, QW13-2, décision de Claude, option recommandée, 20/12/2026) ; le plan standard du cabinet est dessiné par le lot W13 de l'étude et accepté par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-16/` N16.7 (étude W13 du 20/12/2026, `etudes/etude-w13/classement.json` et `etudes/etude-w13/consignes-w13.md`) ; les abonnements d'écritures et l'import d'écritures (E-M04-03, E-M04-04) ne se codent pas : aucune règle ne les demande (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
+- **Marques** : La marque « Attend l'écran de la maquette : modèles d'écritures du cabinet (`equipe-du-cabinet.md`, méthodes du cabinet) » est levée le 20/12/2026 : les modèles d'écritures, les règles d'affectation, le réglage des cycles de révision et les modèles de lettres de mission sont définis dans `methodes-du-cabinet.md` (étude W22 du 20/12/2026, `etudes/etude-w22/`, qui remplace QW13-2) et se codent une fois leurs écrans du lot W22 dessinés et acceptés ; le plan standard du cabinet est dessiné par le lot W13 de l'étude et accepté par l'éditeur (décision du 13/12/2026, aucun refus sur leur page de revue) : `images-module-16/` N16.7 (étude W13 du 20/12/2026, `etudes/etude-w13/classement.json` et `etudes/etude-w13/consignes-w13.md`) ; les abonnements d'écritures (E-M04-03) ne se codent pas (`methodes-du-cabinet.md`, « Un modèle ne crée d'écriture qu'à son application », QW22-3, question posée à l'éditeur) et l'import d'écritures (E-M04-04) ne se code pas : aucune règle ne le demande (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
 
 #### L56 · Collecte et pré-comptabilisation (M03)
 
@@ -2542,11 +2542,11 @@ Ce qui vaut pour chaque lot de cette partie :
 - **But** : le tableau de bord du dossier, les feuilles maîtresses, la revue analytique, la supervision ; les entrées de la file « À traiter » se fondent dans l'« À faire » de l'accueil du cabinet, sans page ni entrée de menu à part (étude de la partie 15, Q15.2, option recommandée).
 - **Dépend de** : L62.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L63) ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`, fondu dans l'« À faire » de l'accueil du cabinet (R15.2 de l'étude de la partie 15). La feuille maîtresse d'un cycle de révision ne se dessine ni ne se code tant que l'éditeur n'a pas défini les cycles (`equipe-du-cabinet.md`, QW15-11, décision de Claude, option recommandée, 20/12/2026) (étude W15 du 20/12/2026).
+- **Écrans** : « Contrôles » 119, 131, 139, 152, 166, 180, 193 (`{"v":"dos","t":"ctrl"}`) ; 216 « À traiter » (`{"v":"queue"}`), vu par `claire`, `paul`, `ines`, fondu dans l'« À faire » de l'accueil du cabinet (R15.2 de l'étude de la partie 15). La feuille maîtresse d'un cycle de révision, le réglage des cycles, le seuil de signification et les visas sont définis dans `methodes-du-cabinet.md` (étude W22 du 20/12/2026, qui remplace QW15-11) et se codent une fois leurs écrans du lot W22 dessinés et acceptés.
 - **Exigences** : `cahier/1` § 15, EF-M11-01 à EF-M11-13, RG-M11-01 à RG-M11-03 ; E-M11-01 à E-M11-04.
 - **Recette** : R19 (601000 : 28 600 000 en 2026 contre 25 100 000 en 2025, +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire) ; R20 (84 200 000 HT comptabilisés, 83 850 000 déclarés : écart de 350 000 expliqué par la hausse des créances de 420 000 TTC ÷ 1,2).
 - **Marques** : La marque « Attend l'écran de la maquette : revue analytique et supervision (E-M11-03, E-M11-04) » est levée le 19/12/2026 : la revue analytique (variations) et la supervision (visas) sont dessinées (`images-module-17/` (R17.2, N17.1)) ; ni ratios ni notes au superviseur : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée, 19/12/2026) (relevé des marques du 19/12/2026, `etudes/releve-des-marques-attend-l-ecran.md`).
-- **Questions ouvertes (relevé des lots)** : QW15-11 (feuille maîtresse d'un cycle de révision), posée à l'éditeur par l'étude W15 du 20/12/2026 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `equipe-du-cabinet.md` (décision de Claude, option recommandée, 20/12/2026) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Questions ouvertes (relevé des lots)** : QW22-1 à QW22-8 (méthodes du cabinet), posées à l'éditeur par l'étude W22 du 20/12/2026 (`etudes/etude-w22/questions.md`) : leurs options a sont écrites dans `methodes-du-cabinet.md` et le lot les code ; une réponse de l'éditeur, quand elle vient, change la règle (QW15-11 est remplacée par cette étude).
 
 #### L64 · Clôture de l'exercice (M12)
 

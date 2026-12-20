@@ -11454,6 +11454,37 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Décision prise le 14/12/2026 (Q1.2 a de `etudes/partie-01.md`, étude de complétude de la partie 1 ; décision de Claude, option recommandée). Règles écrites le 14/12/2026 (`emails-audit-fichiers.md`, `caisse-et-clotures.md` ; `cahier/2`, `journal_audit`). Maquette : rien à changer (102 montre déjà les entrées « Connexion » ; « Vos appareils et connexions » ne change pas). Réponse d'un professionnel : en attente.
 
+## R464 · Les comptes des types de charge de PILIQI, le type d'une charge importée et le registre des achats en franchise
+
+**Question.** Quel compte du plan comptable général porte chaque type de charge de la liste de PILIQI, quel type prend une charge importée d'une facture reçue ou d'un justificatif, et que reprend le registre des achats d'un micro-entrepreneur en franchise en base (QW15-16, QW15-17, QW15-19 et QW15-20 de la page de revue W15) ?
+
+**Décision de Claude (20/12/2026).**
+- QW15-17, option a : 28 types, chacun avec son compte (`charges-et-tva.md`, « La liste de PILIQI compte ») ; « Véhicule de tourisme (achat, location, entretien) » est coupé en « Location d'un véhicule de tourisme » (`6135`) et « Entretien d'un véhicule de tourisme » (`6155`), l'achat passant par une ligne « Immobilisation » ; « Impôts et taxes » (`635`) s'ajoute.
+- QW15-16, option a : « Importer en charge » demande le type, prérempli (facture de PILIQI : « Abonnements et logiciels » ; sinon le type de la dernière charge validée du même fournisseur, parmi les charges que la personne voit ; sinon rien) (`facture-electronique.md`, « Importer en charge »).
+- QW15-20, option a : en franchise en base, le registre des achats reprend aussi toutes les autres charges validées et leurs avoirs (`emails-audit-fichiers.md`, « Le livre des recettes porte »).
+- QW15-19 reste ouverte : l'eau garde le mois de la pièce (décision de l'éditeur du 14/11/2026), alors que le BOFiP la traite comme l'électricité et le gaz, au mois de la fin de la période ou du paiement d'une mensualité.
+
+**Pourquoi**
+
+- Le plan de comptes de l'ANC au 01/01/2026, identique en classe 6 à celui de 2025 (règlement n° 2014-03 modifié par le règlement n° 2022-06), donne chaque numéro et intitulé ; un sous-compte à quatre chiffres n'est pris que quand tout le type y tombe.
+- Un bien ou une solution informatique utilisés au-delà de l'exercice sont des immobilisations (PCG, art. 211-6 et 611-2) ; les impôts et taxes vont en `63` (art. 1221-63) ; les redevances pour solutions informatiques en `65` (art. 1221-61/62).
+- Le type donne le compte, la TVA déductible proposée et le mois de TVA proposé : une charge sans type ne peut rien proposer de juste.
+- BOI-TVA-DECLA-40-10-20, § 290 : l'assujetti en franchise tient un registre « présentant le détail de leurs achats de biens et de services » (CGI, art. 286, II, 1).
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- Plan de comptes ANC 2026 et 2025, règlement ANC n° 2014-03 consolidé au 01/01/2026 : lus sur anc.gouv.fr le 20/12/2026.
+- BOI-TVA-BASE-20-40, § 40 à 80, et BOI-TVA-DECLA-40-10-20, § 290 : lus sur bofip.impots.gouv.fr le 20/12/2026.
+- CGI, art. 269 et 286, II, 1 ; code de commerce, L. 123-28 : vus par extraits seulement, Légifrance refusant la lecture automatique ; à relire au lot qui les code (`lois-a-relire.md`, S067).
+
+**Questions au professionnel**
+
+- Les comptes choisis par jugement conviennent-ils : « Sous-traitance » en `604` (ou `611` quand elle ne s'intègre pas à la production), « Formation » en `6185`, « Hébergement » en `6256` (ou `6251`), « Autres » en `628` (ou `618`), « Abonnements et logiciels » en `6511`, la taxe de séjour au forfait en `635` (ou `637`) ?
+- La marque « achat » (comptes `601`, `602` et `606`, dont l'énergie, l'eau et le carburant) fait-elle entrer au registre des achats du code de commerce, L. 123-28, ce qu'il demande, ni plus ni moins ?
+- Le crédit-bail et la location avec option d'achat (`612`) méritent-ils un type à eux, au lieu de « Location de matériel » (`6135`) ?
+
+**État.** Décision prise le 20/12/2026 (QW15-16, QW15-17 et QW15-20 a, décision de Claude, option recommandée ; QW15-19 ouverte). Règles écrites le 20/12/2026 (`charges-et-tva.md`, `facture-electronique.md`, `emails-audit-fichiers.md`, `lois-a-relire.md`). Maquette : la fenêtre du type à l'import et les listes de types à revoir au lot W16. Réponse en attente.
+
 ## Textes que personne n'a pu relire mot pour mot le 09/12/2026 (Légifrance refusait la lecture automatique)
 
 - CGI, art. 289, 262, 262 ter, 256 ter, 266, 269, 271, 286, 1695 et 292 : lus à travers le BOFiP ou le rapport du 08/12/2026.
@@ -11759,3 +11790,4 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R461 | Connexions au journal d'audit, et le dire à chaque personne | Chaque connexion d'un compte au journal d'audit de sa société, catégorie à part ; une phrase de plus dans PC0d : gestes et connexions au journal, lu par le propriétaire, durées (CNIL, délibération n° 2021-122, § 13 ; C. trav., L. 1222-4) | `comptes-et-equipe.md`, `emails-audit-fichiers.md` | Décision prise le 14/12/2026 (D1.2, partie 1) ; règles écrites ; maquette à compléter (PC0d, image M4) ; réponse en attente |
 | R462 | Mot de passe et double authentification d'un compte retiré | Effacés au retrait, avec les appareils de confiance et les sessions ; adresse de contact 5 ans ; réintégration par le premier mot de passe de la création du rôle (RGPD, art. 5 et 17 ; CNIL, délibération n° 2025-019, § 3.7) | `emails-audit-fichiers.md` | Décision prise le 14/12/2026 (Q1.1 a, partie 1) ; règles écrites ; maquette sans changement ; réponse en attente |
 | R463 | Durée des lignes de connexion | Un an, au journal des connexions comme au journal d'audit ; gestion des accès 5 ans, opérations 10 ans (CNIL, délibération n° 2021-122, § 8 et 19) | `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Décision prise le 14/12/2026 (Q1.2 a, partie 1) ; règles écrites ; maquette sans changement ; réponse en attente |
+| R464 | Comptes des types de charge, type d'une charge importée, registre des achats en franchise | 28 types et leurs comptes du PCG 2025-2026 ; type demandé et prérempli à l'import ; en franchise en base, toutes les charges au registre des achats (PCG, art. 211-6, 611-2, 1221-60 à 1221-63 ; BOI-TVA-DECLA-40-10-20, § 290) | `charges-et-tva.md`, `facture-electronique.md`, `emails-audit-fichiers.md` | Décision prise le 20/12/2026 (QW15-16, QW15-17, QW15-20 a ; QW15-19 ouverte) ; règles écrites ; maquette à compléter (lot W16) ; réponse en attente |

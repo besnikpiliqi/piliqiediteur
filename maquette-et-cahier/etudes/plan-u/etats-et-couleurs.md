@@ -80,6 +80,7 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | Non lu | pas encore lu | orange | 21 | — | — |
 | Non transmise | pas transmise, à reprendre | orange | 9 | — | — |
 | Non valide | refusée au contrôle | rouge | 4 | — | — |
+| Nouveau | déposé, pas encore utilisé par le comptable : à traiter, comme « Non lu » | orange | 15, 16, 20 | — | — |
 | Nouvel essai à 04/12 06:50 (essai 7 sur | nouvel essai prévu | orange | 22 | — | — |
 | Nouvel essai à 07:50 (essai 6 sur | nouvel essai prévu | orange | 22 | — | — |
 | Opposition | le paiement est bloqué par une opposition | rouge | 8 | — | aujourd’hui : rouge 6, neutre 6 |
@@ -133,6 +134,7 @@ Lecture par les contrôles : la première colonne est le mot (clé), la troisiè
 | Transmise | transmise : fait de notre côté | vert | 9, 25 | — | aujourd’hui : vert 1, bleu 1 |
 | TVA à vérifier | TVA à vérifier | orange | 5, 20 | — | — |
 | TVA étrangère à régulariser | TVA à régulariser | orange | 5 | — | — |
+| Utilisé | déposé et utilisé par le comptable : fait | vert | 16 | — | — |
 | Valide | valable | vert | 4 | — | — |
 | Validé | validé | vert | 2, 5, 11, 19, 26 | — | — |
 | Validé par Paul R. | validé | vert | 10 | — | — |

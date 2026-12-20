@@ -12,11 +12,11 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 - Déclaration de TVA de la société (partie de « Charges et TVA ») :
   - Message de la TVA
     - États : régime à choisir ; crédit en attente de sa première déclaration possible, à indiquer, à vérifier, non vérifié ou vérifié.
-    - Il se lit au tableau de bord de la société, sur la page du dossier du client dans l'espace du cabinet et en haut de la page TVA, que l'expert-comptable déclaré ouvre dans l'espace de la société, tant que le crédit n'est pas vérifié ; la page des charges n'a plus que son lien vers la page TVA.
+    - Au tableau de bord de la société, il n'est qu'une ligne de l'« À faire », tant qu'aucun crédit n'est indiqué, et ne s'y montre plus une fois indiqué, vérifié ou non : il se lit et se change sur la page TVA (décision de l'éditeur du 20/12/2026) ; il se lit aussi, tant qu'il n'est pas vérifié, sur la page du dossier du client dans l'espace du cabinet et en haut de la page TVA, que l'expert-comptable déclaré ouvre dans l'espace de la société ; la page des charges n'a plus que son lien vers la page TVA.
     - Il montre le montant du crédit seulement à qui peut l'indiquer ou voit la TVA de toute la société ; à un comptable à qui il manque un établissement ou les charges, il se montre sans le montant ni le bouton.
     - Il parle du côté de la société (« votre ») ou de son comptable (« la société »).
     - Le bloc du crédit, avec ses déclarations, leurs gestes, leurs auteurs et leurs dates, est sur la page TVA, sur toute la largeur, jamais dans un établissement.
-    - L'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et les lignes de son « À faire » le rappellent.
+    - L'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » de la liste du propriétaire et les lignes de son « À faire » le rappellent, tant qu'aucun crédit n'est indiqué (décision de l'éditeur du 20/12/2026).
     - Le comptable qui voit la TVA de la société (voir « Page « TVA » ») a « Crédit de TVA de départ à vérifier » dans le sien (tableau de bord du cabinet, colonne du client, et, pour l'expert-comptable déclaré, en haut de la page TVA de l'espace de la société et sur sa page « Bonjour ») (condition et « Bonjour » : décision de Claude du 13/12/2026).
   - Page « TVA »
     - Elle est dans l'espace de la société et existe même sans cabinet lié ; elle se montre au propriétaire, à l'administrateur de tous les établissements et au comptable, jamais à un administrateur d'une sélection d'établissements, à un responsable, à un vendeur ni à un observateur.

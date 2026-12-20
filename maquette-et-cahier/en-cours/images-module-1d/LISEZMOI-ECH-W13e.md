@@ -1,0 +1,15 @@
+# LISEZMOI du lot ECH-W13e
+
+20/12/2026. Lot W13e : sept pages de la partie 23 corrigées à leur place (façon claude). Les onglets « Compte », « Notifications » et « Versements » se retirent, car aucune règle ne demande d’écran des notifications ni des versements sur la page d’un compte ; sur trois pages, la rangée « Dernière notification reçue » de la carte se retire aussi. Les lignes de bande d’avant restent telles quelles ; les nouvelles s’ajoutent à la fin. Quatre images recapturées par page, sans alerte de contraste. La galerie de la partie 23 ne change pas.
+
+## Pages traitées
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-23 | N23.8-compte-de-la-societe-branche | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » ; Retiré · « Dernière notification reçue » de la carte | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 ; emails-audit-fichiers.md l. 46 |
+| images-module-23 | N23.8-compte-de-la-societe-non-branche | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 |
+| images-module-23 | N23.8-compte-de-la-societe-poste-reconnu | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 |
+| images-module-23 | N23.8-fenetre-brancher-le-compte-de-la-societe | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 |
+| images-module-23 | N23.8-fenetre-couper-le-compte-de-la-societe | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » ; Retiré · « Dernière notification reçue » de la carte | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 ; emails-audit-fichiers.md l. 46 |
+| images-module-23 | N23.8-fenetre-double-authentification | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 |
+| images-module-23 | N23.12-compte-d-un-etablissement | S. Haddad · Propriétaire · SAS Mobile Express | claude : page corrigée à sa place, quatre images recapturées | Retiré · les onglets « Compte », « Notifications » et « Versements » ; Retiré · « Dernière notification reçue » de la carte | integrations-et-paiement-en-ligne.md l. 66, l. 67 et l. 68 ; emails-audit-fichiers.md l. 46 |

@@ -1,0 +1,9 @@
+# Lot W13b : X1, « Cookies et traceurs » et « Politique de confidentialité »
+
+Trois pages à part, façon « part-a-creer » : chacune copie sa page d’origine, qui ne change pas, et porte en tête de sa bande une « Correction proposée » (règle S151 pour X1, traceurs de Stripe pour N12 et N10). Quatre images par page (clair et sombre, 1 280 et 390 px).
+
+| Dossier | Page | Compte | Façon | Ce qui change | Règles |
+|---|---|---|---|---|---|
+| images-module-1d | images-module-2-X1-inscription-close | J. Lambert, propriétaire de l’inscription close de SARL Garage Lambert | part-a-creer (origine : images-module-2/X1-inscription-close) | Titre « Inscription close le 05/12/2027 » ; menu latéral, cloche et son badge, « Inscrire la société de nouveau » et « Me déconnecter » retirés ; « Télécharger mes données », « Votre profil » et « Déconnexion » ajoutés ; bande ajoutée | inscription-et-verification.md l. 50 ; ecrans.md l. 17 |
+| images-module-1d | images-module-2b-N12-cookies-et-traceurs | aucun (page publique) | part-a-creer (origine : images-module-2b/N12-cookies-et-traceurs) | Version du 06/12/2027 ; chapeau (seule la page d’un lien de paiement charge le script de Stripe, avec l’accord du client) ; section « Les traceurs de Stripe, sur la seule page d’un lien de paiement » avec ses quatre traceurs | ecrans.md l. 41 ; ecrans.md l. 44 ; integrations-et-paiement-en-ligne.md l. 19 ; donnees-personnelles.md l. 39 |
+| images-module-1d | images-module-2b-N10-politique-de-confidentialite | aucun (page publique) | part-a-creer (origine : images-module-2b/N10-politique-de-confidentialite) | Version du 06/12/2027 ; navigation « Paiement par un lien » ; « Qui reçoit les données » : la plateforme agréée et Stripe ; section « Le paiement d’une facture par un lien » (#traceurs-de-stripe) | donnees-personnelles.md l. 38 ; donnees-personnelles.md l. 39 ; integrations-et-paiement-en-ligne.md l. 19 ; integrations-et-paiement-en-ligne.md l. 21 ; ecrans.md l. 41 |

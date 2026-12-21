@@ -7,7 +7,7 @@ paths:
 ---
 # TVA exigible et régimes de TVA
 
-Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée. Le calcul de chaque vente est dans « Prix et TVA des ventes » ; les charges, le prorata, le report du crédit, le crédit de départ et la CA3 dans « Charges et TVA ».
+Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'ajoute ici, courte et claire, sans la discussion qui l'a amenée. Le calcul de chaque vente est dans « Prix et TVA des ventes » ; les charges et la CA3 dans « Charges et TVA » ; le prorata, le report du crédit et le crédit de départ dans « Prorata et crédit de TVA ».
 
 ## Décisions de l'éditeur
 
@@ -92,5 +92,5 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - la première CA3, au titre du premier mois ou du premier trimestre qui suit la clôture ;
     - l'acompte de juillet 2027, dû seulement pour une clôture entre juillet et novembre 2027 et si la TVA exigible de l'exercice précédent dépasse 1 000 € ;
     - aucun acompte en décembre 2027.
-  - Jusqu'à cette clôture, la page TVA montre la TVA de chaque mois à titre d'information, sans déclaration à remplir ; le crédit de départ est celui de la dernière CA12E (voir « Charges et TVA », « Crédit de TVA de départ »).
+  - Jusqu'à cette clôture, la page TVA montre la TVA de chaque mois à titre d'information, sans déclaration à remplir ; le crédit de départ est celui de la dernière CA12E (voir « Prorata et crédit de TVA », « Crédit de TVA de départ »).
   - PILIQI demande la date de clôture de l'exercice à toute société dont l'exercice ouvert en 2026 n'est pas encore clos, pour savoir si elle est concernée et quand commence sa première CA3.

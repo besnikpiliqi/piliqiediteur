@@ -66,9 +66,11 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
 | Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
-| Comptabilité de la société : tenue selon la formule, qui la tient, écritures, écritures générées, journaux, comptes de PILIQI, FEC, documentation, micro-entrepreneur | `comptabilite.md` |
+| Comptabilité de la société : tenue selon la formule, qui la tient, écritures, écritures générées, journaux, comptes de PILIQI, FEC, documentation | `comptabilite.md` |
+| Régime micro et régime réel, suite de « Comptabilité de la société » : livres du micro-entrepreneur, exercice, cumuls et plafonds du régime micro, alertes, passage au régime réel et sa date d'effet, déclaration contrôlée, retour au micro | `regime-micro-et-reel.md` |
 | Comptabilité de la société, suite : comptes annuels, liasse fiscale, bilan d'ouverture, clôture et à-nouveaux, travaux d'inventaire, immobilisations, banque (rapprochement, lettrage, compte d'attente), contrôles, trésorerie, impôts et taxes | `comptabilite-cloture-banque-et-tresorerie.md` |
-| Charges, prorata, report et crédit de TVA | `charges-et-tva.md` |
+| Charges et TVA : page « Charges », ajout et circuit d'une charge, indemnités kilométriques, propositions, tableau de bord et état des charges | `charges-et-tva.md` |
+| Prorata et crédit de TVA, suite de « Charges et TVA » : société mixte et prorata de déduction, report du crédit de TVA et demandes de remboursement, crédit de TVA de départ | `prorata-et-credit-de-tva.md` |
 | Déclaration de TVA : message de la TVA, page « TVA », déclaration de TVA (CA3) | `declaration-de-tva.md` |
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
 | Caisse sécurisée et clôtures | `caisse-et-clotures.md` |
@@ -101,7 +103,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
 - Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque (décision de l'éditeur du 12/12/2026) ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
-- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
+- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `prorata-et-credit-de-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
 - Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
 - Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`, `livre-de-police-et-occasion.md`).
 - Aucune opération commerciale réelle avant la validation de la société, ni avant le choix du régime de TVA là où il se choisit (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md`).

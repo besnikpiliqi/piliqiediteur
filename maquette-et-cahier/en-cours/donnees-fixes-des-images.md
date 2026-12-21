@@ -349,3 +349,7 @@ Chiffres ajoutés (tuiles du modèle), calculés avec ceux que la page montre d�
 
 - `images-module-13/R13.1-accueil-proprietaire-etapes-depliees` : sous « Inviter vos clients », la ligne « 6 dossiers liés » reprend le nombre du filtre « Liés » de la liste des dossiers de la même page (6) ; aucune autre donnée nouvelle. Les étapes « Créer vos membres et déclarer vos experts-comptables » et « Composer l’équipe de chaque dossier » restent sans ligne de détail, la page n’ayant pas de chiffre pour elles.
 - Dossier 0388 (Dr A. K., médecin), « Fin d’exercice : Décembre » dans la colonne du tableau des pages 1, 3, 9, 13 et 15 : la valeur est celle que dit déjà `images-module-13/R13.1-accueil-cabinet-non-actif` pour ce dossier. Pour 0719 (Boulangerie des Quais) et 0731 (Café Rivoli), « Fin d’exercice » et « Lié depuis » restent « — » : aucune page ne donne ces valeurs.
+
+## W24k, correction
+
+- Dans la section W24k ci-dessus, la ligne du dossier 0388 (Dr A. K., médecin) ne vaut que pour `images-module-13/R13.1-accueil-cabinet-non-actif` (et sa copie), où « Fin d’exercice » est « Décembre » : sur les pages 1, 3, 9, 13 et 15 du lot (et leurs copies), le dossier est « Demande reçue » et « Fin d’exercice » y est « — ».

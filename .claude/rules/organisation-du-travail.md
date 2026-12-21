@@ -20,7 +20,7 @@ Ces règles ont la priorité du protocole de rigueur.
 - Modèles des agents (paramètres `model` et `effort` de chaque agent) : planification et architecture de chaque nouveau travail, de A à Z : Opus 5.5, xhigh ; développement : Sonnet 5.5, high ; revue indépendante : Opus 5.5, xhigh ; corrections simples : Sonnet 5.5, high ; corrections critiques (argent, TVA, caisse sécurisée, isolation) : Opus 5.5, xhigh ; relecteur TVA et caisse, relecteur sécurité de l'isolation et second contrôle après la correction d'une faille : Opus 5.5, xhigh ; tout le reste : Sonnet 5.5, high.
 - Le plan couvre tout, de la façon la plus performante, assez précis pour que Sonnet le code sans erreur, et strict sur l'isolation de chaque donnée et de chaque saisie.
 - Démonstrations (montrer PILIQI qui tourne) : seulement à la demande de l'éditeur.
-- Ultracode et l'outil Workflow : désactivés.
+- Ultracode et l'outil Workflow : activés ; chaque agent garde le modèle et l'effort de son travail, ci-dessus.
 
 ## Lots
 
@@ -47,9 +47,12 @@ Ces règles ont la priorité du protocole de rigueur.
 - Rien ne reste seulement sur la machine : à la fin de chaque tour, après chaque cahier, chaque étape d'un lot et chaque décision de l'éditeur, et au moins toutes les heures pendant qu'un lot tourne, `notes/installation/sauvegarder.sh` pousse tout le dossier des notes, sans liste, et le travail en cours de chaque copie de travail `lot/<nom>`, non commité compris, sur `claude/sauvegarde-<nom>` (« [skip ci] »), supprimée quand le lot est fusionné.
 - La note de reprise dit l'état actuel : pour chaque lot en cours, sa branche de sauvegarde et son étape, les lots en attente, les questions ouvertes à l'éditeur et les consignes de travail en cours ; elle se réécrit à chaque changement, jamais allongée d'un journal. Chaque reprise compare la note aux branches de GitHub et dit aussitôt ce qui manque.
 
-## Règles rangées par partie
+## Plan de PILIQI par partie
 
-- Le rangement des règles en un fichier par partie du logiciel n'est pas décidé : l'éditeur l'a mis de côté ; rien ne se range, les règles restent dans leurs fichiers par thème, et les options a de cette étude (QP1 à QP14) ne s'appliquent pas.
+- Avant le code, PILIQI a son plan de A à Z, une partie par bouton : chaque entrée de menu et chaque onglet d'un espace (par exemple chaque onglet du dossier dans l'espace du cabinet) est une partie, avec son fichier, que le code suit comme sa fiche.
+- Le fichier d'une partie réunit tout ce qu'il faut pour la coder sans rien chercher ailleurs : ses règles, écrites une seule fois ; ses écrans acceptés, chacun avec tous ses boutons et ce que fait chacun (ce qu'il affiche sur place, ou l'écran et la partie où il mène) ; ses tables, chacune avec ses colonnes, ses clés vers la société et l'établissement, ou vers le cabinet et son client, ses unicités et ses index ; les droits de chaque rôle ; le code existant qu'elle reprend ; ses tests ; son lot ; et la liste des fichiers communs qu'elle suit (précisée par Claude).
+- Une table appartient à une seule partie ; les autres parties qui la lisent ou l'écrivent la nomment. Une règle qui vaut pour plusieurs parties (isolation, calcul des ventes, demandes répétées, conservation, écrans…) reste dans un fichier commun. `CLAUDE.md` ne garde que le protocole de rigueur et le sommaire des fichiers (précisée par Claude).
+- Tant que le plan n'est pas fini et contrôlé, les fichiers par thème font foi et toute décision nouvelle s'y écrit ; le plan les remplace en une fois, quand un contrôle prouve que chaque ligne de règle, chaque écran, chaque bouton, chaque table et chaque lot y a sa place, une seule (décision de Claude).
 
 ## Fichiers sans historique
 

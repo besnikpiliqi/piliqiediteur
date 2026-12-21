@@ -309,3 +309,10 @@ Aucun montant n'est ajouté. Dans la carte « Prochaines obligations » de la fi
 - 21 janv. 2028 · « 0427 TVA de décembre (CA3) » · Préparée par le cabinet.
 
 Ces deux lignes n'apparaissent que sur les pages du dossier 0427 ; les pages du dossier 0655 (`R16.2-fiche-collaboratrice`, `F18.2-R16.2-fiche-collaboratrice`), dont la TVA est trimestrielle, ne les ont pas. La carte « Mission et équipe » de toutes ces pages reçoit, sous la liste de l'équipe, la phrase « L'équipe donne l'accès à ce client : le propriétaire du cabinet la compose. »
+
+
+## W24h · Paie et DSN : les états de la page à la disposition du modèle
+
+Chiffres ajoutés (tuiles du modèle), calculés avec ceux que la page montre déjà :
+- `R18.2-paie-et-dsn-aucune-paie` (Vincennes, DSN « néant ») : tuiles à zéro, sens de « Aucune paie ce mois » : Salariés 0, Brut de novembre 0,00 €, Net du mois 0,00 €, Charges patronales 0,00 €.
+- `R18.2-paie-et-dsn-etablissements-employeurs` et `R21.2-222-paie-et-dsn-pieces-d-un-salarie` (Mobile Express, Paris 11e et Montreuil) : Salariés 5 et Brut 13 000,00 € (comme `R18.2-paie-et-dsn-proprietaire-sans-role`) ; Net du mois 9 828,00 € = 5 948,00 + 3 880,00 ; Charges patronales 3 900,00 € = 2 370,00 + 1 530,00.

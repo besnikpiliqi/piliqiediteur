@@ -92,7 +92,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
 
 - Chaque index d'une table d'un établissement commence par l'établissement, puis les filtres, puis le tri, par exemple factures (établissement, statut, date, id) ; d'une table d'une société, par la société. Seuls font exception, chacun nommé par la fiche : les unicités voulues dans tout le logiciel, l'index (uuid) d'une table lue par un lien secret et l'index d'une tâche qui parcourt toutes les sociétés, lu par sa seule fonction.
 - Chaque clé étrangère a son index, sauf si un autre index commence par ses colonnes : PostgreSQL ne le crée pas tout seul.
-- Chaque liste et chaque recherche d'un écran a son index, que la fiche de la table nomme avec l'écran (`vitesse-et-tables-de-totaux.md`).
+- Toutes les pages s'affichent vite : chaque liste, chaque tri proposé, chaque filtre, chaque recherche, chaque compteur et chaque fiche ouverte de chaque écran (factures, devis, clients, produits, et tous les autres, de chaque espace) se lit par un index, dans l'ordre de l'index, sans jamais lire toute une table ni trier en mémoire ; la fiche de chaque table nomme, pour chaque écran qui la lit, l'index qu'il utilise (`vitesse-et-tables-de-totaux.md`).
 - Les listes à statut (factures dues, brouillons, lignes en attente) ont un index partiel des seules lignes de ce statut.
 - La liste « mes ventes » a l'index (établissement, vendeur, date).
 - Sous la sécurité au niveau des lignes, un index ne sert qu'aux conditions `=`, `<`, `>`, `BETWEEN` et `IN` sur des colonnes : `LIKE`, `ILIKE`, `lower()`, `sans_casse_ni_accents()`, les opérateurs JSON et la recherche plein texte n'en utilisent aucun, car PostgreSQL ne les juge pas étanches (décision de Claude). Donc :
@@ -103,7 +103,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
 - Chaque requête d'une page pose `statement_timeout` à 5 secondes, avec `lock_timeout` et `idle_in_transaction_session_timeout` aux valeurs de la configuration : au-delà, la base l'arrête, et les autres utilisateurs ne sont jamais bloqués ; une tâche pose la limite que dit sa fiche (précisée par Claude).
 - Preuve dans la CI :
   - un test « vitesse » remplit une base de grande taille (un million de documents, dont 300 000 dans un seul établissement) ;
-  - sous le rôle de PILIQI, avec un contexte posé, il vérifie que chaque liste et chaque recherche utilise un index et répond en moins de 50 millisecondes.
+  - sous le rôle de PILIQI, avec un contexte posé, il vérifie, pour chaque écran de chaque partie, que chaque liste, tri, filtre, recherche et compteur utilise un index et répond en moins de 50 millisecondes.
 - En production, toute requête lente prévient l'éditeur.
 - Pas de découpage des tables par année (partitionnement) avant des dizaines de millions de lignes.
 
@@ -189,7 +189,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
   - chaque lecture permise hors portée rend ce qu'elle permet et rien de plus ;
   - une table nouvelle sans sécurité au niveau des lignes fait échouer un test.
 - Droits : le rôle de PILIQI ne peut ni modifier ni supprimer une ligne d'une table en ajout seul, ni créer, modifier, vider ou supprimer une table.
-- Chaque liste et chaque recherche d'un écran utilise son index (test « vitesse »).
+- Chaque liste, tri, filtre, recherche et compteur de chaque écran utilise son index (test « vitesse »).
 
 ## Modèles
 

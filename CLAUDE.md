@@ -114,7 +114,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Chaque émission, vente à la caisse, émission de devis et autre geste de la liste de `paiements-et-avoirs.md` porte un jeton unique, lié au contenu de la demande.
 - Une erreur métier s'affiche partout en alerte claire, en français, jamais en erreur technique (`ecrans.md`).
 - Les instants s'enregistrent, se comparent et se calculent en UTC ; PHP 8.5 et PostgreSQL 18 seulement (`outillage.md`).
-- Vitesse : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`vitesse-et-tables-de-totaux.md`).
+- Vitesse : aucun écran ne lit plus que ce qu'il montre ; chaque liste, tri, filtre, recherche et compteur de chaque écran se lit par un index ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`vitesse-et-tables-de-totaux.md`, `tables-de-la-base.md`).
 - Base : chaque table a ses clés composées, ses unicités, ses contraintes, ses index et sa sécurité au niveau des lignes (RLS), et le rôle de PILIQI n'a que les droits dont il a besoin (`tables-de-la-base.md`).
 
 ## Feuille de route

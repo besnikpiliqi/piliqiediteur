@@ -1,7 +1,5 @@
 # Environnement de travail de PILIQI : ce qui doit être en route
 
-Mise à jour du 05/12/2026 (l'ancienne fiche décrivait le conteneur d'octobre : PHP 8.3, PostgreSQL 16 ; elle reste dans l'historique git de cette branche).
-
 Deux fichiers vont ensemble, sur la branche `claude/pilotage-reprise`, dossier `notes/installation/` :
 
 - `ENVIRONNEMENT.md` : cette fiche ;

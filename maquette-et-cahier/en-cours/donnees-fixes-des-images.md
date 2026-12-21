@@ -217,3 +217,28 @@ Chiffres ajoutés à `images-module-14/R14.1-mois-par-mois` (SAS Lebrun Mobile, 
 - Caisse : 26 clôtures sur 26 journées de vente (novembre 2027 compte quatre dimanches), toutes faites par une personne.
 - À vérifier : rien (la ligne de novembre du tableau n’a pas de pièce à vérifier), donc « Rien à vérifier » sur la carte.
 - La carte de l’établissement dit « 41 298,66 € HT vendus », comme la tuile « Ventes HT » : un établissement, un seul total.
+
+## W23c · Charges et TVA du cabinet
+
+Chiffres ajoutés quand les pages « Charges » et « TVA » du dossier reprennent l’écran de la maquette unique (`charges-et-tva.md` l. 12, `declaration-de-tva.md` l. 22). Les chiffres déjà dans les pages ne changent pas.
+
+`images-module-14/R14.2-charges-collaboratrice` (SAS Lebrun Mobile, dossier 0633, un seul établissement, Lyon 3e · Guillotière) :
+
+- La TVA du mois de novembre 2027 garde ses quatre chiffres : collectée 14 312,00 €, déductible 9 025,00 €, réelle 5 287,00 €, estimée 4 916,00 € (« avec les 2 charges à valider »).
+- TVA déductible 9 025,00 € = achats 8 318,20 € + charges validées 706,80 € ; les charges validées sont celles de la liste de novembre : 460,00 + 48,00 + 17,00 + 0,00 + 156,00 + 25,80 = 706,80 €.
+- Tableau du 4e trimestre 2027 (octobre et novembre, décembre n’étant pas fini). Octobre 2027 : TVA collectée 13 480,00 €, TVA déductible 8 760,00 €, TVA du mois 4 720,00 €.
+- Ligne « Réelle » : collectée 27 792,00 € (13 480,00 + 14 312,00) ; déductible 17 785,00 € (8 760,00 + 9 025,00) ; TVA du trimestre 10 007,00 € (27 792,00 − 17 785,00 = 4 720,00 + 5 287,00) ; crédit reporté 0,00 € ; TVA à payer 10 007,00 € ; crédit à reporter 0,00 €.
+- Ligne « Estimation, avec les charges à valider » : collectée 27 792,00 € ; déductible 18 156,00 € ; TVA du trimestre 9 636,00 € (4 720,00 + 4 916,00 = 27 792,00 − 18 156,00) ; crédit reporté 0,00 € ; TVA à payer 9 636,00 € ; crédit à reporter 0,00 €. L’écart avec la ligne réelle est de 371,00 €, celui de novembre (5 287,00 − 4 916,00).
+- Phrase sous le tableau : « TVA du trimestre 10 007,00 € − crédit reporté 0,00 € = 10 007,00 € à payer (crédit non déclaré). » La phrase « TVA du mois après le report du crédit : 0,00 € » de l’ancienne page n’existe plus : le report se dit sur la ligne du tableau.
+- Bouton « Voir la pièce » des charges validées : fichiers SCI-LOY-11-2027.xml, EL-2027-130522.xml, TP-11-2027-LM.xml, ACP-2027-11.xml, FAC-CAB-2027-000290.xml, CPS-2711.xml (nom du numéro de la pièce, suivi de .xml, comme FE-27-4410.xml de l’écran d’origine).
+- Les tuiles du haut, la liste de novembre et le tableau des mois sont ceux de la page ; la case « Honoraires » de novembre reprend FAC-CAB-2027-000290 ; « Saisie du client · N. Lebrun » complète la charge « Autres » (N. Lebrun, propriétaire de 0633).
+
+`images-module-17/R17.1-tva-a-preparer` (SAS Atelier Morel, dossier 0427) : aucun chiffre ajouté. Les dates « Déposée le … » de chaque mois de 2027 et les montants de l’année sont ceux de la page ; la ligne « novembre 2027 » du tableau de l’année reprend les chiffres de la CA3 en cours (71 430 €, 14 286 €, 6 431 €, 7 855 €), en euros entiers comme les autres mois.
+
+`images-module-14/R14.2-fenetre-charges-d-une-case` (case « Transport de marchandises · novembre 2027 » de 0633) : une charge « À valider », Fret Express (transitaire), N° FE-27-4410, pièce du 14/11/2027, paiement non renseigné, origine Plateforme agréée, HT 185,00 €, TVA 37,00 € (20 %), TTC 222,00 €, TVA déductible 37,00 € (222,00 − 37,00 = 185,00) ; établissement « Toute la société ».
+
+`images-module-10/N10.1-fenetre-charges-d-une-case` (case « Loyer · novembre 2027 » de SAS Mobile Express, 0641) : trois charges validées, une par établissement, Plateforme agréée, pièce du 01/11/2027, sans pièce jointe ni paiement noté : Foncière de l’Est, N° LOY-11-MTR, Montreuil · Croix-de-Chavaux, HT 2 900,00 €, TVA 580,00 €, TTC 3 480,00 € ; SCI Oberkampf, N° LOY-11-PAR, Paris 11e · Oberkampf, HT 4 200,00 €, TVA 840,00 €, TTC 5 040,00 € ; SCI du Château, N° LOY-11-VIN, Vincennes · Château, HT 3 300,00 €, TVA 660,00 €, TTC 3 960,00 € ; total HT 10 400,00 €, TVA 2 080,00 €, TTC 12 480,00 € (20 % de TVA déductible sur chacune). La première reprend la ligne « Loyer » de la liste de novembre de la page de fond (3 480,00 € TTC).
+
+## W22b · mission sans présentation
+
+Dossier 0633 SAS Lebrun Mobile (Cabinet Exemple ; ligne 81, ligne 147) : sa lettre de mission 2027, signée des deux côtés, prévoit la tenue de la comptabilité et les déclarations, sans présentation des comptes annuels et sans la paie. Claire D. en est la signataire, Paul R. le chef de mission, Inès B. la collaboratrice comptable, Marc L. le juriste (avatars « CD PR IB ML », comme R18.1-onglets-lettre-de-mission-sans-paie). À la clôture de l’exercice 2027 (N17.1-cloture-etape-5-revision-sans-objet), l’étape « Révision visée » est « Sans objet » : la clôture définitive n’attend pas la révision, qui reste possible (`methodes-du-cabinet.md` l. 54 ; `production-comptable-du-cabinet.md` l. 36). À l’inverse, la lettre de 0427 Atelier Morel prévoit la présentation des comptes annuels : sa clôture attend la révision visée au niveau 3.

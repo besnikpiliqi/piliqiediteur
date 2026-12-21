@@ -12,7 +12,7 @@ Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Larave
 3. Tests : Claude ne lance aucun test sur sa machine. Chaque lot écrit les tests ciblés de tous les cas possibles de son travail : cas permis et refusés, limites de part et d'autre, isolation de chaque donnée et de chaque saisie (sociétés, établissements, comptes, clients d'un cabinet), concurrence (groupe `concurrence`) et chaque geste de chaque écran en navigateur (`tests/Browser`). La CI de GitHub les passe tous, complets et obligatoires, à chaque envoi. Avant le commit, seuls Pint et Larastan se lancent. Un lot n'est fait que quand sa CI est verte. Détail : `organisation-du-travail.md`.
 4. Si un test échoue dans la CI, corriger soi-même la cause et renvoyer jusqu'à ce que la CI soit verte. Ne jamais supprimer, affaiblir ou réécrire un test pour le faire passer. Si l'échec révèle une règle métier à trancher (calcul, arrondi, obligation légale), la soumettre à l'utilisateur au lieu de choisir.
 5. Avant chaque commit, lancer `vendor/bin/pint --dirty --format agent`.
-6. Semis : supprimé (décision de l'éditeur du 08/12/2026) ; aucun lot n'en recrée. La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`) reste, tenue à jour par chaque lot qui crée ou change une table. Détail : `developpement.md`.
+6. Semis : aucun ; le premier lot du code retire celui du code existant et aucun lot n'en crée. La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`) reste, tenue à jour par chaque lot qui crée ou change une table. Détail : `developpement.md`.
 7. Types : jamais de `@var`, `@phpstan-var` ni `@psalm-var` ailleurs que devant la déclaration d'une propriété ou d'une constante, jamais de `@phpstan-ignore` ni de `ignoreErrors` : `php tests/Qualite/qualite.php seuils` les refuse et la CI échoue (« type donné en ligne par un commentaire »). Détail : `developpement.md`.
 8. Écrans et gestes : pas de maquette, hors la maquette du nouveau PILIQI, dont les écrans sont acceptés ; tout autre écran ne se code qu'une fois son image acceptée par l'éditeur. Un geste qui ne change que l'affichage n'appelle jamais le serveur. Chaque geste de chaque écran a son test en navigateur. Détail : `ecrans.md`, `organisation-du-travail.md`.
 9. Modèles des agents (paramètres `model` et `effort` de chaque agent) : ceux de `organisation-du-travail.md`. Fiscalité, finances et TVA : le code suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr), et applique d'elles-mêmes, à leur date, les lois à venir déjà publiées.
@@ -24,7 +24,8 @@ Au début de chaque session, lire la note de reprise (`git show origin/claude/pi
 Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (tableau ci-dessous), chargé de lui-même quand Claude lit, écrit ou modifie un fichier de son domaine.
 
 - Avant tout travail sur un thème (plan d'un lot, code, test, relecture, question de droit), lire aussi son fichier en entier, même si aucun fichier du domaine n'est encore ouvert, et le relire après un compactage. Son texte prime sur les rappels de ce fichier-ci.
-- Une règle s'y écrit courte et claire : la décision seule, sans la discussion qui l'a amenée (ni citation, ni heure, ni explication inutile), sans jamais perdre une règle. Une nouvelle décision de l'éditeur s'écrit dans le fichier de son thème, et dans les rappels ci-dessous si elle vaut partout. Ce fichier-ci reste un sommaire.
+- Une règle s'y écrit courte et claire : la décision seule, sans la discussion qui l'a amenée (ni citation, ni heure, ni explication inutile), sans jamais perdre une règle. Une nouvelle décision de l'éditeur s'écrit dans le fichier de son thème, à la place de celle qu'elle change, qui s'efface, et dans les rappels ci-dessous si elle vaut partout. Ce fichier-ci reste un sommaire.
+- Aucun fichier ne garde d'historique (ni ancienne version, ni date ou séance d'une décision) : chacun dit l'état actuel et Git garde le passé ; marques « décision de Claude » : `organisation-du-travail.md`.
 - Un fichier de règles reste sous 40 000 caractères (`wc -m`), sinon il se partage en deux, le tableau et ses chemins (`paths`) mis à jour.
 - Les consignes de Laravel Boost (`laravel-boost/laravel-boost.md`) se chargent pour tout fichier PHP.
 
@@ -61,7 +62,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Guichet unique OSS : champ, inscription notée et sa fin, taux des pays de l'Union, prix, pays et trimestre d'une ligne, avoirs, déclaration trimestrielle préparée, dépôt et paiement notés, retard, registre, comptes, lectures, CA3 et e-reporting | `guichet-unique-oss.md` |
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
-| Abonnements : formule de la société (Q24), jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |
+| Abonnements : formule de la société, jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |
 | Abonnements, suite : les quatre formules et leurs fonctions, cabinet et Complète, menus et contrôle de la formule, options (établissements, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule et ses gardes, ce que cache une baisse, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
@@ -77,7 +78,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Conservation et effacements, suite de « Caisse et clôtures » : conservation de dix ans sans purge, liste fermée des effacements et leurs échéances | `conservation-et-effacements.md` |
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
 | Écrans : maquette et images, gestes, pages de refus et d'erreur du serveur, menu du compte, cloche et cartes, en-têtes de sécurité, langue, accessibilité, traceurs du navigateur | `ecrans.md` |
-| API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` |
+| API publique : refusée, rien ne se code | `api-et-webhooks.md` |
 | Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |
 | E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
 | Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
@@ -99,9 +100,9 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 
 ### Rappels qui valent partout (le texte du thème prime)
 
-- Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, jamais de magasins (`societe-et-etablissements.md`).
+- Vocabulaire : PILIQI parle d'établissements, jamais de magasins (`societe-et-etablissements.md`).
 - Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
-- Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque (décision de l'éditeur du 12/12/2026) ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
+- Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
 - Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `prorata-et-credit-de-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
 - Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
@@ -111,12 +112,12 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Chaque émission, vente à la caisse, émission de devis et autre geste de la liste de `paiements-et-avoirs.md` porte un jeton unique, lié au contenu de la demande.
 - Une erreur métier s'affiche partout en alerte claire, en français, jamais en erreur technique (`ecrans.md`).
 - Les instants s'enregistrent, se comparent et se calculent en UTC ; PHP 8.5 et PostgreSQL 18 seulement (`outillage.md`).
-- Vitesse (décision du 09/12/2026) : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`vitesse-et-tables-de-totaux.md`).
+- Vitesse : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`vitesse-et-tables-de-totaux.md`).
 
 ## Feuille de route
 
 Le développeur (Claude) mène le projet en autonomie jusqu'à un logiciel prêt pour la production. Chaque étape suit le protocole de rigueur, puis : relecture adversariale, commit, push, CI verte. Cocher une étape seulement quand elle est terminée.
 
 - Les étapes dans leur ordre, avec ce qui est fait, sont dans `.claude/feuille-de-route.md` : à lire au début de chaque lot ; c'est là qu'une étape se coche.
-- La maquette ne sert qu'aux écrans, avec des données fictives fixes ; sa base dans le navigateur, ses tests et les cahiers 6 et 7 sont arrêtés ; les règles s'écrivent une seule fois, dans `.claude/rules/` ; la maquette se complète avant le code : étude de ce qui manque à chaque partie, écrans manquants dessinés, écrans déjà dans `maquette-et-cahier/` gardés tels quels, chacun analysé et seulement complété d'une fonctionnalité qui manque, hors ceux de l'espace du cabinet, qui se modernisent (décision du 10/12/2026), chaque image acceptée par l'éditeur (décisions du 09/12/2026). Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code » ; ensuite le code suit le plan, lot par lot. Le protocole de rigueur prime sur les règles, qui priment sur les documents de travail du cahier ; une contradiction, ou un point qu'aucune règle ne tranche, se soumet à l'éditeur (`nouveau-piliqi.md`).
+- La maquette ne sert qu'aux écrans, avec des données fictives fixes ; sa base dans le navigateur, ses tests et les cahiers 6 et 7 sont arrêtés ; les règles s'écrivent une seule fois, dans `.claude/rules/` ; la maquette se complète avant le code : étude de ce qui manque à chaque partie, écrans manquants dessinés, écrans déjà dans `maquette-et-cahier/` gardés tels quels, chacun analysé et seulement complété d'une fonctionnalité qui manque, hors ceux de l'espace du cabinet, qui se modernisent, chaque image acceptée par l'éditeur. Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code » ; ensuite le code suit le plan, lot par lot. Le protocole de rigueur prime sur les règles, qui priment sur les documents de travail du cahier ; une contradiction, ou un point qu'aucune règle ne tranche, se soumet à l'éditeur (`nouveau-piliqi.md`).
 - Rien ne reste seulement sur la machine : `notes/installation/sauvegarder.sh` à la fin de chaque tour (`organisation-du-travail.md`).

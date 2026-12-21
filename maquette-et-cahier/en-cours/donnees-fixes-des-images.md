@@ -251,3 +251,26 @@ Chiffres ajoutés par ce lot (tous les autres chiffres des pages restent ceux d�
 - `images-module-14/R14.1-societe-suspendue` (dossier 0702 SAS Maison Ferrand, société suspendue) : la page ne montrait que les onglets « Ventes 60 », « Achats 6 », « Encaissements 158 », « Clôtures de caisse 52 » ; le journal « Ventes » de novembre 2027 qu’elle allume reprend, tel quel, la carte de `R14.1-journal-ventes` (même dossier, même mois, mêmes nombres d’onglets) : dix lignes, total 71 582,31 € HT, 7 179,45 € de TVA, 78 761,76 € TTC pour 60 lignes, « Page 1 sur 2 » et la TVA collectée par taux et par territoire.
 
 Aucun autre chiffre n’est ajouté : les pages « Encaissements » et « Clôtures de caisse » n’ont ni TVA par taux ni total des clôtures dans le modèle, et la page des clôtures n’en avait pas.
+
+## W24c · Charges du dossier : même écran que la page de la société
+
+Chiffres ajoutés quand les pages « Charges » du dossier reprennent l’écran de la maquette unique (`charges-et-tva.md` l. 12 et l. 124). Les chiffres déjà dans chaque page ne changent pas.
+
+`images-module-14/R14.2-charges-assistante` (SAS Atelier Morel, dossier 0427, Sarah V., assistante) et `images-module-14/R14.2-charges-sans-signataire` (SAS Maison Ferrand, dossier 0702) : TVA mensuelle (CA3), donc un tableau « TVA du mois après le report du crédit : Novembre 2027 », fait des quatre chiffres de la page :
+- Ligne « Réelle » : TVA collectée 14 312,00 € ; TVA déductible 9 025,00 € ; TVA du mois 5 287,00 € (14 312,00 − 9 025,00) ; crédit reporté 0,00 € ; TVA à payer 5 287,00 € ; crédit à reporter 0,00 €.
+- Ligne « Estimation, avec les charges à valider » : collectée 14 312,00 € ; déductible 9 396,00 € (14 312,00 − 4 916,00) ; TVA du mois 4 916,00 € ; crédit reporté 0,00 € ; TVA à payer 4 916,00 € ; crédit à reporter 0,00 €. L’écart avec la ligne réelle est de 371,00 €, celui de la page (5 287,00 − 4 916,00).
+- Phrase sous le tableau : « TVA du mois 5 287,00 € − crédit reporté 0,00 € = 5 287,00 € à payer. » La phrase « TVA du mois après le report du crédit : 0,00 € » de l’ancienne page n’existe plus : le report se dit sur la ligne du tableau.
+
+`images-module-14/R14.2-charges-sans-report-du-credit` (SAS Mobile Express, dossier 0641, lien sur 2 des 3 établissements) : aucun chiffre ajouté ; pas de tableau du report, la phrase « Sans le report du crédit de TVA » le remplace (`charges-et-tva.md` l. 100).
+
+`images-module-17/N17.12-modification-charge-formulaire-edition-apres`, `images-module-14/R14.2-renvoyer-une-charge`, `images-module-17/N17.12-modification-charge-formulaire-edition`, `images-module-17/F17.12-R14.2-charges-collaboratrice` et `images-module-17/F17.12-R14.2-renvoyer-une-charge` (SAS Lebrun Mobile, dossier 0633, TVA trimestrielle) : les chiffres sont ceux de la section « W23c · Charges et TVA du cabinet » :
+- TVA déductible de novembre 9 025,00 € = achats 8 318,20 € + charges validées 706,80 €.
+- Tableau du 4e trimestre 2027 : « Réelle » 27 792,00 € ; 17 785,00 € ; 10 007,00 € ; 0,00 € ; 10 007,00 € ; 0,00 € ; « Estimation, avec les charges à valider » 27 792,00 € ; 18 156,00 € ; 9 636,00 € ; 0,00 € ; 9 636,00 € ; 0,00 €. Phrase : « TVA du trimestre 10 007,00 € − crédit reporté 0,00 € (non déclaré). »
+- Le numéro d’honoraires reste FAC-CAB-2027-000290 (`production-comptable-du-cabinet.md` l. 28), non CE-2027-11-0633.
+
+Établissement de chaque charge de novembre, là où la liste a la colonne « Établissement » (le lien ouvre plusieurs établissements) :
+- Mobile Express (0641) : Loyer N° PAR-LOY-11 et Fournitures N° PMD-2210 à « Paris 11e · Oberkampf » ; Électricité N° EL-2027-7711 à « Montreuil · Croix-de-Chavaux ».
+- Maison Ferrand (0702) : Loyer N° LYO-LOY-11 et Fournitures N° ER-8812 à « Lyon · Les Halles » ; Transport de marchandises N° AF-27-0319 à « Fort-de-France · Martinique ».
+- Atelier Morel (0427), un seul établissement, « Atelier Morel · Grands Champs » (ATM) dans le choix « Établissement » (m01.js l. 93).
+
+Nom du fichier de la pièce (bouton « Voir la pièce ») : le numéro de la pièce suivi de .xml quand l’origine est « Plateforme agréée » (comme FE-27-4410.xml), de .pdf sinon, en minuscules : atm-loy-11.pdf, bj-44512.pdf, af-27-0319.pdf ; les autres : EL-2027-9120.xml, FE-27-4488.xml, PAR-LOY-11.xml, EL-2027-7711.xml, PMD-2210.xml, LYO-LOY-11.xml, ER-8812.xml.

@@ -26,6 +26,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 - Avant tout travail sur un thème (plan d'un lot, code, test, relecture, question de droit), lire aussi son fichier en entier, même si aucun fichier du domaine n'est encore ouvert, et le relire après un compactage. Son texte prime sur les rappels de ce fichier-ci.
 - Une règle s'y écrit courte et claire : la décision seule, sans la discussion qui l'a amenée (ni citation, ni heure, ni explication inutile), sans jamais perdre une règle. Une nouvelle décision de l'éditeur s'écrit dans le fichier de son thème, à la place de celle qu'elle change, qui s'efface, et dans les rappels ci-dessous si elle vaut partout. Ce fichier-ci reste un sommaire.
 - Aucun fichier ne garde d'historique (ni ancienne version, ni date ou séance d'une décision) : chacun dit l'état actuel et Git garde le passé ; marques « décision de Claude » : `organisation-du-travail.md`.
+- Avant le code, les règles se rangent en un fichier par partie précise du logiciel, qui réunit aussi tous les écrans de cette partie ; chaque lot suit le fichier de sa partie (`organisation-du-travail.md`).
 - Un fichier de règles reste sous 40 000 caractères (`wc -m`), sinon il se partage en deux, le tableau et ses chemins (`paths`) mis à jour.
 - Les consignes de Laravel Boost (`laravel-boost/laravel-boost.md`) se chargent pour tout fichier PHP.
 

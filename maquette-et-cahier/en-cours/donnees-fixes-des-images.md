@@ -242,3 +242,12 @@ Chiffres ajoutés quand les pages « Charges » et « TVA » du dossier reprenne
 ## W22b · mission sans présentation
 
 Dossier 0633 SAS Lebrun Mobile (Cabinet Exemple ; ligne 81, ligne 147) : sa lettre de mission 2027, signée des deux côtés, prévoit la tenue de la comptabilité et les déclarations, sans présentation des comptes annuels et sans la paie. Claire D. en est la signataire, Paul R. le chef de mission, Inès B. la collaboratrice comptable, Marc L. le juriste (avatars « CD PR IB ML », comme R18.1-onglets-lettre-de-mission-sans-paie). À la clôture de l’exercice 2027 (N17.1-cloture-etape-5-revision-sans-objet), l’étape « Révision visée » est « Sans objet » : la clôture définitive n’attend pas la révision, qui reste possible (`methodes-du-cabinet.md` l. 54 ; `production-comptable-du-cabinet.md` l. 36). À l’inverse, la lettre de 0427 Atelier Morel prévoit la présentation des comptes annuels : sa clôture attend la révision visée au niveau 3.
+
+## W24a · Ventes et achats : les journaux à la disposition de l’écran d’origine
+
+Chiffres ajoutés par ce lot (tous les autres chiffres des pages restent ceux d’avant) :
+
+- `images-module-14/R14.1-journal-achats` (dossier 0655 SARL Troc Multimédia, journal « Achats » de novembre 2027) : la ligne « TVA déductible par taux » du modèle, calculée sur les huit lignes de la page : 20 %, base 2 140,00 € (1 840,00 + 420,00 − 120,00), TVA 428,00 € (368,00 + 84,00 − 24,00), ce qui est la TVA du total de la page (428,00 €) ; les rachats et les factures du dépôt-vente (938,00 €) n’ont pas de TVA récupérable (marge) et n’y comptent pas. Les quatre pages `R14.1-fenetre-facture-d-achat`, `R14.1-fenetre-facture-d-achat-piece-manquante`, `R14.1-fenetre-rachat` et `R14.1-fenetre-piece-en-question` ont la même ligne derrière leur fenêtre, car leur fond est la vue de cette page.
+- `images-module-14/R14.1-societe-suspendue` (dossier 0702 SAS Maison Ferrand, société suspendue) : la page ne montrait que les onglets « Ventes 60 », « Achats 6 », « Encaissements 158 », « Clôtures de caisse 52 » ; le journal « Ventes » de novembre 2027 qu’elle allume reprend, tel quel, la carte de `R14.1-journal-ventes` (même dossier, même mois, mêmes nombres d’onglets) : dix lignes, total 71 582,31 € HT, 7 179,45 € de TVA, 78 761,76 € TTC pour 60 lignes, « Page 1 sur 2 » et la TVA collectée par taux et par territoire.
+
+Aucun autre chiffre n’est ajouté : les pages « Encaissements » et « Clôtures de caisse » n’ont ni TVA par taux ni total des clôtures dans le modèle, et la page des clôtures n’en avait pas.

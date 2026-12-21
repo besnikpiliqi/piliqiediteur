@@ -3,8 +3,8 @@
 Usage : python3 -I registre.py [--commit 4f55a495]
 
 Ordre des sources :
- 1. les données fixes (`maquette-et-cahier/en-cours/donnees-fixes-des-images.md`), qui priment, ligne citée ; une ligne
-    qui en remplace une autre le dit (l. 121 pour l. 100, l. 128 pour l. 126) ;
+ 1. les données fixes (`maquette-et-cahier/en-cours/donnees-fixes-des-images.md`), qui priment, ligne citée ; chaque valeur
+    n'y est écrite qu'une fois ;
  2. la base arrêtée `maquette-et-cahier/maquette/demo/fictif/m01.js` (et `numeros-fictifs.json` pour les adresses du
     répertoire Sirene simulé), ligne citée ;
  3. la page de référence d'un rôle que les données fixes désignent (R13.4 pour les équipes des dossiers, l. 66) ;
@@ -35,16 +35,16 @@ CONFLITS = []
 # conflits.md, sous « Réglés », avec la ligne qui le tranche ; il ne compte plus comme conflit. Une ligne n'est prise que si elle
 # existe dans les données fixes lues (motif du début de la ligne) : sans elle, le conflit reste ouvert.
 REGLES_U = [
-    (r'^Représentant légal de Cabinet Exemple$', r'^- Étude U, conflits C01 à C10 du registre'),
-    (r'^Activités de Montreuil', r'^- Étude U, conflits C01 à C10 du registre'),
-    (r'^Cases cochées de ', r'^- Étude U, conflits C01 à C10 du registre'),
-    (r'^Code MAR porté par deux établissements$', r'^- Étude U, conflit C03 '),
-    (r'^(Date|Montant TTC|Client) de ACH-MTR-2027-000091$', r'^- Étude U, conflits C11 et C12 '),
-    (r'^(Date|Montant TTC|Client) de AVF-MTR-2027-000008$', r'^- Étude U, conflit C13 '),
-    (r'^(Date|Montant TTC|Client) de TK-MTR-2027-008124$', r'^- Étude U, conflit C14 '),
+    (r'^Représentant légal de Cabinet Exemple$', r'^- Conflits C01 à C10 du registre'),
+    (r'^Activités de Montreuil', r'^- Conflits C01 à C10 du registre'),
+    (r'^Cases cochées de ', r'^- Conflits C01 à C10 du registre'),
+    (r'^Code MAR porté par deux établissements$', r'^- Conflit C03 '),
+    (r'^(Date|Montant TTC|Client) de ACH-MTR-2027-000091$', r'^- Conflits C11 et C12 '),
+    (r'^(Date|Montant TTC|Client) de AVF-MTR-2027-000008$', r'^- Conflit C13 '),
+    (r'^(Date|Montant TTC|Client) de TK-MTR-2027-008124$', r'^- Conflit C14 '),
     (r'^Avatar du sélecteur ', r'^- Lettres de l’avatar du sélecteur'),
     (r'^Documents de 2026 de SAS Mobile Express', r'^- Chantiers de Rennes · Rénovation'),
-    (r'^Graphie des raisons sociales$', r'^- Étude U, conflit C17 '),
+    (r'^Graphie des raisons sociales$', r'^- Conflit C17 '),
 ]
 REGLES = []
 
@@ -395,7 +395,7 @@ def dossiers(S):
     n66, _ = df(r'^\| Paul R\., Inès B\., Sarah V\., Marc L\.')
     n81, _ = df(r'^- Les dossiers 0427 Atelier Morel, 0641 Mobile Express')
     n120, l120 = df(r'^- Série « FAC » de Cabinet Exemple · Lyon 2e en 2027')
-    n123, _ = df(r'^- Dossier 0702 Maison Ferrand \(QM72')
+    n123, _ = df(r'^- Dossier 0702 Maison Ferrand : ')
     n137, _ = df(r'^- Dossiers 0641 et 0655 : leur paie est tenue par le cabinet')
     n107, _ = df(r'^- Fiche du dossier 0655 vue par Inès B\.')
     n102, _ = df(r'^- Dossier 0702 Maison Ferrand, « Tenue par mon cabinet »')
@@ -427,7 +427,7 @@ def dossiers(S):
     for k, (ht, ttc, num) in hon.items():
         out[k]['honoraires_mensuels'] = {'ht_euros': ht, 'ttc_euros': ttc, 'facture_de_novembre': num}
         out[k]['sources'].append(src_df(n120))
-    n168 = ligne_u(r'^- Étude U, dossier 0388 et bordereau de détaxe')
+    n168 = ligne_u(r'^- Dossier 0388 et bordereau de détaxe')
     if n168 and '0388' in out:
         if '220,00 € HT par mois' not in DF[n168 - 1]:
             raise SystemExit('ligne %d des données fixes : honoraires de 0388 absents' % n168)
@@ -560,9 +560,9 @@ def series_donnees_fixes():
     n119, _ = df(r'^- Montreuil, devis : DEV-MTR-2027-000082')
     doc('DEV-MTR-2027-000082', src_df(n119), date='02/12/2027', client='SAS Nettoyage Pro Est', ttc=48880, etat='Envoyé', remplace='DEV-MTR-2027-000074')
     doc('DEV-MTR-2027-000074', src_df(n119), etat='Remplacé', remplace_par='DEV-MTR-2027-000082')
-    # l. 126 : autres séries, puis l. 128 qui remplace FAC-PAR-…321
-    n, l = df(r'^- Autres séries \(QM64 et QM74')
-    corps = l.split('. ', 1)[1]
+    # l. 126 : autres séries, puis l. 128 pour FAC-PAR-…321
+    n, l = df(r'^- Autres séries : ')
+    corps = l.split(' : ', 1)[1]
     heads = list(re.finditer(r'(?:^|(?<=\. )|(?<=; ))((FAC|DEV|ACH)-([A-Z]{3})-(\d{4}))(?: [^:]{0,120})? : |Écritures VT-PAR : ', corps))
     for i, h in enumerate(heads):
         fin = heads[i + 1].start() if i + 1 < len(heads) else len(corps)
@@ -589,7 +589,6 @@ def series_donnees_fixes():
                     d.pop('date', None) if d.get('date') == mp.group(1) else None
     n128, _ = df(r'^- FAC-PAR-2027-000321 du 23/11/2027')
     doc('FAC-PAR-2027-000321', src_df(n128), date='23/11/2027', client='Place de marché en ligne', ttc=212350, etat='Payée', paye_le='24/11/2027', mode='virement')
-    DOCS['FAC-PAR-2027-000321']['remplace'] = [{'champ': 'paiement', 'avant': 'payée en espèces le 25/11/2027 (%s)' % src_df(n), 'par': src_df(n128)}]
     # l. 133 : Les Cayes Marine (FAC-MAR, DEV-MAR)
     n, l = df(r'^- Les Cayes Marine SARL, cliente de Marigot')
     for m in re.finditer(r'((?:FAC|DEV)-MAR-2027-\d{6}) du (\d{2}/\d{2}/\d{4}) \(([\d  ]+,\d{2}) €, ([^)]+)\)', l):
@@ -640,15 +639,15 @@ INTERDITS = []
 def lignes_etude_u():
     """Documents fixés par les lignes ajoutées par l'étude U (l. 151 et suivantes) ; numéros remplacés (interdits, avec leur
     remplaçant). Sans la ligne, rien n'est ajouté."""
-    n = ligne_u(r'^- Étude U, conflits C11 et C12 ')
+    n = ligne_u(r'^- Conflits C11 et C12 ')
     if n:
         REGLES.append({'id': 'R%02d' % (len(REGLES) + 1), 'sujet': 'Date et montant TTC de ACH-MTR-2027-000091 (conflits C11 et C12 du plan T)', 'montre': [], 'regle': src_df(n)})
         doc('ACH-MTR-2027-000091', src_df(n), date='05/11/2027', ttc=208732, fournisseur='Shenzhen Accessoires Ltd', etat='Validée')
-    n = ligne_u(r'^- Étude U, conflit C13 ')
+    n = ligne_u(r'^- Conflit C13 ')
     if n:
         REGLES.append({'id': 'R%02d' % (len(REGLES) + 1), 'sujet': 'Date de AVF-MTR-2027-000008 (conflit C13 du plan T)', 'montre': [], 'regle': src_df(n)})
         doc('AVF-MTR-2027-000008', src_df(n), date='26/10/2027', ttc=1034, fournisseur='Distrimobile France')
-    n = ligne_u(r'^- Étude U, conflit C14 ')
+    n = ligne_u(r'^- Conflit C14 ')
     if n:
         REGLES.append({'id': 'R%02d' % (len(REGLES) + 1), 'sujet': 'Client de TK-MTR-2027-008124 (conflit C14 du plan T)', 'montre': [], 'regle': src_df(n)})
         doc('TK-MTR-2027-008124', src_df(n), date='29/11/2027', ttc=21890, client='Client comptoir')
@@ -673,7 +672,7 @@ def lignes_etude_u():
             else:
                 doc(nv, src_df(n), client=client, date=date)
             INTERDITS.append({'motif': r'(?<![A-Z0-9-])' + re.escape(ancien) + r'(?![\d-])', 'attendu': nv, 'source': src_df(n), 'genre': 'numéro remplacé'})
-    n = ligne_u(r'^- Étude U, numéros et dates sans source')
+    n = ligne_u(r'^- Numéros et dates sans source')
     if n:
         l = DF[n - 1]
         for i in range(36, 42):
@@ -1019,7 +1018,7 @@ def etats_et_couleurs():
     if not os.path.exists(F_ETATS):
         return None
     out = {'source': 'etude-u/etats-et-couleurs.md (QM94)', 'mots': {}}
-    n = ligne_u(r'^- États et couleurs \(QM94')
+    n = ligne_u(r'^- États et couleurs \(décision de Claude')
     if n:
         out['source'] += ' ; ' + src_df(n)
     for l in open(F_ETATS, encoding='utf-8'):

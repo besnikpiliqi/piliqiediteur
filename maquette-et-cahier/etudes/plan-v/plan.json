@@ -3778,8 +3778,7 @@
    "liste": "etude-v/scripts/passe-p-sans-page-a-part.json",
    "raison": "aucun élément de la palette changé n’est rendu",
    "decision": "décision de Claude du 15/12/2026 : l’écran d’origine n’a aucune erreur de palette à corriger ; ni page à part, ni copie refaite (images-module-2b/L1-lien-avertissement-v2 reste telle quelle), ni images",
-   "mesure": "palette_v.changements_visibles() : méthode de controles/c-contraste.py, sans navigateur, à 1 280 px, en clair et en sombre ; aucune paire montrée (pastille, bouton, texte blanc sur la couleur du panneau, lien, nombre d’un filtre, « Parcourir ») dont la couleur du texte ou du fond change entre l’écran et sa page à part calculée",
-   "liste_d_avant": "etude-v/scripts/passe-p-liste.avant-sans-page-a-part.json"
+   "mesure": "palette_v.changements_visibles() : méthode de controles/c-contraste.py, sans navigateur, à 1 280 px, en clair et en sombre ; aucune paire montrée (pastille, bouton, texte blanc sur la couleur du panneau, lien, nombre d’un filtre, « Parcourir ») dont la couleur du texte ou du fond change entre l’écran et sa page à part calculée"
   }
  },
  "controles": [

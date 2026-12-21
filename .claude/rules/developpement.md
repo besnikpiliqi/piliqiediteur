@@ -33,7 +33,7 @@ Ces règles ont la priorité du protocole de rigueur.
 
 ## Vitesse
 
-- Vitesse, tables de totaux et index : voir « Vitesse et tables de totaux » (`vitesse-et-tables-de-totaux.md`).
+- Vitesse, tables de totaux et index : voir « Vitesse et tables de totaux » (`vitesse-et-tables-de-totaux.md`) ; création, clés, unicités, contraintes, index, sécurité au niveau des lignes et droits de chaque table : « Tables de la base » (`tables-de-la-base.md`) ; secrets, textes affichés, fichiers et témoins de session : « Sécurité du code » (`securite-du-code.md`).
 
 ## Sécurité
 

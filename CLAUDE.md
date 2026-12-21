@@ -35,6 +35,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Le nouveau PILIQI : maquette, cahier, plan de construction (`cahier/5`, branche `claude/sauvegarde-maquette-cahier`) et relevé des lots | `nouveau-piliqi.md` |
 | Développement : repartir de zéro, semis, isolation de la base, types, sécurité | `developpement.md` |
 | Vitesse et tables de totaux, suite de « Développement » : lectures de chaque écran, tables de totaux et leur contrôle de chaque nuit, index et lectures de chaque module (ventes, cabinet, stock, comptabilité, paiement en ligne, abonnements, graphiques, espace de l'éditeur) | `vitesse-et-tables-de-totaux.md` |
+| Tables de la base, suite de « Développement » : fiche de création de chaque table, niveaux, clés composées, unicités, contraintes de contrôle, index, sécurité au niveau des lignes (RLS), rôles et droits de la base, déclencheurs, ordre de création, tests de chaque table, champs remplissables des modèles | `tables-de-la-base.md` |
+| Sécurité du code, suite de « Développement » : secrets, protection des formulaires, connexions chiffrées, textes affichés, fichiers dans le stockage objet, témoins de session | `securite-du-code.md` |
 | Isolation : lectures permises hors portée (hors l'espace de la société et les cabinets), unicités voulues dans tout le logiciel, liens secrets sans unicité | `isolation-et-lectures.md` |
 | Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon cabinet », liens) | `isolation-cabinets.md` |
 | Isolation, suite : lectures permises dans l'espace de la société (« Société », téléchargements par période, chiffres clés, charges, crédit de TVA) | `isolation-espace-de-la-societe.md` |
@@ -113,6 +115,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 - Une erreur métier s'affiche partout en alerte claire, en français, jamais en erreur technique (`ecrans.md`).
 - Les instants s'enregistrent, se comparent et se calculent en UTC ; PHP 8.5 et PostgreSQL 18 seulement (`outillage.md`).
 - Vitesse : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`vitesse-et-tables-de-totaux.md`).
+- Base : chaque table a ses clés composées, ses unicités, ses contraintes, ses index et sa sécurité au niveau des lignes (RLS), et le rôle de PILIQI n'a que les droits dont il a besoin (`tables-de-la-base.md`).
 
 ## Feuille de route
 

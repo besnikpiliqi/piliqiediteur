@@ -344,3 +344,8 @@ Chiffres ajoutés (tuiles du modèle), calculés avec ceux que la page montre d�
 ## W24o, correction
 
 - Dans la section W24o ci-dessus, « puis seize ventes » se lit « puis dix-neuf ventes » (12 à Montreuil, 7 à Paris) : les 25 lignes de documents sont 3 factures d'achat, 3 charges et 19 ventes.
+
+## W24k · Accueil du cabinet : le tableau des dossiers et les cartes du propriétaire
+
+- `images-module-13/R13.1-accueil-proprietaire-etapes-depliees` : sous « Inviter vos clients », la ligne « 6 dossiers liés » reprend le nombre du filtre « Liés » de la liste des dossiers de la même page (6) ; aucune autre donnée nouvelle. Les étapes « Créer vos membres et déclarer vos experts-comptables » et « Composer l’équipe de chaque dossier » restent sans ligne de détail, la page n’ayant pas de chiffre pour elles.
+- Dossier 0388 (Dr A. K., médecin), « Fin d’exercice : Décembre » dans la colonne du tableau des pages 1, 3, 9, 13 et 15 : la valeur est celle que dit déjà `images-module-13/R13.1-accueil-cabinet-non-actif` pour ce dossier. Pour 0719 (Boulangerie des Quais) et 0731 (Café Rivoli), « Fin d’exercice » et « Lié depuis » restent « — » : aucune page ne donne ces valeurs.

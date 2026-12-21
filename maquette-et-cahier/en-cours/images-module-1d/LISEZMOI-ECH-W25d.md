@@ -1,0 +1,12 @@
+# Lot W25d : écrans des comptables
+
+Six pages nouvelles : la lecture du paiement d'un rachat dans le suivi des pièces (Inès B.), la page TVA après « Noter la CA3 » (Jean P.), et les fenêtres « Contre-passer l'affectation » et « Affecter un remboursement » de la banque de SAS Mobile Express (C. Martin), chacune avec sa page d'après.
+
+| Id | Dossier | Page | Titre | Compte | Sorte | Ce qui se montre | Règles |
+|---|---|---|---|---|---|---|---|
+| W25d-1 | images-module-14 | R14.1-fenetre-paiement-du-rachat | Suivi des pièces · paiement du rachat | Inès B., collaboratrice comptable du dossier | aperçu | Pièce d'achat du rachat RB-NTE-2027-0412 et, sous la même case, son paiement en espèces (montant, mode, date, référence, caisse, clôture) | cabinet-hors-des-etablissements.md l. 19, l. 20, l. 23 |
+| W25d-2 | images-module-14 | N14.2-tva-ca3-notee-vue-expert-comptable-declare | TVA · CA3 notée | Jean P., expert-comptable déclaré | après | Page TVA après « Noter la CA3 » : bandeau, CA3 du 3e trimestre 2027 notée (19/10/2027, 0,00 € payé, crédit de 600,00 € à reporter) | declaration-de-tva.md l. 52, l. 53 |
+| W25d-3 | images-module-11 | N11.1-fenetre-contre-passer-l-affectation-expert-comptable | Banque · contre-passer l'affectation | C. Martin, expert-comptable déclaré | fenêtre | Fenêtre de l'opération du 30/11/2027 affectée à ACH-MTR-2027-000098 : motif et geste | comptabilite-cloture-banque-et-tresorerie.md l. 36, l. 39 ; comptabilite.md l. 19 |
+| W25d-3 | images-module-11 | N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres | Banque · affectation contre-passée | C. Martin, expert-comptable déclaré | après | L'opération revient « À affecter » avec son bouton « Affecter », bandeau de l'écriture inverse | comptabilite-cloture-banque-et-tresorerie.md l. 36 |
+| W25d-4 | images-module-11 | N11.1-fenetre-affecter-un-remboursement-expert-comptable | Banque · affecter un remboursement | C. Martin, expert-comptable déclaré | fenêtre | Remboursement AV-MTR-2027-000014 (180,00 €), opération proposée et écriture 4684 / 512 | comptabilite-cloture-banque-et-tresorerie.md l. 38 ; comptabilite.md l. 62 |
+| W25d-4 | images-module-11 | N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres | Banque · remboursement affecté | C. Martin, expert-comptable déclaré | après | Le remboursement sort de la liste, total de 638,00 € à 458,00 €, bandeau de réussite | comptabilite-cloture-banque-et-tresorerie.md l. 38 |

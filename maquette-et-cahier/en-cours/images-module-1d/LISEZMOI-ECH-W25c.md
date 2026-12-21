@@ -1,0 +1,17 @@
+# Lot W25c — six écrans de l’administration du cabinet et de la mise en place d’un dossier
+
+Pages nouvelles du lot W25c, capturées par `cap-lot.sh ECH-W25c`. Une page de départ est corrigée sur place : `images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html` (étape 3 : bilan de clôture importé, bouton « Préparer le bilan d’ouverture »).
+
+| Id | Dossier | Page | Titre | Compte | Sorte | Ce qui se montre | Règles |
+|---|---|---|---|---|---|---|---|
+| W25c-1 | images-module-13 | R13.1-regime-de-tva-societe-du-cabinet | Régime de TVA · administration de la société du cabinet · PILIQI | Claire D. | fenêtre | Régime de TVA de Cabinet Exemple, aucun régime choisi, rien de précoché ; code de double authentification | tva-exigible-et-regimes.md l. 59, 69, 74, 78 |
+| W25c-1 | images-module-13 | R13.1-regime-de-tva-societe-du-cabinet-apres | Régime de TVA enregistré · administration de la société du cabinet · PILIQI | Claire D. | après | Régime enregistré : réel normal, trimestriel, à compter du 01/01/2027 | tva-exigible-et-regimes.md l. 69, 74 |
+| W25c-2 | images-module-13 | R13.1-credit-de-tva-de-depart-societe-du-cabinet | Crédit de TVA de départ · administration de la société du cabinet · PILIQI | Claire D. | fenêtre | Crédit de TVA de départ rempli d’un exemple, « non vérifié par un comptable » | prorata-et-credit-de-tva.md l. 36 à 45 |
+| W25c-2 | images-module-13 | R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres | Crédit de TVA de départ enregistré · administration de la société du cabinet · PILIQI | Claire D. | après | Crédit enregistré, bouton « Modifier mon crédit de TVA » | prorata-et-credit-de-tva.md l. 36 à 45 |
+| W25c-3 | images-module-13 | R13.5-etablissements-societe-du-cabinet | Établissements · administration de la société du cabinet · PILIQI | Claire D. | menu | Page « Établissements » de l’administration : Lyon 2e (principal) et Lyon 7e, aucune activité | societe-et-etablissements.md l. 57 à 60, 96 ; cabinets.md l. 24 |
+| W25c-4 | images-module-17 | R17.1-mon-temps-proprietaire-du-cabinet | Mon temps · propriétaire du cabinet · PILIQI | Claire D. | menu | « Mon temps » du propriétaire : semaine de 6 h 00, saisie préremplie | equipe-du-cabinet.md l. 43 |
+| W25c-4 | images-module-17 | R17.1-mon-temps-proprietaire-du-cabinet-apres | Temps ajouté · mon temps du propriétaire du cabinet · PILIQI | Claire D. | après | Ligne de temps ajoutée, total de la semaine 7 h 15 | equipe-du-cabinet.md l. 43 |
+| W25c-5 | images-module-09 | R9.4-identification-du-client-vigilance | Identification du client · vigilance du dossier 0719 · PILIQI | Claire D. | fenêtre | Identification du client du dossier 0719 : niveau de risque choisi, vigilance qui en suit | equipe-du-cabinet.md l. 30, 49 |
+| W25c-5 | images-module-09 | R9.4-identification-du-client-vigilance-apres | Identification enregistrée · mise en place du dossier 0719 · PILIQI | Claire D. | après | Étape 1 faite (1 sur 6), identification enregistrée | equipe-du-cabinet.md l. 30, 49 |
+| W25c-6 | images-module-09 | R9.4-bilan-d-ouverture-du-dossier | Bilan d’ouverture · dossier 0719 · PILIQI | Claire D. | menu | Bilan d’ouverture : balance importée, 23 lignes, équilibre contrôlé, prête à valider | comptabilite-cloture-banque-et-tresorerie.md l. 24 à 28 |
+| W25c-6 | images-module-09 | R9.4-bilan-d-ouverture-du-dossier-apres | Bilan d’ouverture validé · dossier 0719 · PILIQI | Claire D. | après | Bilan validé, écriture d’à-nouveau 000001 ; étape 3 faite | comptabilite-cloture-banque-et-tresorerie.md l. 24 à 28 |

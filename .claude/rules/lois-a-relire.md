@@ -47,7 +47,7 @@ paths:
 - **S028** · Code de la propriété intellectuelle, L. 311-4, R. 311-9 et R. 311-10, et décision n° 23 de la commission de la copie privée du 12/01/2023 (JO) : rémunération pour copie privée, sa mention sous la ligne, barème des appareils reconditionnés. Règles : `documents-de-vente.md`, « Une ligne qui porte une éco-contribution » ; `catalogue.md`, « Sur la fiche d'un objet d'occasion ».
 - **S036** · CGI, art. 262, I, 2°, d, et CIBS, L. 213-12, 2°, et L. 213-15 : détaxe au-delà de 100 € TTC, tickets sur trois jours au plus, visa au plus tard le dernier jour du troisième mois. Règles : `territoires-et-ventes-hors-de-france.md`, « Un bordereau désigne un ou plusieurs tickets » et « la vente devient une exportation exonérée ». Aussi L21.
 - **S278** · Code de la consommation, L. 112-1-1 : prix de référence d'une réduction, le plus bas des 30 derniers jours, et l'exception des produits périssables menacés d'altération rapide, que la règle ne dit pas. Règle : `catalogue.md`, « prix de référence d'une annonce de réduction ».
-- **S280** · Loi n° 81-766 du 10/08/1981, art. 1 : prix d'un livre entre 95 % et 100 % du prix fixé par l'éditeur. Règle : `catalogue.md`, « Remise de fidélité : dans les formules ».
+- **S280** · Loi n° 81-766 du 10/08/1981, art. 1 : prix d'un livre entre 95 % et 100 % du prix fixé par l'éditeur. Règle : `catalogue.md`, « Remise de fidélité : dans le forfait ».
 
 ### L17 · Factures d'achat, produits et grand livre du stock
 

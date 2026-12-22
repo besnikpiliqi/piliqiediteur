@@ -87,7 +87,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Dans un établissement, une vente refusée faute d'inscription dit, sans montant ni autre établissement : « La société a dépassé le seuil des ventes à distance dans l'Union : cette vente se taxe dans le pays du client, par le guichet unique (OSS). Le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI. »
   - Le cabinet lié qui voit la TVA de la société lit la déclaration du guichet dans l'onglet « TVA » du dossier, et ses échéances dans celles du dossier.
 
-- Formule (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre sont dans chaque formule ; la page « Guichet unique (OSS) » se trouve depuis « Ventes à distance dans l'Union », et aussi depuis la page « TVA » là où la formule l'a.
+- Guichet unique dans le forfait (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaration préparée, ses notes et son registre sont dans le forfait ; la page « Guichet unique (OSS) » se trouve depuis « Ventes à distance dans l'Union », et aussi depuis la page « TVA » avec « TVA en temps réel ».
 
 - Société suspendue, résiliée ou révoquée (décision de Claude, option recommandée) : comme la CA3, la déclaration du guichet ne se prépare plus ; les déclarations, notes et registres déjà faits restent lisibles et téléchargeables.
 

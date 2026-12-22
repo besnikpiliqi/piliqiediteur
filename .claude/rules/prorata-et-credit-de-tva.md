@@ -5,7 +5,7 @@ paths:
 ---
 # Prorata et crédit de TVA
 
-Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'écrit ici, courte et claire, à la place de celle qu'elle change, sans la discussion qui l'a amenée. Ce fichier est la partie « Société mixte : prorata de déduction », « Report du crédit de TVA » et « Crédit de TVA de départ » de « Charges et TVA », mise à part pour la taille ; les deux se lisent ensemble, et ce qui vaut pour la page « Charges » (formules, comptes et droits) vaut ici.
+Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce thème s'écrit ici, courte et claire, à la place de celle qu'elle change, sans la discussion qui l'a amenée. Ce fichier est la partie « Société mixte : prorata de déduction », « Report du crédit de TVA » et « Crédit de TVA de départ » de « Charges et TVA », mise à part pour la taille ; les deux se lisent ensemble, et ce qui vaut pour la page « Charges » (fonction « Charges », comptes et droits) vaut ici.
 
 ## Décisions de l'éditeur
 

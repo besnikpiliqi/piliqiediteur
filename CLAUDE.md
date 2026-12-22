@@ -45,7 +45,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
 | Activités de l'établissement et limites connues, suite de « Société et établissements » | `activites-et-limites.md` |
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
-| Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
+| Cabinets d'expertise comptable et expert-comptable déclaré, ce que voit un cabinet (seules les fonctions qui lui servent, jamais de caisse) | `cabinets.md` |
 | Le cabinet hors des établissements de son client, suite de « Cabinets d'expertise comptable » | `cabinet-hors-des-etablissements.md` |
 | Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
@@ -92,7 +92,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 
 ## Produit
 
-- Logiciel indépendant (SaaS) vendu à des entreprises — sociétés ou entrepreneurs individuels, un SIREN chacune, appelées « sociétés » dans le logiciel — pour leurs établissements (un SIRET chacun), chacune du type choisi à son inscription, « Entreprise » ou « Cabinet d'expertise comptable », chacun de ses établissements avec les activités qu'il coche : son créateur en est l'éditeur, il n'a ni société ni établissement. Un cabinet d'expertise comptable y est une société de type « Cabinet d'expertise comptable », qui a, comme toute société, au moins un établissement, où il facture ses honoraires, et qui suit ses clients sans jamais ouvrir leurs établissements (voir « Cabinets d'expertise comptable »).
+- Logiciel indépendant (SaaS) vendu à des entreprises — sociétés ou entrepreneurs individuels, un SIREN chacune, appelées « sociétés » dans le logiciel — pour leurs établissements (un SIRET chacun), chacune du type choisi à son inscription, « Entreprise » ou « Cabinet d'expertise comptable », chaque établissement d'une entreprise avec les activités qu'il coche, celui d'un cabinet sans aucune : son créateur en est l'éditeur, il n'a ni société ni établissement. Un cabinet d'expertise comptable y est une société de type « Cabinet d'expertise comptable », qui a, comme toute société, au moins un établissement, où il facture ses honoraires, et qui suit ses clients sans jamais ouvrir leurs établissements (voir « Cabinets d'expertise comptable »).
 - Chaque société est strictement isolée des autres, et dans une société chaque établissement est strictement isolé ; les seules lectures hors de l'établissement ou de la société courants sont celles de `isolation-et-lectures.md`, à relire avant toute requête qui contourne un scope.
 - Aucun écran ni aucun message du panneau d'un établissement ne laisse deviner qu'il existe d'autres établissements de la société ni d'autres sociétés : ni nom, ni nombre, ni identifiant, ni refus qui révélerait qu'une donnée appartient à un autre établissement ou à une autre société ; une ligne ne s'y désigne jamais par son `id`, seulement par son uuid (`isolation-et-lectures.md`).
 
@@ -103,7 +103,7 @@ Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
 ### Rappels qui valent partout (le texte du thème prime)
 
 - Vocabulaire : PILIQI parle d'établissements, jamais de magasins (`societe-et-etablissements.md`).
-- Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
+- Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (« Je facture moi-même ici » dans un cabinet) (`comptes-et-equipe.md`, `cabinets.md`).
 - Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
 - Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
 - Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `prorata-et-credit-de-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `tva-sur-la-marge.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).

@@ -15,7 +15,7 @@ Suite de « Société et établissements » (`societe-et-etablissements.md`), pa
 
 ## Décisions de l'éditeur
 
-- Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus.
+- Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce que la loi demande en plus. Un établissement d'un cabinet d'expertise comptable n'en a aucune : ni l'inscription ni la création d'un établissement ne les montrent, et la base refuse toute activité dans une société de ce type (décision de Claude, option recommandée).
   - Elles se cochent à la création de l'établissement, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; chaque changement s'inscrit au journal des événements de l'établissement et au journal d'audit ; une case ne se décoche plus dès qu'un document de l'établissement en dépend, ce que la base garantit.
     - Une case ne se décoche plus dès que l'établissement a, brouillons compris (décision de Claude, option recommandée) :
       - pour « Revente d'articles » : un produit suivi en stock, une facture d'achat, un avoir fournisseur ou un inventaire d'ouverture ;
@@ -31,7 +31,7 @@ Suite de « Société et établissements » (`societe-et-etablissements.md`), pa
     - « Hébergement » : nuitées, taxe de séjour, son état et son reversement (voir « Prix et TVA des ventes » et « Hébergement, chantiers et location ») ;
     - « Chantiers » : chantiers, factures de situation, retenue de garantie, autoliquidation de la sous-traitance, certification du client pour les taux de 10 % et 5,5 %, assurance obligatoire (voir « Prix et TVA des ventes » et « Hébergement, chantiers et location ») ;
     - « Location » : contrats de location à durée, dépôts de garantie reçus, rendus ou gardés, hors chiffre d'affaires et hors TVA (voir « Hébergement, chantiers et location » et « Caisse et clôtures »).
-  - Ce qu'a tout établissement, sans case (décision de Claude, option recommandée) :
+  - Ce qu'a tout établissement, sans case, hors ce que n'a jamais un cabinet (voir « Cabinets d'expertise comptable », « Ce que voit un cabinet ») (décision de Claude, option recommandée) :
     - services ; articles fabriqués ou préparés par l'entreprise, sans stock suivi (voir « Clients, produits, fournisseurs ») ;
     - devis (dans la Simple, émis par « Émettre » seulement ; « Envoyer par e-mail » et le lien du devis dans l'Essentielle et au-dessus), acomptes, factures, avoirs, paiements, relances ;
     - caisse sécurisée, caisses personnelles, clôtures et ticket Z ; débours ;

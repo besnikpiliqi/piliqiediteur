@@ -65,7 +65,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
 | Abonnements : formule de la société, jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |
-| Abonnements, suite : les quatre formules et leurs fonctions, cabinet et Complète, menus et contrôle de la formule, options (établissements, caisse de l'établissement, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule et ses gardes, ce que cache une baisse, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |
+| Abonnements, suite : les quatre formules et leurs fonctions, cabinet et Complète, menus et contrôle de la formule, options (établissements, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule et ses gardes, ce que cache une baisse, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
 | Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
@@ -76,7 +76,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Prorata et crédit de TVA, suite de « Charges et TVA » : société mixte et prorata de déduction, report du crédit de TVA et demandes de remboursement, crédit de TVA de départ | `prorata-et-credit-de-tva.md` |
 | Déclaration de TVA : message de la TVA, page « TVA », déclaration de TVA (CA3) | `declaration-de-tva.md` |
 | TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
-| Caisse sécurisée et clôtures, caisse de l'établissement en option | `caisse-et-clotures.md` |
+| Caisse sécurisée et clôtures | `caisse-et-clotures.md` |
 | Conservation et effacements, suite de « Caisse et clôtures » : conservation de dix ans sans purge, liste fermée des effacements et leurs échéances | `conservation-et-effacements.md` |
 | Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
 | Écrans : maquette et images, gestes, pages de refus et d'erreur du serveur, menu du compte, cloche et cartes, en-têtes de sécurité, langue, accessibilité, traceurs du navigateur | `ecrans.md` |

@@ -8,7 +8,7 @@
 | `app/Domain/Cabinets/Actions/AccepterLaDemandeDeLienAction.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (17 occurrences) · L48 : rien d'autre : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Actions/AjouterUnExpertComptableAction.php` | garder | L50 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Actions/ChoisirLeMotDePasseDeLExpertComptableAction.php` | garder | L50 | rien : il suit déjà la maquette et les règles |
-| `app/Domain/Cabinets/Actions/ConfierDesClientsAction.php` | remplacer | L47 | remplacé par `app/Domain/Cabinets/Actions/ComposerLEquipeDuDossierAction.php` : le propriétaire donne à chaque membre un rôle sur un dossier (`cahier/2-base-de-donnees/equipes_dossier.md`), écran 219 « Équipe et droits » |
+| `app/Domain/Cabinets/Actions/ConfierDesClientsAction.php` | remplacer | L48 | remplacé par `app/Domain/Cabinets/Actions/ComposerLEquipeDuDossierAction.php` : le propriétaire donne à chaque membre un rôle sur un dossier (`cahier/2-base-de-donnees/equipes_dossier.md`), écran 219 « Équipe et droits » |
 | `app/Domain/Cabinets/Actions/ConstaterLInscriptionALOrdreAction.php` | garder | L46 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Actions/CorrigerLAdresseDeLExpertComptableAction.php` | garder | L50 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Actions/CreerCollaborateurAction.php` | adapter | L47 | crée un compte `membre_cabinet` (`cahier/2-base-de-donnees/users.md`) ; le membre choisit son mot de passe sur l'écran du propriétaire (`cabinets.md`) |
@@ -47,7 +47,7 @@
 | `app/Domain/Cabinets/Mail/InvitationDuCabinetMail.php` | garder | L48 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Mail/LienDuMotDePasseDeLExpertComptableMail.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (1 occurrence) · L50 : rien d'autre : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Models/Cabinet.php` | garder | L46 | rien : il suit déjà la maquette et les règles |
-| `app/Domain/Cabinets/Models/ClientConfie.php` | remplacer | L47 | remplacé par `app/Domain/Cabinets/Models/EquipeDossier.php` : la ligne vise le dossier, lié ou non, et porte le rôle de la personne sur ce dossier (`cahier/2-base-de-donnees/equipes_dossier.md` ; `cabinets.md`, équipe du cabinet) |
+| `app/Domain/Cabinets/Models/ClientConfie.php` | remplacer | L48 | remplacé par `app/Domain/Cabinets/Models/EquipeDossier.php` : la ligne vise le dossier, lié ou au lien terminé, et porte le rôle de la personne sur ce dossier (`cahier/2-base-de-donnees/equipes_dossier.md` ; `cabinets.md`, équipe du cabinet) |
 | `app/Domain/Cabinets/Models/CompteExpertComptable.php` | garder | L50 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Models/InvitationCabinet.php` | garder | L48 | rien : il suit déjà la maquette et les règles |
 | `app/Domain/Cabinets/Models/LienCabinet.php` | adapter | L01 | L01 : « magasin » → « établissement » dans les classes, les colonnes (`magasin_id` → `etablissement_id`), les textes et les commentaires (38 occurrences) · L48 : rien d'autre : il suit déjà la maquette et les règles |

@@ -1,0 +1,18 @@
+# Lot WBj (vague B)
+
+Site public au passage à la carte : 12 pages corrigées, aux données fictives fixes. Les captures se font comme celles du reste du site (images paresseuses chargées) : une image par variante, la page telle qu’elle s’affiche, et, pour une page de plus de 8 190 px CSS, les morceaux de la page entière ; sur SP1, SP2, SP5 et SP13 le contenu et la bande défilent dans un cadre borné, sur SP7 et SP9 la bande seule à 390 px.
+
+| Id | Dossier | Page | Titre | Compte | Sorte | Ce qui se montre | Règles |
+|---|---|---|---|---|---|---|---|
+| WBj-C1 | site-public | SP1-accueil.html | Accueil | Site public (sans compte) | page vivante | Le forfait et son plafond au lieu des quatre formules, légende de l’e-reporting par journée, image de la page « Abonnement » recadrée (abonnement-forfait-*) | abonnements-formules.md l. 19 ; facture-electronique.md l. 101 ; developpement.md l. 36 |
+| WBj-C2 | site-public | SP10-aide-et-contact.html | Aide et contact | Site public (sans compte) | page vivante | « Que coûte PILIQI ? » : forfait, fonctions, établissements, comptes, factures, et la commission de 0,22 € TTC | abonnements-formules.md l. 19 ; commission-paiement-en-ligne.md l. 28 |
+| WBj-C3 | site-public | SP13-avec-votre-comptable.html | Avec votre comptable | Site public (sans compte) | page vivante | Fonctions « Votre comptable », « Charges » et « Comptabilité » dites, lien vers « Abonnements », citations justes | abonnements-formules.md l. 28 ; developpement.md l. 36 |
+| WBj-C4 | site-public | SP16-aide-enregistrer-un-paiement-recu.html | Aide : enregistrer un paiement reçu | Site public (sans compte) | page vivante | Paiement par lien dans le forfait, avec un compte Stripe connecté | abonnements-formules.md l. 26 ; abonnements-formules.md l. 20 |
+| WBj-C5 | site-public | SP2-ce-que-fait-piliqi.html | Ce que fait PILIQI | Site public (sans compte) | page vivante | Le propriétaire vend d’office, paiement par lien dans le forfait, fonctions en plus du forfait, 1 Go compris et « Stockage » | comptes-et-equipe.md l. 33 ; abonnements-formules.md l. 19 ; developpement.md l. 36 |
+| WBj-C6 | site-public | SP9-commencer.html | Commencer | Site public (sans compte) | page vivante | Crédit de TVA avec « TVA en temps réel », bilan d’ouverture avec « Comptabilité », lien vers « Abonnements » | abonnements-formules.md l. 22 ; abonnements-formules.md l. 23 ; developpement.md l. 36 |
+| WBj-C7 | site-public | SP3-facture-electronique.html | Facture électronique | Site public (sans compte) | page vivante | Citation juste dans la bande, page inchangée | developpement.md l. 36 |
+| WBj-C8 | site-public | SP4-caisse-securisee.html | Caisse sécurisée | Site public (sans compte) | page vivante | Citation juste dans la bande ; fond de l’appel au contraste AA | developpement.md l. 36 |
+| WBj-C9 | site-public | SP5-pour-votre-activite.html | Pour votre activité | Site public (sans compte) | page vivante | Citations justes dans la bande ; fond de l’appel au contraste AA | developpement.md l. 36 |
+| WBj-C10 | site-public | SP7-securite-et-donnees.html | Sécurité et données | Site public (sans compte) | page vivante | « les archives signées de chaque établissement », citation juste | developpement.md l. 36 |
+| WBj-C11 | site-public | SP11-demonstration.html | Démonstration | Site public (sans compte) | page vivante | Citation juste dans la bande ; fond de l’appel au contraste AA | developpement.md l. 36 |
+| WBj-C12 | site-public | SP12-etat-du-service.html | État du service | Site public (sans compte) | page vivante | Citation juste dans la bande ; fond de l’appel au contraste AA | developpement.md l. 36 |

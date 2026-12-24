@@ -1,6 +1,6 @@
 # Textes des écrans du module 2, avec leur source
 
-495 textes distincts : 9 du catalogue (`maquette/demo/messages-fr.json`), 92 repris à l’identique du PILIQI existant (classe indiquée, vérifié dans `app/`, `resources/` et `lang/`), 13 adaptés du PILIQI existant, 381 proposés.
+482 textes distincts : 8 du catalogue (`maquette/demo/messages-fr.json`), 92 repris à l’identique du PILIQI existant (classe indiquée, vérifié dans `app/`, `resources/` et `lang/`), 13 adaptés du PILIQI existant, 369 proposés.
 
 - `cat:<clé>` : le texte de `messages-fr.json`, mot pour mot.
 - `pil:<Classe>` : le texte du PILIQI existant, retrouvé mot pour mot dans son code.
@@ -11,10 +11,9 @@
 |---|---|---|
 | `cat:confirmation.connexion.precedente` | Vous êtes connecté. Dernière connexion : 02/12/2027 à 18:04. | `S1-societe-suspendue` |
 | `cat:confirmation.connexion.premiere` | Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil. | `M4-premier-mot-de-passe` |
-| `cat:confirmation.etablissement.proprietaire_vend.coche` | Je vends moi-même ici | `L2-lien-vente`, `L2-lien-vente-mot-de-passe` |
 | `cat:refus.connexion.impossible` | Ce compte ne peut pas se connecter. | `C5-connexion-compte-ferme` |
 | `cat:refus.mot_de_passe.identifiant` | Le mot de passe ne doit être ni votre identifiant, ni le contenir. | `M4-mot-de-passe-refus` |
-| `cat:refus.mot_de_passe.incorrect` | Le mot de passe est incorrect. | `L2-lien-vente-mot-de-passe`, `P4-profil-mot-de-passe`, `T5-transmission-mot-de-passe` |
+| `cat:refus.mot_de_passe.incorrect` | Le mot de passe est incorrect. | `P4-profil-mot-de-passe`, `T5-transmission-mot-de-passe` |
 | `cat:refus.mot_de_passe.repete` | Le mot de passe ne doit pas être un seul caractère répété. | `A3-mot-de-passe-refus` |
 | `cat:refus.mot_de_passe.suite` | Le mot de passe ne doit pas être une suite de chiffres. | `A3-mot-de-passe-refus`, `M2-nouveau-mot-de-passe-refus` |
 | `cat:refus.mot_de_passe.trop_court` | Le mot de passe doit compter au moins 8 caractères. | `A3-inscription-erreurs`, `A3-mot-de-passe-refus` |
@@ -110,7 +109,7 @@
 | `pil:code/saisir.blade` | . Saisissez le SIREN et le code imprimés sur le courrier recommandé : l’éditeur poursuit ensuite la procédure et vous contacte. | `K6-code-procedure-editeur` |
 | `pil:code/saisir.blade` | Le code est reconnu : l’éditeur poursuit la procédure et vous contacte. | `K6-code-procedure-editeur` |
 | `pil:lang/passwords::throttled` | Veuillez patienter avant de réessayer. | `M1-lien-attente` |
-| `adapté:AccepterLaTransmission` | En confirmant, vous devenez le propriétaire de la société : vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse l.fontaine@exemple.fr deviendra votre adresse de connexion. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
+| `adapté:AccepterLaTransmission` | En confirmant, vous devenez le propriétaire de la société : vous aurez tous les droits dans la société et dans chacun de ses établissements, vente comprise, et votre adresse l.fontaine@exemple.fr deviendra votre adresse de connexion. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `adapté:ConfirmerInscriptionController` | Un courrier recommandé partira aussitôt au représentant légal de votre entreprise, à l’adresse officielle de son siège, avec le code qui valide l’inscription. Vous serez connecté à l’espace de votre société, que vous pourrez configurer en attendant ce code. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `adapté:ConfirmerNouvelleAdresseController` | Votre adresse de connexion est désormais c.ferrand.nouvelle@exemple.fr : connectez-vous avec elle. | `P11-adresse-confirmee` |
 | `adapté:ConfirmerNouvelleAdresseController` | Votre adresse professionnelle est désormais s.marchetti@exemple.fr : les liens de votre mot de passe y partiront. Vous vous connectez toujours avec votre identifiant. | `P12-adresse-expert-confirmee` |
@@ -242,14 +241,7 @@
 | `prop` | Cochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu’ils font. | `L1-lien-etablissements`, `L1-lien-aucun-etablissement`, `L1-lien-diffusion-partielle`, `L1-lien-avertissement`, `L1-lien-nic-refuse`, `L1-lien-code-refuse` |
 | `prop` | Établissements saisis à la main : cinq essais refusés | `L1-lien-nic-refuse` |
 | `prop` | Chaque refus dit pourquoi, sous le champ ; rien ne s’enregistre tant qu’un NIC est refusé. | `L1-lien-nic-refuse` |
-| `prop` | Autorisations de vente et caisse personnelle dans cet établissement | `L2-lien-vente` |
-| `prop` | Cochée, elle vous donne dans cet établissement les autorisations de vente : créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d’avoir, vendre sans stock. | `L2-lien-vente` |
-| `prop` | Vos ventes sont à votre nom, comme celles de tout vendeur, et vous avez une caisse personnelle. | `L2-lien-vente` |
-| `prop` | Vous la décochez quand votre caisse y est fermée. Aucune vente réelle n’est possible avant la validation de la société. | `L2-lien-vente` |
-| `prop` | Votre mot de passe | `L2-lien-vente`, `L2-lien-vente-mot-de-passe`, `P1-profil-proprietaire`, `P2-profil-adresse-en-attente`, `P3-profil-changer-adresse`, `P3-profil-adresse-lien-envoye` et 9 autres |
-| `prop` | Redemandé pour cocher « Je vends moi-même ici ». | `L2-lien-vente` |
-| `prop` | Votre vente | `L2-lien-vente`, `L2-lien-vente-mot-de-passe`, `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
-| `prop` | Vendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l’autre. | `L2-lien-vente`, `L2-lien-vente-mot-de-passe` |
+| `prop` | Votre mot de passe | `P1-profil-proprietaire`, `P2-profil-adresse-en-attente`, `P3-profil-changer-adresse`, `P3-profil-adresse-lien-envoye` et 9 autres |
 | `prop` | Confirmez votre inscription | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Relisez : à la confirmation, votre société et votre compte sont créés. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Société | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
@@ -257,7 +249,6 @@
 | `prop` | L’adresse sert à se connecter une fois confirmée par un lien. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Modifier | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Établissements | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
-| `prop` | « Je vends moi-même ici » cochée ; décochée à la Cave du Quai | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Confirmer et envoyer le courrier recommandé | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail vous sera envoyé. | `L4-lien-invalide` |
 | `prop` | Recommencer l’inscription | `L4-lien-invalide` |
@@ -375,7 +366,6 @@
 | `prop` | Propriétaire aujourd’hui | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `prop` | Propriétaire demain | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `prop` | S. Haddad devient administrateur : toutes les autorisations d’établissement sauf celles de vente, toutes celles de la société ; il garde son identifiant et ne se connecte plus qu’avec lui. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
-| `prop` | Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `prop` | Vous signez les attestations à la main : seul le propriétaire qui a validé la société par le code du courrier les signe dans l’application. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `prop` | Refuser la proposition | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte`, `T5-transmission-adresse-changee` et 1 autres |
 | `prop` | SAS Mobile Express · SIREN  | `T1-transmission-proposition`, `T2-transmission-refus`, `T3-transmission-acceptee`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant`, `T7-transmission-caisse-ouverte` et 5 autres |
@@ -384,15 +374,12 @@
 | `prop` | SAS Mobile Express | `T2-transmission-refus`, `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | Votre adresse de connexion est l.fontaine@exemple.fr. L’ancien propriétaire, S. Haddad, est administrateur. | `T3-transmission-acceptee` |
 | `prop` | À faire en tant que propriétaire | `T3-transmission-acceptee` |
-| `prop` | Cochez « Je vends moi-même ici » | `T3-transmission-acceptee` |
-| `prop` | Dans chaque établissement où vous vendez : elle se décoche à chaque transmission. | `T3-transmission-acceptee` |
-| `prop` | Voir les établissements | `T3-transmission-acceptee` |
 | `prop` | Signez les attestations à la main | `T3-transmission-acceptee` |
 | `prop` | Elles ne se signent pas dans l’application pour un propriétaire par transmission. | `T3-transmission-acceptee` |
 | `prop` | Une proposition de transmission vaut 24 heures et ne s’accepte que connecté au compte à qui elle est adressée. Demandez au propriétaire d’en faire une nouvelle. | `T4-transmission-expiree` |
 | `prop` | Retour à mon espace | `T4-transmission-expiree` |
 | `prop` | Vous ne pouvez pas devenir propriétaire tant que votre mot de passe est votre identifiant. Choisissez d’abord le vôtre dans votre profil, puis revenez à ce lien : il reste valable. | `T6-transmission-mot-de-passe-identifiant` |
-| `prop` | La propriété ne peut pas passer maintenant : une caisse personnelle de S. Haddad est encore ouverte. Elle passera dès que toutes ses caisses seront fermées ; le lien reste valable jusqu’au 04/12/2027 à 10:05. | `T7-transmission-caisse-ouverte` |
+| `prop` | La propriété ne peut pas passer maintenant : une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte. Elle passera dès que toutes ses caisses seront fermées ; le lien reste valable jusqu’au 04/12/2027 à 10:05. | `T7-transmission-caisse-ouverte` |
 | `prop` | Administrateur qui devient propriétaire | `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | administrateur de tous les établissements | `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | Pas encore d’adresse e-mail : elle est exigée pour recevoir le lien. | `T8-transmission-proposer` |

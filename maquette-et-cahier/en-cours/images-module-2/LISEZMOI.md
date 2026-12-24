@@ -1,19 +1,19 @@
 # Module 2 : images des écrans, acceptées par l'éditeur
 
-**Acceptées le 09/12/2026** : les 97 écrans et leurs textes (« ils sont parfaits »). Les décisions de droit sont écrites dans les règles (`comptes-et-equipe.md`, `ecrans.md`, `societe-et-etablissements.md`) et dans `cahier/4` (R6 à R9) ; les réponses aux questions sont plus bas, « Réponses aux questions ». En codant ces écrans, les adresses e-mail fictives sont sur le domaine réservé `.example` (`demonstration.md`), à la place de `@exemple.fr` des images.
+**Acceptées le 09/12/2026** : les 95 écrans et leurs textes (« ils sont parfaits »). Les décisions de droit sont écrites dans les règles (`comptes-et-equipe.md`, `ecrans.md`, `societe-et-etablissements.md`) et dans `cahier/4` (R6 à R9) ; les réponses aux questions sont plus bas, « Réponses aux questions ». En codant ces écrans, les adresses e-mail fictives sont sur le domaine réservé `.example` (`demonstration.md`), à la place de `@exemple.fr` des images.
 
-97 écrans nouveaux (S139 de `CONTRADICTIONS.md`) dans le style accepté le 08/12/2026 (`ecrans.md`) : l’inscription, le lien d’inscription, le code du courrier recommandé, la connexion, la double authentification, le mot de passe, la société suspendue ou close, le profil et la transmission de la propriété. Ce sont des images : aucun code n’est écrit dans la maquette. Un écran ne se code qu’une fois son image acceptée, et comme elle (`CLAUDE.md`, point 8).
+95 écrans nouveaux (S139 de `CONTRADICTIONS.md`) dans le style accepté le 08/12/2026 (`ecrans.md`) : l’inscription, le lien d’inscription, le code du courrier recommandé, la connexion, la double authentification, le mot de passe, la société suspendue ou close, le profil et la transmission de la propriété. Ce sont des images : aucun code n’est écrit dans la maquette. Un écran ne se code qu’une fois son image acceptée, et comme elle (`CLAUDE.md`, point 8).
 
 ## Comment lire ce dossier
 
-- `index.html` montre les 388 images, groupées comme ci-dessous. Chaque image est dans un simple `<div class="cadre">`, sans chargement différé.
+- `index.html` montre les 380 images, groupées comme ci-dessous. Chaque image est dans un simple `<div class="cadre">`, sans chargement différé.
 - Chaque écran a sa page HTML autonome, du même nom que ses images. Elle n'a ni script ni appel extérieur ; la police Inter est intégrée et les icônes sont en SVG dans la page.
   - Les fenêtres sont dessinées ouvertes ; derrière un voile, la page est `inert`.
   - Les QR codes sont des SVG en ligne, fictifs.
 - Chaque écran existe en mode clair et sombre, à 1 280 et à 390 px, en WebP sans perte (pixel pour pixel celui de la capture PNG) au facteur 2 : `<écran>-<clair|sombre>-<1280|390>.webp`.
 - Styles : les feuilles de la maquette (`app.css` à `app6.css`), `module-1.css` (inchangé d'un octet) et `module-2.css`, qui n'ajoute que les composants qui manquaient. Aucun fichier de la maquette n'est modifié.
 - Espace public : une page sobre, centrée, avec le logo PILIQI, sans menu latéral, le pied de page des mentions. Espace connecté : la barre et le menu de la maquette, verts dans l'administration de la société, indigo dans le panneau d'un établissement ; les pages d'une société suspendue, résiliée ou révoquée n'ont pas de menu (`coque-simple`).
-- Textes : 9 du catalogue `maquette/demo/messages-fr.json`, 92 repris mot pour mot du PILIQI existant (retrouvés dans son code), 13 adaptés de l'existant, 381 proposés. Les textes adaptés et proposés sont tous écrits plus bas, dans « Textes à relire » ; `TEXTES.md` donne en plus les textes repris à l'identique.
+- Textes : 8 du catalogue `maquette/demo/messages-fr.json`, 92 repris mot pour mot du PILIQI existant (retrouvés dans son code), 13 adaptés de l'existant, 369 proposés. Les textes adaptés et proposés sont tous écrits plus bas, dans « Textes à relire » ; `TEXTES.md` donne en plus les textes repris à l'identique.
 - Aucune TVA ne s'affiche nulle part dans ces écrans.
 
 ## Données fictives
@@ -72,7 +72,7 @@ Ce que l’inscription refuse ou signale : SIREN déjà pris, inconnu, cessé, c
 
 ### Le lien d’inscription
 
-Le message « vérifiez vos e-mails », puis les trois dernières étapes que le lien ouvre (établissements, « Je vends moi-même ici », confirmation) et le lien expiré ou déjà servi.
+Le message « vérifiez vos e-mails », puis les deux dernières étapes que le lien ouvre (établissements, confirmation) et le lien expiré ou déjà servi.
 
 | Écran | Espace | Ce qu’il montre |
 |---|---|---|
@@ -80,11 +80,9 @@ Le message « vérifiez vos e-mails », puis les trois dernières étapes que le
 | `L1-lien-aucun-etablissement` · Le lien · étape 4, aucun établissement coché | public | Le refus de continuer sans établissement : la société naît avec au moins un établissement. |
 | `L1-lien-etablissements` · Le lien · étape 4, les établissements | public | Les trois établissements actifs de Brasserie du Quai lus au répertoire : le siège et la Cave cochés, chacun avec son code et ses activités proposées d’après son code d’activité ; Traiteur du Quai décoché. |
 | `L1-lien-avertissement` · Le lien · étape 4, un avertissement du code d’activité | public | Un cabinet médical (code 86.21Y, activité exonérée de TVA) : aucune activité proposée, et l’avertissement du code d’activité, qui ne bloque rien. |
-| `L2-lien-vente` · Le lien · étape 5, « Je vends moi-même ici » | public | Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu’elle ouvre et le mot de passe redemandé. |
-| `L2-lien-vente-mot-de-passe` · Le lien · étape 5, mot de passe incorrect | public | Le refus du catalogue sous le champ du mot de passe redemandé. |
-| `L3-lien-case-non-cochee` · Le lien · étape 6, la case « définitif » non cochée | public | Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. |
-| `L3-lien-confirmation` · Le lien · étape 6, la confirmation | public | Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société. |
-| `L3-lien-trop-de-courriers` · Le lien · étape 6, trop de courriers depuis cette adresse | public | La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit. |
+| `L3-lien-case-non-cochee` · Le lien · étape 5, la case « définitif » non cochée | public | Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. |
+| `L3-lien-confirmation` · Le lien · étape 5, la confirmation | public | Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société. |
+| `L3-lien-trop-de-courriers` · Le lien · étape 5, trop de courriers depuis cette adresse | public | La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit. |
 | `L4-lien-invalide` · Le lien · expiré, déjà servi ou inconnu | public | Une seule page, un seul texte pour un lien expiré (24 heures), déjà servi ou inconnu : l’écran ne dit pas lequel des trois. |
 
 ### Le code du courrier recommandé
@@ -199,7 +197,7 @@ La proposition vue par le nouveau propriétaire, l’acceptation, le refus, le l
 |---|---|---|
 | `T1-transmission-proposition` · Transmission · la proposition vue par le nouveau propriétaire | administration de la société | L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu’à quand, ce qui change pour lui et pour l’ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ». |
 | `T2-transmission-refus` · Transmission · refuser la proposition | administration de la société | La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s’il le veut. |
-| `T3-transmission-acceptee` · Transmission · la propriété est acceptée | administration de la société | Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : cocher « Je vends moi-même ici » là où il vend. |
+| `T3-transmission-acceptee` · Transmission · la propriété est acceptée | administration de la société | Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : signer les attestations à la main. |
 | `T4-transmission-expiree` · Transmission · lien expiré, annulé ou qui ne vous est pas destiné | administration de la société | Après 24 heures, ou si le propriétaire a annulé, ou si le lien n’est pas pour ce compte : un seul texte de PILIQI, qui ne dit pas lequel. |
 | `T5-transmission-adresse-changee` · Transmission · l’adresse a changé depuis la demande | administration de la société | L’adresse du compte n’est plus celle à laquelle la proposition a été envoyée : le lien ne vaut plus, il faut demander au propriétaire une nouvelle proposition. |
 | `T5-transmission-adresse-prise` · Transmission · l’adresse ne peut pas devenir celle d’un propriétaire | administration de la société | Un propriétaire ne partage pas son adresse de connexion avec un autre : le refus ne dit rien d’autre que « cette adresse », et renvoie au profil. |
@@ -239,7 +237,7 @@ Rien ne se retire (S139). Chaque champ, choix, message et geste de l’existant 
 |---|---|---|
 | `InscriptionSociete` (+ `TypeDActivite`) | Le menu « Votre activité » sans valeur par défaut ; le SIREN contrôlé (clé de Luhn) et lu au répertoire ; l’adresse e-mail, le mot de passe et sa confirmation ; l’acceptation ; le message neutre « Si ces informations permettent l’inscription… » ; le refus du SIREN déjà pris. | A1 à A4 : le menu devient deux choix en ligne ; le message neutre est celui de A4 ; le refus du SIREN pris est A2-siren-pris, mot pour mot, sans rien d’autre ; les refus de saisie sont A3-inscription-erreurs. |
 | `ControleSirene`, `CreerSocieteAction` | Les motifs : SIREN inconnu, entreprise cessée, code d’activité qui n’est pas 69.20Y ni 69.20Z pour un cabinet, répertoire indisponible. | A2-siren-inconnu, A2-siren-ferme, A2-cabinet-code, A2-repertoire-indisponible : chaque motif est un état, son texte repris mot pour mot. |
-| `ConfirmerInscriptionController` + `inscription/confirmer.blade` | Le lien de 24 heures, la liste des établissements actifs du SIREN à cocher, le code et les activités de chacun, « Je vends moi-même ici », le mot de passe redemandé, la case « définitif » du type, la limite de courriers par adresse IP, le lien invalide. | L1 à L4 : une page à six étapes en deux temps (« Votre demande », « Après votre e-mail ») ; un seul écran, un seul texte pour le lien expiré, déjà servi ou inconnu (L4). |
+| `ConfirmerInscriptionController` + `inscription/confirmer.blade` | Le lien de 24 heures, la liste des établissements actifs du SIREN à cocher, le code et les activités de chacun, la case « définitif » du type, la limite de courriers par adresse IP, le lien invalide. | L1 à L4 : une page à cinq étapes en deux temps (« Votre demande », « Après votre e-mail ») ; un seul écran, un seul texte pour le lien expiré, déjà servi ou inconnu (L4). |
 | `code/saisir.blade` + `CodeDuCourrierController` + `SaisirCodeDeConfirmationAction` | La page publique du code : SIREN, code, adresse e-mail et mot de passe de l’inscription (ou un choix nouveau pour qui devient propriétaire) ; un message unique pour un code faux ; la limite de saisies par heure ; le mot de passe qui n’est pas celui de l’inscription ; la validation impossible ; le courrier d’une procédure de l’éditeur. | K1 à K6, un état par refus, sans jamais redonner le code ni le mot de passe saisis. |
 | `VerificationSociete` (page de la société) | La chronologie, le destinataire, la saisie du code, le nouveau courrier (confirmation), le dépôt de pièces, la pièce déposée. | V1 à V8 et X1 ; la date de clôture à 30 jours, un seul nouveau courrier au plus tôt 15 jours après le premier (`societe-et-etablissements.md`). |
 | `Connexion` | L’identifiant de 8 chiffres ou l’adresse e-mail du propriétaire ; le mot de passe ; « Rester connecté » ; le refus unique ; la limite d’essais ; le poste non reconnu ; le compte suspendu ou retiré ; la confirmation « Dernière connexion ». | C1 à C5 et S1 (la confirmation « Dernière connexion » du catalogue s’affiche au premier écran d’une société suspendue). |
@@ -268,7 +266,7 @@ Chaque message du PILIQI existant (constantes `MESSAGE_*`, `MOTIF_*`, règles de
 | Section | Classes | Rôle |
 |---|---|---|
 | 1. Espace public | `body.pub`, `.pub-haut`, `.pub-centre`, `.pub-carte`, `.pub-entete`, `.pub-pastille`, `.pub-titre`, `.pub-formulaire`, `.pub-actions`, `.pub-pied` | Page sobre, centrée, logo, sans menu latéral ; pied avec les mentions. |
-| 2. Parcours d’inscription | `.parcours`, `.parcours-court` | Six étapes en deux temps ; une barre simple à 390 px. |
+| 2. Parcours d’inscription | `.parcours`, `.parcours-court` | Cinq étapes en deux temps ; une barre simple à 390 px. |
 | 3. Choix | `.choix`, `.choix__ligne`, `.choix__etendu`, `.puces` | Une ligne bordée, le rond ou la case puis son libellé, le choix retenu en couleur (`:has(input:checked)`). |
 | 4. Champs | mot de passe avec œil, règles qui se cochent, message d’erreur sous le champ | Les champs viennent de `module-1.css` ; ceci n’ajoute que ce qui manque. |
 | 5. Répertoire Sirene et courrier | `.sirene`, `.recap`, `.chronologie`, `.destinataire`, `.code-lettre` | La lecture au répertoire, le récapitulatif, la chronologie du courrier recommandé. |
@@ -281,7 +279,7 @@ Les jetons `--m1-*` de `module-1.css` changent seuls de valeur en mode sombre ; 
 
 ## Textes à relire
 
-Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs écrans. Les 9 du catalogue et les 92 repris mot pour mot sont dans `TEXTES.md`.
+Les 13 textes adaptés de l’existant et les 369 textes proposés, avec leurs écrans. Les 8 du catalogue et les 92 repris mot pour mot sont dans `TEXTES.md`.
 
 | Source | Texte | Écrans |
 |---|---|---|
@@ -360,14 +358,7 @@ Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs �
 | `prop` | Commune | `L1-lien-diffusion-partielle` |
 | `prop` | Celle du répertoire : elle ne change pas. | `L1-lien-diffusion-partielle` |
 | `prop` | Le courrier recommandé part toujours à l’adresse que le registre national des entreprises (INPI) donne au représentant légal, jamais à celle que vous tapez ici. | `L1-lien-diffusion-partielle` |
-| `prop` | Autorisations de vente et caisse personnelle dans cet établissement | `L2-lien-vente` |
-| `prop` | Cochée, elle vous donne dans cet établissement les autorisations de vente : créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d’avoir, vendre sans stock. | `L2-lien-vente` |
-| `prop` | Vos ventes sont à votre nom, comme celles de tout vendeur, et vous avez une caisse personnelle. | `L2-lien-vente` |
-| `prop` | Vous la décochez quand votre caisse y est fermée. Aucune vente réelle n’est possible avant la validation de la société. | `L2-lien-vente` |
-| `prop` | Votre mot de passe | `L2-lien-vente`, `L2-lien-vente-mot-de-passe`, `P1-profil-proprietaire`, `P2-profil-adresse-en-attente` et 11 autres |
-| `prop` | Redemandé pour cocher « Je vends moi-même ici ». | `L2-lien-vente` |
-| `prop` | Votre vente | `L2-lien-vente`, `L2-lien-vente-mot-de-passe`, `L3-lien-confirmation`, `L3-lien-case-non-cochee` et 1 autres |
-| `prop` | Vendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l’autre. | `L2-lien-vente`, `L2-lien-vente-mot-de-passe` |
+| `prop` | Votre mot de passe | `P1-profil-proprietaire`, `P2-profil-adresse-en-attente` et 11 autres |
 | `prop` | Confirmez votre inscription | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Relisez : à la confirmation, votre société et votre compte sont créés. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `adapté:ConfirmerInscriptionController` | Un courrier recommandé partira aussitôt au représentant légal de votre entreprise, à l’adresse officielle de son siège, avec le code qui valide l’inscription. Vous serez connecté à l’espace de votre société, que vous pourrez configurer en attendant ce code. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
@@ -376,7 +367,6 @@ Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs �
 | `prop` | L’adresse sert à se connecter une fois confirmée par un lien. | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Modifier | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Établissements | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
-| `prop` | « Je vends moi-même ici » cochée ; décochée à la Cave du Quai | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Confirmer et envoyer le courrier recommandé | `L3-lien-confirmation`, `L3-lien-case-non-cochee`, `L3-lien-trop-de-courriers` |
 | `prop` | Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail vous sera envoyé. | `L4-lien-invalide` |
 | `prop` | Recommencer l’inscription | `L4-lien-invalide` |
@@ -631,9 +621,8 @@ Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs �
 | `prop` | Il reste 23 h 41 | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | Propriétaire aujourd’hui | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | Propriétaire demain | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
-| `adapté:AccepterLaTransmission` | En confirmant, vous devenez le propriétaire de la société : vous aurez tous les droits dans la société et dans chacun de ses établissements, sauf celui de vendre, et votre adresse l.fontaine@exemple.fr deviendra votre adresse de connexion. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
+| `adapté:AccepterLaTransmission` | En confirmant, vous devenez le propriétaire de la société : vous aurez tous les droits dans la société et dans chacun de ses établissements, vente comprise, et votre adresse l.fontaine@exemple.fr deviendra votre adresse de connexion. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | S. Haddad devient administrateur : toutes les autorisations d’établissement sauf celles de vente, toutes celles de la société ; il garde son identifiant et ne se connecte plus qu’avec lui. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
-| `prop` | Chaque « Je vends moi-même ici » se décoche : vous la cochez vous-même là où vous vendez. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | Vous signez les attestations à la main : seul le propriétaire qui a validé la société par le code du courrier les signe dans l’application. | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | Refuser la proposition | `T1-transmission-proposition`, `T2-transmission-refus`, `T5-transmission-mot-de-passe`, `T6-transmission-mot-de-passe-identifiant` et 3 autres |
 | `prop` | SAS Mobile Express · SIREN  | `T1-transmission-proposition`, `T2-transmission-refus`, `T3-transmission-acceptee`, `T5-transmission-mot-de-passe` et 7 autres |
@@ -642,15 +631,12 @@ Les 13 textes adaptés de l’existant et les 381 textes proposés, avec leurs �
 | `prop` | SAS Mobile Express | `T2-transmission-refus`, `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | Votre adresse de connexion est l.fontaine@exemple.fr. L’ancien propriétaire, S. Haddad, est administrateur. | `T3-transmission-acceptee` |
 | `prop` | À faire en tant que propriétaire | `T3-transmission-acceptee` |
-| `prop` | Cochez « Je vends moi-même ici » | `T3-transmission-acceptee` |
-| `prop` | Dans chaque établissement où vous vendez : elle se décoche à chaque transmission. | `T3-transmission-acceptee` |
-| `prop` | Voir les établissements | `T3-transmission-acceptee` |
 | `prop` | Signez les attestations à la main | `T3-transmission-acceptee` |
 | `prop` | Elles ne se signent pas dans l’application pour un propriétaire par transmission. | `T3-transmission-acceptee` |
 | `prop` | Une proposition de transmission vaut 24 heures et ne s’accepte que connecté au compte à qui elle est adressée. Demandez au propriétaire d’en faire une nouvelle. | `T4-transmission-expiree` |
 | `prop` | Retour à mon espace | `T4-transmission-expiree` |
 | `prop` | Vous ne pouvez pas devenir propriétaire tant que votre mot de passe est votre identifiant. Choisissez d’abord le vôtre dans votre profil, puis revenez à ce lien : il reste valable. | `T6-transmission-mot-de-passe-identifiant` |
-| `prop` | La propriété ne peut pas passer maintenant : une caisse personnelle de S. Haddad est encore ouverte. Elle passera dès que toutes ses caisses seront fermées ; le lien reste valable jusqu’au 04/12/2027 à 10:05. | `T7-transmission-caisse-ouverte` |
+| `prop` | La propriété ne peut pas passer maintenant : une caisse personnelle de S. Haddad, avec des ventes du jour, est encore ouverte. Elle passera dès que toutes ses caisses seront fermées ; le lien reste valable jusqu’au 04/12/2027 à 10:05. | `T7-transmission-caisse-ouverte` |
 | `prop` | Administrateur qui devient propriétaire | `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | administrateur de tous les établissements | `T8-transmission-proposer`, `T8-transmission-proposer-refus` |
 | `prop` | Pas encore d’adresse e-mail : elle est exigée pour recevoir le lien. | `T8-transmission-proposer` |
@@ -686,7 +672,7 @@ Décisions de droit que les règles ne contiennent pas encore, avec leurs source
 
 1. **Acceptation des conditions générales d’utilisation.** La case « J’accepte les conditions générales d’utilisation de PILIQI » est non précochée et obligatoire, avec le lien vers les conditions, lisibles avant la demande ; sans elle rien n’est créé (A3-inscription-erreurs). PILIQI conserve la preuve : version des conditions acceptée, instant en UTC, société et propriétaire concernés.
    - Sources : Code civil, art. 1127-1 à 1127-3 (contrat conclu par voie électronique : information avant la commande, vérification et correction avant confirmation, accusé de réception) ; l’art. 1127-2 est confirmé, le texte des art. 1127-1 et 1127-3 est à relire sur Légifrance avant l’écriture. L’art. 1127-3 permet d’y déroger entre professionnels : PILIQI le respecte quand même, parce que le coût est nul.
-2. **Vérification de la commande avant confirmation et accusé de réception.** Le récapitulatif de l’étape 6 (L3-lien-confirmation) permet de revoir et de corriger chaque donnée (« Modifier ») avant le bouton qui crée la société. L’accusé de réception est un e-mail envoyé après ce bouton (société créée, courrier recommandé parti, lien de la page « Vérification ») : le lien d’inscription n’en tient pas lieu, puisqu’il précède la confirmation. Cet e-mail n’est pas un écran ; il est à écrire avec les e-mails du module.
+2. **Vérification de la commande avant confirmation et accusé de réception.** Le récapitulatif de l’étape 5 (L3-lien-confirmation) permet de revoir et de corriger chaque donnée (« Modifier ») avant le bouton qui crée la société. L’accusé de réception est un e-mail envoyé après ce bouton (société créée, courrier recommandé parti, lien de la page « Vérification ») : le lien d’inscription n’en tient pas lieu, puisqu’il précède la confirmation. Cet e-mail n’est pas un écran ; il est à écrire avec les e-mails du module.
    - Sources : Code civil, art. 1127-2 (le destinataire de l’offre doit avoir la possibilité de vérifier le détail de sa commande et son prix total, et de corriger d’éventuelles erreurs, avant de confirmer ; l’auteur de l’offre accuse réception sans délai injustifié de la commande qui lui a été ainsi adressée).
 3. **Déclaration d’agir pour l’entreprise.** La seconde case de A3 : « Je déclare agir pour cette entreprise ». Elle n’est qu’une déclaration : la preuve de la qualité vient du courrier recommandé, adressé au siège officiel, dont le code valide la société ; avant cette validation aucune opération commerciale réelle n’est permise (`societe-et-etablissements.md`).
    - Sources : Aucune source légale propre : la case reprend la règle de l’éditeur (vérification par courrier recommandé au siège) et ne crée aucune obligation nouvelle.
@@ -747,11 +733,11 @@ Des choix de produit, chacun avec ma proposition.
 
 ## Contrôles
 
-- Les 97 pages et leurs 388 PNG ont été regardés en montages (1 280 et 390 px, mode clair et mode sombre) au fil de la construction. Dernière série : le remplacement des adresses par `@exemple.fr` et les 13 écrans ajoutés ont été regardés en montage pour un échantillon (A4, P2, T1, K1 et les 13 nouveaux) ; les 31 pages qui portent une adresse ont passé les contrôles automatiques complets.
+- Les 95 pages et leurs 380 PNG ont été regardés en montages (1 280 et 390 px, mode clair et mode sombre) au fil de la construction. Dernière série : le remplacement des adresses par `@exemple.fr` et les 13 écrans ajoutés ont été regardés en montage pour un échantillon (A4, P2, T1, K1 et les 13 nouveaux) ; les 31 pages qui portent une adresse ont passé les contrôles automatiques complets.
 - Playwright (Chromium) ouvre chaque page dans chaque mode et à chaque largeur : 0 requête autre que `file://`, Inter chargée, aucune classe sans définition dans les feuilles, aucun mot « magasin », aucun défilement de côté à 390 px.
 - Contraste mesuré dans le DOM : texte à 4,5:1 au moins (3:1 pour les grands textes), bordure d’un champ ou d’un état à 3:1 au moins, en clair, en sombre par la préférence du navigateur et en sombre par `data-theme="dark"`.
 - Chaque SIREN et chaque SIRET fictif passe la clé de Luhn (vérifié à la construction ; la construction s’arrête sinon).
-- `index.html` : 97 liens de pages, 388 images, aucune cassée, aucune adresse extérieure, aucun défilement de côté.
+- `index.html` : 95 liens de pages, 380 images, aucune cassée, aucune adresse extérieure, aucun défilement de côté.
 - `module-1.css` n’a pas changé d’un octet ; aucun fichier de la maquette n’est modifié.
 
 ## Écarts avec la consigne

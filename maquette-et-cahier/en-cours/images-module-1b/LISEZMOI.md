@@ -17,13 +17,13 @@ Images seulement : aucun code de PILIQI n’est écrit. Ce dossier (`images-modu
 | F1.1 · F1.2 | `F1.1-menu-espace-client-administrateur` | `depart-F1.1-menu-espace-client-administrateur` (E21.3, C. Lemoine, administrateur) | Correction proposée : « Journal d’audit » retiré des deux groupes « La société » du menu (F1.1) ; l’entrée « Établissements » reste au pluriel (F1.2). Retiré : l’entrée « Journal d’audit », mêmes règles | ecrans.md l. 90 (menu de la société, administrateur sans journal d’audit) ; comptes-et-equipe.md l. 91 (gestes réservés au propriétaire) ; isolation-et-lectures.md l. 24 et l. 55 (aucun écran ne laisse deviner le nombre d’établissements) |
 | F1.4 | `F1.4-a-modification` | `depart-F1.4-a-modification` (original, 753 118 902) | Données fixes : SIREN 007 788 995 de Maison Ferrand, SIRET 00778899500012, à la place de 753 118 902 (clé de Luhn fausse) | demonstration.md l. 34 ; images-module-1/LISEZMOI.md l. 29 à 35 (SIREN et SIRET de Maison Ferrand) |
 
-## F1.4 : les douze pages corrigées à leur place dans `images-remises-p1-p2/`
+## F1.4 : les onze pages corrigées à leur place dans `images-remises-p1-p2/`
 
 Même nom, quatre images recapturées, bande « Données fixes · SIREN 007 788 995 de Maison Ferrand : l’ancien numéro avait une clé fausse (demonstration.md l. 34) (F1.4). », une seconde ligne « Données fixes » pour les SIRET, « Retiré · rien : tout l’écran d’origine est gardé. » :
 
-`A-creation-bulle`, `A-creation-etape-1`, `A-creation-etape-3`, `A-creation-etape-4`, `A-creation-guyane`, `A-creation`, `A-etablissements`, `A-modification-decocher-revente`, `A-modification` (avant et après dans ce dossier), `C3-refus-activite-utilisee`, `C4-refus-occasion-sans-revente`, `C5-refus-activites-administrateur`.
+`A-creation-bulle`, `A-creation-etape-1`, `A-creation-etape-4`, `A-creation-guyane`, `A-creation`, `A-etablissements`, `A-modification-decocher-revente`, `A-modification` (avant et après dans ce dossier), `C3-refus-activite-utilisee`, `C4-refus-occasion-sans-revente`, `C5-refus-activites-administrateur`.
 
-SIRET par page (tous passent la clé de Luhn ; l’ancien 75311890200012 ne la passait pas) : `…12`, `…20` et `…38` pour A-creation*, C4 ; `…12` et `…20` pour A-etablissements ; `…12` pour A-modification, A-modification-decocher-revente et C3 ; `…20` pour C5. Ces douze pages n’avaient pas de bande : elle est ajoutée en tête, avec ses couleurs clair et sombre.
+SIRET par page (tous passent la clé de Luhn ; l’ancien 75311890200012 ne la passait pas) : `…12`, `…20` et `…38` pour A-creation*, C4 ; `…12` et `…20` pour A-etablissements ; `…12` pour A-modification, A-modification-decocher-revente et C3 ; `…20` pour C5. Ces onze pages n’avaient pas de bande : elle est ajoutée en tête, avec ses couleurs clair et sombre.
 
 ## Écarts avec la consigne et points à trancher
 

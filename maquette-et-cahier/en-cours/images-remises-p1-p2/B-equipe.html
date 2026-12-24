@@ -83,7 +83,7 @@ button{font:inherit;color:inherit}
 .ib{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:9px;border:0;background:none;color:var(--tx2);cursor:pointer;position:relative;flex:none}
 .ib:hover{background:var(--sf3);color:var(--tx)}
 .ham{display:none}
-.badge{position:absolute;top:3px;right:2px;min-width:17px;height:17px;border-radius:9px;background:var(--bad);color:#fff;font-size:10.5px;font-weight:600;display:grid;place-items:center;padding:0 4px;line-height:1}
+.badge{position:absolute;top:3px;right:2px;min-width:17px;height:17px;border-radius:9px;background:var(--bad);color:#fff;font-size:10.5px;font-weight:600;display:grid;place-items:center;padding:0 4px;line-height:1}:root[data-theme="dark"] .bell .badge{color:var(--g950)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .bell .badge{color:var(--g950)}}
 .who{display:flex;align-items:center;gap:8px;height:44px;padding:0 10px 0 10px;border:1px solid var(--ln2);border-radius:22px;background:var(--sf);cursor:pointer;text-align:left;min-width:0}
 .who:hover{border-color:var(--ac)}
 .who-k{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ac-t);writing-mode:horizontal-tb;max-width:46px;line-height:1.15}
@@ -101,7 +101,7 @@ body.tour-open .shell{margin-right:384px}
 .ni:hover{background:var(--sf3);color:var(--tx)}
 .ni.on{background:var(--ac-s);color:var(--ac-t)}
 .nl{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.nd{font:600 11px var(--f-m);color:var(--tx3)}
+.nd{font:600 11px var(--f-m);color:var(--tx2)}
 .nb{min-width:20px;height:20px;border-radius:10px;background:var(--ac);color:var(--on-ac);font-size:11px;font-weight:600;display:grid;place-items:center;padding:0 6px}
 .ng{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--tx3);padding:18px 10px 6px}
 .mc-h{display:flex;align-items:center;gap:6px;color:var(--ac-t);border-top:1px solid var(--ln);margin-top:12px;padding-top:16px}
@@ -246,7 +246,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ac);outline-offs
 .fc{min-height:32px;padding:0 12px;border-radius:16px;border:1px solid var(--ln2);background:var(--sf);color:var(--tx2);font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
 .fc:hover{border-color:var(--tx3)}
 .fc.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
-.fc span{opacity:.72;margin-left:3px;font-variant-numeric:tabular-nums}
+.fc span{opacity:1;margin-left:3px;font-variant-numeric:tabular-nums}
 .tog{position:relative;display:inline-block;width:42px;height:24px;flex:none;margin-top:1px}
 .tog input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;z-index:1;min-height:0}
 .sw{position:absolute;inset:0;border-radius:12px;background:var(--ln2);transition:background .2s}
@@ -519,7 +519,7 @@ select.cat{width:auto;min-width:200px;max-width:270px;min-height:32px;padding:3p
 .palres{display:flex;flex-direction:column;gap:2px;margin-top:10px;max-height:52vh;overflow-y:auto}
 .palres .pr{display:flex;flex-direction:column;align-items:flex-start;padding:8px 10px;border:0;border-radius:9px;background:none;cursor:pointer;text-align:left}
 .palres .pr:hover,.palres .pr.on{background:var(--sf3)}
-.palres .pr small{color:var(--tx3)}
+.palres .pr small{color:var(--tx2)}
 #toasts{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:80;display:flex;flex-direction:column;gap:8px;align-items:center;width:min(540px,calc(100% - 32px));pointer-events:none}
 .toast{background:var(--tx);color:var(--bg);padding:10px 14px;border-radius:11px;box-shadow:0 10px 28px rgba(0,0,0,.22);font-size:13.5px;animation:tin .2s ease-out;transition:opacity .4s,transform .4s;border-left:4px solid var(--tx3)}
 .toast.ok{border-left-color:var(--live)} .toast.warn{border-left-color:#F2B45C}
@@ -721,7 +721,7 @@ h1,h2,h3,h4{font-family:var(--f-d);font-stretch:normal;font-weight:700;letter-sp
 .pr2{border:0;box-shadow:var(--ring);border-radius:10px}
 .pr2.on{box-shadow:0 0 0 2px var(--ac)}
 .b{border-radius:8px;font-weight:600;font-size:13.5px}
-.b.p{box-shadow:var(--sh)}
+.b.p{box-shadow:var(--sh);background:var(--p700);border-color:var(--p700)}:where(:root[data-theme="dark"]) .b.p{background:var(--ac);border-color:var(--ac)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .b.p{background:var(--ac);border-color:var(--ac)}}:where(:root[data-theme="dark"]) .b.p:hover{background:var(--ac-h);border-color:var(--ac-h)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .b.p:hover{background:var(--ac-h);border-color:var(--ac-h)}}
 .b.s{font-size:12.5px;border-radius:7px}
 .chip{border-radius:6px;font-weight:500;box-shadow:inset 0 0 0 1px rgba(9,9,11,.07)}
 .chip.ok{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 22%,transparent)}
@@ -775,7 +775,7 @@ input,select,textarea{border-radius:8px;border-color:var(--ln2)}
 .circl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .circl li{display:flex;gap:10px;align-items:flex-start;font-size:13px}
 .circl .chip{min-width:28px;justify-content:center;font-weight:700}
-.chip.gray{color:var(--tx3)}
+.chip.gray{color:var(--tx2)}
 .rl{list-style:none;margin:0 0 10px;padding:0;display:grid;gap:0}
 .rl li{position:relative;padding:8px 0 8px 18px;font-size:13px;line-height:1.5;color:var(--tx2);border-bottom:1px solid var(--ln)}
 .rl li:last-child{border-bottom:0}
@@ -904,7 +904,7 @@ body[data-sp="soc"],body[data-sp="etab"],body[data-sp="cab"]{--ac:var(--p600); -
     --ring:rgba(255,255,255,.10); --ring2:rgba(255,255,255,.20);
     --ok:var(--ok400); --ok-s:rgba(34,197,94,.10); --warn:var(--wa400); --warn-s:rgba(245,158,11,.10); --bad:var(--da400); --bad-s:rgba(239,68,68,.10); --info:var(--in400); --info-s:rgba(59,130,246,.10);
   }
-  :root:not([data-theme="light"]) body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:#FFFFFF}
+  :root:not([data-theme="light"]) body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:var(--g950)}
 }
 :root[data-theme="dark"]{
   --bg:var(--g950); --sf:var(--g900); --sf2:#0B1120; --sf3:rgba(255,255,255,.05);
@@ -913,7 +913,7 @@ body[data-sp="soc"],body[data-sp="etab"],body[data-sp="cab"]{--ac:var(--p600); -
   --ring:rgba(255,255,255,.10); --ring2:rgba(255,255,255,.20);
   --ok:var(--ok400); --ok-s:rgba(34,197,94,.10); --warn:var(--wa400); --warn-s:rgba(245,158,11,.10); --bad:var(--da400); --bad-s:rgba(239,68,68,.10); --info:var(--in400); --info-s:rgba(59,130,246,.10);
 }
-:root[data-theme="dark"] body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:#FFFFFF}
+:root[data-theme="dark"] body{--ac:var(--p400); --ac-h:var(--p400); --ac-s:rgba(255,255,255,.05); --ac-t:var(--p400); --on-ac:var(--g950)}
 body{background:var(--bg);font-family:var(--f-b)}
 h1,h2,h3,h4{font-family:var(--f-d)}
 
@@ -922,11 +922,11 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 @media (min-width:960px){.shell{grid-template-columns:288px minmax(0,1fr)}}
 .side{background:transparent;border-right:0;padding:16px 16px 32px}
 @media (max-width:1100px){.side{background:var(--sf)}}
-.brand .logo{background:var(--p600);color:#fff;border-radius:8px}
+.brand .logo{background:var(--p700);color:#fff;border-radius:8px}
 .brand .bn{font-weight:700;letter-spacing:-.01em}
 .fi-ten{display:flex;align-items:center;gap:12px;width:100%;padding:8px;margin:0 0 12px;border:0;border-radius:8px;background:none;text-align:left;cursor:pointer;color:var(--tx)}
 .fi-ten:hover{background:var(--sf3)}
-.fi-ten .tav{flex:none;width:36px;height:36px;border-radius:8px;background:var(--p600);color:#fff;display:grid;place-items:center;font-weight:600;font-size:13px}
+.fi-ten .tav{flex:none;width:36px;height:36px;border-radius:8px;background:var(--p700);color:#fff;display:grid;place-items:center;font-weight:600;font-size:13px}
 .fi-ten b{display:block;font-size:14px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fi-ten small{display:block;font-size:12px;color:var(--tx3);line-height:1.3}
 .fi-ten .i{margin-left:auto;color:var(--g400)}
@@ -970,30 +970,31 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 .fi-sec .xs{font-size:12px;line-height:16px;color:var(--tx3)}
 
 /* ---------------------------------------------------------- boutons, liens, pastilles */
-.fi-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:8px 12px;border-radius:8px;border:0;font:600 14px/20px var(--f-b);cursor:pointer;background:var(--p600);color:#fff;box-shadow:var(--sh);white-space:nowrap;text-decoration:none}
+.fi-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:8px 12px;border-radius:8px;border:0;font:600 14px/20px var(--f-b);cursor:pointer;background:var(--p700);color:#fff;box-shadow:var(--sh);white-space:nowrap;text-decoration:none}
 .fi-btn:hover{background:var(--p500)}
 .fi-btn .i{width:20px;height:20px;stroke-width:1.5}
 .fi-btn.gray{background:var(--sf);color:var(--tx);box-shadow:var(--sh),0 0 0 1px var(--ring2)}
 .fi-btn.gray:hover{background:var(--g50)}
 .fi-btn.danger{background:var(--da600)} .fi-btn.danger:hover{background:var(--da500)}
-.fi-btn.success{background:var(--ok600)} .fi-btn.success:hover{background:var(--ok500)}
-.fi-btn.warning{background:var(--wa500)}
+.fi-btn.success{background:var(--ok700)} .fi-btn.success:hover{background:var(--ok500)}
+.fi-btn.warning{background:var(--wa700)}
 .fi-btn.sm{min-height:32px;padding:6px 10px;font-size:14px}
 .fi-btn.xs{min-height:28px;padding:4px 8px;font-size:12px}
 .fi-btn[disabled]{opacity:.55;cursor:not-allowed}
 :root[data-theme="dark"] .fi-btn.gray:hover{background:rgba(255,255,255,.05)}
-.fi-lk{display:inline-flex;align-items:center;gap:4px;border:0;background:none;padding:0;font:600 14px/20px var(--f-b);color:var(--p600);cursor:pointer;text-decoration:none;white-space:nowrap}
+.fi-lk{display:inline-flex;align-items:center;gap:4px;border:0;background:none;padding:0;font:600 14px/20px var(--f-b);color:var(--p700);cursor:pointer;text-decoration:none;white-space:nowrap}
 .fi-lk:hover{text-decoration:underline}
 .fi-lk .i{width:16px;height:16px;stroke-width:1.5}
-.fi-lk.danger{color:var(--da600)} .fi-lk.success{color:var(--ok600)} .fi-lk.gray{color:var(--g600)} .fi-lk.warning{color:var(--wa600)}
-:root[data-theme="dark"] .fi-lk{color:var(--p400)} :root[data-theme="dark"] .fi-lk.danger{color:var(--da400)} :root[data-theme="dark"] .fi-lk.success{color:var(--ok400)} :root[data-theme="dark"] .fi-lk.gray{color:var(--g400)}
+.fi-lk.danger{color:var(--da600)} .fi-lk.success{color:var(--ok700)} .fi-lk.gray{color:var(--g600)} .fi-lk.warning{color:var(--wa700)}
+:root[data-theme="dark"] .fi-lk{color:var(--p400)} :root[data-theme="dark"] .fi-lk.danger{color:var(--da400)} :root[data-theme="dark"] .fi-lk.success{color:var(--ok400)} :root[data-theme="dark"] .fi-lk.gray{color:var(--g400)} :root[data-theme="dark"] .fi-lk.warning{color:var(--wa400)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-lk{color:var(--p400)} :root:not([data-theme="light"]) .fi-lk.danger{color:var(--da400)} :root:not([data-theme="light"]) .fi-lk.success{color:var(--ok400)} :root:not([data-theme="light"]) .fi-lk.gray{color:var(--g400)} :root:not([data-theme="light"]) .fi-lk.warning{color:var(--wa400)}}
 .fi-ul{border:0;background:none;padding:0;font:inherit;color:inherit;text-decoration:underline;font-weight:600;cursor:pointer}
 .fi-badge{display:inline-flex;align-items:center;gap:4px;min-height:24px;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:500;line-height:16px;white-space:nowrap;background:var(--g50);color:var(--g600);box-shadow:inset 0 0 0 1px rgba(75,85,99,.1)}
-.fi-badge.primary{background:var(--p50);color:var(--p600);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--p600) 10%,transparent)}
-.fi-badge.success{background:var(--ok50);color:var(--ok600);box-shadow:inset 0 0 0 1px rgba(22,163,74,.1)}
-.fi-badge.warning{background:var(--wa50);color:var(--wa600);box-shadow:inset 0 0 0 1px rgba(217,119,6,.1)}
-.fi-badge.danger{background:var(--da50);color:var(--da600);box-shadow:inset 0 0 0 1px rgba(220,38,38,.1)}
-.fi-badge.info{background:var(--in50);color:var(--in600);box-shadow:inset 0 0 0 1px rgba(37,99,235,.1)}
+.fi-badge.primary{background:var(--p50);color:var(--p700);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--p600) 10%,transparent)}
+.fi-badge.success{background:var(--ok50);color:var(--ok700);box-shadow:inset 0 0 0 1px rgba(22,163,74,.1)}
+.fi-badge.warning{background:var(--wa50);color:var(--wa700);box-shadow:inset 0 0 0 1px rgba(217,119,6,.1)}
+.fi-badge.danger{background:var(--da50);color:var(--da700);box-shadow:inset 0 0 0 1px rgba(220,38,38,.1)}
+.fi-badge.info{background:var(--in50);color:var(--in700);box-shadow:inset 0 0 0 1px rgba(37,99,235,.1)}
 :root[data-theme="dark"] .fi-badge{background:rgba(255,255,255,.05);color:var(--g300)}
 :root[data-theme="dark"] .fi-badge.success{background:rgba(34,197,94,.1);color:var(--ok400)} :root[data-theme="dark"] .fi-badge.warning{background:rgba(245,158,11,.1);color:var(--wa400)}
 :root[data-theme="dark"] .fi-badge.danger{background:rgba(239,68,68,.1);color:var(--da400)} :root[data-theme="dark"] .fi-badge.info{background:rgba(59,130,246,.1);color:var(--in400)} :root[data-theme="dark"] .fi-badge.primary{background:rgba(255,255,255,.05);color:var(--p400)}
@@ -1005,9 +1006,9 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 @media (max-width:760px){.fi-grid{grid-template-columns:minmax(0,1fr)}}
 .fi-fld{display:grid;gap:8px;min-width:0;align-content:start}
 .fi-fld>.lb{font-size:14px;line-height:24px;font-weight:500;color:var(--tx)}
-.fi-fld>.lb sup{color:var(--da600);font-weight:500;margin-left:2px;top:0}
+.fi-fld>.lb sup{color:var(--da600);font-weight:500;margin-left:2px;top:0}:where(:root[data-theme="dark"]) .fi-fld>.lb sup{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-fld>.lb sup{color:var(--da400)}}:where(:root[data-theme="dark"]) sup[style="color:var(--da600)"]{color:var(--da400)!important}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) sup[style="color:var(--da600)"]{color:var(--da400)!important}}
 .fi-fld .hp{font-size:14px;line-height:20px;color:var(--tx3)}
-.fi-fld .er{font-size:14px;color:var(--da600)}
+.fi-fld .er{font-size:14px;color:var(--da600)}:where(:root[data-theme="dark"]) .fi-fld .er{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-fld .er{color:var(--da400)}}
 .fi-in{display:flex;align-items:stretch;border-radius:8px;background:var(--sf);box-shadow:var(--sh),0 0 0 1px var(--ring2);overflow:hidden}
 .fi-in:focus-within{box-shadow:0 0 0 2px var(--p600)}
 .fi-in input,.fi-in select,.fi-in textarea{flex:1;min-width:0;border:0;background:transparent;padding:6px 12px;font:400 14px/24px var(--f-b);color:var(--tx);outline:none;box-shadow:none}
@@ -1032,7 +1033,7 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 :root[data-theme="dark"] .fi-tg .sw{background:rgba(255,255,255,.1)}
 .fi-file{display:flex;align-items:center;justify-content:center;gap:8px;min-height:76px;padding:12px;border-radius:8px;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);font-size:14px;color:var(--tx3);text-align:center;cursor:pointer}
 .fi-file input{position:absolute;opacity:0;width:1px;height:1px}
-.fi-file b{color:var(--p600);font-weight:600}
+.fi-file b{color:var(--p700);font-weight:600}:root[data-theme="dark"] .fi-file b{color:var(--p400)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-file b{color:var(--p400)}}
 .fi-file .fn{display:block;color:var(--tx);font-weight:500}
 :root[data-theme="dark"] .fi-file{background:rgba(255,255,255,.03)}
 .fi-rep{display:grid;gap:12px}
@@ -1051,7 +1052,7 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 .fi-ta .tw{overflow-x:auto}
 .fi-ta table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px}
 .fi-ta th{background:var(--g50);text-align:left;font-weight:600;color:var(--tx);padding:14px 12px;white-space:nowrap;border-bottom:1px solid var(--ln)}
-:root[data-theme="dark"] .fi-ta th{background:rgba(255,255,255,.05)}
+:root[data-theme="dark"] .fi-ta th{background:rgba(255,255,255,.05)}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fi-ta th{background:rgba(255,255,255,.05)}}
 .fi-ta td{padding:16px 12px;border-bottom:1px solid var(--ln);vertical-align:top;color:var(--tx)}
 .fi-ta tr:last-child td{border-bottom:0}
 .fi-ta th:first-child,.fi-ta td:first-child{padding-left:24px}
@@ -1120,7 +1121,7 @@ h1,h2,h3,h4{font-family:var(--f-d)}
 .fi-banner .i{flex:none;margin-top:1px}
 :root[data-theme="dark"] .fi-banner{background:rgba(245,158,11,.1);color:var(--wa400)}
 .fi-prop{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;border-radius:10px;border:1px dashed var(--p400);background:var(--p50);color:var(--tx);font-size:13.5px;margin:0 0 20px}
-.fi-prop b{color:var(--p700)}
+.fi-prop b{color:var(--p700)}:where(:root[data-theme="dark"]) .fi-prop b{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .fi-prop b{color:var(--ac-t)}}
 :root[data-theme="dark"] .fi-prop{background:rgba(255,255,255,.03)}
 
 /* ---------------------------------------------------------- page Charges (modèle C1, resources/css/charges.css) */
@@ -1138,13 +1139,13 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 .piliqi-charges__case--piece_sans_chiffres{background:var(--g100);color:var(--g700)}
 .piliqi-charges__case--renvoyee{background:var(--da100);color:var(--da700)}
 .piliqi-charges__case--choisie{box-shadow:0 0 0 2px var(--p600)}
-.piliqi-charges__rien{color:var(--g300);display:inline-block;font-weight:700;min-width:30px;text-align:center}
+.piliqi-charges__rien{color:var(--g500);display:inline-block;font-weight:700;min-width:30px;text-align:center}
 :root[data-theme="dark"] .piliqi-charges__case--validee{background:rgba(34,197,94,.2);color:var(--ok400)}
 :root[data-theme="dark"] .piliqi-charges__case--a_valider{background:rgba(245,158,11,.2);color:var(--wa400)}
 :root[data-theme="dark"] .piliqi-charges__case--piece_sans_chiffres{background:rgba(255,255,255,.1);color:var(--g300)}
 :root[data-theme="dark"] .piliqi-charges__case--renvoyee{background:rgba(239,68,68,.2);color:var(--da400)}
-:root[data-theme="dark"] .piliqi-charges__rien{color:var(--g600)}
-.piliqi-charges__legende{color:var(--g600);display:flex;flex-wrap:wrap;font-size:13px;gap:12px;margin-top:12px}
+:root[data-theme="dark"] .piliqi-charges__rien{color:var(--g400)}
+.piliqi-charges__legende{color:var(--g600);display:flex;flex-wrap:wrap;font-size:13px;gap:12px;margin-top:12px}:where(:root[data-theme="dark"]) .piliqi-charges__legende{color:var(--g400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .piliqi-charges__legende{color:var(--g400)}}
 .piliqi-charges__legende>span,.piliqi-charges__etat{align-items:center;display:inline-flex;gap:6px;white-space:nowrap}
 .piliqi-charges__avertissement{background:var(--wa50);border-left:3px solid var(--wa500);border-radius:0 8px 8px 0;color:var(--g950);font-size:14px;padding:8px 12px}
 .piliqi-charges__avertissement ul{list-style:disc;margin:4px 0 0;padding-inline-start:20px}
@@ -1186,7 +1187,7 @@ button.piliqi-charges__case:focus-visible{outline:2px solid var(--p600);outline-
 .fi-todo li:first-child{border-top:0;padding-top:0}
 :root[data-theme="dark"] .fi-todo li{border-top-color:rgba(255,255,255,.05)}
 .fi-wel{display:flex;align-items:center;gap:16px}
-.fi-wel .av{width:40px;height:40px;border-radius:999px;background:var(--p600);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
+.fi-wel .av{width:40px;height:40px;border-radius:999px;background:var(--p700);color:#fff;display:grid;place-items:center;font-weight:600;flex:none}
 .fi-wel h2{font-size:16px;font-weight:600;margin:0}
 .fi-wel p{margin:0;color:var(--tx3);font-size:14px}
 .fi-wel .fi-btn{margin-left:auto}
@@ -1375,7 +1376,7 @@ input[type=checkbox],input[type=radio]{min-height:0;padding:0}
 @media (max-width:959px){.fi-ta .tb .srch{width:auto;min-width:0;flex:1 1 200px;margin-left:0;padding:0 8px 0 10px;justify-content:flex-start;box-shadow:0 0 0 1px var(--ln2);background:var(--sf)}.fi-ta .tb .srch input{width:100%;min-width:0}}
 /* espace du cabinet : actions d'une ligne, groupe « proposé » du menu */
 .pg-ra{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:flex-end}
-.pg-ng-prop{display:flex;align-items:center;gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ln);color:var(--wa600)}
+.pg-ng-prop{display:flex;align-items:center;gap:6px;margin-top:16px;padding-top:16px;border-top:1px solid var(--ln);color:var(--wa700)}
 :root[data-theme="dark"] .pg-ng-prop{color:var(--wa400,#fbbf24)}
 .pg-client-dl label{font-size:14px}
 .pg-client-dl .fi-in{min-width:min(100%,320px)}
@@ -1486,7 +1487,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-seg button{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:0;border-radius:8px;background:none;font:500 14px var(--f-b);color:var(--tx2);cursor:pointer;white-space:nowrap}
 .cx-seg button:hover{color:var(--tx)}
 .cx-seg button.on{background:var(--sf);color:var(--tx);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--ring)}
-.cx-seg .n{font-size:12px;font-weight:500;color:var(--tx3);font-variant-numeric:tabular-nums}
+.cx-seg .n{font-size:12px;font-weight:500;color:var(--tx2);font-variant-numeric:tabular-nums}
 .cx-chip{display:inline-flex;align-items:center;gap:4px;height:30px;padding:0 4px 0 12px;border-radius:999px;background:var(--ac-s);color:var(--ac-t);font-size:13px;font-weight:600}
 .cx-chip button{display:grid;place-items:center;width:24px;height:24px;border:0;border-radius:999px;background:none;color:inherit;cursor:pointer}
 .cx-chip button:hover{background:color-mix(in srgb,var(--p600) 14%,transparent)}
@@ -1520,7 +1521,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-nm{padding:0;border:0;background:none;font:600 14px/20px var(--f-b);color:var(--tx);text-align:left;cursor:pointer}
 .cx-nm:hover{color:var(--p600);text-decoration:underline}
 .cx-sub{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:3px;font-size:12px;line-height:16px;color:var(--tx3)}
-.cx-ct a{color:var(--p600);text-decoration:none} .cx-ct a:hover{text-decoration:underline}
+.cx-ct a{color:var(--p600);text-decoration:none}:where(:root[data-theme="dark"]) .cx-ct a{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-ct a{color:var(--ac-t)}} .cx-ct a:hover{text-decoration:underline}
 .cx-av{--s:36px;flex:none;display:grid;place-items:center;width:var(--s);height:var(--s);border-radius:999px;background:color-mix(in srgb,var(--h) 16%,var(--sf));color:color-mix(in srgb,var(--h) 80%,var(--tx));font-weight:700;font-size:calc(var(--s) * .36);letter-spacing:.01em}
 .cx-tag{display:inline-flex;align-items:center;gap:4px;padding:1px 7px;border-radius:6px;font-size:12px;line-height:18px;font-weight:600;white-space:nowrap}
 .cx-tag.pro{background:var(--info-s);color:var(--info)}
@@ -1534,7 +1535,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-ft{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:12px 16px;border-top:1px solid var(--ln);font-size:14px;color:var(--tx3)}
 .cx-pg{display:inline-flex;flex-wrap:wrap;gap:4px}
 .cx-pg button{min-width:32px;height:32px;padding:0 10px;border:0;border-radius:8px;background:var(--sf);box-shadow:0 0 0 1px var(--ring2);font:500 14px var(--f-b);color:var(--tx);cursor:pointer}
-.cx-pg button.on{background:var(--p600);color:#fff;box-shadow:none}
+.cx-pg button.on{background:var(--p700);color:#fff;box-shadow:none}
 .cx-empty{padding:48px 24px;text-align:center}
 .cx-empty .ico{display:inline-grid;place-items:center;width:48px;height:48px;border-radius:999px;background:var(--sf3);color:var(--tx3);margin-bottom:12px}
 .cx-empty h3{margin:0;font-size:16px;color:var(--tx)} .cx-empty p{margin:6px 0 16px;font-size:14px;color:var(--tx3)}
@@ -1561,7 +1562,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ln)}
 .cx-tabs button{display:inline-flex;align-items:center;gap:8px;margin-bottom:-1px;padding:10px 14px;border:0;border-bottom:2px solid transparent;background:none;font:600 14px var(--f-b);color:var(--tx3);white-space:nowrap;cursor:pointer}
 .cx-tabs button:hover{color:var(--tx)}
-.cx-tabs button.on{color:var(--p600);border-bottom-color:var(--p600)}
+.cx-tabs button.on{color:var(--p600);border-bottom-color:var(--p600)}:where(:root[data-theme="dark"]) .cx-tabs button.on{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-tabs button.on{color:var(--ac-t)}}
 .cx-tabs .n{padding:0 7px;border-radius:999px;background:var(--sf3);font-size:12px;line-height:18px;color:var(--tx2)}
 .cx-cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,1fr);gap:20px;align-items:start}
 .cx-colm,.cx-cols2,.cx-stack{display:grid;gap:20px;min-width:0}
@@ -1577,7 +1578,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-dl>div{min-width:0} .cx-dl>div.full{grid-column:1/-1}
 .cx-dl dt{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--tx3)}
 .cx-dl dd{margin:3px 0 0;font-size:14px;line-height:20px;color:var(--tx);overflow-wrap:anywhere}
-.cx-dl dd a{color:var(--p600);text-decoration:none}
+.cx-dl dd a{color:var(--p600);text-decoration:none}:where(:root[data-theme="dark"]) .cx-dl dd a{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-dl dd a{color:var(--ac-t)}}
 @media (max-width:640px){.cx-dl{grid-template-columns:minmax(0,1fr)}}
 .cx-due,.cx-tl{list-style:none;margin:0;padding:0}
 .cx-due li,.cx-tl li{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 0;border-bottom:1px solid var(--ln)}
@@ -1609,7 +1610,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-f.full{grid-column:1/-1}
 .cx-f[hidden]{display:none}
 .cx-f .lb{display:block;margin-bottom:6px;padding:0;font-size:14px;line-height:20px;font-weight:500;color:var(--tx)}
-.cx-f .req{color:var(--da600)} .cx-f .req[hidden]{display:none}
+.cx-f .req{color:var(--da600)}:where(:root[data-theme="dark"]) .cx-f .req{color:var(--da400)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .cx-f .req{color:var(--da400)}} .cx-f .req[hidden]{display:none}
 .cx-f .hp{display:block;margin-top:6px;font-size:13px;line-height:18px;color:var(--tx3)}
 .cx-f .er{border:0;display:block;margin-top:6px;font-size:13px;line-height:18px;font-weight:500;color:var(--bad)}
 .cx-f .er:empty{display:none}
@@ -1624,7 +1625,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .cx-type.on{background:var(--ac-s);box-shadow:0 0 0 2px var(--p600)}
 .cx-type input{flex:none;width:16px;height:16px;min-height:0;margin-top:3px;padding:0;accent-color:var(--p600)}
 .cx-type b{display:block;font-size:14px;line-height:20px;color:var(--tx)}
-.cx-type small{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--tx3)}
+.cx-type small{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--tx2)}
 .cx-fside{display:grid;gap:16px;position:sticky;top:116px}
 @media (max-width:1180px){.cx-fside{position:static}}
 .cx-som{display:grid;gap:2px}
@@ -1670,7 +1671,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .chx-nw{white-space:nowrap}
 .chx-ph{color:var(--tx3);font-weight:400}
 .chx-wa{color:var(--wa800)!important;font-weight:500!important}
-.chx-bad{color:var(--da600)!important}
+.chx-bad{color:var(--da600)!important}:where(:root[data-theme="dark"]) .chx-bad{color:var(--da400)!important}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .chx-bad{color:var(--da400)!important}}
 :root[data-theme="dark"] .chx-wa{color:var(--wa400)!important}
 .chx-pcc{max-width:150px}
 .chx-pc{display:inline-flex;align-items:center;gap:6px;max-width:100%;padding:2px 0;border:0;background:none;font:500 13px/18px var(--f-b);color:var(--p600);cursor:pointer;text-align:left}
@@ -1884,7 +1885,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .ccl-eqa p{margin:0;flex:1 1 220px}
 .ccl-orig{margin:8px 0;font-size:13px;line-height:20px;color:var(--tx2)}
 .ccl-aut{margin:8px 0 0;font-size:13px}
-.ccl-aut summary{cursor:pointer;color:var(--p700);font-weight:500}
+.ccl-aut summary{cursor:pointer;color:var(--p700);font-weight:500}:where(:root[data-theme="dark"]) .ccl-aut summary{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .ccl-aut summary{color:var(--ac-t)}}
 .ccl-aut ul{margin:8px 0 0;padding-left:18px;color:var(--tx2);line-height:22px}
 .ccl-fin{margin-top:12px;padding-top:12px;border-top:1px solid var(--ln)}
 /* « Gérer l'équipe » */
@@ -1906,7 +1907,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lpb-i span{display:flex;flex-direction:column;line-height:18px}
 .lpb-i b{color:var(--tx);font-weight:600;font-size:14px}
 .lpb-i small{font-size:12px;color:var(--tx3)}
-.lpb-i.on{background:var(--p50);box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p700)}
+.lpb-i.on{background:var(--p50);box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p700)}:where(:root[data-theme="dark"]) .lpb-i.on{background:var(--ac-s);box-shadow:inset 0 0 0 1.5px var(--ac);color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lpb-i.on{background:var(--ac-s);box-shadow:inset 0 0 0 1.5px var(--ac);color:var(--ac-t)}}
 .lpb-i.vide{box-shadow:inset 0 0 0 1px var(--ln);border:1px dashed var(--ln2);background:transparent}
 .lph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 20px;margin:0 0 16px;padding:16px 20px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ln)}
 .lph h3{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:16px}
@@ -2014,7 +2015,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 }
 
 .aut-tt{display:inline-flex;gap:10px;margin-left:12px;font-weight:500}
-.aut-mx thead .aut-tt button{padding:2px 6px;color:var(--p600);font-size:12px}
+.aut-mx thead .aut-tt button{padding:2px 6px;color:var(--p600);font-size:12px}:where(:root[data-theme="dark"]) .aut-mx thead .aut-tt button{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .aut-mx thead .aut-tt button{color:var(--ac-t)}}
 .aut-cl{display:none}
 @container (max-width:620px){
   .aut-c .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -2210,7 +2211,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lp-faits small{font-size:12px}
 .lp-manque{color:var(--da600);font-weight:500}
 .lp-comment{margin-top:10px;font-size:13px;color:var(--tx2)}
-.lp-comment summary{cursor:pointer;color:var(--p600);font-weight:500;display:inline-flex;align-items:center;gap:6px}
+.lp-comment summary{cursor:pointer;color:var(--p700);font-weight:500;display:inline-flex;align-items:center;gap:6px}:where(:root[data-theme="dark"]) .lp-comment summary{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-comment summary{color:var(--ac-t)}}
 .lp-comment ul{margin:8px 0 0;padding-left:18px;line-height:20px;max-width:760px}
 .lp-comment li+li{margin-top:4px}
 .lp-hist{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13px;color:var(--tx2)}
@@ -2224,7 +2225,7 @@ button.piliqi-charges__rien--ajout:focus-visible{outline:2px solid var(--p600);o
 .lp-o{padding:12px 14px;border-radius:10px;box-shadow:inset 0 0 0 1px var(--ln);background:var(--sf)}
 .lp-oh{display:flex;align-items:center;gap:10px;margin-bottom:6px}
 .lp-oh b{font-size:14px}
-.lp-on{font-size:12px;color:var(--tx3);padding:1px 8px;border-radius:999px;background:var(--g50)}
+.lp-on{font-size:12px;color:var(--tx3);padding:1px 8px;border-radius:999px;background:var(--g50)}:where(:root[data-theme="dark"]) .lp-on{background:var(--sf3)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-on{background:var(--sf3)}}
 .lp-odel{margin-left:auto}
 form:not(.lp-enlot) .lp-po{display:none}
 .lp-lotbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:4px 0}
@@ -2322,7 +2323,7 @@ form:not(.lp-enlot) .lp-po{display:none}
 .lp-bonp>small{display:block;margin-top:12px;color:#6B7280;font-size:11.5px;line-height:16px}
 .lp-bonp-vide{color:#9CA3AF;font-weight:400;font-style:italic}
 .lp-t-bon,.lp-bonlk{display:inline-flex}
-.lk.lp-bonlk{align-items:center;gap:4px;margin-top:4px;padding:0;border:0;background:none;box-shadow:none;font-size:12.5px;font-weight:500;color:var(--p600);cursor:pointer;text-decoration:none}
+.lk.lp-bonlk{align-items:center;gap:4px;margin-top:4px;padding:0;border:0;background:none;box-shadow:none;font-size:12.5px;font-weight:500;color:var(--p700);cursor:pointer;text-decoration:none}:where(:root[data-theme="dark"]) .lk.lp-bonlk{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lk.lp-bonlk{color:var(--ac-t)}}
 .lk.lp-bonlk:hover{text-decoration:underline}
 .lk.lp-bonlk svg{color:currentColor}
 .lp-bonko{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px}
@@ -2359,7 +2360,7 @@ form:not(.lp-enlot) .lp-po{display:none}
 .lp-fiche .blk{display:block;font-weight:400;color:#4B5563}
 /* au livre : le n° ouvre la fiche, et la colonne « Fiche » */
 .lp-nc{white-space:nowrap}
-.lk.lp-nlk{padding:0;border:0;background:none;box-shadow:none;font-family:var(--f-m);font-size:inherit;font-weight:500;color:var(--p600);cursor:pointer;text-decoration:none}
+.lk.lp-nlk{padding:0;border:0;background:none;box-shadow:none;font-family:var(--f-m);font-size:inherit;font-weight:500;color:var(--p700);cursor:pointer;text-decoration:none}:where(:root[data-theme="dark"]) .lk.lp-nlk{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lk.lp-nlk{color:var(--ac-t)}}
 .lk.lp-nlk:hover{text-decoration:underline}
 td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-fib{margin:-4px auto}
@@ -2390,8 +2391,8 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-ph img,.lp-ph-vide{width:88px;height:88px;border-radius:10px;object-fit:cover;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);display:grid;place-items:center;color:var(--tx3)}
 .lp-ph figcaption{font-size:11px;line-height:14px;color:var(--tx3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lp-ph-x{position:absolute;top:4px;right:4px;width:24px;height:24px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(17,24,39,.72);color:#fff;cursor:pointer}
-.lp-ph-add{height:88px;place-items:center;align-content:center;border-radius:10px;border:1.5px dashed var(--ln2);color:var(--p600);font-size:13px;font-weight:500;cursor:pointer;background:var(--sf)}
-.lp-ph-add:hover{border-color:var(--p600);background:var(--p50,#EEF2FF)}
+.lp-ph-add{height:88px;place-items:center;align-content:center;border-radius:10px;border:1.5px dashed var(--ln2);color:var(--p600);font-size:13px;font-weight:500;cursor:pointer;background:var(--sf)}:where(:root[data-theme="dark"]) .lp-ph-add{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ph-add{color:var(--ac-t)}}
+.lp-ph-add:hover{border-color:var(--p600);background:var(--p50,#EEF2FF)}:where(:root[data-theme="dark"]) .lp-ph-add:hover{background:var(--ac-s)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ph-add:hover{background:var(--ac-s)}}
 .lp-ph-add:has(input:focus-visible){outline:2px solid var(--p600);outline-offset:2px}
 .lp-ph-add input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
 .lp-ph-voir .lp-ph,.lp-ph-voir .lp-ph img,.lp-ph-voir .lp-ph-vide{width:132px}
@@ -2403,7 +2404,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 /* une fenêtre : ce qui est masqué l'est vraiment (certains blocs ont leur propre display) */
 #modal [hidden]{display:none!important}
 /* le vendeur : particulier ou professionnel */
-.lp-seg{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px;border-radius:10px;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);width:fit-content;max-width:100%}
+.lp-seg{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;padding:3px;border-radius:10px;background:var(--g50);box-shadow:inset 0 0 0 1px var(--ring2);width:fit-content;max-width:100%}:where(:root[data-theme="dark"]) .lp-seg{background:var(--sf3)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-seg{background:var(--sf3)}}
 .lp-segi{position:relative;display:inline-flex;align-items:center;min-height:34px;padding:6px 14px;border-radius:8px;font-size:14px;font-weight:500;color:var(--tx2);cursor:pointer}
 .lp-segi input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0}
 .lp-segi.on{background:var(--sf);color:var(--tx);box-shadow:0 1px 2px rgba(0,0,0,.08),inset 0 0 0 1px var(--ln2)}
@@ -2427,7 +2428,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
   .lx-t thead th:not([aria-sort]){display:none}
   .lx-t thead th button{padding:6px 10px;border-radius:999px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ln2);font-size:11.5px}
   .lx-t thead th.r button{flex-direction:row}
-  .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p600)}
+  .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--p600);color:var(--p600)}:where(:root[data-theme="dark"]) .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--ac-t);color:var(--ac-t)}
   .lx-t tbody{display:block}
   .lx-t tbody tr{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;padding:12px 16px;border-bottom:1px solid var(--ln)}
   .lx-t tbody tr:last-child{border-bottom:0}
@@ -2440,7 +2441,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
   .lx-t td .lx-v{min-width:0;overflow-wrap:anywhere}
   .lx-t td .lx-v .lx-stock{justify-content:flex-end}
   .lx-t tbody tr.lx-clic:active{background:var(--sf2)}
-}
+}@media (prefers-color-scheme:dark) and (max-width:640px){:where(:root:not([data-theme="light"])) .lx-t thead th button.on{box-shadow:inset 0 0 0 1.5px var(--ac-t);color:var(--ac-t)}}
 /* le récépissé de la déclaration préalable */
 .lp-recep-img{margin:12px 0 0}
 .lp-recep-img img{display:block;max-width:100%;max-height:900px;margin:0 auto;border:1px solid #E5E7EB;border-radius:6px}
@@ -2450,7 +2451,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lp-recep-doc small{font-size:12px}
 .lp-faits .lp-chg svg{vertical-align:-2px;margin-right:3px}
 /* « Présenter le livre » : l'exemple du document */
-.lp-ex{display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:10px;background:var(--p50,#EEF2FF);color:var(--tx2);font-size:13.5px;line-height:20px}
+.lp-ex{display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:10px;background:var(--p50,#EEF2FF);color:var(--tx2);font-size:13.5px;line-height:20px}:where(:root[data-theme="dark"]) .lp-ex{background:var(--ac-s)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .lp-ex{background:var(--ac-s)}}
 .lp-ex svg{flex:none;margin-top:2px;color:var(--p600)}
 .lp-livrep-g{margin-top:12px!important}
 .lp-livrep-g>div{grid-template-columns:170px 1fr!important}
@@ -2478,7 +2479,7 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .lpfl-b{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:999px;border:1px solid var(--ln);background:var(--sf);color:var(--tx2);font:500 13px var(--f-b);cursor:pointer;white-space:nowrap}
 .lpfl-b:hover:not(:disabled){border-color:var(--ln2);color:var(--tx)}
 .lpfl-b .n{font-size:12px;color:var(--tx3);font-variant-numeric:tabular-nums}
-.lpfl-b.on{background:var(--p600);border-color:var(--p600);color:#fff}
+.lpfl-b.on{background:var(--p700);border-color:var(--p600);color:#fff}
 .lpfl-b.on .n{color:inherit;opacity:.85}
 .lpfl-b:disabled{opacity:.45;cursor:default}
 .lpfl-s{flex:1 1 220px;max-width:320px}
@@ -2503,9 +2504,9 @@ td.lp-fic,th.lp-fic{width:44px;text-align:center}
 .db-hero{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 24px;padding:22px 24px;border-radius:16px;
   background:linear-gradient(120deg,color-mix(in srgb,var(--p600) 11%,var(--sf)) 0%,var(--sf) 62%);box-shadow:var(--sh),0 0 0 1px var(--ring)}
 .db-hi{display:flex;align-items:center;gap:16px;min-width:0;flex:1 1 320px}
-.db-hi .av{width:52px;height:52px;font-size:17px;background:var(--p600);color:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--p600) 16%,transparent)}
+.db-hi .av{width:52px;height:52px;font-size:17px;background:var(--p700);color:#fff;box-shadow:0 0 0 4px color-mix(in srgb,var(--p600) 16%,transparent)}
 .db-hi .t{min-width:0}
-.db-date{margin:0;font-size:13px;font-weight:500;color:var(--p600);letter-spacing:.01em}
+.db-date{margin:0;font-size:13px;font-weight:500;color:var(--p600);letter-spacing:.01em}:where(:root[data-theme="dark"]) .db-date{color:var(--ac-t)}@media (prefers-color-scheme:dark){:where(:root:not([data-theme="light"])) .db-date{color:var(--ac-t)}}
 .db-hi h2{margin:2px 0 0;font-size:24px;line-height:30px;font-weight:700;letter-spacing:-.015em;color:var(--tx)}
 .db-role{margin:2px 0 0;font-size:14px;color:var(--tx2)}
 .db-ro{display:inline-flex;align-items:center;gap:6px;margin:8px 0 0;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:500;background:var(--info-s);color:var(--info)}
@@ -2847,14 +2848,25 @@ table tr.ajout-ligne>td:first-child::before{content:"Ajout";position:absolute;to
 table tr.ajout-ligne>th:first-child{position:relative;padding-top:26px;border-top:2px dashed var(--ajout-trait);border-bottom:2px dashed var(--ajout-trait)}
 table tr.ajout-ligne>th:first-child::before{content:"Ajout";position:absolute;top:4px;left:8px;padding:0 8px;border-radius:999px;background:var(--ajout-trait);color:var(--ajout-encre);font:700 11px/16px Inter,system-ui,sans-serif}
 #toasts{position:absolute!important;top:76px!important;right:20px!important;bottom:auto!important;left:auto!important}
-</style></head><body data-sp="etab" class=""><div id="app"><header class="top">
+.annotation{margin:0;padding:12px 24px 14px;box-sizing:border-box;background:#EFF6FF;color:#1D4ED8;box-shadow:inset 0 -2px 0 0 #3B82F6;font:13.5px/20px Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.annotation__titre{display:flex;align-items:center;gap:8px;margin:0 0 4px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.annotation__liste{display:grid;gap:3px;margin:0;padding:0 0 0 18px}
+.annotation__liste li{margin:0}
+.annotation b{font-weight:700}
+@media (max-width:640px){.annotation{padding:12px 16px 14px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .annotation{background:rgba(59,130,246,.16);color:#93C5FD;box-shadow:inset 0 -2px 0 0 #60A5FA}}
+:root[data-theme="dark"] .annotation{background:rgba(59,130,246,.16);color:#93C5FD;box-shadow:inset 0 -2px 0 0 #60A5FA}
+</style><style id="tableau-a-1280">/* à 1 280 px le tableau tient dans son cadre : les gestes de la colonne « Actions » passent à la ligne */
+@media (min-width:641px){.fi-ta .ra{flex-wrap:wrap}}
+</style>
+</head><body data-sp="etab" class=""><aside class="annotation" aria-label="Annotation de maquette"><p class="annotation__titre"><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.25M12 7.75h.01" stroke-width="2"/></svg>Annotation de maquette · ne se code pas</p><ul class="annotation__liste"><li><b>Changé</b> · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).</li><li><b>Changé</b> · le bloc de la vente au-dessus de l'équipe s'ôte : le propriétaire vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33).</li></ul></aside><div id="app"><header class="top">
   <button class="ib ham" data-a="nav" aria-label="Ouvrir le menu"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
   <div class="brand"><span class="logo" aria-hidden="true">P</span><span class="bn">PILIQI</span><span class="bctx">Établissement</span></div>
   <button class="srch" data-a="palette"><svg class="i" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4.5 4.5"></path></svg><span>Rechercher</span><kbd>Ctrl K</kbd></button>
   <span class="sp"></span>
   <button class="ib bell" data-a="notifs" aria-label="Notifications"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"></path></svg><span class="badge">1</span></button>
   <button class="who" data-a="umenu" aria-label="Menu du compte"><span class="av av-soc " title="C. Ferrand · Propriétaire · SAS Maison Ferrand">CF</span><span class="who-t"><b>C. Ferrand</b><small>Propriétaire · SAS Maison Ferrand</small></span><svg class="i" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
-  </header><div class="shell"><nav class="side" id="side" aria-label="Menu principal"><button class="fi-ten" data-a="umenu" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dash&quot;}"><span class="tav">LY</span><span style="min-width:0"><b>Lyon · Les Halles</b><small>MAISON FERRAND · LYO</small></span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dash&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"></path></svg><span class="nl">Tableau de bord</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;societe&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"></path></svg><span class="nl">La société</span></button><div class="ng">Ventes</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;clients&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Clients</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;devis&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Devis</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;factures&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.25 7.756a4.5 4.5 0 1 0 0 8.488M7.5 10.5h5.25m-5.25 3h5.25M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span class="nl">Factures</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;avoirs&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 9.75h4.875a2.625 2.625 0 0 1 0 5.25H12M8.25 9.75 10.5 7.5M8.25 9.75 10.5 12m9-7.243V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185Z"></path></svg><span class="nl">Avoirs</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;paiements&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Paiements</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;releves&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Les caisses</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;clotures&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.75 15.75V18m-7.5-6.75h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V13.5Zm0 2.25h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V18Zm2.498-6.75h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V13.5Zm0 2.25h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V18Zm2.504-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5Zm0 2.25h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V18Zm2.498-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5ZM8.25 6h7.5v2.25h-7.5V6ZM12 2.25c-1.892 0-3.758.11-5.593.322C5.307 2.7 4.5 3.65 4.5 4.757V19.5a2.25 2.25 0 0 0 2.25 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25V4.757c0-1.108-.806-2.057-1.907-2.185A48.507 48.507 0 0 0 12 2.25Z"></path></svg><span class="nl">Clôtures de caisse</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;ereporting&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5"></path></svg><span class="nl">E-reporting</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;registre&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg><span class="nl">Caisse sécurisée</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dl&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg><span class="nl">Télécharger les documents</span></button><div class="ng">Catalogue</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;produits&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"></path></svg><span class="nl">Produits</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;services&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.75 6.75a4.5 4.5 0 0 1-4.884 4.484c-1.076-.091-2.264.071-2.95.904l-7.152 8.684a2.548 2.548 0 1 1-3.586-3.586l8.684-7.152c.833-.686.995-1.874.904-2.95a4.5 4.5 0 0 1 6.336-4.486l-3.276 3.276a3.004 3.004 0 0 0 2.25 2.25l3.276-3.276c.256.565.398 1.192.398 1.852Z"></path></svg><span class="nl">Services</span></button><div class="ng">Achats</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;fournisseurs&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"></path></svg><span class="nl">Fournisseurs</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;achats&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Factures d’achat</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;avf&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 9.75h4.875a2.625 2.625 0 0 1 0 5.25H12M8.25 9.75 10.5 7.5M8.25 9.75 10.5 12m9-7.243V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185Z"></path></svg><span class="nl">Avoirs fournisseur</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;inventaire&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"></path></svg><span class="nl">Inventaire d’ouverture</span></button><div class="ng">Paramètres</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;coord&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"></path></svg><span class="nl">Coordonnées</span></button><button class="ni on" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;equipe&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Équipe de l’établissement</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;postes&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25"></path></svg><span class="nl">Postes reconnus</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;pfact&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Factures et devis</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;pprix&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.75 15.75V18m-7.5-6.75h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V13.5Zm0 2.25h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V18Zm2.498-6.75h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V13.5Zm0 2.25h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V18Zm2.504-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5Zm0 2.25h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V18Zm2.498-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5ZM8.25 6h7.5v2.25h-7.5V6ZM12 2.25c-1.892 0-3.758.11-5.593.322C5.307 2.7 4.5 3.65 4.5 4.757V19.5a2.25 2.25 0 0 0 2.25 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25V4.757c0-1.108-.806-2.057-1.907-2.185A48.507 48.507 0 0 0 12 2.25Z"></path></svg><span class="nl">Prix de vente</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;prel&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"></path></svg><span class="nl">Relances</span></button></nav><div class="scrim" data-a="navclose"></div><main class="main" id="main"><header class="fi-hd"><div class="tt"><h1>Équipe de l’établissement</h1><p class="sh">Les comptes de cet établissement. Un compte ne vaut que pour un établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.</p></div><div class="acts"><button type="button" class="fi-btn  " data-a="eqcree" aria-keyshortcuts="N"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5v15m7.5-7.5h-15"></path></svg>Créer un compte<kbd class="rf-kbd" aria-hidden="true">N</kbd></button></div></header><div class="fi-stack"><section class="fi-sec ajout" data-etiquette="Ajout"><div class="sh2"><div class="tt"><h3>Votre vente</h3></div></div><div class="sb"><div class="fi-fld full"><label class="fi-tg"><input type="checkbox" name="vends" value="1" checked=""><span class="sw" aria-hidden="true"></span><span>Je vends moi-même ici</span></label><span class="hp">Elle vous donne ici les autorisations de vente (tickets, factures, encaissements, bons d’avoir, vente sans stock) et une caisse personnelle. Votre mot de passe vous est redemandé pour la cocher.</span></div></div></section><div class="fi-ta cartes-tel" id="equipe"><div class="tb"><div class="hd"></div><label class="srch"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"></path></svg><input type="search" placeholder="Rechercher" aria-label="Rechercher" data-i="fisearch" aria-keyshortcuts="/" value=""><kbd class="rf-kbd" aria-hidden="true">/</kbd></label></div><div class="tri-pastilles" role="group" aria-label="Trier par"><span>Trier par</span><button type="button" class="chip-tri">Nom</button><button type="button" class="chip-tri">Identifiant</button><button type="button" class="chip-tri">Rôle</button><button type="button" class="chip-tri">Statut</button><button type="button" class="chip-tri">À surveiller</button></div><div class="tw deb-a"><table><thead><tr><th class="rf-tri" tabindex="0" title="Trier">Nom</th><th class="num rf-auto rf-tri" tabindex="0" title="Trier">Identifiant</th><th class="rf-tri" tabindex="0" title="Trier">Rôle</th><th class="rf-tri" tabindex="0" title="Trier">Statut</th><th class="rf-tri" tabindex="0" title="Trier">À surveiller</th><th><span class="sr">Actions</span></th></tr></thead><tbody><tr data-s="m. joseph    "><td class="" data-l="Nom">M. Joseph</td><td class="num rf-auto" data-l="Identifiant">46091825</td><td class="" data-l="Rôle"><span class="fi-badge primary">Responsable</span></td><td class="" data-l="Statut"><span class="fi-badge success">Actif</span></td><td class="" data-l="À surveiller"><span class="ph">—</span></td><td class="c-act"><div class="ra"><button type="button" class="fi-lk " data-a="memacces" data-id="m72c">Redonner l’accès</button><button type="button" class="fi-lk warning" data-a="memsusp" data-id="m72c">Suspendre</button><button type="button" class="fi-lk danger" data-a="eqretire" data-id="m72c">Retirer de l’établissement</button></div></td></tr><tr data-s="d. roux    "><td class="" data-l="Nom">D. Roux</td><td class="num rf-auto" data-l="Identifiant">91836240</td><td class="" data-l="Rôle"><span class="fi-badge info">Vendeur</span></td><td class="" data-l="Statut"><span class="fi-badge success">Actif</span></td><td class="" data-l="À surveiller"><span class="fi-badge warning">Mot de passe : l’identifiant</span></td><td class="c-act"><div class="ra"><button type="button" class="fi-lk " data-a="eqrole" data-id="m72f">Rôle et autorisations</button><button type="button" class="fi-lk " data-a="eqnom" data-id="m72f">Nommer responsable</button><button type="button" class="fi-lk " data-a="memacces" data-id="m72f">Redonner l’accès</button><button type="button" class="fi-lk warning" data-a="memsusp" data-id="m72f">Suspendre</button><button type="button" class="fi-lk danger" data-a="eqretire" data-id="m72f">Retirer de l’établissement</button></div></td></tr></tbody></table></div><div class="ft"><span>Affichage de 1 à 2 sur 2 résultats</span></div></div></div></main></div></div>
+  </header><div class="shell"><nav class="side" id="side" aria-label="Menu principal"><button class="fi-ten" data-a="umenu" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dash&quot;}"><span class="tav">LY</span><span style="min-width:0"><b>Lyon · Les Halles</b><small>MAISON FERRAND · LYO</small></span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dash&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m2.25 12 8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"></path></svg><span class="nl">Tableau de bord</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;societe&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21"></path></svg><span class="nl">La société</span></button><div class="ng">Ventes</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;caisse&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z"></path></svg><span class="nl">Caisse</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;clients&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Clients</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;devis&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Devis</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;factures&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.25 7.756a4.5 4.5 0 1 0 0 8.488M7.5 10.5h5.25m-5.25 3h5.25M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"></path></svg><span class="nl">Factures</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;avoirs&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 9.75h4.875a2.625 2.625 0 0 1 0 5.25H12M8.25 9.75 10.5 7.5M8.25 9.75 10.5 12m9-7.243V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185Z"></path></svg><span class="nl">Avoirs</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;paiements&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Paiements</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;releves&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 18.75a60.07 60.07 0 0 1 15.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 0 1 3 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 0 0-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 0 1-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 0 0 3 15h-.75M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm3 0h.008v.008H18V10.5Zm-12 0h.008v.008H6V10.5Z"></path></svg><span class="nl">Les caisses</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;clotures&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.75 15.75V18m-7.5-6.75h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V13.5Zm0 2.25h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V18Zm2.498-6.75h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V13.5Zm0 2.25h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V18Zm2.504-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5Zm0 2.25h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V18Zm2.498-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5ZM8.25 6h7.5v2.25h-7.5V6ZM12 2.25c-1.892 0-3.758.11-5.593.322C5.307 2.7 4.5 3.65 4.5 4.757V19.5a2.25 2.25 0 0 0 2.25 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25V4.757c0-1.108-.806-2.057-1.907-2.185A48.507 48.507 0 0 0 12 2.25Z"></path></svg><span class="nl">Clôtures de caisse</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;ereporting&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5"></path></svg><span class="nl">E-reporting</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;registre&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z"></path></svg><span class="nl">Caisse sécurisée</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;dl&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3"></path></svg><span class="nl">Télécharger les documents</span></button><div class="ng">Catalogue</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;produits&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 7.5-9-5.25L3 7.5m18 0-9 5.25m9-5.25v9l-9 5.25M3 7.5l9 5.25M3 7.5v9l9 5.25m0-9v9"></path></svg><span class="nl">Produits</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;services&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M21.75 6.75a4.5 4.5 0 0 1-4.884 4.484c-1.076-.091-2.264.071-2.95.904l-7.152 8.684a2.548 2.548 0 1 1-3.586-3.586l8.684-7.152c.833-.686.995-1.874.904-2.95a4.5 4.5 0 0 1 6.336-4.486l-3.276 3.276a3.004 3.004 0 0 0 2.25 2.25l3.276-3.276c.256.565.398 1.192.398 1.852Z"></path></svg><span class="nl">Services</span></button><div class="ng">Achats</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;fournisseurs&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 18.75a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 0 1-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 0 1-3 0m3 0a1.5 1.5 0 0 0-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 0 0-3.213-9.193 2.056 2.056 0 0 0-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 0 0-10.026 0 1.106 1.106 0 0 0-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"></path></svg><span class="nl">Fournisseurs</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;achats&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Factures d’achat</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;avf&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.25 9.75h4.875a2.625 2.625 0 0 1 0 5.25H12M8.25 9.75 10.5 7.5M8.25 9.75 10.5 12m9-7.243V21.75l-3.75-1.5-3.75 1.5-3.75-1.5-3.75 1.5V4.757c0-1.108.806-2.057 1.907-2.185a48.507 48.507 0 0 1 11.186 0c1.1.128 1.907 1.077 1.907 2.185Z"></path></svg><span class="nl">Avoirs fournisseur</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;inventaire&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"></path></svg><span class="nl">Inventaire d’ouverture</span></button><div class="ng">Paramètres</div><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;coord&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z"></path></svg><span class="nl">Coordonnées</span></button><button class="ni on" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;equipe&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 19.128a9.38 9.38 0 0 0 2.625.372 9.337 9.337 0 0 0 4.121-.952 4.125 4.125 0 0 0-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 0 1 8.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0 1 11.964-3.07M12 6.375a3.375 3.375 0 1 1-6.75 0 3.375 3.375 0 0 1 6.75 0Zm8.25 2.25a2.625 2.625 0 1 1-5.25 0 2.625 2.625 0 0 1 5.25 0Z"></path></svg><span class="nl">Équipe de l’établissement</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;postes&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.25v1.007a3 3 0 0 1-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0 1 15 18.257V17.25m6-12V15a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 15V5.25m18 0A2.25 2.25 0 0 0 18.75 3H5.25A2.25 2.25 0 0 0 3 5.25m18 0V12a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 12V5.25"></path></svg><span class="nl">Postes reconnus</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;pfact&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z"></path></svg><span class="nl">Factures et devis</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;pprix&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.75 15.75V18m-7.5-6.75h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V13.5Zm0 2.25h.008v.008H8.25v-.008Zm0 2.25h.008v.008H8.25V18Zm2.498-6.75h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V13.5Zm0 2.25h.007v.008h-.007v-.008Zm0 2.25h.007v.008h-.007V18Zm2.504-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5Zm0 2.25h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V18Zm2.498-6.75h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V13.5ZM8.25 6h7.5v2.25h-7.5V6ZM12 2.25c-1.892 0-3.758.11-5.593.322C5.307 2.7 4.5 3.65 4.5 4.757V19.5a2.25 2.25 0 0 0 2.25 2.25h10.5a2.25 2.25 0 0 0 2.25-2.25V4.757c0-1.108-.806-2.057-1.907-2.185A48.507 48.507 0 0 0 12 2.25Z"></path></svg><span class="nl">Prix de vente</span></button><button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;prel&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.857 17.082a23.848 23.848 0 0 0 5.454-1.31A8.967 8.967 0 0 1 18 9.75V9A6 6 0 0 0 6 9v.75a8.967 8.967 0 0 1-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 0 1-5.714 0m5.714 0a3 3 0 1 1-5.714 0"></path></svg><span class="nl">Relances</span></button></nav><div class="scrim" data-a="navclose"></div><main class="main" id="main"><header class="fi-hd"><div class="tt"><h1>Équipe de l’établissement</h1><p class="sh">Les comptes de cet établissement. Un compte ne vaut que pour un établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.</p></div><div class="acts"><button type="button" class="fi-btn  " data-a="eqcree" aria-keyshortcuts="N"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.5v15m7.5-7.5h-15"></path></svg>Créer un compte<kbd class="rf-kbd" aria-hidden="true">N</kbd></button></div></header><div class="fi-stack"><div class="fi-ta cartes-tel" id="equipe"><div class="tb"><div class="hd"></div><label class="srch"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"></path></svg><input type="search" placeholder="Rechercher" aria-label="Rechercher" data-i="fisearch" aria-keyshortcuts="/" value=""><kbd class="rf-kbd" aria-hidden="true">/</kbd></label></div><div class="tri-pastilles" role="group" aria-label="Trier par"><span>Trier par</span><button type="button" class="chip-tri">Nom</button><button type="button" class="chip-tri">Identifiant</button><button type="button" class="chip-tri">Rôle</button><button type="button" class="chip-tri">Statut</button><button type="button" class="chip-tri">À surveiller</button></div><div class="tw deb-a"><table><thead><tr><th class="rf-tri" tabindex="0" title="Trier">Nom</th><th class="num rf-auto rf-tri" tabindex="0" title="Trier">Identifiant</th><th class="rf-tri" tabindex="0" title="Trier">Rôle</th><th class="rf-tri" tabindex="0" title="Trier">Statut</th><th class="rf-tri" tabindex="0" title="Trier">À surveiller</th><th><span class="sr">Actions</span></th></tr></thead><tbody><tr data-s="m. joseph    "><td class="" data-l="Nom">M. Joseph</td><td class="num rf-auto" data-l="Identifiant">46091825</td><td class="" data-l="Rôle"><span class="fi-badge primary">Responsable</span></td><td class="" data-l="Statut"><span class="fi-badge success">Actif</span></td><td class="" data-l="À surveiller"><span class="ph">—</span></td><td class="c-act"><div class="ra"><button type="button" class="fi-lk " data-a="memacces" data-id="m72c">Redonner l’accès</button><button type="button" class="fi-lk warning" data-a="memsusp" data-id="m72c">Suspendre</button><button type="button" class="fi-lk danger" data-a="eqretire" data-id="m72c">Retirer de l’établissement</button></div></td></tr><tr data-s="d. roux    "><td class="" data-l="Nom">D. Roux</td><td class="num rf-auto" data-l="Identifiant">91836240</td><td class="" data-l="Rôle"><span class="fi-badge info">Vendeur</span></td><td class="" data-l="Statut"><span class="fi-badge success">Actif</span></td><td class="" data-l="À surveiller"><span class="fi-badge warning">Mot de passe : l’identifiant</span></td><td class="c-act"><div class="ra"><button type="button" class="fi-lk " data-a="eqrole" data-id="m72f">Rôle et autorisations</button><button type="button" class="fi-lk " data-a="eqnom" data-id="m72f">Nommer responsable</button><button type="button" class="fi-lk " data-a="memacces" data-id="m72f">Redonner l’accès</button><button type="button" class="fi-lk warning" data-a="memsusp" data-id="m72f">Suspendre</button><button type="button" class="fi-lk danger" data-a="eqretire" data-id="m72f">Retirer de l’établissement</button></div></td></tr></tbody></table></div><div class="ft"><span>Affichage de 1 à 2 sur 2 résultats</span></div></div></div></main></div></div>
 
 <div id="pop"></div>
 <div id="modal"></div>

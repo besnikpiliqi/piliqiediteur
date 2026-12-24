@@ -175,7 +175,7 @@ Dates ancrées au 03/12/2027 (un vendredi) ; la société est « Mobile Express 
 | F6.9 | `F6.9-fiche-cloture-pour-information.html` | Le total des ventes de la journée ne compte que les particuliers, par taux ; les factures aux professionnels vont dans un bloc « Pour information ». | Correction proposée |
 | F6.16 | `F6.16-fiche-cloture-numero-sur-six-chiffres.html` | Le ticket Z se numérote sur six chiffres, comme les tickets : « Z-MTR-2027-000258 ». | Correction proposée |
 | F6.16 | `F6.16-fiche-facture-numero-du-recu.html` | Le reçu de paiement se numérote sur la série « RP » avec l’année et six chiffres : « RP-MTR-2027-000001 ». | Correction proposée |
-| F6.10 | `F6.10-fiche-ticket-sans-bouton-avoir.html` | Le propriétaire qui n’a pas coché « Je vends moi-même ici » ne voit pas « Avoir » : le bouton suit l’autorisation de créer un avoir, non le rôle. | Correction proposée |
+| F6.10 | `F6.10-fiche-ticket-sans-bouton-avoir.html` | R. Diallo, vendeur de Montreuil sans l’autorisation « Avoirs : créer », ne voit pas « Avoir » : le bouton suit l’autorisation de créer un avoir, non le rôle. | Correction proposée |
 | F6.12 | `F6.12-factures-sans-encadre-propose.html` | L’encadré « Proposé » surmonte la liste dans la maquette ; il disparaît de l’écran codé, et les compteurs, les filtres et les colonnes restent. | Correction proposée |
 | F6.12 | `F6.12-avoirs-sans-encadre-propose.html` | L’encadré « Proposé » surmonte la liste dans la maquette ; il disparaît de l’écran codé, et les compteurs, les filtres et les colonnes restent. | Correction proposée |
 | F6.12 | `F6.12-paiements-sans-encadre-propose.html` | L’encadré « Proposé » surmonte la liste dans la maquette ; il disparaît de l’écran codé, et les compteurs, les filtres et les colonnes restent. | Correction proposée |
@@ -207,7 +207,7 @@ Chaque question est dessinée avec la réponse « a » de l’étude, sans que l
 - **Q6.5 et Q6.8** : choix a, rien à dessiner.
 - **E6.14** (écrans d’autres parties qui montrent une vente, un paiement ou une clôture) : l’étude dit « rien à y ajouter ici », donc aucune page.
 - **E6.12, « ligne sans lien »** : une ligne d’un établissement hors de la portée de la personne se lit sans lien ; aucune personne de la démonstration n’a une portée partielle dans l’espace de la société, donc aucune image cohérente. La règle est dans la bande de E6.12.
-- **« Annuler le bordereau » de détaxe**, l’écran 403 du propriétaire qui n’a pas coché « Je vends moi-même ici » et la fiche d’un enregistrement du registre sont déjà existants ou d’une autre partie : rien de nouveau n’est dessiné.
+- **« Annuler le bordereau » de détaxe** et la fiche d’un enregistrement du registre sont déjà existants ou d’une autre partie : rien de nouveau n’est dessiné.
 - **E6.10, ticket avec bordereau de détaxe** : l’étude parle d’un refus ; la règle de `territoires-et-ventes-hors-de-france.md` dit que l’émission de l’avoir avertit d’annuler le bordereau dans PABLO. J’ai dessiné l’avertissement de la règle ; à confirmer.
 
 ## Contrôles faits

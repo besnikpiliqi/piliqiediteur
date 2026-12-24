@@ -4,7 +4,7 @@ Décision de l'éditeur du 13/12/2026 : les écrans venus avec la maquette uniqu
 
 ## Contenu
 
-- 44 écrans : 20 de la partie 1, 24 de la partie 2. Pour chacun : `<écran>.html` (la page, sans script) et quatre images, `<écran>-<clair|sombre>-<1280|390>.webp` (WebP sans perte, facteur 2).
+- 40 écrans : 16 de la partie 1, 24 de la partie 2. Pour chacun : `<écran>.html` (la page, sans script) et quatre images, `<écran>-<clair|sombre>-<1280|390>.webp` (WebP sans perte, facteur 2).
 - `remise.json` : pour chaque écran, la liste des différences, chacune « remis comme dans la maquette » ou « gardé : règle <fichier> : <phrase courte> ».
 - `avant-corriges/` : quatre captures de la maquette pour les comparaisons corrigées (fiche vue par L. Ferrand à Fort-de-France ; fenêtre « Rôle et autorisations » avec le rôle Observateur choisi).
 
@@ -24,7 +24,6 @@ Toutes les images sont prises dans `piliqi-demo-avant.html` (maquette unique du 
 - Sur téléphone (390 px), les listes d'un établissement (équipe, postes) passent en cartes avec le tri en pastilles : règle `ecrans.md`. À 1 280 px, ce sont les tableaux de la maquette. Les listes de la société (Établissements) défilent de côté, comme dans la maquette.
 - La maquette ne montre que l'état « validée » sur la page Vérification, et refuse la page « Postes reconnus » à un administrateur : ces états sont nouveaux et dessinés sur le fond de la maquette (un administrateur autorisé à nommer les responsables est simulé ; ses responsables « qui attendent un poste » sont des données fictives).
 - `PR1-postes-reconnus-bulle` a la même image que `PR1-postes-reconnus-proprietaire` : aucune règle ne demande la bulle « i ».
-- `B-cocher-je-vends` et `C2-refus-mot-de-passe` sont des écrans nouveaux, leur fenêtre est inchangée ; seul le fond est remis.
 - Défauts du mode sombre de la maquette, laissés tels quels : champs désactivés clairs, en-tête de tableau clair, bandeaux et pastilles clairs.
 - Les images n'ont pas la barre noire de démonstration (règle `ecrans.md`) ; les polices Inter sont incluses dans chaque page.
 - Fabrique : scripts de `scratchpad/rm/` (build.js, ecrans1.js, ecrans2.js, remise_data.py, conv.py, fin.py).

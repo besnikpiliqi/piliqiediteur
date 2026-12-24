@@ -61,7 +61,7 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 <body>
 <main class="page">
   <h1>Module 2 · inscription, connexion, profil</h1>
-  <p class="chapeau">97 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (388 images, au facteur 2). Données fictives, SIREN «&nbsp;00…&nbsp;» à clé de Luhn&nbsp;: Brasserie du Quai (SIREN 006 371 298) pour l’inscription, Maison Ferrand et Mobile Express du module 1 pour le profil et la transmission. Chaque écran s’ouvre aussi en page HTML autonome&nbsp;; les choix, les contrastes mesurés et les corrections à faire sont dans <code>LISEZMOI.md</code>.</p>
+  <p class="chapeau">95 écrans, chacun en mode clair et sombre, à 1280 px et à 390 px (380 images, au facteur 2). Données fictives, SIREN «&nbsp;00…&nbsp;» à clé de Luhn&nbsp;: Brasserie du Quai (SIREN 006 371 298) pour l’inscription, Maison Ferrand et Mobile Express du module 1 pour le profil et la transmission. Chaque écran s’ouvre aussi en page HTML autonome&nbsp;; les choix, les contrastes mesurés et les corrections à faire sont dans <code>LISEZMOI.md</code>.</p>
   <ul class="sommaire">
     <li class="sommaire__groupe">Inscription</li>
     <li><a href="#A1-inscription-type">Inscription · étape 1, le type de la société</a></li>
@@ -89,11 +89,9 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
     <li><a href="#A4-inscription-envoyee">Inscription · vérifiez vos e-mails</a></li>
     <li><a href="#L1-lien-etablissements">Le lien · étape 4, les établissements</a></li>
     <li><a href="#L1-lien-aucun-etablissement">Le lien · étape 4, aucun établissement coché</a></li>
-    <li><a href="#L2-lien-vente">Le lien · étape 5, « Je vends moi-même ici »</a></li>
-    <li><a href="#L2-lien-vente-mot-de-passe">Le lien · étape 5, mot de passe incorrect</a></li>
-    <li><a href="#L3-lien-confirmation">Le lien · étape 6, la confirmation</a></li>
-    <li><a href="#L3-lien-case-non-cochee">Le lien · étape 6, la case « définitif » non cochée</a></li>
-    <li><a href="#L3-lien-trop-de-courriers">Le lien · étape 6, trop de courriers depuis cette adresse</a></li>
+    <li><a href="#L3-lien-confirmation">Le lien · étape 5, la confirmation</a></li>
+    <li><a href="#L3-lien-case-non-cochee">Le lien · étape 5, la case « définitif » non cochée</a></li>
+    <li><a href="#L3-lien-trop-de-courriers">Le lien · étape 5, trop de courriers depuis cette adresse</a></li>
     <li><a href="#L4-lien-invalide">Le lien · expiré, déjà servi ou inconnu</a></li>
     <li><a href="#L1-lien-avertissement">Le lien · étape 4, un avertissement du code d’activité</a></li>
     <li class="sommaire__groupe">Le code du courrier recommandé</li>
@@ -451,64 +449,40 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
       <figure><div class="cadre"><img src="L1-lien-aucun-etablissement-sombre-390.webp" alt="Le lien · étape 4, aucun établissement coché, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
-  <section class="ecran" id="L2-lien-vente">
-    <div class="ecran__tete"><h3>Le lien · étape 5, « Je vends moi-même ici »</h3><span class="espace espace--public">Espace public</span><span class="fichier">L2-lien-vente</span></div>
-    <p>Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu’elle ouvre et le mot de passe redemandé. <a href="L2-lien-vente.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="L2-lien-vente-clair-1280.webp" alt="Le lien · étape 5, « Je vends moi-même ici », mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L2-lien-vente-sombre-1280.webp" alt="Le lien · étape 5, « Je vends moi-même ici », mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="L2-lien-vente-clair-390.webp" alt="Le lien · étape 5, « Je vends moi-même ici », mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L2-lien-vente-sombre-390.webp" alt="Le lien · étape 5, « Je vends moi-même ici », mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <section class="ecran" id="L2-lien-vente-mot-de-passe">
-    <div class="ecran__tete"><h3>Le lien · étape 5, mot de passe incorrect</h3><span class="espace espace--public">Espace public</span><span class="fichier">L2-lien-vente-mot-de-passe</span></div>
-    <p>Le refus du catalogue sous le champ du mot de passe redemandé. <a href="L2-lien-vente-mot-de-passe.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-clair-1280.webp" alt="Le lien · étape 5, mot de passe incorrect, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-sombre-1280.webp" alt="Le lien · étape 5, mot de passe incorrect, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-clair-390.webp" alt="Le lien · étape 5, mot de passe incorrect, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L2-lien-vente-mot-de-passe-sombre-390.webp" alt="Le lien · étape 5, mot de passe incorrect, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
   <section class="ecran" id="L3-lien-confirmation">
-    <div class="ecran__tete"><h3>Le lien · étape 6, la confirmation</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-confirmation</span></div>
+    <div class="ecran__tete"><h3>Le lien · étape 5, la confirmation</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-confirmation</span></div>
     <p>Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société. <a href="L3-lien-confirmation.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-1280.webp" alt="Le lien · étape 6, la confirmation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-1280.webp" alt="Le lien · étape 6, la confirmation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-1280.webp" alt="Le lien · étape 5, la confirmation, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-1280.webp" alt="Le lien · étape 5, la confirmation, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-390.webp" alt="Le lien · étape 6, la confirmation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-390.webp" alt="Le lien · étape 6, la confirmation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-clair-390.webp" alt="Le lien · étape 5, la confirmation, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-confirmation-sombre-390.webp" alt="Le lien · étape 5, la confirmation, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="L3-lien-case-non-cochee">
-    <div class="ecran__tete"><h3>Le lien · étape 6, la case « définitif » non cochée</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-case-non-cochee</span></div>
+    <div class="ecran__tete"><h3>Le lien · étape 5, la case « définitif » non cochée</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-case-non-cochee</span></div>
     <p>Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case. <a href="L3-lien-case-non-cochee.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-1280.webp" alt="Le lien · étape 6, la case « définitif » non cochée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-1280.webp" alt="Le lien · étape 6, la case « définitif » non cochée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-1280.webp" alt="Le lien · étape 5, la case « définitif » non cochée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-1280.webp" alt="Le lien · étape 5, la case « définitif » non cochée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-390.webp" alt="Le lien · étape 6, la case « définitif » non cochée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-390.webp" alt="Le lien · étape 6, la case « définitif » non cochée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-clair-390.webp" alt="Le lien · étape 5, la case « définitif » non cochée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-case-non-cochee-sombre-390.webp" alt="Le lien · étape 5, la case « définitif » non cochée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="L3-lien-trop-de-courriers">
-    <div class="ecran__tete"><h3>Le lien · étape 6, trop de courriers depuis cette adresse</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-trop-de-courriers</span></div>
+    <div class="ecran__tete"><h3>Le lien · étape 5, trop de courriers depuis cette adresse</h3><span class="espace espace--public">Espace public</span><span class="fichier">L3-lien-trop-de-courriers</span></div>
     <p>La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit. <a href="L3-lien-trop-de-courriers.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-1280.webp" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-1280.webp" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-1280.webp" alt="Le lien · étape 5, trop de courriers depuis cette adresse, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-1280.webp" alt="Le lien · étape 5, trop de courriers depuis cette adresse, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-390.webp" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-390.webp" alt="Le lien · étape 6, trop de courriers depuis cette adresse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-clair-390.webp" alt="Le lien · étape 5, trop de courriers depuis cette adresse, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="L3-lien-trop-de-courriers-sombre-390.webp" alt="Le lien · étape 5, trop de courriers depuis cette adresse, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="L4-lien-invalide">
@@ -1397,38 +1371,38 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
 <h2 class="groupe">Transmission de la propriété</h2>
   <section class="ecran" id="T1-transmission-proposition">
     <div class="ecran__tete"><h3>Transmission · la proposition vue par le nouveau propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T1-transmission-proposition</span></div>
-    <p>L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu’à quand, ce qui change pour lui et pour l’ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ». <a href="T1-transmission-proposition.html">Ouvrir la page</a></p>
+    <p>L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu’à quand, ce qui change pour lui et pour l’ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ». <a href="../images-module-1d/images-module-2-T1-transmission-proposition.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T1-transmission-proposition-clair-1280.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T1-transmission-proposition-sombre-1280.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T1-transmission-proposition-clair-1280.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T1-transmission-proposition-sombre-1280.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T1-transmission-proposition-clair-390.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T1-transmission-proposition-sombre-390.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T1-transmission-proposition-clair-390.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T1-transmission-proposition-sombre-390.webp" alt="Transmission · la proposition vue par le nouveau propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T2-transmission-refus">
     <div class="ecran__tete"><h3>Transmission · refuser la proposition</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T2-transmission-refus</span></div>
-    <p>La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s’il le veut. <a href="T2-transmission-refus.html">Ouvrir la page</a></p>
+    <p>La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s’il le veut. <a href="../images-module-1d/images-module-2-T2-transmission-refus.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T2-transmission-refus-clair-1280.webp" alt="Transmission · refuser la proposition, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T2-transmission-refus-sombre-1280.webp" alt="Transmission · refuser la proposition, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T2-transmission-refus-clair-1280.webp" alt="Transmission · refuser la proposition, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T2-transmission-refus-sombre-1280.webp" alt="Transmission · refuser la proposition, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T2-transmission-refus-clair-390.webp" alt="Transmission · refuser la proposition, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T2-transmission-refus-sombre-390.webp" alt="Transmission · refuser la proposition, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T2-transmission-refus-clair-390.webp" alt="Transmission · refuser la proposition, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T2-transmission-refus-sombre-390.webp" alt="Transmission · refuser la proposition, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T3-transmission-acceptee">
     <div class="ecran__tete"><h3>Transmission · la propriété est acceptée</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T3-transmission-acceptee</span></div>
-    <p>Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : cocher « Je vends moi-même ici » là où il vend. <a href="T3-transmission-acceptee.html">Ouvrir la page</a></p>
+    <p>Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : signer les attestations à la main. <a href="../images-module-1d/images-module-2-T3-transmission-acceptee.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T3-transmission-acceptee-clair-1280.webp" alt="Transmission · la propriété est acceptée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T3-transmission-acceptee-sombre-1280.webp" alt="Transmission · la propriété est acceptée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T3-transmission-acceptee-clair-1280.webp" alt="Transmission · la propriété est acceptée, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T3-transmission-acceptee-sombre-1280.webp" alt="Transmission · la propriété est acceptée, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T3-transmission-acceptee-clair-390.webp" alt="Transmission · la propriété est acceptée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T3-transmission-acceptee-sombre-390.webp" alt="Transmission · la propriété est acceptée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T3-transmission-acceptee-clair-390.webp" alt="Transmission · la propriété est acceptée, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T3-transmission-acceptee-sombre-390.webp" alt="Transmission · la propriété est acceptée, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T4-transmission-expiree">
@@ -1445,38 +1419,38 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="T5-transmission-mot-de-passe">
     <div class="ecran__tete"><h3>Transmission · mot de passe incorrect</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T5-transmission-mot-de-passe</span></div>
-    <p>Le refus du catalogue sous le champ du mot de passe. <a href="T5-transmission-mot-de-passe.html">Ouvrir la page</a></p>
+    <p>Le refus du catalogue sous le champ du mot de passe. <a href="../images-module-1d/images-module-2-T5-transmission-mot-de-passe.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-clair-1280.webp" alt="Transmission · mot de passe incorrect, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-sombre-1280.webp" alt="Transmission · mot de passe incorrect, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-mot-de-passe-clair-1280.webp" alt="Transmission · mot de passe incorrect, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-mot-de-passe-sombre-1280.webp" alt="Transmission · mot de passe incorrect, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-clair-390.webp" alt="Transmission · mot de passe incorrect, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-mot-de-passe-sombre-390.webp" alt="Transmission · mot de passe incorrect, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-mot-de-passe-clair-390.webp" alt="Transmission · mot de passe incorrect, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-mot-de-passe-sombre-390.webp" alt="Transmission · mot de passe incorrect, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T6-transmission-mot-de-passe-identifiant">
     <div class="ecran__tete"><h3>Transmission · le mot de passe est encore l’identifiant</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T6-transmission-mot-de-passe-identifiant</span></div>
-    <p>Personne ne devient propriétaire avec un mot de passe égal à son identifiant : le refus dit quoi faire, et le bouton reste inactif. <a href="T6-transmission-mot-de-passe-identifiant.html">Ouvrir la page</a></p>
+    <p>Personne ne devient propriétaire avec un mot de passe égal à son identifiant : le refus dit quoi faire, et le bouton reste inactif. <a href="../images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-clair-1280.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-sombre-1280.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant-clair-1280.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant-sombre-1280.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-clair-390.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T6-transmission-mot-de-passe-identifiant-sombre-390.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant-clair-390.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant-sombre-390.webp" alt="Transmission · le mot de passe est encore l’identifiant, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T7-transmission-caisse-ouverte">
     <div class="ecran__tete"><h3>Transmission · une caisse personnelle du propriétaire est ouverte</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T7-transmission-caisse-ouverte</span></div>
-    <p>La transmission attend que toutes les caisses personnelles de l’ancien propriétaire soient fermées : l’écran le dit, sans rien révéler d’un autre établissement que ceux de la personne. <a href="T7-transmission-caisse-ouverte.html">Ouvrir la page</a></p>
+    <p>La transmission attend que toutes les caisses personnelles de l’ancien propriétaire soient fermées : l’écran le dit, sans rien révéler d’un autre établissement que ceux de la personne. <a href="../images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-clair-1280.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-sombre-1280.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T7-transmission-caisse-ouverte-clair-1280.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T7-transmission-caisse-ouverte-sombre-1280.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-clair-390.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T7-transmission-caisse-ouverte-sombre-390.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T7-transmission-caisse-ouverte-clair-390.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T7-transmission-caisse-ouverte-sombre-390.webp" alt="Transmission · une caisse personnelle du propriétaire est ouverte, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T8-transmission-proposer">
@@ -1505,26 +1479,26 @@ figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
   </section>
   <section class="ecran" id="T5-transmission-adresse-changee">
     <div class="ecran__tete"><h3>Transmission · l’adresse a changé depuis la demande</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T5-transmission-adresse-changee</span></div>
-    <p>L’adresse du compte n’est plus celle à laquelle la proposition a été envoyée : le lien ne vaut plus, il faut demander au propriétaire une nouvelle proposition. <a href="T5-transmission-adresse-changee.html">Ouvrir la page</a></p>
+    <p>L’adresse du compte n’est plus celle à laquelle la proposition a été envoyée : le lien ne vaut plus, il faut demander au propriétaire une nouvelle proposition. <a href="../images-module-1d/images-module-2-T5-transmission-adresse-changee.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T5-transmission-adresse-changee-clair-1280.webp" alt="Transmission · l’adresse a changé depuis la demande, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-adresse-changee-sombre-1280.webp" alt="Transmission · l’adresse a changé depuis la demande, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-changee-clair-1280.webp" alt="Transmission · l’adresse a changé depuis la demande, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-changee-sombre-1280.webp" alt="Transmission · l’adresse a changé depuis la demande, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T5-transmission-adresse-changee-clair-390.webp" alt="Transmission · l’adresse a changé depuis la demande, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-adresse-changee-sombre-390.webp" alt="Transmission · l’adresse a changé depuis la demande, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-changee-clair-390.webp" alt="Transmission · l’adresse a changé depuis la demande, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-changee-sombre-390.webp" alt="Transmission · l’adresse a changé depuis la demande, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T5-transmission-adresse-prise">
     <div class="ecran__tete"><h3>Transmission · l’adresse ne peut pas devenir celle d’un propriétaire</h3><span class="espace espace--societe">Administration de la société</span><span class="fichier">T5-transmission-adresse-prise</span></div>
-    <p>Un propriétaire ne partage pas son adresse de connexion avec un autre : le refus ne dit rien d’autre que « cette adresse », et renvoie au profil. <a href="T5-transmission-adresse-prise.html">Ouvrir la page</a></p>
+    <p>Un propriétaire ne partage pas son adresse de connexion avec un autre : le refus ne dit rien d’autre que « cette adresse », et renvoie au profil. <a href="../images-module-1d/images-module-2-T5-transmission-adresse-prise.html">Ouvrir la page</a></p>
     <div class="grille">
-      <figure><div class="cadre"><img src="T5-transmission-adresse-prise-clair-1280.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-adresse-prise-sombre-1280.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-prise-clair-1280.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-prise-sombre-1280.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
     </div>
     <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="T5-transmission-adresse-prise-clair-390.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="T5-transmission-adresse-prise-sombre-390.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-prise-clair-390.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
+      <figure><div class="cadre"><img src="../images-module-1d/images-module-2-T5-transmission-adresse-prise-sombre-390.webp" alt="Transmission · l’adresse ne peut pas devenir celle d’un propriétaire, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
     </div>
   </section>
   <section class="ecran" id="T8-transmission-proposer-refus">

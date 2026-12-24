@@ -39,7 +39,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Tables de la base, suite : fiche client d'un cabinet reliée à son dossier, garde « client lié », dossier au lien terminé, dossiers et invitations du cabinet, relations d'un dossier et leur vigilance, foyer fiscal rattaché, répartition d'une provision à la fin du lien, verrous d'un dossier, lectures de la fin du lien et du départ d'un cabinet | `tables-de-la-base-suite.md` |
 | Sécurité du code, suite de « Développement » : secrets, protection des formulaires, connexions chiffrées, textes affichés, fichiers dans le stockage objet, témoins de session | `securite-du-code.md` |
 | Isolation : lectures permises hors portée (hors l'espace de la société et les cabinets), unicités voulues dans tout le logiciel, liens secrets sans unicité | `isolation-et-lectures.md` |
-| Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon cabinet », liens) | `isolation-cabinets.md` |
+| Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon expert-comptable », liens) | `isolation-cabinets.md` |
 | Isolation, suite : lectures permises dans l'espace de la société (« Société », téléchargements par période, chiffres clés, charges, crédit de TVA) | `isolation-espace-de-la-societe.md` |
 | Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
 | Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
@@ -52,8 +52,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
 | Méthodes du cabinet, suite de « Équipe et dossiers du cabinet » : modèles d'écritures, règles d'affectation du cabinet et des dossiers, réglage des cycles de révision et seuils, seuil de signification, feuille maîtresse et visas, modèles de lettres de mission | `methodes-du-cabinet.md` |
-| Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |
-| Production comptable du cabinet : comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC, honoraires du cabinet, échéances d'un dossier, livrables de fin d'exercice | `production-comptable-du-cabinet.md` |
+| Échanges entre le comptable et la société : tables communes au cabinet lié et à l'expert-comptable déclaré, messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, conservation, lecture après la fin | `echanges-cabinet-client.md` |
+| Production comptable du cabinet : comptabilité de la société tenue par son comptable, « Tenue par mon expert-comptable », FEC, recettes et dépenses d'un BNC, honoraires du cabinet, échéances de la société, livrables de fin d'exercice | `production-comptable-du-cabinet.md` |
 | Démonstration publique : la maquette | `demonstration.md` |
 | Clients, produits, fournisseurs | `catalogue.md` |
 | Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |

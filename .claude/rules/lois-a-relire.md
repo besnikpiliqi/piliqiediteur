@@ -118,7 +118,7 @@ paths:
 
 ### L37 · Écritures de la société et export comptable
 
-- **S083** · LPF, A. 47 A-1, dont VI et XII (Légifrance), et BOI-CF-IOR-60-40-20, § 410 : séparateur des champs, codage des caractères, séparateur décimal, code de l'établissement, tableaux d'une comptabilité de trésorerie ; les dix-huit champs, le champ vide, `EcritureLet`, `DateLet` et le nom du fichier sont confirmés (§ 70, 210, 240 et 370). Règles : `comptabilite.md`, « Un FEC par exercice clos » ; `production-comptable-du-cabinet.md`, « FEC d'un dossier : il suit ». Aussi L65.
+- **S083** · LPF, A. 47 A-1, dont VI et XII (Légifrance), et BOI-CF-IOR-60-40-20, § 410 : séparateur des champs, codage des caractères, séparateur décimal, code de l'établissement, tableaux d'une comptabilité de trésorerie ; les dix-huit champs, le champ vide, `EcritureLet`, `DateLet` et le nom du fichier sont confirmés (§ 70, 210, 240 et 370). Règles : `comptabilite.md`, « Un FEC par exercice clos » ; `production-comptable-du-cabinet.md`, « FEC de la société, quel que soit ». Aussi L65.
 
 ### L38 · Connexion SUPER PDP et annuaire
 
@@ -147,7 +147,7 @@ paths:
 
 ### L54 · Plan comptable, tiers et journaux (M02)
 
-- **S082** · Règlement ANC n° 2014-03 (plan comptable général) à jour (anc.gouv.fr, Légifrance) : chaque article cité, dont 1011-2, 1011-5, 1021-1, 1021-2, 1031-1 à 1031-4, 1032-1, 1032-2, 1213, 1214-46, 1214-47, 1221-60, 1222-70, et 811-7, à la forme de l'ancienne numérotation. Règles : `comptabilite.md`, « Chaque mois de l'exercice se fige » et « Pièce et validation d'une écriture saisie » ; `production-comptable-du-cabinet.md`, « Chacun de ses mois se fige ». Aussi le lot de la comptabilité de la société, pour chaque « PCG, art. » de `comptabilite.md` et de `comptabilite-cloture-banque-et-tresorerie.md`.
+- **S082** · Règlement ANC n° 2014-03 (plan comptable général) à jour (anc.gouv.fr, Légifrance) : chaque article cité, dont 1011-2, 1011-5, 1021-1, 1021-2, 1031-1 à 1031-4, 1032-1, 1032-2, 1213, 1214-46, 1214-47, 1221-60, 1222-70, et 811-7, à la forme de l'ancienne numérotation. Règles : `comptabilite.md`, « Chaque mois de l'exercice se fige » et « Pièce et validation d'une écriture saisie » ; `production-comptable-du-cabinet.md`, « Ses mois sont ceux de la société ». Aussi le lot de la comptabilité de la société, pour chaque « PCG, art. » de `comptabilite.md` et de `comptabilite-cloture-banque-et-tresorerie.md`.
 
 ### L68 · Approbation et dépôt au greffe (M16)
 

@@ -19,7 +19,7 @@ Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Larave
 
 # Où sont les règles
 
-Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md` et `.claude/rules/lois-a-relire.md`.
+Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md`, `.claude/rules/lois-a-relire.md` et `.claude/rules/lois-a-relire-suite.md`.
 
 Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (tableau ci-dessous), chargé de lui-même quand Claude lit, écrit ou modifie un fichier de son domaine.
 
@@ -34,7 +34,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Organisation, au début de chaque session et de chaque lot : agents, CI, commits, questions, notes, sauvegardes, comptes rendus | `organisation-du-travail.md` |
 | Le nouveau PILIQI : maquette, cahier, plan de construction (`cahier/5`, branche `claude/sauvegarde-maquette-cahier`) et relevé des lots | `nouveau-piliqi.md` |
 | Développement : repartir de zéro, semis, isolation de la base, types, sécurité | `developpement.md` |
-| Vitesse et tables de totaux, suite de « Développement » : lectures de chaque écran, tables de totaux et leur contrôle de chaque nuit, index et lectures de chaque module (ventes, cabinet, stock, comptabilité, paiement en ligne, abonnements, graphiques, espace de l'éditeur) | `vitesse-et-tables-de-totaux.md` |
+| Vitesse et tables de totaux, suite de « Développement » : lectures de chaque écran, tables de totaux et leur contrôle de chaque nuit, index et lectures de chaque module (ventes, cabinet, stock, comptabilité, paiement en ligne et sa commission, abonnements, graphiques, espace de l'éditeur) | `vitesse-et-tables-de-totaux.md` |
 | Tables de la base, suite de « Développement » : fiche de création de chaque table, niveaux, clés composées, unicités, contraintes de contrôle, index, sécurité au niveau des lignes (RLS), rôles et droits de la base, déclencheurs, ordre de création, tests de chaque table, champs remplissables des modèles | `tables-de-la-base.md` |
 | Sécurité du code, suite de « Développement » : secrets, protection des formulaires, connexions chiffrées, textes affichés, fichiers dans le stockage objet, témoins de session | `securite-du-code.md` |
 | Isolation : lectures permises hors portée (hors l'espace de la société et les cabinets), unicités voulues dans tout le logiciel, liens secrets sans unicité | `isolation-et-lectures.md` |
@@ -45,7 +45,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
 | Activités de l'établissement et limites connues, suite de « Société et établissements » | `activites-et-limites.md` |
 | Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
-| Cabinets d'expertise comptable et expert-comptable déclaré, ce que voit un cabinet (seules les fonctions qui lui servent, jamais de caisse) | `cabinets.md` |
+| Cabinets d'expertise comptable et expert-comptable déclaré, PILIQI gratuit, sans condition ni limite, hors la commission de chaque paiement en ligne, ce que voit un cabinet (seules les fonctions qui lui servent, jamais de caisse) | `cabinets.md` |
 | Le cabinet hors des établissements de son client, suite de « Cabinets d'expertise comptable » | `cabinet-hors-des-etablissements.md` |
 | Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
 | Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
@@ -64,8 +64,8 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Guichet unique OSS : champ, inscription notée et sa fin, taux des pays de l'Union, prix, pays et trimestre d'une ligne, avoirs, déclaration trimestrielle préparée, dépôt et paiement notés, retard, registre, comptes, lectures, CA3 et e-reporting | `guichet-unique-oss.md` |
 | Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
 | Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
-| Abonnements : forfait et fonctions de la société, jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée | `abonnements.md` |
-| Abonnements, suite : le forfait et les neuf fonctions, leurs liens et leur plafond, cabinet à part, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |
+| Abonnements : forfait et fonctions de la société, jours et établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension (dont la suspension par l'éditeur), résiliation, réactivation, changement de prix, lectures permises hors portée ; la commission de chaque paiement en ligne : `commission-paiement-en-ligne.md` | `abonnements.md` |
+| Abonnements, suite : le forfait (paiement par lien compris) et les huit fonctions, leurs liens et leur plafond, cabinet gratuit hors la commission de chaque paiement en ligne, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |
 | Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
 | Achats et stock | `achats-et-stock.md` |
 | Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
@@ -82,12 +82,14 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Écrans : maquette et images, gestes, pages de refus et d'erreur du serveur, menu du compte, cloche et cartes, en-têtes de sécurité, langue, accessibilité, traceurs du navigateur | `ecrans.md` |
 | API publique : refusée, rien ne se code | `api-et-webhooks.md` |
 | Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |
+| Commission du paiement en ligne : 0,20 € HT par paiement réussi par un lien, sauf forfait propre, retenue par Stripe, montant et TVA selon le territoire de l'établissement, facture du mois déjà payée, trop retenu à rendre, remboursement et contestation, annonce, tables, rapprochement de chaque nuit, lecture de l'éditeur, comptes de la société, cabinet, tests | `commission-paiement-en-ligne.md` |
 | E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
-| Place des documents déposés : ce qui y compte, place comprise, contrôle à chaque dépôt, refus faute de place, alertes, page « Abonnement », place à la fermeture, à la cession et au départ, cabinet, tests | `place-des-documents.md` |
+| Place des documents déposés : ce qui y compte, place comprise, contrôle à chaque dépôt, refus faute de place, alertes, page « Abonnement », place à la fermeture, à la cession et au départ, dépôts du cabinet chez son client, cabinet sans limite, tests | `place-des-documents.md` |
 | Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
-| Administration de l'éditeur : opérateurs, journal de l'éditeur, accès aux données d'une société, récupération et transfert forcé, suspension par l'éditeur, procédures à l'écran, statistiques, journaux du système, sécurité de son espace, maintenances | `administration-de-l-editeur.md` |
+| Administration de l'éditeur : opérateurs, journal de l'éditeur, accès aux données d'une société, récupération et transfert forcé, suspension par l'éditeur, commissions de chaque société, procédures à l'écran, statistiques, journaux du système, sécurité de son espace, maintenances | `administration-de-l-editeur.md` |
 | Outillage : paquets, versions, base PostgreSQL, heures et fuseaux, tests, déploiement | `outillage.md` |
 | Lois à relire sur leur source officielle avant le lot qui les code | `lois-a-relire.md` |
+| Lois à relire, suite : commission du paiement en ligne, cabinet gratuit hors cette commission, et les lots qui suivent | `lois-a-relire-suite.md` |
 
 # Règles du projet
 

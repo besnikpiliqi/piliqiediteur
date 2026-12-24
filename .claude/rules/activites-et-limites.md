@@ -39,7 +39,7 @@ Suite de « Société et établissements » (`societe-et-etablissements.md`), pa
     - ventes hors de France, celles qui portent sur des biens dès qu'il vend des articles, achetés ou fabriqués ;
     - facture électronique et e-reporting ;
     - équipe, postes reconnus, téléchargements, archivage dix ans ;
-    - charges avec la fonction « Charges » ; paiement d'une facture par un lien avec Stripe avec la fonction « Paiement par lien » (voir « Abonnements · forfait et fonctions »).
+    - charges avec la fonction « Charges » (voir « Abonnements · forfait et fonctions ») ; paiement d'une facture par un lien avec Stripe, dans le forfait, avec la commission de PILIQI (0,20 € HT par paiement en ligne réussi, sauf forfait propre ; voir « Commission du paiement en ligne »).
   - Les autorisations d'établissement se rangent en deux familles, « articles » et « commune », portées par le référentiel en base, et les services ont les leurs ; la famille « articles » n'existe que dans un établissement qui a coché « Revente d'articles », et « Livre de police : inscrire un rachat » que dans un établissement qui a coché « Objets d'occasion » ; décocher l'une de ces cases retire, dans le même geste, les autorisations qui n'y ont plus d'objet, ce que la base garantit.
   - Un établissement qui n'a pas coché « Revente d'articles » n'a ni produits suivis en stock, ni stock, ni achats de marchandises, ni avoirs fournisseur, ni inventaire d'ouverture, ni barème, ni vente sans stock, ni écran des fournisseurs ; la base refuse ses produits suivis en stock, factures d'achat, avoirs fournisseur et inventaires d'ouverture.
 

@@ -4,7 +4,7 @@ Dec 2, 2026
 
 ## 1. Contexte, objectifs et périmètre
 
-Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable produit les comptes de ses clients, de la pièce justificative à la liasse fiscale, déposée par le cabinet puis notée dans Piliqi (C17.2 de l'étude de la partie 17, 13/12/2026), conforme aux règles applicables à partir du 1er janvier 2027, année de sa mise en production. Le même espace sert aux autres missions du cabinet : paie, juridique, conseil, revenus du dirigeant, missions particulières. Chaque dossier peut être lié à l'espace Piliqi de la société cliente : les documents sont alors synchronisés entre les deux espaces, sans logiciel séparé.
+Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable produit les comptes de ses clients, de la pièce justificative à la liasse fiscale, déposée par le cabinet puis notée dans Piliqi, conforme aux règles applicables à partir du 1er janvier 2027, année de sa mise en production. Le même espace sert aux autres missions du cabinet : paie, juridique, conseil, revenus du dirigeant, missions particulières. Chaque dossier peut être lié à l'espace Piliqi de la société cliente : les documents sont alors synchronisés entre les deux espaces, sans logiciel séparé.
 
 ### Objectifs
 
@@ -18,7 +18,7 @@ Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable 
 ### Utilisateurs et dossiers visés
 
 - Cabinets de 1 à 200 collaborateurs, en France métropolitaine.
-- Dossiers : sociétés à l'IS et entreprises au BIC (réel normal et simplifié), BNC en déclaration contrôlée ; après le premier Piliqi, avec M24, SCI à l'impôt sur le revenu, location meublée, associations, exploitations agricoles et groupes à consolider (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) ; avec M22, le foyer fiscal du dirigeant.
+- Dossiers : sociétés à l'IS et entreprises au BIC (réel normal et simplifié), BNC en déclaration contrôlée ; après le premier Piliqi, avec M24, SCI à l'impôt sur le revenu, location meublée, associations, exploitations agricoles et groupes à consolider ; avec M22, le foyer fiscal du dirigeant.
 - Utilisateurs : collaborateurs, chefs de mission, experts-comptables, gestionnaires de paie, juristes, assistants, et les utilisateurs des sociétés clientes, dans leur propre espace Piliqi (section 2).
 
 ### Modules
@@ -43,8 +43,8 @@ Objectif : un espace cabinet, dans Piliqi, où un cabinet d'expertise comptable 
 | M16 Approbation et dépôt | Actes annuels simples, délais, dépôt au greffe | L'assemblée des associés et le dépôt des comptes au greffe. |
 | M17 Gestion interne | Lettres de mission, échéancier, temps, honoraires | L'organisation et la facturation du cabinet. |
 | M18 Liaison avec l'espace société | Invitation, synchronisation des documents, questions, signature | Le lien entre le cabinet et son client dans Piliqi. |
-| M19 Social et paie | Pièces de paie déposées, DSN suivies et notées, variables du mois, écritures de paie ; la paie se calcule hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | Les fiches de paie et les déclarations sociales. |
-| M20 Juridique des sociétés | Création, approbation des comptes, modifications, cessions, décisions des associés déposées, dividendes, formalités faites sur le guichet unique et notées, sans registre (C18.8 de l'étude de la partie 18, 13/12/2026) | Les actes et formalités de la vie de la société. |
+| M19 Social et paie | Pièces de paie déposées, DSN suivies et notées, variables du mois, écritures de paie ; la paie se calcule hors de Piliqi | Les fiches de paie et les déclarations sociales. |
+| M20 Juridique des sociétés | Création, approbation des comptes, modifications, cessions, décisions des associés déposées, dividendes, formalités faites sur le guichet unique et notées, sans registre | Les actes et formalités de la vie de la société. |
 | M21 Conseil, prévisionnel et pilotage | Prévisionnel, budget, simulations, évaluation, prévention des difficultés | Les prévisions et les conseils pour piloter l'entreprise. |
 | M22 Fiscalité personnelle du dirigeant | Déclaration de revenus, revenus fonciers, location meublée, IFI | La déclaration de revenus personnelle du dirigeant. |
 | M23 Missions particulières | Attestations, examen limité, ECF, assistance aux contrôles | Les attestations et vérifications ponctuelles. |
@@ -78,8 +78,8 @@ Neuf rôles couvrent les besoins : un droit se donne par rôle et par dossier, e
 | Expert-comptable signataire | Professionnel inscrit à l'Ordre | Supervision finale, clôture définitive, attestations et rapports de mission, télétransmissions |
 | Chef de mission | Superviseur d'un portefeuille | Revue, visas, clôtures de période, déclarations |
 | Collaborateur comptable | Équipe de production | Saisie, banque, lettrage, inventaire, révision |
-| Gestionnaire de paie | Équipe sociale du cabinet | Pièces de paie, DSN notées, variables du mois, contrôles URSSAF ; la paie, les embauches et les départs se font hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) |
-| Juriste | Équipe juridique du cabinet | Actes, formalités notées, décisions des associés, approbation des comptes ; registres tenus hors de Piliqi (C18.8 de l'étude de la partie 18, 13/12/2026) |
+| Gestionnaire de paie | Équipe sociale du cabinet | Pièces de paie, DSN notées, variables du mois, contrôles URSSAF ; la paie, les embauches et les départs se font hors de Piliqi |
+| Juriste | Équipe juridique du cabinet | Actes, formalités notées, décisions des associés, approbation des comptes ; registres tenus hors de Piliqi |
 | Assistant | Pré-comptabilisation | Collecte, tri des pièces, saisie simple |
 | Utilisateur de la société | Dirigeant ou salarié de la société cliente, dans son espace Piliqi | Dépôt de pièces, réponses, consultation, signature, accord sur la liaison |
 | Lecteur externe | Commissaire aux comptes, banquier, vérificateur, sur invitation | Lecture seule, durée limitée |
@@ -96,9 +96,9 @@ Neuf rôles couvrent les besoins : un droit se donne par rôle et par dossier, e
 | Télétransmettre une déclaration | Préparer | Oui | Oui | Non | Voir | Envoyer une déclaration aux impôts en ligne. |
 | Signer une attestation ou un rapport de mission (M15, M23) | Non | Non | Oui | Non | Voir | Engager la signature de l'expert-comptable. |
 | Exporter le FEC | Non | Oui | Oui | Non | Oui | Sortir le fichier de toute la comptabilité pour le fisc. |
-| Déposer les pièces de paie et noter la DSN (M19) | Avec le rôle paie | Avec le rôle paie | Oui | Non | Propriétaire : envoyer les variables (facultatif), déposer les pièces de paie, noter les DSN ; comptes « Paie » : voir les pièces et les DSN des établissements de leur portée | Ranger les fiches de paie faites hors de Piliqi et noter la déclaration sociale du mois (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026 ; le chef de mission ne lit la paie qu'avec le rôle paie, `equipe-du-cabinet.md`). |
-| Préparer un acte, noter une formalité (M20) | Avec le rôle juridique | Avec le rôle juridique | Oui | Non | Propriétaire : tenir les associés, déposer la décision signée hors de Piliqi, noter la formalité | Rédiger les documents juridiques ; la signature et la formalité se font hors de Piliqi, puis se notent (C18.8 de l'étude de la partie 18, 13/12/2026). |
-| Voir le foyer fiscal du dirigeant (M22) | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer ou propriétaire du cabinet | Non | Le dirigeant concerné seul | Accéder au dossier du foyer fiscal du dirigeant, chaque consultation tracée (D7 de l'étude de la partie 18, 13/12/2026). |
+| Déposer les pièces de paie et noter la DSN (M19) | Avec le rôle paie | Avec le rôle paie | Oui | Non | Propriétaire : envoyer les variables (facultatif), déposer les pièces de paie, noter les DSN ; comptes « Paie » : voir les pièces et les DSN des établissements de leur portée | Ranger les fiches de paie faites hors de Piliqi et noter la déclaration sociale du mois (le chef de mission ne lit la paie qu'avec le rôle paie, `equipe-du-cabinet.md`). |
+| Préparer un acte, noter une formalité (M20) | Avec le rôle juridique | Avec le rôle juridique | Oui | Non | Propriétaire : tenir les associés, déposer la décision signée hors de Piliqi, noter la formalité | Rédiger les documents juridiques ; la signature et la formalité se font hors de Piliqi, puis se notent. |
+| Voir le foyer fiscal du dirigeant (M22) | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer | S'il est dans l'équipe du dossier du foyer ou propriétaire du cabinet | Non | Le dirigeant concerné seul | Accéder au dossier du foyer fiscal du dirigeant, chaque consultation tracée. |
 | Paramétrer plans, modèles et règles du cabinet | Non | Non | Oui | Oui | Non | Régler les modèles communs à tous les dossiers du cabinet. |
 | Gérer les utilisateurs et les droits | Non | Non | Non | Oui | Non | Créer les accès et dire qui peut faire quoi. |
 | Voir honoraires et rentabilité | Non | Son portefeuille | Oui | Oui | Ses honoraires et le temps passé | Voir ce que le dossier rapporte au cabinet. |
@@ -120,7 +120,7 @@ Neuf rôles couvrent les besoins : un droit se donne par rôle et par dossier, e
 - RG-DR-06 : la société décide de la liaison : elle l'accepte, choisit ce qui est partagé et peut y mettre fin (section 4).
 - RG-DR-07 : un utilisateur du cabinet ne voit que les sociétés liées à son cabinet et affectées à son portefeuille ; un utilisateur de la société voit en lecture tout le travail fait sur son dossier, mais ni les autres dossiers ni l'organisation interne du cabinet.
 - RG-DR-08 : les rôles Gestionnaire de paie et Juriste s'ajoutent au profil d'un collaborateur ; ils ouvrent la paie (M19) ou le juridique (M20), sans droit de valider des écritures comptables.
-- RG-DR-09 : les données des salariés (M19) et le foyer fiscal du dirigeant (M22) sont réservés aux rôles habilités du cabinet et, côté société, au propriétaire et aux comptes à qui il coche l'autorisation « Paie », chacun pour les seuls établissements de sa portée, ou au dirigeant concerné (C18.7 de l'étude de la partie 18, 13/12/2026).
+- RG-DR-09 : les données des salariés (M19) et le foyer fiscal du dirigeant (M22) sont réservés aux rôles habilités du cabinet et, côté société, au propriétaire et aux comptes à qui il coche l'autorisation « Paie », chacun pour les seuls établissements de sa portée, ou au dirigeant concerné.
 
 ## 3. Exigences réglementaires
 
@@ -148,12 +148,12 @@ L'espace cabinet de Piliqi doit appliquer dès sa mise en service les règles de
 | Anti-blanchiment (LCB-FT) | Le cabinet vérifie qui est vraiment son client, surveille les opérations inhabituelles et garde la trace de ses vérifications. | Code monétaire et financier | Identifier client et bénéficiaires effectifs, tracer la vigilance |
 | Données personnelles | Piliqi traite des données personnelles pour le cabinet et les sociétés ; un contrat fixe ce qu'il a le droit d'en faire. | RGPD, art. 28 | Piliqi agit comme sous-traitant du cabinet et de chaque société ; le partage repose sur l'accord de la société |
 | Mission de présentation | La mission habituelle de l'expert-comptable sur les comptes annuels ; elle se termine par une attestation signée. | Norme professionnelle NP 2300 | Produire l'attestation de présentation (M15) |
-| Déclaration sociale nominative (DSN) | Chaque mois, l'employeur déclare en un seul fichier les salaires et les cotisations de chaque salarié. | Code de la sécurité sociale, art. L133-5-3 | Déposer la DSN au plus tard le 5 ou le 15 du mois suivant, selon l'effectif et le jour de paie, reporté au jour ouvrable suivant (M19 ; D2 de l'étude de la partie 18, 13/12/2026) |
+| Déclaration sociale nominative (DSN) | Chaque mois, l'employeur déclare en un seul fichier les salaires et les cotisations de chaque salarié. | Code de la sécurité sociale, art. L133-5-3 | Déposer la DSN au plus tard le 5 ou le 15 du mois suivant, selon l'effectif et le jour de paie, reporté au jour ouvrable suivant (M19) |
 | Double des bulletins de paie | L'employeur garde une copie de chaque bulletin de paie pendant 5 ans. | C. trav. art. L3243-4 | Conserver un double des bulletins pendant 5 ans (M19) |
-| Formalités des entreprises | Créer une société, changer son siège ou son dirigeant, la fermer : tout se déclare en ligne sur un seul site. | Guichet unique des formalités, opéré par l'INPI ; obligatoire depuis le 01/01/2023 | Créations, modifications et cessations déposées sur le guichet unique hors de Piliqi, puis notées avec leur récépissé (M20 ; C18.8 de l'étude de la partie 18, 13/12/2026) |
+| Formalités des entreprises | Créer une société, changer son siège ou son dirigeant, la fermer : tout se déclare en ligne sur un seul site. | Guichet unique des formalités, opéré par l'INPI ; obligatoire depuis le 01/01/2023 | Créations, modifications et cessations déposées sur le guichet unique hors de Piliqi, puis notées avec leur récépissé (M20) |
 | Comptes des associations | Les associations ont leur propre modèle de comptes : dons reçus pour un projet précis, bénévolat… | Règlement ANC 2018-06 | Fonds reportés et dédiés, contributions volontaires en nature, états au modèle associatif (M24) |
 | Comptes consolidés | Un groupe additionne les comptes de la société mère et de ses filiales, comme s'il n'y avait qu'une seule entreprise. | Règlement ANC 2020-01 | Consolider selon les méthodes du règlement (M24) |
-| Revenus de capitaux mobiliers versés | Quand une société verse des dividendes ou des intérêts, elle les déclare aux impôts et retient un prélèvement pour les associés personnes physiques. | CGI art. 242 ter (IFU) ; déclaration 2777 | IFU au plus tard le 15 février ; 2777 au plus tard le 15 du mois qui suit le paiement (M25 ; CGI, art. 1671 C ; CGI, ann. III, art. 49 D ; D4 de l'étude de la partie 18, 13/12/2026) |
+| Revenus de capitaux mobiliers versés | Quand une société verse des dividendes ou des intérêts, elle les déclare aux impôts et retient un prélèvement pour les associés personnes physiques. | CGI art. 242 ter (IFU) ; déclaration 2777 | IFU au plus tard le 15 février ; 2777 au plus tard le 15 du mois qui suit le paiement (M25 ; CGI, art. 1671 C ; CGI, ann. III, art. 49 D) |
 | Échanges de biens dans l'UE | Une entreprise qui vend des marchandises dans d'autres pays de l'UE le déclare chaque mois à la douane ; une enquête statistique peut s'y ajouter. | CGI art. 289 B (état récapitulatif) ; enquête statistique EMEBI | Préparer l'état récapitulatif et l'EMEBI depuis les factures intra-UE (M25) |
 | Examen limité | Une vérification des comptes plus poussée que la présentation, mais moins qu'un audit ; souvent demandée par une banque ou un investisseur. | Norme professionnelle NP 2400 | Programme, dossier et rapport d'examen limité (M23) |
 | Livre de police des objets rachetés | Un établissement qui rachète un objet d'occasion à un particulier inscrit le vendeur, sa pièce d'identité, l'objet et le prix, le jour même, dans un livre par établissement. | Code pénal, art. 321-7, 321-8 et R. 321-1 à R. 321-12 ; C. mon. fin. art. L. 112-6 et D. 112-3 (espèces) | Livre par établissement, lignes qui ne se modifient plus, corrections en mentions datées, données gardées dix ans, contrôle sans écriture par le cabinet (section 4.7) |
@@ -208,7 +208,7 @@ La colonne « Partagé si » dépend du choix fait par la société quand elle a
 | Documents demandés par le cabinet | Demande : espace cabinet ; dépôt : espace société | Les deux | Toujours | Déposés à l'endroit de la demande, rattachés automatiquement (RG-M18-06) |
 | Écritures comptables | Espace cabinet | Les deux | Toujours | Lecture seule côté société ; brouillards marqués « en cours » |
 | Déclarations, accusés, liasse, plaquette | Espace cabinet | Les deux, après publication | Toujours | Versions figées |
-| Lettre de mission ; procès-verbaux et décisions des associés, signés hors de Piliqi puis déposés (C18.8 de l'étude de la partie 18, 13/12/2026) | Espace cabinet | Les deux | Toujours | Signature électronique pour la lettre de mission seule |
+| Lettre de mission ; procès-verbaux et décisions des associés, signés hors de Piliqi puis déposés | Espace cabinet | Les deux | Toujours | Signature électronique pour la lettre de mission seule |
 | Dossier de révision et temps passé sur le dossier | Espace cabinet | Les deux | Toujours | Lecture seule côté société |
 | Tableau de bord comptable | Calculé par Piliqi | Espace société | Toujours | Mis à jour à chaque période validée |
 | Vigilance anti-blanchiment, rentabilité, notes internes | Espace cabinet | Espace cabinet seulement | Jamais | Privés au cabinet (RG-M18-05) |
@@ -261,8 +261,8 @@ Espace société, menu « Mon cabinet » :
 
 1. Accueil : questions du cabinet, documents demandés, signatures en attente (E-M18-01).
 2. Comptabilité : les mêmes onglets que le dossier du cabinet (Pièces, Saisie, Banque, Tiers, Éditions, Déclarations, Immobilisations, Inventaire et révision, Clôture, FEC et liasse, Plaquette), en lecture seule, avec le dépôt des documents demandés à l'endroit de chaque demande (E-M18-05).
-3. Paie : pièces de paie et DSN en lecture pour le propriétaire et les comptes qui ont l'autorisation « Paie », pour les établissements de leur portée, le propriétaire et l'expert-comptable déclaré pouvant aussi déposer les pièces et noter les DSN ; variables du mois saisies ici par le propriétaire, ou envoyées en document par un échange « Paie », où il écrit seul (E-M19-01, EF-M19-04 ; D1 de l'étude de la partie 18, 13/12/2026).
-4. Juridique : associés, décisions des associés signées hors de Piliqi et déposées, distributions et leurs 2777, opérations en cours, formalités notées ; ni signature ni registre dans Piliqi (E-M20-01 à E-M20-03 ; C18.8 de l'étude de la partie 18, 13/12/2026).
+3. Paie : pièces de paie et DSN en lecture pour le propriétaire et les comptes qui ont l'autorisation « Paie », pour les établissements de leur portée, le propriétaire et l'expert-comptable déclaré pouvant aussi déposer les pièces et noter les DSN ; variables du mois saisies ici par le propriétaire, ou envoyées en document par un échange « Paie », où il écrit seul (E-M19-01, EF-M19-04).
+4. Juridique : associés, décisions des associés signées hors de Piliqi et déposées, distributions et leurs 2777, opérations en cours, formalités notées ; ni signature ni registre dans Piliqi (E-M20-01 à E-M20-03).
 5. Pilotage : prévisionnel, budget et indicateurs publiés par le cabinet (E-M21-01, E-M21-03).
 6. Ma déclaration de revenus : visible du seul dirigeant concerné (E-M22-01 à E-M22-03).
 7. Documents publiés : déclarations et accusés, liasse, plaquette, lettres de mission, procès-verbaux, attestations et rapports de mission.
@@ -284,7 +284,7 @@ Directives communes à tous les écrans :
 - Actions irréversibles (validation, clôture, télétransmission) toujours confirmées.
 - Côté société, chaque écran du dossier reprend la maquette du cabinet, en lecture seule. La seule action est « Déposer le document demandé », placée sur l'élément que le cabinet a marqué.
 - Sur mobile : l'espace société et la consultation ; la production se fait sur ordinateur.
-- Les écrans de paie et du foyer fiscal portent un bandeau « Accès réservé » qui nomme le rôle ou l'autorisation qui les ouvre (« Réservé au propriétaire et aux comptes qui ont l'autorisation « Paie » »), jamais des personnes (RG-DR-09 ; C18.7 de l'étude de la partie 18, 13/12/2026).
+- Les écrans de paie et du foyer fiscal portent un bandeau « Accès réservé » qui nomme le rôle ou l'autorisation qui les ouvre (« Réservé au propriétaire et aux comptes qui ont l'autorisation « Paie » »), jamais des personnes (RG-DR-09).
 
 | Écran | Maquette | Ce que l'écran montre et permet |
 | --- | --- | --- |
@@ -303,21 +303,21 @@ Directives communes à tous les écrans :
 | E-M11-01 Révision | 12 | Cycles avec barre d'avancement et statut ; contrôles automatiques ; revue analytique ; feuille maîtresse du cycle choisi. |
 | E-M12-01 Assistant de clôture | 13 | Étapes numérotées avec statut ; étape irréversible signalée en rouge ; aperçu de l'écriture de clôture et de l'affectation. |
 | E-M13-01 FEC | 14 | Séparateur et encodage ; aperçu des lignes avec séparateurs visibles ; rapport de contrôle. |
-| E-M14-01 Liasse | 15 | Arbre des formulaires avec statut ; comptes d'origine poste par poste ; contrôles ; dépôt noté avec son accusé (C17.2 de l'étude de la partie 17, 13/12/2026). |
-| E-M15-01 Plaquette | 16 | Vignettes des pages, SIG, extrait d'attestation, bouton « Remettre au client » (C17.6 de l'étude de la partie 17, 13/12/2026). |
+| E-M14-01 Liasse | 15 | Arbre des formulaires avec statut ; comptes d'origine poste par poste ; contrôles ; dépôt noté avec son accusé. |
+| E-M15-01 Plaquette | 16 | Vignettes des pages, SIG, extrait d'attestation, bouton « Remettre au client ». |
 | E-M16-01 Juridique annuel | 23 | Échéances d'assemblée et de dépôt, modèles d'actes, déclaration de confidentialité. |
 | E-M17-01 Portefeuille | 17 | Indicateurs en tête ; une ligne par dossier avec avancement, prochaine échéance, alerte et statut de liaison. |
 | E-M18-01 Mon cabinet, côté société | 18 | Dans l'application Piliqi de la société : solde, question du cabinet avec réponse directe, pièce demandée, bouton photo. |
 | E-M18-02 et E-M18-03 Liaison | 19 | Côté société : cabinet lié, choix de ce qui est partagé, historique, fin de liaison. Côté cabinet : invitations et statuts. |
 | E-M18-05 Comptabilité, côté société | 20 | Les écrans du dossier du cabinet, à l'identique et en lecture seule. Sur chaque demande du cabinet (ligne de banque, pièce manquante, question de révision), un bouton « Déposer le document demandé ». Aucune autre action. |
-| E-M19-01 Paie du mois | 21 | Un salarié par ligne, repris du journal de paie déposé : brut, cotisations salariales, prélèvement à la source, net. Bandeau DSN avec échéance et état. Écriture du journal PA saisie au brouillard depuis le journal de paie, et contrôle avec le virement des salaires. Actions Déposer les pièces du mois, Noter le dépôt de la DSN (Q18.1 et D2 de l'étude de la partie 18, 13/12/2026). |
-| EF-M19-04 Variables du mois, côté société | 22 | Dans l'espace société : absences par nature et dates, heures supplémentaires, primes, entrées et sorties par salarié, sans motif médical ni certificat, un justificatif seulement pour une prime, une entrée ou une sortie, bouton « Envoyer au cabinet ». Pièces de paie et DSN des mois passés en lecture. La saisie reste facultative : un document ou un message suffit, et le cabinet saisit (D1 de l'étude de la partie 18, 13/12/2026). |
-| E-M20-01 et E-M20-02 Juridique | 23 | À gauche, le dossier juridique : capital, associés, dirigeant, bénéficiaire effectif, dernière approbation des comptes. À droite, l'opération en cours par étapes : projet de décision, décision signée hors de Piliqi et déposée, annonce légale, formalité faite sur le guichet unique et notée, Kbis noté (C18.8 de l'étude de la partie 18, 13/12/2026). |
+| E-M19-01 Paie du mois | 21 | Un salarié par ligne, repris du journal de paie déposé : brut, cotisations salariales, prélèvement à la source, net. Bandeau DSN avec échéance et état. Écriture du journal PA saisie au brouillard depuis le journal de paie, et contrôle avec le virement des salaires. Actions Déposer les pièces du mois, Noter le dépôt de la DSN. |
+| EF-M19-04 Variables du mois, côté société | 22 | Dans l'espace société : absences par nature et dates, heures supplémentaires, primes, entrées et sorties par salarié, sans motif médical ni certificat, un justificatif seulement pour une prime, une entrée ou une sortie, bouton « Envoyer au cabinet ». Pièces de paie et DSN des mois passés en lecture. La saisie reste facultative : un document ou un message suffit, et le cabinet saisit. |
+| E-M20-01 et E-M20-02 Juridique | 23 | À gauche, le dossier juridique : capital, associés, dirigeant, bénéficiaire effectif, dernière approbation des comptes. À droite, l'opération en cours par étapes : projet de décision, décision signée hors de Piliqi et déposée, annonce légale, formalité faite sur le guichet unique et notée, Kbis noté. |
 | E-M21-01 Prévisionnel | 24 | Hypothèses à gauche, plan de trésorerie mensuel à droite ; un mois sous zéro est en rouge ; la date des barèmes est affichée. |
-| E-M22-02 Foyer fiscal du dirigeant | 25 | Pièces du foyer (bulletins, IFU, relevés de dividendes que la société remet au dirigeant), notes et échéances ; rien n'est repris de la société ni calculé, aucune déclaration envoyée. Bandeau d'accès réservé (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). |
+| E-M22-02 Foyer fiscal du dirigeant | 25 | Pièces du foyer (bulletins, IFU, relevés de dividendes que la société remet au dirigeant), notes et échéances ; rien n'est repris de la société ni calculé, aucune déclaration envoyée. Bandeau d'accès réservé. |
 | E-M23-01 et E-M23-02 Missions et attestation | 26 | Missions du dossier avec statut ; attestation en cours : montants repris des écritures validées, date d'extraction, contrôles, signature de l'expert-comptable. |
 | EF-M24-01 Référentiel du dossier | 27 | À la création d'un dossier : sept référentiels au choix et, pour celui retenu, ce qui change (plan de comptes, états, déclarations). |
-| EF-M25-01 Déclarations complémentaires | 28 | Une ligne par déclaration possible : à faire, faite hors de Piliqi et notée avec sa pièce, ou « sans objet » avec sa raison ; échéance, accusé de réception (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). |
+| EF-M25-01 Déclarations complémentaires | 28 | Une ligne par déclaration possible : à faire, faite hors de Piliqi et notée avec sa pièce, ou « sans objet » avec sa raison ; échéance, accusé de réception. |
 
 ### 4.6 Maquette unique interactive
 
@@ -395,7 +395,7 @@ Ces mentions sont fixées par les articles R. 321-3 à R. 321-5 du code pénal. 
 - Espèces : un professionnel ne paie pas en espèces une somme de plus de 1 000 € (code monétaire et financier, art. L. 112-6 et D. 112-3). Au-delà de 1 000 €, aucune partie du prix ne se paie en espèces : on ne fractionne pas. L'amende peut atteindre 5 % des sommes payées en espèces, due par l'établissement et le vendeur ensemble (art. L. 112-7). Piliqi refuse un rachat de plus de 1 000 € réglé en espèces ; 1 000 € tout rond reste permis.
 - IMEI : Piliqi vérifie qu'il compte 15 chiffres et que sa clé de contrôle est juste. Un même IMEI ne s'inscrit pas deux fois. Ce contrôle est propre à Piliqi, la loi demande seulement une description qui permette de reconnaître l'objet.
 - TVA sur la marge : l'objet racheté entre au registre des objets avec son prix d'achat. À la revente, la marge se calcule depuis ce prix (EF-M08-15).
-- Données personnelles : l'identité du vendeur et les références de sa pièce d'identité (nature, numéro, date, autorité), jamais une copie de la pièce, sont des données personnelles, recueillies parce que la loi l'impose (RGPD, art. 6, 1, c). Seuls ceux qui tiennent ou contrôlent le livre les voient. Elles s'effacent dix ans après l'inscription, le jour anniversaire (D7 de l'étude de la partie 21 ; `caisse-et-clotures.md`, « Seules s'effacent »).
+- Données personnelles : l'identité du vendeur et les références de sa pièce d'identité (nature, numéro, date, autorité), jamais une copie de la pièce, sont des données personnelles, recueillies parce que la loi l'impose (RGPD, art. 6, 1, c). Seuls ceux qui tiennent ou contrôlent le livre les voient. Elles s'effacent dix ans après l'inscription, le jour anniversaire (`caisse-et-clotures.md`, « Seules s'effacent »).
 - Bijoux et objets en or, argent ou platine : la douane impose ses propres règles, hors de cette section.
 
 **Rachat en lot.** Un même vendeur cède plusieurs objets pour un seul prix : Piliqi enregistre un seul vendeur et une seule pièce d'identité, puis une ligne par objet, chacune avec son numéro d'ordre, à la suite, vingt objets au plus. Chaque objet garde sa description et, pour un téléphone, son IMEI. Le prix total se répartit entre les objets : la somme des parts doit égaler le prix, et la marge de chaque objet se calcule sur sa part. Le plafond des espèces porte sur le prix total du lot : un lot de 1 050 € ne se paie pas en espèces, même si chaque objet vaut moins de 1 000 €.
@@ -436,7 +436,7 @@ Un dossier se crée en moins de cinq minutes à partir du SIREN, et ses paramèt
 | EF-M01-11 | Déclarer les comptes bancaires : IBAN, journal, compte 512, mode de récupération des relevés. | P1 | On déclare les comptes bancaires de l'entreprise pour recevoir ses relevés. |
 | EF-M01-12 | Historiser chaque paramètre fiscal avec sa date d'effet, pour appliquer le bon régime à chaque période. | P1 | Si un régime change en cours de route, Piliqi applique le bon à chaque date. |
 | EF-M01-13 | Archiver un dossier en fin de mission, après export complet (section 32). | P2 | Quand la mission s'arrête, le dossier est exporté puis rangé. |
-| EF-M01-14 | Assistant « Nouveau client » : type (société à l'IS, commerce avec caisse, entreprise individuelle au réel BIC, profession libérale BNC, SCI à l'impôt sur le revenu, location meublée non professionnelle, association, ces trois derniers après le premier Piliqi, Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026), origine (création, reprise d'un autre cabinet, société déjà dans Piliqi) et missions. Piliqi en déduit le plan comptable, les journaux, la catégorie fiscale, la déclaration annuelle et le régime de TVA (RG-M01-03), montrés dans un aperçu avant la création. | P1 | On choisit le type de client : Piliqi prépare tout le dossier et montre ce qu'il va créer. |
+| EF-M01-14 | Assistant « Nouveau client » : type (société à l'IS, commerce avec caisse, entreprise individuelle au réel BIC, profession libérale BNC, SCI à l'impôt sur le revenu, location meublée non professionnelle, association, ces trois derniers après le premier Piliqi), origine (création, reprise d'un autre cabinet, société déjà dans Piliqi) et missions. Piliqi en déduit le plan comptable, les journaux, la catégorie fiscale, la déclaration annuelle et le régime de TVA (RG-M01-03), montrés dans un aperçu avant la création. | P1 | On choisit le type de client : Piliqi prépare tout le dossier et montre ce qu'il va créer. |
 | EF-M01-15 | Mise en place en étapes avant la première saisie : vigilance LCB-FT, lettre de mission signée des deux côtés, lettre au confrère en cas de reprise, reprise de la comptabilité (import du FEC de l'ancien logiciel, comptabilité déjà dans Piliqi, ou bilan d'ouverture), mandats (EDI, espace professionnel, prélèvement SEPA, net-entreprises), invitation dans Piliqi, banque. Le dossier reste « en mise en place » tant qu'une étape manque, et chaque étape restante devient une tâche de l'équipe. | P1 | Une liste d'étapes guide l'arrivée du client ; rien n'est oublié. |
 | EF-M01-16 | Échéancier de la première année créé avec le dossier, selon le type, la date de création et le régime : CA3, DSN, acomptes et solde d'IS, CFE (déclaration 1447-C-SD l'année de la création), liasse, 2042-C-PRO, approbation des comptes. Premier exercice long proposé pour une création en cours d'année (EF-M01-06). | P1 | Dès la création, le cabinet voit toutes les dates à tenir pour ce client. |
 | EF-M01-17 | Honoraires proposés selon le type de client, les missions, le nombre de bulletins de paie et le rythme de la TVA ; repris dans la lettre de mission (M17), modifiables avant l'envoi. | P2 | Piliqi propose un prix ; le cabinet l'ajuste avant de l'envoyer. |
@@ -480,7 +480,7 @@ Une erreur sur une écriture validée se corrige toujours par une contre-passati
 | EF-M02-07 | Contre-passer une écriture validée : écriture inverse en brouillard, liée à l'originale, datée dans une période ouverte. | P1 | Pour corriger une écriture validée, on passe l'écriture inverse, liée à l'originale. |
 | EF-M02-08 | Clôturer une période (le mois par défaut), par journal ou pour tous ; rappel si elle n'est pas clôturée avant la fin de la période suivante. | P1 | On ferme chaque mois ; Piliqi rappelle si on oublie. |
 | EF-M02-09 | Enregistrer une opération datée d'une période clôturée au premier jour de la période ouverte, avec sa date de survenance. | P1 | Une pièce arrivée en retard s'enregistre dans le mois encore ouvert, avec sa vraie date. |
-| EF-M02-10 | Mois figé au plus tard le dernier jour du mois suivant, jamais rouvert ; un verrou de travail, que le cabinet pose et lève avant ce jour, n'est jamais une clôture (C16.7 de l'étude de la partie 16, 13/12/2026 ; PCG, art. 1031-4). | P2 | Aucune clôture provisoire qui se rouvre : un mois figé ne se rouvre jamais ; une opération tardive s'enregistre au premier jour du premier mois ouvert, avec sa date de survenance. |
+| EF-M02-10 | Mois figé au plus tard le dernier jour du mois suivant, jamais rouvert ; un verrou de travail, que le cabinet pose et lève avant ce jour, n'est jamais une clôture (PCG, art. 1031-4). | P2 | Aucune clôture provisoire qui se rouvre : un mois figé ne se rouvre jamais ; une opération tardive s'enregistre au premier jour du premier mois ouvert, avec sa date de survenance. |
 | EF-M02-11 | Éditer le journal centralisateur mensuel. | P1 | Récapitulatif mensuel des totaux de chaque journal. |
 
 ### Règles de gestion
@@ -580,7 +580,7 @@ Chaque opération bancaire finit dans l'un de trois états : comptabilisée, rap
 
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
-| EF-M05-01 | Les relevés entrent par l'import d'un fichier (EF-M05-02 ; `comptabilite.md`, « Banque ») ; un canal automatique (EBICS, API bancaire DSP2 par un agrégateur agréé, ou plateforme d'échanges bancaires de la profession) attend l'accord de l'éditeur (Q23.6 de l'étude de la partie 23, ouverte ; C23.7, 13/12/2026). Pour un dossier lié, Piliqi lit la banque de l'espace société, sous le partage « banque en lecture seule ». | P1 | Les relevés bancaires s'importent en un fichier ; leur arrivée automatique attend l'accord de l'éditeur. |
+| EF-M05-01 | Les relevés entrent par l'import d'un fichier (EF-M05-02 ; `comptabilite.md`, « Banque »), sans canal automatique. Pour un dossier lié, Piliqi lit la banque de l'espace société, sous le partage « banque en lecture seule ». | P1 | Les relevés bancaires s'importent en un fichier. |
 | EF-M05-02 | Importer des relevés : CFONB 120, CAMT.053, OFX, CSV paramétrable ; contrôler les soldes et les doublons. | P1 | On peut aussi importer un fichier de relevé fourni par la banque. |
 | EF-M05-03 | Règles d'affectation par dossier et par cabinet : conditions (libellé, montant, tiers, récurrence) et actions (compte, tiers, TVA, libellé), avec priorités. | P1 | Des règles du type « libellé URSSAF → compte 431 » classent les opérations toutes seules. |
 | EF-M05-04 | Tester une règle sur l'historique avant de l'activer. | P2 | On essaie une règle sur le passé avant de l'activer. |
@@ -597,7 +597,7 @@ Chaque opération bancaire finit dans l'un de trois états : comptabilisée, rap
 - RG-M05-01 : état de rapprochement = solde du relevé ± opérations comptabilisées pas encore passées en banque, comparé au solde du 512 ± opérations bancaires pas encore comptabilisées ; l'écart s'affiche.
 - RG-M05-02 : une opération bancaire se rattache à une seule écriture.
 - RG-M05-03 : le compte 471 doit être soldé avant la clôture d'exercice (contrôle bloquant de M12).
-- RG-M05-04 : Piliqi ne stocke jamais les identifiants bancaires de la société ; si un agrégateur est accepté (Q23.6 de l'étude de la partie 23, ouverte), le consentement DSP2 reste chez lui.
+- RG-M05-04 : Piliqi ne demande ni ne stocke jamais les identifiants bancaires de la société.
 
 Recette : scénarios R10 et R11.
 
@@ -667,7 +667,7 @@ Recette : scénarios R01, R02 et R10.
 
 ## 12. M08 · TVA et déclarations courantes
 
-Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque case et ses comptes, génère son écriture et part par EDI avec suivi des accusés, hors les relevés d'acompte et de solde de l'impôt sur les sociétés, déposés et payés hors de Piliqi, puis notés (C17.2 de l'étude de la partie 17, 13/12/2026).
+Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque case et ses comptes, génère son écriture et part par EDI avec suivi des accusés, hors les relevés d'acompte et de solde de l'impôt sur les sociétés, déposés et payés hors de Piliqi, puis notés.
 
 ### Écrans
 
@@ -685,8 +685,8 @@ Chaque déclaration se calcule depuis les comptes, garde le lien entre chaque ca
 | EF-M08-04 | Dès janvier 2027, CA3 pour tous les dossiers soumis à la TVA, hors régime agricole, trimestrielle ou mensuelle selon RG-M01-03 à RG-M01-05. | P1 | Depuis 2027, tous ces dossiers déclarent leur TVA chaque trimestre ou chaque mois. |
 | EF-M08-05 | Écriture de liquidation : 44571 au débit, 44566 au crédit, solde en 44551 (à décaisser) ou en 44567 (crédit à reporter). | P1 | Écriture qui solde la TVA du mois et fait apparaître le montant à payer. |
 | EF-M08-06 | Contrôles avant envoi : TVA collectée et chiffre d'affaires, TVA déductible et achats, variation anormale, crédit reporté égal à la ligne 27 précédente. | P1 | Contrôles de cohérence avant d'envoyer la déclaration. |
-| EF-M08-07 | Télétransmission EDI-TVA de la CA3 et de son télérèglement par le partenaire EDI de Piliqi, après l'accord du propriétaire du client ; accusés déposé, accepté, rejeté ; un à trois comptes de paiement des impôts de la société, choisis dans l'accord, dont le cabinet ne lit que les quatre derniers chiffres (D2 de l'étude de la partie 17, 13/12/2026 ; CGI, art. 1695 quater). | P1 | Envoi en ligne de la déclaration et du paiement, avec suivi des accusés. |
-| EF-M08-08 | Acomptes d'IS (2571) au 15 mars, 15 juin, 15 septembre, 15 décembre ; solde (2572) le 15 du 4e mois après la clôture, date lue au calendrier fiscal publié ; relevés calculés par le cabinet, déposés et payés hors de Piliqi, puis notés, la note marquant l'échéance « faite » (C17.2 de l'étude de la partie 17, 13/12/2026 ; CGI, art. 1668). | P1 | Acomptes et solde de l'impôt sur les sociétés, aux dates fixées, payés hors de Piliqi puis notés. |
+| EF-M08-07 | Télétransmission EDI-TVA de la CA3 et de son télérèglement par le partenaire EDI de Piliqi, après l'accord du propriétaire du client ; accusés déposé, accepté, rejeté ; un à trois comptes de paiement des impôts de la société, choisis dans l'accord, dont le cabinet ne lit que les quatre derniers chiffres (CGI, art. 1695 quater). | P1 | Envoi en ligne de la déclaration et du paiement, avec suivi des accusés. |
+| EF-M08-08 | Acomptes d'IS (2571) au 15 mars, 15 juin, 15 septembre, 15 décembre ; solde (2572) le 15 du 4e mois après la clôture, date lue au calendrier fiscal publié ; relevés calculés par le cabinet, déposés et payés hors de Piliqi, puis notés, la note marquant l'échéance « faite » (CGI, art. 1668). | P1 | Acomptes et solde de l'impôt sur les sociétés, aux dates fixées, payés hors de Piliqi puis notés. |
 | EF-M08-09 | Échéancier fiscal par dossier, repris dans le portefeuille (M17). | P1 | Calendrier des déclarations du dossier. |
 | EF-M08-10 | CVAE : 1330-CVAE avec la liasse, acomptes et liquidation (1329), selon le taux de l'année. | P2 | Cotisation sur la valeur ajoutée des entreprises (CVAE), pour celles qui y sont soumises. |
 | EF-M08-11 | DAS2 : honoraires par bénéficiaire depuis les comptes concernés, export au format de dépôt. | P2 | Déclaration des honoraires versés à des tiers (avocats, consultants…). |
@@ -845,7 +845,7 @@ La clôture définitive est irréversible : elle n'est possible qu'après une li
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
 | EF-M12-01 | Assistant de clôture : étapes, statut de chacune, reprise là où l'utilisateur s'est arrêté. | P1 | Un assistant guide la fermeture de l'année, étape par étape. |
-| EF-M12-02 | Contrôles bloquants : aucun brouillard, toutes les périodes clôturées, journaux équilibrés, numérotation sans trou, 471 soldé, révision visée, FEC contrôlé ; un compte bancaire sans état de rapprochement justifié au dernier jour de l'exercice demande une confirmation écrite, gardée au journal d'audit, sans bloquer (C17.4 de l'étude de la partie 17, 13/12/2026). | P1 | Piliqi bloque la fermeture tant qu'un point n'est pas réglé ; un rapprochement bancaire non justifié demande seulement une confirmation écrite. |
+| EF-M12-02 | Contrôles bloquants : aucun brouillard, toutes les périodes clôturées, journaux équilibrés, numérotation sans trou, 471 soldé, révision visée, FEC contrôlé ; un compte bancaire sans état de rapprochement justifié au dernier jour de l'exercice demande une confirmation écrite, gardée au journal d'audit, sans bloquer. | P1 | Piliqi bloque la fermeture tant qu'un point n'est pas réglé ; un rapprochement bancaire non justifié demande seulement une confirmation écrite. |
 | EF-M12-03 | Report du résultat en 120 ou 129. Les écritures qui soldent les comptes de gestion sont exclues du FEC. | P1 | Le bénéfice ou la perte de l'année est reporté dans le bilan. |
 | EF-M12-04 | À-nouveaux : soldes des classes 1 à 5 au premier jour de N+1 ; pour les comptes de tiers, détail des lignes non lettrées, pour poursuivre le lettrage. | P1 | Les soldes de fin d'année deviennent les soldes de départ de l'année suivante. |
 | EF-M12-05 | À-nouveaux provisoires tant que N n'est pas clos, recalculés à chaque modification de N, marqués « provisoires » dans les éditions de N+1. | P1 | On peut commencer l'année suivante avant d'avoir fermé la précédente. |
@@ -917,7 +917,7 @@ Recette : scénario R18.
 
 ## 18. M14 · Liasse fiscale, déclarations annuelles et dépôt noté
 
-La liasse se remplit depuis la balance grâce à une table de correspondance livrée pour chaque millésime, se contrôle, puis le cabinet la dépose par sa propre voie et en note le dépôt : Piliqi ne la transmet pas (C17.2 de l'étude de la partie 17, 13/12/2026). Pour un exercice clos au 31/12/2026, la limite est le 2e jour ouvré après le 1er mai, soit le 4 mai 2027, et le 19 mai 2027 en télétransmission (15 jours de plus) ; Piliqi lit ces dates dans le calendrier fiscal publié chaque année.
+La liasse se remplit depuis la balance grâce à une table de correspondance livrée pour chaque millésime, se contrôle, puis le cabinet la dépose par sa propre voie et en note le dépôt : Piliqi ne la transmet pas. Pour un exercice clos au 31/12/2026, la limite est le 2e jour ouvré après le 1er mai, soit le 4 mai 2027, et le 19 mai 2027 en télétransmission (15 jours de plus) ; Piliqi lit ces dates dans le calendrier fiscal publié chaque année.
 
 ### Formulaires
 
@@ -927,7 +927,7 @@ La liasse se remplit depuis la balance grâce à une table de correspondance liv
 | Société à l'IS, réel simplifié | 2065 | 2033-A à 2033-G | P1 | La même déclaration en version courte, pour les petites sociétés. |
 | BIC à l'impôt sur le revenu | 2031 | 2050 à 2059 ou 2033 | P1 | Commerçant ou artisan en nom propre : le bénéfice s'ajoute à l'impôt du dirigeant. |
 | BNC, déclaration contrôlée | 2035 | 2035-A et 2035-B | P2 | Profession libérale : déclaration des recettes et des dépenses. |
-| SCI à l'impôt sur le revenu | 2072 | Annexes de la 2072 | P2, hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) | SCI : loyers et charges déclarés, puis répartis entre les associés. |
+| SCI à l'impôt sur le revenu | 2072 | Annexes de la 2072 | P2, hors du premier Piliqi | SCI : loyers et charges déclarés, puis répartis entre les associés. |
 | Crédits d'impôt, CVAE | 2069-RCI, 1330-CVAE | Selon le cas | P2 | Formulaires des crédits d'impôt et de la CVAE, si l'entreprise est concernée. |
 | Bénéfices agricoles | 2139 ou 2143 | Régime simplifié ou réel normal | P3 | Déclaration des exploitations agricoles. |
 
@@ -940,7 +940,7 @@ La liasse se remplit depuis la balance grâce à une table de correspondance liv
 | EF-M14-03 | Passer du résultat comptable au résultat fiscal (2058-A ou 2033-B) : réintégrations (IS, amendes, amortissements excédentaires des véhicules), déductions, déficits reportables. | P1 | Passage du bénéfice comptable au bénéfice imposable, en ajoutant ou retirant certains montants. |
 | EF-M14-04 | Calculer l'IS : 15 % jusqu'à 42 500 € de bénéfice pour les PME éligibles, 25 % au-delà ; imputer les crédits d'impôt. | P1 | Calcul de l'impôt sur les sociétés : 15 % sur une première tranche pour les PME, 25 % au-delà. |
 | EF-M14-05 | Contrôles : bilan équilibré, même résultat au bilan et au compte de résultat, cohérence avec N-1, contrôles bloquants du cahier des charges EDI-TDFC. | P1 | Contrôles avant l'envoi, pour éviter un rejet. |
-| EF-M14-06 | Piliqi ne transmet pas la liasse : le cabinet la dépose par sa propre voie, puis note le dépôt dans le dossier (date, accusé en pièce jointe), qui marque l'échéance « faite » et se remet au client avec la liasse ; une liasse rectificative se prépare, se dépose et se note de même (C17.2 de l'étude de la partie 17, 13/12/2026). | P1 | Le cabinet envoie la déclaration annuelle par sa propre voie et en note le dépôt dans Piliqi. |
+| EF-M14-06 | Piliqi ne transmet pas la liasse : le cabinet la dépose par sa propre voie, puis note le dépôt dans le dossier (date, accusé en pièce jointe), qui marque l'échéance « faite » et se remet au client avec la liasse ; une liasse rectificative se prépare, se dépose et se note de même. | P1 | Le cabinet envoie la déclaration annuelle par sa propre voie et en note le dépôt dans Piliqi. |
 | EF-M14-07 | Calculer l'échéance par dossier : 2e jour ouvré après le 1er mai (plus 15 jours en EDI) pour une clôture au 31/12 ; 3 mois après la clôture sinon. | P1 | Calcul de la date limite de dépôt pour chaque dossier. |
 | EF-M14-08 | Imprimer les formulaires au format officiel (PDF) et les archiver. | P1 | Impression des formulaires officiels et archivage. |
 | EF-M14-09 | Livrer chaque millésime (formulaires, tables, cahier des charges EDI) avant l'ouverture de la campagne, en avril. | P1 | Les formulaires de l'année sont livrés avant le début de la saison des déclarations. |
@@ -949,7 +949,7 @@ La liasse se remplit depuis la balance grâce à une table de correspondance liv
 ### Règles de gestion
 
 - RG-M14-01 : une liasse est liée à un état figé de la balance ; toute écriture postérieure la marque « à recalculer ».
-- RG-M14-02 : une liasse dont le dépôt est noté est figée ; une modification crée une liasse rectificative (C17.2 de l'étude de la partie 17, 13/12/2026).
+- RG-M14-02 : une liasse dont le dépôt est noté est figée ; une modification crée une liasse rectificative.
 
 Recette : scénarios R03 et R06.
 
@@ -960,7 +960,7 @@ La plaquette se génère depuis les données de la clôture, aux modèles du PCG
 ### Écrans
 
 - E-M15-01 Composition de la plaquette : pages incluses, ordre, modèle du cabinet, commentaires.
-- E-M15-02 Aperçu paginé et remise au client (« Remettre au client », C17.6 de l'étude de la partie 17, 13/12/2026).
+- E-M15-02 Aperçu paginé et remise au client (« Remettre au client »).
 
 ### Exigences
 
@@ -972,7 +972,7 @@ La plaquette se génère depuis les données de la clôture, aux modèles du PCG
 | EF-M15-04 | Attestation de présentation (NP 2300) et rapport d'examen limité (NP 2400) depuis des modèles ; signature électronique de l'expert-comptable. | P1 | Attestation signée par l'expert-comptable sur les comptes. |
 | EF-M15-05 | Mise en page du cabinet : logo, couleurs, page de garde, sommaire ; PDF paginé. | P1 | Présentation aux couleurs du cabinet. |
 | EF-M15-06 | Annexe aux tableaux normés du PCG en vigueur ; dispense pour les micro-entreprises, annexe simplifiée pour les petites. | P2 | Notes qui expliquent les comptes ; les petites entreprises en sont dispensées ou en ont moins. |
-| EF-M15-07 | « Remettre au client » : chaque livrable choisi se copie dans la société liée, avec son PDF, son empreinte, le nom de qui le remet et la date ; le cabinet lit la date de sa première ouverture par un compte de la société ; un livrable remis ne change plus, une correction en remet un nouveau qui le remplace (C17.6 de l'étude de la partie 17, 13/12/2026). | P2 | Les comptes sont remis dans l'espace du client, et le cabinet voit quand il les a ouverts. |
+| EF-M15-07 | « Remettre au client » : chaque livrable choisi se copie dans la société liée, avec son PDF, son empreinte, le nom de qui le remet et la date ; le cabinet lit la date de sa première ouverture par un compte de la société ; un livrable remis ne change plus, une correction en remet un nouveau qui le remplace. | P2 | Les comptes sont remis dans l'espace du client, et le cabinet voit quand il les a ouverts. |
 | EF-M15-08 | Situations intermédiaires mensuelles ou trimestrielles au même format. | P2 | Comptes intermédiaires en cours d'année, avec la même présentation. |
 | EF-M15-09 | Prévisionnel et budget, comparés au réel. | P3 | Budget et prévisions comparés au réel. |
 
@@ -995,7 +995,7 @@ Piliqi prépare les actes annuels simples et surveille les délais : assemblée 
 | EF-M16-02 | Générer l'écriture d'affectation depuis la décision d'assemblée (M12). | P1 | La décision de l'assemblée sur le bénéfice crée l'écriture. |
 | EF-M16-03 | Modèles d'actes : rapport de gestion simplifié, texte des résolutions, procès-verbal d'assemblée ou décision de l'associé unique. | P2 | Modèles des documents juridiques de l'assemblée. |
 | EF-M16-04 | Préparer la déclaration de confidentialité selon la catégorie : comptes annuels pour une micro-entreprise, compte de résultat pour une petite entreprise. | P2 | Demande pour que les comptes ne soient pas publics, quand la taille de l'entreprise le permet. |
-| EF-M16-05 | Préparer le paquet de dépôt (comptes, procès-verbal, déclaration) pour le guichet unique ; Piliqi ne dépose pas les comptes : le cabinet ou la société les dépose hors de Piliqi, puis note le dépôt avec le récépissé (D6 de l'étude de la partie 17, 13/12/2026). | P3 | Dossier prêt à déposer au greffe par le guichet unique, puis dépôt noté. |
+| EF-M16-05 | Préparer le paquet de dépôt (comptes, procès-verbal, déclaration) pour le guichet unique ; Piliqi ne dépose pas les comptes : le cabinet ou la société les dépose hors de Piliqi, puis note le dépôt avec le récépissé. | P3 | Dossier prêt à déposer au greffe par le guichet unique, puis dépôt noté. |
 
 ### Règles de gestion
 
@@ -1022,7 +1022,7 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 | EF-M17-02 | Tableau de production du portefeuille, filtrable par collaborateur et par échéance. | P1 | Vue de tous les dossiers du cabinet et de leur avancement. |
 | EF-M17-03 | Échéancier fiscal et juridique calculé par dossier (CA3, IS, CFE, CVAE, liasse, DAS2, assemblée, dépôt), avec alertes. | P1 | Calendrier de toutes les déclarations à faire, avec des alertes. |
 | EF-M17-04 | Saisie des temps par dossier et par mission (chronomètre, saisie, import) ; budget et réalisé ; boni et mali. | P2 | Temps passé sur chaque dossier, comparé au temps prévu. |
-| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé, proposés depuis la lettre de mission signée dans « Honoraires à facturer » ; chaque facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, facture électronique émise par une plateforme agréée, car le cabinet est lui-même soumis à la réforme ; un cabinet qui prélève ses honoraires le fait hors de Piliqi, qui note le paiement reçu au mode « prélèvement » (C17.7 de l'étude de la partie 17, 13/12/2026). | P2 | Facturation des honoraires du cabinet à ses clients ; Piliqi ne prélève rien. |
+| EF-M17-05 | Honoraires : forfait, abonnement mensuel, temps passé, proposés depuis la lettre de mission signée dans « Honoraires à facturer » ; chaque facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, facture électronique émise par une plateforme agréée, car le cabinet est lui-même soumis à la réforme ; un cabinet qui prélève ses honoraires le fait hors de Piliqi, qui note le paiement reçu au mode « prélèvement ». | P2 | Facturation des honoraires du cabinet à ses clients ; Piliqi ne prélève rien. |
 | EF-M17-06 | Rentabilité par dossier, par mission et par collaborateur. | P2 | Ce que chaque dossier rapporte au cabinet. |
 | EF-M17-07 | LCB-FT : questionnaire, niveau de risque, revue périodique, registre, alertes. | P2 | Suivi des obligations anti-blanchiment du cabinet. |
 | EF-M17-08 | Répartition des dossiers et des tâches ; flux « à faire, en cours, à superviser ». | P2 | Répartition du travail dans l'équipe. |
@@ -1031,7 +1031,7 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 ### Règles de gestion
 
 - RG-M17-01 : un dossier sans lettre de mission signée est signalé en rouge dans le portefeuille.
-- RG-M17-02 : une échéance dépassée sans déclaration acceptée, copiée ou notée, ni dépôt noté, entre dans l'« À faire » du chef de mission, et sans lui du signataire (D3 de l'étude de la partie 17, 13/12/2026).
+- RG-M17-02 : une échéance dépassée sans déclaration acceptée, copiée ou notée, ni dépôt noté, entre dans l'« À faire » du chef de mission, et sans lui du signataire.
 
 ## 22. M18 · Liaison avec l'espace société du client
 
@@ -1082,39 +1082,39 @@ Recette : scénarios R25 à R29 (section 33).
 
 ## 23. M19 · Social et paie
 
-La paie se calcule hors de Piliqi, dans le logiciel du cabinet, de l'expert-comptable ou du prestataire de la société. Piliqi range, pour chaque mois et chaque établissement employeur, les pièces de paie, les montants de chaque salarié repris du journal de paie et les totaux du dépôt, suit la DSN, recueille les variables par un échange « Paie » et aide à saisir l'écriture de paie depuis le journal de paie ; la société garde tout (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026).
+La paie se calcule hors de Piliqi, dans le logiciel du cabinet, de l'expert-comptable ou du prestataire de la société. Piliqi range, pour chaque mois et chaque établissement employeur, les pièces de paie, les montants de chaque salarié repris du journal de paie et les totaux du dépôt, suit la DSN, recueille les variables par un échange « Paie » et aide à saisir l'écriture de paie depuis le journal de paie ; la société garde tout.
 
 ### Écrans
 
-- E-M19-01 Paie du mois : un salarié par ligne, repris du journal de paie déposé, avec brut, cotisations salariales, prélèvement à la source et net ; pièces du mois et leur remplacement (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026).
-- E-M19-02 Fiche salarié : hors de Piliqi, qui ne garde des salariés que les montants repris du journal de paie (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026).
-- E-M19-03 Déclarations sociales : DSN de chaque mois et de chaque établissement employeur, à déposer, déposée ou rejetée, dépôt noté avec son compte rendu ; les cotisations sont prélevées par les organismes, jamais payées par Piliqi (D2 de l'étude de la partie 18, 13/12/2026).
-- E-M19-04 Entrées et sorties : notées comme variables du mois ; DPAE, contrat et documents de sortie faits hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026).
+- E-M19-01 Paie du mois : un salarié par ligne, repris du journal de paie déposé, avec brut, cotisations salariales, prélèvement à la source et net ; pièces du mois et leur remplacement.
+- E-M19-02 Fiche salarié : hors de Piliqi, qui ne garde des salariés que les montants repris du journal de paie.
+- E-M19-03 Déclarations sociales : DSN de chaque mois et de chaque établissement employeur, à déposer, déposée ou rejetée, dépôt noté avec son compte rendu ; les cotisations sont prélevées par les organismes, jamais payées par Piliqi.
+- E-M19-04 Entrées et sorties : notées comme variables du mois ; DPAE, contrat et documents de sortie faits hors de Piliqi.
 
 ### Exigences
 
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
-| EF-M19-01 | Fiche salarié : tenue dans le logiciel de paie, hors de Piliqi, qui ne garde que les montants de chaque salarié repris du journal de paie (nom, poste, brut, cotisations salariales, prélèvement à la source, net) (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Les fiches des salariés restent dans le logiciel de paie. |
-| EF-M19-02 | Déposer, pour chaque mois et chaque établissement employeur, les pièces de paie établies hors de Piliqi (bulletins en PDF, journal de paie, fichier de la DSN et son compte rendu) et les montants de chaque salarié repris du journal de paie ; un nouveau dépôt du mois remplace le précédent, qui reste lisible ; Piliqi ne calcule aucun bulletin (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026 ; C18.1). | P2 | Les fiches de paie faites ailleurs sont rangées dans Piliqi. |
-| EF-M19-03 | Piliqi ne tient ni paramètres de paie ni conventions collectives : le logiciel de paie du cabinet, de l'expert-comptable ou du prestataire les tient (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026 ; C18.1). | P2 | Les taux et les règles de la paie restent dans le logiciel de paie. |
-| EF-M19-04 | Recueillir les variables du mois par un échange « Paie » (primes, heures supplémentaires, absences par nature et dates, entrées et sorties), saisies dans l'espace de la société ou envoyées en document ou en message que le cabinet saisit à sa place ; une absence ne porte jamais de motif médical ni de certificat. Le cabinet contrôle avant d'établir la paie hors de Piliqi (D1 de l'étude de la partie 18, 13/12/2026 ; RGPD, art. 9). | P2 | La société transmet absences, heures et primes du mois, comme elle préfère. |
-| EF-M19-05 | Piliqi ne remet aucun bulletin aux salariés et ne tient aucun coffre-fort : la remise, papier ou électronique, reste à l'employeur et à son prestataire (C18.8 de l'étude de la partie 18, 13/12/2026 ; C. trav., L. 3243-2). | P2 | Les fiches de paie sont remises aux salariés hors de Piliqi. |
-| EF-M19-06 | Suivre la DSN de chaque mois et de chaque établissement employeur : due au plus tard le 5 du mois suivant pour un employeur d'au moins 50 salariés qui paie dans le mois, le 15 sinon, reportée au jour ouvrable suivant, même sans salaire versé ; à déposer, déposée ou rejetée ; dépôt fait hors de Piliqi noté avec son compte rendu. Le canal par lequel une DSN partirait de Piliqi attend l'éditeur : rien ne part tant qu'il n'est pas choisi (D2 et Q18.2 de l'étude de la partie 18, 13/12/2026 ; code de la sécurité sociale, R. 133-14 et R. 243-6). | P2 | Déclaration mensuelle des salaires et cotisations, suivie jusqu'à son dépôt. |
-| EF-M19-07 | DSN événementielles (arrêt de travail, reprise, fin de contrat) : faites hors de Piliqi, dans le logiciel de paie (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Signalements ponctuels : arrêt maladie, reprise du travail, fin de contrat. |
-| EF-M19-08 | Embauche : DPAE, contrat et registre unique du personnel faits hors de Piliqi ; l'entrée se note comme variable du mois (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Les formalités d'embauche se font hors de Piliqi. |
-| EF-M19-09 | Fin de contrat : solde de tout compte, certificat de travail et attestation France Travail faits hors de Piliqi ; la sortie se note comme variable du mois (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Les documents de sortie se font hors de Piliqi. |
-| EF-M19-10 | L'écriture de paie se saisit au brouillard dans le journal PA du dossier (641, 645, 421, 431, 437…) depuis le journal de paie déposé, sa pièce, jamais passée seule (D1 de l'étude de la partie 18, 13/12/2026). | P2 | Les salaires sont saisis dans la comptabilité depuis le journal de paie. |
+| EF-M19-01 | Fiche salarié : tenue dans le logiciel de paie, hors de Piliqi, qui ne garde que les montants de chaque salarié repris du journal de paie (nom, poste, brut, cotisations salariales, prélèvement à la source, net). | P2 | Les fiches des salariés restent dans le logiciel de paie. |
+| EF-M19-02 | Déposer, pour chaque mois et chaque établissement employeur, les pièces de paie établies hors de Piliqi (bulletins en PDF, journal de paie, fichier de la DSN et son compte rendu) et les montants de chaque salarié repris du journal de paie ; un nouveau dépôt du mois remplace le précédent, qui reste lisible ; Piliqi ne calcule aucun bulletin (C18.1). | P2 | Les fiches de paie faites ailleurs sont rangées dans Piliqi. |
+| EF-M19-03 | Piliqi ne tient ni paramètres de paie ni conventions collectives : le logiciel de paie du cabinet, de l'expert-comptable ou du prestataire les tient (C18.1). | P2 | Les taux et les règles de la paie restent dans le logiciel de paie. |
+| EF-M19-04 | Recueillir les variables du mois par un échange « Paie » (primes, heures supplémentaires, absences par nature et dates, entrées et sorties), saisies dans l'espace de la société ou envoyées en document ou en message que le cabinet saisit à sa place ; une absence ne porte jamais de motif médical ni de certificat. Le cabinet contrôle avant d'établir la paie hors de Piliqi (RGPD, art. 9). | P2 | La société transmet absences, heures et primes du mois, comme elle préfère. |
+| EF-M19-05 | Piliqi ne remet aucun bulletin aux salariés et ne tient aucun coffre-fort : la remise, papier ou électronique, reste à l'employeur et à son prestataire (C. trav., L. 3243-2). | P2 | Les fiches de paie sont remises aux salariés hors de Piliqi. |
+| EF-M19-06 | Suivre la DSN de chaque mois et de chaque établissement employeur : due au plus tard le 5 du mois suivant pour un employeur d'au moins 50 salariés qui paie dans le mois, le 15 sinon, reportée au jour ouvrable suivant, même sans salaire versé ; à déposer, déposée ou rejetée ; dépôt fait hors de Piliqi noté avec son compte rendu. Le canal par lequel une DSN partirait de Piliqi attend l'éditeur : rien ne part tant qu'il n'est pas choisi (code de la sécurité sociale, R. 133-14 et R. 243-6). | P2 | Déclaration mensuelle des salaires et cotisations, suivie jusqu'à son dépôt. |
+| EF-M19-07 | DSN événementielles (arrêt de travail, reprise, fin de contrat) : faites hors de Piliqi, dans le logiciel de paie. | P2 | Signalements ponctuels : arrêt maladie, reprise du travail, fin de contrat. |
+| EF-M19-08 | Embauche : DPAE, contrat et registre unique du personnel faits hors de Piliqi ; l'entrée se note comme variable du mois. | P2 | Les formalités d'embauche se font hors de Piliqi. |
+| EF-M19-09 | Fin de contrat : solde de tout compte, certificat de travail et attestation France Travail faits hors de Piliqi ; la sortie se note comme variable du mois. | P2 | Les documents de sortie se font hors de Piliqi. |
+| EF-M19-10 | L'écriture de paie se saisit au brouillard dans le journal PA du dossier (641, 645, 421, 431, 437…) depuis le journal de paie déposé, sa pièce, jamais passée seule. | P2 | Les salaires sont saisis dans la comptabilité depuis le journal de paie. |
 | EF-M19-11 | Transmettre la dette de congés payés à l'inventaire (M10). | P2 | Les congés payés dus sont repris dans le bilan de fin d'année. |
 | EF-M19-12 | Contrôler la cohérence entre bulletins, DSN, comptabilité et virements de salaires en banque. | P2 | On vérifie que paie, déclarations, comptabilité et virements concordent. |
-| EF-M19-13 | Aides à l'embauche et réductions de cotisations : calculées hors de Piliqi, dans le logiciel de paie (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Les aides et réductions se calculent hors de Piliqi. |
+| EF-M19-13 | Aides à l'embauche et réductions de cotisations : calculées hors de Piliqi, dans le logiciel de paie. | P3 | Les aides et réductions se calculent hors de Piliqi. |
 | EF-M19-14 | Contrôle URSSAF : extraire les bulletins, DSN et justificatifs de la période contrôlée. | P3 | En cas de contrôle de l'URSSAF, les documents sortent en un clic. |
 
 ### Règles de gestion
 
-- RG-M19-01 : un dépôt de pièces de paie ne se modifie plus ; un nouveau dépôt du même mois et du même établissement le remplace, le précédent restant lisible, marqué « Remplacé le JJ/MM/AAAA par [nom] » (D1 de l'étude de la partie 18, 13/12/2026).
-- RG-M19-02 : les pièces de paie se gardent dix ans, jamais moins de 5 ans pour le double des bulletins (Code du travail, art. L3243-4) ni de six ans pour la DSN (code de la sécurité sociale, L. 243-16) ; un bulletin remis sous forme électronique reste accessible au salarié pendant la durée fixée par le Code du travail, par l'employeur et son prestataire, hors de Piliqi (D1 de l'étude de la partie 18, 13/12/2026).
-- RG-M19-03 : les données personnelles des salariés ne sont visibles que du gestionnaire de paie et du signataire du dossier dans le cabinet et, dans la société, du propriétaire et des comptes qui ont l'autorisation « Paie », pour les établissements de leur portée (C18.7 de l'étude de la partie 18, 13/12/2026).
+- RG-M19-01 : un dépôt de pièces de paie ne se modifie plus ; un nouveau dépôt du même mois et du même établissement le remplace, le précédent restant lisible, marqué « Remplacé le JJ/MM/AAAA par [nom] ».
+- RG-M19-02 : les pièces de paie se gardent dix ans, jamais moins de 5 ans pour le double des bulletins (Code du travail, art. L3243-4) ni de six ans pour la DSN (code de la sécurité sociale, L. 243-16) ; un bulletin remis sous forme électronique reste accessible au salarié pendant la durée fixée par le Code du travail, par l'employeur et son prestataire, hors de Piliqi.
+- RG-M19-03 : les données personnelles des salariés ne sont visibles que du gestionnaire de paie et du signataire du dossier dans le cabinet et, dans la société, du propriétaire et des comptes qui ont l'autorisation « Paie », pour les établissements de leur portée.
 - RG-M19-04 : le total des nets à payer du mois doit égaler le virement des salaires constaté en banque ; sinon, alerte.
 - RG-M19-05 : chaque mois, Piliqi demande à la société ses variables avant une date convenue avec le cabinet ; « Rien à signaler » se répond en un clic ; sans réponse à la date, le cabinet est alerté et relance.
 
@@ -1122,13 +1122,13 @@ Recette : scénarios R30 et R31 (section 33).
 
 ## 24. M20 · Juridique des sociétés
 
-Piliqi aide le cabinet à préparer les actes de la vie de la société, de la création à la dissolution ; la décision signée hors de Piliqi s'y dépose, et les formalités, faites sur le guichet unique, obligatoire depuis le 1er janvier 2023, s'y notent avec leur récépissé ; Piliqi ne tient pas les registres légaux et ne fait rien signer (C18.8 et D3 de l'étude de la partie 18, 13/12/2026).
+Piliqi aide le cabinet à préparer les actes de la vie de la société, de la création à la dissolution ; la décision signée hors de Piliqi s'y dépose, et les formalités, faites sur le guichet unique, obligatoire depuis le 1er janvier 2023, s'y notent avec leur récépissé ; Piliqi ne tient pas les registres légaux et ne fait rien signer.
 
 ### Écrans
 
 - E-M20-01 Dossier juridique : forme, capital, associés et répartition, dirigeants, bénéficiaires effectifs, statuts en vigueur, historique des décisions.
-- E-M20-02 Opération juridique : assistant par étapes (projet d'acte, décision signée hors de Piliqi et déposée, annonce légale, formalité notée, Kbis noté) (C18.8 de l'étude de la partie 18, 13/12/2026).
-- E-M20-03 Décisions des associés : décisions signées déposées en PDF, avec leur date, leur forme et l'affectation du résultat ; Piliqi ne tient pas les registres légaux (D3 de l'étude de la partie 18, 13/12/2026).
+- E-M20-02 Opération juridique : assistant par étapes (projet d'acte, décision signée hors de Piliqi et déposée, annonce légale, formalité notée, Kbis noté).
+- E-M20-03 Décisions des associés : décisions signées déposées en PDF, avec leur date, leur forme et l'affectation du résultat ; Piliqi ne tient pas les registres légaux.
 
 ### Exigences
 
@@ -1137,12 +1137,12 @@ Piliqi aide le cabinet à préparer les actes de la vie de la société, de la c
 | EF-M20-01 | Création de société : forme (EURL, SARL, SASU, SAS…), statuts types, capital et apports, nomination des dirigeants, dépôt du capital, formalité de création. | P2 | Créer une société de A à Z : statuts, capital, dirigeant, formalités. |
 | EF-M20-02 | Approbation annuelle des comptes (reprise de M16) : convocation, rapport de gestion, résolutions, procès-verbal, affectation du résultat. | P2 | Chaque année, les associés approuvent les comptes et décident du sort du bénéfice. |
 | EF-M20-03 | Modifications : transfert de siège, changement de dirigeant, d'objet ou de dénomination, augmentation ou réduction de capital, transformation de forme. | P2 | Changer l'adresse, le dirigeant, l'activité ou le capital de la société. |
-| EF-M20-04 | Cessions de parts ou d'actions : acte de cession, ordre de mouvement, mise à jour des associés ; le registre des mouvements de titres est tenu hors de Piliqi (D3 de l'étude de la partie 18, 13/12/2026). | P2 | Vente de parts ou d'actions, entre associés ou à quelqu'un d'autre. |
-| EF-M20-05 | Bénéficiaires effectifs : liste tenue à jour ; chaque changement se déclare sur le guichet unique, hors de Piliqi, et se note avec son récépissé (D3 de l'étude de la partie 18, 13/12/2026). | P2 | Déclarer qui contrôle vraiment la société. |
+| EF-M20-04 | Cessions de parts ou d'actions : acte de cession, ordre de mouvement, mise à jour des associés ; le registre des mouvements de titres est tenu hors de Piliqi. | P2 | Vente de parts ou d'actions, entre associés ou à quelqu'un d'autre. |
+| EF-M20-05 | Bénéficiaires effectifs : liste tenue à jour ; chaque changement se déclare sur le guichet unique, hors de Piliqi, et se note avec son récépissé. | P2 | Déclarer qui contrôle vraiment la société. |
 | EF-M20-06 | Annonce légale préparée à partir de l'acte, à publier dans un support habilité. | P2 | Publication obligatoire dans un journal d'annonces légales. |
-| EF-M20-07 | Formalités sur le guichet unique : dossier préparé, déposé hors de Piliqi, puis noté avec son récépissé, jusqu'au Kbis à jour (C18.8 de l'étude de la partie 18, 13/12/2026). | P2 | La formalité se fait en ligne hors de Piliqi et se note, jusqu'au nouveau Kbis. |
-| EF-M20-08 | Piliqi ne tient pas les registres légaux (décisions, mouvements de titres) : la décision signée se dépose en PDF sous « Juridique » de la société (C18.8 et D3 de l'étude de la partie 18, 13/12/2026 ; C. com., R. 221-3). | P2 | Les registres officiels restent tenus hors de Piliqi ; les décisions signées y sont rangées. |
-| EF-M20-09 | Piliqi ne fait signer aucun acte ni procès-verbal : la signature se fait hors de Piliqi, et l'acte signé se dépose (C18.8 de l'étude de la partie 18, 13/12/2026). | P2 | Les associés signent hors de Piliqi. |
+| EF-M20-07 | Formalités sur le guichet unique : dossier préparé, déposé hors de Piliqi, puis noté avec son récépissé, jusqu'au Kbis à jour. | P2 | La formalité se fait en ligne hors de Piliqi et se note, jusqu'au nouveau Kbis. |
+| EF-M20-08 | Piliqi ne tient pas les registres légaux (décisions, mouvements de titres) : la décision signée se dépose en PDF sous « Juridique » de la société (C. com., R. 221-3). | P2 | Les registres officiels restent tenus hors de Piliqi ; les décisions signées y sont rangées. |
+| EF-M20-09 | Piliqi ne fait signer aucun acte ni procès-verbal : la signature se fait hors de Piliqi, et l'acte signé se dépose. | P2 | Les associés signent hors de Piliqi. |
 | EF-M20-10 | Après chaque opération, mise à jour de la fiche dossier (M01) et écriture comptable proposée (capital, apports, comptes courants). | P2 | Après chaque opération, le dossier et la comptabilité se mettent à jour. |
 | EF-M20-11 | Dissolution et liquidation amiable : décisions, comptes de liquidation, radiation. | P3 | Fermer la société : décisions, comptes de fin, radiation. |
 
@@ -1156,7 +1156,7 @@ Recette : scénario R32 (section 33).
 
 ## 25. M21 · Conseil, prévisionnel et pilotage
 
-Les outils de conseil réutilisent la comptabilité du dossier : prévisionnel, simulations, tableaux de bord, dossiers de financement et d'évaluation, publiés dans l'espace société. Le premier Piliqi n'en garde que l'estimation de l'impôt sur les sociétés (D5 de l'étude de la partie 18, 13/12/2026) et les notes de conseil du cabinet, remises en PDF avec elle ; le reste vient après (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026).
+Les outils de conseil réutilisent la comptabilité du dossier : prévisionnel, simulations, tableaux de bord, dossiers de financement et d'évaluation, publiés dans l'espace société. Le premier Piliqi n'en garde que l'estimation de l'impôt sur les sociétés et les notes de conseil du cabinet, remises en PDF avec elle ; le reste vient après.
 
 ### Écrans
 
@@ -1190,40 +1190,40 @@ Recette : scénario R33 (section 33).
 
 ## 26. M22 · Fiscalité personnelle du dirigeant
 
-Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigeant : ses pièces, dont les bulletins, l'IFU et les relevés de dividendes que la société lui remet, ses notes et ses échéances ; Piliqi n'y calcule aucun impôt, n'y fait aucun inventaire du patrimoine, ne télétransmet aucune déclaration de revenus, et rien de la société ne s'y lit (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026).
+Le cabinet tient, à part de la société, le dossier du foyer fiscal du dirigeant : ses pièces, dont les bulletins, l'IFU et les relevés de dividendes que la société lui remet, ses notes et ses échéances ; Piliqi n'y calcule aucun impôt, n'y fait aucun inventaire du patrimoine, ne télétransmet aucune déclaration de revenus, et rien de la société ne s'y lit.
 
 ### Écrans
 
-- E-M22-01 Foyer fiscal : membres, situation, pièces, notes, échéances (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026).
-- E-M22-02 Pièces du foyer : documents que la société remet au dirigeant (bulletins, IFU, relevés de dividendes), déposés comme pièces ; rien n'est repris de la société (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026).
-- E-M22-03 Échéances : déclaration de revenus et impôt sur la fortune immobilière, datées par le calendrier fiscal et notées faites (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026).
+- E-M22-01 Foyer fiscal : membres, situation, pièces, notes, échéances.
+- E-M22-02 Pièces du foyer : documents que la société remet au dirigeant (bulletins, IFU, relevés de dividendes), déposés comme pièces ; rien n'est repris de la société.
+- E-M22-03 Échéances : déclaration de revenus et impôt sur la fortune immobilière, datées par le calendrier fiscal et notées faites.
 
 ### Exigences
 
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
 | EF-M22-01 | Créer un dossier « foyer fiscal » propre au dirigeant, distinct de la société, avec sa lettre de mission et son accord explicite. | P2 | Un dossier à part pour l'impôt sur le revenu du dirigeant, avec son accord. |
-| EF-M22-02 | Ranger comme pièces du foyer la rémunération, les dividendes et l'IFU (formulaire 2561) que la société remet au dirigeant ; rien n'est repris de la société (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Les documents remis par la société au dirigeant sont rangés dans son dossier. |
-| EF-M22-03 | Aucun résultat d'un autre dossier n'est repris : Piliqi ne remplit aucune case de la déclaration de revenus (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Piliqi ne remplit pas la déclaration de revenus. |
-| EF-M22-04 | Revenus fonciers : calcul et déclaration 2044 hors de Piliqi ; leurs pièces se rangent dans le dossier du foyer (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Revenus des locations non meublées : traités hors de Piliqi. |
-| EF-M22-05 | Location meublée non professionnelle (LMNP) : hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Location meublée : pas dans le premier Piliqi. |
-| EF-M22-06 | Contrôle de la déclaration : hors de Piliqi, qui ne la prépare pas (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | La déclaration se contrôle hors de Piliqi. |
-| EF-M22-07 | Piliqi ne télétransmet aucune déclaration de revenus, ce que demanderait une lettre de mission propre (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026 ; décret n° 2012-432, art. 151-2). | P2 | Aucune déclaration de revenus ne part de Piliqi. |
-| EF-M22-08 | Plus-values mobilières et immobilières : calcul et report hors de Piliqi (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Gain réalisé en vendant des actions ou un bien immobilier. |
-| EF-M22-09 | IFI : échéance du dossier du foyer, notée faite ; ni inventaire du patrimoine ni calcul dans Piliqi (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Impôt sur la fortune immobilière, pour les patrimoines concernés. |
-| EF-M22-10 | Prélèvement à la source : taux, acomptes et modulation traités hors de Piliqi (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Taux et acomptes du prélèvement à la source. |
+| EF-M22-02 | Ranger comme pièces du foyer la rémunération, les dividendes et l'IFU (formulaire 2561) que la société remet au dirigeant ; rien n'est repris de la société. | P2 | Les documents remis par la société au dirigeant sont rangés dans son dossier. |
+| EF-M22-03 | Aucun résultat d'un autre dossier n'est repris : Piliqi ne remplit aucune case de la déclaration de revenus. | P2 | Piliqi ne remplit pas la déclaration de revenus. |
+| EF-M22-04 | Revenus fonciers : calcul et déclaration 2044 hors de Piliqi ; leurs pièces se rangent dans le dossier du foyer. | P2 | Revenus des locations non meublées : traités hors de Piliqi. |
+| EF-M22-05 | Location meublée non professionnelle (LMNP) : hors du premier Piliqi. | P2 | Location meublée : pas dans le premier Piliqi. |
+| EF-M22-06 | Contrôle de la déclaration : hors de Piliqi, qui ne la prépare pas. | P2 | La déclaration se contrôle hors de Piliqi. |
+| EF-M22-07 | Piliqi ne télétransmet aucune déclaration de revenus, ce que demanderait une lettre de mission propre (décret n° 2012-432, art. 151-2). | P2 | Aucune déclaration de revenus ne part de Piliqi. |
+| EF-M22-08 | Plus-values mobilières et immobilières : calcul et report hors de Piliqi. | P3 | Gain réalisé en vendant des actions ou un bien immobilier. |
+| EF-M22-09 | IFI : échéance du dossier du foyer, notée faite ; ni inventaire du patrimoine ni calcul dans Piliqi. | P3 | Impôt sur la fortune immobilière, pour les patrimoines concernés. |
+| EF-M22-10 | Prélèvement à la source : taux, acomptes et modulation traités hors de Piliqi. | P3 | Taux et acomptes du prélèvement à la source. |
 
 ### Règles de gestion
 
-- RG-M22-01 : le dossier du foyer n'est visible que du dirigeant concerné et, dans le cabinet, de l'équipe de son dossier selon ses rôles et du propriétaire du cabinet, chaque consultation tracée (D7 de l'étude de la partie 18, 13/12/2026) ; les autres associés de la société n'y ont pas accès.
-- RG-M22-02 : aucun montant n'est repris d'un autre dossier ni de la société ; une pièce rangée garde sa date et son auteur (D7 de l'étude de la partie 18, 13/12/2026).
-- RG-M22-03 : Piliqi n'envoie aucune déclaration de revenus (D7 de l'étude de la partie 18, 13/12/2026).
+- RG-M22-01 : le dossier du foyer n'est visible que du dirigeant concerné et, dans le cabinet, de l'équipe de son dossier selon ses rôles et du propriétaire du cabinet, chaque consultation tracée ; les autres associés de la société n'y ont pas accès.
+- RG-M22-02 : aucun montant n'est repris d'un autre dossier ni de la société ; une pièce rangée garde sa date et son auteur.
+- RG-M22-03 : Piliqi n'envoie aucune déclaration de revenus.
 
 Recette : scénario R34 (section 33).
 
 ## 27. M23 · Missions particulières
 
-Au-delà des comptes annuels, le cabinet signe des attestations, conduit des missions d'assurance et assiste ses clients pendant un contrôle. Chaque mission a sa lettre de mission, son dossier de travail et son rapport. Le premier Piliqi n'en garde que l'attestation particulière, remise comme un livrable ; le reste vient après (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026).
+Au-delà des comptes annuels, le cabinet signe des attestations, conduit des missions d'assurance et assiste ses clients pendant un contrôle. Chaque mission a sa lettre de mission, son dossier de travail et son rapport. Le premier Piliqi n'en garde que l'attestation particulière, remise comme un livrable ; le reste vient après.
 
 ### Écrans
 
@@ -1253,7 +1253,7 @@ Recette : scénario R35 (section 33).
 
 ## 28. M24 · Secteurs particuliers
 
-Chaque dossier choisit son référentiel comptable ; Piliqi adapte alors le plan de comptes, les écrans, les états et les déclarations. Le premier Piliqi n'ajoute au PCG que le référentiel BNC (déclaration 2035) ; les autres secteurs de ce tableau n'y entrent pas (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026).
+Chaque dossier choisit son référentiel comptable ; Piliqi adapte alors le plan de comptes, les écrans, les états et les déclarations. Le premier Piliqi n'ajoute au PCG que le référentiel BNC (déclaration 2035) ; les autres secteurs de ce tableau n'y entrent pas.
 
 | Secteur | Référentiel | Ce qui change dans Piliqi | Priorité |
 | --- | --- | --- | --- |
@@ -1268,12 +1268,12 @@ Chaque dossier choisit son référentiel comptable ; Piliqi adapte alors le plan
 
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
-| EF-M24-01 | Choisir le référentiel à la création du dossier (PCG ou BNC dans le premier Piliqi ; SCI, LMNP, associations et agricole ensuite, Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) ; Piliqi charge le plan de comptes, les modèles d'états et les déclarations correspondants. | P2 | À la création, on choisit le type de comptabilité du dossier. |
+| EF-M24-01 | Choisir le référentiel à la création du dossier (PCG ou BNC dans le premier Piliqi ; SCI, LMNP, associations et agricole ensuite) ; Piliqi charge le plan de comptes, les modèles d'états et les déclarations correspondants. | P2 | À la création, on choisit le type de comptabilité du dossier. |
 | EF-M24-02 | BNC : saisie en recettes et dépenses, 2035, FEC de comptabilité de trésorerie (M13). | P2 | Professions libérales : comptabilité des encaissements et des dépenses. |
-| EF-M24-03 | SCI et LMNP : suivi par immeuble ou par bien, quote-parts, report vers le foyer fiscal. Hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | SCI et location meublée : suivi bien par bien et part de chaque associé. |
-| EF-M24-04 | Associations : fonds dédiés (report et utilisation), contributions volontaires en nature, états financiers au modèle du règlement ANC 2018-06. Hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Associations : modèle de comptes propre, dons affectés à un projet et bénévolat. |
-| EF-M24-05 | Agricole : stocks et cheptel, déclaration de TVA du régime simplifié agricole, liasse BA. Hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Exploitations agricoles : stocks, animaux et déclarations propres. |
-| EF-M24-06 | Consolidation : périmètre et pourcentages, données remontées par les filiales suivies dans Piliqi, éliminations, comptes consolidés et annexe. Hors du premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P3 | Groupes : additionner les comptes de toutes les sociétés du groupe. |
+| EF-M24-03 | SCI et LMNP : suivi par immeuble ou par bien, quote-parts, report vers le foyer fiscal. Hors du premier Piliqi. | P2 | SCI et location meublée : suivi bien par bien et part de chaque associé. |
+| EF-M24-04 | Associations : fonds dédiés (report et utilisation), contributions volontaires en nature, états financiers au modèle du règlement ANC 2018-06. Hors du premier Piliqi. | P3 | Associations : modèle de comptes propre, dons affectés à un projet et bénévolat. |
+| EF-M24-05 | Agricole : stocks et cheptel, déclaration de TVA du régime simplifié agricole, liasse BA. Hors du premier Piliqi. | P3 | Exploitations agricoles : stocks, animaux et déclarations propres. |
+| EF-M24-06 | Consolidation : périmètre et pourcentages, données remontées par les filiales suivies dans Piliqi, éliminations, comptes consolidés et annexe. Hors du premier Piliqi. | P3 | Groupes : additionner les comptes de toutes les sociétés du groupe. |
 
 ### Règles de gestion
 
@@ -1284,12 +1284,12 @@ Recette : scénario R36 (section 33).
 
 ## 29. M25 · Déclarations complémentaires
 
-Piliqi détecte, dossier par dossier, les déclarations moins courantes qui le concernent et les place dans l'échéancier ; il ne les prépare ni ne les transmet : chacune se note faite avec sa pièce, ou « sans objet » avec sa raison (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026).
+Piliqi détecte, dossier par dossier, les déclarations moins courantes qui le concernent et les place dans l'échéancier ; il ne les prépare ni ne les transmet : chacune se note faite avec sa pièce, ou « sans objet » avec sa raison.
 
 | Déclaration | Quand elle s'applique | Source dans Piliqi | Échéance | Priorité |
 | --- | --- | --- | --- | --- |
-| IFU (2561) | Dividendes ou intérêts versés | Écritures de dividendes et de comptes courants | Au plus tard le 15 février de l'année suivante (CGI, ann. III, art. 49 D ; D4 de l'étude de la partie 18, 13/12/2026) | P2 |
-| Déclaration 2777 | Dividendes versés à des personnes physiques | Paiement des dividendes | Au plus tard le 15 du mois qui suit le versement (CGI, art. 1671 C ; D4 de l'étude de la partie 18, 13/12/2026) | P2 |
+| IFU (2561) | Dividendes ou intérêts versés | Écritures de dividendes et de comptes courants | Au plus tard le 15 février de l'année suivante (CGI, ann. III, art. 49 D) | P2 |
+| Déclaration 2777 | Dividendes versés à des personnes physiques | Paiement des dividendes | Au plus tard le 15 du mois qui suit le versement (CGI, art. 1671 C) | P2 |
 | État récapitulatif TVA et enquête statistique EMEBI | Échanges de biens avec d'autres pays de l'UE, selon les seuils | Factures de vente et d'achat intra-UE | Mensuelle, auprès de la douane | P2 |
 | Taxes sur l'affectation des véhicules de tourisme | Véhicules de tourisme utilisés par la société | Fichier des immobilisations et des véhicules | Annuelle, avec la déclaration de TVA, selon le régime | P2 |
 | Taxe sur les salaires (2502) | Employeurs non soumis à la TVA sur au moins 90 % de leur chiffre d'affaires | Paie (M19) | Versements périodiques et déclaration annuelle | P3 |
@@ -1302,8 +1302,8 @@ La DAS2, la CFE et la CVAE restent dans M08 ; la taxe d'apprentissage et la cont
 | ID | Exigence | Priorité | En clair |
 | --- | --- | --- | --- |
 | EF-M25-01 | Détecter les déclarations dues par dossier à partir des données de Piliqi (ventes intra-UE, dividendes, véhicules, régime de TVA, paie) et les ajouter à l'échéancier (M17). | P2 | Piliqi repère les déclarations rares que ce dossier doit faire. |
-| EF-M25-02 | Piliqi ne prépare aucune de ces déclarations : chacune se fait hors de Piliqi et se note faite avec sa pièce, la 2777 avec ses montants (base, prélèvement, prélèvements sociaux), jamais calculés (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026 ; D4). | P2 | Elles se remplissent hors de Piliqi, qui en garde la trace. |
-| EF-M25-03 | Piliqi ne transmet aucune de ces déclarations ; l'accusé de réception du dépôt fait hors de Piliqi se range avec la note (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026). | P2 | Le cabinet les envoie hors de Piliqi et y range l'accusé. |
+| EF-M25-02 | Piliqi ne prépare aucune de ces déclarations : chacune se fait hors de Piliqi et se note faite avec sa pièce, la 2777 avec ses montants (base, prélèvement, prélèvements sociaux), jamais calculés (D4). | P2 | Elles se remplissent hors de Piliqi, qui en garde la trace. |
+| EF-M25-03 | Piliqi ne transmet aucune de ces déclarations ; l'accusé de réception du dépôt fait hors de Piliqi se range avec la note. | P2 | Le cabinet les envoie hors de Piliqi et y range l'accusé. |
 | EF-M25-04 | Publier les déclarations déposées dans l'espace société. | P2 | Le client les retrouve dans son espace. |
 
 ### Règles de gestion
@@ -1319,26 +1319,25 @@ La liaison avec l'espace société est interne à Piliqi (section 4). Quatre int
 
 | Système | Usage | Protocole ou format | Sens | Priorité | En clair |
 | --- | --- | --- | --- | --- | --- |
-| Partenaire EDI (par exemple Jedeclare.com) | TVA et son télérèglement, interrogations de l'administration ; jamais la liasse, les déclarations de résultats ni l'impôt sur les sociétés, déposés et payés hors de Piliqi (C17.2 de l'étude de la partie 17, 13/12/2026) | EDI-TVA, EDI-TDFC, EDI-Paiement, EDI-Requête, selon les cahiers des charges de la DGFiP | Sortant, accusés en retour | P1 | Intermédiaire agréé qui transmet les déclarations aux impôts. |
+| Partenaire EDI (par exemple Jedeclare.com) | TVA et son télérèglement, interrogations de l'administration ; jamais la liasse, les déclarations de résultats ni l'impôt sur les sociétés, déposés et payés hors de Piliqi | EDI-TVA, EDI-TDFC, EDI-Paiement, EDI-Requête, selon les cahiers des charges de la DGFiP | Sortant, accusés en retour | P1 | Intermédiaire agréé qui transmet les déclarations aux impôts. |
 | Plateformes agréées | Réception et émission de factures, e-reporting, statuts | API de chaque plateforme ; UBL, CII, Factur-X | Entrant et sortant | P1 | Services officiels qui font circuler les factures électroniques. |
-| Banques | Relevés de la société, importés en un fichier (`comptabilite.md`, « Banque ») ; EBICS ou un agrégateur agréé attend l'accord de l'éditeur (Q23.6 de l'étude de la partie 23, ouverte ; C23.7, 13/12/2026) | Fichiers CFONB 120, CAMT.053, OFX, CSV ; EBICS ou API DSP2 selon la réponse à Q23.6 | Entrant | P1 | Import des relevés bancaires. |
+| Banques | Relevés de la société, importés en un fichier (`comptabilite.md`, « Banque ») | Fichiers CFONB 120, CAMT.053, OFX, CSV | Entrant | P1 | Import des relevés bancaires. |
 | INSEE | Identité des entreprises | API Sirene | Entrant | P1 | Base publique d'où viennent le nom et l'adresse des entreprises. |
-| Logiciels de paie | Écritures de paie et congés payés, la paie se faisant hors de Piliqi pour tous les dossiers ; l'écriture entre au brouillard, le journal de paie pour pièce (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | Fichier d'écritures (CSV ou format éditeur) | Entrant | P1 | La paie est faite dans un autre logiciel. |
-| Messagerie | Notifications ; l'adresse de collecte par dossier attend l'accord de l'éditeur (`emails-audit-fichiers.md` ; Q23.9 de l'étude de la partie 23, ouverte) | Envoi transactionnel ; adresse e-mail dédiée selon la réponse à Q23.9 | Sortant ; entrant selon Q23.9 | P1 | Les alertes par e-mail ; une adresse pour envoyer des factures, si l'éditeur l'accepte. |
+| Logiciels de paie | Écritures de paie et congés payés, la paie se faisant hors de Piliqi pour tous les dossiers ; l'écriture entre au brouillard, le journal de paie pour pièce | Fichier d'écritures (CSV ou format éditeur) | Entrant | P1 | La paie est faite dans un autre logiciel. |
+| Messagerie | Notifications ; l'adresse de collecte par dossier attend l'accord de l'éditeur (`emails-audit-fichiers.md`) | Envoi transactionnel | Sortant | P1 | Les alertes par e-mail. |
 | Tableurs | Exports d'éditions et de listes | XLSX, CSV | Sortant | P1 | Exports vers Excel. |
-| Outils du client | Factures de vente, notes de frais ; tout connecteur ou OAuth 2.0 attend l'accord de l'éditeur (Q23.12 de l'étude de la partie 23, ouverte) : d'ici là, fichiers CSV, et l'API v1 si Q22.1 est acceptée | API ou CSV | Entrant | P2 | Récupérer les factures du logiciel de facturation du client. |
-| Signature électronique | Lettres de mission, attestations ; ni procès-verbaux ni actes juridiques, signés hors de Piliqi (C18.8 de l'étude de la partie 18, 13/12/2026) ; le prestataire attend l'accord de l'éditeur (Q23.7 de l'étude de la partie 23, ouverte), et d'ici là la signature se fait sous double authentification (`equipe-du-cabinet.md`) | Prestataire conforme au règlement eIDAS | Sortant | P2 | Signer les documents en ligne, avec la même valeur qu'une signature à la main. |
-| API publique de Piliqi | Intégrations de partenaires : jetons d'un compte, ressources de la v1 et webhooks signés (`api-et-webhooks.md`) ; attend l'accord de l'éditeur, qui dit aussi si OAuth 2.0 entre dans la v1 (Q22.1 de l'étude de la partie 22, ouverte) ; jamais une écriture de caisse (D2 de l'étude de la partie 22, 13/12/2026) | REST, webhooks signés ; OAuth 2.0 selon la réponse à Q22.1 | Entrant et sortant | P2 | Une porte ouverte pour que d'autres logiciels se branchent sur Piliqi. |
-| Prestataire de paiement en ligne | Paiement des factures émises par un lien, sur le compte de l'établissement chez son prestataire, jamais sur un compte de l'éditeur (`integrations-et-paiement-en-ligne.md` ; D1 de l'étude de la partie 23, 13/12/2026) ; attend l'accord de l'éditeur, avec le nom du prestataire (Q23.1 de l'étude de la partie 23, ouverte ; F23.4) | Page de paiement hébergée par le prestataire, notifications signées | Entrant | P2 | Le service où le client paie, choisi par l'éditeur. |
-| Prestataire d'encaissement et plateforme agréée de l'éditeur | Paiement de l'abonnement de chaque société à l'éditeur, par prélèvement SEPA ou carte enregistrés chez le prestataire, jamais un IBAN entier ni un numéro de carte dans Piliqi ; dépôt des factures et avoirs de l'éditeur sur sa plateforme agréée (`abonnements.md` ; D3 et D4 de l'étude de la partie 24, 13/12/2026) ; attend l'accord de l'éditeur, avec le nom du prestataire et de la plateforme (Q24.4 et Q24.5 de l'étude de la partie 24, ouvertes) | Page hébergée par le prestataire, notifications signées ; API de la plateforme | Entrant et sortant | P2 | Le service où chaque société paie son abonnement, et la plateforme qui lui porte la facture. |
-| Guichet unique | Formalités de création, de modification et de cessation (M20), faites hors de Piliqi et notées avec leur récépissé (C18.8 de l'étude de la partie 18, 13/12/2026) ; le dépôt des comptes se fait hors de Piliqi et se note (D6 de l'étude de la partie 17, 13/12/2026) | Aucune transmission : récépissé déposé dans Piliqi | Entrant (récépissé) | P2 | Le site officiel des formalités et du dépôt des comptes. |
-| net-entreprises.fr | DSN mensuelles (M19) : le canal par lequel une DSN partirait de Piliqi attend l'éditeur, et rien ne part tant qu'il n'est pas choisi (Q18.2 de l'étude de la partie 18) ; DSN événementielles et DPAE faites hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | Fichier DSN selon le cahier technique en vigueur | Sortant, accusés en retour | P2 | Le site officiel où l'on dépose les déclarations sociales. |
-| Douane | État récapitulatif TVA et enquête EMEBI (M25) : déposés sur le portail de la douane hors de Piliqi, puis notés avec leur pièce (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) | Aucune transmission | — | P2 | Déclarations des échanges de marchandises avec les pays de l'UE. |
+| Outils du client | Factures de vente, notes de frais, sans connecteur (`integrations-et-paiement-en-ligne.md`) | Fichiers CSV et XLSX, FEC | Entrant | P2 | Récupérer les factures du logiciel de facturation du client. |
+| Signature électronique | Lettres de mission, attestations, sous double authentification (`equipe-du-cabinet.md`) ; ni procès-verbaux ni actes juridiques, signés hors de Piliqi | Dans Piliqi, sans prestataire | Interne | P2 | Signer les documents en ligne. |
+| Paiement en ligne | Paiement des factures émises par un lien Stripe, sur le compte Stripe de la société, avec la commission de Piliqi que Stripe retient (`integrations-et-paiement-en-ligne.md`, `commission-paiement-en-ligne.md`) | Page de paiement hébergée par Stripe, notifications signées | Entrant | P2 | Le client paie sa facture en ligne. |
+| Encaissement et plateforme agréée de l'éditeur | Paiement de l'abonnement de chaque société à l'éditeur par Stripe, par prélèvement SEPA ou carte enregistrés chez Stripe, jamais un IBAN entier ni un numéro de carte dans Piliqi ; dépôt des factures et avoirs de l'éditeur sur sa plateforme agréée, qui attend son accord (`abonnements.md`) | Page hébergée par Stripe, notifications signées ; API de la plateforme | Entrant et sortant | P2 | Le service où chaque société paie son abonnement, et la plateforme qui lui porte la facture. |
+| Guichet unique | Formalités de création, de modification et de cessation (M20), faites hors de Piliqi et notées avec leur récépissé ; le dépôt des comptes se fait hors de Piliqi et se note | Aucune transmission : récépissé déposé dans Piliqi | Entrant (récépissé) | P2 | Le site officiel des formalités et du dépôt des comptes. |
+| net-entreprises.fr | DSN mensuelles (M19) : le canal par lequel une DSN partirait de Piliqi attend l'éditeur, et rien ne part tant qu'il n'est pas choisi ; DSN événementielles et DPAE faites hors de Piliqi | Fichier DSN selon le cahier technique en vigueur | Sortant, accusés en retour | P2 | Le site officiel où l'on dépose les déclarations sociales. |
+| Douane | État récapitulatif TVA et enquête EMEBI (M25) : déposés sur le portail de la douane hors de Piliqi, puis notés avec leur pièce | Aucune transmission | — | P2 | Déclarations des échanges de marchandises avec les pays de l'UE. |
 | Supports d'annonces légales | Annonces des opérations juridiques (M20) | Commande en ligne ou API du support habilité | Sortant, attestation de parution en retour | P2 | Les journaux qui publient les annonces obligatoires des sociétés. |
-| Coffre-fort électronique du salarié | Aucun usage : Piliqi ne remet aucun bulletin ; la remise, papier ou électronique, reste à l'employeur et à son prestataire (C18.8 de l'étude de la partie 18, 13/12/2026) | — | — | — | L'espace en ligne où le salarié reçoit ses fiches de paie, hors de Piliqi. |
-| Déclaration de revenus des particuliers | Déclaration du dirigeant (M22) : Piliqi ne télétransmet aucune déclaration de revenus (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026) | Aucune transmission | — | P2 | La déclaration de revenus du dirigeant part hors de Piliqi. |
+| Coffre-fort électronique du salarié | Aucun usage : Piliqi ne remet aucun bulletin ; la remise, papier ou électronique, reste à l'employeur et à son prestataire | — | — | — | L'espace en ligne où le salarié reçoit ses fiches de paie, hors de Piliqi. |
+| Déclaration de revenus des particuliers | Déclaration du dirigeant (M22) : Piliqi ne télétransmet aucune déclaration de revenus | Aucune transmission | — | P2 | La déclaration de revenus du dirigeant part hors de Piliqi. |
 
-Chaque interface journalise ses échanges (date, contenu envoyé, réponse) et se rejoue sans doublon en cas d'échec ; l'API publique et ses webhooks ont leurs propres journaux, sans la réponse reçue, les appels gardés un an et les envois trente jours (C22.3 de l'étude de la partie 22, 13/12/2026) ; une notification du prestataire de paiement en ligne s'y garde réduite (type, références, montant, état, dates), jamais son corps (C23.9 de l'étude de la partie 23, 13/12/2026), comme celle du prestataire d'encaissement de l'éditeur (D4 de l'étude de la partie 24, 13/12/2026).
+Chaque interface journalise ses échanges (date, contenu envoyé, réponse) et se rejoue sans doublon en cas d'échec ; l'API publique et ses webhooks ont leurs propres journaux, sans la réponse reçue, les appels gardés un an et les envois trente jours ; une notification du prestataire de paiement en ligne s'y garde réduite (type, références, montant, état, dates), jamais son corps, comme celle du prestataire d'encaissement de l'éditeur.
 
 ## 31. Exigences non fonctionnelles
 
@@ -1353,7 +1352,7 @@ Le service doit être disponible à 99,9 % par mois, garder une trace inaltérab
 | ENF-05 | Performance | FEC d'un million de lignes | Moins de 60 s | Le fichier pour le fisc se fabrique en moins d'une minute. |
 | ENF-06 | Performance | Proposition d'écriture après réception d'une pièce | Moins de 10 s | Une facture reçue est lue et proposée en moins de 10 secondes. |
 | ENF-07 | Volumétrie | Taille maximale prise en charge | 1 000 dossiers par cabinet, 1 million de lignes par exercice et par dossier | Piliqi doit tenir avec de très gros cabinets et de très gros dossiers. |
-| ENF-08 | Sécurité | Authentification | Double authentification pour le cabinet ; aucun SSO tant que l'éditeur ne le demande pas (`connexion-et-securite.md` ; Q23.10 de l'étude de la partie 23, ouverte ; C23.6, 13/12/2026) | Connexion sécurisée par un code en plus du mot de passe. |
+| ENF-08 | Sécurité | Authentification | Double authentification pour le cabinet, pour l'expert-comptable déclaré aussi (`connexion-et-securite.md`) | Connexion sécurisée par un code en plus du mot de passe. |
 | ENF-09 | Sécurité | Chiffrement | TLS 1.2 minimum en transit, AES-256 au repos | Les données sont illisibles pour un pirate, pendant leur transfert comme sur les serveurs. |
 | ENF-10 | Sécurité | Cloisonnement | Aucun accès d'un cabinet aux données d'un autre cabinet ni d'une société non liée, vérifié par tests automatisés | Un cabinet ne voit jamais les données d'un autre. |
 | ENF-11 | Sécurité | Tests d'intrusion | Un par an par un tiers indépendant, failles critiques corrigées sous 7 jours | Chaque année, des experts essaient de pirater Piliqi pour trouver ses failles. |
@@ -1366,10 +1365,10 @@ Le service doit être disponible à 99,9 % par mois, garder une trace inaltérab
 | ENF-18 | Ergonomie | Saisie et écrans de production | Utilisables entièrement au clavier | Tout se fait au clavier, pour aller vite. |
 | ENF-19 | Accessibilité | Tous les écrans de PILIQI, sur ordinateur comme sur téléphone : les trois espaces, l'espace de l'éditeur, les pages publiques, la démonstration, les pages ouvertes par un lien reçu par e-mail et les e-mails (`ecrans.md`) | WCAG 2.1 niveau AA, contrôlé dans les tests en navigateur ; jamais « conforme » sans audit | PILIQI est utilisable aussi par les personnes handicapées. |
 | ENF-20 | Compatibilité | Navigateurs et mobiles | Chrome, Edge, Firefox, Safari (deux dernières versions) ; iOS et Android | Fonctionne sur les navigateurs courants et sur téléphone. |
-| ENF-21 | Maintenance réglementaire | PCG, TVA, liasse, FEC, facture électronique, échéances de la DSN et des déclarations complémentaires ; la paie se calcule hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | Mise à jour livrée avant la date d'effet du texte | Piliqi suit les changements de loi avant leur date d'entrée en vigueur. |
+| ENF-21 | Maintenance réglementaire | PCG, TVA, liasse, FEC, facture électronique, échéances de la DSN et des déclarations complémentaires ; la paie se calcule hors de Piliqi | Mise à jour livrée avant la date d'effet du texte | Piliqi suit les changements de loi avant leur date d'entrée en vigueur. |
 | ENF-22 | Synchronisation | Délai entre une action dans un espace et son affichage dans l'autre | Moins d'une minute | Ce qui est fait d'un côté apparaît de l'autre en moins d'une minute. |
-| ENF-23 | Confidentialité | Données des salariés (M19) et foyers fiscaux (M22) | Accès limité aux rôles habilités et, pour un foyer fiscal, au propriétaire du cabinet (D7 de l'étude de la partie 18, 13/12/2026) ; chaque consultation tracée | Salaires et impôts du dirigeant ne sont visibles que des personnes autorisées. |
-| ENF-24 | Performance | Calcul des bulletins : sans objet, la paie se calcule hors de Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | — | Piliqi ne calcule pas la paie. |
+| ENF-23 | Confidentialité | Données des salariés (M19) et foyers fiscaux (M22) | Accès limité aux rôles habilités et, pour un foyer fiscal, au propriétaire du cabinet ; chaque consultation tracée | Salaires et impôts du dirigeant ne sont visibles que des personnes autorisées. |
+| ENF-24 | Performance | Calcul des bulletins : sans objet, la paie se calcule hors de Piliqi | — | Piliqi ne calcule pas la paie. |
 
 ## 32. Reprise de données et réversibilité
 
@@ -1385,10 +1384,10 @@ Un cabinet doit pouvoir entrer avec l'historique de ses dossiers et repartir ave
 | Immobilisations | CSV | Valeurs brutes et amortissements cumulés égaux à la balance | La liste des biens durables et de leur usure. |
 | Tiers | CSV | Aucun doublon de SIREN ni de code | Les clients et fournisseurs, sans doublon. |
 | Pièces et dossiers de révision | ZIP de fichiers, PDF | Fichiers lisibles, rattachés à l'exercice | Les documents des années passées. |
-| Pièces de paie de l'année | PDF des bulletins et du journal de paie du logiciel de paie précédent | Déposées par mois et par établissement employeur, montants de chaque salarié repris du journal de paie ; aucun cumul calculé par Piliqi (Q18.1 de l'étude de la partie 18, option recommandée, 13/12/2026) | Les fiches de paie déjà faites depuis le début de l'année. |
+| Pièces de paie de l'année | PDF des bulletins et du journal de paie du logiciel de paie précédent | Déposées par mois et par établissement employeur, montants de chaque salarié repris du journal de paie ; aucun cumul calculé par Piliqi | Les fiches de paie déjà faites depuis le début de l'année. |
 | DSN déjà déposées | Fichiers DSN et accusés | Un accusé par mois repris pour l'année en cours | Les déclarations sociales déjà faites cette année. |
 | Associés, dirigeants et registres | CSV, PDF des registres et des statuts | Répartition du capital égale aux statuts en vigueur | Les informations juridiques de la société. |
-| Déclarations de revenus N-1 des dirigeants | PDF | Rangées comme pièces du dossier du foyer, sans montant repris ni comparaison (M22 ; D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026) | La déclaration de l'an passé, gardée dans le dossier du foyer. |
+| Déclarations de revenus N-1 des dirigeants | PDF | Rangées comme pièces du dossier du foyer, sans montant repris ni comparaison (M22) | La déclaration de l'an passé, gardée dans le dossier du foyer. |
 
 L'assistant de reprise propose la correspondance des comptes et des journaux, contrôle chaque fichier, produit un rapport d'anomalies et se rejoue sans doublon.
 
@@ -1397,7 +1396,7 @@ L'assistant de reprise propose la correspondance des comptes et des journaux, co
 - Export complet par dossier : FEC de chaque exercice, balances, grands livres, plan comptable, tiers, immobilisations en CSV, déclarations et accusés, liasses, plaquettes.
 - Pièces : fichiers d'origine, avec un index CSV des liens entre pièces et écritures.
 - Révision : feuilles de travail et pièces en PDF.
-- Export de tout le cabinet en une fois, livré dans les 30 jours de la demande ; ensuite, au choix du cabinet, ses données s'effacent aussitôt sur son instruction écrite (« Effacer maintenant »), sinon chacune au terme de son délai légal, gardée jusque-là en lecture seule ; une attestation de départ dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand (`caisse-et-clotures.md`, « Seules s'effacent » ; `donnees-personnelles.md`, « Départ » ; D9 de l'étude de la partie 21).
+- Export de tout le cabinet en une fois, livré dans les 30 jours de la demande ; ensuite, au choix du cabinet, ses données s'effacent aussitôt sur son instruction écrite (« Effacer maintenant »), sinon chacune au terme de son délai légal, gardée jusque-là en lecture seule ; une attestation de départ dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand (`caisse-et-clotures.md`, « Seules s'effacent » ; `donnees-personnelles.md`, « Départ »).
 - Formats documentés et publiés, sans frais de sortie.
 
 ## 33. Recette : jeu d'essai SAS Atelier Morel
@@ -1435,14 +1434,14 @@ La recette s'appuie sur un dossier fictif dont tous les résultats sont connus a
 | R27 | Dépôt à l'endroit de la demande | Le cabinet demande la pièce du virement de 450,00 du 15/11/2027 ; la société la dépose directement sur cette ligne, dans son écran Banque | Pièce rattachée à l'opération, demande passée à « reçu » ; le compte 471 peut être soldé | Vérifie que le client dépose une pièce là où le cabinet la demande. |
 | R28 | Fin de liaison | La société met fin à la liaison | La société garde ses données ; le cabinet garde en lecture son dossier de révision et ses livrables ; plus aucune synchronisation | Vérifie ce que chacun garde quand le lien s'arrête. |
 | R29 | Transparence pour la société | La société ouvre son dossier pendant la saisie de novembre 2027 | Elle voit les mêmes écrans que le cabinet : écritures en brouillard marquées « en cours », la révision et le temps passé, sans rien pouvoir modifier ; elle ne voit ni la vigilance anti-blanchiment ni la rentabilité | Vérifie que le client voit tout, sauf ce qui reste privé au cabinet. |
-| R30 | Paie de novembre 2027 | Journal de paie et 8 bulletins (7 salariés et le président) établis hors de Piliqi et déposés pour l'établissement employeur ; brut total 28 050,00 ; cotisations patronales 7 293,00 | Totaux du dépôt égaux à ses 8 lignes ; nets à payer 21 460,00, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard depuis le journal de paie, équilibrée à 35 343,00 ; DSN « à déposer », échéance 15/12/2027 (Q18.1 et D2 de l'étude de la partie 18, 13/12/2026) | Vérifie le dépôt de la paie du mois et son accord avec la banque. |
-| R31 | Variables et sortie d'un salarié | Variables envoyées par la société le 25/11 par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat ; prime de chantier de 150,00 pour T. Bernard ; 6 heures supplémentaires de E. Masson ; sortie de E. Masson le 30/11, fin de son CDD | Variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint à l'absence est refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de Piliqi, puis déposés et notés (D1 de l'étude de la partie 18, 13/12/2026) | Vérifie l'envoi des absences et des primes sans donnée de santé, et le départ d'un salarié. |
-| R32 | Transfert du siège | Décision signée par les deux associés le 29/10/2027, hors de Piliqi, puis déposée ; annonce publiée le 05/11 ; formalité faite sur le guichet unique le 08/11, hors de Piliqi, puis notée avec son récépissé (C18.8 de l'étude de la partie 18, 13/12/2026) | Opération « en cours » tant que le Kbis n'est pas noté ; à son retour, nouvelle adresse dans la fiche dossier et sur les factures | Vérifie le suivi d'une formalité jusqu'au Kbis. |
-| R33 | Prévisionnel 2028, après le premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) | Hypothèses de la maquette 24 ; trésorerie de 18 400 au 01/01/2028 | Fin avril : −11 000, mois en rouge et alerte ; fin juin : 23 045 ; aucune écriture comptable créée | Vérifie l'alerte de trésorerie du prévisionnel. |
-| R34 | Foyer fiscal du dirigeant | IFU 2027 de J. Morel remis par la société (dividendes 32 000 ; prélèvement déjà versé 4 096) | IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par Piliqi ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée (D7 et Q18.5 de l'étude de la partie 18, option recommandée, 13/12/2026) | Vérifie le rangement des pièces du dirigeant et que l'accès reste privé. |
+| R30 | Paie de novembre 2027 | Journal de paie et 8 bulletins (7 salariés et le président) établis hors de Piliqi et déposés pour l'établissement employeur ; brut total 28 050,00 ; cotisations patronales 7 293,00 | Totaux du dépôt égaux à ses 8 lignes ; nets à payer 21 460,00, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard depuis le journal de paie, équilibrée à 35 343,00 ; DSN « à déposer », échéance 15/12/2027 | Vérifie le dépôt de la paie du mois et son accord avec la banque. |
+| R31 | Variables et sortie d'un salarié | Variables envoyées par la société le 25/11 par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat ; prime de chantier de 150,00 pour T. Bernard ; 6 heures supplémentaires de E. Masson ; sortie de E. Masson le 30/11, fin de son CDD | Variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint à l'absence est refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de Piliqi, puis déposés et notés | Vérifie l'envoi des absences et des primes sans donnée de santé, et le départ d'un salarié. |
+| R32 | Transfert du siège | Décision signée par les deux associés le 29/10/2027, hors de Piliqi, puis déposée ; annonce publiée le 05/11 ; formalité faite sur le guichet unique le 08/11, hors de Piliqi, puis notée avec son récépissé | Opération « en cours » tant que le Kbis n'est pas noté ; à son retour, nouvelle adresse dans la fiche dossier et sur les factures | Vérifie le suivi d'une formalité jusqu'au Kbis. |
+| R33 | Prévisionnel 2028, après le premier Piliqi | Hypothèses de la maquette 24 ; trésorerie de 18 400 au 01/01/2028 | Fin avril : −11 000, mois en rouge et alerte ; fin juin : 23 045 ; aucune écriture comptable créée | Vérifie l'alerte de trésorerie du prévisionnel. |
+| R34 | Foyer fiscal du dirigeant | IFU 2027 de J. Morel remis par la société (dividendes 32 000 ; prélèvement déjà versé 4 096) | IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par Piliqi ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée | Vérifie le rangement des pièces du dirigeant et que l'accès reste privé. |
 | R35 | Attestation de chiffre d'affaires | Exercice 2026 clôturé définitivement | 842 000,00 repris des écritures validées avec la date d'extraction ; une fois signée, l'attestation est figée et publiée dans l'espace société | Vérifie une attestation tirée des comptes validés. |
-| R36 | Référentiel BNC | Dr A. K. (2035) | Plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; le référentiel SCI (SCI Les Marronniers, 2072) n'est pas dans le premier Piliqi (Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026) | Vérifie la comptabilité propre aux professions libérales. |
-| R37 | Déclarations complémentaires 2027 | Dividendes de 40 000 versés le 09/07/2027 ; un fourgon utilitaire ; aucune vente de biens dans l'UE ; assujettie à la TVA | IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de Piliqi et notée avec ses montants (base 40 000, prélèvement 5 120, prélèvements sociaux 7 440) et sa pièce, aucun montant calculé par Piliqi ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison (C18.5 de l'étude de la partie 18, 13/12/2026) | Vérifie que Piliqi repère les déclarations dues et écarte les autres avec leur raison. |
+| R36 | Référentiel BNC | Dr A. K. (2035) | Plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; le référentiel SCI (SCI Les Marronniers, 2072) n'est pas dans le premier Piliqi | Vérifie la comptabilité propre aux professions libérales. |
+| R37 | Déclarations complémentaires 2027 | Dividendes de 40 000 versés le 09/07/2027 ; un fourgon utilitaire ; aucune vente de biens dans l'UE ; assujettie à la TVA | IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de Piliqi et notée avec ses montants (base 40 000, prélèvement 5 120, prélèvements sociaux 7 440) et sa pièce, aucun montant calculé par Piliqi ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison | Vérifie que Piliqi repère les déclarations dues et écarte les autres avec leur raison. |
 
 ## 34. Lotissement, priorités et planning indicatif
 
@@ -1456,7 +1455,7 @@ Un jalon n'est franchi que si les scénarios de recette de son périmètre passe
 | --- | --- | --- | --- |
 | 1a · Production courante | Janvier à juin 2027 | Exigences P1 de M01 à M08, M13 et M18, dont la réception des factures électroniques | G1 : pilote dans 3 cabinets sur 30 dossiers ; scénarios R01, R02, R08 à R13, R18, R21 à R23, R25 à R29 |
 | 1b · Clôture et liasse | Juillet à décembre 2027 | Exigences P1 de M09 à M17 | G2 : scénarios R01 à R29 passés, millésime 2028 livré |
-| 2 · Autres missions et automatisation | Janvier à juin 2028 | Exigences P2, dont paie (M19), juridique (M20), déclaration du dirigeant (M22), missions particulières (M23), BNC (M24 ; SCI et location meublée après le premier Piliqi, Q18.6 de l'étude de la partie 18, option recommandée, 13/12/2026), déclarations complémentaires (M25) | G3 : ouverture à tous les cabinets ; scénarios R30 à R32 et R34 à R37 passés |
+| 2 · Autres missions et automatisation | Janvier à juin 2028 | Exigences P2, dont paie (M19), juridique (M20), déclaration du dirigeant (M22), missions particulières (M23), BNC (M24 ; SCI et location meublée après le premier Piliqi), déclarations complémentaires (M25) | G3 : ouverture à tous les cabinets ; scénarios R30 à R32 et R34 à R37 passés |
 | 3 · Extensions | Juillet à décembre 2028 | Exigences P3, dont conseil et prévisionnel (M21), associations, agricole et consolidation (M24) | Scénario R33 passé ; le reste selon la demande des cabinets |
 
 ## 35. Glossaire
@@ -1508,7 +1507,7 @@ Un jalon n'est franchi que si les scénarios de recette de son périmètre passe
 | Référentiel comptable | Règles qui fixent le plan de comptes, les états et les déclarations d'un dossier (PCG, BNC, association…) |
 | SIG | Soldes intermédiaires de gestion : de la production au résultat net |
 | Validation | Opération qui rend une écriture définitive et lui donne son numéro |
-| Variables de paie | Absences, heures, primes, entrées et sorties du mois, envoyées par la société au cabinet par un échange « Paie », sans motif médical ; la paie s'établit ensuite hors de Piliqi (D1 de l'étude de la partie 18, 13/12/2026) |
+| Variables de paie | Absences, heures, primes, entrées et sorties du mois, envoyées par la société au cabinet par un échange « Paie », sans motif médical ; la paie s'établit ensuite hors de Piliqi |
 
 ## 36. Sources
 

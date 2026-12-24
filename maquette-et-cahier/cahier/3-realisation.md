@@ -11,7 +11,7 @@ Comment créer, dans le vrai PILIQI, chaque table proposée dans l'onglet « Bas
 | Cadre | Laravel 13, Filament 3, base PostgreSQL ; tests Pest 4, dont des tests en navigateur ; mise en forme par Pint, analyse par Larastan dans la CI |
 | Code métier | `app/Domain/<Domaine>/` : `Models`, `Actions`, `Services`, `Support`, `Enums`, `Exceptions` ; les policies dans `app/Policies` |
 | Base | `database/migrations` ; chaque migration pose aussi ses gardes en base (`DeclencheursDeProtection`) |
-| Fabriques | `database/factories` ; elles servent aux tests ; il n'y a plus de semis (décision de l'éditeur du 08/12/2026, `CLAUDE.md` point 6) et `php artisan migrate:fresh` laisse les tables vides |
+| Fabriques | `database/factories` ; elles servent aux tests ; aucun semis (décision de l'éditeur, `CLAUDE.md` point 6) et `php artisan migrate:fresh` laisse les tables vides |
 | Autorisations | une constante par autorisation dans `PermissionRegistry` (`client.create`…), jamais une chaîne écrite ailleurs |
 
 Trois panneaux Filament, chacun avec son locataire, lu dans l'adresse par son `uuid` :
@@ -37,7 +37,7 @@ Les niveaux « lien » et « cabinet » de l'onglet « Base de données » sont,
 
 ## De A à Z
 
-Pour chaque nouvelle table, dans cet ordre. Une étape n'est faite que quand la suivante peut s'appuyer dessus. Pour une table qui existe déjà (« Existe », « À changer »), chaque étape part du fichier existant que désigne `cahier/8-reprise-du-code-existant/` (décision de l'éditeur du 08/12/2026 : PILIQI part de son code existant).
+Pour chaque nouvelle table, dans cet ordre. Une étape n'est faite que quand la suivante peut s'appuyer dessus. Pour une table qui existe déjà (« Existe », « À changer »), chaque étape part du fichier existant que désigne `cahier/8-reprise-du-code-existant/` (décision de l'éditeur : PILIQI part de son code existant).
 
 1. **La table dans l'onglet « Base de données »** : son niveau, ses clés, ce qu'elle garde, son état (« Nouvelle », « À changer »). L'éditeur la valide avant toute ligne de code.
 2. **La migration** : les colonnes, les clés composées, les unicités limitées à l'établissement ou à la société, les contraintes CHECK, les index partiels, les gardes en base.

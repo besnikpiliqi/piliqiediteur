@@ -56,8 +56,8 @@ Ces règles ont la priorité du protocole de rigueur.
 
 ## Fichiers sans historique
 
-- Chaque fichier (règles, `CLAUDE.md`, feuille de route, note de reprise, notes, études et documents de travail) dit seulement l'état actuel. Une règle ou une décision nouvelle s'écrit à la place de celle qu'elle change, qui s'efface : ni ancienne version à côté, ni « remplace… », « n'est plus… » ou « retiré ensuite », ni date, séance ou numéro de la question qui l'a amenée ; Git garde les versions passées. Restent les dates qui font la règle : celles des lois, de leur effet et des lois à venir.
-- Marques : une règle sans marque se tient comme une décision de l'éditeur. Une décision de Claude porte « (décision de Claude) » ; celle qui applique la recommandation d'une question restée sans réponse, « (décision de Claude, option recommandée) », qu'une réponse de l'éditeur remplace ; « (précisée par Claude) » marque une décision de l'éditeur dont Claude a réglé le détail. Un renvoi à une question reste tant qu'elle est ouverte et qu'une règle attend sa réponse ; close, il s'efface.
+- Chaque fichier (règles, `CLAUDE.md`, feuille de route, note de reprise, notes, études et documents de travail) dit seulement l'état actuel. Une règle ou une décision nouvelle s'écrit à la place de celle qu'elle change, qui s'efface : ni ancienne version à côté, ni « remplace… », « n'est plus… » ou « retiré ensuite », ni phrase de l'éditeur, ni règle qui dit seulement qu'une chose enlevée n'existe pas, ni date, séance ou numéro de la question qui l'a amenée ; Git garde les versions passées. Restent les dates qui font la règle : celles des lois, de leur effet et des lois à venir.
+- Marques : une décision de l'éditeur s'écrit sans marque. Une décision de Claude porte « (décision de Claude) » ; celle qui applique la recommandation d'une question restée sans réponse, « (décision de Claude, option recommandée) », qu'une réponse de l'éditeur remplace ; « (précisée par Claude) » marque une décision de l'éditeur dont Claude a réglé le détail. Un renvoi à une question reste tant qu'elle est ouverte et qu'une règle attend sa réponse ; close, il s'efface.
 
 ## Questions et comptes rendus
 

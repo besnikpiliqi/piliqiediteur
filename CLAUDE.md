@@ -1,6 +1,6 @@
 # Protocole de rigueur (prioritaire sur toutes les autres règles)
 
-Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Laravel Boost. Le détail d'un point, rangé dans un thème avec le renvoi à son numéro, a la même priorité que lui. Les numéros 1 à 9 ne changent jamais.
+Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Laravel Boost. Le détail d'un point, rangé dans un thème avec le renvoi à son numéro, a la même priorité que lui. Les numéros 1 à 10 ne changent jamais.
 
 1. Jamais de raccourci : pas de `// ...`, de « reste inchangé », de TODO, de fonction vide ni de code incomplet. Chaque fichier écrit est complet.
 2. À chaque modification, vérifier l'isolation des sociétés et des établissements.
@@ -16,6 +16,7 @@ Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Larave
 7. Types : jamais de `@var`, `@phpstan-var` ni `@psalm-var` ailleurs que devant la déclaration d'une propriété ou d'une constante, jamais de `@phpstan-ignore` ni de `ignoreErrors` : `php tests/Qualite/qualite.php seuils` les refuse et la CI échoue (« type donné en ligne par un commentaire »). Détail : `developpement.md`.
 8. Écrans et gestes : pas de maquette, hors la maquette du nouveau PILIQI, dont les écrans sont acceptés ; tout autre écran ne se code qu'une fois son image acceptée par l'éditeur. Un geste qui ne change que l'affichage n'appelle jamais le serveur. Chaque geste de chaque écran a son test en navigateur. Détail : `ecrans.md`, `organisation-du-travail.md`.
 9. Modèles des agents (paramètres `model` et `effort` de chaque agent) : ceux de `organisation-du-travail.md`. Fiscalité, finances et TVA : le code suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr), et applique d'elles-mêmes, à leur date, les lois à venir déjà publiées.
+10. Écriture : quand l'éditeur change ou enlève une chose, Claude écrit la règle telle qu'elle est, ou efface la ligne, partout où elle figure, et c'est tout. Aucun fichier (règles, note de reprise, plan, cahier, écrans, code et ses commentaires) ne dit ce que l'éditeur a dit, ce qui a changé, ce qui a été enlevé, ni que la décision est la sienne. Détail : `organisation-du-travail.md`, « Fichiers sans historique ».
 
 # Où sont les règles
 
@@ -25,7 +26,6 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 
 - Avant tout travail sur un thème (plan d'un lot, code, test, relecture, question de droit), lire aussi son fichier en entier, même si aucun fichier du domaine n'est encore ouvert, et le relire après un compactage. Son texte prime sur les rappels de ce fichier-ci.
 - Une règle s'y écrit courte et claire : la décision seule, sans la discussion qui l'a amenée (ni citation, ni heure, ni explication inutile), sans jamais perdre une règle. Une nouvelle décision de l'éditeur s'écrit dans le fichier de son thème, à la place de celle qu'elle change, qui s'efface, et dans les rappels ci-dessous si elle vaut partout. Ce fichier-ci reste un sommaire.
-- Aucun fichier ne garde d'historique (ni ancienne version, ni date ou séance d'une décision) : chacun dit l'état actuel et Git garde le passé ; marques « décision de Claude » : `organisation-du-travail.md`.
 - Un fichier de règles reste sous 40 000 caractères (`wc -m`), sinon il se partage en deux, le tableau et ses chemins (`paths`) mis à jour.
 - Les consignes de Laravel Boost (`laravel-boost/laravel-boost.md`) se chargent pour tout fichier PHP.
 

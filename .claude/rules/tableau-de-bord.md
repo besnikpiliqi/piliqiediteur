@@ -10,7 +10,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 ## Décisions de l'éditeur
 
-- Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seulement si on lui a coché les autorisations de vente, et par le propriétaire seulement dans les établissements où il a coché « Je vends moi-même ici », ses ventes y comptant comme celles de tout vendeur.
+- Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seulement si on lui a coché les autorisations de vente, et par le propriétaire dans chaque établissement de sa société, hors d'un établissement d'un cabinet, ses ventes y comptant comme celles de tout vendeur.
   - Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation « voir celles de toute l'équipe » ; son tableau de bord montre « Mes ventes ». Le chiffre d'affaires est net des avoirs, sans les débours, la taxe de séjour ni les dépôts de garantie, qui ne sont pas des ventes, en HT avec le TTC à côté, partout sauf dans le bloc « Aujourd'hui » d'un établissement, où les ventes du jour montrent le TTC en premier et le HT dessous.
   - Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse »), hors d'un établissement d'un cabinet, qui n'a pas de caisse personnelle (voir « Caisse et clôtures »), sépare le TTC vendu, les encaissements par mode, le crédit d'avoir utilisé et le reste dû.
   - Le tableau de bord dit le rôle de la personne après « Bonjour », puis réunit, calculé à chaque affichage, tout ce qui reste en attente :
@@ -30,7 +30,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - les dernières ventes, pour qui voit les factures ;
     - le stock à surveiller (les produits suivis à leur seuil ou dessous), pour qui voit les achats.
   - Le tableau de bord est le seul endroit où se rassemble ce qui reste à faire, et aucun menu n'affiche de nombre ; une liste peut montrer, sur ses filtres rapides, combien de fiches chacun garde, et filtrer ce qui est déjà chargé n'appelle pas le serveur.
-  - Le propriétaire y a les ventes et les encaissements de l'équipe à surveiller et, dans un établissement où il a coché « Je vends moi-même ici », les siens à faire, comme tout vendeur ; un compte d'un cabinet lié, qui n'entre jamais dans un établissement d'un client, et un expert-comptable de la société n'en voient rien.
+  - Le propriétaire y a les ventes et les encaissements de l'équipe à surveiller et, dans chaque établissement, les siens à faire, comme tout vendeur ; un compte d'un cabinet lié, qui n'entre jamais dans un établissement d'un client, et un expert-comptable de la société n'en voient rien.
   - Les factures à encaisser y figurent avec leur nombre, leur restant dû, celles en retard et celles dont un paiement a été contre-passé, la retenue de garantie d'une facture de situation pas encore échue comptée à part, jamais en retard :
     - toutes celles de l'établissement pour le propriétaire, un responsable et un administrateur qui voit celles de toute l'équipe ;
     - pour tout compte qui peut encaisser, même sans pouvoir contre-passer, toutes les siennes, ou toutes avec « voir celles de toute l'équipe » ; de même pour un vendeur ou un observateur autorisé à contre-passer.

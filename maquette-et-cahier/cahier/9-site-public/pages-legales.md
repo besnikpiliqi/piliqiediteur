@@ -1,6 +1,6 @@
 # Pages légales du site public de PILIQI : notes
 
-Décision de l'éditeur du 09/12/2026 (`nouveau-piliqi.md`) : chaque étude de module note ici tout ce que les lois obligent PILIQI à dire aux personnes sur son module (RGPD, recommandations de la CNIL, mentions légales, contrat conclu en ligne), avec le texte à écrire, sa source et la règle ou la table d'où vient la donnée. Rien ne se rédige d'ici là : les pages Mentions légales, Politique de confidentialité, Conditions générales et Cookies et traceurs se rédigent depuis ce fichier, au complet, à l'étape 15, leurs idées acceptées une à une et leur image acceptée par l'éditeur.
+Chaque étude de module note ici tout ce que les lois obligent PILIQI à dire aux personnes sur son module (RGPD, recommandations de la CNIL, mentions légales, contrat conclu en ligne), avec le texte à écrire, sa source et la règle ou la table d'où vient la donnée. Les pages Mentions légales, Politique de confidentialité, Conditions générales et Cookies et traceurs se rédigent depuis ce fichier, leur image acceptée par l'éditeur (décision de l'éditeur, `nouveau-piliqi.md`).
 
 Les crochets [ ] marquent ce que l'éditeur remplit (son identité, ses prestataires) ou une durée qui attend sa réponse. Un point « Conditionnel » ne s'écrit que si l'éditeur retient l'option dite.
 
@@ -65,7 +65,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **ML4 · L'hébergeur**
 - Phrase : « PILIQI est hébergé en France par Scaleway SAS, société par actions simplifiée, 8 rue de la Ville-l'Évêque, 75008 Paris, RCS Paris 433 115 904, [numéro de téléphone]. »
 - Source : loi n° 2004-575, art. 1-1 [S6].
-- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) »). Dénomination, forme, siège et immatriculation lus le 12/12/2026 dans les mentions légales de Scaleway (https://www.scaleway.com/fr/mentions-legales/, par un moteur de recherche : la page refuse la lecture automatique) ; le numéro de téléphone se relit sur cette page avant la mise en ligne, et toute l'identité avec lui.
+- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »). Dénomination, forme, siège et immatriculation lus le 12/12/2026 dans les mentions légales de Scaleway (https://www.scaleway.com/fr/mentions-legales/, par un moteur de recherche : la page refuse la lecture automatique) ; le numéro de téléphone se relit sur cette page avant la mise en ligne, et toute l'identité avec lui.
 
 **ML5 · Les autres pages**
 - Phrase : « Les conditions générales d'utilisation, la politique de confidentialité et la page « Cookies et traceurs » s'ouvrent depuis le pied de chaque page. »
@@ -140,7 +140,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **PC7 · Où sont les données**
 - Phrase : « PILIQI et ses sauvegardes sont hébergés en France, chez Scaleway. [Prestataire d'envoi des e-mails : son pays ; s'il est hors de l'Union européenne, les garanties qui encadrent le transfert et le moyen d'en obtenir une copie.] »
 - Source : RGPD, art. 13, § 1, f [S1].
-- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) »).
+- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »).
 
 **PC8 · Ce qui est obligatoire**
 - Phrase : « Pour inscrire votre société, il faut :
@@ -197,7 +197,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **PC15 · Alertes de sécurité (Conditionnel : Q4, option a)**
 - Phrase : « Un e-mail vous prévient d'une connexion depuis un appareil jamais vu, d'un mot de passe changé, d'une double authentification désactivée ou de nouveaux codes de secours. »
 - Source : RGPD, art. 32 [S1] ; CNIL, délibération n° 2022-100, § 55 (notification d'un changement de canal, déjà décidée) [S2].
-- Vient de : Q4 ; `comptes-et-equipe.md` (« l'ancienne est prévenue »).
+- Vient de : `comptes-et-equipe.md` (« l'ancienne est prévenue »).
 
 **PC16 · Violation de données**
 - Phrase : « Si une violation de vos données présente un risque élevé pour vous, nous vous en informons dans les meilleurs délais. »

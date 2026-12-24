@@ -1,6 +1,6 @@
 # Pages de présentation du site public de PILIQI : notes
 
-Décision de l'éditeur du 09/12/2026 (`nouveau-piliqi.md`) : chaque étude de module note ici ce que les clients peuvent faire dans son module et pourquoi PILIQI les sert bien, en phrases prêtes pour la page, chacune avec sa règle d'origine. Le site public ne promet que ce que PILIQI fait en production. Rien ne se rédige d'ici là : l'accueil, ce que fait PILIQI et pour qui, les abonnements, la sécurité et la conformité, l'aide et le contact se rédigent depuis ce fichier, au complet, à l'étape 15, leurs idées acceptées une à une et leur image acceptée par l'éditeur.
+Chaque étude de module note ici ce que les clients peuvent faire dans son module et pourquoi PILIQI les sert bien, en phrases prêtes pour la page, chacune avec sa règle d'origine. Le site public ne promet que ce que PILIQI fait en production. L'accueil, ce que fait PILIQI et pour qui, les abonnements, la sécurité et la conformité, l'aide et le contact se rédigent depuis ce fichier, leur image acceptée par l'éditeur (décision de l'éditeur, `nouveau-piliqi.md`).
 
 Une phrase « conditionnelle » ne s'écrit que si l'éditeur retient l'option dite.
 
@@ -61,7 +61,7 @@ Chaque phrase est prête pour la page. Elle ne dit que ce que les règles tienne
 - « La propriété de votre société se transmet à un administrateur, qui l'accepte ou la refuse ; si elle est refusée, rien ne change et vous en êtes prévenu. »
   - Règle : `comptes-et-equipe.md` (« Transmission de la propriété »).
 - « Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway. »
-  - Règle : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes (décision de l'éditeur du 12/12/2026) ») et (« Le site public le dit pour rassurer les sociétés »). La phrase va sur la page « Sécurité et données » et sur l'accueil (idées 99 et 100 de `idees-des-pages.md`).
+  - Règle : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes ») et (« Le site public le dit pour rassurer les sociétés »). La phrase va sur la page « Sécurité et données » et sur l'accueil (idées 99 et 100 de `idees-des-pages.md`).
 
 **Conditionnelles**
 

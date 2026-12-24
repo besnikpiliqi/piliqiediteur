@@ -15,8 +15,8 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 ## Décisions de l'éditeur
 
 - La démonstration de PILIQI est sa maquette, pour toujours, sans base dans le navigateur : des écrans où l'on clique, avec des données fictives fixes, sans vrais calculs, sauf autre décision de l'éditeur à la mise en production (étape 15) :
-  - elle remplace le site de démonstration (copies, bases modèles, lien de chaque société, registre, messages signés, mode d'entraînement de la caisse), qui n'existe plus ;
-  - le premier lot du code supprime ce site : son code, ses commandes et ses tâches, son réglage `PILIQI_SITE`, ses tables, ses tests et ses lignes de la matrice des décisions.
+  - le premier lot du code supprime du code existant le site de démonstration : copies, bases modèles, lien de chaque société, registre, messages signés, mode d'entraînement de la caisse ;
+  - avec lui partent son code, ses commandes et ses tâches, son réglage `PILIQI_SITE`, ses tables, ses tests et ses lignes de la matrice des décisions.
 - Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire : un simple lien y mène, depuis les pages publiques du site de PILIQI comme depuis l'espace d'une société.
 - Elle ne montre que ce que PILIQI fait en production :
   - elle se construit depuis la version de la maquette que réalise entièrement le code mis en production, notée dans la note de reprise et dans le compte rendu de chaque mise en production, et se remplace à chaque mise en production (décision de Claude, option recommandée) ;

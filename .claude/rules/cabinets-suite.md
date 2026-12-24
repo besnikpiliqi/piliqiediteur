@@ -12,7 +12,7 @@ Suite de « Cabinets d'expertise comptable » (`cabinets.md`), mise à part pour
 
 ## Seulement ses clients liés
 
-- Un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés : aucun dossier, aucune fiche client, aucune facture ni aucune provision ne naît pour un client hors de PILIQI (décision de l'éditeur).
+- Un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés : aucun dossier, aucune fiche client, aucune facture ni aucune provision ne naît pour un client hors de PILIQI.
 - Un client lié est une société dont le lien avec le cabinet, né par « Votre comptable » ou du rattachement d'une déclaration, n'a pas pris fin ; un client suspendu reste lié et se facture, seule la fin du lien l'empêche ; d'un ancien client restent au cabinet son dossier au lien terminé, sa fiche et ses factures déjà émises (voir « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée).
 - Le moteur de vente d'un établissement du cabinet n'encaisse que les factures du cabinet, jamais pour le compte d'un client (décision de Claude, option recommandée).
 - Garde « client lié » : dans un établissement d'un cabinet, toute nouvelle fiche client exige un dossier dont le lien n'a pas pris fin, et toute facture, quel que soit son chemin (« Honoraires à facturer », facture tapée, facture ou reçu d'acompte de la provision), à sa naissance comme à son émission, une fiche reliée à un tel dossier ; la fiche naît seulement par « Depuis un dossier », sans saisie à la main ni import ; à la fin du lien, un brouillon de facture du dossier ne s'émet plus et se supprime seulement (décision de Claude, option recommandée).

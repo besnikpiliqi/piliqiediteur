@@ -6,10 +6,10 @@ Ce plan construit PILIQI de A à Z, lot par lot, à partir de son code existant 
 
 ### 1.1 Ce qui prime
 
-1. Le protocole de rigueur de `CLAUDE.md` (points 1 à 9) prime sur tout, ce plan compris.
-2. Viennent ensuite la maquette et le cahier. Ils priment sur une règle de `.claude/rules/` qu'ils contredisent, et cette règle se réécrit.
-3. Viennent enfin les règles de `.claude/rules/`.
-4. Une contradiction entre la maquette et le cahier, ou un point qu'aucun des deux ne tranche, se soumet à l'éditeur avant le lot qu'il touche (marque « Entrée », 1.5).
+1. Le protocole de rigueur de `CLAUDE.md` (points 1 à 10) prime sur tout, ce plan compris.
+2. Viennent ensuite les règles de `.claude/rules/`, où chaque règle s'écrit une seule fois.
+3. Viennent enfin les documents de travail : le cahier, ce plan et la maquette, dont les écrans acceptés font foi pour l'aspect. Un écran, une table ou un lot qui contredit une règle se corrige.
+4. Une contradiction entre deux règles, ou un point qu'aucune règle ne tranche, se soumet à l'éditeur avant le lot qu'il touche (marque « Entrée », 1.5).
 
 ### 1.2 Partir du code existant
 
@@ -17,13 +17,13 @@ Ce plan construit PILIQI de A à Z, lot par lot, à partir de son code existant 
 - `cahier/8-reprise-du-code-existant/` dit, fichier par fichier, ce que devient chaque fichier du dépôt (garder, adapter, remplacer, retirer), dans quel lot, et ce qui change. Sa liste de référence est figée dans `cahier/8-reprise-du-code-existant/0-liste-de-reference.txt` : les 2109 chemins du code existant, triés, sous un en-tête qui dit le commit du code d'où ils viennent (`860014ae`). Le contrôle C17 de la maquette vérifie que chaque chemin de cette liste a exactement une ligne dans `cahier/8`, et que chaque chemin cité par `cahier/8` est dans la liste ; tant que le code n'a pas commencé (constante `LE_CODE_A_COMMENCE` de `maquette/outils/verifier.py`), il vérifie aussi que `git ls-files` donne exactement la liste figée. Chaque lot de la partie 3 en tire sa partie « Code existant ».
 - « Ce que le lot écrit » décrit l'état que le lot atteint. Le lot part du fichier existant que `cahier/8` lui donne, et n'écrit de neuf que ce qui manque.
 - Chaque test existant se reprend avec toutes ses assertions. Un test d'une règle qui a changé s'adapte à la règle nouvelle, jamais en s'affaiblissant (protocole, points 3 et 4). `cahier/7-tests-de-piliqi/tests-existants/` décrit chaque fichier de test existant, méthode par méthode et assertion par assertion.
-- Une règle, la maquette ou le cahier qui contredit le code existant l'emporte : le code s'adapte. Le code existant ne tranche jamais un point que la maquette, le cahier et les règles laissent ouvert : ce point se soumet à l'éditeur (1.1, point 4).
+- Une règle, la maquette ou le cahier qui contredit le code existant l'emporte : le code s'adapte. Le code existant ne tranche jamais un point que les règles laissent ouvert : ce point se soumet à l'éditeur (1.1, point 4).
 - L01 fait la reprise préalable, que tous les lots suivants supposent : le retrait de l'ancien site de démonstration, le retrait du semis, le renommage « magasin » → « établissement » de tout le dépôt, le contexte actif sous son nom (`ContexteActif`), et l'outillage de la partie 2. Au début du code, L01 passe `LE_CODE_A_COMMENCE` à `True` : la comparaison de la liste figée à `git ls-files` s'arrête, et chaque lot coche ensuite dans `cahier/8` les fichiers qu'il a traités. Chaque autre changement se fait dans le lot qui le demande. Un fichier retiré par un autre lot perd ses renvois dans ce même lot. La CI de chaque lot reste verte (protocole, point 3).
 - Le code existant d'un lot plus loin dans l'ordre reste en place, renommé par L01, et ses tests restent verts jusqu'à ce lot.
 - L'ordre des lots de la partie 3 ne change pas pour la reprise. La reprise préalable tient tout entière dans L01, qui vient déjà en premier. Le code existant des lots suivants ne fait qu'avancer une partie de leur travail.
 - Le code ne commence que quand l'éditeur dit « commence à créer le code ». Ensuite, les lots se codent dans l'ordre de la partie 3, sans rien demander à l'éditeur.
 - Une question qui reste à l'éditeur est une condition d'entrée d'un lot, écrite dans ce plan (marques de 1.5). Un lot dont une condition d'entrée manque ne commence pas. Le lot suivant dont les dépendances sont faites passe avant lui.
-- Les réponses de l'éditeur à l'étude des types d'activité (TA, 1.6) valent dès maintenant : deux types, « Entreprise » et « Cabinet d'expertise comptable » ; six activités cochées par établissement ; le propriétaire vend lui-même dans les établissements où il coche « Je vends moi-même ici » ; les articles fabriqués ou préparés par l'entreprise se vendent comme des biens, sans stock suivi. Le reste de l'étude est une décision de Claude, appliquée telle quelle. Les règles, `cahier/1`, `cahier/2` et la maquette ne les portent pas encore : chaque lot qu'elles touchent a pour « Entrée » leur report, et attend les écrans que TA, partie 7.1, ajoute ou change (5.1).
+- Deux types de société, « Entreprise » et « Cabinet d'expertise comptable » ; six activités cochées par établissement ; le propriétaire vend, facture et encaisse d'office dans chaque établissement de sa société (dans un cabinet, il y facture, sans caisse personnelle) ; un article fabriqué ou préparé par l'entreprise se vend comme un bien, sans stock suivi ; un cabinet ne travaille et ne facture qu'avec ses clients liés (décision de l'éditeur ; `societe-et-etablissements.md`, `comptes-et-equipe.md`, `catalogue.md`, `cabinets-suite.md`).
 - « Établissement » remplace l'ancien mot partout : tables (`etablissements`, `etablissements_cabinet`), colonnes (`etablissement_id`), traits et scopes (`BelongsToEtablissement`, `EtablissementScope`), locataire du panneau `app` (`Etablissement`), routes, textes des écrans, messages, tests et commentaires. L01 fait ce renommage dans tout le dépôt. L'ancien mot ne s'écrit plus nulle part.
 - Une table se cite sous son nom de l'index de `cahier/2`, jamais sous un ancien nom.
 
@@ -45,7 +45,7 @@ Ce plan construit PILIQI de A à Z, lot par lot, à partir de son code existant 
 - **Types** : jamais de `@var`, `@phpstan-var` ni `@psalm-var` hors d'une déclaration de propriété ou de constante ; jamais de `@phpstan-ignore` ni d'`ignoreErrors` (protocole, point 7).
 - **Écrans** : chaque écran de la maquette se reproduit comme son image (`REPRODUIRE.md` ; `ecrans.md`, « Images des écrans »). Un écran dont PILIQI a besoin et que la maquette ne montre pas attend son image (marque « Attend l'écran de la maquette »). Un geste qui ne change que l'affichage de données déjà présentes n'appelle jamais le serveur, et son test en navigateur compte zéro requête. Tout geste qui appelle le serveur change des données retenues, et le compte rendu du lot le dit (`ecrans.md`, « Un geste d'écran qui ne change que l'affichage »).
 - **Lois** : le code de fiscalité, de finances et de TVA suit les lois en vigueur, cherchées sur Légifrance, le BOFiP et impots.gouv.fr. Une loi à venir déjà publiée s'applique d'elle-même à sa date. La TVA passe au CIBS le 01/01/2027 (`LOIS-S10-S26.md`, « Ce qui vaut pour tous les points »).
-- **Agents** (protocole, point 9) : développement par Sonnet 5.5 (effort high) ; relecture indépendante par Opus 5.5 (xhigh) ; relecteur TVA et caisse et relecteur de l'isolation par Opus 5.5 (xhigh) pour chaque lot qui touche l'argent, la TVA, la caisse sécurisée ou l'isolation ; corrections critiques par Opus 5.5 (xhigh), corrections simples par Sonnet 5.5 (high).
+- **Agents** (protocole, point 9) : les modèles et l'effort de `organisation-du-travail.md`, dont le relecteur TVA et caisse et le relecteur de l'isolation pour chaque lot qui touche l'argent, la TVA, la caisse sécurisée ou l'isolation.
 - **Sauvegarde** : chaque lot se code dans la copie de travail `lot/<nom>`. Après chaque étape du lot, et au moins toutes les heures, `notes/installation/sauvegarder.sh` pousse le travail en cours sur `claude/sauvegarde-<nom>` (« [skip ci] »), supprimée quand le lot est fusionné.
 
 ### 1.4 Les étapes de chaque lot
@@ -69,12 +69,11 @@ Elles reprennent « De A à Z » de `cahier/3` ; aucune ne remplit la base par u
 
 ### 1.5 Les marques
 
-Quatre marques, toujours écrites de la même façon, disent ce qui attend autre chose que le code.
+Trois marques, toujours écrites de la même façon, disent ce qui attend autre chose que le code. Une règle marquée « (décision de Claude, option recommandée) » n'attend rien : le lot la code telle qu'elle est écrite.
 
 - **« Entrée : »** une condition à remplir avant que le lot commence (une partie de `cahier/2` écrite et validée par l'éditeur, une réponse de l'éditeur).
 - **« Attend l'écran de la maquette : »** un écran nécessaire que la maquette ne montre pas encore. Le lot code tout le reste ; l'écran se code dès que son image est dans la maquette, dans le même lot s'il n'est pas encore fusionné, sinon dans un lot de reprise au même nom suivi de « bis ».
 - **« Attend le choix de l'éditeur : »** un service extérieur ou un outil que l'éditeur choisit (S60, S115, S116, S117). Le lot code l'interface et sa fausse implémentation de test ; l'adaptateur réel se code dans le lot qui porte la marque, une fois le choix fait.
-- **« À revoir après une étude : »** un point qu'une étude en cours peut changer (partie 5). Le lot se code comme le cahier et les règles le disent aujourd'hui, et comme la maquette et le cahier l'emportent sur une règle qu'ils contredisent. Si l'étude conclut avant le code du lot, le lot suit sa conclusion ; après, un lot de reprise s'ajoute.
 
 ### 1.6 Comment ce plan cite ses sources
 
@@ -188,7 +187,7 @@ Trois panneaux Filament, chacun avec son locataire lu dans l'adresse par son `uu
 - Mots de passe hachés par l'algorithme par défaut de Laravel.
 - « Se souvenir de moi » pour le propriétaire seul.
 - Postes reconnus, accès perdu, transmission de la propriété : L07 et L12.
-- Double authentification : L07, marquée « À revoir après une étude : S79 ».
+- Double authentification : L07.
 - Les comptes de l'éditeur sont distincts de ceux des sociétés (L84).
 
 ### 2.7 Infrastructure de l'isolation
@@ -323,12 +322,12 @@ L01 → L02 → L89 → L03 → L04 → L05 → L06 → L07 → L08 → L90 → 
 | 8 · Livre de police | 8, et `controles_livre_cabinet` supprimée avant d'exister | L42, L43 |
 | 9 · Facture électronique | 4 | L38 (`connexions_pdp`, `adresses_reception_pdp`), L39 à L41 (`transmissions_pdp`, `evenements_transmission_pdp`) |
 | 10 · Charges et TVA | 6 | L34 (`types_de_charge_de_la_societe`, `charges`, `lignes_de_charge`, `pieces_de_charge`), L35 (`credits_de_tva`, `remboursements_credit_tva`) |
-| 11 · Banque de la société | 3 | L103 (`comptes_bancaires_societe`, `operations_bancaires`) ; `connexions_bancaires` ne se crée pas : la banque de la société entre par l'import de ses relevés, l'agrégateur bancaire restant un service ouvert (Q23.6) ; L57 reprend le même import pour un dossier du cabinet (relevé des lots) |
+| 11 · Banque de la société | 3 | L103 (`comptes_bancaires_societe`, `operations_bancaires`) ; `connexions_bancaires` ne se crée pas : la banque de la société entre par l'import de ses relevés, l'agrégateur bancaire restant un service ouvert (Q23.6) ; L57 reprend le même import pour un dossier du cabinet |
 | 12 · Tableau de bord, téléchargements, notifications | 4 | L08 (`notifications`), L28 (`telechargements_documents`), L29 (`preferences_tableau_de_bord`), L34 (`actions_traitees_de_la_societe`) |
 | 13 · Production comptable du cabinet (M01 à M17) | 45 | L53 à L69 |
 | 14 · Échanges entre le cabinet et le client lié (M18) | 12 | L52 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`, `pieces_jointes_cabinet`, `lectures_fils`, `fils_declaration`, `messages_declaration`, `demandes_declaration`, `questions_dossier_declaration`), L56 (`pieces_deposees`), L67 (`documents_remis`) |
 | 15 · Autres missions du cabinet (M19 à M25) | 31, dont 12 qui ne se créent pas (étude de la partie 18) | L71 à L74, L77 ; L75 et L76 hors du premier PILIQI |
-| 16 · Référentiels du site | 8 | L90 (`formules_abonnement`, d'après les quatre formules), L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), `parametres_paie` et `conventions_collectives` ne se créent pas (étude de la partie 18, Q18.1, option recommandée) |
+| 16 · Référentiels du site | 8 | L90 (`tarifs_abonnement`, prix datés du forfait, des fonctions, des options, du plafond et de la commission), L16 (`taux_tva_territoires`), L06 (`versions_des_regles`), L54 (`pcg_comptes`), L60 et L66 (`formulaires_fiscaux`, `cases_formulaires`, `correspondances_liasse`), `parametres_paie` et `conventions_collectives` ne se créent pas (étude de la partie 18, Q18.1, option recommandée) |
 | 17 · Tables techniques | 7 | L01 (`sessions`, `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`), L07 (`password_reset_tokens`) ; elles existent toutes et se gardent |
 | 18 · Tables supprimées | 16 | L01 retire leurs migrations existantes, avec l'ancien site de démonstration (`cahier/8`, `database.md`) |
 
@@ -338,9 +337,9 @@ Ce que `cahier/2` ne décrit pas encore, en « Entrée » du lot qui en a besoin
 - les écritures, le plan de comptes et les exports de la société, ou la décision qu'ils se calculent depuis les documents : L37 ;
 - le registre des objets, le dépôt-vente, la globalisation et son option : L44 ;
 - le stock avancé, les pièces jointes, les contacts, les coordonnées bancaires des fournisseurs, les demandes RGPD, le paiement d'une facture par un lien Stripe, les abonnements, les comptes et les opérations de l'éditeur : L78 à L80, L82 à L84 ; aucune table pour une API, que PILIQI n'a pas (`api-et-webhooks.md`) ;
-- ce que le relevé des lots ajoute : la formule datée de la société, `formules_societe` (L90) ; les tables de totaux de chaque lot qui les écrit et leur registre (L91) ; les commandes aux fournisseurs (L93) ; les modèles des déclinaisons et le réglage de la remise de fidélité (L96) ; les modèles répétés (L98) ; les véhicules, les trajets et le barème kilométrique (L100) ; les écritures saisies, les mois figés, les lettrages, `soldes_comptes_jour` et `lignes_a_lettrer` de la société (L102) ; les immobilisations, les travaux d'inventaire et la clôture de la société (L104) ; les cumuls du régime micro (L21, L22, L105).
+- les tables des lots L89 à L110 : les fonctions prises et les réglages de l'abonnement de la société, `fonctions_societe` et `reglages_abonnement` (L90) ; les tables de totaux de chaque lot qui les écrit et leur registre (L91) ; les commandes aux fournisseurs (L93) ; les modèles des déclinaisons et le réglage de la remise de fidélité (L96) ; les modèles répétés (L98) ; les véhicules, les trajets et le barème kilométrique (L100) ; les écritures saisies, les mois figés, les lettrages, `soldes_comptes_jour` et `lignes_a_lettrer` de la société (L102) ; les immobilisations, les travaux d'inventaire et la clôture de la société (L104) ; les cumuls du régime micro (L21, L22, L105).
 
-Ce que TA, partie 7.3, ajoute ou change dans `cahier/2`, en « Entrée » du lot qui le code : `societes` (deux types) et `etablissements` (six activités, `proprietaire_vend`, `code_activite`, `nomenclature`) : L03, L09, L11, L12 ; la table versionnée des codes d'activité : L09 ; `motifs_exoneration_societe` et `referentiel_motifs_exoneration` : L10 ; `prorata_deduction` : L35 ; `produits` (`suivi_stock`) : L17 ; `produits` (`taux_a_emporter`) et `mode_consommation` des lignes : L30 ; `type_ligne` et `motif_exoneration` des lignes, et le total de l'année des ventes à distance : L21 ; `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour` : L31 ; `chantiers`, `retenues_garantie` et les colonnes de chantier de `factures` : L32 ; `depots_garantie` : L33 ; `honoraires_a_facturer` : L69.
+Ce que TA, partie 7.3, ajoute ou change dans `cahier/2`, en « Entrée » du lot qui le code : `societes` (deux types) et `etablissements` (six activités, `code_activite`, `nomenclature`) : L03, L09, L11, L12 ; la table versionnée des codes d'activité : L09 ; `motifs_exoneration_societe` et `referentiel_motifs_exoneration` : L10 ; `prorata_deduction` : L35 ; `produits` (`suivi_stock`) : L17 ; `produits` (`taux_a_emporter`) et `mode_consommation` des lignes : L30 ; `type_ligne` et `motif_exoneration` des lignes, et le total de l'année des ventes à distance : L21 ; `tarifs_taxe_sejour`, `taxes_sejour`, `etats_taxe_sejour` : L31 ; `chantiers`, `retenues_garantie` et les colonnes de chantier de `factures` : L32 ; `depots_garantie` : L33 ; `honoraires_a_facturer` : L69.
 
 Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots qu'ils touchent ; TA tranche le premier, l'étude de la partie 18 le deuxième, les deux autres attendent l'éditeur :
 
@@ -382,7 +381,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - `resume-des-tests.php` : un rapport avec un test sauté échoue ; un rapport sans saut passe ;
   - `composer.lock` et `package-lock.json` portent les versions de 2.2 (test qui les lit) ; chaque écran existant passe ses tests en navigateur sous la politique de contenu que `ecrans.md` écrit après l'essai du mode sans `eval`.
 - **Vérification de l'isolation** : `app:verifier-isolation` existe et suit le renommage : chaque table, colonne, clé et garde renommée l'est aussi dans `ReglesDIsolation` ; les tables de l'ancien site de démonstration en sortent.
-- **Questions ouvertes (relevé des lots)** : une question ouverte sans numéro (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S256 et S257-Q1 sont tranchées (décision de l'éditeur) : le lot code leur décision.
 - **Fait** : toutes les tâches de la CI vertes sur `lot/socle`.
 
 #### L02 · Calendrier et instants
@@ -430,7 +428,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - les instants se calculent pour l'année de l'envoi depuis la règle des dates (directive 2000/84/CE, décret n° 2017-292), jamais écrits en dur pour une seule année ; le README dit chaque tâche et comment la relancer à la main ;
   - un test qui vérifie, dans chaque tâche, que PHP et PostgreSQL lisent le même instant (écart nul) ;
   - aucun test ne se saute sous faketime : un test qui y échoue révèle une dépendance à l'heure réelle, corrigée à sa source (protocole, point 4).
-- **Règles appliquées** : `outillage.md` : « la suite passe aussi » (§20.2) ; en renvoi, codées d'abord par un autre lot : `outillage.md` §20 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `outillage.md` : « la suite passe aussi » (§20.2) ; en renvoi, codées d'abord par un autre lot : `outillage.md` §20 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : dates de passage de l'année N : le dernier dimanche de mars et d'octobre à 01:00 UTC (Paris) ; à Saint-Pierre-et-Miquelon, le deuxième dimanche de mars à 02:00 et le premier dimanche de novembre à 02:00, heure locale ; en 2027 : 28/03 et 31/10 (Paris), 14/03 et 07/11 (Saint-Pierre-et-Miquelon).
 - **Tests** : toute la suite sous chaque instant ; en plus : l'instant de chaque tâche est celui que donne la règle des dates pour l'année de l'envoi ; ticket Z, clôture du jour et caisses personnelles au passage de l'année ; une heure répétée inscrite « (heure d'été) » puis « (heure d'hiver) » au journal des événements et au journal d'audit ; aucune tâche quotidienne entre 2 h et 3 h, heure de Paris.
 - **Vérification de l'isolation** : aucune table ; `app:verifier-isolation` passe aussi dans chaque tâche sous faketime.
@@ -456,7 +454,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - chaque référence entre lignes reste dans le même établissement ou la même société ;
   - chaque clé étrangère entre tables d'établissement est composée ;
   - chaque compte cité par une ligne appartient à la société de la ligne ;
-  - aucune vente ni aucun encaissement n'est au nom du propriétaire hors d'un établissement où sa case « Je vends moi-même ici » était cochée, ni au nom d'un compte d'un cabinet ou d'un expert-comptable déclaré chez un client (contrôle actif dès L21 ; TA, parties 5 et 6.4) ;
+  - aucune vente ni aucun encaissement n'est au nom d'un compte d'un cabinet ou d'un expert-comptable déclaré chez un client (contrôle actif dès L21 ; TA, parties 5 et 6.4) ;
   - chaque chaîne (journal d'audit, registre signé) est continue ;
   - chaque garde de `ReglesDIsolation::DECLENCHEURS` existe en base ;
   - chaque modèle d'une table d'établissement ou de société porte son scope ;
@@ -473,7 +471,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux créations du premier établissement principal en même temps n'en laissent qu'un.
 - **Types d'activité (TA)** : `societes.type_activite` à deux valeurs, « entreprise » ou « cabinet », et `etablissements` avec ses six activités, `proprietaire_vend`, `code_activite` et `nomenclature`, avec leurs contraintes de TA, partie 7.3, une fois reportés dans `cahier/2`, partie 1.
 - **Étude de la partie 1 (D1.1, R460)** : `societes.en_liquidation` (non nulle, `false` au départ) et `societes.liquidateurs` (contrainte `societes_liquidateurs_en_liquidation`), `etablissements.exploitation` (non nulle, `propre` au départ, contrainte `etablissements_exploitation_connue`), `cahier/2`, partie 1 ; règle : `documents-de-vente.md`, « Identité imprimée ». La case et les liquidateurs se règlent dans 100, partie identité (L09), « Exploitation du fonds » dans la fiche de l'établissement (L11). Tests : des liquidateurs sans la case et une exploitation inconnue refusés par la base ; une société en liquidation imprime « Société en liquidation » juste après sa raison sociale, suivie de ses liquidateurs, et un entrepreneur individuel « En liquidation judiciaire » après sa dénomination ; un établissement en location-gérance ou en gérance-mandat imprime « Locataire-gérant » ou « Gérant-mandataire » sur ses seuls documents, jamais sur ceux d'un autre établissement de la société ; un document émis garde la mention de son émission quand la case ou le choix change ensuite (impression et figement vérifiés dès L21, L23, L24 et L25).
-- **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S257-Q4 est tranchée (décision de l'éditeur) : le lot code sa décision.
 - **Fait** : CI verte.
 
 #### L04 · Comptes, rôles et autorisations
@@ -509,8 +506,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - la garde d'un geste, que les écrans appellent pour montrer un bouton, n'écrit rien, même plus tard (ni promesse, ni minuterie) : l'empreinte de toutes les tables est la même avant et après.
 - **Vérification de l'isolation** : contrôles des comptes cités et des affectations.
 - **Étude de la partie 1 (Q1.1 a, R462 ; M1.15, M1.16)** : `users.password` devient facultatif, toujours vide pour un compte retiré, comme `remember_token` (contrainte `users_secrets_effaces_au_retrait`) ; index (societe_id, statut, name) de `users` et (societe_id, etablissement_id) de `affectations`. Tests : un compte retiré qui garde son empreinte ou son jeton est refusé par la base ; la liste des comptes et l'équipe d'un établissement se lisent sur leur index (le geste du retrait et de la réintégration se teste en L12).
-- **Relevé des lots** : les états de chaque compte (actif, suspendu, retiré) se gardent datés, au jour près : les comptes du forfait (L83) les lisent (écart 3 de 4.3).
-- **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : les états de chaque compte (actif, suspendu, retiré) se gardent datés, au jour près : les comptes du forfait (L83) les lisent.
 - **Fait** : CI verte.
 
 #### L05 · Journal d'audit
@@ -537,10 +533,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - écran 102 : le propriétaire voit son journal ; un administrateur, un responsable, un vendeur reçoivent la page « Cette page n'est pas ouverte à votre compte. » ; filtres, recherche, tri et compteurs sans appel au serveur ; une autre période (« Ce mois-ci » au départ, un mois, une année ou deux dates) ouvre une nouvelle page, sans rien enregistrer (C1.2 de `etudes/partie-01.md` ; `ecrans.md`) ; déplier une entrée (zéro requête) ; heure répétée affichée avec sa mention ;
   - isolation : aucune entrée d'une autre société ne se lit, même par une adresse forgée.
 - **Vérification de l'isolation** : chaînes du journal.
-- **Marques** : « À revoir après une étude : anciennes maquettes n° 32 (heures en UTC, heure d'été et d'hiver) ».
 - **Étude de la partie 1 (E1.1 ; D1.2 et Q1.2 a, R461 et R463 ; M1.14, M1.19)** : 102 reçoit « Période » et « Exporter » (CSV ou XLSX, les seules entrées de la période et des filtres affichés, préparé en file, chaque export au journal) ; index (societe_id, created_at) et index partiel (societe_id, expire_le) de `journal_audit` ; chaque connexion d'un compte, réussie ou non, s'inscrit en entrée « Connexion », dans une catégorie à part, avec `expire_le` un an après et sa trace à part. Règles : `emails-audit-fichiers.md` (« La page « Journal d'audit » », « Chaque connexion d'un compte », « L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent »). Tests : la page ne lit que les entrées de la période, en une requête sur l'index ; l'export ne sort que la période et les filtres affichés, jamais une entrée d'une autre société, s'efface au septième jour et ne se télécharge plus par l'ancien propriétaire après une transmission de la propriété ; une connexion réussie ou manquée d'un identifiant connu s'inscrit au journal de la seule société du compte, un identifiant inconnu nulle part ; une entrée « Connexion » s'efface au bout d'un an jour pour jour, la chaîne de sa catégorie restant vérifiable et les entrées des opérations et de la gestion des accès restant ; deux connexions en même temps gardent une séquence sans trou (groupe `concurrence`) ; navigateur : changer de période, filtrer, exporter.
-- **Relevé des lots** : la fonction unique des effacements, liste fermée de `conservation-et-effacements.md`, naît ici, L79 et L80 y ajoutant leurs lignes (écart 4 de 4.3) ; l'outil des exports CSV et XLSX sert aux éditions et aux listes, jamais aux graphiques, dont « Voir les chiffres » se lit à l'écran (décision de l'éditeur).
-- **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : la fonction unique des effacements, liste fermée de `conservation-et-effacements.md`, naît ici, L79 et L80 y ajoutant leurs lignes ; l'outil des exports CSV et XLSX sert aux éditions et aux listes, jamais aux graphiques, dont « Voir les chiffres » se lit à l'écran (décision de l'éditeur).
 - **Fait** : CI verte.
 
 #### L06 · Panneaux et coquille des écrans
@@ -580,10 +574,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur, chaque geste d'affichage de chaque écran du module 1, pour chaque compte : zéro requête (`tests/affichage-zero-appel.js` : 914 gestes d'affichage essayés, boutons, saisies, changements et contrôles des fenêtres, dont ceux qui n'apparaissent qu'après un autre geste, les contrôles rangés dans un menu « ⋯ » d'abord ouverts ; chacun des 37 gestionnaires d'affichage du module 1 est essayé au moins une fois, sinon le test échoue) ;
   - navigateur, deux onglets (`tests/deux-onglets.js`) : deux comptes dans deux onglets ne se mélangent pas, un geste de l'un est lu par l'autre sans rien faire, une carte périmée donne un refus du catalogue, un jeton rejoué depuis l'autre onglet rend le résultat enregistré (même contenu, même compte) ou est refusé ; rejoué par un autre compte du même établissement, autorisé au même geste, il est refusé par la règle du jeton (`refus.jeton.autre_demande`) ; une fenêtre d'autorisations ouverte avant qu'un autre onglet change les cases du compte est refusée dans son alerte, rien n'est écrit ni défait, et rouverte elle montre les cases de l'autre onglet ;
   - mise en page à la largeur d'un téléphone : les listes deviennent des cartes (S102) ; l'application PILIQI est le site ouvert sur un téléphone, et une photo se prend par le champ de fichier du navigateur (S160).
-- **Marques** :
-  - « À revoir après une étude : S102, S104, S105, S106, S107, S108 » (règles des écrans à réécrire).
-  - « À revoir après une étude : anciennes maquettes n° 16 (noms longs coupés par « … » et leur bulle) ».
-- **Questions ouvertes (relevé des lots)** : S243 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S257-Q7 est tranchée (décision de l'éditeur) : le lot code sa décision.
 - **Fait** : CI verte.
 
 #### L07 · Connexion, profil et postes reconnus
@@ -600,7 +590,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Écrans** :
   - 024 et 062 « Postes reconnus » (`{"v":"m","g":"MTR","t":"postes"}`, `{"v":"m","g":"LYO","t":"postes"}`), vus par `hperrin` et `mjoseph` ;
   - connexion, profil, mot de passe oublié, premier mot de passe, double authentification.
-- **Règles appliquées** : `comptes-et-equipe.md`, « Identifiant de connexion », « Connexion », « Profil », « Mot de passe choisi par la personne », « Premier mot de passe », « Accès perdu », « Suspension et retrait ».
+- **Règles appliquées** : `comptes-et-equipe.md`, « Identifiant de connexion », « Connexion », « Profil », « Premier mot de passe », « Accès perdu », « Suspension et retrait ».
 - **Calculs** : limite de débit des essais de connexion par identifiant et par adresse.
 - **Tests** :
   - connexion par identifiant ; par adresse e-mail pour le propriétaire seul ; refus d'un compte suspendu ou retiré, avec un message qui ne dit pas si le compte existe ;
@@ -613,8 +603,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Types d'activité (TA)** : « Se souvenir de moi » ne se propose jamais sur un poste reconnu d'un établissement : le propriétaire qui vend s'y connecte à chaque fois (TA, partie 6.4). Entrée : la règle reportée dans `comptes-et-equipe.md`. Tests : sur un poste reconnu d'un établissement, la case n'apparaît pas ; sur un autre poste, elle apparaît.
 - **Marques** :
   - Écrans « connexion, profil, mot de passe oublié, premier mot de passe (S139) ; double authentification (S79) » : dessinés et acceptés (décision de l'éditeur) : `images-module-2/` (C1, C2, C3, C4, C5, P1, P2, P3, P4, P9, P10, M1, M2, M4, M3, D1, D2, D3, D4, D5, P5, P6, P7, P8) ; `images-module-2b/` (C1, P1, P15, M4, D6).
-  - « À revoir après une étude : S79 (double authentification par application, obligatoire pour les comptes d'un cabinet) ». Aujourd'hui, la feuille de route la place à l'étape 15 pour les propriétaires et les administrateurs : le lot l'écrit ici, pour ces comptes.
-- **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
 #### L08 · E-mails, notifications, fichiers reçus et jetons
@@ -647,38 +635,50 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) ».
   - Écrans « carte de notification du modèle A dans les trois espaces (S139) » : dessinés et acceptés (décision de l'éditeur) : `images-module-26/` (N26.5, R26.2).
   - « Point ouvert (étude de la partie 26) : une notification « déjà montrée à ce compte » ne revient pas en carte (`ecrans.md`) ; la page tient son curseur, sans rien écrire à l'affichage, mais rien ne le tient d'un onglet, d'une session ou d'un appareil à l'autre ; le lot propose la façon de le tenir sans écrire à l'affichage, ou la question va à l'éditeur ».
-  - « À revoir après une étude : S103, S113, S114 ; S26 (point de loi) ; anciennes maquettes n° 29 ».
 - **Fait** : CI verte.
 
-#### L90 · Formule de la société et garde des fonctions
+#### L90 · Fonctions prises par la société et garde commune
 
-- **But** : le référentiel daté des quatre formules (Simple, Essentielle, Étendue, Complète), de leurs fonctions, de leurs comptes et factures compris et des prix de leurs options ; la formule de chaque société, datée ; la garde qui fait lire à chaque route, à chaque action et à chaque tâche d'une fonction la formule en vigueur ce jour-là, dans la transaction de son écriture ; les menus et la palette filtrés par la formule. Ni facture, ni encaissement, ni changement de formule par le propriétaire : L83. Le choix aux premières étapes : L09, qui appelle ce lot.
+- **But** : les prix datés de PILIQI ; les fonctions que chaque société prend, en périodes datées, avec son paiement et ses factures en plus ; la garde commune que chaque route, chaque action et chaque tâche d'une fonction appelle, dans la transaction de son écriture ; les menus et la palette d'après les fonctions prises. Ni facture, ni encaissement, ni ajout ou retrait par le propriétaire après la validation, ni plafond : L83. Le choix aux premières étapes : L09, qui appelle ce lot.
 - **Dépend de** : L03 (sociétés, établissements), L04 (comptes et autorisations), L06 (coquille, menus, palette, pages de refus), L08 (jetons).
-- **Entrée** :
-  - `abonnements-formules.md` (formules acceptées par l'éditeur ; Q24.1 close) ; la liste fermée des fonctions que ce fichier range dans une formule, chacune avec le lot qui la code ;
-  - `formules_abonnement` (partie 16 de `cahier/2`), décrite pour une formule unique avant les quatre formules : le lot écrit ses colonnes d'après `abonnements-formules.md`, qui prime (`nouveau-piliqi.md`) ; la formule datée de la société, que `cahier/2` ne décrit pas (`abonnements.formule_code` n'en garde qu'une, sans date) : `formules_societe`, donnée de la société ; `abonnements` et les autres tables de la partie 24 restent à L83, qui lit `formules_societe` au lieu de `formule_code`.
+- **Entrée** : `abonnements-formules.md`, avec la liste fermée des fonctions et le lot qui code chacune (tableau ci-dessous) ; les fiches des trois tables que le lot crée, dans le plan par partie. Le lot n'attend pas l'accord sur la plateforme agréée des factures de l'éditeur (Q24.5).
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot ; le lot écrit tout ce qu'il décrit.
-- **Écrans** : la page de refus « Cette fonction est dans la formule [nom]. », au modèle des pages de refus (`ecrans.md`), à laquelle L83 ajoute, pour le propriétaire, « Changer votre formule et vos options » ; les menus de chaque sorte de compte selon la formule (pages de référence des menus, `nouveau-piliqi.md`, « Menus des images de la maquette ») ; la fonction de la formule proposée, que montrent N24.10 et N24.11 (`images-module-24/`).
+- **Écrans** : la page de refus d'une fonction, vue du propriétaire et d'un autre compte (`images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html`, `…-C08b-fonction-non-prise-autre-compte.html`) ; les menus de chaque sorte de compte selon les fonctions prises (`nouveau-piliqi.md`, « Menus des images de la maquette ») ; la fenêtre des autorisations, celles d'une fonction qui n'est pas prise grisées, « Hors de votre abonnement ».
 - **Ce que le lot écrit** :
-  - `formules_abonnement`, table du site, datée, en ajout seul (`outillage.md`, « Référentiels du site ») : nom, rang, prix mensuel HT, établissement compris, comptes compris en plus du propriétaire, factures comprises par mois, prix des options (établissement en plus, compte en plus, facture en plus dans le nombre choisi, facture au-delà), fonctions, dates d'effet ; une nouvelle formule datée pour tout nouveau prix, toute option, toute fonction et tout compte ou toute facture compris en moins, jamais une ligne modifiée ; les quatre formules entrent par une migration de données depuis un fichier daté du dépôt, jamais par un semis (protocole, point 6) ; une formule propre à une société (devis de 500 factures ou plus) en est une ligne liée à cette société, écrite par L83 et L84 ;
-  - l'énumération fermée `FonctionDeFormule` : chaque fonction rangée dans l'Essentielle, l'Étendue ou la Complète y a son code ; chaque lot qui code une de ces fonctions y branche sa garde, ce qui vaut dans chaque lot ; une fonction qu'aucune ligne ne range est dans chaque formule et n'a pas de garde ;
-  - `formules_societe`, la formule de la société, datée (formule, paiement, nombre de factures choisi, options), une seule en vigueur chaque jour, au calendrier du siège, que la base garantit (contrainte d'exclusion sur la période) ; écrite par L09 à l'inscription (la Simple, « Chaque mois » et 20 factures d'office ; la Complète pour une société invitée par son cabinet), changée ensuite par L83 seul ;
-  - la lecture `FormuleEnVigueur` (société, jour), une requête par demande ; la garde des routes, la vérification de chaque action dans sa transaction, avant toute écriture, et celle de chaque tâche en file, qui s'arrête sans rien envoyer hors formule ; le refus sans rien écrire, avec le même message que la page ;
-  - les menus et la palette d'un établissement et de l'espace de la société filtrés par la formule, comme ils le sont par les activités et les autorisations ; après une baisse, l'entrée qui a encore quelque chose à lire reste, en lecture seule, chaque lot disant ce que son entrée a à lire ;
-  - la fonction `FormuleProposee` de l'écran de choix : la moins chère, parmi celle choisie et celles du dessus, qui a tout ce qui est coché ; à prix égal, la plus haute ;
-  - l'espace du cabinet, dans chaque formule ; le lien avec un cabinet et l'expert-comptable déclaré, dans la Complète seule (gardes que L48 et L50 appellent).
-- **Règles appliquées** : `abonnements-formules.md` : §1 à §6, §8 à §10, §12 à §15 ; `abonnements.md` : « Les quatre formules » (§58) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
-- **Calculs** : formule proposée : « Ce qu'il vous faut » coche « TVA en temps réel » avec l'Essentielle choisie : l'Étendue (45 €) ; coche aussi « Comptabilité générale » : la Complète (79 €) ; rien de coché avec la Simple choisie : la Simple.
+  - `tarifs_abonnement`, table du site, datée, en ajout seul (`outillage.md`, « Référentiels du site ») : chaque ligne porte son objet (forfait, option, fonction ou commission), son prix, ce que le forfait comprend, le plafond, la remise à l'année, la place comprise et ses dates d'effet ; un nouveau prix est une nouvelle ligne, jamais une ligne modifiée ; les premières lignes entrent par une migration de données depuis un fichier daté du dépôt, jamais par un semis (protocole, point 6) ;
+  - `fonctions_societe`, table de la société (`BelongsToSociete`) : une période par fonction prise (début, fin, prise pour elle-même ou ajoutée d'elle-même, qui l'ajoute, qui la retire, retrait à venir), une seule ouverte par fonction, figée sauf sa fin et son retrait à venir, jamais supprimée, ce que la base garantit, comme elle refuse une période d'une fonction grisée ; avant la validation, les choix se changent librement et aucune période ne commence ; « Paiement par lien », au forfait, n'a jamais de période ;
+  - `reglages_abonnement`, table de la société : le paiement (chaque mois ou à l'année) et les factures en plus ; écrits par L09 aux premières étapes, puis par L83 seul ;
+  - l'énumération fermée `FonctionDeLAbonnement` : un code par fonction de `abonnements-formules.md` ; ce qui n'y est pas est au forfait et n'a pas de garde ;
+  - la lecture `FonctionsPrises` (société, jour), une requête par demande, au calendrier du siège, et la garde commune : sur la route, dans l'action avant toute écriture et dans sa transaction, et au début de chaque tâche en file, qui s'arrête sans rien envoyer ;
+  - les liens entre les fonctions : « Charges » s'ajoute d'elle-même avec « TVA en temps réel » ou « Comptabilité », ne se retire pas tant que l'une d'elles est prise et part avec la dernière, sauf prise pour elle-même ; les règles des fonctions grisées, avec leur raison ;
+  - les refus, chacun avec son texte : « [Fonction] n'est pas dans votre abonnement. », avec « Ajouter cette fonction » pour le propriétaire dans l'espace de la société, et, dans le panneau d'un établissement, sans bouton ni montant, « Ajoutez-la dans l'espace de la société, page « Abonnement ». » ; pour le cabinet lié et l'expert-comptable déclaré, « [Fonction] n'est pas dans l'abonnement de ce client. » ; un geste refusé n'écrit rien et dit le même message que la page ;
+  - les menus et la palette d'un établissement et de l'espace de la société d'après les fonctions prises, comme d'après les activités et les autorisations ; une fonction retirée garde son entrée, en lecture seule, tant qu'elle a quelque chose à lire, chaque lot disant ce que son entrée a à lire ; les autorisations d'une fonction qui n'est pas prise restent enregistrées, sans effet ;
+  - le cabinet d'expertise comptable : ni garde, ni menu caché, ni prix, ni fonction comptée ; ce qu'un cabinet n'a jamais lui reste refusé par sa propre règle (`cabinets.md`, « Ce que voit un cabinet »).
+
+| Fonction | Lots qui la codent et y branchent la garde |
+| --- | --- |
+| « Devis en ligne » | L27, L97 ; L33 pour le contrat de location envoyé par son lien |
+| « TVA en temps réel » | L35 ; L36 pour la TVA estimée de la « Trésorerie » ; L60 pour la CA3 que prépare le comptable |
+| « Charges » | L34, L100 ; L40 pour l'import en charge |
+| « Comptabilité » | L102, L103, L104 ; L105 pour la tenue après le régime micro |
+| « Chiffres clés » | L29, L36 |
+| « Trésorerie » | L36 ; L103 pour ses semaines à venir et l'import des relevés, permis avec « Trésorerie » ou « Comptabilité » |
+| « Votre comptable » | L48 à L52 ; L53 à L77 pour ce que le comptable fait chez son client |
+| « Stockage » | L83 |
+
+- **Règles appliquées** : `abonnements-formules.md` : §1 à §14, §24, §37, §39 ; `ecrans.md` (pages de refus) ; `tables-de-la-base.md` (tables de l'abonnement) ; et ce que chaque lot respecte (1.3).
+- **Calculs** : aucun montant : L83 les calcule. « TVA en temps réel » cochée seule : deux périodes naissent, « TVA en temps réel » prise pour elle-même et « Charges » ajoutée d'elle-même ; « TVA en temps réel » retirée : les deux finissent le même jour ; « Charges » cochée d'abord, puis « TVA en temps réel » ajoutée et retirée : « Charges » reste.
 - **Tests** :
-  - chaque fonction de chaque formule : permise dans la formule qui l'a et dans celles du dessus, refusée en dessous, pour la route, l'action et la tâche ; la page et le geste refusés disent le même message ;
-  - limites : la formule qui change un jour donné, à 00:00 au calendrier du siège, la veille et le jour même ; aucune fonction rangée dans `FonctionDeFormule` sans sa garde, la liste comparée aux routes, actions et tâches gardées (décision de l'éditeur, L90) ; une tâche mise en file avant une baisse, qui s'arrête après ; une entrée de menu gardée en lecture seule après une baisse, puis retirée quand elle n'a plus rien à lire ;
-  - `formules_abonnement` en ajout seul : une ligne qui a servi refuse toute modification ;
-  - isolation : la formule de la société A n'est jamais lue pour la société B ; un établissement de A lit la formule de A seule ;
-  - concurrence (groupe `concurrence`) : une action et un changement de formule en même temps : l'action voit l'une ou l'autre formule, jamais une moitié ;
-  - navigateur : les menus et la palette de chaque formule pour chaque sorte de compte ; la page de refus et son bouton.
-- **Vérification de l'isolation** : `formules_abonnement`, table du site sans `societe_id` ni `etablissement_id`, reconnue comme telle, une formule propre à une société n'étant lue que pour elle, par un filtre explicite ; `formules_societe`, `BelongsToSociete`, ses clés composées ; `app:verifier-isolation` mis à jour.
-- **Marques** : aucune. La formule de la société et sa garde se codent dès le début du code, à leur place dans l'ordre, sans attendre l'accord sur la plateforme des factures de l'éditeur (Q24.5) ; Q24.4 est close (Stripe) (`abonnements.md`, `abonnements-formules.md`, « Chaque route » ; décision de l'éditeur, L90 ; écart 1 de 4.3) : chaque lot qui code une fonction d'une formule y branche sa garde quand il la code.
-- **Questions ouvertes (relevé des lots)** : S067, S097, S108, S141 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S138 et L90 sont tranchées (décision de l'éditeur) : le lot code leur décision.
+  - chaque fonction de `FonctionDeLAbonnement` : prise, tout est permis ; non prise, la route, l'action et la tâche sont refusées, avec le même message ; chaque texte de refus dans l'espace de la société, dans un établissement, au propriétaire, à un autre compte, au cabinet lié et à l'expert-comptable déclaré ;
+  - aucune fonction sans garde : la liste de l'énumération se compare aux routes, aux actions et aux tâches gardées ; aucune garde sur ce qui est au forfait, « Paiement par lien » compris ;
+  - limites : une fonction ajoutée ou retirée un jour donné, à 00:00 au calendrier du siège, la veille et le jour même, dans un siège outre-mer ; une tâche mise en file avant un retrait, qui s'arrête après ; une entrée de menu gardée en lecture seule après un retrait, puis retirée quand elle n'a plus rien à lire ; une autorisation qui reprend effet à l'ajout de sa fonction ;
+  - liens entre les fonctions : les trois cas des « Calculs », et « Charges » refusée au retrait tant que « Comptabilité » est prise ; chaque fonction grisée, avec chacune de ses raisons, refusée aussi par la base ; une fonction prise qui cesse de servir, gardée ;
+  - base : deux périodes ouvertes de la même fonction refusées ; une période close refusée à tout changement ; une ligne de `tarifs_abonnement` qui a servi refusée à tout changement ; un choix d'avant la validation qui ne commence aucune période ;
+  - cabinet : aucune garde ne lui refuse ce qui lui sert, et ce qu'il n'a jamais reste refusé ;
+  - isolation : les fonctions de la société A ne se lisent jamais pour la société B ; un établissement de A lit les fonctions de A seule ;
+  - concurrence (groupe `concurrence`) : une action et un retrait en même temps : l'action voit la fonction prise ou non prise, jamais une moitié ; deux ajouts de la même fonction en même temps : une seule période ;
+  - navigateur : les menus et la palette pour chaque fonction prise et non prise et chaque sorte de compte ; la page de refus et « Ajouter cette fonction ».
+- **Vérification de l'isolation** : `tarifs_abonnement`, table du site sans `societe_id` ni `etablissement_id`, reconnue comme telle ; `fonctions_societe` et `reglages_abonnement`, leurs clés, leurs contraintes et leur sécurité au niveau des lignes ; `app:verifier-isolation` mis à jour.
 - **Fait** : CI verte.
 
 #### L09 · Inscription et vérification de la société
@@ -716,10 +716,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : aucune page publique ne révèle qu'un SIREN existe ;
   - navigateur : chaque geste de 104 et de 100 (partie identité), et des pages publiques.
 - **Marques** :
-  - « Entrée : TA reporté dans `societe-et-etablissements.md` (deux types, société née avec au moins un établissement, personnes publiques, NAF 2025) et dans `cahier/2`, partie 1 ». Le lot code les deux types de TA, partie 3.2, dans un menu sans valeur par défaut, définitif, la base refusant tout changement.
-  - Écrans « inscription (SIREN, type à deux choix, adresse, mot de passe), page du lien (type confirmé, établissements du répertoire à cocher, code et activités de chacun, « Je vends moi-même ici »), code du courrier, société suspendue ou close (S139 ; TA, partie 7.1) » : dessinés et acceptés (décision de l'éditeur) : `images-module-2/` (A2, A1, A3, A4, L3, L1, L2, K1, K2, K3, K4, K5, K6, V2, S1, S2, X1) ; `images-module-2b/` (A3) ; la page X1 « Inscription close », dessinée avant S151, est corrigée sur la page à part `images-module-1d/images-module-2-X1-inscription-close.html` (lot W13) : le code suit S151.
-- **Relevé des lots** : le choix de la formule aux premières étapes (N24.11) écrit la formule de la société par L90 ; L90 se code avant L09, sans attendre Q24.5 (décision de l'éditeur, L90 ; écart 1 de 4.3). Une société invitée par son cabinet choisit sa formule sur la page de son invitation (N13.5, L48) : ses premières étapes n'ont pas de choix de formule (`abonnements-formules.md`, QW13-6, décision de Claude, option recommandée ; N24.11 corrigée par le lot W13).
-- **Questions ouvertes (relevé des lots)** : S152 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+  - Types de société : « Entreprise » et « Cabinet d'expertise comptable », dans un menu sans valeur par défaut, définitif, la base refusant tout changement.
+  - Écrans « inscription (SIREN, type à deux choix, adresse, mot de passe), page du lien (type confirmé, établissements du répertoire à cocher, code et activités de chacun), code du courrier, société suspendue ou close (S139 ; TA, partie 7.1) » : dessinés et acceptés (décision de l'éditeur) : `images-module-2/` (A2, A1, A3, A4, L3, L1, L2, K1, K2, K3, K4, K5, K6, V2, S1, S2, X1) ; `images-module-2b/` (A3) ; la page X1 « Inscription close » est `images-module-1d/images-module-2-X1-inscription-close.html`.
+- **Premières étapes** : le choix des fonctions, du paiement et des factures en plus (N24.11 « Vos fonctions et vos options ») s'écrit par L90 dans `fonctions_societe` et `reglages_abonnement`, sans période commencée avant la validation ; une société invitée par son cabinet le fait sur la page de son invitation (N13.5, L48), et ses premières étapes ne l'ont pas (`abonnements-formules.md`, « Le propriétaire choisit aux premières étapes »).
 - **Fait** : CI verte.
 
 #### L10 · Paramètres fiscaux et régime de TVA
@@ -746,9 +745,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - la case « Paramètres de la société » ouvre 100 et 106 (S133) ; sans elle, « Cette page n'est pas ouverte à votre compte. » ;
   - isolation : les réglages d'une société ne se lisent jamais d'une autre ;
   - navigateur : chaque geste de 106 et de 100 (partie fiscale).
-- **Types d'activité (TA)** : les motifs d'exonération que la société déclare, pris dans le référentiel des motifs, chacun avec son article du CIBS (TA, D7) ; une société qui n'en déclare aucun ne voit jamais la case « exonérée » ; la société mixte et son prorata de déduction, calculé en L35 (TA, D3). Entrée : TA reporté dans `societe-et-etablissements.md` et `charges-et-tva.md`, et dans `cahier/2` (régime à cinq valeurs, `motifs_exoneration_societe`, `referentiel_motifs_exoneration`). Tests : chaque régime choisi, avec sa date d'effet ; « Aucune TVA à déclarer » : aucune ligne de TVA, chaque ligne avec son motif (vérifié en L21) ; un motif non déclaré n'est jamais proposé.
-- **Marques** : Écrans « cinq régimes, motifs d'exonération et prorata dans 100 et 106 (TA, partie 7.1) » : dessinés et acceptés (décision de l'éditeur) : `images-module-03/` (F3.1, N3.1, E3.1, N3.4) ; `images-module-10/` (N10.3). « À revoir après une étude : S101 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 et 2 (coefficient de déduction, doublon d'une facture d'achat, carburant) ».
-- **Questions ouvertes (relevé des lots)** : S067 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Types d'activité (TA)** : les motifs d'exonération que la société déclare, pris dans le référentiel des motifs, chacun avec son article du CIBS (TA, D7) ; une société qui n'en déclare aucun ne voit jamais la case « exonérée » ; la société mixte et son prorata de déduction, calculé en L35 (TA, D3). Tests : chaque régime choisi, avec sa date d'effet ; « Aucune TVA à déclarer » : aucune ligne de TVA, chaque ligne avec son motif (vérifié en L21) ; un motif non déclaré n'est jamais proposé.
+- **Marques** : Écrans « cinq régimes, motifs d'exonération et prorata dans 100 et 106 (TA, partie 7.1) » : dessinés et acceptés (décision de l'éditeur) : `images-module-03/` (F3.1, N3.1, E3.1, N3.4) ; `images-module-10/` (N10.3). 
 - **Fait** : CI verte.
 
 #### L11 · Établissements
@@ -767,7 +765,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 022 et 060 « Coordonnées » (`{"v":"m","g":"MTR","t":"coord"}`, `{"v":"m","g":"LYO","t":"coord"}`), vus par `hperrin` et `mjoseph` ;
   - 003, 029 et 042 « La société » (`{"v":"m","t":"societe"}`), vus par `hperrin`, `tgirard`, `mjoseph` ;
   - les fenêtres « Indiquer comme établissement principal » et « Changer de SIRET » de 105 (`images-module-1b/` N1.1-etablissements-indiquer-comme-principal, N1.2-etablissements-changer-de-siret).
-- **Règles appliquées** : `societe-et-etablissements.md`, « Société ou établissement suspendu, fermé, résilié ou révoqué » et ses sous-puces, « Création des établissements », « Établissements », « Un changement de SIRET », « Une activité reprise par une autre société », « Contrôle de chaque établissement », « Territoires » ; S135 (le type d'activité affiché est l'un des types fermés).
+- **Règles appliquées** : `societe-et-etablissements.md`, « Société ou établissement suspendu, fermé, résilié ou révoqué » et ses sous-puces, « Établissements », « Un changement de SIRET », « Une activité reprise par une autre société », « Contrôle de chaque établissement », « Territoires » ; S135 (le type d'activité affiché est l'un des types fermés).
 - **Tests** :
   - SIRET contrôlé au répertoire ; SIRET d'une autre société refusé sans rien dire d'elle ;
   - fermeture puis réouverture ; cession par le propriétaire seul, une fois la société validée (avant, « Céder » ne se montre pas et la demande est refusée en disant de fermer pour cessation), d'un établissement ouvert ou déjà fermé, jamais deux fois ; un établissement cédé ne montre plus ni « Fermer » ni « Rouvrir » ; un établissement fermé est en lecture seule ;
@@ -782,10 +780,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - établissement principal : un seul à la fois par société, garanti par la base ; changé par le propriétaire ou l'administrateur autorisé, après la confirmation, chaque changement au journal d'audit de la société avec l'ancien et le nouveau ; l'écran dit « établissement principal », jamais « siège » ; l'indication ne change ni le siège lu au répertoire Sirene, ni le territoire du siège, ni l'établissement compris du forfait ; un établissement cédé n'est jamais proposé ; tout autre compte refusé sans rien écrire (`societe-et-etablissements.md`, QW15-1, décision de Claude, option recommandée) ;
   - changement de SIRET : le nouveau SIRET se choisit parmi ceux que le répertoire Sirene donne pour la société, jamais un SIRET d'un autre territoire ; le même établissement garde son historique ; l'ancien SIRET reste réservé ; l'adresse de réception des factures électroniques passe au nouveau SIRET le même jour ; refusé pour un établissement cédé et à tout compte que la règle n'autorise pas, sans rien écrire (`societe-et-etablissements.md`, « Un changement de SIRET » ; `inscription-et-verification.md` ; `facture-electronique.md`) ;
   - navigateur : chaque geste de 105, 022, 060, 003, 029, 042, et des fenêtres N1.1 et N1.2.
-- **Types d'activité (TA)** : les six activités de chaque établissement, « Revente d'articles », « Objets d'occasion », « Restauration », « Hébergement », « Chantiers », « Location », proposées d'après son code d'activité ; cochées à sa création, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; chaque changement au journal des événements de l'établissement et au journal d'audit ; une case ne se décoche plus dès qu'un document de l'établissement en dépend ; « Objets d'occasion » exige « Revente d'articles » (contrainte en base) ; les dix territoires de la règle acceptés (`Territoire`, L02 ; `societe-et-etablissements.md`, « Territoires ») : le territoire d'un établissement est celui que lit le répertoire Sirene à sa commune, montré en lecture seule à la création, et aucune collectivité d'outre-mer que la règle accepte n'est refusée ; la Guyane et Mayotte sans TVA, la page de création disant que PILIQI ne calcule pas l'octroi de mer ; Saint-Martin (avec sa TGCA, `territoires-et-ventes-hors-de-france.md`), Saint-Barthélemy et Saint-Pierre-et-Miquelon (avec leur taxe de séjour de 5 %) entrent aussi, sans TVA ni déclaration de TVA, et un établissement d'un territoire hors de la TVA ne demande aucun régime de TVA à la société ; seule une autre collectivité d'outre-mer ou un pays étranger est refusé ; `Territoire::estPrisEnCharge()` disparaît avec ses renvois (`CreerEtablissementAction`, `ControleSirene`, `ReverificationSirene`, `TerritoireTva`) ; les limites connues de TA, partie 3.4, dites à la création (TA, parties 3.2, 3.4 et 7.3, D11). La règle « Une société sans établissement ne vend rien » devient sans objet (TA, partie 4). Entrée : TA reporté dans `societe-et-etablissements.md` et dans `cahier/2`, partie 1. Tests : chaque case cochée puis décochée ; décochage refusé quand un document en dépend ; « Objets d'occasion » sans « Revente d'articles » refusé par la base ; un établissement de Cayenne, de Marigot (Saint-Martin), de Gustavia (Saint-Barthélemy) et de Saint-Pierre (Saint-Pierre-et-Miquelon) accepté, chacun avec son fuseau (L02) et sans régime de TVA exigé ; un établissement d'une commune du Pacifique ou d'un pays étranger refusé avec son message.
-- **Marques** : « À revoir après une étude : correction S135 ». Écrans « activités de chaque établissement dans 105, proposées d'après le code d'activité, et choix du territoire parmi les dix de la règle » : la création et la fiche d'un établissement les montrent (`en-cours/images-remises-p1-p2/A-creation*`, `A-modification*`).
+- **Types d'activité (TA)** : les six activités de chaque établissement, « Revente d'articles », « Objets d'occasion », « Restauration », « Hébergement », « Chantiers », « Location », proposées d'après son code d'activité ; cochées à sa création, puis par le propriétaire ou un administrateur autorisé à créer les établissements ; chaque changement au journal des événements de l'établissement et au journal d'audit ; une case ne se décoche plus dès qu'un document de l'établissement en dépend ; « Objets d'occasion » exige « Revente d'articles » (contrainte en base) ; les dix territoires de la règle acceptés (`Territoire`, L02 ; `societe-et-etablissements.md`, « Territoires ») : le territoire d'un établissement est celui que lit le répertoire Sirene à sa commune, montré en lecture seule à la création, et aucune collectivité d'outre-mer que la règle accepte n'est refusée ; la Guyane et Mayotte sans TVA, la page de création disant que PILIQI ne calcule pas l'octroi de mer ; Saint-Martin (avec sa TGCA, `territoires-et-ventes-hors-de-france.md`), Saint-Barthélemy et Saint-Pierre-et-Miquelon (avec leur taxe de séjour de 5 %) entrent aussi, sans TVA ni déclaration de TVA, et un établissement d'un territoire hors de la TVA ne demande aucun régime de TVA à la société ; seule une autre collectivité d'outre-mer ou un pays étranger est refusé ; `Territoire::estPrisEnCharge()` disparaît avec ses renvois (`CreerEtablissementAction`, `ControleSirene`, `ReverificationSirene`, `TerritoireTva`) ; les limites connues de TA, partie 3.4, dites à la création (TA, parties 3.2, 3.4 et 7.3, D11). La règle « Une société sans établissement ne vend rien » devient sans objet (TA, partie 4). Tests : chaque case cochée puis décochée ; décochage refusé quand un document en dépend ; « Objets d'occasion » sans « Revente d'articles » refusé par la base ; un établissement de Cayenne, de Marigot (Saint-Martin), de Gustavia (Saint-Barthélemy) et de Saint-Pierre (Saint-Pierre-et-Miquelon) accepté, chacun avec son fuseau (L02) et sans régime de TVA exigé ; un établissement d'une commune du Pacifique ou d'un pays étranger refusé avec son message.
+- **Marques** : Écrans « activités de chaque établissement dans 105, proposées d'après le code d'activité, et choix du territoire parmi les dix de la règle » : la création et la fiche d'un établissement les montrent (`en-cours/images-remises-p1-p2/A-creation*`, `A-modification*`).
 - **Étude de la partie 1 (D1.1, R460 ; E1.3)** : « Exploitation du fonds » (« En propre », « Location-gérance », « Gérance-mandat ») dans la carte « Établissement » de la fiche, sous l'e-mail, réglée par le propriétaire ou un administrateur autorisé à gérer les établissements, pour ceux de sa portée, en lecture seule pour tout autre compte ; chaque changement au journal d'audit (`documents-de-vente.md`, « Identité imprimée »). Tests : un responsable, un administrateur sans l'autorisation ou hors de sa portée refusés sans rien écrire ; un établissement fermé refusé ; navigateur : le choix et son aide.
-- **Questions ouvertes (relevé des lots)** : QW15-1 (confirmation de l'établissement principal), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `societe-et-etablissements.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
 #### L12 · Équipe de la société
@@ -804,7 +801,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 023 et 061 « Équipe de l'établissement » (`{"v":"m","t":"equipe"}`), vus par `hperrin` et `mjoseph` ;
   - l'acceptation de la transmission de la propriété ;
   - la fenêtre « Redonner l'accès » de 023 et 061 (`images-module-1b/` N1.3-equipe-redonner-l-acces) ; le refus de « Annuler la nomination » ou « Garder » envoyés depuis une carte périmée de l'« À faire » de la société (`images-module-1d/` images-module-09-E9.8-a-faire-nomination-deja-decidee).
-- **Règles appliquées** : `comptes-et-equipe.md`, « Une personne qui rejoint une autre société », « Administrateurs », « Responsables », « Vendeurs et observateurs », « Changement de rôle », « Suspension et retrait », « Premier mot de passe », « Une demande de création répétée », « Accès perdu », « Les comptes d'un établissement cédé », « Gestes réservés au propriétaire », « Transmission de la propriété », « Attestations » ; S134 (l'observateur reste un rôle) ; S136 (le message à la création dépend du rôle).
+- **Règles appliquées** : `comptes-et-equipe.md`, « Une personne qui rejoint une autre société », « Administrateurs », « Responsables », « Vendeurs et observateurs », « Changement de rôle », « Suspension et retrait », « Premier mot de passe », « Une demande de création répétée », « Accès perdu », « Les comptes d'un établissement cédé », « Gestes réservés au propriétaire », « Transmission de la propriété » ; S134 (l'observateur reste un rôle) ; S136 (le message à la création dépend du rôle).
 - **Tests** :
   - qui crée qui : le propriétaire crée les administrateurs ; le propriétaire ou un responsable crée les vendeurs et les observateurs de son établissement ; chaque autre essai refusé ;
   - un changement de rôle garde le compte, son identifiant et son historique ;
@@ -815,10 +812,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - « Redonner l'accès » : la personne présente tape elle-même son nouveau mot de passe, qui suit la règle des mots de passe choisis ; absente, son mot de passe redevient son identifiant, pour une seule connexion depuis un poste reconnu de son établissement, et la liste de l'équipe le dit ; le geste au propriétaire pour tout compte, au responsable pour un vendeur ou un observateur de son établissement, à l'administrateur autorisé dans sa portée ; tout autre compte refusé sans rien écrire (`connexion-et-securite.md` ; `comptes-et-equipe.md`) ;
   - nomination déjà décidée ou refaite depuis : « Annuler la nomination » ou « Garder », envoyés depuis une carte qui a lu une autre nomination, sont refusés sans rien écrire, avec une alerte claire en français, et la carte quitte l'« À faire » (`comptes-et-equipe.md` ; `ecrans.md`) ;
   - navigateur : chaque geste de 101, 023, 061, de la fenêtre N1.3 et du refus d'une nomination déjà décidée.
-- **Types d'activité (TA)** : la case « Je vends moi-même ici » de « Équipe de l'établissement », cochée par le propriétaire seul, mot de passe redemandé, à la création de l'établissement ou ensuite ; décochée quand sa caisse y est fermée ; chaque geste au journal d'audit et au journal des événements de l'établissement ; la liste d'étapes du propriétaire perd « créer le premier établissement » et garde « saisir le code du courrier » et « ajouter l'équipe » (TA, parties 4 et 6.4). Entrée : TA reporté dans `comptes-et-equipe.md` (propriétaire, « Se souvenir de moi », ventes, transmission) et le rappel de `CLAUDE.md` sur le propriétaire réécrit. Tests : la case cochée par un administrateur refusée ; sans mot de passe refusée ; décochée pendant que sa caisse est ouverte refusée ; la transmission de la propriété attend que ses caisses soient fermées.
+- **Propriétaire qui vend** : le propriétaire vend, facture et encaisse d'office dans chaque établissement de sa société, sans autorisation ni case à cocher, avec sa caisse personnelle ; dans un cabinet, il facture, sans caisse personnelle ; la liste d'étapes du propriétaire garde « saisir le code du courrier » et « ajouter l'équipe ». La transmission de la propriété attend que toutes ses caisses personnelles soient fermées ; quand elle passe, le nouveau propriétaire vend d'office et garde la caisse qu'il avait ouverte, et l'ancien, devenu administrateur, ne vend plus sans les autorisations cochées (`comptes-et-equipe.md`, « Propriétaire », « Transmission de la propriété »). Tests : le propriétaire vend dans chaque établissement sans rien cocher ; transmission refusée tant qu'une de ses caisses est ouverte ; une vente du compte du propriétaire et la transmission en même temps (groupe `concurrence`).
 - **Marques** :
-  - « À revoir après une étude : corrections S133, S134, S136, S138 ».
-  - Écrans dessinés : acceptation de la transmission de la propriété (S139), T1 à T9 (`en-cours/images-module-2/T1-transmission-proposition*` à `T9-transmission-en-attente*`) ; la case « Je vends moi-même ici » dans 023 et 061 (`en-cours/images-remises-p1-p2/B-cocher-je-vends*`).
+  - Écrans dessinés : acceptation de la transmission de la propriété (S139), T1 à T9 (`en-cours/images-module-2/T1-transmission-proposition*` à `T9-transmission-en-attente*`).
 - **Étude de la partie 1 (Q1.1 a, R462)** : tests : le retrait d'un compte efface, dans la même transaction que le statut, son empreinte, sa double authentification et ses codes de secours, ses appareils de confiance et ses sessions, et garde son adresse de contact, son nom et son historique ; la réintégration repart du premier mot de passe de la création du rôle (l'identifiant, pour une seule connexion, d'un poste reconnu, pour un administrateur, un responsable, un vendeur ou un observateur) ; l'ancien mot de passe ne connecte plus ; isolation : le retrait n'efface rien d'un autre compte ni d'une autre société ; navigateur : retirer puis réintégrer.
 - **Fait** : CI verte.
 
@@ -835,7 +831,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - le registre `RegistreDesTotaux`, où chaque table dit ses documents sources et la requête qui la recompte ;
   - la commande `app:verifier-totaux`, planifiée chaque nuit hors de 2 h à 3 h, heure de Paris, qui travaille un établissement à la fois, filtrée par établissement (et par société pour les tables de la société), recompte chaque total des jours changés depuis la nuit d'avant et le compare ; un écart s'écrit au journal du système et prévient l'éditeur, sans jamais corriger le total en silence ;
   - `app:verifier-isolation` reconnaît chaque table du registre.
-- **Règles appliquées** : `CLAUDE.md` : « Vitesse » (§31) ; `developpement.md` : « Vitesse » (§12), « Vitesse » (§13) ; `vitesse-et-tables-de-totaux.md` : « Vitesse » (§1), « Graphiques » (§4), « Chaque table de totaux est une table d'établissement » (§6), « La vérification d'intégrité de chaque nuit compare chaque total … » (§7), « Le plan de chaque module dit les index de … » (§8) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `CLAUDE.md` : « Vitesse » (§31) ; `developpement.md` : « Vitesse » (§12), « Vitesse » (§13) ; `vitesse-et-tables-de-totaux.md` : « Vitesse » (§1), « Graphiques » (§4), « Chaque table de totaux est une table d'établissement » (§6), « La vérification d'intégrité de chaque nuit compare chaque total … » (§7), « Le plan de chaque module dit les index de … » (§8) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** :
   - une table d'essai du dossier des tests, inscrite au registre : l'écriture dans la transaction du geste, l'annulation de la transaction qui n'écrit rien, deux gestes du même jour qui s'additionnent ;
   - la vérification : aucun écart, puis un total changé à la main (hors de PILIQI) trouvé et signalé, l'établissement voisin non signalé ;
@@ -843,7 +839,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : la vérification d'un établissement ne lit aucune ligne d'un autre, ni d'une autre société ;
   - concurrence (groupe `concurrence`) : deux gestes du même jour et de la même clé en même temps : le total est la somme des deux.
 - **Vérification de l'isolation** : le contrat des tables de totaux, leurs clés composées ; la commande de chaque nuit, filtrée par établissement et par société ; `app:verifier-isolation` mis à jour.
-- **Questions ouvertes (relevé des lots)** : S191 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
 #### L92 · Compteurs des listes
@@ -857,7 +852,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - le composant de liste qui porte les tuiles, l'onglet actif, le pied et le total ; une tuile n'est marquée choisie que si rien d'autre ne filtre la liste ;
   - le compte par la base, une requête par compteur sur les index de la liste, jamais en chargeant ses lignes ; le changement de page, de tri, de filtre ou de recherche, qui redemande la page au serveur sans rien enregistrer ;
   - la règle de revue de chaque lot suivant : « chaque liste a ses compteurs, ses index et leur test ».
-- **Règles appliquées** : `ecrans.md` : « Compteurs d'une liste » (§50) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `ecrans.md` : « Compteurs d'une liste » (§50) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : la tuile ne change pas quand on cherche ou filtre ; l'onglet et le pied changent ; une période vide (zéro partout) ; 25, 26 et 50 lignes (une, deux pages ; 50 au plus par page) ; une ligne d'un autre établissement ou d'une autre société jamais comptée ; navigateur : chaque geste des listes de L04, L11 et L12 et du journal d'audit, aucun appel au serveur pour un geste qui ne change que l'affichage.
 - **Vérification de l'isolation** : les requêtes des compteurs passent par les scopes de la liste ; aucune ne les contourne.
 - **Fait** : CI verte.
@@ -881,7 +876,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - la fenêtre de création d'un client depuis une vente (ouverte dans L21, L24, L25).
 - **Tables** : clients (portée établissement), avec le client comptoir créé avec l'établissement.
 - **Modèles, policies, autorisations** : `Client` (`BelongsToEtablissement`) ; autorisations « Clients : voir », « Clients : créer », « Clients : modifier », « Clients : archiver » ; policy qui compare l'établissement, puis la case.
-- **Règles appliquées** : `catalogue.md`, « Clients, produits, fournisseurs », « Le mode de paiement préféré », « Une fiche ne se supprime pas », « Le client comptoir » et ses sous-puces, « Les recherches ignorent la casse et les accents », « Toute l'équipe qui en a le droit crée un client depuis la vente » ; `ecrans.md`, « Après chaque enregistrement, l'écran revient à la liste » ; S159.
+- **Règles appliquées** : `catalogue.md`, « Clients, produits, fournisseurs », « Le mode de paiement préféré », « Une fiche ne se supprime pas », « Le client comptoir » et ses sous-puces, « Les recherches ignorent la casse et les accents », « Toute l'équipe qui en a le droit crée un client depuis la vente » ; `ecrans.md` ; S159.
 - **Calculs** : clé de contrôle du SIREN (Luhn) ; recherche sans casse ni accents : la colonne et le terme passent par la fonction SQL existante `sans_casse_ni_accents` (migration `2026_10_02_100001_create_fonction_sans_casse_ni_accents.php`, `RechercheSansAccents` et son test, gardés en L06 : `cahier/8-reprise-du-code-existant/`, `cahier/2-base-de-donnees/0-reglages-et-fonctions-de-la-base.md`).
 - **Tests** :
   - professionnel en France : SIREN de 9 chiffres ou SIRET de 14 chiffres, clé juste et fausse ; à l'étranger : n° de TVA ou autre identifiant ;
@@ -891,8 +886,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - deux créations répétées après une réponse perdue : une seule fiche ;
   - isolation : un client de l'établissement A n'existe pas pour l'établissement B de la même société ni pour une autre société (« Page introuvable. ») ;
   - navigateur : chaque geste de 005, 031, 044 et 074 ; filtres rapides sur la liste déjà chargée (zéro requête, S92) ; recherche et pagination servies par le serveur, sans rien retenir (S57).
-- **Marques** : « À revoir après une étude : S92 ».
-- **Relevé des lots** : les compteurs des listes (S92) sont dans L92, qui porte leur marque.
+- **Partage avec les autres lots** : les compteurs des listes (S92) sont dans L92, qui porte leur marque.
 - **Fait** : CI verte.
 
 #### L14 · Fournisseurs de la société
@@ -923,7 +917,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Types d'activité (TA)** : une société naît avec au moins un établissement (TA, partie 4) : le cas d'une société sans établissement disparaît, ici comme dans `charges-et-tva.md`.
 - **Marques** :
   - Écrans « la case « Gérer les fournisseurs de la société » dans la fenêtre d'un compte de 101, sous le libellé de la règle (S124) » : la case « Gérer les fournisseurs de la société » est dessinée et acceptée (décision de l'éditeur) : `images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html` ; la page « Fournisseurs » de l'espace de la société est dessinée : `images-module-04/` (N4.1, N4.2) ; `images-module-20/` (E20.7) ; `images-module-1d/` (REF-4-menu-administrateur-d-une-selection).
-  - « À revoir après une étude : correction S124 ».
 - **Fait** : CI verte.
 
 #### L15 · Services
@@ -948,7 +941,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - un service retiré n'est plus proposé et reste lisible sur ses documents ; il se remet ;
   - isolation : un service d'un établissement n'existe pas pour un autre ;
   - navigateur : chaque geste de 016, 038, 055 et 071.
-- **Marques** : « À revoir après une étude : S89 ».
 - **Fait** : CI verte.
 
 #### L16 · Calcul des ventes
@@ -989,9 +981,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - taux : 20 %, 10 %, 5,5 %, 2,1 %, et les taux des territoires (8,5 %, 2,1 %) ;
   - tests de mutation prêts pour L85 (chaque branche du calcul a un test qui la tue).
 - **Types d'activité (TA)** : une ligne exonérée, avec son motif, et une ligne d'un établissement de Guyane ou de Mayotte n'ont aucune TVA ; une ligne de débours est hors base de la TVA (TA, D7, D8, D11). Exemples : débours 2 976 et main-d'œuvre 12 000 TTC à 20 % : TVA 2 000, total 14 976 ; une vente de 10 000 à Cayenne : aucune TVA, total 10 000 ; un panier de légumes de 1 500 à 5,5 % : TVA 78, HT 1 422 (TA, D15). Les exemples de la restauration, de l'hébergement et des chantiers sont dans L30, L31 et L32. Cas de référence : famille `vente`.
-- **Marques** : « À revoir après une étude : S13 (liste datée des taux par territoire), S14 (articles du CIBS dans les mentions) ».
 - **Vérification de l'isolation** : aucune table nouvelle ; le calcul ne lit aucune donnée en base, il reçoit les lignes du document.
-- **Questions ouvertes (relevé des lots)** : S016, S018 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
 #### L17 · Factures d'achat, produits et grand livre du stock
@@ -1048,8 +1038,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux validations de la même facture en même temps n'en font qu'une ; deux validations qui créent le même produit en même temps ne le créent qu'une fois ;
   - navigateur : chaque geste de 018, 057, 073, 015, 037, 054 ; ajouter un produit choisi une deuxième fois ajoute sa quantité (zéro requête s'il est déjà chargé).
 - **Vérification de l'isolation** : rapprochement chaque nuit du stock, du coût moyen et du fournisseur de chaque produit avec son grand livre et ses achats ; un écart prévient l'éditeur et le propriétaire, sans rien bloquer.
-- **Types d'activité (TA)** : l'article fabriqué ou préparé par l'entreprise (pain, plat, meuble, légumes) se crée au catalogue par qui gère le catalogue, se vend comme un bien et n'a jamais de stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (réponse de l'éditeur ; TA, partie 3.2). Entrée : TA reporté dans `achats-et-stock.md`, `catalogue.md` et le rappel de `CLAUDE.md` (« Un produit naît seulement… », limité aux produits suivis en stock), et dans `cahier/2`, partie 5. Tests : un article fabriqué créé sans achat ; tout mouvement de stock d'un article fabriqué refusé par la base ; une facture d'achat refusée dans un établissement sans « Revente d'articles ».
-- **Marques** : Écrans « « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) » : dessinés et acceptés (décision de l'éditeur) : `images-module-05/` (E5.1, F5.1, N5.1, E5.5, E5.6, N5.4, N5.5, E5.4, N5.6). « À revoir après une étude : corrections S148, S149 ; anciennes maquettes n° 2 (doublon d'une facture d'achat) ».
+- **Types d'activité (TA)** : l'article fabriqué ou préparé par l'entreprise (pain, plat, meuble, légumes) se crée au catalogue par qui gère le catalogue, se vend comme un bien et n'a jamais de stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (réponse de l'éditeur ; TA, partie 3.2). Tests : un article fabriqué créé sans achat ; tout mouvement de stock d'un article fabriqué refusé par la base ; une facture d'achat refusée dans un établissement sans « Revente d'articles ».
+- **Marques** : Écrans « « Nouvel article fabriqué », à côté de « Nouveau produit » et « Nouveau service » (TA, partie 7.1) ; achats hors de France (nature de l'achat, monnaie et taux, déclaration en douane, frais d'approche, listes « Dédouanement à compléter » et « TVA étrangère à régulariser », TVA saisie à la main), écrans à faire accepter par l'éditeur (G6, plan de la maquette, module 5) » : dessinés et acceptés (décision de l'éditeur) : `images-module-05/` (E5.1, F5.1, N5.1, E5.5, E5.6, N5.4, N5.5, E5.4, N5.6). 
 - **Fait** : CI verte.
 
 #### L18 · Avoirs fournisseur et modification d'un achat
@@ -1079,7 +1069,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : un avoir ne vise jamais la ligne d'achat d'un autre établissement (clé composée) ;
   - concurrence : deux avoirs en même temps sur la même ligne ne rendent jamais plus que la quantité restante ;
   - navigateur : chaque geste de 019 et 058 et de la fiche d'une facture d'achat.
-- **Marques** : « À revoir après une étude : correction S150 ».
 - **Fait** : CI verte.
 
 #### L19 · Inventaire d'ouverture et prix de vente
@@ -1115,7 +1104,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - « Essayer le barème » montre le prix sans rien écrire : le calcul se fait dans la page, sans appel au serveur (zéro requête), et le test en navigateur rejoue sur cette page chaque cas de la famille `bareme` pour prouver qu'elle donne le même prix que le serveur ;
   - isolation : un inventaire ou un barème d'un établissement n'existe pas pour un autre ;
   - navigateur : chaque geste de 020, 059, 026 et 064.
-- **Marques** : « À revoir après une étude : correction S148 (les écrans 026 et 064 doivent montrer les trois formules de la règle) ; anciennes maquettes n° 18 ».
 - **Fait** : CI verte.
 
 ### 3.5 Ventes, caisse sécurisée et activités des établissements
@@ -1140,7 +1128,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - une opération horodatée avant le dernier verrou de son établissement est refusée ;
   - le JET : abandon d'une vente, ligne retirée, baisse du prix d'une ligne avant validation, clôture du jour avec son numéro et ses totaux ; jamais de JET 100 ni 105 ; l'événement 130 gardé (S12) ;
   - les commandes `caisse:generer-cle` (clé de signature, jamais affichée), `caisse:verifier` (relit et vérifie chaque chaîne d'un établissement, d'une société ou de tout le logiciel) ;
-  - la garde en base qui refuse toute inscription au nom du propriétaire hors d'un établissement où sa case « Je vends moi-même ici » était cochée, ni au nom d'un compte d'un cabinet ou d'un expert-comptable déclaré chez un client (TA, parties 5 et 6.4).
+  - la garde en base qui refuse toute inscription au nom d'un compte d'un cabinet ou d'un expert-comptable déclaré chez un client (TA, parties 5 et 6.4).
 - **Règles appliquées** : `caisse-et-clotures.md`, « Journal des événements », « Ticket Z » (deuxième sous-puce), « Mode d'entraînement de la caisse : aucun », « Conservation et effacements » ; `outillage.md`, « Le contenu signé garde ses dates », « Horloge des serveurs » ; S12, S17 ; S143.
 - **Tests** :
   - une inscription modifiée, retirée ou déplacée en base est trouvée par `caisse:verifier`, qui nomme la chaîne et la séquence ;
@@ -1152,8 +1140,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - export du journal en CSV et en XLSX, avec les filtres de la liste, inscrit au journal d'audit de la société au nom du compte qui l'a fait (`emails-audit-fichiers.md`) ;
   - navigateur : chaque geste de 013 et 052 (déplier une inscription : zéro requête ; lancer la vérification : appel au serveur qui retient son résultat au journal des événements) ; « Afficher » une ligne et les deux exports du journal.
 - **Vérification de l'isolation** : continuité de chaque chaîne du registre et du JET.
-- **Marques** : « À revoir après une étude : S12, S17 (points de loi) ; correction S143 ».
-- **Questions ouvertes (relevé des lots)** : QW15-3 (fiche d'une ligne du registre), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `caisse-et-clotures.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L21 · Factures et clôture du jour
@@ -1174,13 +1160,13 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 011 et 050 « Clôtures de caisse » (`{"v":"m","t":"clotures"}`), vus par `hperrin` et `mjoseph` : liste et fiche des clôtures du jour ;
   - la fiche d'une facture : preuve d'exonération, son rappel et la régularisation à 150 jours (S147).
 - **Tables** : factures et leurs lignes, numérotation par établissement et par année de son calendrier, journées de caisse et clôtures du jour (portée établissement).
-- **Modèles, policies, autorisations** : `Facture`, `LigneDeFacture`, `ClotureDuJour` (`BelongsToEtablissement`) ; autorisations de vente (« Factures : créer », « Factures : émettre », « Factures : voir celles de toute l'équipe ») et « Clôturer la journée » ; la policy refuse toute vente au propriétaire hors des établissements où il a coché « Je vends moi-même ici », et toute vente d'un compte d'un cabinet ou de l'expert-comptable déclaré chez un client.
-- **Gardes en base** : aucune vente au nom du propriétaire dans un établissement où « Je vends moi-même ici » n'était pas cochée au moment de la vente, ni au nom d'un compte d'un cabinet ou d'un expert-comptable de la société chez un client (TA, parties 5 et 6.4) ; aucune vente avant la validation de la société, avant le choix du régime de TVA, dans une société membre d'un assujetti unique, dans un établissement fermé ; une facture émise ne change plus ; un seul produit par ligne ; la numérotation sans trou ni doublon.
+- **Modèles, policies, autorisations** : `Facture`, `LigneDeFacture`, `ClotureDuJour` (`BelongsToEtablissement`) ; autorisations de vente (« Factures : créer », « Factures : émettre », « Factures : voir celles de toute l'équipe ») et « Clôturer la journée » ; la policy laisse le propriétaire vendre dans chaque établissement de sa société et refuse toute vente d'un compte d'un cabinet ou de l'expert-comptable déclaré chez un client.
+- **Gardes en base** : aucune vente au nom d'un compte d'un cabinet ou d'un expert-comptable de la société chez un client (TA, parties 5 et 6.4) ; aucune vente avant la validation de la société, avant le choix du régime de TVA, dans une société membre d'un assujetti unique, dans un établissement fermé ; une facture émise ne change plus ; un seul produit par ligne ; la numérotation sans trou ni doublon.
 - **Règles appliquées** :
   - `documents-de-vente.md`, « Documents de vente » et ses sous-puces « Le client (nom, adresse, identifiants) et son type sont figés », « Échéance », « Une facture brouillon n'a pas de numéro », « Date de la livraison ou de la prestation », « Facture à un professionnel », « Identité imprimée », « PDF d'une facture, d'un ticket, d'un avoir ou d'un devis », « Une ligne par produit » ;
   - `caisse-et-clotures.md`, « Calendrier », « Clôture du jour », « Contenu d'une clôture », « Ticket Z », « Fiche d'une clôture », « Exercice », « Documents » ;
   - `comptes-et-equipe.md`, « Ventes » ; `tableau-de-bord.md`, « Vendeurs » ;
-  - `prix-et-tva.md`, « Ventes exonérées et franchise », « Ventes hors de France » et ses sous-puces « Natures d'opération », « Preuves d'export et de livraison » ;
+  - `prix-et-tva.md`, « Ventes exonérées et franchise », « Ventes hors de France » et ses sous-puces « Natures d'opération » ;
   - S141 (un ticket Z chaque jour, dimanche compris), S142 (contenu d'une clôture), S146 (nature de l'opération et mentions du PDF), S147.
 - **Calculs** :
   - la facture se calcule par L16 une fois, à son émission ;
@@ -1196,7 +1182,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - un ticket Z s'écrit une fois et ne se modifie ni ne se supprime ; seule la procédure de l'éditeur (L26) retire un ticket Z qui n'a pas été produit par la clôture de sa journée (G5) ;
   - preuves de l'opération (G4) : « Établie par » obligatoire ; une preuve notée par erreur s'annule avec un motif obligatoire, en ajout seul, par qui note les preuves, et ne compte plus ; pour une livraison intracommunautaire, deux « Établie par » égaux, ou égaux à la société ou au client, laissent la preuve incomplète et rappelée, sans bloquer la vente ; une annulation sans motif refusée ; deux annulations simultanées de la même preuve n'en gardent qu'une (groupe `concurrence`) ;
   - facture née d'un ticket transformé (G1, geste en L24) : elle porte le ticket dont elle naît, une seule par ticket (unicité en base), ne fait aucun mouvement de stock et entre dans la clôture du jour du geste, le ticket restant dans celle de sa journée ;
-  - vente refusée : au propriétaire sans « Je vends moi-même ici » (permise avec), à un compte de cabinet chez un client, avant la validation, sans régime, établissement fermé (chacun avec son message) ;
+  - vente permise au propriétaire dans chaque établissement de sa société ; refusée à un compte de cabinet chez un client, avant la validation, sans régime, établissement fermé (chacun avec son message) ;
   - vendeur : ne voit que ses factures, sauf « voir celles de toute l'équipe » ;
   - isolation : une facture d'un établissement n'existe pas pour un autre ; un client d'un autre établissement est refusé par la clé composée ;
   - concurrence : deux émissions en même temps gardent une numérotation sans trou ; une émission et une clôture du jour en même temps : la facture tombe dans une seule journée ; deux émissions au même jeton ne font qu'une facture ;
@@ -1209,15 +1195,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - les quatre mentions de TA, D2 : SIREN du client professionnel, adresse de livraison si elle diffère, nature des opérations, option pour les débits ;
   - Guyane et Mayotte : aucune ligne de TVA, mention « TVA non applicable, article L. 211-7 du CIBS » (TA, D11) ;
   - le propriétaire vend où sa case est cochée, et ses ventes sont à son nom ; le cabinet vend dans son propre établissement (TA, parties 5 et 6.4) ;
-  - Entrée : TA reporté dans `prix-et-tva.md`, `documents-de-vente.md`, `comptes-et-equipe.md`, `tableau-de-bord.md` et le rappel de `CLAUDE.md` sur le propriétaire, et dans `cahier/2`, partie 6 ;
   - calculs : 950 000 vendus à distance dans l'année, une commande de 80 000 refusée (1 030 000), une de 40 000 acceptée (990 000) ;
   - tests : de part et d'autre de 800 000 et de 1 000 000 ; deux ventes à distance en même temps qui franchissent ensemble 1 000 000 : l'une refusée (groupe `concurrence`) ; un motif non déclaré refusé par la base ; une facture de Cayenne sans TVA.
 - **Marques** :
   - Écrans « lignes de débours et lignes exonérées avec leur motif dans 067 et 066 (TA, partie 7.1) » : les lignes de débours et les lignes exonérées sont dessinées et acceptées (décision de l'éditeur) : `images-module-1d/images-module-06-E6.15-creer-facture-debours.html` et `images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html` ; un devis ne porte pas de débours (`prix-et-tva.md`, QW13-1, décision de Claude, option recommandée).
-  - « À revoir après une étude : corrections S141, S142, S146, S147 ; S14, S19, S20 (points de loi) ».
   - L'aperçu de l'e-reporting sur la fiche d'une clôture vient en L41.
-- **Relevé des lots** : le compte des factures émises de chaque jour (factures comptées, L83) et les cumuls du régime micro (L105) s'écrivent ici, dans la transaction de l'émission, en tables de totaux (L91) (écart 2 de 4.3).
-- **Questions ouvertes (relevé des lots)** : S045, S057, S067, S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : le compte des factures émises de chaque jour (factures comptées, L83) et les cumuls du régime micro (L105) s'écrivent ici, dans la transaction de l'émission, en tables de totaux (L91).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur de l'isolation.
 
 #### L22 · Paiements et crédit
@@ -1246,14 +1229,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - un ou plusieurs modes ; le prélèvement n'est pas proposé à la caisse ; la somme ne dépasse jamais le restant dû ;
   - contre-passation liée et signée, puis bon paiement ; à la contre-passation, le crédit disponible s'impute aussitôt ;
   - facture en retard tant qu'un montant reste dû après l'échéance, plus après ;
-  - aucun encaissement au nom du propriétaire sans sa case « Je vends moi-même ici », ni d'un compte d'un cabinet chez un client (garde en base) ;
+  - aucun encaissement au nom d'un compte d'un cabinet chez un client (garde en base) ;
   - isolation : un paiement ne vise jamais une facture d'un autre établissement (clé composée) ;
   - concurrence : deux paiements en même temps sur la même facture ne dépassent jamais le restant dû ; même jeton, un seul paiement ;
   - navigateur : chaque geste de 009, 035, 048, 069 et d'« Émettre et encaisser ».
 - **Types d'activité (TA)** : titres-restaurant et chèques-vacances ajoutés aux modes de règlement de tout établissement, sans règle de TVA propre (TA, D4). Entrée : `paiements-et-avoirs.md`, « Modes de règlement », complété.
-- **Marques** : « À revoir après une étude : correction S145 ; S20 (point de loi) ».
-- **Relevé des lots** : les cumuls du régime micro qui suivent les encaissements (L105) s'écrivent ici, dans la transaction de l'encaissement (écart 2 de 4.3).
-- **Questions ouvertes (relevé des lots)** : S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : les cumuls du régime micro qui suivent les encaissements (L105) s'écrivent ici, dans la transaction de l'encaissement.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L23 · Avoirs, retours et bons d'avoir
@@ -1309,9 +1290,9 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - `caisse-et-clotures.md`, « Caisse et clôtures : une seule caisse par établissement », « Clôture du jour » (caisses personnelles, « Fermer ma caisse » grisé avec sa bulle), « Menus » ;
   - `comptes-et-equipe.md`, « Caisse » ; `tableau-de-bord.md`, « Le relevé de caisse de chaque compte qui vend » ;
   - `paiements-et-avoirs.md`, « Modes de règlement » (à la caisse, les parts et le crédit égalent exactement le total ; seule la part en espèces rend la monnaie), « Bon d'avoir », « Retours » (détaxe) ;
-  - `achats-et-stock.md`, « Une vente au-delà du stock disponible est refusée » ;
+  - `achats-et-stock.md` ;
   - `catalogue.md`, « Le client comptoir », « Un produit se cherche aussi par son code-barres scanné » ;
-  - `prix-et-tva.md`, « Détaxe » ; `isolation-et-lectures.md`, « Caisses » ;
+  - `prix-et-tva.md` ; `isolation-et-lectures.md`, « Caisses » ;
   - S147 (détaxe des voyageurs : n° du bordereau, date du visa, attente dans « À faire », remboursement compté à part dans la clôture).
 - **Calculs** : panier de 2 500 + 2 500 de deux articles : 5 000 TTC, 4 167 HT, 833 de TVA (L16) ; espèces 6 000 pour 5 000 : rendu 1 000 ; relevé : TTC vendu, encaissements par mode, crédit d'avoir utilisé, reste dû.
 - **Tests** :
@@ -1325,8 +1306,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : 107 ne montre que les établissements de la portée de l'administrateur ; une caisse ne voit jamais le stock d'un autre établissement ;
   - concurrence : deux ventes simultanées du dernier article : l'une passe, l'autre est refusée ou avertie selon le droit, le stock reste cohérent ; même panier au même jeton, un seul ticket ;
   - navigateur : chaque geste de 004, 030, 043, 010, 049, 036, 107 ; ajouter un produit au panier, changer une quantité, calculer le rendu (zéro requête) ; douchette (saisie du code-barres).
-- **Types d'activité (TA)** : le propriétaire qui a coché « Je vends moi-même ici » a sa caisse personnelle, ouverte dans un seul établissement à la fois ; ses ventes sont à son nom et comptent au tableau « Vendeurs » (TA, partie 6.4). Entrée : TA reporté dans `comptes-et-equipe.md`, « Caisse », et dans `achats-et-stock.md` (vendre sans stock et le propriétaire). Tests : le propriétaire encaisse dans un établissement où sa case est cochée, est refusé dans un autre ; sa caisse ouverte dans un établissement l'empêche d'encaisser ailleurs.
-- **Marques** : « À revoir après une étude : correction S147 ; anciennes maquettes n° 17 (« Fermer ma caisse ») ». Écrans « « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur » : dessinés et acceptés (décision de l'éditeur) : `images-module-06/` (E6.3, N6.1, E6.1, N6.2) ; `images-module-07/` (N7.6).
+- **Caisse du propriétaire** : dans une entreprise, le propriétaire a sa caisse personnelle, ouverte dans un seul établissement à la fois ; ses ventes sont à son nom et comptent au tableau « Vendeurs » ; dans un cabinet, aucun compte n'a de caisse personnelle (`comptes-et-equipe.md`, `cabinets.md`). Tests : le propriétaire encaisse dans chaque établissement ; sa caisse ouverte dans un établissement l'empêche d'encaisser ailleurs ; dans un cabinet, aucune caisse ne s'ouvre.
+- **Marques** : Écrans « « Transformer en facture » sur la fiche d'un ticket et la recherche d'un ticket par son numéro à la caisse (G1) ; l'annulation du bordereau sur la fiche du ticket (G10) ; à faire accepter par l'éditeur » : dessinés et acceptés (décision de l'éditeur) : `images-module-06/` (E6.3, N6.1, E6.1, N6.2) ; `images-module-07/` (N7.6).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L94 · Éco-contribution et copie privée
@@ -1337,7 +1318,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : la fiche du produit (E5.2) et les lignes des documents de vente qui portent ces montants, dans les études des parties 5 et 6.
 - **Ce que le lot écrit** : les deux montants unitaires de la fiche, vides par défaut, modifiables par qui modifie la fiche, chaque changement au journal d'audit ; aucune éco-contribution sur un objet d'occasion ; leur copie figée par chaque ligne de vente à l'émission ; leur mention sur le ticket, la facture, l'avoir et le devis ; aucun champ pour l'éco-contribution de l'ameublement.
-- **Règles appliquées** : `catalogue.md` : « La fiche d'un produit et d'un article fabriqué porte … » (§11) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `catalogue.md` : « La fiche d'un produit et d'un article fabriqué porte … » (§11) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : les montants sont compris dans le prix TTC, jamais ajoutés : une ligne de 3 téléphones à 199,00 € TTC avec 0,30 € d'éco-contribution imprime « dont éco-contribution 0,90 € » (3 × 0,30), le TTC restant 597,00 € ; la TVA se calcule sur le prix, une seule fois, ligne par ligne.
 - **Tests** : montant vide, nul, positif ; objet d'occasion sans le champ ; un changement de la fiche après une vente qui ne change pas la ligne émise ; un retour partiel qui reprend la part de la ligne ; isolation : la fiche d'un autre établissement introuvable ; navigateur : chaque geste ajouté à la fiche et à la caisse.
 - **Vérification de l'isolation** : les colonnes ajoutées, dans des tables déjà contrôlées ; `app:verifier-isolation` inchangé sauf ses colonnes.
@@ -1351,7 +1332,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : E6.1 « Caisse », garantie légale (`E6.1-caisse-garantie-legale`) ; E6.3 fiche de la facture (`E6.3-fiche-garantie-legale`) (`images-module-06/`).
 - **Ce que le lot écrit** : la case, décochée par défaut, et sa bulle qui nomme les biens de la liste de la loi ; sa copie figée par chaque ligne ; la mention imprimée sur le ticket et la facture qui portent au moins une telle ligne, dans le contenu signé du ticket.
-- **Règles appliquées** : `catalogue.md` : « La fiche d'un produit et d'un article fabriqué » (§13) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `catalogue.md` : « La fiche d'un produit et d'un article fabriqué » (§13) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : case cochée, décochée ; une ligne cochée parmi d'autres ; la case changée après l'émission sans effet sur le document émis ; duplicata identique ; isolation ; navigateur : chaque geste ajouté.
 - **Vérification de l'isolation** : colonnes ajoutées dans des tables déjà contrôlées.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
@@ -1359,16 +1340,16 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 #### L96 · Déclinaisons par modèle et remise de fidélité
 
 - **But** : les déclinaisons d'un modèle (taille et couleur, QL2) et la remise de fidélité (QL8).
-- **Dépend de** : L17, L19 (inventaire d'ouverture), L21 (`totaux_clients_jour`), L24 (caisse), L90 (formule).
+- **Dépend de** : L17, L19 (inventaire d'ouverture), L21 (`totaux_clients_jour`), L24 (caisse).
 - **Entrée** : `catalogue.md`, « Déclinaisons » et « Remise de fidélité » ; les tables `modeles_produits` (donnée de l'établissement, nom unique dans l'établissement sans tenir compte de la casse ni des accents) et le réglage daté de la remise de fidélité, en ajout seul, que `cahier/2` ne décrit pas.
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : N19.11 « Produits » groupés par modèle, N19.12 « Modèle », N19.13 saisie en grille dans « Nouvelle facture d'achat », N19.14 choix de la déclinaison à la caisse (QL2, `images-module-19/`) ; N6.16 « Remise de fidélité proposée » à la caisse (QL8, `images-module-06/`) ; les pages existantes à changer de la liste QL (`logiciels-comparables/regles/ecrans.md`, partie B).
 - **Ce que le lot écrit** :
   - le modèle, qui regroupe les fiches qui ne diffèrent que par leur taille et leur couleur, une fiche par taille et couleur ; chaque déclinaison reste une fiche entière ; le modèle, sans prix, ni stock, ni TVA, archivé et jamais supprimé ; la liste groupée, la recherche, la grille (taille × couleur) d'une facture d'achat, d'un inventaire d'ouverture et d'une fiche de comptage (L78 l'y ajoute), les étiquettes, le choix à la caisse ; une déclinaison suivie ne naît que d'un achat validé, d'un inventaire d'ouverture ou du livre de police ;
-  - la remise de fidélité (Étendue et Complète) : seuil HT et pourcentage, réglage daté de l'établissement ; cumul HT net des avoirs du client identifié, lu dans `totaux_clients_jour` depuis le lendemain de sa dernière vente remisée, à défaut depuis la date d'effet ; la proposition à la caisse et à la nouvelle facture, appliquée d'un geste par qui a l'autorisation des remises ; la marque « Fidélité » ; l'avertissement du seuil de revente à perte et le rappel du prix du livre ; rien sur la fiche du client.
-- **Règles appliquées** : `catalogue.md` : « Déclinaisons » (§15), « Remise de fidélité » (§31) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; `catalogue.md` §14 ; et ce qui vaut dans chaque lot (4.2, « * »).
+  - la remise de fidélité, au forfait : seuil HT et pourcentage, réglage daté de l'établissement ; cumul HT net des avoirs du client identifié, lu dans `totaux_clients_jour` depuis le lendemain de sa dernière vente remisée, à défaut depuis la date d'effet ; la proposition à la caisse et à la nouvelle facture, appliquée d'un geste par qui a l'autorisation des remises ; la marque « Fidélité » ; l'avertissement du seuil de revente à perte et le rappel du prix du livre ; rien sur la fiche du client.
+- **Règles appliquées** : `catalogue.md` : « Déclinaisons » (§15), « Remise de fidélité » (§31) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; `catalogue.md` §14 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : seuil 500,00 € HT, 5 % ; cumul 512,50 € HT depuis le 01/11 : la remise est proposée ; sur un total de 84,00 € TTC, la remise de 5 % se répartit sur les lignes et se calcule une seule fois, ligne par ligne (`prix-et-tva.md`) ; cumul 499,99 € : rien proposé.
-- **Tests** : nom de modèle en double, à la casse et aux accents près, refusé ; deux fiches de même taille et couleur dans un modèle refusées ; modèle archivé ; grille partiellement remplie ; seuil atteint exactement, à un centime près de part et d'autre ; un avoir qui fait redescendre le cumul ; un compte sans l'autorisation des remises qui ne voit pas le bouton ; hors Étendue et Complète, la remise refusée ; isolation : un modèle ou un réglage d'un autre établissement introuvable ; concurrence (groupe `concurrence`) : deux ventes du même client en même temps, une seule remise proposée sur la base du cumul lu ; navigateur : chaque geste de N19.11 à N19.14 et de N6.16.
+- **Tests** : nom de modèle en double, à la casse et aux accents près, refusé ; deux fiches de même taille et couleur dans un modèle refusées ; modèle archivé ; grille partiellement remplie ; seuil atteint exactement, à un centime près de part et d'autre ; un avoir qui fait redescendre le cumul ; un compte sans l'autorisation des remises qui ne voit pas le bouton ; isolation : un modèle ou un réglage d'un autre établissement introuvable ; concurrence (groupe `concurrence`) : deux ventes du même client en même temps, une seule remise proposée sur la base du cumul lu ; navigateur : chaque geste de N19.11 à N19.14 et de N6.16.
 - **Vérification de l'isolation** : `modeles_produits` et le réglage de la remise, leurs clés composées ; `app:verifier-isolation` mis à jour.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
@@ -1388,7 +1369,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - 066 « Créer Devis » (`{"v":"m","g":"MTR","t":"devis","x":"new"}`), vu par `hperrin` ;
   - la page publique `/devis/{jeton}` (lecture, acceptation, refus, rétractation) ; le devis de dépannage à domicile (S147).
 - **Tables** : devis, lignes, envois et leurs liens secrets, acceptations (portée établissement).
-- **Règles appliquées** : `documents-de-vente.md`, « Devis, états », « Réponse du client à un devis envoyé », « Devis de dépannage, réparation ou entretien à domicile », « Transformation d'un devis accepté » ; `isolation-et-lectures.md`, « Devis, avant qu'aucun établissement ne soit ouvert ».
+- **Règles appliquées** : `documents-de-vente.md`, « Devis, états », « Transformation d'un devis accepté » ; `isolation-et-lectures.md`, « Devis, avant qu'aucun établissement ne soit ouvert ».
 - **Tests** :
   - chaque passage d'état permis, chaque passage refusé ; expiration automatique à l'échéance du calendrier de l'établissement ;
   - dates (G8, `documents-de-vente.md`, « Devis, états ») : une date de validité, ou une date prévue de la livraison ou de la prestation (début comme fin), antérieure au jour de la saisie au calendrier de l'établissement est refusée avec un message clair ; la date d'hier refusée, celle du jour acceptée, à la saisie (attribut `min` du champ, sans appel au serveur) et par une requête forgée au serveur ; à 2 h UTC le 04/12, le 03/12 est refusé à Lyon et accepté à Fort-de-France ; une facture n'a pas ce refus ; en navigateur, comme `maquette/tests/devis-dates.js` ;
@@ -1399,8 +1380,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : la page publique ne révèle rien d'autre que ce devis ; un jeton d'un autre établissement ne mène à rien ;
   - concurrence : deux acceptations en même temps n'en enregistrent qu'une ; deux transformations, une seule facture ;
   - navigateur : chaque geste de 006, 032, 045, 066 et de la page publique.
-- **Marques** : « À revoir après une étude : correction S147 ».
-- **Relevé des lots** : le devis signé hors de l'établissement, ses sept jours et la rétractation sont dans L97 (écart 18 de 4.3).
+- **Partage avec les autres lots** : le devis signé hors de l'établissement, ses sept jours et la rétractation sont dans L97.
 - **Fait** : CI verte.
 
 #### L26 · Clôtures du mois et de l'exercice, archives et attestation
@@ -1424,7 +1404,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - retrait d'un ticket Z non signé par la procédure de l'éditeur (commande `editeur:retirer-ticket-z`) ;
   - `caisse:diagnostiquer` : fuseau de la base en UTC, horloge du serveur à l'heure (NTP), clé présente, chaînes saines ;
   - l'attestation de l'éditeur par établissement, son volet 2 signé dans l'application par le propriétaire qui a validé la société par le code du courrier, ou à la main.
-- **Règles appliquées** : `caisse-et-clotures.md`, « Exercice », « Fermeture, réouverture, résiliation », « Conservation et effacements », « Attestation », « Ticket Z » (troisième sous-puce) ; `comptes-et-equipe.md`, « Attestations » ; S17.
+- **Règles appliquées** : `caisse-et-clotures.md`, « Exercice », « Fermeture, réouverture, résiliation », « Conservation et effacements », « Attestation », « Ticket Z » (troisième sous-puce) ; `comptes-et-equipe.md` ; S17.
 - **Calculs** : les totaux d'un mois sont la somme des clôtures du jour du mois ; les grands totaux perpétuels après une clôture sont ceux de la précédente plus ce qu'elle compte.
 - **Cas de référence** : famille `cloture` (mois et exercice).
 - **Tests** :
@@ -1437,8 +1417,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : la clôture automatique et un bouton en même temps ne font qu'une clôture ;
   - « Vérifier la signature » d'une clôture du mois ou de l'exercice, pour qui lit sa fiche : PILIQI recalcule l'empreinte, vérifie la signature et le chaînage à la clôture précédente ; intacte, rien ne s'écrit et l'écran dit « Signature vérifiée le JJ/MM/AAAA à HH:MM : intacte. » ; une rupture écrit sa seule alerte, qui prévient aussi l'éditeur ; la clôture ne se modifie ni ne se supprime ; une clôture d'un autre établissement jamais lue (`caisse-et-clotures.md`, QW15-2, décision de Claude, option recommandée) ;
   - navigateur : chaque geste ajouté à 011 et 050, dont « Vérifier la signature », intacte et rupture trouvée.
-- **Marques** : « À revoir après une étude : S17 (point de loi) ; correction S147 ».
-- **Questions ouvertes (relevé des lots)** : S067 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-2 (« Vérifier la signature »), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `caisse-et-clotures.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L27 · Envois et relances
@@ -1473,7 +1451,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Code existant** : ce que L25 a repris du devis existant ; aucune autre ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : E7.1 (`E7.1-devis-etat-retracte`, `E7.1-devis-filtres-retracte-et-hors-etablissement`), E7.2 (`E7.2-devis-noter-une-retractation`, `E7.2-devis-retractation-en-ligne-recue`, `E7.2-fiche-devis-accepte-retractation`, `E7.2-fiche-devis-retracte`), E7.3 (`E7.3-creer-devis-signe-hors-de-l-etablissement`, `E7.3-creer-devis-intervention-urgente`, `E7.3-creer-devis-pas-de-droit-de-retractation`), E7.6 (`E7.6-facture-encaisser-refuse-sept-jours`, `E7.6-facture-encaisser-intervention-urgente`, `E7.6-fiche-facture-devis-signe-hors-etablissement`), E7.7 (`E7.7-fiche-avoir-retractation`) (`images-module-07/`).
 - **Ce que le lot écrit** : la case « Signé hors de l'établissement » d'un devis à un particulier, figée à l'émission, et ses mentions ; le formulaire de rétractation joint ; la rétractation reçue par le lien du devis ou notée par l'établissement, datée, au journal d'audit ; l'état « Rétracté » ; le refus de tout encaissement avant le huitième jour, sauf la case « Intervention urgente demandée par le client », avec le message de la règle ; la suite d'une rétractation sur une facture déjà émise (avoir, remboursement noté) ; L82 reprend la même règle pour le lien de paiement.
-- **Règles appliquées** : `activites-et-limites.md` : « signature électronique qualifiée d'un devis » (§18) ; `devis.md` : « Devis signé hors de l'établissement » (§7) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §3 ; `devis.md` §3 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `activites-et-limites.md` : « signature électronique qualifiée d'un devis » (§18) ; `devis.md` : « Devis signé hors de l'établissement » (§7) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §3 ; `devis.md` §3 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : devis signé le 03/12 : aucun paiement jusqu'à la fin du septième jour qui suit la signature, le 10/12, au calendrier de l'établissement ; permis le 11/12 ; délai de rétractation : quatorze jours après l'acceptation ou, pour un bien, après la date de livraison de la facture née du devis, reporté au jour ouvrable suivant du territoire (L. 221-18 et L. 221-19).
 - **Tests** : à un professionnel, aucune de ces règles ; le septième jour refusé, le huitième permis, à 23:59 et à 00:00 ; intervention urgente permise dès l'émission ; rétractation le dernier jour du délai acceptée, le lendemain refusée, et un dernier jour qui tombe un dimanche ou un jour férié du territoire reporté ; rétractation d'un devis déjà transformé ; isolation : le lien d'un devis d'un autre établissement rend la même page introuvable ; concurrence (groupe `concurrence`) : rétractation en ligne et encaissement en même temps ; navigateur : chaque geste des écrans cités.
 - **Vérification de l'isolation** : colonnes et lignes ajoutées aux tables du devis ; `app:verifier-isolation` mis à jour.
@@ -1489,17 +1467,16 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Ce que le lot écrit** :
   - le modèle répété (client identifié, jamais le client comptoir ; lignes ; rythme ; prochaine date), la tâche du calendrier de l'établissement qui prépare le brouillon à sa date, au nom de l'auteur du modèle, calculé une seule fois à son émission ; la liste « À émettre » ; aucune facture émise d'elle-même ; la période échue qui finit la veille de sa date prévue ;
   - le bon de livraison imprimé par le navigateur, sans appel au serveur : établissement, client et adresse, numéro et date du document d'origine, lignes de biens et quantités sans prix, chaque quantité modifiable jusqu'à celle du document ; ni numéro, ni valeur de facture, rien de gardé.
-- **Règles appliquées** : `demandes-repetees.md` : « Portent aussi chacun leur jeton unique » (§20) ; `documents-de-vente.md` : « Factures répétées » (§16), « Bon de livraison » (§19) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `demandes-repetees.md` : « Portent aussi chacun leur jeton unique » (§20) ; `documents-de-vente.md` : « Factures répétées » (§16), « Bon de livraison » (§19) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : modèle mensuel au 03 : brouillon le 03/12 pour la période du 03/12 au 02/01 ; le brouillon se calcule à son émission, aux taux en vigueur ce jour-là.
 - **Tests** : rythme mensuel le 31 (mois de 30 et de 28 jours) ; brouillon jamais émis seul ; client archivé ; modèle d'un autre établissement introuvable ; bon de livraison depuis une facture sans bien (bouton absent), quantité au-delà refusée à l'écran ; aucun appel au serveur à l'impression ; concurrence (groupe `concurrence`) : la tâche lancée deux fois le même jour ne prépare qu'un brouillon ; navigateur : chaque geste de N6.13 à N6.15, N7.12 et N7.13.
 - **Vérification de l'isolation** : les tables du modèle répété, leurs clés composées (client de l'établissement) ; la tâche filtrée par établissement ; `app:verifier-isolation` mis à jour.
-- **Questions ouvertes (relevé des lots)** : une question ouverte sans numéro (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte.
 
 #### L93 · Commandes aux fournisseurs
 
-- **But** : la commande au fournisseur d'un établissement « Revente d'articles » (QL4) : brouillon, envoi numéroté, PDF, e-mail, états selon les quantités que reprennent les achats validés, « Reprendre une commande » dans une facture d'achat et, dans les formules qui l'ont, « Proposer depuis le stock bas ».
-- **Dépend de** : L14 (fournisseurs de la société), L17 (achats, produits, stock), L19, L21 (`totaux_produits_jour`), L27 (envoi par e-mail), L90 (formule).
+- **But** : la commande au fournisseur d'un établissement « Revente d'articles » (QL4) : brouillon, envoi numéroté, PDF, e-mail, états selon les quantités que reprennent les achats validés, « Reprendre une commande » dans une facture d'achat et « Proposer depuis le stock bas ».
+- **Dépend de** : L14 (fournisseurs de la société), L17 (achats, produits, stock), L19, L21 (`totaux_produits_jour`), L27 (envoi par e-mail).
 - **Entrée** : `achats-et-stock.md`, « Commande au fournisseur » ; ses tables, que `cahier/2` ne décrit pas : `commandes_fournisseur` et `lignes_commande_fournisseur`, données de l'établissement, le fournisseur visé par (societe_id, fournisseur_id), chaque produit par (etablissement_id, produit_id), chaque ligne d'achat qui la reprend par (etablissement_id, ligne_commande_id) ; la série « BC » de l'établissement et de l'année.
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot ; le champ du n° du bon de commande d'un achat vient de L79.
 - **Écrans** : N5.11 « Commandes », onglet de « Factures d'achat » ; N5.12 « Nouvelle commande » ; N5.13 « Proposer depuis le stock bas » ; N5.14 « Commande » (fiche, envoi, PDF) ; N5.15 « Reprendre une commande » (étude des logiciels comparables, QL4, `images-module-05/`).
@@ -1507,10 +1484,10 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - la commande, préparée par qui peut créer une facture d'achat : fournisseur de la société, lignes de produits ou libres, quantités entières, PU HT indicatif ; brouillon, envoyée, reçue en partie, reçue, annulée ; ni stock, ni TVA, ni écriture, ni total ;
   - l'envoi, refusé pour un fournisseur archivé, qui donne le numéro de la série « BC » sous le verrou de la série, garde le PDF dix ans et part par e-mail (plafonds de L08), sous son jeton ;
   - « Reprendre une commande » : une nouvelle facture d'achat remplie de ses lignes non reçues, le numéro recopié dans le champ du bon de commande ; l'état suit les quantités des achats validés, jamais celles d'un brouillon ;
-  - « Proposer depuis le stock bas » (Étendue et Complète) : pour chaque produit suivi, ni archivé ni d'occasion, dont ce fournisseur est celui du dernier achat validé, ventes des 28 jours qui finissent la veille lues dans `totaux_produits_jour`, plus le seuil, moins le stock et les quantités commandées non reçues, si c'est positif.
-- **Règles appliquées** : `achats-et-stock.md` : « Commande au fournisseur » (§28) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; et ce qui vaut dans chaque lot (4.2, « * »).
+  - « Proposer depuis le stock bas », au forfait : pour chaque produit suivi, ni archivé ni d'occasion, dont ce fournisseur est celui du dernier achat validé, ventes des 28 jours qui finissent la veille lues dans `totaux_produits_jour`, plus le seuil, moins le stock et les quantités commandées non reçues, si c'est positif.
+- **Règles appliquées** : `achats-et-stock.md` : « Commande au fournisseur » (§28) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : ventes des 28 jours 26, seuil 3, stock 1, commandé non reçu 0 : 26 + 3 − 1 − 0 = 28 proposés ; commandé non reçu 30 : rien proposé.
-- **Tests** : permis et refusés selon l'autorisation et l'activité « Revente d'articles » ; fournisseur archivé refusé à l'envoi ; numéro continu, sans trou, d'une année à la suivante (« BC » de l'année) ; reprise partielle puis complète (états) ; un brouillon d'achat qui ne change pas l'état ; la proposition à 27, 28 et 29 jours de ventes ; hors Étendue et Complète, « Proposer depuis le stock bas » refusé ; isolation : une commande d'un autre établissement ou d'une autre société introuvable par son uuid, un fournisseur d'une autre société refusé ; concurrence (groupe `concurrence`) : deux envois en même temps (un seul numéro par commande, deux commandes deux numéros) ; navigateur : chaque geste de N5.11 à N5.15.
+- **Tests** : permis et refusés selon l'autorisation et l'activité « Revente d'articles » ; fournisseur archivé refusé à l'envoi ; numéro continu, sans trou, d'une année à la suivante (« BC » de l'année) ; reprise partielle puis complète (états) ; un brouillon d'achat qui ne change pas l'état ; la proposition à 27, 28 et 29 jours de ventes ; isolation : une commande d'un autre établissement ou d'une autre société introuvable par son uuid, un fournisseur d'une autre société refusé ; concurrence (groupe `concurrence`) : deux envois en même temps (un seul numéro par commande, deux commandes deux numéros) ; navigateur : chaque geste de N5.11 à N5.15.
 - **Vérification de l'isolation** : `commandes_fournisseur`, `lignes_commande_fournisseur`, leurs clés composées vers l'établissement et vers le fournisseur de la société ; `app:verifier-isolation` mis à jour.
 - **Fait** : CI verte.
 
@@ -1537,7 +1514,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : un administrateur d'une sélection ne reçoit aucun document hors de sa portée ;
   - navigateur : chaque geste de 014, 053, 108.
 - **Types d'activité (TA)** : le livre des recettes et le registre des achats du micro-entrepreneur, produits par PILIQI depuis ses ventes et ses achats, par période, en PDF et en tableur (TA, D12) ; l'état de la taxe de séjour vient en L31. Entrée : `emails-audit-fichiers.md` complété (TA, partie 7.2). Écrans « « Livre des recettes » et « Registre des achats » parmi les types de « Télécharger les documents » (TA, partie 7.1) » : aucune règle ne met les deux livres parmi les types de « Télécharger les documents », dont la liste est fermée (`emails-audit-fichiers.md`) : ils se lisent par période dans la comptabilité, où ils sont dessinés ; les deux livres sont dessinés : `images-module-11/` (N11.13, C11.6).
-- **Marques** : « À revoir après une étude : corrections S133, S162 ».
 - **Fait** : CI verte.
 
 #### L29 · Tableau de bord de l'établissement
@@ -1564,7 +1540,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : aucun chiffre d'un autre établissement ; montants agrégés seulement là où la lecture permise le dit ;
   - navigateur : chaque geste de 001, 028, 040.
 - **Types d'activité (TA)** : les ventes du propriétaire qui vend comptent au tableau « Vendeurs » (TA, partie 6.4). Entrée : `tableau-de-bord.md` réécrit (TA, partie 7.2).
-- **Marques** : « À revoir après une étude : S93 ; corrections S153, S155 ; anciennes maquettes n° 15, 16 et 22 ».
 - **Fait** : CI verte.
 
 #### L30 · Restauration
@@ -1637,7 +1612,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : E8.3 « Facture », réservation non honorée (`E8.3-facture-reservation-non-honoree`, `images-module-08/`).
 - **Ce que le lot écrit** : le geste depuis un devis, un acompte ou sans eux, qui émet une facture de la prestation réservée ; les acomptes qui s'y déduisent comme sur toute facture finale, l'acompte en trop qui donne un avoir d'acompte ; aucune ligne « Taxe de séjour », aucun séjour à l'état ; aucune arrhes.
-- **Règles appliquées** : `hebergement-chantiers-location.md` : « Réservation non honorée » (§8), « « Facturer la réservation non honorée » » (§9), « Ses acomptes s'y déduisent comme sur toute facture finale » (§10), « Elle ne porte aucune ligne « Taxe de séjour … » (§11), « PILIQI ne reçoit pas d'arrhes » (§12) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §4 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `hebergement-chantiers-location.md` : « Réservation non honorée » (§8), « « Facturer la réservation non honorée » » (§9), « Ses acomptes s'y déduisent comme sur toute facture finale » (§10), « Elle ne porte aucune ligne « Taxe de séjour … » (§11), « PILIQI ne reçoit pas d'arrhes » (§12) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §4 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : nuitée réservée 120,00 € TTC à 10 %, acompte de 50,00 € : facture de 120,00 € TTC (TVA 10,91 €), reste dû 70,00 € ; acompte de 150,00 € : avoir d'acompte de 30,00 €.
 - **Tests** : permis dans « Hébergement » et « Restauration », refusé ailleurs ; avec et sans devis et acompte ; aucune taxe de séjour ; isolation ; concurrence (groupe `concurrence`) : deux clics « Facturer » en même temps, une seule facture ; navigateur : chaque geste.
 - **Vérification de l'isolation** : aucune table nouvelle ; les documents émis, dans leurs tables contrôlées.
@@ -1705,12 +1680,12 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
 
 #### CT1 · Campagne de tests initiale
 
-- **But** : la campagne de l'étape « 1 bis », sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit (L01 à L33 et les lots que le relevé des lots y place).
+- **But** : la campagne de l'étape « 1 bis », sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit (L01 à L33 et L89 à L99, à la place que 3.1 leur donne).
 - **Dépend de** : L33.
 - **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
 - **Ce que la campagne fait** :
   - un environnement isolé, recréé au commit testé ;
-  - des sociétés fictives : par société un propriétaire qui vend dans un établissement où il a coché « Je vends moi-même ici » et pas dans un autre, au moins un administrateur sans vente et un administrateur autorisé à vendre dans deux établissements ; par établissement au moins un responsable et deux vendeurs, dont une même personne avec un compte dans deux établissements ;
+  - des sociétés fictives : par société un propriétaire qui vend dans deux établissements, au moins un administrateur sans vente et un administrateur autorisé à vendre dans deux établissements ; par établissement au moins un responsable et deux vendeurs, dont une même personne avec un compte dans deux établissements ;
   - concurrence réelle sur PostgreSQL au plus grand volume que tient la machine de la CI (au-delà, résultats signalés comme extrapolés), d'abord sans Redis, puis avec Redis ;
   - chaque anomalie classée et corrigée par Claude, avec un test qui la reproduit ; l'éditeur ne valide que le déclassement d'une anomalie bloquante ;
   - preuves publiées après chaque palier dans une page privée, avec leur empreinte enregistrée dans le dépôt : commit, moteur et version, commande, code de sortie, nombres de tests réussis, échoués et sautés ;
@@ -1759,22 +1734,20 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - types de PILIQI : la liste datée, chaque type avec son compte du PCG (« Matières premières et fournitures » 601, « Autres approvisionnements » 602, « Fournitures » 606, « Électricité », « Gaz », « Eau » et « Carburant » 6061, « Loyer » 6132, « Honoraires » 6226, « Cadeaux » 6234, « Indemnités kilométriques » 6251, « Impôts et taxes » 635, « Abonnements et logiciels » 6511 et les autres de la règle) ; mois de TVA des biens pour « Matières premières et fournitures », « Autres approvisionnements », « Fournitures », « Eau », « Carburant » et « Cadeaux », des services pour les autres ; marque « achat » des seuls comptes commençant par 601, 602 ou 606 ; nature proposée : « Carburant », les deux types du véhicule de tourisme, « Hébergement », « Transport de personnes » et « Cadeaux » leur nature, « sans TVA » pour « Assurances », « Impôts et taxes » et « Indemnités kilométriques », « toute autre nature » pour les autres ; « Indemnités kilométriques » ne se choisit qu'au dépôt d'un trajet et ne porte aucun type de la société ; l'achat d'un véhicule ou d'un logiciel se saisit sur une ligne « Immobilisation », jamais en charge (`charges-et-tva.md`, QW15-17, décision de Claude, option recommandée) ;
   - navigateur : chaque geste de 080, 002, 041 et des fenêtres, dont l'ajout et la suppression d'un type de charge ; cliquer une case du tableau filtre la liste déjà chargée (zéro requête) ; changer de mois quand la liste est déjà chargée (zéro requête).
 - **Types d'activité (TA)** : une charge se marque « mixte » ; sa TVA déductible proposée applique le prorata de l'année précédente (TA, D3) ; les charges existent dans tout établissement, cabinet compris (TA, partie 7.2). Calcul : prorata 60 % ; électricité 24 000 TTC à 20 %, TVA 4 000, déductible proposée 2 400. Entrée : `charges-et-tva.md` complété. Tests : prorata de 0 %, 60 % et 100 % ; une charge non mixte garde toute sa TVA déductible proposée.
-- **Marques** : « À revoir après une étude : S82, S94, S95 ; correction S154 ; S18 (point de loi) ; anciennes maquettes n° 2 (carburant), n° 4 (deux marques par charge, notes de frais, « À rembourser ») et n° 12 ».
-- **Relevé des lots** : les notes de frais du compte (S82) et les indemnités kilométriques sont dans L100, qui porte la marque de S82 (écart 13 de 4.3).
-- **Questions ouvertes (relevé des lots)** : S047, S064, S093, S205 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-4 (types de charge de la société), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `charges-et-tva.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : les notes de frais du compte (S82) et les indemnités kilométriques sont dans L100, qui porte la marque de S82.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L100 · Barème kilométrique et notes de frais
 
 - **But** : les notes de frais que dépose un compte de la société (« Mes notes de frais ») et les indemnités kilométriques d'un véhicule personnel (QL6), au barème kilométrique daté.
-- **Dépend de** : L04 (autorisation « Charges : déposer mes notes de frais »), L08 (fichiers reçus : carte grise), L34 (charges et leur circuit), L90 (formule).
+- **Dépend de** : L04 (autorisation « Charges : déposer mes notes de frais »), L08 (fichiers reçus : carte grise), L34 (charges et leur circuit), L90 (« Charges »).
 - **Entrée** : `charges-et-tva.md`, « Indemnités kilométriques » et « Circuit d'une charge » ; le barème kilométrique, table du site par date de publication et par année de revenus (`outillage.md`, « Référentiels du site ») ; les tables des véhicules et des trajets, que `cahier/2` ne décrit pas ; S82 (partie 5), qui marquait L34 et vient ici.
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : N10.4 « Mes notes de frais » (étude de la partie 10) ; N10.8 « Ajouter un trajet », N10.9 « Mes véhicules », N10.10 « État annuel des trajets », N10.11 « Trajet » dans « Charges » (QL6, `images-module-10/`).
 - **Ce que le lot écrit** : « Mes notes de frais » du compte, dans l'établissement et dans l'espace de la société ; le dépôt d'une note de frais comme une charge « À valider » ; les véhicules du compte (carte grise reçue comme tout fichier reçu) ; le trajet, sa charge « Indemnités kilométriques », sans TVA, au barème de l'année ; l'état annuel des trajets ; le barème, table du site, entré par une migration de données depuis un fichier daté du dépôt.
-- **Règles appliquées** : `charges-et-tva.md` : « Indemnités kilométriques » (§6) ; `emails-audit-fichiers.md` : « Est aussi un fichier reçu » (§55) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §6 ; `charges-et-tva.md` §5, §15 ; `comptes-et-equipe.md` §12 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `charges-et-tva.md` : « Indemnités kilométriques » (§6) ; `emails-audit-fichiers.md` : « Est aussi un fichier reçu » (§55) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §6 ; `charges-et-tva.md` §5, §15 ; `comptes-et-equipe.md` §12 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : montant d'un trajet, calculé une seule fois, à sa validation : B(cumul après le trajet) − B(cumul avant), au dernier barème publié à la date du trajet, chaque B arrondi au centime le plus proche ; le cumul compte les kilomètres de l'année civile du compte pour cette immatriculation, ceux saisis hors de PILIQI compris ; B majoré de 20 % avant l'arrondi pour un véhicule 100 % électrique ; 5 CV thermique, 4 800 km déjà indemnisés, trajet de 320 km : 3 222,84 € − 3 052,80 € = 170,04 €.
-- **Tests** : passage d'une tranche à la suivante au kilomètre près ; véhicule électrique ; changement de barème au 1er janvier et barème publié en cours d'année ; carte grise refusée (fichier non conforme) ; compte sans l'autorisation ; hors Étendue et Complète, refusé ; isolation : le trajet d'un compte jamais lu par un autre compte qui n'a pas « Charges » ; concurrence (groupe `concurrence`) : deux trajets du même compte en même temps, somme juste ; navigateur : chaque geste de N10.4 et N10.8 à N10.11.
+- **Tests** : passage d'une tranche à la suivante au kilomètre près ; véhicule électrique ; changement de barème au 1er janvier et barème publié en cours d'année ; carte grise refusée (fichier non conforme) ; compte sans l'autorisation ; sans « Charges », refusé avec le message de L90 ; isolation : le trajet d'un compte jamais lu par un autre compte qui n'a pas « Charges » ; concurrence (groupe `concurrence`) : deux trajets du même compte en même temps, somme juste ; navigateur : chaque geste de N10.4 et N10.8 à N10.11.
 - **Vérification de l'isolation** : véhicules et trajets, données de la société liées au compte ; le barème, table du site ; `app:verifier-isolation` mis à jour.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
@@ -1791,7 +1764,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - ajoute la table nouvelle `remboursements_credit_tva`, l'écran 081, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 081 « TVA » (`{"v":"fin","t":"tva"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; le bloc du crédit de TVA sur cette page (S97) ; le message de la TVA au tableau de bord de la société ; la fenêtre « Retirer » d'un compte de paiement des impôts et la liste qui le garde, marqué « Retiré le JJ/MM/AAAA » (`images-module-17/` N17.8-retirer-un-compte-de-paiement-fenetre, N17.8-compte-de-paiement-retire).
 - **Ce que le lot écrit** : `TvaDeLaPeriode`, la seule fonction qui donne la TVA d'une période à tous les écrans (S98) : l'estimation tant que la période n'est pas déclarée, puis le montant de la déclaration déposée, avec l'écart ; la chaîne du report du crédit ; le crédit de départ ; le message de la TVA.
-- **Règles appliquées** : `tva-exigible-et-regimes.md`, « TVA d'une période », « Répartition des encaissements », « Régime de TVA daté » ; `charges-et-tva.md`, « Report du crédit de TVA », « Crédit de TVA de départ », « Message de la TVA », « Tableau de bord et page des charges » ; `isolation-espace-de-la-societe.md`, « Déclarations du crédit de TVA de la société » ; S16 (arrondi à l'euro ligne par ligne sur la CA3 seulement) ; S19 (services exigibles à l'encaissement) ; S81 ; Q5 (la période de l'arrivée est estimée en partie).
+- **Règles appliquées** : `prorata-et-credit-de-tva.md` en entier ; `tva-exigible-et-regimes.md`, « TVA d'une période », « Répartition des encaissements », « Régime de TVA daté » ; `charges-et-tva.md`, « Report du crédit de TVA », « Crédit de TVA de départ », « Message de la TVA », « Tableau de bord et page des charges » ; `isolation-espace-de-la-societe.md`, « Déclarations du crédit de TVA de la société » ; S16 (arrondi à l'euro ligne par ligne sur la CA3 seulement) ; S19 (services exigibles à l'encaissement) ; S81 ; Q5 (la période de l'arrivée est estimée en partie).
 - **Calculs** :
   - réelle du mois : collectée des ventes nettes des avoirs 50 000 + autoliquidation 10 000, moins déductible des achats 20 000 et des charges validées 15 000 (dont les 10 000 autoliquidés) : 25 000 à payer ;
   - report : période 1 à −30 000 (crédit), période 2 à 12 000 : 12 000 − 30 000 = −18 000, crédit reporté sur la période 3 ;
@@ -1812,8 +1785,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - retrait d'un compte de paiement des impôts : au propriétaire seul, avec le code de la double authentification, redemandé même sur un appareil de confiance ; le compte ne s'efface pas, reste marqué « Retiré le JJ/MM/AAAA », sans geste, et ne se modifie jamais : un changement crée un nouveau compte ; un accord qui l'avait choisi tombe, et la CA3 ne se télétransmet pas avant un nouvel accord ; le cabinet lié et l'expert-comptable déclaré lisent seulement « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres ; jeton et journal d'audit de la société (`isolation-cabinets.md` ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `declaration-de-tva.md`) ;
   - navigateur : chaque geste de 081 ; « Voir les chiffres » et choisir un mois déjà chargé (zéro requête) ; la fenêtre « Retirer » d'un compte de paiement des impôts.
 - **Types d'activité (TA)** : les cinq régimes de TA, D3 : au régime simplifié agricole, une déclaration annuelle et des acomptes ; à « Aucune TVA à déclarer », aucune déclaration ; au remboursement forfaitaire agricole, la liste des ventes à des assujettis ; le prorata de déduction de la société mixte (`prorata_deduction`), calculé chaque année depuis les ventes enregistrées de tous ses établissements, filtrées par `societe_id`, appliqué l'année suivante, puis montré définitif en fin d'année et confirmé par le cabinet lié ou l'expert-comptable déclaré. Calcul : 6 000 000 HT taxés et 4 000 000 HT exonérés : prorata 60 %. Entrée : `charges-et-tva.md` et `cahier/2`, partie 10, complétés (TA, partie 7.3). Tests : prorata aux bornes, 0 % et 100 % ; une année sans vente ; une société d'un autre régime n'a pas de prorata.
-- **Marques** : « À revoir après une étude : S81, S96, S97, S98, S99, S100, S101 ; S15, S16, S18, S19 (points de loi) ; anciennes maquettes n° 1 ».
-- **Questions ouvertes (relevé des lots)** : S016, S018 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L36 · Accueil, ventes, achats et trésorerie de la société
@@ -1840,8 +1811,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - isolation : aucun chiffre d'une autre société ;
   - navigateur : chaque geste de 075, 086, 087, 082 ; choisir un mois, déplier : zéro requête.
 - **Types d'activité (TA)** : 086 « Ventes » et 087 « Achats et dépenses » deviennent un résumé de tous les établissements de la portée du compte, chaque ligne menant au document dans son établissement ; les recettes arrivées par la banque sans document PILIQI restent dans « Recettes » ; `jmorel`, `srenaud` et `drak` ont chacun leur établissement (TA, partie 4). Écrans « 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) » : 086 et 087 sont dessinés (`images-module-10/` (N10.6) ; `images-module-06/` (E6.12) ; `images-module-05/` (E5.13) ; `images-module-09/` (E9.7) ; `images-module-15/` (E15.2) ; `images-module-18/` (E18.4) ; `images-module-24/` (N24.1) ; `images-module-2/` (L1)) ; les comptes de démonstration `jmorel`, `srenaud` et `drak` ne changent pas le code : le panneau de chaque établissement montre ce que ses activités ouvrent, comme pour tout compte.
-- **Marques** : « À revoir après une étude : S81, S112 ; anciennes maquettes n° 3 (trésorerie), n° 12 (« À payer »), n° 15, n° 16, n° 22 ».
-- **Relevé des lots** : aucun rapport des graphiques ne s'exporte (décision de l'éditeur) ; S112 (listes en XLSX) reste ici ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute (écart 17 de 4.3).
+- **Partage avec les autres lots** : aucun rapport des graphiques ne s'exporte (décision de l'éditeur) ; S112 (listes en XLSX) reste ici ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute.
 - **Fait** : CI verte.
 
 #### L37 · Écritures de la société et export comptable
@@ -1868,9 +1838,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - navigateur : chaque geste ajouté à 108.
 - **Marques** :
   - Écrans « export comptable de la société dans 108 » : dessinés et acceptés (décision de l'éditeur) : `images-module-11/` (E11.4, N11.12).
-  - « À revoir après une étude : S76 ».
-- **Relevé des lots** : la comptabilité générale de la société (tenue, écritures saisies, banque, clôture, comptes annuels, régime micro) est dans L102 à L105.
-- **Questions ouvertes (relevé des lots)** : S042, S054, S065, S067, S191 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Partage avec les autres lots** : la comptabilité générale de la société (tenue, écritures saisies, banque, clôture, comptes annuels, régime micro) est dans L102 à L105.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L38 · Connexion SUPER PDP et annuaire
@@ -1890,13 +1858,13 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - l'inscription de chaque adresse `SIREN_SIRET` à l'annuaire (`POST /v1.beta/directory_entries`) ;
   - l'interface `PlateformeAgreee`, son adaptateur SUPER PDP et sa fausse implémentation ; les essais réels sur le bac à sable (Tricatel 000000001, Burger Queen 000000002) seulement à la main, jamais dans la CI ;
   - PILIQI dit à la plateforme le régime de TVA de la société.
-- **Règles appliquées** : `facture-electronique.md`, « Facture électronique (SUPER PDP) : chaque société a une seule connexion » ; `comptes-et-equipe.md`, « Gestes réservés au propriétaire » ; `isolation-et-lectures.md`, « à l'étape 2, sa connexion et ses factures reçues SUPER PDP » ; S90.
+- **Règles appliquées** : `facture-electronique.md` ; `comptes-et-equipe.md`, « Gestes réservés au propriétaire » ; `isolation-et-lectures.md`, « à l'étape 2, sa connexion et ses factures reçues SUPER PDP » ; S90.
 - **Tests** :
   - connexion par le propriétaire seul ; une seule connexion par société ; jeton d'accès gardé chiffré ;
   - retour OAuth : état vérifié, retour forgé refusé ;
   - isolation : la connexion d'une société ne sert jamais une autre ;
   - navigateur : chaque geste de l'écran de connexion (la plateforme est remplacée par sa fausse implémentation).
-- **Marques** : Écrans « connexion à la plateforme agréée et adresses de réception » : dessinés et acceptés (décision de l'éditeur) : `images-module-09/` (N9.1, N9.2, E9.10, E9.12). « À revoir après une étude : S90 ».
+- **Marques** : Écrans « connexion à la plateforme agréée et adresses de réception » : dessinés et acceptés (décision de l'éditeur) : `images-module-09/` (N9.1, N9.2, E9.10, E9.12). 
 - **Fait** : CI verte.
 
 #### L39 · Factures électroniques émises
@@ -1911,7 +1879,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : l'état de transmission sur la fiche de chaque facture et de chaque avoir (déposé, accusé de réception, rejeté, non transmis : incident technique) ; le bouton qui transmet les factures émises avant la connexion.
-- **Règles appliquées** : `facture-electronique.md`, « Les factures aux clients publics », « Le crédit d'avoir compte dans le montant déjà payé », « Une vente à 0 % se transmet avec la catégorie de son motif », « Le code de date d'exigibilité de la TVA », « Une facture rejetée est redéposée », « Une transmission interrompue par une panne », « Émission » ; `prix-et-tva.md`, « PU HT enregistré » (celui de la facture électronique).
+- **Règles appliquées** : `facture-electronique.md`, « Le crédit d'avoir compte dans le montant déjà payé », « Une vente à 0 % se transmet avec la catégorie de son motif », « Le code de date d'exigibilité de la TVA », « Une transmission interrompue par une panne », « Émission » ; `prix-et-tva.md`, « PU HT enregistré » (celui de la facture électronique).
 - **Tests** :
   - chaque catégorie de 0 % (G, K, O, E) et sa mention ;
   - client public et professionnel non assujetti : hors plateforme, avec le message ;
@@ -1922,7 +1890,6 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux reprises en même temps ne déposent qu'une fois ;
   - navigateur : chaque geste ajouté aux fiches.
 - **Types d'activité (TA)** : une ligne exonérée par les articles 261 à 261 E du CGI repris au CIBS (soins, enseignement, location de logement) n'entre ni dans la facture électronique ni dans le e-reporting, et reste dans la caisse, les clôtures et les relevés ; les ventes de Guyane et de Mayotte non plus ; l'export et la livraison intracommunautaire y entrent (TA, D2, D7, D11). Calcul : un kinésithérapeute vend 40 séances exonérées de 5 000 (200 000), hors e-reporting, et 3 paires de semelles de 6 000 TTC à 20 % (18 000, TVA 3 000), dans le e-reporting. Entrée : `facture-electronique.md` complété (TA, partie 7.2).
-- **Marques** : « À revoir après une étude : correction S144 ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L40 · Factures électroniques reçues
@@ -1943,8 +1910,8 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - concurrence : deux réceptions de la même facture n'en gardent qu'une ;
   - navigateur : chaque geste de la liste et de la fiche, et de la fenêtre « Importer en charge » (type proposé, autre type choisi, aucune charge sans type) de N9.4-importer-en-charge-type et de images-module-24-E24.7-importer-en-charge-facture-de-piliqi.
 - **Types d'activité (TA)** : toute entreprise reçoit les factures électroniques, type et activités confondus, même celle qui ne fait que des opérations exonérées (TA, D2).
-- **Marques** : Écrans « liste « À attribuer » et factures reçues » : dessinés et acceptés (décision de l'éditeur) : `images-module-09/` (N9.5, N9.3, N9.4). « À revoir après une étude : S91 ».
-- **Relevé des lots** : le compte des factures reçues de chaque jour (factures comptées, L83) s'écrit ici, dans la transaction de la réception (écart 2 de 4.3).
+- **Marques** : Écrans « liste « À attribuer » et factures reçues » : dessinés et acceptés (décision de l'éditeur) : `images-module-09/` (N9.5, N9.3, N9.4). 
+- **Partage avec les autres lots** : le compte des factures reçues de chaque jour (factures comptées, L83) s'écrit ici, dans la transaction de la réception.
 - **Fait** : CI verte.
 
 #### L41 · E-reporting
@@ -1959,7 +1926,7 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - tests : 2 fichiers de tests existants (2 gardés avec toutes leurs assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 012 et 051 « E-reporting » (`{"v":"m","t":"ereporting"}`), vus par `hperrin` et `mjoseph`, avec l'état réel de chaque envoi (déposé, accusé de réception, rejeté) ; l'aperçu de l'e-reporting sur la fiche d'une clôture (L21).
-- **Règles appliquées** : `facture-electronique.md`, « Encaissement des services » et toutes ses sous-puces, « Les ventes aux particuliers sont déclarées par clôture journalière », « E-reporting des opérations internationales entre professionnels » ; `caisse-et-clotures.md`, « Fiche d'une clôture » ; feuille de route, étape 2 (cadence selon le régime à partir du 1er septembre 2027) ; S144 ; S19.
+- **Règles appliquées** : `facture-electronique.md`, « Encaissement des services » et toutes ses sous-puces, « E-reporting des opérations internationales entre professionnels » ; `caisse-et-clotures.md`, « Fiche d'une clôture » ; feuille de route, étape 2 (cadence selon le régime à partir du 1er septembre 2027) ; S144 ; S19.
 - **Calculs** :
   - réparation de 6 000 à 20 % payée : 6 000 déclarés au taux de 20 % ;
   - facture de 10 000 (6 000 de biens, 4 000 de service à 20 %) payée 5 000 : service encaissé 5 000 × 4 000 ÷ 10 000 = 2 000 (S144) ;
@@ -1977,15 +1944,14 @@ Les quatre « Écarts sans décision » de `cahier/2`, en « Entrée » des lots
   - ligne de l'« À faire » (QW18-1, étude W18, `etudes/etude-w18/consignes-w18.md`, décision de Claude, option recommandée, écrite dans les règles) : jamais « à transmettre » ; trois jours avant l'échéance d'une période pas acceptée, une période rejetée, une période à rattraper après une connexion tardive et une période partie sans réponse de la plateforme ont chacune leur texte ; aucune tant que la société n'est pas connectée, hors la ligne de la connexion ; en rouge dès le lendemain de l'échéance, avec le rappel de la sanction ; une période pas encore partie se dit « Pas encore transmise · échéance le JJ/MM », en bleu ; une période ne reste jamais en attente de la clôture d'une journée passée, la clôture automatique la faisant passé son minuit ;
   - navigateur : chaque geste de 012 et 051.
 - **Types d'activité (TA)** : une ligne exonérée par les articles 261 à 261 E du CGI repris au CIBS (soins, enseignement, location de logement) n'entre ni dans la facture électronique ni dans le e-reporting, et reste dans la caisse, les clôtures et les relevés ; les ventes de Guyane et de Mayotte non plus ; l'export et la livraison intracommunautaire y entrent (TA, D2, D7, D11). Calcul : un kinésithérapeute vend 40 séances exonérées de 5 000 (200 000), hors e-reporting, et 3 paires de semelles de 6 000 TTC à 20 % (18 000, TVA 3 000), dans le e-reporting. Entrée : `facture-electronique.md` complété (TA, partie 7.2).
-- **Marques** : « À revoir après une étude : correction S144 ; S19 (point de loi) ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### CT2 · Relance de la campagne après les étapes 2, 3 et 5
 
-- **But** : relancer CT1 sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit (étapes 2 et 3 de la feuille de route, et l'étape 5 de L35 et L37 ; L102 à L105, qui viennent après les cabinets, se testent en CT3 : écart 23 de 4.3).
+- **But** : relancer CT1 sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit (étapes 2 et 3 de la feuille de route, et l'étape 5 de L35 et L37 ; L102 à L105, qui viennent après les cabinets, se testent en CT3).
 - **Dépend de** : L41.
 - **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
-- **Ce que la campagne fait** : comme CT1, avec en plus la plateforme agréée remplacée par sa fausse implémentation, les clôtures du mois et de l'exercice, et l'export comptable ; la comptabilité générale de la société (L102 à L105) se teste en CT3 (écart 23 de 4.3).
+- **Ce que la campagne fait** : comme CT1, avec en plus la plateforme agréée remplacée par sa fausse implémentation, les clôtures du mois et de l'exercice, et l'export comptable ; la comptabilité générale de la société (L102 à L105) se teste en CT3.
 - **Fait** : CI verte et rapport publié.
 
 ### 3.7 Occasion (étape 14) et guichet unique OSS
@@ -2004,6 +1970,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **Tables** : `declarations_prealables`, `pieces_declaration_prealable`, `livres_police`, `rachats`, `objets_rachetes`, `mentions_rachat`, `pieces_rachat`, `presentations_livre` (`cahier/2`, partie 8) ; le rachat d'un professionnel vise (`etablissement_id`, `ligne_achat_id`) ; la facture d'achat du livre vise (`etablissement_id`, `rachat_id`), unique (S48).
 - **Modèles, policies, autorisations** : modèles des huit tables (`BelongsToEtablissement`, la déclaration préalable `BelongsToSociete`) ; « Livre de police : inscrire » (cochée par la société, S83, S86) ; « Livre de police : ouvrir et clore » (propriétaire et administrateurs de toute la société).
 - **Règles appliquées** :
+  - `livre-de-police-et-occasion.md` en entier ;
   - `cahier/1` § 4.7 en entier ; `cahier/4`, LP1 (le rachat est une pièce du journal des achats ; « Traitée » remplace « Marquer contrôlé » ; le ZIP porte les bons signés), LP2 (le produit naît du livre ; un rachat à un particulier donne une facture d'achat validée numérotée par le numéro d'ordre ; un lot d'un professionnel donne une ligne « Lot d'occasion »), LP3 (copie de la pièce facultative à l'inscription, obligatoire quand la pièce est complétée plus tard par une mention) ;
   - `achats-et-stock.md`, « Rachat à un particulier payé en espèces » (sortie de la caisse ouverte de la personne qui inscrit, comptée à la fermeture ; sans caisse ouverte, pas d'espèces) ; Q4 ;
   - S21, S22, S24, S25, S47, S48, S51, S85, S86, S87, S130, S151, S152.
@@ -2026,7 +1993,6 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
   - concurrence : deux rachats en même temps gardent une suite sans trou ; deux inscriptions du même IMEI en même temps n'en gardent qu'une ;
   - navigateur : chaque geste de 021, 039, 077, dont chaque refus de `cahier/1` § 4.7 (pièce manquante, IMEI faux ou déjà inscrit, espèces de plus de 1 000 €, vendeur non autorisé, cabinet qui tente d'écrire).
 - **Vérification de l'isolation** : continuité des suites de numéros d'ordre ; chaque rachat dans le livre de son établissement.
-- **Marques** : « À revoir après une étude : S83, S85, S86, S87 ; corrections S130, S151, S152 ; S21 (aucune copie de la pièce, contraire à LP3 sur la copie), S22, S24, S25 (points de loi) ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur de l'isolation.
 
 #### L43 · Objets d'occasion et TVA sur la marge
@@ -2036,7 +2002,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **Entrée** : `cahier/2`, parties 5 (`produits`, leur origine et leur régime de TVA) et 8, validées.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L43) ; le lot écrit tout ce qu'il décrit.
 - **Écrans** : la vente sur la marge dans 004, 030, 043 et 067 ; 079 « Stock et occasions · TVA sur marge » (`{"v":"fin","t":"stock","x":"marge"}`), pour la part objet par objet ; la ligne d'inventaire d'ouverture d'un objet d'occasion (S50) dans 020 et 059.
-- **Règles appliquées** : S10 (marge au taux du bien dans le territoire, 5,5 % pour un livre, jamais celui des objets d'art ; prix d'achat facturé sans frais de remise en état ; TVA arrondie une fois par ligne et enregistrée ; aucune TVA sur la facture ; mention « Régime particulier – Biens d'occasion ») ; `cahier/4`, LP2 ; S49, S50, S51 ; S24 (lot hétérogène) ; S88 (tout objet d'occasion vendu sur la marge passe par le livre, même acheté à un commerçant, seul ou en lot).
+- **Règles appliquées** : `tva-sur-la-marge.md` en entier ; S10 (marge au taux du bien dans le territoire, 5,5 % pour un livre, jamais celui des objets d'art ; prix d'achat facturé sans frais de remise en état ; TVA arrondie une fois par ligne et enregistrée ; aucune TVA sur la facture ; mention « Régime particulier – Biens d'occasion ») ; `cahier/4`, LP2 ; S49, S50, S51 ; S24 (lot hétérogène) ; S88 (tout objet d'occasion vendu sur la marge passe par le livre, même acheté à un commerçant, seul ou en lot).
 - **Calculs** (centimes) :
   - téléphone acheté 12 000, revendu 18 000 en métropole : marge 6 000, TVA 6 000 × 20 ÷ 120 = 1 000, HT de la marge 5 000, hors marge 12 000 ;
   - acheté 10 000, revendu 12 703 : marge 2 703, TVA 450,5 → 451, HT de la marge 2 252 ;
@@ -2052,7 +2018,6 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
   - option ligne par ligne pour la TVA normale ;
   - isolation : un objet d'un établissement ne se vend jamais dans un autre ;
   - navigateur : chaque geste ajouté à la caisse, à la facture, à 079 et à l'inventaire.
-- **Marques** : « À revoir après une étude : S10, S24 (points de loi) ; S88 ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L44 · Registre des objets, dépôt-vente et globalisation
@@ -2074,7 +2039,6 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
   - globalisation : réglage daté, en ajout seul ;
   - isolation : le registre d'un établissement ne montre rien d'un autre ; un vendeur ne voit ni le registre ni les marges ;
   - navigateur : chaque geste de 076, 078, 079, 109 ; filtres sur la liste déjà chargée (zéro requête).
-- **Marques** : « À revoir après une étude : S10, S23 (points de loi) ».
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L106 · Registre des métaux précieux et fiche individuelle de police
@@ -2085,7 +2049,7 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : E8.8 (`E8.8-creation-limites-connues`) ; la case « Objets d'occasion » et l'aide du livre de police.
 - **Ce que le lot écrit** : la mention à la case « Hébergement » et à la case « Objets d'occasion », et la page d'aide qui dit ce que la loi demande et que PILIQI ne le tient pas (L108 la publie).
-- **Règles appliquées** : `activites-et-limites.md` : « fiche individuelle de police des clients étrangers d'un établissement … » (§12), « dans un établissement « Objets d'occasion » » (§22) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §22 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `activites-et-limites.md` : « fiche individuelle de police des clients étrangers d'un établissement … » (§12), « dans un établissement « Objets d'occasion » » (§22) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §22 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : la mention montrée à la création et sur la case cochée, jamais ailleurs ; navigateur : la bulle et le lien d'aide.
 - **Vérification de l'isolation** : aucune table.
 - **Fait** : CI verte.
@@ -2099,14 +2063,14 @@ Selon S52, l'étape 14 se partage : le livre de police, les objets d'occasion et
 - **Écrans** : la page « Ventes à distance dans l'Union » avec le bloc « Guichet unique (OSS) », ses fenêtres « Noter l'inscription » et « Noter la fin de l'inscription » et la page de la société inscrite (`images-module-07/` N7.8) ; la fiche d'une facture au taux du pays du client et le refus d'une vente à distance sans inscription (`images-module-07/` N7.14) ; la page « TVA » de la société avec le guichet unique (`images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html`) ; la page « Guichet unique (OSS) » et ses déclarations prête, déposée, payée, néant et en retard, avec les fenêtres « Noter le dépôt » et « Noter le paiement » (`images-module-07/` N7.15) ; la fiche fiscale du dossier et l'échéancier du cabinet (`images-module-03/` E3.11, E3.13) ; l'onglet « TVA » du dossier avec la déclaration du guichet (`images-module-14/` N14.5).
 - **Ce que le lot écrit** : le référentiel daté des taux des pays de l'Union, rempli par la commande de l'éditeur depuis la TEDB ; l'inscription et sa fin notées, en ajout seul, qui lèvent ou rendent le refus de L21 au-delà de 10 000 € de ventes à distance dans l'année ; la ligne au taux du pays du client (pays, taux, PU TTC depuis le PU HT français) ; la nature `oss` de `totaux_ventes_taux_jour` ; la déclaration de chaque trimestre préparée depuis les totaux, ses corrections, ses états, ses notes de dépôt et de paiement, son « À faire » et l'échéance du dossier ; le registre de chaque trimestre ; le compte `44575` dans les écritures générées, un seul pour tous les pays, l'écriture du dépôt au journal `TV`, le paiement écrit par l'affectation de son opération de banque, `4674` pour le total négatif d'un pays et le trop-payé (QW19-3) ; les lignes E2, E3 et F8 de la CA3, la TVA du guichet n'entrant jamais dans `TvaDeLaPeriode`.
 - **Calculs** : ceux de `guichet-unique-oss.md`, avec leurs exemples chiffrés dans `regles.json` : le PU TTC au taux du pays (39,90 € TTC, PU HT 33,25 €, 40,23 € TTC à 21 %) ; la TVA du portail, base × taux arrondie au centime, à côté de la TVA enregistrée, et son écart en `658` ou `758` ; les totaux par pays, négatifs permis, sans compensation, et le total à payer, jamais négatif ; la correction d'un avoir émis après le trimestre de sa ligne, déclaré ou non, dans les trois ans de sa date limite.
-- **Tests** : chaque règle de `guichet-unique-oss.md`, de part et d'autre de chaque seuil et de chaque date : le seuil de 10 000 € avec et sans inscription ; la date d'effet (premier jour du trimestre, ou première vente avec une demande au plus tard le 10 du mois suivant, le 10 et le 11) ; la fin au premier jour d'un trimestre, et la vente à distance refusée de ce jour à une nouvelle inscription ; la quarantaine de deux ans ; la note annulée avant et après une ligne taxée au guichet ; le taux d'un pays à la veille et au jour d'un changement, et un pays sans taux connu ; un bien enlevé par le client, une ligne sur la marge, un établissement d'un DOM, de la Guyane ou d'une collectivité, une livraison vers Monaco et vers les îles Canaries, jamais au guichet ; le trimestre d'un bien à sa livraison et à un acompte, d'un service à son exécution et à un acompte, jamais à l'encaissement, sous l'option pour les débits aussi ; une ligne datée d'un trimestre déjà déposé ; un avoir du même trimestre, d'un trimestre déclaré, d'un trimestre fini pas encore déposé, au dernier jour des trois ans et au lendemain, et après la déclaration finale ; la TVA du guichet jamais dans la TVA de la période, la TVA à payer de la CA3, le report du crédit ni une carte de la TVA ; une société en franchise en base, au remboursement forfaitaire agricole ou en activité exonérée, sans note d'inscription, sa vente à distance refusée au-delà du seuil ; un bien expédié à un professionnel de l'Union avec un n° que VIES dit valide, avec un n° qu'il ne dit pas valide, sans n°, et un produit soumis à accise sans n° ; le registre et chacune de ses colonnes ; la déclaration néant ; un pays négatif et un total qui le serait ; les états de la déclaration et le retard au lendemain de la date limite ; le dépôt et le paiement notés par chacun des trois comptes permis et refusés à tout autre, la double authentification, le jeton, la correction par une nouvelle note ; la société suspendue ; isolation : l'inscription, le cumul, la déclaration, le registre et les notes d'une société ne se lisent jamais d'une autre, un établissement ne voit ni cumul ni déclaration ni l'inscription, un cabinet sans la TVA de la société ne lit pas la déclaration, un administrateur d'une sélection d'établissements non plus ; concurrence (groupe `concurrence`) : deux ventes à distance qui franchissent ensemble le seuil, deux notes du dépôt du même trimestre, une vente pendant la note de l'inscription ; navigateur : chaque geste des écrans du lot, dont « Noter l'inscription », « Noter la fin de l'inscription », « Noter le dépôt », « Noter le paiement », le choix du taux sur la ligne et chaque téléchargement.
+- **Tests** : chaque règle de `guichet-unique-oss.md`, de part et d'autre de chaque seuil et de chaque date : le seuil de 10 000 € avec et sans inscription ; la date d'effet (premier jour du trimestre, ou première vente avec une demande au plus tard le 10 du mois suivant, le 10 et le 11) ; la fin au premier jour d'un trimestre, et la vente à distance refusée de ce jour à une nouvelle inscription ; la quarantaine de deux ans ; la note annulée avant et après une ligne taxée au guichet ; le taux d'un pays à la veille et au jour d'un changement, et un pays sans taux connu ; un bien enlevé par le client, une ligne sur la marge, un établissement d'un DOM, de la Guyane ou d'une collectivité, une livraison vers Monaco et vers les îles Canaries, jamais au guichet ; le trimestre d'un bien à sa livraison et à un acompte, d'un service à son exécution et à un acompte, jamais à l'encaissement, sous l'option pour les débits aussi ; une ligne datée d'un trimestre déjà déposé ; un avoir du même trimestre, d'un trimestre déclaré, d'un trimestre fini pas encore déposé, au dernier jour des trois ans et au lendemain, et après la déclaration finale ; la TVA du guichet jamais dans la TVA de la période, la TVA à payer de la CA3, le report du crédit ni une carte de la TVA ; une société en franchise en base, au remboursement forfaitaire agricole ou en activité exonérée, sans note d'inscription, sa vente à distance refusée au-delà du seuil ; un bien expédié à un professionnel de l'Union avec un n° que VIES dit valide, avec un n° qu'il ne dit pas valide, sans n°, et un produit soumis à accise sans n° ; le registre et chacune de ses colonnes ; la déclaration néant ; un pays négatif et un total qui le serait ; les états de la déclaration et le retard au lendemain de la date limite ; le dépôt et le paiement notés par chacun des trois comptes permis et refusés à tout autre, la double authentification, le jeton, la correction par une nouvelle note ; la société suspendue ; isolation : l'inscription, le cumul, la déclaration, le registre et les notes d'une société ne se lisent jamais d'une autre, un établissement ne voit ni cumul ni déclaration ni l'inscription, un cabinet sans la TVA de la société ne lit pas la déclaration, un administrateur d'une sélection d'établissements non plus ; concurrence (groupe `concurrence`) : deux ventes à distance qui franchissent ensemble le seuil, deux notes du dépôt du même trimestre, une vente pendant la note de l'inscription ; navigateur : chaque geste des écrans du lot, dont le choix du taux sur la ligne et chaque téléchargement.
 - **Vérification de l'isolation** : chaque table nouvelle, par société (inscriptions et leurs fins, déclarations, notes de dépôt et de paiement) ; le référentiel des taux, table du site sans société, dans la liste des tables du site de `app:verifier-isolation`.
 - **Marques** : Écrans « déclaration OSS et pays de destination » : les écrans du guichet unique sont dessinés et acceptés (décision de l'éditeur) : `images-module-07/` (N7.8, N7.14, N7.15) ; `images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html` ; `images-module-03/` (E3.11, E3.13) ; `images-module-14/` (N14.5) ; ses règles sont écrites dans `guichet-unique-oss.md`.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 ### 3.8 Cabinets et lien avec le client
 
-Le cabinet n'entre jamais dans un établissement de son client : il lit les pièces dans le dossier de ce client, selon les huit cases (`cabinets.md`, « Nouveau PILIQI »). La production du cabinet est une donnée de la société du cabinet ; le client la lit par le lien (S40).
+Le cabinet n'entre jamais dans un établissement de son client : il lit les pièces dans le dossier de ce client, selon les huit cases (`cabinets.md`). La production du cabinet est une donnée de la société du cabinet ; le client la lit par le lien (S40).
 
 #### L46 · Inscription et vérification du cabinet
 
@@ -2124,15 +2088,13 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - la liste d'étapes de l'arrivée du propriétaire (code du courrier, vérification à l'Ordre, collaborateurs, clients).
 - **Tables** : `cabinets` (portée société du cabinet).
 - **Ce que le lot écrit** : le contrôle du code d'activité au répertoire Sirene avant tout courrier, 69.20Y (NAF 2025) ou 69.20Z (NAF rév. 2) (TA, D14) ; l'établissement du cabinet, créé à l'inscription comme pour toute société, où il facture ses honoraires (L69 ; TA, partie 5) ; l'interface `AnnuaireDeLOrdre` et sa fausse implémentation ; la vérification par l'éditeur quand l'annuaire n'offre pas d'accès automatique (commande `editeur:verifier-ordre`, écran en L84) ; les états validé, vérifié, suspendu, révoqué, radié.
-- **Règles appliquées** : `cabinets.md`, « Cabinets d'expertise comptable » et ses sous-puces sur l'inscription, le code 69.20Z, l'Ordre, l'arrivée, « Tant que le cabinet n'est pas validé », « Tant qu'il est suspendu », « Une correction de son SIREN », « Sa révocation » ; protocole, point 2 (refus « Ce SIREN ne peut pas être invité par votre cabinet. ») ; `isolation-et-lectures.md`, « Espace d'un cabinet d'expertise comptable vérifié et actif ».
+- **Règles appliquées** : `cabinets.md`, « Cabinets d'expertise comptable » et ses sous-puces sur l'inscription, le code 69.20Z, l'Ordre, l'arrivée, « Tant qu'il est suspendu », « Une correction de son SIREN », « Sa révocation » ; protocole, point 2 (refus « Ce SIREN ne peut pas être invité par votre cabinet. ») ; `isolation-et-lectures.md`.
 - **Tests** :
   - codes d'activité 69.20Y et 69.20Z acceptés ; un autre refusé ; absent : contrôle par l'éditeur ;
   - tant que le cabinet n'est pas validé, contrôlé, vérifié et actif, il n'invite ni ne voit aucun client ;
   - correction du SIREN : contrôle et vérification à refaire, liens gardés sans accès ;
   - isolation : un cabinet ne voit rien d'un autre cabinet ;
   - navigateur : chaque geste de 211 et 212.
-- **Marques** : « Entrée : TA reporté dans `cabinets.md` et `societe-et-etablissements.md` (69.20Y, établissement du cabinet) et dans la parenthèse sur 69.20Z de la troisième exception du protocole, point 2, que l'éditeur met à jour, avant le 01/01/2027 (TA, D14) ; dans `cahier/2`, la garde `etablissements_jamais_dans_un_cabinet` retirée ».
-- **Questions ouvertes (relevé des lots)** : S205 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
 #### L47 · Équipe du cabinet
@@ -2149,7 +2111,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - 210 « Collaborateurs » (`{"v":"c","t":"collab"}`), vu par `claire` ;
   - 219 « Équipe et droits » (`{"v":"team"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc`.
 - **Ce que le lot écrit** : la qualité de chaque membre et sa vérification, le responsable du dispositif anti-blanchiment et les rôles de chaque dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation ; gestionnaire de paie et juriste en plus) de `equipe-du-cabinet.md`, sans matrice de droits par personne : les droits d'un membre suivent ses rôles, et aucun rôle ne donne de rôle (la matrice de `COMPTES.md` ne s'applique pas, étude de la partie 13, C13.6) ; chaque compte créé par le propriétaire seul, identifiant de 8 chiffres, premier mot de passe choisi en sa présence faute de poste reconnu ; l'équipe de chaque dossier, composée par le propriétaire ; transmission de la propriété du cabinet.
-- **Règles appliquées** : `equipe-du-cabinet.md`, « Équipe du cabinet » ; `cabinets.md`, « Établissement et honoraires » (le cabinet a ses établissements, où ses membres travaillent avec les autorisations que leur coche son propriétaire ; il n'a pas d'administrateur ; étude de la partie 13, C13.3), « Le propriétaire du cabinet seul crée », « La propriété d'un cabinet se transmet », « Un compte d'un cabinet appartient au cabinet » ; `comptes-et-equipe.md`, « Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet » ; `cahier/1` § 2 « Règles de gestion ».
+- **Règles appliquées** : `equipe-du-cabinet.md`, « Équipe du cabinet » ; `cabinets.md`, « Établissement et honoraires » (le cabinet a ses établissements, où ses membres travaillent avec les autorisations que leur coche son propriétaire ; il n'a pas d'administrateur ; étude de la partie 13, C13.3), « Un compte d'un cabinet appartient au cabinet » ; `comptes-et-equipe.md`, « Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet » ; `cahier/1` § 2 « Règles de gestion ».
 - **Tests** :
   - le propriétaire seul crée, suspend, réactive, retire, réintègre ; chaque autre essai refusé ;
   - un membre ne voit que les dossiers où il a un rôle, et dans chacun ce que son rôle ouvre ; ailleurs, « Page introuvable. » ;
@@ -2157,14 +2119,13 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - double authentification obligatoire pour un compte du cabinet (S79, L07) ;
   - isolation : un compte du cabinet n'a jamais d'affectation ni de case dans la société d'un client ;
   - navigateur : chaque geste de 210 et 219.
-- **Marques** : « À revoir après une étude : équipe et rôles du cabinet (Q2), dont le rôle des collaborateurs dans l'établissement du cabinet (TA, partie 5) ».
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
 #### L48 · Dossiers, invitations et liens
 
-- **But** : le cabinet tient un dossier par SIREN, lié ou non à une société PILIQI ; il invite, demande le rattachement, et le lien naît.
+- **But** : le cabinet invite un client par « Inviter un client » ou demande le rattachement d'une société inscrite ; le lien naît, et avec lui, dans la même transaction, le dossier du client ; aucun dossier ne se crée à la main ni pour un client hors de PILIQI.
 - **Dépend de** : L47.
-- **Entrée** : `cahier/2`, partie 3 (`dossiers_cabinet`, `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`), validée, d'après `en-cours/CLIENT-PAS-SUR-PILIQI.md`.
+- **Entrée** : `cahier/2`, partie 3 (`dossiers_cabinet`, `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`), validée.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `app-filament.md`, `app-http-console-et-autres.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-1.md`, `tests-feature-2.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - garde tels quels 24 fichiers : `ExpirerInvitationsDesCabinets.php`, `PurgerInvitationsDesCabinets.php`, `InviterUneEntrepriseAction.php`, `RefuserLInvitationAction.php`, `RefuserLaDemandeDeLienAction.php` et 19 autres ;
   - reçoit de L01, déjà renommés, 14 fichiers, qu'il garde ensuite tels quels : `AccepterLInvitationAction.php`, `AccepterLaDemandeDeLienAction.php`, `DesignerUnCabinetAction.php`, `LienCabinet.php`, `EnvoiDesLiensDesCabinets.php` et 9 autres ;
@@ -2174,30 +2135,30 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - ajoute la table nouvelle `dossiers_cabinet`, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** :
   - 110 « Bonjour Claire » (`{"v":"home"}`) et 209 « Cabinet Exemple » (`{"v":"c","t":"dash"}`), vus par `claire`, `paul`, `ines`, `sarah`, `marc` ;
-  - 213 « Clients » (`{"v":"c","t":"clients"}`), vu par `claire`, `paul`, `ines`, `marc` : « Nouveau dossier » et « Inviter sur PILIQI », ce dernier depuis la fiche du dossier, au seul propriétaire, jamais une invitation hors d'un dossier (étude de la partie 13, C13.6) ; invitations et demandes ;
+  - 213 « Clients » (`{"v":"c","t":"clients"}`), vu par `claire`, `paul`, `ines`, `marc` : « Inviter un client », au seul propriétaire ; invitations et demandes ;
   - 103 « Cabinet comptable » (`{"v":"s","t":"cab"}`), vu par `nlebrun`, `shaddad`, `jmasson`, `cferrand` (propriétaires) ;
   - 099 « Liaison et partage » (`{"v":"mc","t":"liaison"}`), vu par `jmorel`, `srenaud`, `drak`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
   - la page d'activation `/invitation-cabinet/{jeton}` et la page de rattachement ;
-  - l'étape 2 de la page d'activation avec une autre formule que la Complète : la société validée sans lien, l'invitation « En attente » (`images-module-13/` N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete) ; l'entrée « [Cabinet] attend votre lien : le lien avec un cabinet est dans la Complète. » de l'« À faire » du propriétaire, dans l'espace de la société, et sa fenêtre « Refuser l'invitation » (`images-module-24/` N24.14-a-faire-cabinet-attend-votre-lien, N24.14-refuser-l-invitation-fenetre) ; la page « Dossiers » du cabinet avec l'invitation « En attente », sans la raison ni date de fin (`images-module-24/` N24.14-dossiers-invitation-en-attente) ; le premier bouton de l'entrée, « Changer votre formule et vos options », et la prise de la Complète qui fait naître le lien : L83 ;
+  - l'étape 2 de la page d'activation sans « Votre comptable » : la société validée sans lien, l'invitation « En attente » (`images-module-13/` N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete) ; l'entrée « [Cabinet] attend votre lien : il demande « Votre comptable ». » de l'« À faire » du propriétaire, dans l'espace de la société, et sa fenêtre « Refuser l'invitation » (`images-module-24/` N24.14-a-faire-cabinet-attend-votre-lien, N24.14-refuser-l-invitation-fenetre) ; la page « Dossiers » du cabinet avec l'invitation « En attente », sans la raison ni date de fin (`images-module-24/` N24.14-dossiers-invitation-en-attente) ; le premier bouton de l'entrée, « Ajouter « Votre comptable » », et l'ajout qui fait naître le lien : L83 ;
   - « Portefeuille », les seuls dossiers où le membre tient un rôle, avec ce rôle (`images-module-13/` N13.6-portefeuille-proprietaire) ; la fiche d'un dossier après « Valider cette équipe » (`images-module-1d/` images-module-13-R13.3-dossier-equipe-validee).
-- **Tables** : `dossiers_cabinet` (portée société du cabinet, unique (`societe_id`, `siren`), `lien_id` facultatif par (`societe_id`, `lien_id`) vers `liens_cabinet` (`cabinet_id`, `id`)), `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`.
+- **Tables** : `dossiers_cabinet` (portée société du cabinet, unique (`societe_id`, `siren`), `lien_id` par (`societe_id`, `lien_id`) vers `liens_cabinet` (`cabinet_id`, `id`)), `invitations_cabinet`, `invitations_cabinet_etablissements`, `liens_cabinet`.
 - **Règles appliquées** :
-  - `cabinets.md`, « Un client est une société PILIQI », « Du côté du cabinet, seul son propriétaire », « Il invite uniquement par le SIREN », « Une invitation ou une demande sans réponse expire », « (a) Entreprise pas encore inscrite », « Sur la page de son invitation, la personne choisit aussi sa formule » (S095), « (b) Société déjà inscrite », « Le propriétaire d'une société inscrite peut aussi désigner », « Un rattachement ne valide jamais », « Le lien et les demandes d'une société non validée », « Du côté du client, seul son propriétaire », « Le propriétaire du client ou celui du cabinet met fin au lien », « Au plus 50 invitations et demandes » ;
+  - `cabinets.md`, « Un client est une société PILIQI », « Du côté du cabinet, seul son propriétaire », « Une invitation ou une demande sans réponse expire », « (a) Entreprise pas encore inscrite », « Sur la page de son invitation, la personne choisit aussi ses fonctions », « (b) Société déjà inscrite », « Un rattachement ne valide jamais », « Le lien et les demandes d'une société non validée », « Du côté du client, seul son propriétaire », « Le propriétaire du client ou celui du cabinet met fin au lien », « Au plus 50 invitations et demandes » ;
   - protocole, point 2 (ce qu'apprend le cabinet d'un SIREN déjà inscrit) ;
-  - `en-cours/CLIENT-PAS-SUR-PILIQI.md` (décisions de l'éditeur : le cabinet travaille par le SIREN ; le comptable choisit tout, type d'activité compris ; le client n'ouvre que son compte, avec son adresse et son mot de passe ; les coordonnées se copient à l'activation, jamais partagées) ;
+  - `cabinets-suite.md` en entier (seulement ses clients liés, garde « client lié », invitation d'un client et sa page, causes, messages et effets de la fin d'un lien) ; `equipe-du-cabinet.md`, naissance d'un dossier ; `tables-de-la-base-suite.md` (fiche client reliée à son dossier, garde en base, dossier au lien terminé, verrous d'un dossier) ; `isolation-cabinets.md` ;
   - S42, S43, S44, S71, S72, S74, S75, S126, S127, S128, S129, S132.
 - **Tests** :
-  - dossier non lié : il ne contient que ce que le cabinet a saisi et ne lit rien d'une société inscrite ; le SIREN d'un dossier est unique dans le cabinet seulement ;
-  - créer un dossier ne révèle jamais qu'un SIREN est inscrit (S126) ; seule l'invitation l'apprend, comme le protocole le permet ;
+  - aucun dossier sans lien : ni à la main, ni par une invitation envoyée, refusée, retirée ou expirée, ni par une validation sans « Votre comptable » ; un dossier par SIREN dans le cabinet ; un nouveau lien reprend le dossier au lien terminé de ce SIREN ;
+  - rien ne révèle qu'un SIREN est inscrit (S126) ; seule l'invitation l'apprend, comme le protocole le permet ;
   - invitation d'un SIREN libre : contrôle au répertoire à l'invitation et à l'activation ; la société naît validée, identité lue au registre national des entreprises, de type « Entreprise » (TA, partie 5), avec les établissements qu'elle choisit sur la page de son invitation (TA, partie 4) ; une seule invitation ouverte par cabinet et par SIREN ;
   - adresse de l'invitation déjà celle d'un propriétaire : activation refusée, sans rien dire d'autre (S44) ;
   - SIREN d'un cabinet inscrit : refus exact du protocole ;
   - SIREN déjà inscrit : demande de rattachement ; jusqu'au lien, le cabinet ne connaît que le SIREN saisi ;
   - expiration à 7 jours ; 50 invitations et demandes par jour et par cabinet, la 51e refusée ;
   - un seul cabinet à la fois pour un client ; en lier un autre met fin au précédent ;
-  - « Mon cabinet » n'existe pas pour une société non reliée (S127) ; 103 ne montre que l'équipe du dossier (S128) et n'est ouvert qu'au propriétaire (S129) ;
+  - « Mon expert-comptable » ne se montre qu'avec « Votre comptable » (S127) ; 103 ne montre que l'équipe du dossier (S128) et n'est ouvert qu'au propriétaire (S129) ;
   - isolation : un client ne voit jamais un autre client du cabinet ; un membre ne voit que les dossiers où il a un rôle ;
-  - invitation acceptée avec une autre formule que la Complète (S095) : la société naît validée, sans lien, et l'abonnement commence ; l'invitation passe « En attente », que l'expiration à 7 jours ne touche jamais, et le cabinet la voit « En attente », sans la raison ni date de fin ; l'entrée « [Cabinet] attend votre lien » ne se montre qu'au propriétaire, dans l'espace de la société, jamais dans un établissement, et s'arrête quand l'invitation prend fin ; le cabinet la retire, et le propriétaire de la société la refuse depuis l'entrée, avec la double authentification redemandée même sur un appareil de confiance, un jeton, et le journal d'audit de la société et celui du cabinet (`cabinets.md`, QW14-1, décision de Claude, option recommandée) ; tout autre compte refusé ; elle s'efface 48 heures après sa fin, 7 jours après un refus (`cabinets.md` et `conservation-et-effacements.md`, QW14-7, décision de Claude, option recommandée) ; avec la Complète, le lien naît à l'acceptation, comme avant ;
+  - invitation acceptée sans « Votre comptable » : la société naît validée, sans lien, et l'abonnement commence ; l'invitation passe « En attente », que l'expiration à 7 jours ne touche jamais, et le cabinet la voit « En attente », sans la raison ni date de fin ; l'entrée « [Cabinet] attend votre lien » ne se montre qu'au propriétaire, dans l'espace de la société, jamais dans un établissement, et s'arrête quand l'invitation prend fin ; le cabinet la retire, et le propriétaire de la société la refuse depuis l'entrée, avec la double authentification redemandée même sur un appareil de confiance, un jeton, et le journal d'audit de la société et celui du cabinet (`cabinets.md`, QW14-1, décision de Claude, option recommandée) ; tout autre compte refusé ; elle s'efface 48 heures après sa fin, 7 jours après un refus (`cabinets.md` et `conservation-et-effacements.md`, QW14-7, décision de Claude, option recommandée) ; avec elle, le lien naît à l'acceptation ;
   - une société dont l'invitation d'un cabinet est « En attente » accepte la demande de rattachement d'un autre cabinet : l'invitation prend fin dans la même transaction, « Close » pour son cabinet, et seule la demande devient le lien (`cabinets.md`, QW14-6, décision de Claude, option recommandée) ;
   - concurrence : deux activations du même jeton, une seule société ; deux invitations du même SIREN en même temps, une seule ouverte ; le retrait d'une invitation « En attente » par le cabinet et son refus par le propriétaire de la société en même temps, un seul geste écrit (`cabinets.md`, S201) ;
   - « Portefeuille » : les seuls dossiers où le membre tient lui-même un rôle, chacun avec son rôle et ce que lit la liste « Dossiers », sans autre chiffre ; « Dossiers » reste la liste de tous les dossiers qu'il ouvre, tous pour le propriétaire du cabinet ; un dossier où il n'a pas de rôle n'est jamais dans son portefeuille (`ecrans.md`, QW15-6, décision de Claude, option recommandée) ;
@@ -2205,10 +2166,8 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - navigateur : chaque geste de 110, 209, 213, 103, 099 et des pages d'activation et de rattachement ; chaque geste de N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete, N24.14-a-faire-cabinet-attend-votre-lien (hors son premier bouton, en L83), N24.14-refuser-l-invitation-fenetre et N24.14-dossiers-invitation-en-attente ; chaque geste de N13.6-portefeuille-proprietaire et de la fiche d'un dossier dont l'équipe est validée.
 - **Types d'activité (TA)** : une société invitée est de type « Entreprise » et choisit ses établissements sur la page de son invitation, comme à l'inscription (TA, parties 4 et 5). Entrée : `cabinets.md` (type d'un client invité) et, dans `cahier/2`, la colonne `type_activite` et sa contrainte `invitations_cabinet_type_connu` retirées, les établissements choisis dans `invitations_cabinet_etablissements` (étude de la partie 13, C13.4).
 - **Marques** :
-  - Écrans « page d'activation du client invité, et ses états lien expiré et déjà utilisé (`en-cours/CLIENT-PAS-SUR-PILIQI.md`, point 7) » : la page d'activation du client invité, ses deux étapes et ses états (lien plus valable, adresse déjà prise, cabinet suspendu) sont dessinés et acceptés (décision de l'éditeur) : `images-module-13/` N13.5 ; ses textes sont ceux de `cabinets.md` (QW13-5, décision de Claude, option recommandée) ; la fenêtre « Inviter sur PILIQI » est dessinée : `images-module-13/` (R13.3) ; `images-module-24/` (R24.1).
-  - « À revoir après une étude : client pas sur PILIQI (en cours) ; S71, S72, S74, S75 ; corrections S126 à S129, S132 ».
-- **Relevé des lots** : le lien avec un cabinet et l'expert-comptable déclaré n'existent que dans la Complète : garde de L90 ; leur fin par une baisse de formule : L83. Écrans : la fenêtre « Inviter sur PILIQI » (R13.3, R24.1 : le mot de passe redemandé avant l'envoi, les activités nommées comme les règles), les premières étapes d'une société invitée (N24.11 : validée sans courrier, QW13-6), l'invitation « En attente » d'une société validée sans la Complète (S095) : l'étape 2 de la page d'activation sans la Complète (N13.5), l'entrée de l'« À faire » du propriétaire, le refus de l'invitation depuis son espace et la page « Dossiers » du cabinet (N24.14) ; la prise de la Complète qui fait naître le lien est en L83 (étude W14, `etudes/etude-w14/classement.json` et `etudes/etude-w14/consignes-w14.md` ; `images-module-1d/LISEZMOI-ECH-W14a.md`, `images-module-1d/LISEZMOI-ECH-W14b.md`).
-- **Questions ouvertes (relevé des lots)** : S095, S190, S192, S198, S202, S205 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW14-1 (refus depuis l'« À faire »), QW14-2 (établissements, cases et partages du lien né de l'invitation), QW14-3 (textes), QW14-6 (demande d'un autre cabinet) et QW14-7 (effacement d'une invitation refusée), posées à l'éditeur par l'étude W14 (`etudes/etude-w14/consignes-w14.md`, « Résumé ») : leur option a est écrite dans `cabinets.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-6 (« Portefeuille »), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `ecrans.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+  - Écrans « page d'activation du client invité, et ses états lien expiré et déjà utilisé » : la page d'activation du client invité, ses deux étapes et ses états (lien plus valable, adresse déjà prise, cabinet suspendu) sont dessinés et acceptés (décision de l'éditeur) : `images-module-13/` N13.5 ; ses textes sont ceux de `cabinets.md` (QW13-5, décision de Claude, option recommandée) ; la fenêtre « Inviter sur PILIQI » est dessinée : `images-module-13/` (R13.3) ; `images-module-24/` (R24.1).
+- **Garde** : le lien avec un cabinet et l'expert-comptable déclaré n'existent qu'avec « Votre comptable » (L90) ; leur fin par son retrait et le lien né de son ajout : L83.
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation et second contrôle.
 
 #### L49 · Autorisations du lien et pièces du client
@@ -2237,7 +2196,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - Ventes et achats : la lecture des pièces sans aucune copie ; le suivi pièce par pièce ; les questions, auxquelles répond tout compte de la société qui voit la pièce (S78) ; l'export CSV d'un journal, sans autorisation à part, inscrit au journal d'audit du client (réponse 13 de l'éditeur) ; le ZIP du mois par la préparation du téléchargement (S59) ;
   - le livre de police lu comme pièce du journal des achats, « Traitée » au lieu de « Marquer contrôlé » (LP1, S130) ;
   - les charges : le cabinet voit, ajoute, saisit, valide, corrige et renvoie (L34).
-- **Règles appliquées** : `cabinets.md`, « Nouveau PILIQI » ; `cahier/2`, parties 3 et 4, RG-BD-05 ; `isolation-et-lectures.md`, « Pour le propriétaire d'un cabinet », « Pour le propriétaire d'une société », « Liens entre cabinets et sociétés » ; `cahier/1` § 22 (EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07) ; S41, S59, S70, S73, S77, S78, S130, S131.
+- **Règles appliquées** : `cabinets.md` ; `cahier/2`, parties 3 et 4, RG-BD-05 ; `isolation-et-lectures.md`, « Liens entre cabinets et sociétés » ; `cahier/1` § 22 (EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07) ; S41, S59, S70, S73, S77, S78, S130, S131.
 - **Tests** :
   - la base refuse toute autre clé que les huit pour un cabinet (clé étrangère) ;
   - aucun compte d'un cabinet n'ouvre le panneau d'un établissement : le serveur le refuse ;
@@ -2248,8 +2207,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - concurrence : retrait d'une case pendant une lecture : la lecture suivante est refusée ;
   - navigateur : chaque geste de chaque onglet et de 214 ; passer de Journaux à Mois par mois avec les données déjà chargées (zéro requête).
 - **Vérification de l'isolation** : chaque ligne d'une table de lien a ses deux clés composées vers `liens_cabinet` ; aucune clé du cabinet vers une table d'établissement hors des tables de lien.
-- **Types d'activité (TA)** : les autorisations d'achats et de stock du cabinet lié s'ouvrent dans les établissements « Revente d'articles », au lieu des clients « Commerce ou atelier » (TA, partie 5). Entrée : `cabinets.md` réécrit.
-- **Marques** : « À revoir après une étude : S70, S73, S77, S78 ; corrections S130, S131 ; `cahier/4`, LP1 ».
+- **Types d'activité (TA)** : les autorisations d'achats et de stock du cabinet lié s'ouvrent dans les établissements « Revente d'articles », au lieu des clients « Commerce ou atelier » (TA, partie 5).
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation et second contrôle.
 
 #### L50 · Expert-comptable déclaré
@@ -2266,7 +2224,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - tests : 19 fichiers de tests existants (4 gardés avec toutes leurs assertions, 15 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : la déclaration dans 103 ; la page « Ventes et achats » de l'espace de la société, avec ses trois vues, le suivi des pièces, les questions au client et l'export CSV, sans jamais changer une pièce (décision de l'éditeur ; étude de la partie 13, C13.1) ; les pages Charges et TVA pour ses comptes ; le lien de 7 jours où la personne choisit son mot de passe ; la page « Justificatifs » de l'expert-comptable déclaré (`images-module-16/` N16.1-justificatifs-expert-comptable-declare) ; la fenêtre « Inviter votre expert-comptable » à créer l'espace de son cabinet et son e-mail (`images-module-1d/` images-module-13-E13.2-inviter-votre-expert-comptable ; `images-module-13/` EM13.1-email-invitation-a-creer-l-espace-du-cabinet).
-- **Règles appliquées** : `cabinets.md`, « L'expert-comptable déclaré par une société », « Une société dont l'expert-comptable n'a pas encore d'espace », « Seul le propriétaire de la société déclare », « Le SIREN déclaré doit exister », « Le SIREN d'un cabinet déjà vérifié », « Déclarer remplace », « Pour chaque personne », « Ce compte n'a jamais son identifiant pour mot de passe », « PILIQI envoie à cette adresse un lien valable 7 jours », « Tant que la déclaration attend son cabinet », « La déclaration naît », « Le jour où un cabinet de ce SIREN est inscrit », « L'expert-comptable entre désormais », « Jusque-là, le cabinet n'apprend rien », « La déclaration prend fin aussi » ; `comptes-et-equipe.md`, « Expert-comptable de la société » ; protocole, point 2 (quatrième exception, et aucune unicité du SIREN déclaré hors de la société).
+- **Règles appliquées** : `cabinets.md`, « Une société dont l'expert-comptable n'a pas encore d'espace », « Seul le propriétaire de la société déclare », « Le SIREN déclaré doit exister », « Déclarer remplace », « Pour chaque personne », « Ce compte n'a jamais son identifiant pour mot de passe », « PILIQI envoie à cette adresse un lien valable 7 jours », « Tant que la déclaration attend son cabinet », « La déclaration naît », « Le jour où un cabinet de ce SIREN est inscrit », « L'expert-comptable entre désormais », « Jusque-là, le cabinet n'apprend rien », « La déclaration prend fin aussi » ; `comptes-et-equipe.md`, « Expert-comptable de la société » ; protocole, point 2 (quatrième exception, et aucune unicité du SIREN déclaré hors de la société).
 - **Tests** :
   - déclaration par le propriétaire seul, en redonnant son mot de passe ; SIREN inexistant ou inactif refusé ; SIREN d'un cabinet de code 69.20Y ou 69.20Z traité de même ; SIREN d'un cabinet vérifié : refus qui ne dit que ce que la recherche des cabinets montre déjà ;
   - deux sociétés déclarent le même SIREN : permis, sans rien apprendre l'une de l'autre ;
@@ -2277,8 +2235,7 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - « Justificatifs » : en lecture, par mois, les dépôts de la société que l'expert-comptable déclaré lit, ceux d'une demande et, sous le partage des justificatifs déposés, ceux faits hors d'une demande, avec leur état (nouveau ou utilisé), un dépôt retiré quittant la liste ; chaque fichier se télécharge en pièce jointe ; aucun geste sur un dépôt depuis cette page ; sans le partage, aucun dépôt fait hors d'une demande (`cabinet-hors-des-etablissements.md`, QW15-5, décision de Claude, option recommandée) ;
   - « Inviter votre expert-comptable » : par le propriétaire seul, à une adresse saisie ; l'e-mail nomme la société et mène à la page publique d'inscription d'un cabinet, sans aucun lien qui ouvre la société ; une invitation par adresse et par 7 × 24 heures, comptée dans les plafonds d'e-mails, avec son jeton et son entrée au journal d'audit ; le cabinet qui s'inscrit ne se lie pas de lui-même : la société le désigne (`cabinets.md`, QW15-9, décision de Claude, option recommandée) ;
   - navigateur : chaque geste des écrans du lot, dont la page « Justificatifs » et la fenêtre « Inviter votre expert-comptable ».
-- **Marques** : Écrans « comptes de l'expert-comptable déclaré et sa page « Ventes et achats » (S139, `cabinets.md`, « Nouveau PILIQI ») » : dessinés et acceptés (décision de l'éditeur) : `images-module-13/` (E13.2, E13.1) ; `images-module-2/` (M3) ; `images-module-1d/` (REF-5-menu-expert-comptable-declare) ; `images-module-14/` (N14.3, N14.1, R14.1, E14.1) ; `images-module-17/` (E17.1). « Entrée : le code 69.20Y avec 69.20Z, reporté dans `cabinets.md` (TA, D14) ». « À revoir après une étude : S77 ».
-- **Questions ouvertes (relevé des lots)** : QW15-5 (page « Justificatifs ») et QW15-9 (invitation à créer l'espace du cabinet), posées à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : leur option a est écrite dans `cabinet-hors-des-etablissements.md` et `cabinets.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle. L'état « retiré » d'un dépôt sur la page « Justificatifs » (`cabinet-hors-des-etablissements.md`) et la règle qui fait quitter au dépôt retiré les listes et les nombres du comptable (`echanges-cabinet-client.md`) : le lot code la règle de la page.
+- **Marques** : Écrans « comptes de l'expert-comptable déclaré et sa page « Ventes et achats » (S139, `cabinets.md`) » : dessinés et acceptés (décision de l'éditeur) : `images-module-13/` (E13.2, E13.1) ; `images-module-2/` (M3) ; `images-module-1d/` (REF-5-menu-expert-comptable-declare) ; `images-module-14/` (N14.3, N14.1, R14.1, E14.1) ; `images-module-17/` (E17.1). « Entrée : le code 69.20Y avec 69.20Z, reporté dans `cabinets.md` (TA, D14) ». 
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
 #### L51 · Journaux d'audit du cabinet et des dossiers
@@ -2301,12 +2258,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - l'adresse IP des actions sensibles, à part, effacée au bout d'un an ;
   - isolation : aucun événement d'un dossier non ouvert ;
   - navigateur : chaque geste de 215 et 221.
-- **Marques** : « À revoir après une étude : S109, S110, S111 ; anciennes maquettes n° 32 ».
 - **Fait** : CI verte.
 
-#### L52 · Messagerie et « Mon cabinet »
+#### L52 · Messagerie et « Mon expert-comptable »
 
-- **But** : les échanges entre le cabinet et son client, et entre la société et son expert-comptable déclaré ; la vue « Mon cabinet » et « Mon expert-comptable » de la société ; la question du comptable sur une pièce, lue et répondue dans le panneau de l'établissement.
+- **But** : les échanges entre le cabinet et son client, et entre la société et son expert-comptable déclaré ; la vue « Mon expert-comptable » de la société ; la question du comptable sur une pièce, lue et répondue dans le panneau de l'établissement.
 - **Dépend de** : L49, L50 (comptes de l'expert-comptable déclaré, pour les tables de la déclaration).
 - **Entrée** : `cahier/2`, partie 14 (`questions_dossier`, `demandes_documents`, `fils_messages`, `messages`, `pieces_jointes_cabinet`, `lectures_fils`, `fils_declaration`, `messages_declaration`, `demandes_declaration`, `questions_dossier_declaration`), validée, à jour de l'étude de la partie 15.
 - **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L52) ; le lot écrit tout ce qu'il décrit.
@@ -2317,11 +2273,11 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - 089 « À faire », 090 « Messages », 091 « Documents » (`{"v":"mc","t":"todo"}`, `msg`, `docs`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ;
   - écrans de l'étude de la partie 15, une fois leur image acceptée : « Échanges » de l'expert-comptable déclaré (N15.1), « Nouvelle demande au client » (N15.2), « Répondre » (N15.3), « Mon expert-comptable » (N15.4), « Questions de votre comptable » dans le panneau de l'établissement (N15.5, E15.6), et les lignes des échanges dans l'« À faire » de l'accueil du cabinet, où se fond 216 (R15.2) ;
   - l'onglet « Échanges » d'un dossier après la clôture d'une question répondue et celle d'un fil (`images-module-15/` R15.1-echanges-question-close-et-fil-clos).
-- **Règles appliquées** : `cahier/1` § 22 (EF-M18) ; `emails-audit-fichiers.md`, « Fichiers reçus » (pièces jointes des messages, S114) ; S81 (« Mon cabinet » par la portée) ; S115 (60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question) ; S163 (un compte du cabinet ne voit que les fils des dossiers qui lui sont ouverts ; côté société, selon les droits sur « Mon cabinet ») ; S127 ; `echanges-cabinet-client.md` ; R220 (conservation dix ans, membre retiré, nouveau cabinet), R221 (échanges « Paie »), R223 (avis sans contenu, relance à la main), Q15.1 (option recommandée : échanges de l'expert-comptable déclaré), Q15.2 (216 fondu dans l'« À faire » de l'accueil), Q15.6 (qui écrit) ; `paiements-et-avoirs.md` (jetons des échanges) ; `developpement.md` (« Vitesse », index partiels et `lectures_fils`).
+- **Règles appliquées** : `cahier/1` § 22 (EF-M18) ; `emails-audit-fichiers.md`, « Fichiers reçus » (pièces jointes des messages, S114) ; S81 (« Mon expert-comptable » par la portée) ; S115 (60 e-mails par heure et par compte du cabinet, 200 par heure et par cabinet, une relance par jour et par question) ; S163 (un compte du cabinet ne voit que les fils des dossiers qui lui sont ouverts ; côté société, selon les droits sur « Mon expert-comptable ») ; S127 ; `echanges-cabinet-client.md` ; R220 (conservation dix ans, membre retiré, nouveau cabinet), R221 (échanges « Paie »), R223 (avis sans contenu, relance à la main), Q15.1 (option recommandée : échanges de l'expert-comptable déclaré), Q15.2 (216 fondu dans l'« À faire » de l'accueil), Q15.6 (qui écrit) ; `paiements-et-avoirs.md` (jetons des échanges) ; `developpement.md` (« Vitesse », index partiels et `lectures_fils`).
 - **Tests** :
-  - fils : visibles seulement des comptes à qui le dossier est ouvert, et côté société selon « Mon cabinet » ;
+  - fils : visibles seulement des comptes à qui le dossier est ouvert, et côté société selon « Mon expert-comptable » ;
   - limites d'e-mails du cabinet, aux deux bornes ;
-  - « Mon cabinet » : propriétaire et administrateur de tous les établissements seulement ;
+  - « Mon expert-comptable » : propriétaire et administrateur de tous les établissements seulement ;
   - isolation : un client ne voit jamais un fil d'un autre client ;
   - navigateur : chaque geste de 218, des Échanges, de 088 à 091 ; ouvrir un fil déjà chargé (zéro requête) ;
   - échanges « Paie » : lus et écrits par le gestionnaire de paie et le signataire seulement, côté société par le propriétaire et les comptes « Paie » ; « Page introuvable. » et absence des listes, des nombres et de l'« À faire » pour tout autre compte, propriétaire du cabinet compris ; marque jamais retirée ;
@@ -2332,27 +2288,25 @@ Le cabinet n'entre jamais dans un établissement de son client : il lit les piè
   - panneau d'un établissement : un compte ne lit que les questions des pièces qu'il voit, l'auteur nommé « votre comptable » suivi de son nom, jamais le cabinet ;
   - conservation : aucun échange ne s'efface avant dix ans ; un membre retiré ne lit plus rien ; un nouveau cabinet ne lit aucun échange du précédent ;
   - questions et fils : une question du dossier se lit « Posée », « Répondue » ou « Close », et tout membre de l'équipe du dossier, sauf la consultation, la clôt ; un fil se clôt du côté du comptable seul, jamais par la société ; clos, il se lit sans plus recevoir de message, marqué « Fil clos le JJ/MM/AAAA par [nom] », et un nouveau fil reprend le sujet ; chaque clôture porte son jeton (`echanges-cabinet-client.md`, QW15-13, décision de Claude, option recommandée) ; navigateur : chaque geste de R15.1-echanges-question-close-et-fil-clos.
-- **Marques** : « Attend le choix de l'éditeur : réception des e-mails et adresse de collecte d'un dossier (S115, S116) ». « À revoir après une étude : S81, S115 ; corrections S127, S163 ».
-- **Questions ouvertes (relevé des lots)** : S064, S192, S198, S205 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-13 (clôture d'un fil), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `echanges-cabinet-client.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Marques** : « Attend le choix de l'éditeur : réception des e-mails et adresse de collecte d'un dossier (S115, S116) ». 
 - **Fait** : CI verte ; relecture par le relecteur de l'isolation.
 
 ### 3.8 bis Comptabilité de la société (étape 5)
 
-Ajoutée par le relevé des lots : la comptabilité générale de la société, que la Complète ouvre (étape 5), après les cabinets, dont elle partage le code avec la production comptable (L53 à L65), et avant elle.
+La comptabilité générale de la société, que « Comptabilité » ouvre (étape 5), après les cabinets, dont elle partage le code avec la production comptable (L53 à L65), et avant elle.
 
 #### L102 · Comptabilité générale de la société
 
-- **But** : la comptabilité générale de chaque société dans la Complète (étape 5) : la tenue de chaque exercice (« Tenue dans PILIQI », « Tenue par mon cabinet », « Tenue hors de PILIQI ») et qui la tient, les écritures saisies, les mois figés, le grand livre, la balance, le lettrage, la documentation, sur les écritures générées de L37.
-- **Dépend de** : L37 (écritures générées, plan de comptes, FEC), L48 et L49 (cabinet lié, ce qu'il voit), L50 (expert-comptable déclaré), L90 (Complète), L91 (`soldes_comptes_jour`, `lignes_a_lettrer`).
+- **But** : la comptabilité générale de chaque société avec « Comptabilité » (étape 5) : la tenue de chaque exercice (« Tenue dans PILIQI », « Tenue par mon expert-comptable », « Tenue hors de PILIQI ») et qui la tient, les écritures saisies, les mois figés, le grand livre, la balance, le lettrage, la documentation, sur les écritures générées de L37.
+- **Dépend de** : L37 (écritures générées, plan de comptes, FEC), L48 et L49 (cabinet lié, ce qu'il voit), L50 (expert-comptable déclaré), L90 (« Comptabilité »), L91 (`soldes_comptes_jour`, `lignes_a_lettrer`).
 - **Entrée** : `comptabilite.md` ; l'étude de la partie 11 et les propositions qu'elle relit (`nouveau-piliqi.md`) ; les tables que `cahier/2` ne décrit pas encore : écritures saisies, lignes, mois figés, `soldes_comptes_jour`, `lignes_a_lettrer` (table de la société), lettrages en ajout seul.
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : N11.1 « Tenue de l'exercice », N11.2 « Écritures », N11.3 « Saisir une écriture », N11.4 « Grand livre », N11.5 « Balance », N11.6 « Lettrage » (étude de la partie 11, `images-module-11/`) ; E11.6 (comptabilité tenue dans ou hors de PILIQI) ; C11.1 (grand livre de l'expert-comptable déclaré).
 - **Ce que le lot écrit** : le choix de la tenue par le propriétaire et qui tient la comptabilité ; la saisie d'une écriture équilibrée, ses pièces, sa validation ; le figement d'un mois pour toujours ; le grand livre et la balance lus de `soldes_comptes_jour` ; le lettrage en ajout seul, son annulation par une ligne opposée ; la documentation de la comptabilité ; la même fonction que la comptabilité d'un dossier du cabinet (L53, L55), un seul code.
-- **Règles appliquées** : `cabinet-hors-des-etablissements.md` : « La comptabilité de la société en « Tenue dans … » (§16) ; `comptabilite.md` : « Dans la Complète » (§1), « Dans la Complète » (§3), « Tiennent la comptabilité d'un exercice « Tenue dans PILIQI … » (§4) ; `conservation-et-effacements.md` : « La comptabilité de la société » (§5) ; `demandes-repetees.md` : « Portent aussi chacun leur jeton unique » (§7) ; `lois-a-relire.md` : « Comptabilité de la société » (§36) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `abonnements-formules.md` §5 ; `comptabilite.md` §5, §10 ; `tableau-de-bord.md` §15 ; `vitesse-et-tables-de-totaux.md` §15 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `cabinet-hors-des-etablissements.md` : « La comptabilité de la société en « Tenue dans … » (§16) ; `comptabilite.md` : « Tiennent la comptabilité d'un exercice « Tenue dans PILIQI … » (§4) ; `conservation-et-effacements.md` : « La comptabilité de la société » (§5) ; `demandes-repetees.md` : « Portent aussi chacun leur jeton unique » (§7) ; `lois-a-relire.md` : « Comptabilité de la société » (§36) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `abonnements-formules.md` §5 ; `comptabilite.md` §5, §10 ; `tableau-de-bord.md` §15 ; `vitesse-et-tables-de-totaux.md` §15 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : une écriture se refuse déséquilibrée au centime ; la balance égale la somme des soldes du grand livre ; un lettrage n'équilibre que des lignes de même compte dont la somme est nulle.
-- **Tests** : chaque tenue et chaque passage de l'une à l'autre ; qui tient la comptabilité permis, les autres refusés ; mois figé : toute écriture de ce mois refusée ; lettrage partiel, total, annulé ; hors Complète, refusé ; isolation : aucune écriture d'une autre société ; un administrateur d'une sélection ; concurrence (groupe `concurrence`) : deux saisies et un figement en même temps ; navigateur : chaque geste de N11.1 à N11.6.
+- **Tests** : chaque tenue et chaque passage de l'une à l'autre ; qui tient la comptabilité permis, les autres refusés ; mois figé : toute écriture de ce mois refusée ; lettrage partiel, total, annulé ; sans « Comptabilité », refusé, les écritures générées continuant ; « Comptabilité » retirée : lecture seule et exercice « Tenue hors de PILIQI » ; isolation : aucune écriture d'une autre société ; un administrateur d'une sélection ; concurrence (groupe `concurrence`) : deux saisies et un figement en même temps ; navigateur : chaque geste de N11.1 à N11.6.
 - **Vérification de l'isolation** : chaque nouvelle table, `BelongsToSociete` (ou de l'établissement pour les écritures d'un établissement), ses clés composées ; `app:verifier-isolation` mis à jour.
-- **Questions ouvertes (relevé des lots)** : S065 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L103 · Banque de la société et rapprochement des achats et de la banque
@@ -2363,58 +2317,54 @@ Ajoutée par le relevé des lots : la comptabilité générale de la société, 
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : N10.5 « Banque de la société » ; N11.7 « Affecter une opération » ; N10.7 « Trésorerie », onglet « Semaines à venir » ; N5.10 « Noter le paiement » d'un achat (QL3) ; E23.7 et R23.2 (versement du prestataire, avec L82) ; la fenêtre « Affecter un remboursement » de la liste « Remboursements à rapprocher » (`images-module-11/` N11.7-affecter-un-remboursement).
 - **Ce que le lot écrit** : les comptes bancaires de la société ; l'import d'un relevé, contrôlé comme tout fichier reçu, sans doublon d'opération ; les propositions d'affectation et l'affectation en plusieurs parts dont la somme égale l'opération ; `4711` et son « À faire » ; l'état de rapprochement ; le solde lu des relevés et les treize semaines à venir, lues dans `totaux_a_encaisser` et `totaux_a_payer`.
-- **Règles appliquées** : `comptabilite-cloture-banque-et-tresorerie.md` : « Banque » (§7) ; `isolation-espace-de-la-societe.md` : « Dans l'espace de la société » (§9) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `caisse-et-clotures.md` §26 ; `comptabilite-cloture-banque-et-tresorerie.md` §9 ; `comptabilite.md` §7 ; `demandes-repetees.md` §7 ; `prix-et-tva-des-achats.md` §9 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `comptabilite-cloture-banque-et-tresorerie.md` : « Banque » (§7) ; `isolation-espace-de-la-societe.md` : « Dans l'espace de la société » (§9) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `caisse-et-clotures.md` §26 ; `comptabilite-cloture-banque-et-tresorerie.md` §9 ; `comptabilite.md` §7 ; `demandes-repetees.md` §7 ; `prix-et-tva-des-achats.md` §9 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : une opération de 1 200,00 € affectée à deux factures (800,00 € et 400,00 €) ; un écart non affecté reste en `4711` ; le solde de la semaine = solde de départ + entrées − sorties.
 - **Tests** : chaque format de relevé ; un relevé importé deux fois sans doublon ; une opération en plusieurs parts, au centime ; une proposition refusée puis une autre ; sans relevé, aucune courbe ; isolation : un relevé d'une autre société jamais lu ; une opération ne s'affecte qu'à un document des établissements de la portée ; concurrence (groupe `concurrence`) : deux affectations de la même opération en même temps ; remboursement à rapprocher : une opération de débit se propose contre un remboursement du même montant daté du jour de l'opération ou avant ; son affectation écrit au débit le compte que le remboursement a crédité, `4684` pour un chèque ou un virement, contre le compte de la banque, se lettre avec lui et le sort de la liste, avec son jeton et au journal d'audit de la société (`comptabilite-cloture-banque-et-tresorerie.md`, QW15-7, décision de Claude, option recommandée) ; la liste dessinée dit `4684`, comme `comptabilite.md` ; navigateur : chaque geste de N10.5, N11.7, N10.7 et N5.10, dont « Affecter » un remboursement.
 - **Vérification de l'isolation** : `comptes_bancaires_societe`, `operations_bancaires`, leurs clés composées ; `app:verifier-isolation` mis à jour.
-- **Questions ouvertes (relevé des lots)** : QW15-7 (affecter un remboursement), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `comptabilite-cloture-banque-et-tresorerie.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L104 · Clôture, inventaire et comptes annuels de la société
 
-- **But** : la fin de l'exercice de la société dans la Complète : travaux d'inventaire, immobilisations et amortissements, contrôles, clôture et à-nouveaux, comptes annuels et liasse fiscale, bilan d'ouverture, FEC d'un exercice clos et son contrôle.
+- **But** : la fin de l'exercice de la société avec « Comptabilité » : travaux d'inventaire, immobilisations et amortissements, contrôles, clôture et à-nouveaux, comptes annuels et liasse fiscale, bilan d'ouverture, FEC d'un exercice clos et son contrôle.
 - **Dépend de** : L17 (valeur du stock au grand livre du stock), L26 (clôture de l'exercice de la caisse), L37, L102, L103.
 - **Entrée** : `comptabilite-cloture-banque-et-tresorerie.md` ; « Comptes annuels » de `comptabilite.md` ; S089 (`lois-a-relire.md`, seuils de la catégorie) ; le même code que les contrôles, la clôture et le FEC d'un dossier du cabinet (L63 à L65), qui viennent après : le lot écrit ce code commun, que ces lots reprennent.
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : N11.8 « Immobilisations », N11.9 « Travaux d'inventaire », N11.10 « Clôture de l'exercice », N11.11 « Comptes annuels et liasse », N11.12 « Fichier des écritures comptables », N11.14 « Bilan d'ouverture » (`images-module-11/`) ; N17.9 « Contrôles » (même page que celle du cabinet) ; C11.1 (FEC de l'expert-comptable déclaré) ; dans N11.9, « Marquer sans objet » avec son motif écrit et la validation des dotations aux amortissements (`images-module-11/` N11.9-sans-objet-avec-motif, N11.9-valider-les-dotations) ; une charge constatée d'avance saisie à la main dans la fenêtre « Ajouter un travail », PILIQI n'en proposant aucune (`images-module-11/` N11.9-valider-une-charge-constatee-d-avance).
 - **Ce que le lot écrit** : les immobilisations et leur plan d'amortissement ; les travaux d'inventaire (charges et produits constatés d'avance, provisions, stock de clôture lu au grand livre du stock, auquel l'inventaire de comptage de L78 s'ajoutera plus tard) ; la page « Contrôles » ; la clôture d'un exercice, les à-nouveaux et la réouverture ; la catégorie proposée et les comptes annuels ; la liasse ; le bilan d'ouverture du premier exercice ; le FEC de l'exercice clos et son contrôle ; PILIQI ne dépose rien.
-- **Règles appliquées** : `comptabilite-cloture-banque-et-tresorerie.md` : « Comptes annuels » (§1), « Liasse fiscale » (§2), « Bilan d'ouverture » (§3), « Clôture et à-nouveaux » (§4), « Travaux d'inventaire » (§5), « Immobilisations et inventaire » (§6), « Contrôles de la comptabilité de la société » (§8) ; `comptabilite.md` : « Comptes annuels » (§12) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `comptabilite.md` §2, §9 ; `conservation-et-effacements.md` §5 ; `demandes-repetees.md` §7 ; `lois-a-relire.md` §36 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `comptabilite-cloture-banque-et-tresorerie.md` : « Comptes annuels » (§1), « Liasse fiscale » (§2), « Bilan d'ouverture » (§3), « Clôture et à-nouveaux » (§4), « Travaux d'inventaire » (§5), « Immobilisations et inventaire » (§6), « Contrôles de la comptabilité de la société » (§8) ; `comptabilite.md` : « Comptes annuels » (§12) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `comptabilite.md` §2, §9 ; `conservation-et-effacements.md` §5 ; `demandes-repetees.md` §7 ; `lois-a-relire.md` §36 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : amortissement linéaire au prorata temporis en jours ; un bien de 3 600,00 € mis en service le 01/04 sur 3 ans : 900,00 € la première année d'un exercice civil (3 600 ÷ 3 × 270 ÷ 360, base 360 jours) ; les à-nouveaux reprennent les soldes des comptes de bilan, le résultat en `12`.
-- **Tests** : clôture refusée avec un mois non figé ou un contrôle bloquant ; à-nouveaux égaux aux soldes ; réouverture ; FEC d'un exercice clos égal à la balance ; hors Complète, refusé ; isolation ; concurrence (groupe `concurrence`) : clôture et saisie en même temps ; « Sans objet », avec un motif écrit, seulement sur un travail d'inventaire que PILIQI ne calcule pas (charges et produits constatés d'avance, factures non parvenues ou à établir, dépréciations, provisions), par qui valide les travaux d'inventaire, et repris jusqu'à l'arrêté des comptes ; l'écriture du stock et les dotations proposées refusées « Sans objet » (`comptabilite-cloture-banque-et-tresorerie.md`, QW15-8, décision de Claude, option recommandée) ; dotations : amortissement linéaire au prorata des jours, sur une année de 360 jours, écriture `6811` contre `28…` au journal `IN`, chaque montant au crédit qui se corrige ; aucune charge constatée d'avance calculée par PILIQI (`comptabilite-cloture-banque-et-tresorerie.md`) ; navigateur : chaque geste de N11.8 à N11.12 et N11.14.
+- **Tests** : clôture refusée avec un mois non figé ou un contrôle bloquant ; à-nouveaux égaux aux soldes ; réouverture ; FEC d'un exercice clos égal à la balance ; sans « Comptabilité », refusé ; isolation ; concurrence (groupe `concurrence`) : clôture et saisie en même temps ; « Sans objet », avec un motif écrit, seulement sur un travail d'inventaire que PILIQI ne calcule pas (charges et produits constatés d'avance, factures non parvenues ou à établir, dépréciations, provisions), par qui valide les travaux d'inventaire, et repris jusqu'à l'arrêté des comptes ; l'écriture du stock et les dotations proposées refusées « Sans objet » (`comptabilite-cloture-banque-et-tresorerie.md`, QW15-8, décision de Claude, option recommandée) ; dotations : amortissement linéaire au prorata des jours, sur une année de 360 jours, écriture `6811` contre `28…` au journal `IN`, chaque montant au crédit qui se corrige ; aucune charge constatée d'avance calculée par PILIQI (`comptabilite-cloture-banque-et-tresorerie.md`) ; navigateur : chaque geste de N11.8 à N11.12 et N11.14.
 - **Vérification de l'isolation** : chaque nouvelle table et ses clés composées ; `app:verifier-isolation` mis à jour.
-- **Questions ouvertes (relevé des lots)** : S067, S068 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-8 (« Sans objet » d'un travail d'inventaire), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `comptabilite-cloture-banque-et-tresorerie.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 #### L105 · Régime micro et passage au réel
 
-- **But** : la comptabilité d'une entreprise individuelle au régime micro (S067) : le livre des recettes et, s'il le doit, le registre des achats, dans chaque formule ; les cumuls du plafond et leurs alertes ; le passage au régime réel, sa date d'effet, le bilan d'ouverture du premier exercice ; le retour au micro.
+- **But** : la comptabilité d'une entreprise individuelle au régime micro (S067) : le livre des recettes et, s'il le doit, le registre des achats, au forfait ; les cumuls du plafond et leurs alertes ; le passage au régime réel, sa date d'effet, le bilan d'ouverture du premier exercice ; le retour au micro.
 - **Dépend de** : L10 (régime daté de la société), L21 et L22 (cumuls écrits dans la transaction du document ou de l'encaissement), L28 (livres téléchargés), L102, L104 (bilan d'ouverture).
 - **Entrée** : `comptabilite.md`, « Régime micro et régime réel d'une entreprise individuelle » et ses points, presque tous « question posée à l'éditeur » (S067) ; S067 (`lois-a-relire.md`) ; la liste datée des seuils (`developpement.md`, « Seuils datés »).
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
-- **Écrans** : N11.13 « Livre des recettes et registre des achats », C11.6 (micro-entrepreneur, livres seulement), N11.14 « Bilan d'ouverture » et sa page après le micro, N11.1 (tenue, sortie du micro), N11.15 (« À faire » du plafond du micro, et le message « Important » du passage au réel hors de la Complète, N11.15-a-faire-passage-au-reel-formule, lot W11, `images-module-1d/LISEZMOI-ECH-W11.md`), N11.16 « Livre-journal des recettes et des dépenses » et N11.17 « Registre des immobilisations et des amortissements » (BNC au réel) (`images-module-11/`), repris ou dessinés (`images-module-1d/LISEZMOI-ECH-W8.md`).
-- **Ce que le lot écrit** : le livre des recettes et le registre des achats, qui reprend aussi, en franchise en base de TVA, toutes les autres charges validées et leurs avoirs, biens et services, avec les mêmes colonnes (`emails-audit-fichiers.md`, QW15-20, décision de Claude, option recommandée ; CGI, art. 286, II, 1, S067 de `lois-a-relire.md`) ; la lecture des cumuls que L21 et L22 écrivent depuis leur lot (table de totaux par établissement et par jour) ; le jugement de l'année (cumul de N-1 et de N-2 contre le plafond de N ; année de début ramenée à l'année) ; les alertes de l'« À faire », sans montant, sans rien bloquer ; l'enregistrement du régime réel daté, même passé ; « À venir » ; le bilan d'ouverture en brouillon ; hors Complète, le message de la règle ; le livre-journal des recettes et des dépenses (déclaration contrôlée) ; le retour au micro.
-- **Règles appliquées** : `comptabilite.md` : §11, §13, §15 à §21 ; `emails-audit-fichiers.md` : « Pour une entreprise individuelle au régime micro » (§37) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `comptabilite-cloture-banque-et-tresorerie.md` §3 ; `comptabilite.md` §14 ; `developpement.md` §28 ; `lois-a-relire.md` §36 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Écrans** : N11.13 « Livre des recettes et registre des achats », C11.6 (micro-entrepreneur, livres seulement), N11.14 « Bilan d'ouverture » et sa page après le micro, N11.1 (tenue, sortie du micro), N11.15 (« À faire » du plafond du micro, et le message « Important » du passage au réel sans « Comptabilité », N11.15-a-faire-passage-au-reel-formule, `images-module-1d/LISEZMOI-ECH-W11.md`), N11.16 « Livre-journal des recettes et des dépenses » et N11.17 « Registre des immobilisations et des amortissements » (BNC au réel) (`images-module-11/`), repris ou dessinés (`images-module-1d/LISEZMOI-ECH-W8.md`).
+- **Ce que le lot écrit** : le livre des recettes et le registre des achats, qui reprend aussi, en franchise en base de TVA, toutes les autres charges validées et leurs avoirs, biens et services, avec les mêmes colonnes (`emails-audit-fichiers.md`, QW15-20, décision de Claude, option recommandée ; CGI, art. 286, II, 1, S067 de `lois-a-relire.md`) ; la lecture des cumuls que L21 et L22 écrivent depuis leur lot (table de totaux par établissement et par jour) ; le jugement de l'année (cumul de N-1 et de N-2 contre le plafond de N ; année de début ramenée à l'année) ; les alertes de l'« À faire », sans montant, sans rien bloquer ; l'enregistrement du régime réel daté, même passé ; « À venir » ; le bilan d'ouverture en brouillon ; sans « Comptabilité », le message de la règle ; le livre-journal des recettes et des dépenses (déclaration contrôlée) ; le retour au micro.
+- **Règles appliquées** : `regime-micro-et-reel.md` en entier ; `comptabilite.md` : §11, §13, §15 à §21 ; `emails-audit-fichiers.md` : « Pour une entreprise individuelle au régime micro » (§37) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §13 ; `comptabilite-cloture-banque-et-tresorerie.md` §3 ; `comptabilite.md` §14 ; `developpement.md` §28 ; `lois-a-relire.md` §36 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : plafonds 2026 à 2028 : 203 100 €, 83 600 € (services), 15 000 € (meublés non classés), micro-BNC 83 600 € ; une année dépasse quand un cumul excède son plafond, égal restant dessous ; année de début : cumul × 365 > plafond × jours d'activité, en entiers ; 120 jours d'activité et 70 000 € de services : 70 000 × 365 = 25 550 000 > 83 600 × 120 = 10 032 000 : dépasse.
-- **Tests** : registre des achats en franchise en base de TVA : les factures d'achat, toutes les charges validées et leurs avoirs, biens et services ; hors franchise, les seuls achats de marchandises, de denrées et de fournitures ; jamais une charge d'une autre société (QW15-20) ; cumul égal au plafond, un centime au-dessus ; deux années de suite ; année de début ; année bissextile comptée sur 365 ; alerte qui s'arrête à l'enregistrement du réel ou au motif écrit ; la première alerte la veille et le jour de sa fin (31/12 de [année + 1]), la deuxième de même (31/12 de [année]), toutes arrêtées par un régime réel enregistré pour une date à venir ; le message « Important » du passage au réel : montré au propriétaire dès l'enregistrement d'un régime réel, même à venir, hors de la Complète, absent dans la Complète, retiré au passage à la Complète ou par « J'ai compris », inscrit au journal d'audit de la société (décision de l'éditeur) ; régime réel passé ; livres déjà téléchargés pour des jours au réel ; retour au micro ; isolation ; concurrence (groupe `concurrence`) : deux ventes en même temps, cumul juste ; navigateur : chaque geste de N11.1 (sortie du micro), C11.6 et N11.13 à N11.17, et « Changer votre formule et vos options » et « J'ai compris » du message « Important ».
+- **Tests** : registre des achats en franchise en base de TVA : les factures d'achat, toutes les charges validées et leurs avoirs, biens et services ; hors franchise, les seuls achats de marchandises, de denrées et de fournitures ; jamais une charge d'une autre société (QW15-20) ; cumul égal au plafond, un centime au-dessus ; deux années de suite ; année de début ; année bissextile comptée sur 365 ; alerte qui s'arrête à l'enregistrement du réel ou au motif écrit ; la première alerte la veille et le jour de sa fin (31/12 de [année + 1]), la deuxième de même (31/12 de [année]), toutes arrêtées par un régime réel enregistré pour une date à venir ; le message « Important » du passage au réel : montré au propriétaire dès l'enregistrement d'un régime réel, même à venir, sans « Comptabilité », absent avec elle, retiré à son ajout ou par « J'ai compris », inscrit au journal d'audit de la société (décision de l'éditeur) ; régime réel passé ; livres déjà téléchargés pour des jours au réel ; retour au micro ; isolation ; concurrence (groupe `concurrence`) : deux ventes en même temps, cumul juste ; navigateur : chaque geste de N11.1 (sortie du micro), C11.6 et N11.13 à N11.17, et « Ajouter cette fonction » et « J'ai compris » du message « Important ».
 - **Vérification de l'isolation** : la table des cumuls (née en L21), les réglages datés ; `app:verifier-isolation` mis à jour.
 - **Marques** : aucune (la sortie du micro est dessinée, le message « Important » du passage au réel par le lot W11).
-- **Questions ouvertes (relevé des lots)** : S067 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse.
 
 ### 3.9 Production comptable du cabinet (M01 à M18)
 
 Ce qui vaut pour chaque lot de cette partie :
 
-- **Entrée** : `cahier/2`, partie 13 « Production comptable du cabinet (M01 à M17) », validée, avec la partie 14 pour les pièces déposées et les documents remis, et la partie 16 pour le plan comptable général, les formulaires fiscaux et la liasse ; chaque table est de la société du cabinet (S40), avec ses clés vers `dossiers_cabinet` et `liens_cabinet`.
+- **Entrée** : `cahier/2`, partie 13 « Production comptable du cabinet (M01 à M17) », validée, avec la partie 14 pour les pièces déposées et les documents remis, et la partie 16 pour le plan comptable général, les formulaires fiscaux et la liasse ; la comptabilité, ses écritures, ses exercices, ses immobilisations, ses lettrages et ses livrables sont ceux de la société, une seule comptabilité quel que soit celui qui la tient (L102 à L105) ; seuls les outils internes du cabinet (révision, temps, vigilance, équipe, honoraires) sont des tables du cabinet, avec leurs clés vers `dossiers_cabinet` et `liens_cabinet`. Le cabinet lié et l'expert-comptable déclaré ont les mêmes droits, gestes, vues et écrans ; seuls diffèrent la CA3 télétransmise sous le mandat d'un signataire vérifié et les outils internes du cabinet (décision de l'éditeur).
 - **Écrans** : ceux de la maquette cités par le lot, vus par `claire`, `paul`, `ines`, `sarah` (et `marc` pour Synthèse, Fiche, Mission, Échanges), chacun selon ses rôles (L47) et ses dossiers ouverts. Un écran E-Mxx-nn du cahier que la maquette ne montre pas encore porte la marque « Attend l'écran de la maquette ».
-- **Isolation** : chaque ligne appartient à la société du cabinet ; un dossier lié lit les pièces du client par `AccesDesCabinets` seulement (L49) ; un dossier non lié ne lit rien d'une société inscrite (S71) ; un collaborateur ne voit que ses dossiers ouverts ; jamais une donnée d'un client chez un autre.
+- **Isolation** : une ligne de la comptabilité appartient à la société, une ligne d'un outil interne au cabinet et à son dossier ; le comptable lit et écrit chez son client par `AccesDesCabinets` seulement (L49) ; un dossier au lien terminé ne lit plus rien de la société ; un collaborateur ne voit que ses dossiers ouverts ; jamais une donnée d'un client chez un autre.
 - **Montants** : centimes entiers ; une écriture est équilibrée au centime ; une écriture validée ne se modifie plus et se corrige par contre-passation (R23).
 - **Lois** : chaque calcul fiscal suit les textes en vigueur à la date de la période, cherchés sur Légifrance, le BOFiP et impots.gouv.fr, et la version des règles fiscales s'affiche (S106).
 - **Recette** : les scénarios R01 à R37 de `cahier/1` § 33, sur le dossier fictif SAS Atelier Morel (SIREN fictif 001 234 566), passent au centime dans la famille `recette` des cas de référence.
 - **Tests** : pour chaque exigence EF citée, un cas permis et un cas refusé ; pour chaque règle RG, ses limites de part et d'autre ; isolation entre deux cabinets, deux dossiers d'un même cabinet et deux collaborateurs ; concurrence sur chaque validation ; chaque geste de chaque écran en navigateur.
 - **Vérification de l'isolation** : chaque table du lot entre dans `ReglesDIsolation` et dans `app:verifier-isolation`, avec ses clés composées et ses gardes (RG-BD-08).
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse pour tout calcul fiscal, et par le relecteur de l'isolation.
-- **Marque commune** : « À revoir après une étude : équipe et rôles du cabinet (Q2) », pour chaque lot de L53 à L70, dont les gestes dépendent des rôles du dossier.
 
 #### L53 · Dossiers et exercices (M01)
 
@@ -2427,7 +2377,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 5, EF-M01-01 à EF-M01-18, RG-M01-01 à RG-M01-06 ; E-M01-01 à E-M01-03.
 - **Recette** : R21, pour les paramètres fiscaux datés du dossier repris (le calcul de la déclaration se rejoue en L60).
 - **Tests propres** : un dossier par SIREN dans le cabinet ; exercices consécutifs sans trou ; la fiche d'un dossier lié lit l'identité légale, le type d'activité et les réglages fiscaux communs dans la société par le lien actif (`isolation-cabinets.md` ; C16.4 de l'étude de la partie 16) ; une période ou un exercice du dossier ne se rouvre jamais (C16.7).
-- **Marques** : Écrans « assistant de création (E-M01-03) » : la fenêtre « Nouveau dossier » (`images-module-13/` R13.3) remplace l'assistant, depuis l'étude de la partie 13 ; ni modèle de dossier ni choix des exercices à la création : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée). « À revoir après une étude : client pas sur PILIQI (en cours) ».
+- **Marques** : Écrans « assistant de création (E-M01-03) » : la fenêtre « Nouveau dossier » (`images-module-13/` R13.3) remplace l'assistant, depuis l'étude de la partie 13 ; ni modèle de dossier ni choix des exercices à la création : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée). 
 
 #### L54 · Plan comptable, tiers et journaux (M02)
 
@@ -2459,9 +2409,8 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 7, EF-M03-01 à EF-M03-11, RG-M03-01 à RG-M03-04 ; E-M03-01 à E-M03-03.
 - **Règles** : S45 (pour les ventes d'un établissement PILIQI, la CA3 reprend la répartition des encaissements de l'e-reporting ; le lettrage ne sert qu'aux ventes faites hors de PILIQI) ; S90 (le cabinet peut recevoir, pour ses dossiers non liés, les factures d'autres plateformes agréées) ; S113, S114 ; R222 (10 Mo par fichier, dix par envoi, photos « Une seule pièce » rangées en un PDF, facture papier) ; Q15.5 de l'étude de la partie 15, option recommandée (un dépôt se retire tant que le comptable n'en a rien fait, son fichier gardé dix ans ; le déclencheur `pieces_deposees_aucun_effacement_avant_le_terme` remplace `pieces_deposees_gardee_une_fois_comptabilisee`, C15.6).
 - **Recette** : R26, scénario de M18 (`cahier/1` § 22) joué ici avec la file des pièces (facture d'achat de 22 380 TTC reçue dans l'espace société : dans la file du cabinet en moins d'une minute, badge « espace société », une seule pièce dans PILIQI).
-- **Marques** : « Attend le choix de l'éditeur : service de lecture des pièces (OCR), plateformes agréées autres que SUPER PDP, réception des e-mails (S115, S116) ». « À revoir après une étude : S90, S113, S114 ».
-- **Relevé des lots** : l'adresse de collecte d'un dossier attend l'accord de l'éditeur sur la réception des e-mails, service encore ouvert (`emails-audit-fichiers.md`, « lot à part » ; écart 16 de 4.3) ; la lecture automatique des pièces, refusée, ne se code pas.
-- **Questions ouvertes (relevé des lots)** : une question ouverte sans numéro (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Marques** : « Attend le choix de l'éditeur : service de lecture des pièces (OCR), plateformes agréées autres que SUPER PDP, réception des e-mails (S115, S116) ». 
+- **Partage avec les autres lots** : l'adresse de collecte d'un dossier attend l'accord de l'éditeur sur la réception des e-mails, service encore ouvert (`emails-audit-fichiers.md`, « lot à part ») ; la lecture automatique des pièces, refusée, ne se code pas.
 
 #### L57 · Banque (M05)
 
@@ -2471,9 +2420,8 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : « Banque » 115, 127, 147, 161, 175, 189 (`{"v":"dos","t":"banque"}`) ; 092 « Banque » de la société (`{"v":"mc","t":"banque"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`, où la société dépose une pièce sur la ligne demandée ; la fenêtre « Joindre à une opération bancaire » d'une pièce : PILIQI propose les opérations sans pièce des comptes de banque que la personne voit, celles du montant de la pièce d'abord, puis celles de son mois, et le choix joint la pièce à l'opération et à l'écriture de son affectation, sans rien créer d'autre, avec son jeton et au journal d'audit de la société (`images-module-16/` N16.1-joindre-a-une-operation-bancaire ; `comptabilite-cloture-banque-et-tresorerie.md`, QW15-15, décision de Claude, option recommandée) ; tests : une opération d'un compte que la personne ne voit pas jamais proposée ; navigateur : chaque geste de la fenêtre.
 - **Exigences** : `cahier/1` § 9, EF-M05-01 à EF-M05-11, RG-M05-01 à RG-M05-04 ; E-M05-01 à E-M05-03 ; formats CFONB, CAMT et OFX (`cahier/1` § 30).
 - **Recette** : R10 (512, novembre 2027, ouverture 4 138 020 au débit : débits 1 653 000, crédits 4 186 940, solde 1 604 080 au débit) ; R11 (relevé 1 190 030, remise de 348 000 non créditée, prélèvements de 64 250 et 1 800 non comptabilisés : 1 538 030 des deux côtés, écart 0) ; R27, scénario de M18 joué ici avec l'écran Banque de la société (pièce du virement de 45 000 déposée par la société sur la ligne : demande passée à « reçu »).
-- **Marques** : « Attend le choix de l'éditeur : agrégateur bancaire, EBICS ou DSP2 (S116) ». « À revoir après une étude : partage « banque en lecture seule » (S73) ».
-- **Relevé des lots** : la banque de la société (import de ses relevés, `comptes_bancaires_societe`, `operations_bancaires`) est dans L103 ; ce lot garde la banque d'un dossier du cabinet (M05) et reprend le même code d'import (écart 6 de 4.3).
-- **Questions ouvertes (relevé des lots)** : QW15-15 (joindre une pièce à une opération bancaire), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `comptabilite-cloture-banque-et-tresorerie.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Marques** : « Attend le choix de l'éditeur : agrégateur bancaire, EBICS ou DSP2 (S116) ». 
+- **Partage avec les autres lots** : la banque de la société (import de ses relevés, `comptes_bancaires_societe`, `operations_bancaires`) est dans L103 ; ce lot garde la banque d'un dossier du cabinet (M05) et reprend le même code d'import.
 
 #### L58 · Lettrage et balance âgée (M06)
 
@@ -2493,7 +2441,6 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : dans « Comptes » et « Écritures ».
 - **Exigences** : `cahier/1` § 11, EF-M07-01 à EF-M07-08, RG-M07-01 à RG-M07-03 ; E-M07-01 à E-M07-03 ; exports PDF et XLSX (S112).
 - **Recette** : R01 (balance 2026 à six colonnes : ouverture 24 460 000, mouvements 342 333 000, clôture 109 592 000, débit égal au crédit dans chaque paire) ; R02 (bénéfice 2026 de 9 815 000) ; R10, rejoué sur le grand livre du 512 (L57).
-- **Marques** : « À revoir après une étude : S112 ».
 
 #### L60 · TVA du dossier et déclarations (M08)
 
@@ -2505,8 +2452,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Règles** : S80 (le propriétaire seul donne l'accord sur la CA3 préparée par le cabinet, ou pose une question ; le cabinet télétransmet dès l'accord ; une société sans cabinet lié ne prépare pas sa CA3 dans PILIQI) ; S98, S99, S100 ; S15, S16 ; Q5.
 - **Calculs** : arrondi à l'euro ligne par ligne sur la CA3 seulement (123 449 → 1 234 €, 49 centimes au compte d'arrondi) ; ligne 22 = ligne 27 de la déclaration déposée juste avant, ou le crédit de départ.
 - **Recette** : R09 (CA3 d'octobre 2027, encaissements 7 150 000 HT, déductible 698 200 : ligne 08 1 430 000, ligne 28 731 800 ; écriture 44571 débit 1 430 000, 44566 crédit 698 200, 44551 crédit 731 800) ; R21 (dossier au régime simplifié jusqu'au 31/12/2026, chiffre d'affaires 2026 de 64 000 000 : CA3 trimestrielle dès le premier trimestre 2027, dernière CA12 avant le 04/05/2027, aucun acompte en 2027).
-- **Marques** : « Partenaire EDI : le principe est tranché (`cahier/4` · R185, option recommandée de Q13.1) ; le partenaire et son contrat se choisissent à l'étape 12 (`cahier/1` § 30, S116) ». « À revoir après une étude : S80, S98, S99, S100 ; S15, S16 (points de loi) ; anciennes maquettes n° 1 (coefficient de déduction, remboursement du crédit, arrondi de la CA3) et n° 8 (CA3 expliquée) ».
-- **Questions ouvertes (relevé des lots)** : QW15-10 (relance du client pour son accord), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `declaration-de-tva.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Marques** : « Partenaire EDI : le principe est tranché (`cahier/4` · R185, option recommandée de Q13.1) ; le partenaire et son contrat se choisissent à l'étape 12 (`cahier/1` § 30, S116) ». 
 
 #### L61 · Immobilisations (M09)
 
@@ -2516,7 +2462,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : le fichier, la fiche et la génération des dotations (E-M09-01 à E-M09-03).
 - **Exigences** : `cahier/1` § 13, EF-M09-01 à EF-M09-12, RG-M09-01 à RG-M09-04.
 - **Recette** : R14 (1 850 000 HT, mise en service le 01/04/2026, linéaire sur 7 ans : 2026 198 214 ; 2027 264 286 ; VNC au 31/12/2027 1 387 500 ; dernière annuité en 2033 66 070) ; R15 (dotations 2027 : 264 286 + 100 000 + 640 000 + 73 333 = 1 077 619).
-- **Marques** : Écrans « immobilisations du dossier du cabinet (client non lié, « Tenue par mon cabinet ») et aperçu de l'écriture des dotations (E-M09-01 à E-M09-03) » : l'aperçu de l'écriture des dotations est dessiné (`images-module-11/` N11.9, fenêtre « Valider le travail ») ; un dossier hors « Tenue dans PILIQI » n'a pas de fiches d'immobilisation (`comptabilite-cloture-banque-et-tresorerie.md`, « dans tout autre exercice, aucune fiche ne naît ») : elles ne se dessinent ni ne se codent ; celles de la société sont dessinées : `images-module-11/` (N11.8, N11.17, N11.9). « À revoir après une étude : anciennes maquettes n° 8 (immobilisations) ».
+- **Marques** : Écrans « immobilisations du dossier du cabinet (client non lié, « Tenue par mon cabinet ») et aperçu de l'écriture des dotations (E-M09-01 à E-M09-03) » : l'aperçu de l'écriture des dotations est dessiné (`images-module-11/` N11.9, fenêtre « Valider le travail ») ; un dossier hors « Tenue dans PILIQI » n'a pas de fiches d'immobilisation (`comptabilite-cloture-banque-et-tresorerie.md`, « dans tout autre exercice, aucune fiche ne naît ») : elles ne se dessinent ni ne se codent ; celles de la société sont dessinées : `images-module-11/` (N11.8, N11.17, N11.9). 
 
 #### L62 · Travaux d'inventaire (M10)
 
@@ -2537,7 +2483,6 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 15, EF-M11-01 à EF-M11-13, RG-M11-01 à RG-M11-03 ; E-M11-01 à E-M11-04.
 - **Recette** : R19 (601000 : 28 600 000 en 2026 contre 25 100 000 en 2025, +13,9 %, au-dessus du seuil de 10 % : commentaire obligatoire) ; R20 (84 200 000 HT comptabilisés, 83 850 000 déclarés : écart de 350 000 expliqué par la hausse des créances de 420 000 TTC ÷ 1,2).
 - **Marques** : Écrans « revue analytique et supervision (E-M11-03, E-M11-04) » : la revue analytique (variations) et la supervision (visas) sont dessinées (`images-module-17/` (R17.2, N17.1)) ; ni ratios ni notes au superviseur : aucune règle ne les demande, ils ne se codent pas (décision de Claude, option recommandée).
-- **Questions ouvertes (relevé des lots)** : QW22-1 à QW22-8 (méthodes du cabinet), posées à l'éditeur par l'étude W22 (`etudes/etude-w22/questions.md`) : leurs options a sont écrites dans `methodes-du-cabinet.md` et le lot les code ; une réponse de l'éditeur, quand elle vient, change la règle.
 
 #### L64 · Clôture de l'exercice (M12)
 
@@ -2548,7 +2493,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 16, EF-M12-01 à EF-M12-08, RG-M12-01 à RG-M12-04.
 - **Recette** : R04 (120 crédité de 9 815 000, à-nouveaux 2027 équilibrés à 34 777 000) ; R05 (assemblée du 25/06/2027, dividendes de 4 000 000 : 120 débit 9 815 000, 457 crédit 4 000 000, 110 crédit 5 815 000, 1061 inchangé, déjà à 10 % du capital de 2 000 000) ; R24 (compte 471 à 45 000 : clôture refusée, motif affiché, lien vers l'opération en attente).
 - **Tests propres** : une étape irréversible demande une confirmation et se trace ; les à-nouveaux sont équilibrés au centime.
-- **Marques** : Écrans « aperçu des écritures de clôture, des à-nouveaux et de l'affectation du résultat (E-M12-01) » : l'écriture d'affectation et de distribution proposée est dessinée et acceptée (décision de l'éditeur) : `images-module-18/` N18.9 ; aucune règle ne demande d'aperçu des écritures de clôture avant la clôture (`comptabilite-cloture-banque-et-tresorerie.md`) : il ne se code pas ; les étapes de la clôture sont dessinées : `images-module-17/` (N17.1) ; `images-module-11/` (N11.10) ; `images-module-18/` (R18.3). « À revoir après une étude : anciennes maquettes n° 8 (clôture de l'exercice en six étapes) ».
+- **Marques** : Écrans « aperçu des écritures de clôture, des à-nouveaux et de l'affectation du résultat (E-M12-01) » : l'écriture d'affectation et de distribution proposée est dessinée et acceptée (décision de l'éditeur) : `images-module-18/` N18.9 ; aucune règle ne demande d'aperçu des écritures de clôture avant la clôture (`comptabilite-cloture-banque-et-tresorerie.md`) : il ne se code pas ; les étapes de la clôture sont dessinées : `images-module-17/` (N17.1) ; `images-module-11/` (N11.10) ; `images-module-18/` (R18.3). 
 
 #### L65 · FEC du dossier (M13)
 
@@ -2569,7 +2514,7 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Exigences** : `cahier/1` § 18, EF-M14-01 à EF-M14-10, RG-M14-01 à RG-M14-02 ; E-M08-02 (acomptes et solde d'IS, `cahier/1` § 12).
 - **Calculs** : IS au taux réduit de 15 % jusqu'au plafond de la loi, puis 25 %, d'après les textes en vigueur pour l'exercice.
 - **Recette** : R03 (résultat fiscal 12 520 000, soit 9 815 000 plus l'IS réintégré : 637 500 à 15 % de 4 250 000 et 2 067 500 à 25 % de 8 270 000, IS 2 705 000) ; R06 (bilan 2026 : actif = passif = 28 792 000, capitaux propres 19 715 000).
-- **Règles** : `comptabilite.md`, « Liasse fiscale » (PILIQI ne la transmet jamais) ; `declaration-de-tva.md`, « Déclaration de TVA (CA3) » (la liasse, les déclarations de résultats, les relevés de l'impôt sur les sociétés et les comptes ne passent jamais par le partenaire EDI) ; `production-comptable-du-cabinet.md`, « Échéances d'un dossier » et « Livrables de fin d'exercice » (dépôt noté, remis au client) ; R171, R262, R265.
+- **Règles** : `comptabilite.md`, « Liasse fiscale » (PILIQI ne la transmet jamais) ; `declaration-de-tva.md`, « Déclaration de TVA (CA3) » (la liasse, les déclarations de résultats, les relevés de l'impôt sur les sociétés et les comptes ne passent jamais par le partenaire EDI) ; `production-comptable-du-cabinet.md` et « Livrables de fin d'exercice » (dépôt noté, remis au client) ; R171, R262, R265.
 - **Marques** : Écrans « contrôles de la liasse et comptes d'origine case par case dans le dossier (E-M14-01) » : les comptes d'origine case par case sont dessinés (`images-module-11/` N11.11, qui fait foi pour la liasse du dossier, N17.2 n'en montrant que le résumé) ; aucune règle ne définit de contrôle propre à la liasse : il ne se code pas ; la liasse, ses imprimés et son dépôt noté sont dessinés : `images-module-17/` (N17.2, E17.1) ; `images-module-11/` (N11.11). La marque « Attend le choix de l'éditeur : partenaire EDI-TDFC (S116) » est retirée : PILIQI ne transmet pas la liasse (étude de la partie 17, Q17.4, option recommandée, et C17.2).
 
 #### L67 · Plaquette et attestation (M15)
@@ -2601,24 +2546,21 @@ Ce qui vaut pour chaque lot de cette partie :
 - **Écrans** : « Mission » 121, 133, 140, 154, 168, 182, 195 (`{"v":"dos","t":"mission"}`) ; 097 « Mission et honoraires » de la société (`{"v":"mc","t":"mission"}`), vu par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand` ; 220 « Veille et mises à jour » (`{"v":"params"}`), vu par `claire`, `paul`, `ines`, `sarah`, `marc` ; le portefeuille de production complète 209 ; « Mon temps » avec une saisie corrigée, une retirée et une reprise dans une facture d'honoraires émise : chacun corrige ou retire ses seules saisies, en ajout seul, la correction gardant l'ancienne valeur et le retrait marquant la saisie « Retirée le JJ/MM/AAAA » sans l'effacer, le total ne la comptant plus ; un temps repris dans une facture d'honoraires émise ne se corrige ni ne se retire ; chaque geste avec son jeton et au journal d'audit du cabinet (`images-module-17/` N17.4-mon-temps-corrigee-retiree-facturee ; `equipe-du-cabinet.md`, QW15-12, décision de Claude, option recommandée) ; tests : la saisie d'un autre membre jamais corrigée ni retirée ; navigateur : chaque geste de N17.4-mon-temps-corrigee-retiree-facturee.
 - **Exigences** : `cahier/1` § 21, EF-M17-01 à EF-M17-09, RG-M17-01 à RG-M17-02 ; E-M17-01 à E-M17-03 ; la vigilance contre le blanchiment, jamais visible de la société (R29, joué en L70).
 - **Règles** : `cabinets.md` ; l'abonnement d'un cabinet et celui de ses clients, chacun payant le sien : `abonnements.md` (renvoi à L83) ; S106.
-- **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, créées depuis la lettre de mission avec l'identité du client lié, ou tapées pour un client qui n'est pas sur PILIQI ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` est une table du cabinet, et non du lien, ses clés composées allant au dossier, à la lettre de mission, à l'établissement de facturation et à la facture émise, aucune vers la société du client ni vers un de ses établissements (RG-BD-05 ; étude de la partie 17, C17.9). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
+- **Types d'activité (TA)** : « Honoraires à facturer », dans l'espace du cabinet, prépare les factures ; la facture elle-même est une facture ordinaire de l'établissement du cabinet (numérotation, calcul ligne par ligne, avoirs, paiements, relances, caisse et clôtures, facture électronique) ; ses clients sont des fiches clients de son établissement, nées par « Depuis un dossier », chacune reliée au dossier d'un client lié (`cabinets-suite.md`, « Garde « client lié » ») ; côté client, la facture arrive comme toute facture d'un fournisseur, par sa plateforme agréée, et 097 la montre comme une facture reçue ; aucune écriture ne passe d'une société à l'autre (TA, partie 5). `honoraires_a_facturer` est une table du cabinet, et non du lien, ses clés composées allant au dossier, à la lettre de mission, à l'établissement de facturation et à la facture émise, aucune vers la société du client ni vers un de ses établissements (RG-BD-05 ; étude de la partie 17, C17.9). Tests : une facture d'honoraires émise dans l'établissement du cabinet, jamais dans celui d'un client ; isolation : un autre cabinet ne lit jamais ses honoraires.
 - **Marques** : Écrans « temps et facturation (E-M17-03) ; établissement du cabinet (factures d'honoraires, clients, caisse) et « Honoraires à facturer » (TA, partie 7.1) » : le temps, la facturation et « Honoraires à facturer » sont dessinés (`images-module-17/` (N17.4, R17.4, F17.12, N17.5) ; `images-module-1d/` (REF-13-menu-proprietaire-panneau-du-cabinet, E4.3) ; `images-module-2c/` (PR6)) ; l'établissement du cabinet a les écrans de tout établissement (REF-13), lus selon ses activités. « Attend le choix de l'éditeur : signature électronique eIDAS des lettres de mission (S116) ».
-- **Questions ouvertes (relevé des lots)** : QW15-12 (correction et retrait d'une saisie de temps), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `equipe-du-cabinet.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
 
-#### L70 · Vue miroir et fin de liaison (M18)
+#### L70 · Fin d'un lien et départ d'un cabinet (M18)
 
-- **But** : la société lit en lecture seule la production de son cabinet ; ce qui reste à chacun quand le lien s'arrête.
+- **But** : ce qui reste à chacun quand un lien ou une déclaration prend fin, le cabinet ou l'expert-comptable suivant qui reprend tout de la société, et « Quitter PILIQI » d'un cabinet. La comptabilité, les données, les vues et les écrans restent à la société, avec ou sans comptable (décision de l'éditeur).
 - **Dépend de** : L69.
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-cabinets.md`, `tests-feature-1.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
   - reçoit de L01, déjà renommés, 1 fichier, qu'il garde ensuite tels quels : `MettreFinAuLienAction.php` ;
   - tests : 1 fichier de tests existant (1 gardé avec toutes ses assertions), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les écrans 093, 098, qu'aucune ligne de `cahier/8` ne cite, les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
-- **Écrans** : 098 « SAS Atelier Morel », vue miroir (`{"v":"mir"}`), et 093 « Comptabilité » (`{"v":"mc","t":"compta"}`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
-- **Exigences** : `cahier/1` § 22, EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07 ; `cahier/1` § 32 (réversibilité au départ) ; une nouvelle lecture permise, filtrée par le lien, ajoutée à `isolation-et-lectures.md` avant le code (S40).
-- **Règles** : S11 (au départ, export sous 30 jours avec les archives signées ; puis, au choix du client, conservation en lecture seule jusqu'aux délais légaux ou effacement ; PILIQI ne garde que ses propres pièces) ; S40 ; R224 (à la fin du lien, copie figée des échanges écrite par une tâche de PILIQI dans `documents_remis`, nature `echanges`, les échanges « Paie » à part, nature `echanges_paie`, une par lien) ; R220 (les échanges du cabinet en lecture seule après la fin du lien, les demandes ouvertes « Close, lien terminé »).
-- **Recette** : R25 (liaison acceptée et tracée des deux côtés) ; R28 (fin de liaison : la société garde ses données, le cabinet garde en lecture son dossier de révision et ses livrables, plus aucune synchronisation) ; R29 (la société voit les écritures en brouillard marquées « en cours », la révision et le temps passé, sans rien modifier, ni la vigilance ni la rentabilité).
-- **Entrée** : la lecture permise de S40 écrite dans `isolation-et-lectures.md` ; l'écart 2 de `cahier/2` (ce que la société garde à la fin du lien) tranché (3.2).
-- **Marques** : « À revoir après une étude : S11 (point de loi) ; anciennes maquettes n° 8 ».
+- **Écrans** : 093 « Comptabilité » (`{"v":"mc","t":"compta"}`), vus par `jmorel`, `srenaud`, `nlebrun`, `shaddad`, `lfontaine`, `jmasson`, `cferrand`.
+- **Exigences** : `cahier/1` § 22, EF-M18-01 à EF-M18-18, RG-M18-01 à RG-M18-07 ; `cahier/1` § 32 (réversibilité au départ).
+- **Règles** : `cabinets-suite.md` (« Causes de la fin d'un lien », « Départ d'un cabinet ») ; `tables-de-la-base-suite.md` (répartition d'une provision, lectures de la fin du lien et du départ) ; `equipe-du-cabinet.md` (dossier au lien terminé) ; S11 (au départ, export sous 30 jours avec les archives signées ; puis, au choix du client, conservation en lecture seule jusqu'aux délais légaux ou effacement ; PILIQI ne garde que ses propres pièces) ; R224 (à la fin du lien, copie figée des échanges écrite par une tâche de PILIQI dans `documents_remis`, nature `echanges`, les échanges « Paie » à part, nature `echanges_paie`, une par lien) ; R220 (les échanges du cabinet en lecture seule après la fin du lien, les demandes ouvertes « Close, lien terminé »).
+- **Recette** : R25 (liaison acceptée et tracée des deux côtés) ; R28 (fin du lien : la société garde ses données, le cabinet garde en lecture son dossier de révision et les livrables remis).
 
 ### 3.10 Autres missions du cabinet (M19 à M25)
 
@@ -2642,7 +2584,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Calculs** : les totaux d'un dépôt s'établissent au dépôt depuis ses lignes, puis ne se recalculent jamais ; le total des nets à payer du mois égale le virement des salaires en banque, sinon une alerte (RG-M19-04) ; l'écriture du journal PA est équilibrée ; l'échéance de la DSN au 5 ou au 15 du mois suivant, reportée au jour ouvrable suivant.
 - **Recette** : R30 (journal de paie et 8 bulletins établis hors de PILIQI et déposés pour l'établissement employeur, brut total 2 805 000, cotisations patronales 729 300 : totaux du dépôt égaux à ses 8 lignes ; nets à payer 2 146 000, égaux au virement du 26/11/2027 rapproché en banque ; écriture du journal PA saisie au brouillard, équilibrée à 3 534 300 ; DSN « à déposer », échéance le 15/12/2027) ; R31 (variables du 25/11 envoyées par un échange « Paie » : absence « maladie » de K. Diallo du 18 au 20/11, sans motif ni certificat, prime de chantier de 15 000 pour T. Bernard, 6 heures supplémentaires de E. Masson, sortie de E. Masson le 30/11 à la fin de son CDD : variables lues dans le cabinet par le gestionnaire de paie et le signataire seuls ; un certificat joint refusé ; bulletins, documents de sortie et DSN de fin de contrat faits hors de PILIQI, puis déposés et notés).
 - **Tests propres** : un dépôt ne se modifie plus ; un nouveau dépôt du même mois et du même établissement le remplace après confirmation, le précédent restant lisible (RG-M19-01) ; un dépôt ou une note du cabinet refusé après la fin du lien ; un compte sans la case Paie ne voit aucun salaire, ni dans la page, ni dans un export, ni dans une recherche, ni dans l'« À faire » ; un compte « Paie » ne lit que les établissements employeurs de sa portée ; un collaborateur, un chef de mission ou un juriste sans rôle de paie dans le dossier non plus ; le propriétaire du cabinet sans ce rôle ne lit que les totaux et l'état des DSN ; une absence avec un motif médical ou un certificat refusée ; aucune DSN ne part de PILIQI.
-- **Marques** : « Attend le choix de l'éditeur : canal de dépôt des DSN (étude de la partie 18, Q18.2, ouverte), import des logiciels de paie (`cahier/1` § 30, S116) » ; la DPAE et le coffre-fort électronique du salarié en sortent : PILIQI ne fait aucune DPAE et ne remet aucun bulletin (étude de la partie 18, Q18.1, option recommandée, et C18.8). Écrans « 222, 095 et 084 corrigés selon l'étude de la partie 18 (dépôt des pièces, DSN notée, lecture par la portée) » : les écrans 222, 095 et 084 sont corrigés selon l'étude de la partie 18 et acceptés (décision de l'éditeur) : `images-module-18/` (R18.2, N18.1, N18.2, E18.1, E18.3, N18.5) ; la fiche salarié et les entrées et sorties (E-M19-02, E-M19-04) n'ont plus d'écran à elles. « À revoir après une étude : équipe et rôles du cabinet, dont le gestionnaire de paie (Q2) ; S84 ; anciennes maquettes n° 9 (dirigeant non salarié, Urssaf) ».
+- **Marques** : « Attend le choix de l'éditeur : canal de dépôt des DSN (étude de la partie 18, Q18.2, ouverte), import des logiciels de paie (`cahier/1` § 30, S116) » ; la DPAE et le coffre-fort électronique du salarié en sortent : PILIQI ne fait aucune DPAE et ne remet aucun bulletin (étude de la partie 18, Q18.1, option recommandée, et C18.8). Écrans « 222, 095 et 084 corrigés selon l'étude de la partie 18 (dépôt des pièces, DSN notée, lecture par la portée) » : les écrans 222, 095 et 084 sont corrigés selon l'étude de la partie 18 et acceptés (décision de l'éditeur) : `images-module-18/` (R18.2, N18.1, N18.2, E18.1, E18.3, N18.5) ; la fiche salarié et les entrées et sorties (E-M19-02, E-M19-04) n'ont plus d'écran à elles. 
 
 #### L72 · Juridique des sociétés (M20)
 
@@ -2658,7 +2600,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Calculs** : la dotation à la réserve légale proposée, un vingtième au moins du bénéfice diminué des pertes antérieures tant que la réserve n'atteint pas le dixième du capital ; le montant de chaque associé proposé au prorata de ses titres ; la mise en paiement au plus tard neuf mois après la clôture ; aucun prélèvement ni aucun prélèvement social calculé.
 - **Recette** : R32 (transfert du siège : décision signée par les deux associés le 29/10/2027 hors de PILIQI, puis déposée, annonce publiée le 05/11, formalité faite sur le guichet unique le 08/11 et notée avec son récépissé ; l'opération reste « en cours » tant que le Kbis n'est pas noté ; à son retour, la nouvelle adresse entre dans la fiche du dossier et sur les factures).
 - **Tests propres** : une opération ne passe « terminée » qu'au retour du Kbis (RG-M20-01) ; une écriture proposée reste en brouillard jusqu'à sa validation (RG-M20-03) ; un acte signé est archivé et visible de la société (RG-M20-02) ; une mise en paiement au-delà de neuf mois après la clôture refusée sans décision de justice jointe ; un montant d'associé changé sans motif refusé ; une décision ou une distribution du cabinet refusée après la fin du lien ; aucun geste de signature ni de registre ; « Saisir l'écriture » de la fenêtre « Déposer une décision » ne se montre qu'à qui tient la comptabilité de l'exercice où tombe la décision (« Tenue dans PILIQI » : le propriétaire, l'expert-comptable déclaré ou le cabinet lié) et ouvre, dans l'espace de la société comme dans celui du cabinet, la fenêtre de l'écriture d'affectation et de distribution de N18.9 (`images-module-18/`), aux données de la société, saisie au brouillard ; en « Tenue par mon cabinet », seul le dossier du cabinet la saisit, et en « Tenue hors de PILIQI », le bouton n'existe pas (`comptabilite.md` l. 17 à l. 19 ; `missions-du-cabinet.md` l. 42 ; étude W18).
-- **Marques** : « Attend le choix de l'éditeur : supports d'annonces légales (`cahier/1` § 30, S116) » ; le guichet unique et la signature électronique eIDAS en sortent : les formalités se font hors de PILIQI et se notent, et PILIQI ne fait signer aucun acte (étude de la partie 18, C18.8). « À revoir après une étude : client pas sur PILIQI (en cours), qui dit ce que la fiche du dossier change chez une société inscrite, dont l'adresse de ses factures (R32) ; équipe et rôles du cabinet, dont le juriste (Q2) ».
+- **Marques** : « Attend le choix de l'éditeur : supports d'annonces légales (`cahier/1` § 30, S116) » ; le guichet unique et la signature électronique eIDAS en sortent : les formalités se font hors de PILIQI et se notent, et PILIQI ne fait signer aucun acte (étude de la partie 18, C18.8). 
 
 #### L73 · Conseil, prévisionnel et pilotage (M21)
 
@@ -2681,7 +2623,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Isolation** : le foyer est un dossier du cabinet, à part de celui de la société ; il ne se lit que par le dirigeant concerné, l'équipe du dossier du foyer selon ses rôles et le propriétaire du cabinet, chaque consultation au journal d'audit du cabinet ; les autres associés n'y ont pas accès (RG-M22-01) ; rien de la société ne s'y lit (RG-M22-02).
 - **Recette** : R34 (IFU 2027 de J. Morel remis par la société, dividendes 3 200 000, prélèvement déjà versé 409 600 : IFU déposé comme pièce du dossier du foyer ; échéance de la déclaration de revenus rappelée ; aucune case remplie et rien d'envoyé par PILIQI ; l'associée A. Perrin n'y a pas accès ; chaque consultation tracée).
 - **Tests propres** : l'associée d'une même société, le propriétaire d'une autre société et un collaborateur sans rôle sur le foyer sont chacun refusés, sans message qui révèle l'existence du foyer.
-- **Marques** : la marque « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus » est retirée : PILIQI ne télétransmet aucune déclaration de revenus (étude de la partie 18, Q18.5, option recommandée). Écrans « foyer fiscal (E-M22-01 à E-M22-03) » : dessinés et acceptés (décision de l'éditeur) : `images-module-18/` (N18.7). « À revoir après une étude : S84 ; ce que le dirigeant lit de son foyer dans l'espace de la société (étude de la partie 18, Q18.4, ouverte) ».
+- **Marques** : la marque « Attend le choix de l'éditeur : canal de transmission de la déclaration de revenus » est retirée : PILIQI ne télétransmet aucune déclaration de revenus (étude de la partie 18, Q18.5, option recommandée). Écrans « foyer fiscal (E-M22-01 à E-M22-03) » : dessinés et acceptés (décision de l'éditeur) : `images-module-18/` (N18.7). 
 
 #### L75 · Missions particulières (M23)
 
@@ -2705,7 +2647,6 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Recette** : R36 (Dr A. K. en 2035 : plan de comptes et formulaires chargés selon le référentiel ; FEC de trésorerie pour le BNC ; la SCI Les Marronniers en 2072, après le premier PILIQI).
 - **Tests propres** : le référentiel ne change qu'au début d'un exercice, avec une table de passage des comptes (RG-M24-01) ; une filiale extérieure entre par un import, une filiale suivie dans PILIQI sans ressaisie (RG-M24-02).
 - **Types d'activité (TA)** : le régime « Aucune TVA à déclarer : toutes nos opérations sont exonérées » (TA, D3) correspond au régime « activité exonérée de TVA » de S96 ; chaque ligne d'un tel dossier porte son motif (TA, D7).
-- **Marques** : « À revoir après une étude : S96 ».
 
 #### L77 · Déclarations complémentaires (M25)
 
@@ -2719,7 +2660,7 @@ Ce qui vaut pour chaque lot de cette partie : les mêmes règles qu'en 3.9 (entr
 - **Exigences** : `cahier/1` § 29, EF-M25-01 à EF-M25-04, RG-M25-01 à RG-M25-02.
 - **Recette** : R37 (dividendes de 4 000 000 versés le 09/07/2027, un fourgon utilitaire, aucune vente de biens dans l'Union, assujettie à la TVA : IFU rappelé, à déposer au plus tard le 15/02/2028 ; 2777 rappelée au plus tard le 15 du mois qui suit le paiement, puis déposée le 05/08/2027 hors de PILIQI et notée avec ses montants, base 4 000 000, prélèvement 512 000 et prélèvements sociaux 744 000, et sa pièce, aucun montant calculé par PILIQI ; véhicules, EMEBI et taxe sur les salaires « sans objet » avec leur raison ; étude de la partie 18, C18.5).
 - **Tests propres** : une déclaration non due est marquée « sans objet » avec sa raison et jamais supprimée (RG-M25-01) ; la limite de chaque seuil, de part et d'autre.
-- **Marques** : la marque « Attend le choix de l'éditeur : partenaire EDI et portail de la douane » est retirée : PILIQI ne transmet aucune déclaration complémentaire (étude de la partie 18, Q18.6, option recommandée). Écrans « déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) » : l'échéancier du dossier, ses échéances IFU et 2777 et leurs états « faite » et « sans objet » sont dessinés (`images-module-17/` (R17.5, E17.1, R17.1, F17.20) ; `images-module-18/` (R18.3, N18.3, E18.4)) ; la taxe sur les salaires, l'état récapitulatif et l'enquête statistique des échanges de biens en sont d'autres lignes ; les taxes sur les véhicules ne sont pas dans la règle (`missions-du-cabinet.md`, Q18.6 a) et ne se codent pas. « À revoir après une étude : anciennes maquettes n° 9 (associés, dividendes, 2777 et IFU) ».
+- **Marques** : la marque « Attend le choix de l'éditeur : partenaire EDI et portail de la douane » est retirée : PILIQI ne transmet aucune déclaration complémentaire (étude de la partie 18, Q18.6, option recommandée). Écrans « déclarations complémentaires du dossier (directive 28 de `cahier/1` § 4.5) » : l'échéancier du dossier, ses échéances IFU et 2777 et leurs états « faite » et « sans objet » sont dessinés (`images-module-17/` (R17.5, E17.1, R17.1, F17.20) ; `images-module-18/` (R18.3, N18.3, E18.4)) ; la taxe sur les salaires, l'état récapitulatif et l'enquête statistique des échanges de biens en sont d'autres lignes ; les taxes sur les véhicules ne sont pas dans la règle (`missions-du-cabinet.md`, Q18.6 a) et ne se codent pas. 
 
 ### 3.11 Étapes 7 à 13 de la feuille de route
 
@@ -2738,7 +2679,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
   - les catégories et les unités, propres à l'établissement, et les étiquettes de prix (Q19.1) ;
   - l'import de clients, de services, d'articles fabriqués et de fournisseurs, et d'un inventaire d'ouverture en brouillon, dont les produits naissent à sa validation, pour la reprise d'un établissement par une autre société : le fichier se lit, jamais les données de l'ancienne société, et aucun import ne crée de produit suivi en stock (C19.1, D4, D5, Q19.6) ;
   - à la cession d'un établissement, la fenêtre de cession complétée et la sortie du stock au coût moyen par une tâche en file d'attente (D6, Q19.5).
-- **Règles appliquées** : `achats-et-stock.md`, « Un ajustement du stock à la main », « Un produit naît seulement », la règle du grand livre en ajout seul, « Comptage, casse et don », « Transfert entre établissements de la société », « Cession d'un établissement », « Limites » et « Isolation du stock avancé » ; `catalogue.md`, « Une référence produit est unique dans l'établissement », « Import », « Catégories et unités » et « Étiquettes de prix » ; `declaration-de-tva.md` (ligne 15) ; `comptabilite.md` (écritures générées) ; `ecrans.md`, quantités entières (S61) ; S70 (aucun compte d'un cabinet n'ouvre le panneau d'un établissement).
+- **Règles appliquées** : `achats-et-stock.md`, « Un ajustement du stock à la main », la règle du grand livre en ajout seul, « Comptage, casse et don », « Cession d'un établissement », « Limites » et « Isolation du stock avancé » ; `catalogue.md`, « Une référence produit est unique dans l'établissement », « Import », « Catégories et unités » et « Étiquettes de prix » ; `declaration-de-tva.md` (ligne 15) ; `comptabilite.md` (écritures générées) ; `ecrans.md`, quantités entières (S61) ; S70 (aucun compte d'un cabinet n'ouvre le panneau d'un établissement).
 - **Calculs** : écart d'une ligne de comptage = quantité comptée moins quantité du grand livre à l'instant de la dernière saisie de la ligne (étude de la partie 19, C19.8) ; 7 comptés pour 9 au livre donnent un mouvement de −2 ; 9 comptés pour 9, aucun mouvement ; la valeur du mouvement suit la règle du coût moyen pondéré d'`achats-et-stock.md` ; cas de référence de l'étude de la partie 19 (M19.58) : 7 comptés pour 9 à 2,5000 € donnent −5,00 € et 1,00 € de TVA à reverser (0,5000 € par unité) ; un don de 3 unités à une banque alimentaire, avec attestation, ne reverse rien ; un vol sans plainte de 2 unités nées d'un inventaire d'ouverture à 20 % sur 2,5000 € reverse 1,00 € ; une cession de 10 unités à 2,5000 € sort 25,00 €.
 - **Tests** :
   - fiche sans motif refusée ; validée par le propriétaire, par un responsable, par un compte autorisé ; refusée à un vendeur sans l'autorisation et à tout compte d'un cabinet ;
@@ -2752,8 +2693,8 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
   - état du stock à une date : chaque produit suivi en stock de l'établissement, sa référence, son nom, sa quantité, son coût moyen, sa valeur HT et la date de sa dernière vente, puis le total de l'établissement ; en PDF et en Excel ; PILIQI propose la fin du dernier exercice ; une date à venir refusée ; un produit d'un autre établissement jamais compté (`achats-et-stock.md`).
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées vers l'établissement, la garde du grand livre.
 - **Types d'activité (TA)** : seuls les établissements « Revente d'articles » ont un stock ; un article fabriqué n'entre dans aucune fiche de comptage ni de casse (TA, parties 3.2 et 7.3).
-- **Marques** : Écrans « comptage, casse, transfert, don, catégories, unités, étiquettes, import, cession » : dessinés et acceptés (décision de l'éditeur) : `images-module-19/` (N19.1, N19.2, N19.3, N19.5, N19.4, N19.9, E19.5, N19.6, N19.8, N19.7, E19.11, E19.9, E19.10, N19.10, C19.12). La marque « À revoir après une étude » sur le comptage par un compte du cabinet est retirée : `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement, comme S70 ; le cabinet lié et l'expert-comptable déclaré lisent les fiches validées (étude de la partie 19, C19.4).
-- **Relevé des lots** : aucune fiche de transfert : `achats-et-stock.md` et `societe-et-etablissements.md` refusent tout transfert de marchandises entre établissements (Q19.2 bis) ; le lot fait la fiche de comptage et la fiche de casse, pas celle de transfert (écart 5 de 4.3).
+- **Marques** : Écrans « comptage, casse, transfert, don, catégories, unités, étiquettes, import, cession » : dessinés et acceptés (décision de l'éditeur) : `images-module-19/` (N19.1, N19.2, N19.3, N19.5, N19.4, N19.9, E19.5, N19.6, N19.8, N19.7, E19.11, E19.9, E19.10, N19.10, C19.12). `achats-et-stock.md` (« Un ajustement du stock à la main ») ne laisse aucun compte d'un cabinet ni un expert-comptable de la société faire un ajustement, comme S70 ; le cabinet lié et l'expert-comptable déclaré lisent les fiches validées (étude de la partie 19, C19.4).
+- **Partage avec les autres lots** : aucune fiche de transfert : `achats-et-stock.md` et `societe-et-etablissements.md` refusent tout transfert de marchandises entre établissements (Q19.2 bis) ; le lot fait la fiche de comptage et la fiche de casse, pas celle de transfert.
 - **Fait** : CI verte ; étape 7 cochée.
 
 #### L79 · Pièces jointes, contacts et coordonnées bancaires (étape 8)
@@ -2761,7 +2702,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **But** : la pièce d'un achat, d'un avoir fournisseur ou d'une charge en plusieurs fichiers, contrôlés avant de rejoindre leur pièce et gardés dix ans tels qu'ils sont reçus ; les documents joints à un achat ou à un avoir fournisseur ; le contact d'un fournisseur ; le compte bancaire d'un fournisseur et les documents de sa fiche, dans l'espace de la société seulement (étude de la partie 20). Aucun contact ni document d'un client, d'un produit ou d'un document de vente (C20.2, C20.7).
 - **Dépend de** : L78, L05, L14, L17, L18, L28, L34, L36, L38 (L13 n'en est plus : la partie 20 n'ajoute rien à la fiche d'un client).
 - **Entrée** : les tables décrites dans `cahier/2` par l'étude de la partie 20 : `rib_fournisseurs`, `pieces_jointes_fournisseurs`, `fichiers_en_controle` et `fichiers_en_controle_societe`, avec ce qu'elle change dans `pieces_fournisseur` et `pieces_de_charge` (plusieurs fichiers dans leur ordre, documents joints, original et copie d'affichage, instant de réception non nul, fichier retiré ou remplacé gardé et marqué), `fournisseurs` (contact), `factures_achat` (n° du bon de commande, index des achats sans pièce) et `avoirs_fournisseur` (index des avoirs sans pièce) ; `contacts_clients`, `contacts_fournisseurs` et `pieces_jointes` du plan ne se créent pas (C20.2, C20.7, C20.8).
-- **Code existant** : aucun qui lui soit propre (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L79) ; le lot écrit tout ce qu'il décrit, et change les actions de la pièce que L17, L18 et L34 gardent du code existant (`JoindreDesPiecesAction.php`, `RetirerUnePieceAction.php` et celles de la pièce d'une charge), pour qu'un fichier retiré ou remplacé se garde au lieu d'être effacé (C20.1) ; la suppression d'un brouillon d'achat ou d'avoir fournisseur ou d'une charge non validée efface ses fichiers avec lui, retirés ou remplacés compris, seule la trace restant au journal d'audit, sans le contenu d'un fichier (`caisse-et-clotures.md`, « Seules s'effacent » ; écart tranché par l'étude de la partie 21, `pieces_fournisseur.md` et `pieces_de_charge.md`).
+- **Code existant** : aucun qui lui soit propre (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L79) ; le lot écrit tout ce qu'il décrit, et change les actions de la pièce que L17, L18 et L34 gardent du code existant (`JoindreDesPiecesAction.php`, `RetirerUnePieceAction.php` et celles de la pièce d'une charge), pour qu'un fichier retiré ou remplacé se garde au lieu d'être effacé (C20.1) ; la suppression d'un brouillon d'achat ou d'avoir fournisseur ou d'une charge non validée efface ses fichiers avec lui, retirés ou remplacés compris, seule la trace restant au journal d'audit, sans le contenu d'un fichier (`caisse-et-clotures.md` ; écart tranché par l'étude de la partie 21, `pieces_fournisseur.md` et `pieces_de_charge.md`).
 - **Écrans** : 018, 019, 057, 058 et 073 (achats et avoirs fournisseur : pièce en plusieurs fichiers, documents joints, n° du bon de commande, « Sans pièce ») ; 002, 041 et 080 (pièce d'une charge) ; 017, 056 et 072 (contact du fournisseur) ; 014, 053 et 108 (documents joints dans le téléchargement) ; 113 et 114 (fichiers et documents joints lus par le comptable) ; la fenêtre « Joindre des fichiers », le bloc de la pièce, la section « Compte bancaire », la carte « Comptes bancaires à vérifier » de l'« À faire » de l'espace de la société, la section « Documents » de la fiche dans l'espace de la société et l'e-mail au propriétaire attendent leur image (N20.1 à N20.6). La carte « Comptes bancaires à vérifier » après « Vérifié après appel », que l'administrateur voit avec son seul groupe « À confirmer », est dessinée (`images-module-20/` N20.4-carte-apres-verifie-administrateur).
 - **Ce que le lot écrit** :
   - la fenêtre de dépôt commune à la pièce, aux documents joints et aux documents d'une fiche : dix fichiers au plus par pièce, 10 Mo au plus par fichier, ordre réglable, contrôle en arrière-plan dans une zone que personne ne lit ; accepté, le fichier rejoint sa pièce dans la transaction qui relit son document dans son établissement ou sa société ; refusé, il s'efface aussitôt, le journal d'audit gardant son nom réécrit, sa taille, son empreinte, la raison, l'auteur et l'instant ; un document ne se valide pas tant qu'un de ses fichiers est en contrôle (D5, M20.48) ;
@@ -2786,7 +2727,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
   - navigateur : chaque geste de N20.1 à N20.6 et des écrans cités ; le refus de taille sans appel au serveur ; la relecture des seuls envois en cours ; l'ouverture d'un bloc déjà chargé sans appel ; « Copier l'IBAN » sans appel.
 - **Vérification de l'isolation** : chaque nouvelle table et chaque table changée, ses clés composées, ses déclencheurs et ses contrôles de la nuit (`0-controle-verifier-isolation.md`, « Tables connues »).
 - **Marques** : Écrans « fenêtre « Joindre des fichiers », bloc de la pièce, compte bancaire, « Comptes bancaires à vérifier », documents d'une fiche, e-mail au propriétaire (N20.1 à N20.6) » : dessinés et acceptés (décision de l'éditeur) : `images-module-20/` (N20.1, N20.2, N20.3, N20.4, N20.5, N20.6). La marque « Attend le choix de l'éditeur : bibliothèque de conversion du format HEIC (S60) » est retirée : la règle la tranche, une bibliothèque libre ajoutée selon la règle des paquets (`emails-audit-fichiers.md`, « Fichiers reçus » ; étude de la partie 20, C20.8).
-- **Relevé des lots** : la fonction unique des effacements vient de L05 (écart 4 de 4.3).
+- **Partage avec les autres lots** : la fonction unique des effacements vient de L05.
 - **Fait** : CI verte ; étape 8 cochée.
 
 #### L80 · Données personnelles et conservation (étape 9)
@@ -2809,23 +2750,21 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Calculs** : échéances en jours du calendrier de l'établissement, ou de la société pour une demande ; une demande reçue le 31/01/2027 échoit le 28/02/2027, reçue le 31/01/2028 le 29/02/2028, reçue le 15/03/2027 le 15/04/2027 ; une ligne du livre de police inscrite le 26/11/2027 perd l'identité du vendeur le 26/11/2037, jamais le 25/11/2037 ni le 2038-01-01 (C21.1 de l'étude de la partie 21).
 - **Tests** : chaque effacement la veille de son échéance (rien ne s'efface) et le jour même (l'effacement se fait) ; aucune autre suppression permise par la base ; un exercice clos depuis dix ans jamais effacé sans l'accord du propriétaire, et, effacé, chaque ligne restant, ses données remplacées ; un document émis jamais modifié par l'anonymisation de son client ; l'anonymisation refusée la veille du dernier paiement, permise le jour même ; une prolongation refusée après l'échéance ; un export qui ne contient que les établissements choisis et la personne demandée, effacé au septième jour, pas au sixième, refusé à un responsable pour un autre établissement ; une demande d'un autre établissement jamais lue depuis un établissement ; une recherche qui ne trouve rien dans une autre société ; un avis de violation qui ne nomme aucune autre société ; l'administrateur d'une sélection qui ne lit dans « Rémunérations » que ses établissements employeurs ; chaque ligne du livre lue par la recherche inscrite au journal des consultations ; concurrence : un effacement et une lecture de la même fiche, deux réponses à la même demande, deux instructions de départ ; lettre de prolongation : un PDF daté, que la société télécharge et envoie elle-même, qui dit la société, la personne, la date de réception, les droits demandés, l'échéance d'origine, la nouvelle échéance et le motif, avec le renvoi à l'article 12, § 3, du RGPD (`donnees-personnelles.md`, QW15-14, décision de Claude, option recommandée) ; navigateur : chaque geste de chaque écran, en clair et en sombre.
 - **Vérification de l'isolation** : chaque commande planifiée filtre par établissement ou par société, et `app:verifier-isolation` le contrôle.
-- **Marques** : Écrans « N21.1 à N21.11, E21.1 à E21.6, R21.1 et R21.2 » : dessinés et acceptés (décision de l'éditeur) : `images-module-21/` (N21.1, N21.2, N21.3, N21.4, N21.5, N21.6, N21.7, N21.8, N21.9, N21.10, N21.11, E21.1, E21.2, E21.3, E21.4, E21.5, E21.6, R21.1, R21.2). La marque « À revoir après une étude : S11, S22 (points de loi), S161 » est levée par l'étude de la partie 21 (C21.1, C21.2).
-- **Questions ouvertes (relevé des lots)** : S251, S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. QW15-14 (lettre de prolongation), posée à l'éditeur par l'étude W15 (`etudes/etude-w15/consignes-w15.md`, « Résumé ») : son option a est écrite dans `donnees-personnelles.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
+- **Marques** : Écrans « N21.1 à N21.11, E21.1 à E21.6, R21.1 et R21.2 » : dessinés et acceptés (décision de l'éditeur) : `images-module-21/` (N21.1, N21.2, N21.3, N21.4, N21.5, N21.6, N21.7, N21.8, N21.9, N21.10, N21.11, E21.1, E21.2, E21.3, E21.4, E21.5, E21.6, R21.1, R21.2). La marque est levée par l'étude de la partie 21 (C21.1, C21.2).
 - **Fait** : CI verte ; étape 9 cochée après CT3.
 
 #### CT3 · Relance de la campagne après l'étape 9
 
-- **But** : relancer la campagne sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit, comme le demande l'étape 9, dont la comptabilité générale de la société (L102 à L105, écart 23 de 4.3).
+- **But** : relancer la campagne sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit, comme le demande l'étape 9, dont la comptabilité générale de la société (L102 à L105).
 - **Dépend de** : L80.
 - **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
-- **Ce que la campagne fait** : comme CT1, avec en plus un cabinet d'expertise comptable vérifié, son propriétaire et deux collaborateurs, lié à deux des sociétés, chacun des collaborateurs avec un dossier ouvert ; un dossier d'un client qui n'est pas sur PILIQI ; l'isolation entre deux cabinets, entre deux dossiers d'un même cabinet et entre deux collaborateurs ; les effacements de L80 à leur échéance.
-- **Marques** : « À revoir après une étude : équipe et rôles du cabinet (Q2) ; client pas sur PILIQI (en cours) ».
+- **Ce que la campagne fait** : comme CT1, avec en plus un cabinet d'expertise comptable vérifié, son propriétaire et deux collaborateurs, lié à deux des sociétés, chacun des collaborateurs avec un dossier ouvert ; un dossier au lien terminé ; l'isolation entre deux cabinets, entre deux dossiers d'un même cabinet et entre deux collaborateurs ; les effacements de L80 à leur échéance.
 - **Fait** : CI verte et rapport publié.
 
 #### L82 · Paiement d'une facture par un lien Stripe, sur le compte Stripe de la société (étape 11)
 
-- **But** : le paiement d'une facture émise par un lien envoyé par e-mail, sur le compte Stripe de la société, Stripe seul (décision de l'éditeur) : chaque société a son compte Stripe Standard, à son nom et sous son contrat, que le propriétaire connecte à PILIQI par Stripe Connect (OAuth des comptes Standard, décision de l'éditeur) ; PILIQI ne touche jamais l'argent ; dans la Complète seule. Rien d'autre : ni connecteur d'outil comptable, ni API, ni lecture automatique des pièces (refusés).
-- **Dépend de** : L90 (Complète seule) ; L07 et L08 (double authentification, alertes, jetons, e-mails) ; L21, L22 et L23 (factures, paiements, contre-passation, avoirs, remboursements notés) ; L24 et L26 (caisse sécurisée, mode « Paiement en ligne », clôtures) ; L27 (envois et relances) ; L97 (devis signé hors de l'établissement : sept jours) ; L103 (banque : versements proposés à l'affectation) ; L80 (conservation, effacements, violations, mention d'information des traceurs de Stripe). Il ne dépend plus de L81, retiré.
+- **But** : le paiement d'une facture émise par un lien envoyé par e-mail, sur le compte Stripe de la société, Stripe seul (décision de l'éditeur) : chaque société a son compte Stripe Standard, à son nom et sous son contrat, que le propriétaire connecte à PILIQI par Stripe Connect (OAuth des comptes Standard, décision de l'éditeur) ; PILIQI ne touche jamais l'argent du paiement ; le lien est au forfait, sans garde de fonction. Les sessions de paiement se créent ici sans commission, que L83 ajoute. Rien d'autre : ni connecteur d'outil comptable, ni API, ni lecture automatique des pièces.
+- **Dépend de** : L07 et L08 (double authentification, alertes, jetons, e-mails) ; L21, L22 et L23 (factures, paiements, contre-passation, avoirs, remboursements notés) ; L24 et L26 (caisse sécurisée, mode « Paiement en ligne », clôtures) ; L27 (envois et relances) ; L97 (devis signé hors de l'établissement : sept jours) ; L103 (banque : versements proposés à l'affectation) ; L80 (conservation, effacements, violations, mention d'information des traceurs de Stripe).
 - **Entrée** :
   - la décision de l'éditeur (S257-Q2) : stripe.js se charge sur la seule page publique du lien de paiement, comme le demande la clause « France » 9.1 des conditions de Stripe Connect, sans attendre de réponse écrite de Stripe, et seulement avec l'accord du client (`integrations-et-paiement-en-ligne.md`, « Stripe.js se charge sur la seule page » ; S257-Q7, question posée à l'éditeur) ; l'éditeur relit ces conditions avant la mise en production (`lois-a-relire.md`, « L82 · Intégrations externes ») ;
   - la plateforme Stripe Connect de l'éditeur : son identifiant OAuth (`client_id`), ses clés et le secret de signature des notifications, dans la configuration de production, jamais en base, dans le dépôt ni dans un journal (`administration-de-l-editeur.md`) ;
@@ -2836,91 +2775,106 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
   - l'interface `PlateformeStripe` (adresse d'autorisation, échange du code, lecture du compte, session de paiement `card` seule et Link caché, expiration d'une session, lecture d'un paiement, d'un remboursement, d'une contestation et d'un versement, vérification d'une notification), son pilote `faux` pour la CI, qui n'appelle jamais Stripe, et son pilote réel, choisis dans `FournisseursExternesServiceProvider` ;
   - la connexion : « Connecter votre compte Stripe », propriétaire seul, double authentification redemandée, jamais depuis un poste reconnu, société validée et régime de TVA choisi ; le `state` lié à la session et à la société, son secret gardé par son empreinte ; au retour, l'échange du code, dont la réponse (jetons dépréciés, clé publiable) ne s'écrit nulle part ; le nom lu et la case de confirmation, l'état « à confirmer » puis l'abandon ; le refus « Le compte Stripe » quand l'identifiant sert déjà à un compte encore connecté, sans rien dire de l'autre ligne ;
   - les états lus chez Stripe (à confirmer, à compléter chez Stripe, connecté, à reconnecter, en erreur, coupé, débranché, abandonné), leur tâche quotidienne ; « Couper le compte » ; la fermeture et la cession d'un établissement qui ferment ses liens et coupent son compte propre ; le débranchement chez Stripe au terme des quinze mois ;
-  - le lien de paiement : `/payer/<uuid public>.<secret>`, secret de 32 octets, empreinte SHA-256 comparée en temps constant, sans unicité dans tout le logiciel ; un lien ouvert par facture, un an ; « Payé », « Réglée autrement », « Expiré », « Retiré », « Fermé » ; sa page publique, sans témoin de PILIQI, avec le choix des traceurs de Stripe avant « Payer » : « Accepter » ajoute dans le navigateur, sans appel au serveur, la balise exacte `<script src="https://js.stripe.com/v3/" nonce="…" async></script>`, sans `integrity`, sans copie servie par PILIQI, sans `Stripe()` ni Elements ; « Refuser » ou aucun choix ne charge rien de Stripe, et « Payer » mène quand même à la page de Stripe ; le choix ne se garde pas ; son en-tête de sécurité propre (`script-src` et `frame-src` avec `https://js.stripe.com https://*.js.stripe.com`, `connect-src` avec `https://api.stripe.com`, rien d'autre ; L110 ajoute ces traceurs à « Cookies et traceurs ») ; sa création avec l'envoi de la facture ou de sa relance (case « Joindre le lien de paiement en ligne ») ; pas avant le huitième jour d'un devis signé hors de l'établissement, sauf « Intervention urgente demandée par le client » ; Dans la fenêtre « Nouveau paiement » d'une facture, le mode « Paiement en ligne », offert à qui peut créer le lien, se choisit seul, sans montant, référence ni date, et ouvre la fenêtre du lien, la même que « Lien de paiement » de la facture : le restant dû, le lien ouvert ou créé sous le jeton de « créer un lien », son QR code fait par PILIQI sans aucun service extérieur (un paquet libre ajouté par le lot, `outillage.md`), « Copier le lien » et « Envoyer par e-mail » (« Payer la facture [numéro] en ligne », à l'adresse du client de la facture, modifiable, avec le lien, son QR code en image jointe et le PDF de la facture, sous le jeton de l'envoi d'un document, dans les envois de la facture) ; l'état du lien relu toutes les cinq secondes, au plus quinze minutes, « En attente du paiement » puis « Payé le JJ/MM à HH:MM » ; le secret du lien gardé aussi chiffré par la clé de la configuration, jamais en clair, pour montrer de nouveau le lien ouvert et son QR code sans en créer un autre, ce qui n'écrit rien ; hors de la Complète, le mode ne se montre pas ; dans la Complète sans compte connecté, il se montre grisé avec « Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ». » ; jamais à la caisse (décision de l'éditeur ; QW17-1 à QW17-6).
+  - le lien de paiement : `/payer/<uuid public>.<secret>`, secret de 32 octets, empreinte SHA-256 comparée en temps constant, sans unicité dans tout le logiciel ; un lien ouvert par facture, un an ; « Payé », « Réglée autrement », « Expiré », « Retiré », « Fermé » ; sa page publique, sans témoin de PILIQI, avec le choix des traceurs de Stripe avant « Payer » : « Accepter » ajoute dans le navigateur, sans appel au serveur, la balise exacte `<script src="https://js.stripe.com/v3/" nonce="…" async></script>`, sans `integrity`, sans copie servie par PILIQI, sans `Stripe()` ni Elements ; « Refuser » ou aucun choix ne charge rien de Stripe, et « Payer » mène quand même à la page de Stripe ; le choix ne se garde pas ; son en-tête de sécurité propre (`script-src` et `frame-src` avec `https://js.stripe.com https://*.js.stripe.com`, `connect-src` avec `https://api.stripe.com`, rien d'autre ; L110 ajoute ces traceurs à « Cookies et traceurs ») ; sa création avec l'envoi de la facture ou de sa relance (case « Joindre le lien de paiement en ligne ») ; pas avant le huitième jour d'un devis signé hors de l'établissement, sauf « Intervention urgente demandée par le client » ; Dans la fenêtre « Nouveau paiement » d'une facture, le mode « Paiement en ligne », offert à qui peut créer le lien, se choisit seul, sans montant, référence ni date, et ouvre la fenêtre du lien, la même que « Lien de paiement » de la facture : le restant dû, le lien ouvert ou créé sous le jeton de « créer un lien », son QR code fait par PILIQI sans aucun service extérieur (un paquet libre ajouté par le lot, `outillage.md`), « Copier le lien » et « Envoyer par e-mail » (« Payer la facture [numéro] en ligne », à l'adresse du client de la facture, modifiable, avec le lien, son QR code en image jointe et le PDF de la facture, sous le jeton de l'envoi d'un document, dans les envois de la facture) ; l'état du lien relu toutes les cinq secondes, au plus quinze minutes, « En attente du paiement » puis « Payé le JJ/MM à HH:MM » ; le secret du lien gardé aussi chiffré par la clé de la configuration, jamais en clair, pour montrer de nouveau le lien ouvert et son QR code sans en créer un autre, ce qui n'écrit rien ; sans compte connecté, il se montre grisé avec « Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ». » ; jamais à la caisse (décision de l'éditeur).
   - le passage : facture relue dans son établissement, montant fixé au restant dû, session d'une heure, reprise d'un passage ouvert, expiration des passages à un paiement au comptoir, à un avoir ou au retrait du lien ;
   - les notifications à `/stripe/notifications` : signature vérifiée sur le corps brut avant toute lecture, `livemode` comparé, compte cherché sur l'unicité de son identifiant, événement unique pour son compte, chaque écriture unique dans l'établissement par l'objet de Stripe et le type de l'événement ; travail en file depuis le contexte de l'établissement ; les douze événements de la règle ;
   - le paiement confirmé enregistré par l'action de paiement de L22, sans vendeur, en mode « Paiement en ligne », sous le jeton de l'événement, dans la caisse sécurisée ; « en attente » n'enregistre rien ; le trop-perçu imputé puis laissé en crédit ; la contestation par la contre-passation de PILIQI, motif « Paiement en ligne contesté », et le litige gagné ; la contre-passation à la main d'un compte débranché ; le remboursement signalé qui prépare la note sans rien enregistrer, et `refund.failed` ; le versement gardé avec ce qu'il porte et proposé à l'affectation d'une opération de banque de même montant (L103) ;
   - la société suspendue, résiliée ou révoquée, l'établissement fermé ; le cabinet lié et l'expert-comptable déclaré, qui lisent le paiement comme une pièce, jamais le compte ni le lien ;
   - les entrées du journal d'audit, les alertes de sécurité de la connexion, de la coupure et du débranchement, les e-mails aux comptes de la société, jamais aux clients, les entrées de l'« À faire » ; la clause des conditions générales sur ce que PILIQI fait sur le compte connecté, que Claude écrit et que l'éditeur valide (publiée par L110) ;
   - les lectures permises de la règle (« Lectures permises hors portée »), et aucune autre ; l'avis aux sociétés d'une violation qui touche une clé de la plateforme, dans la procédure de l'éditeur (L84, L107).
-- **Règles appliquées** : `.claude/feuille-de-route.md` : « Paiement d'une facture émise par un lien Stripe » (§19) ; `conservation-et-effacements.md` : « les notifications de Stripe qui n'ont fait ni changé … » (§32) ; `demandes-repetees.md` : « Paiement en ligne » (§18) ; `integrations-et-paiement-en-ligne.md` : §1 à §19 ; `lois-a-relire.md` : « L82 · Intégrations externes » (§32) ; `tableau-de-bord.md` : « L'« À faire » reçoit aussi les entrées du … » (§19) ; `vitesse-et-tables-de-totaux.md` : « Paiement en ligne » (§18) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §5, §8 ; `api-et-webhooks.md` §1 ; `comptabilite-cloture-banque-et-tresorerie.md` §7 ; `donnees-personnelles.md` §5 ; `ecrans.md` §23.4, §28, §29 ; `emails-audit-fichiers.md` §27 ; `isolation-et-lectures.md` §13, §14 ; `paiements-et-avoirs.md` §2, §5, §8 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `.claude/feuille-de-route.md` : « Paiement d'une facture émise par un lien Stripe » (§19) ; `conservation-et-effacements.md` : « les notifications de Stripe qui n'ont fait ni changé … » (§32) ; `demandes-repetees.md` : « Paiement en ligne » (§18) ; `integrations-et-paiement-en-ligne.md` : §1 à §19 ; `lois-a-relire.md` : « L82 · Intégrations externes » (§32) ; `tableau-de-bord.md` : « L'« À faire » reçoit aussi les entrées du … » (§19) ; `vitesse-et-tables-de-totaux.md` : « Paiement en ligne » (§18) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §5, §8 ; `api-et-webhooks.md` §1 ; `comptabilite-cloture-banque-et-tresorerie.md` §7 ; `donnees-personnelles.md` §5 ; `ecrans.md` §23.4, §28, §29 ; `emails-audit-fichiers.md` §27 ; `isolation-et-lectures.md` §13, §14 ; `paiements-et-avoirs.md` §2, §5, §8 ; et ce qui vaut dans chaque lot (1.3).
 - **Calculs** : montant du passage = restant dû de la facture à ce moment, en centimes ; un paiement de 120,00 € sur un restant dû de 100,00 € solde la facture et impute 20,00 € sur la plus ancienne facture impayée du client dans l'établissement, puis le reste au crédit ; versement net de 975,30 € (paiements 1 000,00 €, remboursement 15,00 €, frais 9,70 €) : `512` débit 975,30, `5118` crédit 1 000,00 et débit 15,00, frais 9,70 vers la charge du prestataire saisie par la société, sinon en `4711`.
 - **Tests** :
   - connexion acceptée, refusée chez Stripe, abandonnée ; `state` faux, expiré ou d'une autre société ; compte déjà connecté ailleurs, même refus et rien d'autre ; nom lu qui ne contient pas la dénomination ; poste reconnu, administrateur, responsable, société non validée, régime de TVA non choisi : refusés ; chaque état et chaque passage d'un état à l'autre ;
   - notification à la signature fausse ou trop ancienne refusée sans rien lire ; `livemode` contraire ignoré ; rejouée sans doublon ; deux événements pour un même objet sans doublon ; compte inconnu ignoré ; objet d'un autre établissement ou d'une autre société ignoré ;
-  - lien inconnu, faux, retiré ou d'une autre société : la même page « Lien introuvable » ; un devis jamais payable ; sept jours : le septième refusé, le huitième permis, l'intervention urgente permise dès l'émission ; « en attente », refus, abandon ; paiement au comptoir qui expire le passage ; trop-perçu ; contestation puis litige gagné ; remboursement signalé, `refund.failed` avant et après la note ; société suspendue puis levée ; établissement fermé ; Fenêtre du paiement (W17) : le QR code décodé rend exactement l'adresse du lien ; montrer de nouveau un lien ouvert rend le même lien et n'écrit rien ; le secret n'est jamais en clair en base ni dans un journal ; e-mail du lien (W18, QW17-4) : le PDF de la facture joint, et l'envoi compté comme le sien, seulement si elle n'est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n'a pas demandé ses factures sur papier, sinon un envoi `lien_paiement` sans PDF ; le reçu « Paiement reçu : facture [numéro] », avec le reçu du paiement en PDF, envoyé de lui-même au nom de l'établissement, sans membre, à la dernière adresse où le lien est parti, une seule fois pour deux notifications du même événement de Stripe, l'heure suivante quand il atteindrait le plafond de l'établissement, et rien pour un lien payé sur place sans e-mail ; l'e-mail porte le lien, le QR code et le PDF, une fois sous son jeton ; « Paiement en ligne » avec une autre part dans le même geste refusé ; mode absent à la caisse et hors de la Complète, grisé sans compte connecté ; le suivi s'arrête au bout de quinze minutes et ne relit que l'état du lien de sa facture, dans son établissement.
+  - lien inconnu, faux, retiré ou d'une autre société : la même page « Lien introuvable » ; un devis jamais payable ; sept jours : le septième refusé, le huitième permis, l'intervention urgente permise dès l'émission ; « en attente », refus, abandon ; paiement au comptoir qui expire le passage ; trop-perçu ; contestation puis litige gagné ; remboursement signalé, `refund.failed` avant et après la note ; société suspendue puis levée ; établissement fermé ; Fenêtre du paiement (W17) : le QR code décodé rend exactement l'adresse du lien ; montrer de nouveau un lien ouvert rend le même lien et n'écrit rien ; le secret n'est jamais en clair en base ni dans un journal ; e-mail du lien (W18, QW17-4) : le PDF de la facture joint, et l'envoi compté comme le sien, seulement si elle n'est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n'a pas demandé ses factures sur papier, sinon un envoi `lien_paiement` sans PDF ; le reçu « Paiement reçu : facture [numéro] », avec le reçu du paiement en PDF, envoyé de lui-même au nom de l'établissement, sans membre, à la dernière adresse où le lien est parti, une seule fois pour deux notifications du même événement de Stripe, l'heure suivante quand il atteindrait le plafond de l'établissement, et rien pour un lien payé sur place sans e-mail ; l'e-mail porte le lien, le QR code et le PDF, une fois sous son jeton ; « Paiement en ligne » avec une autre part dans le même geste refusé ; mode absent à la caisse, grisé sans compte connecté ; le suivi s'arrête au bout de quinze minutes et ne relit que l'état du lien de sa facture, dans son établissement.
   - page publique du lien : l'en-tête de sécurité exact de cette page et la balise exacte de stripe.js, lus sans jamais charger le script de Stripe ; aucune balise de Stripe avant le choix ni après « Refuser », et « Payer » qui mène au passage dans les deux cas ; « Accepter » qui ajoute la balise sans aucun appel au serveur ; le choix redemandé à chaque ouverture ; aucune autre page qui charge quoi que ce soit de Stripe ;
-  - hors Complète : tout refusé avec « Cette fonction est dans la formule Complète. » ;
+  - chaque société a le lien de paiement, quelles que soient ses fonctions, cabinet compris ;
   - concurrence (groupe `concurrence`) : deux notifications du même paiement en même temps ; un paiement en ligne et un paiement au comptoir de la même facture en même temps ;
   - navigateur : chaque geste de N23.1, N23.5, N23.8, de N23.11 et N23.12 une fois acceptés, de la connexion par Stripe Connect, de E23.1 à E23.11 et de la page publique, choix des traceurs de Stripe compris. Et chaque geste de la fenêtre « Nouveau paiement » en mode « Paiement en ligne » : choix du mode et de la facture, « Montrer le lien et le QR code », « Copier le lien », « Envoyer par e-mail », « Envoyer », « Retour », l'attente puis « Payé », « Voir la facture », « Fermer », le mode grisé sans compte connecté (lot W17) ; « Voir le message envoyé » du reçu envoyé de lui-même après le paiement en ligne (lot W18).
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées (établissement, ou société pour le compte de la société) et ses déclencheurs ; l'unicité de l'identifiant d'un compte Stripe encore connecté, voulue dans tout le logiciel (`isolation-et-lectures.md`, S257-Q4), qu'aucun écran ni message ne révèle ; les lectures permises de la règle, chacune testée, et aucune autre ; `app:verifier-isolation` mis à jour.
-- **Marques** : « Relevé des lots : Q23.1 est close (Stripe) ; Q23.8 et Q23.12 sont sans objet (lecture automatique des pièces et connecteurs refusés) ; Q23.6, Q23.7 et Q23.9 à Q23.11 visent des services encore ouverts, hors de ce lot (`outillage.md`) ».
-- **Questions ouvertes (relevé des lots)** : S251, S252, S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S257-Q1, S257-Q2, S257-Q3, S257-Q4 et S257-Q7 sont tranchées (décision de l'éditeur) : le lot code leur décision. QW17-1 à QW17-3 : décision de Claude, option recommandée, écrite dans les règles ; le lot code la règle écrite, sans la trancher. QW17-5 et QW17-6 sont tranchées (décision de l'éditeur) ; QW17-4, laissée à Claude par l'éditeur, est tranchée selon la réglementation (décision de Claude, étude W18, `etudes/etude-w18/consignes-w18.md`) : le lot code leur décision.
 - **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur sécurité de l'isolation ; étape 11 cochée.
 
-#### L83 · Abonnements : quatre formules, options, factures comptées, paiement à l'année (étape 12)
+#### L83 · Abonnements : forfait, fonctions, options, place des documents, factures de PILIQI et commission du paiement en ligne (étape 12)
 
-- **But** : l'abonnement de chaque société d'après les quatre formules (Simple 13 €, Essentielle 25 €, Étendue 45 €, Complète 79 € HT par mois, chacune avec un établissement et 20 factures par mois compris, et 1, 2, 3 et 3 comptes compris en plus de celui du propriétaire) : options (établissement en plus 20 €, compte en plus 5 €, factures en plus par dix de 30 à 490 à 0,20 € chacune, au-delà du nombre choisi 0,30 €, devis à partir de 500), forfait, établissements et comptes du forfait, factures comptées et leurs alertes, changement de formule et ses gardes, ce que cache une baisse, prix gardés, paiement chaque mois ou à l'année (15 % de moins, douze mois d'avance, jamais remboursés) ; les factures et avoirs de l'éditeur, leur TVA, leur transmission et leur conservation ; leur encaissement ; l'impayé, la suspension, la résiliation et la réactivation. La formule en vigueur et la garde des fonctions : L90.
-- **Dépend de** : L90 ; L04 et L12 (comptes et leurs états datés) ; L09 (validation, choix aux premières étapes) ; L11 (périodes d'activité, fermeture, réouverture, cession) ; L21 et L40 (compte des factures émises et reçues) ; L38 à L41 (« À attribuer », import en charge, réception) ; L34 et L35 (lecture seule d'une société suspendue) ; L48 et L50 (fin du lien ou de la déclaration par une baisse) ; L80 (départ, export complet) ; CT3 ; et de l'accord écrit de l'éditeur sur son prestataire d'encaissement, avec son nom (Q24.4), et sur la plateforme agréée de ses factures (Q24.5), toutes deux ouvertes, sans lequel le lot ne commence pas (`abonnements.md`, « Accord de l'éditeur »). Il ne dépend plus de L82 : l'encaissement de l'éditeur n'est pas le paiement par Stripe des factures des sociétés.
-- **Entrée** : l'accord de l'éditeur sur Q24.5 : tant qu'il manque, le lot attend et l'étape 12 reste ouverte ; Q24.4 est close : l'éditeur encaisse ses abonnements chez Stripe, sur son propre compte Stripe, celui de la plateforme (décision de l'éditeur, remarque sur S257-Q5 ; `abonnements.md`, `administration-de-l-editeur.md`, « Compte Stripe de la plateforme ») ; Q24.1 est close (formules) ; les tables de l'étude de la partie 24 dans `cahier/2` (`abonnements`, sans `formule_code`, `suspensions_societe`, `moyens_paiement_abonnement`, `series_factures_editeur`, `factures_editeur`, `lignes_facture_editeur`, `paiements_factures_editeur`, `relances_factures_editeur`, les valeurs `encaissement_editeur` et `pdp_editeur` de `echanges_interfaces`, les index de `periodes_activite`), complétées d'après `abonnements-formules.md`, qui prime : options, nombre de factures choisi, années payées, comptes et établissements en plus payés pour l'année ; `formules_abonnement` et la formule datée de la société viennent de L90 ; le compte des factures par jour, de L21 et L40.
-- **Code existant** : `periodes_activite` et ses événements (`SocieteValidee`, et ceux de l'ouverture, de la fermeture et de la réouverture d'un établissement, au vocabulaire des établissements), `RevoquerSocieteAction`, dont la révocation arrête l'abonnement, et le type de charge « Abonnements et logiciels » (étude de la partie 24, M24.43) ; `cahier/8-reprise-du-code-existant/` n'a aucune autre ligne pour L83 ; le lot écrit tout le reste.
-- **Écrans** : N24.1 « Abonnement » et ses états (actif, à l'année, année qui se renouvelle, au-delà du nombre, nombre de factures proche, baisse à venir, cabinet et « Espace du cabinet », carte qui expire, compte sans accès, en retard, mandat révoqué, paiement échoué, poste reconnu, prix annoncé, résiliation à venir, résiliée, suspendue par l'éditeur ou pour impayé, suspension annoncée, vue de l'administrateur, formule propre) ; N24.2 « Factures de PILIQI » ; N24.3 (régler maintenant : carte, prélèvement SEPA, virement) ; N24.4 « Résilier l'abonnement » ; N24.5 « Réactiver l'abonnement » ; N24.6 (factures et avoir de PILIQI, facture de l'année, factures au-delà, hausse en cours d'année, deux territoires) ; N24.8 ; N24.9 ; N24.10 « Changer votre formule » (et sa page avec une formule propre en tête) et « Prendre plus de factures » ; la formule propre vue par la société : N24.1-abonnement-formule-propre et N24.10-changer-votre-formule-formule-propre (lot W12, `images-module-1d/LISEZMOI-ECH-W12.md`, S290) ; N24.12 « À faire : nombre de factures » ; N24.13 « Passer à l'année », « Revenir au mois » ; N24.14 « Changer votre formule et vos options » ouverte par le premier bouton de l'entrée « [Cabinet] attend votre lien » de l'« À faire », la Complète choisie, qui fait naître le lien (N24.14-changer-votre-formule-prendre-la-complete ; l'entrée et le refus de l'invitation sont en L48) ; E24.1 à E24.11 ; EM24.1 à EM24.16 ; F24.1 ; R24.1 ; R24.2 (`images-module-24/`) ; N24.11 (premières étapes) est en L09.
-- **Ce que le lot écrit** :
-  - le forfait de chaque jour : la formule ; les établissements du forfait (ouverts ce jour-là, l'établissement compris fixé chaque jour : le siège, sinon le plus ancien ouvert et non suspendu par l'éditeur) ; les comptes du forfait (hors celui du propriétaire, chaque compte, suspendu ou non, chaque jour où il existe à un moment de ce jour, jusqu'à son retrait ; un compte d'administrateur, de responsable, de vendeur ou d'observateur ne compte pas un jour où aucun de ses établissements n'a été dans une période d'activité ; chaque membre d'un cabinet compte, suspendu ou non, jusqu'à son retrait) ; le nombre de factures en plus choisi, qui s'ajoute aux 20 comprises ; les jours comptés au calendrier du siège (formule, comptes, factures) ou de l'établissement (sa ligne) ; aucun jour de suspension, quel qu'en soit le motif, ni après la révocation ;
-  - les factures comptées, lues dans la table que L21 et L40 écrivent dans la transaction de l'émission ou de la réception ; les alertes à 80 % du nombre de factures du mois (20 plus le nombre choisi), ou, à l'année, du nombre de l'année, à ce nombre et à la première facture au-delà (« À faire », bandeau, un e-mail par seuil et par mois, ou par année payée), jamais un arrêt d'une facture, d'une réception ni d'une vente ; les factures au-delà à 0,30 € HT ; à l'année, les factures comptées sur l'année payée : le nombre de l'année, douze fois le nombre du mois, chaque facture comptée s'en déduisant quel que soit son mois, chaque facture au-delà comptée à la fin de son mois et facturée le 1er du mois suivant, un nombre monté en cours d'année ajoutant (nouveau − ancien) × 12 × jours qui restent ÷ jours de l'année payée, arrondi à la facture du dessus (décision de l'éditeur) ; « Demander un devis » au-delà de 490 factures en plus par mois, lien `mailto:` vers l'adresse de « Aide et contact », sujet « Devis pour plus de 510 factures par mois », écrit ici comme une fonction que « Écrire à l'éditeur » (L108) reprend, et la formule propre à une société, écrite par deux opérateurs (L84) ; le bouton « Changer votre formule et vos options » de la page de refus de L90, pour le propriétaire seul ;
-  - « Changer votre formule et vos options » (formule, options, nombre de factures, paiement, annuler une baisse à venir) : propriétaire seul, double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu ; jeton, journal d'audit avant et après, e-mail ; chaque changement à sa date d'effet ; la fin du lien ou de la déclaration par une baisse, à 00:00 au calendrier du siège, avec tous ses effets (L48, L50) ; ce qu'une baisse cache sans rien effacer ; revenir à la Complète sans rien faire revivre ;
-  - la prise de la Complète par une société validée dont l'invitation d'un cabinet est « En attente » (`cabinets.md`, S095) : la fenêtre envoie l'invitation qu'elle a lue ; la transaction verrouille d'abord la ligne de la société et relit l'invitation (`cabinets.md`, S201) ; l'invitation devient le lien dans la même transaction, avec ses établissements, les cases par défaut, toutes sauf le téléchargement des documents par période, et aucun partage, que le propriétaire règle ensuite (`cabinets.md`, QW14-2, décision de Claude, option recommandée) ; une invitation qui n'est plus « En attente » ne laisse rien écrire, ni formule ni lien : « L'invitation de [Cabinet] ne peut plus devenir votre lien : fermez la fenêtre et rouvrez-la. » (`cabinets.md`, QW14-4, décision de Claude, option recommandée) ; un cabinet qui n'est plus vérifié, plus actif, ou suspendu, ne fait pas naître le lien : la Complète se prend, l'invitation prend fin dans la même transaction, « Close » pour le cabinet, ce que la fenêtre dit avant l'enregistrement (`cabinets.md`, QW14-5, décision de Claude, option recommandée) ; le lien qui naît s'inscrit aussi au journal d'audit du cabinet ; le bouton « Changer votre formule et vos options » de l'entrée « [Cabinet] attend votre lien » de L48, pour le propriétaire seul ;
-  - les prix gardés douze mois après la validation, puis l'année payée ; le changement de prix annoncé ;
-  - le paiement à l'année : passer à l'année le 1er du mois suivant, revenir au mois à la fin de l'année payée ; le renouvellement annoncé un mois avant ; la hausse en cours d'année facturée le jour même ; le plus grand nombre de comptes et d'établissements en plus payé pour l'année ; rien de remboursé, sauf l'arrêt venu de l'éditeur sans faute de la société (avoir des jours entiers non servis) ;
-  - la tâche du 1er du mois, à 7 h, heure de Paris, une société à la fois : la facture du mois écoulé, une ligne par prix (formule, établissements en plus au calendrier de chacun, comptes en plus, factures en plus, factures au-delà), au taux de son territoire ou avec sa mention, numérotée dans la série de la société, son PDF, son empreinte, son dépôt sur la plateforme agréée de l'éditeur (après Q24.5) ou son PDF seul, son e-mail ; la facture de l'année ; les avoirs de l'éditeur ;
-  - l'interface `EncaissementEditeur`, son pilote `faux` et son pilote réel Stripe (Q24.4), sur le compte de l'éditeur, avec ses clés restreintes et son adresse de notifications à part, jamais celle des comptes connectés (`administration-de-l-editeur.md`, « Compte Stripe de la plateforme ») ; l'interface de la plateforme de l'éditeur, son pilote `faux`, puis son pilote réel après Q24.5, choisis dans `FournisseursExternesServiceProvider` ; les notifications signées, enregistrées une seule fois ;
-  - l'impayé : relances, mise en demeure, suspension pour impayé et sa levée, résolution ; une société suspendue n'a plus rien d'ouvert hors la lecture seule et ce que la règle garde ;
-  - la résiliation, la réception après la résiliation, la réactivation ; les gestes de l'éditeur sur l'abonnement (L84) ; la partie « Abonnement » des conditions générales, acceptée avant la validation et avant tout paiement (publiée par L110).
-- **Règles appliquées** : `.claude/feuille-de-route.md` : « Abonnements SaaS souscrits par chaque société pour ses établissements » (§20) ; `abonnements-formules.md` : §16 à §20, §23, §25 à §35 ; `abonnements.md` : §1 à §49, §51 à §55, §57 ; `cabinets.md` : « L'abonnement d'un cabinet suit sa formule » (§54) ; `conservation-et-effacements.md` : « les factures et avoirs de PILIQI » (§33) ; `demandes-repetees.md` : « Portent aussi chacun leur jeton unique » (§19) ; `emails-audit-fichiers.md` : « S'inscrivent aussi au journal d'audit de la société chaque … » (§29) ; `lois-a-relire.md` : « L83 · Abonnements » (§33) ; `tableau-de-bord.md` : « Abonnement » (§20) ; `vitesse-et-tables-de-totaux.md` : « Abonnements » (§19) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §1, §9 à §11, §14, §15, §21, §22, §24 ; `abonnements.md` §58 ; `caisse-et-clotures.md` §22 ; `donnees-personnelles.md` §3, §10 ; `integrations-et-paiement-en-ligne.md` §7 ; `outillage.md` §29 ; `societe-et-etablissements.md` §1, §3, §18 ; et ce qui vaut dans chaque lot (4.2, « * »).
-- **Calculs** :
+- **But** : l'abonnement de chaque société : le forfait, les fonctions et leur plafond, les options (établissements, comptes, factures en plus), les factures comptées et leurs alertes, l'ajout et le retrait d'une fonction, ce que cache un retrait, les prix gardés, le paiement chaque mois ou à l'année ; la place des documents déposés et « Stockage » ; les factures et avoirs de PILIQI, leur TVA, leur transmission, leur conservation et leur encaissement ; l'impayé, la suspension, la résiliation et la réactivation ; la commission de chaque paiement en ligne, de l'acceptation à la facture du mois et au rapprochement de chaque nuit. Les fonctions prises et leur garde : L90. L'onglet « Commissions », la file « À traiter », l'avoir d'une commission remboursée et le forfait propre écrit par deux opérateurs : L84.
+- **Dépend de** : L90 ; L04 et L12 (comptes et leurs états datés) ; L08 (réception d'un fichier, jetons, e-mails) ; L09 (validation, choix aux premières étapes) ; L11 (périodes d'activité, fermeture, réouverture, cession) ; L21 et L40 (compte des factures émises et reçues) ; L34 et L35 (lecture seule d'une société suspendue) ; L38 à L41 (« À attribuer », import en charge, réception) ; L48 à L50 (lien, déclaration, et leur fin par un retrait) ; L80 (départ, export complet, conservation) ; L82 (session de paiement, passage, compte connecté) ; L91 (tables de totaux et vérification de chaque nuit) ; L102 et L103 (comptes de la société, versement affecté) ; CT3.
+- **Entrée** : l'accord écrit de l'éditeur sur la plateforme agréée de ses factures (Q24.5, ouverte) : tant qu'il manque, le lot attend et l'étape 12 reste ouverte, sans retenir aucun autre lot que L84 et la suite de l'étape 13 ; le compte Stripe de la plateforme, avec ses clés restreintes et son adresse de notifications à part (`administration-de-l-editeur.md`, « Compte Stripe de la plateforme ») ; les fiches de ses tables dans le plan par partie ; les points de `lois-a-relire.md` (« L83 · Abonnements ») et de `lois-a-relire-suite.md` (W30-1 à W30-8), relus.
+- **Code existant** : `periodes_activite` et ses événements (`SocieteValidee`, et ceux de l'ouverture, de la fermeture et de la réouverture d'un établissement), `RevoquerSocieteAction`, dont la révocation arrête l'abonnement, et le type de charge « Abonnements et logiciels » ; `cahier/8-reprise-du-code-existant/` n'a aucune autre ligne pour L83 ; le lot écrit tout le reste.
+- **Écrans** (`images-module-24/`) : N24.1 « Abonnement » et ses états, dont « Forfait seul », « Fonction ajoutée », la place à 80 % et au-delà, et la page d'un cabinet ; N24.2 « Factures de PILIQI » ; N24.3 (régler maintenant) ; N24.4 « Résilier l'abonnement » ; N24.5 « Réactiver l'abonnement » ; N24.6 (factures et avoir de PILIQI, facture de l'année, factures au-delà, hausse en cours d'année, deux territoires, facture des commissions, facture complémentaire) ; N24.8 ; N24.9 ; N24.10 « Changer vos fonctions et vos options » (ajouter une fonction, « Charges » ajoutée, fonction grisée, plafond atteint, retirer « Votre comptable », retirer « Stockage », plus de factures à l'année, forfait propre) ; N24.12 « À faire : nombre de factures » ; N24.13 « Passer à l'année », « Revenir au mois » ; N24.14 « Ajouter « Votre comptable » » depuis l'entrée « [Cabinet] attend votre lien » ; E24.1 à E24.11 ; EM24.1 à EM24.18 ; F24.1 ; R24.1 ; R24.2 ; la case d'acceptation de la commission et le texte de la page « Paiement en ligne » (`images-module-23/`, N23.1 et N23.8). N24.11 (premières étapes) est en L09. Le code suit la règle, jamais le texte d'une image qui en diffère (décision de l'éditeur, « zéro erreur pour le code »).
+- **Ce que le lot écrit**, l'abonnement :
+  - les tables `abonnements`, `moyens_paiement_abonnement`, `suspensions_societe`, `factures_editeur`, `lignes_facture_editeur`, `series_factures_editeur`, `paiements_factures_editeur`, `relances_factures_editeur`, `tarifs_propres` (écrite par le seul geste à deux de L84) et les valeurs `encaissement_editeur` et `pdp_editeur` de `echanges_interfaces` ; `tarifs_abonnement`, `fonctions_societe` et `reglages_abonnement` viennent de L90, le compte des factures par jour (`totaux_factures_jour`) de L21 ;
+  - le calcul de chaque jour compté : le forfait et les fonctions prises ce jour-là, ramenés au plafond ; les établissements ouverts, celui compris fixé chaque jour ; les comptes, hors celui du propriétaire ; les factures en plus ; au calendrier du siège ou de l'établissement ; aucun jour de suspension, ni après la révocation ;
+  - les factures comptées, lues dans `totaux_factures_jour`, leurs trois alertes, jamais un arrêt d'une facture, d'une réception ni d'une vente ; les factures au-delà, au mois et à l'année ; « Demander un devis » au-dessus du nombre le plus grand, avec le sujet de la règle, que « Écrire à l'éditeur » (L108) reprend ;
+  - « Changer vos fonctions et vos options » : propriétaire seul, double authentification redemandée même sur un appareil de confiance, jamais depuis un poste reconnu ; jeton, journal d'audit avant et après, e-mail ; chaque fonction avec ce qu'elle ajoute, ce qu'elle coûte de plus ce jour-là et ses liens ; un ajout le jour même, un retrait à sa date d'effet, annulable jusque-là ;
+  - la tâche qui applique un retrait à 00:00, au calendrier du siège : la fin du lien ou de la déclaration avec tous ses effets (L48, L50), la comptabilité en lecture seule et l'exercice « Tenue hors de PILIQI » (L102 à L105), ce qu'un retrait cache sans rien effacer ; reprendre une fonction ne fait rien revivre ;
+  - « Votre comptable » ajoutée par une société dont l'invitation d'un cabinet est « En attente » : la fenêtre envoie l'invitation qu'elle a lue, la transaction verrouille la ligne de la société, relit l'invitation et fait naître le lien, ou n'écrit rien si elle n'est plus « En attente » ; un cabinet qui n'est plus vérifié, plus actif ou suspendu : la fonction s'ajoute sans lien et l'invitation se clôt (`cabinets.md`, « Sur la page de son invitation ») ; « Ajouter « Votre comptable » et accepter » d'une demande de rattachement, un seul geste ;
+  - les prix gardés après la validation, puis l'année payée ; le changement de prix annoncé, commission comprise ; le forfait propre lu pour sa seule société ;
+  - le paiement à l'année : passer à l'année, revenir au mois, le renouvellement annoncé, la hausse en cours d'année facturée le jour même, le plus grand nombre payé pour l'année, rien de remboursé hors l'arrêt venu de l'éditeur ;
+  - la tâche du 1er du mois, une société à la fois : la facture du mois écoulé, une ligne par prix et la ligne du plafond quand elle existe, au taux du territoire de chaque ligne ou avec sa mention, numérotée dans la série de la société, son PDF, son empreinte, son dépôt sur la plateforme de l'éditeur ou son PDF seul, son e-mail ; la facture de l'année ; l'avoir de PILIQI ;
+  - l'interface `EncaissementEditeur`, son pilote `faux` et son pilote Stripe, sur le compte de l'éditeur ; l'interface de la plateforme de l'éditeur, son pilote `faux` et son pilote réel, choisis dans `FournisseursExternesServiceProvider` ; les notifications signées, enregistrées une seule fois ;
+  - l'impayé (relances, mise en demeure, suspension et sa levée, résolution), la résiliation, la réception après la résiliation, la réactivation ; la partie « Abonnement » des conditions générales, acceptée avant la validation et avant tout paiement (publiée par L110) ;
+  - le cabinet d'expertise comptable : ni prix, ni moyen de paiement, ni limite ; sa page d'abonnement, « Quitter PILIQI » (L70) et sa seule facture, celle de ses commissions.
+- **Ce que le lot écrit**, la place des documents déposés :
+  - `place_documents`, une ligne par société, et la fonction de la base qui ajoute un envoi et ne rend que oui ou non ; le contrôle branché une seule fois, dans l'action commune de réception d'un fichier de L08, que chaque dépôt de PILIQI appelle ; tout l'envoi refusé, avec sa ligne d'audit et son seuil, quand il dépasse la place comprise sans « Stockage » ; un envoi du cabinet lié ou de l'expert-comptable déclaré compté et jamais refusé ;
+  - la place rendue dans la transaction de chaque effacement d'un fichier compté ; les refus selon l'écran et le compte ; les alertes à 80 % et à la place pleine ; la section de la page « Abonnement » ; la fin de « Stockage » ; la vérification de chaque nuit (L91).
+- **Ce que le lot écrit**, la commission de chaque paiement en ligne :
+  - la case que le propriétaire coche avant de connecter son compte Stripe, sous son jeton, et son inscription au journal d'audit ; la bulle de « Paiement par lien » et le texte de la page « Paiement en ligne », au prix lu au moment de l'affichage ;
+  - la somme retenue, prix TTC en vigueur ou celui du forfait propre, figée sur le passage et donnée à Stripe à la création de la session de L82 (`application_fee_amount`) ; aucune à 0 € ; un nouveau prix fait expirer les passages ouverts à sa date d'effet ;
+  - les tables `commissions_paiement_en_ligne`, `commissions_mois` et `remboursements_commissions` et leurs fonctions de la base (naissance, rapprochement, compte connecté, sociétés de la facture du mois), chacune avec sa politique ; la commission naît dans la transaction de la notification du paiement ; les notifications `application_fee.created` et `application_fee.refunded`, à l'adresse du compte de la plateforme ;
+  - la facture des commissions du mois et la facture complémentaire : HT et TVA de chaque taux tirés de la somme retenue, déjà payées par la retenue, leur dépôt et leur statut « Encaissée » ;
+  - le rapprochement de chaque nuit, et avant chaque facture du mois ; chaque remboursement fait hors de PILIQI écrit une seule fois ; `journaux_systeme`, table des erreurs, des alertes et des comptes rendus des tâches de l'éditeur, et la fonction de la base qui y écrit une alerte, unique par nature et par référence ;
+  - les comptes de la société : la commission en `4711` à l'affectation du versement, soldée par la facture de PILIQI importée en charge.
+- **Règles appliquées** : `.claude/feuille-de-route.md`, étape 12 ; `abonnements-formules.md` : §15 à §23, §25 à §36, §38 ; `abonnements.md` : §1 à §7, §9 à §16 ; `place-des-documents.md` et `commission-paiement-en-ligne.md` en entier, hors la lecture de l'éditeur et l'avoir d'une commission remboursée (L84) ; `cabinets.md`, « Sur la page de son invitation » et « Un cabinet a PILIQI gratuit » ; `conservation-et-effacements.md`, « Place des documents » et les factures de PILIQI ; `demandes-repetees.md`, les gestes de l'abonnement et du paiement en ligne ; `emails-audit-fichiers.md`, les gestes de l'abonnement au journal d'audit ; `tableau-de-bord.md`, « Abonnement » ; `vitesse-et-tables-de-totaux.md`, « Abonnements » et « `place_documents` » ; `isolation-et-lectures.md`, « Abonnements » ; `securite-du-code.md` (notifications signées, secrets) ; et ce que chaque lot respecte (1.3).
+- **Calculs** (mois de 30 jours, prix de `abonnements-formules.md`) :
   - mois incomplet : prix × jours comptés ÷ jours du mois, arrondi une fois au centime ; un établissement en plus ouvert le 11 avril : 20,00 × 20 ÷ 30 = 13,33 € ;
-  - factures : 40 en plus choisies (60 factures par mois) : 40 × 0,20 = 8,00 € pour le mois entier dès qu'un jour compte, au plus haut nombre choisi du mois ; 75 émises : 15 au-delà × 0,30 = 4,50 € ; aucune en plus (20 par mois) et 16 émises : alerte des 80 % ;
-  - factures à l'année, sans option : 240 pour l'année, 30 émises en janvier et 10 en février s'en déduisent toutes ; la 241e, émise en octobre, coûte 0,30 € HT sur la facture du 1er novembre ; 30 en plus pris le 1er juillet d'une année payée du 01/01 au 31/12 (365 jours) : 30 × 12 × 184 ÷ 365 = 181,48, soit 182 factures ajoutées au nombre de l'année (422) ;
-  - à l'année : chaque ligne × 12 × 0,85, arrondi une fois : l'Étendue, 45,00 × 12 × 0,85 = 459,00 € ; hausse en cours d'année : prix d'un an de ce qui est ajouté, moins 15 %, × jours qui restent, le jour de la hausse compris, ÷ jours de l'année payée, arrondi une fois : un compte en plus, 100 jours restants d'une année de 365 jours : 5,00 × 12 × 0,85 × 100 ÷ 365 = 13,97 € ;
+  - plafond : l'exemple de `abonnements-formules.md`, « Plafond » : lignes 77,00 + 2,50 = 79,50 €, plafond − 1,50 €, total 78,00 € HT ;
+  - factures : 40 en plus choisies (60 par mois) : 40 × 0,20 = 8,00 € pour le mois entier dès qu'un jour compte, au plus haut nombre choisi du mois ; 75 comptées : 15 au-delà × 0,30 = 4,50 € ; aucune en plus et 16 comptées : alerte des 80 % ;
+  - factures à l'année, sans option : 240 pour l'année ; la 241e, émise en octobre, est sur la facture du 1er novembre ; 30 en plus pris le 1er juillet d'une année payée du 01/01 au 31/12 (365 jours) : 30 × 12 × 184 ÷ 365 = 181,48, soit 182 factures ajoutées au nombre de l'année (422) ;
+  - à l'année : chaque ligne × 12 × 0,85, arrondie une fois ; le forfait : 13,00 × 12 × 0,85 = 132,60 € ; hausse en cours d'année, un compte en plus, 100 jours restants sur 365 : 5,00 × 12 × 0,85 × 100 ÷ 365 = 13,97 € ;
+  - place : 1 Go comprend 1 073 741 824 octets ; alerte des 80 % dès 858 993 460 octets ;
+  - facture des commissions : les cas de `commission-paiement-en-ligne.md`, « Tests » (1,98 € à 8,5 % : 1,82 € HT et 0,16 € de TVA ; 4,40 € à 8,5 % : 4,05 € HT et 0,35 €) ; le prix se lit dans `tarifs_abonnement`, jamais dans le code ;
   - TVA de chaque ligne au taux de son territoire, arrondie une fois ; totaux par taux ; reste dû écrit dans la transaction de chaque mouvement, jamais recompté.
 - **Tests** :
-  - chaque formule et chaque option ; jours comptés au premier et au dernier jour du mois, au calendrier du siège et de l'établissement ; un compte qui existe une minute du jour ; un compte suspendu tout le jour, compté jusqu'à son retrait ; un compte dont les établissements sont tous fermés ou cédés, non compté ; un membre du cabinet suspendu, compté ; l'établissement compris qui change le jour où le siège ferme ;
-  - factures comptées : 15, 16, 20 et 21 sur 20 par mois (aucune en plus) ; à l'année, 239, 240 et 241 sur 240, la 241e facturée le 1er du mois suivant ; un nombre monté en cours d'année, arrondi à la facture du dessus ; un avoir jamais compté ; une facture reçue « À attribuer » comptée pour la société ; rien de bloqué au-delà ;
-  - changement de formule : propriétaire seul, double authentification, poste reconnu refusé ; monter le jour même ; baisse à venir annulée ; baisse sous la Complète qui finit le lien à 00:00 ; revenir à la Complète ; prendre la Complète avec une invitation « En attente » : le lien naît dans la même transaction, avec les établissements de l'invitation, les cases par défaut et aucun partage ; invitation retirée, refusée ou déjà devenue le lien entre l'ouverture de la fenêtre et l'enregistrement : rien ne s'écrit ; cabinet plus vérifié, plus actif ou suspendu : la Complète prise sans lien, l'invitation « Close » ;
-  - formule propre (S290) : facturée à ses prix dès la date du devis accepté, sans annonce ; son nombre de factures et son paiement inchangeables depuis « Changer votre formule et vos options », qui la montre en tête ; la quitter pour une des quatre formules, une baisse, le 1er du mois suivant ou à la fin de l'année payée, au plus 490 factures en plus ; son retrait et sa hausse sans devis annoncés trois mois avant, la société revenue à la formule dont elle part ; jamais lue pour une autre société, ni par la page publique ;
-  - à l'année : passer à l'année, renouveler, hausse en cours d'année, plus grand nombre payé, aucun remboursement hors faute de l'éditeur ;
-  - facturation, numéros continus, avoir, prélèvement rejeté, carte refusée, notification rejouée sans doublon, signature fausse refusée sans rien lire ; impayé jusqu'à la suspension et sa levée ; résiliation, réactivation ;
-  - isolation : aucune facture ne parle d'une autre société ; un cabinet et son client paient chacun le leur ;
-  - concurrence (groupe `concurrence`) : deux changements de formule en même temps ; un changement de formule pendant la tâche du 1er du mois ; une notification et « Régler maintenant » en même temps ; avec une invitation « En attente », la prise de la Complète et son retrait par le cabinet, la prise de la Complète et son refus par le propriétaire dans un autre onglet, deux prises de la Complète, la prise de la Complète et la tâche de chaque heure : un seul lien au plus, et rien d'écrit par le geste qui perd (`cabinets.md`, S201 ; QW14-4, décision de Claude, option recommandée) ;
-  - navigateur : chaque geste de N24.1 à N24.14, de E24.1 à E24.11.
-- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et ses déclencheurs, et les nouvelles valeurs de `echanges_interfaces` ; les lectures de `abonnements.md` (« Lectures permises hors portée »), et aucune autre ; `app:verifier-isolation` mis à jour.
-- **Marques** : « Attend l'accord de l'éditeur : plateforme agréée des factures de l'éditeur (Q24.5) ; le prestataire d'encaissement est Stripe (Q24.4, décision de l'éditeur) ». « Relevé des lots : Q24.1 est close ; la formule et la garde des fonctions sont en L90 ; à l'année, les factures se comptent sur l'année payée (décision de l'éditeur) ». « Textes des écrans : le code suit la règle, jamais le texte d'une image qui en diffère (décision de l'éditeur, « zéro erreur pour le code ») ; ces 45 pages montrent encore les factures « dont 20 comprises » à 0,20 € au-delà de 20, le devis à 500 factures ou un compte suspendu non compté : N24.1, 17 états (à l'année, actif, année qui se renouvelle, au-delà du nombre, baisse à venir, cabinet, cabinet dans l'espace du cabinet, carte expirée, en retard, mandat révoqué, nombre de factures proche, paiement échoué, poste reconnu, prix annoncé, résiliation à venir, suspension annoncée, vue de l'administrateur) et ses 4 copies de `images-module-1c` et `images-module-1d` ; N24.3, 6 (fenêtres carte, code incorrect et prélèvement SEPA, « Régler maintenant » : choix, rien à payer, virement) ; N24.4, 6 (résilier : à l'année, date future, fenêtre, refus du code, du nom et du poste reconnu) ; N24.6, 2 (facture de l'année, facture sur deux territoires) ; N24.10, 4 (fenêtre, refus du poste reconnu, sous la Complète, prendre plus de factures à l'année) ; N24.11, 2 (premières étapes, société invitée par son cabinet) ; N24.13, 2 (passer à l'année, revenir au mois) ; N25.4 « Fiche de la société validée, abonnement » ; SP8 « Abonnements » ».
-- **Questions ouvertes (relevé des lots)** : Q24.2, Q24.3, Q24.5, Q24.6, Q24.13, S096, S097 (devis au-delà de 490 factures en plus), S133, S135, S136, S253 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. Q24.4, S097-30 (hors le devis), S097-an, S103, S109 et S138-jour sont tranchées (décision de l'éditeur) : le lot code leur décision. QW14-2 (établissements, cases et partages du lien né de l'invitation), QW14-4 (fenêtre périmée ou gestes en même temps) et QW14-5 (cabinet qui n'est plus vérifié ou actif, ou suspendu, à la prise de la Complète), posées à l'éditeur par l'étude W14 (`etudes/etude-w14/consignes-w14.md`, « Résumé ») : leur option a est écrite dans `cabinets.md` (décision de Claude, option recommandée) et le lot la code ; une réponse de l'éditeur, quand elle vient, change la règle.
-- **Fait** : CI verte ; relecture par le relecteur TVA et caisse ; étape 12 cochée.
+  - jours comptés au premier et au dernier jour du mois, au calendrier du siège et de l'établissement ; un compte qui existe une minute du jour ; un compte suspendu tout le jour, compté jusqu'à son retrait ; un compte dont les établissements sont tous fermés ou cédés, non compté ; le propriétaire, le cabinet lié et l'expert-comptable déclaré, jamais comptés ; l'établissement compris qui change le jour où le siège ferme ;
+  - plafond : un centime dessous, égal et au-dessus ; une fonction ajoutée au milieu du mois ; ligne du plafond présente ou absente ; établissements, comptes et factures hors du plafond ; à l'année et en cours d'année ;
+  - factures comptées : 15, 16, 20 et 21 sur 20 par mois ; à l'année, 239, 240 et 241 sur 240 ; 480 en plus permis, 481 mène au devis ; un avoir, un acompte, un ticket et une facture de PILIQI jamais comptés ; une facture reçue « À attribuer » comptée ; rien de bloqué au-delà ;
+  - ajouter et retirer chaque fonction : propriétaire seul, double authentification, poste reconnu refusé ; ajout le jour même ; retrait annulé ; « Votre comptable » retirée, qui finit le lien à 00:00 ; « Votre comptable » ajoutée avec une invitation « En attente », retirée, refusée ou déjà devenue le lien, et avec un cabinet plus vérifié, plus actif ou suspendu ; ce que chaque retrait garde lisible ;
+  - forfait propre : ses prix dès la date du devis, son nombre de factures et son paiement inchangeables ; le quitter ; son retrait et sa hausse annoncés ; jamais lu pour une autre société ni par la page publique ;
+  - facturation, numéros continus, avoir, prélèvement rejeté, carte refusée, notification rejouée sans doublon, signature fausse refusée sans rien lire ; impayé jusqu'à la suspension et sa levée ; résiliation, réactivation ; à l'année, passer, renouveler, monter, aucun remboursement ;
+  - place : la liste de `place-des-documents.md`, « Tests de la place des documents », avec un test par dépôt de PILIQI : la liste des appels de l'action de réception se compare à celle des dépôts testés, et aucun dépôt ne passe à côté ;
+  - commission : la liste de `commission-paiement-en-ligne.md`, « Tests », hors l'onglet, la file et l'avoir (L84) ;
+  - cabinet : aucune facture d'abonnement, aucune limite, aucune alerte ; sa facture des commissions ;
+  - isolation : aucune facture, commission, place ni notification d'une société lue ou changée pour une autre ; aucun écran d'un établissement ne montre la place, un prix ni une facture de PILIQI ;
+  - concurrence (groupe `concurrence`) : deux changements des fonctions en même temps ; un changement pendant la tâche du 1er du mois ; une notification et « Régler maintenant » ; ajout de « Votre comptable » et retrait, refus ou expiration de l'invitation ; deux dépôts qui ne tiennent pas ensemble ; deux notifications du même paiement, une notification et le rapprochement ;
+  - navigateur : chaque geste de N24.1 à N24.14 et de E24.1 à E24.11, de la case d'acceptation et de la bulle.
+- **Vérification de l'isolation** : chaque nouvelle table, ses clés composées, ses contraintes, sa sécurité au niveau des lignes et ses déclencheurs ; les lectures permises de `abonnements.md` et de `commission-paiement-en-ligne.md`, et aucune autre ; `app:verifier-isolation` mis à jour.
+- **Marques** : « Attend l'accord de l'éditeur : plateforme agréée des factures de l'éditeur (Q24.5) ».
+- **Fait** : CI verte ; relecture par le relecteur TVA et caisse et par le relecteur de l'isolation ; étape 12 cochée avec L84.
 
 #### L84 · Administration de l'éditeur (étape 13)
 
 - **But** : l'espace de l'éditeur : ses opérateurs et leur connexion, ses gestes à deux personnes, son journal chaîné, les ouvertures qui seules lui font lire les données d'une société, la récupération de l'accès du propriétaire et le transfert forcé de la propriété, la suspension d'une société ou d'un établissement, ses procédures exceptionnelles à l'écran, qui reprennent ses commandes `editeur:*`, l'attestation de l'éditeur par version majeure, ses statistiques et ses journaux du système.
 - **Dépend de** : L83 ; L03 (isolation), L05 (journal d'audit), L07 (connexion, double authentification), L08 (e-mails, fichiers reçus, jetons), L09 (inscription, vérification et courrier recommandé), L11 (établissements, fermeture, cession), L12 (équipe, transmission de la propriété), L20 et L26 (journal des événements, ticket Z, attestation), L80 (conservation, effacements, violations) ; et de la réponse écrite de l'éditeur sur les outils extérieurs d'administration, de surveillance, de journaux ou de statistiques (Q25.7 de l'étude de la partie 25, ouverte), sans laquelle le lot ne commence pas ; l'annulation d'une cession attend en plus sa réponse sur Q25.10, ouverte, et ne s'écrit qu'après elle.
-- **Entrée** : la réponse de l'éditeur sur Q25.7 (`outillage.md` ; `administration-de-l-editeur.md`) : tant qu'elle manque, le lot attend et l'étape 13 reste ouverte, ses écrans se dessinant seulement dans la maquette, celui de l'annulation d'une cession marqué « Question ouverte » (Q25.10) ; les écrans E25.1 à E25.9, N25.1 à N25.20, R25.1 et R25.2, et les e-mails EM25.1 à EM25.12 (étude de la partie 25) acceptés par l'éditeur avant le lot, et N25.21, la formule propre à une société (lot W10) ; les règles de l'éditeur écrites dans `administration-de-l-editeur.md`, avec ses « Lectures permises hors portée », dont la lecture de l'éditeur dans les données d'un établissement, explicite et auditée (l'ouverture) ; les tables décrites par l'étude de la partie 25 dans `cahier/2` (`operateurs_editeur`, `cles_securite_editeur`, `sessions_editeur`, `gestes_a_deux`, `actions_traitees_editeur`, `journal_editeur`, `tetes_journal_editeur`, `ouvertures_editeur`, `lectures_ouverture`, `demandes_recuperation`, `pieces_demande_recuperation`, `recuperations_propriete`, `journaux_systeme`, `violations_editeur`, `modeles_attestation_editeur`, `attestations_editeur`, et les changements de `suspensions_societe`, `transmissions_propriete`, `codes_confirmation` et `violations_signalees`), validées ; la partie « Éditeur » des conditions générales et de la politique de confidentialité, écrite (CG25.1 à CG25.4, PC25.1 à PC25.3).
-- **Code existant** : les seize commandes `editeur:*` (`app/Console/Commands/`) et les actions qu'elles appellent, avec `ProcedureDeLEditeur` et `InterventionDeLEditeur`, restent la source des règles de chaque procédure : l'écran appelle l'action, jamais une copie de ses contrôles, et les commandes restent pour le secours, derrière les mêmes comptes d'opérateurs ; `InterventionDeLEditeur` porte l'uuid de chaque opérateur au lieu de l'utilisateur du système et de la machine ; `RegistreDesOperateurs` et la liste des opérateurs de `config/editeur.php` se remplacent par `operateurs_editeur` (C25.6) ; `cahier/8-reprise-du-code-existant/`, qui les marque « garder (L09) », est à corriger en « remplacer (L84) » ; le lot écrit tout le reste.
+- **Entrée** : la réponse de l'éditeur sur Q25.7 (`outillage.md` ; `administration-de-l-editeur.md`) : tant qu'elle manque, le lot attend et l'étape 13 reste ouverte, ses écrans se dessinant seulement dans la maquette, celui de l'annulation d'une cession marqué « Question ouverte » (Q25.10) ; les écrans E25.1 à E25.9, N25.1 à N25.21, R25.1 et R25.2, et les e-mails EM25.1 à EM25.12 (`images-module-25/`) acceptés par l'éditeur avant le lot, dont N25.16 (« Commissions » : totaux du mois, liste, refus d'un compte limité à l'approbation, avoir d'une commission remboursée), N25.7 (entrées de la commission dans « À traiter ») et N25.21 (forfait propre à une société) ; les règles de l'éditeur écrites dans `administration-de-l-editeur.md`, avec ses « Lectures permises hors portée », dont la lecture de l'éditeur dans les données d'un établissement, explicite et auditée (l'ouverture) ; les tables décrites par l'étude de la partie 25 dans `cahier/2` (`operateurs_editeur`, `cles_securite_editeur`, `sessions_editeur`, `gestes_a_deux`, `actions_traitees_editeur`, `journal_editeur`, `tetes_journal_editeur`, `ouvertures_editeur`, `lectures_ouverture`, `demandes_recuperation`, `pieces_demande_recuperation`, `recuperations_propriete`, `violations_editeur`, `modeles_attestation_editeur`, `attestations_editeur`, et les changements de `suspensions_societe`, `transmissions_propriete`, `codes_confirmation` et `violations_signalees`), validées ; la partie « Éditeur » des conditions générales et de la politique de confidentialité, écrite (CG25.1 à CG25.4, PC25.1 à PC25.3).
+- **Code existant** : les seize commandes `editeur:*` (`app/Console/Commands/`) et les actions qu'elles appellent, avec `ProcedureDeLEditeur` et `InterventionDeLEditeur`, restent la source des règles de chaque procédure : l'écran appelle l'action, jamais une copie de ses contrôles, et les commandes restent pour le secours, derrière les mêmes comptes d'opérateurs ; `InterventionDeLEditeur` porte l'uuid de chaque opérateur au lieu de l'utilisateur du système et de la machine ; `RegistreDesOperateurs` et la liste des opérateurs de `config/editeur.php` se remplacent par `operateurs_editeur` (C25.6) ; le lot écrit tout le reste.
 - **Ce que le lot écrit** :
   - les comptes des opérateurs, leur garde `editeur`, leur sous-domaine et leur cookie, leur invitation, leur double authentification, leur clé de sécurité à la mise en production, leurs sessions, leur revue ; la commande du serveur qui invite les deux premiers opérateurs et, en secours, remplace un opérateur qui a perdu son second facteur quand le geste à deux ne le peut plus, seule entrée sans semis (2.6) ;
   - les gestes à deux personnes, approuvés depuis la session du second opérateur, double authentification redemandée, dans les 24 heures, chacun avec son jeton ;
   - le journal de l'éditeur, en ajout seul, chaîné par durée de conservation, vérifié chaque nuit, et l'inscription de chaque acte sur une société à son journal d'audit, auteur « L'éditeur » ;
   - les ouvertures (à la demande du propriétaire, pour un incident, pour une réquisition), leur cadre rouge, leurs pages lues, « Assistance de PILIQI » du propriétaire ;
   - la récupération de l'accès du propriétaire et le transfert forcé de la propriété : demande et pièces, même réponse que le SIREN soit inscrit ou non, courrier recommandé, sept jours d'opposition, décision de deux opérateurs, transmission acceptée par le compte visé ;
-  - la suspension d'une société ou d'un établissement par l'éditeur, sa mise en demeure et sa levée ; ses gestes sur l'abonnement (avoir de PILIQI, note d'un virement reçu, formule propre à une société écrite, changée ou retirée par deux opérateurs, N25.21 ; S290) ;
+  - la suspension d'une société ou d'un établissement par l'éditeur, sa mise en demeure et sa levée ; ses gestes sur l'abonnement (avoir de PILIQI, note d'un virement reçu, forfait propre à une société écrit, changé ou retiré par deux opérateurs dans `tarifs_propres`, N25.21) ;
+  - la commission de chaque paiement en ligne, que L83 retient et facture : l'onglet « Commissions » de « Factures de PILIQI », ses totaux du mois et sa liste, par la seule fonction de la base de la règle ; les entrées de la commission dans « À traiter », lues dans `journaux_systeme`, et « Marquer traitée » ; l'avoir d'une commission remboursée chez Stripe, par deux opérateurs (`commission-paiement-en-ligne.md`, « Lecture de l'éditeur », « Remboursement fait hors de PILIQI » ; `administration-de-l-editeur.md`, « La file « À traiter » ») ;
   - les écrans des procédures exceptionnelles : clôture d'une inscription (refus ou type d'activité choisi par erreur), pièces, nouveaux courriers et traitement à la main d'un courrier non reçu, révocation d'une société qui a pris le SIREN d'un autre, libération d'un SIRET, vérification et refus de l'inscription d'un cabinet à l'Ordre, constat de sa radiation, examen et correction exceptionnelle d'un SIREN, changement légal de fin d'exercice, retrait d'un ticket Z non signé, registre des violations de l'éditeur, transmission d'une demande d'une personne ; l'annulation d'une cession après la réponse à Q25.10 ;
   - l'attestation de l'éditeur, une par établissement et par version majeure, et le modèle signé de chaque version majeure ;
   - les statistiques, sans table du site ni société, et les journaux du système ;
   - la sécurité de l'espace : sous-domaine, liste d'adresses IP, en-têtes, limites, alertes.
 - **Règles appliquées** : feuille de route, étape 13 ; `administration-de-l-editeur.md` en entier ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `inscription-et-verification.md` ; `societe-et-etablissements.md` ; `cabinets.md` ; `caisse-et-clotures.md` (« Ticket Z », « Seules s'effacent », « Attestation ») ; `abonnements.md` ; `emails-audit-fichiers.md` ; `donnees-personnelles.md` ; `paiements-et-avoirs.md` (« Demandes répétées ») ; `tableau-de-bord.md` ; `developpement.md` (« Vitesse », « Sécurité ») ; `outillage.md` ; `isolation-et-lectures.md` ; `cahier/4`, R420 à R428, S17, R8, R23, R25 et R39.
-- **Tests** : chaque procédure permise et refusée à l'écran ; un compte d'une société refusé sur chaque adresse de l'éditeur et un opérateur sur chaque adresse d'une société (« Page introuvable. ») ; un geste à deux préparé et approuvé par le même opérateur, refusé ; la formule propre d'une société : écrite par deux opérateurs, en vigueur à la date du devis accepté, sans annonce de trois mois, sa hausse sans nouveau devis et son retrait annoncés trois mois avant, la société revenue à la formule dont elle part ; jamais lue pour une autre société (page publique, « Changer votre formule et vos options », facturation) ; la fiche qui la montre sans ses prix (S133, S290) ; un geste échu à 24 heures ; un seul opérateur actif ; l'opposition la veille et le jour de son terme, à la minute ; la même réponse à une demande de récupération, SIREN inscrit ou non ; l'ouverture échue à 24 heures, chaque page lue inscrite, l'ouverture d'une société A qui ne lit rien de B, l'ouverture de l'espace de la société qui n'ouvre aucun document d'un établissement ; la suspension d'un établissement qui laisse le reste de la société continuer ; la chaîne du journal rompue, détectée ; l'effacement à son terme ; isolation (le cabinet lié et l'expert-comptable déclaré voient « Suspendue », jamais le motif ni une ouverture ; aucune procédure ne dit à une société le nom ni le numéro d'une autre) ; concurrence (deux opérateurs qui approuvent le même geste en même temps, une approbation pendant que la règle change, une opposition au moment de la décision) ; en navigateur, chaque geste de E25.1 à E25.9 et de N25.1 à N25.20.
+- **Tests** : chaque procédure permise et refusée à l'écran ; un compte d'une société refusé sur chaque adresse de l'éditeur et un opérateur sur chaque adresse d'une société (« Page introuvable. ») ; un geste à deux préparé et approuvé par le même opérateur, refusé ; le forfait propre d'une société : écrit par deux opérateurs, en vigueur à la date du devis accepté, sans annonce de trois mois, sa hausse sans nouveau devis et son retrait annoncés trois mois avant, la société gardant ses fonctions au forfait public ; jamais lu pour une autre société (page publique, « Changer vos fonctions et vos options », facturation) ; la fiche qui le montre sans ses prix ; l'onglet « Commissions », la file « À traiter » et l'avoir d'une commission remboursée : les cas de `commission-paiement-en-ligne.md`, « Tests », que L83 laisse à ce lot ; un geste échu à 24 heures ; un seul opérateur actif ; l'opposition la veille et le jour de son terme, à la minute ; la même réponse à une demande de récupération, SIREN inscrit ou non ; l'ouverture échue à 24 heures, chaque page lue inscrite, l'ouverture d'une société A qui ne lit rien de B, l'ouverture de l'espace de la société qui n'ouvre aucun document d'un établissement ; la suspension d'un établissement qui laisse le reste de la société continuer ; la chaîne du journal rompue, détectée ; l'effacement à son terme ; isolation (le cabinet lié et l'expert-comptable déclaré voient « Suspendue », jamais le motif ni une ouverture ; aucune procédure ne dit à une société le nom ni le numéro d'une autre) ; concurrence (deux opérateurs qui approuvent le même geste en même temps, une approbation pendant que la règle change, une opposition au moment de la décision) ; en navigateur, chaque geste de E25.1 à E25.9 et de N25.1 à N25.21.
 - **Vérification de l'isolation** : chaque nouvelle table, ses clés composées et ses déclencheurs ; les tables de l'éditeur, de portée globale, chacune avec sa raison ; les lectures de `administration-de-l-editeur.md` (« Lectures permises hors portée »), chacune filtrée et testée, et aucune autre.
-- **Marques** : « Attend l'accord de l'éditeur : outils extérieurs de l'espace de l'éditeur (Q25.7) ; annulation d'une cession (Q25.10) ». Écrans « E25.1 à E25.9, N25.1 à N25.20, R25.1, R25.2 (S139) » : ces écrans sont dessinés (`images-module-25/`, étude de la partie 25), avec N25.21, la formule propre à une société (lot W10, `images-module-1d/LISEZMOI-ECH-W10.md`).
-- **Relevé des lots** : les écrans des procédures exceptionnelles sont dans L107 ; le lot garde l'espace, les opérateurs, les gestes à deux et le journal de l'éditeur (écart 9 de 4.3).
-- **Questions ouvertes (relevé des lots)** : Q25.7, Q25.10, S133, S134, S251, S257 (sections en 4.4) : le lot code la règle écrite, sans la trancher ; une réponse de l'éditeur, quand elle vient, change la règle. S257-Q5 est tranchée (décision de l'éditeur) : le lot code sa décision.
+- **Marques** : « Attend l'accord de l'éditeur : outils extérieurs de l'espace de l'éditeur (Q25.7) ; annulation d'une cession (Q25.10) ».
+- **Partage avec les autres lots** : les écrans des procédures exceptionnelles sont dans L107 ; le lot garde l'espace, les opérateurs, les gestes à deux et le journal de l'éditeur.
 - **Fait** : CI verte ; étape 13 cochée après CT4.
 
 #### L107 · Procédures à l'écran de l'éditeur
@@ -2931,7 +2885,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Code existant** : les commandes `editeur:*` (`app/Console/Commands/`), `ProcedureDeLEditeur`, `InterventionDeLEditeur` : l'écran appelle l'action, jamais une copie de ses contrôles ; les commandes restent pour le secours, derrière les mêmes comptes d'opérateurs.
 - **Écrans** : N25.1 à N25.20 de l'étude de la partie 25 qui portent une procédure (`images-module-25/`, dont N25.10, N25.16, N25.17), E25.1 à E25.9 de leurs suites côté société.
 - **Ce que le lot écrit** : un écran par procédure, chacun dans le contexte de la seule société et du seul établissement qu'il désigne par uuid ; le geste à deux là où la règle le demande ; chaque acte au journal de l'éditeur et au journal d'audit de la société, auteur « L'éditeur » ; une procédure qui touche deux sociétés donne à chacune son seul résultat.
-- **Règles appliquées** : `administration-de-l-editeur.md` : « Procédures à l'écran » (§9), « Chaque procédure travaille dans le contexte de la seule … » (§19) ; `conservation-et-effacements.md` : « un ticket Z qui n'a pas été produit par … » (§35) ; `emails-audit-fichiers.md` : « Pièces d'une demande de récupération ou de transfert forcé » (§73) ; `inscription-et-verification.md` : « La même procédure postale sert à récupérer le compte … » (§11) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §21 ; `caisse-et-clotures.md` §16 ; `demandes-repetees.md` §21 ; `societe-et-etablissements.md` §7, §25, §27 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `administration-de-l-editeur.md` : « Procédures à l'écran » (§9), « Chaque procédure travaille dans le contexte de la seule … » (§19) ; `conservation-et-effacements.md` : « un ticket Z qui n'a pas été produit par … » (§35) ; `emails-audit-fichiers.md` : « Pièces d'une demande de récupération ou de transfert forcé » (§73) ; `inscription-et-verification.md` : « La même procédure postale sert à récupérer le compte … » (§11) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §21 ; `caisse-et-clotures.md` §16 ; `demandes-repetees.md` §21 ; `societe-et-etablissements.md` §7, §25, §27 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : chaque procédure permise et refusée ; un geste à deux préparé et approuvé par le même opérateur, refusé ; isolation : une procédure sur A ne lit ni n'écrit rien de B ; concurrence (groupe `concurrence`) : la même procédure lancée deux fois ; navigateur : chaque geste de chaque écran de procédure.
 - **Vérification de l'isolation** : les lectures de `administration-de-l-editeur.md` (« Lectures permises hors portée ») qu'il emploie, chacune filtrée et testée.
 - **Marques** : « Attend l'accord de l'éditeur : outils extérieurs de l'espace de l'éditeur (Q25.7) ; annulation d'une cession (Q25.10) ».
@@ -2942,7 +2896,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **But** : relancer la campagne sur tout ce que les lots d'avant elle dans l'ordre de 3.1 ont construit, comme le demande l'étape 13.
 - **Dépend de** : L84, L107.
 - **Code existant** : aucun fichier de `cahier/8-reprise-du-code-existant/` n'est à la campagne ; elle relance les tests des lots faits, tests existants compris, tels que les décrivent leurs fichiers de `cahier/7-tests-de-piliqi/tests-existants/`.
-- **Ce que la campagne fait** : comme CT3, avec en plus le paiement d'une facture par un lien Stripe par sa fausse implémentation, les formules et les abonnements, et les procédures de l'éditeur à l'écran (L107).
+- **Ce que la campagne fait** : comme CT3, avec en plus le paiement d'une facture par un lien Stripe par sa fausse implémentation, les fonctions, les abonnements, la place des documents et la commission de chaque paiement en ligne, et les procédures de l'éditeur à l'écran (L107).
 - **Fait** : CI verte et rapport publié.
 
 ### 3.12 Mise en production (étape 15)
@@ -2977,7 +2931,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Règles appliquées** : `ecrans.md` en entier ; `isolation-et-lectures.md`, « Produit » (page introuvable, notifications, palette, référence d'une erreur) ; `connexion-et-securite.md`, « Durée d'une session » ; protocole, point 8 ; S54, S55, S58, S102, S104, S105, S107, S108 ; S79.
 - **Tests** : la matrice elle-même, dans `tests/Browser`, groupe par panneau ; chaque page de refus et d'erreur dans les trois espaces (texte, code de réponse, rien d'un autre établissement ni d'une autre société), une fiche absente et une fiche d'une autre société rendant la même page « Page introuvable. » avec le même code ; la carte (8 secondes, trois au plus, une à l'ouverture de la session, jamais revue, annoncée, sans glissement avec « réduire les animations ») ; le menu du compte de chaque compte de `COMPTES.md` comparé aux gardes de ses écrans ; un formulaire envoyé après la fin de la session, qui n'enregistre rien ; la connexion coupée puis rendue, rien ne repartant de soi-même ; un double clic qui n'envoie qu'une fois ; le téléphone à 390 px (étude de la partie 26, M26.30).
 - **Vérification de l'isolation** : aucune table nouvelle ; la matrice prouve, compte par compte, qu'aucun écran ne montre un autre établissement ni une autre société.
-- **Marques** : « À revoir après une étude : S79, S102, S104, S105, S107, S108 ; anciennes maquettes à intégrer ». « Attend la réponse de l'éditeur : Q26.6 (menu de l'espace de la société), Q26.9 (libellés officiels des codes d'activité), Q26.10 (pastille de la cloche) ; images des écrans communs de l'étude de la partie 26 ».
+- **Marques** : « Attend la réponse de l'éditeur : Q26.6 (menu de l'espace de la société), Q26.9 (libellés officiels des codes d'activité), Q26.10 (pastille de la cloche) ; images des écrans communs de l'étude de la partie 26 ».
 - **Fait** : CI verte.
 
 #### L108 · Pages d'aide et « Écrire à l'éditeur »
@@ -2988,10 +2942,10 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : SP10 « Aide et contact », SP14 « Aide » (sommaire, recherche sans réponse, page introuvable), SP15 « Aide · Émettre les factures répétées », SP16 « Aide · Enregistrer un paiement reçu » (`site-public/` ; SP16 : étude W16) ; E25.5 « Aide et contact » (demande, formulaire) ; E26.1 et E26.2 (menu du compte).
 - **Ce que le lot écrit** : les pages d'aide, une par geste, chacune « Texte à jour au … » ; leur sommaire et leur recherche dans le navigateur, sans appel au serveur ; « Aide et contact » ; « Écrire à l'éditeur » (lien `mailto:` dont le sujet ne porte que le nom de la société) ; un test qui vérifie que chaque geste de chaque écran a sa page d'aide.
-- **Règles appliquées** : `ecrans.md` : « Le lien « Aide » du pied ouvre la … » (§23.2), « « Aide et contact » mène à l'aide de … » (§23.3), « Dans les trois espaces » (§38.2) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §6, §16 ; `activites-et-limites.md` §7 ; `ecrans.md` §23, §38.1 ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `ecrans.md` : « Le lien « Aide » du pied ouvre la … » (§23.2), « « Aide et contact » mène à l'aide de … » (§23.3), « Dans les trois espaces » (§38.2) ; en renvoi, codées d'abord par un autre lot : `abonnements-formules.md` §6, §16 ; `activites-et-limites.md` §7 ; `ecrans.md` §23, §38.1 ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : chaque page d'aide existe pour chaque geste de la liste des gestes ; recherche sans réponse ; aucune requête au serveur pour chercher ; aucun témoin posé ; « Écrire à l'éditeur » sans aucune donnée autre que le nom de la société ; navigateur : chaque geste de SP10, SP14, SP15, SP16 et du menu du compte ; « En savoir plus » de la bulle de la date de réception d'un paiement ouvre SP16 dans un nouvel onglet (`images-module-1d/` images-module-06-E6.11-paiement-titres-restaurant-et-bulle).
 - **Vérification de l'isolation** : aucune table ; les pages publiques ne lisent aucune donnée d'une société.
-- **Questions ouvertes (relevé des lots)** : QW15-18 : la page d'aide « Enregistrer un paiement reçu », ouverte par « En savoir plus » des bulles de la date de réception d'un paiement, se code d'après `site-public/SP16-aide-enregistrer-un-paiement-recu.html` (décision de Claude, option recommandée) ; une réponse de l'éditeur, quand elle vient, change la page (`ecrans.md` ; `nouveau-piliqi.md`).
+- **Page d'aide du paiement reçu** : « Enregistrer un paiement reçu », ouverte par « En savoir plus » des bulles de la date de réception d'un paiement, se code d'après `site-public/SP16-aide-enregistrer-un-paiement-recu.html`.
 - **Fait** : CI verte.
 
 #### L87 · Configuration de production, sécurité et paquets
@@ -3016,7 +2970,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Règles appliquées** : feuille de route, étape 15 ; `outillage.md` ; `caisse-et-clotures.md` ; `ecrans.md`, « En-têtes de sécurité » ; `administration-de-l-editeur.md`, « Sécurité de l'espace » et « Maintenance » ; S117 (hébergement en France ou dans l'Union, chiffrement, sauvegardes et objectifs de reprise) ; ENF-01, ENF-02, ENF-09, ENF-12, ENF-13.
 - **Tests** : groupe `protections` sous le compte de l'application : chaque UPDATE, DELETE et TRUNCATE refusé sur chaque table en ajout seul ; une restauration d'essai suivie de `caisse:verifier` ; le diagnostic refuse une configuration où APP_DEBUG est vrai, où les témoins ne sont pas sécurisés, où HTTPS manque ; un test lit les en-têtes d'une page de chaque espace, d'une page publique et d'un lien secret, et un script sans nonce est refusé par le navigateur ; une maintenance annoncée à moins de 48 heures, en journée ouvrée ou du 1er avril au 20 mai est refusée, à chaque limite de part et d'autre ; pendant la maintenance, chaque espace montre la page sans geste, et un geste envoyé n'enregistre rien.
 - **Vérification de l'isolation** : `app:verifier-isolation` tourne chaque nuit en production, sous le compte de l'application, et prévient l'éditeur au moindre problème (protocole, point 6) ; elle connaît `maintenances`, table du site sans `societe_id` ni `etablissement_id`.
-- **Marques** : « Attend le choix de l'éditeur : hébergeur en France ou dans l'Union, coffre des clés, second site des sauvegardes (S117) ». « À revoir après une étude : S117 ».
+- **Marques** : « Attend le choix de l'éditeur : hébergeur en France ou dans l'Union, coffre des clés, second site des sauvegardes (S117) ». 
 - **Fait** : CI verte, rapport d'audit publié.
 
 #### L109 · Hébergement chez Scaleway et test de restauration trimestriel
@@ -3027,7 +2981,7 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 - **Code existant** : aucune ligne de `cahier/8-reprise-du-code-existant/` ne cite ce lot.
 - **Écrans** : aucun ; SP12 « État du service » (`site-public/`) ne se code pas (S264).
 - **Ce que le lot écrit** : la description de l'infrastructure dans le dépôt, sans secret ; les sauvegardes, leur chiffrement et leur rétention ; la procédure de restauration, écrite et jouée une fois avant la mise en production, puis chaque trimestre, chaque essai daté au journal de l'éditeur.
-- **Règles appliquées** : `outillage.md` : « Avant la mise en production » (§26), « Reprise après une panne et état du service » (§31), « Pas de page de l'état du service pour l'instant » (§32), « Ni lien « État du service » au pied du site public » (§33) ; et ce qui vaut dans chaque lot (4.2, « * »).
+- **Règles appliquées** : `outillage.md` : « Avant la mise en production » (§26), « Reprise après une panne et état du service » (§31), « Pas de page de l'état du service pour l'instant » (§32), « Ni lien « État du service » au pied du site public » (§33) ; et ce qui vaut dans chaque lot (1.3).
 - **Tests** : aucune route ni aucun lien « État du service » ; la restauration d'une sauvegarde de l'essai, dans les quatre heures, avec au plus une heure de données perdues.
 - **Vérification de l'isolation** : la sauvegarde restaurée garde chaque société et chaque établissement isolés (`app:verifier-isolation` sur la base restaurée).
 - **Fait** : CI verte ; premier test de restauration réussi et noté.
@@ -3035,16 +2989,15 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 #### L110 · Site public et pages légales
 
 - **But** : le site public de PILIQI (accueil, ce que fait PILIQI et pour qui, abonnements, sécurité et conformité, aide, Mentions légales, Politique de confidentialité, Conditions générales, Cookies et traceurs), rédigé depuis `cahier/9-site-public/`, chaque idée acceptée une à une et l'image de chaque page acceptée par l'éditeur (étape 15) ; les pages légales que l'étape 9 rédige (L80 en écrit le texte).
-- **Dépend de** : L80 (textes de la Politique de confidentialité et des droits), L83 (formules publiques, partie « Abonnement » des conditions générales), L108 (aide), L109 (hébergement).
+- **Dépend de** : L80 (textes de la Politique de confidentialité et des droits), L83 (prix publics, partie « Abonnement » des conditions générales), L108 (aide), L109 (hébergement).
 - **Entrée** : `nouveau-piliqi.md`, « Site public » et ses points ; `cahier/9-site-public/` (`pages-legales.md`, `pages-de-presentation.md`, idées) ; le oui de l'éditeur à chaque idée et à chaque image ; les conditions générales, dont la clause de Stripe Connect que Claude écrit et que l'éditeur valide (`integrations-et-paiement-en-ligne.md`).
 - **Code existant** : aucun ; l'ancien site de démonstration est retiré par L01.
 - **Écrans** : SP1 « Accueil », SP2 « Ce que fait PILIQI », SP3 « Facture électronique », SP4 « Caisse sécurisée », SP5 « Pour votre activité », SP6 « Cabinets », SP7 « Sécurité et données », SP8 « Abonnements », SP9 « Commencer », SP11 « Démonstration », SP13 « Avec votre comptable » (`site-public/`) ; E26.1 et E26.2 (« Informations légales ») ; les pages légales, dont l'image passe à l'éditeur avant le code.
-- **Ce que le lot écrit** : chaque page, au français seul, sans traceur ni site tiers ; la phrase de la loi en haut de l'accueil et au pied de chaque page ; la page publique des abonnements, qui ne lit que les formules publiques en vigueur et à venir ; les pages légales et « Cookies et traceurs », qui liste aussi les traceurs de Stripe de la seule page d'un lien de paiement, posés avec l'accord du client (L82) ; le pied des pages publiques (L07) qui y mène ; sans page ni lien « État du service » (décision de l'éditeur) : le pied de chaque page de la maquette et la carte « Après une panne » de SP7 le montrent encore, le code suit la règle.
-- **Règles appliquées** : `abonnements.md` : « La page publique des abonnements ne lit que les … » (§56) ; `ecrans.md` : « Les mentions légales donnent les mentions de la loi … » (§23.1) ; `nouveau-piliqi.md` : « Le site public de PILIQI » (§6), « Site public » (§16), « Site public » (§17), « Site public » (§18), « Site public » (§19) ; `outillage.md` : « Le site public le dit pour rassurer les sociétés » (§27) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §17 ; `abonnements-formules.md` §35 ; `donnees-personnelles.md` §5, §11 ; `ecrans.md` §23, §23.4 ; `nouveau-piliqi.md` §4 ; et ce qui vaut dans chaque lot (4.2, « * »).
-- **Tests** : chaque page s'ouvre sans compte, sans témoin, sans appel à un autre site ; la page des abonnements ne lit aucune formule propre à une société ; chaque lien du pied ; navigateur : chaque geste de chaque page.
-- **Vérification de l'isolation** : la page des abonnements lit `formules_abonnement` sans aucune formule propre à une société ; aucune autre lecture.
+- **Ce que le lot écrit** : chaque page, au français seul, sans traceur ni site tiers ; la phrase de la loi en haut de l'accueil et au pied de chaque page ; la page publique des abonnements, qui ne lit que les prix publics en vigueur et à venir, commission comprise ; les pages légales et « Cookies et traceurs », qui liste aussi les traceurs de Stripe de la seule page d'un lien de paiement, posés avec l'accord du client (L82) ; le pied des pages publiques (L07) qui y mène ; sans page ni lien « État du service » (décision de l'éditeur).
+- **Règles appliquées** : `abonnements.md` : « La page publique des abonnements ne lit que les … » (§56) ; `ecrans.md` : « Les mentions légales donnent les mentions de la loi … » (§23.1) ; `nouveau-piliqi.md` : « Le site public de PILIQI » (§6), « Site public » (§16), « Site public » (§17), « Site public » (§18), « Site public » (§19) ; `outillage.md` : « Le site public le dit pour rassurer les sociétés » (§27) ; en renvoi, codées d'abord par un autre lot : `.claude/feuille-de-route.md` §17 ; `abonnements-formules.md` §35 ; `donnees-personnelles.md` §5, §11 ; `ecrans.md` §23, §23.4 ; `nouveau-piliqi.md` §4 ; et ce qui vaut dans chaque lot (1.3).
+- **Tests** : chaque page s'ouvre sans compte, sans témoin, sans appel à un autre site ; la page des abonnements ne lit aucun forfait propre à une société ; chaque lien du pied ; navigateur : chaque geste de chaque page.
+- **Vérification de l'isolation** : la page des abonnements ne lit que `tarifs_abonnement`, jamais `tarifs_propres` ; aucune autre lecture.
 - **Marques** : Écrans « pages légales » : N9 « Mentions légales », N10 « Politique de confidentialité », N11 « Conditions générales » et N12 « Cookies et traceurs » de `images-module-2b/` sont acceptées (décision de l'éditeur), et le menu du compte y mène (`images-module-26/` E26.1, E26.2) ; leur texte suit les règles, dont `donnees-personnelles.md` pour la politique de confidentialité. Pour N10 et N12, les pages à suivre, avec les traceurs de Stripe de la seule page d'un lien de paiement et la plateforme agréée qui reçoit les factures, sont `images-module-1d/images-module-2b-N12-cookies-et-traceurs.html` et `images-module-1d/images-module-2b-N10-politique-de-confidentialite.html` (`images-module-1d/LISEZMOI-ECH-W13b.md`).
-- **Questions ouvertes (relevé des lots)** : aucune. S257-Q7 est tranchée (décision de l'éditeur) : le lot code sa décision.
 - **Fait** : CI verte ; chaque page acceptée par l'éditeur.
 
 #### CT5 · Campagne de tests finale
@@ -3075,1939 +3028,80 @@ Les écrans de ces étapes sont dessinés : chaque lot les cite dans son « Écr
 
 ## 4. Tableaux de couverture
 
-Ces tableaux se relisent à chaque changement de la maquette, du cahier ou des règles. Le relevé des lots (`nouveau-piliqi.md`, « Relevé des lots ») range chaque section des règles du commit b5f4453d dans un lot : 1385 sections de 52 fichiers (`CLAUDE.md`, `.claude/feuille-de-route.md` et les fichiers de `.claude/rules/`, hors `laravel-boost/`) ; 4.1 à 4.4 en sortent, contrôlés par ses scripts (`sections.py`, `rangement.py`, `genere.py`, `controle.py`, gardés avec le relevé). Les tableaux 4.7 et 4.8 se tirent du texte des lots de la partie 3 ; le tableau 4.9, de `cahier/8-reprise-du-code-existant/`.
+### 4.1 Fichiers de règles et lots
 
-Une section est un titre de thème et chaque puce de tête de son bloc (et, dans un bloc d'au plus huit puces, chaque sous-puce directe) ; son numéro « § » est son rang dans le fichier. Une section qui sert plusieurs lots va au premier qui la code ; les autres sont des renvois, plus loin dans l'ordre. Un principe qui vaut partout va au lot du socle qui l'installe, avec « chaque lot (*) ». « S'appuie sur » nomme les lots plus tôt dont la section reprend le travail (fonction, table, écran) sans le refaire.
+Le plan par partie range chaque puce de chaque fichier de règles dans une partie de PILIQI ou dans un fichier commun. Ce tableau en est tiré : pour chaque fichier, les lots des parties où ses puces sont rangées et ceux qui le citent, dans l'ordre de 3.1. « Commun » : une part de ses puces est dans un fichier commun, que lit chaque lot qu'il touche.
 
-### 4.1 Rangement des règles, fichier par fichier
-
-#### `CLAUDE.md` (35 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Jamais de raccourci | L01 | chaque lot (*) | — |
-| 2 | À chaque modification | L03 | chaque lot (*) | — |
-| 3 | Tests | L01 | chaque lot (*) | — |
-| 4 | Si un test échoue dans la CI | L01 | chaque lot (*) | — |
-| 5 | Avant chaque commit | L01 | chaque lot (*) | — |
-| 6 | Semis | L03 | chaque lot (*) | — |
-| 7 | Types | L01 | chaque lot (*) | — |
-| 8 | Écrans et gestes | L06 | chaque lot (*) | — |
-| 9 | Modèles des agents | L01 | chaque lot (*) | — |
-| 10 | Avant tout travail sur un thème | L01 | chaque lot (*) | — |
-| 11 | Une règle s'y écrit courte et claire | L01 | chaque lot (*) | — |
-| 12 | Un fichier de règles reste sous 40 000 caractères | L01 | chaque lot (*) | — |
-| 13 | Les consignes de Laravel Boost | L01 | chaque lot (*) | — |
-| 14 | Produit | L03 | chaque lot (*) | — |
-| 15 | Logiciel indépendant | L03 | chaque lot (*) | — |
-| 16 | Chaque société est strictement isolée des autres | L03 | chaque lot (*) | — |
-| 17 | Aucun écran ni aucun message du panneau d'un établissement … | L03 | L06, chaque lot (*) | — |
-| 18 | Rappels qui valent partout | L01 | chaque lot (*) | — |
-| 19 | Vocabulaire | L11 | chaque lot (*) | — |
-| 20 | Le propriétaire ne vend que dans les établissements où … | L04 | L12, L21, L24 | — |
-| 21 | Une facture émise ne change plus jamais et se … | L21 | L23, chaque lot (*) | — |
-| 22 | Toute vente | L16 | chaque lot (*) | — |
-| 23 | Les montants se calculent en centimes entiers | L16 | chaque lot (*) | — |
-| 24 | Une ligne « Sur place » d'un établissement « … | L30 | — | L16 |
-| 25 | Un produit suivi en stock naît seulement de la … | L17 | L19, L42 | — |
-| 26 | Aucune opération commerciale réelle avant la validation de la … | L09 | L10, chaque lot (*) | — |
-| 27 | Le calendrier d'un établissement est celui de son territoire | L02 | L21, L80, chaque lot (*) | — |
-| 28 | Chaque émission | L08 | chaque lot (*) | — |
-| 29 | Une erreur métier s'affiche partout en alerte claire | L06 | chaque lot (*) | — |
-| 30 | Les instants s'enregistrent | L02 | chaque lot (*) | — |
-| 31 | Vitesse | L91 | chaque lot (*) | L06 |
-| 32 | Feuille de route | L01 | chaque lot (*) | — |
-| 33 | Les étapes dans leur ordre | L01 | chaque lot (*) | — |
-| 34 | La maquette ne sert qu'aux écrans | L01 | chaque lot (*) | — |
-| 35 | Rien ne reste seulement sur la machine | L01 | chaque lot (*) | — |
-
-#### `.claude/feuille-de-route.md` (23 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Socle | L03 | L04, L06 | — |
-| 2 | Clients | L13 | L14, L15, L17 | — |
-| 3 | Devis | L21 | L22, L23, L25 | — |
-| 4 | Caisse | L24 | L41 | L20 |
-| 5 | Factures d'achat | L17 | L18, L19 | — |
-| 6 | Envoi des devis | L27 | — | L08 |
-| 7 | Nouveau PILIQI | L01 | chaque lot (*) | — |
-| 8 | Corrections | L03 | L04, L05, L06, L07, L08, L90, L09, L10, L11, L12, L91, L92, L13, L14, L15, L16, L17, L18, L19, L20, L21, L22, L23, L24, L94, L95, L96, L25, L26, L27, L97, L98, L93, L28, L29, L30, L31, L99, L32, L33 | L02, L89 |
-| 9 | Campagne de tests initiale | CT1 | CT2, CT3, CT4, CT5 | — |
-| 10 | Intégration SUPER PDP | L38 | L39, L40, L41 | — |
-| 11 | Caisse sécurisée | L20 | L21, L24, L26 | — |
-| 12 | Journal d'audit des actions importantes | L05 | L51 | — |
-| 13 | Comptabilité | L37 | L102, L103, L104, L105 | — |
-| 14 | Tableau de bord et rapports | L29 | L36 | L91 |
-| 15 | Stock | L78 | — | — |
-| 16 | Pièces jointes isolées par établissement | L79 | — | — |
-| 17 | RGPD | L80 | CT3, L110, L88 | — |
-| 18 | API v1 et webhooks | L01 | — | — |
-| 19 | Paiement d'une facture émise par un lien Stripe | L82 | — | L90 |
-| 20 | Abonnements SaaS souscrits par chaque société pour ses établissements | L83 | — | L90 |
-| 21 | Administration de l'éditeur | L84 | L107, CT4 | — |
-| 22 | Achats auprès de particuliers | L42 | L43, L44, L106 | — |
-| 23 | Mise en production | L88 | — | L85, L86, L108, L87, L109, L110, CT5 |
-
-- §18 : étape 10 « sans objet ».
-
-#### `abonnements-formules.md` (35 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Les quatre formules | L90 | L83 | — |
-| 2 | Dans chaque formule | L90 | chaque lot (*) | — |
-| 3 | L'Essentielle ajoute les devis en ligne | L90 | L25, L27 | — |
-| 4 | L'Étendue ajoute la TVA en temps réel | L90 | L29, L34, L35, L36 | — |
-| 5 | La Complète ajoute la comptabilité générale | L90 | L48, L102, L82 | — |
-| 6 | Fonctions nées de l'étude des logiciels | L90 | L96, L98, L93, L100, L36, L108 | — |
-| 7 | « Lien ouvert le … » ne se fait … | L25 | — | L90 |
-| 8 | L'API n'est dans aucune formule | L90 | L82 | L01 |
-| 9 | Un cabinet d'expertise comptable choisit l'une des quatre formules | L90 | L46, L83 | — |
-| 10 | Le cabinet lié et l'expert-comptable déclaré ne sont que … | L90 | L48, L50, L83 | — |
-| 11 | La suspension et la résiliation ne sont pas une … | L48 | L50, L83 | — |
-| 12 | Menus | L90 | chaque lot (*) | L06 |
-| 13 | Chaque route | L90 | chaque lot (*) | — |
-| 14 | Sur l'écran de choix | L90 | L09, L83 | — |
-| 15 | Options | L90 | L83 | — |
-| 16 | Devis de 500 factures ou plus par mois | L83 | L84, L108 | — |
-| 17 | Forfait | L83 | — | L90 |
-| 18 | Établissements du forfait | L83 | — | L11 |
-| 19 | Comptes du forfait | L83 | — | L04, L12 |
-| 20 | Un compte suspendu tout le jour n'est pas actif … | L83 | — | L04, L12 |
-| 21 | Factures comptées | L21 | L40, L83 | — |
-| 22 | Le compte s'écrit dans la transaction qui émet ou … | L21 | L40, L83 | L91 |
-| 23 | À 80 % du nombre de factures choisi | L83 | — | L21 |
-| 24 | Le propriétaire choisit aux premières étapes la formule | L09 | L83 | L90 |
-| 25 | Changer la formule | L83 | — | L90 |
-| 26 | Baisser n'efface rien | L83 | — | L90 |
-| 27 | La fin du lien ou de la déclaration par … | L83 | — | L48, L50 |
-| 28 | Revenir à la Complète ne fait revivre ni lien | L83 | — | L48 |
-| 29 | Pendant les douze mois qui suivent sa validation | L83 | — | — |
-| 30 | Paiement chaque mois ou à l'année | L83 | — | — |
-| 31 | Passer à l'année prend effet le 1er du mois … | L83 | — | — |
-| 32 | Une hausse en cours d'année se facture le jour … | L83 | — | — |
-| 33 | À l'année | L83 | — | — |
-| 34 | À l'année | L83 | — | — |
-| 35 | Les conditions générales | L83 | L110 | — |
-
-- §33 : à l'année, les factures se comptent sur l'année payée (décision de l'éditeur).
-
-#### `abonnements.md` (58 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Accord de l'éditeur | L83 | — | — |
-| 2 | Étape 12 de la feuille de route | L83 | — | — |
-| 3 | Abonnement | L83 | — | — |
-| 4 | Chaque société a un abonnement | L83 | — | — |
-| 5 | Formule | L83 | — | — |
-| 6 | Jour compté | L83 | — | — |
-| 7 | Chaque société paie son propre abonnement | L83 | — | — |
-| 8 | L'abonnement commence à la validation | L83 | — | — |
-| 9 | Avant la validation | L83 | — | L09 |
-| 10 | Qui voit quoi | L83 | — | — |
-| 11 | L'« À faire » de l'espace de la société … | L83 | — | — |
-| 12 | Factures de PILIQI | L83 | — | — |
-| 13 | L'éditeur émet les factures de PILIQI en son nom | L83 | — | — |
-| 14 | Une ligne par prix | L83 | — | — |
-| 15 | Un mois où la formule a changé a une … | L83 | — | — |
-| 16 | Numéro | L83 | — | — |
-| 17 | Mentions | L83 | — | — |
-| 18 | Échéance de toute facture de PILIQI | L83 | — | — |
-| 19 | Une facture émise ne change jamais | L83 | — | — |
-| 20 | TVA | L83 | — | — |
-| 21 | Exigibilité | L83 | — | — |
-| 22 | Transmission | L83 | — | — |
-| 23 | Réception par la société | L83 | — | L40 |
-| 24 | Conservation | L83 | — | — |
-| 25 | Paiement | L83 | — | — |
-| 26 | L'éditeur encaisse ses propres factures | L83 | — | — |
-| 27 | PILIQI ne garde ni IBAN entier ni numéro de … | L83 | — | — |
-| 28 | La facture | L83 | — | — |
-| 29 | Le paiement s'enregistre à la notification signée de sa … | L83 | — | — |
-| 30 | Après un rejet | L83 | — | — |
-| 31 | Un mandat révoqué ou caduc | L83 | — | — |
-| 32 | Ajouter | L83 | — | — |
-| 33 | Une notification du prestataire d'encaissement s'enregistre une seule fois | L83 | — | — |
-| 34 | Impayé | L83 | — | — |
-| 35 | Une facture non payée à son échéance est en … | L83 | — | — |
-| 36 | Les pénalités et l'indemnité forfaitaire s'impriment | L83 | — | — |
-| 37 | La suspension pour impayé a les effets de toute … | L83 | — | — |
-| 38 | La mise en demeure et le bandeau de la … | L83 | — | — |
-| 39 | Après trois mois de suspension pour impayé | L83 | — | — |
-| 40 | Sans faute de la société | L83 | — | — |
-| 41 | Ni un impayé | L83 | — | — |
-| 42 | Les e-mails de l'abonnement vont aux comptes de la … | L83 | — | — |
-| 43 | Résiliation | L83 | — | — |
-| 44 | La société résilie à tout moment | L83 | — | — |
-| 45 | Ni le droit de rétractation ni les règles de … | L83 | — | — |
-| 46 | Réception après la résiliation | L83 | — | — |
-| 47 | Réactivation | L83 | — | — |
-| 48 | Changement de prix | L83 | — | — |
-| 49 | L'export et le départ ne dépendent jamais du paiement | L83 | — | — |
-| 50 | Gestes de l'éditeur sur l'abonnement | L84 | — | L83 |
-| 51 | Lectures permises hors portée | L83 | — | — |
-| 52 | La tâche de facturation du mois lit les abonnements … | L83 | — | — |
-| 53 | La tâche de facturation du mois lit aussi | L83 | — | — |
-| 54 | La réception des notifications du prestataire d'encaissement | L83 | — | — |
-| 55 | La tâche des relances et de la suspension pour … | L83 | — | — |
-| 56 | La page publique des abonnements ne lit que les … | L110 | — | L90, L83 |
-| 57 | La page « Abonnement » et « Factures de … | L83 | — | — |
-| 58 | Les quatre formules | L90 | L83 | — |
-
-#### `achats-et-stock.md` (30 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Rachat à un particulier payé en espèces | L42 | — | L24 |
-| 2 | Achats et stock | L17 | — | — |
-| 3 | Un produit suivi en stock y naît seulement de … | L17 | L19, L42 | — |
-| 4 | Seules les marchandises revendues s'enregistrent en facture d'achat | L17 | L34 | — |
-| 5 | Une facture d'achat ou un avoir fournisseur saisi à … | L17 | L40, L79 | — |
-| 6 | Le fournisseur d'un achat est un fournisseur de la … | L17 | L42 | L14 |
-| 7 | Créer une facture d'achat exige aussi « Factures d'achat | L17 | — | L04 |
-| 8 | Un inventaire d'ouverture se saisit et se valide jusqu'à … | L19 | L78 | — |
-| 9 | Un produit se modifie ensuite dans « Produits » | L17 | L19 | — |
-| 10 | Une facture d'achat et un inventaire d'ouverture n'ont qu'une … | L17 | L19, L40 | — |
-| 11 | Un avoir fournisseur se crée à la main | L18 | L40 | — |
-| 12 | Coût d'entrée et coût moyen | L17 | L18, L19 | — |
-| 13 | Un retour au fournisseur sort au coût de la … | L18 | — | — |
-| 14 | Le grand livre du stock est en ajout seul … | L17 | L23, L78 | — |
-| 15 | La vérification d'intégrité de chaque nuit rapproche le stock | L17 | — | L91 |
-| 16 | Une vente d'un produit suivi en stock au-delà de … | L21 | L24 | — |
-| 17 | Un ajustement du stock à la main | L78 | — | — |
-| 18 | Comptage | L78 | — | — |
-| 19 | État du stock à une date | L78 | — | L104 |
-| 20 | Cession d'un établissement | L78 | — | L11 |
-| 21 | Limites | L78 | — | — |
-| 22 | Isolation du stock avancé | L78 | — | — |
-| 23 | Un achat auprès d'un fournisseur établi à Monaco suit … | L17 | L35 | — |
-| 24 | Achats hors de France | L17 | L35 | — |
-| 25 | Une facture d'achat porte le numéro de la séquence … | L17 | — | — |
-| 26 | Une facture d'achat fige à sa validation l'identité de … | L17 | — | — |
-| 27 | Une facture d'achat reçue automatiquement ne se modifie jamais | L40 | — | — |
-| 28 | Commande au fournisseur | L93 | — | — |
-| 29 | Livre de police et objets d'occasion | L42 | — | — |
-| 30 | Transfert entre établissements | L78 | — | L11 |
-
-- §30 : aucun transfert entre établissements : L78 ne fait pas de fiche de transfert (incohérence 5).
-
-#### `activites-et-limites.md` (24 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Activités de l'établissement | L11 | — | L09 |
-| 2 | Elles se cochent à la création de l'établissement | L11 | — | L04 |
-| 3 | Les six cases | L11 | — | — |
-| 4 | Ce qu'a tout établissement | L11 | — | L90 |
-| 5 | Les autorisations d'établissement se rangent en deux familles | L11 | — | L04 |
-| 6 | Un établissement qui n'a pas coché « Revente d'articles … | L11 | L17 | — |
-| 7 | Limites connues | L11 | L108 | L09 |
-| 8 | feuilles de soins électroniques et tiers payant | L11 | — | — |
-| 9 | taximètre | L11 | — | — |
-| 10 | tabac | L11 | — | — |
-| 11 | livres | L11 | L19 | — |
-| 12 | fiche individuelle de police des clients étrangers d'un établissement … | L106 | — | L11, L31 |
-| 13 | planning des chambres et réservations d'un établissement « Hébergement … | L31 | — | L11 |
-| 14 | location de logements | L33 | — | L11 |
-| 15 | octroi de mer en Guyane et à Mayotte | L11 | L45 | — |
-| 16 | à Saint-Martin | L11 | L16 | — |
-| 17 | devis réglementés de certains métiers | L25 | — | L11 |
-| 18 | signature électronique qualifiée d'un devis | L97 | — | L11 |
-| 19 | document administratif électronique | L11 | L21 | — |
-| 20 | dépôt de l'état récapitulatif des ventes dans l'Union | L11 | L21 | — |
-| 21 | location d'un moyen de transport de plus de trente … | L33 | — | L11 |
-| 22 | dans un établissement « Objets d'occasion » | L106 | — | L42 |
-| 23 | TVA des services achetés à l'étranger par une société … | L11 | — | L10 |
-| 24 | vente au poids | L11 | L17 | — |
-
-- §12 : tenue hors de PILIQI : seule la mention à la case et dans l'aide se code (incohérence 15).
-- §22 : tenu hors de PILIQI : seule la mention à la case et dans l'aide se code (incohérence 15).
-
-#### `administration-de-l-editeur.md` (28 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Étape 13 de la feuille de route | L84 | — | — |
-| 2 | Opérateurs | L84 | — | — |
-| 3 | Gestes à deux personnes | L84 | — | — |
-| 4 | Journal de l'éditeur | L84 | — | — |
-| 5 | Ouverture | L84 | — | — |
-| 6 | Récupération de l'accès du propriétaire et transfert forcé de … | L84 | — | — |
-| 7 | Suspension par l'éditeur | L84 | — | L83 |
-| 8 | Ce que voient le cabinet lié et l'expert-comptable déclaré | L84 | — | — |
-| 9 | Procédures à l'écran | L107 | — | L84 |
-| 10 | Attestation de l'éditeur | L84 | — | L26 |
-| 11 | Statistiques et journaux du système | L84 | — | — |
-| 12 | Sécurité de l'espace | L84 | L87 | — |
-| 13 | L'espace de l'éditeur n'entre jamais dans la démonstration publique | L84 | L88 | — |
-| 14 | NIS 2 ne s'applique pas tant que l'éditeur reste … | L84 | — | — |
-| 15 | Maintenance | L87 | — | L84 |
-| 16 | Lectures permises hors portée | L84 | — | — |
-| 17 | La recherche des sociétés | L84 | — | — |
-| 18 | La fiche d'une société | L84 | — | — |
-| 19 | Chaque procédure travaille dans le contexte de la seule … | L107 | — | L84 |
-| 20 | Une ouverture lit | L84 | — | — |
-| 21 | La file « À traiter » | L84 | — | — |
-| 22 | Le journal de l'éditeur | L84 | — | — |
-| 23 | La page des statistiques lit les seuls nombres de … | L84 | — | — |
-| 24 | Les tâches de la nuit de l'éditeur | L84 | — | — |
-| 25 | La page d'opposition et ses e-mails ne lisent que … | L84 | — | — |
-| 26 | La demande de récupération ne lit | L84 | — | — |
-| 27 | De l'abonnement d'une société | L84 | — | L83 |
-| 28 | Dans la procédure d'une violation qui touche une clé … | L84 | — | L82 |
-
-#### `api-et-webhooks.md` (1 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | L'API publique | L01 | L82 | — |
-
-- §1 : L01 écrit le test du dépôt « aucune route /api ».
-
-#### `cabinet-hors-des-etablissements.md` (16 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Le cabinet hors des établissements de son client | L49 | — | — |
-| 2 | Les huit cases | L49 | — | — |
-| 3 | Ils ne voient ni les fiches des clients | L49 | — | — |
-| 4 | Ils voient dans leur espace tous les documents de … | L49 | — | — |
-| 5 | Un rachat au livre de police est une pièce … | L49 | — | L42 |
-| 6 | Ils ne saisissent rien dans un établissement | L49 | — | — |
-| 7 | Ni le cabinet lié ni l'expert-comptable déclaré ne voient … | L49 | — | L29, L36 |
-| 8 | « Ventes et achats » du dossier a trois … | L49 | — | — |
-| 9 | Répond à une question du cabinet lié ou de … | L49 | — | — |
-| 10 | L'expert-comptable déclaré par une société suit la même règle | L50 | — | — |
-| 11 | Le client règle aussi | L49 | — | — |
-| 12 | La production du cabinet | L70 | — | L53 |
-| 13 | Messagerie et autres échanges entre le comptable et la … | L52 | — | — |
-| 14 | Comptabilité des dossiers du cabinet | L53 | — | — |
-| 15 | Paie et DSN | L71 | L72, L73, L74 | — |
-| 16 | La comptabilité de la société en « Tenue dans … | L102 | — | L37, L49 |
-
-#### `cabinets.md` (55 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Dans la Complète du client | L48 | L50 | L90 |
-| 2 | Le cabinet hors des établissements de son client | L49 | — | — |
-| 3 | Cabinets d'expertise comptable | L46 | — | — |
-| 4 | Un cabinet s'inscrit et se valide comme toute société … | L46 | — | L09 |
-| 5 | Son code d'activité au répertoire Sirene doit être 69.20Y | L46 | — | — |
-| 6 | Son inscription au tableau de l'Ordre des experts-comptables est … | L46 | — | — |
-| 7 | Établissement et honoraires | L46 | L47, L69 | — |
-| 8 | Après l'inscription | L46 | — | — |
-| 9 | Un cabinet validé crée et travaille ses dossiers non … | L46 | L48 | — |
-| 10 | Tant qu'il est suspendu | L46 | — | — |
-| 11 | Une correction de son SIREN par la procédure de … | L46 | L84 | — |
-| 12 | Sa révocation | L46 | L48, L84 | — |
-| 13 | Un compte d'un cabinet appartient au cabinet | L47 | — | — |
-| 14 | Un expert-comptable accède à un client par le lien … | L48 | L50 | — |
-| 15 | Un cabinet ne lit d'une société inscrite que ce … | L49 | — | — |
-| 16 | L'espace du cabinet est un panneau à lui | L46 | — | L06 |
-| 17 | Un client est une société PILIQI de type « … | L48 | — | — |
-| 18 | Du côté du cabinet | L48 | — | — |
-| 19 | Il invite depuis le dossier du client | L48 | — | — |
-| 20 | Une invitation ou une demande sans réponse expire 7 … | L48 | — | — |
-| 21 | (a) Entreprise pas encore inscrite | L48 | — | — |
-| 22 | (b) Société déjà inscrite | L48 | — | — |
-| 23 | Le propriétaire d'une société inscrite | L48 | — | L90 |
-| 24 | Un rattachement ne valide jamais une société qui attend … | L48 | — | — |
-| 25 | Le lien et les demandes d'une société non validée … | L48 | — | — |
-| 26 | Le téléchargement des documents par période ne lui est … | L49 | — | L28 |
-| 27 | Du côté du client | L48 | — | — |
-| 28 | Le propriétaire du client coche et décoche à son … | L49 | — | — |
-| 29 | La base n'accepte pour un cabinet ou pour l'expert-comptable … | L49 | — | — |
-| 30 | Le propriétaire du client choisit aussi les établissements que … | L49 | — | — |
-| 31 | Pour un cabinet comme pour l'expert-comptable déclaré | L49 | — | — |
-| 32 | Ces autorisations valent pour tout le cabinet | L49 | — | — |
-| 33 | Chaque action d'un compte du cabinet ou d'un expert-comptable … | L51 | — | — |
-| 34 | Chaque réglage fiscal commun que le client enregistre se … | L52 | — | L10 |
-| 35 | Le propriétaire du client ou celui du cabinet met … | L48 | — | — |
-| 36 | Une société dont l'expert-comptable n'a pas encore d'espace l'invite … | L50 | — | — |
-| 37 | Seul le propriétaire de la société déclare | L50 | — | — |
-| 38 | Le SIREN déclaré doit exister | L50 | — | — |
-| 39 | Le SIREN d'un cabinet déjà vérifié dans PILIQI ne … | L50 | — | — |
-| 40 | Déclarer remplace | L50 | — | — |
-| 41 | Pour chaque personne | L50 | — | — |
-| 42 | Ce compte n'a jamais son identifiant pour mot de … | L50 | — | — |
-| 43 | PILIQI ne présente jamais une personne déclarée comme inscrite … | L50 | — | — |
-| 44 | PILIQI envoie à cette adresse un lien valable 7 … | L50 | — | — |
-| 45 | Tant que la déclaration attend son cabinet | L50 | — | — |
-| 46 | La déclaration naît avec sa première personne et prend … | L50 | — | — |
-| 47 | Le jour où un cabinet de ce SIREN est … | L50 | — | — |
-| 48 | L'expert-comptable entre désormais par l'espace de son cabinet | L50 | — | — |
-| 49 | Le propriétaire de la société qui désigne ce cabinet … | L50 | — | L48 |
-| 50 | À ce rattachement | L50 | — | L48 |
-| 51 | Jusque-là | L50 | — | — |
-| 52 | La déclaration prend fin aussi | L50 | — | — |
-| 53 | Au plus 50 invitations et demandes de lien par … | L48 | — | — |
-| 54 | L'abonnement d'un cabinet suit sa formule | L83 | — | L90 |
-| 55 | Équipe du cabinet | L47 | — | — |
-
-#### `caisse-et-clotures.md` (27 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Caisse et clôtures | L24 | — | — |
-| 2 | Tout établissement | L20 | L24, L46 | — |
-| 3 | Le propriétaire qui a coché « Je vends moi-même … | L24 | — | L12 |
-| 4 | Les titres-restaurant et les chèques-vacances sont des modes de … | L22 | L24 | — |
-| 5 | Réglages de la caisse | L24 | — | — |
-| 6 | Vente en attente | L24 | — | — |
-| 7 | Comptage de la caisse | L24 | L26 | — |
-| 8 | Pas de vente hors ligne | L24 | — | — |
-| 9 | Pas de pourboire dans PILIQI | L24 | — | — |
-| 10 | Tables d'un établissement « Restauration » | L30 | — | L24 |
-| 11 | Calendrier | L02 | L21 | — |
-| 12 | Clôture du jour | L21 | L24 | — |
-| 13 | Contenu d'une clôture | L21 | L24 | — |
-| 14 | Clôtures du mois et de l'exercice | L26 | — | — |
-| 15 | Grands totaux perpétuels de l'établissement | L21 | L26 | — |
-| 16 | Ticket Z | L20 | L21, L107 | — |
-| 17 | Fiche d'une clôture | L21 | L41 | — |
-| 18 | Menus | L24 | L36 | — |
-| 19 | Journal des événements | L20 | — | — |
-| 20 | Exercice | L26 | — | L10 |
-| 21 | Documents | L21 | — | — |
-| 22 | Fermeture | L26 | L83 | L11 |
-| 23 | Conservation et effacements | L80 | — | — |
-| 24 | Mode d'entraînement de la caisse | L20 | L88 | — |
-| 25 | Attestation | L26 | L84 | — |
-| 26 | Paiement noté hors de la caisse | L22 | L103 | — |
-| 27 | Registre signé | L20 | — | — |
-
-#### `catalogue.md` (32 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Clients | L13 | L14 | — |
-| 2 | Fiche d'un client | L13 | L80 | — |
-| 3 | Le mode de paiement préféré d'un client est présélectionné … | L13 | L22 | — |
-| 4 | Dans un établissement de Saint-Martin | L13 | — | — |
-| 5 | Une fiche ne se supprime pas | L13 | L14, L17 | — |
-| 6 | Article fabriqué ou préparé par l'entreprise | L17 | L21 | — |
-| 7 | Dans un établissement qui a coché « Restauration » | L30 | — | — |
-| 8 | Dans un établissement qui a coché « Hébergement » | L31 | — | — |
-| 9 | Dans un établissement qui a coché « Chantiers » | L32 | — | — |
-| 10 | Dans un établissement qui a coché « Chantiers » | L32 | — | — |
-| 11 | La fiche d'un produit et d'un article fabriqué porte … | L94 | — | — |
-| 12 | La fiche d'un produit suivi en stock porte aussi … | L17 | — | L16 |
-| 13 | La fiche d'un produit et d'un article fabriqué | L95 | — | — |
-| 14 | Chaque taille et chaque couleur d'un même modèle est … | L17 | L96 | — |
-| 15 | Déclinaisons | L96 | — | — |
-| 16 | La fiche d'un produit porte | L78 | — | — |
-| 17 | La fiche d'un produit a un onglet « Prix … | L19 | — | L17 |
-| 18 | Fiche d'un service | L15 | L16 | — |
-| 19 | PILIQI ne vend ni carte cadeau ni bon d'achat | L22 | L24 | — |
-| 20 | Le client comptoir | L13 | L24 | — |
-| 21 | Les relances automatiques ne partent qu'aux clients professionnels | L27 | — | — |
-| 22 | Les recherches ignorent la casse et les accents | L06 | chaque lot (*) | — |
-| 23 | Une référence produit est unique dans l'établissement sans tenir … | L17 | L78 | — |
-| 24 | Un produit se cherche aussi par son code-barres scanné | L17 | L24 | — |
-| 25 | Quand la liste des produits montre une marge HT | L43 | — | L17 |
-| 26 | Toute l'équipe qui en a le droit crée un … | L13 | L21, L24, L25 | — |
-| 27 | Import | L78 | — | L14 |
-| 28 | Une fiche de client ne se copie jamais d'un … | L13 | L78 | — |
-| 29 | Catégories et unités | L78 | — | — |
-| 30 | Étiquettes de prix | L78 | — | — |
-| 31 | Remise de fidélité | L96 | — | — |
-| 32 | Fournisseurs | L14 | L17, L79 | — |
-
-#### `charges-et-tva.md` (16 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Charges et TVA | L34 | — | L90 |
-| 2 | Données et droits | L34 | — | — |
-| 3 | Page des charges | L34 | — | — |
-| 4 | Fenêtre « Ajouter une charge » | L34 | L79 | — |
-| 5 | Circuit d'une charge | L34 | L100 | — |
-| 6 | Indemnités kilométriques | L100 | — | — |
-| 7 | « À faire » | L34 | — | — |
-| 8 | Propositions | L34 | — | — |
-| 9 | Société mixte | L35 | — | L34 |
-| 10 | Report du crédit de TVA | L35 | — | — |
-| 11 | Crédit de TVA de départ | L35 | — | — |
-| 12 | Message de la TVA | L35 | — | — |
-| 13 | Tableau de bord et page des charges | L34 | L35 | — |
-| 14 | Téléchargement de l'état des charges | L34 | — | — |
-| 15 | Les charges | L34 | L100 | L90 |
-| 16 | Assurances | L34 | L35 | — |
-
-#### `comptabilite-cloture-banque-et-tresorerie.md` (10 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Comptes annuels | L104 | — | — |
-| 2 | Liasse fiscale | L104 | — | — |
-| 3 | Bilan d'ouverture | L104 | L105 | — |
-| 4 | Clôture et à-nouveaux | L104 | — | — |
-| 5 | Travaux d'inventaire | L104 | L78 | — |
-| 6 | Immobilisations et inventaire | L104 | — | L34 |
-| 7 | Banque | L103 | L57, L82 | — |
-| 8 | Contrôles de la comptabilité de la société | L104 | L63 | — |
-| 9 | Trésorerie | L36 | L103, L73 | — |
-| 10 | Trésorerie et CA3 | L36 | L60 | L35 |
-
-- §9 : page « Trésorerie » sans le solde de la banque en L36 ; solde de la banque et « Semaines à venir » : L103 (incohérence 17).
-
-#### `comptabilite.md` (21 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Dans la Complète | L102 | — | L90 |
-| 2 | Le FEC de la société se produit et se … | L37 | L104, L65 | — |
-| 3 | Dans la Complète | L102 | — | L48 |
-| 4 | Tiennent la comptabilité d'un exercice « Tenue dans PILIQI … | L102 | — | L49 |
-| 5 | Écritures | L37 | L102 | — |
-| 6 | Écritures générées | L37 | chaque lot (*) | — |
-| 7 | Remboursement noté d'un avoir | L37 | L103 | L23 |
-| 8 | Comptes de PILIQI | L37 | — | — |
-| 9 | FEC de la société | L37 | L104 | — |
-| 10 | Documentation | L37 | L102 | — |
-| 11 | Régime micro et régime réel d'une entreprise individuelle | L105 | — | L28 |
-| 12 | Comptes annuels | L104 | — | — |
-| 13 | Régime micro | L105 | — | L10, L26 |
-| 14 | Régime micro | L21 | L22, L105 | L91 |
-| 15 | Régime micro | L105 | — | — |
-| 16 | Régime micro | L105 | — | — |
-| 17 | Régime réel | L105 | — | L10 |
-| 18 | Régime réel | L105 | — | — |
-| 19 | Régime réel | L105 | — | L102, L104 |
-| 20 | Régime réel | L105 | — | L102 |
-| 21 | Retour au micro | L105 | — | L104 |
-
-#### `comptes-et-equipe.md` (30 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Comptes et équipe | L04 | — | — |
-| 2 | Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet … | L47 | — | — |
-| 3 | Une personne qui rejoint une autre société y reçoit … | L12 | — | — |
-| 4 | Inscription d'une société | L09 | L50 | L04 |
-| 5 | Propriétaire | L04 | L12 | — |
-| 6 | Administrateurs | L04 | L07, L12 | — |
-| 7 | Expert-comptable de la société | L50 | — | L04 |
-| 8 | Responsables | L04 | L12 | — |
-| 9 | Vendeurs et observateurs | L04 | L12 | — |
-| 10 | « Tableau de bord | L04 | L29 | — |
-| 11 | « Charges | L04 | L34 | — |
-| 12 | « Charges | L04 | L100 | — |
-| 13 | « Articles fabriqués | L04 | L17 | — |
-| 14 | « Clients | L04 | L13 | — |
-| 15 | « Livre de police | L04 | L42 | — |
-| 16 | « Achats | L04 | L17 | — |
-| 17 | Finances | L04 | L35, L36 | — |
-| 18 | Paie | L04 | L71 | — |
-| 19 | Compte de membre | L04 | — | — |
-| 20 | Changement de rôle | L04 | L12 | — |
-| 21 | Suspension et retrait | L04 | L07, L12 | — |
-| 22 | Une demande de création répétée après une réponse perdue … | L12 | — | — |
-| 23 | Les comptes d'un établissement cédé ou fermé définitivement sont … | L12 | — | L11 |
-| 24 | L'historique garde le nom de chaque personne tel qu'il … | L04 | chaque lot (*) | — |
-| 25 | Ventes | L04 | L21 | — |
-| 26 | Caisse | L04 | L24 | — |
-| 27 | Un e-mail demandé par une personne ne part que … | L08 | L27 | L04 |
-| 28 | « Rôle et autorisations » et « Modifier la … | L12 | — | L04 |
-| 29 | Gestes réservés au propriétaire | L04 | L12, L38 | — |
-| 30 | Transmission de la propriété | L12 | — | — |
-
-#### `connexion-et-securite.md` (44 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Identifiant de connexion | L04 | L07 | — |
-| 2 | Il ne se montre qu'à la personne | L04 | — | — |
-| 3 | Un administrateur ne demande à voir que l'identifiant d'un … | L04 | — | — |
-| 4 | La recherche d'un compte par son identifiant ne le … | L04 | — | — |
-| 5 | Il se lit dans le profil et ne se … | L07 | — | — |
-| 6 | Connexion | L07 | — | — |
-| 7 | Le propriétaire se connecte avec son adresse e-mail ou … | L07 | — | — |
-| 8 | L'adresse e-mail du propriétaire est son adresse de connexion | L07 | — | — |
-| 9 | L'adresse e-mail de tout autre compte est facultative | L07 | — | — |
-| 10 | Exception voulue | L07 | — | — |
-| 11 | Une adresse e-mail s'enregistre et se compare en minuscules | L07 | — | — |
-| 12 | Les essais de connexion manqués font attendre | L07 | — | — |
-| 13 | Une seule réponse | L07 | — | — |
-| 14 | À chaque connexion | L07 | — | — |
-| 15 | « Rester connecté » ne vaut que pour le … | L07 | — | — |
-| 16 | Durée d'une session | L07 | L86 | — |
-| 17 | Double authentification | L07 | — | — |
-| 18 | « Ne plus demander le code sur cet appareil … | L07 | — | — |
-| 19 | Alertes de sécurité | L07 | — | — |
-| 20 | Profil | L07 | — | — |
-| 21 | La nouvelle adresse de connexion du propriétaire | L07 | — | — |
-| 22 | Personne ne change le nom ni l'adresse d'un autre … | L07 | — | — |
-| 23 | Le profil montre en lecture les postes reconnus qui … | L07 | — | — |
-| 24 | « Vos appareils et connexions » | L07 | — | — |
-| 25 | « Télécharger mes données » | L07 | L80 | — |
-| 26 | Liens d'un compte envoyés par e-mail | L08 | — | L07 |
-| 27 | Mot de passe choisi par la personne une fois … | L07 | — | — |
-| 28 | Au moins 64 caractères sont acceptés | L07 | — | — |
-| 29 | Les mots de passe se hachent avec argon2id | L07 | — | — |
-| 30 | Un mot de passe courant est refusé | L07 | — | — |
-| 31 | Deux écarts à l'ASVS 5.0.0 | L87 | — | L07 |
-| 32 | Premier mot de passe | L07 | — | — |
-| 33 | Exception voulue | L07 | — | — |
-| 34 | Pour tout compte | L07 | — | — |
-| 35 | Tant que le mot de passe d'un compte est … | L07 | — | — |
-| 36 | Le propriétaire est prévenu de la première connexion de … | L07 | — | — |
-| 37 | Tant que le mot de passe d'un compte est … | L07 | — | — |
-| 38 | Témoin d'un poste reconnu | L07 | — | — |
-| 39 | Postes reconnus | L07 | — | — |
-| 40 | Accès perdu | L07 | — | — |
-| 41 | La personne présente tape elle-même son nouveau mot de … | L07 | — | — |
-| 42 | Chaque renouvellement ferme toutes les sessions du compte | L07 | — | — |
-| 43 | Personne ne redonne l'accès du propriétaire | L07 | L84 | — |
-| 44 | Mots de passe peut-être compromis | L07 | L84 | — |
-
-#### `conservation-et-effacements.md` (37 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Caisse et clôtures | L05 | — | — |
-| 2 | Conservation et effacements | L05 | L80 | — |
-| 3 | Les documents | L05 | chaque lot (*) | — |
-| 4 | Des personnes qui vendent ou déposent un objet | L42 | — | — |
-| 5 | La comptabilité de la société | L102 | L104 | — |
-| 6 | Les pièces de paie | L71 | — | — |
-| 7 | Les fiches de stock | L78 | — | L19 |
-| 8 | Les fichiers des pièces d'un achat | L79 | — | — |
-| 9 | Seules s'effacent | L05 | L80, chaque lot (*) | — |
-| 10 | les traces techniques | L05 | — | — |
-| 11 | les copies de pièces de la vérification | L09 | — | — |
-| 12 | les jetons des demandes répétées | L08 | — | — |
-| 13 | le fichier d'un import | L78 | — | — |
-| 14 | les téléchargements des documents par période et leur fichier | L28 | — | — |
-| 15 | l'export du journal d'audit et son fichier | L05 | — | — |
-| 16 | les demandes d'inscription non confirmées | L09 | — | — |
-| 17 | les invitations d'un cabinet | L48 | — | — |
-| 18 | les entrées d'audit de gestion des accès | L05 | — | — |
-| 19 | les entrées d'audit de connexion | L07 | — | L05 |
-| 20 | les vérifications d'une société | L09 | L80 | — |
-| 21 | la vigilance anti-blanchiment d'un dossier d'un cabinet | L69 | — | L47, L48 |
-| 22 | l'identité du vendeur d'une ligne du livre de police | L42 | L80 | — |
-| 23 | le nom | L80 | — | — |
-| 24 | le nom et la fonction du contact d'un fournisseur | L79 | — | — |
-| 25 | l'IBAN chiffré d'un compte de fournisseur remplacé ou refusé | L79 | — | — |
-| 26 | un fichier reçu refusé | L79 | — | L08 |
-| 27 | les demandes des personnes et leurs réponses | L80 | — | — |
-| 28 | le nom de contact d'un client professionnel | L80 | — | L13 |
-| 29 | les documents | L80 | — | — |
-| 30 | les données de l'inscription | L09 | L80 | L07 |
-| 31 | les fichiers d'une charge supprimée avant sa validation et … | L79 | — | L17, L34 |
-| 32 | les notifications de Stripe qui n'ont fait ni changé … | L82 | — | — |
-| 33 | les factures et avoirs de PILIQI | L83 | — | — |
-| 34 | les consultations du livre de police | L42 | — | — |
-| 35 | un ticket Z qui n'a pas été produit par … | L107 | — | L20 |
-| 36 | les journaux du système | L84 | — | — |
-| 37 | après la livraison de l'export complet d'une société ou … | L80 | — | — |
-
-- §3 : la fonction unique des effacements naît en L05 (incohérence 4).
-
-#### `declaration-de-tva.md` (29 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Déclaration de TVA de la société | L35 | — | — |
-| 2 | Message de la TVA | L35 | — | — |
-| 3 | États | L35 | — | — |
-| 4 | Il se lit au tableau de bord de la … | L35 | — | — |
-| 5 | Il montre le montant du crédit seulement à qui … | L35 | — | — |
-| 6 | Il parle du côté de la société | L35 | — | — |
-| 7 | Le bloc du crédit | L35 | — | — |
-| 8 | L'étape « Votre TVA avant PILIQI | L35 | — | — |
-| 9 | Le comptable qui voit la TVA de la société | L35 | — | — |
-| 10 | Page « TVA » | L35 | — | — |
-| 11 | Elle est dans l'espace de la société et existe … | L35 | — | — |
-| 12 | Elle porte le bloc du crédit de TVA | L35 | — | — |
-| 13 | Elle mène à la page « Ventes dans l'Union … | L35 | L45 | — |
-| 14 | Déclaration de TVA | L60 | — | L35 |
-| 15 | Le cabinet lié prépare la CA3 de la société … | L60 | — | L35 |
-| 16 | Circuit | L60 | — | L35 |
-| 17 | Échéance | L60 | — | L35 |
-| 18 | Seul le propriétaire donne l'accord de la société sur … | L60 | — | L35 |
-| 19 | Une CA3 préparée fige ses montants | L60 | — | L35 |
-| 20 | Rejet et correction | L60 | — | L35 |
-| 21 | Paiement | L60 | — | L35 |
-| 22 | Une CA3 qui attend l'accord entre dans l'« À … | L60 | — | L35 |
-| 23 | Chaque geste du circuit porte son jeton de demande … | L60 | — | L35 |
-| 24 | CA3 notée | L35 | — | — |
-| 25 | Société suspendue | L35 | — | L11 |
-| 26 | Elle reprend les montants enregistrés que compte TvaDeLaPeriode | L35 | L60 | — |
-| 27 | Lignes que PILIQI remplit | L35 | L60 | — |
-| 28 | Arrondi | L35 | L60 | — |
-| 29 | Ventes faites hors de PILIQI après l'arrivée | L35 | — | — |
-
-#### `demandes-repetees.md` (24 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Demandes répétées | L08 | chaque lot (*) | — |
-| 2 | Le visa et le remboursement de la détaxe | L21 | L35 | — |
-| 3 | Portent aussi chacun leur jeton unique | L25 | L97 | L21 |
-| 4 | Portent aussi chacun leur jeton unique | L31 | L99, L32 | — |
-| 5 | Portent aussi chacun leur jeton unique | L40 | L41 | — |
-| 6 | Portent aussi chacun leur jeton unique | L35 | — | — |
-| 7 | Portent aussi chacun leur jeton unique | L102 | L103, L104 | — |
-| 8 | Portent aussi chacun leur jeton unique | L42 | L44 | — |
-| 9 | Portent aussi chacun leur jeton unique | L24 | L78 | — |
-| 10 | Portent aussi chacun leur jeton unique | L48 | — | L47 |
-| 11 | Portent aussi chacun leur jeton unique | L49 | — | — |
-| 12 | Portent aussi chacun leur jeton unique | L52 | — | — |
-| 13 | Portent aussi chacun leur jeton unique | L60 | — | L35 |
-| 14 | Portent aussi chacun leur jeton unique | L71 | — | — |
-| 15 | Portent aussi chacun leur jeton unique | L78 | — | L19 |
-| 16 | Portent aussi chacun leur jeton unique | L79 | — | — |
-| 17 | Portent aussi chacun leur jeton unique | L80 | — | — |
-| 18 | Paiement en ligne | L82 | — | — |
-| 19 | Portent aussi chacun leur jeton unique | L83 | — | L90 |
-| 20 | Portent aussi chacun leur jeton unique | L98 | — | — |
-| 21 | Les gestes de l'éditeur | L84 | L107 | — |
-| 22 | Une demande répétée après une réponse perdue renvoie le … | L08 | chaque lot (*) | — |
-| 23 | Le même jeton avec une demande différente est refusé | L08 | chaque lot (*) | — |
-| 24 | Les autres gestes sont protégés par leur état ou … | L08 | chaque lot (*) | — |
-
-#### `demonstration.md` (25 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Montrer PILIQI qui tourne | L88 | — | — |
-| 2 | La maquette de travail | L88 | — | — |
-| 3 | La démonstration de PILIQI est sa maquette | L01 | L88 | — |
-| 4 | elle remplace le site de démonstration | L01 | L88 | — |
-| 5 | le premier lot du code supprime ce site | L01 | — | — |
-| 6 | Elle est ouverte à tout visiteur | L88 | — | — |
-| 7 | Elle ne montre que ce que PILIQI fait en … | L88 | — | — |
-| 8 | elle se construit depuis la version de la maquette … | L88 | — | — |
-| 9 | la maquette de travail | L88 | — | — |
-| 10 | elle n'a ni les annotations de travail | L88 | — | — |
-| 11 | elle garde ce qui n'existe que pour la démonstration | L88 | — | — |
-| 12 | Ce qu'elle montre suit les règles de PILIQI | L88 | — | — |
-| 13 | Tout se passe dans le navigateur du visiteur | L80 | L88 | — |
-| 14 | après le chargement de la page | L80 | L88 | — |
-| 15 | elle n'écrit rien dans le navigateur | L80 | L88 | — |
-| 16 | aucune mesure d'audience | L80 | L88 | — |
-| 17 | Elle est servie comme un fichier statique | L88 | — | — |
-| 18 | Données | L88 | — | — |
-| 19 | sociétés | L88 | — | — |
-| 20 | aucun numéro n'appartient à une vraie entreprise ni à … | L88 | — | — |
-| 21 | aucun numéro ne se tire au hasard | L88 | — | — |
-| 22 | un EAN de la démonstration est un numéro à … | L88 | — | — |
-| 23 | un code d'activité de la démonstration est un code … | L88 | — | — |
-| 24 | ses données sont fixes et datées | L88 | — | — |
-| 25 | Chaque document qu'elle produit | L88 | — | — |
-
-#### `developpement.md` (29 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Développement | L01 | chaque lot (*) | — |
-| 2 | Le logiciel est encore en développement et aucune donnée … | L01 | chaque lot (*) | — |
-| 3 | Chaque table est définie par UNE seule migration de … | L01 | chaque lot (*) | — |
-| 4 | Il n'y a qu'une version du logiciel | L01 | chaque lot (*) | — |
-| 5 | Aucun code | L01 | chaque lot (*) | — |
-| 6 | À chaque modification ou ajout | L01 | chaque lot (*) | — |
-| 7 | Seulement une fois le logiciel en production | L01 | chaque lot (*) | — |
-| 8 | Détail des points 6 et 7 du protocole de … | L01 | chaque lot (*) | — |
-| 9 | Semis | L01 | — | — |
-| 10 | La vérification de l'isolation de toute la base | L03 | chaque lot (*) | — |
-| 11 | Types | L01 | chaque lot (*) | — |
-| 12 | Vitesse | L91 | chaque lot (*) | — |
-| 13 | Vitesse | L91 | chaque lot (*) | — |
-| 14 | Sécurité | L01 | chaque lot (*) | — |
-| 15 | Principes de sécurité | L01 | chaque lot (*) | — |
-| 16 | aucune clé | L01 | chaque lot (*) | — |
-| 17 | aucun mot de passe | L01 | chaque lot (*) | — |
-| 18 | le cache respecte toujours la société et l'établissement de … | L03 | chaque lot (*) | — |
-| 19 | aucun fichier ne s'ouvre au seul fait de connaître … | L08 | L79 | — |
-| 20 | l'absence de doublon ne repose jamais sur le seul … | L03 | chaque lot (*) | — |
-| 21 | l'éditeur n'accède aux données métier d'une société que par … | L84 | — | L03 |
-| 22 | les documents soumis à une obligation légale de conservation … | L05 | chaque lot (*) | — |
-| 23 | Versions des règles fiscales | L06 | L16, chaque lot (*) | — |
-| 24 | Une valeur se lit au jour de l'opération | L06 | L16, chaque lot (*) | — |
-| 25 | Une version entre par une livraison du code | L06 | L16, chaque lot (*) | — |
-| 26 | Trente jours avant sa date d'effet | L06 | L16, chaque lot (*) | — |
-| 27 | Un changement qui rétroagit ne recalcule rien | L06 | L16, chaque lot (*) | — |
-| 28 | Seuils datés | L06 | L10, L105, chaque lot (*) | — |
-| 29 | Violation de données | L84 | L87 | L80, L82 |
-
-#### `devis.md` (9 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Devis | L25 | — | — |
-| 2 | Devis | L25 | — | — |
-| 3 | Devis à un particulier | L25 | L97 | — |
-| 4 | Réponse du client à un devis envoyé | L25 | — | — |
-| 5 | Réponse notée par l'établissement | L25 | — | — |
-| 6 | Devis de dépannage | L25 | — | — |
-| 7 | Devis signé hors de l'établissement | L97 | — | L25 |
-| 8 | Transformation d'un devis accepté | L25 | — | L21 |
-| 9 | Dans la Simple | L25 | — | L90 |
-
-#### `documents-de-vente.md` (21 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Documents de vente | L21 | L23, chaque lot (*) | — |
-| 2 | Le client | L21 | — | — |
-| 3 | Échéance = date d'émission + délai du client | L21 | L27 | L13 |
-| 4 | Une facture brouillon n'a pas de numéro | L21 | — | — |
-| 5 | Numérotation | L21 | L24, L25 | — |
-| 6 | Date de la livraison ou de la prestation | L21 | L24 | — |
-| 7 | Facture à un professionnel | L21 | — | — |
-| 8 | Identité imprimée | L21 | — | L11 |
-| 9 | PDF d'une facture | L21 | — | — |
-| 10 | Ligne vendue sur la marge | L43 | — | L21 |
-| 11 | Mentions de TVA | L21 | — | L16 |
-| 12 | Saint-Martin | L21 | — | L16 |
-| 13 | Émission et règlements | L21 | L22 | — |
-| 14 | Acomptes | L22 | L35 | L21 |
-| 15 | Devis | L25 | — | — |
-| 16 | Factures répétées | L98 | — | — |
-| 17 | Transformer un ticket en facture | L24 | — | L21 |
-| 18 | Documents d'un chantier | L32 | — | — |
-| 19 | Bon de livraison | L98 | — | — |
-| 20 | Autres lignes et notes | L21 | — | L16 |
-| 21 | Une ligne par produit | L21 | L23, L24 | — |
-
-#### `donnees-personnelles.md` (19 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Demandes des personnes | L80 | — | — |
-| 2 | Ce que fait chaque droit | L80 | — | — |
-| 3 | Société suspendue | L80 | L83, L84 | — |
-| 4 | Demande reçue par l'éditeur | L80 | L84 | — |
-| 5 | Contrat de sous-traitance | L80 | L82, L110 | — |
-| 6 | Registres | L80 | L84 | — |
-| 7 | Violation | L80 | L84 | — |
-| 8 | Données protégées | L80 | — | — |
-| 9 | Au bout des dix ans | L80 | — | — |
-| 10 | Départ | L80 | L83 | — |
-| 11 | L'éditeur désigne un délégué à la protection des données | L80 | L110 | — |
-| 12 | Lectures permises hors portée | L80 | — | — |
-| 13 | Dans l'espace de la société | L80 | — | — |
-| 14 | L'export d'une personne | L80 | — | — |
-| 15 | Pour le gestionnaire de paie et le signataire d'un … | L80 | — | L50, L71 |
-| 16 | La fonction unique des effacements | L05 | L80 | — |
-| 17 | L'avis d'une violation | L80 | — | — |
-| 18 | Pour l'éditeur | L80 | L84 | — |
-| 19 | Pour le registre prérempli de la société | L80 | — | — |
-
-- §16 : la fonction unique des effacements naît en L05, L80 y ajoute ses lignes (incohérence 4).
-
-#### `echanges-cabinet-client.md` (13 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Échanges entre la société et son expert-comptable | L52 | — | — |
-| 2 | Messagerie | L52 | — | — |
-| 3 | Les échanges sont les questions sur les pièces | L52 | — | — |
-| 4 | Chaque nouvel échange du comptable prévient par la cloche … | L52 | — | — |
-| 5 | Du côté du cabinet | L52 | — | — |
-| 6 | Un fil | L52 | L71 | — |
-| 7 | L'expert-comptable déclaré lit et écrit les échanges « Paie … | L52 | L71 | — |
-| 8 | L'expert-comptable déclaré a les mêmes échanges que le cabinet … | L52 | — | L50 |
-| 9 | L'« À faire » de l'accueil du cabinet rassemble … | L52 | L69 | — |
-| 10 | Dans le panneau d'un établissement | L52 | — | L49 |
-| 11 | Les échanges | L52 | L80 | — |
-| 12 | Un dépôt se retire | L56 | — | L52 |
-| 13 | À la fin du lien | L70 | — | L52 |
-
-#### `ecrans.md` (59 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Images des écrans | L06 | L86, chaque lot (*) | — |
-| 2 | Exception | L06 | L86, chaque lot (*) | — |
-| 3 | Acceptation | L06 | L86, chaque lot (*) | — |
-| 4 | Écrans nouveaux | L06 | L86, chaque lot (*) | — |
-| 5 | Ce qui n'est que de la démonstration dans la … | L06 | L86, chaque lot (*) | — |
-| 6 | Le code des écrans ne commence que quand l'éditeur … | L06 | L86, chaque lot (*) | — |
-| 7 | Écrans | L06 | chaque lot (*) | — |
-| 8 | Le champ en cours de frappe n'est jamais réécrit | L06 | L86, chaque lot (*) | — |
-| 9 | Un geste d'écran qui ne change que l'affichage de … | L06 | L86, chaque lot (*) | — |
-| 10 | Un geste qui change une préférence retenue en base … | L06 | L86, chaque lot (*) | — |
-| 11 | Seuls les gestes qui demandent des données que la … | L06 | L86, chaque lot (*) | — |
-| 12 | Afficher un écran ou proposer un geste n'écrit jamais | L06 | L86, chaque lot (*) | — |
-| 13 | Hors de la caisse | L06 | L86, chaque lot (*) | — |
-| 14 | Après l'enregistrement d'un formulaire de création ou de modification … | L06 | L86, chaque lot (*) | — |
-| 15 | Pendant l'envoi d'un geste qui écrit | L06 | L86 | — |
-| 16 | Une liste se lit par pages de la base | L06 | L86, chaque lot (*) | — |
-| 17 | Les quantités de produits s'affichent et se saisissent entières | L06 | L86, chaque lot (*) | — |
-| 18 | Tout numéro de document affiché ouvre sa fiche d'un … | L06 | L86, chaque lot (*) | — |
-| 19 | Sur un téléphone | L06 | L86, chaque lot (*) | — |
-| 20 | Une liste d'une fiche s'affiche en un seul tableau | L06 | L86, chaque lot (*) | — |
-| 21 | Une fenêtre de sélection en plein écran | L06 | L86, chaque lot (*) | — |
-| 22 | Une fenêtre qui porte un formulaire de gestes | L06 | L86, chaque lot (*) | — |
-| 23 | Chaque page publique | L07 | L09, L108, L110 | — |
-| 23.1 | Les mentions légales donnent les mentions de la loi … | L110 | — | L07, L82 |
-| 23.2 | Le lien « Aide » du pied ouvre la … | L108 | — | L07 |
-| 23.3 | « Aide et contact » mène à l'aide de … | L108 | — | — |
-| 23.4 | Tout ce que PILIQI écrit ou lit dans le … | L06 | L82, L110, chaque lot (*) | — |
-| 24 | Toute fenêtre de tous les écrans se mène au … | L06 | L86, chaque lot (*) | — |
-| 25 | Un écran relit la fiche qu'il montre | L06 | L86, chaque lot (*) | — |
-| 26 | Un choix entre options | L06 | L86, chaque lot (*) | — |
-| 27 | Une notification de la cloche arrivée pendant qu'une page … | L08 | — | L06 |
-| 28 | Aucune page ne charge rien d'un autre site | L06 | L82, L86, chaque lot (*) | — |
-| 29 | Aucun formulaire ne part vers un autre site | L06 | L38, L82, L87 | — |
-| 30 | Aucun écran n'utilise une classe de style absente de … | L06 | L86, chaque lot (*) | — |
-| 31 | Le gris des écrans est le gris « Gray … | L06 | L86, chaque lot (*) | — |
-| 32 | Chaque écran | L06 | L86, chaque lot (*) | — |
-| 33 | Tout se fait au clavier | L06 | L86, chaque lot (*) | — |
-| 34 | Une longue explication sous un champ devient une bulle … | L06 | L86, chaque lot (*) | — |
-| 35 | Ctrl K ouvre une palette des écrans permis au … | L06 | L86, chaque lot (*) | — |
-| 36 | Le menu et la palette d'un établissement ne montrent … | L06 | L11 | — |
-| 37 | Un écran de l'espace courant que le compte n'a … | L06 | — | L04 |
-| 38 | Menu du compte des trois espaces | L06 | L86 | — |
-| 38.1 | il reçoit ce qui lui manque | L06 | L07, L108 | — |
-| 38.2 | Dans les trois espaces | L108 | — | — |
-| 38.3 | « Thème clair ou sombre » passe du clair … | L06 | — | — |
-| 38.4 | « Mes établissements » | L06 | L11 | — |
-| 38.5 | « Déconnexion » s'écrit ainsi partout | L06 | L84 | — |
-| 39 | Un bouton suit la garde de son geste | L06 | chaque lot (*) | L04 |
-| 40 | Une erreur du code d'un écran affiche « Écran … | L06 | L87 | — |
-| 41 | Langue | L06 | L86, chaque lot (*) | — |
-| 42 | Un message bref | L06 | L86, chaque lot (*) | — |
-| 43 | La version des règles fiscales s'affiche en bas du … | L06 | L10 | — |
-| 44 | Le menu de l'espace de la société ne montre … | L06 | L12 | — |
-| 45 | Dans l'espace du cabinet | L47 | — | L06 |
-| 46 | Le menu et la palette d'un établissement qui n'a … | L06 | L86, chaque lot (*) | — |
-| 47 | Espace de la société d'un cabinet d'expertise comptable | L46 | — | L06 |
-| 48 | Une page sans entrée de menu ouverte d'une ligne … | L29 | — | L06 |
-| 49 | Espace de la société d'une société liée | L48 | — | L06 |
-| 50 | Compteurs d'une liste | L92 | — | L06 |
-
-- §23 : « Aide et contact » : L108 ; mentions et pages légales : L110.
-- §38 : « Écrire à l'éditeur » : L108.
-
-#### `emails-audit-fichiers.md` (82 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | E-mails | L08 | — | — |
-| 2 | Comptent dans les plafonds les e-mails qu'un compte fait … | L08 | — | — |
-| 3 | Au plafond | L08 | — | — |
-| 4 | Un e-mail fait depuis l'espace de la société compte … | L08 | L36 | — |
-| 5 | Les relances partent dans l'ordre | L27 | — | — |
-| 6 | Les relances automatiques ne partent qu'aux clients professionnels | L27 | — | — |
-| 7 | Les alertes de stock bas ou négatif vont au … | L17 | L78 | L08 |
-| 8 | Un envoi d'e-mail raté repart aussitôt | L08 | — | — |
-| 9 | Le PDF d'une facture d'un établissement de Saint-Martin envoyé … | L27 | — | L16, L21 |
-| 10 | Un ticket ne part par e-mail qu'à la demande … | L24 | L27 | — |
-| 11 | Envoi d'une facture ou d'un avoir au client | L27 | — | L21 |
-| 12 | Chaque envoi d'un document garde le destinataire | L27 | — | L08 |
-| 13 | Aucun pixel | L08 | — | — |
-| 14 | « Rappeler au client » | L25 | L27 | — |
-| 15 | « M'envoyer une copie » | L27 | — | — |
-| 16 | Aucun envoi groupé | L27 | — | — |
-| 17 | Un envoi par e-mail ne remplace jamais la transmission … | L39 | — | L27 |
-| 18 | Les e-mails du cabinet suivent les mêmes plafonds | L08 | L47 | — |
-| 19 | L'adresse de collecte d'un dossier et la réception des … | L56 | — | L08 |
-| 20 | Les e-mails se vérifient aussi sur une vraie boîte … | L08 | L87 | — |
-| 21 | Ces envois réels se font de temps en temps | L08 | L87 | — |
-| 22 | Journal d'audit | L05 | L51, chaque lot (*) | — |
-| 23 | Il est en ajout seul | L05 | L51, chaque lot (*) | — |
-| 24 | Le journal d'audit inscrit aussi les écritures comptables | L05 | L37, L42 | — |
-| 25 | Chaque connexion d'un compte | L05 | L07 | — |
-| 26 | Le journal d'audit du cabinet entier se consulte par … | L51 | — | — |
-| 27 | Les échanges de chaque interface extérieure | L05 | L09, L38, L82 | — |
-| 28 | S'inscrivent aussi au journal d'audit de la société la … | L38 | — | L05 |
-| 29 | S'inscrivent aussi au journal d'audit de la société chaque … | L83 | — | L05 |
-| 30 | S'inscrivent aussi au journal d'audit de la société chaque … | L84 | — | L05 |
-| 31 | Chaque catégorie se conserve selon l'obligation légale qui la … | L05 | L80 | — |
-| 32 | L'adresse IP et le navigateur | L05 | L20 | — |
-| 33 | L'adresse IP des actions sensibles du cabinet | L51 | — | — |
-| 34 | Téléchargement des documents par période | L28 | — | — |
-| 35 | Le calendrier propose aussi le raccourci « Exercice en … | L28 | — | — |
-| 36 | Les types sont | L28 | — | — |
-| 37 | Pour une entreprise individuelle au régime micro | L105 | — | L28 |
-| 38 | Les charges se choisissent par leur mois de TVA | L28 | L34 | — |
-| 39 | Les pièces des charges vont | L28 | L34 | — |
-| 40 | La liste de ses téléchargements se relit d'elle-même tant … | L28 | — | — |
-| 41 | Le bouton du ZIP du mois de l'écran « … | L28 | L36 | — |
-| 42 | L'autorisation « télécharger les documents par période » n'appartient … | L28 | — | L04 |
-| 43 | Chacun ne reçoit que les documents qu'il peut voir | L28 | — | L05 |
-| 44 | Les originaux des pièces reçues entrent dans le téléchargement | L28 | L40 | — |
-| 45 | Exports | L05 | L34, chaque lot (*) | — |
-| 46 | Tout CSV et tout tableur fait précéder d'une apostrophe … | L05 | chaque lot (*) | — |
-| 47 | Chaque export s'inscrit au journal d'audit de la société … | L05 | — | — |
-| 48 | Le téléchargement de l'état de la TGCA | L35 | — | L05 |
-| 49 | Fichiers reçus | L08 | L52, L79 | — |
-| 50 | Sont aussi des fichiers reçus | L08 | L52, L79 | — |
-| 51 | Sont aussi des pièces du livre de police | L42 | — | L08 |
-| 52 | Sont aussi des fichiers reçus | L08 | L35, L79 | — |
-| 53 | Sont aussi des fichiers reçus | L08 | L78, L79 | — |
-| 54 | Est aussi un fichier reçu | L11 | — | L08 |
-| 55 | Est aussi un fichier reçu | L100 | — | L08 |
-| 56 | Type lu dans son contenu | L08 | — | — |
-| 57 | Un HEIC | L08 | — | — |
-| 58 | Un PDF qui contient du JavaScript | L08 | — | — |
-| 59 | Le fichier reçu se garde tel quel | L08 | — | — |
-| 60 | Pièces jointes d'un échange entre le comptable et la … | L08 | L17, L52 | — |
-| 61 | Tout fichier reçu qu'aucune règle ne borne autrement pèse … | L08 | — | — |
-| 62 | Un fichier envoyé attend ses contrôles hors de toute … | L08 | — | L05 |
-| 63 | Chaque fichier passe un antivirus | L08 | L87 | — |
-| 64 | Une pièce reçue se télécharge toujours en pièce jointe | L08 | — | — |
-| 65 | La lecture des pièces par reconnaissance de texte | L08 | — | — |
-| 66 | Chaque refus s'inscrit au journal d'audit | L08 | — | L05 |
-| 67 | Durées de conservation de l'inscription | L09 | — | L05 |
-| 68 | Demande d'inscription non suivie | L09 | — | — |
-| 69 | Inscription close sans validation | L09 | — | — |
-| 70 | Société validée | L09 | — | — |
-| 71 | Empreinte d'un code du courrier | L08 | — | — |
-| 72 | Pièces déposées pour la vérification de la société | L09 | — | — |
-| 73 | Pièces d'une demande de récupération ou de transfert forcé | L107 | — | L84 |
-| 74 | Réponses brutes de l'INSEE | L09 | — | — |
-| 75 | Adresse IP et navigateur | L07 | — | — |
-| 76 | Secret de la double authentification | L07 | — | — |
-| 77 | Poste reconnu | L07 | — | — |
-| 78 | Appareil déjà vu d'un compte | L07 | — | — |
-| 79 | Preuve de la vérification d'un cabinet au tableau de … | L46 | — | — |
-| 80 | Preuve de la vérification de la qualité d'un membre … | L47 | — | — |
-| 81 | Compte retiré | L12 | — | L07 |
-| 82 | Une tâche planifiée quotidienne efface ou anonymise ce qui … | L05 | L80 | — |
-
-- §19 : « lot à part », service soumis à l'éditeur : rien ne se code avant son accord (incohérence 16).
-- §65 : aucune lecture automatique des pièces.
-
-#### `equipe-du-cabinet.md` (28 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Équipe du cabinet | L47 | — | — |
-| 2 | Le propriétaire seul crée | L47 | — | — |
-| 3 | La double authentification est obligatoire pour tout compte d'un … | L47 | — | — |
-| 4 | Qualité d'un membre du cabinet ou du propriétaire | L47 | — | — |
-| 5 | Responsable du dispositif anti-blanchiment | L47 | — | — |
-| 6 | Rôles d'un dossier | L47 | — | — |
-| 7 | Signataire | L47 | — | — |
-| 8 | Sans signataire valable | L47 | — | — |
-| 9 | Les autres rôles d'un dossier | L47 | — | — |
-| 10 | Dans toutes les règles | L47 | — | — |
-| 11 | Le téléchargement des documents par période que le client … | L47 | — | L28 |
-| 12 | Un membre du cabinet ne voit que les dossiers … | L47 | — | — |
-| 13 | La vigilance anti-blanchiment d'un dossier ne se lit que … | L47 | L48, L69 | — |
-| 14 | Le propriétaire règle seul les méthodes du cabinet | L47 | L54 | — |
-| 15 | Chaque geste sur un rôle ou une qualité s'inscrit … | L47 | L51 | — |
-| 16 | Un avis | L47 | — | — |
-| 17 | Un membre du cabinet suspendu garde ses rôles | L47 | — | — |
-| 18 | La propriété d'un cabinet se transmet comme celle d'une … | L47 | — | L12 |
-| 19 | Dossiers du cabinet | L48 | — | — |
-| 20 | Créer un dossier ne lit jamais les sociétés inscrites | L48 | — | — |
-| 21 | Un dossier est non lié | L48 | — | — |
-| 22 | Chaque dossier porte un établissement de facturation du cabinet | L48 | L69 | — |
-| 23 | La lettre de mission d'un nouveau dossier porte | L48 | L69 | — |
-| 24 | Lettre de mission | L48 | L69 | — |
-| 25 | Un dossier | L48 | chaque lot (*) | — |
-| 26 | À la fin d'un lien | L70 | — | L48 |
-| 27 | PILIQI est le sous-traitant de chaque société | L80 | — | L48 |
-| 28 | Dossiers | L48 | — | L05 |
-
-#### `facture-electronique.md` (28 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Facture électronique | L38 | L39, L40 | — |
-| 2 | Toute société qui a au moins un établissement dans … | L38 | — | — |
-| 3 | Une société dont aucun établissement n'est dans un territoire … | L38 | — | — |
-| 4 | Émission obligatoire | L38 | — | — |
-| 5 | Connexion et accord formel | L38 | — | — |
-| 6 | Le cabinet peut recevoir | L56 | — | L38 |
-| 7 | Attribution d'une facture reçue | L40 | — | — |
-| 8 | Écran des factures reçues | L40 | L79 | — |
-| 9 | Import d'une facture reçue | L40 | — | L90, L34 |
-| 10 | Encaissement des services | L41 | — | — |
-| 11 | Acomptes | L39 | — | L22 |
-| 12 | Les factures aux professionnels non assujettis restent hors plateforme | L39 | L41 | — |
-| 13 | Émission | L39 | — | — |
-| 14 | E-reporting des opérations internationales entre professionnels | L41 | — | — |
-| 15 | Le crédit d'avoir compte dans le montant déjà payé | L39 | — | — |
-| 16 | Une vente à 0 % se transmet avec la … | L39 | — | — |
-| 17 | Codes de la facture électronique | L39 | — | — |
-| 18 | Hors du dispositif | L39 | L41 | — |
-| 19 | Une ligne d'article fabriqué ou préparé par l'entreprise compte … | L39 | — | — |
-| 20 | Une ligne sur la marge se transmet sans TVA | L39 | L43 | — |
-| 21 | Le code de date d'exigibilité de la TVA n'est … | L39 | — | L35 |
-| 22 | Les ventes aux particuliers sont déclarées par clôture journalière … | L41 | — | — |
-| 23 | Une facture se redépose sous le même numéro seulement … | L39 | — | — |
-| 24 | Une transmission interrompue par une panne se reprend d'elle-même | L39 | — | — |
-| 25 | Cycle de vie | L39 | L40, L41 | — |
-| 26 | Isolation | L38 | — | L03 |
-| 27 | Page « Facture électronique » de l'espace de la … | L38 | — | L36 |
-| 28 | « Importer en charge » est dans l'Étendue et … | L40 | — | L90, L34 |
-
-#### `hebergement-chantiers-location.md` (35 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Hébergement | L31 | — | — |
-| 2 | Taxe de séjour au réel | L31 | — | — |
-| 3 | Taxe de séjour au forfait | L31 | — | — |
-| 4 | Hébergements | L31 | — | — |
-| 5 | État de la taxe de séjour et reversement | L31 | — | — |
-| 6 | Documents d'un hébergement | L31 | — | — |
-| 7 | Séjour en cours | L31 | — | — |
-| 8 | Réservation non honorée | L99 | — | — |
-| 9 | « Facturer la réservation non honorée » | L99 | — | — |
-| 10 | Ses acomptes s'y déduisent comme sur toute facture finale | L99 | — | — |
-| 11 | Elle ne porte aucune ligne « Taxe de séjour … | L99 | — | L31 |
-| 12 | PILIQI ne reçoit pas d'arrhes | L99 | — | L22 |
-| 13 | Chantiers | L32 | — | — |
-| 14 | Un chantier réunit un client | L32 | — | — |
-| 15 | Une facture de situation est numérotée comme toute facture | L32 | — | — |
-| 16 | Un avoir sur une situation imprime | L32 | — | — |
-| 17 | Sa retenue de garantie s'imprime avec son taux | L32 | — | — |
-| 18 | La mention par laquelle le client certifie les conditions … | L32 | — | — |
-| 19 | Les mentions d'assurance professionnelle y sont obligatoires | L32 | — | — |
-| 20 | Une facture de situation facture l'avancement depuis la précédente | L32 | — | — |
-| 21 | La TVA et le HT de chaque ligne de … | L32 | — | — |
-| 22 | Un avoir sur une situation dit | L32 | — | — |
-| 23 | La retenue de garantie est au plus 5 % … | L32 | — | — |
-| 24 | Elle ne change ni le TTC | L32 | — | — |
-| 25 | Les acomptes d'un chantier s'imputent sur ses situations dans … | L32 | — | — |
-| 26 | Exemple | L32 | — | — |
-| 27 | Facture électronique d'une situation | L32 | L39 | — |
-| 28 | Mention de certification | L32 | — | — |
-| 29 | Attestation d'assurance décennale | L32 | — | — |
-| 30 | Avenant | L32 | — | — |
-| 31 | Location | L33 | — | — |
-| 32 | Dépôts de garantie | L33 | — | — |
-| 33 | Le reçu d'indemnité d'un dépôt de garantie gardé pour … | L33 | — | — |
-| 34 | Dépôt | L33 | — | — |
-| 35 | Contrat de location | L33 | — | — |
-
-#### `inscription-et-verification.md` (25 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Vérification de la société | L09 | — | — |
-| 2 | Une société s'inscrit avec son SIREN | L09 | — | — |
-| 3 | Refus à l'inscription | L09 | — | — |
-| 4 | PILIQI garde la date de création de l'entreprise lue … | L09 | — | — |
-| 5 | Courrier recommandé | L09 | — | — |
-| 6 | Validation | L09 | — | — |
-| 7 | Propriétaire | L09 | — | — |
-| 8 | Clôture de l'inscription | L09 | — | — |
-| 9 | Avant la validation | L09 | — | — |
-| 10 | Contrôle de chaque établissement | L11 | — | L09 |
-| 11 | La même procédure postale sert à récupérer le compte … | L107 | — | L09, L84 |
-| 12 | Une société effacée ou révoquée garde sa ligne | L09 | L84 | — |
-| 13 | Chaque fournisseur externe | L09 | chaque lot (*) | L05 |
-| 14 | Type d'activité de la société | L09 | — | — |
-| 15 | Les types | L09 | — | — |
-| 16 | Le choix se confirme sur la page du lien … | L09 | — | — |
-| 17 | Une inscription faite avec un mauvais type se clôt … | L09 | — | — |
-| 18 | Une société invitée par un cabinet est du type … | L48 | — | L09 |
-| 19 | Un cabinet d'expertise comptable a ses établissements | L46 | — | L09, L11 |
-| 20 | Factures et mentions | L46 | — | L20, L21 |
-| 21 | Le type ne se lit que pour la société … | L09 | — | L03 |
-| 22 | La page « La société » d'un établissement montre … | L11 | — | L09 |
-| 23 | Code d'activité | L09 | L11 | — |
-| 24 | PILIQI lit et garde le code d'activité de la … | L09 | L11 | — |
-| 25 | Il ne bloque que le cabinet d'expertise comptable | L09 | L11, L46 | — |
-
-#### `integrations-et-paiement-en-ligne.md` (19 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Prestataire accepté | L82 | — | — |
-| 2 | Hors des services de paiement | L82 | — | — |
-| 3 | Le compte Stripe | L82 | — | — |
-| 4 | Le lien de paiement | L82 | — | — |
-| 5 | Le passage et la confirmation | L82 | — | — |
-| 6 | Après le paiement | L82 | — | — |
-| 7 | Société suspendue | L82 | L83, L84 | — |
-| 8 | Cabinet lié et expert-comptable déclaré | L82 | — | L48, L50 |
-| 9 | Les connecteurs d'outils comptables | L82 | — | L01 |
-| 10 | Lectures permises hors portée | L82 | — | — |
-| 11 | La page publique d'un lien de paiement | L82 | — | — |
-| 12 | La réception des notifications de Stripe | L82 | — | — |
-| 13 | Le passage à la page du prestataire | L82 | — | — |
-| 14 | Les tâches planifiées | L82 | — | L05 |
-| 15 | Pour l'éditeur | L82 | L84 | — |
-| 16 | Dans l'espace de la société | L82 | — | L103 |
-| 17 | À la page « Intégrations » de l'espace de … | L82 | — | — |
-| 18 | Dans l'espace de la société | L82 | — | L103 |
-| 19 | La connexion d'un compte Stripe | L82 | — | — |
-
-- §2 : S257-Q2 : stripe.js sur la seule page publique du lien de paiement, sans attendre de réponse écrite de Stripe (décision de l'éditeur), avec l'accord du client (S257-Q7, question posée à l'éditeur).
-
-#### `isolation-cabinets.md` (8 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Lectures permises hors de l'établissement ou de la société … | L48 | L49, L52 | — |
-| 2 | Espace d'un cabinet d'expertise comptable vérifié et actif | L48 | — | — |
-| 3 | Pour le propriétaire d'un cabinet | L48 | — | — |
-| 4 | Pour le propriétaire d'une société | L48 | — | — |
-| 5 | Les invitations et demandes de lien sont une table … | L48 | — | — |
-| 6 | « Mon cabinet » d'une société liée | L52 | — | — |
-| 7 | Liens entre cabinets et sociétés | L48 | — | L46 |
-| 8 | Panneau d'un établissement d'une société liée à un cabinet … | L49 | L50 | — |
-
-#### `isolation-espace-de-la-societe.md` (9 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Lectures permises hors de l'établissement ou de la société … | L36 | — | L03 |
-| 2 | Société | L10 | L21 | — |
-| 3 | Téléchargement des documents par période | L28 | — | — |
-| 4 | Chiffres clés et graphiques du tableau de bord | L29 | L36 | L91 |
-| 5 | Charges de la société | L34 | — | — |
-| 6 | Déclarations du crédit de TVA de la société | L35 | — | — |
-| 7 | Espace d'un cabinet d'expertise comptable et cabinet lié | L48 | — | L36 |
-| 8 | Dans l'espace de la société | L36 | — | L17, L34 |
-| 9 | Dans l'espace de la société | L103 | — | L36 |
-
-#### `isolation-et-lectures.md` (21 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Produit | L03 | chaque lot (*) | — |
-| 2 | Chaque société est strictement isolée des autres | L03 | chaque lot (*) | — |
-| 3 | Aucun identifiant interne | L03 | chaque lot (*) | — |
-| 4 | Une donnée d'un établissement qui dit quelque chose des … | L03 | chaque lot (*) | — |
-| 5 | Une référence vers une ligne qu'un compte ne voit … | L03 | chaque lot (*) | — |
-| 6 | Les données propres à une société utilisent BelongsToSociete + … | L03 | L14, chaque lot (*) | — |
-| 7 | Les tables d'un lien entre un cabinet et son … | L48 | — | L03 |
-| 8 | Dans un cabinet | L48 | L53, chaque lot (*) | — |
-| 9 | Les comptes d'un cabinet appartiennent au cabinet et ne … | L48 | L49 | — |
-| 10 | L'identité légale et les réglages fiscaux communs n'existent qu'une … | L10 | — | L03 |
-| 11 | Les référentiels du site | L03 | L10, L31 | — |
-| 12 | Seules lectures permises hors de l'établissement ou de la … | L03 | chaque lot (*) | — |
-| 13 | Unicités voulues dans tout le logiciel | L03 | L09, L82 | — |
-| 14 | Les unicités voulues dans tout le logiciel | L03 | L09, L82 | — |
-| 15 | Le refus d'inscrire un SIREN déjà pris | L09 | — | — |
-| 16 | À l'invitation d'un cabinet d'expertise comptable | L48 | — | L09 |
-| 17 | À cette même invitation | L48 | — | L09 |
-| 18 | À la déclaration de l'expert-comptable d'une société | L50 | — | L09 |
-| 19 | Le contrôle d'une de ces unicités lit tout le … | L03 | L09 | — |
-| 20 | Aucune règle d'unicité ne porte | L03 | L13, L14, L50 | — |
-| 21 | Un lien secret | L03 | L08, chaque lot (*) | — |
-
-#### `livre-de-police-et-occasion.md` (15 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Livre de police et objets d'occasion | L42 | — | — |
-| 2 | Le livre | L42 | — | — |
-| 3 | Les clés | L42 | — | — |
-| 4 | Le rachat | L42 | — | — |
-| 5 | Une ligne inscrite ne se modifie ni ne s'efface | L42 | — | — |
-| 6 | L'identité du vendeur | L42 | — | — |
-| 7 | Les espèces | L42 | — | L22 |
-| 8 | La facture d'un particulier | L42 | — | L17 |
-| 9 | Le lot d'un professionnel | L42 | — | L17 |
-| 10 | Le partage du prix d'un lot | L42 | — | — |
-| 11 | Le régime de revente | L43 | — | L42 |
-| 12 | Le produit d'occasion | L43 | — | — |
-| 13 | Le registre des objets est une vue des produits … | L44 | — | — |
-| 14 | Le dépôt-vente | L44 | — | — |
-| 15 | L'ordre de construction | L42 | L43, L44 | — |
-
-#### `lois-a-relire.md` (36 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Lois à relire avant leur lot | L01 | chaque lot (*) | — |
-| 2 | L02 · Calendrier et instants | L02 | — | — |
-| 3 | L05 · Journal d'audit | L05 | — | — |
-| 4 | L10 · Paramètres fiscaux et régime de TVA | L10 | — | — |
-| 5 | L14 · Fournisseurs de la société | L14 | — | — |
-| 6 | L16 · Calcul des ventes | L16 | — | — |
-| 7 | L17 · Factures d'achat | L17 | — | — |
-| 8 | L19 · Inventaire d'ouverture et prix de vente | L19 | — | — |
-| 9 | L20 · Registre signé et journal des événements | L20 | — | — |
-| 10 | L21 · Factures et clôture du jour | L21 | — | — |
-| 11 | L22 · Paiements et crédit | L22 | — | — |
-| 12 | L24 · Caisse au comptoir | L24 | — | — |
-| 13 | L25 · Devis | L25 | — | — |
-| 14 | L28 · Téléchargement des documents par période | L28 | — | — |
-| 15 | L29 · Tableau de bord de l'établissement | L29 | — | — |
-| 16 | L31 · Hébergement et taxe de séjour | L31 | — | — |
-| 17 | L32 · Chantiers | L32 | — | — |
-| 18 | L34 · Charges | L34 | — | — |
-| 19 | L35 · TVA de la société | L35 | — | — |
-| 20 | L37 · Écritures de la société et export comptable | L37 | — | — |
-| 21 | L38 · Connexion SUPER PDP et annuaire | L38 | — | — |
-| 22 | L42 · Livre de police et rachats | L42 | — | — |
-| 23 | L43 · Objets d'occasion et TVA sur la marge | L43 | — | — |
-| 24 | L45 · Guichet unique OSS | L45 | — | — |
-| 25 | L46 · Inscription et vérification du cabinet | L46 | — | — |
-| 26 | L47 · Équipe du cabinet | L47 | — | — |
-| 27 | L54 · Plan comptable | L54 | — | — |
-| 28 | L68 · Approbation et dépôt au greffe | L68 | — | — |
-| 29 | L71 · Social et paie | L71 | — | — |
-| 30 | L72 · Juridique des sociétés | L72 | — | — |
-| 31 | L80 · Données personnelles et conservation | L80 | — | — |
-| 32 | L82 · Intégrations externes | L82 | — | — |
-| 33 | L83 · Abonnements | L83 | — | — |
-| 34 | L84 · Administration de l'éditeur | L84 | — | — |
-| 35 | L88 · Mise en ligne et démonstration publique | L88 | — | — |
-| 36 | Comptabilité de la société | L102 | L104, L105 | — |
-
-- §32 : titre « L82 · Intégrations externes » : le lot s'appelle maintenant « Paiement d'une facture par un lien Stripe » (incohérence 11).
-- §36 : titre « lot à créer au plan » : le lot est L102 (L104, L105) ; le titre est à renommer (incohérence 11).
-
-#### `missions-du-cabinet.md` (11 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Missions d'un dossier | L71 | L72, L73, L74, L75, L77 | — |
-| 2 | Où vivent la paie et la vie sociale | L71 | — | — |
-| 3 | Paie | L71 | — | — |
-| 4 | DSN | L71 | — | — |
-| 5 | Approbation des comptes et décisions des associés | L72 | — | — |
-| 6 | Dividendes | L72 | — | — |
-| 7 | Impôt sur les sociétés | L73 | — | L66 |
-| 8 | Foyer fiscal d'un dirigeant | L74 | — | — |
-| 9 | Conseil | L73 | L75, L77 | — |
-| 10 | Lecture d'« Associés et dividendes » | L72 | — | — |
-| 11 | Le menu de l'espace du cabinet a | L72 | — | L06 |
-
-#### `nouveau-piliqi.md` (20 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | La maquette | L01 | chaque lot (*) | — |
-| 2 | Le nouveau PILIQI | L01 | chaque lot (*) | — |
-| 3 | La maquette ne sert qu'aux écrans | L01 | chaque lot (*) | — |
-| 4 | La maquette se complète avant le code | L01 | L110, chaque lot (*) | — |
-| 5 | Chaque lot du code relit | L01 | chaque lot (*) | — |
-| 6 | Le site public de PILIQI | L110 | L88 | — |
-| 7 | La maquette est aussi la démonstration publique de PILIQI | L88 | — | — |
-| 8 | La maquette et le cahier des charges se travaillent … | L01 | L88 | — |
-| 9 | Documents de travail du code | L01 | chaque lot (*) | — |
-| 10 | Relevé des lots | L01 | chaque lot (*) | — |
-| 11 | Le plan de construction part du code existant de … | L01 | chaque lot (*) | — |
-| 12 | Aucun code de PILIQI ne s'écrit avant que l'éditeur … | L01 | chaque lot (*) | — |
-| 13 | Ordre de priorité | L01 | chaque lot (*) | — |
-| 14 | Menus des images de la maquette | L06 | chaque lot (*) | — |
-| 15 | Zéro erreur | L01 | chaque lot (*) | — |
-| 16 | Site public | L110 | — | — |
-| 17 | Site public | L110 | — | — |
-| 18 | Site public | L110 | — | — |
-| 19 | Site public | L110 | — | — |
-| 20 | Fonctions écartées | L01 | chaque lot (*) | — |
-
-#### `organisation-du-travail.md` (33 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Détail des points 3 | L01 | chaque lot (*) | — |
-| 2 | Avant le commit | L01 | chaque lot (*) | — |
-| 3 | Chaque lot relit la CI de la tête poussée | L01 | chaque lot (*) | — |
-| 4 | Avant la mise en production | L01 | L87 | — |
-| 5 | Psalm au niveau 1 | L85 | — | — |
-| 6 | Quand un geste demande une action sur le poste … | L01 | chaque lot (*) | — |
-| 7 | Modèles des agents | L01 | chaque lot (*) | — |
-| 8 | Le plan couvre tout | L01 | chaque lot (*) | — |
-| 9 | Démonstrations | L01 | chaque lot (*) | — |
-| 10 | Ultracode et l'outil Workflow | L01 | chaque lot (*) | — |
-| 11 | Lots | L01 | chaque lot (*) | — |
-| 12 | Claude fait mieux que ce qui lui est demandé | L01 | chaque lot (*) | — |
-| 13 | Un ordre d'arrêt de l'éditeur tient jusqu'à son ordre … | L01 | chaque lot (*) | — |
-| 14 | Le travail d'une autre session s'annule par git revert | L01 | chaque lot (*) | — |
-| 15 | Avant de dire qu'une fonctionnalité est finie | L01 | chaque lot (*) | — |
-| 16 | Une explication ne remplace jamais un test | L01 | chaque lot (*) | — |
-| 17 | Un défaut se corrige à sa source | L01 | chaque lot (*) | — |
-| 18 | Un lot fait le moins de commits possible | L01 | chaque lot (*) | — |
-| 19 | Les archives d'audits externes que remet l'éditeur se lisent … | L01 | chaque lot (*) | — |
-| 20 | Après chaque lot | L01 | chaque lot (*) | — |
-| 21 | Règles légales et réglementaires | L01 | chaque lot (*) | — |
-| 22 | La décision s'écrit dans l'onglet « À faire vérifier … | L01 | chaque lot (*) | — |
-| 23 | Aucun code | L01 | chaque lot (*) | — |
-| 24 | Une réponse d'un professionnel écrite dans cet onglet | L01 | chaque lot (*) | — |
-| 25 | Notes de pilotage | L01 | chaque lot (*) | — |
-| 26 | Les notes de pilotage | L01 | chaque lot (*) | — |
-| 27 | Rien ne reste seulement sur la machine | L01 | chaque lot (*) | — |
-| 28 | La note de reprise dit | L01 | chaque lot (*) | — |
-| 29 | Questions et comptes rendus | L01 | chaque lot (*) | — |
-| 30 | Une question à l'éditeur ne bloque jamais le travail | L01 | chaque lot (*) | — |
-| 31 | L'éditeur n'est jamais obligé de répondre | L01 | chaque lot (*) | — |
-| 32 | Une question à l'éditeur n'emploie aucune formulation ambiguë | L01 | chaque lot (*) | — |
-| 33 | Chaque compte rendu d'un lot poussé | L01 | chaque lot (*) | — |
-
-#### `outillage.md` (35 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Outillage | L01 | chaque lot (*) | — |
-| 2 | Ajout de paquets | L01 | chaque lot (*) | — |
-| 3 | Aucun outil Node | L01 | chaque lot (*) | — |
-| 4 | Tests | L01 | chaque lot (*) | — |
-| 5 | Chaque lot écrit d'abord ses tests | L01 | chaque lot (*) | — |
-| 6 | Licence propriétaire | L01 | chaque lot (*) | — |
-| 7 | Extensions PHP gd | L01 | chaque lot (*) | — |
-| 8 | Programmes du système | L01 | chaque lot (*) | — |
-| 9 | Poste de l'éditeur sous Windows | L01 | chaque lot (*) | — |
-| 10 | Domaines réservés | L08 | — | — |
-| 11 | PHP 8.5 et PostgreSQL 18 en production | L01 | chaque lot (*) | — |
-| 12 | Collation | L01 | chaque lot (*) | — |
-| 13 | Instants et jours | L02 | — | — |
-| 14 | Heure des territoires | L02 | — | — |
-| 15 | Codes d'activité | L01 | chaque lot (*) | — |
-| 16 | Référentiels du site | L01 | chaque lot (*) | — |
-| 17 | Heure répétée | L02 | L05, L20 | — |
-| 18 | Planificateur | L02 | chaque lot (*) | — |
-| 19 | Le contenu signé garde ses dates avec le décalage … | L02 | L20 | — |
-| 20 | Tests sans hasard ni heure réelle | L02 | L89, chaque lot (*) | — |
-| 20.1 | aucun test ne dépend du hasard ni de la … | L02 | chaque lot (*) | — |
-| 20.2 | la suite passe aussi | L89 | — | — |
-| 21 | Horloge des serveurs | L20 | — | — |
-| 22 | Paquets | L01 | L87 | — |
-| 23 | Une CI rouge ne se répare que si elle … | L01 | chaque lot (*) | — |
-| 24 | Dependabot est arrêté | L01 | L87 | — |
-| 25 | La CI tourne une seule fois par envoi | L01 | chaque lot (*) | — |
-| 26 | Avant la mise en production | L109 | — | L87 |
-| 27 | Le site public le dit pour rassurer les sociétés | L110 | — | L109 |
-| 28 | Aucune action manuelle à retenir pour la production | L87 | — | — |
-| 29 | Réversibilité | L80 | L83, L84 | — |
-| 30 | Les mentions des factures citent les articles du CIBS … | L21 | chaque lot (*) | L16 |
-| 31 | Reprise après une panne et état du service | L109 | — | — |
-| 32 | Pas de page de l'état du service pour l'instant | L109 | — | — |
-| 33 | Ni lien « État du service » au pied du site public | L109 | — | — |
-
-- §20 : la seconde sous-puce (passage sous faketime) : L89, en propre.
-
-#### `paiements-et-avoirs.md` (14 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Paiements et avoirs | L22 | — | — |
-| 2 | Modes de règlement | L22 | L24, L82 | — |
-| 3 | Espèces | L22 | — | — |
-| 4 | Qui encaisse | L22 | — | L04 |
-| 5 | Paiement en ligne | L22 | L82 | — |
-| 6 | Acompte | L22 | — | L21 |
-| 7 | Crédit d'avoir | L22 | L23 | — |
-| 8 | Correction d'un paiement | L22 | L82 | — |
-| 9 | Retours et remboursements | L23 | — | L22 |
-| 10 | Bon d'avoir | L23 | — | — |
-| 11 | Facture en retard | L22 | L27 | — |
-| 12 | Retenue de garantie | L32 | — | — |
-| 13 | Dépôts de garantie | L33 | — | — |
-| 14 | Demandes répétées | L08 | chaque lot (*) | — |
-
-#### `prix-et-tva-des-achats.md` (13 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Achats | L17 | — | — |
-| 2 | Un achat garde les montants qu'écrit la facture du … | L17 | — | — |
-| 3 | PILIQI propose le HT de chaque ligne | L17 | — | — |
-| 4 | Un achat importé d'une facture électronique prend ses totaux … | L40 | — | L17 |
-| 5 | PILIQI accepte ces montants sans rien demander jusqu'à 0,02 … | L17 | — | — |
-| 6 | Au-delà | L17 | — | L05 |
-| 7 | La TVA du taux se répartit sur ses lignes … | L17 | — | — |
-| 8 | « Escompte déduit sur la facture » | L17 | — | — |
-| 9 | Échéance et paiement d'un achat | L17 | L36, L103 | — |
-| 10 | En franchise en base | L17 | — | L10 |
-| 11 | Un avoir fournisseur garde de même les montants de … | L18 | — | — |
-| 12 | Une TVA autoliquidée que PILIQI ne sait pas calculer … | L17 | — | L04 |
-| 13 | Une facture d'un fournisseur d'un autre État membre de … | L17 | L35 | — |
-
-#### `prix-et-tva.md` (17 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Lois fiscales | L01 | chaque lot (*) | — |
-| 2 | Prix et TVA des ventes | L19 | — | — |
-| 3 | Le prix TTC d'un article fabriqué ou préparé par … | L17 | — | L16 |
-| 4 | Arrondi du prix de vente | L19 | — | — |
-| 5 | Taux de TVA | L16 | L21 | — |
-| 6 | Remises et prix dérogatoires | L16 | — | L15 |
-| 7 | Calcul d'une vente | L16 | L21, L30, L31, chaque lot (*) | — |
-| 8 | PU HT enregistré | L16 | L39 | — |
-| 9 | PU HT affiché | L16 | L43 | — |
-| 10 | Retours et avoirs | L23 | — | — |
-| 11 | Acomptes | L22 | L35 | — |
-| 12 | Factures de situation | L32 | — | — |
-| 13 | Biens et services | L16 | L21 | — |
-| 14 | Ventes exonérées et franchise | L16 | L21 | — |
-| 15 | Sommes hors vente | L16 | L21 | — |
-| 16 | TVA sur la marge | L43 | — | — |
-| 17 | Sommes enregistrées | L16 | L21, chaque lot (*) | — |
-
-#### `production-comptable-du-cabinet.md` (24 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Comptabilité d'un dossier du cabinet | L53 | L55 | — |
-| 2 | Le cabinet tient dans le dossier la comptabilité d'un … | L53 | — | — |
-| 3 | Cette comptabilité suit le même code et les mêmes … | L53 | — | L102 |
-| 4 | Son plan de comptes est le plan standard du … | L54 | — | — |
-| 5 | Chacun de ses mois se fige pour toujours | L55 | — | L102 |
-| 6 | Le nom d'un compte auxiliaire du dossier | L54 | — | — |
-| 7 | Elle se garde dix ans à compter de la … | L53 | L80 | — |
-| 8 | « Tenue par mon cabinet » | L56 | — | L49 |
-| 9 | Chaque document de PILIQI que le lien ouvre donne | L56 | — | L49 |
-| 10 | Le FEC de l'exercice passe | L65 | — | L104 |
-| 11 | FEC d'un dossier | L65 | — | — |
-| 12 | « Recettes et dépenses » d'un dossier au régime … | L76 | — | — |
-| 13 | Honoraires du cabinet | L69 | — | L21 |
-| 14 | La facture d'honoraires est une facture ordinaire de cet … | L69 | — | L21 |
-| 15 | Un cabinet qui prélève ses honoraires le fait hors … | L69 | — | L22 |
-| 16 | Échéances d'un dossier | L66 | — | L60 |
-| 17 | Chacune est « à faire » | L66 | — | — |
-| 18 | Passée sans dépôt | L66 | — | L29 |
-| 19 | Règles légales | L66 | — | — |
-| 20 | Livrables de fin d'exercice | L67 | L68 | L66 |
-| 21 | Ordre | L67 | — | — |
-| 22 | « Remettre au client » | L67 | — | L49 |
-| 23 | En « Tenue par mon cabinet » | L67 | — | L104 |
-| 24 | PILIQI ne dépose ni la liasse | L68 | — | L66 |
-
-#### `societe-et-etablissements.md` (28 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Société ou établissement suspendu | L11 | L83, L84 | — |
-| 2 | Clôtures | L11 | L26 | — |
-| 3 | Une société suspendue | L11 | L83 | — |
-| 4 | Dans une société suspendue | L11 | — | — |
-| 5 | La société ferme elle-même un établissement et le rouvre … | L11 | — | — |
-| 6 | La carte d'un établissement fermé dit « Fermé le … | L11 | — | — |
-| 7 | Seul le propriétaire cède un établissement | L11 | L107 | — |
-| 8 | Une société et un établissement ne se suppriment jamais | L03 | L09, L11 | — |
-| 9 | Établissements | L11 | — | — |
-| 10 | PILIQI parle d'établissements | L11 | — | — |
-| 11 | Toute société | L11 | — | — |
-| 12 | Les deux types de société et les six activités … | L09 | L11 | — |
-| 13 | Toute vente se fait dans un établissement | L11 | L21 | — |
-| 14 | Société et établissements | L09 | L11 | — |
-| 15 | Premier établissement | L09 | L11 | — |
-| 16 | Création des autres établissements | L11 | — | — |
-| 17 | Territoires | L11 | — | L10 |
-| 18 | L'abonnement | L11 | L83 | L90 |
-| 19 | Une société membre d'un assujetti unique | L10 | — | L09 |
-| 20 | Régime de TVA obligatoire | L10 | L11 | — |
-| 21 | Numéro d'identification TGCA | L10 | L11 | — |
-| 22 | Rythme de la CA3 | L10 | L35 | — |
-| 23 | Identité et réglages communs | L10 | L11 | — |
-| 24 | Établissements | L11 | — | — |
-| 25 | SIREN | L09 | L107 | — |
-| 26 | Un changement de SIRET | L11 | — | L09 |
-| 27 | Une activité reprise par une autre société s'ouvre dans … | L11 | L107 | — |
-| 28 | Activités de l'établissement et limites connues | L11 | — | — |
-
-#### `tableau-de-bord.md` (35 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Vendeurs | L04 | L21, L29 | — |
-| 2 | Un vendeur ne voit et n'encaisse que ses factures | L21 | L22 | L04 |
-| 3 | Le relevé de caisse de chaque compte qui vend | L24 | — | — |
-| 4 | Le tableau de bord dit le rôle de la … | L29 | — | — |
-| 5 | Le tableau de bord d'un établissement garde ses quatre … | L29 | L36 | L91 |
-| 6 | Le tableau de bord est le seul endroit où … | L29 | — | — |
-| 7 | Le propriétaire y a les ventes et les encaissements … | L29 | — | L24 |
-| 8 | Les factures à encaisser y figurent avec leur nombre | L29 | — | L22 |
-| 9 | Dans un établissement « Hébergement » | L29 | L31, L32, L33 | — |
-| 10 | Dans l'espace d'administration | L36 | — | — |
-| 11 | Dans l'« À faire » de l'espace de la … | L36 | — | L17 |
-| 12 | Dans l'« À faire » de l'espace de la … | L79 | — | L36 |
-| 13 | Dans l'« À faire » de l'espace de la … | L36 | — | L21 |
-| 14 | Dans l'« À faire » de l'espace de la … | L36 | — | L35 |
-| 15 | Comptabilité de la société | L36 | L102 | — |
-| 16 | Production du cabinet | L69 | — | L53, L66 |
-| 17 | Autres missions | L71 | L72, L73, L74 | — |
-| 18 | Données personnelles | L80 | — | L36 |
-| 19 | L'« À faire » reçoit aussi les entrées du … | L82 | — | L29, L36 |
-| 20 | Abonnement | L83 | — | L90, L36 |
-| 21 | Éditeur | L84 | — | L36 |
-| 22 | Facture électronique | L38 | L39, L40 | L36 |
-| 23 | Le tableau de bord montre aussi | L29 | — | L23 |
-| 24 | Graphiques du tableau de bord | L29 | L36 | L91 |
-| 25 | En tête des graphiques | L29 | — | L91 |
-| 26 | Puis les filtres | L29 | — | L91 |
-| 27 | Puis les cartes | L29 | — | L91 |
-| 28 | Le dix-neuvième | L29 | — | L91 |
-| 29 | Les graphiques se montrent au propriétaire | L29 | — | L91 |
-| 30 | Le graphique de la TVA | L29 | L35 | — |
-| 31 | Les montants sont ceux des documents émis ou validés | L29 | — | L91 |
-| 32 | À l'ouverture | L29 | — | L91 |
-| 33 | Les graphiques affichés | L29 | — | L91 |
-| 34 | Rapports exportables | L29 | L36 | — |
-| 35 | Accueil de l'espace d'un cabinet d'expertise comptable | L46 | L48 | L36 |
-
-#### `territoires-et-ventes-hors-de-france.md` (16 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Territoires | L11 | L16 | L10 |
-| 2 | Territoires de la TVA | L11 | L16 | — |
-| 3 | Guyane et Mayotte | L16 | — | L10, L11 |
-| 4 | Saint-Martin | L16 | — | L10 |
-| 5 | Pour les trois | L16 | L21 | — |
-| 6 | Saint-Martin | L16 | L21, L35 | — |
-| 7 | Saint-Barthélemy et Saint-Pierre-et-Miquelon | L16 | — | — |
-| 8 | Depuis ces collectivités | L16 | — | — |
-| 9 | Ventes hors de France | L16 | L21 | — |
-| 10 | Natures d'opération | L16 | L21 | — |
-| 11 | Vente à distance dans l'Union | L45 | — | L16 |
-| 12 | Un client établi hors de France reçoit ses devis | L21 | — | — |
-| 13 | Documents de vente | L21 | L25, L27 | L06 |
-| 14 | Preuves d'export et de livraison | L21 | — | L11 |
-| 15 | Détaxe | L24 | — | — |
-| 16 | État récapitulatif des ventes dans l'Union | L35 | L45 | — |
-
-#### `tva-exigible-et-regimes.md` (46 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | TVA d'une période | L35 | chaque lot (*) | — |
-| 2 | TvaDeLaPeriode est la seule fonction qui donne la TVA … | L35 | L36 | L29 |
-| 3 | Elle additionne en centimes | L35 | — | — |
-| 4 | Un encaissement compte au mois de sa date de … | L35 | — | L22 |
-| 5 | Retard | L35 | — | L34 |
-| 6 | Pour les ventes d'un établissement de PILIQI | L35 | — | — |
-| 7 | Hors des territoires de la TVA | L35 | — | L16 |
-| 8 | Réelle | L35 | — | — |
-| 9 | Estimée | L35 | — | — |
-| 10 | Aucune TVA ne s'affiche en franchise en base | L35 | — | — |
-| 11 | Répartition des encaissements | L22 | L23, L35 | — |
-| 12 | La TVA exigible d'un encaissement se calcule une fois | L22 | L35 | — |
-| 13 | Parts d'un document | L22 | L35 | — |
-| 14 | Après chaque événement | L22 | L23, L35 | — |
-| 15 | Chaque événement garde | L22 | L35 | — |
-| 16 | Seule la TVA des parts de services devient exigible … | L22 | L35 | — |
-| 17 | Avoir sur un document de services | L23 | L35 | L22 |
-| 18 | Crédit resté au client | L23 | L35 | L22 |
-| 19 | Exemples | L22 | L35 | — |
-| 20 | Régime de TVA daté | L10 | L35 | — |
-| 21 | Le régime de TVA | L10 | — | — |
-| 22 | Le régime de TVA n'est exigé que pour vendre … | L10 | L11 | — |
-| 23 | Page « TVA et TGCA » | L35 | — | L10 |
-| 24 | Régimes sans TVA | L10 | L35 | — |
-| 25 | Au remboursement forfaitaire agricole | L35 | — | — |
-| 26 | Le choix du remboursement forfaitaire agricole et son aide … | L10 | — | — |
-| 27 | Régime simplifié agricole | L35 | — | — |
-| 28 | L'option pour les débits vaut pour tous les services … | L10 | L35 | — |
-| 29 | Dates d'effet | L10 | — | — |
-| 30 | Corriger une saisie | L10 | — | — |
-| 31 | Confirmation | L10 | — | — |
-| 32 | Pièce | L10 | — | — |
-| 33 | Rythme de la CA3 | L10 | L35 | — |
-| 34 | Au réel normal | L10 | — | — |
-| 35 | PILIQI compte ces seuils en HT | L35 | — | L91 |
-| 36 | Le passage au mensuel est d'office | L35 | — | — |
-| 37 | Quand les ventes que PILIQI voit franchissent un seuil | L35 | L36 | — |
-| 38 | L'option pour le mensuel prend effet le premier jour … | L10 | L35 | — |
-| 39 | Une société au mensuel dont le chiffre d'affaires de … | L35 | — | L10 |
-| 40 | Fin du régime simplifié | L35 | — | — |
-| 41 | PILIQI n'offre pas le régime simplifié d'imposition à la … | L35 | — | — |
-| 42 | La dernière CA12 couvre 2026 | L35 | — | — |
-| 43 | Exercice civil | L35 | — | — |
-| 44 | Exercice ouvert en 2026 et clos entre janvier et … | L35 | — | — |
-| 45 | Jusqu'à cette clôture | L35 | — | — |
-| 46 | PILIQI demande la date de clôture de l'exercice à … | L10 | L35 | — |
-
-#### `tva-sur-la-marge.md` (15 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Prix et TVA des ventes | L43 | — | — |
-| 2 | TVA sur la marge | L43 | — | — |
-| 3 | Hors franchise en base | L43 | — | — |
-| 4 | Taux | L43 | — | — |
-| 5 | Base | L43 | — | — |
-| 6 | Calcul | L43 | — | — |
-| 7 | La ligne garde sa marge | L43 | — | — |
-| 8 | Son chiffre d'affaires hors taxe est son TTC moins … | L43 | — | — |
-| 9 | Ne se vendent jamais sur la marge | L43 | — | — |
-| 10 | Hors de France | L43 | L45 | L16 |
-| 11 | Option pour le régime général | L43 | — | — |
-| 12 | Aucun document que voit le client ne montre la … | L43 | — | L21 |
-| 13 | Dépôt-vente | L44 | — | — |
-| 14 | Globalisation | L44 | — | L10 |
-| 15 | L'option pour le régime général et la globalisation se … | L44 | — | L43 |
-
-#### `vitesse-et-tables-de-totaux.md` (22 sections)
-
-| § | Section | Lot | Renvois | S'appuie sur |
-| --- | --- | --- | --- | --- |
-| 1 | Vitesse | L91 | chaque lot (*) | — |
-| 2 | Chaque geste de PILIQI est très rapide | L06 | chaque lot (*) | — |
-| 3 | Aucune lecture ne charge toutes les lignes d'une table … | L06 | chaque lot (*) | — |
-| 4 | Graphiques | L91 | chaque lot (*) | — |
-| 5 | Les clôtures | L21 | L26 | L91 |
-| 6 | Chaque table de totaux est une table d'établissement | L91 | chaque lot (*) | — |
-| 7 | La vérification d'intégrité de chaque nuit compare chaque total … | L91 | chaque lot (*) | — |
-| 8 | Le plan de chaque module dit les index de … | L91 | chaque lot (*) | — |
-| 9 | Tables de totaux des ventes | L17 | L21, L22, L23, L24, L29 | L91 |
-| 10 | Tables de totaux et comptes de l'espace du cabinet | L48 | L53 | L91 |
-| 11 | Échanges entre le comptable et la société | L52 | — | — |
-| 12 | « Ventes et achats » du comptable | L49 | — | L36 |
-| 13 | Stock avancé | L78 | — | — |
-| 14 | Pièces et fournisseurs | L79 | — | — |
-| 15 | Comptabilité de la société et comptabilité d'un dossier du … | L37 | L102, L53 | L91 |
-| 16 | Paie et vie sociale de la société | L71 | — | — |
-| 17 | Données personnelles | L80 | — | — |
-| 18 | Paiement en ligne | L82 | — | — |
-| 19 | Abonnements | L83 | — | — |
-| 20 | Un graphique ou un chiffre clé ne lit que … | L29 | — | L91 |
-| 21 | Le registre des objets | L43 | L44 | — |
-| 22 | Espace de l'éditeur | L84 | — | — |
-
-### 4.2 Lots et sections
-
-Dans l'ordre de 3.1.
-
-| Lot | Sections qu'il code le premier | Renvois : sections qu'il applique aussi |
+| Fichier | Lots | Commun |
 | --- | --- | --- |
-| L01 | `CLAUDE.md` §1, §3 à §5, §7, §9 à §13, §18, §32 à §35 ; `.claude/feuille-de-route.md` §7, §18 ; `api-et-webhooks.md` §1 ; `demonstration.md` §3 à §5 ; `developpement.md` §1 à §9, §11, §14 à §17 ; `lois-a-relire.md` §1 ; `nouveau-piliqi.md` §1 à §5, §8 à §13, §15, §20 ; `organisation-du-travail.md` §1 à §4, §6 à §33 ; `outillage.md` §1 à §9, §11, §12, §15, §16, §22 à §25 ; `prix-et-tva.md` §1 | — |
-| L02 | `CLAUDE.md` §27, §30 ; `caisse-et-clotures.md` §11 ; `lois-a-relire.md` §2 ; `outillage.md` §13, §14, §17 à §20, §20.1 | — |
-| L89 | `outillage.md` §20.2 | `outillage.md` §20 |
-| L03 | `CLAUDE.md` §2, §6, §14 à §17 ; `.claude/feuille-de-route.md` §1, §8 ; `developpement.md` §10, §18, §20 ; `isolation-et-lectures.md` §1 à §6, §11 à §14, §19 à §21 ; `societe-et-etablissements.md` §8 | — |
-| L04 | `CLAUDE.md` §20 ; `comptes-et-equipe.md` §1, §5, §6, §8 à §21, §24 à §26, §29 ; `connexion-et-securite.md` §1 à §4 ; `tableau-de-bord.md` §1 | `.claude/feuille-de-route.md` §1, §8 |
-| L05 | `.claude/feuille-de-route.md` §12 ; `conservation-et-effacements.md` §1 à §3, §9, §10, §15, §18 ; `developpement.md` §22 ; `donnees-personnelles.md` §16 ; `emails-audit-fichiers.md` §22 à §25, §27, §31, §32, §45 à §47, §82 ; `lois-a-relire.md` §3 | `.claude/feuille-de-route.md` §8 ; `outillage.md` §17 |
-| L06 | `CLAUDE.md` §8, §29 ; `catalogue.md` §22 ; `developpement.md` §23 à §28 ; `ecrans.md` §1 à §22, §24 à §26, §28 à §44, §46, §23.4, §38.1, §38.3, §38.4, §38.5 ; `nouveau-piliqi.md` §14 ; `vitesse-et-tables-de-totaux.md` §2, §3 | `CLAUDE.md` §17 ; `.claude/feuille-de-route.md` §1, §8 |
-| L07 | `connexion-et-securite.md` §5 à §25, §27 à §30, §32 à §44 ; `conservation-et-effacements.md` §19 ; `ecrans.md` §23 ; `emails-audit-fichiers.md` §75 à §78 | `.claude/feuille-de-route.md` §8 ; `comptes-et-equipe.md` §6, §21 ; `connexion-et-securite.md` §1 ; `ecrans.md` §38.1 ; `emails-audit-fichiers.md` §25 |
-| L08 | `CLAUDE.md` §28 ; `comptes-et-equipe.md` §27 ; `connexion-et-securite.md` §26 ; `conservation-et-effacements.md` §12 ; `demandes-repetees.md` §1, §22 à §24 ; `developpement.md` §19 ; `ecrans.md` §27 ; `emails-audit-fichiers.md` §1 à §4, §8, §13, §18, §20, §21, §49, §50, §52, §53, §56 à §66, §71 ; `outillage.md` §10 ; `paiements-et-avoirs.md` §14 | `.claude/feuille-de-route.md` §8 ; `isolation-et-lectures.md` §21 |
-| L90 | `abonnements-formules.md` §1 à §6, §8 à §10, §12 à §15 ; `abonnements.md` §58 | `.claude/feuille-de-route.md` §8 |
-| L09 | `CLAUDE.md` §26 ; `abonnements-formules.md` §24 ; `comptes-et-equipe.md` §4 ; `conservation-et-effacements.md` §11, §16, §20, §30 ; `emails-audit-fichiers.md` §67 à §70, §72, §74 ; `inscription-et-verification.md` §1 à §9, §12 à §17, §21, §23 à §25 ; `isolation-et-lectures.md` §15 ; `societe-et-etablissements.md` §12, §14, §15, §25 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §14 ; `ecrans.md` §23 ; `emails-audit-fichiers.md` §27 ; `isolation-et-lectures.md` §13, §14, §19 ; `societe-et-etablissements.md` §8 |
-| L10 | `isolation-espace-de-la-societe.md` §2 ; `isolation-et-lectures.md` §10 ; `lois-a-relire.md` §4 ; `societe-et-etablissements.md` §19 à §23 ; `tva-exigible-et-regimes.md` §20 à §22, §24, §26, §28 à §34, §38, §46 | `CLAUDE.md` §26 ; `.claude/feuille-de-route.md` §8 ; `developpement.md` §28 ; `ecrans.md` §43 ; `isolation-et-lectures.md` §11 |
-| L11 | `CLAUDE.md` §19 ; `activites-et-limites.md` §1 à §11, §15, §16, §19, §20, §23, §24 ; `emails-audit-fichiers.md` §54 ; `inscription-et-verification.md` §10, §22 ; `societe-et-etablissements.md` §1 à §7, §9 à §11, §13, §16 à §18, §24, §26 à §28 ; `territoires-et-ventes-hors-de-france.md` §1, §2 | `.claude/feuille-de-route.md` §8 ; `ecrans.md` §36, §38.4 ; `inscription-et-verification.md` §23 à §25 ; `societe-et-etablissements.md` §8, §12, §14, §15, §20, §21, §23 ; `tva-exigible-et-regimes.md` §22 |
-| L12 | `comptes-et-equipe.md` §3, §22, §23, §28, §30 ; `emails-audit-fichiers.md` §81 | `CLAUDE.md` §20 ; `.claude/feuille-de-route.md` §8 ; `comptes-et-equipe.md` §5, §6, §8, §9, §20, §21, §29 ; `ecrans.md` §44 |
-| L91 | `CLAUDE.md` §31 ; `developpement.md` §12, §13 ; `vitesse-et-tables-de-totaux.md` §1, §4, §6 à §8 | `.claude/feuille-de-route.md` §8 |
-| L92 | `ecrans.md` §50 | `.claude/feuille-de-route.md` §8 |
-| L13 | `.claude/feuille-de-route.md` §2 ; `catalogue.md` §1 à §5, §20, §26, §28 | `.claude/feuille-de-route.md` §8 ; `comptes-et-equipe.md` §14 ; `isolation-et-lectures.md` §20 |
-| L14 | `catalogue.md` §32 ; `lois-a-relire.md` §5 | `.claude/feuille-de-route.md` §2, §8 ; `catalogue.md` §1, §5 ; `isolation-et-lectures.md` §6, §20 |
-| L15 | `catalogue.md` §18 | `.claude/feuille-de-route.md` §2, §8 |
-| L16 | `CLAUDE.md` §22, §23 ; `lois-a-relire.md` §6 ; `prix-et-tva.md` §5 à §9, §13 à §15, §17 ; `territoires-et-ventes-hors-de-france.md` §3 à §10 | `.claude/feuille-de-route.md` §8 ; `activites-et-limites.md` §16 ; `catalogue.md` §18 ; `developpement.md` §23 à §27 ; `territoires-et-ventes-hors-de-france.md` §1, §2 |
-| L17 | `CLAUDE.md` §25 ; `.claude/feuille-de-route.md` §5 ; `achats-et-stock.md` §2 à §7, §9, §10, §12, §14, §15, §23 à §26 ; `catalogue.md` §6, §12, §14, §23, §24 ; `emails-audit-fichiers.md` §7 ; `lois-a-relire.md` §7 ; `prix-et-tva-des-achats.md` §1 à §3, §5 à §10, §12, §13 ; `prix-et-tva.md` §3 ; `vitesse-et-tables-de-totaux.md` §9 | `.claude/feuille-de-route.md` §2, §8 ; `activites-et-limites.md` §6, §24 ; `catalogue.md` §5, §32 ; `comptes-et-equipe.md` §13, §16 ; `emails-audit-fichiers.md` §60 |
-| L18 | `achats-et-stock.md` §11, §13 ; `prix-et-tva-des-achats.md` §11 | `.claude/feuille-de-route.md` §5, §8 ; `achats-et-stock.md` §12 |
-| L19 | `achats-et-stock.md` §8 ; `catalogue.md` §17 ; `lois-a-relire.md` §8 ; `prix-et-tva.md` §2, §4 | `CLAUDE.md` §25 ; `.claude/feuille-de-route.md` §5, §8 ; `achats-et-stock.md` §3, §9, §10, §12 ; `activites-et-limites.md` §11 |
-| L20 | `.claude/feuille-de-route.md` §11 ; `caisse-et-clotures.md` §2, §16, §19, §24, §27 ; `lois-a-relire.md` §9 ; `outillage.md` §21 | `.claude/feuille-de-route.md` §8 ; `emails-audit-fichiers.md` §32 ; `outillage.md` §17, §19 |
-| L21 | `CLAUDE.md` §21 ; `.claude/feuille-de-route.md` §3 ; `abonnements-formules.md` §21, §22 ; `achats-et-stock.md` §16 ; `caisse-et-clotures.md` §12, §13, §15, §17, §21 ; `comptabilite.md` §14 ; `demandes-repetees.md` §2 ; `documents-de-vente.md` §1 à §9, §11 à §13, §20, §21 ; `lois-a-relire.md` §10 ; `outillage.md` §30 ; `tableau-de-bord.md` §2 ; `territoires-et-ventes-hors-de-france.md` §12 à §14 ; `vitesse-et-tables-de-totaux.md` §5 | `CLAUDE.md` §20, §27 ; `.claude/feuille-de-route.md` §8, §11 ; `activites-et-limites.md` §19, §20 ; `caisse-et-clotures.md` §11, §16 ; `catalogue.md` §6, §26 ; `comptes-et-equipe.md` §25 ; `isolation-espace-de-la-societe.md` §2 ; `prix-et-tva.md` §5, §7, §13 à §15, §17 ; `societe-et-etablissements.md` §13 ; `tableau-de-bord.md` §1 ; `territoires-et-ventes-hors-de-france.md` §5, §6, §9, §10 ; `vitesse-et-tables-de-totaux.md` §9 |
-| L22 | `caisse-et-clotures.md` §4, §26 ; `catalogue.md` §19 ; `documents-de-vente.md` §14 ; `lois-a-relire.md` §11 ; `paiements-et-avoirs.md` §1 à §8, §11 ; `prix-et-tva.md` §11 ; `tva-exigible-et-regimes.md` §11 à §16, §19 | `.claude/feuille-de-route.md` §3, §8 ; `catalogue.md` §3 ; `comptabilite.md` §14 ; `documents-de-vente.md` §13 ; `tableau-de-bord.md` §2 ; `vitesse-et-tables-de-totaux.md` §9 |
-| L23 | `paiements-et-avoirs.md` §9, §10 ; `prix-et-tva.md` §10 ; `tva-exigible-et-regimes.md` §17, §18 | `CLAUDE.md` §21 ; `.claude/feuille-de-route.md` §3, §8 ; `achats-et-stock.md` §14 ; `documents-de-vente.md` §1, §21 ; `paiements-et-avoirs.md` §7 ; `tva-exigible-et-regimes.md` §11, §14 ; `vitesse-et-tables-de-totaux.md` §9 |
-| L24 | `.claude/feuille-de-route.md` §4 ; `caisse-et-clotures.md` §1, §3, §5 à §9, §18 ; `demandes-repetees.md` §9 ; `documents-de-vente.md` §17 ; `emails-audit-fichiers.md` §10 ; `lois-a-relire.md` §12 ; `tableau-de-bord.md` §3 ; `territoires-et-ventes-hors-de-france.md` §15 | `CLAUDE.md` §20 ; `.claude/feuille-de-route.md` §8, §11 ; `achats-et-stock.md` §16 ; `caisse-et-clotures.md` §2, §4, §12, §13 ; `catalogue.md` §19, §20, §24, §26 ; `comptes-et-equipe.md` §26 ; `documents-de-vente.md` §5, §6, §21 ; `paiements-et-avoirs.md` §2 ; `vitesse-et-tables-de-totaux.md` §9 |
-| L94 | `catalogue.md` §11 | `.claude/feuille-de-route.md` §8 |
-| L95 | `catalogue.md` §13 | `.claude/feuille-de-route.md` §8 |
-| L96 | `catalogue.md` §15, §31 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 ; `catalogue.md` §14 |
-| L25 | `abonnements-formules.md` §7 ; `activites-et-limites.md` §17 ; `demandes-repetees.md` §3 ; `devis.md` §1 à §6, §8, §9 ; `documents-de-vente.md` §15 ; `emails-audit-fichiers.md` §14 ; `lois-a-relire.md` §13 | `.claude/feuille-de-route.md` §3, §8 ; `abonnements-formules.md` §3 ; `catalogue.md` §26 ; `documents-de-vente.md` §5 ; `territoires-et-ventes-hors-de-france.md` §13 |
-| L26 | `caisse-et-clotures.md` §14, §20, §22, §25 | `.claude/feuille-de-route.md` §8, §11 ; `caisse-et-clotures.md` §7, §15 ; `societe-et-etablissements.md` §2 ; `vitesse-et-tables-de-totaux.md` §5 |
-| L27 | `.claude/feuille-de-route.md` §6 ; `catalogue.md` §21 ; `emails-audit-fichiers.md` §5, §6, §9, §11, §12, §15, §16 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §3 ; `comptes-et-equipe.md` §27 ; `documents-de-vente.md` §3 ; `emails-audit-fichiers.md` §10, §14 ; `paiements-et-avoirs.md` §11 ; `territoires-et-ventes-hors-de-france.md` §13 |
-| L97 | `activites-et-limites.md` §18 ; `devis.md` §7 | `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §3 ; `devis.md` §3 |
-| L98 | `demandes-repetees.md` §20 ; `documents-de-vente.md` §16, §19 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 |
-| L93 | `achats-et-stock.md` §28 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §6 |
-| L28 | `conservation-et-effacements.md` §14 ; `emails-audit-fichiers.md` §34 à §36, §38 à §44 ; `isolation-espace-de-la-societe.md` §3 ; `lois-a-relire.md` §14 | `.claude/feuille-de-route.md` §8 |
-| L29 | `.claude/feuille-de-route.md` §14 ; `ecrans.md` §48 ; `isolation-espace-de-la-societe.md` §4 ; `lois-a-relire.md` §15 ; `tableau-de-bord.md` §4 à §9, §23 à §34 ; `vitesse-et-tables-de-totaux.md` §20 | `.claude/feuille-de-route.md` §8 ; `abonnements-formules.md` §4 ; `comptes-et-equipe.md` §10 ; `tableau-de-bord.md` §1 ; `vitesse-et-tables-de-totaux.md` §9 |
-| L30 | `CLAUDE.md` §24 ; `caisse-et-clotures.md` §10 ; `catalogue.md` §7 | `.claude/feuille-de-route.md` §8 ; `prix-et-tva.md` §7 |
-| L31 | `activites-et-limites.md` §13 ; `catalogue.md` §8 ; `demandes-repetees.md` §4 ; `hebergement-chantiers-location.md` §1 à §7 ; `lois-a-relire.md` §16 | `.claude/feuille-de-route.md` §8 ; `isolation-et-lectures.md` §11 ; `prix-et-tva.md` §7 ; `tableau-de-bord.md` §9 |
-| L99 | `hebergement-chantiers-location.md` §8 à §12 | `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §4 |
-| L32 | `catalogue.md` §9, §10 ; `documents-de-vente.md` §18 ; `hebergement-chantiers-location.md` §13 à §30 ; `lois-a-relire.md` §17 ; `paiements-et-avoirs.md` §12 ; `prix-et-tva.md` §12 | `.claude/feuille-de-route.md` §8 ; `demandes-repetees.md` §4 ; `tableau-de-bord.md` §9 |
-| L33 | `activites-et-limites.md` §14, §21 ; `hebergement-chantiers-location.md` §31 à §35 ; `paiements-et-avoirs.md` §13 | `.claude/feuille-de-route.md` §8 ; `tableau-de-bord.md` §9 |
-| CT1 | `.claude/feuille-de-route.md` §9 | — |
-| L34 | `charges-et-tva.md` §1 à §5, §7, §8, §13 à §16 ; `isolation-espace-de-la-societe.md` §5 ; `lois-a-relire.md` §18 | `abonnements-formules.md` §4 ; `achats-et-stock.md` §4 ; `comptes-et-equipe.md` §11 ; `emails-audit-fichiers.md` §38, §39, §45 |
-| L100 | `charges-et-tva.md` §6 ; `emails-audit-fichiers.md` §55 | `abonnements-formules.md` §6 ; `charges-et-tva.md` §5, §15 ; `comptes-et-equipe.md` §12 |
-| L35 | `charges-et-tva.md` §9 à §12 ; `declaration-de-tva.md` §1 à §13, §24 à §29 ; `demandes-repetees.md` §6 ; `emails-audit-fichiers.md` §48 ; `isolation-espace-de-la-societe.md` §6 ; `lois-a-relire.md` §19 ; `territoires-et-ventes-hors-de-france.md` §16 ; `tva-exigible-et-regimes.md` §1 à §10, §23, §25, §27, §35 à §37, §39 à §45 | `abonnements-formules.md` §4 ; `achats-et-stock.md` §23, §24 ; `charges-et-tva.md` §13, §16 ; `comptes-et-equipe.md` §17 ; `demandes-repetees.md` §2 ; `documents-de-vente.md` §14 ; `emails-audit-fichiers.md` §52 ; `prix-et-tva-des-achats.md` §13 ; `prix-et-tva.md` §11 ; `societe-et-etablissements.md` §22 ; `tableau-de-bord.md` §30 ; `territoires-et-ventes-hors-de-france.md` §6 ; `tva-exigible-et-regimes.md` §11 à §20, §24, §28, §33, §38, §46 |
-| L36 | `comptabilite-cloture-banque-et-tresorerie.md` §9, §10 ; `isolation-espace-de-la-societe.md` §1, §8 ; `tableau-de-bord.md` §10, §11, §13 à §15 | `.claude/feuille-de-route.md` §14 ; `abonnements-formules.md` §4, §6 ; `caisse-et-clotures.md` §18 ; `comptes-et-equipe.md` §17 ; `emails-audit-fichiers.md` §4, §41 ; `isolation-espace-de-la-societe.md` §4 ; `prix-et-tva-des-achats.md` §9 ; `tableau-de-bord.md` §5, §24, §34 ; `tva-exigible-et-regimes.md` §2, §37 |
-| L37 | `.claude/feuille-de-route.md` §13 ; `comptabilite.md` §2, §5 à §10 ; `lois-a-relire.md` §20 ; `vitesse-et-tables-de-totaux.md` §15 | `emails-audit-fichiers.md` §24 |
-| L38 | `.claude/feuille-de-route.md` §10 ; `emails-audit-fichiers.md` §28 ; `facture-electronique.md` §1 à §5, §26, §27 ; `lois-a-relire.md` §21 ; `tableau-de-bord.md` §22 | `comptes-et-equipe.md` §29 ; `ecrans.md` §29 ; `emails-audit-fichiers.md` §27 |
-| L39 | `emails-audit-fichiers.md` §17 ; `facture-electronique.md` §11 à §13, §15 à §21, §23 à §25 | `.claude/feuille-de-route.md` §10 ; `facture-electronique.md` §1 ; `hebergement-chantiers-location.md` §27 ; `prix-et-tva.md` §8 ; `tableau-de-bord.md` §22 |
-| L40 | `achats-et-stock.md` §27 ; `demandes-repetees.md` §5 ; `facture-electronique.md` §7 à §9, §28 ; `prix-et-tva-des-achats.md` §4 | `.claude/feuille-de-route.md` §10 ; `abonnements-formules.md` §21, §22 ; `achats-et-stock.md` §5, §10, §11 ; `emails-audit-fichiers.md` §44 ; `facture-electronique.md` §1, §25 ; `tableau-de-bord.md` §22 |
-| L41 | `facture-electronique.md` §10, §14, §22 | `.claude/feuille-de-route.md` §4, §10 ; `caisse-et-clotures.md` §17 ; `demandes-repetees.md` §5 ; `facture-electronique.md` §12, §18, §25 |
-| CT2 | — | `.claude/feuille-de-route.md` §9 |
-| L42 | `.claude/feuille-de-route.md` §22 ; `achats-et-stock.md` §1, §29 ; `conservation-et-effacements.md` §4, §22, §34 ; `demandes-repetees.md` §8 ; `emails-audit-fichiers.md` §51 ; `livre-de-police-et-occasion.md` §1 à §10, §15 ; `lois-a-relire.md` §22 | `CLAUDE.md` §25 ; `achats-et-stock.md` §3, §6 ; `comptes-et-equipe.md` §15 ; `emails-audit-fichiers.md` §24 |
-| L43 | `catalogue.md` §25 ; `documents-de-vente.md` §10 ; `livre-de-police-et-occasion.md` §11, §12 ; `lois-a-relire.md` §23 ; `prix-et-tva.md` §16 ; `tva-sur-la-marge.md` §1 à §12 ; `vitesse-et-tables-de-totaux.md` §21 | `.claude/feuille-de-route.md` §22 ; `facture-electronique.md` §20 ; `livre-de-police-et-occasion.md` §15 ; `prix-et-tva.md` §9 |
-| L44 | `livre-de-police-et-occasion.md` §13, §14 ; `tva-sur-la-marge.md` §13 à §15 | `.claude/feuille-de-route.md` §22 ; `demandes-repetees.md` §8 ; `livre-de-police-et-occasion.md` §15 ; `vitesse-et-tables-de-totaux.md` §21 |
-| L106 | `activites-et-limites.md` §12, §22 | `.claude/feuille-de-route.md` §22 |
-| L45 | `lois-a-relire.md` §24 ; `territoires-et-ventes-hors-de-france.md` §11 | `activites-et-limites.md` §15 ; `declaration-de-tva.md` §13 ; `territoires-et-ventes-hors-de-france.md` §16 ; `tva-sur-la-marge.md` §10 |
-| L46 | `cabinets.md` §3 à §12, §16 ; `ecrans.md` §47 ; `emails-audit-fichiers.md` §79 ; `inscription-et-verification.md` §19, §20 ; `lois-a-relire.md` §25 ; `tableau-de-bord.md` §35 | `abonnements-formules.md` §9 ; `caisse-et-clotures.md` §2 ; `inscription-et-verification.md` §25 |
-| L47 | `cabinets.md` §13, §55 ; `comptes-et-equipe.md` §2 ; `ecrans.md` §45 ; `emails-audit-fichiers.md` §80 ; `equipe-du-cabinet.md` §1 à §18 ; `lois-a-relire.md` §26 | `cabinets.md` §7 ; `emails-audit-fichiers.md` §18 |
-| L48 | `abonnements-formules.md` §11 ; `cabinets.md` §1, §14, §17 à §25, §27, §35, §53 ; `conservation-et-effacements.md` §17 ; `demandes-repetees.md` §10 ; `ecrans.md` §49 ; `equipe-du-cabinet.md` §19 à §25, §28 ; `inscription-et-verification.md` §18 ; `isolation-cabinets.md` §1 à §5, §7 ; `isolation-espace-de-la-societe.md` §7 ; `isolation-et-lectures.md` §7 à §9, §16, §17 ; `vitesse-et-tables-de-totaux.md` §10 | `abonnements-formules.md` §5, §10 ; `cabinets.md` §9, §12 ; `equipe-du-cabinet.md` §13 ; `tableau-de-bord.md` §35 |
-| L49 | `cabinet-hors-des-etablissements.md` §1 à §9, §11 ; `cabinets.md` §2, §15, §26, §28 à §32 ; `demandes-repetees.md` §11 ; `isolation-cabinets.md` §8 ; `vitesse-et-tables-de-totaux.md` §12 | `isolation-cabinets.md` §1 ; `isolation-et-lectures.md` §9 |
-| L50 | `cabinet-hors-des-etablissements.md` §10 ; `cabinets.md` §36 à §52 ; `comptes-et-equipe.md` §7 ; `isolation-et-lectures.md` §18 | `abonnements-formules.md` §10, §11 ; `cabinets.md` §1, §14 ; `comptes-et-equipe.md` §4 ; `isolation-cabinets.md` §8 ; `isolation-et-lectures.md` §20 |
-| L51 | `cabinets.md` §33 ; `emails-audit-fichiers.md` §26, §33 | `.claude/feuille-de-route.md` §12 ; `emails-audit-fichiers.md` §22, §23 ; `equipe-du-cabinet.md` §15 |
-| L52 | `cabinet-hors-des-etablissements.md` §13 ; `cabinets.md` §34 ; `demandes-repetees.md` §12 ; `echanges-cabinet-client.md` §1 à §11 ; `isolation-cabinets.md` §6 ; `vitesse-et-tables-de-totaux.md` §11 | `emails-audit-fichiers.md` §49, §50, §60 ; `isolation-cabinets.md` §1 |
-| L102 | `cabinet-hors-des-etablissements.md` §16 ; `comptabilite.md` §1, §3, §4 ; `conservation-et-effacements.md` §5 ; `demandes-repetees.md` §7 ; `lois-a-relire.md` §36 | `.claude/feuille-de-route.md` §13 ; `abonnements-formules.md` §5 ; `comptabilite.md` §5, §10 ; `tableau-de-bord.md` §15 ; `vitesse-et-tables-de-totaux.md` §15 |
-| L103 | `comptabilite-cloture-banque-et-tresorerie.md` §7 ; `isolation-espace-de-la-societe.md` §9 | `.claude/feuille-de-route.md` §13 ; `caisse-et-clotures.md` §26 ; `comptabilite-cloture-banque-et-tresorerie.md` §9 ; `comptabilite.md` §7 ; `demandes-repetees.md` §7 ; `prix-et-tva-des-achats.md` §9 |
-| L104 | `comptabilite-cloture-banque-et-tresorerie.md` §1 à §6, §8 ; `comptabilite.md` §12 | `.claude/feuille-de-route.md` §13 ; `comptabilite.md` §2, §9 ; `conservation-et-effacements.md` §5 ; `demandes-repetees.md` §7 ; `lois-a-relire.md` §36 |
-| L105 | `comptabilite.md` §11, §13, §15 à §21 ; `emails-audit-fichiers.md` §37 | `.claude/feuille-de-route.md` §13 ; `comptabilite-cloture-banque-et-tresorerie.md` §3 ; `comptabilite.md` §14 ; `developpement.md` §28 ; `lois-a-relire.md` §36 |
-| L53 | `cabinet-hors-des-etablissements.md` §14 ; `production-comptable-du-cabinet.md` §1 à §3, §7 | `isolation-et-lectures.md` §8 ; `vitesse-et-tables-de-totaux.md` §10, §15 |
-| L54 | `lois-a-relire.md` §27 ; `production-comptable-du-cabinet.md` §4, §6 | `equipe-du-cabinet.md` §14 |
-| L55 | `production-comptable-du-cabinet.md` §5 | `production-comptable-du-cabinet.md` §1 |
-| L56 | `echanges-cabinet-client.md` §12 ; `emails-audit-fichiers.md` §19 ; `facture-electronique.md` §6 ; `production-comptable-du-cabinet.md` §8, §9 | — |
-| L57 | — | `comptabilite-cloture-banque-et-tresorerie.md` §7 |
-| L58 | — | — |
-| L59 | — | — |
-| L60 | `declaration-de-tva.md` §14 à §23 ; `demandes-repetees.md` §13 | `comptabilite-cloture-banque-et-tresorerie.md` §10 ; `declaration-de-tva.md` §26 à §28 |
-| L61 | — | — |
-| L62 | — | — |
-| L63 | — | `comptabilite-cloture-banque-et-tresorerie.md` §8 |
-| L64 | — | — |
-| L65 | `production-comptable-du-cabinet.md` §10, §11 | `comptabilite.md` §2 |
-| L66 | `production-comptable-du-cabinet.md` §16 à §19 | — |
-| L67 | `production-comptable-du-cabinet.md` §20 à §23 | — |
-| L68 | `lois-a-relire.md` §28 ; `production-comptable-du-cabinet.md` §24 | `production-comptable-du-cabinet.md` §20 |
-| L69 | `conservation-et-effacements.md` §21 ; `production-comptable-du-cabinet.md` §13 à §15 ; `tableau-de-bord.md` §16 | `cabinets.md` §7 ; `echanges-cabinet-client.md` §9 ; `equipe-du-cabinet.md` §13, §22 à §24 |
-| L70 | `cabinet-hors-des-etablissements.md` §12 ; `echanges-cabinet-client.md` §13 ; `equipe-du-cabinet.md` §26 | — |
-| L71 | `cabinet-hors-des-etablissements.md` §15 ; `conservation-et-effacements.md` §6 ; `demandes-repetees.md` §14 ; `lois-a-relire.md` §29 ; `missions-du-cabinet.md` §1 à §4 ; `tableau-de-bord.md` §17 ; `vitesse-et-tables-de-totaux.md` §16 | `comptes-et-equipe.md` §18 ; `echanges-cabinet-client.md` §6, §7 |
-| L72 | `lois-a-relire.md` §30 ; `missions-du-cabinet.md` §5, §6, §10, §11 | `cabinet-hors-des-etablissements.md` §15 ; `missions-du-cabinet.md` §1 ; `tableau-de-bord.md` §17 |
-| L73 | `missions-du-cabinet.md` §7, §9 | `cabinet-hors-des-etablissements.md` §15 ; `comptabilite-cloture-banque-et-tresorerie.md` §9 ; `missions-du-cabinet.md` §1 ; `tableau-de-bord.md` §17 |
-| L74 | `missions-du-cabinet.md` §8 | `cabinet-hors-des-etablissements.md` §15 ; `missions-du-cabinet.md` §1 ; `tableau-de-bord.md` §17 |
-| L75 | — | `missions-du-cabinet.md` §1, §9 |
-| L76 | `production-comptable-du-cabinet.md` §12 | — |
-| L77 | — | `missions-du-cabinet.md` §1, §9 |
-| L78 | `.claude/feuille-de-route.md` §15 ; `achats-et-stock.md` §17 à §22, §30 ; `catalogue.md` §16, §27, §29, §30 ; `conservation-et-effacements.md` §7, §13 ; `demandes-repetees.md` §15 ; `vitesse-et-tables-de-totaux.md` §13 | `achats-et-stock.md` §8, §14 ; `catalogue.md` §23, §28 ; `comptabilite-cloture-banque-et-tresorerie.md` §5 ; `demandes-repetees.md` §9 ; `emails-audit-fichiers.md` §7, §53 |
-| L79 | `.claude/feuille-de-route.md` §16 ; `conservation-et-effacements.md` §8, §24 à §26, §31 ; `demandes-repetees.md` §16 ; `tableau-de-bord.md` §12 ; `vitesse-et-tables-de-totaux.md` §14 | `achats-et-stock.md` §5 ; `catalogue.md` §32 ; `charges-et-tva.md` §4 ; `developpement.md` §19 ; `emails-audit-fichiers.md` §49, §50, §52, §53 ; `facture-electronique.md` §8 |
-| L80 | `.claude/feuille-de-route.md` §17 ; `caisse-et-clotures.md` §23 ; `conservation-et-effacements.md` §23, §27 à §29, §37 ; `demandes-repetees.md` §17 ; `demonstration.md` §13 à §16 ; `donnees-personnelles.md` §1 à §15, §17 à §19 ; `equipe-du-cabinet.md` §27 ; `lois-a-relire.md` §31 ; `outillage.md` §29 ; `tableau-de-bord.md` §18 ; `vitesse-et-tables-de-totaux.md` §17 | `CLAUDE.md` §27 ; `catalogue.md` §2 ; `connexion-et-securite.md` §25 ; `conservation-et-effacements.md` §2, §9, §20, §22, §30 ; `donnees-personnelles.md` §16 ; `echanges-cabinet-client.md` §11 ; `emails-audit-fichiers.md` §31, §82 ; `production-comptable-du-cabinet.md` §7 |
-| CT3 | — | `.claude/feuille-de-route.md` §9, §17 |
-| L82 | `.claude/feuille-de-route.md` §19 ; `conservation-et-effacements.md` §32 ; `demandes-repetees.md` §18 ; `integrations-et-paiement-en-ligne.md` §1 à §19 ; `lois-a-relire.md` §32 ; `tableau-de-bord.md` §19 ; `vitesse-et-tables-de-totaux.md` §18 | `abonnements-formules.md` §5, §8 ; `api-et-webhooks.md` §1 ; `comptabilite-cloture-banque-et-tresorerie.md` §7 ; `donnees-personnelles.md` §5 ; `ecrans.md` §23.4, §28, §29 ; `emails-audit-fichiers.md` §27 ; `isolation-et-lectures.md` §13, §14 ; `paiements-et-avoirs.md` §2, §5, §8 |
-| L83 | `.claude/feuille-de-route.md` §20 ; `abonnements-formules.md` §16 à §20, §23, §25 à §35 ; `abonnements.md` §1 à §49, §51 à §55, §57 ; `cabinets.md` §54 ; `conservation-et-effacements.md` §33 ; `demandes-repetees.md` §19 ; `emails-audit-fichiers.md` §29 ; `lois-a-relire.md` §33 ; `tableau-de-bord.md` §20 ; `vitesse-et-tables-de-totaux.md` §19 | `abonnements-formules.md` §1, §9 à §11, §14, §15, §21, §22, §24 ; `abonnements.md` §58 ; `caisse-et-clotures.md` §22 ; `donnees-personnelles.md` §3, §10 ; `integrations-et-paiement-en-ligne.md` §7 ; `outillage.md` §29 ; `societe-et-etablissements.md` §1, §3, §18 |
-| L84 | `.claude/feuille-de-route.md` §21 ; `abonnements.md` §50 ; `administration-de-l-editeur.md` §1 à §8, §10 à §14, §16 à §18, §20 à §28 ; `conservation-et-effacements.md` §36 ; `demandes-repetees.md` §21 ; `developpement.md` §21, §29 ; `emails-audit-fichiers.md` §30 ; `lois-a-relire.md` §34 ; `tableau-de-bord.md` §21 ; `vitesse-et-tables-de-totaux.md` §22 | `abonnements-formules.md` §16 ; `cabinets.md` §11, §12 ; `caisse-et-clotures.md` §25 ; `connexion-et-securite.md` §43, §44 ; `donnees-personnelles.md` §3, §4, §6, §7, §18 ; `ecrans.md` §38.5 ; `inscription-et-verification.md` §12 ; `integrations-et-paiement-en-ligne.md` §7, §15 ; `outillage.md` §29 ; `societe-et-etablissements.md` §1 |
-| L107 | `administration-de-l-editeur.md` §9, §19 ; `conservation-et-effacements.md` §35 ; `emails-audit-fichiers.md` §73 ; `inscription-et-verification.md` §11 | `.claude/feuille-de-route.md` §21 ; `caisse-et-clotures.md` §16 ; `demandes-repetees.md` §21 ; `societe-et-etablissements.md` §7, §25, §27 |
-| CT4 | — | `.claude/feuille-de-route.md` §9, §21 |
-| L85 | `organisation-du-travail.md` §5 | — |
-| L86 | — | `connexion-et-securite.md` §16 ; `ecrans.md` §1 à §6, §8 à §22, §24 à §26, §28, §30 à §35, §38, §41, §42, §46 |
-| L108 | `ecrans.md` §23.2, §23.3, §38.2 | `abonnements-formules.md` §6, §16 ; `activites-et-limites.md` §7 ; `ecrans.md` §23, §38.1 |
-| L87 | `administration-de-l-editeur.md` §15 ; `connexion-et-securite.md` §31 ; `outillage.md` §28 | `administration-de-l-editeur.md` §12 ; `developpement.md` §29 ; `ecrans.md` §29, §40 ; `emails-audit-fichiers.md` §20, §21, §63 ; `organisation-du-travail.md` §4 ; `outillage.md` §22, §24 |
-| L109 | `outillage.md` §26, §31 à §33 | — |
-| L110 | `abonnements.md` §56 ; `ecrans.md` §23.1 ; `nouveau-piliqi.md` §6, §16 à §19 ; `outillage.md` §27 | `.claude/feuille-de-route.md` §17 ; `abonnements-formules.md` §35 ; `donnees-personnelles.md` §5, §11 ; `ecrans.md` §23, §23.4 ; `nouveau-piliqi.md` §4 |
-| CT5 | — | `.claude/feuille-de-route.md` §9 |
-| L88 | `.claude/feuille-de-route.md` §23 ; `demonstration.md` §1, §2, §6 à §12, §17 à §25 ; `lois-a-relire.md` §35 ; `nouveau-piliqi.md` §7 | `.claude/feuille-de-route.md` §17 ; `administration-de-l-editeur.md` §13 ; `caisse-et-clotures.md` §24 ; `demonstration.md` §3, §4, §13 à §16 ; `nouveau-piliqi.md` §6, §8 |
+| `abonnements-formules.md` | L90, L09, L21, L96, L98, L93, L100, L48, L102, L82, L83, L84, L108, L110 | oui |
+| `abonnements.md` | L90, L09, L11, L21, L48, L69, L83, L84, L110 | non |
+| `achats-et-stock.md` | L03, L09, L11, L17, L18, L19, L23, L24, L96, L93, L33, L40, L42, L43, L44, L106, L78, L79 | oui |
+| `activites-et-limites.md` | L03, L09, L11, L97, L33, L106, L108 | non |
+| `administration-de-l-editeur.md` | L01, L91, L26, L53, L63, L70, L80, L82, L83, L84, L107, L87, L88 | oui |
+| `api-et-webhooks.md` | L82 | oui |
+| `cabinet-hors-des-etablissements.md` | L50, L102 | oui |
+| `cabinets-suite.md` | L48, L69, L70 | oui |
+| `cabinets.md` | L90, L24, L29, L46, L47, L48, L49, L50, L51, L69, L79, L83, L84 | oui |
+| `caisse-et-clotures.md` | L02, L05, L08, L20, L21, L22, L24, L94, L95, L96, L26, L27, L28, L30, L31, L33, L41, L42, L43, L103, L79, L80, L82, L84, L107, L87 | oui |
+| `catalogue.md` | L13, L14, L15, L17, L22, L24, L94, L95, L96, L27, L30, L31, L78, L79, L80 | oui |
+| `charges-et-tva.md` | L14, L34, L100, L35, L40, L79 | non |
+| `commission-paiement-en-ligne.md` | L83, L84 | oui |
+| `comptabilite-cloture-banque-et-tresorerie.md` | L36, L103, L104, L105, L57, L58, L61, L64, L82 | oui |
+| `comptabilite.md` | L37, L45, L52, L102, L103, L104, L105, L56, L66, L68, L72, L78 | oui |
+| `comptes-et-equipe.md` | L04, L05, L07, L08, L09, L12, L21, L22, L24, L94, L95, L96, L26, L27, L30, L31, L33, L34, L100, L35, L38, L43, L46, L47, L48, L49, L50, L71, L79, L80, L84 | oui |
+| `connexion-et-securite.md` | L04, L07, L08, L12, L35, L79, L80, L84, L86, L87 | oui |
+| `conservation-et-effacements.md` | L05, L48, L102, L104, L82, L83, L107 | oui |
+| `declaration-de-tva.md` | L22, L23, L35, L45, L60, L66, L78 | non |
+| `demandes-repetees.md` | L08, L97, L98, L99, L48, L102, L103, L104, L56, L79, L82, L83, L84, L107 | oui |
+| `demonstration.md` | L01, L80, L84, L88 | oui |
+| `developpement.md` | L91, L52, L105, L79, L80, L82, L84 | oui |
+| `devis.md` | L90, L25, L27, L97, L32, L82 | oui |
+| `documents-de-vente.md` | L03, L90, L11, L21, L22, L23, L24, L94, L95, L25, L27, L97, L98, L30, L31, L99, L32, L39, L43, L45, L82 | oui |
+| `donnees-personnelles.md` | L05, L80, L82, L84, L110 | non |
+| `echanges-cabinet-client.md` | L49, L52, L56, L67, L70 | non |
+| `ecrans.md` | L01, L05, L06, L08, L90, L12, L92, L13, L48, L78, L82, L86, L108, L87, L110 | oui |
+| `emails-audit-fichiers.md` | L05, L08, L90, L17, L20, L22, L23, L96, L25, L27, L97, L28, L31, L32, L100, L35, L51, L52, L105, L56, L60, L78, L79, L80, L82, L83, L84, L107 | oui |
+| `equipe-du-cabinet.md` | L47, L48, L55, L69, L70 | oui |
+| `facture-electronique.md` | L11, L34, L100, L38, L39, L40, L41, L45, L79 | oui |
+| `guichet-unique-oss.md` | L45 | non |
+| `hebergement-chantiers-location.md` | L21, L22, L24, L95, L27, L97, L98, L30, L31, L99, L32, L33, L39, L43, L45, L82 | oui |
+| `inscription-et-verification.md` | L03, L04, L09, L10, L11, L33, L106, L46, L48, L84, L107 | oui |
+| `integrations-et-paiement-en-ligne.md` | L22, L37, L103, L80, L82, L84, L110 | oui |
+| `isolation-cabinets.md` | L35, L45, L48, L49, L53, L71, L72, L79 | oui |
+| `isolation-espace-de-la-societe.md` | L28, L29, L34, L35, L36, L45, L103 | oui |
+| `isolation-et-lectures.md` | L03, L06, L08, L09, L10, L14, L24, L25, L36, L38, L46, L49, L79, L82, L83, L84, L86 | oui |
+| `livre-de-police-et-occasion.md` | L42, L43, L44, L106 | oui |
+| `lois-a-relire-suite.md` | L69, L83 | oui |
+| `lois-a-relire.md` | L89, L05, L90, L10, L11, L91, L92, L14, L16, L17, L19, L20, L21, L22, L24, L94, L95, L96, L25, L26, L27, L97, L98, L28, L29, L30, L31, L99, L32, L33, L34, L100, L35, L37, L38, L39, L40, L42, L43, L44, L106, L45, L46, L47, L51, L102, L104, L105, L54, L55, L57, L58, L59, L60, L63, L68, L69, L71, L72, L78, L79, L80, L82, L83, L84, L110, L88 | oui |
+| `methodes-du-cabinet.md` | L47, L55, L62, L63, L64 | oui |
+| `missions-du-cabinet.md` | L47, L66, L67, L68, L69, L71, L72, L73, L74, L75, L77 | oui |
+| `nouveau-piliqi.md` | L01, L90, L102, L80, L84, L110, L88 | oui |
+| `organisation-du-travail.md` | chaque lot | oui |
+| `outillage.md` | L01, L02, L89, L05, L08, L90, L20, L100, L45, L103, L80, L82, L84, L85, L87, L109, L110, CT5 | oui |
+| `paiements-et-avoirs.md` | L08, L22, L23, L24, L27, L97, L32, L33, L39, L52, L79, L82, L84 | oui |
+| `place-des-documents.md` | L90, L11, L83 | oui |
+| `prix-et-tva-des-achats.md` | L17, L18, L40, L103, L79 | non |
+| `prix-et-tva.md` | L15, L16, L17, L18, L19, L21, L23, L24, L94, L96, L30, L31, L32, L39, L45 | oui |
+| `production-comptable-du-cabinet.md` | L45, L60, L66, L67, L68, L69, L76, L77 | oui |
+| `prorata-et-credit-de-tva.md` | L35 | non |
+| `regime-micro-et-reel.md` | L37, L102, L105 | non |
+| `securite-du-code.md` | L83 | oui |
+| `societe-et-etablissements.md` | L02, L03, L09, L10, L11, L16, L33, L34, L35, L106, L46, L78, L84, L107 | oui |
+| `tableau-de-bord.md` | L04, L91, L92, L21, L24, L29, L36, L46, L48, L102, L63, L69, L71, L79, L82, L83, L84 | oui |
+| `tables-de-la-base-suite.md` | L48, L70 | oui |
+| `tables-de-la-base.md` | L90 | oui |
+| `territoires-et-ventes-hors-de-france.md` | L02, L11, L45 | oui |
+| `tva-exigible-et-regimes.md` | L10, L11, L16, L22, L23, L35, L45, L60 | non |
+| `tva-sur-la-marge.md` | L43 | oui |
+| `vitesse-et-tables-de-totaux.md` | L91, L45, L102, L82, L83 | oui |
 
-Valent dans chaque lot (« * »), après leur premier lot : `CLAUDE.md` §1 à §19, §21 à §23, §26 à §35 ; `.claude/feuille-de-route.md` §7 ; `abonnements-formules.md` §2, §12, §13 ; `catalogue.md` §22 ; `comptabilite.md` §6 ; `comptes-et-equipe.md` §24 ; `conservation-et-effacements.md` §3, §9 ; `demandes-repetees.md` §1, §22 à §24 ; `developpement.md` §1 à §8, §10 à §18, §20, §22 à §28 ; `documents-de-vente.md` §1 ; `ecrans.md` §1 à §14, §16 à §22, §24 à §26, §28, §30 à §35, §39, §41, §42, §46, §23.4 ; `emails-audit-fichiers.md` §22, §23, §45, §46 ; `equipe-du-cabinet.md` §25 ; `inscription-et-verification.md` §13 ; `isolation-et-lectures.md` §1 à §6, §8, §12, §21 ; `lois-a-relire.md` §1 ; `nouveau-piliqi.md` §1 à §5, §9 à §15, §20 ; `organisation-du-travail.md` §1 à §3, §6 à §33 ; `outillage.md` §1 à §9, §11, §12, §15, §16, §18, §20, §23, §25, §30, §20.1 ; `paiements-et-avoirs.md` §14 ; `prix-et-tva.md` §1, §7, §17 ; `tva-exigible-et-regimes.md` §1 ; `vitesse-et-tables-de-totaux.md` §1 à §4, §6 à §8.
-
-### 4.3 Lots L89 à L110 et ce que le plan tranche
-
-Le numéro d'un lot ne change jamais et ne dit pas sa place, que 3.1 donne.
-
-| Lot | Titre | Place dans l'ordre | Phase |
-| --- | --- | --- | --- |
-| L89 | Passage sous faketime aux changements d'heure et d'année | après L02 | Socle et fondations |
-| L90 | Formule de la société et garde des fonctions | après L08 | Socle et fondations |
-| L91 | Tables de totaux et vérification de chaque nuit | après L12 | Socle et fondations |
-| L92 | Compteurs des listes | après L91 | Socle et fondations |
-| L93 | Commandes aux fournisseurs | après L98 | Ventes, caisse sécurisée et activités des établissements |
-| L94 | Éco-contribution et copie privée | après L24 | Ventes, caisse sécurisée et activités des établissements |
-| L95 | Garantie légale de conformité sur le ticket | après L94 | Ventes, caisse sécurisée et activités des établissements |
-| L96 | Déclinaisons par modèle et remise de fidélité | après L95 | Ventes, caisse sécurisée et activités des établissements |
-| L97 | Devis signé hors de l'établissement et rétractation | après L27 | Ventes, caisse sécurisée et activités des établissements |
-| L98 | Factures répétées et bon de livraison | après L97 | Ventes, caisse sécurisée et activités des établissements |
-| L99 | Réservation non honorée | après L31 | Ventes, caisse sécurisée et activités des établissements |
-| L100 | Barème kilométrique et notes de frais | après L34 | Espace de la société, comptabilité et facture électronique |
-| L102 | Comptabilité générale de la société | après L52 | Comptabilité de la société (étape 5) |
-| L103 | Banque de la société et rapprochement des achats et de la banque | après L102 | Comptabilité de la société (étape 5) |
-| L104 | Clôture, inventaire et comptes annuels de la société | après L103 | Comptabilité de la société (étape 5) |
-| L105 | Régime micro et passage au réel | après L104 | Comptabilité de la société (étape 5) |
-| L106 | Registre des métaux précieux et fiche individuelle de police | après L44 | Occasion (étape 14) et guichet unique OSS |
-| L107 | Procédures à l'écran de l'éditeur | après L84 | Étapes 7 à 13 de la feuille de route |
-| L108 | Pages d'aide et « Écrire à l'éditeur » | après L86 | Mise en production |
-| L109 | Hébergement chez Scaleway et test de restauration trimestriel | après L87 | Mise en production |
-| L110 | Site public et pages légales | après L109 | Mise en production |
-
-Ce que le plan tranche (les renvois « écart N de 4.3 » mènent à ces numéros) :
-
-1. L90 installe dans le socle les fonctions datées de la société et leur garde ; L83 n'écrit que l'abonnement, sa facturation et son encaissement ; chaque lot qui code une fonction y branche sa garde quand il la code (décision de l'éditeur).
-2. Factures comptées et cumuls du régime micro : chaque table naît avec son premier écrivain (L21, L22, L40), dans la transaction de l'émission, de la réception ou de l'encaissement, comme toute table de totaux (L91) ; L83 et L105 les lisent.
-3. Comptes du forfait : L04 et L12 gardent chaque état d'un compte daté, au jour près ; L83 les lit.
-4. Effacements : L05 installe la fonction unique et sa liste fermée ; L79 et L80 y ajoutent leurs lignes.
-5. L78 ne fait aucune fiche de transfert entre établissements (`achats-et-stock.md`, `societe-et-etablissements.md`).
-6. Banque de la société : L103 crée `comptes_bancaires_societe` et `operations_bancaires`, remplies par l'import des relevés, sans service extérieur ; L57 tient la banque d'un dossier du cabinet.
-7. Aucun graphique ne s'exporte (décision de l'éditeur) : la section est rangée en L29, L36 en renvoi.
-8. Le site public et les pages légales (étape 15) sont dans L110, avant CT5 ; chaque page attend l'accord de l'éditeur sur son image.
-9. Les procédures de l'éditeur à l'écran sont dans L107, juste après L84 et avant CT4.
-10. L'encaissement de l'éditeur n'est pas le paiement par Stripe des factures des sociétés : L82 dépend de L90, L97, L103 et des lots de vente ; L83 de L90 et des lots qu'il lit.
-11. Dans `lois-a-relire.md`, « Comptabilité de la société » se lit en L102, L104 et L105, et « Intégrations externes » en L82.
-12. 4.1 range chaque section de `CLAUDE.md`, de la feuille de route et des fichiers de `.claude/rules/`, hors `laravel-boost/`.
-13. Les notes de frais du compte (S82) sont en L100, avec les indemnités kilométriques.
-14. 4.2 donne l'inverse de 4.1 : les sections de chaque lot.
-15. La fiche individuelle de police et le registre des métaux précieux se tiennent hors de PILIQI (`activites-et-limites.md`) : L106 code seulement leur mention à la case de l'activité et dans l'aide.
-16. L'adresse de collecte d'un dossier attend l'accord de l'éditeur sur un service : L56 la porte en attente.
-17. L36 code la « Trésorerie » sans le solde de la banque ni « Semaines à venir », que L103 ajoute.
-18. La rétractation se code en L97, avec le devis signé hors de l'établissement, après L27, qui l'envoie.
-19. Partie 5 : S92 en L92, S82 en L100, S112 en L36 (et L59 pour le cabinet).
-20. 5.9 dit l'état de chaque service extérieur selon `outillage.md` ; aucun lot ne code un service sans l'accord de l'éditeur.
-21. Les prix, le forfait et les fonctions suivent `abonnements-formules.md` : L90 et L83.
-22. CT2 teste l'étape 5 de L35 et L37, CT3 teste L102 à L105 ; chaque campagne couvre les lots d'avant elle dans l'ordre de 3.1.
-23. À l'année, les factures se comptent sur l'année payée (décision de l'éditeur) : L83 le code, comme `abonnements-formules.md` l'écrit.
-
-### 4.4 Questions ouvertes et lois à relire, lot par lot
-
-Une question ouverte est nommée par le lot qui code sa règle, sans être tranchée : le lot code la règle écrite, et une réponse de l'éditeur, quand elle vient, change la règle (`organisation-du-travail.md`). Les éléments de `lois-a-relire.md` sont donnés sous le lot où ce fichier les range ; « relire dès » nomme un lot plus tôt dans l'ordre qui code déjà la règle visée, comme le veut ce fichier (« si le plan change, un élément se relit au premier lot qui code la règle qu'il vise »).
-
-| Lot | Questions ouvertes (numéro : sections) | Lois à relire |
-| --- | --- | --- |
-| L01 | sans numéro : `outillage.md` §22 | — |
-| L02 | — | S288 |
-| L03 | S257 : `isolation-et-lectures.md` §12 | — |
-| L04 | S257 : `comptes-et-equipe.md` §29 | — |
-| L05 | S257 : `emails-audit-fichiers.md` §27 | S171 |
-| L06 | S243 : `ecrans.md` §29 | — |
-| L07 | S257 : `connexion-et-securite.md` §16, `connexion-et-securite.md` §17, `connexion-et-securite.md` §19 | — |
-| L90 | S067 : `abonnements-formules.md` §2, `abonnements-formules.md` §5 ; S097 : `abonnements-formules.md` §15 ; S108 : `abonnements-formules.md` §15 ; S141 : `abonnements-formules.md` §2 | — |
-| L09 | S152 : `inscription-et-verification.md` §5 | — |
-| L10 | S067 : `isolation-espace-de-la-societe.md` §2, `societe-et-etablissements.md` §23, `tva-exigible-et-regimes.md` §31 | S014, S010, S017, S033, S072, S153, S154, S168, S172, S067 |
-| L91 | S191 : `vitesse-et-tables-de-totaux.md` §6 | — |
-| L14 | — | S287 |
-| L16 | S016 : `prix-et-tva.md` §14, `prix-et-tva.md` §5 ; S018 : `prix-et-tva.md` §14, `prix-et-tva.md` §5 | S019, S028, S036, S278, S280 |
-| L17 | — | S015, S037, S279 |
-| L19 | — | S022 |
-| L20 | — | S073 |
-| L21 | S045 : `caisse-et-clotures.md` §12 ; S057 : `caisse-et-clotures.md` §12 ; S067 : `comptabilite.md` §14 ; S257 : `caisse-et-clotures.md` §12 | S026, S027, S030 |
-| L22 | S257 : `paiements-et-avoirs.md` §5, `paiements-et-avoirs.md` §8 | S023, S025, S074 |
-| L24 | — | S075 (voir sous le tableau) |
-| L25 | — | S029, S032 |
-| L26 | S067 : `caisse-et-clotures.md` §20 | — |
-| L98 | sans numéro : `documents-de-vente.md` §16 | — |
-| L28 | — | S286 (voir sous le tableau), S161, S067 |
-| L29 | — | S086, S281 |
-| L31 | — | S024 (voir sous le tableau), S034 (voir sous le tableau) |
-| L32 | — | S020, S031 |
-| L34 | S047 : `charges-et-tva.md` §15 ; S064 : `charges-et-tva.md` §15, `charges-et-tva.md` §2 ; S093 : `charges-et-tva.md` §4 ; S205 : `charges-et-tva.md` §15, `charges-et-tva.md` §2 | S077, S085, S289 |
-| L35 | S016 : `charges-et-tva.md` §9 ; S018 : `charges-et-tva.md` §9 | S061, S092 (voir sous le tableau) |
-| L37 | S042 : `comptabilite.md` §6 ; S054 : `comptabilite.md` §6 ; S065 : `comptabilite.md` §6 ; S067 : `comptabilite.md` §5 ; S191 : `vitesse-et-tables-de-totaux.md` §15 | S083 |
-| L38 | — | S080 |
-| L42 | — | S087 (voir sous le tableau), S162 |
-| L43 | — | S088 (voir sous le tableau) |
-| L45 | — | S035 |
-| L46 | S205 : `cabinets.md` §12 | S232 |
-| L47 | — | S228 |
-| L48 | S095 : `isolation-cabinets.md` §4 ; S190 : `isolation-cabinets.md` §2 ; S192 : `isolation-cabinets.md` §2, `isolation-et-lectures.md` §7 ; S198 : `isolation-cabinets.md` §2, `isolation-et-lectures.md` §7 ; S202 : `isolation-cabinets.md` §4 ; S205 : `isolation-cabinets.md` §3 | — |
-| L52 | S064 : `isolation-cabinets.md` §6 ; S192 : `vitesse-et-tables-de-totaux.md` §11 ; S198 : `vitesse-et-tables-de-totaux.md` §11 ; S205 : `isolation-cabinets.md` §6 | — |
-| L102 | S065 : `comptabilite.md` §3 | S089, S067 |
-| L104 | S067 : `comptabilite-cloture-banque-et-tresorerie.md` §1, `comptabilite-cloture-banque-et-tresorerie.md` §3 ; S068 : `comptabilite-cloture-banque-et-tresorerie.md` §6 | — |
-| L105 | S067 : `comptabilite.md` §13, `comptabilite.md` §15, `comptabilite.md` §16, `comptabilite.md` §17, `comptabilite.md` §18, `comptabilite.md` §19, `comptabilite.md` §20, `comptabilite.md` §21, `emails-audit-fichiers.md` §37 | — |
-| L54 | — | S082 (voir sous le tableau) |
-| L56 | sans numéro : `emails-audit-fichiers.md` §19 | — |
-| L68 | — | S229, S230 |
-| L71 | — | S220 |
-| L72 | — | S223, S224 |
-| L80 | S251 : `donnees-personnelles.md` §7 ; S257 : `donnees-personnelles.md` §5, `donnees-personnelles.md` §7 | S170 |
-| L82 | S251 : `conservation-et-effacements.md` §32 ; S252 : `vitesse-et-tables-de-totaux.md` §18 ; S257 : `conservation-et-effacements.md` §32, `demandes-repetees.md` §18, `integrations-et-paiement-en-ligne.md` §1, `integrations-et-paiement-en-ligne.md` §15, `integrations-et-paiement-en-ligne.md` §3, `integrations-et-paiement-en-ligne.md` §5, `integrations-et-paiement-en-ligne.md` §6, `integrations-et-paiement-en-ligne.md` §7, `tableau-de-bord.md` §19, `vitesse-et-tables-de-totaux.md` §18 | S268, S282, S283, S284, S257 |
-| L83 | Q24.2 : `abonnements.md` §1 ; Q24.3 : `abonnements.md` §1 ; Q24.5 : `.claude/feuille-de-route.md` §20, `abonnements.md` §1, `abonnements.md` §22 ; Q24.6 : `abonnements.md` §1 ; Q24.13 : `abonnements.md` §1 ; S096 : `.claude/feuille-de-route.md` §20, `abonnements.md` §6 ; S097 : `abonnements-formules.md` §16 ; S133 : `abonnements-formules.md` §16 ; S135 : `abonnements.md` §52 ; S136 : `abonnements.md` §52, `abonnements.md` §6 ; S253 : `.claude/feuille-de-route.md` §20 | S156, S158, S159, S169 |
-| L84 | Q25.7 : `.claude/feuille-de-route.md` §21, `administration-de-l-editeur.md` §1 ; Q25.10 : `.claude/feuille-de-route.md` §21, `administration-de-l-editeur.md` §1, `administration-de-l-editeur.md` §3 ; S133 : `administration-de-l-editeur.md` §3 ; S134 : `administration-de-l-editeur.md` §3 ; S251 : `developpement.md` §29 ; S257 : `administration-de-l-editeur.md` §28, `developpement.md` §29 | S167 |
-| L109 | — | — |
-| L88 | — | S276 (voir sous le tableau) |
-
-Éléments dont la règle visée est dans une section qu'un lot plus tôt dans l'ordre code aussi : l'élément se relit au premier de ces lots qui code la phrase visée, sinon sous son lot.
-
-- S075, rangé sous L24 : `caisse-et-clotures.md` §5 (L24) ; `paiements-et-avoirs.md` §3 (L22) ; lots plus tôt : L22.
-- S286, rangé sous L28 : `developpement.md` §19 (L08, L79) ; lots plus tôt : L08.
-- S024, rangé sous L31 : `hebergement-chantiers-location.md` §2 (L31) ; `tableau-de-bord.md` §9 (L29, L31, L32, L33) ; `outillage.md` §16 (principe de chaque lot) ; lots plus tôt : L29.
-- S034, rangé sous L31 : `territoires-et-ventes-hors-de-france.md` §7 (L16) ; lots plus tôt : L16.
-- S092, rangé sous L35 : `charges-et-tva.md` §4 (L34, L79) ; `declaration-de-tva.md` §29 (L35) ; lots plus tôt : L34.
-- S087, rangé sous L42 : `livre-de-police-et-occasion.md` §4 (L42) ; `societe-et-etablissements.md` §26 (L11) ; lots plus tôt : L11.
-- S088, rangé sous L43 : `livre-de-police-et-occasion.md` §10 (L42) ; lots plus tôt : L42.
-- S082, rangé sous L54 : `comptabilite.md` §5 (L37, L102) ; `production-comptable-du-cabinet.md` §5 (L55) ; lots plus tôt : L37, L102.
-- S276, rangé sous L88 : `ecrans.md` §23.1 (L110) ; lots plus tôt : L110.
-
-### 4.5 Étapes de la feuille de route
+### 4.2 Étapes de la feuille de route
 
 | Étape | Lots |
 | --- | --- |
 | 0 · Nouveau PILIQI, conçu dans la maquette et le cahier | condition de départ de L01 (« commence à créer le code ») ; ce plan. Le lot CIBS n'a pas de lot à part : la TVA au CIBS s'écrit dès L16 et L21 (S14), et chaque calcul suit la loi à sa date (1.3) |
-| 1 · Corrections et architecture société, établissements, membres | L01 à L33 (L30 à L33 : activités des établissements, TA) ; L89 à L99, ajoutés par le relevé des lots |
+| 1 · Corrections et architecture société, établissements, membres | L01 à L33 (L30 à L33 : activités des établissements, TA) ; L89 à L99 |
 | 1 bis · Campagne de tests initiale | CT1, relancée en CT2, CT3, CT4 et CT5 |
 | 2 · Intégration SUPER PDP | L38 à L41 |
 | 3 · Caisse sécurisée, fin | L20, L21, L24, L26 |
@@ -5019,12 +3113,12 @@ Une question ouverte est nommée par le lot qui code sa règle, sans être tranc
 | 9 · Données personnelles, puis relance de la campagne | L80, CT3 |
 | 10 · API v1 et webhooks | sans objet ; L01 écrit le test « aucune route /api » |
 | 11 · Paiement d'une facture par un lien Stripe | L82 |
-| 12 · Abonnements | L90 (formule et garde des fonctions), L83 |
+| 12 · Abonnements | L90 (fonctions prises et garde commune), L83, et l'onglet « Commissions » de l'éditeur en L84 |
 | 13 · Administration de l'éditeur, puis relance de la campagne | L84, L107, CT4 |
 | 14 · Achats auprès de particuliers | L42, L43, L44, L106, puis L45, le guichet unique OSS, que TA, D10, place après l'étape 14 |
 | 15 · Mise en production | L85, L86, L108, L87, L109, L110, CT5, L88 |
 
-### 4.6 Modules et sections du cahier
+### 4.3 Modules et sections du cahier
 
 | `cahier/1` | Lots |
 | --- | --- |
@@ -5064,268 +3158,7 @@ Une question ouverte est nommée par le lot qui code sa règle, sans être tranc
 | § 33 · Recette R01 à R37 | L53 à L77, famille `recette` des cas de référence |
 | § 34 · Lotissement | l'ordre de 3.1 : tout se code, P1 à P3, lot par lot |
 
-### 4.7 Écrans de la maquette
-
-Les 229 écrans d'`ECRANS.md`. Un écran cité par plusieurs lots se construit dans le premier ; chaque lot suivant y ajoute sa part.
-
-| N° | Écran | Lots |
-| --- | --- | --- |
-| 001 | Tableau de bord · établissement MTR | L29 |
-| 002 | Charges de l'établissement · établissement MTR | L34, L79 |
-| 003 | La société · établissement MTR | L11 |
-| 004 | Caisse · établissement MTR | L24, L43 |
-| 005 | Clients · établissement MTR | L13 |
-| 006 | Devis · établissement MTR | L25 |
-| 007 | Factures · établissement MTR | L21 |
-| 008 | Avoirs · établissement MTR | L23 |
-| 009 | Paiements · établissement MTR | L22 |
-| 010 | Les caisses · établissement MTR | L24 |
-| 011 | Clôtures de caisse · établissement MTR | L21, L26 |
-| 012 | E-reporting · établissement MTR | L41 |
-| 013 | Caisse sécurisée · établissement MTR | L20 |
-| 014 | Télécharger les documents · établissement MTR | L28, L79 |
-| 015 | Produits · établissement MTR | L17 |
-| 016 | Services · établissement MTR | L15 |
-| 017 | Fournisseurs · établissement MTR | L14, L79 |
-| 018 | Factures d’achat · établissement MTR | L17, L79 |
-| 019 | Avoirs fournisseur · établissement MTR | L18, L79 |
-| 020 | Inventaire d’ouverture · établissement MTR | L19, L43, L78 |
-| 021 | Livre de police · établissement MTR | L42 |
-| 022 | Coordonnées · établissement MTR | L11 |
-| 023 | Équipe de l'établissement · établissement MTR | L12 |
-| 024 | Postes reconnus · établissement MTR | L07 |
-| 025 | Factures et devis · établissement MTR | L21 |
-| 026 | Prix de vente · établissement MTR | L19 |
-| 027 | Relances · établissement MTR | L27 |
-| 028 | Tableau de bord · établissement VIN | L29 |
-| 029 | La société · établissement VIN | L11 |
-| 030 | Caisse · établissement VIN | L24, L43 |
-| 031 | Clients · établissement VIN | L13 |
-| 032 | Devis · établissement VIN | L25 |
-| 033 | Factures · établissement VIN | L21 |
-| 034 | Avoirs · établissement VIN | L23 |
-| 035 | Paiements · établissement VIN | L22 |
-| 036 | Ma caisse · établissement VIN | L24 |
-| 037 | Produits · établissement VIN | L17 |
-| 038 | Services · établissement VIN | L15 |
-| 039 | Livre de police · établissement VIN | L42 |
-| 040 | Tableau de bord · établissement LYO | L29 |
-| 041 | Charges de l'établissement · établissement LYO | L34, L79 |
-| 042 | La société · établissement LYO | L11 |
-| 043 | Caisse · établissement LYO | L24, L43 |
-| 044 | Clients · établissement LYO | L13 |
-| 045 | Devis · établissement LYO | L25 |
-| 046 | Factures · établissement LYO | L21 |
-| 047 | Avoirs · établissement LYO | L23 |
-| 048 | Paiements · établissement LYO | L22 |
-| 049 | Les caisses · établissement LYO | L24 |
-| 050 | Clôtures de caisse · établissement LYO | L21, L26 |
-| 051 | E-reporting · établissement LYO | L41 |
-| 052 | Caisse sécurisée · établissement LYO | L20 |
-| 053 | Télécharger les documents · établissement LYO | L28, L79 |
-| 054 | Produits · établissement LYO | L17 |
-| 055 | Services · établissement LYO | L15 |
-| 056 | Fournisseurs · établissement LYO | L14, L79 |
-| 057 | Factures d’achat · établissement LYO | L17, L79 |
-| 058 | Avoirs fournisseur · établissement LYO | L18, L79 |
-| 059 | Inventaire d’ouverture · établissement LYO | L19, L43, L78 |
-| 060 | Coordonnées · établissement LYO | L11 |
-| 061 | Équipe de l'établissement · établissement LYO | L12 |
-| 062 | Postes reconnus · établissement LYO | L07 |
-| 063 | Factures et devis · établissement LYO | L21 |
-| 064 | Prix de vente · établissement LYO | L19 |
-| 065 | Relances · établissement LYO | L27 |
-| 066 | Créer Devis · établissement MTR | L25, L32 |
-| 067 | Créer Facture · établissement MTR | L21, L22, L31, L32, L43 |
-| 068 | Nouvel avoir · établissement MTR | L23 |
-| 069 | Nouveau paiement · établissement MTR | L22 |
-| 070 | Nouveau produit · établissement MTR | non codé (S148), décision écrite en L17 |
-| 071 | Nouveau service · établissement MTR | L15 |
-| 072 | Nouveau fournisseur · établissement MTR | L14, L79 |
-| 073 | Nouvelle facture d’achat · établissement MTR | L17, L79 |
-| 074 | Créer Client · établissement MTR | L13 |
-| 075 | Bonjour J. Morel | L36 |
-| 076 | Stock et occasions · Registre des objets | L44 |
-| 077 | Stock et occasions · Livre de police | L42 |
-| 078 | Stock et occasions · Dépôt-vente | L44 |
-| 079 | Stock et occasions · TVA sur marge | L43, L44 |
-| 080 | Charges | L34, L79 |
-| 081 | TVA | L35 |
-| 082 | Trésorerie | L36 |
-| 083 | Impôts et taxes | L77 |
-| 084 | Rémunérations | L71 |
-| 085 | Associés et dividendes | L72, L77 |
-| 086 | Ventes | L36 |
-| 087 | Achats et dépenses | L36 |
-| 088 | Vue d’ensemble | L52 |
-| 089 | À faire | L52 |
-| 090 | Messages | L52 |
-| 091 | Documents | L52, L67, L73 |
-| 092 | Banque | L57 |
-| 093 | Comptabilité | L70 |
-| 094 | Déclarations | L60 |
-| 095 | Paie | L71 |
-| 096 | Juridique | L72 |
-| 097 | Mission et honoraires | L69 |
-| 098 | SAS Atelier Morel | L70 |
-| 099 | Liaison et partage | L48, L49 |
-| 100 | Identité et paramètres fiscaux | L09, L10 |
-| 101 | Comptes et rôles | L12 |
-| 102 | Journal d’audit | L05 |
-| 103 | Cabinet comptable | L48, L49, L50 |
-| 104 | Vérification de la société | L09 |
-| 105 | Établissements | L11 |
-| 106 | Paramètres fiscaux de la société | L10 |
-| 107 | Les caisses | L24 |
-| 108 | Télécharger les documents | L28, L37, L79 |
-| 109 | Stock et occasions | L44 |
-| 110 | Bonjour Claire | L48 |
-| 111 | Atelier Morel · Synthèse | L53 |
-| 112 | Atelier Morel · Fiche | L53 |
-| 113 | Atelier Morel · Pièces | L56, L79 |
-| 114 | Atelier Morel · Charges | L49, L79 |
-| 115 | Atelier Morel · Banque | L57 |
-| 116 | Atelier Morel · Écritures | L55 |
-| 117 | Atelier Morel · Comptes | L54 |
-| 118 | Atelier Morel · TVA | L60 |
-| 119 | Atelier Morel · Contrôles | L63 |
-| 120 | Atelier Morel · Conseil et IS | L66, L73 |
-| 121 | Atelier Morel · Mission | L69 |
-| 122 | Atelier Morel · Échanges | L52 |
-| 123 | Hôtel des Tilleuls · Synthèse | L53 |
-| 124 | Hôtel des Tilleuls · Fiche | L53 |
-| 125 | Hôtel des Tilleuls · Pièces | L56 |
-| 126 | Hôtel des Tilleuls · Charges | L49 |
-| 127 | Hôtel des Tilleuls · Banque | L57 |
-| 128 | Hôtel des Tilleuls · Écritures | L55 |
-| 129 | Hôtel des Tilleuls · Comptes | L54 |
-| 130 | Hôtel des Tilleuls · TVA | L60 |
-| 131 | Hôtel des Tilleuls · Contrôles | L63 |
-| 132 | Hôtel des Tilleuls · Conseil et IS | L66, L73 |
-| 133 | Hôtel des Tilleuls · Mission | L69 |
-| 134 | Hôtel des Tilleuls · Échanges | L52 |
-| 135 | Dr A. K. · Synthèse | L53 |
-| 136 | Dr A. K. · Fiche | L53 |
-| 137 | Dr A. K. · Recettes et dépenses | L76 |
-| 138 | Dr A. K. · Déclaration 2035 | L76 |
-| 139 | Dr A. K. · Contrôles | L63 |
-| 140 | Dr A. K. · Mission | L69 |
-| 141 | Dr A. K. · Échanges | L52 |
-| 142 | Lebrun Mobile · Synthèse | L53 |
-| 143 | Lebrun Mobile · Fiche | L53 |
-| 144 | Lebrun Mobile · Pièces | L56 |
-| 145 | Lebrun Mobile · Ventes et achats | L49 |
-| 146 | Lebrun Mobile · Charges | L49 |
-| 147 | Lebrun Mobile · Banque | L57 |
-| 148 | Lebrun Mobile · Écritures | L55 |
-| 149 | Lebrun Mobile · Comptes | L54 |
-| 150 | Lebrun Mobile · TVA | L60 |
-| 151 | Lebrun Mobile · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 152 | Lebrun Mobile · Contrôles | L63 |
-| 153 | Lebrun Mobile · Conseil et IS | L66, L73 |
-| 154 | Lebrun Mobile · Mission | L69 |
-| 155 | Lebrun Mobile · Échanges | L52 |
-| 156 | Mobile Express · Synthèse | L53 |
-| 157 | Mobile Express · Fiche | L53 |
-| 158 | Mobile Express · Pièces | L56 |
-| 159 | Mobile Express · Ventes et achats | L49 |
-| 160 | Mobile Express · Charges | L49 |
-| 161 | Mobile Express · Banque | L57 |
-| 162 | Mobile Express · Écritures | L55 |
-| 163 | Mobile Express · Comptes | L54 |
-| 164 | Mobile Express · TVA | L60 |
-| 165 | Mobile Express · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 166 | Mobile Express · Contrôles | L63 |
-| 167 | Mobile Express · Conseil et IS | L66, L73 |
-| 168 | Mobile Express · Mission | L69 |
-| 169 | Mobile Express · Échanges | L52 |
-| 170 | Troc Multimédia · Synthèse | L53 |
-| 171 | Troc Multimédia · Fiche | L53 |
-| 172 | Troc Multimédia · Pièces | L56 |
-| 173 | Troc Multimédia · Ventes et achats | L49 |
-| 174 | Troc Multimédia · Charges | L49 |
-| 175 | Troc Multimédia · Banque | L57 |
-| 176 | Troc Multimédia · Écritures | L55 |
-| 177 | Troc Multimédia · Comptes | L54 |
-| 178 | Troc Multimédia · TVA | L60 |
-| 179 | Troc Multimédia · Stock et occasions | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 180 | Troc Multimédia · Contrôles | L63 |
-| 181 | Troc Multimédia · Conseil et IS | L66, L73 |
-| 182 | Troc Multimédia · Mission | L69 |
-| 183 | Troc Multimédia · Échanges | L52 |
-| 184 | Maison Ferrand · Synthèse | L53 |
-| 185 | Maison Ferrand · Fiche | L53 |
-| 186 | Maison Ferrand · Pièces | L56 |
-| 187 | Maison Ferrand · Ventes et achats | L49 |
-| 188 | Maison Ferrand · Charges | L49 |
-| 189 | Maison Ferrand · Banque | L57 |
-| 190 | Maison Ferrand · Écritures | L55 |
-| 191 | Maison Ferrand · Comptes | L54 |
-| 192 | Maison Ferrand · TVA | L60 |
-| 193 | Maison Ferrand · Contrôles | L63 |
-| 194 | Maison Ferrand · Conseil et IS | L66, L73 |
-| 195 | Maison Ferrand · Mission | L69 |
-| 196 | Maison Ferrand · Échanges | L52 |
-| 197 | Mobile Express · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 198 | Mobile Express · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 199 | Mobile Express · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 200 | Mobile Express · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 201 | Troc Multimédia · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 202 | Troc Multimédia · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 203 | Troc Multimédia · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 204 | Troc Multimédia · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 205 | Lebrun Mobile · Stock et occasions · Registre des objets | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 206 | Lebrun Mobile · Stock et occasions · Livre de police | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 207 | Lebrun Mobile · Stock et occasions · Dépôt-vente | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 208 | Lebrun Mobile · Stock et occasions · TVA sur marge | retiré (étude de la partie 14, C14.3 et C14.4) |
-| 209 | Cabinet Exemple | L48, L69 |
-| 210 | Collaborateurs | L47 |
-| 211 | Vérification du cabinet | L46 |
-| 212 | Identité du cabinet | L46 |
-| 213 | Clients | L48 |
-| 214 | Télécharger les documents | L49 |
-| 215 | Journal d’audit | L51 |
-| 216 | À traiter | L63 |
-| 217 | Échéancier | L60 |
-| 218 | Messagerie | L52 |
-| 219 | Équipe et droits | L47 |
-| 220 | Veille et mises à jour | L69 |
-| 221 | Journal d’audit | L51 |
-| 222 | Atelier Morel · Paie et DSN | L71 |
-| 223 | Atelier Morel · Juridique | L72 |
-| 224 | Hôtel des Tilleuls · Juridique | L72 |
-| 225 | Lebrun Mobile · Juridique | L72 |
-| 226 | Mobile Express · Juridique | L72 |
-| 227 | Troc Multimédia · Juridique | L72 |
-| 228 | Maison Ferrand · Juridique | L72 |
-| 229 | Juridique | L72 |
-
-Les lots ajoutés par le relevé citent, dans leur « Écrans », leurs images de `en-cours/` (études des parties et des logiciels comparables, site public). Les pages légales (L110) sont dessinées et acceptées (N9 à N12 de `images-module-2b/`) ; la connexion du compte Stripe par Stripe Connect et le choix des traceurs de Stripe (L82), et la sortie du micro (L105), sont dessinés.
-
-### 4.8 Ce que la couverture a trouvé, et ce que le plan en fait
-
-- **Écrans** : aucun des 229 écrans n'est sans lot. Seul 070 « Nouveau produit » ne se code pas : un produit suivi en stock naît d'un achat, d'un inventaire d'ouverture ou du livre de police (S148) ; l'article fabriqué a son propre écran, qui attend la maquette (TA, partie 7.1) ; L17 le dit.
-- **Étapes, modules, fichiers de règles** : aucun sans lot ; chaque section des règles a son lot (4.1, relevé des lots).
-- **Écrans nécessaires que la maquette ne montre pas** : aucun.
-- **Règles qui manquent**, mises en « Entrée » du lot qui en a besoin :
-  - la lecture de la vue miroir par la société (S40), à écrire dans `isolation-et-lectures.md` : L70 ;
-  - la lecture de l'éditeur dans les données d'un établissement, explicite et auditée : L84 (`administration-de-l-editeur.md`, « Ouverture », « Lectures permises hors portée ») ;
-  - au nom de qui s'enregistre un paiement reçu en ligne, quand la base refuse tout encaissement au nom du propriétaire hors des établissements où il a coché « Je vends moi-même ici » : L82 (au nom de l'établissement, sans vendeur : `paiements-et-avoirs.md`, « Paiement en ligne ») ;
-  - la trésorerie et « Aujourd'hui », nouveautés sans règle : L36 ;
-  - le forfait, les fonctions et leurs prix : L90 et L83 (`abonnements-formules.md`) ; le prix d'une période partielle, au jour près, au calendrier du territoire de l'établissement (`abonnements.md`).
-- **Contradictions** (les règles priment sur le cahier, `nouveau-piliqi.md`) :
-  - R32 met la nouvelle adresse « sur les factures », alors que `en-cours/CLIENT-PAS-SUR-PILIQI.md` copie les coordonnées à l'activation sans jamais les partager : L72 porte la marque ; le point se soumet à l'éditeur avec la fin de cette étude.
-- **Scénarios de recette joués hors de leur module**, parce que leur calcul attend un lot suivant : R22 et R23 (M02) en L55 ; R26 et R27 (M18) en L56 et L57 ; R21 en L53 et L60 ; R10 en L57 et L59 ; R03 (M14) en L66 avec l'impôt sur les sociétés.
-- **Services extérieurs** : `outillage.md` demande que ce plan en tienne la liste ; elle est en 5.9.
-- **Étude des types d'activité (TA), acceptée par l'éditeur** : ce plan la répartit (tableau de 5.1) :
-  - quatre lots, un par activité qui ouvre ses propres documents : L30 « Restauration », L31 « Hébergement et taxe de séjour », L32 « Chantiers », L33 « Location et dépôts de garantie » ;
-  - le guichet unique OSS, après l'étape 14 : L45 ;
-  - le reste dans le lot qui tient déjà son domaine : types et inscription (L09), régimes et motifs (L10), activités et territoires (L11), propriétaire qui vend (L07, L12, L20, L21, L22, L24, L29), article fabriqué (L17), débours, exonérations et ventes à distance (L16, L21), titres-restaurant (L22), livre des recettes (L28), prorata (L34, L35), facture électronique (L39, L40, L41), livre de police (L42), cabinet et son établissement (L46 à L50, L69), stock (L78), abonnements (L83), démonstration (L88) ;
-  - les règles, `cahier/1`, `cahier/2` et la maquette ne portent pas encore TA : chaque lot touché a leur report en « Entrée », et « Attend l'écran de la maquette » pour les écrans de TA, partie 7.1.
-- **`cahier/2`** : 3.2 donne ses dix-huit parties et leurs lots, ce qu'il ne décrit pas encore (L08, L37, L44, L78 à L84), ce que TA y ajoute, et ses quatre écarts : le premier tranché par TA, les trois autres sans décision, chacun en « Entrée » des lots qu'il touche.
-- **Code existant** (décision de l'éditeur) : chaque fichier du dépôt, hors `maquette-et-cahier/`, `.claude/`, les notes et `CLAUDE.md`, a sa ligne dans `cahier/8-reprise-du-code-existant/`, avec son sort et son lot (C17) ; 4.9 en donne les totaux. Le semis se retire en L01 (sort « retirer », décision de l'éditeur, protocole, point 6). Les seuls autres fichiers retirés du code existant sont ceux que `cabinets.md` condamne, en L29 et L50 ; un test qui y renvoie reporte ses assertions sur ce qui les remplace, ou les change en refus, dans le même lot : aucune ne se perd. 4.4 compte aussi, pour chaque règle, les lots où la reprise l'applique.
-
-### 4.9 Code existant
+### 4.4 Code existant
 
 Les 2109 fichiers de la liste de référence de `cahier/8-reprise-du-code-existant/` : 557 à garder, 1299 à adapter, 14 à remplacer, 239 à retirer. Un fichier compte dans son lot principal ; la dernière colonne compte aussi les fichiers qu'un lot reçoit d'un autre (renommés par L01, ou qui perdent un renvoi). Un lot absent du tableau n'a aucun code existant.
 
@@ -5378,220 +3211,7 @@ Les 2109 fichiers de la liste de référence de `cahier/8-reprise-du-code-exista
 | L86 | 2 | 2 | 0 | 0 | 0 | 10 |
 | — | 29 | 29 | 0 | 0 | 0 | 29 |
 
-## 5. Ce qui attend une étude en cours
-
-Chaque lot se code comme le cahier et les règles le disent aujourd'hui, et porte la marque « À revoir après une étude » pour ce qu'une étude en cours peut changer (1.5). Ce plan ne donne le résultat d'aucune étude en cours : il dit seulement quels lots elle touche. Il applique le résultat de l'étude des types d'activité (5.1).
-
-### 5.1 Types d'activité de toutes les entreprises et propriétaire qui vend (Q1) : étude acceptée
-
-- **Réponse de l'éditeur (Q1)** : toute société, quel que soit son métier, doit pouvoir tout faire dans PILIQI, selon le type d'activité choisi à l'inscription, et PILIQI doit couvrir toutes les entreprises de France ; PILIQI dit « établissement », jamais « magasin ». Ce plan applique déjà ce vocabulaire.
-- **Étude** : TA (`ETUDE-TYPES-D-ACTIVITE.md`), proposition de Claude acceptée par l'éditeur (« Réponses de l'éditeur ») :
-  - deux types, « Entreprise » et « Cabinet d'expertise comptable », et six activités cochées par établissement (TA, partie 3.2) ;
-  - le propriétaire qui vend, choix B : il coche « Je vends moi-même ici » dans les établissements où il vend et y vend avec son propre compte (TA, partie 6.4) ;
-  - les articles fabriqués ou préparés par l'entreprise, créés au catalogue et vendus comme des biens, sans stock suivi ; les produits suivis en stock naissent toujours d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police ;
-  - le reste de l'étude est une décision de Claude, appliquée telle quelle : D1 à D15, la société née avec au moins un établissement (partie 4), le cabinet avec son établissement (partie 5), le code 69.20Y avec 69.20Z (D14).
-- **Ce qui manque encore** : les règles, `cahier/1`, `cahier/2` et la maquette ne portent pas encore ces décisions (TA, partie 7). Aucun lot ne garde donc de marque « À revoir » pour TA : chaque lot touché a en « Entrée » leur report dans ses règles et dans `cahier/2`, et « Attend l'écran de la maquette » pour les écrans de TA, partie 7.1.
-- **Ce que TA ouvre, lot par lot** :
-
-| Décision de TA | Lots |
-| --- | --- |
-| Deux types, « Entreprise » et « Cabinet d'expertise comptable » (partie 3.2) | L03, L09, L48 |
-| Six activités de l'établissement (partie 3.2) | L03, L11 ; « Revente d'articles » : L17, L49, L78 ; « Objets d'occasion » : L42 ; « Restauration » : L30 ; « Hébergement » : L31 ; « Chantiers » : L32 ; « Location » : L33 |
-| Article fabriqué ou préparé (partie 3.2, D15) | L17, L78, L88 |
-| Société née avec au moins un établissement (partie 4) | L09, L11, L12, L14, L36, L48, L83 |
-| Cabinet avec son établissement et ses honoraires (partie 5) | L21, L34, L46, L47, L69, L83 |
-| Propriétaire qui vend, choix B (partie 6.4) | L03, L07, L12, L20, L21, L22, L24, L29, CT1, L82, L88 |
-| D1 · Caisse sécurisée dans tout établissement | rien ne change : L20, L21, L26 |
-| D2 · Facture électronique : réception pour tous, champ, quatre mentions | L21, L39, L40, L41 |
-| D3 · Cinq régimes, société mixte et prorata | L10, L34, L35, L76 |
-| D4 · Restauration ; titres-restaurant et chèques-vacances | L30 ; L22 |
-| D5 · Hébergement et taxe de séjour | L31, L28 |
-| D6 · Chantiers | L32 |
-| D7 · Ventes exonérées et leurs motifs | L10, L16, L21, L33, L39, L41, L76 |
-| D8 · Débours | L16, L21 |
-| D9 · Objets d'occasion | L42 |
-| D10 · Vente à distance ; guichet unique OSS | L21 ; L45 |
-| D11 · Guyane, Mayotte, collectivités d'outre-mer | L11, L16, L21, L39, L41 |
-| D12 · Livre des recettes et registre des achats | L28 |
-| D13 · Formes juridiques, personnes publiques, assujetti unique | L09 |
-| D14 · NAF 2025 et 69.20Y | L09, L46, L50 |
-| D15 · Agriculture | L10, L16, L17, L35 |
-| Partie 3.4 · Limites connues | L11 (dites à la création de l'établissement) |
-| Partie 7.1 · Écrans à ajouter ou à changer | « Attend l'écran de la maquette » en L09, L10, L11, L12, L17, L21, L28, L30, L31, L32, L33, L36, L69 |
-| Partie 7.2 · Règles à réécrire | « Entrée » de chaque lot ci-dessus |
-| Partie 7.3 · Tables | 3.2, et « Entrée » de chaque lot ci-dessus |
-
-- **Reste à étudier**, sans lot avant son étude : le tabac, les jeux d'argent, la presse, les timbres et les titres de transport vendus à un prix fixé par un tiers (TA, partie 3.4, « à étudier, avec les textes, dans un lot à part »). Restent aussi deux points que TA laisse aux lots : ce que l'API publique du répertoire rend pour un établissement en diffusion partielle (L09, avec l'implémentation factice) ; le texte exact de la mention de certification du client (L32). Le rôle des collaborateurs du cabinet dans son établissement suit Q2 (5.2).
-
-### 5.2 Équipe et rôles du cabinet (Q2)
-
-- **Réponse de l'éditeur (Q2)** : le propriétaire du cabinet crée chaque membre et lui donne ses rôles ; chacun travaille selon ses rôles. L47 l'applique (`cabinets.md`, « Le propriétaire du cabinet seul crée »).
-- **Étude** : `ETUDE-EQUIPE-CABINET.md`, proposition de Claude, que l'éditeur n'a pas encore acceptée : les rôles du cabinet et du dossier, leurs gestes, et les contrôles de la loi que PILIQI applique de lui-même. Elle ne pose aucune question à l'éditeur.
-- **Lots marqués** : L47, L53 à L70 (marque commune de 3.9), L71, L72, CT3.
-
-### 5.3 Points de loi S10 à S26 (`LOIS-S10-S26.md`)
-
-| Décision | Sujet | Lots | Dans ce plan |
-| --- | --- | --- | --- |
-| S10 | TVA sur la marge des biens d'occasion : taux, base, facture, totaux, globalisation | L43, L44 | marque « À revoir » en L43, L44 |
-| S11 | Départ d'un cabinet ou d'une société : réversibilité et conservation | L70, L80 | marque « À revoir » en L70, L80 |
-| S12 | Le journal des événements techniques (JET) d'un établissement et le cabinet | L20 | marque « À revoir » en L20 |
-| S13 | Taux de TVA par territoire | L16 | marque « À revoir » en L16 ; TA, D11, remplace sa ligne qui laissait la Guyane et Mayotte hors de PILIQI (L11, L16, L21) |
-| S14 | Les articles du CIBS dans les mentions et les aides | L16, L21 | marque « À revoir » en L16, L21 |
-| S15 | Fin du régime simplifié et exercice décalé | L10, L35, L60 | marque « À revoir » en L10, L35, L60 |
-| S16 | Rythme de la CA3 : seuils, passage d'office, arrondi à l'euro | L10, L35, L60 | marque « À revoir » en L10, L35, L60 |
-| S17 | Caisse « certifiée » ou attestation de l'éditeur | L20, L26 | marque « À revoir » en L20, L26 |
-| S18 | TVA non récupérable sur les charges | L34, L35 | marque « À revoir » en L34, L35 |
-| S19 | TVA des prestations de services : exigible à l'encaissement | L21, L35, L41 | marque « À revoir » en L21, L35, L41 |
-| S20 | Acomptes reçus avant la facture | L21, L22 | marque « À revoir » en L21, L22 |
-| S21 | Rachat sans pièce d'identité | L42 | marque « À revoir » en L42 |
-| S22 | Effacer l'identité du vendeur au bout de dix ans | L42, L80 | marque « À revoir » en L42, L80 |
-| S23 | Dépôt-vente | L44 | marque « À revoir » en L44 |
-| S24 | Partage du prix d'un lot entre ses objets | L42, L43 | marque « À revoir » en L42, L43 |
-| S25 | Plafond des espèces d'un lot inscrit en plusieurs fois | L42 | marque « À revoir » en L42 |
-| S26 | Garder l'original d'une pièce reçue | L08 | marque « À revoir » en L08 |
-
-### 5.4 Anciennes maquettes à intégrer (`ANCIENNES-MAQUETTES.md`)
-
-Treize maquettes s'intègrent en partie et une telle quelle. Les quinze « déjà couvertes » et les trois « dépassées » ne changent aucun lot. Les trois choix que la note soumettait à l'éditeur sont tranchés dans les règles : les trois formules du barème (`prix-et-tva.md`), la carte de notification du modèle A (`ecrans.md`), « Fermer ma caisse » grisé avec sa bulle.
-
-| N° | Maquette | Écrans | Recommandation | Lots |
-| --- | --- | --- | --- | --- |
-| 1 | Page TVA révisée | 081, 118, 106 | en partie | L10, L35, L60 |
-| 2 | Premiers choix des finances | 073, 106, 080 | en partie | L10, L17, L34 |
-| 3 | Trésorerie et menus | 082 | en partie | L36 |
-| 4 | Charges et dépenses avancées | 080, 002, 041 | en partie | L34 |
-| 8 | Comptabilité de la société | 116, 117, 119, 120, 093 | en partie | L60, L61, L64, L70 |
-| 9 | Rémunérations et dividendes | 084, 085, 222 | en partie | L71, L77 |
-| 12 | À payer et tableau de bord | 087, 080, 075 | en partie | L34, L36 |
-| 15 | Graphiques par période | 001, 040, 075 | en partie | L29, L36 |
-| 16 | Noms longs des graphiques | 001, 040, 075 | telle quelle | L06, L29, L36 |
-| 17 | Fermer la caisse | 036, 010, 049 | en partie | L24 |
-| 18 | Arrondi du prix de vente | 026, 064 | en partie | L19 |
-| 22 | Formes de graphiques | 001, 040, 075 | en partie | L29, L36 |
-| 29 | Notification qui s'affiche | la cloche, sur tous les écrans | en partie | L08 |
-| 32 | Lot T2 des horodatages | 102, 221 | en partie | L05, L51 |
-
-L86 relit les quatorze avant la finition des écrans.
-
-### 5.5 Règles à réécrire (`CONTRADICTIONS.md`, partie 5, S70 à S118)
-
-Quarante-neuf règles. Chacune s'écrit dans son fichier de `.claude/rules/` avant le lot qui la code.
-
-| Décision | Sujet | Lots | Dans ce plan |
-| --- | --- | --- | --- |
-| S70 | Le cabinet et l'expert-comptable déclaré hors des établissements, selon huit cases | L49, L78 | marque « À revoir » en L49, L78 |
-| S71 | Des dossiers pour des clients qui ne sont pas sur PILIQI | L48 | marque « À revoir » en L48 |
-| S72 | Ce que choisit le client invité | L48 | marque « À revoir » en L48 |
-| S73 | Deux jeux d'autorisations du client | L49, L57 | marque « À revoir » en L49, L57 |
-| S74 | Coordonnées saisies par le cabinet et registres | L48 | marque « À revoir » en L48 |
-| S75 | Un cabinet pas encore vérifié et ses dossiers non liés | L48 | marque « À revoir » en L48 |
-| S76 | L'export comptable de l'étape 5 | L37, L65 | marque « À revoir » en L37 |
-| S77 | La page de l'expert-comptable déclaré est en lecture | L49, L50 | marque « À revoir » en L49, L50 |
-| S78 | Qui répond aux questions du cabinet | L49 | marque « À revoir » en L49 |
-| S79 | La double authentification | L07, L47, L86 | marque « À revoir » en L07, L86 |
-| S80 | Accord du propriétaire sur chaque CA3 préparée par le cabinet | L60 | marque « À revoir » en L60 |
-| S81 | Finances, TVA et « Mon cabinet » par la portée | L35, L36, L52 | marque « À revoir » en L35, L36, L52 |
-| S82 | Le vendeur dépose ses propres notes de frais | L100 | marque « À revoir » en L100 (L34 avant le relevé des lots) |
-| S83 | Le livre de police : qui choisit les vendeurs autorisés | L42 | marque « À revoir » en L42 |
-| S84 | Paie et foyer fiscal du dirigeant | L71, L74 | marque « À revoir » en L71, L74 |
-| S85 | Le livre de police, source de produits et d'achats | L42 | marque « À revoir » en L42 |
-| S86 | Le vendeur qui inscrit un rachat | L42 | marque « À revoir » en L42 |
-| S87 | Quelles sociétés tiennent un livre | L42 | marque « À revoir » en L42 ; TA, D9 : le livre suit la case « Objets d'occasion » de l'établissement |
-| S88 | Objet d'occasion acheté à un commerçant | L43 | marque « À revoir » en L43 |
-| S89 | Un service ne s'archive pas | L15 | marque « À revoir » en L15 |
-| S90 | SUPER PDP et les autres plateformes | L38, L56 | marque « À revoir » en L38, L56 |
-| S91 | Facture électronique reçue : totaux de la facture | L40 | marque « À revoir » en L40 |
-| S92 | Des compteurs dans les listes | L92 | écrit (`ecrans.md`, « Compteurs d'une liste ») ; L92 |
-| S93 | « Aujourd'hui » met le TTC en premier | L29 | marque « À revoir » en L29 |
-| S94 | Corriger une charge validée | L34 | marque « À revoir » en L34 |
-| S95 | La page des charges | L34 | marque « À revoir » en L34 |
-| S96 | Activité exonérée de TVA, dossier en BNC | L35, L76 | marque « À revoir » en L35, L76 |
-| S97 | Le bloc du crédit de TVA sur la page TVA | L35 | marque « À revoir » en L35 |
-| S98 | Une seule source pour la TVA d'une période | L35, L60 | marque « À revoir » en L35, L60 |
-| S99 | Ligne 22 de la CA3 et crédit de départ | L35, L60 | marque « À revoir » en L35, L60 |
-| S100 | Remboursement d'un crédit de TVA | L35, L60 | marque « À revoir » en L35, L60 |
-| S101 | Un régime de TVA daté | L10, L35 | marque « À revoir » en L10, L35 |
-| S102 | Sur téléphone, des cartes | L06, L86 | marque « À revoir » en L06, L86 |
-| S103 | La cloche marque lue la notification ouverte | L08 | marque « À revoir » en L08 |
-| S104 | Les bulles d'information | L06, L86 | marque « À revoir » en L06, L86 |
-| S105 | La page d'un écran non ouvert et la page introuvable (décision de l'éditeur : « Cette page n'est pas ouverte à votre compte. », jamais « Accès refusé ») | L06, L86 | marque « À revoir » en L06, L86 |
-| S106 | La version des règles affichée | L06, L69 | marque « À revoir » en L06 |
-| S107 | Clavier, chiffres alignés, états, confirmations | L06, L86 | marque « À revoir » en L06, L86 |
-| S108 | La palette Ctrl K | L06, L86 | marque « À revoir » en L06, L86 |
-| S109 | L'adresse IP des actions sensibles | L51 | marque « À revoir » en L51 |
-| S110 | Qui lit quel journal d'audit | L51 | marque « À revoir » en L51 |
-| S111 | De nouvelles entrées d'audit | L51, L79 | marque « À revoir » en L51 |
-| S112 | Des exports XLSX | L36, L59 | écrit dans `emails-audit-fichiers.md`, « Exports » ; marque « À revoir » en L36, L59 |
-| S113 | Une pièce reçue affichée dans la page | L08, L56 | marque « À revoir » en L08, L56 |
-| S114 | De nouvelles sortes de pièces reçues | L08, L52, L56 | marque « À revoir » en L08, L56 |
-| S115 | E-mails du cabinet et adresse de collecte | L52, L56 | marque « À revoir » en L52, L56 |
-| S116 | Les services extérieurs du cahier | L52, L56, L57, L60, L67, L68, L69, L71, L72, L75, L77, L82 | marque « À revoir » en L52, L56, L57, L60, L71, L72, L77 |
-| S117 | Hébergement, chiffrement, sauvegardes | L87, L88 | marque « À revoir » en L87 |
-| S118 | Les outils de la maquette | aucun : vise la maquette, pas PILIQI | sans objet pour le code |
-
-### 5.6 Corrections de la maquette et du cahier (`CONTRADICTIONS.md`, partie 4, S120 à S163)
-
-Quarante-quatre corrections. Celles que le protocole impose (semis supprimé, une seule migration de création par table, fournisseurs de la société, TVA calculée ligne par ligne depuis le TTC sans recalcul, montants en centimes) s'appliquent telles quelles. Les autres corrigent la maquette ou le cahier avant le lot qui code l'écran.
-
-| Décision | Sujet | Lots | Dans ce plan |
-| --- | --- | --- | --- |
-| S120 | Semis et tests sur la machine | principes 1.2 et 1.3 (semis supprimé, aucun test sur le poste) | appliquée telle quelle : le protocole l’impose |
-| S121 | Pas de migration de reprise | principe 1.3 (une seule migration de création par table) | appliquée telle quelle : le protocole l’impose |
-| S122 | La liste fermée des unicités | L03 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S123 | Les fournisseurs sont de la société | L14, L79 | appliquée telle quelle : le protocole l’impose |
-| S124 | Fournisseurs dans la maquette | L14 | marque « À revoir » en L14 |
-| S125 | Quelle source prime | principe 1.1 (ce qui prime) | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S126 | Un SIREN déjà inscrit ne se révèle pas à la création d'un dossier | L48 | marque « À revoir » en L48 |
-| S127 | Une société non reliée ne voit pas le cabinet qui tient son dossier | L48, L52 | marque « À revoir » en L52 |
-| S128 | L'écran « Cabinet comptable » du client ne montre que l'équipe du dossier | L48 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S129 | Qui décide du lien avec le cabinet, côté client | L48 | marque « À revoir » en L48 |
-| S130 | Le livre de police vu par le cabinet | L42, L49 | marque « À revoir » en L42, L49 |
-| S131 | La case des charges du cabinet et RG-M18-07 | L49 | marque « À revoir » en L49 |
-| S132 | Où se rangent les invitations dans le menu du cabinet | L48 | marque « À revoir » en L48 |
-| S133 | Les droits viennent des cases, pas du rôle | L04, L10, L12, L28 | marque « À revoir » en L12, L28 |
-| S134 | L'observateur manque au cahier et aux rôles de la société | L12 | marque « À revoir » en L12 |
-| S135 | Le type d'activité sur la page « La société » de l'établissement | L11 | marque « À revoir » en L11 |
-| S136 | Le message à la création d'un compte | L12 | marque « À revoir » en L12 |
-| S137 | Le journal d'audit reste au propriétaire | L05 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S138 | Une seule page Comptes | L12 | marque « À revoir » en L12 |
-| S139 | Écrans de PILIQI que la maquette ne montre pas | L07, L08, L09, L12, L50, L84 | marque « À revoir » en L50 |
-| S140 | Le calcul de la TVA des ventes | L16 | appliquée telle quelle : le protocole l’impose |
-| S141 | Un ticket Z chaque jour, dimanche compris | L21 | marque « À revoir » en L21 |
-| S142 | Le contenu d'une clôture | L21 | marque « À revoir » en L21 |
-| S143 | Le journal des événements de la caisse | L20 | marque « À revoir » en L20 |
-| S144 | E-reporting : état réel et calcul | L39, L41 | marque « À revoir » en L39, L41 |
-| S145 | « Émettre et encaisser » | L22 | marque « À revoir » en L22 |
-| S146 | Nature de l'opération et mentions du PDF | L21 | marque « À revoir » en L21 |
-| S147 | Fonctions de vente absentes de la maquette | L21, L24, L25, L26 | marque « À revoir » en L21, L24, L25, L26 |
-| S148 | Produits : naissance, fiche, archivage, barème | L17, L19 | 070 non codé et les trois formules de la règle codées ; marque « À revoir » pour les écrans 026 et 064 |
-| S149 | Les montants d'un achat sont ceux de la facture du fournisseur | L17 | marque « À revoir » en L17 |
-| S150 | Avoir fournisseur sur un lot, modification d'un achat validé | L18 | marque « À revoir » en L18 |
-| S151 | Prix des rachats en centimes entiers | L42 | appliquée telle quelle : le protocole l’impose |
-| S152 | Un même IMEI | L42 | marque « À revoir » en L42 |
-| S153 | Le tableau de bord de l'établissement garde tout | L29 | marque « À revoir » en L29 |
-| S154 | Les charges : niveau, types, suppression | L34 | marque « À revoir » en L34 |
-| S155 | La phrase sur la TVA pour un responsable | L29 | marque « À revoir » en L29 |
-| S156 | Des calculs de la maquette recalculent la TVA d'un total | L16, L21 | appliquée telle quelle : le protocole l’impose |
-| S157 | Le style vient de la maquette, polices comprises | L06 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S158 | Pas de puce dans le menu | L06 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S159 | Après l'enregistrement, la liste | L13 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S160 | L'application Piliqi est le site sur téléphone | L06 | le lot suit la correction, que la maquette ou le cahier reçoit avant le lot |
-| S161 | Durée de conservation affichée | L80 | marque « À revoir » en L80 |
-| S162 | Exports CSV : trace et désamorçage | L28 | marque « À revoir » en L28 |
-| S163 | La messagerie : qui voit les fils d'un dossier | L52 | marque « À revoir » en L52 |
-
-### 5.7 Le client qui n'est pas sur PILIQI (`en-cours/CLIENT-PAS-SUR-PILIQI.md`)
-
-- **Décisions de l'éditeur** : le cabinet travaille pour un client qui n'est pas sur PILIQI, par son SIREN ; le comptable choisit tout, type d'activité compris ; le client n'a qu'à ouvrir son compte, avec son adresse et son mot de passe ; l'export CSV d'un journal ne demande pas d'autorisation à part et s'écrit au journal d'audit du client.
-- **En cours** : leur report dans la maquette, le cahier des charges et les règles ; `cahier/2` les tient déjà (`dossiers_cabinet`, `invitations_cabinet`).
-- **Lots marqués** : L48, L53, L72, CT3.
-
-### 5.8 Nouveautés sans règle (`CONTRADICTIONS.md`, partie 8)
-
-Chaque nouveauté est rangée sous le fichier de règles où elle s'écrira. Le lot où 4.1 range ce fichier écrit d'abord sa règle, puis la code. La trésorerie et « Aujourd'hui » sont en « Entrée » de L36.
-
-### 5.9 Services extérieurs soumis à l'éditeur
+## 5. Services extérieurs soumis à l'éditeur
 
 `outillage.md` demande que chaque service extérieur du cahier se soumette à l'éditeur, un par un, avant le début du code, et que ce plan en tienne la liste. Un service non accepté reste hors de PILIQI, simulé seulement dans la maquette. Chaque lot code l'interface et sa fausse implémentation ; l'adaptateur réel attend le choix.
 

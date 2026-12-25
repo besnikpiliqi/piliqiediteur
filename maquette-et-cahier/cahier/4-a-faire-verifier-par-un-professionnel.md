@@ -434,12 +434,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Si l'éditeur accepte l'API, l'attestation ne couvre que ce qui est enregistré dans PILIQI : un outil branché par l'API qui enregistre lui-même les paiements de clients particuliers doit avoir sa propre attestation ou son certificat, ce que disent la page « API et webhooks », la documentation et les conditions d'utilisation de l'API ; PILIQI n'écrit jamais qu'un outil est « dispensé » ni « conforme » (R361). »
-- **Ce sur quoi repose la décision, aussi :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 280, relu le 13/12/2026 en résumé de l'outil de lecture : l'entreprise qui a plusieurs systèmes doit « présenter un certificat ou une attestation pour chacun de ces produits », une même entité pouvant n'en produire qu'un pour des systèmes « absolument identiques en tout point » ; le § 330 rattache le certificat à la version du logiciel détenue. »
-- **Règles, aussi :** « `caisse-et-clotures.md` (ligne « Si l'API est acceptée » de « Caisse et clôtures : une seule caisse par établissement »), `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
-
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « L'attestation se délivre d'elle-même par établissement et par version majeure de PILIQI, valable pour les versions mineures de sa racine, au nom du représentant légal de l'éditeur, qui en signe le modèle une fois par version majeure, la date de la validation de la société, ou de la création de l'établissement dans une société validée, pour date d'acquisition ; à une nouvelle version majeure, chaque établissement ouvert reçoit la sienne, l'ancienne restant téléchargeable (R426). »
@@ -893,12 +887,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Comment la loi adapte-t-elle les obligations pour une discothèque ou une billetterie ?
 
 **État.** Réponse d'un professionnel : en attente.
-
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Si l'éditeur accepte l'API, aucune écriture de caisse ne passe par elle : ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture ; elle lit les tickets et les clôtures ; un paiement de facture qu'elle note, jamais en espèces, entre dans la clôture du jour comme un paiement noté à l'écran (R361). »
-- **Ce sur quoi repose la décision, aussi :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 40, relu le 13/12/2026 en résumé de l'outil de lecture : un logiciel est concerné « quelle que soit sa qualification (de caisse, comptable, de gestion ou de facturation) », dès qu'il a une fonction de caisse. »
-- **Règles, aussi :** « `caisse-et-clotures.md` (ligne « Si l'API est acceptée » de « Caisse et clôtures : une seule caisse par établissement »), `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
 
 ## D2 · Facture électronique et e-reporting : qui, quand, quelles opérations
 
@@ -2329,11 +2317,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Si l'éditeur accepte l'API, la double authentification est aussi exigée, code redemandé même sur un appareil de confiance, pour créer un jeton de l'API ou une adresse de webhook, jamais depuis un poste reconnu, et pour changer le secret d'une adresse (R360, R364, R366). »
-- **Règles, aussi :** « `connexion-et-securite.md` (ligne « Si l'API est acceptée » de « Double authentification »), `api-et-webhooks.md` (« Jeton de l'API », « Webhooks »). »
-
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « Le propriétaire qui n'a plus ni application ni code retrouve l'accès par la récupération de l'éditeur : demande avec justificatif, code du courrier recommandé au représentant légal, sept jours où le propriétaire et les administrateurs de tous les établissements peuvent s'opposer, décision de deux opérateurs ; jamais par le seul code (R423). »
@@ -2672,14 +2655,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Le mode « Paiement en ligne » reste enregistré par PILIQI seul, sans vendeur ; si l'éditeur accepte l'API, un paiement de facture qu'elle note l'est au nom du compte du jeton, autorisé à vendre dans l'établissement au moment de l'appel, jamais en espèces, en « Paiement en ligne » ni en « Reprise » (R361). »
-- **Règles, aussi :** « `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
-
 **Complément (partie 23).**
 
-- **Ce que PILIQI fait, aussi :** « La date de réception est celle de la confirmation que la somme est à la disposition de l'établissement sur son compte chez le prestataire ; « en attente » n'enregistre rien (R381). Le lien ne propose que le restant dû, sans aucun frais au client (R383). PILIQI n'est ni prestataire de services de paiement ni agent (R380). Tout cela ne se code qu'avec l'accord de l'éditeur sur le prestataire (Q23.1, ouverte). »
+- **Ce que PILIQI fait, aussi :** « La date de réception est celle de la confirmation que la somme est à la disposition de l'établissement sur son compte chez le prestataire ; « en attente » n'enregistre rien (R381). Le lien ne propose que le restant dû, sans aucun frais au client (R383). PILIQI n'est ni prestataire de services de paiement ni agent (R380). »
 - **Règles, aussi :** « `integrations-et-paiement-en-ligne.md`. »
 - **Ce sur quoi repose la décision, aussi :** « Code monétaire et financier, art. L. 314-1 et L. 521-1 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 20/11/2026 (R380) ; code de commerce, L. 441-9, I : relu le 13/12/2026 (R381). »
 
@@ -3056,11 +3034,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Questions au professionnel, réponse proposée :** « La société est prévenue de toute violation qui touche les données que PILIQI traite pour elle, dans les 24 heures, par étapes, chaque avis gardé dans « Violations signalées » (R345). »
 - **Règles, aussi :** « `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »). »
-
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Si l'éditeur accepte l'API, la procédure révoque aussi les jetons de l'API et désactive les adresses de webhook de chaque société touchée, une société à la fois, et l'avis à la société les dit (R360, R364). »
-- **Règles, aussi :** « `developpement.md` (« Violation de données »), `donnees-personnelles.md` (« Violation, du côté de la société »), `api-et-webhooks.md` (« Lectures permises hors portée »). »
 
 ## R28 · Changement de l'adresse de connexion : prévenir l'ancienne, attendre avant un renouvellement
 
@@ -3537,12 +3510,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'attestation et les aides citent l'art. 286 dans sa rédaction issue des lois n° 2026-103 et n° 2026-534.
 
 **À relire** : les normes de restitution des données archivées (non trouvées le 10/12/2026), et l'article du CIBS qui reprend les dispenses de l'art. 286, II, 2 (non lu).
-
-**Complément (partie 22).**
-
-- **Ce que PILIQI fait, aussi :** « Un site de vente en ligne branché par l'API, si l'éditeur l'accepte, peut relever de la tolérance de l'établissement de crédit ; PILIQI ne le vérifie pas et n'écrit jamais qu'il est « dispensé » ni « conforme » (R361). »
-- **Ce sur quoi repose la décision, aussi :** « BOI-TVA-DECLA-30-10-30, version du 25/03/2026, § 35 et 37, relus le 13/12/2026 en résumé de l'outil de lecture. Le § 37 donne deux exemples de vente en ligne : le vendeur qui « n'accepte que des paiements par carte bancaire ou virement proposés par des établissements bancaires » est dispensé ; celui qui n'accepte que les paiements d'un prestataire de services de paiement ne l'est que si ce prestataire répond aux critères du § 35. Le résumé place au § 35, et non au § 37, la phrase « dès lors qu'une partie des ventes ou prestations est payée par un autre moyen, quelle que soit l'importance de cette partie » : à confirmer. »
-- **Règles, aussi :** « `api-et-webhooks.md` (« Ce que fait l'API v1 »). »
 
 ## R41 · Identité, adresses et références du client sur une facture
 
@@ -4372,7 +4339,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 23).**
 
-- **Ce que PILIQI fait, aussi :** « Paiement en ligne : le jour, au calendrier de l'établissement, où le prestataire confirme que la somme est à la disposition de l'établissement ; un paiement « en attente » ne fixe aucune date et n'enregistre rien ; sa contestation suit la contre-passation de cette entrée, datée du jour où le prestataire retire la somme, sous le motif « Paiement en ligne contesté » (R381, R382 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Ce que PILIQI fait, aussi :** « Paiement en ligne : le jour, au calendrier de l'établissement, où le prestataire confirme que la somme est à la disposition de l'établissement ; un paiement « en attente » ne fixe aucune date et n'enregistre rien ; sa contestation suit la contre-passation de cette entrée, datée du jour où le prestataire retire la somme, sous le motif « Paiement en ligne contesté » (R381, R382). »
 - **Règles, aussi :** « `integrations-et-paiement-en-ligne.md`. »
 
 ## R61 · Titres-restaurant : dimanches et jours fériés, produits admis, réforme en cours
@@ -4673,7 +4640,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 23).**
 
-- **Ce que PILIQI fait, aussi :** « Le lien de paiement d'une facture née d'un devis signé hors de l'établissement ne se crée qu'à partir du huitième jour qui suit la signature : « Ce devis a été signé hors de l'établissement le JJ/MM : le lien de paiement s'ouvre le JJ/MM (code de la consommation, L. 221-10). » (R381 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Ce que PILIQI fait, aussi :** « Le lien de paiement d'une facture née d'un devis signé hors de l'établissement ne se crée qu'à partir du huitième jour qui suit la signature : « Ce devis a été signé hors de l'établissement le JJ/MM : le lien de paiement s'ouvre le JJ/MM (code de la consommation, L. 221-10). » (R381). »
 - **Règles, aussi :** « `integrations-et-paiement-en-ligne.md` (« Le lien de paiement »). »
 
 ## R68 · Noter la réponse du client hors de la page du lien
@@ -5478,7 +5445,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 23).**
 
-- **Ce que PILIQI fait, aussi :** « Un paiement en ligne rend la facture « Encaissée » à sa confirmation, à la date de réception qu'elle fixe ; une contestation suit la règle de la contre-passation, un litige gagné celle d'un nouveau paiement (R381, R382 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Ce que PILIQI fait, aussi :** « Un paiement en ligne rend la facture « Encaissée » à sa confirmation, à la date de réception qu'elle fixe ; une contestation suit la règle de la contre-passation, un litige gagné celle d'un nouveau paiement (R381, R382). »
 - **Questions au professionnel, aussi :** « Un paiement en ligne confirmé pendant une suspension de la société se transmet-il dans les données de paiement de sa période (R387) ? »
 
 ## R87 · Codes de la facture électronique et de l'e-reporting
@@ -6816,7 +6783,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Une case « Immobilisation » sur la ligne de charge, avec « Immeuble » pour un bien immobilier, que qui valide confirme ; sa TVA déductible va en ligne 19 de la CA3.
 - PILIQI ne calcule pas la régularisation annuelle : dans une société mixte, chaque immobilisation se liste sur la carte du prorata avec « Régularisation annuelle à faire par votre comptable jusqu'en [année] ».
 - La comptabilité de l'étape 5 reprend la case pour créer l'immobilisation.
-- Q10.1 de `etudes/partie-10.md`, option recommandée sans réponse de l'éditeur.
+- Q10.1 de `etudes/partie-10.md`, option recommandée.
 
 **Pourquoi**
 
@@ -7694,7 +7661,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 23).**
 
-- **Ce que PILIQI fait, aussi :** « Le versement du prestataire de paiement en ligne se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde (`5118`), ses remboursements et ses contestations ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`, motif « Frais du prestataire, facture attendue » ; le lettrage suit cette entrée (R383 ; si le paiement en ligne est accepté, Q23.1, ouverte). »
+- **Ce que PILIQI fait, aussi :** « Le versement du prestataire de paiement en ligne se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde (`5118`), ses remboursements et ses contestations ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`, motif « Frais du prestataire, facture attendue » ; le lettrage suit cette entrée (R383). »
 - **Règles, aussi :** « `integrations-et-paiement-en-ligne.md` (« Après le paiement »), `comptabilite.md` (« Banque »). »
 
 ## R243 · La facture reçue de matières premières s'importe en charge
@@ -9034,7 +9001,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Question.** Comment se confirme un changement du compte bancaire d'un fournisseur, qui en lit l'IBAN entier, et PILIQI prépare-t-il les virements (Q20.4, Q20.5 et Q20.6 de `etudes/partie-20.md`) ?
 
-**Décision de Claude (13/12/2026), options recommandées sans réponse de l'éditeur.**
+**Décision de Claude (13/12/2026), options recommandées.**
 - « Enregistrer un compte » et « Changer de compte » : le propriétaire ou l'administrateur coché « Gérer les fournisseurs de la société », code de la double authentification redemandé même sur un appareil de confiance, case obligatoire « J'ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message. » (Q20.4 a).
 - Saisi par un administrateur, le compte reste « À confirmer » jusqu'à ce que le propriétaire le confirme ou le refuse, motif écrit, code redemandé (plusieurs comptes avec un seul code), l'ancien compte restant celui du fournisseur ; saisi par le propriétaire, il est en cours aussitôt ; chaque enregistrement, confirmation ou refus envoie un e-mail au propriétaire (fournisseur, quatre derniers caractères, auteur, instant, jamais l'IBAN entier ni un lien qui confirme sans connexion) et s'inscrit au journal d'audit de la société (Q20.4 a).
 - L'IBAN est masqué par défaut ; « Afficher l'IBAN », pour ces deux comptes, dans l'espace de la société seulement, le lit au serveur et s'inscrit au journal d'audit ; « Copier l'IBAN » le copie ensuite sans appeler le serveur ; le téléchargement d'un RIB reçu, qui montre l'IBAN entier, s'inscrit au journal de même (Q20.5 a).
@@ -9483,7 +9450,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - « Rémunérations » et les pièces de paie s'ouvrent aussi à l'administrateur d'une sélection qui a l'autorisation « Paie » : c'est la seule page des finances qu'il ouvre, pour les seuls établissements employeurs de sa portée.
 - Il y lit les tuiles et les pièces de ses établissements, chaque ouverture au journal d'audit. Il n'ouvre ni les autres pages des finances, ni la TVA de la société, ni « Mon cabinet », ni les échanges « Paie », qui se lisent dans « Mon cabinet » ou « Mon expert-comptable ».
 - La ligne qui ferme les finances à l'administrateur d'une sélection le dit (« hors « Rémunérations » »).
-- Q21.3 de `etudes/partie-21.md`, option recommandée sans réponse de l'éditeur.
+- Q21.3 de `etudes/partie-21.md`, option recommandée.
 
 **Pourquoi**
 
@@ -9517,7 +9484,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Chaque nuit, une tâche filtrée par société met dans l'« À faire » du propriétaire chaque exercice clos depuis dix ans.
 - Sur son accord, donné dans une fenêtre de confirmation et inscrit au journal d'audit, la fonction unique des effacements efface les documents, pièces, échanges et journaux de cet exercice dont le terme est passé, sans supprimer aucune ligne : elle en remplace les données et en efface les fichiers. Ce dont le délai court encore (document établi après la clôture, pièce de paie, ligne du livre de police) garde le sien.
 - Rien ne s'efface sans cet accord. Un exercice gardé se repropose chaque année. La chaîne d'empreintes ne couvre ensuite que ce qui reste.
-- Q21.4 de `etudes/partie-21.md`, option recommandée sans réponse de l'éditeur.
+- Q21.4 de `etudes/partie-21.md`, option recommandée.
 
 **Pourquoi**
 
@@ -9555,7 +9522,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - PILIQI ne reçoit jamais l'identité d'un patient.
 - Une vente exonérée pour des soins à finalité thérapeutique ne porte jamais la fiche d'un client particulier.
 - L'aide dit que la note d'honoraires nominative se fait dans le logiciel de soins.
-- Q21.5 de `etudes/partie-21.md`, option recommandée sans réponse de l'éditeur.
+- Q21.5 de `etudes/partie-21.md`, option recommandée.
 
 **Pourquoi**
 
@@ -9587,7 +9554,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude (13/12/2026).**
 - L'éditeur désigne un délégué à la protection des données, interne ou externe, nommé dans la politique de confidentialité et au registre de ses traitements.
-- Q21.6 de `etudes/partie-21.md`, option recommandée sans réponse de l'éditeur.
+- Q21.6 de `etudes/partie-21.md`, option recommandée.
 
 **Pourquoi**
 
@@ -9610,334 +9577,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-## R360 · Le jeton de l'API : un accès d'un compte, borné, montré une seule fois
-
-**Question.** Un outil branché par l'API agit-il en son propre nom, ou au nom d'une personne de la société ? Que garde PILIQI du jeton, et combien de temps vaut-il (D1 et Q22.4 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API publique et ses webhooks (Q22.1, ouverte) : rien ne se code avant son accord écrit (`outillage.md`, décision de l'éditeur).
-- Un jeton agit au nom du compte qui le crée, dans une seule portée, la société ou un établissement, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel : il n'a jamais plus que son compte.
-- Le créent le propriétaire et l'administrateur dans sa portée, la double authentification redemandée, jamais depuis un poste reconnu (R366).
-- Il vaut 30, 90, 180 ou 365 jours, jamais prolongé. Il se montre une seule fois. PILIQI n'en garde que l'uuid public qu'il porte et l'empreinte SHA-256 de son secret, sans aucune unicité dans tout le logiciel.
-- Il est révoqué par son créateur, par le propriétaire, par l'éditeur dans sa procédure d'une violation ou d'un abus, et d'office avec son compte (suspendu, retiré ou sans sa portée), son établissement (fermé ou cédé) ou sa société (révoquée, ses données effacées). Un jeton révoqué ou expiré ne revit jamais.
-- Une société suspendue ou résiliée suspend ses jetons, d'après son seul état, sans rien écrire sur eux ; à la levée, ils reprennent, sauf ceux qui ont expiré entre-temps. Q22.4 de `etudes/partie-22.md`, option recommandée sans réponse de l'éditeur ; elle s'accorde avec la lecture seule d'une société suspendue, résiliée ou révoquée (`societe-et-etablissements.md`, décision de l'éditeur), sans la réécrire.
-
-**Pourquoi**
-
-- La société répond des données de son activité ; PILIQI ne les traite que sur ses instructions documentées (RGPD, art. 28, § 3, a) : un jeton est l'instruction d'un compte identifié, dans les droits que la société lui a donnés.
-- La sécurité est adaptée au risque (art. 32, § 1). Un accès durable, utilisable sans la personne, se borne dans sa portée, ses droits et sa durée, et se révoque. La CNIL recommande des habilitations limitées aux données nécessaires, des accès pour une durée déterminée, un avis avant l'expiration et la révocation par le réutilisateur lui-même (recommandation technique sur les API, § 3.7).
-- Un secret gardé en clair ferait d'une fuite de la base une fuite de tous les accès (OWASP API2:2023). Une empreinte suffit à le vérifier. L'uuid public désigne la ligne sans allonger la liste fermée des unicités voulues dans tout le logiciel (protocole, point 2 ; C22.2 de l'étude).
-- Un jeton qui aurait plus de droits que son compte contournerait les autorisations (OWASP API5:2023).
-- Le serveur qui répond 401 envoie l'en-tête `WWW-Authenticate` (RFC 9110, § 15.5.2). Une seule réponse pour toute erreur d'authentification ne dit jamais si un jeton existe, ni dans quelle société.
-- Un outil qui continuerait de lire ou d'écrire chez une société suspendue pour un abus prolongerait l'abus ; l'écran, lui, reste lisible.
-
-**Ce que PILIQI fait**
-
-1. Le jeton a la forme `pq1_<uuid public>_<secret>`, le secret de 32 octets tirés au hasard ; l'empreinte se compare en temps constant.
-2. L'écran le montre une seule fois, avec « Copier », jamais par e-mail ; ensuite seul son préfixe se lit.
-3. Le premier jeton d'une société demande la case « J'ai lu les conditions d'utilisation de l'API » (R365).
-4. Chaque appel relit le compte et sa portée ; une case que le compte n'a plus se refuse en 403, décidé avant toute recherche de la ligne.
-5. Toute erreur d'authentification rend 401 « Jeton absent, expiré ou révoqué. », la même pour un jeton inconnu, faux, expiré, révoqué ou suspendu ; un appel refusé en 401 ne s'inscrit au journal d'aucune société ; dix refus en une minute depuis une même adresse IP la font attendre une minute.
-6. Le créateur est prévenu par e-mail 14 jours et 3 jours avant l'expiration, et dans l'« À faire » dès 14 jours avant ; la personne reçoit l'alerte de sécurité quand un jeton est créé à son nom.
-7. Le profil liste les jetons du compte, chacun avec « Révoquer » ; « Déconnecter tous les autres appareils » propose de les révoquer ; la suspension et le retrait d'un compte les révoquent, et leur fenêtre le dit ; la procédure d'une violation les révoque pour chaque société touchée.
-8. La création, avec l'acceptation des conditions, et la révocation s'inscrivent au journal d'audit ; la création porte son propre jeton de demande, et une demande répétée ne remontre jamais le jeton.
-9. Règles : `api-et-webhooks.md` (« Accord de l'éditeur », « Jeton de l'API », « Forme », « Lectures permises hors portée »), `connexion-et-securite.md` (« Double authentification », « Alertes de sécurité », « Vos appareils et connexions », « Télécharger mes données »), `comptes-et-equipe.md` (« Suspension et retrait »), `paiements-et-avoirs.md` (jetons), `tableau-de-bord.md`, `developpement.md` (vitesse, « Violation de données »), `isolation-et-lectures.md`.
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- RGPD, art. 28, § 3, a : lu le 13/12/2026 par l'étude seule (EUR-Lex, copie de l'étude 20). Art. 28, § 3, c et f, et art. 32, § 1, a à d : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits et reformulation de l'outil de lecture.
-- CNIL, recommandation technique sur l'utilisation des API pour le partage de données personnelles (publiée le 07/07/2023), § 3.7 : lue le 13/12/2026 par l'étude seule ; le numéro de sa délibération n'est pas trouvé : à confirmer.
-- CNIL, fiche « Sécurité : API » du guide de la sécurité des données personnelles (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture. Elle met dans « ce qu'il ne faut pas faire » le fait de « négliger la sécurité des clés d'accès aux API » ; elle demande une authentification robuste pour les appels d'administration ; elle ne dit rien de la durée d'un jeton.
-- OWASP API Security Top 10, édition 2023 : les noms des dix risques relus le 13/12/2026 (api-security.owasp.org) ; référentiel technique, non une loi.
-- RFC 9110 (juin 2022), § 15.5.2 : relu mot pour mot le 13/12/2026 (rfc-editor.org) : « The server generating a 401 response MUST send a WWW-Authenticate header field ».
-
-**Questions au professionnel**
-
-- Un an au plus est-il juste pour un site de vente en ligne, qui devra changer de jeton chaque année ?
-- Faut-il aussi permettre de limiter un jeton à des adresses IP ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R361 · La caisse ne passe pas par l'API ; ce qu'un site de vente en ligne peut y envoyer
-
-**Question.** Un outil peut-il enregistrer par l'API une vente de caisse ou un encaissement en espèces ? Que peut envoyer un site de vente en ligne (D2 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- L'API ne fait ni ticket, ni vente à la caisse, ni encaissement en espèces, ni comptage, fermeture ou clôture de caisse ; elle lit les tickets et les clôtures.
-- Un site de vente en ligne peut créer, émettre et envoyer des factures, et noter leurs paiements, au nom d'un compte autorisé à vendre dans l'établissement au moment de l'appel ; jamais en espèces, en « Paiement en ligne » ni en « Reprise ».
-- Un paiement de facture noté par l'API est enregistré dans PILIQI et entre dans la clôture du jour, comme un paiement noté à l'écran.
-- PILIQI ne vérifie ni ne garantit les obligations propres de l'outil, et n'écrit jamais qu'il est « dispensé » ni « conforme ».
-
-**Pourquoi**
-
-- L'assujetti qui enregistre les règlements de ses clients particuliers dans un logiciel doit utiliser un logiciel qui satisfait aux conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage, prouvées par un certificat ou une attestation individuelle de l'éditeur (CGI, art. 286, I, 3° bis).
-- Un logiciel est concerné « quelle que soit sa qualification (de caisse, comptable, de gestion ou de facturation) », dès qu'il a une fonction de caisse (BOI-TVA-DECLA-30-10-30, § 40).
-- L'entreprise qui a plusieurs systèmes doit « présenter un certificat ou une attestation pour chacun de ces produits » (§ 280), et le certificat vise la version du logiciel détenue (§ 330) : un outil qui encaisse lui-même a ses propres obligations, et l'attestation de PILIQI ne couvre que PILIQI.
-- La caisse de PILIQI suppose une caisse ouverte, un compte autorisé à vendre, son journal des événements et ses clôtures, sans vente hors ligne : un ticket venu d'un autre logiciel n'aurait ni l'un ni l'autre.
-- « Paiement en ligne » est enregistré par PILIQI seul, sans vendeur (R17) ; « Reprise » désigne une reprise inscrite au livre de police, que l'API ne touche pas.
-- Le vendeur en ligne qui n'accepte que des paiements par carte ou par virement passant par un établissement de crédit peut être dispensé de sécuriser son propre système (§ 35 et 37) ; c'est une tolérance du BOFiP, que PILIQI ne peut pas vérifier (R40).
-
-**Ce que PILIQI fait**
-
-1. Les tickets et les clôtures sont en lecture seule dans l'API ; aucune route n'écrit dans une caisse.
-2. Un paiement par l'API refuse les espèces : « Les espèces s'encaissent à la caisse de l'établissement. »
-3. Le compte du jeton doit être autorisé à vendre dans l'établissement au moment de l'appel ; le propriétaire seulement là où il a coché « Je vends moi-même ici ».
-4. Une facture créée par l'API pour un particulier est une facture de PILIQI : numérotée, émise, envoyée et payée comme à l'écran, et entrée dans l'e-reporting.
-5. La page « API et webhooks », la documentation et les conditions d'utilisation disent : un logiciel qui enregistre lui-même les paiements de clients particuliers doit avoir sa propre attestation ou son certificat ; PILIQI ne couvre que ce qui est enregistré dans PILIQI.
-6. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 »), `caisse-et-clotures.md` (« Caisse et clôtures : une seule caisse par établissement »).
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- CGI, art. 286, I, 3° bis : lu le 13/12/2026 par l'étude seule (copie Légifrance de l'étude 20, rédaction de la loi n° 2026-534) ; non relu, Légifrance refusant la lecture automatique et le PDF de codes.droit.org dépassant la taille que l'outil lit : à confirmer. CIBS, art. L. 216-40, à partir du 01/01/2027 : non lu : à confirmer.
-- BOI-TVA-DECLA-30-10-30, version en vigueur du 25/03/2026 : § 35, 37, 40 et 280 relus le 13/12/2026 sur bofip.impots.gouv.fr, en résumé de l'outil de lecture, avec les citations ci-dessus ; § 330 vu dans le même résumé. Le résumé place au § 35 la phrase « dès lors qu'une partie des ventes ou prestations est payée par un autre moyen, quelle que soit l'importance de cette partie », que R40 cite au § 37 : à confirmer. Le § 37 donne deux exemples de vente en ligne : le vendeur qui « n'accepte que des paiements par carte bancaire ou virement proposés par des établissements bancaires » est dispensé, même par un prestataire de paiement ; celui qui n'accepte que les paiements d'un prestataire de services de paiement ne l'est que si ce prestataire répond aux critères du § 35.
-
-**Questions au professionnel**
-
-- Un logiciel de caisse attesté d'un autre éditeur, qui enverrait ses tickets à PILIQI pour la comptabilité, peut-il être accepté plus tard, et sous quelles preuves (numéro de son attestation, ses clôtures) ?
-- Une facture créée par un site de vente en ligne pour un particulier, payée par carte sur le site, doit-elle porter une mention particulière ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R362 · Une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée
-
-**Question.** Une facture créée par l'API, ou une facture d'achat saisie par l'API, a-t-elle des règles à part (D3 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- Non. Un devis, une facture ou un avoir créé par l'API porte les mêmes mentions et la même numérotation, part par la même plateforme agréée quand il le doit et ne change plus après son émission.
-- Une facture d'achat ou un avoir fournisseur saisi par l'API est une saisie du compte du jeton. Son origine se lit « Saisie par l'API », distincte de « Reçue par la plateforme agréée » et de la saisie à l'écran.
-- L'API n'est pas une plateforme agréée et ne reçoit jamais, à sa place, la facture électronique d'un fournisseur.
-- La pièce du fournisseur d'un achat saisi par l'API suit la règle installée : « Un achat reçu par l'API ou par la plateforme agréée n'en exige pas » (`achats-et-stock.md`, sous la décision de l'éditeur). L'étude proposait de le valider marqué « pièce du fournisseur manquante », comme à l'écran : ce point n'est pas appliqué et reste à l'éditeur.
-
-**Pourquoi**
-
-- Les obligations de facturation et les mentions obligatoires ne dépendent pas du chemin d'entrée (CGI, art. 289, I ; CGI, annexe II, art. 242 nonies A, I).
-- La réception des factures électroniques passe, pour toutes les entreprises, par une plateforme agréée dès le 01/09/2026 ; l'émission, dès le 01/09/2026 pour les grandes entreprises et les entreprises de taille intermédiaire, dès le 01/09/2027 pour les petites et moyennes entreprises et les micro-entreprises (`facture-electronique.md`). L'API de PILIQI n'est pas une plateforme agréée et ne remplace pas celle de la société.
-- L'origine d'une pièce doit dire vrai au comptable qui la contrôle ; « API » désignait jusqu'ici tantôt la plateforme agréée, tantôt une récupération automatique (C22.4 de l'étude).
-
-**Ce que PILIQI fait**
-
-1. Créer, émettre et envoyer une facture ou un avoir par l'API appelle les gestes de l'écran, avec leurs contrôles (mentions, client, date de la livraison ou de la prestation, taux), leur jeton de demande (l'en-tête `Idempotency-Key`) et leur verrou.
-2. L'émission part par SUPER PDP quand elle y est due, avec les mêmes messages ; un refus de la plateforme se lit comme à l'écran.
-3. Rien ne modifie un document émis ; une correction passe par un avoir.
-4. Un achat saisi par l'API porte l'origine « Saisie par l'API » ; sa fiche dit le jeton et le compte.
-5. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 »), `paiements-et-avoirs.md` (jetons), `achats-et-stock.md`, `facture-electronique.md`.
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- CGI, art. 289, I, et annexe II, art. 242 nonies A, I : lus le 13/12/2026 par l'étude seule (copie de l'étude 20) ; non relus : à confirmer.
-- CGI, art. 289 bis, ordonnance n° 2021-1190 du 15/09/2021 et décret n° 2022-1299 du 07/10/2022, sur ce qu'un logiciel peut transmettre hors d'une plateforme agréée : non lus : à confirmer.
-- Calendrier : service-public.gouv.fr, actualité A15683, et autres pages publiques, lus le 13/12/2026 en résumé d'une recherche ; la page « Je passe à la facturation électronique » d'impots.gouv.fr (modifiée le 01/09/2026), lue le même jour, renvoie à la liste des plateformes agréées sans dire si un logiciel peut transmettre seul.
-
-**Questions au professionnel**
-
-- Une facture d'achat papier ou PDF saisie par l'API, après la date où la société doit recevoir par une plateforme agréée, doit-elle porter un avertissement ?
-- Un achat saisi par l'API sans la pièce du fournisseur peut-il rester sans aucune marque ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R363 · Les données des personnes dans l'API, les webhooks et leurs journaux
-
-**Question.** Que rend l'API des personnes, que porte un webhook, pour quels événements, et que gardent les journaux des appels et des envois, combien de temps (D4 et Q22.7 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- L'API ne rend des personnes que ce que l'écran montre au compte : jamais l'identité d'un vendeur du livre de police, une pièce d'identité, une adresse IP, l'IBAN d'un fournisseur, la paie ni les données des comptes.
-- Un webhook ne porte que des uuid, un type et un instant : ni nom, ni montant, ni donnée d'une personne.
-- Douze événements : facture créée, émise, envoyée, soldée ; avoir créé, émis, envoyé, soldé ; paiement noté ; devis accepté ; facture d'achat validée ; clôture du jour faite ; et l'essai. Q22.7 de `etudes/partie-22.md`, option recommandée sans réponse de l'éditeur.
-- Le journal des appels garde, sans aucun corps, l'instant, la méthode, la route, l'uuid de la ressource, le code, la durée et l'adresse IP, un an ; les envois des webhooks gardent leur corps et leurs essais, jamais la réponse reçue, trente jours après leur événement.
-- Ni les appels ni les envois n'entrent dans le journal des interfaces ni dans le journal d'audit ; seuls les gestes de l'API, comme ceux de l'écran, et la gestion des jetons et des adresses s'inscrivent au journal d'audit.
-
-**Pourquoi**
-
-- Les données sont limitées à ce qui est nécessaire (RGPD, art. 5, § 1, c), et la protection se règle dès la conception et par défaut : « par défaut, seules les données à caractère personnel qui sont nécessaires au regard de chaque finalité spécifique » sont traitées (art. 25, § 2).
-- La CNIL recommande de « limiter le partage aux données strictement nécessaires » et de « disposer de journaux pertinents » (fiche « Sécurité : API ») ; elle recommande de garder les traces de six mois à un an (recommandation sur la journalisation).
-- Un webhook « mince », qui ne porte que des identifiants, oblige l'outil à relire par l'API, sous ses droits du moment : un événement envoyé à une adresse qui n'a plus le droit ne livre rien (Standard Webhooks).
-- Le journal des interfaces garde le contenu envoyé et la réponse ; les appels n'ont pas de corps à garder, et la réponse d'un outil à un webhook peut porter n'importe quoi (C22.3 de l'étude).
-- Ni client, ni produit, ni stock dans les événements : un outil les relit par « modifié depuis », sans un envoi par ligne vendue.
-
-**Ce que PILIQI fait**
-
-1. Chaque ressource de l'API a la liste fermée de ses champs, celle de son écran pour ce compte ; aucun `id`, aucune colonne secrète.
-2. Le corps d'un webhook : l'uuid de l'événement, son type, son instant, l'uuid de l'établissement, l'uuid et le type de l'objet.
-3. Le journal des appels n'a jamais le corps, la réponse, l'en-tête `Authorization` ni le jeton ; l'adresse IP y est rangée à part.
-4. Les appels s'effacent un an après chacun ; les envois, trente jours après leur événement, par la fonction unique des effacements, inscrits à la liste fermée.
-5. Chaque geste de l'API s'inscrit au journal d'audit et au journal de sa ressource comme à l'écran, au nom du compte suivi de « par l'API (jeton « [nom] ») ».
-6. Le téléchargement des données d'un compte liste ses jetons et ses adresses, jamais un jeton, un secret, une empreinte ni le journal des appels.
-7. Règles : `api-et-webhooks.md` (« Ce que fait l'API v1 », « Journaux », « Webhooks »), `caisse-et-clotures.md` (« Seules s'effacent »), `emails-audit-fichiers.md`, `connexion-et-securite.md` (« Télécharger mes données »).
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- RGPD, art. 25, § 1 et 2 : relus le 13/12/2026 sur cnil.fr (texte du règlement, chapitre IV), par extraits. Art. 5, § 1, c et e : lus le 13/12/2026 par l'étude seule (copie de l'étude 20).
-- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture, avec les citations ci-dessus.
-- CNIL, recommandation sur la journalisation (délibération n° 2021-122 du 14/10/2021) : lue mot pour mot, § 1 à 23, le 13/12/2026 (R421).
-- Standard Webhooks, spécification : lue en résumé par l'étude seule, le 13/12/2026 ; référentiel technique, non une loi.
-
-**Questions au professionnel**
-
-- Un an pour le journal des appels suffit-il pour enquêter sur un incident signalé tard ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R364 · L'adresse d'un webhook : HTTPS, aucune adresse interne, une signature, un secret qui change sans coupure
-
-**Question.** Vers quelles adresses PILIQI peut-il envoyer un événement, comment l'outil sait-il qu'il vient de PILIQI, et quand une adresse cesse-t-elle de recevoir (D5 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- Vers une adresse `https://` publique seulement : à chaque essai, PILIQI résout son nom, refuse toute adresse privée, locale, partagée, de bouclage, de lien local ou de métadonnées, se connecte à l'adresse contrôlée et ne suit aucune redirection.
-- Chaque envoi est signé par HMAC-SHA256 avec le secret de l'adresse ; « Changer le secret », la double authentification redemandée, fait signer avec l'ancien et le nouveau pendant 24 heures.
-- Sept essais au plus par envoi. Une réponse 410, ou sept essais manqués de suite dont le premier date d'au moins 24 heures, désactivent l'adresse ; elle se désactive aussi d'office avec son compte, son établissement ou sa société, et par la procédure de l'éditeur.
-
-**Pourquoi**
-
-- Une adresse fournie par un tiers, appelée par le serveur, permet d'atteindre ses services internes si rien ne la contrôle (OWASP API7:2023) ; la seule protection sûre est d'interdire les réseaux internes au moment de la connexion (Standard Webhooks).
-- Les données transmises sont protégées en confidentialité et en intégrité (RGPD, art. 32, § 1, b) : HTTPS chiffre, la signature prouve l'origine et l'intégrité.
-- L'ANSSI recommande HMAC avec une fonction de hachage recommandée et une clé d'au moins 128 bits (ANSSI-PA-079, R9) ; un secret de 32 octets dépasse ce seuil.
-- Un secret changé sans période de double signature casse l'outil au moment du changement.
-- L'étude laissait un envoi s'arrêter à sept essais et l'adresse se désactiver à dix ; la règle les aligne sur sept, pour qu'une adresse ne se désactive jamais sur une salve d'événements de quelques minutes (C22.5 de l'étude).
-
-**Ce que PILIQI fait**
-
-1. L'adresse commence par `https://`, sans identifiant ni mot de passe, sur le port 443 ou un port au-dessus de 1023.
-2. À chaque essai, le nom se résout ; une adresse IP refusée note l'essai « Adresse refusée » ; la connexion se fait à l'adresse contrôlée.
-3. Une réponse 3xx est un échec, jamais suivie ; TLS 1.2 au moins, certificat valide ; dix secondes au plus par essai.
-4. Les en-têtes `webhook-id`, `webhook-timestamp` et `webhook-signature` suivent Standard Webhooks.
-5. Le secret se montre une fois, à la création et à chaque changement ; PILIQI le garde chiffré ; une demande répétée ne le remontre jamais.
-6. Les essais partent aussitôt, puis 1 minute, 5 minutes, 30 minutes, 2 heures, 6 heures et 24 heures après l'essai qui précède, puis l'envoi est « Abandonné ». La désactivation prévient le créateur et le propriétaire, dans l'« À faire ».
-7. « Renvoyer » refait un seul essai d'un envoi de moins de 30 jours, avec le même `webhook-id` ; « Réactiver » se refuse tant que la cause d'une désactivation d'office demeure.
-8. Une même adresse saisie par deux sociétés fait deux adresses sans lien.
-9. Règles : `api-et-webhooks.md` (« Webhooks »), `connexion-et-securite.md` (« Double authentification »), `comptes-et-equipe.md` (« Suspension et retrait »), `paiements-et-avoirs.md` (jetons), `tableau-de-bord.md`.
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- RGPD, art. 32, § 1, b : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits : « des moyens permettant de garantir la confidentialité, l'intégrité, la disponibilité et la résilience constantes ».
-- OWASP API7:2023 (« Server Side Request Forgery ») : nom relu le 13/12/2026 (api-security.owasp.org).
-- ANSSI-PA-079, v1.0 du 08/03/2021, R9 : lue le 13/12/2026 par l'étude seule ; aucune recommandation de l'ANSSI propre aux API REST trouvée le même jour sur cyber.gouv.fr (la plus proche, la note technique DAT-NT-009 de 2013 sur la sécurisation des sites web, ne traite pas des API) : à confirmer.
-- Standard Webhooks, spécification : lue en résumé par l'étude seule, le 13/12/2026.
-
-**Questions au professionnel**
-
-- Faut-il permettre une adresse sur le port 80 pour un outil en essai ? (Réponse de Claude : non.)
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R365 · Les conditions d'utilisation de l'API : la société répond de l'outil qu'elle branche ; versions et préavis
-
-**Question.** Qui répond de ce que fait un outil branché par l'API, et que PILIQI promet-il de son API (D6 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- La société choisit l'outil, lui remet le jeton et répond de ce qu'il en fait ; l'outil est un destinataire qu'elle choisit, jamais un sous-traitant de PILIQI ; chaque appel est une instruction de la société.
-- Les conditions générales ont une partie « API et webhooks », acceptée avec elles ; le premier jeton d'une société demande la case « J'ai lu les conditions d'utilisation de l'API ».
-- Une version de l'API se retire après un préavis de douze mois.
-- L'éditeur peut révoquer un jeton qui abuse, par sa procédure, le propriétaire prévenu.
-
-**Pourquoi**
-
-- PILIQI est le sous-traitant de la société ; il ne traite que sur ses instructions documentées (RGPD, art. 28, § 3, a), et un appel fait avec un jeton de la société en est une. L'outil que la société branche est, pour elle, un destinataire ou son propre sous-traitant, qu'elle choisit parmi ceux qui présentent des garanties suffisantes (art. 28, § 1), comme la plateforme agréée l'est pour la facture électronique (R343).
-- La CNIL met dans « ce qu'il ne faut pas faire » le fait de « conserver actives les anciennes versions d'une API » qui ne tiennent plus le niveau de sécurité attendu (fiche « Sécurité : API ») ; un préavis laisse à l'outil le temps de changer.
-- L'en-tête `Deprecation` annonce qu'une ressource est ou sera dépréciée (RFC 9745, norme de l'IETF) ; l'en-tête `Sunset` donne la date où elle cessera de répondre (RFC 8594, informative).
-
-**Ce que PILIQI fait**
-
-1. Les conditions générales reçoivent une partie « API et webhooks » (section 9 de l'étude, CG22.1 à CG22.7).
-2. La case du premier jeton se garde avec lui et au journal d'audit, une fois par société.
-3. Une version qui se retire envoie les en-têtes `Deprecation` et `Sunset` douze mois avant, et un e-mail au propriétaire de chaque société dont un jeton l'a appelée dans les 90 jours.
-4. La procédure de l'éditeur pour un abus révoque le jeton, s'inscrit au journal d'audit et prévient le propriétaire.
-5. Règles : `api-et-webhooks.md` (« Jeton de l'API », « Forme », « Conditions d'utilisation »).
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- RGPD, art. 28, § 1 : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits (« celui-ci fait uniquement appel à des sous-traitants qui présentent des garanties suffisantes ») ; art. 28, § 3, a : lu par l'étude seule.
-- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture.
-- RFC 9745 (mars 2025, Standards Track) et RFC 8594 (mai 2019, Informational) : relues le 13/12/2026 (rfc-editor.org).
-
-**Questions au professionnel**
-
-- Les conditions d'utilisation de l'API doivent-elles être un document à part, signé, pour les intégrateurs professionnels ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R366 · Qui crée un jeton ou une adresse, qui lit leurs journaux, et le cabinet
-
-**Question.** Qui crée un jeton de l'API ou une adresse de webhook, qui lit le journal des appels d'un jeton et celui des envois d'une adresse, et le cabinet lié ou l'expert-comptable déclaré ont-ils un jeton sur la société cliente (Q22.2, Q22.3 et Q22.5 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- Le propriétaire et l'administrateur dans sa portée créent un jeton ou une adresse, la double authentification redemandée, jamais depuis un poste reconnu ; un jeton de la société demande l'accès à tous les établissements. Jamais un responsable, un vendeur, un observateur, un compte d'un cabinet chez un client ni un expert-comptable déclaré ; aucun jeton ne crée un jeton ni une adresse.
-- Le journal des appels d'un jeton et celui des envois d'une adresse se lisent, sur la page « API et webhooks », par leur créateur et par le propriétaire ; rien de l'API ne s'ouvre au-delà dans le journal d'audit, qui garde son lecteur.
-- Ni le cabinet lié ni l'expert-comptable déclaré n'ont de jeton ni d'adresse sur la société cliente ; un cabinet en a sur sa propre société et ses établissements, créés par son propriétaire, jamais sur ses dossiers, sa production, ses liens ni rien d'un client.
-- Q22.2, Q22.3 et Q22.5 de `etudes/partie-22.md`, options recommandées.
-
-**Pourquoi**
-
-- Un jeton ouvre un accès durable, utilisable sans la personne : la sécurité adaptée au risque (RGPD, art. 32, § 1) le réserve aux comptes dont la double authentification est obligatoire, sur un appareil personnel. Le responsable n'a la double authentification que proposée, et se connecte souvent sur un poste reconnu, partagé.
-- La CNIL demande d'identifier le rôle fonctionnel de chaque acteur pour dire qui accède à quoi, et une authentification robuste pour les appels d'administration (fiche « Sécurité : API ») ; une fonction d'administration ouverte à un rôle qui ne l'a pas est un risque connu (OWASP API5:2023).
-- Le journal d'audit est au propriétaire seul ; le journal des appels ne dit que les appels d'un jeton, sans corps, et son créateur doit pouvoir y chercher la panne de son outil (minimisation, RGPD, art. 5, § 1, c).
-- Le cabinet et l'expert-comptable déclaré lisent les pièces de leur client à l'écran, sous les cases du lien, et n'écrivent rien dans un établissement ; un jeton sur la société cliente ouvrirait des lectures hors portée nouvelles. Ils gardent l'export des journaux et le ZIP du mois.
-
-**Ce que PILIQI fait**
-
-1. Le responsable qui veut brancher un outil le demande au propriétaire ou à un administrateur de son établissement.
-2. Un administrateur voit les appels de ses jetons et les envois de ses adresses, jamais ceux d'un autre ; le propriétaire voit tout.
-3. La page « API et webhooks » de l'espace du cabinet ne montre que la société du cabinet ; aucun écran de la société cliente n'en a.
-4. Règles : `api-et-webhooks.md` (« Jeton de l'API », « Journaux », « Ce que fait l'API v1 »), `comptes-et-equipe.md` (« Responsables »), `connexion-et-securite.md` (« Double authentification »).
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- RGPD, art. 32, § 1 : relu le 13/12/2026 sur cnil.fr (chapitre IV), par extraits. Art. 5, § 1, c : lu par l'étude seule.
-- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture (« rôle fonctionnel » ; « une authentification robuste apparaît nécessaire » pour l'administration).
-- OWASP API5:2023 (« Broken Function Level Authorization ») : nom relu le 13/12/2026 (api-security.owasp.org).
-
-**Questions au professionnel**
-
-- Un cabinet qui veut verser les pièces de son client dans son propre logiciel doit-il passer par un accès donné par la société elle-même, ou par un mandat écrit ?
-
-**État.** Réponse d'un professionnel : en attente.
-
-## R367 · La documentation de l'API et son essai
-
-**Question.** Où se lit la documentation de l'API, et où un outil peut-il s'essayer sans toucher à une vraie société (Q22.6 de `etudes/partie-22.md`) ?
-
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte l'API (Q22.1, ouverte).
-- La description OpenAPI de l'API v1 est publique, au site public de PILIQI, sans aucune donnée d'une société.
-- L'essai se montre dans la démonstration publique, sur ses données fictives fixes, avec des réponses fixes, sans aucun appel à un serveur ni rien d'enregistré.
-- Jamais de jeton « d'essai » dans une vraie société : ses documents seraient numérotés et déclarés comme les vrais.
-- Q22.6 de `etudes/partie-22.md`, option recommandée sans réponse de l'éditeur.
-
-**Pourquoi**
-
-- La CNIL demande de maintenir à jour la documentation, avec les formats des requêtes et des données, et d'offrir un bac à sable sur des données fictives (fiche « Sécurité : API » ; recommandation technique sur les API, § 5.1 et 5.2).
-- La démonstration publique est une page à part, hors de PILIQI, qui n'enregistre rien et n'appelle aucun serveur (`demonstration.md`) : l'essai n'y touche aucune donnée réelle.
-- Un environnement d'essai à part serait une base de plus à isoler et à surveiller.
-
-**Ce que PILIQI fait**
-
-1. La documentation dit les ressources, les champs, les erreurs, les limites, les événements et la signature des webhooks, et la phrase de la caisse (R361).
-2. La console d'essai de la démonstration rend des réponses écrites d'avance, sur les données fictives de la démonstration.
-3. Règles : `api-et-webhooks.md` (« Documentation »), `demonstration.md`.
-
-**Ce sur quoi repose la décision (à confirmer)**
-
-- CNIL, fiche « Sécurité : API » (page du 14/03/2024) : relue le 13/12/2026, en résumé de l'outil de lecture (« Maintenir à jour la documentation » ; un bac à sable de données fictives, dans « pour aller plus loin »).
-- CNIL, recommandation technique sur les API, § 5.1 et 5.2 : lue le 13/12/2026 par l'étude seule : à confirmer.
-
-**Questions au professionnel**
-
-- Aucune.
-
-**État.** Réponse d'un professionnel : en attente.
-
 ## R380 · PILIQI hors des services de paiement
 
 **Question.** Quand un client paie en ligne une facture d'un établissement, PILIQI fournit-il un service de paiement, ou agit-il comme l'agent d'un prestataire ? À quelles conditions reste-t-il un simple outil de l'établissement (D1 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire de paiement en ligne (Q23.1, ouverte) : rien ne se code avant son accord écrit (`outillage.md`, décision de l'éditeur).
-- PILIQI ne fournit aucun service de paiement et n'est l'agent d'aucun prestataire, à quatre conditions que le code tient : l'argent va du client au compte de l'établissement chez son prestataire, ouvert au nom de sa société, jamais à un compte de l'éditeur ; le client choisit son moyen, saisit ses données, donne son ordre et son consentement sur la page du prestataire, jamais sur une page de PILIQI ; PILIQI n'initie aucun paiement et ne lit aucun compte bancaire ; il ne voit ni ne garde aucune donnée de carte, ni l'IBAN ni le mandat du payeur.
+- PILIQI ne fournit aucun service de paiement et n'est l'agent d'aucun prestataire, à quatre conditions que le code tient : l'argent va du client au compte Stripe qui sert à l'établissement, toujours au nom de sa société, jamais à un compte de l'éditeur ; le client choisit son moyen, saisit ses données, donne son ordre et son consentement sur la page du prestataire, jamais sur une page de PILIQI ; PILIQI n'initie aucun paiement et ne lit aucun compte bancaire ; il ne voit ni ne garde aucune donnée de carte, ni l'IBAN ni le mandat du payeur.
 
 **Pourquoi**
 
@@ -9947,10 +9592,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. La page publique du lien montre la facture et mène, par un simple lien, à la page du prestataire : ni champ de paiement, ni choix de moyen, ni case de consentement ; aucune page de PILIQI ne charge rien du prestataire.
-2. Le passage crée chez le prestataire, par l'accès que l'établissement a donné à son compte, une page de paiement pour le restant dû ; le client y fait tout le reste.
+1. La page publique du lien montre la facture et mène, par un simple lien, à la page du prestataire : ni champ de paiement, ni choix de moyen, ni case de consentement ; elle seule charge Stripe.js, que demandent les conditions de Stripe Connect, sans aucun champ de carte.
+2. Le passage crée chez le prestataire, par l'accès que la société a donné à son compte (Stripe Connect), une page de paiement pour le restant dû ; le client y fait tout le reste.
 3. PILIQI ne reçoit du prestataire que l'état du paiement, son montant, ses dates, ses références et la famille du moyen.
-4. L'éditeur n'a aucun compte chez le prestataire pour les établissements et ne prend rien sur les paiements.
+4. L'éditeur a un compte de plateforme Stripe Connect, qui ne reçoit jamais l'argent d'un paiement : Stripe y verse la seule commission de PILIQI, retenue sur chaque paiement réussi (`commission-paiement-en-ligne.md`).
 5. Règles : `integrations-et-paiement-en-ligne.md` (« Hors des services de paiement ») ; `paiements-et-avoirs.md` (« Paiement en ligne »).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -9973,7 +9618,6 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Pour quel montant le client peut-il payer, combien de temps, et à quel moment PILIQI enregistre-t-il le paiement : quand le client valide, quand le prestataire confirme, ou quand l'argent arrive à la banque (D2 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
 - Un lien désigne une facture émise dont le restant dû est positif, facture d'acompte comprise, jamais un devis ni le reçu d'acompte d'un devis ; un seul lien ouvert par facture ; il vaut un an et se ferme dès que la facture est soldée.
 - Le montant se fixe au passage à la page du prestataire : le restant dû de ce moment, pour une heure.
 - PILIQI enregistre le paiement quand le prestataire confirme que la somme est à la disposition de l'établissement sur son compte chez lui ; « en attente », refusé ou abandonné, rien ne s'enregistre.
@@ -10015,11 +9659,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Jusqu'à quand une contestation peut-elle arriver, que fait PILIQI quand le prestataire lui signale un remboursement fait chez lui, et le prélèvement SEPA se propose-t-il par le lien (D3 et Q23.4 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
 - Une contestation s'enregistre quand le prestataire la notifie, à toute date : contre-passation faite par PILIQI, sans vendeur, motif « Paiement en ligne contesté », datée du jour où le prestataire retire la somme ; la facture redevient due.
 - Un litige gagné est un nouveau paiement de la même facture, daté du jour où le prestataire rend la somme.
 - Un remboursement signalé par le prestataire n'enregistre rien : il prépare la note du remboursement de l'avoir, que fait un compte autorisé (décision de l'éditeur : l'établissement rembourse chez son prestataire, puis le note).
-- Le prélèvement SEPA ne se propose pas par le lien (Q23.4 de `etudes/partie-23.md`, option recommandée sans réponse de l'éditeur).
+- Le prélèvement SEPA ne se propose pas par le lien (Q23.4 de `etudes/partie-23.md`, option recommandée).
 
 **Pourquoi**
 
@@ -10054,9 +9697,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** L'établissement peut-il faire payer au client les frais du paiement en ligne, ou ajouter au lien ses pénalités de retard ? Comment le versement net du prestataire rejoint-il la comptabilité (D4 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
 - Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité, ni indemnité forfaitaire, qui se facturent par une vente ordinaire.
-- Le versement du prestataire se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`.
+- Le versement du prestataire se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde ; les frais retenus vont à la charge du prestataire, ou en attente en `4711` ; la commission de PILIQI, retenue sur chaque paiement, a sa facture (`commission-paiement-en-ligne.md`).
 
 **Pourquoi**
 
@@ -10091,9 +9733,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Quelles données passent entre PILIQI et le prestataire, que garde PILIQI, et qui répond du prestataire au regard du RGPD (D5 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
-- Aucune donnée de carte ni l'IBAN du payeur ne passe par PILIQI ; aucune page de PILIQI ne charge rien du prestataire.
-- PILIQI envoie au prestataire le numéro de la facture, le montant, la devise et le nom de l'établissement ; il en reçoit l'état, les dates, les références et la famille du moyen.
+- Aucune donnée de carte ni l'IBAN du payeur ne passe par PILIQI ; la page publique du lien de paiement charge Stripe.js, aucune autre page de PILIQI ne charge rien du prestataire.
+- PILIQI envoie au prestataire le numéro de la facture, le montant, la devise, le nom de l'établissement et la commission de PILIQI ; il en reçoit l'état, les dates, les références et la famille du moyen.
 - Une notification se garde réduite (type, références, montant, état, dates), jamais son corps : dix ans quand elle a fait ou changé un paiement, un an sinon (C23.9).
 - Le prestataire, choisi par la société sous son propre contrat, est un destinataire, responsable de ses traitements, jamais un sous-traitant de PILIQI.
 
@@ -10123,30 +9764,29 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **État.** Réponse d'un professionnel : en attente.
 
-## R385 · Le compte chez le prestataire : qui le branche, ce que PILIQI en garde, comment il finit ; qui crée un lien
+## R385 · Le compte Stripe de la société : qui le connecte, ce que PILIQI en garde, comment il finit ; qui crée un lien
 
-**Question.** Qui branche le compte d'un établissement et qui crée un lien, comment PILIQI s'assure que le compte est au nom de la société, que garde-t-il de ses secrets, et que devient-il à la coupure, à la fermeture et à la cession (D6 et Q23.5 de `etudes/partie-23.md`) ?
+**Question.** Qui connecte le compte Stripe et qui crée un lien, comment PILIQI s'assure que le compte est au nom de la société, que garde-t-il de ce compte, et que devient-il à la coupure, à la fermeture et à la cession ?
 
-**Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
-- Le propriétaire seul branche, reconnecte et coupe le compte, la double authentification redemandée, jamais depuis un poste reconnu ; le lien se crée et se retire par tout compte autorisé à encaisser dans l'établissement, le propriétaire seulement là où il a coché « Je vends moi-même ici » (Q23.5 de `etudes/partie-23.md`, option recommandée sans réponse de l'éditeur).
-- Le SIREN du titulaire, lu chez le prestataire, doit être celui de la société ; l'identifiant chez le prestataire n'est unique que dans la société.
-- Les secrets se gardent chiffrés, montrés une seule fois ; coupé, le compte n'ouvre plus rien, ses notifications se lisent encore quinze mois, puis ses secrets s'effacent ; coupé d'office à la fermeture et à la cession de l'établissement.
+**Décision de Claude (option recommandée).**
+- La société a un compte Stripe, à son nom et sous son contrat, dont chaque établissement se sert, sauf celui pour lequel le propriétaire en connecte un autre au nom de la même société ; le propriétaire seul le connecte, le coupe et le reconnecte dans « Intégrations », la double authentification redemandée, jamais depuis un poste reconnu ; le lien se crée et se retire par tout compte autorisé à encaisser dans l'établissement, le propriétaire compris.
+- Stripe ne donne pas le SIREN : PILIQI lit le nom du titulaire, le montre, et le propriétaire confirme par une case que le compte est celui de sa société, avant tout lien.
+- PILIQI ne garde aucune clé, aucun jeton ni aucun secret propre à la société : seulement l'identifiant du compte, son état, le nom lu, la confirmation et leurs dates ; coupé, le compte n'ouvre plus rien, ses contestations, remboursements et versements se lisent encore quinze mois ; la fermeture et la cession d'un établissement ferment ses liens et coupent le compte propre à cet établissement, jamais celui de la société.
 
 **Pourquoi**
 
 - Un compte au nom d'une autre entreprise ferait encaisser par PILIQI pour un tiers (R380).
-- Les secrets ne sont jamais dans le code, le dépôt ni les journaux (`developpement.md`, « Sécurité ») ; un secret qui fuit permettrait de faux paiements.
+- Un secret qui n'est pas gardé ne peut pas fuir : les clés de la plateforme sont des secrets de l'éditeur, jamais en base, dans le dépôt ni dans un journal (`developpement.md`, « Sécurité »).
 - Les contestations arrivent jusqu'à treize mois après le débit, quinze pour un débit différé (CMF, L. 133-24 ; CNIL, délibération n° 2018-303, art. 4.2).
-- L'argent de l'établissement ne va jamais vers un compte qu'un autre que le propriétaire a branché ; le branchement est un droit de la société, comme la connexion de la plateforme agréée (`comptes-et-equipe.md`, « Gestes réservés au propriétaire »).
+- L'argent de l'établissement ne va jamais vers un compte qu'un autre que le propriétaire a connecté ; la connexion est un droit de la société, comme la connexion de la plateforme agréée (`comptes-et-equipe.md`, « Gestes réservés au propriétaire »).
 
 **Ce que PILIQI fait**
 
-1. « Brancher le compte » : société validée, régime de TVA choisi ; refus : « Ce compte n'est pas au nom de [dénomination] : branchez le compte de votre entreprise. » ; « Le compte de paiement en ligne ne se branche pas depuis un poste reconnu. »
-2. États : en attente de vérification chez le prestataire, branché, à reconnecter, en erreur, coupé ; « Changer le secret des notifications » garde l'ancien vingt-quatre heures.
-3. Journal d'audit de la société : branchement, reconnexion, coupure, changement de secret, création et retrait d'un lien ; alerte de sécurité au propriétaire au branchement et à la coupure (EM23.3).
-4. Le cabinet lié et l'expert-comptable déclaré ne branchent, ne coupent ni ne voient aucun compte, ne créent ni ne retirent aucun lien.
-5. Règles : `integrations-et-paiement-en-ligne.md` (« Le compte chez le prestataire », « Le lien de paiement ») ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `caisse-et-clotures.md` ; `developpement.md` (« Violation de données »).
+1. « Connecter votre compte Stripe » : société validée, régime de TVA choisi, commission de PILIQI acceptée ; le propriétaire va sur la page d'autorisation de Stripe puis revient ; refus : « Le compte de paiement en ligne ne se connecte pas depuis un poste reconnu. »
+2. États : à confirmer, à compléter chez Stripe, connecté, à reconnecter, en erreur, coupé, débranché, abandonné ; seul un compte connecté ouvre un lien ou un passage.
+3. Journal d'audit de la société : acceptation de la commission, connexion, confirmation, abandon, coupure, débranchement, reconnexion, création et retrait d'un lien ; alerte de sécurité au propriétaire à la connexion, à la coupure et au débranchement.
+4. Le cabinet lié et l'expert-comptable déclaré ne connectent, ne coupent ni ne voient aucun compte, ne créent ni ne retirent aucun lien.
+5. Règles : `integrations-et-paiement-en-ligne.md` ; `commission-paiement-en-ligne.md` ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `developpement.md` (« Violation de données »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10155,7 +9795,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- La comparaison du SIREN que rend le prestataire suffit-elle à établir que le compte est celui de la société ?
+- Le nom lu chez Stripe et la confirmation écrite du propriétaire suffisent-ils à établir que le compte est celui de la société ?
 - Quinze mois de lecture après la coupure vous paraissent-ils justes ?
 
 **État.** Réponse d'un professionnel : en attente.
@@ -10165,9 +9805,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Un client paie en ligne pendant qu'un vendeur encaisse la même facture au comptoir, ou qu'un avoir la solde ; la confirmation arrive après : que devient l'excédent (Q23.2 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
 - Le paiement s'enregistre en entier : il solde ce qui reste dû ; l'excédent s'impute sur les autres factures impayées du client dans l'établissement, de la plus ancienne, puis reste à son crédit, comme un crédit d'avoir ; l'« À faire » propose de le rembourser chez le prestataire puis de le noter, ou de le laisser en crédit.
-- Q23.2 de `etudes/partie-23.md`, option recommandée sans réponse de l'éditeur.
+- Q23.2 de `etudes/partie-23.md`, option recommandée.
 
 **Pourquoi**
 
@@ -10196,8 +9835,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Un lien déjà envoyé accepte-t-il encore un paiement quand la société est suspendue, résiliée ou révoquée, et que deviennent les notifications qui arrivent alors (Q23.3 de `etudes/partie-23.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut que si l'éditeur accepte le prestataire (Q23.1, ouverte).
-- Le lien n'accepte plus aucun paiement jusqu'à la levée : « Le paiement en ligne de cette facture est indisponible. Contactez [nom de l'établissement]. » ; aucun passage ne s'ouvre ; à la levée, les liens rouvrent s'ils n'ont pas expiré (Q23.3 de `etudes/partie-23.md`, option recommandée sans réponse de l'éditeur).
+- Le lien n'accepte plus aucun paiement jusqu'à la levée : « Le paiement en ligne de cette facture est indisponible. Contactez [nom de l'établissement]. » ; aucun passage ne s'ouvre ; à la levée, les liens rouvrent s'ils n'ont pas expiré (Q23.3 de `etudes/partie-23.md`, option recommandée).
 - Les notifications des passages déjà ouverts, des contestations et des litiges gagnés s'enregistrent encore, l'argent ayant bougé, avec les clôtures, les statuts et l'e-reporting qui survivent à la lecture seule ; un remboursement signalé attend la levée pour se noter.
 - Dans un établissement fermé, et après les clôtures finales d'une société résiliée ou révoquée, une notification se garde seulement, sans rien enregistrer, et l'« À faire » du propriétaire, dans l'espace de la société, la signale.
 
@@ -10272,7 +9910,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Décision de Claude (13/12/2026).**
 - Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
 - Chaque ligne d'une facture de PILIQI prend le territoire de l'établissement qu'elle compte, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de `documents-de-vente.md` pour une prestation à un professionnel établi dans un territoire tiers. La ligne « Espace du cabinet » prend le territoire du siège.
-- L'éditeur ne prend pas l'option pour les débits : sa TVA est exigible à l'encaissement, et chaque paiement fait transmettre le statut « Encaissée » (Q24.13 de `etudes/partie-24.md`, option recommandée sans réponse de l'éditeur).
+- L'éditeur ne prend pas l'option pour les débits : sa TVA est exigible à l'encaissement, et chaque paiement fait transmettre le statut « Encaissée » (Q24.13 de `etudes/partie-24.md`, option recommandée).
 
 **Pourquoi**
 
@@ -10309,7 +9947,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - L'éditeur dépose chaque facture et chaque avoir de PILIQI sur sa plateforme agréée, par un compte à son nom, dès la première facture, à l'adresse SIREN de la société ; la société la reçoit dans « À attribuer », d'où elle s'importe en charge de « Toute la société » ; une société sans établissement dans un territoire de la TVA reçoit le PDF.
 - Une facture reçue de frais adressée au seul SIREN, de PILIQI ou d'un autre fournisseur, s'importe en charge de « Toute la société » par qui voit « À attribuer » et peut ajouter une charge de « Toute la société ».
 - La facture de PILIQI nomme chaque établissement compté : seuls le propriétaire et l'administrateur qui a accès à tous les établissements la voient dans « À attribuer » et l'importent ; importée en charge, sa pièce et ses lignes ne se lisent que par qui voit tous les établissements, le cabinet lié et l'expert-comptable déclaré compris ; les autres lisent la charge sans la pièce, sans message qui en dise la raison.
-- Après la résiliation, PILIQI continue de recevoir, en lecture seule, les factures adressées à la société, jusqu'à ce qu'elle ait changé de plateforme et au plus un an ; « Effacer maintenant » attend ce changement ou la fin de l'année et coupe d'abord la connexion (Q24.12 de `etudes/partie-24.md`, option recommandée sans réponse de l'éditeur).
+- Après la résiliation, PILIQI continue de recevoir, en lecture seule, les factures adressées à la société, jusqu'à ce qu'elle ait changé de plateforme et au plus un an ; « Effacer maintenant » attend ce changement ou la fin de l'année et coupe d'abord la connexion (Q24.12 de `etudes/partie-24.md`, option recommandée).
 
 **Pourquoi**
 
@@ -10868,7 +10506,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Dans quelle langue PILIQI écrit-il ses écrans, ses messages, ses e-mails et ses documents, et quels mots étrangers garde-t-il (D2 de `etudes/partie-26.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Tout ce que PILIQI montre ou envoie est en français, l'espace de l'éditeur et la démonstration compris. Un mot étranger ne paraît que s'il n'a pas d'équivalent en usage chez celui qui lit (« API », « webhooks », « Factur-X », « e-reporting »), expliqué par la bulle « i » la première fois qu'il paraît dans un écran ; une touche garde son nom du clavier ; aucun texte ne montre un nom de code.
+- Tout ce que PILIQI montre ou envoie est en français, l'espace de l'éditeur et la démonstration compris. Un mot étranger ne paraît que s'il n'a pas d'équivalent en usage chez celui qui lit (« Factur-X », « e-reporting »), expliqué par la bulle « i » la première fois qu'il paraît dans un écran ; une touche garde son nom du clavier ; aucun texte ne montre un nom de code.
 
 **Pourquoi**
 
@@ -10889,7 +10527,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- Les mots « webhooks » et « e-reporting », expliqués par une bulle, sont-ils permis dans un service vendu en France ?
+- Le mot « e-reporting », expliqué par une bulle, est-il permis dans un service vendu en France ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -11647,20 +11285,12 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | `donnees-personnelles.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `developpement.md` | Réponse en attente |
 | R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | `donnees-personnelles.md` | Réponse en attente |
 | R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | `donnees-personnelles.md` | Réponse en attente |
-| R360 | Jeton de l'API | Au nom d'un compte, une portée, ses cases relues à chaque appel ; 30 à 365 jours, jamais prolongé ; montré une fois ; uuid public et empreinte, sans unicité dans tout le logiciel ; 401 identique ; suspendu avec la société (Q22.4 a) | `api-et-webhooks.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `developpement.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R361 | Caisse et API | Aucune écriture de caisse ; factures et paiements hors espèces, « Paiement en ligne » et « Reprise » pour un site ; paiement noté dans la clôture du jour ; aucune garantie sur l'outil | `api-et-webhooks.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R362 | Factures et achats par l'API | Mêmes règles que l'écran ; la plateforme agréée reste la voie ; origine « Saisie par l'API » ; pièce d'un achat de l'API laissée à la règle installée | `api-et-webhooks.md`, `achats-et-stock.md` | Réponse en attente |
-| R363 | Données personnelles, événements et journaux | Champs de l'écran ; webhook mince ; douze événements (Q22.7 a) ; appels un an, envois 30 jours ; hors du journal des interfaces | `api-et-webhooks.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `connexion-et-securite.md` | Réponse en attente |
-| R364 | Adresse d'un webhook | HTTPS, aucune adresse interne, aucune redirection, HMAC-SHA256, double signature 24 heures ; sept essais ; désactivée sur 410 ou sept essais manqués sur 24 heures | `api-et-webhooks.md`, `connexion-et-securite.md` | Réponse en attente |
-| R365 | Conditions d'utilisation de l'API | La société répond de l'outil ; case du premier jeton ; préavis de douze mois (`Deprecation`, `Sunset`) | `api-et-webhooks.md` | Réponse en attente |
-| R366 | Qui crée un jeton, qui lit les journaux, le cabinet | Propriétaire et administrateur de la portée, double authentification, jamais d'un poste reconnu ; journaux au créateur et au propriétaire ; aucun jeton du cabinet ni de l'expert-comptable sur la société cliente | `api-et-webhooks.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Réponse en attente |
-| R367 | Documentation et essai de l'API | OpenAPI publique au site public ; essai dans la démonstration, réponses fixes, sans serveur ; aucun jeton d'essai dans une vraie société | `api-et-webhooks.md` | Réponse en attente |
 | R380 | Hors des services de paiement | L'argent au compte de l'établissement ; ordre et consentement sur la page du prestataire ; ni initiation, ni lecture de comptes, ni carte ; aucun agent | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Réponse en attente |
 | R381 | Lien de paiement | Facture émise au restant dû positif ; un lien ouvert par facture, un an ; restant dû fixé au passage pour une heure ; enregistré à la confirmation ; attente et refus sans paiement ; uuid public et empreinte, sans unicité ; huitième jour après un devis signé hors de l'établissement | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md` | Réponse en attente |
 | R382 | Contestation, litige gagné, remboursement signalé, prélèvement | Contre-passation par PILIQI à toute date ; litige gagné, nouveau paiement ; remboursement signalé, note préparée ; aucun prélèvement SEPA (Q23.4 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md` | Réponse en attente |
 | R383 | Frais et versement du prestataire | Aucun frais ni pénalité par le lien ; versement proposé contre `5118`, net en `512`, frais en charge ou en `4711` | `integrations-et-paiement-en-ligne.md`, `comptabilite.md` | Réponse en attente |
 | R384 | Données du paiement | Aucune carte, aucun IBAN, aucun script du prestataire ; notification gardée réduite, dix ans ou un an ; prestataire destinataire, hors de la liste des sous-traitants | `integrations-et-paiement-en-ligne.md`, `donnees-personnelles.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R385 | Compte chez le prestataire, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; SIREN comparé ; secrets chiffrés ; quinze mois après la coupure ; lien par qui peut encaisser (Q23.5 a) | `integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md` | Réponse en attente |
+| R385 | Compte Stripe de la société, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; nom lu et confirmé ; aucun secret gardé ; quinze mois de lecture après la coupure ; lien par qui peut encaisser, propriétaire compris | `integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md` | Réponse en attente |
 | R386 | Trop-perçu d'un paiement en ligne | Enregistré en entier ; l'excédent s'impute sur les autres factures du client, puis reste à son crédit ; « À faire » (Q23.2 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Réponse en attente |
 | R387 | Société en lecture seule, établissement fermé | Lien sans paiement jusqu'à la levée ; notifications des passages ouverts, contestations et litiges gagnés enregistrées ; remboursement signalé à la levée ; établissement fermé ou clôtures finales : notification gardée seulement (Q23.3 a) | `integrations-et-paiement-en-ligne.md` | Réponse en attente |
 | R400 | Factures de PILIQI | L'éditeur émet le 1er à 7 h, heure de Paris, une facture par société pour le mois écoulé ; une ligne par établissement compté, au jour près ; série par société au code tiré au hasard ; mentions de 242 nonies A et du code de commerce ; échéance le 15, quatorze jours au moins après l'envoi ; avoir | `abonnements.md` | Réponse en attente |

@@ -175,16 +175,16 @@ Le cabinet et ses clients travaillent dans le même Piliqi, chacun dans son espa
 | Espace | Qui l'utilise | Ce qu'on y fait |
 | --- | --- | --- |
 | Espace cabinet | Les équipes du cabinet | Production comptable et fiscale (M01 à M16), gestion interne (M17), liaisons avec les sociétés (M18), autres missions du cabinet (M19 à M25) |
-| Espace société | Les utilisateurs de la société cliente | Son activité et ses documents dans Piliqi, plus le menu « Mon cabinet », où elle voit sa comptabilité, sa paie, son juridique et ses missions sur les mêmes écrans que le cabinet, en lecture (M18) |
+| Espace société | Les utilisateurs de la société cliente | Son activité, ses documents et sa comptabilité, lus sur ses propres pages, les mêmes avec ou sans comptable ; « Mon expert-comptable » pour le lien et ce qui est partagé, « Échanges » pour les messages, les demandes et les dépôts (M18) |
 
-Deux sortes de dossiers dans l'espace cabinet :
+Un dossier de l'espace cabinet naît avec le lien d'une société de PILIQI, et de lui seul :
 
-- **Dossier lié** : la société a un espace Piliqi et a accepté la liaison. Ses documents remontent seuls au cabinet ; les livrables du cabinet apparaissent dans son espace.
-- **Dossier autonome** : la société n'utilise pas Piliqi. Le cabinet travaille seul dans son espace et dépose lui-même les pièces. Il peut inviter la société plus tard : à l'acceptation, le dossier rejoint l'espace société, sans doublon.
+- **Dossier lié** : la société a un espace PILIQI et a accepté le lien. Ses documents remontent seuls au cabinet ; les livrables du cabinet apparaissent dans son espace.
+- **Dossier au lien terminé** : le lien a pris fin ; le cabinet lit le dossier selon les règles de 4.3.
 
 Étapes de la liaison :
 
-1. Le cabinet invite la société (SIREN et e-mail du dirigeant), ou la société invite son cabinet depuis « Mon cabinet ».
+1. Le cabinet invite la société (SIREN et e-mail du dirigeant), ou la société invite son cabinet depuis « Mon expert-comptable ».
 2. L'administrateur de la société accepte et choisit ce qui est partagé (4.2).
 3. Piliqi rattache le dossier du cabinet à l'espace société ; l'historique déjà présent devient visible selon ce choix.
 4. La synchronisation fonctionne ensuite en continu, dans les deux sens.
@@ -222,14 +222,13 @@ La colonne « Partagé si » dépend du choix fait par la société quand elle a
 - RG-LI-05 : la société ne peut pas supprimer un document déjà comptabilisé ; sa demande devient une question au cabinet.
 - RG-LI-06 : le cabinet ne voit rien en dehors de ce que la société partage ; la société voit en lecture tout le travail fait sur son dossier, brouillards et révision compris (exceptions en RG-M18-05).
 - RG-LI-07 : les livrables publiés par le cabinet (déclarations, liasse, plaquette, attestation) apparaissent dans l'espace société en version figée ; le travail en cours y est visible en lecture, marqué « en cours ».
-- RG-LI-08 : dossier autonome devenu lié : les pièces et écritures déjà saisies par le cabinet sont rattachées à l'espace société, sans doublon avec ce que la société a déjà (rapprochement par numéro de facture, montant et date).
 - RG-LI-09 : quand une société change de cabinet, le nouveau cabinet accède à l'historique partagé par la société, sans import ; le dossier de révision de l'ancien cabinet ne lui est pas transmis.
 - RG-LI-10 : à la fin d'une liaison, la société garde toutes ses données ; le cabinet garde en lecture seule son dossier de révision et les livrables qu'il a produits, pour ses obligations de conservation.
 - RG-LI-11 : chaque événement de liaison (invitation, acceptation, changement de partage, fin) est tracé et visible des deux côtés.
 
 ### 4.4 Plan de navigation
 
-L'espace cabinet ajoute six entrées au menu de Piliqi ; l'espace société n'en reçoit qu'une, « Mon cabinet ».
+L'espace cabinet a son propre menu ; l'espace société a deux pages pour son comptable, « Mon expert-comptable » et « Échanges ».
 
 Espace cabinet :
 
@@ -257,17 +256,12 @@ Espace cabinet :
 6. Liaisons : invitations envoyées et reçues, sociétés liées (E-M18-03).
 7. Paramètres du cabinet : plans standards, modèles, règles d'affectation, cycles de révision, utilisateurs et droits.
 
-Espace société, menu « Mon cabinet » :
+Espace société :
 
-1. Accueil : questions du cabinet, documents demandés, signatures en attente (E-M18-01).
-2. Comptabilité : les mêmes onglets que le dossier du cabinet (Pièces, Saisie, Banque, Tiers, Éditions, Déclarations, Immobilisations, Inventaire et révision, Clôture, FEC et liasse, Plaquette), en lecture seule, avec le dépôt des documents demandés à l'endroit de chaque demande (E-M18-05).
-3. Paie : pièces de paie et DSN en lecture pour le propriétaire et les comptes qui ont l'autorisation « Paie », pour les établissements de leur portée, le propriétaire et l'expert-comptable déclaré pouvant aussi déposer les pièces et noter les DSN ; variables du mois saisies ici par le propriétaire, ou envoyées en document par un échange « Paie », où il écrit seul (E-M19-01, EF-M19-04).
-4. Juridique : associés, décisions des associés signées hors de Piliqi et déposées, distributions et leurs 2777, opérations en cours, formalités notées ; ni signature ni registre dans Piliqi (E-M20-01 à E-M20-03).
-5. Pilotage : prévisionnel, budget et indicateurs publiés par le cabinet (E-M21-01, E-M21-03).
-6. Ma déclaration de revenus : visible du seul dirigeant concerné (E-M22-01 à E-M22-03).
-7. Documents publiés : déclarations et accusés, liasse, plaquette, lettres de mission, procès-verbaux, attestations et rapports de mission.
-8. Tableau de bord comptable : trésorerie, créances, chiffre d'affaires (E-M18-04).
-9. Liaison : cabinet lié, ce qui est partagé, historique, fin de la liaison (E-M18-02).
+1. Mon expert-comptable : le comptable, la lettre de mission à signer, les cases, les établissements ouverts et ce qui est partagé, la fin du lien (E-M18-02).
+2. Échanges : fils, demandes, questions et dépôts (E-M18-01).
+3. Le travail du comptable se lit sur les pages de la société (« Tenue de l'exercice », « Écritures », « Banque », « TVA », « Rémunérations », « Associés et dividendes »), les mêmes avec ou sans comptable.
+4. Documents remis : déclarations et accusés, liasse, plaquette, attestations et rapports de mission.
 
 ### 4.5 Directives des maquettes
 
@@ -277,7 +271,7 @@ Le comportement de ces écrans (rôles, liaison avec la société, calculs, circ
 
 Directives communes à tous les écrans :
 
-- Bandeau de dossier en tête : nom de la société, exercice, statut de liaison (lié ou autonome), utilisateur.
+- Bandeau de dossier en tête : nom de la société, exercice, état du lien (lié ou terminé), utilisateur.
 - Production entièrement utilisable au clavier ; tableaux denses ; montants alignés à droite, en chiffres de largeur fixe.
 - Chaque état est dit par une couleur et par un mot : rapproché, proposé, en attente ; révisé, en cours, anomalie.
 - Badge d'origine sur chaque pièce : espace société, e-mail, plateforme agréée, cabinet.
@@ -307,7 +301,7 @@ Directives communes à tous les écrans :
 | E-M15-01 Plaquette | 16 | Vignettes des pages, SIG, extrait d'attestation, bouton « Remettre au client ». |
 | E-M16-01 Juridique annuel | 23 | Échéances d'assemblée et de dépôt, modèles d'actes, déclaration de confidentialité. |
 | E-M17-01 Portefeuille | 17 | Indicateurs en tête ; une ligne par dossier avec avancement, prochaine échéance, alerte et statut de liaison. |
-| E-M18-01 Mon cabinet, côté société | 18 | Dans l'application Piliqi de la société : solde, question du cabinet avec réponse directe, pièce demandée, bouton photo. |
+| E-M18-01 Échanges, côté société | 18 | Dans l'application PILIQI de la société : question du cabinet avec réponse directe, pièce demandée, bouton photo. |
 | E-M18-02 et E-M18-03 Liaison | 19 | Côté société : cabinet lié, choix de ce qui est partagé, historique, fin de liaison. Côté cabinet : invitations et statuts. |
 | E-M18-05 Comptabilité, côté société | 20 | Les écrans du dossier du cabinet, à l'identique et en lecture seule. Sur chaque demande du cabinet (ligne de banque, pièce manquante, question de révision), un bouton « Déposer le document demandé ». Aucune autre action. |
 | E-M19-01 Paie du mois | 21 | Un salarié par ligne, repris du journal de paie déposé : brut, cotisations salariales, prélèvement à la source, net. Bandeau DSN avec échéance et état. Écriture du journal PA saisie au brouillard depuis le journal de paie, et contrôle avec le virement des salaires. Actions Déposer les pièces du mois, Noter le dépôt de la DSN. |
@@ -328,7 +322,7 @@ Le sélecteur « Qui regarde » change de personne : cinq membres du cabinet et 
 | Partie de la maquette | Ce qu'elle fixe | Exigences |
 | --- | --- | --- |
 | Coque Piliqi | Menus de Piliqi, société en vert et cabinet en bleu, police Inter, mode sombre, téléphone, recherche au clavier (Ctrl K) | 4.4, 4.5 |
-| « Mon cabinet » côté société | Tout le travail du cabinet sur les mêmes écrans, en lecture : comptabilité, banque, TVA, paie, juridique, mission. La société n'agit que là où on lui demande quelque chose : répondre, déposer, signer, donner son accord, partager sa banque | EF-M18-12, EF-M18-13 |
+| « Mon expert-comptable » et « Échanges » côté société | Le lien, ce qui est partagé, les messages, les demandes et les dépôts ; le travail du comptable se lit sur les pages de la société. La société n'agit que là où on lui demande quelque chose : répondre, déposer, signer, donner son accord, partager sa banque | EF-M18-12, EF-M18-13 |
 | Charges de Piliqi | Une dépense saisie par la société arrive au cabinet ; quatre états visibles des deux côtés ; correction par extourne ; règles de TVA non récupérable | EF-M18-14, EF-M08-21 |
 | TVA de Piliqi | Le même chiffre des deux côtés : estimé à date, préparé, accord de la société, déposé. Crédit de TVA de départ vérifié, puis reporté en ligne 22 | EF-M08-19, EF-M08-20, EF-M18-15 |
 | Commerces | Établissements et caisses, registre des téléphones, livre de police, dépôt-vente, TVA sur la marge, taux des DOM, ventes à distance (OSS), rôles par établissement | EF-M08-15 à EF-M08-18, EF-M18-16, EF-M18-17 |
@@ -340,7 +334,7 @@ Le sélecteur « Qui regarde » change de personne : cinq membres du cabinet et 
 | --- | --- | --- |
 | SAS Atelier Morel | Menuiserie, 7 salariés | Dossier lié complet : TVA mensuelle sur option, paie et DSN, juridique, lettre de mission 2028 à signer |
 | SARL Hôtel des Tilleuls | Hôtel-restaurant, 14 salariés | Z de caisse, TVA à 10 % et 20 %, paie d'un prestataire, partage de la banque |
-| Dr A. K. | Médecin, BNC | Dossier autonome qui se relie ; TVA exonérée ; déclaration 2035 |
+| Dr A. K. | Médecin, BNC | Dossier lié ; TVA exonérée ; déclaration 2035 |
 | SAS Lebrun Mobile | Téléphonie à Lyon | Neuf, occasion à la TVA sur la marge, pièces, réparations ; CA3 trimestrielle |
 | SAS Mobile Express | Trois boutiques de téléphonie | Rôles par établissement, recharges vendues au nom de l'opérateur, CA3 mensuelle |
 | SARL Troc Multimédia | Occasion et dépôt-vente à Nantes | Livre de police, registre des dépôts, crédit de TVA de départ à corriger |
@@ -1035,15 +1029,15 @@ La gestion interne suit, pour chaque dossier et sur tout le portefeuille, la let
 
 ## 22. M18 · Liaison avec l'espace société du client
 
-La société cliente n'a pas d'outil à part : elle retrouve le travail du cabinet dans son propre espace Piliqi, au menu « Mon cabinet », et ses documents remontent seuls au cabinet.
+La société cliente n'a pas d'outil à part : elle retrouve le travail du comptable sur ses propres pages, échange avec lui dans « Échanges », et ses documents remontent seuls au cabinet.
 
 ### Écrans
 
-- E-M18-01 Mon cabinet, côté société : questions du cabinet, pièces demandées, signatures en attente, documents publiés.
+- E-M18-01 Échanges, côté société : fils, demandes, questions et dépôts ; la lettre de mission à signer.
 - E-M18-02 Liaison, côté société : cabinet lié, choix de ce qui est partagé, historique, fin de la liaison.
 - E-M18-03 Liaisons, côté cabinet : invitations envoyées et reçues, statut, ce que chaque société partage.
 - E-M18-04 Tableau de bord comptable, côté société : trésorerie, créances par ancienneté, dettes fournisseurs, chiffre d'affaires du mois et de N-1.
-- E-M18-05 Comptabilité, côté société : les écrans du dossier du cabinet, à l'identique et en lecture seule, avec le dépôt des documents demandés à l'endroit de chaque demande.
+- E-M18-05 Comptabilité, côté société : les pages de la société (« Tenue de l'exercice », « Écritures », « Banque », « TVA », « Rémunérations », « Associés et dividendes »), les mêmes avec ou sans comptable ; un document demandé se dépose dans « Échanges ».
 
 ### Exigences
 
@@ -1052,28 +1046,28 @@ La société cliente n'a pas d'outil à part : elle retrouve le travail du cabin
 | EF-M18-01 | Inviter une société depuis l'espace cabinet (SIREN et e-mail), ou un cabinet depuis l'espace société ; relancer une invitation sans réponse. | P1 | Le cabinet invite son client à se relier à lui dans Piliqi, ou l'inverse. |
 | EF-M18-02 | Accepter une liaison et choisir ce qui est partagé : factures, justificatifs, banque, documents juridiques. | P1 | Le client accepte et choisit ce qu'il partage. |
 | EF-M18-03 | Synchroniser dans les deux sens, en moins d'une minute, tout ce que la liaison couvre (tableau de 4.2). | P1 | Ce qui est ajouté d'un côté apparaît de l'autre en moins d'une minute. |
-| EF-M18-04 | Recevoir les questions du cabinet dans « Mon cabinet » et y répondre par texte ou pièce jointe ; notification et relance. | P1 | Le client reçoit les questions du cabinet et y répond. |
+| EF-M18-04 | Recevoir les questions du cabinet dans « Échanges » et y répondre par texte ou pièce jointe ; notification et relance. | P1 | Le client reçoit les questions du cabinet et y répond. |
 | EF-M18-05 | Déposer une pièce depuis l'application Piliqi (photo recadrée, PDF, plusieurs pages) ; elle arrive dans la file du cabinet. | P1 | Le client envoie une pièce depuis son téléphone. |
 | EF-M18-06 | Consulter les documents publiés par le cabinet : déclarations et accusés, liasse, plaquette, lettres de mission, procès-verbaux, attestations et rapports de mission. | P1 | Le client retrouve ses déclarations, sa liasse et ses comptes. |
 | EF-M18-07 | Mettre fin à la liaison, avec les effets décrits en 4.3 (RG-LI-10). | P1 | Le client peut arrêter le lien avec le cabinet. |
 | EF-M18-08 | Tableau de bord comptable alimenté par la comptabilité du cabinet. | P2 | Tableau de bord des chiffres de l'entreprise, tenu à jour par le cabinet. |
 | EF-M18-09 | Signer électroniquement la lettre de mission, les procès-verbaux et la lettre d'affirmation. | P2 | Le client signe les documents en ligne. |
 | EF-M18-10 | Messagerie avec le cabinet, un fil par sujet, rattaché au dossier. | P2 | Messagerie entre client et cabinet, classée par sujet. |
-| EF-M18-11 | Droits côté société : qui voit « Mon cabinet », qui répond, qui signe, qui gère la liaison. | P2 | Dans l'entreprise, on choisit qui peut voir, répondre ou signer. |
-| EF-M18-12 | Voir son dossier sur les mêmes écrans que le cabinet (mêmes onglets, colonnes et statuts), en lecture seule : écritures (brouillards compris), banque, lettrage, déclarations en préparation, révision, clôture, temps passé. | P1 | Le client voit tout le travail du cabinet sur son dossier, sans pouvoir le modifier. |
-| EF-M18-13 | Déposer un document demandé à l'endroit même de la demande (ligne de banque en attente, pièce manquante, question de révision, écriture) ; il s'y rattache seul et la demande passe à « reçu ». | P1 | Le client dépose le document demandé à l'endroit exact de la demande. |
+| EF-M18-11 | Droits côté société : qui voit « Mon expert-comptable » et « Échanges », qui répond, qui signe, qui gère le lien. | P2 | Dans l'entreprise, on choisit qui peut voir, répondre ou signer. |
+| EF-M18-12 | Lire la comptabilité tenue par le comptable sur les pages de la société, les mêmes avec ou sans comptable : écritures (brouillards compris), banque, lettrage, déclarations en préparation, clôture ; jamais le temps passé, les honoraires, la vigilance, les méthodes ni la révision du cabinet. | P1 | Le client lit sa comptabilité chez lui, à jour. |
+| EF-M18-13 | Déposer dans « Échanges » un document demandé (ligne de banque en attente, pièce manquante, question, écriture) ; il se rattache seul à la demande, qui passe à « reçu ». | P1 | Le client dépose le document demandé, qui se range seul. |
 | EF-M18-14 | Charges saisies dans Piliqi par la société (achats, tickets, notes de frais) : elles arrivent au cabinet avec un état visible des deux côtés (pièce sans chiffres, à valider, validée, renvoyée avec un motif). Une charge validée ne se modifie plus : elle se corrige par une extourne, visible par la société. | P1 | Ce que la société saisit dans ses charges part chez le comptable, qui le valide ou le lui renvoie. |
 | EF-M18-15 | Accord de la société sur chaque déclaration de TVA préparée par le cabinet : seul le rôle qui a ce droit le donne (le propriétaire), ou pose une question à la place ; le cabinet télétransmet dès l'accord ; l'accusé de la DGFiP revient dans les deux espaces. | P1 | Le comptable n'envoie la TVA qu'après l'accord du dirigeant. |
-| EF-M18-16 | Rôles par établissement côté société, les mêmes que dans Piliqi : propriétaire, administrateur de tous les établissements, administrateur d'une partie des établissements, responsable d'établissement, vendeur. Chacun ne voit que les ventes, caisses et charges de ses établissements (le vendeur : ses propres charges). TVA et « Mon cabinet » sont réservés au propriétaire et à l'administrateur de tous les établissements. Complète EF-M18-11. | P1 | Dans une chaîne de boutiques, chacun ne voit que son établissement ; la TVA et le lien avec le comptable restent au dirigeant. |
+| EF-M18-16 | Rôles par établissement côté société, les mêmes que dans Piliqi : propriétaire, administrateur de tous les établissements, administrateur d'une partie des établissements, responsable d'établissement, vendeur. Chacun ne voit que les ventes, caisses et charges de ses établissements (le vendeur : ses propres charges). TVA, « Mon expert-comptable » et « Échanges » sont réservés au propriétaire et à l'administrateur de tous les établissements. Complète EF-M18-11. | P1 | Dans une chaîne de boutiques, chacun ne voit que son établissement ; la TVA et le lien avec le comptable restent au dirigeant. |
 | EF-M18-17 | Registres tenus dans Piliqi par la société, consultables par le cabinet et contrôlés chaque mois : livre de police (art. 321-7 du Code pénal, section 4.7), registre des téléphones avec IMEI, registre des dépôts, Z de caisse certifiés. Un écart devient une question à la société (EF-M18-04). | P2 | Le comptable vérifie chaque mois les registres obligatoires des établissements, comme celui des objets d'occasion. |
 | EF-M18-18 | Onglet « Ventes et achats » du dossier, côté cabinet : les seules pièces comptables des établissements (factures et tickets de vente, avoirs, encaissements, clôtures Z, achats validés, avoirs fournisseurs) ; un achat et un avoir fournisseur s'y lisent avec chacun des fichiers de leur pièce et leurs documents joints, une fois acceptés par leurs contrôles, jamais le contact, le compte bancaire ni les documents de la fiche du fournisseur (étude de la partie 20, IL20.2, 13/12/2026). Trois vues : Journaux, Mois par mois, Suivi des pièces. Chaque journal suit ce que la société partage ; export CSV par journal ; une pièce se marque traitée ou reçoit une question (EF-M18-04). Le cabinet n'ouvre aucun écran des établissements (RG-M18-07). | P1 | Le comptable voit les ventes et les achats des boutiques pour tenir la comptabilité, sans entrer dans les boutiques ni voir les clients de son client. |
 
 ### Règles de gestion
 
-- RG-M18-01 : la société voit en lecture tout son dossier, écritures en brouillard (marquées « en cours ») et révision comprises, sur les mêmes écrans que le cabinet ; elle ne peut rien y modifier.
+- RG-M18-01 : la société lit sa comptabilité, écritures en brouillard (marquées « en cours ») comprises, sur ses propres pages.
 - RG-M18-02 : une réponse de la société remonte sur la pièce ou l'opération concernée, dans l'espace cabinet.
 - RG-M18-03 : la double authentification est proposée aux utilisateurs de la société, et obligatoire pour signer ou gérer la liaison.
-- RG-M18-04 : un dossier autonome n'affiche aucun menu « Mon cabinet » tant que la société n'a pas accepté la liaison.
+- RG-M18-04 : aucun dossier n'existe avant que la société ait accepté le lien.
 - RG-M18-05 : restent privés au cabinet la vigilance anti-blanchiment (le Code monétaire et financier interdit d'informer le client d'une déclaration de soupçon), la rentabilité du dossier et les notes marquées « internes ».
 - RG-M18-06 : une demande de document apparaît sur l'élément qu'elle concerne, dans l'écran où il se trouve. Le document déposé à cet endroit s'y rattache seul ; la demande passe à « reçu », puis à « traité » quand le cabinet l'a utilisé.
 - RG-M18-07 : le cabinet ne voit des établissements que leurs pièces comptables, dans l'onglet « Ventes et achats » du dossier. Il n'ouvre ni leurs écrans, ni la liste de leurs clients, ni celle de leurs fournisseurs ; un nom n'apparaît que tel qu'il est écrit sur la pièce. Il ne saisit rien dans un établissement : la société saisit ses factures d'achat, le cabinet les lit. Sur sa page « Cabinet comptable », la société ne coche que des pièces : factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseurs, charges, et le téléchargement par période. Aucun bouton « Voir comme le client ».
@@ -1472,7 +1466,7 @@ Un jalon n'est franchi que si les scénarios de recette de son périmètre passe
 | Clôture de période | Procédure qui fige une période : plus aucune écriture n'y entre |
 | Contre-passation | Écriture inverse qui annule une écriture validée erronée |
 | Contributions volontaires en nature | Bénévolat, mises à disposition et dons en nature reçus par une association, suivis en comptes 86 et 87 |
-| Dossier autonome | Dossier d'une société qui n'utilise pas Piliqi : le cabinet y travaille seul |
+| Dossier au lien terminé | Dossier dont le lien a pris fin, lu selon les règles de 4.3 |
 | Dossier lié | Dossier rattaché à l'espace Piliqi de la société, avec synchronisation des documents |
 | DPAE | Déclaration préalable à l'embauche, faite avant l'arrivée du salarié |
 | DSN | Déclaration sociale nominative : salaires et cotisations du mois, déposée sur net-entreprises |

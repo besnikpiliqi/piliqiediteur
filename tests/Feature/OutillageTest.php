@@ -618,15 +618,16 @@ class OutillageTest extends TestCase
 
     /**
      * Les fichiers des consignes des agents : CLAUDE.md, chaque fichier de
-     * thème de .claude/rules et .claude/feuille-de-route.md.
+     * partie de .claude/rules, hors les consignes de Laravel Boost,
+     * .claude/parties.md et .claude/feuille-de-route.md.
      *
      * @return list<string>
      */
     private static function fichiersDesConsignes(): array
     {
-        $themes = File::glob(base_path('.claude/rules/*.md'));
-        sort($themes);
+        $parties = array_values(array_filter(File::glob(base_path('.claude/rules/*/*.md')), fn (string $fichier): bool => ! str_contains($fichier, '/laravel-boost/')));
+        sort($parties);
 
-        return [base_path('CLAUDE.md'), ...$themes, base_path('.claude/feuille-de-route.md')];
+        return [base_path('CLAUDE.md'), ...$parties, base_path('.claude/parties.md'), base_path('.claude/feuille-de-route.md')];
     }
 }

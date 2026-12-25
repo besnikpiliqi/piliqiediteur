@@ -7,7 +7,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * La matrice décision → test (tests/Unit/matrice-des-decisions.php, lot de
  * décisions 21 étendu) suit les consignes (CLAUDE.md, les fichiers de
- * thème de .claude/rules et .claude/feuille-de-route.md) et les tests :
+ * partie de .claude/rules et .claude/feuille-de-route.md) et les tests :
  * - chaque puce des décisions de l'éditeur des consignes, et chacune de ses
  *   autres parties qui portent des règles (protocole de rigueur, produit,
  *   développement), a au moins une règle dans la matrice, et chaque règle
@@ -347,28 +347,45 @@ class MatriceDesDecisionsTest extends TestCase
 
     /**
      * Le titre de chaque puce des décisions de l'éditeur de toutes les
-     * consignes, fichier après fichier.
+     * consignes, fichier après fichier, et le thème de chaque groupe de
+     * règles des fichiers de parties.
      *
      * @return list<string>
      */
     private static function pucesDesConsignes(): array
     {
-        return array_merge(...array_values(array_map(self::pucesDesDecisions(...), self::consignes())));
+        $consignes = array_values(self::consignes());
+
+        return array_values(array_unique(array_merge(...array_map(self::pucesDesDecisions(...), $consignes), ...array_map(self::themesDesRegles(...), $consignes))));
+    }
+
+    /**
+     * Le thème de chaque groupe de règles d'un fichier de partie
+     * (« ### Thème » ou « ### Thème · section »).
+     *
+     * @return list<string>
+     */
+    private static function themesDesRegles(string $partie): array
+    {
+        preg_match_all('/^### (.+?)(?: \(suite\))?(?: · .*)?$/mu', (string) strstr($partie, "\n## Règles\n"), $groupes);
+
+        return $groupes[1];
     }
 
     /**
      * Les consignes des agents, par chemin : CLAUDE.md, chaque fichier de
-     * thème de .claude/rules, sans son en-tête YAML (les chemins qui le
-     * chargent), et .claude/feuille-de-route.md.
+     * partie de .claude/rules, hors les consignes de Laravel Boost, sans son
+     * en-tête YAML (les chemins qui le chargent), et
+     * .claude/feuille-de-route.md.
      *
      * @return array<string, string>
      */
     private static function consignes(): array
     {
         $racine = dirname(__DIR__, 2);
-        $themes = glob($racine.'/.claude/rules/*.md') ?: [];
-        sort($themes);
-        $chemins = ['CLAUDE.md', ...array_map(fn (string $fichier): string => substr($fichier, strlen($racine) + 1), $themes), '.claude/feuille-de-route.md'];
+        $parties = array_filter(glob($racine.'/.claude/rules/*/*.md') ?: [], fn (string $fichier): bool => ! str_contains($fichier, '/laravel-boost/'));
+        sort($parties);
+        $chemins = ['CLAUDE.md', ...array_map(fn (string $fichier): string => substr($fichier, strlen($racine) + 1), $parties), '.claude/feuille-de-route.md'];
         $consignes = [];
 
         foreach ($chemins as $chemin) {

@@ -1,7 +1,7 @@
 # journaux
 
 - Niveau : Société
-- Partie : societe/comptabilite
+- Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : un journal de la société, d'un établissement ou d'un compte bancaire ; son verrou garde la suite des numéros de ses écritures.
 - Règles : comptabilite.md:32,59,67,72, isolation-espace-de-la-societe.md:54, vitesse-et-tables-de-totaux.md:69, tables-de-la-base-suite.md:27

@@ -1,7 +1,7 @@
 # documentation_comptable
 
 - Niveau : Société
-- Partie : societe/comptabilite
+- Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : la description de la comptabilité tenue par PILIQI, dans chaque version qui vaut pour un exercice de la société.
 - Règles : comptabilite.md:77, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27

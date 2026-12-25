@@ -1,7 +1,7 @@
 # comptes
 
 - Niveau : Société
-- Partie : societe/comptabilite
+- Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : les comptes que visent les écritures de la société : ses subdivisions, et chaque compte de PILIQI dès qu'une écriture, une subdivision ou une désignation l'emploie.
 - Règles : comptabilite-cloture-banque-et-tresorerie.md:55-61, comptabilite.md:40,65-70, vitesse-et-tables-de-totaux.md:72, tables-de-la-base-suite.md:27

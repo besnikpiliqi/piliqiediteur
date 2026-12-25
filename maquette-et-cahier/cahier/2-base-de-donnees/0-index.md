@@ -238,15 +238,15 @@ Colonne « Rang » : place dans l'ordre de création. Colonne « Lot » : lot du
 
 | Table | Niveau | Partie | Lot | Rang | Rôle |
 | --- | --- | --- | --- | --- | --- |
-| [`comptes`](comptes.md) | Société | `societe/comptabilite` | L102 | 87 | les comptes que visent les écritures de la société : ses subdivisions, et chaque compte de PILIQI dès qu'une écriture, une subdivision ou une désignation l'emploie. |
+| [`comptes`](comptes.md) | Société | `societe/tenue-de-l-exercice` | L102 | 87 | les comptes que visent les écritures de la société : ses subdivisions, et chaque compte de PILIQI dès qu'une écriture, une subdivision ou une désignation l'emploie. |
 | [`comptes_bancaires_societe`](comptes_bancaires_societe.md) | Société | `societe/banque` | L103 | 88 | un compte bancaire de la société, dont elle importe les relevés, avec son compte du plan dès qu'une opération s'y affecte. |
 | [`controles_societe`](controles_societe.md) | Société | `societe/controles` | L104 | 107 | le résultat de chaque contrôle de PILIQI sur la comptabilité d'un exercice de la société, avec la date de son calcul. |
-| [`designations_comptes`](designations_comptes.md) | Société | `societe/comptabilite` | L102 | 98 | le compte que prennent, à partir d'une date, les écritures générées d'un compte de PILIQI. |
-| [`documentation_comptable`](documentation_comptable.md) | Société | `societe/comptabilite` | L102 | 108 | la description de la comptabilité tenue par PILIQI, dans chaque version qui vaut pour un exercice de la société. |
+| [`designations_comptes`](designations_comptes.md) | Société | `societe/tenue-de-l-exercice` | L102 | 98 | le compte que prennent, à partir d'une date, les écritures générées d'un compte de PILIQI. |
+| [`documentation_comptable`](documentation_comptable.md) | Société | `societe/tenue-de-l-exercice` | L102 | 108 | la description de la comptabilité tenue par PILIQI, dans chaque version qui vaut pour un exercice de la société. |
 | [`ecritures`](ecritures.md) | Société | `societe/ecritures` | L102 | 291 | une écriture de la société, au brouillard ou validée, avec son journal, sa pièce et ses auteurs ; ses lignes sont dans `lignes_ecriture`. |
 | [`fec_generes`](fec_generes.md) | Société | `societe/fichier-des-ecritures` | L102 | 112 | un FEC produit pour un exercice clos, avec son fichier, sa description et le résultat de son contrôle. |
 | [`imports_ecritures`](imports_ecritures.md) | Société | `societe/ecritures` | L102 | 121 | le fichier d'un bilan d'ouverture importé, FEC de l'exercice précédent ou balance. |
-| [`journaux`](journaux.md) | Société | `societe/comptabilite` | L102 | 135 | un journal de la société, d'un établissement ou d'un compte bancaire ; son verrou garde la suite des numéros de ses écritures. |
+| [`journaux`](journaux.md) | Société | `societe/tenue-de-l-exercice` | L102 | 135 | un journal de la société, d'un établissement ou d'un compte bancaire ; son verrou garde la suite des numéros de ses écritures. |
 | [`lettrages`](lettrages.md) | Société | `societe/lettrage` | L102 | 194 | un lettrage de lignes d'un même compte et d'un même compte auxiliaire, ou le délettrage qui l'annule. |
 | [`lignes_a_lettrer`](lignes_a_lettrer.md) | Société | `societe/lettrage` | L102 | 257 | chaque ligne validée d'un compte lettrable qu'aucun lettrage total ne solde, avec ce qu'il en reste. |
 | [`lignes_ecriture`](lignes_ecriture.md) | Société | `societe/ecritures` | L102 | 274 | une ligne d'une écriture : son compte, son compte auxiliaire, son débit ou son crédit. |
@@ -258,7 +258,7 @@ Colonne « Rang » : place dans l'ordre de création. Colonne « Lot » : lot du
 | [`rapprochements_bancaires`](rapprochements_bancaires.md) | Société | `societe/banque` | L103 | 180 | un état de rapprochement arrêté d'un compte bancaire, à la date de fin d'un relevé. |
 | [`releves_bancaires`](releves_bancaires.md) | Société | `societe/banque` | L103 | 179 | un relevé importé d'un compte bancaire, avec son fichier ; un relevé importé pour « Recettes et dépenses » ne nourrit ni la banque ni le rapprochement. |
 | [`soldes_comptes_jour`](soldes_comptes_jour.md) | Établissement | `societe/ecritures` | L102 | 195 | débit et crédit des lignes validées d'un jour, par compte, compte auxiliaire et journal ; écrits par une fonction de la base dans la transaction de chaque validation, et lus par le comptable par une fonction de la base. |
-| [`tiers`](tiers.md) | Société | `societe/comptabilite` | L102 | 193 | un compte auxiliaire de la société : un client d'un établissement, un fournisseur, avec ou sans fiche, les rachats et dépôts de particuliers d'un établissement, ou un tiers repris ou ouvert par qui tient la comptabilité. |
+| [`tiers`](tiers.md) | Société | `societe/tenue-de-l-exercice` | L102 | 193 | un compte auxiliaire de la société : un client d'un établissement, un fournisseur, avec ou sans fiche, les rachats et dépôts de particuliers d'un établissement, ou un tiers repris ou ouvert par qui tient la comptabilité. |
 
 ## Paie, associés et données personnelles
 

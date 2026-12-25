@@ -1,7 +1,7 @@
 # tiers
 
 - Niveau : Société
-- Partie : societe/comptabilite
+- Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : un compte auxiliaire de la société : un client d'un établissement, un fournisseur, avec ou sans fiche, les rachats et dépôts de particuliers d'un établissement, ou un tiers repris ou ouvert par qui tient la comptabilité.
 - Règles : comptabilite.md:31,41,46-49,72, charges-et-tva.md:33, comptabilite-cloture-banque-et-tresorerie.md:25,27, tables-de-la-base-suite.md:27

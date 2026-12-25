@@ -164,6 +164,7 @@ La tâche unique des effacements travaille une portée à la fois. Où le rôle 
 | `enregistrements_fiscaux` | vide le contenu après dix ans, sur l’accord du propriétaire | conservation-et-effacements.md:16,44 |
 | `journal_editeur`, `gestes_a_deux`, `ouvertures_editeur`, `demandes_recuperation`, `recuperations_propriete` | vide une ligne à son terme, un acte après dix ans et une connexion après un an, avec le geste ou la procédure dont elle inscrit la fin | conservation-et-effacements.md:51 |
 | `lectures_ouverture` | supprime une page lue après trois ans | conservation-et-effacements.md:51 |
+| `operateurs_editeur` | vide le nom et l’adresse dix ans après la désactivation | conservation-et-effacements.md:51 |
 | `journaux_systeme` | supprime une ligne après un an | conservation-et-effacements.md:51 |
 | `pieces_demande_recuperation` | supprime une pièce trente jours après la fin de l’examen ou de la procédure | conservation-et-effacements.md:51 |
 | `codes_confirmation`, `verifications_societe`, `pieces_verification`, `ecarts_sirene` | supprime la vérification et ses courriers cinq ans après la fin de la relation | conservation-et-effacements.md:33,45 |

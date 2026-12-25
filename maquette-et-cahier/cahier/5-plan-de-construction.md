@@ -77,7 +77,7 @@ Trois marques, toujours écrites de la même façon, disent ce qui attend autre 
 
 ### 1.6 Comment ce plan cite ses sources
 
-- Une règle : `fichier.md`, « premiers mots de la puce » de la partie « Décisions de l'éditeur ».
+- Une règle : son numéro (`PTV38`), que `grep -rn "\[PTV38\]" .claude/rules` trouve.
 - Le cahier : `cahier/1` § (numéro de section), EF-Mxx-nn et RG-Mxx-nn ; `cahier/2`, le nom de la table ; `cahier/3`, titre de section ; `cahier/4`, LP1 à LP3.
 - Un écran : son numéro d'`ECRANS.md`, sa clé de route de la maquette (`v`, `t`, `x`) et les comptes de `COMPTES.md` qui le voient.
 - Une décision : S<n> de `CONTRADICTIONS.md` ; Q1 à Q5 pour les réponses de l'éditeur ; les points de loi S10 à S26 de `LOIS-S10-S26.md`.

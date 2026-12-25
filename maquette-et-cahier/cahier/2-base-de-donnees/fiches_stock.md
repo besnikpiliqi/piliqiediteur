@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : fiche de comptage ou de casse de l'établissement, seul document par lequel son stock s'ajuste à la main.
-- Règles : achats-et-stock.md:72-81,86,115, livre-de-police-et-occasion.md:77, vitesse-et-tables-de-totaux.md:32,57,58, tableau-de-bord.md:21,49, conservation-et-effacements.md:20, demandes-repetees.md:28
+- Règles : ACS72-81,86,115, LDP77, VIT32,57,58, TDB21,49, CSE20, DRE28
 - Droits : ajouter, modifier (date_fiche, motif, motif_casse, raison_destruction, reference_plainte, sans_plainte, beneficiaire_nom, beneficiaire_type, attestation_recue_le, complet, categorie_id, zone, masquer_livre, demarque_inconnue, statut, numero, valide_le, valide_par_id, valeur_ht, tva_a_reverser), supprimer
 - Formulaire : nature, date_fiche, motif, motif_casse, raison_destruction, reference_plainte, sans_plainte, beneficiaire_nom, beneficiaire_type, complet, categorie_id, zone, masquer_livre, demarque_inconnue
 - Conservation : dix ans, sans effacement ; un brouillon se supprime avec ses lignes et ses pièces

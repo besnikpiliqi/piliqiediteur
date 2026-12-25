@@ -4,7 +4,7 @@
 - Partie : etablissement/equipe-de-l-etablissement
 - Reprend : `database/migrations/2026_10_02_095000_create_referentiel_autorisations_magasin_table.php` (`referentiel_autorisations_magasin`)
 - Rôle : la liste fermée des cases qui se cochent : à un compte dans un établissement, à un administrateur pour la société, à un comptable pour son client, et les partages d'un dossier.
-- Règles : tables-de-la-base.md:30, comptes-et-equipe.md:53, comptes-et-equipe.md:54, comptes-et-equipe.md:55, comptes-et-equipe.md:56, comptes-et-equipe.md:59, comptes-et-equipe.md:60, comptes-et-equipe.md:62, comptes-et-equipe.md:63, cabinet-hors-des-etablissements.md:16, cabinet-hors-des-etablissements.md:38, cabinets.md:58, cabinets.md:61
+- Règles : TAB30, CEQ53, CEQ54, CEQ55, CEQ56, CEQ59, CEQ60, CEQ62, CEQ63, CHE16, CHE38, CAB58, CAB61
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

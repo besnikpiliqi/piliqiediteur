@@ -4,7 +4,7 @@
 - Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : la description de la comptabilité tenue par PILIQI, dans chaque version qui vaut pour un exercice de la société.
-- Règles : comptabilite.md:77, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CPT77, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, comme les documents qu'elle décrit

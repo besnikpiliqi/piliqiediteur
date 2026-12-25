@@ -4,7 +4,7 @@
 - Partie : cabinet/identification-du-client
 - Reprend : nouvelle
 - Rôle : un bénéficiaire effectif du client d'un dossier, saisi par le cabinet.
-- Règles : equipe-du-cabinet.md:30,49,50,76, tables-de-la-base-suite.md:19, isolation-et-lectures.md:49, conservation-et-effacements.md:34, donnees-personnelles.md:49
+- Règles : EQC30,49,50,76, TBS19, ISO49, CSE34, DPE49
 - Droits : ajouter, modifier (lien_id, au)
 - Formulaire : nom, prenoms, date_naissance, nationalite, part, modalite_controle, du, au
 - Conservation : cinq ans après la fin de la relation avec le client ou le refus de la mission, relation par relation, puis supprimé par la fonction des effacements

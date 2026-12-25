@@ -4,7 +4,7 @@
 - Partie : societe/banque
 - Reprend : nouvelle
 - Rôle : une opération d'un relevé importé, son affectation ou sa mise en attente, et son classement dans « Recettes et dépenses ».
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:35-42, comptabilite.md:30,64, guichet-unique-oss.md:69,82, echanges-cabinet-client.md:28, isolation-espace-de-la-societe.md:51, isolation-cabinets.md:37, production-comptable-du-cabinet.md:27, tableau-de-bord.md:47, demandes-repetees.md:20, vitesse-et-tables-de-totaux.md:71, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CCB35-42, CPT30,64, GUO69,82, ECH28, ISS51, ISC37, PRO27, TDB47, DRE20, VIT71, CSE18, TBS27
 - Droits : ajouter, modifier (etat, motif_attente, ecriture_id, paiement_oss_id, recette, piece_deposee_id, transmission_id, poste, classee_le, classee_par_nom, lien_id, cabinet_id, classee_par_id, classee_par_cabinet_id)
 - Formulaire : motif_attente, recette, poste
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

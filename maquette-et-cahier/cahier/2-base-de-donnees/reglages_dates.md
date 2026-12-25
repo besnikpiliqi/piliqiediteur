@@ -4,7 +4,7 @@
 - Partie : etablissement/reglages-de-la-caisse
 - Reprend : nouvelle
 - Rôle : valeur datée d'un réglage de l'établissement (fond de caisse, remise de fidélité, barème du prix de vente, ses paliers et leurs mots-clés) ; la valeur en vigueur un jour est la dernière ajoutée parmi celles dont la date d'effet ne dépasse pas ce jour, un barème valant avec ses seuls paliers, enregistrés dans l'ordre de la liste, que donne leur id.
-- Règles : caisse-et-clotures.md:26,28, catalogue.md:83, prix-et-tva.md:24,38
+- Règles : CAC26,28, CAT83, PTV24,38
 - Droits : ajout seul
 - Formulaire : valeur, effet_le, bareme_automatique, bareme_arrondi, borne, mots_cles
 - Conservation : dix ans, sans effacement

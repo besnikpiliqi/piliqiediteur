@@ -4,7 +4,7 @@
 - Partie : commun/emails-audit-et-fichiers
 - Reprend : `database/migrations/2026_10_02_100010_create_traces_audit_table.php`
 - Rôle : l'adresse IP et le navigateur d'une entrée du journal d'audit, rangés à part de son contenu signé.
-- Règles : emails-audit-fichiers.md:43,52,53,116, connexion-et-securite.md:58, conservation-et-effacements.md:23
+- Règles : EAF43,52,53,116, CNX58, CSE23
 - Droits : ajouter, supprimer
 - Formulaire : aucune
 - Conservation : un an, puis supprimée

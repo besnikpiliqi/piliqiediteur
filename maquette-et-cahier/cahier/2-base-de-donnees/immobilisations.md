@@ -4,7 +4,7 @@
 - Partie : societe/immobilisations
 - Reprend : nouvelle
 - Rôle : la fiche de chaque immobilisation de la société, née d'une ligne de charge validée, du bilan d'ouverture ou d'une saisie à la main, et sa sortie.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:28,33, charges-et-tva.md:38, regime-micro-et-reel.md:31, comptabilite.md:19, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CCB28,33, CHT38, RMR31, CPT19, DRE20, TBS27
 - Droits : ajouter, modifier (compte_id, libelle, acquise_le, mise_en_service_le, valeur, duree_mois, amortissements_anterieurs, sortie_le, nature_sortie, prix_cession, sortie_ecriture_id, saisie_par_nom, lien_id, cabinet_id, saisie_par_id, saisie_par_cabinet_id), supprimer
 - Formulaire : compte_id, libelle, acquise_le, mise_en_service_le, valeur, duree_mois, amortissements_anterieurs, sortie_le, nature_sortie, prix_cession
 - Conservation : dix ans depuis la clôture du dernier exercice qui la porte, sans effacement

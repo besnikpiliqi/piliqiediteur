@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : ventes à un client en un jour, avoirs déduits, écrites à l'émission.
-- Règles : vitesse-et-tables-de-totaux.md:18-19, vitesse-et-tables-de-totaux.md:27, vitesse-et-tables-de-totaux.md:94, catalogue.md:83
+- Règles : VIT18-19, VIT27, VIT94, CAT83
 - Droits : ajouter, modifier (ht)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

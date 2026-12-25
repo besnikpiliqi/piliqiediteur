@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : remboursement d'une commission que l'éditeur a fait à la main chez Stripe, vu par une notification ou par le rapprochement de la nuit, puis constaté par un avoir de PILIQI.
-- Règles : commission-paiement-en-ligne.md:29-31, commission-paiement-en-ligne.md:33, commission-paiement-en-ligne.md:34, administration-de-l-editeur.md:30, administration-de-l-editeur.md:91, conservation-et-effacements.md:48
+- Règles : COP29-31, COP33, COP34, ADM30, ADM91, CSE48
 - Droits : ajouter, modifier (avoir_id)
 - Lecture : hors établissement
 - Formulaire : aucune

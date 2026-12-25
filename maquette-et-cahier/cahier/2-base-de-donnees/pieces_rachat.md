@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : fichier joint à une ligne du livre de police (photo d'un objet, bon de rachat, contrat de dépôt ou restitution signés) ou au livre (récépissé de la déclaration d'un déménagement) ; jamais une copie de pièce d'identité.
-- Règles : livre-de-police-et-occasion.md:24,34,40,41,49,82,83,87, achats-et-stock.md:26, conservation-et-effacements.md:37, place-des-documents.md:14, emails-audit-fichiers.md:93,97
+- Règles : LDP24,34,40,41,49,82,83,87, ACS26, CSE37, PLD14, EAF93,97
 - Droits : ajout seul
 - Formulaire : nature, objet_rachete_id, declaree_le
 - Conservation : dix ans ; le fichier d'un bon de rachat et d'un contrat de dépôt s'efface seul dix ans après la clôture de l'exercice de sa pièce d'achat, la ligne restant

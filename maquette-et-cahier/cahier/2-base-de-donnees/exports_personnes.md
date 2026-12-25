@@ -4,7 +4,7 @@
 - Partie : societe/donnees-personnelles
 - Reprend : nouvelle
 - Rôle : l'export des données d'une personne, pour sa demande, ou des pièces de paie d'un salarié nommé, préparé en arrière-plan.
-- Règles : donnees-personnelles.md:28,33,35,58-60, missions-du-cabinet.md:26, vitesse-et-tables-de-totaux.md:80, demandes-repetees.md:30, conservation-et-effacements.md:42, tables-de-la-base.md:48-55
+- Règles : DPE28,33,35,58-60, MIS26, VIT80, DRE30, CSE42, TAB48-55
 - Lecture : hors établissement
 - Droits : ajouter, modifier (etat, chemin, taille, empreinte, motif_echec, pret_le, efface_le, salarie_nom)
 - Auteurs : prepare_par

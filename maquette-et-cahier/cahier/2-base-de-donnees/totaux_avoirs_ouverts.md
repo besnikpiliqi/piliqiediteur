@@ -4,7 +4,7 @@
 - Partie : etablissement/avoirs
 - Reprend : nouvelle
 - Rôle : crédit d'avoir qui reste à utiliser, par bon d'avoir et par client, écrit dans la transaction de chaque avoir, utilisation et remboursement.
-- Règles : vitesse-et-tables-de-totaux.md:18-19, vitesse-et-tables-de-totaux.md:35, tableau-de-bord.md:65, tables-de-la-base-suite.md:25
+- Règles : VIT18-19, VIT35, TDB65, TBS25
 - Droits : ajouter, modifier (nombre, montant)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

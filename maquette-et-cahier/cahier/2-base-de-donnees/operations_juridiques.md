@@ -4,7 +4,7 @@
 - Partie : cabinet/juridique
 - Reprend : nouvelle
 - Rôle : une décision des associés d'un client que le cabinet programme, avec sa date et sa forme prévues ; la décision signée est une ligne de la société.
-- Règles : missions-du-cabinet.md:15,18,32,34,50, equipe-du-cabinet.md:41,72,74, isolation-cabinets.md:30, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16
+- Règles : MIS15,18,32,34,50, EQC41,72,74, ISC30, ISO49, TAB47,53, TBS16
 - Droits : ajouter, modifier (objet, forme, prevue_le)
 - Formulaire : nature, exercice_clos_le, objet, forme, prevue_le
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

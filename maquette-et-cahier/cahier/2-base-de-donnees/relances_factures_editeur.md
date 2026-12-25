@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : chaque avis envoyé pour une facture de PILIQI en retard, de la première relance à la résolution du contrat, une seule fois chacun.
-- Règles : abonnements.md:55, abonnements.md:68, abonnements.md:71, abonnements.md:72, abonnements.md:85, abonnements.md:94, vitesse-et-tables-de-totaux.md:93, conservation-et-effacements.md:48
+- Règles : ABO55, ABO68, ABO71, ABO72, ABO85, ABO94, VIT93, CSE48
 - Droits : ajouter, modifier (envoyee_le)
 - Lecture : hors établissement
 - Formulaire : aucune

@@ -4,7 +4,7 @@
 - Partie : site-public/sous-traitance
 - Reprend : nouvelle
 - Rôle : un sous-traitant ultérieur de PILIQI, avec la date de son annonce et celles de son service ; la liste publique se lit d'ici.
-- Règles : donnees-personnelles.md:37-40, tableau-de-bord.md:56
+- Règles : DPE37-40, TDB56
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement ; une ligne s'écrit par une migration

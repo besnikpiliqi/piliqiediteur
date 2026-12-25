@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : mention datée sous une ligne du livre de police : complément, pièce de correction, ou geste qui touche l'objet ou le dépôt ; elle est la seule façon de compléter ou de corriger une ligne.
-- Règles : livre-de-police-et-occasion.md:20,34,39,40,43,44,76,81,86,87, achats-et-stock.md:53,61, conservation-et-effacements.md:35
+- Règles : LDP20,34,39,40,43,44,76,81,86,87, ACS53,61, CSE35
 - Droits : ajout seul
 - Formulaire : nature, objet_rachete_id, texte, imei, numero_serie, prix_corrige, date_fin, prix_convenu_ttc
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/fournisseurs
 - Reprend : nouvelle
 - Rôle : document de la fiche d'un fournisseur, lu et écrit dans le seul espace de la société : RIB reçu, attestation, conditions générales, catalogue.
-- Règles : catalogue.md:102,104, conservation-et-effacements.md:21, emails-audit-fichiers.md:89,91,95-99, place-des-documents.md:13,17, vitesse-et-tables-de-totaux.md:97, demandes-repetees.md:29
+- Règles : CAT102,104, CSE21, EAF89,91,95-99, PLD13,17, VIT97, DRE29
 - Lecture : hors établissement
 - Droits : ajouter, modifier (retire_le, retire_par_id)
 - Formulaire : nature

@@ -4,7 +4,7 @@
 - Partie : editeur/a-traiter
 - Reprend : `database/migrations/2026_10_02_100016_create_changements_fin_exercice_table.php`
 - Rôle : un changement légal de la fin de l'exercice en cours d'une société, sur procès-verbal, par la procédure à deux opérateurs de l'éditeur, dans la transaction qui change `exercices` et `societes`.
-- Règles : caisse-et-clotures.md:93-96, administration-de-l-editeur.md:30,33,39, societe-et-etablissements.md:92, tables-de-la-base.md:163,174, conservation-et-effacements.md:18
+- Règles : CAC93-96, ADM30,33,39, SOC92, TAB163,174, CSE18
 - Lecture : hors établissement — chaque établissement en lit la trace à son journal des événements
 - Droits : ajout seul
 - Formulaire : fin_apres, decision_du, organe, expert_comptable_consulte, depose_au_registre_le

@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : nouvelle
 - Rôle : la liste datée des types de charge de PILIQI, chacun avec son compte, sa nature proposée et sa règle du mois de TVA.
-- Règles : charges-et-tva.md:27,31,32,50,75, comptabilite.md:49, tables-de-la-base.md:30
+- Règles : CHT27,31,32,50,75, CPT49, TAB30
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

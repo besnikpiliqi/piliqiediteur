@@ -4,7 +4,7 @@
 - Partie : societe/remunerations
 - Reprend : nouvelle
 - Rôle : les montants d'un salarié dans un dépôt de paie, repris du journal de paie.
-- Règles : missions-du-cabinet.md:20,24-26, vitesse-et-tables-de-totaux.md:75, donnees-personnelles.md:44, conservation-et-effacements.md:19
+- Règles : MIS20,24-26, VIT75, DPE44, CSE19
 - Lecture : hors établissement
 - Droits : ajout seul
 - Formulaire : salarie_nom, poste, brut, cotisations_salariales, prelevement_source, net

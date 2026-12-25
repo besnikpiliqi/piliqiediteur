@@ -4,7 +4,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : `database/migrations/2026_10_07_100009_create_pieces_fournisseur_table.php`
 - Rôle : fichier de la pièce d'une facture d'achat ou d'un avoir fournisseur, ou document joint à côté d'elle.
-- Règles : achats-et-stock.md:25,29-33, emails-audit-fichiers.md:90,93-99,102-104, place-des-documents.md:13-17, conservation-et-effacements.md:21,46, demandes-repetees.md:29, isolation-cabinets.md:24, vitesse-et-tables-de-totaux.md:66,67
+- Règles : ACS25,29-33, EAF90,93-99,102-104, PLD13-17, CSE21,46, DRE29, ISC24, VIT66,67
 - Droits : ajouter, modifier (retire_le, retire_par_id, remplace_par_id), supprimer
 - Formulaire : role, libelle
 - Conservation : dix ans, sans effacement, retirée ou remplacée comprise ; ceux d'un brouillon se suppriment avec lui

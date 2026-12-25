@@ -4,7 +4,7 @@
 - Partie : societe/facture-electronique
 - Reprend : `database/migrations/2026_10_03_100006_create_evenements_transmission_pdp_table.php`
 - Rôle : un statut reçu de la plateforme agréée ou envoyé par PILIQI, un rapport de validation, un accusé ou un incident d'une transmission.
-- Règles : facture-electronique.md:35,36,53,54,107,110-116, emails-audit-fichiers.md:48, conservation-et-effacements.md:16, tables-de-la-base.md:94
+- Règles : FEL35,36,53,54,107,110-116, EAF48, CSE16, TAB94
 - Droits : ajouter
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement, même après la déconnexion

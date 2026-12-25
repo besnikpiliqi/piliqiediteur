@@ -4,7 +4,7 @@
 - Partie : cabinet/foyer-fiscal
 - Reprend : nouvelle
 - Rôle : une échéance ou une note du foyer fiscal d'un dirigeant ; les échéances de la société cliente sont dans `echeances`.
-- Règles : missions-du-cabinet.md:46,47, tables-de-la-base-suite.md:16, isolation-et-lectures.md:49, vitesse-et-tables-de-totaux.md:41, equipe-du-cabinet.md:72,74, demandes-repetees.md:27
+- Règles : MIS46,47, TBS16, ISO49, VIT41, EQC72,74, DRE27
 - Droits : ajouter, modifier (texte, due_le, faite_le, faite_par_id, faite_par_nom)
 - Formulaire : nature, texte, due_le
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

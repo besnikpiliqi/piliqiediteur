@@ -4,7 +4,7 @@
 - Partie : cabinet/honoraires-a-facturer
 - Reprend : nouvelle
 - Rôle : une ligne d'« Honoraires à facturer » : ce qu'une lettre signée des deux côtés permet de facturer pour une période, ou ce qu'« Ajouter des honoraires » y met ; la facture ou le reçu d'acompte qui la reprend la vise.
-- Règles : production-comptable-du-cabinet.md:28,29,41,42, equipe-du-cabinet.md:43,46,68,72,77, cabinets-suite.md:20, demandes-repetees.md:26, vitesse-et-tables-de-totaux.md:42, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16
+- Règles : PRO28,29,41,42, EQC43,46,68,72,77, CBS20, DRE26, VIT42, ISO49, TAB47,53, TBS16
 - Droits : ajouter, modifier (etat, motif, minutes, montant_ht)
 - Formulaire : mission_id, nature, periode_du, periode_au, objet, montant_ht, piece_dossier_id, motif
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

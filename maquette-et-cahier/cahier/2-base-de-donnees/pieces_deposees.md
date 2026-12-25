@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : un fichier d'un échange entre la société et son comptable : joint à un message, à une réponse ou à une question, ou déposé hors d'une demande.
-- Règles : echanges-cabinet-client.md:17,20-29, place-des-documents.md:13-18, emails-audit-fichiers.md:83,95,99-103, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-et-lectures.md:46,48, isolation-cabinets.md:28,31,57,58,83, cabinets.md:63, vitesse-et-tables-de-totaux.md:46, demandes-repetees.md:25, conservation-et-effacements.md:44
+- Règles : ECH17,20-29, PLD13-18, EAF83,95,99-103, TBS27, TAB48-55, ISO46,48, ISC28,31,57,58,83, CAB63, VIT46, DRE25, CSE44
 - Lecture : liens terminés où `num_nonnulls(message_id, demande_id, question_id, question_piece_id) = 1` — après la fin de son lien, un cabinet ne relit que les fichiers d'un échange
 - Droits : ajouter, modifier (utilisee_le, motif_classement, retiree_le, retiree_par_id, retiree_par_nom)
 - Formulaire : motif_classement

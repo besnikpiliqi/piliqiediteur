@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : lignes d'une facture ou d'un avoir de PILIQI, calculées une seule fois ; la TVA d'un taux est la somme de celles de ses lignes.
-- Règles : abonnements.md:30, abonnements.md:45, abonnements.md:46, abonnements.md:51, abonnements.md:55, abonnements-formules.md:36, abonnements-formules.md:48, abonnements-formules.md:51, abonnements-formules.md:54, commission-paiement-en-ligne.md:23-25, commission-paiement-en-ligne.md:30, tables-de-la-base.md:91-93, isolation-et-lectures.md:42
+- Règles : ABO30, ABO45, ABO46, ABO51, ABO55, AFO36, AFO48, AFO51, AFO54, COP23-25, COP30, TAB91-93, ISO42
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : avec sa facture

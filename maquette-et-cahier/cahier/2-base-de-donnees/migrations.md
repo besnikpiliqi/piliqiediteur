@@ -4,7 +4,7 @@
 - Partie : commun/outillage
 - Reprend : nouvelle
 - Rôle : les migrations déjà passées sur la base ; Laravel crée la table lui-même.
-- Règles : tables-de-la-base.md:32,157
+- Règles : TAB32,157
 - Droits : lecture seule
 - Formulaire : aucune — le rôle des migrations écrit seul la table
 - Conservation : sans effacement

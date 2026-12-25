@@ -5,7 +5,7 @@
 - Partie : etablissement/paiements
 - Reprend : nouvelle
 - Rôle : total des factures, et des acomptes redevenus dus sur leur reçu, à encaisser d'un établissement, par vendeur, jour d'échéance et nature, tenu dans la transaction de chaque émission, paiement, contre-passation et imputation, et recompté chaque nuit ; le retard se calcule à la lecture.
-- Règles : vitesse-et-tables-de-totaux.md:18,19,34, tableau-de-bord.md:34-36, comptabilite-cloture-banque-et-tresorerie.md:50, isolation-et-lectures.md:61, isolation-espace-de-la-societe.md:42, paiements-et-avoirs.md:53,78-80
+- Règles : VIT18,19,34, TDB34-36, CCB50, ISO61, ISS42, PAI53,78-80
 - Droits : ajouter, modifier (nombre, restant_du, nombre_contre_passe, restant_du_contre_passe)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

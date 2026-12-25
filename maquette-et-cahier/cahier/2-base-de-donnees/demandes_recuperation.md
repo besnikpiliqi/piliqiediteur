@@ -4,7 +4,7 @@
 - Partie : editeur/recuperations
 - Reprend : nouvelle
 - Rôle : une demande de récupération de l'accès du propriétaire ou de transfert forcé, reçue de la page publique ; la fonction de la base qui la range ne lit aucune société et ne rend que son uuid.
-- Règles : administration-de-l-editeur.md:48,51,52,92,95,96, comptes-et-equipe.md:108, tables-de-la-base.md:147,173, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM48,51,52,92,95,96, CEQ108, TAB147,173, VIT96, CSE51
 - Droits : modifier (statut, decidee_le, motif_refus)
 - Formulaire : nature, siren, demandeur_nom, demandeur_email, designe_nom, designe_email
 - Conservation : dix ans après la fin de la demande ou de sa procédure, puis vidée par la fonction des effacements, sa nature, sa réponse et ses dates restant

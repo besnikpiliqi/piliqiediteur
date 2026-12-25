@@ -4,7 +4,7 @@
 - Partie : editeur/a-traiter
 - Reprend : nouvelle
 - Rôle : un geste grave qu'un opérateur prépare et qu'un autre approuve ou refuse dans les 24 heures ; la tâche qui le fait échoir, sans opérateur, passe par sa fonction de la base.
-- Règles : administration-de-l-editeur.md:26,30-35,38,63,65,72, tables-de-la-base.md:31,94,173, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM26,30-35,38,63,65,72, TAB31,94,173, VIT96, CSE51
 - Droits : ajouter, modifier (statut, decide_par_id, fini_le, motif_refus)
 - Formulaire : justification, motif_refus
 - Conservation : dix ans après sa fin, puis vidé par la fonction des effacements avec la ligne du journal de l'éditeur qui l'inscrit, l'action, les opérateurs et les dates restant

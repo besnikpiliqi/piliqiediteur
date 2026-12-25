@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : la copie, dans la société, d'une plaquette, d'une attestation ou d'une lettre de mission signée que son cabinet lié lui remet ; une tâche de PILIQI l'écrit dans la société.
-- Règles : production-comptable-du-cabinet.md:37, isolation-cabinets.md:60,68,69, cabinet-hors-des-etablissements.md:39, equipe-du-cabinet.md:67,72, place-des-documents.md:13-15, tables-de-la-base.md:48-55
+- Règles : PRO37, ISC60,68,69, CHE39, EQC67,72, PLD13-15, TAB48-55
 - Lecture : liens précédents
 - Droits : ajouter, modifier (ouvert_le)
 - Formulaire : aucune

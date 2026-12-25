@@ -4,7 +4,7 @@
 - Partie : commun/emails-audit-et-fichiers
 - Reprend : `database/migrations/2026_10_02_100008_create_journal_audit_table.php`
 - Rôle : une entrée du journal d'audit d'une société ou d'un cabinet, chaînée par établissement ou par société et par catégorie.
-- Règles : emails-audit-fichiers.md:38-52,79,106,111,112, connexion-et-securite.md:16,43,50,58, administration-de-l-editeur.md:39,44, comptes-et-equipe.md:23, equipe-du-cabinet.md:53,54, cabinets.md:50,66, achats-et-stock.md:66, tables-de-la-base.md:58,94,163,165,173, vitesse-et-tables-de-totaux.md:41, conservation-et-effacements.md:16,31,32,33,44
+- Règles : EAF38-52,79,106,111,112, CNX16,43,50,58, ADM39,44, CEQ23, EQC53,54, CAB50,66, ACS66, TAB58,94,163,165,173, VIT41, CSE16,31,32,33,44
 - Droits : ajout seul
 - Auteurs : auteur facultatif
 - Formulaire : aucune

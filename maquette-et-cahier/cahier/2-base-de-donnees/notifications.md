@@ -4,7 +4,7 @@
 - Partie : commun/cloche
 - Reprend : `database/migrations/2026_10_13_100001_create_notifications_table.php`
 - Rôle : une notification d'un compte, montrée par sa cloche et en carte dans l'espace où elle se lit.
-- Règles : tables-de-la-base.md:58, isolation-et-lectures.md:22,28, ecrans.md:48,49,52,53
+- Règles : TAB58, ISO22,28, ECR48,49,52,53
 - Droits : ajouter, modifier (read_at)
 - Formulaire : aucune
 - Conservation : sans effacement avant le départ de la société

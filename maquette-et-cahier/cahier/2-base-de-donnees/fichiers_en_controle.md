@@ -4,7 +4,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : nouvelle
 - Rôle : fichier envoyé dans un établissement, tenu hors de toute pièce, lisible par personne, jusqu'à la fin de ses contrôles, puis jusqu'à ce qu'il rejoigne sa pièce.
-- Règles : emails-audit-fichiers.md:83,85,90,93,94,99-103, achats-et-stock.md:30,31, place-des-documents.md:13-17, conservation-et-effacements.md:41, demandes-repetees.md:29, vitesse-et-tables-de-totaux.md:67, achats-et-stock.md:75, conservation-et-effacements.md:46
+- Règles : EAF83,85,90,93,94,99-103, ACS30,31, PLD13-17, CSE41, DRE29, VIT67, ACS75, CSE46
 - Droits : ajouter, modifier (nom_fichier, format, empreinte, chemin, etat, raison_refus, termine_le, facture_achat_id, avoir_fournisseur_id, fiche_stock_id), supprimer
 - Formulaire : destination, libelle, nature_piece, objet_rachete_id, une_seule_piece, facture_papier
 - Conservation : trente jours après la fin de ses contrôles, puis supprimée, avec le fichier accepté qui n'a rejoint aucune pièce

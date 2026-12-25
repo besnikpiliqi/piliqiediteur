@@ -4,7 +4,7 @@
 - Partie : etablissement/taxe-de-sejour
 - Reprend : nouvelle
 - Rôle : hébergement que loue l'établissement ; sa nature, sa catégorie et sa commune donnent son tarif de taxe de séjour, ses prestations la TVA de sa nuitée.
-- Règles : hebergement-chantiers-location.md:26,38-41, prix-et-tva.md:60,61
+- Règles : HCL26,38-41, PTV60,61
 - Droits : ajouter, modifier (libelle, nature, categorie, adresse, complement_adresse, code_postal, ville, code_commune, numero_declaration, petit_dejeuner, nettoyage, linge, reception, retire_le)
 - Formulaire : libelle, nature, categorie, adresse, complement_adresse, code_postal, ville, code_commune, numero_declaration, petit_dejeuner, nettoyage, linge, reception
 - Conservation : dix ans, sans effacement

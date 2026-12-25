@@ -4,7 +4,7 @@
 - Partie : etablissement/devis
 - Reprend : `database/migrations/2026_10_03_100002_create_lignes_devis_table.php`
 - Rôle : ligne d'un devis, calculée une seule fois comme une ligne de facture, sans débours, taxe de séjour ni acompte.
-- Règles : devis.md:70, documents-de-vente.md:66-77, documents-de-vente.md:138-144, prix-et-tva.md:51-94, prix-et-tva.md:141, tva-sur-la-marge.md:21-38, hebergement-chantiers-location.md:80-95, territoires-et-ventes-hors-de-france.md:21-33, guichet-unique-oss.md:35-46, catalogue.md:56,57, societe-et-etablissements.md:83
+- Règles : DVS70, DOC66-77, DOC138-144, PTV51-94, PTV141, TVM21-38, HCL80-95, TER21-33, GUO35-46, CAT56,57, SOC83
 - Droits : ajouter, modifier, supprimer
 - Formulaire : produit_id, service_id, nature, description, reference, quantite, prix_unitaire_ttc, taux_tva, motif_sans_tva, remise_pourcentage, remise_montant, regime_tva, consommation, travaux_logement, garantie_decennale, lieu_taxation, service_electronique, prestation_immaterielle, operation_metier, logement_social
 - Conservation : dix ans, sans effacement

@@ -5,7 +5,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : nouvelle
 - Rôle : achats validés et avoirs fournisseur émis d'un jour par fournisseur, leur TVA déductible par taux, et le prix d'achat des objets entrés sur la marge, ou retirés d'elle, par taux du bien neuf ; tenus dans la transaction qui les change et recomptés chaque nuit.
-- Règles : vitesse-et-tables-de-totaux.md:16-19,28,29,94, isolation-et-lectures.md:65, catalogue.md:94, tva-sur-la-marge.md:43
+- Règles : VIT16-19,28,29,94, ISO65, CAT94, TVM43
 - Droits : ajouter, modifier (achats, achats_ht, avoirs, avoirs_ht, tva_deductible, prix_achat_marge, prix_achat_retire)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

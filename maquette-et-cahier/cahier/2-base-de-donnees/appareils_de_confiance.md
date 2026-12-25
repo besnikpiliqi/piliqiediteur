@@ -4,7 +4,7 @@
 - Partie : acces/connexion
 - Reprend : nouvelle
 - Rôle : un appareil personnel où un compte ne redonne pas le code de sa double authentification pendant trente jours.
-- Règles : connexion-et-securite.md:30,38,47,59, isolation-et-lectures.md:98, administration-de-l-editeur.md:51, emails-audit-fichiers.md:117,122, tables-de-la-base.md:65, conservation-et-effacements.md:45
+- Règles : CNX30,38,47,59, ISO98, ADM51, EAF117,122, TAB65, CSE45
 - Droits : ajouter, supprimer
 - Formulaire : aucune
 - Conservation : trente jours, puis supprimé ; plus tôt à son retrait depuis le profil, au retrait du compte, à la remise à zéro de la double authentification et à la récupération du compte

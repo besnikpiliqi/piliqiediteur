@@ -4,7 +4,7 @@
 - Partie : cabinet/pieces
 - Reprend : nouvelle
 - Rôle : un fichier du cabinet dans un dossier ou dans le foyer fiscal qui lui est rattaché : élément de vigilance, ancienne lettre de mission papier, pièce jointe d'une feuille maîtresse, accord d'honoraires, paiement sous mandat, document d'un foyer ; les pièces du client restent des lignes de la société.
-- Règles : equipe-du-cabinet.md:49,69,72,74,76, tables-de-la-base-suite.md:16,19, tables-de-la-base.md:47,53, isolation-et-lectures.md:44,49, methodes-du-cabinet.md:44, missions-du-cabinet.md:17,46,47, production-comptable-du-cabinet.md:28, emails-audit-fichiers.md:83,86,95,99-103, conservation-et-effacements.md:34, demandes-repetees.md:26,27
+- Règles : EQC49,69,72,74,76, TBS16,19, TAB47,53, ISO44,49, MET44, MIS17,46,47, PRO28, EAF83,86,95,99-103, CSE34, DRE26,27
 - Droits : ajouter, modifier (lien_id)
 - Formulaire : nature, date_piece
 - Conservation : une pièce de la vigilance, cinq ans après la fin de la relation ou le refus de la mission, puis supprimée par la fonction des effacements ; toute autre, dix ans, sans purge, même après la fin du lien

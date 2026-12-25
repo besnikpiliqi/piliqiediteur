@@ -4,7 +4,7 @@
 - Partie : etablissement/commandes-aux-fournisseurs
 - Reprend : nouvelle
 - Rôle : commande préparée pour un fournisseur puis envoyée par e-mail, suivie jusqu'à sa réception par les achats validés ; elle ne fait ni stock, ni TVA, ni écriture, ni total.
-- Règles : achats-et-stock.md:113, documents-de-vente.md:20, vitesse-et-tables-de-totaux.md:62
+- Règles : ACS113, DOC20, VIT62
 - Droits : ajouter, modifier (statut, fournisseur_id, numero, note, envoyee_le, envoyee_par_id, pdf_chemin, pdf_empreinte, annulee_le, annulee_par_id), supprimer
 - Formulaire : fournisseur_id, note
 - Conservation : dix ans, son PDF compris, sans effacement ; un brouillon se supprime avec ses lignes

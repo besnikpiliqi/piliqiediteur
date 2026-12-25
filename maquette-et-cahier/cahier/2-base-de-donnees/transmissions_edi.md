@@ -4,7 +4,7 @@
 - Partie : cabinet/echeancier
 - Reprend : nouvelle
 - Rôle : chaque télétransmission d'une déclaration de TVA d'un client par le partenaire EDI, au titre du mandat du signataire, et son compte rendu, accusé ou rejet ; la déclaration est une ligne de la société.
-- Règles : declaration-de-tva.md:27-31,40-45, isolation-cabinets.md:73-75, isolation-et-lectures.md:44,46,49, tables-de-la-base.md:47,53, equipe-du-cabinet.md:31-33,36,37, emails-audit-fichiers.md:86,95, demandes-repetees.md:26, equipe-du-cabinet.md:67
+- Règles : DTV27-31,40-45, ISC73-75, ISO44,46,49, TAB47,53, EQC31-33,36,37, EAF86,95, DRE26, EQC67
 - Droits : ajouter, modifier (reference, statut, rejet_de, rejet_motif, compte_rendu_le, piece_nom, piece_type, piece_taille, piece_empreinte, piece_chemin, piece_analysee_le)
 - Formulaire : aucune — la télétransmission part d'un geste, sans saisie
 - Conservation : dix ans, sans purge, avec son compte rendu, même après la fin du lien

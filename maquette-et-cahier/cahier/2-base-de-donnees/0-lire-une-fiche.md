@@ -7,7 +7,7 @@
 - Partie : etablissement/factures
 - Reprend : `database/migrations/…php` | nouvelle
 - Rôle : une phrase.
-- Règles : documents-de-vente.md:12, paiements-et-avoirs.md:30
+- Règles : DOC16, PAI30
 - Droits : ajouter, modifier (statut, paye_le), supprimer
 - Formulaire : client_id, notes
 - Conservation : dix ans, sans effacement

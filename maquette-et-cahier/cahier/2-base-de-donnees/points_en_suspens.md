@@ -4,7 +4,7 @@
 - Partie : cabinet/controles
 - Reprend : nouvelle
 - Rôle : une question du dossier posée au client depuis une ligne d'une feuille maîtresse ; la ligne est « Point en suspens » tant que cette question est ouverte, ce qui se lit sur elle.
-- Règles : methodes-du-cabinet.md:42,44,46,49,55, isolation-et-lectures.md:44,46,49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, echanges-cabinet-client.md:17,27, equipe-du-cabinet.md:72,74, demandes-repetees.md:27
+- Règles : MET42,44,46,49,55, ISO44,46,49, TAB47,53, TBS16, ECH17,27, EQC72,74, DRE27
 - Droits : ajout seul
 - Formulaire : aucune — la question se saisit dans `questions_dossier`
 - Conservation : dix ans, sans purge, même après la fin du lien

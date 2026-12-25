@@ -4,7 +4,7 @@
 - Partie : societe/lettrage
 - Reprend : nouvelle
 - Rôle : un lettrage de lignes d'un même compte et d'un même compte auxiliaire, ou le délettrage qui l'annule.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:43-45, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CCB43-45, DRE20, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

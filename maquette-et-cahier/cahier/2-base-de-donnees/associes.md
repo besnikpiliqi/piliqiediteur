@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : un associé de la société, avec ses titres.
-- Règles : missions-du-cabinet.md:18,33,39,41,49, demandes-repetees.md:27, comptes-et-equipe.md:65, tables-de-la-base.md:48-55
+- Règles : MIS18,33,39,41,49, DRE27, CEQ65, TAB48-55
 - Lecture : hors établissement
 - Droits : ajouter, modifier (nom, prenoms, siren, adresse, domicilie_en_france, travailleur_independant, nombre_titres, pourcentage_capital, sortie_le, note_par_id, note_par_cabinet_id, lien_id, cabinet_id, note_par_nom, note_par_qualite)
 - Auteurs : note_par

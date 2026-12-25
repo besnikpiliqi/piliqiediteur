@@ -4,7 +4,7 @@
 - Partie : etablissement/clients
 - Reprend : `database/migrations/2026_10_02_200006_create_consultations_vies_table.php`
 - Rôle : chaque interrogation de VIES sur le n° de TVA d'un client, preuve d'une facture exonérée émise le même jour.
-- Règles : territoires-et-ventes-hors-de-france.md:48-55
+- Règles : TER48-55
 - Droits : ajout seul
 - Formulaire : client_id
 - Conservation : dix ans, sans effacement

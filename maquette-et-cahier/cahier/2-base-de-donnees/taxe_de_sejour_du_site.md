@@ -4,7 +4,7 @@
 - Partie : etablissement/taxe-de-sejour
 - Reprend : nouvelle
 - Rôle : données publiques de la taxe de séjour : barème de chaque année, taxes additionnelles de chaque département et catalogue des tarifs de la DGFiP.
-- Règles : outillage.md:53-57, hebergement-chantiers-location.md:26-28, isolation-et-lectures.md:53, tables-de-la-base.md:30
+- Règles : OUT53-57, HCL26-28, ISO53, TAB30
 - Droits : ajout seul
 - Formulaire : aucune — une migration ou une commande de l'éditeur écrit la table
 - Conservation : sans effacement

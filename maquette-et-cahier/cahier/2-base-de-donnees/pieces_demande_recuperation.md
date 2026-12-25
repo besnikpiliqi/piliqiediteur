@@ -4,7 +4,7 @@
 - Partie : editeur/recuperations
 - Reprend : nouvelle
 - Rôle : une pièce chiffrée jointe à une demande de récupération ou de transfert forcé, écrite par la fonction de la base qui range la demande et ouverte dans la page par un opérateur, jamais téléchargée.
-- Règles : administration-de-l-editeur.md:48, emails-audit-fichiers.md:83,90,95,114, donnees-personnelles.md:45, tables-de-la-base.md:147, conservation-et-effacements.md:51
+- Règles : ADM48, EAF83,90,95,114, DPE45, TAB147, CSE51
 - Droits : lecture seule
 - Formulaire : nature
 - Conservation : 30 jours après le refus de la demande, la décision des deux opérateurs, l'abandon ou la clôture de la procédure, ou après l'examen d'une demande recevable qu'aucune société de ce SIREN ne reçoit, puis supprimée avec son fichier par la fonction des effacements

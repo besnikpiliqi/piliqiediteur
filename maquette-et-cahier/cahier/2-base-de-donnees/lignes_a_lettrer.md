@@ -4,7 +4,7 @@
 - Partie : societe/lettrage
 - Reprend : nouvelle
 - Rôle : chaque ligne validée d'un compte lettrable qu'aucun lettrage total ne solde, avec ce qu'il en reste.
-- Règles : vitesse-et-tables-de-totaux.md:72, comptabilite-cloture-banque-et-tresorerie.md:43-46, tables-de-la-base-suite.md:27
+- Règles : VIT72, CCB43-46, TBS27
 - Droits : ajouter, modifier (restant), supprimer
 - Formulaire : aucune
 - Conservation : le temps que la ligne reste à lettrer ; l'historique est dans les lettrages

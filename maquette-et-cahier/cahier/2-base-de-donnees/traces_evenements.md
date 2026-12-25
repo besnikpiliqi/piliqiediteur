@@ -4,7 +4,7 @@
 - Partie : etablissement/caisse-securisee
 - Reprend : `database/migrations/2026_10_14_100004_create_traces_evenements_table.php`
 - Rôle : l'adresse IP et le navigateur d'un événement du registre signé, rangés à part de son contenu signé.
-- Règles : emails-audit-fichiers.md:52, conservation-et-effacements.md:23
+- Règles : EAF52, CSE23
 - Droits : ajouter, supprimer
 - Formulaire : aucune
 - Conservation : un an, puis supprimée

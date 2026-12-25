@@ -4,7 +4,7 @@
 - Partie : societe/ecritures
 - Reprend : nouvelle
 - Rôle : la pièce interne qui justifie une écriture saisie, avec son libellé et son calcul.
-- Règles : comptabilite.md:30, comptabilite-cloture-banque-et-tresorerie.md:32, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CPT30, CCB32, DRE20, TBS27
 - Droits : ajout seul
 - Formulaire : date_piece, libelle, calcul
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

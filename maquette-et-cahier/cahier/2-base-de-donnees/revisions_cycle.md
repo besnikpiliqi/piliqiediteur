@@ -4,7 +4,7 @@
 - Partie : cabinet/controles
 - Reprend : nouvelle
 - Rôle : la feuille maîtresse d'un cycle dans la révision d'un exercice d'un dossier : la version du réglage qu'elle suit et sa conclusion ; ses soldes se lisent chez le client, son état se calcule à la lecture.
-- Règles : methodes-du-cabinet.md:19,21,37,42,43,46,47,49,51-55, isolation-cabinets.md:30, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, equipe-du-cabinet.md:72,74, vitesse-et-tables-de-totaux.md:42, demandes-repetees.md:27
+- Règles : MET19,21,37,42,43,46,47,49,51-55, ISC30, ISO49, TAB47,53, TBS16, EQC72,74, VIT42, DRE27
 - Droits : ajouter, modifier (cycle_revision_id, revue_analytique_id, conclusion, conclue_le, conclue_par_id, conclue_par_nom)
 - Formulaire : conclusion
 - Conservation : dix ans, sans purge, même après la fin du lien

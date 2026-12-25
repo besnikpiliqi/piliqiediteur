@@ -1,10 +1,10 @@
 # qualites_membres_cabinet
 
 - Niveau : Cabinet
-- Partie : cabinet/equipe
+- Partie : cabinet/membres-et-equipes
 - Reprend : nouvelle
 - Rôle : la qualité professionnelle d'un membre ou du propriétaire du cabinet, déclarée puis vérifiée ; chaque changement est une ligne nouvelle.
-- Règles : equipe-du-cabinet.md:18-23,26,27,71, cabinets.md:21,22,30, emails-audit-fichiers.md:120,121, isolation-cabinets.md:51, demandes-repetees.md:25
+- Règles : EQC18-23,26,27,71, CAB21,22,30, EAF120,121, ISC51, DRE25
 - Droits : ajouter, modifier (finie_le)
 - Formulaire : qualite, numero_ordre, conseil_regional
 - Conservation : dix ans avec les documents signés ; la preuve de la vérification, tant que la personne est membre, puis cinq ans après son retrait, son fichier effacé par la fonction des effacements

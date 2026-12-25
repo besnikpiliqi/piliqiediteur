@@ -4,7 +4,7 @@
 - Partie : commun/outillage
 - Reprend : `database/migrations/0001_01_01_000002_create_cache_table.php`
 - Rôle : les verrous de Laravel : une tâche ou un geste qui ne court qu'une fois à la fois.
-- Règles : tables-de-la-base.md:32,44, developpement.md:43, conservation-et-effacements.md:51
+- Règles : TAB32,44, DEV43, CSE51
 - Droits : ajouter, modifier, supprimer
 - Formulaire : aucune
 - Conservation : jusqu'à la fin du verrou, ou à son échéance, puis supprimée par une tâche planifiée

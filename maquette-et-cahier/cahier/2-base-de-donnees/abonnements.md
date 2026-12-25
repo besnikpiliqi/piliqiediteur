@@ -4,7 +4,7 @@
 - Partie : societe/abonnement
 - Reprend : nouvelle
 - Rôle : abonnement d'une société, de sa validation à sa fin ; une réactivation en ouvre un autre ; celui d'un cabinet n'a ni prix ni moyen de paiement et porte ses factures des commissions.
-- Règles : abonnements.md:23, abonnements.md:33, abonnements.md:55, abonnements.md:72, abonnements.md:73, abonnements.md:78, abonnements.md:80, abonnements.md:81, abonnements.md:91, abonnements-formules.md:27, abonnements-formules.md:41, commission-paiement-en-ligne.md:36, vitesse-et-tables-de-totaux.md:90, vitesse-et-tables-de-totaux.md:93, conservation-et-effacements.md:48, demandes-repetees.md:32
+- Règles : ABO23, ABO33, ABO55, ABO72, ABO73, ABO78, ABO80, ABO81, ABO91, AFO27, AFO41, COP36, VIT90, VIT93, CSE48, DRE32
 - Droits : ajouter, modifier (statut, fin_prevue_au, fin_demandee_le, fin_demandee_par_id, fin_le, autre_plateforme_le, alerte_factures, alerte_factures_du)
 - Lecture : hors établissement
 - Formulaire : fin_prevue_au

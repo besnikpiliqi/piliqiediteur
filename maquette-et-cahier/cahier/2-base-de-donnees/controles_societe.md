@@ -4,7 +4,7 @@
 - Partie : societe/controles
 - Reprend : nouvelle
 - Rôle : le résultat de chaque contrôle de PILIQI sur la comptabilité d'un exercice de la société, avec la date de son calcul.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:47, vitesse-et-tables-de-totaux.md:42, tables-de-la-base-suite.md:27
+- Règles : CCB47, VIT42, TBS27
 - Droits : ajouter, modifier (resultat, detail, soldes_au, calcule_le, calcule_par_nom, lien_id, cabinet_id, calcule_par_id, calcule_par_cabinet_id)
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

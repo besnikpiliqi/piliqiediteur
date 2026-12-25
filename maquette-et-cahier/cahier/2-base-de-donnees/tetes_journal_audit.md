@@ -4,7 +4,7 @@
 - Partie : commun/emails-audit-et-fichiers
 - Reprend : `database/migrations/2026_10_02_100009_create_tetes_journal_audit_table.php`
 - Rôle : la dernière entrée de chaque chaîne du journal d'audit, ligne que verrouille le geste qui en ajoute une.
-- Règles : tables-de-la-base.md:163,165,173, emails-audit-fichiers.md:39,43
+- Règles : TAB163,165,173, EAF39,43
 - Droits : ajouter, modifier (sequence, empreinte)
 - Formulaire : aucune
 - Conservation : sans effacement

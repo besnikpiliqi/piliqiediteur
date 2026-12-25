@@ -4,7 +4,7 @@
 - Partie : etablissement/paiements
 - Reprend : `database/migrations/2026_10_04_100000_create_recus_paiement_table.php`
 - Rôle : reçu numéroté remis au client pour un paiement, une contre-passation, un remboursement, un acompte ou une indemnité gardée sur un dépôt ; un reçu d'acompte suit aussi ce qui reste à imputer sur la facture finale, et ce qui y redevient dû après un impayé.
-- Règles : documents-de-vente.md:32,34,36,106, paiements-et-avoirs.md:42-48,53,55,61,85, hebergement-chantiers-location.md:103,107,109, tables-de-la-base-suite.md:15,23,24, comptabilite.md:45, production-comptable-du-cabinet.md:28,42
+- Règles : DOC32,34,36,106, PAI42-48,53,55,61,85, HCL103,107,109, TBS15,23,24, CPT45, PRO28,42
 - Droits : ajouter, modifier (acompte_non_impute, reste_du, provision_repartie_le, provision_gardee, pdf_chemin, pdf_empreinte)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

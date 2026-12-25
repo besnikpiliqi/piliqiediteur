@@ -4,7 +4,7 @@
 - Partie : etablissement/lien-de-paiement
 - Reprend : nouvelle
 - Rôle : commission de PILIQI sur un paiement réussi par un lien, retenue par Stripe et facturée le mois suivant ; elle reste due quoi que devienne le paiement.
-- Règles : commission-paiement-en-ligne.md:20-23,25,26,29-33, vitesse-et-tables-de-totaux.md:88, isolation-et-lectures.md:81
+- Règles : COP20-23,25,26,29-33, VIT88, ISO81
 - Droits : ajouter, modifier (charge_stripe, commission_stripe, facture_editeur_id)
 - Formulaire : aucune
 - Conservation : dix ans après la fin de l'exercice de l'éditeur où elle est née, sans effacement d'ici là

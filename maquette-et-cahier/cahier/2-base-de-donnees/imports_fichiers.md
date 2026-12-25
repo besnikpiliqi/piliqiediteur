@@ -4,7 +4,7 @@
 - Partie : etablissement/inventaire-d-ouverture
 - Reprend : nouvelle
 - Rôle : import d'un fichier de clients, de services, d'articles fabriqués ou d'un inventaire d'ouverture dans un établissement, avec son état, ses comptes de lignes et son fichier.
-- Règles : catalogue.md:76-79, achats-et-stock.md:41, emails-audit-fichiers.md:92, conservation-et-effacements.md:20,26, demandes-repetees.md:28, vitesse-et-tables-de-totaux.md:60
+- Règles : CAT76-79, ACS41, EAF92, CSE20,26, DRE28, VIT60
 - Droits : ajouter, modifier (statut, lignes_lues, lignes_traitees, lignes_pretes, lignes_a_verifier, lignes_refusees, lignes_appliquees, fini_le)
 - Formulaire : nature, source_clients, source_entreprise
 - Conservation : la ligne reste ; son fichier s'efface trente jours après l'application ou l'abandon, hors celui d'un inventaire d'ouverture appliqué, gardé dix ans

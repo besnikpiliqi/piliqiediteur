@@ -4,7 +4,7 @@
 - Partie : societe/verification
 - Reprend : `database/migrations/2026_10_02_100015_create_ecarts_sirene_table.php`
 - Rôle : un écart relevé au répertoire Sirene après la validation, montré une seule fois jusqu'à « C'est vérifié ».
-- Règles : inscription-et-verification.md:56,58, cabinets.md:20,23, conservation-et-effacements.md:33
+- Règles : INS56,58, CAB20,23, CSE33
 - Droits : ajouter, modifier (verifie_le, verifie_par_id, verifie_par_nom)
 - Formulaire : aucune
 - Conservation : cinq ans après la fin de la relation (`societes.verification_conservee_jusqu_au`), puis supprimé par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : une variable de paie du mois d'un salarié, envoyée au comptable par un échange « Paie ».
-- Règles : missions-du-cabinet.md:18,23, echanges-cabinet-client.md:21-23, comptes-et-equipe.md:71, isolation-cabinets.md:28,29,54,79, isolation-et-lectures.md:35, donnees-personnelles.md:28,30, tables-de-la-base.md:48-55, demandes-repetees.md:27
+- Règles : MIS18,23, ECH21-23, CEQ71, ISC28,29,54,79, ISO35, DPE28,30, TAB48-55, DRE27
 - Lecture : liens précédents
 - Droits : ajouter, modifier (retiree_le)
 - Formulaire : etablissement_id, mois, salarie_nom, nature, absence_nature, du, au, montant, minutes

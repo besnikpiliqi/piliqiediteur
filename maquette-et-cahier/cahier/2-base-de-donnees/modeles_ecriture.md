@@ -4,7 +4,7 @@
 - Partie : cabinet/methodes-du-cabinet
 - Reprend : nouvelle
 - Rôle : les modèles d'écritures du cabinet, une ligne par version ; un modèle appliqué dans un dossier crée un brouillard de la société, qui garde l'uuid de la version suivie.
-- Règles : methodes-du-cabinet.md:16-21,23-25, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET16-21,23-25, DRE27, VIT42
 - Droits : ajout seul
 - Formulaire : nom, libelle, journal, lignes, actif
 - Conservation : dix ans, sans purge ; chaque version se garde

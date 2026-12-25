@@ -4,7 +4,7 @@
 - Partie : cabinet/mission
 - Reprend : nouvelle
 - Rôle : la note d'un paiement de cotisations ou d'impôt que le cabinet a fait hors de PILIQI au nom du client, sous le mandat spécial de sa lettre de mission.
-- Règles : missions-du-cabinet.md:17, equipe-du-cabinet.md:67,72,77, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16, demandes-repetees.md:27
+- Règles : MIS17, EQC67,72,77, ISO49, TAB47, TBS16, DRE27
 - Droits : ajout seul
 - Formulaire : paye_le, montant, nature, organisme, piece_dossier_id
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

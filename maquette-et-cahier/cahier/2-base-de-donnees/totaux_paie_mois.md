@@ -4,7 +4,7 @@
 - Partie : societe/remunerations
 - Reprend : nouvelle
 - Rôle : un dépôt des pièces de paie d'un mois pour un établissement employeur, avec ses totaux établis au dépôt et jamais recalculés.
-- Règles : missions-du-cabinet.md:18,20,21,24,25, vitesse-et-tables-de-totaux.md:74,75, comptes-et-equipe.md:65,70,71, conservation-et-effacements.md:19, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Règles : MIS18,20,21,24,25, VIT74,75, CEQ65,70,71, CSE19, DRE27, TAB48-55
 - Lecture : hors établissement
 - Droits : ajouter, modifier (remplace_le)
 - Auteurs : depose_par

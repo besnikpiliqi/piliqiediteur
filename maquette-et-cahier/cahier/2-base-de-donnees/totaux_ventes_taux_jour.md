@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : bases et TVA des ventes d'un jour par territoire, taux et nature, avoirs déduits, avec les encaissements des services ; le prorata de déduction s'y lit.
-- Règles : vitesse-et-tables-de-totaux.md:18-19, vitesse-et-tables-de-totaux.md:24-26, guichet-unique-oss.md:48-55, tva-sur-la-marge.md:21-38, tva-exigible-et-regimes.md:36-51, prorata-et-credit-de-tva.md:13-18, territoires-et-ventes-hors-de-france.md:48-60
+- Règles : VIT18-19, VIT24-26, GUO48-55, TVM21-38, TEX36-51, PRR13-18, TER48-60
 - Droits : ajouter, modifier (ttc, base, tva, marge_ht, hors_marge, objets, encaisse_ht, encaisse_tva)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

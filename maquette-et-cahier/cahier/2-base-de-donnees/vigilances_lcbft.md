@@ -4,7 +4,7 @@
 - Partie : cabinet/identification-du-client
 - Reprend : nouvelle
 - Rôle : la vigilance anti-blanchiment d'un dossier : à l'entrée en relation puis à chaque revue, l'identité du client, son niveau de risque, les diligences et la décision ; aucune colonne ne dit qu'une déclaration de soupçon a été faite.
-- Règles : equipe-du-cabinet.md:24,30,49-51,68,76, tables-de-la-base-suite.md:19, cabinets-suite.md:28,37,51, isolation-cabinets.md:38,52, isolation-et-lectures.md:49, conservation-et-effacements.md:34, donnees-personnelles.md:49
+- Règles : EQC24,30,49-51,68,76, TBS19, CBS28,37,51, ISC38,52, ISO49, CSE34, DPE49
 - Droits : ajouter, modifier (lien_id, decision, accord_par_id, accord_par_nom, accord_le, remplacee_le)
 - Formulaire : faite_le, niveau, personne_politiquement_exposee, pays_liste, diligences, motif_du_niveau, decision
 - Conservation : cinq ans après la fin de la relation avec le client ou le refus de la mission, relation par relation, puis supprimée par la fonction des effacements

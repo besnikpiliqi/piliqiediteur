@@ -4,7 +4,7 @@
 - Partie : acces/connexion
 - Reprend : nouvelle
 - Rôle : un des dix codes à usage unique qui remplacent l'application d'authentification d'un compte.
-- Règles : connexion-et-securite.md:33,36,37,38, emails-audit-fichiers.md:117,122, conservation-et-effacements.md:45
+- Règles : CNX33,36,37,38, EAF117,122, CSE45
 - Droits : ajouter, modifier (en_service, utilise_le), supprimer
 - Formulaire : aucune
 - Conservation : jusqu'au lot suivant, à la désactivation ou à la remise à zéro de la double authentification, ou au retrait du compte, puis supprimé

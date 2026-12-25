@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : chaque prix de vente qu'un produit, un article fabriqué ou un objet d'occasion a eu, avec sa date, son auteur et son origine.
-- Règles : catalogue.md:54, prix-et-tva.md:29
+- Règles : CAT54, PTV29
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : jamais supprimée

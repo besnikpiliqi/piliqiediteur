@@ -4,7 +4,7 @@
 - Partie : editeur/attestations
 - Reprend : nouvelle
 - Rôle : le modèle de l'attestation individuelle d'une version majeure de PILIQI, signé par le représentant légal de l'éditeur ; une version sans ligne attend sa signature, et la tâche qui délivre les attestations le lit par sa fonction de la base.
-- Règles : caisse-et-clotures.md:114-117, administration-de-l-editeur.md:67, tables-de-la-base.md:163
+- Règles : CAC114-117, ADM67, TAB163
 - Droits : ajout seul
 - Formulaire : signataire_nom, signataire_qualite
 - Conservation : sans effacement

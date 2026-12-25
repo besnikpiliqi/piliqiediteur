@@ -4,7 +4,7 @@
 - Partie : etablissement/inventaire-d-ouverture
 - Reprend : `database/migrations/2026_10_07_100006_create_lignes_inventaire_ouverture_table.php`
 - Rôle : produit suivi en stock à créer par un inventaire d'ouverture, avec sa quantité et son coût ; dans un établissement « Objets d'occasion », objet déjà en stock avec son numéro dans l'ancien livre de police.
-- Règles : achats-et-stock.md:37-41, prix-et-tva.md:28,30, catalogue.md:49,52,81, livre-de-police-et-occasion.md:17
+- Règles : ACS37-41, PTV28,30, CAT49,52,81, LDP17
 - Droits : ajouter, modifier (ordre, produit_id, nom, reference, code_barres, taille, couleur, modele_id, categorie_id, unite_id, prix_vente_ttc, taux_tva, seuil_alerte, denree_alimentaire, prix_impose, quantite, cout_unitaire_ht, taux_tva_deduite, regime_tva, numero_ancien_livre), supprimer
 - Formulaire : nom, reference, code_barres, taille, couleur, modele_id, categorie_id, unite_id, prix_vente_ttc, taux_tva, seuil_alerte, denree_alimentaire, prix_impose, quantite, cout_unitaire_ht, taux_tva_deduite, regime_tva, numero_ancien_livre
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui

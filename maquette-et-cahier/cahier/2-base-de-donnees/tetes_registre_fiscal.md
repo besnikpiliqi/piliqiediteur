@@ -4,7 +4,7 @@
 - Partie : etablissement/caisse-securisee
 - Reprend : `database/migrations/2026_10_14_100001_create_tetes_registre_fiscal_table.php`
 - Rôle : la dernière ligne de chaque suite du registre signé d'un établissement, ligne que verrouille le geste qui en ajoute une.
-- Règles : caisse-et-clotures.md:46,47,77,120, outillage.md:68, tables-de-la-base.md:163,165,173
+- Règles : CAC46,47,77,120, OUT68, TAB163,165,173
 - Droits : ajouter, modifier (sequence_tickets, empreinte_tickets, sequence_factures, empreinte_factures, sequence_avoirs, empreinte_avoirs, sequence_paiements, empreinte_paiements, sequence_clotures, empreinte_clotures, sequence_evenements, empreinte_evenements, dernier_horodatage, derniere_journee)
 - Formulaire : aucune
 - Conservation : sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : `database/migrations/2026_10_15_100003_create_lignes_de_charge_table.php`
 - Rôle : une ligne d'une charge, d'un taux et d'une nature, avec sa TVA déductible ; celles d'un avoir et d'une extourne portent le signe de leur charge.
-- Règles : charges-et-tva.md:14,22,37,38,47,61-74,78,79,95, prorata-et-credit-de-tva.md:14,16-18,20,22, tva-exigible-et-regimes.md:27, comptabilite-cloture-banque-et-tresorerie.md:33
+- Règles : CHT14,22,37,38,47,61-74,78,79,95, PRR14,16-18,20,22, TEX27, CCB33
 - Droits : ajouter, modifier (rang, nature, affectation, taux, ht, tva, tva_autoliquidee, ttc, pourcentage, prorata, tva_deductible, tva_a_verifier, immobilisation, immeuble, duree_mois, mise_en_service_le, beneficiaire, nature_article), supprimer
 - Formulaire : nature, affectation, taux, ht, tva, ttc, pourcentage, tva_deductible, immobilisation, immeuble, duree_mois, mise_en_service_le, beneficiaire, nature_article
 - Conservation : dix ans, sans effacement ; celles d'une charge qui n'est pas validée se suppriment avec elle

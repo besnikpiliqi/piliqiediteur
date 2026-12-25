@@ -4,7 +4,7 @@
 - Partie : societe/fonctions-et-options
 - Reprend : nouvelle
 - Rôle : factures qui comptent dans le nombre de factures de l'abonnement, jour par jour, écrites dans la transaction qui émet ou enregistre chacune ; une facture reçue sans établissement compte à la société, et le reste une fois attribuée.
-- Règles : abonnements-formules.md:39-41, abonnements-formules.md:48, abonnements.md:92, vitesse-et-tables-de-totaux.md:18, vitesse-et-tables-de-totaux.md:19, administration-de-l-editeur.md:97
+- Règles : AFO39-41, AFO48, ABO92, VIT18, VIT19, ADM97
 - Droits : ajouter, modifier (emises, recues)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

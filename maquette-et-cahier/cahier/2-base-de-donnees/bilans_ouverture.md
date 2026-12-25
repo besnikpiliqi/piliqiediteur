@@ -4,7 +4,7 @@
 - Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : le bilan d'ouverture d'un exercice tenu dans PILIQI qu'aucune clôture de PILIQI n'ouvre, dont la validation donne l'écriture d'à-nouveaux.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:24-28,60, regime-micro-et-reel.md:26,28, comptabilite.md:18,19, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CCB24-28,60, RMR26,28, CPT18,19, DRE20, TBS27
 - Droits : ajouter, modifier (source, import_id, ecriture_id, statut, valide_le, valide_par_nom, lien_id, cabinet_id, valide_par_id, valide_par_cabinet_id)
 - Formulaire : source
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

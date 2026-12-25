@@ -4,7 +4,7 @@
 - Partie : cabinet/methodes-du-cabinet
 - Reprend : nouvelle
 - Rôle : les réglages datés du cabinet, une ligne par changement, la dernière valant : pourcentage de la revue analytique, bases du seuil de signification, délais de la revue de vigilance, modèle de la plaquette et plan standard.
-- Règles : methodes-du-cabinet.md:16-20,36, equipe-du-cabinet.md:51,52, production-comptable-du-cabinet.md:18,19,37, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET16-20,36, EQC51,52, PRO18,19,37, DRE27, VIT42
 - Droits : ajout seul
 - Formulaire : revue_analytique_pourcentage, seuil_chiffre_affaires, seuil_total_bilan, seuil_resultat, vigilance_faible_mois, vigilance_moyen_mois, vigilance_eleve_mois, plaquette_logo, plaquette_detail, plaquette_soldes, plaquette_commentaires, compte, intitule, compte_designe, actif
 - Conservation : dix ans, sans purge

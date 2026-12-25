@@ -4,7 +4,7 @@
 - Partie : societe/fournisseurs
 - Reprend : `database/migrations/2026_10_02_200002_create_fournisseurs_table.php`
 - Rôle : fiche d'un fournisseur de la société, proposée dans chacun de ses établissements, avec son contact.
-- Règles : catalogue.md:20-22,84-101, tables-de-la-base.md:46, vitesse-et-tables-de-totaux.md:60,79, conservation-et-effacements.md:39, isolation-et-lectures.md:65, emails-audit-fichiers.md:92, demandes-repetees.md:29
+- Règles : CAT20-22,84-101, TAB46, VIT60,79, CSE39, ISO65, EAF92, DRE29
 - Droits : ajouter, modifier (nom, pays, territoire_hors_union, siren, siret, numero_tva, identifiant_etranger, adresse, complement_adresse, code_postal, ville, telephone, email, contact_nom, contact_fonction, modifie_le, modifie_par_id, modifie_par_nom, modifie_dans_etablissement_id, archive_le)
 - Formulaire : nom, pays, territoire_hors_union, siren, siret, numero_tva, identifiant_etranger, adresse, complement_adresse, code_postal, ville, telephone, email, contact_nom, contact_fonction
 - Conservation : jamais supprimé ; le nom et la fonction du contact s'effacent trois ans après l'archivage

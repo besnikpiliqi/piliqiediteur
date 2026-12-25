@@ -4,7 +4,7 @@
 - Partie : etablissement/avoirs
 - Reprend : `database/migrations/2026_10_05_100002_create_lignes_avoir_table.php`
 - Rôle : ligne d'un avoir : ce qu'il rend d'une ligne de facture ou de ticket, ou d'un reçu d'acompte.
-- Règles : documents-de-vente.md:138-144, prix-et-tva.md:105-122, tva-sur-la-marge.md:29, hebergement-chantiers-location.md:46, hebergement-chantiers-location.md:68, territoires-et-ventes-hors-de-france.md:99-113, guichet-unique-oss.md:52-55, tva-exigible-et-regimes.md:45
+- Règles : DOC138-144, PTV105-122, TVM29, HCL46, HCL68, TER99-113, GUO52-55, TEX45
 - Droits : ajout seul
 - Formulaire : quantite, avancement_ramene, remis_en_stock
 - Conservation : dix ans, sans effacement

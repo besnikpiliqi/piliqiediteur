@@ -4,7 +4,7 @@
 - Partie : cabinet/controles
 - Reprend : nouvelle
 - Rôle : le résultat de chaque contrôle de PILIQI sur la feuille maîtresse de son cycle, avec la date de son calcul et l'explication d'une anomalie.
-- Règles : methodes-du-cabinet.md:35,46,49,51, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, vitesse-et-tables-de-totaux.md:42, equipe-du-cabinet.md:72,74, demandes-repetees.md:27
+- Règles : MET35,46,49,51, ISO49, TAB47,53, TBS16, VIT42, EQC72,74, DRE27
 - Droits : ajouter, modifier (resultat, detail, calcule_le, explication, expliquee_le, expliquee_par_id, expliquee_par_nom)
 - Formulaire : explication
 - Conservation : dix ans, sans purge, même après la fin du lien

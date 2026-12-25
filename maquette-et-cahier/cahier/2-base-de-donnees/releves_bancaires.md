@@ -4,7 +4,7 @@
 - Partie : societe/banque
 - Reprend : nouvelle
 - Rôle : un relevé importé d'un compte bancaire, avec son fichier ; un relevé importé pour « Recettes et dépenses » ne nourrit ni la banque ni le rapprochement.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:35,42, production-comptable-du-cabinet.md:27, emails-audit-fichiers.md:91,101, place-des-documents.md:14, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CCB35,42, PRO27, EAF91,101, PLD14, DRE20, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : compte_bancaire_id, nom_fichier
 - Conservation : dix ans depuis la clôture de l'exercice, avec son fichier

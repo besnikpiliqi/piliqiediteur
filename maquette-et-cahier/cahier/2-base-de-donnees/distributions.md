@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : la distribution de dividendes ou l'acompte que prend une décision, avec sa date de mise en paiement.
-- Règles : missions-du-cabinet.md:18,37,38,42,49, vitesse-et-tables-de-totaux.md:76, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Règles : MIS18,37,38,42,49, VIT76, DRE27, TAB48-55
 - Lecture : hors établissement
 - Droits : ajout seul
 - Auteurs : note_par

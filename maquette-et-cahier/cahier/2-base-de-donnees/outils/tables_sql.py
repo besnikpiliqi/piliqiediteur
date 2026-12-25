@@ -15,7 +15,7 @@ li = lambda v: f"string_to_array(NULLIF(current_setting('piliqi.{v}', true), '')
 L, E, LA, SC, LT = [li(v) for v in ('etablissements_lisibles', 'etablissements_ecriture', 'liens_actifs', 'societes_clientes', 'liens_termines')]
 canon = {r['table']: r for r in csv.DictReader(open(f'{P}/donnees/tables-canon.tsv', encoding='utf-8'), delimiter='\t')}
 defauts = collections.defaultdict(list)
-REGLES = {os.path.basename(f): len(open(f, encoding='utf-8').read().split('\n')) for f in glob.glob('/home/user/piliqiediteur/.claude/rules/*.md')}
+REGLES = {i for f in glob.glob('/home/user/piliqiediteur/.claude/rules/*/*.md') for i in re.findall(r'\[([A-Z]{3}\d+)\]', open(f, encoding='utf-8').read())}
 CMP = {'grand': 'bigint', 'entier': 'integer', 'petit': 'smallint', 'centimes': 'bigint', 'taux': 'smallint', 'instant': 'timestamptz(0)',
        'jour': 'date', 'heure': 'time(0)', 'booléen': 'boolean', 'json': 'jsonb', 'uuid': 'uuid', 'octets': 'bytea'}
 
@@ -52,11 +52,14 @@ def lire(f):
         for k in ('Reprend', 'Rôle', 'Droits', 'Formulaire', 'Conservation', 'Règles'):
             if not re.search(rf'^- {k} : \S', s, re.M):
                 defauts[t.nom].append(f'sans « {k} »')
-        for f_, ll in re.findall(r'([a-z0-9-]+\.md):(\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)', s):
-            if f_ not in REGLES:
-                defauts[t.nom].append(f'règle inconnue : {f_}')
-            elif max(int(x) for x in re.findall(r'\d+', ll)) > REGLES[f_]:
-                defauts[t.nom].append(f'ligne de règle inconnue : {f_}:{ll}')
+        ligne = re.search(r'^- Règles : (.*)$', s, re.M)
+        codes = {i[:3] for i in REGLES}
+        for c, n in re.findall(r'\b([A-Z]{3})(\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*)', ligne[1] if ligne else ''):
+            for x in re.findall(r'\d+', n):
+                if c in codes and c + x not in REGLES:
+                    defauts[t.nom].append(f'règle inconnue : {c}{x}')
+        if ligne and not re.search(r'\b[A-Z]{3}\d+', ligne[1]):
+            defauts[t.nom].append('aucune règle citée par son numéro')
         if re.search(r'[ée]tude de la partie|cahier/|QW?\d+[.\-]\d|\(W\d\d\)|\b[EN]\d+\.\d', s):
             defauts[t.nom].append('renvoi à une étude, au cahier ou à une question (la fiche ne cite que des règles)')
         m = re.search(r'^- Formulaire : (.*)$', s, re.M)

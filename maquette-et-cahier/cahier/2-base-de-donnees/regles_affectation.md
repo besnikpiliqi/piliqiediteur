@@ -4,7 +4,7 @@
 - Partie : cabinet/methodes-du-cabinet
 - Reprend : nouvelle
 - Rôle : les règles qui proposent le compte d'une opération de banque, celles du cabinet et celles d'un dossier, une ligne par version ; la proposition se calcule à la lecture, sans être gardée.
-- Règles : methodes-du-cabinet.md:16-21,27-31, equipe-du-cabinet.md:52, isolation-et-lectures.md:44,46,49, tables-de-la-base.md:53,54, tables-de-la-base-suite.md:16, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET16-21,27-31, EQC52, ISO44,46,49, TAB53,54, TBS16, DRE27, VIT42
 - Droits : ajout seul
 - Formulaire : nom, rang, sens, textes, montant_min, montant_max, compte, tiers_uuid, libelle, actif
 - Conservation : dix ans, sans purge ; chaque version se garde

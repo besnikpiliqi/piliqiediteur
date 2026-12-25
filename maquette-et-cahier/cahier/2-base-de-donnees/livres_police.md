@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : livre de police d'un établissement « Objets d'occasion », ouvert à la création de la ligne, avec la tête de sa chaîne d'empreintes ; clos, il ne reçoit plus de rachat, mais encore les mentions et les règlements de ses lignes.
-- Règles : livre-de-police-et-occasion.md:14-20,24, comptes-et-equipe.md:62, tables-de-la-base.md:173
+- Règles : LDP14-20,24, CEQ62, TAB173
 - Droits : ajouter, modifier (papier_clos_le, papier_lieu, papier_note_par_id, clos_le, clos_par_id, dernier_rang, derniere_empreinte)
 - Formulaire : papier_clos_le, papier_lieu
 - Conservation : dix ans, sans effacement

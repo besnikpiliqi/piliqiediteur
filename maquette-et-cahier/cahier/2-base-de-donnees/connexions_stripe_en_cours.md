@@ -4,7 +4,7 @@
 - Partie : societe/integrations
 - Reprend : nouvelle
 - Rôle : connexion d'un compte Stripe commencée par le propriétaire et attendue au retour de Stripe, pour la société ou, quand la ligne en porte un, pour un seul établissement ; elle sert une seule fois.
-- Règles : integrations-et-paiement-en-ligne.md:24, vitesse-et-tables-de-totaux.md:84,87, conservation-et-effacements.md:47, isolation-et-lectures.md:98
+- Règles : IPL24, VIT84,87, CSE47, ISO98
 - Droits : ajouter, modifier (utilise_le), supprimer
 - Formulaire : aucune
 - Conservation : un jour après son expiration ou son usage, puis supprimée

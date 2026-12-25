@@ -4,7 +4,7 @@
 - Partie : commun/demandes-repetees
 - Reprend : nouvelle
 - Rôle : le jeton de chaque demande déjà enregistrée dans l'espace de la société, dans celui du cabinet ou par son comptable, pour rendre le même résultat quand elle se répète.
-- Règles : demandes-repetees.md:18-20,23-35,36, comptes-et-equipe.md:89, administration-de-l-editeur.md:35, tables-de-la-base.md:65, conservation-et-effacements.md:25
+- Règles : DRE18-20,23-35,36, CEQ89, ADM35, TAB65, CSE25
 - Droits : ajouter, supprimer
 - Auteurs : auteur facultatif
 - Formulaire : aucune

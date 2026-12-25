@@ -4,7 +4,7 @@
 - Partie : etablissement/avoirs
 - Reprend : `database/migrations/2026_10_05_100001_create_avoirs_table.php`
 - Rôle : avoir émis, qui corrige des lignes de factures ou de tickets et donne un crédit au client ; celui du client comptoir est un bon d'avoir.
-- Règles : documents-de-vente.md:27-37, documents-de-vente.md:122-128, prix-et-tva.md:105-122, tva-sur-la-marge.md:29, paiements-et-avoirs.md:58-72, hebergement-chantiers-location.md:46, territoires-et-ventes-hors-de-france.md:99-113, facture-electronique.md:110, tables-de-la-base-suite.md:15, caisse-et-clotures.md:46, vitesse-et-tables-de-totaux.md:35, tables-de-la-base-suite.md:14
+- Règles : DOC27-37, DOC122-128, PTV105-122, TVM29, PAI58-72, HCL46, TER99-113, FEL110, TBS15, CAC46, VIT35, TBS14
 - Droits : ajouter, modifier (credit_restant, codes_faux, bloque_jusqu_au, cloture_caisse_id, pdf_chemin, pdf_empreinte)
 - Formulaire : client_id, sorte, motif, rembourser_avant, autre_moyen_accepte
 - Conservation : dix ans, sans effacement

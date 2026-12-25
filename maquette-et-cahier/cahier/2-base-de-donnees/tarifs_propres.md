@@ -4,7 +4,7 @@
 - Partie : editeur/societes
 - Reprend : nouvelle
 - Rôle : forfait propre d'une société, que l'éditeur lui accorde par un accord écrit : ses prix datés, à la place des prix publics ; ses fonctions restent au prix public, sous ce plafond.
-- Règles : abonnements-formules.md:34, abonnements-formules.md:55, administration-de-l-editeur.md:30, administration-de-l-editeur.md:32, administration-de-l-editeur.md:97, commission-paiement-en-ligne.md:22, commission-paiement-en-ligne.md:27, tables-de-la-base.md:226
+- Règles : AFO34, AFO55, ADM30, ADM32, ADM97, COP22, COP27, TAB226
 - Droits : ajouter, modifier (fin, quitte_par_id)
 - Formulaire : aucune
 - Conservation : dix ans après la fin de l'exercice de l'éditeur où il prend fin, avec les factures qu'il explique

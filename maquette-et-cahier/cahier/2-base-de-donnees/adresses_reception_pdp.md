@@ -4,7 +4,7 @@
 - Partie : societe/facture-electronique
 - Reprend : nouvelle
 - Rôle : une adresse de l'annuaire de la facture électronique qui mène à un établissement : son adresse SIREN_SIRET ou un de ses codes de routage.
-- Règles : facture-electronique.md:24-26,30,119, demandes-repetees.md:18, conservation-et-effacements.md:16
+- Règles : FEL24-26,30,119, DRE18, CSE16
 - Droits : ajouter, modifier (statut, active_le, retiree_le, retrait_cause)
 - Formulaire : code_routage
 - Conservation : dix ans, sans effacement

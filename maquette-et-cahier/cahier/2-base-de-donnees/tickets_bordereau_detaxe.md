@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : ticket que désigne un bordereau de détaxe, dans un seul bordereau non annulé.
-- Règles : territoires-et-ventes-hors-de-france.md:103, territoires-et-ventes-hors-de-france.md:109-111
+- Règles : TER103, TER109-111
 - Droits : ajouter, modifier (annule_le)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

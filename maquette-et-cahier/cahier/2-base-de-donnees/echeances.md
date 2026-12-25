@@ -4,7 +4,7 @@
 - Partie : societe/impots-et-taxes
 - Reprend : nouvelle
 - Rôle : les échéances fiscales et juridiques de la société, à faire, faites ou sans objet, avec le dépôt noté et son accusé.
-- Règles : production-comptable-du-cabinet.md:31-34,39, comptabilite-cloture-banque-et-tresorerie.md:17-19,23,51-52, missions-du-cabinet.md:48, guichet-unique-oss.md:59, declaration-de-tva.md:34, demandes-repetees.md:26, vitesse-et-tables-de-totaux.md:41, tables-de-la-base-suite.md:27
+- Règles : PRO31-34,39, CCB17-19,23,51-52, MIS48, GUO59, DTV34, DRE26, VIT41, TBS27
 - Droits : ajouter, modifier (libelle, due_le, a_confirmer, statut, motif_sans_objet, depose_le, declaration_id, piece_nom, piece_type, piece_taille, piece_empreinte, piece_chemin, piece_analysee_le, notee_par_nom, lien_id, cabinet_id, notee_par_id, notee_par_cabinet_id)
 - Formulaire : nature, libelle, exercice_id, due_le, motif_sans_objet, depose_le, piece_nom
 - Conservation : dix ans, sans effacement

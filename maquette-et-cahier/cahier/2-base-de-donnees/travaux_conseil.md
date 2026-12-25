@@ -4,7 +4,7 @@
 - Partie : cabinet/conseil-et-is
 - Reprend : nouvelle
 - Rôle : une note de conseil du cabinet dans un dossier ; elle se remet au client comme pièce jointe d'un échange.
-- Règles : missions-du-cabinet.md:15,18,48, equipe-du-cabinet.md:42,72,74, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16
+- Règles : MIS15,18,48, EQC42,72,74, ISO49, TAB47, TBS16
 - Droits : ajouter, modifier (titre, texte)
 - Formulaire : titre, texte
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

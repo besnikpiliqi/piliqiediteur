@@ -4,7 +4,7 @@
 - Partie : cabinet/mon-temps
 - Reprend : nouvelle
 - Rôle : un temps passé qu'un membre saisit sur un dossier ; une correction est une nouvelle ligne, un retrait marque la sienne.
-- Règles : equipe-du-cabinet.md:43,45,46,72,77, production-comptable-du-cabinet.md:28, isolation-et-lectures.md:48,49, isolation-cabinets.md:52, tables-de-la-base.md:47, tables-de-la-base-suite.md:16, vitesse-et-tables-de-totaux.md:39,42, demandes-repetees.md:26
+- Règles : EQC43,45,46,72,77, PRO28, ISO48,49, ISC52, TAB47, TBS16, VIT39,42, DRE26
 - Droits : ajouter, modifier (corrigee_le, retiree_le, honoraire_id)
 - Formulaire : dossier_id, mission_id, jour, minutes, note
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : societe/fonctions-et-options
 - Reprend : nouvelle
 - Rôle : chaque fonction prise par une société, en périodes datées, que lit la garde commune de chaque page, geste et tâche ; une ligne sans début est un choix fait avant la validation de la société.
-- Règles : abonnements-formules.md:28, abonnements-formules.md:29, abonnements-formules.md:31, abonnements-formules.md:32, abonnements-formules.md:42-46, abonnements-formules.md:55, abonnements-formules.md:57, abonnements.md:81, isolation-cabinets.md:33, tables-de-la-base.md:226, vitesse-et-tables-de-totaux.md:91, vitesse-et-tables-de-totaux.md:96, demandes-repetees.md:32
+- Règles : AFO28, AFO29, AFO31, AFO32, AFO42-46, AFO55, AFO57, ABO81, ISC33, TAB226, VIT91, VIT96, DRE32
 - Droits : ajouter, modifier (pour_elle_meme, debut, retrait_prevu_le, retrait_demande_le, retiree_par_id, fin), supprimer
 - Formulaire : fonction
 - Conservation : dix ans, sans effacement ; seul un choix d'avant la validation se retire

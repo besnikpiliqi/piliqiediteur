@@ -4,7 +4,7 @@
 - Partie : cabinet/controles
 - Reprend : nouvelle
 - Rôle : les visas de la révision d'un exercice, chacun avec la version figée de ce qu'il vise : une feuille maîtresse aux niveaux 1 et 2, toute la révision au niveau 3.
-- Règles : methodes-du-cabinet.md:19,37,42,49-55, equipe-du-cabinet.md:25-29,33,72,74, isolation-cabinets.md:30, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET19,37,42,49-55, EQC25-29,33,72,74, ISC30, ISO49, TAB47,53, TBS16, DRE27, VIT42
 - Droits : ajouter, modifier (tombe_le, chute, rouverte_motif, rouverte_par_id, rouverte_par_nom)
 - Formulaire : note_synthese, rouverte_motif
 - Conservation : dix ans, sans purge, même après la fin du lien

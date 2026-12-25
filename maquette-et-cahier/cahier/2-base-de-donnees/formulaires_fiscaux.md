@@ -4,7 +4,7 @@
 - Partie : cabinet/conseil-et-is
 - Reprend : nouvelle
 - Rôle : la liste des formulaires et des modèles de chaque millésime dont PILIQI remplit les cases : CA3, CA12A, comptes annuels et liasse fiscale.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:14,20,21, declaration-de-tva.md:62, outillage.md:54-57
+- Règles : CCB14,20,21, DTV62, OUT54-57
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

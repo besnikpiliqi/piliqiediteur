@@ -4,7 +4,7 @@
 - Partie : societe/verification
 - Reprend : nouvelle
 - Rôle : un échange avec un service extérieur, appel de PILIQI ou notification reçue, avec sa réponse.
-- Règles : emails-audit-fichiers.md:45,46,47,115, inscription-et-verification.md:61,62, integrations-et-paiement-en-ligne.md:26,30,52, abonnements.md:65, vitesse-et-tables-de-totaux.md:88, outillage.md:28, conservation-et-effacements.md:45,47,48
+- Règles : EAF45,46,47,115, INS61,62, IPL26,30,52, ABO65, VIT88, OUT28, CSE45,47,48
 - Droits : ajouter, modifier (statut, reference_externe, reponse, expire_le), supprimer
 - Formulaire : aucune
 - Conservation : un an, dix ans pour une notification qui a fait ou changé un paiement, puis supprimé

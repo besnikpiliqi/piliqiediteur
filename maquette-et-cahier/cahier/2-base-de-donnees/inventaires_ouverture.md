@@ -4,7 +4,7 @@
 - Partie : etablissement/inventaire-d-ouverture
 - Reprend : `database/migrations/2026_10_07_100005_create_inventaires_ouverture_table.php`
 - Rôle : stock existant au démarrage d'un établissement, avec son coût, sans TVA ni fournisseur ; sa validation crée ses produits et entre leur stock.
-- Règles : achats-et-stock.md:22,37-41, conservation-et-effacements.md:20, vitesse-et-tables-de-totaux.md:62
+- Règles : ACS22,37-41, CSE20, VIT62
 - Droits : ajouter, modifier (statut, numero, valeur_ht, valide_le, valide_par_id), supprimer
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement, avec le fichier qui l'a importé ; un brouillon se supprime avec ses lignes

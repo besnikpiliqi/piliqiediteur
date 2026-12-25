@@ -4,7 +4,7 @@
 - Partie : commun/veille-et-mises-a-jour
 - Reprend : nouvelle
 - Rôle : les versions des règles fiscales de PILIQI, leurs changements datés (taux, seuils, motifs, mentions), et les versions des conditions générales.
-- Règles : tables-de-la-base.md:30, developpement.md:50, developpement.md:51, developpement.md:52, developpement.md:53, developpement.md:54, developpement.md:55, ecrans.md:90, ecrans.md:91, comptes-et-equipe.md:22, comptes-et-equipe.md:23, comptes-et-equipe.md:24, prix-et-tva.md:131, regime-micro-et-reel.md:18, prorata-et-credit-de-tva.md:15, prix-et-tva.md:134, missions-du-cabinet.md:43, comptabilite-cloture-banque-et-tresorerie.md:13
+- Règles : TAB30, DEV50, DEV51, DEV52, DEV53, DEV54, DEV55, ECR90, ECR91, CEQ22, CEQ23, CEQ24, PTV131, RMR18, PRR15, PTV134, MIS43, CCB13
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

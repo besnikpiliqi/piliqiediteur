@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : `database/migrations/2026_10_03_100008_create_bordereaux_detaxe_table.php`
 - Rôle : bordereau de détaxe d'un ou de plusieurs tickets, avec son visa et la régularisation de TVA, ou son annulation, chacun écrit une seule fois.
-- Règles : territoires-et-ventes-hors-de-france.md:99-113, demandes-repetees.md:14-33, comptes-et-equipe.md:91
+- Règles : TER99-113, DRE14-33, CEQ91
 - Droits : ajouter, modifier (vise_le, visa_note_le, visa_note_par_id, visa_note_par_nom, regularisation_ht, regularisation_tva, annule_le, annulation_notee_le, annule_par_id, annule_par_nom, nouveau_numero)
 - Formulaire : numero, vise_le, annule_le, nouveau_numero
 - Conservation : dix ans, sans effacement

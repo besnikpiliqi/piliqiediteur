@@ -4,7 +4,7 @@
 - Partie : societe/credit-de-tva-et-prorata
 - Reprend : nouvelle
 - Rôle : le prorata de déduction d'une société mixte pour une année civile, prévisionnel puis définitif.
-- Règles : prorata-et-credit-de-tva.md:12-22, isolation-espace-de-la-societe.md:30, vitesse-et-tables-de-totaux.md:16,24, demandes-repetees.md:19, tables-de-la-base-suite.md:27
+- Règles : PRR12-22, ISS30, VIT16,24, DRE19, TBS27
 - Droits : ajouter, modifier (precedent_non_representatif, previsionnel_taxees, previsionnel_total, previsionnel_le, previsionnel_par_nom, definitif_taxees, definitif_total, prorata_corrige, motif_correction, confirme_le, confirme_par_nom, lien_id, cabinet_id, confirme_par_id, confirme_par_cabinet_id)
 - Formulaire : annee, precedent_non_representatif, previsionnel_taxees, previsionnel_total, prorata_corrige, motif_correction
 - Conservation : dix ans, sans effacement

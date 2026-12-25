@@ -4,7 +4,7 @@
 - Partie : cabinet/mission
 - Reprend : nouvelle
 - Rôle : une mission d'une lettre de mission, une ligne par type, avec ses textes copiés du modèle.
-- Règles : methodes-du-cabinet.md:57-61, equipe-du-cabinet.md:67,68,72,77, missions-du-cabinet.md:15,16, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16, demandes-repetees.md:27
+- Règles : MET57-61, EQC67,68,72,77, MIS15,16, ISO49, TAB47, TBS16, DRE27
 - Droits : ajouter, modifier (contenu, pieces_et_delais, taches_cabinet, taches_client, presentation_objectif, presentation_responsabilites, presentation_deontologie, presentation_irregularites, presentation_limites, presentation_entite, presentation_referentiel, presentation_conclusion, clauses_rgpd), supprimer
 - Formulaire : type, contenu, pieces_et_delais, taches_cabinet, taches_client, presentation_objectif, presentation_responsabilites, presentation_deontologie, presentation_irregularites, presentation_limites, presentation_entite, presentation_referentiel, presentation_conclusion, clauses_rgpd
 - Conservation : avec sa lettre, dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

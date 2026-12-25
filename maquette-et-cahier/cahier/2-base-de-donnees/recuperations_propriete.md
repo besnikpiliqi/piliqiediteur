@@ -4,7 +4,7 @@
 - Partie : editeur/recuperations
 - Reprend : nouvelle
 - Rôle : la procédure de l'éditeur, de la demande rapprochée d'une société à l'accès rendu ou à la propriété transférée ; la saisie du code du courrier, sans compte, l'opposition, la confirmation de l'adresse par son lien, l'acceptation de la propriété, l'abandon à son terme et la clôture par une transmission du propriétaire s'écrivent chacun par sa fonction de la base, et la liste de l'éditeur se lit par la sienne.
-- Règles : administration-de-l-editeur.md:30,35,48-53,60,94,95, comptes-et-equipe.md:108, tableau-de-bord.md:60, connexion-et-securite.md:39, emails-audit-fichiers.md:114, tables-de-la-base.md:147,173,174, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM30,35,48-53,60,94,95, CEQ108, TDB60, CNX39, EAF114, TAB147,173,174, VIT96, CSE51
 - Lecture : société où `opposition_jusqu_au IS NOT NULL` — la société n'apprend la procédure que le code du courrier saisi ; elle la lit par sa fonction de la base, pour les seuls comptes qui peuvent s'opposer, sans rien du demandeur
 - Droits : ajouter, modifier (statut, opposition_jusqu_au, geste_id, fin_le)
 - Formulaire : aucune

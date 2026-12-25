@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : journal des consultations du livre de police : qui a lu quoi, à l'instant où la ligne se crée, et sur quel poste ; écrit par une fonction de la base à chaque lecture, même en lecture seule.
-- Règles : livre-de-police-et-occasion.md:21-23, conservation-et-effacements.md:49, isolation-espace-de-la-societe.md:45, tables-de-la-base.md:162
+- Règles : LDP21-23, CSE49, ISS45, TAB162
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : effacée un an après la consultation, par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : commun/outillage
 - Reprend : `database/migrations/0001_01_01_000003_create_jobs_table.php`
 - Rôle : les tâches de fond en attente ou en cours.
-- Règles : tables-de-la-base.md:32,44,134, developpement.md:43
+- Règles : TAB32,44,134, DEV43
 - Droits : ajouter, modifier, supprimer
 - Formulaire : aucune
 - Conservation : jusqu'à la fin de la tâche ; en échec, elle passe dans `failed_jobs`

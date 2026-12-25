@@ -4,7 +4,7 @@
 - Partie : editeur/operateurs
 - Reprend : nouvelle
 - Rôle : le compte d'une personne qui agit pour l'éditeur, à part des comptes des sociétés ; avant tout opérateur de session (connexion, lien d'une invitation, commande du serveur, tâches de la revue et des 90 jours), il se lit et s'écrit par les fonctions de la base faites pour cela.
-- Règles : administration-de-l-editeur.md:21-29,34,46, tables-de-la-base.md:31,65,95,143, conservation-et-effacements.md:51
+- Règles : ADM21-29,34,46, TAB31,65,95,143, CSE51
 - Droits : ajouter, modifier (nom, email, role, statut, desactive_le, password, mot_de_passe_choisi_le, mot_de_passe_a_changer, double_auth_secret, double_auth_dernier_pas, invitation_hachee, invitation_expire_le, engagement_accepte_le, derniere_connexion_le, revu_le)
 - Formulaire : nom, email, role, password
 - Conservation : les secrets s'effacent à la désactivation, le nom et l'adresse dix ans après, par la fonction des effacements ; l'identifiant reste

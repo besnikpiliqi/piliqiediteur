@@ -39,7 +39,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 14).**
 
 - **Ce que PILIQI fait, aussi :** « 5. La facture d'achat « Créée par le dépôt-vente » se lit comme le rachat, avec son contrat de dépôt signé, qui imprime, comme le bon, la nature de la pièce et « Relevée au livre de police n° [numéro d'ordre] », jamais son numéro ; le paiement d'un rachat et le règlement d'un déposant se lisent sous « Factures d'achat » et se suivent comme une pièce ; le cabinet est alerté quand le contrat signé manque ; le bon et le contrat restent joints à leur pièce d'achat après l'effacement de l'identité de la ligne, jusqu'à dix ans après la clôture de l'exercice de cette pièce, puis s'effacent seuls (R200). »
-- **Règles, aussi :** « `livre-de-police-et-occasion.md` (« L'identité du vendeur », « Le dépôt-vente »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Règles, aussi :** « « Livre de police et objets d'occasion » (« L'identité du vendeur », « Le dépôt-vente »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Caisse et clôtures » (« Conservation et effacements »). »
 - **Ce sur quoi repose la décision, aussi :** « Code pénal, édition de codes.droit.org (dernière modification du 26/08/2026), lu mot pour mot le 13/12/2026 : aucun article ne dit qui consulte le registre d'objets mobiliers d'un établissement ; R. 321-7 met les obligations à la charge des dirigeants d'une personne morale ; R. 321-1 veut le récépissé de la déclaration préalable présenté « à toute réquisition des services de police et de gendarmerie, des services fiscaux, des douanes ainsi que des services de la concurrence, de la consommation et de la répression des fraudes » ; l'article 321-8 punit le fait « de refuser de présenter ce registre à l'autorité compétente » ; R. 321-10 dit le registre tenu à la disposition des mêmes services, pour les seules manifestations publiques. Aucun texte ne donne de place à l'expert-comptable, ni ne la lui interdit ; l'exclusion repose sur la minimisation (RGPD, art. 5, 1, c, lu mot pour mot) : la comptabilité demande le prix et le mode de règlement (R. 321-5, 1°), que le bon signé porte, pas le numéro de la pièce d'identité. L'arrêté du 15/05/2020 pris pour R. 321-8 (modèle du registre) n'a pas pu être lu, Légifrance refusant la lecture automatique : à confirmer ; la fiche F39552 de service-public.fr (vérifiée le 24/04/2026), lue le 13/12/2026, le résume : https://entreprendre.service-public.gouv.fr/vosdroits/F39552 »
 - **Questions au professionnel, réponse à la troisième question :** « Le cabinet ne voit pas l'identité du vendeur au livre ; il voit le bon de rachat signé, qui porte le nom, le domicile, la nature de la pièce et le numéro d'ordre, jamais le numéro de la pièce (règle du 12/12/2026) ; le livre ne se lit jamais par le cabinet lié ni par l'expert-comptable déclaré (règle du 13/12/2026). La question reste posée pour confirmation. »
 
@@ -106,7 +106,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 7. Sur la CA3, le HT de la marge va en ligne A1 et dans la base de la ligne de son taux ; la part hors marge va en ligne E2. En e-reporting, la marge va dans la catégorie « TVA sur la marge », par jour et par taux.
 8. Aucun ticket, facture, avoir ni devis ne montre la TVA ni le HT d'une ligne sur la marge, même pour un client professionnel : la colonne du taux dit « Marge », et le pied du document porte « Régime particulier – Biens d'occasion ». Dans le modèle M6-b, la ligne porte « — » dans la colonne du PU HT, « Marge » dans celle du taux et son prix dans celle du total ; le total HT et la TVA du pied ne la comptent pas. Un acompte sur une ligne sur la marge porte sa part de la TVA de la marge, jamais imprimée (S20).
 9. Le vendeur peut sortir une ligne de la marge par la case « TVA sur le prix total » : la ligne suit alors le calcul ordinaire. La globalisation de la marge est un réglage daté de la société, avec un relevé numéroté par période ; elle se code avec la partie 7 de la base. D'ici là, PILIQI calcule objet par objet.
-10. Règles : `prix-et-tva.md` (« TVA sur la marge »), `achats-et-stock.md` (« Livre de police et objets d'occasion »), `documents-de-vente.md`, `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `facture-electronique.md`.
+10. Règles : « Prix et TVA des ventes » (« TVA sur la marge »), « Achats et stock » (« Livre de police et objets d'occasion »), « Documents de vente », « Charges et TVA » (« Déclaration de TVA (CA3) »), « Facture électronique (SUPER PDP) ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -136,7 +136,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
   - « Son chiffre d'affaires hors taxe est son TTC moins la TVA de sa marge, gardé sur la ligne ; il sert aux totaux, à la marge brute, au compte de produit et au seuil du rythme de la CA3, et l'objet compte pour son prix entier dans les plafonds de la franchise (R114). »
   - « La copie privée d'un objet reste dans le TTC, donc dans la marge (R115). »
   - « L'objet acheté pour sa matière et l'objet rénové ou transformé ne se vendent jamais sur la marge (R110, R111). »
-- **Règles, aussi :** « `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), `tva-exigible-et-regimes.md` (« Rythme de la CA3 ») ; la partie de `achats-et-stock.md` sur le livre de police et les objets d'occasion passe le 12/12/2026 dans `livre-de-police-et-occasion.md`. »
+- **Règles, aussi :** « « Territoires et ventes hors de France » (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), « TVA exigible et régimes de TVA » (« Rythme de la CA3 ») ; la partie de « Achats et stock » sur le livre de police et les objets d'occasion passe le 12/12/2026 dans « Livre de police et objets d'occasion ». »
 - **Ce sur quoi repose la décision, aussi :** « BOI-TVA-SECT-90-60 (version du 14/05/2025), § 10 et 30 ; BOI-TVA-SECT-90-70 (version du 14/05/2025), § 1 ; BOI-TVA-SECT-90-10 (version du 20/03/2024), § 15 à 95 ; BOI-TVA-SECT-90-20-20 (version du 14/05/2025), § 360 ; BOI-TVA-DECLA-40-10-10 (version du 01/07/2026), § 250 : lus en entier le 12/12/2026. »
 
 ## S11 · Départ d'un cabinet ou d'une société : restitution et conservation
@@ -157,7 +157,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Après l'export, le responsable du traitement choisit. Par défaut, si rien n'est choisi : conservation en lecture seule jusqu'au terme du délai légal de chaque pièce, puis effacement. Sur instruction écrite : effacement immédiat.
 3. PILIQI garde dans tous les cas ses seules pièces : ses factures d'abonnement, sa comptabilité, l'attestation de l'éditeur délivrée et l'attestation de départ.
 4. L'attestation de départ dit, pour chaque catégorie, ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand.
-5. Règles : `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (liste fermée des effacements).
+5. Règles : « Outillage » (« Réversibilité »), « Caisse et clôtures » (liste fermée des effacements).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -178,13 +178,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 11).**
 
 - **Ce que PILIQI fait, aussi :** « L'export complet contient aussi la comptabilité de la société : le FEC de chaque exercice clos tenu dans PILIQI et sa description, les écritures de l'exercice en cours au format du FEC, la documentation de chaque version, les comptes annuels arrêtés, les liasses préparées, les travaux d'inventaire et les bilans d'ouverture (R102). »
-- **Règles, aussi :** « `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Règles, aussi :** « « Caisse et clôtures » (« Conservation et effacements »). »
 - **Ce sur quoi repose la décision, aussi :** « LPF, L. 102 B : le délai court « à compter de la date de la dernière opération mentionnée sur les livres ou registres ou de la date à laquelle les documents ou pièces ont été établis », lu le 12/12/2026 dans des commentaires (KPMG, CCI Paris Île-de-France), Légifrance refusant la lecture automatique ; PILIQI compte dix ans depuis la clôture de l'exercice ou, pour un document établi après elle, depuis le jour où il l'est (R102), ce qui répond en partie à la question du point de départ de L. 123-22. »
 
 **Complément (partie 13).**
 
 - **Ce que PILIQI fait, aussi :** « Un cabinet qui quitte PILIQI reçoit, dans son export, ses dossiers, leurs équipes, leur production et leur vigilance encore gardée ; ses liens prennent fin, chaque client prévenu, et chaque client garde ses pièces, sa comptabilité, les livrables remis et les CA3 déposées pour lui (R182). La vigilance s'efface chez PILIQI cinq ans après la fin de la relation (R184). PILIQI est le sous-traitant de chaque société, cabinet compris (R183). »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (« Dossiers du cabinet »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (« Dossiers du cabinet »), « Caisse et clôtures » (« Seules s'effacent »). »
 - **Questions au professionnel, aussi :** « La vigilance d'un dossier se rend-elle au cabinet qui part, ou s'efface-t-elle chez PILIQI au terme de L. 561-12 ? »
 
 **Complément (partie 15).**
@@ -194,23 +194,23 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 17).**
 
 - **Ce que PILIQI fait, aussi :** « À la fin du lien, la société garde les livrables remis, les lettres de mission signées, les CA3 déposées pour elle, chaque version comprise, et les dépôts notés ; le cabinet garde son dossier, ses déclarations, sa révision, ses temps passés, ses honoraires à facturer et ses factures d'honoraires, documents de son établissement ; une facture d'honoraires impayée reste à relancer dans son établissement, sans que rien soit retenu dans PILIQI (R263 à R265). »
-- **Règles, aussi :** « `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice », « Honoraires du cabinet »), `equipe-du-cabinet.md` (« Lettre de mission »). »
+- **Règles, aussi :** « « Production comptable du cabinet » (« Livrables de fin d'exercice », « Honoraires du cabinet »), « Équipe et dossiers du cabinet » (« Lettre de mission »). »
 
 **Complément (partie 18).**
 
 - **Ce que PILIQI fait, aussi :** « À la fin du lien ou de la déclaration, la société garde aussi ses pièces de paie, les montants de ses salariés et les totaux de ses dépôts, ses DSN notées, ses associés, les décisions de ses associés et ses distributions, que le cabinet lié ou l'expert-comptable déclaré y a déposés ou notés sous les partages « paie » et « juridique », leurs auteurs nommés, rien n'étant copié ni effacé ; ils entrent dans son export complet ; un dépôt du cabinet arrivé après la fin se refuse ; le cabinet garde sa production (estimations de l'impôt sur les sociétés, notes de conseil, projets d'actes) et les dossiers de foyer fiscal qu'il tient (R280, R287, R288). »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Où vivent la paie et la vie sociale »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Où vivent la paie et la vie sociale »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Caisse et clôtures » (« Conservation et effacements »). »
 
 **Complément (partie 21).**
 
 - **Ce que PILIQI fait, aussi :** « Une société résiliée lit « Résiliée · conservation légale » ; son export complet livré, son propriétaire choisit, par la double authentification et le nom de la société retapé, « Effacer maintenant » ou « Garder jusqu'aux délais légaux », le choix par défaut ; effacée, elle garde sa ligne et celles de ses établissements, jamais supprimées, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement ; l'attestation de départ dit ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand (R348). »
-- **Règles, aussi :** « `donnees-personnelles.md` (« Départ », « Société suspendue, résiliée ou révoquée »), `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Règles, aussi :** « « Données personnelles » (« Départ », « Société suspendue, résiliée ou révoquée »), « Outillage » (« Réversibilité »), « Caisse et clôtures » (« Seules s'effacent »). »
 
 **Complément (partie 24).**
 
 - **Ce que PILIQI fait, aussi :** « Les pièces que PILIQI garde de chaque société sont ses factures et avoirs de PILIQI, leurs paiements, leurs relances, l'abonnement, ses suspensions et les références d'un moyen de paiement, dix ans après la fin de l'exercice de l'éditeur où ils sont nés, même après « Effacer maintenant » ; la société les lit dans « Factures de PILIQI » tant qu'elle n'est pas effacée, puis l'éditeur les lui remet sur demande (R406). « Effacer maintenant » attend que la société ait désigné une autre plateforme agréée, au plus un an après la résiliation, PILIQI recevant jusque-là ses factures en lecture seule, puis coupe d'abord la connexion (R402). L'export et le départ ne dépendent jamais du paiement : un reste dû se dit sur la page du départ sans rien retenir (R404). »
-- **Règles, aussi :** « `abonnements.md`, `donnees-personnelles.md` (« Départ »), `caisse-et-clotures.md` (« Seules s'effacent »). »
-- **Ce sur quoi repose la décision, aussi :** « LPF, L. 102 B, lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 01/10/2026) : la version en vigueur, issue de la loi n° 2022-1726, dit « six ans » ; l'article 36 de la loi n° 2026-534 modifie la rédaction issue de l'ordonnance n° 2025-1247, qui s'applique dès le 01/01/2027 (`outillage.md`), et vaut pour les documents dont le délai de conservation expire après cette date : les deux lectures ne se contredisent pas, et la durée de dix ans écrite plus haut reste juste (C24.7 de `etudes/partie-24.md`). Code de commerce, L. 123-22 : relu mot pour mot le 13/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026) ; dix ans. »
+- **Règles, aussi :** « « Abonnements », « Données personnelles » (« Départ »), « Caisse et clôtures » (« Seules s'effacent »). »
+- **Ce sur quoi repose la décision, aussi :** « LPF, L. 102 B, lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org (dernière modification du 01/10/2026) : la version en vigueur, issue de la loi n° 2022-1726, dit « six ans » ; l'article 36 de la loi n° 2026-534 modifie la rédaction issue de l'ordonnance n° 2025-1247, qui s'applique dès le 01/01/2027 (« Outillage »), et vaut pour les documents dont le délai de conservation expire après cette date : les deux lectures ne se contredisent pas, et la durée de dix ans écrite plus haut reste juste (C24.7 de `etudes/partie-24.md`). Code de commerce, L. 123-22 : relu mot pour mot le 13/12/2026 (édition de codes.droit.org, dernière modification du 29/11/2026) ; dix ans. »
 - **Questions au professionnel, aussi :** « Attendre, pour « Effacer maintenant », la fin de la réception des factures d'une société résiliée respecte-t-il le choix du responsable du traitement (RGPD, art. 28, 3, g) ? »
 
 ## S12 · Le journal des événements techniques (JET) d'un établissement et le cabinet
@@ -230,7 +230,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Quand un lien avec un cabinet, ou la déclaration d'un expert-comptable, ouvre ou retire les pièces d'un établissement, l'événement 130 s'inscrit au journal des événements de cet établissement : le lien, et les identifiants des établissements ouverts ou retirés.
 2. Il s'inscrit aussi quand le client ajoute ou retire un établissement de la sélection, à l'acceptation d'une demande, à la fin d'un lien et à la révocation. Le geste peut venir du cabinet : l'écriture se fait depuis le contexte de la société cliente.
 3. Le journal d'audit du client, et celui du cabinet pour un cabinet lié, inscrivent le même geste.
-4. Règles : `cabinets.md` (les huit cases et les établissements ouverts), `isolation-et-lectures.md` (lecture permise pour l'événement 130).
+4. Règles : « Cabinets d'expertise comptable » (les huit cases et les établissements ouverts), « Isolation des sociétés et des établissements, lectures permises hors portée » (lecture permise pour l'événement 130).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -265,7 +265,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. La Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon, où la TVA n'existe pas, entrent dans PILIQI (D11) ; Saint-Martin a sa TGCA, à 4 % ou 2 %.
 6. Exemple, pour 100,00 € TTC : 13 % en Corse, TVA 11,50 € ; 0,9 % en Corse, TVA 0,89 € ; 1,75 % dans les départements d'outre-mer, TVA 1,72 €.
 7. Les taux de la restauration, de l'hébergement et des travaux en Corse et dans les trois départements d'outre-mer suivent D4, D5 et D6.
-8. Règles : `prix-et-tva.md` (« Taux de TVA »).
+8. Règles : « Prix et TVA des ventes » (« Taux de TVA »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -301,7 +301,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Un assujetti unique relève de L. 234-2.
 3. Les aides et messages citent l'article du CIBS suivi de l'ancien article du CGI entre parenthèses jusqu'au 30/06/2028, puis le CIBS seul. Les aides qui parlent des règles de forme des factures citent encore l'annexe II.
 4. La table des mentions est datée du 01/01/2027. Elle se relit à la parution du décret des mentions (CIBS L. 216-33).
-5. Règles : `documents-de-vente.md` (mentions), `outillage.md` (mentions des factures), `facture-electronique.md`.
+5. Règles : « Documents de vente » (mentions), « Outillage » (mentions des factures), « Facture électronique (SUPER PDP) ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -341,7 +341,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : la société reste au régime simplifié jusqu'à la clôture. Un message donne quatre dates : la dernière CA12E, dans les 3 mois de la clôture ; la première CA3, au premier mois ou trimestre qui suit la clôture ; l'acompte de juillet 2027, dû seulement pour une clôture entre juillet et novembre 2027 et si la TVA exigible de l'exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027.
 4. Jusqu'à la clôture, la page TVA montre les montants du mois à titre d'information, sans déclaration à remplir. Le crédit de départ est alors le crédit à reporter de la dernière CA12E, et la chaîne du crédit part de la première CA3.
 5. PILIQI demande la date de clôture à toute société dont l'exercice ouvert en 2026 n'est pas clos.
-6. Règles : `tva-exigible-et-regimes.md` (« Fin du régime simplifié »), `charges-et-tva.md` (« Crédit de TVA de départ »), `societe-et-etablissements.md` (« Identité et réglages communs »).
+6. Règles : « TVA exigible et régimes de TVA » (« Fin du régime simplifié »), « Charges et TVA » (« Crédit de TVA de départ »), « Société et établissements » (« Identité et réglages communs »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -378,7 +378,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Le rythme règle aussi l'e-reporting : données de transaction une fois par mois au trimestriel, par décade au mensuel ; données de paiement une fois par mois dans les deux cas.
 5. Tout se calcule en centimes. Seule la CA3 s'arrondit à l'euro le plus proche (moins de 0,50 € négligé, 0,50 € et plus compté pour 1 €), une fois, ligne par ligne, au moment où elle se prépare. La TVA déduite s'arrondit catégorie par catégorie. Les totaux sont les sommes des lignes arrondies. La ligne 22 de la déclaration suivante reprend la ligne 27 déposée, en euros. La taxe de chaque ligne de taux est la plus haute de la somme des TVA enregistrées, arrondie à l'euro, et de la base arrondie × le taux, arrondie de même, comme l'état de la TGCA ; quand le formulaire calcule lui-même la base × le taux et que la TVA enregistrée est plus haute, l'excédent va sur la ligne « Sommes à ajouter ». Exemple : 10 000 tickets de 10,04 € TTC à 20 % : TVA enregistrée 16 700,00 €, base 83 700,00 € ; taxe déclarée 16 740 €.
 6. L'écart entre la TVA nette en centimes et celle déclarée en euros va, en comptabilité, sur un compte d'écart d'arrondi paramétrable. Exemple : 462,48 € calculés, 462 € déclarés, 0,48 € à l'écart. Les débours n'entrent dans aucune ligne ; une vente à distance d'un petit vendeur à distance se déclare comme une vente en France, sur la ligne de son taux.
-7. Règles : `tva-exigible-et-regimes.md` (« Rythme de la CA3 »), `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `societe-et-etablissements.md` (« Rythme de la CA3 »), `facture-electronique.md`.
+7. Règles : « TVA exigible et régimes de TVA » (« Rythme de la CA3 »), « Charges et TVA » (« Déclaration de TVA (CA3) »), « Société et établissements » (« Rythme de la CA3 »), « Facture électronique (SUPER PDP) ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -417,7 +417,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Il dit partout « caisse sécurisée ».
 3. L'attestation et les aides citent l'art. L. 216-40 du CIBS (ancien CGI 286, I, 3° bis) pour l'obligation de la caisse, et les art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103, pour la preuve par l'attestation.
 4. Le volet 2 est signé par le représentant légal de la société ou son mandataire.
-5. Règles : `caisse-et-clotures.md` (« Attestation »).
+5. Règles : « Caisse et clôtures » (« Attestation »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -439,7 +439,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, aussi :** « L'attestation se délivre d'elle-même par établissement et par version majeure de PILIQI, valable pour les versions mineures de sa racine, au nom du représentant légal de l'éditeur, qui en signe le modèle une fois par version majeure, la date de la validation de la société, ou de la création de l'établissement dans une société validée, pour date d'acquisition ; à une nouvelle version majeure, chaque établissement ouvert reçoit la sienne, l'ancienne restant téléchargeable (R426). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-TVA-DECLA-30-10-30-20260325, § 370, 375, 380 et 390, lus mot pour mot le 13/12/2026 sur bofip.impots.gouv.fr : l'attestation est établie par l'éditeur ou son représentant légal, nomme la version et la date d'acquisition, vaut pour les versions mineures de la racine qu'elle identifie, une version majeure en exigeant une nouvelle, et peut se télécharger en ligne. »
 - **Questions au professionnel, aussi :** « Le retrait d'un ticket Z produit sans la clôture de sa journée, son contenu gardé au journal des événements, respecte-t-il l'inaltérabilité (§ 90, 130 et 140), ou faut-il garder la ligne et l'annuler par une écriture « moins » (R428) ? »
-- **Règles, aussi :** « `caisse-et-clotures.md` (« Attestation », « Ticket Z »), `administration-de-l-editeur.md`. »
+- **Règles, aussi :** « « Caisse et clôtures » (« Attestation », « Ticket Z »), « Administration de l'éditeur ». »
 
 ## S18 · TVA non récupérable sur les charges
 
@@ -460,7 +460,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Cadeaux : la ligne demande le bénéficiaire. PILIQI cumule la valeur TTC par bénéficiaire, par année civile et par nature d'article. Tant que le cumul reste sous le seuil, toute la TVA se déduit. La ligne qui le dépasse, et chaque suivante du même cumul, n'a pas de TVA déductible.
 4. Chaque cadeau du même cumul dont la TVA était déjà déduite reçoit alors une TVA collectée sur la déclaration en cours, au taux du bien, sur sa valeur d'achat HT, par une écriture qui désigne sa charge. Rien ne se reverse. Exemple : trois cadeaux de 30,00 € TTC au même client : le troisième porte le cumul à 90,00 € (au-delà de 73 €) et n'a pas de TVA déductible ; les deux premiers donnent 2 × (25,00 € × 20 %) = 10,00 € de TVA collectée.
 5. Le seuil est un paramètre daté, pris à sa date d'effet de l'arrêté (73 € TTC aujourd'hui), jamais au-delà de la limite légale de 100 €, limite indexée.
-6. Règles : `charges-et-tva.md` (« Propositions, que le comptable corrige toujours »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
+6. Règles : « Charges et TVA » (« Propositions, que le comptable corrige toujours »), « TVA exigible et régimes de TVA » (« TVA d'une période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -484,7 +484,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, aussi :**
   - « La TVA collectée sur les cadeaux déjà déduits se déclare comme une livraison assimilée à une livraison à titre onéreux : sa base en ligne A2 de la CA3, sa taxe sur la ligne de son taux (R90). »
   - « La nuit d'hôtel d'un dirigeant ou d'un salarié en déplacement est un logement du personnel : 0 € ; une facture d'hébergement qui loge aussi des tiers (clients, fournisseurs) déduit la part des tiers, au nombre des personnes, leur identité et leur qualité portées sur la facture. »
-- **Règles, aussi :** « `charges-et-tva.md` (« Déclaration de TVA (CA3) »). »
+- **Règles, aussi :** « « Charges et TVA » (« Déclaration de TVA (CA3) »). »
 - **Ce sur quoi repose la décision, aussi :** « Notice n° 50449#29, ligne A2 (« autres livraisons à soi-même ou prestations de services à soi-même imposables en vertu des articles 257-I-3-1° et 257-II du CGI ») et CGI, art. 257, II, 1° (édition du 21/11/2026) ; CGI, ann. IV, art. 28-00 A : 73 € TTC « par objet et par an pour un même bénéficiaire » (édition du 01/12/2026) ; BOI-TVA-DED-30-30-50 (version du 26/03/2013), § 90 et § 100 : le montant s'apprécie toutes taxes comprises et, quand la distribution se renouvelle, la valeur des objets donnés ne doit pas l'excéder « au cours de l'année pour un même bénéficiaire », frais de distribution (emballage, port) compris ; BOI-TVA-DED-30-30-10 (version du 04/03/2013), § 1 : les dépenses de logement ou d'hébergement des dirigeants et des salariés « n'ouvrent pas droit à déduction », celles des tiers oui, au prorata du nombre de personnes, l'identité et la qualité des bénéficiaires portées sur la facture ; CGI, art. 298, 4, 1° (édition du 21/11/2026) : 20 % non déductibles pour le gazole et l'essence, 50 % pour le GPL et le gaz naturel, carburéacteurs exclus ; tous lus le 12/12/2026. Le cumul par bénéficiaire et par an, lu en résumé le 10/12/2026, est confirmé par le BOFiP. »
 - **Questions au professionnel, aussi :** « Le BOFiP cumule les objets donnés au même bénéficiaire dans l'année, sans parler de nature d'article : le cumul « par nature d'article » de la règle est-il juste, ou faut-il cumuler tous les cadeaux d'un bénéficiaire ? Les frais d'emballage et de port d'un cadeau entrent-ils dans sa valeur, comme le dit le § 100 (PILIQI cumule le TTC de la ligne) ? La nuit d'hôtel d'un salarié en déplacement relève-t-elle bien de l'exclusion du logement du personnel, comme le BOFiP le laisse lire ? »
 
@@ -511,7 +511,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 7. Un paiement a une date de réception, au plus tard le jour de sa saisie, qui fixe le mois de sa TVA : un virement reçu le 31/01 et saisi le 02/02 rend la TVA exigible en janvier. Un paiement reçu avant tout document de sa vente suit S20, point 6.
 8. Retard (décision de Claude) : un montant dont le mois est dans une période déjà déclarée (livraison, encaissement, acompte, régularisation d'acomptes, minoration d'un avoir ou d'un crédit utilisé, achat, charge validée) compte sur la déclaration en cours, jamais dans la période déclarée, qui garde le montant de sa CA3 ; la CA3 en cours le reprend sur la ligne que sa notice donne aux régularisations. Un message, sur la page TVA, pour qui voit la TVA de la société, dit le retard et le mois d'origine, et, pour une TVA due, que des intérêts de retard peuvent être dus ; pour une TVA à déduire ou une minoration, qu'elle se reporte sur la déclaration en cours. Exemple : un virement de 1 200,00 € TTC pour un service à 20 %, reçu le 28/02, saisi le 20/03, après le dépôt de la CA3 de février le 19/03 : février garde sa CA3, et les 200,00 € comptent sur la CA3 de mars, avec le message.
 9. Exemples de la répartition : main-d'œuvre de 120,00 € TTC à 20 % et débours de 29,76 €, 100,00 € reçus : TVA 13,35 €, part 80,13 €, base 66,78 €, débours 19,87 € ; réparation de 60,00 € (TVA 10,00 €) et article de 40,00 € payés 100,00 €, puis la réparation annulée : le crédit de 60,00 € garde sa TVA de 10,00 €, puis rend − 3,33 € le jour où il règle 20,00 € d'une autre vente et − 6,67 € le jour où il règle les 40,00 € restants.
-10. Règles : `tva-exigible-et-regimes.md` (« TVA d'une période », « Répartition des encaissements », « Régime de TVA daté »), `facture-electronique.md` (« Encaissement des services »), `documents-de-vente.md` (mentions), `prix-et-tva.md` (« Biens et services »), `paiements-et-avoirs.md`.
+10. Règles : « TVA exigible et régimes de TVA » (« TVA d'une période », « Répartition des encaissements », « Régime de TVA daté »), « Facture électronique (SUPER PDP) » (« Encaissement des services »), « Documents de vente » (mentions), « Prix et TVA des ventes » (« Biens et services »), « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -538,7 +538,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, aussi :**
   - « Une charge de services dont la pièce porte « Option pour le paiement de la taxe d'après les débits » se coche « Fournisseur qui a opté pour les débits » : son mois de TVA proposé est celui de la pièce, sans « à confirmer au paiement ». »
   - « Retard (point 8) : la CA3 en cours reprend une TVA due en ligne 5B et une TVA déductible en ligne 21, celle-ci sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle du dépôt de la déclaration de sa période ; la page TVA montre le texte du cadre réservé à la correspondance, et le message nomme la ligne et l'intérêt de retard de 0,20 % par mois (R91, R93). »
-- **Règles, aussi :** « `charges-et-tva.md` (« Propositions, que le comptable corrige toujours »). »
+- **Règles, aussi :** « « Charges et TVA » (« Propositions, que le comptable corrige toujours »). »
 - **Ce sur quoi repose la décision, aussi :** « CGI, art. 271, I, 2 (« Le droit à déduction prend naissance lorsque la taxe déductible devient exigible chez le redevable ») (édition du 21/11/2026) ; ann. II, art. 242 nonies A, I, 11° bis, et 208, I (édition du 29/07/2026) ; notice n° 50449#29, lignes 5B et 21 ; tous lus le 12/12/2026. L'article du CIBS qui reprend 271, I, 2 dès le 01/01/2027 n'a pas été relu. »
 - **Questions au professionnel, aussi :** « Réponse lue à la question « sur quelle ligne de la CA3 ? » : une TVA due en ligne 5B, « insuffisances de déclaration », avec la mention du cadre de correspondance ; une TVA déductible en ligne 21, « taxe dont la déduction a été omise » (notice n° 50449#29). Reste à confirmer qu'un montant tardif est bien une insuffisance de déclaration (R91). »
 
@@ -562,7 +562,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Exemple : devis de 1 000,00 € TTC à 20 %, acompte de 300,00 € : TVA de l'acompte 50,00 € ; TVA de la facture 166,67 € ; exigible à la livraison 116,67 € pour 583,33 € HT ; reste à payer 700,00 €. Devis de 1 100,00 € (1 000,00 € à 20 %, 100,00 € à 10 %), acompte de 550,00 € : TVA 83,34 € et 4,55 € ; facture finale sans la ligne à 10 % : 91,67 € pour l'acompte, régularisation de + 8,33 € à 20 % et − 4,55 € à 10 %, 75,00 € exigibles à la livraison.
 5. L'acompte d'un bien vendu à un particulier entre dans les données de transaction du jour de son encaissement. Celui d'un service entre dans les données de paiement.
 6. Paiement reçu avant tout document de sa vente (ni devis, ni facture, ni ticket ; décision de Claude) : il règle un document fait après sa réception, jamais antidaté, sa date de réception précédant alors celle de ce document. Reçu avant la livraison ou la prestation, c'est un acompte, sur la facture d'acompte ou le reçu d'acompte d'un devis, fait au besoin le jour de sa saisie, qui imprime « Date de versement de l'acompte : … » ; sa TVA, de biens comme de services, compte au mois de sa réception. Reçu après, il règle la facture, ou le ticket fait hors de la caisse, qui porte la date de la livraison ou de la prestation : la TVA des biens compte au mois de leur livraison, celle des services au mois de sa réception. Si ce mois est déjà déclaré, la TVA compte sur la déclaration en cours (S19, point 8). Le paiement compte dans la clôture du jour de sa saisie. Exemples : un virement de 1 200,00 € TTC reçu le 28/02 sans aucun document, pour une prestation à 20 % à faire en mars, saisi le 02/03 : devis et facture d'acompte du 02/03, « Date de versement de l'acompte : 28/02 », TVA de 200,00 € exigible en février ; une réparation de 120,00 € TTC à 20 % faite le 25/02, payée le 28/02 et facturée le 02/03 : TVA de 20,00 € exigible en février.
-7. Règles : `tva-exigible-et-regimes.md` (« Répartition des encaissements »), `documents-de-vente.md` (« Acomptes »), `prix-et-tva.md` (« Acomptes »), `paiements-et-avoirs.md` (« Acompte »), `facture-electronique.md` (« Acomptes »), `caisse-et-clotures.md`.
+7. Règles : « TVA exigible et régimes de TVA » (« Répartition des encaissements »), « Documents de vente » (« Acomptes »), « Prix et TVA des ventes » (« Acomptes »), « Paiements et avoirs, demandes répétées » (« Acompte »), « Facture électronique (SUPER PDP) » (« Acomptes »), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -624,7 +624,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Sans pièce produite, le rachat est refusé. La « pièce oubliée complétée après » disparaît.
 3. PILIQI ne demande ni ne garde aucune copie ni photo de la pièce. Le bouton « Copie de la pièce » n'existe pas.
 4. Une erreur de saisie se corrige par une mention datée ajoutée à la ligne ; la ligne d'origine ne change pas.
-5. Règles : `achats-et-stock.md` (« Livre de police et objets d'occasion », « Le rachat »), `cabinets.md` (le cabinet ne voit ni le numéro ni la copie de la pièce).
+5. Règles : « Achats et stock » (« Livre de police et objets d'occasion », « Le rachat »), « Cabinets d'expertise comptable » (le cabinet ne voit ni le numéro ni la copie de la pièce).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -642,7 +642,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 12).**
 
 - **Ce que PILIQI fait, aussi :** « À un particulier, et pour un dépôt au déposant, un mineur non émancipé ne vend qu'avec le consentement exprès de son père, de sa mère ou de son tuteur, présent et identifié par sa pièce (R105). L'inscription d'une personne morale avec son représentant et la pièce de celui-ci, et d'un entrepreneur individuel avec sa propre pièce (R104), attend la décision de l'éditeur. »
-- **Règles, aussi :** « `livre-de-police-et-occasion.md` (« Le rachat »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Règles, aussi :** « « Livre de police et objets d'occasion » (« Le rachat »), où passe le 12/12/2026 la partie de « Achats et stock » sur le livre de police. »
 - **Ce sur quoi repose la décision, aussi :** « Code pénal, R. 321-3, 1° et 2°, et R. 635-4 : lus mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 26/08/2026). »
 
 ## S22 · Effacer l'identité du vendeur au bout de dix ans
@@ -664,7 +664,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Cet effacement entre dans la liste fermée des effacements. La base ne permet sur la ligne que lui, par une seule fonction, inscrite au journal d'audit.
 4. Exemple : rachat inscrit le 26/11/2027 : l'identité s'efface le 26/11/2037.
 5. Il n'y a plus de copie de la pièce à effacer (S21).
-6. Règles : `achats-et-stock.md` (« Livre de police et objets d'occasion »), `caisse-et-clotures.md` (liste fermée des effacements).
+6. Règles : « Achats et stock » (« Livre de police et objets d'occasion »), « Caisse et clôtures » (liste fermée des effacements).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -684,7 +684,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 12).**
 
 - **Ce que PILIQI fait, aussi :** « L'identité de la personne qui consent pour un vendeur mineur, et celle du représentant d'une personne morale quand la ligne en porte un, s'effacent avec celle de la personne qui vend, par la même fonction ; la tâche planifiée qui efface travaille établissement par établissement, filtrée explicitement par établissement ; l'identité a sa propre empreinte, effacée avec elle, et la chaîne des empreintes ne couvre que ce qui reste (R105, R108). Les consultations du livre s'effacent un an après chacune (R108). »
-- **Règles, aussi :** « `livre-de-police-et-occasion.md` (« Le livre », et l'effacement de l'identité du vendeur), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Règles, aussi :** « « Livre de police et objets d'occasion » (« Le livre », et l'effacement de l'identité du vendeur), où passe le 12/12/2026 la partie de « Achats et stock » sur le livre de police. »
 - **Ce sur quoi repose la décision, aussi :** « R. 321-6-1 dit, mot pour mot : « La durée de conservation des données est de dix ans à compter de leur enregistrement dans le traitement » (codes.droit.org, édition à jour du 26/08/2026, lu le 12/12/2026). La règle comptait dix ans depuis la clôture de l'exercice de l'inscription ; elle compte depuis le 13/12/2026 dix ans depuis l'inscription (C12.8, option recommandée). »
 - **Questions au professionnel, aussi :** « R. 321-6-1 fixe-t-il une durée minimale, ou une durée au-delà de laquelle l'identité doit s'effacer, le bon signé restant pièce de la facture d'achat ? »
 
@@ -709,7 +709,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Un invendu rendu au déposant sort du stock par un document de restitution, inscrit au livre.
 6. Le règlement au déposant suit le plafond des espèces (S25).
 7. La vente au nom du déposant, où l'établissement ne serait taxé que sur sa commission, n'existe pas dans PILIQI.
-8. Règles : `achats-et-stock.md` (« Le dépôt-vente »), `prix-et-tva.md` (« TVA sur la marge »). Le dépôt-vente se construit avec la partie 7 de la base de données.
+8. Règles : « Achats et stock » (« Le dépôt-vente »), « Prix et TVA des ventes » (« TVA sur la marge »). Le dépôt-vente se construit avec la partie 7 de la base de données.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -727,7 +727,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 12).**
 
 - **Ce que PILIQI fait, aussi :** « Le dépôt se reçoit par une inscription de nature « Dépôt », avec l'estimation et le contrat de dépôt signé ; sa vente crée la facture d'achat « Créée par le dépôt-vente » de la somme due, prix d'achat de l'objet ; « Régler le déposant », « Prolonger » et « Rendre l'objet » sont des gestes de la ligne du dépôt, chacun en ajout seul, avec son jeton (R116). »
-- **Règles, aussi :** « `livre-de-police-et-occasion.md` (« Le dépôt-vente »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le dépôt-vente ; `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées ») ; `developpement.md` (« Vitesse »). »
+- **Règles, aussi :** « « Livre de police et objets d'occasion » (« Le dépôt-vente »), où passe le 12/12/2026 la partie de « Achats et stock » sur le dépôt-vente ; « Paiements et avoirs, demandes répétées » (« Modes de règlement », « Demandes répétées ») ; « Développement » (« Vitesse »). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-TVA-SECT-90-20-20 (version du 14/05/2025), lu en entier le 12/12/2026 : la marge de l'intermédiaire, « la différence entre le montant total facturé à l'acheteur par l'intermédiaire et le montant net payé ou à payer par cet intermédiaire à son commettant », est au § 200, et non au § 160, qui traite de la répartition des recettes par taux ; l'intermédiaire qui agit en son nom propre est réputé avoir acquis et livré le bien (§ 10 et 200). »
 
 ## S24 · Partage du prix d'un lot entre ses objets
@@ -749,7 +749,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. L'établissement peut changer les parts avant de valider l'inscription. Ensuite, le partage se fige.
 4. Lot hétérogène dont la nature des objets était inconnue à l'achat (une cave, un local vidé) : l'objet trié et revendu peut prendre, à la place d'une part du prix, un prix d'achat réputé égal à son prix de vente TTC ÷ (2 + taux), arrondi au centime le plus proche. Exemple : vendu 150,00 € TTC à 20 % : prix d'achat réputé 68,18 €, marge 81,82 €, TVA 13,64 €, HT 68,18 €.
 5. Un objet sans prix d'achat justifié se vend avec la TVA sur le prix total (S10).
-6. Règles : `achats-et-stock.md` (« Le partage du prix d'un lot »), `prix-et-tva.md` (« TVA sur la marge »).
+6. Règles : « Achats et stock » (« Le partage du prix d'un lot »), « Prix et TVA des ventes » (« TVA sur la marge »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -783,7 +783,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Un achat de métaux, au poids ou pour sa matière, ne se paie jamais en espèces, seulement par chèque barré ou par virement à un compte au nom du vendeur. Tout ce qui s'achète au poids ou pour sa matière est traité comme du métal ; le reste comme un objet d'occasion.
 3. Le règlement d'un déposant suit le même plafond.
 4. Exemple : lot de 1 500,00 € inscrit en deux fois (900,00 € puis 600,00 €) : aucune espèce sur les deux inscriptions.
-5. Règles : `achats-et-stock.md` (« Les espèces »).
+5. Règles : « Achats et stock » (« Les espèces »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -806,7 +806,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 12).**
 
 - **Ce que PILIQI fait, aussi :** « Le plafond s'apprécie sur le prix du rachat, reprise comprise ; une reprise n'est jamais un paiement en espèces (R106). Un objet « Achat pour la matière » fait payer le rachat entier par chèque barré ou par virement à un compte au nom de la personne qui vend (R110). Le règlement en espèces d'un déposant suit le même plafond (R116). »
-- **Règles, aussi :** « `livre-de-police-et-occasion.md` (« Les espèces », « Le rachat »), où passe le 12/12/2026 la partie de `achats-et-stock.md` sur le livre de police. »
+- **Règles, aussi :** « « Livre de police et objets d'occasion » (« Les espèces », « Le rachat »), où passe le 12/12/2026 la partie de « Achats et stock » sur le livre de police. »
 - **Ce sur quoi repose la décision, aussi :** « CMF, L. 112-6, I : « Lorsqu'un professionnel achète des métaux à un particulier ou à un autre professionnel, le paiement est effectué par chèque barré ou par virement à un compte ouvert au nom du vendeur » ; relu mot pour mot le 12/12/2026 (codes.droit.org, édition à jour du 20/11/2026). »
 
 ## S26 · Garder l'original d'une pièce reçue
@@ -827,7 +827,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le propriétaire peut le télécharger, et l'original entre dans le téléchargement des documents par période, pour qu'il puisse le présenter lors d'un contrôle fiscal.
 3. Une photo est décodée et réenregistrée sans ses métadonnées dans une copie nettoyée, qui sert à l'affichage et au téléchargement de tous les jours.
 4. Une photo de facture papier est aussi rangée dans un PDF, sans aucun traitement de l'image, avec une compression sans perte seulement si elle est nécessaire, son empreinte et son horodatage. L'aide rappelle à la société les conditions qui dépendent d'elle (copie complète, lisible, aux couleurs fidèles) avant de jeter le papier.
-5. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », « Téléchargement des documents par période »).
+5. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus », « Téléchargement des documents par période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -848,13 +848,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 19).**
 
 - **Ce que PILIQI fait, aussi :** « Le fichier d'un import est un fichier reçu : contrôlé (CSV au modèle, type lu dans son contenu, antivirus), son empreinte gardée ; celui d'un inventaire d'ouverture appliqué se garde dix ans avec l'inventaire ; tout autre s'efface trente jours après l'abandon ou l'application de l'import, son nom, son empreinte et ses comptes restant (R303, R304). Les pièces d'une fiche de stock (constat, récépissé de plainte, attestation d'un don) sont des fichiers reçus, gardés dix ans (R300, R301). »
-- **Règles, aussi :** « `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Règles, aussi :** « « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Caisse et clôtures » (« Conservation et effacements »). »
 
 **Complément (partie 20).**
 
 - **Ce sur quoi repose la décision, aussi :** « LPF, A. 102 B-2 (arrêté du 22/03/2017), édition de codes.droit.org du 27/11/2026, lu mot pour mot le 13/12/2026 : copie conforme en image et en contenu, traitements sur l'image interdits, compression sans perte, PDF ou PDF/A-3 assorti d'un cachet serveur, d'une empreinte, d'une signature ou d'un dispositif équivalent, chaque fichier horodaté « au moins au moyen d'une source d'horodatage interne ». BOI-CF-COM-10-10-30-20250903, lu le 13/12/2026 : § 110 à 130 (numérisation), § 180 (format d'origine gardé, conversion de gestion permise à côté), § 210 à 240 (signature ou cachet gardés), § 260 (conservation séparée pour chaque société), § 300 (contenu d'origine non modifié). »
 - **Ce que PILIQI fait, aussi :** « Une pièce compte jusqu'à dix fichiers dans leur ordre ; rien ne se retire d'une pièce validée ; une copie lisible s'ajoute à celle d'un achat ou d'un avoir fournisseur, une charge validée se corrigeant par « Corriger » ; un fichier retiré ou remplacé d'un brouillon reste gardé, marqué ; un fichier refusé s'efface aussitôt ; les fichiers de chaque société se rangent dans un espace qui lui est propre (R320, R321, R324). »
-- **Règles, aussi :** « `achats-et-stock.md` (« Achats et stock »), `charges-et-tva.md` (pièce d'une charge), `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Sécurité »). »
+- **Règles, aussi :** « « Achats et stock », « Charges et TVA » (pièce d'une charge), « Caisse et clôtures » (« Conservation et effacements »), « Développement » (« Sécurité »). »
 
 ## D1 · Caisse sécurisée : qui y est tenu
 
@@ -873,7 +873,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée, ses clôtures et son ticket Z.
 2. Les factures payées par des particuliers passent par la caisse sécurisée comme les tickets, car tout logiciel qui enregistre des encaissements de particuliers est concerné, même un logiciel de facturation.
 3. Les règles propres aux discothèques et à la billetterie ne sont pas décrites par la loi : ces établissements utilisent la caisse commune. Leurs particularités sont une limite connue.
-4. Règles : `caisse-et-clotures.md` (« Caisse et clôtures : une seule caisse par établissement »).
+4. Règles : « Caisse et clôtures » (« Caisse et clôtures : une seule caisse par établissement »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -907,7 +907,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Les quatre mentions nouvelles du 01/09/2026 valent pour tous : SIREN du client professionnel, adresse de livraison si elle diffère, nature des opérations (biens, services ou les deux), option pour les débits.
 4. Un franchisé transmet son e-reporting tous les deux mois. Les données de paiement ne se transmettent que pour la TVA exigible à l'encaissement (services), jamais pour les débits ni l'autoliquidation.
 5. Exemple : un kinésithérapeute vend 40 séances exonérées de 50,00 € et 3 paires de semelles taxées à 20 % de 60,00 € TTC. Les séances ne partent pas ; les semelles vendues à des particuliers (180,00 € TTC, TVA 30,00 €) partent dans l'e-reporting.
-6. Règles : `facture-electronique.md`, `prix-et-tva.md` (« Ventes exonérées et franchise »), `caisse-et-clotures.md`.
+6. Règles : « Facture électronique (SUPER PDP) », « Prix et TVA des ventes » (« Ventes exonérées et franchise »), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -952,7 +952,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Une société qui ne fait que des opérations exonérées mais achète des services à l'étranger doit déclarer la TVA de ces achats (autoliquidation) : ses paramètres fiscaux le lui disent, PILIQI ne fait pas cette déclaration.
 5. Plafonds de la franchise en base : PILIQI cumule, par année civile, en centimes HT, les ventes des établissements des territoires de la TVA (toutes les opérations ; les services autres que la restauration sur place et l'hébergement), sur les seules opérations situées en métropole, en Guadeloupe, en Martinique ou à La Réunion, exports et livraisons intracommunautaires compris, jamais une prestation à un professionnel de l'UE ou établi dans un territoire tiers, située chez lui ; hors débours, taxe de séjour, dépôts, indemnités, exonérations sans droit à déduction et cessions de biens d'investissement (case de la ligne), sauf la location d'immeuble, l'assurance, les opérations financières, la vente de terrains et la cession de biens d'investissement quand elles sont l'activité habituelle. Exemple : un consultant en franchise facture 30 000 € de conseil à des clients de métropole et 20 000 € à des entreprises belges et suisses : son cumul des services est de 30 000 €, sous le plafond de 41 250 €. Plafonds de 85 000 € et 93 500 €, 37 500 € et 41 250 € ; pour un avocat, un auteur ou un artiste-interprète, ceux de L. 233-10, chaque fiche de service et d'article fabriqué portant la case « Opération métier », cochée d'office, que la société décoche pour une opération hors de sa profession ou de ses droits, recopiée sur chaque ligne, un produit acheté pour la revente n'en étant jamais une ; proratisés en jours l'année du début (début le 01/07/2027 : 47 134,25 € et 42 849,32 €). Avertissement sans montant au plafond de l'année précédente ; refus de toute vente en franchise au 1er janvier qui suit une année au-delà ; refus en franchise de la vente qui ferait dépasser un plafond de l'année en cours, qui se refait avec sa TVA après le choix du régime avec effet ce jour-là (société de services à 41 200,00 € : la vente de 100,00 € qui la porterait à 41 300,00 € porte la TVA). Au choix de la franchise, le propriétaire certifie ses ventes faites ailleurs, et une case datée note un dépassement que PILIQI ne voit pas.
 6. Les cases datées de la franchise deviennent quatre déclarations datées (certification, dépassement de l'année en cours, année finie au-delà du plafond de l'année précédente, profession) ; voir R31 et R32.
-7. Règles : `societe-et-etablissements.md` (« Identité et réglages communs », « Plafonds de la franchise en base »), `charges-et-tva.md` (« Société mixte »), `tva-exigible-et-regimes.md` (« Régime de TVA daté », « Rythme de la CA3 »), `isolation-et-lectures.md` (lecture du prorata), `caisse-et-clotures.md`.
+7. Règles : « Société et établissements » (« Identité et réglages communs », « Plafonds de la franchise en base »), « Charges et TVA » (« Société mixte »), « TVA exigible et régimes de TVA » (« Régime de TVA daté », « Rythme de la CA3 »), « Isolation des sociétés et des établissements, lectures permises hors portée » (lecture du prorata), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -999,7 +999,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Exemples : un menu de 25,00 € sur place : TVA 2,27 €, HT 22,73 € ; un pichet de vin de 12,00 € : TVA 2,00 € ; un paquet de biscuits de 3,00 € à emporter : TVA 0,16 €.
 6. Une ligne « Sur place » est une prestation de services de restauration : sa TVA est exigible à l'encaissement, et elle compte en services dans la catégorie de l'opération et dans l'e-reporting, données de paiement comprises ; « À emporter » reste une livraison de biens. Exemple : un banquet de 2 200,00 € TTC à 10 %, facturé le 20/01 et payé le 05/03 : 200,00 € de TVA en mars.
 7. Un menu à prix unique qui mêle plusieurs taux garde sur sa fiche ses composants et leur prix TTC à la carte, sans lesquels il ne se vend pas ; son TTC se partage au prorata de ces prix, en cumul par taux croissant, chaque part étant une ligne de son taux. Exemple : menu de 25,00 € sur place, plat à 20,00 € (10 %) et vin à 6,00 € (20 %) : 19,23 € à 10 % (TVA 1,75 €) et 5,77 € à 20 % (TVA 0,96 €).
-8. Règles : `prix-et-tva.md` (« Taux de TVA », « Biens et services »), `tva-exigible-et-regimes.md`, `facture-electronique.md`, `catalogue.md`, `societe-et-etablissements.md` (« Activités de l'établissement »), `caisse-et-clotures.md` (modes de paiement).
+8. Règles : « Prix et TVA des ventes » (« Taux de TVA », « Biens et services »), « TVA exigible et régimes de TVA », « Facture électronique (SUPER PDP) », « Clients, produits, fournisseurs », « Société et établissements » (« Activités de l'établissement »), « Caisse et clôtures » (modes de paiement).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1047,7 +1047,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Taxe de séjour au forfait : rien sur la facture ; c'est une charge de l'établissement.
 4. Exemple : deux adultes et un enfant, trois nuits à 80,00 € TTC : chambre 240,00 € TTC, TVA 21,82 €, HT 218,18 € ; tarif voté de 0,90 € et 10 % départemental : 0,99 € ; taxe de séjour 2 × 3 × 0,99 € = 5,94 € ; total à payer 245,94 €. Hébergement non classé à 5 %, mêmes personnes, trois nuits à 110,00 € TTC à 10 % (HT 300,00 €) : chaque nuit 5 % × 100,00 € ÷ 3 = 1,67 € et 10 % départemental, 0,17 € : 1,84 € ; taxe de séjour 2 × 3 × 1,84 € = 11,04 €. Même hébergement, plafond de 4,00 €, deux adultes, une nuit à 110,00 € TTC (HT 100,00 €) puis une à 220,00 € TTC (HT 200,00 €) : 5 % × 100,00 € ÷ 2 = 2,50 € et 0,25 €, soit 2 × 2,75 € = 5,50 € ; 5 % × 200,00 € ÷ 2 = 5,00 €, ramenés à 4,00 €, et 0,40 €, soit 2 × 4,40 € = 8,80 € ; taxe de séjour 14,30 €, quand la moyenne du séjour (5 % × 300,00 € ÷ 4 = 3,75 € et 0,38 €) donnerait à tort 16,52 €.
 5. Fiche de police : hors de PILIQI, dite à l'inscription d'un établissement « Hébergement ».
-6. Règles : `prix-et-tva.md` (« Taux de TVA », « Sommes hors vente »), `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` (état de la taxe de séjour), `societe-et-etablissements.md` (« Limites connues »).
+6. Règles : « Prix et TVA des ventes » (« Taux de TVA », « Sommes hors vente »), « Documents de vente », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » (état de la taxe de séjour), « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1068,7 +1068,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 8).**
 
-- **Ce que PILIQI fait, aussi :** « La personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles se proposent par département d'après un référentiel du site, chaque tarif se contrôle au barème de son année, chaque hébergement a sa nature et sa catégorie, et une formule à prix unique ne se taxe que sur sa part d'hébergement (R74). L'état reprend ce que liste CGCT, L. 2333-34, III, la taxe d'un séjour comptant dans la période de son document ; le reversement se note ; un départ sans paiement se signale au maire (R75). Un meublé de tourisme porte son numéro de déclaration (R76). La fiche de police reste hors de PILIQI ; la limite connue nomme les hôteliers, les villages et maisons familiales de vacances, les résidences et villages résidentiels de tourisme, les loueurs de meublés de tourisme et de chambres d'hôtes et les terrains de camping (CESEDA, R. 814-1). Les règles de la taxe de séjour et des documents d'un hébergement sont réunies dans `hebergement-chantiers-location.md` (« Hébergement »). »
+- **Ce que PILIQI fait, aussi :** « La personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles se proposent par département d'après un référentiel du site, chaque tarif se contrôle au barème de son année, chaque hébergement a sa nature et sa catégorie, et une formule à prix unique ne se taxe que sur sa part d'hébergement (R74). L'état reprend ce que liste CGCT, L. 2333-34, III, la taxe d'un séjour comptant dans la période de son document ; le reversement se note ; un départ sans paiement se signale au maire (R75). Un meublé de tourisme porte son numéro de déclaration (R76). La fiche de police reste hors de PILIQI ; la limite connue nomme les hôteliers, les villages et maisons familiales de vacances, les résidences et villages résidentiels de tourisme, les loueurs de meublés de tourisme et de chambres d'hôtes et les terrains de camping (CESEDA, R. 814-1). Les règles de la taxe de séjour et des documents d'un hébergement sont réunies dans « Hébergement, chantiers et location » (« Hébergement »). »
 - **Ce sur quoi repose la décision, aussi :** « CGCT lu le 10/12/2026 (codes.droit.org, édition du 29/11/2026) : R. 2333-51, cité pour le contenu de l'état, a été abrogé par le décret n° 2019-1062 du 16/10/2019 (lu à travers un commentaire publié ; le décret n'a pas été lu au Journal officiel) ; le contenu de la déclaration est à L. 2333-34, III ; la taxe est perçue avant le départ, même quand le paiement est différé (L. 2333-33). Barèmes applicables pour 2026 et pour 2027 (collectivites-locales.gouv.fr). CESEDA, R. 814-1 à R. 814-3 : lus le 10/12/2026 (édition du 21/11/2026) ; les fiches se gardent six mois. CGI, 261 D, 4° : lu le 10/12/2026 (R76). »
 - **Questions au professionnel, aussi :** « Réponse lue à la troisième question : le contenu de l'état est celui de L. 2333-34, III ; la règle cite L. 2333-34, III depuis le 13/12/2026 (C3 de `etudes/partie-08.md`, option recommandée). » ; « Une nuitée d'un logement meublé qui n'offre pas trois des quatre prestations est exonérée (CGI, 261 D, 4°) : depuis le 13/12/2026, le point 1 suit les prestations de l'hébergement (C7 de `etudes/partie-08.md`, option recommandée ; R76). »
 
@@ -1093,7 +1093,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. La fiche d'un service porte la case « Travaux dans un logement », recopiée sur la ligne ; elle seule ouvre le taux intermédiaire ou réduit du territoire (10 % ou 5,5 % en métropole continentale, 2,1 % dans les départements d'outre-mer), seulement si le devis ou la facture porte la mention par laquelle le client certifie les conditions, acceptée avec le devis ou portée sur la facture, copiée mot pour mot du modèle publié au BOFiP à la date du devis, avec sa référence. En Corse, tout travail immobilier est à 10 % sans mention ; la mention ne sert qu'au taux de 5,5 %. L'établissement en garde la copie, archivée avec le document.
 6. Assurance professionnelle (assureur, contrat, couverture géographique) : obligatoire pour émettre un devis ou une facture dans un établissement « Chantiers », facultative ailleurs.
 7. Exemple : devis de 20 000,00 € TTC à 10 % ; situation à 60 % : 12 000,00 € TTC, TVA 1 090,91 €, HT 10 909,09 € ; retenue de 5 % : 600,00 € ; net à payer 11 400,00 €.
-8. Règles : `prix-et-tva.md` (« Chantiers », « Taux de TVA »), `documents-de-vente.md` (« Chantiers », « Identité imprimée »), `paiements-et-avoirs.md`, `emails-audit-fichiers.md` (copie de la mention de certification).
+8. Règles : « Prix et TVA des ventes » (« Chantiers », « Taux de TVA »), « Documents de vente » (« Chantiers », « Identité imprimée »), « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus » (copie de la mention de certification).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1116,7 +1116,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 8).**
 
-- **Ce que PILIQI fait, aussi :** « La mention de certification est le modèle du BOFiP en vigueur à la date du document, deux mentions pour deux taux ; un acompte d'un devis certifié prend le taux réduit ; une certification donnée ensuite de bonne foi se régularise par un avoir et une nouvelle facture (R78) ; les cas sans certification (moins de 1 000 € TTC, urgence, attestation annuelle d'un opérateur) sont proposés à l'éditeur (C2). L'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (R79). Avenants, réception, opposition, caution et consignation suivent R80. Les règles des chantiers sont réunies dans `hebergement-chantiers-location.md` (« Chantiers »). »
+- **Ce que PILIQI fait, aussi :** « La mention de certification est le modèle du BOFiP en vigueur à la date du document, deux mentions pour deux taux ; un acompte d'un devis certifié prend le taux réduit ; une certification donnée ensuite de bonne foi se régularise par un avoir et une nouvelle facture (R78) ; les cas sans certification (moins de 1 000 € TTC, urgence, attestation annuelle d'un opérateur) sont proposés à l'éditeur (C2). L'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (R79). Avenants, réception, opposition, caution et consignation suivent R80. Les règles des chantiers sont réunies dans « Hébergement, chantiers et location » (« Chantiers »). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-LETTRE-000280 et BOI-TVA-LIQ-30-20-90-40 (versions du 09/09/2026) : lus le 10/12/2026. Code des assurances, L. 241-1, L. 241-2, L. 243-2, A. 243-2 et A. 243-3 : lus le 10/12/2026 (codes.droit.org, édition du 20/08/2026). Loi n° 71-584 du 16/07/1971, art. 1 à 3 : lus dans le texte définitif adopté le 30/06/1971 (senat.fr) ; le maître de l'ouvrage consigne la retenue, sauf caution, et les sommes consignées sont versées à l'entrepreneur un an après la réception, sauf opposition motivée notifiée à la caution ou au consignataire. Fiche 390-13 de la Caisse des dépôts. »
 - **Questions au professionnel, aussi :** « Réponse lue à la deuxième question : l'attestation d'assurance décennale se joint aux devis et aux factures des travaux soumis (code des assurances, L. 243-2) ; les mentions restent sur tout document d'un établissement « Chantiers ». » ; « Le point 3 fait encaisser la retenue un an après la réception « sauf caution bancaire ou consignation » ; la loi libère aussi la somme consignée un an après la réception, par le consignataire : la lecture retenue (une retenue consignée s'encaisse à son échéance, avec le payeur « Consignataire ») est-elle juste ? »
 
@@ -1137,7 +1137,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le motif s'imprime sur le ticket ou la facture, par exemple « Exonération de TVA, article L. 213-98 du CIBS ». Une ligne exonérée n'a pas de TVA : son HT est son TTC.
 2. Premiers motifs : soins à finalité thérapeutique des professions de santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes (L. 213-98) ; prothèses dentaires (L. 213-100) ; enseignement scolaire, supérieur et organismes listés (L. 213-87 à L. 213-89) ; location d'un logement, hors hébergement (L. 231-21). Les autres (formation professionnelle continue, organismes sans but lucratif, assurance, opérations bancaires) s'ajoutent, chacun relu dans le CIBS. Chaque motif porte sa mention, sa date de début et, le cas échéant, de fin. La société déclare un motif à une date d'effet et le retire à une date qui n'est jamais avant le dernier document qui le porte ; elle peut le redéclarer ensuite. Le régime « activité exonérée » ne se choisit qu'avec au moins un motif déclaré.
 3. Les professionnels de santé gardent leur logiciel agréé SESAM-Vitale pour les feuilles de soins électroniques et le tiers payant. PILIQI rapproche à la banque les recettes de l'Assurance maladie et leur sert pour le reste : réception des factures électroniques, charges, ventes au patient hors tiers payant, ventes taxées, cabinet.
-4. Règles : `prix-et-tva.md` (« Ventes exonérées et franchise »), `societe-et-etablissements.md` (« Limites connues »), `facture-electronique.md`.
+4. Règles : « Prix et TVA des ventes » (« Ventes exonérées et franchise »), « Société et établissements » (« Limites connues »), « Facture électronique (SUPER PDP) ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1170,7 +1170,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Une ligne « Débours » est une somme payée au nom et pour le compte du client, refacturée au centime près sur justificatif, avec la référence de sa pièce.
 2. Elle n'a ni TVA ni remise ; elle s'ajoute au total à payer, sans entrer dans le TTC des ventes ni dans aucun calcul de TVA. Elle n'entre dans aucune ligne de la CA3, ni dans le prorata, les plafonds de la franchise ou le rythme de la CA3 ; un encaissement lui donne sa part, sans TVA (S19).
 3. Exemple : un garage refacture 29,76 € de carte grise et 120,00 € TTC de main-d'œuvre à 20 % : TVA 20,00 € seulement sur la main-d'œuvre ; total 149,76 €.
-4. Règles : `prix-et-tva.md` (« Sommes hors vente »), `documents-de-vente.md`.
+4. Règles : « Prix et TVA des ventes » (« Sommes hors vente »), « Documents de vente ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1198,7 +1198,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Un établissement qui ne coche pas « Objets d'occasion » n'a ni livre de police, ni rachat, ni dépôt-vente, ni vente sur la marge.
 2. La base refuse la case « Objets d'occasion » sans « Revente d'articles ».
-3. Règles : `societe-et-etablissements.md` (« Activités de l'établissement »), `achats-et-stock.md` (« Livre de police et objets d'occasion »).
+3. Règles : « Société et établissements » (« Activités de l'établissement »), « Achats et stock » (« Livre de police et objets d'occasion »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1230,7 +1230,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Dans un établissement, l'avertissement et le refus ne donnent aucun montant ni aucun autre établissement ; le cumul ne se lit que dans l'espace de la société, par qui voit la TVA de la société.
 4. La vente en ligne en France ne demande rien de plus : facture ou ticket de l'établissement qui expédie, e-reporting des ventes aux particuliers.
 5. Exemple : 9 500 € déjà vendus en Belgique et en Allemagne ; une commande de 800 € vers Liège est refusée (10 300 €) ; une commande de 400 € passe (9 900 €). 14 000 € de ventes à distance en 2026 : toute vente à distance de 2027 est refusée dès janvier.
-6. Règles : `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union »), `isolation-et-lectures.md` (lecture permise du cumul).
+6. Règles : « Territoires et ventes hors de France » (« Vente à distance dans l'Union »), « Isolation des sociétés et des établissements, lectures permises hors portée » (lecture permise du cumul).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1250,7 +1250,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 7).**
 
-- **Ce que PILIQI fait, aussi :** « La page « Ventes à distance dans l'Union » de l'espace de la société (N7.8 de l'étude de la partie 7) montre, à qui y voit la TVA de la société, le cumul de l'année précédente et de l'année en cours, la case datée du propriétaire et son historique, dans la lecture déjà permise par `isolation-et-lectures.md` ; elle lit une table de totaux par mois, jamais les documents. »
+- **Ce que PILIQI fait, aussi :** « La page « Ventes à distance dans l'Union » de l'espace de la société (N7.8 de l'étude de la partie 7) montre, à qui y voit la TVA de la société, le cumul de l'année précédente et de l'année en cours, la case datée du propriétaire et son historique, dans la lecture déjà permise par « Isolation des sociétés et des établissements, lectures permises hors portée » ; elle lit une table de totaux par mois, jamais les documents. »
 - **Questions au professionnel, aussi :** « Une vente à distance compte-t-elle au seuil à la date de sa facture, ou à celle de la livraison ? »
 
 **Complément (partie 12).**
@@ -1332,9 +1332,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
     - une boutique de Lyon expédie un article de 120,00 € TTC à Gustavia : le client paie 100,00 €, sans TVA ;
     - une quincaillerie de Cayenne vend 100,00 € : aucune TVA, total 100,00 €.
 12. Règles :
-    - `prix-et-tva.md` : « Taux de TVA », « Sommes enregistrées » ; `territoires-et-ventes-hors-de-france.md` : « Territoires », « Natures d'opération », « Preuves d'export et de livraison » ;
-    - `societe-et-etablissements.md` : « Territoires », « Régime de TVA obligatoire », « Numéro d'identification TGCA », « Contrôle de chaque établissement », « Limites connues » ;
-    - `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md`.
+    - « Prix et TVA des ventes » : « Taux de TVA », « Sommes enregistrées » ; « Territoires et ventes hors de France » : « Territoires », « Natures d'opération », « Preuves d'export et de livraison » ;
+    - « Société et établissements » : « Territoires », « Régime de TVA obligatoire », « Numéro d'identification TGCA », « Contrôle de chaque établissement », « Limites connues » ;
+    - « Documents de vente », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Charges et TVA », « Facture électronique (SUPER PDP) », « Outillage », « Vendeurs et tableau de bord ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1408,7 +1408,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Il produit le livre des recettes (chronologique, ventes de moins de 76 € regroupées par jour) et, s'il vend des marchandises ou de l'hébergement, le registre des achats, par période, en PDF et en tableur.
 2. Ils se téléchargent dans « Télécharger les documents », comme les autres documents par période.
-3. Règles : `emails-audit-fichiers.md` (« Téléchargement des documents par période »).
+3. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1432,7 +1432,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - **Ce que PILIQI fait, aussi :**
   - « Le registre des achats reprend aussi les charges validées dont le type est un achat de marchandises, de denrées ou de fournitures (types de charge marqués « achat »), pour le restaurateur et l'hébergeur qui n'ont pas coché « Revente d'articles » (R103). »
   - « Un remboursement noté entre au livre des recettes en négatif, à sa date, avec son mode, les espèces distinguées (R96). »
-- **Règles, aussi :** « `emails-audit-fichiers.md` (« Téléchargement des documents par période »), `comptabilite.md` (« Micro-entrepreneur »). »
+- **Règles, aussi :** « « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période »), « Comptabilité de la société » (« Micro-entrepreneur »). »
 - **Ce sur quoi repose la décision, aussi :** « Code de commerce, L. 123-28 (« marchandises, objets, fournitures et denrées à emporter ou à consommer sur place, ou de fournir le logement »), relu le 12/12/2026 dans le recueil des normes comptables de l'ANC (version du 1er janvier 2025). »
 - **Questions au professionnel, aussi :** « Un restaurateur, qui vend des denrées à consommer sur place, doit-il tenir le registre des achats (L. 123-28), alors que la règle le donne au micro-entrepreneur « s'il vend des marchandises ou de l'hébergement » ? »
 
@@ -1455,7 +1455,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Une association assujettie est acceptée comme toute entreprise. Ses ventes exonérées passent par les motifs (D7). Le courrier recommandé part au nom de son représentant, à l'adresse officielle de son siège lue au répertoire Sirene, quand le registre national des entreprises ne la connaît pas (décision de l'éditeur).
 4. Refusées à l'inscription, avec la raison : une personne morale de droit public soumise au droit administratif (catégorie de niveau I « 7 », par exemple une commune ou un établissement public administratif) ; un assujetti unique à la TVA (catégorie « 2800 »). Une personne morale de droit public soumise au droit commercial (niveau I « 4 », par exemple un établissement public industriel et commercial, une régie) est acceptée.
 5. La taille ne change que la date d'entrée dans la facture électronique (D2) et le rythme de la CA3 (S16).
-6. Règles : `inscription-et-verification.md` (« Vérification de la société »), `societe-et-etablissements.md` (« Identité et réglages communs »), `documents-de-vente.md`.
+6. Règles : « Inscription et vérification de la société » (« Vérification de la société »), « Société et établissements » (« Identité et réglages communs »), « Documents de vente ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1490,7 +1490,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le contrôle d'un cabinet à l'inscription accepte 69.20Y ou 69.20Z. Il en va de même du SIREN de l'expert-comptable que déclare une société. Un code absent ou d'une autre nomenclature est contrôlé par l'éditeur.
 2. Les avertissements du code d'activité et les cases proposées pour chaque établissement se fondent sur une table versionnée des codes des deux nomenclatures.
 3. Le code d'activité ne bloque que le cabinet (69.20Y ou 69.20Z exigé) et la personne morale de droit public administratif (D13). Ailleurs, il propose les activités de l'établissement et affiche des avertissements.
-4. Règles : `societe-et-etablissements.md` (« Code d'activité »), `cabinets.md` (« Cabinets d'expertise comptable »), `isolation-et-lectures.md`.
+4. Règles : « Société et établissements » (« Code d'activité »), « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1523,7 +1523,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Remboursement forfaitaire agricole : ses documents portent « TVA non applicable, franchise agricole, article L. 255-10 du CIBS ». La page TVA liste les encaissements de l'année de ses livraisons de biens à des assujettis, restitutions déduites ; l'exploitant en retire les ventes à un agriculteur franchisé, ajoute ses livraisons intra-européennes à une personne morale non assujettie et applique la règle des animaux de boucherie et de charcuterie.
 5. Le choix du remboursement forfaitaire et son aide préviennent que la vente sur un marché à place fixe avec du personnel dédié, dans un établissement agencé pour la vente au détail, sous une marque avec de la publicité, ou de biens transformés par des méthodes industrielles, sort de la franchise agricole et est taxable, sauf usage habituel et normal de l'agriculture : une société qui en fait choisit un régime qui les taxe.
 6. Régime simplifié agricole : formulaire 3517-AGR-SD (CA12A), calendrier et acomptes relus sur impots.gouv.fr au lot qui les code.
-7. Règles : `catalogue.md` (« Article fabriqué ou préparé par l'entreprise »), `societe-et-etablissements.md` (« Identité et réglages communs »), `prix-et-tva.md` (« Taux de TVA »), `tva-exigible-et-regimes.md` (« Régime de TVA daté »), `documents-de-vente.md` (mentions).
+7. Règles : « Clients, produits, fournisseurs » (« Article fabriqué ou préparé par l'entreprise »), « Société et établissements » (« Identité et réglages communs »), « Prix et TVA des ventes » (« Taux de TVA »), « TVA exigible et régimes de TVA » (« Régime de TVA daté »), « Documents de vente » (mentions).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1556,7 +1556,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le propriétaire du cabinet le désigne seul, dossier par dossier, en composant l'équipe.
 3. Le signataire signe seul pour le cabinet la lettre de mission, l'attestation de présentation, les rapports et les attestations. Il fait seul la clôture définitive de l'exercice, vise la révision au niveau 3 et tient la vigilance du dossier. Chaque télétransmission et chaque dépôt de DSN se fait au titre de son mandat.
 4. Dans un petit cabinet, l'expert-comptable seul est signataire et fait tout le travail : supervision et revue par la même personne sont permises.
-5. Règles : `cabinets.md` (« Équipe du cabinet », « Signataire »).
+5. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », « Signataire »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1585,7 +1585,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Le propriétaire peut déclarer la qualité « professionnel autorisé à exercer partiellement » avec le n° d'inscription et le conseil régional. L'éditeur la vérifie.
 2. La base refuse cette qualité comme signataire d'un dossier. Il prend tout autre rôle.
-3. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre).
+3. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », qualité d'un membre).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1616,7 +1616,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Sans signataire valable (aucun signataire, ou signataire radié ou suspendu), le dossier refuse : toute validation, toute CA3 envoyée ou télétransmise, tout visa, toute clôture, toute publication et toute signature.
 2. Le propriétaire en est prévenu dans son « À faire ». La liste d'étapes du propriétaire montre « Déclarer les experts-comptables du cabinet » tant qu'aucun membre inscrit n'est vérifié.
 3. Un propriétaire non inscrit peut créer le cabinet et ses dossiers ; le cabinet ne produit qu'avec un signataire inscrit et vérifié (EQ7).
-4. Règles : `cabinets.md` (« Équipe du cabinet », « Sans signataire valable »).
+4. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », « Sans signataire valable »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1644,7 +1644,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Sur la page de l'équipe, un avis prévient le propriétaire quand ses membres actifs non inscrits qui ont un rôle comptable, stagiaires exclus, dépassent quinze fois ses membres inscrits et vérifiés.
 2. L'avis ne bloque aucun geste.
-3. Règles : `cabinets.md` (« Équipe du cabinet »).
+3. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1674,7 +1674,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Dossiers, équipes, rôles et leur historique se gardent 10 ans, sans purge, même après la fin du lien ou le retrait d'un membre, hors les effacements listés et la vigilance. La vigilance d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) se garde cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; le reste du dossier garde ses dix ans (R184, option recommandée).
 2. Le cabinet est responsable du traitement des données de ses dossiers.
 3. À confirmer au regard du RGPD (minimisation des données).
-4. Règles : `cabinets.md` (« Dossiers du cabinet »), `caisse-et-clotures.md`.
+4. Règles : « Cabinets d'expertise comptable » (« Dossiers du cabinet »), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1690,7 +1690,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 13).**
 
 - **Ce que PILIQI fait, aussi :** « 5. La fin de la relation est la date que le propriétaire ou le signataire note dans le dossier ; l'« À faire » du propriétaire la lui demande à la fin d'un lien. 6. L'effacement se fait par une seule fonction, inscrite au journal d'audit du cabinet, par une tâche planifiée filtrée par cabinet ; il entre dans la liste fermée des effacements. 7. PILIQI est le sous-traitant du cabinet, qui répond de sa vigilance (R183). »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (« Dossiers du cabinet », partie de `cabinets.md` mise à part le 13/12/2026), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (« Dossiers du cabinet », partie de « Cabinets d'expertise comptable » mise à part le 13/12/2026), « Caisse et clôtures » (« Seules s'effacent »). »
 - **Ce sur quoi repose la décision, aussi :** « CMF, L. 561-12, lu mot pour mot le 13/12/2026 (édition du 20/11/2026 de codes.droit.org) : « Sous réserve de dispositions plus contraignantes, les personnes mentionnées à l'article L. 561-2 conservent pendant cinq ans à compter de la clôture de leurs comptes ou de la cessation de leurs relations avec eux les documents et informations, quel qu'en soit le support, relatifs à leurs relations d'affaires ou clients occasionnels, ainsi qu'aux mesures de vigilance mises en œuvre. » Aucune disposition lue n'impose plus de cinq ans pour la vigilance ; les dix ans du code de commerce visent les livres et pièces comptables. Règlement (UE) 2024/1624, art. 77, applicable à partir du 10/07/2027 : cinq ans après la fin de la relation, la transaction occasionnelle ou le refus de nouer la relation, puis effacement des données personnelles, lu en résumé le 13/12/2026, à confirmer. »
 - **Questions au professionnel, aussi :** « Après cinq ans, la vigilance d'un client parti doit-elle s'effacer (RGPD, art. 5, § 1, c et e), ou la responsabilité du cabinet justifie-t-elle de la garder dix ans ? »
 
@@ -1710,7 +1710,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Il n'existe aucun rôle de lecteur externe.
 2. Si un tel accès est un jour voulu, c'est le client qui le donne, par un compte de sa société.
-3. Règles : `cabinets.md` (un compte d'un cabinet appartient au cabinet ; les comptes d'une société, par `comptes-et-equipe.md`).
+3. Règles : « Cabinets d'expertise comptable » (un compte d'un cabinet appartient au cabinet ; les comptes d'une société, par « Comptes et équipe »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1745,7 +1745,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Il n'est jamais signataire et ne signe rien.
 3. PILIQI lui propose de déclarer sa qualité avec le numéro d'inscription déjà vérifié du cabinet quand il est inscrit.
 4. La liste d'étapes du propriétaire montre « Créer vos membres et déclarer vos experts-comptables » tant qu'aucun membre inscrit n'est vérifié.
-5. Règles : `cabinets.md` (« Équipe du cabinet »), `comptes-et-equipe.md` (transmission de la propriété).
+5. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet »), « Comptes et équipe » (transmission de la propriété).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1777,7 +1777,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Sans signataire valable, rien ne part (EQ3). Une CA3 ne part qu'après l'accord du client, donné par le propriétaire du client avec la double authentification.
 3. Le chef de mission valide la CA3 et l'envoie au client pour accord ; il la télétransmet après cet accord. Le collaborateur comptable la prépare sans la valider ni l'envoyer.
 4. Le gestionnaire de paie établit la paie et dépose la DSN, au titre du mandat du signataire.
-5. Règles : `cabinets.md` (« Signataire », rôles d'un dossier), `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+5. Règles : « Cabinets d'expertise comptable » (« Signataire », rôles d'un dossier), « Charges et TVA » (« Déclaration de TVA (CA3) »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1793,13 +1793,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 13).**
 
 - **Ce que PILIQI fait, aussi :** « 6. La télétransmission passe par le partenaire EDI de PILIQI (R185) ; la page de la CA3 et l'accord du client disent « Télétransmise par [partenaire EDI] au titre du mandat de [nom du signataire], [sa qualité vérifiée]. » (R181). 7. Une télétransmission se refuse tant que la lettre de mission du dossier n'est pas signée des deux côtés (R181). 8. PILIQI ne reçoit jamais les identifiants de l'espace professionnel du client ni ceux du cabinet ; le dossier peut noter, pour mémoire, la désignation du cabinet comme administrateur suppléant (R181). »
-- **Règles, aussi :** « `declaration-de-tva.md` (« Déclaration de TVA (CA3) », partie de « Charges et TVA »), `equipe-du-cabinet.md` (« Signataire »), `inscription-et-verification.md` (fournisseurs externes). »
+- **Règles, aussi :** « « Déclaration de TVA » (« Déclaration de TVA (CA3) », partie de « Charges et TVA »), « Équipe et dossiers du cabinet » (« Signataire »), « Inscription et vérification de la société » (fournisseurs externes). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-DJC-EXPC-20-40-20 (en vigueur depuis le 12/05/2021), § 20, 30 et 40, lu le 13/12/2026 : seule une personne qui a la qualité de partenaire EDI transmet, désignée par convention ; l'entreprise choisit librement l'auteur de la télétransmission. Fiche DGFiP « L'entreprise et son expert-comptable » (07/04/2026), lue le 13/12/2026 : l'expert-comptable est administrateur suppléant des services de sa mission. »
 
 **Complément (partie 18).**
 
 - **Ce que PILIQI fait, aussi :** « 9. Le point 4 se lit : le gestionnaire de paie établit la paie hors de PILIQI, dans le logiciel du cabinet (Q18.1 de `etudes/partie-18.md`, option recommandée) ; dans PILIQI, il dépose les pièces de paie dans la société et note le dépôt de la DSN fait hors de PILIQI, avec son compte rendu, au titre du mandat du signataire, pour les seuls établissements employeurs que le lien ouvre (R280, R281). Le canal par lequel une DSN partirait de PILIQI reste à l'éditeur (Q18.2 de `etudes/partie-18.md`, ouverte) : tant qu'il n'est pas choisi, aucune DSN ne part de PILIQI. »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Paie », « DSN »), `tableau-de-bord.md`. »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Paie », « DSN »), « Vendeurs et tableau de bord ». »
 - **Ce sur quoi repose la décision, aussi :** « Code de la sécurité sociale, édition de codes.droit.org (dernière modification du 11/12/2026), lu le 13/12/2026 : R. 133-43 (le tiers déclarant est « choisi par l'employeur » ; la déclaration de sa mission est réputée accomplie par son dépôt de la DSN ; mandat présumé des personnes de l'art. 22 de l'ordonnance n° 45-2138, II, 1°) ; R. 133-14 et R. 243-6 (DSN au 5 ou au 15, reportée au jour ouvrable suivant). »
 - **Questions au professionnel, aussi :** « Le cabinet tiers déclarant doit-il déposer avec son propre compte sur net-entreprises.fr, ou un partenaire de PILIQI pourrait-il déposer en son nom ? »
 
@@ -1822,7 +1822,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le n° d'inscription est unique dans le cabinet, jamais dans tout le logiciel : un même expert-comptable peut exercer dans plusieurs structures.
 4. La radiation ou la suspension, constatée par l'annuaire ou par l'éditeur, retire la qualité vérifiée et, dans la même transaction, chaque rôle de signataire. Le propriétaire et l'équipe de chaque dossier touché en sont prévenus.
 5. Le client ne voit que la qualité vérifiée du signataire de son dossier. Un titre déclaré et non vérifié ne sort jamais du cabinet.
-6. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre), `isolation-et-lectures.md`.
+6. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », qualité d'un membre), « Isolation des sociétés et des établissements, lectures permises hors portée ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1854,7 +1854,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La signature demande la double authentification, redemandée à chaque signature.
 3. Le signataire signe seul la lettre de mission pour le cabinet, l'attestation de présentation, les rapports et les attestations.
 4. Le document signé est figé, avec l'empreinte de son PDF.
-5. Règles : `cabinets.md` (« Signataire »), `connexion-et-securite.md` (« Double authentification »).
+5. Règles : « Cabinets d'expertise comptable » (« Signataire »), « Connexion et sécurité des comptes » (« Double authentification »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1869,8 +1869,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 17).**
 
-- **Ce que PILIQI fait, aussi :** « Tant que l'éditeur n'a pas accepté de service de signature électronique qualifiée (`outillage.md`, services extérieurs ; `cahier/5`, L67 et L69), la signature d'un document du cabinet (lettre de mission, attestation) est celle-ci, avec la double authentification redemandée et l'empreinte du PDF. Le propriétaire du client signe sa lettre de mission de la même façon, dans « Mon cabinet », son nom et sa qualité tapés (R263). Une lettre signée hors de PILIQI se dépose en PDF, avec la date de la signature du client. »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (« Lettre de mission »), `connexion-et-securite.md`, `comptes-et-equipe.md`. »
+- **Ce que PILIQI fait, aussi :** « Tant que l'éditeur n'a pas accepté de service de signature électronique qualifiée (« Outillage », services extérieurs ; `cahier/5`, L67 et L69), la signature d'un document du cabinet (lettre de mission, attestation) est celle-ci, avec la double authentification redemandée et l'empreinte du PDF. Le propriétaire du client signe sa lettre de mission de la même façon, dans « Mon cabinet », son nom et sa qualité tapés (R263). Une lettre signée hors de PILIQI se dépose en PDF, avec la date de la signature du client. »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (« Lettre de mission »), « Connexion et sécurité des comptes », « Comptes et équipe ». »
 - **Questions au professionnel, aussi :** « La signature du propriétaire du client, par la double authentification, son nom et sa qualité tapés, vaut-elle signature électronique de la lettre de mission (C. civ., art. 1366 et 1367, non relus) ? »
 
 **Complément (partie 23).**
@@ -1894,7 +1894,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La qualité de stagiaire n'est jamais admise pour le signataire : la base refuse.
 2. La qualité de stagiaire ne se vérifie pas et n'ouvre aucun droit.
 3. Le stagiaire prend tout autre rôle (collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste).
-4. Règles : `cabinets.md` (« Équipe du cabinet », qualité d'un membre).
+4. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », qualité d'un membre).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1923,7 +1923,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le signataire tient la vigilance du dossier : identification du client et de son bénéficiaire effectif, niveau de risque, décision d'accepter ou de garder la mission.
 2. Le chef de mission et le collaborateur comptable y déposent les éléments qu'ils recueillent, sans la lire.
 3. La lettre de mission ne se signe qu'une fois l'identification et le niveau de risque enregistrés. Avec la vigilance (M17, deuxième lot), cette règle s'applique ; avant ce lot, le dossier sans lettre signée reste signalé en rouge.
-4. Règles : `cabinets.md` (« Signataire »).
+4. Règles : « Cabinets d'expertise comptable » (« Signataire »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1939,7 +1939,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 13).**
 
 - **Ce que PILIQI fait, aussi :** « 5. Pour un client lié, le signataire reprend d'un geste, dans la vigilance du dossier, l'identité légale du client lue au registre national des entreprises ou au répertoire Sirene, avec sa source et sa date ; le bénéficiaire effectif se saisit, PILIQI ne lisant pas son registre. »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (« Signataire », vigilance), `isolation-cabinets.md` (« Espace d'un cabinet d'expertise comptable vérifié et actif »). »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (« Signataire », vigilance), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Espace d'un cabinet d'expertise comptable vérifié et actif »). »
 - **Ce sur quoi repose la décision, aussi :** « CMF, L. 561-5, I à V, lu le 13/12/2026 (édition du 20/11/2026 de codes.droit.org) : identification et vérification de l'identité du client et du bénéficiaire effectif avant l'entrée en relation ; vérification pendant l'établissement de la relation quand le risque de blanchiment paraît faible (IV). CMF, R. 561-5, lu le 13/12/2026 : pour une personne morale, forme, dénomination, immatriculation et adresse du siège. »
 
 ## EQ13 · Personne politiquement exposée ou pays listé
@@ -1958,7 +1958,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Pour un client PPE ou d'un pays listé, accepter ou garder la mission demande, en plus de la décision du signataire, l'accord du responsable du dispositif ou du propriétaire, inscrit au journal du dossier.
 2. Le responsable du dispositif est désigné par le propriétaire parmi les membres actifs, un à la fois. Tant que personne n'est désigné, c'est le propriétaire.
 3. Il lit la fiche et la vigilance de tous les dossiers, et rien d'autre de ces dossiers.
-4. Règles : `cabinets.md` (« Équipe du cabinet », responsable du dispositif anti-blanchiment).
+4. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », responsable du dispositif anti-blanchiment).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -1986,7 +1986,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La vigilance d'un dossier ne se lit que par le signataire, le responsable du dispositif et le propriétaire. Le client ne la voit jamais.
 2. PILIQI n'a aucun champ, case ni statut de déclaration de soupçon, et n'envoie rien à TRACFIN.
-3. Règles : `cabinets.md` (« Équipe du cabinet »), `isolation-et-lectures.md` (la vigilance n'est jamais lue depuis la société du client).
+3. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet »), « Isolation des sociétés et des établissements, lectures permises hors portée » (la vigilance n'est jamais lue depuis la société du client).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2015,7 +2015,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Un membre ne voit que les dossiers où il a un rôle. Le propriétaire voit tous les dossiers en lecture, hors les données personnelles des salariés. Les honoraires et la rentabilité de tout le cabinet se lisent par le propriétaire, ceux d'un dossier par son signataire et son chef de mission.
 2. Les rôles partagent entre les membres ce que le client accorde au cabinet (les huit cases) ; ils ne l'étendent jamais. Le gestionnaire de paie et le juriste ne lisent pas les pièces des établissements.
 3. Le client ne lit de l'équipe que les noms et les rôles sur son dossier, et la qualité vérifiée du signataire.
-4. Règles : `cabinets.md` (« Équipe du cabinet », « Un membre du cabinet ne voit que les dossiers où il a un rôle »), `isolation-et-lectures.md`.
+4. Règles : « Cabinets d'expertise comptable » (« Équipe du cabinet », « Un membre du cabinet ne voit que les dossiers où il a un rôle »), « Isolation des sociétés et des établissements, lectures permises hors portée ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2031,13 +2031,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 13).**
 
 - **Ce que PILIQI fait, aussi :** « 5. Chaque membre du cabinet voit une fois, juste après la mise en service de sa double authentification, le rappel du secret professionnel et de la discrétion ; « J'ai lu » s'inscrit au journal d'audit du cabinet, la fiche du membre en dit la date, et un texte changé par l'éditeur se remontre à chacun (R183, Q13.4 option recommandée). 6. Chaque membre voit son rôle sur chacun de ses dossiers ; un geste que son rôle n'ouvre pas, demandé quand même, est refusé par « Votre rôle dans ce dossier ne permet pas de [geste]. ». »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (partie de `cabinets.md` mise à part le 13/12/2026), `connexion-et-securite.md` (« Double authentification »), `isolation-cabinets.md`. »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (partie de « Cabinets d'expertise comptable » mise à part le 13/12/2026), « Connexion et sécurité des comptes » (« Double authentification »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés ». »
 - **Ce sur quoi repose la décision, aussi :** « Ordonnance n° 45-2138, art. 21, relu mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : le secret professionnel y est imposé aux experts-comptables, aux salariés des articles 83 ter et 83 quater, aux experts-comptables stagiaires et aux professionnels autorisés à exercer partiellement ; les autres membres d'un cabinet n'y sont pas nommés. RGPD, art. 28, § 3, b : les personnes autorisées à traiter les données s'engagent à la confidentialité. »
 
 **Complément (partie 15).**
 
 - **Ce que PILIQI fait, aussi :** « 7. Les échanges avec le client (fils, messages, demandes, questions du dossier) suivent les dossiers et les rôles : tout membre de l'équipe du dossier y écrit, sauf la consultation, qui lit, et le propriétaire du cabinet lit sans écrire dans un dossier où il n'a pas de rôle (Q15.6 de l'étude de la partie 15, option recommandée) ; un échange marqué « Paie » ne se lit et ne s'écrit que par le gestionnaire de paie et le signataire, jamais par le propriétaire à ce seul titre (R221). »
-- **Règles, aussi :** « `echanges-cabinet-client.md` (partie de `cabinets.md` mise à part le 13/12/2026). »
+- **Règles, aussi :** « « Échanges entre le comptable et la société » (partie de « Cabinets d'expertise comptable » mise à part le 13/12/2026). »
 - **Ce sur quoi repose la décision, aussi :** « Décret n° 2012-432, art. 147 et 148, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) (https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf) : art. 147, « Sans préjudice de l'obligation au secret professionnel, les personnes mentionnées à l'article 141 sont soumises à un devoir de discrétion dans l'utilisation de toutes les informations dont elles ont connaissance dans le cadre de leur activité » ; art. 148, elles s'assurent que les collaborateurs auxquels elles confient des travaux ont une compétence appropriée et « qu'ils respectent les règles énoncées aux articles 142, 144, 146 et 147 » ; les modifications postérieures à mars 2024 sont à confirmer. »
 
 ## R1 · Dépôt de garantie gardé
@@ -2059,7 +2059,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Pour une facture restée due : un paiement de cette facture, du mode « Dépôt de garantie », imputé sur elle, jamais en espèces ; sa TVA suit la répartition des encaissements (S19).
 4. Le reste se rend. Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit ; la caisse et les grands totaux comptent à part les dépôts reçus, rendus et gardés et les indemnités (R3).
 5. Exemple : dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,00 € exigible ce jour-là), 80,00 € d'indemnité sans TVA, 300,00 € rendus.
-6. Règles : `prix-et-tva.md` (« Sommes hors vente »), `paiements-et-avoirs.md` (« Dépôts de garantie »), `documents-de-vente.md` (reçu d'indemnité), `caisse-et-clotures.md`.
+6. Règles : « Prix et TVA des ventes » (« Sommes hors vente »), « Paiements et avoirs, demandes répétées » (« Dépôts de garantie »), « Documents de vente » (reçu d'indemnité), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2076,7 +2076,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 8).**
 
-- **Ce que PILIQI fait, aussi :** « La part d'un versement qui dépasse les risques couverts n'est pas un dépôt : elle se reçoit comme un acompte du contrat, taxable dès son encaissement ; une empreinte de carte ne s'enregistre pas (R81). Les règles des dépôts de garantie sont réunies dans `hebergement-chantiers-location.md` (« Location »). »
+- **Ce que PILIQI fait, aussi :** « La part d'un versement qui dépasse les risques couverts n'est pas un dépôt : elle se reçoit comme un acompte du contrat, taxable dès son encaissement ; une empreinte de carte ne s'enregistre pas (R81). Les règles des dépôts de garantie sont réunies dans « Hébergement, chantiers et location » (« Location »). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-TVA-BASE-10-10-10 (publié le 11/05/2022), § 20 et § 30 : lus le 10/12/2026 ; les loueurs comprennent les dépôts dans leur base au moment où se réalise le risque qu'ils couvrent, « non-paiement des loyers à leur terme, remise en état des biens loués » (CE, 30/09/1981, n° 17343) ; exemple du § 30 : le dépôt gardé pour la remise en état d'un véhicule devient imposable, réputé TTC. BOI-TVA-BASE-10-10-50 (version du 11/12/2024) : lu le 10/12/2026 ; les sommes perçues par le bailleur pour libérer le preneur de son obligation de remise en état sont la contrepartie d'un service (§ 260) ; seules les véritables indemnités (§ 300) et l'indemnité qui paie la perte du bien à sa valeur vénale (§ 340) restent hors de la base. L'étude citait le § 186 et les § 245 à § 249 : ce sont les § 260 et § 340. »
 - **Questions au professionnel, aussi :** « Réponse lue à la seconde question : la doctrine tient pour imposable la part gardée pour une remise en état : PILIQI doit-il la taxer, au lieu d'en faire une indemnité hors du champ de la TVA ? »
 
@@ -2098,7 +2098,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Une régularisation qui désigne le ticket et le bordereau retire sa base HT et sa TVA de la ligne de leur taux et porte la base à la ligne des exportations hors de l'Union, sur la déclaration de la période du visa, où `TvaDeLaPeriode` la compte.
 4. Le visa et le remboursement au voyageur portent chacun leur jeton de demande répétée ; les remboursements de détaxe se comptent à part dans les grands totaux (R3).
 5. Exemple : un ticket de 1 200,00 € TTC à 20 % du 10/03 (TVA 200,00 €, HT 1 000,00 €), visa noté le 20/04 : la CA3 d'avril retire 1 000,00 € de base et 200,00 € de taxe de la ligne de 20 % et porte 1 000,00 € aux exportations.
-6. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »), `tva-exigible-et-regimes.md` (« TVA d'une période »), `paiements-et-avoirs.md`, `caisse-et-clotures.md`.
+6. Règles : « Territoires et ventes hors de France » (« Détaxe »), « TVA exigible et régimes de TVA » (« TVA d'une période »), « Paiements et avoirs, demandes répétées », « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2133,7 +2133,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Chaque mois et chaque exercice de l'établissement ont une clôture signée, écrite une seule fois, numérotée, qui ne se modifie ni ne se supprime, produite au lendemain de leur dernière clôture du jour ; elle additionne leurs clôtures du jour sans rien recalculer et garde les grands totaux à sa fin ; l'exercice clos donne une archive signée, conservée dix ans.
 2. Grands totaux perpétuels de l'établissement, en centimes, depuis sa première vente, jamais remis à zéro, chacun à part : ventes TTC, avoirs en moins ; ventes en valeur absolue, avoirs comptés en plus ; TTC et TVA par taux (à Saint-Martin, par taux de TGCA) ; TTC et TVA de la marge, par taux ; acomptes ; débours ; taxe de séjour ; dépôts de garantie reçus, rendus et gardés ; indemnités ; encaissements par mode, contre-passations déduites ; crédits d'avoir utilisés ; remboursements de détaxe.
-3. Règles : `caisse-et-clotures.md` (« Clôtures du mois et de l'exercice »).
+3. Règles : « Caisse et clôtures » (« Clôtures du mois et de l'exercice »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2163,7 +2163,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La société note chaque CA3 déposée : sa période, sa ligne 27 (crédit à reporter), sa TVA nette due, sa date de dépôt et l'accusé de la DGFiP en pièce jointe.
 2. Seuls le propriétaire et l'expert-comptable déclaré qui voit la TVA de la société la notent, avec la double authentification ; la note porte son jeton de demande répétée, s'inscrit au journal d'audit et ne s'efface jamais ; une erreur se corrige par une nouvelle note de la même période, avec un motif, la dernière valant.
 3. La période est alors déclarée : la page TVA montre le montant noté et son écart avec l'estimation, et sa ligne 27 ancre la chaîne du crédit.
-4. Règles : `charges-et-tva.md` (« CA3 notée »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
+4. Règles : « Charges et TVA » (« CA3 notée »), « TVA exigible et régimes de TVA » (« TVA d'une période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2198,7 +2198,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - si aucune adresse n'est lisible, la société se crée sans qu'aucun courrier ne parte : l'éditeur en est prévenu, et le dépôt de pièces s'ouvre aussitôt (décision de l'éditeur) ;
    - l'inscription garde le SIREN 30 jours au plus après son dernier courrier, ou après la création de la société si aucun courrier n'est parti, et tant que des pièces déposées attendent la décision de l'éditeur (décision de Claude) ;
    - la procédure de l'éditeur sur pièces ne valide jamais la société : après l'examen des pièces, elle fait partir un courrier, avec un nouveau code, à l'adresse du siège que montre l'extrait, ou refuse l'inscription, le code restant la seule preuve (décision de Claude).
-4. Règles : `societe-et-etablissements.md` (« À la création, PILIQI propose la liste des établissements actifs… », « Un établissement en diffusion partielle… »), `inscription-et-verification.md` (« Courrier recommandé », « Validation »).
+4. Règles : « Société et établissements » (« À la création, PILIQI propose la liste des établissements actifs… », « Un établissement en diffusion partielle… »), « Inscription et vérification de la société » (« Courrier recommandé », « Validation »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2233,7 +2233,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Au-dessus du bouton, une information courte (responsable du traitement, finalités, base légale, durées, droits, contact) renvoie à la politique de confidentialité.
 3. Avant le bouton qui crée la société, un récapitulatif permet de revoir et de corriger chaque donnée ; aussitôt après, un e-mail accuse réception (société créée, courrier parti, lien de la page « Vérification »).
 4. Chaque page publique porte en pied : Mentions légales, Politique de confidentialité, Conditions générales d'utilisation, Aide.
-5. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `ecrans.md` (« Chaque page publique… »).
+5. Règles : « Comptes et équipe » (« Inscription d'une société »), « Écrans » (« Chaque page publique… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2267,7 +2267,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le premier mot de passe d'un compte créé par la société (son identifiant, hors l'expert-comptable de la société et les membres d'un cabinet, qui ne l'ont jamais pour mot de passe) ne sert que depuis un poste reconnu de son établissement, ou, pour un administrateur, d'un établissement de sa portée (règle existante ; pour l'administrateur, décision de l'éditeur) : la restriction d'accès y est plus forte. Il ne sert qu'à une seule connexion, et de nouveau à une seule après un accès redonné en l'absence de la personne : à cette connexion, la personne choisit son mot de passe avant toute autre page (décision de l'éditeur).
 3. Après cinq essais manqués, deux minutes d'attente, qui doublent à chaque nouvelle série de cinq ; au plus 25 essais par 24 heures ; jamais de blocage définitif, jamais sur un poste où le compte s'est déjà connecté. Le code de l'application d'authentification suit le même régime ; le code du courrier garde son plafond.
 4. Une liste versionnée dans le dépôt réunit les mots de passe les plus courants : les 100 000 mots de passe les plus fréquents des fuites publiques (décision de l'éditeur), plus les mots propres au service (piliqi, le nom de la société, son SIREN, l'identifiant). Un mot de passe qui y figure, sans tenir compte des majuscules, est refusé par le message « Ce mot de passe est trop courant : choisissez-en un autre. » Chaque écran de mot de passe porte la ligne « Pas un mot de passe courant ».
-5. Règle : `connexion-et-securite.md` (« Mot de passe choisi… », « Un mot de passe courant… », « Premier mot de passe », « Les essais de connexion manqués… »).
+5. Règle : « Connexion et sécurité des comptes » (« Mot de passe choisi… », « Un mot de passe courant… », « Premier mot de passe », « Les essais de connexion manqués… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2305,7 +2305,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Plus d'application ni de code : un membre de la société obtient de qui lui redonne l'accès la remise à zéro de sa double authentification, inscrite au journal d'audit ; un membre du cabinet l'obtient de la même façon, en présence de qui la redonne ; le propriétaire passe par la procédure de récupération de l'éditeur, par courrier recommandé au siège ; après une remise à zéro, les appareils retenus du compte sont retirés et ses sessions fermées, et un compte où elle est obligatoire la remet en service à sa connexion suivante (décision de Claude).
 4. Mise en service : si la réponse qui montre les dix codes se perd, la page rejouée tire un nouveau lot et invalide le précédent, tant que « Terminer » n'est pas fait ; un lot n'est en service qu'après « Terminer ».
 5. Les codes de secours et le code du courrier sont hachés un à un avec un sel (argon2id).
-6. Règle : `connexion-et-securite.md` (« Double authentification », « Gérer la double authentification… », « Mise en service », « Plus d'application ni de code », « Ne plus demander le code… », « Rester connecté »).
+6. Règle : « Connexion et sécurité des comptes » (« Double authentification », « Gérer la double authentification… », « Mise en service », « Plus d'application ni de code », « Ne plus demander le code… », « Rester connecté »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2320,7 +2320,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « Le propriétaire qui n'a plus ni application ni code retrouve l'accès par la récupération de l'éditeur : demande avec justificatif, code du courrier recommandé au représentant légal, sept jours où le propriétaire et les administrateurs de tous les établissements peuvent s'opposer, décision de deux opérateurs ; jamais par le seul code (R423). »
-- **Règles, aussi :** « `connexion-et-securite.md` (« Double authentification »), `administration-de-l-editeur.md`. »
+- **Règles, aussi :** « « Connexion et sécurité des comptes » (« Double authentification »), « Administration de l'éditeur ». »
 
 ## R9 · Réponse unique, durée des liens et pièces déposées
 
@@ -2330,7 +2330,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Des messages distincts laisseraient deviner qu'un compte, une adresse ou un SIREN existe (OWASP, Authentication Cheat Sheet et Forgot Password Cheat Sheet ; `isolation-et-lectures.md`).
+- Des messages distincts laisseraient deviner qu'un compte, une adresse ou un SIREN existe (OWASP, Authentication Cheat Sheet et Forgot Password Cheat Sheet ; « Isolation des sociétés et des établissements, lectures permises hors portée »).
 - Un jeton envoyé par e-mail doit être aléatoire, à usage unique et de courte durée (OWASP, Forgot Password Cheat Sheet).
 - Les données collectées sont limitées au nécessaire et gardées le temps de leur finalité (RGPD, art. 5-1-c et 5-1-e ; CNIL, fiche « Les durées de conservation » et recommandations sur la copie de pièce d'identité).
 - La session de l'interface de renouvellement ne dépasse pas 24 heures. Les liens sont à usage unique, et tout nouveau lien généré devrait révoquer les précédents (délibération n° 2022-100, § 35 et 58).
@@ -2340,7 +2340,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Une seule réponse pour toute erreur de connexion, pour tout code du courrier refusé et pour tout lien refusé ; « Mot de passe oublié » et la demande d'inscription répondent de même que l'adresse ou le SIREN existe ou non, hors le refus du SIREN déjà pris.
 2. Liens à usage unique : inscription, nouvelle adresse et transmission, 24 heures ; premier mot de passe d'un expert-comptable de la société, 7 jours ; « Mot de passe oublié », 60 minutes, une demande par minute au plus, derrière le test anti-robot qui protège aussi la demande d'inscription et la page du code du courrier (preuve de travail calculée par le navigateur, servie par PILIQI lui-même, rien n'étant envoyé à un tiers ; décision de l'éditeur). Un lien renvoyé (nouvelle adresse, transmission de la propriété, mot de passe oublié) remplace le précédent, qui ne vaut plus.
 3. Pièces déposées quand le courrier n'a pas abouti, ou n'a pas pu partir faute d'adresse lisible (décision de l'éditeur) : un extrait Kbis ou du registre national des entreprises de moins de trois mois et une pièce d'identité du représentant légal, chiffrés, effacés dès la décision de l'éditeur et au plus tard 30 jours après leur dépôt ; la page dit à quoi ils servent et quand ils s'effacent.
-4. Règles : `connexion-et-securite.md` (« Une seule réponse… », « Liens envoyés par e-mail »), `inscription-et-verification.md` (« Un seul nouveau courrier peut être demandé… », « Un test anti-robot… »).
+4. Règles : « Connexion et sécurité des comptes » (« Une seule réponse… », « Liens envoyés par e-mail »), « Inscription et vérification de la société » (« Un seul nouveau courrier peut être demandé… », « Un test anti-robot… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2373,7 +2373,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'avoir d'annulation n'est pas un bon d'avoir : son crédit ne s'impute que sur cette facture, et le client comptoir n'en garde jamais de solde. Ni l'avoir ni la facture ne font de mouvement de stock. Dans la caisse, l'imputation compte en crédit d'avoir utilisé, jamais en encaissement.
 5. Refus : ticket qui reste dû, déjà transformé, repris par un avoir, ou qui porte un bordereau de détaxe.
 6. Pour un client professionnel, la facture suit son circuit : facture électronique s'il est assujetti et établi en France, e-reporting international sinon (R13).
-7. Règles : `documents-de-vente.md` (« Transformer un ticket en facture »), `paiements-et-avoirs.md` (ordre d'imputation, bon d'avoir, demandes répétées), `achats-et-stock.md` (grand livre du stock), `caisse-et-clotures.md` (contenu d'une clôture).
+7. Règles : « Documents de vente » (« Transformer un ticket en facture »), « Paiements et avoirs, demandes répétées » (ordre d'imputation, bon d'avoir, demandes répétées), « Achats et stock » (grand livre du stock), « Caisse et clôtures » (contenu d'une clôture).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2391,7 +2391,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 9).**
 
-- **Questions au professionnel, aussi :** « Réponse lue à la question de la date du statut « encaissée » : il porte la date d'encaissement effectif (CGI, annexe II, art. 242 nonies P, I, 3°, lu le 10/12/2026) ; pour l'étude de la partie 9 (D5), c'est celle du paiement du ticket ; la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (`facture-electronique.md`, « Encaissement des services ») : PILIQI suit la règle (R86). Le cadre de facturation B7 ou S7 (« Dépôt d'une facture de bien ayant fait l'objet d'un e-reporting (TVA déjà collectée) », de même pour une prestation, annexe 7, G1.02) offre une autre voie que l'avoir d'annulation du ticket : est-elle préférable ? »
+- **Questions au professionnel, aussi :** « Réponse lue à la question de la date du statut « encaissée » : il porte la date d'encaissement effectif (CGI, annexe II, art. 242 nonies P, I, 3°, lu le 10/12/2026) ; pour l'étude de la partie 9 (D5), c'est celle du paiement du ticket ; la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (« Facture électronique (SUPER PDP) », « Encaissement des services ») : PILIQI suit la règle (R86). Le cadre de facturation B7 ou S7 (« Dépôt d'une facture de bien ayant fait l'objet d'un e-reporting (TVA déjà collectée) », de même pour une prestation, annexe 7, G1.02) offre une autre voie que l'avoir d'annulation du ticket : est-elle préférable ? »
 
 ## R11 · Preuve d'une livraison intracommunautaire
 
@@ -2411,7 +2411,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Une preuve notée par erreur s'annule par une annulation tracée, en ajout seul (auteur, instant, motif), par qui note les preuves.
 3. Deux documents de transport, ou un document de transport et un autre élément (assurance ou paiement du transport, document officiel, récépissé d'entreposage), et la déclaration écrite du client quand c'est lui qui transporte ou fait transporter.
 4. Sinon, la preuve est incomplète et rappelée dans l'« À faire », sans jamais bloquer la vente.
-5. Règles : `territoires-et-ventes-hors-de-france.md` (« Preuves d'export et de livraison »).
+5. Règles : « Territoires et ventes hors de France » (« Preuves d'export et de livraison »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2452,7 +2452,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Frais d'approche : répartis entre les lignes de l'achat selon leur valeur, par cumul, au centime ; la facture d'un transporteur rattachée à l'achat est un achat, jamais aussi une charge ; « Rattacher à une facture d'achat », sur la facture reçue du transporteur, la rattache à un achat brouillon ou validé de l'établissement ; rattachée à un achat validé, elle en corrige le coût comme la saisie d'une déclaration en douane, et la fiche de l'achat montre « Frais d'approche rattachés » et le coût unitaire avant et après (QF.4 des exemples de factures de frais reçues, option recommandée).
 4. Monnaie : taux à huit décimales et sa source ; jusqu'au 31/12/2026, le dernier taux de la BCE au jour de l'exigibilité ; dès le 01/01/2027, le taux public de l'arrêté prévu par l'art. L. 213-77 du CIBS ; pour une importation, le taux de la déclaration en douane ; le même taux sert au coût du stock.
 5. Franchise en base : achat dans l'Union et importation refusés. Forfait agricole et activité exonérée : TVA ni calculée ni déclarée, phrase grise, comme pour une charge.
-6. Règles : `achats-et-stock.md` (« Achats hors de France », grand livre du stock), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période », « Réelle », « Rythme de la CA3 »).
+6. Règles : « Achats et stock » (« Achats hors de France », grand livre du stock), « Prix et TVA des achats » (« Achats »), « TVA exigible et régimes de TVA » (« TVA d'une période », « Réelle », « Rythme de la CA3 »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2473,7 +2473,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 5).**
 
 - **Ce que PILIQI fait, aussi :** « Le coût d'entrée d'une ligne d'achat déduit l'escompte déjà déduit sur la facture, et comprend la TVA non récupérable en franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA ; le coût moyen se recalcule à chaque entrée (R50). »
-- **Règles, aussi :** « `achats-et-stock.md` (« Coût d'entrée et coût moyen ») ; la partie « Achats » de `prix-et-tva.md` passe dans `prix-et-tva-des-achats.md`. »
+- **Règles, aussi :** « « Achats et stock » (« Coût d'entrée et coût moyen ») ; la partie « Achats » de « Prix et TVA des ventes » passe dans « Prix et TVA des achats ». »
 - **Ce sur quoi repose la décision, aussi :** « Plan comptable général (règlement ANC n° 2014-03), art. 213-31 : lu le 10/12/2026 (version consolidée au 01/01/2026). Le coût d'acquisition des stocks y est le prix d'achat, droits de douane et taxes non récupérables compris, après déduction des rabais, remises et escomptes de règlement, plus le transport, la manutention et les coûts directement attribuables : la mention « non relu » est levée. Art. 213-34 et 213-35 (méthode du coût moyen pondéré, la même pour des stocks de même nature) : lus le même jour. »
 - **Questions au professionnel, aussi :** « L'arrêté prévu par l'art. L. 213-77 du CIBS (taux de change dès le 01/01/2027) n'a pas été trouvé le 10/12/2026 : est-il publié ? »
 
@@ -2493,7 +2493,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Il envoie la facture en données à SUPER PDP, la fait convertir en Factur-X, envoie ce fichier et lit le rapport de validation ; il ne signe rien et ne dépose rien au PPF.
 2. Un client professionnel non établi en France reçoit sa facture en PDF ; ses données entrent, facture par facture, dans le sens « out ».
 3. Sens « in » : acquisition intracommunautaire et service autoliquidé d'un fournisseur non établi, en facture d'achat ou en charge ; jamais une importation ; Monaco garde sa règle.
-4. Règles : `facture-electronique.md` (« Émission », « E-reporting des opérations internationales entre professionnels »).
+4. Règles : « Facture électronique (SUPER PDP) » (« Émission », « E-reporting des opérations internationales entre professionnels »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2535,7 +2535,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. L'avoir se dépose et se valide comme une charge, rattaché à elle ; la charge validée ne change jamais.
 2. PILIQI propose la TVA de chaque taux par différence de cumul des avoirs de la charge ; la note prime, avec les tolérances des charges.
 3. Sa TVA déductible se réduit dans la proportion de celle de la charge (nature, prorata) ; il ne rend jamais plus que ce qui reste de la charge.
-4. Règles : `charges-et-tva.md` (« Circuit d'une charge »), `tva-exigible-et-regimes.md` (« Réelle »).
+4. Règles : « Charges et TVA » (« Circuit d'une charge »), « TVA exigible et régimes de TVA » (« Réelle »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2553,12 +2553,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 5).**
 
 - **Ce que PILIQI fait, aussi :** « Un avoir fournisseur sur un achat de marchandises suit la même règle : le stock sort le jour du retour ; la TVA diminue au mois de la date de la note, ou au mois en cours quand ce mois est déjà déclaré ; un retour sans note reste « Note d'avoir à recevoir » et ne diminue encore aucune TVA (R53). L'avoir sans retour (rabais, ristourne, escompte obtenu après coup), qui baisserait le coût de ce qui reste en stock, attend la réponse de l'éditeur et ne se code pas d'ici là. »
-- **Règles, aussi :** « `achats-et-stock.md` (avoir fournisseur), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période »). »
+- **Règles, aussi :** « « Achats et stock » (avoir fournisseur), « Prix et TVA des achats » (« Achats »), « TVA exigible et régimes de TVA » (« TVA d'une période »). »
 
 **Complément (partie 10).**
 
 - **Ce que PILIQI fait, aussi :** « Sur la CA3, la TVA rendue par l'avoir d'un fournisseur va en ligne 15, au mois de la note, jamais en moins sur la ligne 20 (R91). »
-- **Règles, aussi :** « `charges-et-tva.md` (« Déclaration de TVA (CA3) »). »
+- **Règles, aussi :** « « Charges et TVA » (« Déclaration de TVA (CA3) »). »
 - **Ce sur quoi repose la décision, aussi :** « Notice n° 50449#29, ligne 15 : « réception de factures d'avoirs des fournisseurs » (lue le 12/12/2026). »
 
 ## R15 · Détaxe : avoir sur un ticket qui porte un bordereau
@@ -2579,7 +2579,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Un bordereau annulé par l'établissement ne reçoit plus de visa.
 3. Après le visa noté, l'avoir rend le prix sans TVA et retire sa base de la ligne des exportations.
 4. Un ticket qui porte un bordereau ne se transforme pas en facture (R10).
-5. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »).
+5. Règles : « Territoires et ventes hors de France » (« Détaxe »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2609,7 +2609,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La TVA étrangère est recopiée de la facture, à part.
 2. La facture entre dans la liste « TVA étrangère à régulariser », dont elle sort quand la régularisation est notée (facture rectificative, remboursement obtenu, ou autre avec un motif).
 3. La TVA française de l'acquisition se calcule comme pour toute acquisition (R12).
-4. Règles : `prix-et-tva-des-achats.md` (« Achats »).
+4. Règles : « Prix et TVA des achats » (« Achats »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2641,7 +2641,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Il enregistre seul le paiement, au nom de l'établissement, sans vendeur, en mode « Paiement en ligne » (décision de l'éditeur).
 2. Date de réception : le jour, au calendrier de l'établissement, où le prestataire confirme ; jeton : l'identifiant de l'événement du prestataire.
 3. La contestation par la banque du client est une contre-passation faite par PILIQI, motif « Paiement en ligne contesté », datée du jour où le prestataire retire la somme ; un litige gagné est un nouveau paiement. Un remboursement ne se fait jamais par PILIQI : l'établissement rembourse chez son prestataire, puis note le remboursement de l'avoir (décision de l'éditeur), PILIQI préparant la note quand le prestataire le lui signale (R382).
-4. Règles : `paiements-et-avoirs.md` (« Paiement en ligne »), `caisse-et-clotures.md`.
+4. Règles : « Paiements et avoirs, demandes répétées » (« Paiement en ligne »), « Caisse et clôtures ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2658,7 +2658,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 23).**
 
 - **Ce que PILIQI fait, aussi :** « La date de réception est celle de la confirmation que la somme est à la disposition de l'établissement sur son compte chez le prestataire ; « en attente » n'enregistre rien (R381). Le lien ne propose que le restant dû, sans aucun frais au client (R383). PILIQI n'est ni prestataire de services de paiement ni agent (R380). »
-- **Règles, aussi :** « `integrations-et-paiement-en-ligne.md`. »
+- **Règles, aussi :** « « Intégrations et paiement en ligne ». »
 - **Ce sur quoi repose la décision, aussi :** « Code monétaire et financier, art. L. 314-1 et L. 521-1 : relus mot pour mot le 13/12/2026 dans la copie du fonds LEGI de codes.droit.org, à jour au 20/11/2026 (R380) ; code de commerce, L. 441-9, I : relu le 13/12/2026 (R381). »
 
 ## R18 · Visa de détaxe noté pendant une suspension
@@ -2676,7 +2676,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Le visa se note par qui note les bordereaux, comme avant la suspension.
 2. La régularisation compte dans `TvaDeLaPeriode` au mois du visa ; la fiche du ticket et la page TVA, en lecture seule, disent de la reporter sur la déclaration déposée hors de PILIQI.
-3. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »), `societe-et-etablissements.md`, `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+3. Règles : « Territoires et ventes hors de France » (« Détaxe »), « Société et établissements », « Charges et TVA » (« Déclaration de TVA (CA3) »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2692,25 +2692,25 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Question.** Après la levée d'une suspension, que deviennent les déclarations des périodes d'avant la levée, d'où repart la chaîne du crédit de TVA, et comment se clôture l'exercice qui couvre la suspension ?
 
-**Réponse écrite dans les règles** (`charges-et-tva.md`, « Société suspendue, résiliée, révoquée ou close ») : après la levée, chaque période qui n'a dans PILIQI ni CA3 déposée, ni note, ni copie se prépare de nouveau dans PILIQI comme avant la suspension ; si la société l'a déjà déclarée hors de PILIQI, elle la note, même avec un cabinet lié ; une transmission rejetée ne compte pas comme une CA3 déposée. Tant qu'une période finie avant la levée n'est ni déclarée ni notée, les périodes qui la suivent, jusqu'à la première déclarée ou notée, sont des estimations sans crédit reporté, la ligne 27 de cette première période ancrant de nouveau la chaîne ; l'exercice qui couvre la période non déclarée ne se clôture pas dans PILIQI. Une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
+**Réponse écrite dans les règles** (« Charges et TVA », « Société suspendue, résiliée, révoquée ou close ») : après la levée, chaque période qui n'a dans PILIQI ni CA3 déposée, ni note, ni copie se prépare de nouveau dans PILIQI comme avant la suspension ; si la société l'a déjà déclarée hors de PILIQI, elle la note, même avec un cabinet lié ; une transmission rejetée ne compte pas comme une CA3 déposée. Tant qu'une période finie avant la levée n'est ni déclarée ni notée, les périodes qui la suivent, jusqu'à la première déclarée ou notée, sont des estimations sans crédit reporté, la ligne 27 de cette première période ancrant de nouveau la chaîne ; l'exercice qui couvre la période non déclarée ne se clôture pas dans PILIQI. Une société résiliée, révoquée ou close ne clôture plus d'exercice dans PILIQI.
 
 **À faire confirmer.** Que les CA3 notées (période, lignes 26 et 27, TVA nette due, date de dépôt, accusé) suffisent à passer les écritures de liquidation de ces périodes et à ancrer la suite, sans autre pièce.
 
 ## R20 · CA3 déposée par le cabinet lié, copiée dans la société (décision de Claude)
 
-**Réponse écrite dans les règles** (`charges-et-tva.md`, « Déclaration de TVA (CA3) » ; `cabinets.md`, fin d'un lien) : à l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle ; la comptabilité de la société en tire l'écriture de liquidation, et la copie lui reste à la fin du lien.
+**Réponse écrite dans les règles** (« Charges et TVA », « Déclaration de TVA (CA3) » ; « Cabinets d'expertise comptable », fin d'un lien) : à l'accusé de la DGFiP, PILIQI copie dans la société la CA3 que le cabinet lié a télétransmise pour elle ; la comptabilité de la société en tire l'écriture de liquidation, et la copie lui reste à la fin du lien.
 
 **À faire confirmer.** Que la CA3 déposée au titre du mandat est bien une pièce de la société, qu'elle garde après la fin de la mission.
 
 **Complément (partie 17).**
 
-- **Réponse écrite dans les règles, aussi :** « Une transmission rejetée ne se copie jamais dans la société. À l'accusé d'une CA3 qui remplace un dépôt avant la date limite de substitution, ou d'une rectificative, la copie de la période devient celle-ci ; la précédente reste lisible, marquée « Remplacée », et la chaîne du crédit repart de la ligne 27 de la dernière acceptée (R260). La copie porte aussi ses télérèglements (montant et quatre derniers chiffres du compte) (R261). » (`declaration-de-tva.md`, « Rejet et correction » ; `isolation-cabinets.md`)
+- **Réponse écrite dans les règles, aussi :** « Une transmission rejetée ne se copie jamais dans la société. À l'accusé d'une CA3 qui remplace un dépôt avant la date limite de substitution, ou d'une rectificative, la copie de la période devient celle-ci ; la précédente reste lisible, marquée « Remplacée », et la chaîne du crédit repart de la ligne 27 de la dernière acceptée (R260). La copie porte aussi ses télérèglements (montant et quatre derniers chiffres du compte) (R261). » (« Déclaration de TVA », « Rejet et correction » ; « Isolation : lectures permises aux cabinets et entre cabinets et sociétés »)
 - **Sources, aussi :** « DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, § 2.1.3.5 et 2.1.3.6, lu le 13/12/2026 (adresse en R260). »
 - **À faire confirmer, aussi :** « Que la copie de chaque version d'une période, la dernière acceptée valant, suffise à la comptabilité de la société pour passer l'écriture de liquidation d'une rectificative. »
 
 ## R21 · Remboursement de crédit de TVA refusé, accordé en partie ou imputé sur une dette (décision de Claude)
 
-**Réponse écrite dans les règles** (`charges-et-tva.md`, « Report du crédit ») : chaque déclaration dont la ligne 26 est positive porte une demande de remboursement. La décision notée la partage en parts : versée, imputée par le service des impôts sur une dette fiscale de la société (accordée sans être versée), refusée en la forme (seuil non atteint compris), refusée au fond. La part refusée en la forme revient au crédit à reporter, sur la ligne 22 de la période que la décision désigne (une période déjà notée dont la ligne 27 la comprend, ou une période pas encore déclarée) ; la part refusée au fond ne revient pas. Quand la ligne 26 d'une période change, sa demande s'annule avec sa décision, gardées en historique, et une nouvelle demande naît. Écritures : refus en la forme, 44567 au débit et 44583 au crédit, à la date de la décision ; refus au fond, 6352 au débit et 44583 au crédit ; part imputée sur une dette, le compte de la dette au débit et 44583 au crédit.
+**Réponse écrite dans les règles** (« Charges et TVA », « Report du crédit ») : chaque déclaration dont la ligne 26 est positive porte une demande de remboursement. La décision notée la partage en parts : versée, imputée par le service des impôts sur une dette fiscale de la société (accordée sans être versée), refusée en la forme (seuil non atteint compris), refusée au fond. La part refusée en la forme revient au crédit à reporter, sur la ligne 22 de la période que la décision désigne (une période déjà notée dont la ligne 27 la comprend, ou une période pas encore déclarée) ; la part refusée au fond ne revient pas. Quand la ligne 26 d'une période change, sa demande s'annule avec sa décision, gardées en historique, et une nouvelle demande naît. Écritures : refus en la forme, 44567 au débit et 44583 au crédit, à la date de la décision ; refus au fond, 6352 au débit et 44583 au crédit ; part imputée sur une dette, le compte de la dette au débit et 44583 au crédit.
 
 **Sources.** Notice 3310-CA3, ligne 22 (« Le montant du crédit dont le remboursement a été refusé pour des motifs d'irrecevabilité de la demande en la forme pourra être reporté sur la déclaration suivant la décision de rejet. ») ; CGI, ann. II, art. 242-0 E ; impots.gouv.fr, « Quelles sont les suites d'une demande de remboursement de crédit de TVA ? ».
 
@@ -2718,13 +2718,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 10).**
 
-- **Réponse écrite dans les règles, aussi :** « Au réel normal, une demande porte sur au moins 760 € au titre d'un mois de janvier à novembre ou d'un des trois premiers trimestres, au moins 150 € au titre de décembre ou du quatrième trimestre. La CA3 que prépare le cabinet lié refuse une ligne 26 sous ce seuil ; une CA3 déjà déposée, notée ou copiée garde la sienne, avec un avertissement, sa demande pouvant être refusée en la forme, comme le dit déjà la règle (« seuil non atteint compris »). Le crédit demandé ne s'impute plus. Une seule demande non annulée par période : une demande annulée ne bloque pas la suivante. Au choix d'un régime sans TVA, la fenêtre du choix dit, sans montant, que le crédit qui reste peut être remboursé en entier, sur demande au service des impôts ; la page TVA, vide sous ces régimes, n'en dit rien. » (`charges-et-tva.md`, « Report du crédit de TVA »)
+- **Réponse écrite dans les règles, aussi :** « Au réel normal, une demande porte sur au moins 760 € au titre d'un mois de janvier à novembre ou d'un des trois premiers trimestres, au moins 150 € au titre de décembre ou du quatrième trimestre. La CA3 que prépare le cabinet lié refuse une ligne 26 sous ce seuil ; une CA3 déjà déposée, notée ou copiée garde la sienne, avec un avertissement, sa demande pouvant être refusée en la forme, comme le dit déjà la règle (« seuil non atteint compris »). Le crédit demandé ne s'impute plus. Une seule demande non annulée par période : une demande annulée ne bloque pas la suivante. Au choix d'un régime sans TVA, la fenêtre du choix dit, sans montant, que le crédit qui reste peut être remboursé en entier, sur demande au service des impôts ; la page TVA, vide sous ces régimes, n'en dit rien. » (« Charges et TVA », « Report du crédit de TVA »)
 - **Sources, aussi :** « CGI, ann. II, art. 242-0 A, 242-0 C (I, 1, et II), 242-0 E et 242-0 G (édition du 29/07/2026, codes.droit.org) ; notice n° 50449#29, lignes 22 et 26 ; lus le 12/12/2026. impots.gouv.fr, « Comment faire ma demande de remboursement de crédit de TVA ? », modifiée le 15/10/2026, lue en résumé le 10/12/2026 (formulaire n° 3519 ; seuil de 760 € dès 2027 pour les anciennes entreprises au régime simplifié). »
 - **À faire confirmer, aussi :** « Le délai pour demander un crédit non demandé en janvier (réclamation jusqu'au 31 décembre de la deuxième année, selon des résumés ; livre des procédures fiscales non relu) ; la liste des factures jointe à une première demande ; l'avertissement, au lieu d'un refus, pour une CA3 déjà déposée dont la ligne 26 est sous le seuil ; le message de l'article 242-0 G montré au choix d'un régime sans TVA, que l'étude mettait sur la page TVA, vide sous ces régimes ; la fin d'activité, que l'étude citait aussi, n'a pas d'écran dans PILIQI. »
 
 ## R22 · Date de création de l'entreprise et bornes de la dernière CA12 (décision de Claude)
 
-**Réponse écrite dans les règles** (`inscription-et-verification.md`, `tva-exigible-et-regimes.md`) : PILIQI garde la date de création de l'entreprise lue au répertoire Sirene, relue à chaque revérification. La dernière CA12 couvre 2026, du 01/01/2026, ou du jour de la création s'il tombe en 2026, au 31/12/2026, ou à la veille du régime qui la suit s'il prend effet en 2026 ; la dernière CA12E couvre l'exercice ouvert en 2026. Un dossier de cabinet suit les mêmes bornes, avec la date de création lue au répertoire pour ce dossier.
+**Réponse écrite dans les règles** (« Inscription et vérification de la société », « TVA exigible et régimes de TVA ») : PILIQI garde la date de création de l'entreprise lue au répertoire Sirene, relue à chaque revérification. La dernière CA12 couvre 2026, du 01/01/2026, ou du jour de la création s'il tombe en 2026, au 31/12/2026, ou à la veille du régime qui la suit s'il prend effet en 2026 ; la dernière CA12E couvre l'exercice ouvert en 2026. Un dossier de cabinet suit les mêmes bornes, avec la date de création lue au répertoire pour ce dossier.
 
 **À faire confirmer.** Que la date de création de l'unité légale au répertoire Sirene est la bonne borne de début de la première CA12 d'une entreprise créée en 2026, et que la dernière CA12 d'une entreprise passée en cours d'année à un autre régime s'arrête à la veille de ce régime.
 
@@ -2778,7 +2778,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    Chacun télécharge aussi les données de son compte depuis son profil, par « Télécharger mes données » (identité, adresses, connexions, appareils de confiance, acceptations des conditions), en JSON et en PDF ; les données de la société (clients, documents) se téléchargent par les téléchargements des documents par période et la réversibilité (décision de l'éditeur). Un poste reconnu d'un établissement qui n'est plus de la portée du compte y figure sans son nom (décision de Claude).
 
    L'effacement ne touche ni ce que la loi oblige à garder ni la preuve d'un contrat en cours.
-5. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `connexion-et-securite.md` (« Premier mot de passe », « Télécharger mes données »), `inscription-et-verification.md` (« Courrier recommandé »), `ecrans.md` (« Chaque page publique… »).
+5. Règles : « Comptes et équipe » (« Inscription d'une société »), « Connexion et sécurité des comptes » (« Premier mot de passe », « Télécharger mes données »), « Inscription et vérification de la société » (« Courrier recommandé »), « Écrans » (« Chaque page publique… »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2795,25 +2795,25 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 21).**
 
 - **Ce que PILIQI fait, aussi :** « Le contrat de sous-traitance, annexe des conditions générales acceptée par le propriétaire, reprend les clauses types de la décision d'exécution (UE) 2021/915, avec l'autorisation générale des sous-traitants ultérieurs, leur liste publique et trente jours de préavis ; les demandes des personnes et le registre prérempli de la société se tiennent dans « Données personnelles » ; une demande reçue par l'éditeur pour les données d'une société se transmet à la seule société que la personne désigne (R340, R342, R343, R344). »
-- **Règles, aussi :** « `comptes-et-equipe.md` (« Données personnelles »), `donnees-personnelles.md`. »
+- **Règles, aussi :** « « Comptes et équipe » (« Données personnelles »), « Données personnelles ». »
 
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « L'éditeur est aussi responsable du traitement de son journal, des comptes de ses opérateurs, des demandes de récupération et de leurs pièces, et des journaux du système ; il est sous-traitant pour les données qu'il lit pendant une ouverture ; ses statistiques ne comptent que des nombres, sans société (R421, R422, R423, R425). »
 - **Questions au professionnel, aussi :** « Le compte des documents émis sur tout le site, que lit la page des statistiques, est-il un traitement pour le compte des sociétés ou de l'éditeur (R425) ? »
-- **Règles, aussi :** « `administration-de-l-editeur.md`. »
+- **Règles, aussi :** « « Administration de l'éditeur ». »
 
 **Complément (partie 26).**
 
 - **Ce que PILIQI fait, aussi :** « La saisie d'un formulaire gardée dans le navigateur après la fin d'une session est un traceur exempté de consentement, listé dans « Cookies et traceurs » avec sa durée, effacé dès qu'elle est envoyée ou abandonnée ; un formulaire envoyé après la fin de la session n'enregistre rien et rend « Votre session a pris fin : reconnectez-vous. » (R442). »
-- **Règles, aussi :** « `ecrans.md` (« Chaque page publique… », complément). »
+- **Règles, aussi :** « « Écrans » (« Chaque page publique… », complément). »
 
 **Complément (partie 1).**
 
 - **Ce que PILIQI fait, aussi :** « Chaque connexion d'un compte s'inscrit au journal d'audit de sa société ; l'information courte de la première connexion d'un compte créé par la société dit que ses gestes et ses connexions s'inscrivent au journal d'audit de la société, que lit le propriétaire, et combien de temps ils s'y gardent (R461). »
 - **Ce sur quoi repose la décision, aussi :** « CNIL, délibération n° 2021-122 du 14/10/2021, § 13, et code du travail, L. 1222-4, lus mot pour mot le 14/12/2026 (R461). »
 - **Questions au professionnel, aussi :** « L'expert-comptable de la société et les membres d'un cabinet, dont les gestes s'inscrivent aussi au journal d'une société, doivent-ils recevoir la même information sur le journal d'audit (R461) ? »
-- **Règles, aussi :** « `emails-audit-fichiers.md` (« Journal d'audit », connexions). »
+- **Règles, aussi :** « « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit », connexions). »
 
 ## R24 · Conditions générales : lecture, conservation, version acceptée, nouvelle version
 
@@ -2845,7 +2845,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - d'ici là, la version précédente continue de s'appliquer ;
    - les conditions elles-mêmes disent ce que devient un refus.
 5. La personne qui saisit le code du courrier sans avoir inscrit la société coche les deux cases de l'inscription avant « Valider ».
-6. Règles : `comptes-et-equipe.md` (« Inscription d'une société »), `inscription-et-verification.md` (« Propriétaire »).
+6. Règles : « Comptes et équipe » (« Inscription d'une société »), « Inscription et vérification de la société » (« Propriétaire »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2885,11 +2885,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Les données sont gardées « pendant une durée n'excédant pas » celle nécessaire à leur finalité (RGPD, art. 5, § 1, e).
-- Les traces de journalisation se gardent de 6 à 12 mois dans le cas général, et ni un secret ni un code ne s'y écrit : seul le résultat « succès » ou « échec » (CNIL, délibération n° 2025-019, § 3.7, qui renvoie à la recommandation « journalisation », délibération n° 2021-122 du 14 octobre 2021). PILIQI garde un an, la borne haute, comme `emails-audit-fichiers.md` le fixe déjà.
+- Les traces de journalisation se gardent de 6 à 12 mois dans le cas général, et ni un secret ni un code ne s'y écrit : seul le résultat « succès » ou « échec » (CNIL, délibération n° 2025-019, § 3.7, qui renvoie à la recommandation « journalisation », délibération n° 2021-122 du 14 octobre 2021). PILIQI garde un an, la borne haute, comme « E-mails, journal d'audit, téléchargements, fichiers reçus » le fixe déjà.
 - Les données d'authentification ne se gardent pas au-delà de la vie du compte (délibération n° 2025-019, § 3.7).
 - Une session prend fin après une inactivité, et au plus après une durée maximale, décidées et documentées (OWASP ASVS 5.0.0, 7.3.1 et 7.3.2 ; référentiel technique, non une loi). Sur un poste reconnu, les durées sont plus longues : une caisse reste ouverte toute une journée de travail.
 - Les 5 ans répondent au délai pendant lequel une société évincée ou l'éditeur peut agir en justice sur une inscription faite à tort.
-- La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe, pour une seule connexion (`comptes-et-equipe.md`, `connexion-et-securite.md`). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
+- La réintégration d'un compte retiré suit les règles de sa création, avec l'identifiant pour premier mot de passe, pour une seule connexion (« Comptes et équipe », « Connexion et sécurité des comptes »). Elle n'a donc pas besoin de l'ancienne empreinte du mot de passe.
 - Le décret n° 2021-1362 du 20 octobre 2021 oblige les fournisseurs d'accès et les hébergeurs de la LCEN, pour leurs services de communication au public en ligne, à garder cinq ans l'identité civile de l'utilisateur après la fin du contrat et un an ses données de compte, de paiement et de connexion ; le Conseil d'État en a été saisi (CE, 30 juin 2023, n° 459724), son issue n'étant pas relue. PILIQI, qui ne met rien à la disposition du public, n'en relève sans doute pas ; s'il en relevait, l'année de l'adresse IP n'y suffirait pas (corrigé le 13/12/2026, étude de la partie 25 ; R425).
 
 **Ce que PILIQI fait**
@@ -2897,7 +2897,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée. Elle filtre chaque requête par société, sauf pour les demandes d'avant toute société, et chaque passage s'inscrit au journal des tâches.
 2. La politique de confidentialité reprend ce tableau.
 3. Les pièces de la vérification sortent de la conservation de 10 ans des fichiers reçus.
-4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », adresse IP, `postes_connus`), `inscription-et-verification.md` (« Clôture de l'inscription »), `comptes-et-equipe.md` (« Suspension et retrait »), `connexion-et-securite.md` (« Rester connecté », « Durée d'une session », « Alertes de sécurité », « Vos appareils et connexions »).
+4. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus », adresse IP, `postes_connus`), « Inscription et vérification de la société » (« Clôture de l'inscription »), « Comptes et équipe » (« Suspension et retrait »), « Connexion et sécurité des comptes » (« Rester connecté », « Durée d'une session », « Alertes de sécurité », « Vos appareils et connexions »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2914,20 +2914,20 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 21).**
 
 - **Ce que PILIQI fait, aussi :** « La liste fermée des effacements de « Caisse et clôtures » renvoie à ces durées (R347). »
-- **Règles, aussi :** « `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Règles, aussi :** « « Caisse et clôtures » (« Seules s'effacent »). »
 
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « Les pièces d'une demande de récupération de l'accès du propriétaire ou de transfert forcé s'effacent 30 jours après la décision ; le journal de l'éditeur garde dix ans les actes et un an les connexions de ses opérateurs et leurs adresses IP ; les pages lues pendant une ouverture se gardent trois ans ; les journaux du système, un an (R421, R423, R425). »
 - **Ce sur quoi repose la décision, aussi :** « Décret n° 2021-1362 du 20/10/2021, lu mot pour mot le 13/12/2026 dans le Journal officiel n° 246 du 21/10/2021 (texte 3) : il ne vise que les personnes du 1 et du 2 du I de l'article 6 de la LCEN (art. 1), pour les seules données qu'elles collectent « lorsqu'elles assurent la mise en œuvre des services de communication au public en ligne » (art. 8) ; il impose cinq ans pour l'identité civile après la fin du contrat (art. 2) et un an pour l'identifiant, les données du mot de passe et du paiement après la clôture du compte (art. 3 et 4) et pour les données techniques de la connexion (art. 5). PILIQI, qui ne met rien à la disposition du public, n'en relève sans doute pas (R425). L'article 6 de la LCEN dans sa rédaction issue de la loi n° 2024-449 n'est toujours pas lu : à confirmer. »
-- **Règles, aussi :** « `caisse-et-clotures.md` (« Seules s'effacent »), `administration-de-l-editeur.md`. »
+- **Règles, aussi :** « « Caisse et clôtures » (« Seules s'effacent »), « Administration de l'éditeur ». »
 
 **Complément (partie 1).**
 
 - **Décision, aussi :** « Lignes de connexion (journal des connexions de chaque compte, entrées « Connexion » du journal d'audit) : 1 an, puis effacées ; entrées de la gestion des accès : 5 ans ; opérations : 10 ans (R463). »
 - **Ce que PILIQI fait, aussi :** « La politique de confidentialité et la phrase de la première connexion (R461) reprennent ces durées. »
 - **Ce sur quoi repose la décision, aussi :** « CNIL, délibération n° 2021-122, § 8 et 19, et délibération n° 2025-019, § 3.7, lues mot pour mot le 14/12/2026 (PDF de cnil.fr) ; RGPD, art. 5, § 1, c et e, et art. 17, lus le 14/12/2026 sur cnil.fr (R462, R463). »
-- **Règles, aussi :** « `emails-audit-fichiers.md` (« Compte retiré », « L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent »). »
+- **Règles, aussi :** « « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Compte retiré », « L'adresse IP et le navigateur »), « Caisse et clôtures » (« Seules s'effacent »). »
 
 ## R26 · Pages publiques : mentions légales, témoins, langue, accessibilité
 
@@ -2962,8 +2962,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - la case « Ne plus demander le code sur cet appareil » dit, en une phrase, le témoin qu'elle pose.
 2. Les témoins : la page « Cookies et traceurs » liste chaque témoin, avec son nom, sa finalité et sa durée, dont `postes_connus`, qui reconnaît un appareil déjà vu pour les alertes de sécurité (1 an), et celui de « Rester connecté » (30 jours) (décision de l'éditeur). Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité (mesure d'audience, par exemple) se soumet d'abord à l'éditeur, avec son consentement et son bandeau.
 3. Les textes et le contrat sont en français.
-4. Les pages publiques suivent les WCAG 2.1 niveau AA (`ecrans.md`).
-5. Règles : `ecrans.md` (« Chaque page publique… »), `connexion-et-securite.md` (« Ne plus demander le code… », « Rester connecté », « Alertes de sécurité »).
+4. Les pages publiques suivent les WCAG 2.1 niveau AA (« Écrans »).
+5. Règles : « Écrans » (« Chaque page publique… »), « Connexion et sécurité des comptes » (« Ne plus demander le code… », « Rester connecté », « Alertes de sécurité »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -2980,7 +2980,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce que PILIQI fait, aussi :** « Le niveau AA vaut sur tous les écrans de PILIQI, sur ordinateur et sur téléphone, sans déclaration due (R440) ; tout PILIQI est en français (R441) ; « Cookies et traceurs » liste aussi ce qui s'écrit dans le navigateur hors des témoins, et le thème se garde dans le compte (R442) ; « Aide et contact » et « Informations légales » s'atteignent depuis le menu du compte des trois espaces (R445). »
 - **Questions au professionnel, aussi :** « Celles de R440 : le devis en ligne, le lien de paiement ou la facture reçue font-ils de la société un prestataire de commerce électronique au sens de la directive (UE) 2019/882, et un texte qui dit « PILIQI vise le niveau AA », sans audit, est-il permis ? »
-- **Règles, aussi :** « `demonstration.md`. »
+- **Règles, aussi :** « « Démonstration : la maquette, réservée aux sociétés inscrites ». »
 
 ## R27 · Violation de données et mots de passe compromis
 
@@ -3018,7 +3018,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - un message lui dit pourquoi et lui conseille de changer ce mot de passe ailleurs.
 3. Si les secrets de la double authentification sont touchés, elle est remise à zéro et la personne la met de nouveau en service.
 4. Chaque geste de la procédure s'inscrit au journal d'audit.
-5. Règles : `connexion-et-securite.md` (« Mots de passe peut-être compromis »), `developpement.md` (sécurité), `emails-audit-fichiers.md` (journal d'audit).
+5. Règles : « Connexion et sécurité des comptes » (« Mots de passe peut-être compromis »), « Développement » (sécurité), « E-mails, journal d'audit, téléchargements, fichiers reçus » (journal d'audit).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3033,7 +3033,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 21).**
 
 - **Questions au professionnel, réponse proposée :** « La société est prévenue de toute violation qui touche les données que PILIQI traite pour elle, dans les 24 heures, par étapes, chaque avis gardé dans « Violations signalées » (R345). »
-- **Règles, aussi :** « `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »). »
+- **Règles, aussi :** « « Données personnelles » (« Violation, du côté de la société »), « Développement » (« Violation de données »). »
 
 ## R28 · Changement de l'adresse de connexion : prévenir l'ancienne, attendre avant un renouvellement
 
@@ -3057,7 +3057,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Pendant les 72 heures qui suivent la confirmation de la nouvelle adresse :
    - « Mot de passe oublié » ne part pas vers la nouvelle adresse, et la page affiche la même réponse que d'habitude ;
    - le propriétaire qui a perdu son mot de passe passe par la procédure de récupération de l'éditeur.
-3. Règles : `connexion-et-securite.md` (« Profil », « Liens envoyés par e-mail »).
+3. Règles : « Connexion et sécurité des comptes » (« Profil », « Liens envoyés par e-mail »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3105,7 +3105,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - « Cette date toucherait une déclaration déjà déposée : PILIQI ne refait jamais une déclaration déposée. Choisissez le JJ/MM/AAAA ou une date plus tardive. »
    - « L'option pour les débits prend effet le premier jour d'un mois, au plus tôt le JJ/MM/AAAA. »
    - « L'option pour la déclaration mensuelle prend effet le premier jour d'un trimestre civil, au plus tôt le JJ/MM/AAAA. »
-7. Règles : à écrire dans `tva-exigible-et-regimes.md` (« Régime de TVA daté ») et `territoires-et-ventes-hors-de-france.md` (TGCA).
+7. Règles : à écrire dans « TVA exigible et régimes de TVA » (« Régime de TVA daté ») et « Territoires et ventes hors de France » (TGCA).
 
 **Sources**
 
@@ -3137,11 +3137,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. La ligne annulée reste visible, barrée, avec « Annulée le JJ/MM/AAAA par <nom> : <motif> », et n'est plus jamais lue.
 5. La bonne ligne peut alors prendre la même date d'effet (origine `remplace_une_saisie_annulee`).
 6. L'annulation s'inscrit au journal d'audit, avec la valeur avant et après, et au journal des événements des établissements que le réglage concerne.
-7. Règles : à écrire dans `tva-exigible-et-regimes.md` (« Régime de TVA daté »).
+7. Règles : à écrire dans « TVA exigible et régimes de TVA » (« Régime de TVA daté »).
 
 **Sources**
 
-- Aucune loi : décision technique de Claude, tirée de « Une facture émise ne change plus jamais » et « rien d'enregistré ne se recalcule » (CLAUDE.md, rappels) et de `emails-audit-fichiers.md` (valeur avant et après d'un paramètre).
+- Aucune loi : décision technique de Claude, tirée de « Une facture émise ne change plus jamais » et « rien d'enregistré ne se recalcule » (CLAUDE.md, rappels) et de « E-mails, journal d'audit, téléchargements, fichiers reçus » (valeur avant et après d'un paramètre).
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -3167,8 +3167,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Dans un établissement, seul le refus de la vente se montre, sans montant ni liste.
 5. Les cumuls de PILIQI restent tels quels ; la déclaration ne les remplace pas.
 6. Exemple : un consultant en franchise déclare le 20/06/2027 un dépassement du plafond de 41 250 € au 02/06/2027, dû à des ventes faites ailleurs ; ses quatre factures émises dans PILIQI du 02/06 au 19/06 sont listées ; sa vente du 20/06 se fait avec la TVA, au régime qu'il choisit avec effet le 02/06/2027.
-7. En franchise, au remboursement forfaitaire agricole et en activité exonérée, la fiche d'un produit, d'un article ou d'un service cache son taux et garde le taux normal de son territoire (20 %, ou 8,5 % en Guadeloupe, en Martinique et à La Réunion) ; au passage à un régime avec TVA, l'« À faire » de l'espace de la société dit de vérifier les taux (Q3.9 de `etudes/partie-03.md`, option recommandée, écrite le 13/12/2026 dans `prix-et-tva.md`).
-8. Règles : `societe-et-etablissements.md` (« Plafonds de la franchise en base ») à corriger, voir C9 ; `prix-et-tva.md` (« Ventes exonérées et franchise »).
+7. En franchise, au remboursement forfaitaire agricole et en activité exonérée, la fiche d'un produit, d'un article ou d'un service cache son taux et garde le taux normal de son territoire (20 %, ou 8,5 % en Guadeloupe, en Martinique et à La Réunion) ; au passage à un régime avec TVA, l'« À faire » de l'espace de la société dit de vérifier les taux (Q3.9 de `etudes/partie-03.md`, option recommandée, écrite le 13/12/2026 dans « Prix et TVA des ventes »).
+8. Règles : « Société et établissements » (« Plafonds de la franchise en base ») à corriger, voir C9 ; « Prix et TVA des ventes » (« Ventes exonérées et franchise »).
 
 **Sources**
 
@@ -3197,7 +3197,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Après, il est permis au 1er janvier, avec la case « J'ai dénoncé mon option au service des impôts avant son échéance » et la certification des plafonds de la règle. Sans dénonciation, l'option s'est renouvelée pour deux ans : PILIQI le dit dans la bulle et refuse le retour jusqu'à la nouvelle échéance, que la société confirme d'un geste.
 5. Après une perte par dépassement, le retour à la franchise est permis au 1er janvier d'une année dont l'année précédente, selon les cumuls de PILIQI, reste sous les plafonds de l'année précédente ; il est refusé quand les cumuls de PILIQI les dépassent : « Les ventes de l'année dernière dépassent le plafond de la franchise : elle ne peut pas reprendre cette année. »
 6. La bulle dit aussi que l'option se reconduit pour deux ans quand la société a obtenu un remboursement de crédit de TVA, ce que PILIQI ne calcule pas.
-7. Règles : à écrire dans `societe-et-etablissements.md` (« Plafonds de la franchise en base »).
+7. Règles : à écrire dans « Société et établissements » (« Plafonds de la franchise en base »).
 
 **Sources**
 
@@ -3227,11 +3227,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Cette société choisit dès janvier 2027 le réel normal (ou le régime simplifié agricole) et son rythme, avec effet au 01/01/2027 : ses ventes sont permises. Jusqu'à la date de fin, `TvaDeLaPeriode` montre la TVA de chaque mois à titre d'information, sans déclaration ; la première CA3 couvre le premier mois ou le premier trimestre qui suit la date de fin (règle « Fin du régime simplifié »).
 5. Les clôtures de l'exercice de la caisse et de la comptabilité lisent cette date, jamais le seul mois.
 6. Seule la procédure de l'éditeur (`changements_fin_exercice`) change ensuite la date, pour un exercice raccourci (règle).
-7. Règles : à compléter dans `caisse-et-clotures.md` (« Exercice ») et `tva-exigible-et-regimes.md` (« Fin du régime simplifié »).
+7. Règles : à compléter dans « Caisse et clôtures » (« Exercice ») et « TVA exigible et régimes de TVA » (« Fin du régime simplifié »).
 
 **Sources**
 
-- Règles : `tva-exigible-et-regimes.md` (« Fin du régime simplifié »), `caisse-et-clotures.md` (« Exercice »).
+- Règles : « TVA exigible et régimes de TVA » (« Fin du régime simplifié »), « Caisse et clôtures » (« Exercice »).
 - Actualité d'impots.gouv.fr du 22/09/2026 (lue le 09/12/2026).
 - Durée du premier exercice : fiche de la CCI Paris Île-de-France et sites privés (résumés lus le 09/12/2026) ; le texte du code de commerce n'a pas été lu : non confirmé.
 
@@ -3240,7 +3240,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 11).**
 
 - **Ce que PILIQI fait, aussi :** « La date de fin de l'exercice en cours borne aussi l'exercice comptable de la société, l'exercice en cours ou précédent des graphiques et le raccourci « Exercice en cours » des téléchargements, jamais le seul mois. »
-- **Règles, aussi :** « `tableau-de-bord.md` (filtre de la période des graphiques), `emails-audit-fichiers.md` (« Téléchargement des documents par période »). »
+- **Règles, aussi :** « « Vendeurs et tableau de bord » (filtre de la période des graphiques), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période »). »
 
 ## R34 · Versions des règles fiscales : publication, effet, loi qui rétroagit, version annulée
 
@@ -3265,7 +3265,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Exemples : loi n° 2026-103 du 19/02/2026, taux de 5,5 % de certains services de gestion des déchets dès le 01/01/2026 (mesure connue par un résumé, à relire) : version rétroactive ; seuil de 25 000 € de la loi n° 2025-127, art. 31, supprimé par la loi n° 2025-1044 : version programmée annulée.
 7. Une version entre par une livraison du code, ses lignes écrites par une migration avec leurs textes et leurs tests, relue, passée par la CI et validée par l'éditeur avant sa mise en ligne ; aucun écran ne la saisit (Q3.8 de `etudes/partie-03.md`, option recommandée, écrite le 13/12/2026).
 8. Trente jours avant sa date d'effet, ou dès sa mise en ligne si elle est plus proche, un changement qui touche la société fait une entrée « Pour information » de l'« À faire » de l'espace de la société ; la page des versions se lit par tout compte de l'espace de la société, limitée aux territoires de sa portée (Q3.5 et Q3.6, option recommandée, écrites le 13/12/2026).
-9. Règles : `developpement.md` (« Versions des règles fiscales »), `ecrans.md` (version en vigueur et veille).
+9. Règles : « Développement » (« Versions des règles fiscales »), « Écrans » (version en vigueur et veille).
 
 **Sources**
 
@@ -3298,15 +3298,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - TGCA : état trimestriel possible sous 2 000 €.
 2. Un seuil annuel se lit pour l'année qu'il juge ; la proratisation de l'année du début se fait sur le montant de cette année.
 3. Une version qui change un montant ajoute une ligne, avec sa date de début ; l'ancienne reçoit sa date de fin.
-4. Règles : à écrire dans `developpement.md` (« Seuils datés »), et la liste dans `cahier/2` (`seuils_fiscaux`).
+4. Règles : à écrire dans « Développement » (« Seuils datés »), et la liste dans `cahier/2` (`seuils_fiscaux`).
 
 **Sources**
 
 - Franchise : BOI-TVA-DECLA-40-10-10 du 01/07/2026, § 140, 220, 230 (lu le 09/12/2026) ; loi n° 2025-1044 du 03/11/2025 (voir R34) ; L. 233-9 à L. 233-11 (règles, cahier/4 · R31).
 - CA3 : actualité d'impots.gouv.fr du 22/09/2026 (lue).
 - Cadeaux : CGI, annexe IV, art. 28-00 A, connu par des résumés (73 € depuis le 01/01/2021, lus le 09/12/2026) ; une revalorisation pour 2026 ou 2027 n'a pas été trouvée : non confirmé.
-- 76 € du livre des recettes : règle `emails-audit-fichiers.md` ; texte non relu : non confirmé.
-- Les autres montants : règles citées (`territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`).
+- 76 € du livre des recettes : règle « E-mails, journal d'audit, téléchargements, fichiers reçus » ; texte non relu : non confirmé.
+- Les autres montants : règles citées (« Territoires et ventes hors de France », « Société et établissements », « TVA exigible et régimes de TVA »).
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -3327,7 +3327,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Les documents émis depuis la date d'entrée, quand elle est saisie en retard, sont listés pour vérification, comme en R31.
 3. Sortie : datée ; à partir de cette date, les ventes reprennent, avec les autres gardes (régime de TVA exigé dans un territoire de la TVA).
 4. La page d'inscription garde son texte ; l'interrupteur de 106 garde son aspect et ouvre N3.10, qui demande la date.
-5. Règles : à compléter dans `societe-et-etablissements.md` (« Société et établissements », assujetti unique).
+5. Règles : à compléter dans « Société et établissements » (« Société et établissements », assujetti unique).
 
 **Sources**
 
@@ -3353,7 +3353,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Avec le rythme, la société saisit, si elle le veut, son jour habituel de dépôt, lu dans son espace professionnel sur impots.gouv.fr.
 2. Les rappels et la page TVA disent « vers le JJ » avec la bulle « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. »
 3. Sans jour saisi, ils disent « à la date de votre espace professionnel sur impots.gouv.fr », sans jour.
-4. Règles : à compléter dans `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+4. Règles : à compléter dans « Charges et TVA » (« Déclaration de TVA (CA3) »).
 
 **Sources**
 
@@ -3364,7 +3364,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 17).**
 
 - **Ce que PILIQI fait, aussi :** « Quand la société a saisi son jour habituel, la page de la CA3 du dossier dit aussi « Un nouveau dépôt remplace le précédent jusqu'au [JJ − 3] environ ; ensuite, une correction est une rectificative. » ; sans jour saisi, « jusqu'à trois jours avant votre date limite » (R260). »
-- **Règles, aussi :** « `declaration-de-tva.md` (« Rejet et correction »). »
+- **Règles, aussi :** « « Déclaration de TVA » (« Rejet et correction »). »
 - **Sources, aussi :** « DGFiP, cahier des charges EDI-TVA et paiement, volume II commun, campagne 2021, § 2.1.3.5, lu le 13/12/2026 (adresse en R260) : la date limite de substitution « correspond à la troisième journée précédant la date limite de dépôt » ; PILIQI, qui ne connaît pas la date limite de la société, garde « vers le JJ » et dit « environ ». »
 
 ## R38 · Témoin du poste reconnu : consentement, durée, conservation
@@ -3401,7 +3401,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - retire d'office chaque poste sans connexion depuis 13 mois, au nom de PILIQI, et l'inscrit au journal d'audit ;
    - efface la ligne d'un poste retiré depuis 1 an.
 4. La page « Cookies et traceurs » et le registre de la politique de confidentialité disent ces durées.
-5. Règles : `connexion-et-securite.md` (« Premier mot de passe », « Postes reconnus »), `comptes-et-equipe.md` (« Administrateurs »), `emails-audit-fichiers.md` (« Durées de conservation… »), `ecrans.md` (« Chaque page publique… », témoins).
+5. Règles : « Connexion et sécurité des comptes » (« Premier mot de passe », « Postes reconnus »), « Comptes et équipe » (« Administrateurs »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Durées de conservation… »), « Écrans » (« Chaque page publique… », témoins).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3437,19 +3437,19 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - PILIQI montre aux clients un cabinet « vérifié » : un « vérifié » donné à tort prêterait l'apparence du titre.
 - L'annuaire :
   - aucune interface ni aucun export n'a été trouvé ;
-  - `cabinets.md` prévoit déjà, à défaut, la procédure de l'éditeur, inscrite au journal d'audit : il reste à dire comment l'éditeur vérifie ;
+  - « Cabinets d'expertise comptable » prévoit déjà, à défaut, la procédure de l'éditeur, inscrite au journal d'audit : il reste à dire comment l'éditeur vérifie ;
   - une homonymie ne vaut pas inscription : d'où la comparaison du SIREN et du siège, pas du nom seul.
-- La preuve se garde comme les autres preuves de la vérification : toute la relation, puis 5 ans après sa fin (`emails-audit-fichiers.md`).
+- La preuve se garde comme les autres preuves de la vérification : toute la relation, puis 5 ans après sa fin (« E-mails, journal d'audit, téléchargements, fichiers reçus »).
 
 **Ce que PILIQI fait**
 
 1. La carte « Inscription au tableau » de la page « Vérification du cabinet » porte « Déclarer l'inscription », au propriétaire seul : n° d'inscription, conseil régional et, facultative, l'attestation.
 2. La demande arrive dans la file de l'éditeur. Sa décision (vérifiée, ou introuvable avec un motif) s'inscrit au journal d'audit du cabinet, avec la voie et la copie gardée.
 3. L'écran dit « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre » ou « … sur l'attestation du conseil régional » ; jamais « par l'annuaire » seul tant qu'aucun accès automatique n'existe.
-4. Le jour où l'annuaire offre un accès automatique utilisable, il passe derrière l'interface que prévoit `inscription-et-verification.md` ; la procédure de l'éditeur ne sert plus qu'à défaut.
-5. Les qualités des membres (expert-comptable inscrit, salarié autorisé) suivent la même procédure (`cabinets.md`).
+4. Le jour où l'annuaire offre un accès automatique utilisable, il passe derrière l'interface que prévoit « Inscription et vérification de la société » ; la procédure de l'éditeur ne sert plus qu'à défaut.
+5. Les qualités des membres (expert-comptable inscrit, salarié autorisé) suivent la même procédure (« Cabinets d'expertise comptable »).
 6. Chaque année, l'éditeur revérifie par sa procédure l'inscription de chaque cabinet vérifié, une ligne par cabinet dans sa file, et PILIQI relit son code d'activité et son état au répertoire Sirene ; un écart alerte le propriétaire du cabinet et l'éditeur, sans rien bloquer jusqu'à la décision de l'éditeur ; l'écran dit « Revérifiée le … » (Q16 de `etudes/partie-02.md`, option recommandée, écrite le 13/12/2026).
-7. Règles : `cabinets.md` (« Son inscription au tableau… »), `emails-audit-fichiers.md` (durées), `inscription-et-verification.md` (fournisseurs externes).
+7. Règles : « Cabinets d'expertise comptable » (« Son inscription au tableau… »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (durées), « Inscription et vérification de la société » (fournisseurs externes).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3466,17 +3466,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 13).**
 
-- **Ce sur quoi repose la décision, aussi :** « Ordonnance n° 45-2138, relue mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : art. 3, I (« Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre ») ; art. 7 ter, I (l'activité d'expertise comptable peut être exercée au sein d'associations de gestion et de comptabilité, « qui ne sont pas membres de l'ordre », et « aucune association ne peut être inscrite au tableau si elle a moins de trois cents adhérents ») ; art. 20 (exercice illégal). Une association de gestion et de comptabilité est donc inscrite au tableau sans être membre de l'Ordre, et se vérifie par la même procédure (règle existante de `cabinets.md`) ; l'étude disait à tort qu'elle « ne se vérifie pas comme un cabinet ». »
+- **Ce sur quoi repose la décision, aussi :** « Ordonnance n° 45-2138, relue mot pour mot le 13/12/2026 dans sa version en vigueur au 10/01/2022 : art. 3, I (« Nul ne peut porter le titre d'expert-comptable ni en exercer la profession s'il n'est inscrit au tableau de l'ordre ») ; art. 7 ter, I (l'activité d'expertise comptable peut être exercée au sein d'associations de gestion et de comptabilité, « qui ne sont pas membres de l'ordre », et « aucune association ne peut être inscrite au tableau si elle a moins de trois cents adhérents ») ; art. 20 (exercice illégal). Une association de gestion et de comptabilité est donc inscrite au tableau sans être membre de l'Ordre, et se vérifie par la même procédure (règle existante de « Cabinets d'expertise comptable ») ; l'étude disait à tort qu'elle « ne se vérifie pas comme un cabinet ». »
 - **Questions au professionnel, aussi :** « Une association de gestion et de comptabilité, dont le code d'activité est 69.20Y ou 69.20Z, peut-elle s'inscrire comme cabinet dans PILIQI, et l'annuaire de l'Ordre la montre-t-il ? »
 
 **Complément (partie 25).**
 
 - **Ce que PILIQI fait, aussi :** « La vérification, le refus et le constat de la radiation se font sur l'écran de la procédure de l'éditeur, par l'action qui les porte, avec sa justification et sa pièce ; chacun s'inscrit au journal de l'éditeur et au journal d'audit du cabinet, auteur « L'éditeur » (R421, R428). »
-- **Règles, aussi :** « `administration-de-l-editeur.md`. »
+- **Règles, aussi :** « « Administration de l'éditeur ». »
 
 ## R40 · Caisse sécurisée : les cas où la loi ne l'exige pas, et la restitution des données
 
-**Question.** `caisse-et-clotures.md` disait que « la loi dispense » la société dont les « clients paient tous par un établissement de crédit ». Est-ce exact ? Les autres cas où la caisse sécurisée n'est pas exigée sont-ils tous listés ?
+**Question.** « Caisse et clôtures » disait que « la loi dispense » la société dont les « clients paient tous par un établissement de crédit ». Est-ce exact ? Les autres cas où la caisse sécurisée n'est pas exigée sont-ils tous listés ?
 
 **Décision de Claude.**
 - La décision ne change pas : tout établissement a la caisse sécurisée, ses clôtures et son ticket Z.
@@ -3486,7 +3486,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
   - tolérance du BOFiP, pas de la loi : société dont tous les paiements de toutes les ventes passent directement par un établissement de crédit ; elle tombe au premier paiement reçu autrement, quelle que soit sa part ;
   - TVA non applicable : établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon.
 - Ces cas s'apprécient pour la société entière (« toutes ses ventes »), sauf ceux du territoire, qui valent par établissement.
-- La clôture d'un établissement de Guyane ou de Mayotte n'a pas d'aperçu de l'e-reporting, comme celle des trois collectivités : ces établissements ne transmettent rien (`territoires-et-ventes-hors-de-france.md`).
+- La clôture d'un établissement de Guyane ou de Mayotte n'a pas d'aperçu de l'e-reporting, comme celle des trois collectivités : ces établissements ne transmettent rien (« Territoires et ventes hors de France »).
 - Les données archivées de la caisse se restituent dans le format des normes de l'administration, dès leur publication.
 - L'attestation et les aides citent l'art. 286 du CGI dans sa rédaction issue aussi de la loi n° 2026-534 du 25/06/2026.
 
@@ -3504,7 +3504,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. `caisse-et-clotures.md` liste les cas exacts ci-dessus ; aucune aide ne dit que la loi dispense une société dont les clients paient par carte.
+1. « Caisse et clôtures » liste les cas exacts ci-dessus ; aucune aide ne dit que la loi dispense une société dont les clients paient par carte.
 2. La clôture d'un établissement de Guyane ou de Mayotte n'a pas d'aperçu de l'e-reporting.
 3. L'export des données archivées suit le format des normes de l'administration dès leur publication ; d'ici là, le format de PILIQI.
 4. L'attestation et les aides citent l'art. 286 dans sa rédaction issue des lois n° 2026-103 et n° 2026-534.
@@ -3537,7 +3537,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le PDF imprime « Adresse de livraison » et « Adresse de facturation » sous le bloc du client, seulement quand elles diffèrent de son adresse.
 4. Le document a un champ facultatif « Votre référence (n° de commande) », imprimé et transmis dans la facture électronique.
 5. Le nom, les adresses, les identifiants, le statut et la référence sont figés à l'émission (règle existante).
-6. Règles : `documents-de-vente.md` (« Le client (nom, adresse, identifiants) et son type sont figés à l'émission »), `catalogue.md` (« Fiche d'un client »).
+6. Règles : « Documents de vente » (« Le client (nom, adresse, identifiants) et son type sont figés à l'émission »), « Clients, produits, fournisseurs » (« Fiche d'un client »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3560,11 +3560,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La fiche d'un client professionnel établi en France porte son statut : « Entreprise assujettie à la TVA » par défaut, « Professionnel non assujetti » ou « Entité publique ».
 - L'entité publique a son SIRET exigé et son code service ; sa facture porte le n° d'engagement, de bon de commande ou la référence du contrat, le code du service chargé du paiement, et toujours la date de la livraison ou de la prestation.
 - Le statut décide du circuit de la facture.
-- Point suspendu : la case « Pas de SIREN » d'un professionnel non assujetti, que l'étude proposait, contredit la règle de l'éditeur « un client professionnel établi en France a un SIREN » (`catalogue.md`) ; elle n'est pas écrite et attend l'éditeur.
+- Point suspendu : la case « Pas de SIREN » d'un professionnel non assujetti, que l'étude proposait, contredit la règle de l'éditeur « un client professionnel établi en France a un SIREN » (« Clients, produits, fournisseurs ») ; elle n'est pas écrite et attend l'éditeur.
 
 **Pourquoi**
 
-- Les règles envoient les factures aux clients publics vers Chorus Pro (hors plateforme jusqu'au 13/12/2026), sortent de la plateforme celles aux professionnels non assujettis, et mettent le non assujetti dans l'e-reporting comme un particulier (`facture-electronique.md`) : sans le statut, PILIQI ne peut pas les appliquer.
+- Les règles envoient les factures aux clients publics vers Chorus Pro (hors plateforme jusqu'au 13/12/2026), sortent de la plateforme celles aux professionnels non assujettis, et mettent le non assujetti dans l'e-reporting comme un particulier (« Facture électronique (SUPER PDP) ») : sans le statut, PILIQI ne peut pas les appliquer.
 - Code de la commande publique, D. 2192-2 : la facture porte « en cas de contrat exécuté au moyen de bons de commande, le numéro du bon de commande ou, dans les autres cas, les références du contrat ou le numéro de l'engagement attribué par le système d'information financière et comptable du destinataire de la facture » (4°), « la désignation du payeur, avec l'indication, pour les personnes publiques, du code d'identification du service chargé du paiement » (5°), « la date de livraison des fournitures ou d'exécution des services ou des travaux » (6°), et les numéros d'identité de l'émetteur et du destinataire « attribués à chaque établissement concerné » : le SIRET. Une facture sur un SIRET fermé est rejetée par Chorus Pro.
 - Le délai de paiement d'une entité publique est de 30 jours (R. 2192-10), de 50 jours pour les établissements publics de santé et ceux du service de santé des armées, de 60 jours pour les entreprises publiques (R. 2192-11) ; au-delà, les intérêts moratoires sont au taux de la Banque centrale européenne majoré de huit points (L. 2192-13, R. 2192-31), avec une indemnité forfaitaire de 40 € (D. 2192-35).
 - « Le I s'applique aux factures émises dans le cadre de l'exécution de contrats de la commande publique » (CGI, art. 290 A, II) : les données de paiement de ces factures se transmettent. L'étude disait « jamais d'e-reporting » : ce texte le contredit pour les paiements.
@@ -3579,7 +3579,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Les encaissements des services d'une facture à une entité publique, hors option pour les débits, entrent dans l'e-reporting des paiements ; le sort de ses données de transaction se relit dans les spécifications externes avant d'être codé.
 6. La relance d'une entité publique suit celle d'un professionnel, sans pénalités ni indemnité.
 7. Changer le statut ne touche aucun document émis.
-8. Règles : `catalogue.md` (« Fiche d'un client »), `documents-de-vente.md` (« Facture à une entité publique »), `facture-electronique.md` (factures hors plateforme).
+8. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »), « Documents de vente » (« Facture à une entité publique »), « Facture électronique (SUPER PDP) » (factures hors plateforme).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3629,7 +3629,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Le bouton « Vérifier sur VIES » de la fiche reste, pour qui peut modifier le client ou émettre une facture ; il ne sert qu'à prévenir, jamais de preuve pour une facture d'un autre jour.
 7. Un nom renvoyé très différent du nom de la fiche s'affiche en avertissement, sans bloquer.
 8. Une facture émise avec la TVA française parce que VIES ne répondait pas ne se recalcule pas ; si le client prouve ensuite son n° valide, la société la corrige par un avoir et une nouvelle facture (§ 100).
-9. Règles : `territoires-et-ventes-hors-de-france.md` (« Natures d'opération », « VIES »).
+9. Règles : « Territoires et ventes hors de France » (« Natures d'opération », « VIES »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3668,7 +3668,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Paramètres de l'établissement : le délai par défaut va de 0 à 60 jours, avec la même case.
 4. Entité publique : PILIQI propose le délai de la commande publique, 30 jours, 50 jours pour un établissement public de santé, 60 jours pour une entreprise publique (R42).
 5. Les délais des secteurs qui ont une règle propre (transport, produits alimentaires périssables, par exemple) ne sont pas gérés : la bulle le dit.
-6. Règles : `catalogue.md` (« Fiche d'un client »), `documents-de-vente.md` (« Échéance »).
+6. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »), « Documents de vente » (« Échéance »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3694,7 +3694,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Les règles traitent à part la nuitée, le repas, la location de courte durée, le transport de personnes, l'entrée à une manifestation et les travaux, et refusent sur leurs lignes la nature « Prestation à un professionnel établi dans un territoire de la TVA » (`territoires-et-ventes-hors-de-france.md`) : la ligne doit savoir ce qu'elle vend.
+- Les règles traitent à part la nuitée, le repas, la location de courte durée, le transport de personnes, l'entrée à une manifestation et les travaux, et refusent sur leurs lignes la nature « Prestation à un professionnel établi dans un territoire de la TVA » (« Territoires et ventes hors de France ») : la ligne doit savoir ce qu'elle vend.
 - Les services électroniques, de télécommunication et de radiodiffusion à des particuliers d'autres pays de l'Union comptent dans le seuil de 10 000 € (D10) : sans marque, PILIQI ne les voit pas.
 - Le lieu des prestations suivantes « est réputé ne pas se situer en France lorsqu'elles sont fournies à une personne non assujettie qui n'est pas établie ou n'a pas son domicile ou sa résidence habituelle dans un Etat membre » (CGI, art. 259 B) : cessions et concessions de droits (1°), locations de biens meubles corporels autres que des moyens de transport (2°), publicité (3°), conseillers, ingénieurs, bureaux d'études et experts-comptables (4°), traitement de données et fourniture d'information (5°), opérations bancaires, financières et d'assurance (6°), mise à disposition de personnel (7°), obligation de ne pas exercer (9°), télécommunications (10°), radiodiffusion et télévision (11°), services fournis par voie électronique (12°), accès aux réseaux d'électricité, de gaz, de chaleur ou de froid (13°). L'étude ne retenait que « publicité, conseil, informatique, droits » : la liste est plus large, et un service électronique vendu à un particulier hors de l'Union n'est pas situé en France non plus.
 - La location de biens meubles est laissée hors de la case : utilisée en France, elle y est taxée (CGI, art. 259 C, 3°), ce que PILIQI ne peut pas savoir.
@@ -3709,7 +3709,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Dans un établissement d'un territoire de la TVA, une ligne de l'une de ces deux cases vendue à un particulier établi hors de l'Union prend la nature « Prestation à un particulier établi hors de l'Union », sans TVA française, avec la mention « TVA non applicable, lieu de la prestation hors de France » ; elle entre dans l'e-reporting, sa catégorie relue dans les spécifications externes avant d'être codée.
 5. Frais de livraison ou accessoires : sur un document qui ne vend que des biens d'un seul taux, ils prennent ce taux ; avec des biens de plusieurs taux, leur prix TTC se répartit entre ces taux au prorata du HT des biens, une ligne par taux, au centime, le dernier centime à la plus grosse part ; seuls, le taux de leur fiche.
 6. Les cases « Travaux dans un logement » (Chantiers) et « Opération métier » restent comme les règles les décrivent.
-7. Règles : `catalogue.md` (« Fiche d'un service »), `prix-et-tva.md` (« Biens et services »), `territoires-et-ventes-hors-de-france.md` (« Catégorie du service », « Vente à distance dans l'Union »), `documents-de-vente.md` (« Mentions de TVA »).
+7. Règles : « Clients, produits, fournisseurs » (« Fiche d'un service »), « Prix et TVA des ventes » (« Biens et services »), « Territoires et ventes hors de France » (« Catégorie du service », « Vente à distance dans l'Union »), « Documents de vente » (« Mentions de TVA »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3733,7 +3733,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Pour les fiches des clients particuliers, qui est responsable du traitement, combien de temps PILIQI garde-t-il les données, et comment la société répond-elle aux droits de ses clients ?
 
 **Décision de Claude.**
-- La société est responsable du traitement de son fichier clients, l'éditeur son sous-traitant (règle existante, `comptes-et-equipe.md`).
+- La société est responsable du traitement de son fichier clients, l'éditeur son sous-traitant (règle existante, « Comptes et équipe »).
 - La fiche ne recueille que ce qui sert à la vente ; la zone « Notes » est encadrée.
 - La société exporte les données d'un client à sa demande ; tout export s'inscrit au journal d'audit (règle existante).
 - La fiche d'un particulier sans document, paiement ni modification depuis trois ans se propose à l'anonymisation, que le propriétaire ou un responsable de l'établissement confirme ; le même geste répond à la demande d'effacement d'un client (Q4.6 et C1 de `etudes/partie-04.md`, option recommandée).
@@ -3742,7 +3742,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - L'éditeur traite les données de l'activité de la société pour elle (R23) : c'est la société qui choisit ses clients, ses finalités et ses durées.
 - Le référentiel de la CNIL garde les données nécessaires au contrat pendant la relation, puis en archive intermédiaire le temps d'une obligation légale (les pièces comptables : dix ans) ; il recommande d'« éviter les zones de commentaires libres ou les encadrer strictement » ; il rappelle l'accès, la rectification, l'effacement, la limitation et la portabilité.
-- Les documents de vente se gardent dix ans, l'identité du client figée (`caisse-et-clotures.md`, `documents-de-vente.md`).
+- Les documents de vente se gardent dix ans, l'identité du client figée (« Caisse et clôtures », « Documents de vente »).
 - PILIQI n'envoie aucune prospection : les relances d'une facture due relèvent du contrat.
 
 **Ce que PILIQI fait**
@@ -3750,10 +3750,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La fiche ne collecte que nom, adresses, nom de contact (une seule de chaque, Q4.3), téléphone, e-mail, identifiants professionnels, statut, délai, mode préféré et notes.
 2. « Notes » : 1 000 caractères au plus ; bulle : « Notez ce qui sert à la vente. N'écrivez ni santé, ni opinion, ni jugement sur la personne. »
 3. « Données personnelles » de la fiche (N4.5), pour le propriétaire et le responsable de l'établissement : « Exporter ses données » (fiche et documents, en CSV et en PDF), inscrit au journal d'audit ; la rectification se fait en modifiant la fiche, jamais un document émis.
-4. Anonymisation : le nom, les adresses, le nom de contact, le téléphone, l'e-mail et les notes de la fiche s'effacent ; elle devient « Client anonymisé » et garde ses documents, qui gardent dix ans l'identité figée ; chaque nuit, une tâche filtrée par établissement met dans « Fiches à anonymiser » de l'« À faire » les fiches de particulier sans document, paiement ni modification depuis trois ans ; le geste s'inscrit au journal d'audit sans les données effacées ; la liste fermée des effacements de `caisse-et-clotures.md` le compte (Q4.6 et C1, option recommandée, écrite le 13/12/2026).
+4. Anonymisation : le nom, les adresses, le nom de contact, le téléphone, l'e-mail et les notes de la fiche s'effacent ; elle devient « Client anonymisé » et garde ses documents, qui gardent dix ans l'identité figée ; chaque nuit, une tâche filtrée par établissement met dans « Fiches à anonymiser » de l'« À faire » les fiches de particulier sans document, paiement ni modification depuis trois ans ; le geste s'inscrit au journal d'audit sans les données effacées ; la liste fermée des effacements de « Caisse et clôtures » le compte (Q4.6 et C1, option recommandée, écrite le 13/12/2026).
 5. L'export de la liste des clients s'inscrit au journal d'audit (règle existante) ; il suit l'autorisation « Clients : exporter la liste », jamais précochée, que le propriétaire et les responsables de l'établissement ont toujours (Q4.5, option recommandée, écrite le 13/12/2026).
 6. L'aide donne à la société un modèle de phrase d'information pour ses clients ; PILIQI n'en imprime aucune d'office.
-7. Règles : `catalogue.md` (« Fiche d'un client »), `caisse-et-clotures.md` (« Seules s'effacent »), `comptes-et-equipe.md` (autorisations).
+7. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »), « Caisse et clôtures » (« Seules s'effacent »), « Comptes et équipe » (autorisations).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3769,12 +3769,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 19).**
 
 - **Ce que PILIQI fait, aussi :** « Un client importé garde son origine (date, fichier) et la source déclarée ; l'import d'un fichier venu d'une autre entreprise rappelle l'information des personnes dans le mois en nommant cette source (RGPD, art. 14) et exige « J'ai lu » ; le fichier s'efface trente jours après l'abandon ou l'application de l'import (R304). »
-- **Règles, aussi :** « `catalogue.md` (« Import »), `caisse-et-clotures.md` (« Conservation et effacements »). »
+- **Règles, aussi :** « « Clients, produits, fournisseurs » (« Import »), « Caisse et clôtures » (« Conservation et effacements »). »
 
 **Complément (partie 21).**
 
 - **Ce que PILIQI fait, aussi :** « L'anonymisation est refusée tant que le client a une facture due, un devis envoyé sans réponse ou un brouillon ; une fiche se limite, avec son motif tiré de l'article 18, § 1, jusqu'à sa levée ; un client entrepreneur individuel s'anonymise comme un particulier, son SIREN restant ; le nom de contact d'un client professionnel s'efface trois ans après le dernier document, paiement ou changement de sa fiche ; l'export d'une personne se fait en CSV et en PDF dans un ZIP ; une demande se note, se suit et reçoit sa réponse dans « Données personnelles » de l'espace de la société (R340, R341). »
-- **Règles, aussi :** « `catalogue.md` (« Fiche d'un client »), `donnees-personnelles.md` (« Demandes des personnes », « Ce que fait chaque droit »). »
+- **Règles, aussi :** « « Clients, produits, fournisseurs » (« Fiche d'un client »), « Données personnelles » (« Demandes des personnes », « Ce que fait chaque droit »). »
 
 ## R47 · Fiche d'un fournisseur : SIREN, SIRET, n° de TVA, reconnaissance d'une facture reçue
 
@@ -3788,7 +3788,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - La facture électronique porte toujours le SIREN du fournisseur et le pays de son siège ; le SIRET n'y est pas obligatoire.
 - La règle reconnaît un fournisseur « par son SIRET parmi les fournisseurs de la société » : une facture sans SIRET ne serait jamais reconnue.
-- Un fournisseur établi à Monaco facture la TVA française (`achats-et-stock.md`) ; il n'a pas de SIREN.
+- Un fournisseur établi à Monaco facture la TVA française (« Achats et stock ») ; il n'a pas de SIREN.
 
 **Ce que PILIQI fait**
 
@@ -3797,7 +3797,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Facture reçue : SIRET du vendeur trouvé sur une fiche non archivée de la société, elle s'y rattache ; sinon, SIREN porté par une seule fiche non archivée, elle s'y rattache ; sinon, le brouillon propose les fiches de ce SIREN, ou la création.
 4. Plusieurs fiches d'un même SIREN (plusieurs SIRET) sont permises, avec l'alerte de doublon.
 5. La facture d'achat fige aussi le SIREN du fournisseur à sa validation.
-6. Règles : `catalogue.md` (« Fournisseurs »), `facture-electronique.md` (« Import d'une facture reçue »), `achats-et-stock.md` (identité figée du fournisseur).
+6. Règles : « Clients, produits, fournisseurs » (« Fournisseurs »), « Facture électronique (SUPER PDP) » (« Import d'une facture reçue »), « Achats et stock » (identité figée du fournisseur).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3808,7 +3808,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 20).**
 
 - **Ce que PILIQI fait, aussi :** « À sa réception, une facture reçue rattachée à une fiche qui a un compte bancaire en cours compare son compte de paiement (BT-84) à ce compte, par son empreinte ; s'ils diffèrent, la facture entre dans la carte « Comptes bancaires à vérifier » de l'espace de la société (R323). »
-- **Règles, aussi :** « `tableau-de-bord.md` (carte « Comptes bancaires à vérifier »). »
+- **Règles, aussi :** « « Vendeurs et tableau de bord » (carte « Comptes bancaires à vérifier »). »
 
 ## R48 · Pays ou territoire d'un client et d'un fournisseur
 
@@ -3820,7 +3820,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Pour la TVA, les territoires de L. 112-4 sont chacun un territoire tiers vis-à-vis des autres, et les collectivités d'outre-mer des territoires tiers (`territoires-et-ventes-hors-de-france.md`) ; un service de la règle générale à un professionnel établi dans un autre territoire de taxation y est situé (L. 211-92).
+- Pour la TVA, les territoires de L. 112-4 sont chacun un territoire tiers vis-à-vis des autres, et les collectivités d'outre-mer des territoires tiers (« Territoires et ventes hors de France ») ; un service de la règle générale à un professionnel établi dans un autre territoire de taxation y est situé (L. 211-92).
 - Les écrans 074 et 072 demandent un code à deux lettres tapé (« FR, BE, CH… ») : « FR » pour un client de Fort-de-France cache son territoire.
 - La facture électronique transmet le pays du siège du client.
 
@@ -3830,7 +3830,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. « Établi en France » se déduit : la métropole et l'outre-mer ; Monaco suit la TVA française mais n'a pas de SIREN (R47, complément de R13).
 3. La Corse se reconnaît au code postal en 20, pour la case « Livraison ou exécution en Corse » (règle existante).
 4. Le code transmis dans la facture électronique se relit chez SUPER PDP pour l'outre-mer.
-5. Règles : `catalogue.md` (« Fiche d'un client »).
+5. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3858,7 +3858,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Refus sur la fiche d'un fournisseur : « Ce SIREN est celui de votre propre entreprise : une opération entre établissements d'une même société n'est pas un achat. »
 3. Le refus ne nomme aucun établissement.
 4. Une autre société du même groupe, d'un autre SIREN, reste un client ou un fournisseur ordinaire.
-5. Règles : `catalogue.md` (« Fiche d'un client »).
+5. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3879,7 +3879,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le coût d'acquisition d'un stock comprend le prix d'achat, les droits de douane et les taxes non récupérables, après déduction des rabais, remises et escomptes de règlement obtenus, plus le transport, la manutention et les coûts directement attribuables. La règle est la même en comptabilité et en fiscalité.
 - Des biens interchangeables s'évaluent au coût moyen pondéré, calculé à chaque entrée ou sur une période courte, ou au premier entré, premier sorti ; le dernier entré, premier sorti est écarté. PILIQI garde une seule méthode, la même chaque année, celle que le plan applique déjà (10 en stock à 4,0000 € et 10 achetés à 5,0000 € : 4,5000 €).
 - Un escompte conditionnel, payé seulement en cas de règlement rapide, n'est pas obtenu à la facture : il ne réduit pas le coût d'entrée.
-- En franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA, la TVA d'un achat n'est pas récupérable : elle fait partie du coût, comme pour une charge (`charges-et-tva.md`) et pour un établissement hors des territoires de la TVA (`territoires-et-ventes-hors-de-france.md`).
+- En franchise en base, au remboursement forfaitaire agricole et en activité exonérée de TVA, la TVA d'un achat n'est pas récupérable : elle fait partie du coût, comme pour une charge (« Charges et TVA ») et pour un établissement hors des territoires de la TVA (« Territoires et ventes hors de France »).
 - La TVA étrangère facturée à tort n'est ni déductible ni dans le coût (R16) : elle se régularise.
 
 **Ce que PILIQI fait**
@@ -3892,7 +3892,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Une vente sort au coût moyen sans le changer ; un retour au fournisseur sort au coût de sa ligne et recalcule le coût moyen (règle existante).
 7. Chaque mouvement garde la quantité, la valeur et le coût moyen après lui ; la valeur du stock à une date se lit au dernier mouvement de chaque produit à cette date, jamais en rejouant tout le grand livre.
 8. Le barème prend pour prix d'achat le coût d'entrée, TVA non récupérable comprise, comme le seuil de revente à perte (R54) : qui ne peut pas déduire la TVA de ses achats vend sans TVA, et rien ne compte deux fois.
-9. Règles : `achats-et-stock.md` (« Coût d'entrée et coût moyen »), `prix-et-tva-des-achats.md` (« Achats » : escompte et TVA non récupérable), `prix-et-tva.md` (« Arrondi du prix de vente »).
+9. Règles : « Achats et stock » (« Coût d'entrée et coût moyen »), « Prix et TVA des achats » (« Achats » : escompte et TVA non récupérable), « Prix et TVA des ventes » (« Arrondi du prix de vente »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3905,14 +3905,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - L'escompte conditionnel ne se déduit-il du coût qu'une fois obtenu, par la note d'avoir du fournisseur ?
 - L'arrondi du coût moyen au dix-millième le plus proche convient-il ?
-- Une société mixte (`charges-et-tva.md`, « Société mixte ») doit-elle appliquer son prorata à la TVA de ses marchandises, ce que PILIQI ne fait pas ?
+- Une société mixte (« Charges et TVA », « Société mixte ») doit-elle appliquer son prorata à la TVA de ses marchandises, ce que PILIQI ne fait pas ?
 
 **État.** Réponse d'un professionnel : en attente.
 
 **Complément (partie 19).**
 
 - **Ce que PILIQI fait, aussi :** « Une sortie de casse, de perte, de vol, de don, de transfert ou de manquant de comptage se fait au coût moyen du moment, qui ne change pas ; un surplus de comptage entre au coût moyen du produit, à 0 € sans coût moyen ; l'entrée d'un transfert entre au coût recopié de son bon, comme un achat (R300, R302, R306). La TVA déduite moyenne de l'unité se tient comme le coût moyen, sur les mêmes mouvements et avec le même arrondi (R300). »
-- **Règles, aussi :** « `achats-et-stock.md` (« Comptage, casse et don », « Transfert entre établissements de la société »). »
+- **Règles, aussi :** « « Achats et stock » (« Comptage, casse et don », « Transfert entre établissements de la société »). »
 - **Ce sur quoi repose la décision, aussi :** « PCG, art. 213-30 (les pertes et gaspillages sont exclus du coût) et 213-34 (recueil de l'ANC, version du 1er janvier 2025) : lus par l'étude de la partie 19, non relus ici. »
 
 ## R51 · Inventaire de fin d'exercice, état du stock à une date, dépréciation
@@ -3936,9 +3936,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Pour chaque produit suivi en stock à cette date : référence, nom, quantité, coût moyen, valeur HT, date de la dernière vente ; total de l'établissement. Un produit à quantité négative compte 0 € et se liste à part ; un objet d'occasion compte à son prix d'achat ; un objet « en dépôt » n'y entre pas.
 3. Les chiffres se lisent dans la quantité et la valeur gardées après chaque mouvement (R50), jamais en relisant tous les documents.
 4. L'état dit « Quantités du grand livre, sans comptage » tant que l'établissement n'a pas de fiche de comptage validée à cette date ; sinon « Dernier inventaire complet le JJ/MM/AAAA ; N produits comptés depuis. », ou « Aucun inventaire complet ; N produits comptés. » s'il n'y a eu que des comptages partiels (R302). Il se regroupe à la demande par catégorie (PCG, art. 214-22).
-5. L'état se montre au propriétaire et à qui a « Produits : voir la valeur totale du stock » dans l'établissement, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document ; dans l'espace de la société, pour chaque établissement où la personne voit la valeur du stock ; le cabinet lié et l'expert-comptable déclaré le lisent par leur lecture du stock (`isolation-et-lectures.md`) ; le téléchargement s'inscrit au journal d'audit (date, établissement, format, jamais son contenu).
+5. L'état se montre au propriétaire et à qui a « Produits : voir la valeur totale du stock » dans l'établissement, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document ; dans l'espace de la société, pour chaque établissement où la personne voit la valeur du stock ; le cabinet lié et l'expert-comptable déclaré le lisent par leur lecture du stock (« Isolation des sociétés et des établissements, lectures permises hors portée ») ; le téléchargement s'inscrit au journal d'audit (date, établissement, format, jamais son contenu).
 6. PILIQI ne calcule aucune dépréciation ; l'aide dit que le comptable la fixe, et la colonne « Dernière vente » l'aide à repérer le stock qui ne se vend plus.
-7. Règles : `achats-et-stock.md` (« État du stock à une date »), `emails-audit-fichiers.md` (« Téléchargement des documents par période »), `isolation-et-lectures.md` (« Société »).
+7. Règles : « Achats et stock » (« État du stock à une date »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -3956,12 +3956,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 11).**
 
 - **Ce que PILIQI fait, aussi :** « À la clôture, les travaux d'inventaire (N11.9) proposent l'écriture du stock de marchandises de chaque établissement qui a coché « Revente d'articles » (`37`, variation en `6037`), tirée de l'état du stock à la date de clôture ; qui tient la comptabilité la valide ou la corrige d'après le comptage ; une dépréciation se saisit en `397`. »
-- **Règles, aussi :** « `comptabilite.md` (« Travaux d'inventaire »). »
+- **Règles, aussi :** « « Comptabilité de la société » (« Travaux d'inventaire »). »
 - **Ce sur quoi repose la décision, aussi :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : comptes `37`, `397` et `6037` « Variation des stocks de marchandises » du plan de comptes, lus le 12/12/2026. »
 
 **Complément (partie 19).**
 
-- **Règles, aussi :** « `achats-et-stock.md` (« Comptage, casse et don »). »
+- **Règles, aussi :** « « Achats et stock » (« Comptage, casse et don »). »
 - **Ce sur quoi repose la décision, aussi :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 123-12 et R. 123-177 (« Les données d'inventaire sont conservées dans les conditions prévues à l'article L. 123-22 et organisées de manière à justifier le contenu et le mode d'évaluation de chacun des postes du bilan »). PCG, art. 214-22 : lu par l'étude de la partie 19, non relu ici. »
 
 ## R52 · Valider une facture d'achat : ce qui est exigé, ce qui s'aide, la facture reçue refusée
@@ -3986,7 +3986,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Une bulle « i » de 073 liste les mentions dont dépend la déduction (nom, adresse et n° de TVA du fournisseur, SIREN de votre société, date et numéro, désignation, quantité, prix HT, taux et montant de la TVA par taux) et dit : « S'il en manque une, demandez une facture rectificative au fournisseur. » PILIQI ne les vérifie pas.
 3. Le brouillon importé d'une facture reçue, refusée ou contestée par le propriétaire ou un administrateur autorisé, porte « Refusée » ou « Contestée ». Refusé, il ne se valide jamais ; contesté, il ne se valide pas tant que la facture reste contestée. Il n'entre pas en stock, et les produits qu'il proposait de créer ne naissent pas ; une facture rectificative reçue ensuite arrive en nouveau brouillon.
 4. Une facture déjà validée ne se refuse plus dans PILIQI : la société demande un avoir au fournisseur (R53).
-5. Règles : `achats-et-stock.md` (pièce et validation d'une facture d'achat), `facture-electronique.md` (« Import d'une facture reçue »).
+5. Règles : « Achats et stock » (pièce et validation d'une facture d'achat), « Facture électronique (SUPER PDP) » (« Import d'une facture reçue »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4022,10 +4022,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Un avoir fournisseur porte la date du retour, qui date son mouvement de stock, et, quand elle est reçue, la date de la note du fournisseur, qui date sa TVA ; sans note, il s'émet « Note d'avoir à recevoir » : le stock sort, aucune TVA ne diminue, ses montants restent ceux que PILIQI propose.
 2. « Noter la note d'avoir » (N5.7) recopie le numéro, la date, la pièce et les montants par taux de la note, qui priment, avec les tolérances des achats ; la date ne peut pas être à venir.
-3. La TVA de l'avoir compte au mois de la date de la note ; quand ce mois est déjà déclaré, au mois en cours, avec le message de retard de `tva-exigible-et-regimes.md`.
+3. La TVA de l'avoir compte au mois de la date de la note ; quand ce mois est déjà déclaré, au mois en cours, avec le message de retard de « TVA exigible et régimes de TVA ».
 4. Avoir sans retour, en attente de la réponse de l'éditeur, qui ne se code pas d'ici là : la règle de l'éditeur limite aujourd'hui l'avoir fournisseur à ce qui reste retournable et en stock (C12 de `etudes/partie-05.md`). S'il est retenu, il porte, sur une ligne de la facture d'achat, un montant HT sans quantité ; il ne rend jamais plus que le HT restant de la ligne ; il baisse la valeur du stock du produit de : HT de l'avoir sur la ligne × (le plus petit du stock du produit et de la quantité de la ligne) ÷ quantité de la ligne, arrondi une fois au centime, jamais sous 0 € ; le reste est un rabais obtenu sur des marchandises vendues, que la comptabilité reprend (étape 5).
 5. Tant qu'une note manque, l'avoir est dans le filtre « Note d'avoir à recevoir » de 019 ; il est aussi, dès son émission, « pièce du fournisseur manquante » dans « À faire », comme le veut la règle de l'éditeur sur la pièce du fournisseur : le délai de 30 jours que proposait l'étude n'est pas retenu.
-6. Règles : `achats-et-stock.md` (avoir fournisseur), `prix-et-tva-des-achats.md` (« Achats »), `tva-exigible-et-regimes.md` (« TVA d'une période »).
+6. Règles : « Achats et stock » (avoir fournisseur), « Prix et TVA des achats » (« Achats »), « TVA exigible et régimes de TVA » (« TVA d'une période »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4066,7 +4066,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Un produit coché « Prix imposé (livre) » n'est jamais tarifé par le barème : son prix se saisit sur la ligne d'achat qui le crée, puis sur sa fiche. Le livre entre dans les « Limites connues » : PILIQI ne contrôle pas la fourchette de 95 % à 100 % du prix fixé par l'éditeur. La presse reste avec les autres prix fixés par un tiers, à étudier dans un lot à part (règle de l'éditeur).
 6. À la vente, une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser (« Ce prix est sous votre prix d'achat. ») ; la vente passe et l'avertissement s'inscrit au journal d'audit ; qui ne voit pas la valeur du stock ne voit jamais le coût (Q5.7 de `etudes/partie-05.md`, option recommandée, écrite le 13/12/2026).
 7. Après un achat validé, un produit dont le barème donnerait un autre prix porte la puce « Prix à revoir » ; rien ne change sans le geste « Appliquer le prix du barème », inscrit au journal d'audit (Q5.6, option recommandée, écrite le 13/12/2026).
-8. Règles : `prix-et-tva.md` (« Arrondi du prix de vente », « Seuil de revente à perte »), `catalogue.md` (cases de la fiche), `societe-et-etablissements.md` (« Limites connues »).
+8. Règles : « Prix et TVA des ventes » (« Arrondi du prix de vente », « Seuil de revente à perte »), « Clients, produits, fournisseurs » (cases de la fiche), « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4096,8 +4096,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Une TVA ne se déduit qu'une fois, et une marchandise n'entre qu'une fois en stock.
 - Un fournisseur numérote ses factures sans doublon : le couple fournisseur et numéro désigne une seule facture.
-- Les charges refusent déjà une seconde charge du même fournisseur avec le même numéro dans la société (`charges-et-tva.md`).
-- Refuser dans un établissement l'achat déjà saisi dans un autre révélerait cet autre établissement, ce qu'aucun écran d'un établissement ne fait (`isolation-et-lectures.md`).
+- Les charges refusent déjà une seconde charge du même fournisseur avec le même numéro dans la société (« Charges et TVA »).
+- Refuser dans un établissement l'achat déjà saisi dans un autre révélerait cet autre établissement, ce qu'aucun écran d'un établissement ne fait (« Isolation des sociétés et des établissements, lectures permises hors portée »).
 
 **Ce que PILIQI fait**
 
@@ -4106,12 +4106,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Un avoir fournisseur suit la même règle sur le numéro de la note, pour la même facture d'achat ; un numéro vide (« Note d'avoir à recevoir ») n'entre pas dans ce refus.
 4. Chaque nuit, et à chaque validation, PILIQI cherche dans la société le même fournisseur et le même numéro, dans sa forme compacte, entre deux établissements, et entre un achat et une charge qui désigne la fiche de ce fournisseur, par une requête filtrée par la société et limitée aux colonnes nommées ; il les montre dans la carte « Achats à vérifier » de l'« À faire » de l'espace de la société (N5.9), au propriétaire et à l'administrateur de tous les établissements, chaque paire seulement à qui voit ses deux pièces, jamais dans un établissement.
 5. « C'est vérifié », inscrit au journal d'audit, retire un doublon voulu ; sinon la société corrige par un avoir fournisseur ou par la correction de la charge.
-6. Règles : `achats-et-stock.md` (numéros d'une facture d'achat), `charges-et-tva.md` (« Fenêtre « Ajouter une charge » »), `tableau-de-bord.md` (« À faire » de l'espace de la société), `isolation-et-lectures.md` (« Société »).
+6. Règles : « Achats et stock » (numéros d'une facture d'achat), « Charges et TVA » (« Fenêtre « Ajouter une charge » »), « Vendeurs et tableau de bord » (« À faire » de l'espace de la société), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CGI, art. 271 ; au CIBS dès le 01/01/2027, article non trouvé le 10/12/2026.
-- `charges-et-tva.md` (« Fenêtre « Ajouter une charge » ») et plan L17 (« anciennes maquettes n° 2 (doublon d'une facture d'achat) »).
+- « Charges et TVA » (« Fenêtre « Ajouter une charge » ») et plan L17 (« anciennes maquettes n° 2 (doublon d'une facture d'achat) »).
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -4138,7 +4138,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le ticket, la facture, l'avoir, le devis et leur PDF écrivent sous la ligne « dont éco-contribution : 2 × 0,42 € = 0,84 € » et « dont copie privée : 1 × 8,00 € = 8,00 € ». La facture d'un client professionnel écrit en pied le total de la copie privée, l'existence de sa notice explicative, l'adresse du site où la consulter et la faculté de remboursement de la copie privée acquittée.
 4. Ces montants restent dans le TTC et le HT de la ligne, au taux du produit, sans ligne de TVA à part.
 5. L'affichage de la copie privée près du support, dans le lieu de vente, reste à l'établissement, hors de PILIQI. L'adresse du site de la notice est un paramètre relu au lot qui le code.
-6. Règles : `catalogue.md` (fiche d'un produit et d'un article fabriqué), `prix-et-tva.md` (« Calcul d'une vente »), `documents-de-vente.md` (« Autres lignes et notes »).
+6. Règles : « Clients, produits, fournisseurs » (fiche d'un produit et d'un article fabriqué), « Prix et TVA des ventes » (« Calcul d'une vente »), « Documents de vente » (« Autres lignes et notes »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4159,7 +4159,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 12).**
 
 - **Ce que PILIQI fait, aussi :** « Sur une ligne sur la marge, la copie privée reste dans le TTC et dans la marge, sans HT ni taux propres ; la fiche d'un objet d'occasion la porte, vide par défaut, jamais proposée d'office, et PILIQI ne dit pas qui en est redevable (R115). »
-- **Règles, aussi :** « `catalogue.md` (« Clients, produits, fournisseurs ») et `prix-et-tva.md` (« Calcul d'une vente »), pour l'objet d'occasion. »
+- **Règles, aussi :** « « Clients, produits, fournisseurs » et « Prix et TVA des ventes » (« Calcul d'une vente »), pour l'objet d'occasion. »
 - **Ce sur quoi repose la décision, aussi :** « Décision n° 23 du 12/01/2023 de la commission prévue à l'article L. 311-5 du CPI (JO du 26/01/2023), lue en entier le 12/12/2026 : téléphones reconditionnés de 0,30 € à 8,40 € ; elle remplace la décision n° 22 du 01/06/2021, annulée par le Conseil d'État le 19/12/2022 (n° 455319) avec effet au 01/02/2023. CPI, L. 311-4 et L. 311-8, II bis : lus le 12/12/2026 (codes.droit.org, édition à jour du 28/11/2026). »
 - **Questions au professionnel, aussi :** « Une décision plus récente que la n° 23 a-t-elle changé le barème des appareils reconditionnés ? »
 
@@ -4189,7 +4189,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. La caisse et l'encaissement d'un document d'un particulier ou du client comptoir portent la case « Client sans domicile fiscal en France, qui n'achète pas pour son activité professionnelle (justificatif vu) ». Cochée, le plafond est de 10 000,00 € ; la case fait partie du paiement, se garde avec lui et s'inscrit au journal des événements ; elle ne s'affiche jamais pour un client professionnel. PILIQI ne garde ni copie ni numéro de la pièce.
 5. Les espèces sont toujours un moyen accepté ; les réglages de la caisse (N6.4) retirent les autres, avec l'aide « Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas. » La bulle des espèces dit : « Les espèces ont cours légal : elles ne se refusent pas, sauf billets abîmés, plus de cinquante pièces ou faux suspecté. »
 6. PILIQI ne compte ni les billets ni les pièces : les motifs de refus restent ceux du vendeur.
-7. Règles : `paiements-et-avoirs.md` (« Espèces »), `caisse-et-clotures.md` (« Réglages de la caisse »), `achats-et-stock.md` (« Les espèces », renvoi ; S25).
+7. Règles : « Paiements et avoirs, demandes répétées » (« Espèces »), « Caisse et clôtures » (« Réglages de la caisse »), « Achats et stock » (« Les espèces », renvoi ; S25).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4222,7 +4222,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Depuis le 01/08/2023, l'impression et la distribution systématiques des tickets de caisse et de carte bancaire sont interdites, sauf demande du client. Le commerçant affiche que le ticket n'est remis qu'à la demande, sauf exception légale. Il ne peut pas refuser d'imprimer un ticket demandé, même après en avoir envoyé une copie électronique ; l'envoi électronique demande l'accord du client.
 - Le décret garde quatre exceptions : les tickets qui mentionnent la garantie légale de conformité ; les tickets des instruments de pesage non automatiques et ceux que remettent les textes pris pour l'article L. 112-1 du code de la consommation ; les opérations par carte annulées, non abouties, de pré-autorisation ou de crédit ; les tickets d'automates nécessaires à un service.
-- Toute prestation de services de 25 € TTC ou plus donne lieu à une note, remise dès que la prestation est rendue et, en tout état de cause, avant le paiement ; en dessous, sur demande. L'arrêté qui l'impose est pris pour L. 112-1 : la note entre dans la deuxième exception. Le ticket de PILIQI la vaut (`documents-de-vente.md`, D4).
+- Toute prestation de services de 25 € TTC ou plus donne lieu à une note, remise dès que la prestation est rendue et, en tout état de cause, avant le paiement ; en dessous, sur demande. L'arrêté qui l'impose est pris pour L. 112-1 : la note entre dans la deuxième exception. Le ticket de PILIQI la vaut (« Documents de vente », D4).
 - Les cas se combinent ainsi :
   - un panier avec un téléphone, vendu à un particulier : ticket remis d'office, avec la mention de la garantie ;
   - un panier avec une réparation de 60,00 € : ticket remis d'office, qui vaut la note ;
@@ -4238,7 +4238,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Le choix fait (imprimé, envoyé, aucun, remis d'office) se garde avec le ticket. La première impression est l'original ; toute impression suivante, depuis la fiche du ticket ou la caisse, porte « Duplicata ».
 6. Une facture faite hors de la caisse ne passe pas par cette fenêtre : son PDF reste sur sa fiche, s'imprime ou s'envoie.
 7. L'aide de la caisse rappelle l'affichage : « Affichez dans votre établissement que le ticket est remis à la demande. »
-8. Règles : `caisse-et-clotures.md` (« Remise du ticket »), `documents-de-vente.md` (note), `emails-audit-fichiers.md` (envoi d'un ticket).
+8. Règles : « Caisse et clôtures » (« Remise du ticket »), « Documents de vente » (note), « E-mails, journal d'audit, téléchargements, fichiers reçus » (envoi d'un ticket).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4279,7 +4279,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Le ticket est alors remis d'office (R58).
 5. Un objet d'occasion (partie 12) porte la même mention.
 6. Ni un avoir ni une vente à un professionnel ne la portent.
-7. Règles : `catalogue.md` (case du produit), `documents-de-vente.md` (« Autres lignes et notes »), `caisse-et-clotures.md` (« Remise du ticket »).
+7. Règles : « Clients, produits, fournisseurs » (case du produit), « Documents de vente » (« Autres lignes et notes »), « Caisse et clôtures » (« Remise du ticket »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4307,7 +4307,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Pour la TVA des services, exigible à l'encaissement : un chèque remis en main propre est encaissé le jour de sa remise, un chèque envoyé par la poste le jour de sa réception ; un virement, le jour où le compte du prestataire est crédité.
 - Un chèque impayé n'a pas rendu la TVA exigible : la taxe déjà déclarée s'impute sur une déclaration suivante.
 - Aucun texte lu ne fixe le jour d'un paiement par carte : le jour de l'opération est celui où le client a payé et où le paiement ne se révoque plus.
-- La règle dit déjà qu'un encaissement compte au mois de sa date de réception, et qu'un montant d'un mois déclaré compte sur la déclaration en cours (`tva-exigible-et-regimes.md`) : R60 ne fixe que la date.
+- La règle dit déjà qu'un encaissement compte au mois de sa date de réception, et qu'un montant d'un mois déclaré compte sur la déclaration en cours (« TVA exigible et régimes de TVA ») : R60 ne fixe que la date.
 
 **Ce que PILIQI fait**
 
@@ -4316,12 +4316,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Sa date est celle du rejet, ou, pour une erreur de saisie, celle du paiement corrigé : jamais après aujourd'hui, jamais avant le paiement.
 4. Ses effets sont ceux de la règle : la répartition des encaissements se refait à sa date, la TVA de services diminue ce mois-là, ou sur la déclaration en cours quand ce mois est déclaré ; la clôture du jour de sa saisie la déduit ; le document redevient dû, et le crédit disponible du client s'y réimpute.
 5. Les frais de rejet d'un chèque ne se retiennent sur aucun paiement : s'ils sont dus, ils se facturent par une vente ordinaire.
-6. Règles : `paiements-et-avoirs.md` (« Modes de règlement » : remplace « la date à retenir pour un chèque se relit au lot qui le code » ; « Correction d'un paiement » : motifs, date, frais).
+6. Règles : « Paiements et avoirs, demandes répétées » (« Modes de règlement » : remplace « la date à retenir pour un chèque se relit au lot qui le code » ; « Correction d'un paiement » : motifs, date, frais).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - BOI-TVA-BASE-20-20 (version du 07/11/2018), § 30 à § 60 : lu par extraits le 10/12/2026 ; § 40 pour le chèque remis, reçu par la poste ou impayé ; § 50 pour le virement ; rien sur la carte.
-- `tva-exigible-et-regimes.md` (« Retard »), S19.
+- « TVA exigible et régimes de TVA » (« Retard »), S19.
 
 **Questions au professionnel**
 
@@ -4340,7 +4340,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 23).**
 
 - **Ce que PILIQI fait, aussi :** « Paiement en ligne : le jour, au calendrier de l'établissement, où le prestataire confirme que la somme est à la disposition de l'établissement ; un paiement « en attente » ne fixe aucune date et n'enregistre rien ; sa contestation suit la contre-passation de cette entrée, datée du jour où le prestataire retire la somme, sous le motif « Paiement en ligne contesté » (R381, R382). »
-- **Règles, aussi :** « `integrations-et-paiement-en-ligne.md`. »
+- **Règles, aussi :** « « Intégrations et paiement en ligne ». »
 
 ## R61 · Titres-restaurant : dimanches et jours fériés, produits admis, réforme en cours
 
@@ -4357,7 +4357,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le plafond journalier est de 25 € ; la caisse avertit déjà sans bloquer (D4, point 3).
 - La dérogation qui permet de payer tout produit alimentaire, directement consommable ou non, finit le 31/12/2026. Après, sauf loi nouvelle, ils ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non : le commerçant affilié en répond, et PILIQI ne sait pas classer ses produits.
 - Une proposition de loi « moderniser et rééquilibrer le titre-restaurant » a été votée par l'Assemblée nationale le 12/10/2026, puis modifiée par le Sénat en première lecture le 19/11/2026 : elle n'est pas définitivement adoptée le 10/12/2026. Le texte du Sénat ne garde pas l'usage le dimanche et les jours fériés voté par l'Assemblée ; il prolonge jusqu'au 31/12/2027 la dérogation pour tout produit alimentaire (article adopté dans les mêmes termes par les deux chambres) et met la réforme en vigueur le 01/01/2028.
-- Les chèques-vacances n'ont ni plafond journalier ni jour exclu ; comme les titres, ils ne rendent pas de monnaie (`paiements-et-avoirs.md`).
+- Les chèques-vacances n'ont ni plafond journalier ni jour exclu ; comme les titres, ils ne rendent pas de monnaie (« Paiements et avoirs, demandes répétées »).
 
 **Ce que PILIQI fait**
 
@@ -4365,7 +4365,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Une part en titres-restaurant un jour exclu fait avertir sans refuser : « Les titres-restaurant ne s'utilisent pas le dimanche ni un jour férié, sauf si l'employeur l'a permis à ses salariés qui travaillent ce jour-là. »
 3. L'aide du mode, dans les réglages de la caisse (N6.4) : jusqu'au 31/12/2026, « Les titres-restaurant paient tout produit alimentaire. » ; à partir du 01/01/2027, tant qu'aucune loi nouvelle n'est publiée, « Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez. »
 4. La loi de réforme, une fois publiée au Journal officiel, entre comme nouvelle version de ces paramètres, à ses dates ; aucune vente passée ne change.
-5. Règles : `caisse-et-clotures.md` (titres-restaurant et chèques-vacances).
+5. Règles : « Caisse et clôtures » (titres-restaurant et chèques-vacances).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4419,7 +4419,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'année est celle du jour d'émission au calendrier de l'établissement : à La Réunion, celle du calendrier de La Réunion, jamais celle de Paris.
 5. Chaque nuit, un contrôle vérifie, établissement par établissement, qu'aucune série n'a de trou ni de doublon ; un écart alerte l'éditeur.
 6. Toute liste, dans l'établissement comme dans l'espace de la société, montre le numéro entier (F6.4).
-7. Règles : `documents-de-vente.md` (« Numérotation »), `caisse-et-clotures.md` (« Clôtures du mois et de l'exercice »).
+7. Règles : « Documents de vente » (« Numérotation »), « Caisse et clôtures » (« Clôtures du mois et de l'exercice »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4460,7 +4460,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Un devis émis ne repasse plus en brouillon : « Nouvelle version » fait un brouillon qui prend à son émission un nouveau numéro et imprime « Remplace le devis n° … du … » (Q7.1, décision de l'éditeur ; R69).
 5. Un devis émis sans être envoyé expire à la fin de sa validité et, refusé ou expiré, ne s'envoie plus, comme un devis envoyé ; il s'accepte ou se refuse par une réponse notée (R68).
 6. Refus, chacun avec le message de sa règle : société non validée, régime de TVA à choisir, numéro d'identification TGCA à saisir à Saint-Martin, société en lecture seule, établissement fermé, validité déjà passée.
-7. Règles : `documents-de-vente.md` (« Numérotation », écrite pour R62 ; « Devis, états »).
+7. Règles : « Documents de vente » (« Numérotation », écrite pour R62 ; « Devis, états »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4496,7 +4496,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. L'identité de la société ajoute « Médiateur de la consommation » (nom, adresse du site) ; il s'imprime au pied de chaque devis à un particulier, donc aussi sur la page du lien, qui montre tout ce que le PDF imprime. Vide, l'émission d'un devis à un particulier avertit, sans refuser : « Indiquez le médiateur de la consommation de la société dans son identité : la loi impose de le donner au client (code de la consommation, L. 616-1). » ; l'« À faire » de l'espace de la société le demande au propriétaire.
 4. Les devis réglementés de déménagement, des services à la personne, de location de voiture, des obsèques, de la perte d'autonomie et de la santé s'ajoutent aux limites connues, dites à la création de l'établissement d'après son code d'activité : « PILIQI n'imprime pas les mentions propres au devis de votre métier : vérifiez-les avant d'envoyer un devis. »
 5. La clause « Les sommes versées d'avance sont des acomptes (code de la consommation, L. 214-1). » s'imprime déjà sur tout devis à un particulier (complément de S20 du 10/12/2026, partie 6).
-6. Règles : `documents-de-vente.md` (« Devis à un particulier »), `societe-et-etablissements.md` (« Identité et réglages communs », « Limites connues »), `tableau-de-bord.md` (« À faire » de l'espace de la société).
+6. Règles : « Documents de vente » (« Devis à un particulier »), « Société et établissements » (« Identité et réglages communs », « Limites connues »), « Vendeurs et tableau de bord » (« À faire » de l'espace de la société).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4536,7 +4536,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'e-mail de confirmation part sans délai (règle existante).
 5. « Télécharger le devis (PDF) » dès la première visite, le PDF tel qu'il a été envoyé, l'e-mail d'envoi restant sans PDF (C2 de `etudes/partie-07.md`, décision de l'éditeur, option a) ; après l'acceptation, un e-mail de confirmation en échec se dit sur la page : « L'e-mail de confirmation n'a pas pu partir : téléchargez votre devis signé ci-dessous. »
 6. La signature électronique qualifiée s'ajoute aux limites connues.
-7. Règles : `documents-de-vente.md` (« Réponse du client à un devis envoyé »), `societe-et-etablissements.md` (« Limites connues »).
+7. Règles : « Documents de vente » (« Réponse du client à un devis envoyé »), « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4581,7 +4581,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - le remboursement de ce que l'établissement a reçu, à faire dans les quatorze jours (Q6.1, décision de l'éditeur ; écrit le 12/12/2026, « Retours et remboursements ») ;
    - le devis marqué « Pas de droit de rétractation », avec son motif dans une liste fermée (« Biens faits selon vos spécifications ou personnalisés », « Réparation urgente à votre domicile, demandée par vous », « Prestation à une date fixée : hébergement, transport de biens, location de voiture, restauration ou loisirs »), dit sur le PDF, la page du lien et l'e-mail de confirmation, sans formulaire (C7, décision de l'éditeur, option a ; écrite le 13/12/2026) ;
    - dans une société suspendue, résiliée ou révoquée, ou depuis un établissement fermé, la rétractation par le lien, son accusé de réception, seul e-mail qui part encore, et l'« À faire » de ce qui est dû au client (C6, décision de l'éditeur, option a ; écrite le 13/12/2026).
-7. Règles : `documents-de-vente.md` (« Devis, états », « Devis à un particulier », « Réponse du client à un devis envoyé », « Réponse notée par l'établissement »), `societe-et-etablissements.md` (lecture seule), `isolation-et-lectures.md` (page du lien), `paiements-et-avoirs.md` (« Demandes répétées », « Retours et remboursements »).
+7. Règles : « Documents de vente » (« Devis, états », « Devis à un particulier », « Réponse du client à un devis envoyé », « Réponse notée par l'établissement »), « Société et établissements » (lecture seule), « Isolation des sociétés et des établissements, lectures permises hors portée » (page du lien), « Paiements et avoirs, demandes répétées » (« Demandes répétées », « Retours et remboursements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4625,7 +4625,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 8. Points décidés par l'éditeur le 10/12/2026 (option a), écrits le 13/12/2026 :
    - la case du client professionnel « Cinq salariés au plus, achat hors de son activité principale », cochée sur sa déclaration, qui fait suivre ces règles à un devis signé hors de l'établissement avec lui, jamais la page du lien (C4 de `etudes/partie-07.md`) ;
    - « Réparation urgente à votre domicile, demandée par vous : pas de droit de rétractation (code de la consommation, L. 221-28) » sur le PDF, la case « Intervention urgente demandée par le client » cochant ce motif (C7).
-9. Règles : `documents-de-vente.md` (« Devis signé hors de l'établissement », « Devis à un particulier »), `catalogue.md` (« Fiche d'un client »), `paiements-et-avoirs.md` (« Acompte »), `societe-et-etablissements.md` (« Limites connues ») ; complément de S20.
+9. Règles : « Documents de vente » (« Devis signé hors de l'établissement », « Devis à un particulier »), « Clients, produits, fournisseurs » (« Fiche d'un client »), « Paiements et avoirs, demandes répétées » (« Acompte »), « Société et établissements » (« Limites connues ») ; complément de S20.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4641,7 +4641,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 23).**
 
 - **Ce que PILIQI fait, aussi :** « Le lien de paiement d'une facture née d'un devis signé hors de l'établissement ne se crée qu'à partir du huitième jour qui suit la signature : « Ce devis a été signé hors de l'établissement le JJ/MM : le lien de paiement s'ouvre le JJ/MM (code de la consommation, L. 221-10). » (R381). »
-- **Règles, aussi :** « `integrations-et-paiement-en-ligne.md` (« Le lien de paiement »). »
+- **Règles, aussi :** « « Intégrations et paiement en ligne » (« Le lien de paiement »). »
 
 ## R68 · Noter la réponse du client hors de la page du lien
 
@@ -4667,7 +4667,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Particulier, devis de plus de 1 500,00 € TTC, forme « accord oral » ou sans document : avertissement, sans refus : « Au-delà de 1 500 €, un accord avec un particulier se prouve par écrit (code civil, art. 1359). Gardez le devis signé. »
 5. La fiche montre « Accepté le … par [signataire] — noté par [membre] le … » ; le lien du devis devient caduc ; la réponse s'écrit une seule fois, en ajout seul, avec le jeton du geste.
 6. « Noter le refus » demande la date et un motif facultatif.
-7. Règles : `documents-de-vente.md` (« Réponse notée par l'établissement »), `paiements-et-avoirs.md` (« Demandes répétées »).
+7. Règles : « Documents de vente » (« Réponse notée par l'établissement »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4701,7 +4701,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. « Retirer le lien » ou « Nouvelle version » sur un devis envoyé dont la validité court demandent une confirmation : « Le client avait jusqu'au JJ/MM pour accepter ce devis. Le retirer avant engage la responsabilité de l'établissement (code civil, art. 1116). » ; motif facultatif ; journal des événements de l'établissement ; le retrait du lien porte son jeton de demande répétée.
 2. Le client qui ouvre l'ancien lien lit « Ce devis a été retiré par l'établissement le JJ/MM. », « Ce devis a été remplacé par un envoi plus récent. » ou « Ce devis a été remplacé par une nouvelle version le JJ/MM. », jamais un refus sans cause.
 3. Un devis émis ne se modifie plus et son acceptation ne s'efface jamais : « Nouvelle version » fait un brouillon, qui prend à son émission un nouveau numéro et imprime « Remplace le devis n° … du … » ; l'ancien, envoyé, devient « Remplacé » ; l'ancien, accepté, le reste jusqu'à ce que le client accepte la nouvelle version ; chaque version garde son PDF ; la facture de la version acceptée déduit les acomptes des versions qu'elle remplace (`remplace_devis_id`) (Q7.1 et C1 de `etudes/partie-07.md`, décision de l'éditeur, option a ; écrite le 13/12/2026).
-4. Règles : `documents-de-vente.md` (« Devis, états »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Règles : « Documents de vente » (« Devis, états »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4738,7 +4738,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Un envoi ne part pas avant la validation de la société, dans une société en lecture seule, depuis un établissement fermé, ni d'un membre qui a perdu son accès ou son droit (règles existantes). Seul l'accusé de réception d'une rétractation part encore d'une société en lecture seule ou d'un établissement fermé (C6, décision de l'éditeur ; R66).
 6. Un envoi par e-mail ne remplace jamais la transmission par la plateforme agréée quand elle est due (partie 9).
 7. « Rappeler au client », à la main, un devis envoyé sans réponse, du troisième jour qui suit l'envoi à la fin de sa validité, une fois par jour au plus, par le même lien : un message qui découle directement du devis demandé et ne promeut aucune autre offre n'est pas de la prospection ; aucun rappel ne part de lui-même. « M'envoyer une copie » met en copie cachée le seul membre qui envoie, jamais le cabinet ; aucun envoi groupé (Q7.2, Q7.5 et Q7.6, décisions de l'éditeur, option a ; écrites le 13/12/2026).
-8. Règles : `emails-audit-fichiers.md` (« E-mails »), `catalogue.md` (« Fiche d'un client »), `societe-et-etablissements.md` (lecture seule).
+8. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« E-mails »), « Clients, produits, fournisseurs » (« Fiche d'un client »), « Société et établissements » (lecture seule).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4768,7 +4768,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La livraison intracommunautaire est présumée prouvée par deux éléments non contradictoires de deux parties indépendantes : deux du premier groupe (lettre de voiture CMR signée, connaissement, lettre de transport aérien, facture du transporteur), ou un du premier et un du second (assurance ou paiement bancaire du transport, document officiel d'une autorité publique, récépissé d'entreposage dans l'État d'arrivée). Quand l'acquéreur transporte, il remet en plus, au plus tard le dixième jour du mois qui suit la livraison, une déclaration écrite qui atteste que les biens ont été transportés par lui ou pour son compte et désigne l'État membre de destination ; elle porte sa date, ses nom et adresse, la quantité et la nature des biens, la date et le lieu d'arrivée, le numéro d'identification du moyen de transport en cas de livraison de moyens de transport, et l'identification de qui accepte les biens en son nom (règlement d'exécution (UE) n° 282/2011, art. 45 bis).
 - L'export se prouve par la certification de sortie, l'exemplaire 3 du DAU visé, le CN23 et la preuve de dépôt pour un envoi postal ; à défaut, un seul élément de preuve alternatif suffit : la déclaration d'importation à destination, un document de transport jusqu'à une destination hors de l'Union, un document douanier de surveillance, ou le document d'accompagnement des produits soumis à accise visé par le bureau de sortie (BOI-TVA-CHAMP-30-30-10-10, § 140 à § 320).
 - La facture d'une livraison intracommunautaire ou d'un service autoliquidé se fait au plus tard le 15 du mois qui suit (CGI, art. 289, I, 3).
-- L'« À faire » ne doit lire que des totaux et des états gardés, jamais tous les documents (`developpement.md`).
+- L'« À faire » ne doit lire que des totaux et des états gardés, jamais tous les documents (« Développement »).
 
 **Ce que PILIQI fait**
 
@@ -4780,7 +4780,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Livraison intracommunautaire transportée par l'acquéreur : l'« À faire » attend sa déclaration au plus tard le 10 du mois qui suit la date de la livraison, en rouge le 11 ; « Télécharger le modèle de déclaration », prérempli (facture, client, biens et quantités, adresse de livraison), en français et en anglais, laisse au client la date et le lieu d'arrivée, l'identification de qui reçoit les biens, le numéro d'identification d'un moyen de transport vendu et la signature.
 4. Une preuve porte son type, sa référence, sa date (au plus tard le jour de la saisie), « Établie par » (règle existante) et une pièce facultative, PDF ou image, contrôlée comme tout fichier reçu, gardée dix ans, ouverte par qui voit la facture ; la facture et ses pièces se téléchargent d'un geste (Q7.9, décision de l'éditeur, option a ; écrite le 13/12/2026). La note d'une preuve et son annulation portent chacune leur jeton de demande répétée.
 5. Les produits soumis à accise (alcools, tabacs, produits énergétiques) expédiés hors de France circulent sous un document administratif électronique (DAE), que PILIQI ne fait pas : limite connue, dite à la création de l'établissement d'après son code d'activité ; sa référence, une fois visé à la sortie, se note comme preuve.
-6. Règles : `territoires-et-ventes-hors-de-france.md` (« Preuves d'export et de livraison »), `societe-et-etablissements.md` (« Limites connues »), `paiements-et-avoirs.md` (« Demandes répétées ») ; compléments de R11 et de D11.
+6. Règles : « Territoires et ventes hors de France » (« Preuves d'export et de livraison »), « Société et établissements » (« Limites connues »), « Paiements et avoirs, demandes répétées » (« Demandes répétées ») ; compléments de R11 et de D11.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4818,7 +4818,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le visa se note une fois par bordereau (règle existante), à une date au plus tôt celle du dernier ticket, au plus tard le jour de la saisie et le dernier jour du troisième mois qui suit le mois du premier ticket ; au-delà : « Le visa devait être obtenu avant le JJ/MM : la vente reste à la TVA française. »
 4. Le lendemain de cette date, sans visa, le bordereau sort de l'« À faire » ; la fiche du ticket dit « Sans visa dans le délai : la vente reste à la TVA française ».
 5. Un numéro de bordereau est unique dans l'établissement ; un ticket n'est que dans un bordereau non annulé ; la note d'un bordereau et son annulation portent chacune leur jeton de demande répétée.
-6. Règles : `territoires-et-ventes-hors-de-france.md` (« Détaxe »), `paiements-et-avoirs.md` (« Demandes répétées ») ; complément de R2.
+6. Règles : « Territoires et ventes hors de France » (« Détaxe »), « Paiements et avoirs, demandes répétées » (« Demandes répétées ») ; complément de R2.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4854,11 +4854,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La page « Ventes dans l'Union » de l'espace de la société (N7.9), pour un mois : deux listes, « Livraisons intracommunautaires » et « Services autoliquidés par le client », une ligne par numéro de TVA du client tel qu'il est écrit sur les documents, tous les établissements de la société réunis, avec le montant HT du mois et les avoirs en régularisation négative. Un client au numéro XI (Irlande du Nord) n'entre que dans la liste des livraisons ; une vente à distance à un particulier n'entre dans aucune.
 2. Mois de chaque montant : une livraison, au mois de la date de sa facture, ou au mois qui suit celui de la livraison quand sa facture est datée après le 15 de ce mois-là ; un service, au mois où il est rendu (le dernier jour de sa date de la livraison ou de la prestation, fin de chaque période pour un service facturé par périodes), ou, pour sa part payée d'avance, au mois où l'acompte est reçu ; un avoir, au mois de son émission. L'étude comptait toute facture au mois de sa date : c'est faux pour un service rendu un autre mois et pour une livraison facturée tard.
-3. Téléchargement en CSV et en XLSX (règles des exports, `emails-audit-fichiers.md`) ; chaque téléchargement s'inscrit au journal d'audit.
+3. Téléchargement en CSV et en XLSX (règles des exports, « E-mails, journal d'audit, téléchargements, fichiers reçus ») ; chaque téléchargement s'inscrit au journal d'audit.
 4. Le 1er de chaque mois, l'« À faire » de l'espace de la société dit, à qui y voit la TVA de la société, sans montant : « Ventes dans l'Union de [mois] : déposez l'état récapitulatif sur le site des douanes. » quand le mois précédent en compte.
-5. Elle lit des totaux par mois, tenus à chaque émission, jamais les documents ; elle ne s'ouvre qu'à qui voit la TVA de la société (le propriétaire, l'administrateur de tous les établissements et le comptable), l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements de la société, car la liste montre les numéros de TVA des clients de chacun ; c'est une lecture nouvelle hors de l'établissement, écrite dans `isolation-et-lectures.md` : sans aucun établissement ni aucun numéro de document, jamais dans un établissement.
+5. Elle lit des totaux par mois, tenus à chaque émission, jamais les documents ; elle ne s'ouvre qu'à qui voit la TVA de la société (le propriétaire, l'administrateur de tous les établissements et le comptable), l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements de la société, car la liste montre les numéros de TVA des clients de chacun ; c'est une lecture nouvelle hors de l'établissement, écrite dans « Isolation des sociétés et des établissements, lectures permises hors portée » : sans aucun établissement ni aucun numéro de document, jamais dans un établissement.
 6. Limites connues : PILIQI ne dépose rien ; la déclaration statistique (EMEBI) et les ventes faites hors de PILIQI restent à la société.
-7. Règles : `territoires-et-ventes-hors-de-france.md` (« État récapitulatif des ventes dans l'Union »), `charges-et-tva.md` (« Page « TVA » »), `isolation-et-lectures.md` (« Société »), `societe-et-etablissements.md` (« Limites connues »), `tableau-de-bord.md` (« À faire » de l'espace de la société).
+7. Règles : « Territoires et ventes hors de France » (« État récapitulatif des ventes dans l'Union »), « Charges et TVA » (« Page « TVA » »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « Société et établissements » (« Limites connues »), « Vendeurs et tableau de bord » (« À faire » de l'espace de la société).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4901,7 +4901,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Barème 2027 chargé au référentiel : palaces 0,70 € à 4,90 € ; 5 étoiles 0,70 € à 3,60 € ; 4 étoiles 0,70 € à 2,60 € ; 3 étoiles 0,50 € à 1,70 € ; 2 étoiles et villages de vacances 4 et 5 étoiles 0,30 € à 1,00 € ; 1 étoile, villages de vacances 1 à 3 étoiles, chambres d'hôtes et auberges collectives 0,20 € à 0,80 € ; campings 3 à 5 étoiles et aires de camping-cars 0,20 € à 0,60 € ; campings 1 et 2 étoiles et ports de plaisance 0,20 €.
 7. Exemples : hébergement non classé à 5 %, quatre personnes, nuitée de 150,00 € HT : 1,88 € par personne ; dans un département d'Île-de-France qui a institué la taxe départementale : 0,19 €, 0,28 € et 3,76 €, soit 6,11 € par personne et par nuit. Formule de 120,00 € TTC à 10 % (chambre à 100,00 €, petit-déjeuner à 20,00 € à la carte), une nuit, deux personnes, 5 % : part d'hébergement 90,91 € HT, 2,27 € par personne.
 8. Les référentiels du site (barème, taxes additionnelles, modèles des mentions de certification, catalogue des tarifs de la taxe de séjour de la DGFiP) sont des tables communes, en lecture seule pour tous, tenues par l'éditeur, en ajout seul, datées, jamais une donnée d'une société ; une valeur qui sert se copie et se fige sur la donnée de l'établissement (M8.41).
-9. Règles : `hebergement-chantiers-location.md` (« Hébergement » : « Taxe de séjour au réel », « Hébergements »), `catalogue.md` (formule à prix unique), `outillage.md` (« Référentiels du site »), `isolation-et-lectures.md` (référentiels du site).
+9. Règles : « Hébergement, chantiers et location » (« Hébergement » : « Taxe de séjour au réel », « Hébergements »), « Clients, produits, fournisseurs » (formule à prix unique), « Outillage » (« Référentiels du site »), « Isolation des sociétés et des établissements, lectures permises hors portée » (référentiels du site).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4949,7 +4949,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Case du séjour « Taxe collectée par la plateforme », avec le nom de la plateforme : aucune ligne « Taxe de séjour » sur le document ; l'état liste ces séjours à part, hors du montant à reverser ; pour un loueur professionnel, l'aide rappelle que la plateforme doit avoir été habilitée.
 6. « Signaler un départ sans paiement », sur la fiche du document, prépare l'avis au maire et la demande d'exonération adressée au juge du tribunal judiciaire, à déposer entre les mains du maire sous huit jours, avec la copie du document ; la fiche dit « Signalez ce départ au maire avant le JJ/MM (CGCT, L. 2333-35). » ; l'état garde le séjour avec « Départ sans paiement signalé le … ».
 7. L'établissement d'un état et la note d'un reversement portent chacun leur jeton de demande répétée ; un signalement se fait une fois par séjour. L'« À faire » dit « État de la taxe de séjour à établir avant le JJ/MM. », puis, sans reversement noté après sa date, « Reversement en retard depuis le JJ/MM : un intérêt de 0,20 % par mois s'ajoute (CGCT, L. 2333-38). »
-8. Règles : `hebergement-chantiers-location.md` (« État de la taxe de séjour et reversement »), `emails-audit-fichiers.md` (état en PDF et en tableur, gardé dix ans), `tableau-de-bord.md` (« À faire »), `paiements-et-avoirs.md` (« Demandes répétées »).
+8. Règles : « Hébergement, chantiers et location » (« État de la taxe de séjour et reversement »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (état en PDF et en tableur, gardé dix ans), « Vendeurs et tableau de bord » (« À faire »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -4988,7 +4988,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Un meublé de tourisme porte son numéro de déclaration, sans format imposé : sans lui, PILIQI avertit sans refuser (« Ce meublé n'a pas de numéro de déclaration : la loi l'exige sur toute offre (code du tourisme, L. 324-2). ») ; le numéro s'imprime sur le ticket, la facture et l'état, qui signale un meublé sans numéro.
 4. L'aide rappelle qu'une résidence principale ne se loue en meublé de tourisme que cent vingt jours par an, ou moins, jusqu'à quatre-vingt-dix, si la commune l'a décidé ; PILIQI ne le suit pas.
 5. Le numéro d'enregistrement à 13 chiffres de l'établissement, à Saint-Barthélemy, reste une règle de l'établissement ; le numéro d'un meublé est porté par son hébergement (C4 de `etudes/partie-08.md`, pour le plan de la base).
-6. Règles : `hebergement-chantiers-location.md` (« Hébergements », « Documents d'un hébergement »).
+6. Règles : « Hébergement, chantiers et location » (« Hébergements », « Documents d'un hébergement »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5025,7 +5025,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Aucune ligne « Taxe de séjour », aucun séjour à l'état.
 4. L'aide des acomptes dit que PILIQI ne reçoit pas d'arrhes.
 5. L'émission porte le jeton de demande répétée de toute émission.
-6. Règles : `hebergement-chantiers-location.md` (« Réservation non honorée »), `paiements-et-avoirs.md` (« Demandes répétées »).
+6. Règles : « Hébergement, chantiers et location » (« Réservation non honorée »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5069,7 +5069,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Une facture émise au taux normal faute de certification se corrige, quand le client certifie ensuite de bonne foi, par un avoir et une nouvelle facture au taux réduit qui porte la certification (§ 230).
 7. Une facture de sous-traitance autoliquidée ne porte ni taux ni mention ; l'aide dit que le taux de 10 % ne vaut pas pour un sous-traitant (§ 20).
 8. Sans certification, le taux réduit reste permis dans trois cas, chacun avec sa mention (C2, option recommandée) : la facture de réparation ou d'entretien de moins de 1 000,00 € TTC (§ 90), ses services cochés « Réparation ou entretien », avec le nom et l'adresse du client et de l'immeuble, la nature des travaux et « Immeuble achevé depuis plus de deux ans » ; la case « Travaux d'urgence » de la facture et la mention du prestataire (§ 170), au taux de 10 % seulement ; l'attestation annuelle d'un opérateur gardée sur la fiche du client (§ 105). À 1 000,00 € TTC ou plus sans certification, le taux normal revient.
-9. Règles : `hebergement-chantiers-location.md` (« Mention de certification »), `outillage.md` (« Référentiels du site »).
+9. Règles : « Hébergement, chantiers et location » (« Mention de certification »), « Outillage » (« Référentiels du site »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5110,7 +5110,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Sans attestation en vigueur à la date voulue : « Déposez l'attestation d'assurance décennale en vigueur au JJ/MM/AAAA : la loi impose de la joindre à ce document (code des assurances, L. 243-2). »
 6. L'« À faire » de l'établissement dit « L'attestation d'assurance de l'établissement finit le JJ/MM. » dans les 30 jours qui précèdent sa fin, sans rien dire des autres établissements ; celui de l'espace de la société, à qui peut déposer une attestation, « Votre attestation d'assurance finit le JJ/MM : déposez la suivante. ».
 7. L'attestation est un fichier reçu, contrôlé et gardé comme tel ; son dépôt est protégé par l'unicité de l'empreinte de son fichier dans la société.
-8. Règles : `hebergement-chantiers-location.md` (« Attestation d'assurance décennale »), `isolation-et-lectures.md` (données de la société), `catalogue.md` (case du service), `emails-audit-fichiers.md` (fichiers reçus), `tableau-de-bord.md` (« À faire »), `paiements-et-avoirs.md` (« Demandes répétées »).
+8. Règles : « Hébergement, chantiers et location » (« Attestation d'assurance décennale »), « Isolation des sociétés et des établissements, lectures permises hors portée » (données de la société), « Clients, produits, fournisseurs » (case du service), « E-mails, journal d'audit, téléchargements, fichiers reçus » (fichiers reçus), « Vendeurs et tableau de bord » (« À faire »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5148,7 +5148,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Retenue remplacée par une caution bancaire : rien n'est déduit ; la facture imprime « Retenue de garantie remplacée par une caution bancaire », avec la banque et sa référence.
 5. Retenue consignée : la facture imprime « Retenue de garantie consignée auprès de … » ; son encaissement se note avec le payeur « Consignataire ».
 6. La note d'une opposition et sa levée portent chacune leur jeton de demande répétée, une seule opposition étant ouverte à la fois ; une réception, une levée des réserves, une caution ou une consignation par chantier : ces gestes sont protégés par cette unicité. L'« À faire » dit « Retenue de garantie échue : à encaisser. », jamais avant l'échéance ni sous une opposition notée.
-7. Règles : `hebergement-chantiers-location.md` (« Avenant, réception et opposition »), `paiements-et-avoirs.md` (retenue sous opposition, payeur « Consignataire », « Demandes répétées »), `tableau-de-bord.md` (« À faire »), `emails-audit-fichiers.md` (procès-verbal et lettre d'opposition, fichiers reçus).
+7. Règles : « Hébergement, chantiers et location » (« Avenant, réception et opposition »), « Paiements et avoirs, demandes répétées » (retenue sous opposition, payeur « Consignataire », « Demandes répétées »), « Vendeurs et tableau de bord » (« À faire »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (procès-verbal et lettre d'opposition, fichiers reçus).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5185,7 +5185,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le contrat porte la case « Moyen de transport » et sa durée ; plus de trente jours (quatre-vingt-dix pour un bateau) avec un client établi hors de France : refusé ; la location avec option d'achat d'un véhicule n'est pas gérée ; les deux s'ajoutent aux limites connues.
 4. La part taxable d'un dépôt porte le jeton de demande répétée de son paiement.
 5. La part gardée pour une remise en état reste une indemnité selon R1 : la doctrine la tient pour taxable (question posée en R1).
-6. Règles : `hebergement-chantiers-location.md` (« Dépôt, empreinte et moyen de transport »), `paiements-et-avoirs.md` (« Dépôts de garantie », « Demandes répétées »), `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` (« Limites connues »).
+6. Règles : « Hébergement, chantiers et location » (« Dépôt, empreinte et moyen de transport »), « Paiements et avoirs, demandes répétées » (« Dépôts de garantie », « Demandes répétées »), « Territoires et ventes hors de France », « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5202,7 +5202,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 23).**
 
 - **Ce que PILIQI fait, aussi :** « PILIQI ne voit ni ne garde aucune donnée de carte, même pour une empreinte : l'empreinte se prend chez le prestataire de l'établissement, hors de PILIQI, qui n'en note que l'existence (R384). »
-- **Règles, aussi :** « `integrations-et-paiement-en-ligne.md` (« Hors des services de paiement »). »
+- **Règles, aussi :** « « Intégrations et paiement en ligne » (« Hors des services de paiement »). »
 
 ## R82 · E-reporting : période, rythme et échéances selon le régime, total du SIREN
 
@@ -5235,15 +5235,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Un changement de régime en cours de période se relit sur le bac à sable de SUPER PDP avant d'être codé.
 4. Total du SIREN : la période, son total, son échéance, son état (300, 301) et le motif d'un rejet ne se lisent que dans l'espace de la société, par qui y voit la TVA de la société, et dans l'espace comptable, par l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements ; un établissement ne montre que ses journées, « Déposée », puis « Transmise » quand leur période est acceptée, jamais un total du SIREN, un rejet ni son motif. L'étude faisait passer la journée à « À corriger » au rejet de sa période : ce rejet peut venir d'un autre établissement, et la règle ne l'écrit pas.
 5. Une journée close ou rattrapée après la transmission de sa période, ou une régularisation qui change une journée transmise, fait transmettre une rectification (RE) de toute la période du SIREN, qui relit les totaux figés de chaque jour sans rien recalculer ; les journées déjà « Transmise » le restent.
-6. Qui forme la transmission du SIREN depuis les journées déposées, SUPER PDP ou PILIQI, se relit sur le bac à sable ; quand c'est PILIQI, la tâche qui la forme lit les totaux du jour de tous les établissements de la société depuis le contexte de la société, filtrée par elle (lecture écrite dans `isolation-et-lectures.md`).
+6. Qui forme la transmission du SIREN depuis les journées déposées, SUPER PDP ou PILIQI, se relit sur le bac à sable ; quand c'est PILIQI, la tâche qui la forme lit les totaux du jour de tous les établissements de la société depuis le contexte de la société, filtrée par elle (lecture écrite dans « Isolation des sociétés et des établissements, lectures permises hors portée »).
 7. Trois jours avant l'échéance d'une période non acceptée, l'« À faire » de l'espace de la société le dit à qui y voit la TVA de la société, en rouge dès le lendemain de l'échéance, avec le rappel de la sanction (R83). La rectification demandée dans l'espace de la société porte son jeton de demande répétée ; la transmission par la tâche planifiée est protégée par l'unicité de son numéro de transmission par société et par période.
 8. L'e-reporting commence à la date où l'émission devient obligatoire selon la taille : 01/09/2026 pour une grande entreprise ou une ETI, 01/09/2027 pour une PME ou une microentreprise ; une émission anticipée ne l'avance pas.
-9. Règles : `facture-electronique.md` (« Rythme et échéances », « Total du SIREN »), `tva-exigible-et-regimes.md` (« Régime de TVA daté »), `isolation-et-lectures.md` (« Société »), `tableau-de-bord.md` (« Facture électronique »), `paiements-et-avoirs.md` (« Demandes répétées »), `emails-audit-fichiers.md` (« Journal d'audit »).
+9. Règles : « Facture électronique (SUPER PDP) » (« Rythme et échéances », « Total du SIREN »), « TVA exigible et régimes de TVA » (« Régime de TVA daté »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « Vendeurs et tableau de bord » (« Facture électronique »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CGI, annexe II, 242 nonies M, O et P (décret n° 2026-677 du 27/07/2026) et annexe IV, 41 septies L, M, O et P (arrêté du 27/07/2026) : lus le 10/12/2026 (codes.droit.org).
-- impots.gouv.fr, « Fréquences et délais de transmission des données de transaction et de paiement (e-reporting) », mis à jour en août 2026 : lu le 10/12/2026 ; mêmes rythmes et délais ; son renvoi « sauf mois de février » porte sur l'échéance de la deuxième décade du réel normal mensuel (« 30 du mois ») ; pour la fenêtre du 25 au 30, le dernier jour de février est une lecture de Claude, la date la plus tôt ; un autre renvoi rattache le réel normal trimestriel aux « entreprises qui paient moins de 4 000 € de TVA par an », quand la règle du rythme de la CA3 (`tva-exigible-et-regimes.md`, « Rythme de la CA3 ») le fixe d'après un chiffre d'affaires de 1 000 000 € : l'e-reporting suit le rythme que la société a dans PILIQI.
+- impots.gouv.fr, « Fréquences et délais de transmission des données de transaction et de paiement (e-reporting) », mis à jour en août 2026 : lu le 10/12/2026 ; mêmes rythmes et délais ; son renvoi « sauf mois de février » porte sur l'échéance de la deuxième décade du réel normal mensuel (« 30 du mois ») ; pour la fenêtre du 25 au 30, le dernier jour de février est une lecture de Claude, la date la plus tôt ; un autre renvoi rattache le réel normal trimestriel aux « entreprises qui paient moins de 4 000 € de TVA par an », quand la règle du rythme de la CA3 (« TVA exigible et régimes de TVA », « Rythme de la CA3 ») le fixe d'après un chiffre d'affaires de 1 000 000 € : l'e-reporting suit le rythme que la société a dans PILIQI.
 - BOI-TVA-DECLA-20-30-50-30 (version du 30/09/2026), § 50 à § 100 : lu le 10/12/2026 ; § 80, aucune transmission sans opération ; § 90, dix jours après la fin de la période ; § 100, « entre le 25 et la fin du mois suivant », là où l'arrêté dit « entre le 25 et le 30 » : PILIQI retient le 30, la date la plus tôt. Le BOFiP ne dit rien du changement de régime ni de la rectification.
 - Spécifications externes, version 3.2 du 30/04/2026, § 3.7 et son tableau 13 : lus le 10/12/2026 ; le tableau 13 met l'échéance des régimes simplifiés au dernier jour du mois suivant.
 
@@ -5288,7 +5288,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 8. Le propriétaire déclare la taille ; PILIQI propose la catégorie d'entreprise du répertoire Sirene, avec son année, quand il la donne, sans jamais la prendre d'office (Q9.6, option recommandée).
 9. Ne sont pas écrits :
    - la limite du bouton qui transmet les factures émises avant la connexion à celles émises depuis la date de l'obligation : la règle de l'éditeur ne met aucune limite à ce bouton.
-10. Règles : `facture-electronique.md` (« Émission obligatoire », « Page « Facture électronique » »), `societe-et-etablissements.md` (« Identité et réglages communs »), `tableau-de-bord.md` (« Facture électronique »), `emails-audit-fichiers.md` (« Journal d'audit »), `paiements-et-avoirs.md` (« Demandes répétées »).
+10. Règles : « Facture électronique (SUPER PDP) » (« Émission obligatoire », « Page « Facture électronique » »), « Société et établissements » (« Identité et réglages communs »), « Vendeurs et tableau de bord » (« Facture électronique »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5332,7 +5332,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Déconnexion : par le propriétaire seul, le nom de la société retapé et le mot de passe redemandé, après un message qui rappelle que l'émission et la réception par une plateforme agréée restent obligatoires ; PILIQI n'émet plus rien par elle ; fichiers, rapports, statuts et accusés se gardent dix ans ; les statuts que SUPER PDP maintient un an se lisent tant que son jeton d'accès le permet.
 6. Reprendre l'accord formel est aussi réservé au propriétaire ; la connexion, la reprise de l'accord et la déconnexion sont protégées par leur unicité (une connexion par société) et s'inscrivent au journal d'audit.
 7. Avant la validation de la société, la connexion se prépare sans que rien ne se transmette, ce que la page dit.
-8. Règles : `facture-electronique.md` (« Connexion et accord formel »), `comptes-et-equipe.md` (« Gestes réservés au propriétaire »), `paiements-et-avoirs.md` (« Demandes répétées »), `emails-audit-fichiers.md` (« Journal d'audit »).
+8. Règles : « Facture électronique (SUPER PDP) » (« Connexion et accord formel »), « Comptes et équipe » (« Gestes réservés au propriétaire »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5351,7 +5351,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce que PILIQI fait, aussi :** « Une facture reçue de frais adressée au seul SIREN, de PILIQI ou d'un autre fournisseur, a dans « À attribuer », en plus de « Attribuer à », « Importer en charge de toute la société » : qui voit « À attribuer » et peut ajouter une charge de « Toute la société » l'importe en charge « à valider » de « Toute la société », le geste portant son jeton ; le type « Abonnements et logiciels » est proposé pour une facture de PILIQI (R402). »
 - **Ce que PILIQI fait, aussi :** « Après la résiliation de la société, PILIQI continue de recevoir, en lecture seule, les factures qui lui sont adressées, jusqu'à ce qu'elle ait désigné une autre plateforme agréée et au plus un an ; « Effacer maintenant » attend, puis coupe d'abord la connexion à SUPER PDP (R402 ; Q24.12 de `etudes/partie-24.md`, option recommandée). »
-- **Règles, aussi :** « `facture-electronique.md` (« Importer en charge »), `abonnements.md` (« Résiliation, réactivation et prix »), `paiements-et-avoirs.md` (« Demandes répétées »). »
+- **Règles, aussi :** « « Facture électronique (SUPER PDP) » (« Importer en charge »), « Abonnements » (« Résiliation, réactivation et prix »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »). »
 - **Ce sur quoi repose la décision, aussi :** « CGI, art. 289 bis, III : lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026 ; l'ancienne plateforme assure des services minimaux pendant au moins un an après un changement. »
 
 ## R85 · Cycle de vie : statuts, facture rejetée ou refusée, refus d'une facture reçue
@@ -5380,9 +5380,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Rejet 251 dû à la plateforme : elle régénère et redépose les données sous le même numéro ; PILIQI le montre.
 4. Facture reçue : « Refuser » demande un motif de la liste officielle et un texte facultatif, envoie le statut 210 et ne se reprend pas ; « Contester » envoie le statut 207, que le fournisseur peut lever ; l'attribution ne propose que les établissements de la portée de la personne, désignés par leur uuid.
 5. Chaque attribution, refus, contestation et retransmission porte son jeton de demande répétée, relit sa cible dans l'établissement ou la société active avant d'écrire, et s'inscrit au journal des événements de l'établissement et au journal d'audit de la société.
-6. L'« À faire » de l'établissement montre chaque facture rejetée, refusée par le client ou non transmise ; celui de l'espace de la société, leur seul nombre pour chaque établissement de la portée de la personne, sans nom de client ni numéro (lecture écrite dans `isolation-et-lectures.md`).
+6. L'« À faire » de l'établissement montre chaque facture rejetée, refusée par le client ou non transmise ; celui de l'espace de la société, leur seul nombre pour chaque établissement de la portée de la personne, sans nom de client ni numéro (lecture écrite dans « Isolation des sociétés et des établissements, lectures permises hors portée »).
 7. « Annuler et refaire » émet l'avoir interne, jamais transmis, compté dans la TVA et la comptabilité, jamais dans la facture électronique ni dans l'e-reporting, et ouvre la nouvelle facture, reprise de l'ancienne ; il porte le jeton de demande répétée de l'émission ; le redépôt sous le même numéro ne reste qu'après un rapport de validation en erreur avant tout dépôt, en ne corrigeant que les données de transmission (C1, option recommandée) ; pour une facture reçue, aucun statut ne part au-delà de 210 et 207 (Q9.4, option recommandée).
-8. Règles : `facture-electronique.md` (« Cycle de vie », « Attribution d'une facture reçue », « Isolation »), `paiements-et-avoirs.md` (« Demandes répétées »), `tableau-de-bord.md` (« Facture électronique »), `isolation-et-lectures.md` (« Société »), `emails-audit-fichiers.md` (« Journal d'audit »).
+8. Règles : « Facture électronique (SUPER PDP) » (« Cycle de vie », « Attribution d'une facture reçue », « Isolation »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »), « Vendeurs et tableau de bord » (« Facture électronique »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5415,7 +5415,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Annexe II, 242 nonies P, I : numéro d'identification, période ou date de la facture, « La date d'encaissement effectif », « Le montant encaissé en euros, par taux d'imposition de la taxe sur la valeur ajoutée », numéro de la facture.
 - Annexe IV, 41 septies O : paiements des non-assujettis globalisés par jour (II) ; sur une facture électronique, par le statut « encaissée », et, à défaut de pouvoir le mettre à jour sur la période, agrégés dans le flux (III).
 - Annexe 7, G7.45 : un statut « Encaissée » dont le montant n'est pas réparti par taux est rejeté (REJ_ENCAISSEMENT) ; annexe 6, TT-96 à TT-99 : date, taux et montant de chaque paiement.
-- La date de réception du paiement fixe déjà le mois de sa TVA (`paiements-et-avoirs.md`) : l'e-reporting et la déclaration de TVA disent la même date.
+- La date de réception du paiement fixe déjà le mois de sa TVA (« Paiements et avoirs, demandes répétées ») : l'e-reporting et la déclaration de TVA disent la même date.
 
 **Ce que PILIQI fait**
 
@@ -5425,9 +5425,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Contre-passation d'un paiement déjà déclaré : son effet sur le statut « Encaissée » se relit sur le bac à sable de SUPER PDP avant d'être codé.
 5. La date de valeur bancaire que proposait l'étude pour un paiement rapproché de la banque n'est pas reprise : PILIQI déclare la date de réception, comme pour la TVA.
 6. Ne sont pas écrits :
-   - la date du paiement du ticket comme date d'encaissement d'un ticket transformé en facture : la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (`facture-electronique.md`, « Encaissement des services » ; R10) ;
+   - la date du paiement du ticket comme date d'encaissement d'un ticket transformé en facture : la règle de l'éditeur compte une prestation réglée par un crédit d'avoir comme encaissée à la date où ce crédit est utilisé, le jour du geste (« Facture électronique (SUPER PDP) », « Encaissement des services » ; R10) ;
    - le statut « Encaissée » d'une facture à une entité publique, tant que le bac à sable de SUPER PDP n'a pas confirmé son circuit vers Chorus Pro (Q9.2 de `etudes/partie-09.md`, option recommandée : la règle la fait passer par SUPER PDP dès cette confirmation).
-7. Règles : `facture-electronique.md` (« Encaissement des services »).
+7. Règles : « Facture électronique (SUPER PDP) » (« Encaissement des services »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5476,10 +5476,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Une table relie chaque donnée de 41 septies D à sa colonne dans PILIQI, avec la date où elle devient exigée ; un test vérifie qu'aucune donnée exigée n'est vide dans une facture émise après cette date.
 7. Débours et taxe de séjour hors de la base de la TVA : leur codage reste à relire avant d'être codé (règle existante).
 8. Ne sont pas écrits :
-   - l'exportation vendue à un particulier en TLB1, livraison soumise à la TVA et exonérée : la règle de l'éditeur (`caisse-et-clotures.md`, « Fiche d'une clôture ») range un export vers un territoire tiers à un particulier parmi les opérations non soumises à la TVA en France, soit TNT1 ;
-   - la vente en franchise en base en Z au taux 0 quand la société n'a pas de n° de TVA : la règle de l'éditeur la met en E avec VATEX-FR-FRANCHISE (`facture-electronique.md`, « Une vente à 0 % ») ;
+   - l'exportation vendue à un particulier en TLB1, livraison soumise à la TVA et exonérée : la règle de l'éditeur (« Caisse et clôtures », « Fiche d'une clôture ») range un export vers un territoire tiers à un particulier parmi les opérations non soumises à la TVA en France, soit TNT1 ;
+   - la vente en franchise en base en Z au taux 0 quand la société n'a pas de n° de TVA : la règle de l'éditeur la met en E avec VATEX-FR-FRANCHISE (« Facture électronique (SUPER PDP) », « Une vente à 0 % ») ;
    - la vente à distance de biens dans l'Union au-delà du seuil en TNT1 : sans objet, PILIQI ne faisant pas ces ventes (guichet unique OSS, limite connue).
-9. Règles : `facture-electronique.md` (« Codes de la facture électronique », « Une vente à 0 % », « Hors du dispositif », ligne sur la marge), `outillage.md` (« Référentiels du site »), `territoires-et-ventes-hors-de-france.md` (« Prestation à un particulier établi hors de l'Union »).
+9. Règles : « Facture électronique (SUPER PDP) » (« Codes de la facture électronique », « Une vente à 0 % », « Hors du dispositif », ligne sur la marge), « Outillage » (« Référentiels du site »), « Territoires et ventes hors de France » (« Prestation à un particulier établi hors de l'Union »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5523,7 +5523,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Facture de situation : type 380, cadre B1, S1 ou M1 selon ses lignes, ou B4, S4 ou M4 quand elle impute un acompte, transmise avec son TTC entier ; sa retenue de garantie, son taux, son échéance et son numéro de situation s'écrivent dans sa note et ses conditions de paiement ; elle ne se remet jamais en PDF à la place de la facture électronique.
 6. Attestation d'assurance décennale (R79) : en pièce jointe ; si SUPER PDP la refuse, l'assureur, le numéro du contrat et la période de validité s'écrivent dans la note.
 7. Sous-traitance de travaux autoliquidée : VATEX-FR-AE (R87) ; le cadre S5 vise le paiement direct d'un sous-traitant, que PILIQI ne gère pas.
-8. Règles : `facture-electronique.md` (« Acomptes », « Codes de la facture électronique »), `hebergement-chantiers-location.md` (« Facture électronique d'une situation », « Attestation d'assurance décennale »). L'étude visait `prix-et-tva.md` ; la règle est écrite dans le fichier des chantiers.
+8. Règles : « Facture électronique (SUPER PDP) » (« Acomptes », « Codes de la facture électronique »), « Hébergement, chantiers et location » (« Facture électronique d'une situation », « Attestation d'assurance décennale »). L'étude visait « Prix et TVA des ventes » ; la règle est écrite dans le fichier des chantiers.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5568,7 +5568,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Fiche du client et bon d'avoir : « Rembourser » le crédit qui reste.
 3. Caisse : remboursements par mode dans le relevé, la clôture du jour et les grands totaux ; espèces sorties de la caisse ouverte.
 4. TVA et e-reporting : minoration au jour du remboursement.
-5. Règles : `paiements-et-avoirs.md` (« Retours et remboursements », « Paiement en ligne », « Demandes répétées »), `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` (série « RR », impression, rétractation), `prix-et-tva.md` (avoir d'acompte), `CLAUDE.md`.
+5. Règles : « Paiements et avoirs, demandes répétées » (« Retours et remboursements », « Paiement en ligne », « Demandes répétées »), « TVA exigible et régimes de TVA », « Caisse et clôtures », « Facture électronique (SUPER PDP) », « Documents de vente » (série « RR », impression, rétractation), « Prix et TVA des ventes » (avoir d'acompte), `CLAUDE.md`.
 6. Maquette : N6.9, E6.4 et E6.10 de la partie 6 sont à redessiner d'après cette décision (le geste n'est plus limité aux cas de la loi ni à une liste de motifs).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -5585,7 +5585,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 11).**
 
 - **Ce que PILIQI fait, aussi :** « 7. Comptabilité, totaux et téléchargements : l'écriture `411` contre `530` en espèces, `5115` par carte, `5118` en ligne, ou `4684` « Remboursements aux clients à rapprocher » par chèque ou par virement, à la date du remboursement, et son écriture inverse s'il est contre-passé ; le remboursé du jour par mode dans `totaux_encaissements_jour`, à part de l'encaissé ; une ligne par remboursement dans le relevé des encaissements et son CSV, et en négatif au livre des recettes ; la liste « Remboursements à rapprocher » de qui voit la banque de la société (R96). »
-- **Règles, aussi :** « `comptabilite.md` (« Remboursement noté d'un avoir »), `developpement.md` (« Vitesse »), `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` (« Société »). »
+- **Règles, aussi :** « « Comptabilité de la société » (« Remboursement noté d'un avoir »), « Développement » (« Vitesse »), « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »). »
 - **Ce sur quoi repose la décision, aussi :** « Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5 (pas de compensation), 1214-46 et 1215-51, lus le 12/12/2026 ; code de commerce, L. 123-28 et D. 123-205-1 (D12). »
 
 ## R90 · Lignes de la CA3 que PILIQI remplit
@@ -5612,7 +5612,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Taxe déductible : 20, celle des achats et des charges qui ne sont pas des immobilisations ; 19, celle des lignes de charge cochées « Immobilisation » (Q10.1) ; 21, une régularisation du prorata en hausse et une déduction en retard (R91) ; 22, la ligne 27 de la déclaration précédente (règle existante) ; 22A, le prorata de l'année d'une société mixte ; 23, le total ; 24, dont la TVA déductible des importations, comprise en 19 ou 20 (ligne « dont » du formulaire).
 5. Résultat : 25 = 23 − 16 s'il est positif ; 26, la demande de remboursement ; 27 = 25 − 26 ; TD = 16 − 23 s'il est positif ou nul ; 28 = TD, PILIQI ne connaissant aucun crédit d'accise ; 29, le total des lignes de l'annexe 3310 A que le cabinet saisit lui-même, montants qu'il justifie, gardées avec la CA3, PILIQI n'en calculant aucune, et vide sans elles, ce que dit une phrase grise (C9) ; 32 = 28 tant que la société n'y ajoute rien.
 6. Restent vides, ce que dit l'aide : les lignes des produits pétroliers, de l'énergie (B3, F3), de l'accise sur les énergies (X1 à X5, Y1 à Y6, Z1 à Z5) et d'un groupe (AA, AB) ; la société qui en relève les remplit elle-même.
-7. Règles : `charges-et-tva.md` (« Déclaration de TVA (CA3) », « Fenêtre « Ajouter une charge » »).
+7. Règles : « Charges et TVA » (« Déclaration de TVA (CA3) », « Fenêtre « Ajouter une charge » »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5649,17 +5649,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Les montants se gardent par événement, avec leur mois d'origine ; la CA3 les additionne par ligne.
 2. Ligne 15 : la TVA à rendre d'un avoir fournisseur, au mois de sa note, d'une extourne d'une charge corrigée dont la période est déclarée, et d'une régularisation du prorata en baisse ; ligne 21 : une régularisation du prorata en hausse.
-3. Retard (`tva-exigible-et-regimes.md`, « Retard ») : une TVA due en ligne 5B ; une TVA déductible en ligne 21, sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle du dépôt de la déclaration de sa période, au-delà nulle part, ce que dit le message.
+3. Retard (« TVA exigible et régimes de TVA », « Retard ») : une TVA due en ligne 5B ; une TVA déductible en ligne 21, sur une déclaration déposée avant le 31 décembre de la deuxième année qui suit celle du dépôt de la déclaration de sa période, au-delà nulle part, ce que dit le message.
 4. Pour chaque montant en ligne 5B, et chaque extourne en ligne 15 d'une charge d'une période déclarée, la page TVA montre le texte du cadre réservé à la correspondance : « Régularisation de [mois] : [nature], [montant] €, déclaration de [période]. » ; le message du retard nomme la ligne.
 5. L'excédent de la taxe enregistrée sur la base × le taux (« Sommes à ajouter », règle existante) va en ligne 5B.
 6. Les avoirs consentis aux clients, les contre-passations, l'utilisation et le remboursement d'un crédit laissé au client et la régularisation d'une détaxe visée vont en B5 ou F8 et en ligne 21, sous « dont régularisation sur de la TVA collectée », sans montant négatif sur une ligne de taux (C3, option recommandée) ; reste à relire la ligne d'une minoration de la TVA collectée arrivée en retard (2C ou 21).
-7. Règles : `charges-et-tva.md` (« Déclaration de TVA (CA3) »), `tva-exigible-et-regimes.md` (« Retard »).
+7. Règles : « Charges et TVA » (« Déclaration de TVA (CA3) »), « TVA exigible et régimes de TVA » (« Retard »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Notice n° 50449#29, lue le 12/12/2026 : lignes B5, F8, 15, 5B, 21, 2C et leur NOTA.
 - CGI, ann. II, art. 208 (édition du 29/07/2026, codes.droit.org), lu le 12/12/2026.
-- Exemple de `tva-exigible-et-regimes.md` (virement du 28/02 saisi le 20/03) : 200 € en ligne 5B de mars, avec le texte du cadre de correspondance.
+- Exemple de « TVA exigible et régimes de TVA » (virement du 28/02 saisi le 20/03) : 200 € en ligne 5B de mars, avec le texte du cadre de correspondance.
 
 **Questions au professionnel**
 
@@ -5688,9 +5688,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. « Autoliquidation » se choisit sur la charge parmi : « Service d'un prestataire établi hors de France », « Bien expédié d'un autre pays de l'Union », « Bien ou service situé en France, fournisseur non établi en France » et « Sous-traitance de travaux (la pièce porte « Autoliquidation ») ».
 2. Le mois de TVA proposé : pour un bien de l'Union, celui d'une acquisition intracommunautaire, comme pour un achat de marchandises ; pour les autres cas, la règle des biens et des services.
 3. La TVA se calcule sur le HT de chaque taux et se déduit selon la nature de la ligne (règle existante) ; les lignes de la CA3 suivent R90.
-4. L'e-reporting suit `facture-electronique.md`, qui fait entrer dans le sens « in » une acquisition intracommunautaire et tout service acheté à un fournisseur non établi en France dont la TVA est autoliquidée ; l'étude en excluait les biens et les services de B4 ; la règle est gardée, B4 compris, et cette rubrique se corrige (C6 de `etudes/partie-10.md`, option recommandée) ; le contenu exact de l'e-reporting des achats se relit dans les spécifications externes avant le lot qui le code.
+4. L'e-reporting suit « Facture électronique (SUPER PDP) », qui fait entrer dans le sens « in » une acquisition intracommunautaire et tout service acheté à un fournisseur non établi en France dont la TVA est autoliquidée ; l'étude en excluait les biens et les services de B4 ; la règle est gardée, B4 compris, et cette rubrique se corrige (C6 de `etudes/partie-10.md`, option recommandée) ; le contenu exact de l'e-reporting des achats se relit dans les spécifications externes avant le lot qui le code.
 5. En franchise en base, au remboursement forfaitaire agricole et en activité exonérée, la phrase grise existante dit de déclarer soi-même (règle existante).
-6. Règles : `charges-et-tva.md` (« Fenêtre « Ajouter une charge » », « Propositions, que le comptable corrige toujours », « Déclaration de TVA (CA3) »).
+6. Règles : « Charges et TVA » (« Fenêtre « Ajouter une charge » », « Propositions, que le comptable corrige toujours », « Déclaration de TVA (CA3) »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5717,7 +5717,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Intérêt de retard de 0,20 % par mois, compté du premier jour du mois qui suit celui où l'impôt devait être acquitté jusqu'au dernier jour du mois du paiement, arrêté au mois du dépôt quand la majoration de l'article 1728 s'applique (CGI, art. 1727, III et IV, 1 et 3).
 - Majoration de 10 % pour un dépôt tardif sans mise en demeure ou dans les trente jours d'une mise en demeure, de 40 % au-delà de ces trente jours, de 80 % pour une activité occulte (art. 1728, 1) ; l'étude mettait 40 % dès la mise en demeure.
 - Majoration de 5 % pour un paiement tardif, qui ne s'applique pas quand le dépôt tardif s'accompagne du paiement de tous les droits (art. 1731, 1 et 2).
-- Ces sommes portent sur les droits dus, et l'échéance propre à la société n'est connue que par le jour qu'elle saisit (`charges-et-tva.md`, « Échéance ») : PILIQI ne peut pas les calculer juste.
+- Ces sommes portent sur les droits dus, et l'échéance propre à la société n'est connue que par le jour qu'elle saisit (« Charges et TVA », « Échéance ») : PILIQI ne peut pas les calculer juste.
 - Le texte du rappel de l'étude est adouci : le jour saisi n'est qu'approché, et une société sans cabinet lié peut avoir déposé sans l'avoir encore notée.
 
 **Ce que PILIQI fait**
@@ -5726,7 +5726,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Sans jour saisi, rien ; jamais pour une société en lecture seule ou membre d'un assujetti unique, ni pour une période sans déclaration ; jamais dans un établissement.
 3. Le message du retard d'un montant, sur la page TVA, ajoute pour une TVA due : « Un intérêt de retard de 0,20 % par mois peut être dû (CGI, art. 1727). »
 4. Aucun intérêt ni aucune majoration ne se calcule, ne se note, ni n'entre dans une CA3, une estimation ou une carte.
-5. Règles : `tableau-de-bord.md` (« À faire » de l'espace de la société), `charges-et-tva.md` (« Échéance »), `tva-exigible-et-regimes.md` (« Retard »).
+5. Règles : « Vendeurs et tableau de bord » (« À faire » de l'espace de la société), « Charges et TVA » (« Échéance »), « TVA exigible et régimes de TVA » (« Retard »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5765,7 +5765,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Une opération dont le mois est figé s'enregistre au premier jour du premier mois ouvert, sa date de survenance dans `PieceDate` et dans son libellé (« Opération du JJ/MM/AAAA ») ; une écriture d'inventaire se date du dernier jour de l'exercice tant qu'il n'est pas clos.
 6. Le livre-journal et le grand livre s'éditent en PDF, centralisés par mois et par compte ; la centralisation est une édition, jamais une écriture.
 7. Une règle de génération qui change ne touche aucune écriture enregistrée ; les écritures générées s'enregistrent quelle que soit la tenue de l'exercice (écritures de gestion).
-8. Règles : `comptabilite.md` (« Écritures »), `paiements-et-avoirs.md` (« Demandes répétées »), `isolation-et-lectures.md` (« Société »), `tableau-de-bord.md` (« À faire » de la comptabilité).
+8. Règles : « Comptabilité de la société » (« Écritures »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « Vendeurs et tableau de bord » (« À faire » de la comptabilité).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5784,7 +5784,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce sur quoi repose la décision, aussi :** « Plan comptable général, version consolidée du 1er janvier 2026 publiée par l'ANC, lu mot pour mot le 13/12/2026 : art. 1011-1 à 1011-5, 1021-1 à 1021-3, 1031-1 à 1031-4, 1032-1 et 1032-2 : https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Plans%20comptables/2026/PCG--1er-janvier-2026.pdf. Avant le règlement ANC n° 2022-06, ces articles portaient les numéros 911-1 à 911-5, 912-1 à 912-3, 921-1 à 921-4, 922-1 et 922-2 : comparés mot pour mot le 13/12/2026 à la version consolidée du 1er janvier 2019 (https://www.anc.gouv.fr/files/anc/files/1_Normes_fran%C3%A7aises/Reglements/Recueils/PCG_Janvier2019/PCG_2019.pdf), ils ont le même texte, à deux différences près : l'ancien 911-5 renvoyait au plan de comptes de l'article 932-1, le 1011-5 renvoie à l'article 1121-1 et aux articles 1131-1 et suivants ; l'ancien 921-3 disait définitifs les enregistrements « du livre-journal et du livre d'inventaire », le 1031-3 ne nomme plus que le livre-journal. Un texte qui cite encore « art. 911-1 à 912-3 » vise les articles 1011-1 à 1021-3 ; l'article 911-1 en vigueur est le tableau de financement. Gardent l'ancienne numérotation, sans effet sur la règle, le LPF (L. 47 A, I : « articles 420-1 et suivants du plan comptable général », édition de codes.droit.org du 01/10/2026) et le BOFiP (BOI-CF-IOR-60-40-20, § 120 : « article 911-3 (ancien 410-3) du PCG »), lus mot pour mot le 13/12/2026. Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu mot pour mot le 13/12/2026 : R. 123-173 dit les documents informatiques « identifiés et datés dès leur établissement », sans « numérotés », que le PCG (art. 1021-1) ajoute ; PILIQI suit le PCG. La version du 1er janvier 2025, citée par l'entrée, n'a pas été relue : que ces articles n'aient pas changé de 2025 à 2026, comme l'étude le dit, est à confirmer. »
 - **Ce que PILIQI fait, aussi :** « 9. Une écriture saisie ne se valide qu'avec sa pièce, et le brouillard d'un autre se modifie par qui peut le valider, jamais par l'assistant (R240, R244). »
-- **Règles, aussi :** « `production-comptable-du-cabinet.md` (les mêmes règles pour la comptabilité d'un dossier). »
+- **Règles, aussi :** « « Production comptable du cabinet » (les mêmes règles pour la comptabilité d'un dossier). »
 
 ## R95 · Écritures générées : une par document, les tickets par clôture du jour, leurs comptes
 
@@ -5810,14 +5810,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Acompte : `4191` ; dépôt de garantie : `1651`, gardé pour un dommage en `758`, gardé pour régler une facture contre `411`.
 6. Achat : `607`, `44566`, `401` ; avoir fournisseur, l'inverse ; autoliquidation `4452` ou `44573`. Charge : le compte de son type, `44566`, `401` ou `4216`. Déclaration de TVA : écriture de liquidation au journal `TV`, écart d'arrondi en `658` ou `758`.
 7. Journaux : `VT`, `AC`, `CA-ESP`, `CA-CB`, `CA-CHQ`, `CA-VIR`, `CA-TR`, `CA-DG`, `CA-EL` suffixés de l'établissement ; `CH`, `BQ01`…, `TV`, `OD`, `IN`, `AN` pour la société.
-8. Règles : `comptabilite.md` (« Écritures générées », « Comptes de PILIQI »).
+8. Règles : « Comptabilité de la société » (« Écritures générées », « Comptes de PILIQI »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5, 1031-2, 1032-2, plan de comptes de l'art. 1121-1 (`4452`, `44566`, `44567`, `44571`, `44583`, `467` et `468` sous leurs intitulés de 2022-06, `5112`, `658`, `758`), lus le 12/12/2026.
 - Code de commerce, R. 123-174, reproduit par le recueil, lu le 12/12/2026.
 - BOFiP, BOI-CF-IOR-60-40-20, § 63 et 65 : lus le 12/12/2026.
-- Écarts avec l'étude : la TVA collectée suit le travail mis de côté, une subdivision de `44571` par territoire (`445711` métropole continentale, `445712` Corse, `445713` Guadeloupe, Martinique et La Réunion), subdivisée par taux, au lieu de `445711` pour 20 % et `445712` pour 10 % ; la TVA d'un service en attente de son encaissement va en `44585` ; l'étude parlait d'« arrhes », que PILIQI ne reçoit pas (`documents-de-vente.md`).
+- Écarts avec l'étude : la TVA collectée suit le travail mis de côté, une subdivision de `44571` par territoire (`445711` métropole continentale, `445712` Corse, `445713` Guadeloupe, Martinique et La Réunion), subdivisée par taux, au lieu de `445711` pour 20 % et `445712` pour 10 % ; la TVA d'un service en attente de son encaissement va en `44585` ; l'étude parlait d'« arrhes », que PILIQI ne reçoit pas (« Documents de vente »).
 
 **Questions au professionnel**
 
@@ -5849,16 +5849,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Totaux : le remboursé du jour par mode, à part de l'encaissé ; l'avoir remboursé ne compte plus dans les avoirs non utilisés ; « Aujourd'hui » dit « Remboursé : [montant] € · [mode] » sous l'encaissé ; le graphique des encaissements par mode montre les remboursements à part.
 4. Téléchargements : une ligne par remboursement au relevé des encaissements et à son CSV (date, établissement, avoir, reçu « RR », client, mode, référence, montant négatif, « À rapprocher » ou « Rapproché ») ; une ligne négative au livre des recettes du micro-entrepreneur ; le reçu « RR » avec son avoir.
 5. Liste « Remboursements à rapprocher », pour qui voit la banque de la société, chaque ligne seulement d'un établissement où la personne voit les avoirs ; au-delà de 30 jours, le nombre entre à l'« À faire ».
-6. Règles : `comptabilite.md` (« Remboursement noté d'un avoir », « Comptes de PILIQI »), `developpement.md` (« Vitesse »), `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` (« Société »).
+6. Règles : « Comptabilité de la société » (« Remboursement noté d'un avoir », « Comptes de PILIQI »), « Développement » (« Vitesse »), « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Décision de l'éditeur du 12/12/2026 et règles du même jour (`paiements-et-avoirs.md`, « Retours et remboursements » ; R89).
+- Décision de l'éditeur du 12/12/2026 et règles du même jour (« Paiements et avoirs, demandes répétées », « Retours et remboursements » ; R89).
 - Recueil des normes comptables de l'ANC, version du 1er janvier 2025 : art. 1011-5, 1214-46, 1214-47 et 1215-51, plan de comptes (`467` « Divers comptes débiteurs et produits à recevoir », `468` « Divers comptes créditeurs et charges à payer », `511`, `5112`), lus le 12/12/2026.
 
 **Questions au professionnel**
 
-- Un remboursement noté avant que la banque le paie laisse `4684` créditeur : la subdivision est ouverte sous `468` (décision de Claude, option recommandée, S081, `comptabilite.md`), le PCG modifié par le règlement n° 2022-06 rangeant sous `468` les divers comptes créditeurs ; ce choix convient-il ? Comment présenter au bilan un solde de `4684` à la clôture ?
+- Un remboursement noté avant que la banque le paie laisse `4684` créditeur : la subdivision est ouverte sous `468` (décision de Claude, option recommandée, S081, « Comptabilité de la société »), le PCG modifié par le règlement n° 2022-06 rangeant sous `468` les divers comptes créditeurs ; ce choix convient-il ? Comment présenter au bilan un solde de `4684` à la clôture ?
 - Pour un remboursement par carte ou en ligne, le crédit du compte d'attente du mode (`5115`, `5118`), soldé par la remise nette de l'acquéreur ou du prestataire, convient-il ?
 
 **État.** Réponse d'un professionnel : en attente.
@@ -5888,7 +5888,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. À-nouveaux en tête, puis toutes les écritures validées, dans l'ordre de validation ; ni centralisation, ni solde des comptes de gestion, ni brouillard.
 3. Contrôle avant la remise : écritures équilibrées, numéros continus par journal, dates dans l'exercice, `PieceRef` rempli, aucune ligne sans compte, totaux égaux à la balance ; un échec arrête la production et dit quoi.
 4. Description en PDF jointe ; chaque FEC gardé avec son empreinte, sa date, son auteur et son contrôle ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié, avec la double authentification, l'expert-comptable seulement quand sa déclaration ou son lien lui ouvre tous les établissements, présents et futurs, et les accès de la « Tenue par mon cabinet » (R173) ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même.
-5. Règles : `comptabilite.md` (« FEC de la société »), `emails-audit-fichiers.md` (le FEC hors du téléchargement par période).
+5. Règles : « Comptabilité de la société » (« FEC de la société »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (le FEC hors du téléchargement par période).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5906,7 +5906,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce sur quoi repose la décision, aussi :** « LPF, A. 47 A-1, VII et VIII, édition de codes.droit.org (dernière modification du 01/10/2026), lu mot pour mot le 13/12/2026 : écritures « classées par ordre chronologique de validation », « après opérations d'inventaire, hors écritures de centralisation et hors écritures de solde des comptes de charges et de produits » ; `CompAuxNum`, `CompAuxLib`, `EcritureLet`, `DateLet`, `Montantdevise` et `Idevise` « à blanc si non utilisé » ; tableaux propres aux bénéfices non commerciaux et agricoles au VIII (R246). BOFiP, BOI-CF-IOR-60-40-20, § 120, 180, 190, 240 et 250, lus mot pour mot le 13/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-CF-IOR-60-40-20 »
 - **Ce que PILIQI fait, aussi :** « Le FEC qu'un cabinet lié remet en « Tenue par mon cabinet » passe les mêmes contrôles avant la remise ; sa copie dans la société, écrite par une tâche de PILIQI depuis le contexte de la société, garde le fichier, son empreinte, sa description, l'exercice, l'auteur et la date. Le nom d'un compte auxiliaire (`CompAuxLib`) est celui qu'écrit sa dernière pièce, jamais lu dans la fiche du client ou du fournisseur par un compte du cabinet ou de l'expert-comptable déclaré. `EcritureLet` et `DateLet` portent le lettrage en vigueur le jour de la production (R242) ; `PieceRef` d'une écriture saisie porte sa pièce ou sa pièce interne (R240). »
-- **Règles, aussi :** « `production-comptable-du-cabinet.md`, `isolation-cabinets.md` (« Liens entre cabinets et sociétés »). »
+- **Règles, aussi :** « « Production comptable du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Liens entre cabinets et sociétés »). »
 
 ## R98 · La documentation de la comptabilité tenue par PILIQI
 
@@ -5925,7 +5925,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. « Comptabilité tenue par PILIQI · description » : plan de comptes, journaux, schéma de chaque écriture générée, numérotation, validation, périodes, clôture, à-nouveaux, contenu du FEC, conservation.
 2. Chaque version est datée ; la page dit celle de chaque exercice ; elle se télécharge depuis la comptabilité de la société et entre dans l'export complet (S11).
-3. Règles : `comptabilite.md` (« Documentation »), `caisse-et-clotures.md` (« Conservation et effacements »).
+3. Règles : « Comptabilité de la société » (« Documentation »), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5958,7 +5958,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Bilan et compte de résultat en PDF et en tableur, avec la colonne de l'exercice précédent, et l'annexe ou les mentions de l'art. 811-7, ce que PILIQI ne sait pas restant à saisir.
 3. « Arrêter les comptes » les fige ; une correction passe par l'exercice suivant.
 4. L'« À faire » du propriétaire rappelle le dépôt et la confidentialité, jamais pour un entrepreneur individuel.
-5. Règles : `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md` (« À faire » de la comptabilité).
+5. Règles : « Comptabilité de la société » (« Comptes annuels »), « Vendeurs et tableau de bord » (« À faire » de la comptabilité).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -5977,17 +5977,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce sur quoi repose la décision, aussi :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 (https://codes.droit.org/payloads/Code%20de%20commerce.xml) : L. 232-1, I (rédaction de la loi n° 2025-391 du 30/04/2025) : « A la clôture de chaque exercice le conseil d'administration, le directoire ou les gérants dressent l'inventaire, les comptes annuels » ; L. 223-26 et L. 225-100 (approbation dans les six mois de la clôture), L. 227-9 (SAS : selon les statuts, six mois pour l'associé unique) ; L. 232-21 à L. 232-23 (dépôt dans le mois de l'approbation, deux mois par voie électronique) ; L. 232-25 (confidentialité). Les articles du dépôt et de la confidentialité, que cette entrée disait non relus, le sont. »
 - **Ce que PILIQI fait, aussi :** « Le rappel du propriétaire, qui part de « Arrêter les comptes » tel qu'il est, dit aussi l'approbation dans les six mois de la clôture et s'arrête quand un dépôt est noté, par le propriétaire, l'expert-comptable déclaré ou le cabinet lié qui l'a fait hors de PILIQI, avec l'accusé ou le récépissé (R265). Qui arrête les comptes reste ouvert (question L2 de cette entrée ; Q17.7 de `etudes/partie-17.md`) : aucun acte d'arrêté enregistré par le propriétaire n'est écrit, ni de rappel qui en partirait. »
-- **Règles, aussi :** « `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md`. »
+- **Règles, aussi :** « « Comptabilité de la société » (« Comptes annuels »), « Vendeurs et tableau de bord ». »
 
 **Complément (partie 18).**
 
 - **Ce sur quoi repose la décision, aussi :** « Code de commerce, édition de codes.droit.org (dernière modification du 29/11/2026), lu le 13/12/2026 : L. 223-31 et L. 227-9 (associé unique : six mois ; le dépôt des comptes dûment signés vaut approbation quand il est le seul gérant ou le président) ; L. 227-1 (les art. L. 225-17 à L. 225-102, dont L. 225-100, ne s'appliquent pas à la société par actions simplifiée) ; L. 223-27 (consultation écrite ou acte de tous les associés si les statuts le prévoient). »
 - **Ce que PILIQI fait, aussi :** « Le rappel dit, pour une société dont l'associé unique, personne physique, est le seul gérant ou le président, « Dépôt des comptes signés avant le JJ/MM/AAAA : il vaut approbation » ; pour une autre société par actions simplifiée, le délai de ses statuts saisi sur la société, et sans saisie « six mois, à vérifier dans vos statuts » ; le délai passé sans décision des associés déposée, « Les comptes [AAAA] ne sont pas approuvés : le délai est passé. » (R282). Qui arrête les comptes reste ouvert (question L2 de cette entrée ; Q17.7 de `etudes/partie-17.md`) : rien ici ne s'y appuie. »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Approbation des comptes et décisions des associés »). »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Approbation des comptes et décisions des associés »). »
 
 ## R100 · La liasse fiscale : préparée, jamais transmise par PILIQI
 
-**Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (`comptabilite.md`) : la préparer, ou la déposer ?
+**Question.** Que veut dire « liasse fiscale » dans ce que PILIQI tient (« Comptabilité de la société ») : la préparer, ou la déposer ?
 
 **Décision de Claude.**
 - PILIQI la prépare depuis la balance de clôture, après l'arrêté des comptes.
@@ -5996,13 +5996,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - La déclaration de résultat et ses annexes se souscrivent chaque année par voie électronique (CGI, art. 53 A et 1649 quater B quater).
-- La saisie dans l'espace professionnel et le dépôt par un partenaire EDI sont les deux voies (lu en résumé par l'étude) ; PILIQI n'est pas partenaire, et aucun service extérieur n'est accepté (`outillage.md`).
+- La saisie dans l'espace professionnel et le dépôt par un partenaire EDI sont les deux voies (lu en résumé par l'étude) ; PILIQI n'est pas partenaire, et aucun service extérieur n'est accepté (« Outillage »).
 
 **Ce que PILIQI fait**
 
 1. Une table datée, par millésime, range chaque compte de la balance sur sa case ; elle se relit chaque année.
 2. « Préparer la liasse » donne les tableaux du régime de la société en PDF et en tableur, chaque case avec ses comptes ; les cases que PILIQI ne sait pas remplir restent à saisir.
-3. Règles : `comptabilite.md` (« Liasse fiscale »).
+3. Règles : « Comptabilité de la société » (« Liasse fiscale »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6018,7 +6018,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce sur quoi repose la décision, aussi :** « CGI, édition de codes.droit.org (dernière modification du 21/11/2026), lu le 13/12/2026 : art. 175 (deuxième jour ouvré qui suit le 1er avril, prorogé chaque année par l'administration, jamais au-delà du 1er juillet), art. 223 (deuxième jour ouvré qui suit le 1er mai pour une clôture au 31 décembre), art. 1649 quater B quater (voie électronique). Calendrier fiscal de mai 2027, lu le 13/12/2026 : quinze jours calendaires de plus pour les téléprocédures (R262). »
 - **Ce que PILIQI fait, aussi :** « Le cabinet lié, l'expert-comptable déclaré ou le propriétaire qui dépose la liasse ou la déclaration de résultats hors de PILIQI note le dépôt (date, accusé en pièce jointe) ; la note marque l'échéance « faite » et, dans un dossier, se remet au client avec la liasse (R262, R265 ; Q17.4 de `etudes/partie-17.md`, option recommandée). »
-- **Règles, aussi :** « `comptabilite.md` (« Liasse fiscale »), `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice »). »
+- **Règles, aussi :** « « Comptabilité de la société » (« Liasse fiscale »), « Production comptable du cabinet » (« Livrables de fin d'exercice »). »
 
 ## R101 · Le bilan d'ouverture du premier exercice tenu dans PILIQI
 
@@ -6037,7 +6037,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Import du FEC de l'exercice précédent (soldes des classes 1 à 5, par compte et par compte auxiliaire), d'une balance, ou saisie ; contrôle d'équilibre ; le résultat précédent en `12` jusqu'à son affectation.
 2. Validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journal `AN`, en premiers numéros, `PieceRef` « Bilan d'ouverture » ; aucune écriture saisie de l'exercice ne se valide avant, les écritures générées naissant validées comme toujours, et ses à-nouveaux viennent en premiers dans le FEC.
 3. Les comptes de tiers gardent leurs auxiliaires ; une société dont le premier exercice est tenu dans PILIQI n'a pas de bilan d'ouverture.
-4. Règles : `comptabilite.md` (« Bilan d'ouverture »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Règles : « Comptabilité de la société » (« Bilan d'ouverture »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6066,7 +6066,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Écritures, journaux et grand livre édités, balances, FEC et leur description, documentation, travaux d'inventaire, comptes annuels arrêtés, liasses préparées, bilans d'ouverture et leurs fichiers : gardés dix ans, selon ce point de départ.
-2. Règles : `caisse-et-clotures.md` (« Conservation et effacements »).
+2. Règles : « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6083,7 +6083,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Ce sur quoi repose la décision, aussi :** « LPF, édition de codes.droit.org (dernière modification du 01/10/2026), relu le 13/12/2026 : L. 102 B y dit encore « six ans » (voir le complément de S11 du 13/12/2026, étude de la partie 15) ; la durée de dix ans de PILIQI (C. com., L. 123-22) ne change pas. »
 - **Ce que PILIQI fait, aussi :** « Les lettres de mission et leurs versions, les temps passés, les échéances, les déclarations et leurs comptes rendus, la révision, les livrables remis et les honoraires à facturer d'un dossier se gardent dix ans, les factures d'honoraires restant aux règles de leur établissement. »
-- **Règles, aussi :** « `equipe-du-cabinet.md` (« Dossiers du cabinet »). »
+- **Règles, aussi :** « « Équipe et dossiers du cabinet » (« Dossiers du cabinet »). »
 
 **Complément (partie 20).**
 
@@ -6091,7 +6091,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## R103 · Micro-entrepreneur : ses livres
 
-**Question.** Que PILIQI tient-il pour un micro-entrepreneur, à qui `comptabilite.md` promet comme à toute société « comptes annuels et liasse fiscale » ?
+**Question.** Que PILIQI tient-il pour un micro-entrepreneur, à qui « Comptabilité de la société » promet comme à toute société « comptes annuels et liasse fiscale » ?
 
 **Décision de Claude.**
 - Ses livres obligatoires (livre des recettes, registre des achats) sont les documents qu'il doit ; son registre des achats reprend aussi les achats de marchandises, de denrées et de fournitures entrés en charges, et son livre des recettes les remboursements en négatif.
@@ -6108,7 +6108,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le registre des achats reprend aussi les charges validées dont le type est un achat de marchandises, de denrées ou de fournitures (types de charge marqués « achat »), avec le mode de règlement quand PILIQI le connaît.
 3. Le livre des recettes porte chaque remboursement noté en négatif, à sa date, les espèces distinguées (R96).
 4. Ces livres s'ouvrent par la case datée « Micro-entrepreneur » des réglages fiscaux communs, en ajout seul, offerte à une entreprise individuelle seulement, L. 123-28 ne visant que les personnes physiques ; ces réglages ne portent aucun autre régime d'imposition des bénéfices (Q3.7 de `etudes/partie-03.md`, option recommandée, écrite le 13/12/2026). Une EURL au régime micro-BIC, possible depuis 2016, reste une société commerciale qui établit ses comptes annuels.
-5. Règles : `comptabilite.md` (« Micro-entrepreneur »), `emails-audit-fichiers.md` (« Téléchargement des documents par période »), `societe-et-etablissements.md` (« Identité et réglages communs »).
+5. Règles : « Comptabilité de la société » (« Micro-entrepreneur »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période »), « Société et établissements » (« Identité et réglages communs »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6144,7 +6144,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le champ facultatif « Mesure de protection (code du patrimoine) » note celle dont la personne qui vend donne connaissance ; rempli, il s'imprime sur la ligne, la fiche de l'objet et la présentation du livre.
 2. L'identité du représentant d'une personne morale, quand la ligne en porte un, s'efface avec celle de la personne qui vend (S22) ; la dénomination et le siège restent, n'étant pas des données personnelles.
 3. « Nouveau rachat » fait choisir la qualité de la personne qui vend ; un entrepreneur individuel donne, en plus de sa facture, son nom, ses prénoms, son domicile et sa pièce ; une personne morale, sa dénomination et son siège, lus sur la fiche du fournisseur, et son représentant présent (nom, prénoms, qualité, domicile, nature, numéro, date et autorité de sa pièce), sans quoi : « Le représentant de la société qui vend doit produire sa pièce d'identité : le livre de police l'exige (code pénal, R. 321-3, 2°). » ; un lot inscrit en plusieurs fois porte, à chaque inscription, le représentant présent ce jour-là ; la facture reste la pièce du prix.
-4. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `caisse-et-clotures.md` (« Conservation et effacements »).
+4. Règles : « Livre de police et objets d'occasion » (« Le rachat »), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6177,7 +6177,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Décochée : le consentement du père, de la mère ou du tuteur (nom, prénoms, qualité, nature, numéro, date et autorité de la pièce) ; le bon porte aussi sa signature.
 3. Sans consentement : « Un objet ne s'achète à un mineur qu'avec le consentement exprès de son père, de sa mère ou de son tuteur (code pénal, R. 635-4). »
 4. L'identité de la personne qui consent s'efface avec celle de la personne qui vend, par la même fonction (S22).
-5. Règles : `livre-de-police-et-occasion.md` (« Le rachat », et l'effacement de l'identité du vendeur), `caisse-et-clotures.md` (« Conservation et effacements »).
+5. Règles : « Livre de police et objets d'occasion » (« Le rachat », et l'effacement de l'identité du vendeur), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6213,7 +6213,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. La vente garde sa base entière : la reprise est un paiement, jamais une remise ; un avoir sur la vente laisse la reprise acquise, et son crédit se rend comme celui de tout avoir.
 5. Une reprise plus forte que la vente laisse le reste à payer à la personne par un autre mode, sous le plafond des espèces du rachat, apprécié reprise comprise (S25).
 6. La caisse, sa clôture, la TVA exigible des services et l'e-reporting des paiements comptent la « Reprise » comme un mode sans espèces.
-7. Règles : `livre-de-police-et-occasion.md` (« Le rachat », « Les espèces »), `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées »), `caisse-et-clotures.md` (« Clôture du jour »).
+7. Règles : « Livre de police et objets d'occasion » (« Le rachat », « Les espèces »), « Paiements et avoirs, demandes répétées » (« Modes de règlement », « Demandes répétées »), « Caisse et clôtures » (« Clôture du jour »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6250,7 +6250,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. L'étiquette ne porte ni l'identité de la personne qui vend, ni un prix.
 3. Elle s'imprime dans le navigateur, depuis ce que l'écran a déjà lu, sans appeler le serveur ; elle n'écrit rien et ne porte pas de jeton.
 4. Son code-barres retrouve l'objet à la caisse.
-5. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `paiements-et-avoirs.md` (« Demandes répétées »).
+5. Règles : « Livre de police et objets d'occasion » (« Le rachat »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6289,7 +6289,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. « Présenter le livre » : PDF de la période choisie ; page de garde (société, établissement et son adresse à chaque période, déclaration préalable et son récépissé, ancien livre papier, date et heure, « Chaîne des empreintes vérifiée le JJ/MM/AAAA à HH:MM : intacte. » ou la rupture trouvée, qui prévient aussi l'éditeur), puis chaque ligne avec ses objets, ses mentions et ses pièces de correction ; le PDF se garde avec son empreinte ; la présentation porte son jeton et s'inscrit au journal d'audit et au journal des consultations ; tout compte qui a la case « Livre de police : inscrire un rachat » présente le livre (Q12.2).
 5. Le livre se lit et se présente encore, sans rien inscrire, dans une société suspendue ou résiliée, un établissement fermé ou cédé et un livre clos.
 6. Les consultations et les présentations portent l'`etablissement_id` du livre, se visent par des clés composées et se désignent par leur uuid.
-7. Règles : `livre-de-police-et-occasion.md` (« Le livre », « Les clés »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Journal d'audit »), `paiements-et-avoirs.md` (« Demandes répétées »).
+7. Règles : « Livre de police et objets d'occasion » (« Le livre », « Les clés »), « Caisse et clôtures » (« Conservation et effacements »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6319,7 +6319,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - « En cas de changement du lieu de l'établissement principal, les personnes mentionnées à l'article R. 321-1 sont tenues de faire une déclaration au commissariat de police, ou, à défaut, à la mairie tant du lieu qu'elles quittent que de celui où elles vont s'établir. Le déplacement d'un établissement secondaire doit également faire l'objet d'une déclaration au commissariat de police ou, à défaut, à la mairie du lieu de l'établissement principal. Il est remis un récépissé de ces déclarations » (code pénal, R. 321-2).
 - Omettre ces déclarations est puni de l'amende des contraventions de la 5e classe (R. 635-3).
-- Un changement de SIRET garde l'établissement et son historique (`societe-et-etablissements.md`) : le livre continue.
+- Un changement de SIRET garde l'établissement et son historique (« Société et établissements ») : le livre continue.
 - La DGE demande, pour l'établissement principal comme pour un établissement secondaire, la déclaration au lieu quitté et au nouveau lieu : PILIQI suit le code pénal et pose la question.
 
 **Ce que PILIQI fait**
@@ -6328,7 +6328,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. « Déclaration faite le … » se note avec son récépissé, pièce du livre contrôlée comme les autres, par qui saisit le récépissé de la préfecture ; elle s'affiche dans l'en-tête du livre, porte son jeton et s'inscrit au journal d'audit.
 3. La présentation du livre montre l'adresse de l'établissement à chaque période (R108).
 4. À l'ouverture d'un livre dans un autre établissement : « Vérifiez que la déclaration préalable de la société couvre aussi cet établissement. »
-5. Règles : `livre-de-police-et-occasion.md` (« Le livre »), `societe-et-etablissements.md` (changement de SIRET), `isolation-et-lectures.md` (« Société »), `emails-audit-fichiers.md` (« Fichiers reçus »), `paiements-et-avoirs.md` (« Demandes répétées »).
+5. Règles : « Livre de police et objets d'occasion » (« Le livre »), « Société et établissements » (changement de SIRET), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6366,7 +6366,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Cochée, les espèces disparaissent du rachat entier et le titulaire du compte du virement se saisit : « Un achat pour la matière ne se paie jamais en espèces : choisissez le chèque barré ou le virement. »
 3. L'objet se vend avec la TVA sur le prix total.
 4. « Achats de métaux de l'année » (pour chaque personne qui vend : identité, adresse, cumul de l'année, poids et matière) se télécharge en CSV et en PDF par qui lit l'identité des personnes qui vendent ; PILIQI ne dépose rien.
-5. Règles : `livre-de-police-et-occasion.md` (« Le rachat »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `societe-et-etablissements.md` (« Limites connues »).
+5. Règles : « Livre de police et objets d'occasion » (« Le rachat »), « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »), « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6403,7 +6403,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La case est décochée par défaut ; cochée, avec un motif, elle passe l'objet au régime général, s'inscrit au journal d'audit et ne se décoche plus après une vente ; protégée par son état, elle ne porte pas de jeton.
 2. Sa bulle reprend le critère du § 40 sans le calculer.
 3. L'état « Neuf, jamais utilisé » fait dire : « Un bien neuf jamais utilisé n'est pas un bien d'occasion : vérifiez son régime avec votre comptable. »
-4. Règles : `livre-de-police-et-occasion.md` (« Le produit d'occasion »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Règles : « Livre de police et objets d'occasion » (« Le produit d'occasion »), « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6438,7 +6438,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Sur une ligne sur la marge, les natures « Vente à distance dans l'Union » et « Livraison intracommunautaire » ne se proposent pas, et la ligne n'entre ni dans le cumul des ventes à distance ni dans l'OSS.
 2. « Export » et « Livraison vers un autre territoire français » restent possibles, avec les mêmes preuves ; la TVA de la marge est nulle.
 3. Un bordereau de détaxe ne se propose pas : « La détaxe ne s'applique pas à une ligne sur la marge dans PILIQI : cochez « TVA sur le prix total » pour la proposer. »
-4. Règles : `territoires-et-ventes-hors-de-france.md` (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »).
+4. Règles : « Territoires et ventes hors de France » (« Vente à distance dans l'Union », « Preuves d'export et de livraison », « Détaxe »), « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6474,7 +6474,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le motif se choisit à la validation de la facture d'achat ; le premier demande la case « La facture porte la mention du régime de la marge », sans laquelle : « Sans la mention du régime de la marge sur sa facture, ce lot n'ouvre pas la marge : demandez une facture rectifiée au fournisseur. »
 2. Un fournisseur d'un autre pays de l'Union sans ce motif : la facture suit les achats hors de France, TVA autoliquidée, objets au régime général.
 3. Le motif et la case s'impriment sur la fiche de la facture.
-4. Règles : `livre-de-police-et-occasion.md` (« Le lot d'un professionnel »).
+4. Règles : « Livre de police et objets d'occasion » (« Le lot d'un professionnel »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6506,7 +6506,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La marge brute est ce chiffre d'affaires moins le prix d'achat de l'objet, négative quand la marge l'est.
 3. En comptabilité, le chiffre d'affaires va au compte de sa nature et la TVA de la marge sur la subdivision de `44571` de son territoire et de son taux ; la facture d'achat créée par le livre ou le dépôt-vente va en `607`, sans TVA déductible.
 4. Le seuil du rythme de la CA3 compte ce chiffre d'affaires ; les plafonds de la franchise en base, le prix entier de l'objet.
-5. Règles : `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `tableau-de-bord.md` (« Graphiques du tableau de bord »), `comptabilite.md` (« Écritures générées »), `developpement.md` (« Vitesse »), `tva-exigible-et-regimes.md` (« Rythme de la CA3 »), `societe-et-etablissements.md` (« Plafonds de la franchise en base »).
+5. Règles : « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »), « Vendeurs et tableau de bord » (« Graphiques du tableau de bord »), « Comptabilité de la société » (« Écritures générées »), « Développement » (« Vitesse »), « TVA exigible et régimes de TVA » (« Rythme de la CA3 »), « Société et établissements » (« Plafonds de la franchise en base »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6538,7 +6538,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Sa bulle : « Le barème des téléphones et tablettes reconditionnés est plus bas que celui des appareils neufs. Votre fournisseur ou votre comptable vous dit si vous la devez. »
 2. Sur une ligne sur la marge, le montant reste dans le TTC et entre dans la marge ; il s'imprime « dont » comme sur toute ligne (R56).
-3. Règles : `catalogue.md` (« Clients, produits, fournisseurs »), `prix-et-tva.md` (« Calcul d'une vente »).
+3. Règles : « Clients, produits, fournisseurs », « Prix et TVA des ventes » (« Calcul d'une vente »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6580,7 +6580,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. L'« À faire » de l'établissement dit, à la date de fin : « Dépôt n° [numéro d'ordre] arrivé à échéance : rendez l'objet, prolongez le dépôt ou appliquez le contrat. », et après la vente, jusqu'au règlement : « Dépôt n° [numéro d'ordre] vendu le JJ/MM : [montant] € à régler au déposant. »
 7. Chaque geste se fait dans l'établissement du dépôt, porte son jeton et s'inscrit au journal d'audit ; la facture d'achat et l'avoir fournisseur du dépôt-vente naissent sous le jeton de la vente ou de l'avoir qui les fait.
 8. `totaux_depots_jour` compte, par établissement et par jour, les objets reçus, vendus, rendus et en dépôt, leur estimation, la somme due et la somme réglée.
-9. Règles : `livre-de-police-et-occasion.md` (« Le dépôt-vente »), `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `paiements-et-avoirs.md` (« Modes de règlement », « Demandes répétées »), `caisse-et-clotures.md` (« Clôture du jour »), `comptabilite.md` (« Écritures générées »), `developpement.md` (« Vitesse »), `emails-audit-fichiers.md` (« Fichiers reçus »).
+9. Règles : « Livre de police et objets d'occasion » (« Le dépôt-vente »), « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »), « Paiements et avoirs, demandes répétées » (« Modes de règlement », « Demandes répétées »), « Caisse et clôtures » (« Clôture du jour »), « Comptabilité de la société » (« Écritures générées »), « Développement » (« Vitesse »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6623,7 +6623,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Les achats de la période se lisent dans `totaux_achats_jour`, par taux du bien neuf.
 5. Le relevé ne se voit que par qui voit la TVA de la société ; la CA3 de sa période le reprend comme une vente sur la marge.
 6. La variation du stock de l'année corrige les achats du premier relevé de l'année suivante ; le relevé de décembre ne la comprend pas (C12.7).
-7. Règles : `prix-et-tva.md` (« TVA sur la marge (biens d'occasion) »), `isolation-et-lectures.md` (« Société »), `developpement.md` (« Vitesse »), `paiements-et-avoirs.md` (« Demandes répétées »).
+7. Règles : « Prix et TVA des ventes » (« TVA sur la marge (biens d'occasion) »), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Société »), « Développement » (« Vitesse »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6656,7 +6656,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La liste s'affiche à la case « Objets d'occasion » et dans l'aide du livre ; PILIQI garde l'identité relevée au livre et les documents, sans rien évaluer ni déclarer.
 2. Une vente de 10 000 € ou plus fait dire : « Vente de 10 000 € ou plus : vérifiez vos obligations contre le blanchiment (code monétaire et financier, L. 561-2). »
-3. Règles : `societe-et-etablissements.md` (« Limites connues »).
+3. Règles : « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6690,8 +6690,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Un client établi hors de France reçoit ses devis, factures et avoirs en euros ; la colonne `devis.devise` disparaît (C5 de `etudes/partie-07.md`).
 2. Les documents de vente, la page du lien d'un devis et les e-mails aux clients sont en français, pour tout client ; « Télécharger le modèle de déclaration » de l'acquéreur reste en français et en anglais (R71).
-3. Les factures d'achat en monnaie étrangère gardent leur règle (`achats-et-stock.md`, « Monnaie ») : seules les ventes sont en euros.
-4. Règles : `territoires-et-ventes-hors-de-france.md` (« Ventes hors de France »), `societe-et-etablissements.md` (l'euro, monnaie de PILIQI).
+3. Les factures d'achat en monnaie étrangère gardent leur règle (« Achats et stock », « Monnaie ») : seules les ventes sont en euros.
+4. Règles : « Territoires et ventes hors de France » (« Ventes hors de France »), « Société et établissements » (l'euro, monnaie de PILIQI).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6718,7 +6718,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - La taxe déductible est celle qui figure sur les factures établies conformément à l'article 289, et la déduction ne peut être opérée, pour une livraison de biens, que si le redevable est en possession des factures (CGI, art. 271, II, 1, a, et II, 2, a, jusqu'au 31/12/2026, puis l'article du CIBS qui le reprend) ; le droit à déduction ne peut être exercé que si la taxe est mentionnée sur une facture (BOI-TVA-DED-40-10-10, § 30) : un bon de livraison n'ouvre aucune déduction.
 - La marchandise reçue appartient au stock dès sa réception ; seule sa facture fixe son coût d'acquisition : un coût attendu, corrigé à la facture, garde le stock juste entre les deux.
-- La TVA d'un mois déjà déclaré se reprend sur la déclaration en cours, comme tout retard (`tva-exigible-et-regimes.md`, « Retard »).
+- La TVA d'un mois déjà déclaré se reprend sur la déclaration en cours, comme tout retard (« TVA exigible et régimes de TVA », « Retard »).
 
 **Ce que PILIQI fait**
 
@@ -6726,7 +6726,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. « Joindre la facture » joint la pièce du fournisseur et recopie son numéro, sa date, jamais à venir, et ses montants ; la TVA compte alors au mois de sa date, ou sur la déclaration en cours si ce mois est déjà déclaré ; le coût se corrige comme à la déclaration en douane d'une importation, par un mouvement que la facture notée justifie.
 3. Le refus d'un doublon du numéro du fournisseur ne vaut qu'une fois la facture notée.
 4. Trente jours après la réception, un achat sans facture entre dans l'« À faire » ; la liste des achats a le filtre « Facture à recevoir ».
-5. Règles : `achats-et-stock.md` (« Facture à recevoir », grand livre du stock, doublon), `tva-exigible-et-regimes.md` (TVA d'une période).
+5. Règles : « Achats et stock » (« Facture à recevoir », grand livre du stock, doublon), « TVA exigible et régimes de TVA » (TVA d'une période).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6762,7 +6762,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Un onglet « Prix » sur la fiche d'un produit : chaque prix de vente, sa date, son auteur et son origine (achat, inventaire, livre de police, fiche), en ajout seul.
 2. La phrase « Prix le plus bas des 30 derniers jours : X € », lue de cet historique, sur la seule période connue quand le produit a moins de trente jours.
 3. PILIQI n'annonce lui-même aucune réduction : la phrase aide l'établissement qui en annonce une.
-4. Règles : `catalogue.md` (« Fiche d'un produit »).
+4. Règles : « Clients, produits, fournisseurs » (« Fiche d'un produit »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6797,7 +6797,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La TVA déductible d'une ligne cochée va en ligne 19, celle des autres en ligne 20 ; la ligne 24 compte celle des importations, comprise en 19 ou 20.
 3. Dans une société mixte, chaque ligne cochée se liste sur la carte du prorata avec « Régularisation annuelle à faire par votre comptable jusqu'en [année] » : l'année de l'acquisition plus quatre, plus dix-neuf pour un immeuble.
 4. PILIQI ne calcule aucune régularisation ; la comptabilité de l'étape 5 reprend la case pour créer l'immobilisation et ses amortissements.
-5. Règles : `charges-et-tva.md` (« Fenêtre « Ajouter une charge » », « Société mixte », « Déclaration de TVA (CA3) »).
+5. Règles : « Charges et TVA » (« Fenêtre « Ajouter une charge » », « Société mixte », « Déclaration de TVA (CA3) »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6831,7 +6831,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La saisie ne propose que les comptes du PCG en vigueur, les subdivisions de PILIQI et les comptes auxiliaires ; aucun geste « Nouveau compte ».
 2. L'import d'un bilan d'ouverture demande de ranger chaque compte inconnu sur un compte de PILIQI.
-3. Règles : `comptabilite.md` (« Écritures générées »).
+3. Règles : « Comptabilité de la société » (« Écritures générées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6847,7 +6847,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 16).**
 
 - **Ce que PILIQI fait, aussi :** « Le plan qui ne se personnalise pas est celui de la comptabilité de la société. La comptabilité d'un dossier du cabinet (client non lié, ou exercice « Tenue par mon cabinet » d'un client lié) suit le plan standard de son cabinet, que le propriétaire du cabinet règle ; le FEC qu'il remet porte les comptes de ce plan. Les comptes de nature des ventes et des approvisionnements (`701`, `704`, `601`, `602`) : R243, R247. »
-- **Règles, aussi :** « `production-comptable-du-cabinet.md`. »
+- **Règles, aussi :** « « Production comptable du cabinet ». »
 
 ## R171 · La liasse fiscale : jamais transmise par PILIQI, la voie de dépôt dite selon le régime
 
@@ -6861,13 +6861,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Les entreprises soumises à l'impôt sur les sociétés, et celles soumises à l'impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux, non commerciaux ou agricoles, souscrivent leur déclaration de résultat et ses annexes par voie électronique (CGI, art. 1649 quater B quater, I et II).
 - Au réel normal, la déclaration de résultat et ses annexes se transmettent en mode EDI seulement ; au régime simplifié, en mode EFI (formulaire en ligne de l'espace professionnel) ou EDI (impots.gouv.fr, « Téléprocédures : EFI ou EDI ? », mise à jour du 03/04/2024).
-- PILIQI n'est pas partenaire EDI, et aucun service extérieur n'est accepté (`outillage.md`).
+- PILIQI n'est pas partenaire EDI, et aucun service extérieur n'est accepté (« Outillage »).
 
 **Ce que PILIQI fait**
 
 1. « Préparer la liasse » donne les tableaux du régime de la société en PDF et en tableur (R100) ; aucun geste « Transmettre ».
 2. La page dit que PILIQI ne transmet pas la liasse, et la voie de dépôt du régime de la société.
-3. Règles : `comptabilite.md` (« Liasse fiscale »).
+3. Règles : « Comptabilité de la société » (« Liasse fiscale »).
 4. Maquette : N11.11 (liasse préparée) est à redessiner : pour une liasse 2050 du réel normal, son message dit de la déposer dans l'espace professionnel, voie que le réel normal n'a pas.
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -6901,7 +6901,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. « Valider le stock » des travaux d'inventaire passe l'écriture du stock, sans extourne ; les autres écritures d'inventaire gardent la règle de leur nature.
 2. Le grand livre de N11.4 reste tel quel ; la bulle « i » de N11.9 est à redessiner (« hors l'écriture du stock »).
-3. Règles : `comptabilite.md` (« Livre-journal et grand livre », « Travaux d'inventaire »).
+3. Règles : « Comptabilité de la société » (« Livre-journal et grand livre », « Travaux d'inventaire »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -6917,7 +6917,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 19).**
 
 - **Ce que PILIQI fait, aussi :** « Les fiches de casse, de comptage et de transfert ne font aucune écriture de stock : la variation de la clôture les constate. Seule la TVA à reverser d'une fiche fait une écriture, au journal `AC` de son établissement, à la date de la fiche : `607` au débit, `44574` au crédit (R300). »
-- **Règles, aussi :** « `comptabilite.md` (« Écritures générées »). »
+- **Règles, aussi :** « « Comptabilité de la société » (« Écritures générées »). »
 
 ## R173 · Qui tient la comptabilité de la société : le propriétaire et son expert-comptable, déclaré ou cabinet lié
 
@@ -6943,9 +6943,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Espace de la société : « Comptabilité » ouverte au propriétaire et à l'expert-comptable déclaré, lue par l'administrateur de tous les établissements.
-2. Espace du cabinet : la comptabilité du client tenue dans PILIQI, dans le dossier de ce client, selon les rôles du dossier, filtrée par le lien actif (`isolation-et-lectures.md`).
+2. Espace du cabinet : la comptabilité du client tenue dans PILIQI, dans le dossier de ce client, selon les rôles du dossier, filtrée par le lien actif (« Isolation des sociétés et des établissements, lectures permises hors portée »).
 3. Clôture et FEC : double authentification ; FEC au journal d'audit de la société, avec son auteur.
-4. Règles : `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`.
+4. Règles : « Comptabilité de la société », « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 5. Maquette : les pages de la partie 11 qui portent le bandeau de Q11.2, N11.12 (FEC) et les pages de l'expert-comptable déclaré sont à redessiner ; écrans neufs : la comptabilité du client dans le dossier du cabinet, et « Ventes et achats » de l'expert-comptable déclaré avec suivi des pièces et questions.
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -6965,7 +6965,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 16).**
 
 - **Ce que PILIQI fait, aussi :** « En « Tenue dans PILIQI », chaque geste de la tenue se fait sur les mêmes lignes de la comptabilité de la société, par le cabinet lié comme par l'expert-comptable déclaré depuis le dossier, dans l'espace comptable, qui ont l'un et l'autre la page « Pièces », réduite aux pièces qui attendent un geste (Q16.3, option recommandée) ; le brouillard d'un autre se modifie par qui peut le valider, jamais par l'assistant (R244). »
-- **Règles, aussi :** « `cabinets.md` (pages de l'expert-comptable déclaré). »
+- **Règles, aussi :** « « Cabinets d'expertise comptable » (pages de l'expert-comptable déclaré). »
 
 ## R180 · L'expert-comptable déclaré : les mêmes droits, sans qualité vérifiée
 
@@ -6973,7 +6973,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude (13/12/2026).**
 - PILIQI ne présente jamais une personne déclarée comme inscrite au tableau de l'Ordre : ni « expert-comptable inscrit », ni n° d'inscription, ni conseil régional ; pour le propriétaire de la société, son nom est suivi de « Qualité non vérifiée par PILIQI. ».
-- Elle ne signe, n'atteste ni ne vise rien : les gestes qui demandent un signataire vérifié (lettre de mission, attestation, visa, télétransmission) n'existent qu'avec un cabinet lié (règle du 13/12/2026, `cabinets.md`).
+- Elle ne signe, n'atteste ni ne vise rien : les gestes qui demandent un signataire vérifié (lettre de mission, attestation, visa, télétransmission) n'existent qu'avec un cabinet lié (règle du 13/12/2026, « Cabinets d'expertise comptable »).
 - Les comptes annuels et la liasse préparés par le propriétaire, dans l'espace de la société, ou par l'expert-comptable déclaré, dans l'espace comptable, ne portent ni bloc de signature, ni attestation de présentation, ni visa ; le pied de leurs PDF dit « Établi dans PILIQI par [nom], [qualité dans PILIQI], le JJ/MM/AAAA ». Le FEC garde son format, sans mention ajoutée, son auteur inscrit au journal d'audit de la société.
 
 **Pourquoi**
@@ -6987,7 +6987,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Partout, l'expert-comptable déclaré se nomme « [nom], expert-comptable déclaré par la société » et la dénomination lue au répertoire Sirene le jour de la déclaration (règle existante), jamais avec un n° d'inscription.
 2. Sur la page « Mon expert-comptable » de la société, « Qualité non vérifiée par PILIQI. » après le nom du comptable déclaré et de chaque membre de son cabinet.
 3. Le pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse préparés dans l'espace de la société ; rien dans le FEC.
-4. Règles : `cabinets.md` (« Une société dont l'expert-comptable n'a pas encore d'espace », « Le propriétaire crée le compte de ce comptable »), `comptabilite.md` (« Comptes annuels »).
+4. Règles : « Cabinets d'expertise comptable » (« Une société dont l'expert-comptable n'a pas encore d'espace », « Le propriétaire crée le compte de ce comptable »), « Comptabilité de la société » (« Comptes annuels »).
 5. Maquette : « Mon expert-comptable » (E13.2 de l'étude) ; pied des PDF des comptes annuels et de la liasse (partie 11).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7016,7 +7016,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Seule une personne qui a la qualité de partenaire EDI transmet par la procédure EDI ; l'entreprise en désigne un par convention ; elle choisit librement l'auteur de la télétransmission, et l'expert-comptable a un mandat ou est informé du partenaire mandaté (BOI-DJC-EXPC-20-40-20, § 20, 30 et 40).
 - Le partenaire EDI est l'entreprise, un cabinet ou un prestataire ; l'entreprise signe avec lui un « mandat global de transmission » ; un expert-comptable transmet pour sa seule clientèle (impots.gouv.fr, « Qui sont les partenaires EDI et quel est leur rôle ? »).
 - Le représentant légal est administrateur titulaire de l'espace professionnel de l'entreprise ; il désigne son expert-comptable administrateur suppléant des services de sa mission, un seul par service, que l'expert-comptable utilise depuis son propre espace ; un changement d'expert-comptable se fait sans procédure de substitution (fiche DGFiP « L'entreprise et son expert-comptable »).
-- Les règles télétransmettent déjà au titre du mandat du signataire, après l'accord du propriétaire avec la double authentification (`declaration-de-tva.md`, `equipe-du-cabinet.md`) ; le signataire peut être un salarié autorisé d'une association de gestion et de comptabilité : la page dit sa qualité vérifiée, jamais « expert-comptable inscrit » d'office.
+- Les règles télétransmettent déjà au titre du mandat du signataire, après l'accord du propriétaire avec la double authentification (« Déclaration de TVA », « Équipe et dossiers du cabinet ») ; le signataire peut être un salarié autorisé d'une association de gestion et de comptabilité : la page dit sa qualité vérifiée, jamais « expert-comptable inscrit » d'office.
 
 **Ce que PILIQI fait**
 
@@ -7024,7 +7024,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Son nom sur la page de la CA3 du dossier, dans l'accord du client, dans « Mon cabinet » (099) et dans le modèle de lettre de mission.
 3. Le refus « Signez d'abord la lettre de mission : la télétransmission se fait au titre du mandat qu'elle précise. »
 4. Aucun identifiant des impôts reçu ; l'aide le dit ; la note « administrateur suppléant » pour mémoire.
-5. Règles : `declaration-de-tva.md` (« Déclaration de TVA (CA3) »), `inscription-et-verification.md` (fournisseurs externes), `equipe-du-cabinet.md` (« Signataire »).
+5. Règles : « Déclaration de TVA » (« Déclaration de TVA (CA3) »), « Inscription et vérification de la société » (fournisseurs externes), « Équipe et dossiers du cabinet » (« Signataire »).
 6. Maquette : 099 (E13.1 de l'étude), page de la CA3 du dossier et modèle de lettre de mission (partie 17), accord du client (partie 10).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7057,7 +7057,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le professionnel appelé à remplacer un confrère l'en informe avant d'accepter la mission, s'efforce d'obtenir la justification du paiement de ses honoraires et, en cas de contestation, suggère la conciliation ou l'arbitrage de l'ordre ; le prédécesseur favorise, avec l'accord du client, la transmission du dossier (décret n° 2012-432, art. 163, lu seulement en résumé).
 - Le professionnel qui envisage de retenir des travaux faute de paiement en informe d'abord le président du conseil régional (art. 168, lu seulement en résumé).
-- Dans PILIQI, les pièces sont dans la société du client, que le cabinet ne lit que par le lien ; un livrable remis se copie chez le client et lui reste (`equipe-du-cabinet.md`).
+- Dans PILIQI, les pièces sont dans la société du client, que le cabinet ne lit que par le lien ; un livrable remis se copie chez le client et lui reste (« Équipe et dossiers du cabinet »).
 - Révéler au cabinet quitté le nom du suivant serait une lecture d'une autre société que les règles d'isolation ne permettent pas ; le devoir d'informer pèse sur le nouveau cabinet, qui l'apprend de son client.
 
 **Ce que PILIQI fait**
@@ -7066,7 +7066,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. L'avis au cabinet quitté, écrit dans son « À faire » depuis le contexte du cabinet, sans rien lire d'autre de la société.
 3. La case de l'information du confrère dans la lettre de mission.
 4. Une facture d'honoraires impayée se relance comme toute facture, dans l'établissement de facturation du dossier.
-5. Règles : `cabinets.md` (« Le propriétaire du client ou celui du cabinet met fin au lien »), `equipe-du-cabinet.md` (« Dossiers du cabinet »), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »).
+5. Règles : « Cabinets d'expertise comptable » (« Le propriétaire du client ou celui du cabinet met fin au lien »), « Équipe et dossiers du cabinet » (« Dossiers du cabinet »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Liens entre cabinets et sociétés »).
 6. Maquette : R13.3, E13.2 et le modèle de lettre de mission (partie 17).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7084,7 +7084,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 15).**
 
 - **Ce que PILIQI fait, aussi :** « 7. Le nouveau cabinet ne lit aucun échange du précédent ; la société lui dépose ce qu'elle veut, et garde, à la fin du lien, la copie figée de ses échanges (R220, R224). »
-- **Ce sur quoi repose la décision, aussi :** « Décret n° 2012-432, art. 163 et 168, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) (https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf) : art. 163, les personnes « appelées par un client ou adhérent à remplacer un confrère ne peuvent accepter leur mission qu'après en avoir informé ce dernier », et « Le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » ; art. 168, elles informent le président du conseil régional de l'ordre « de tout litige contractuel qui les conduit à envisager de procéder à la rétention des travaux effectués faute de paiement des honoraires par le client ou adhérent ». Ces lectures confirment la décision ; la mention « à relire » est retirée des règles (`cabinets.md`, `equipe-du-cabinet.md`) ; une rédaction postérieure à mars 2024 reste à confirmer. »
+- **Ce sur quoi repose la décision, aussi :** « Décret n° 2012-432, art. 163 et 168, lus mot pour mot le 13/12/2026 dans le recueil « Réglementation de l'expertise comptable » du Conseil national de l'Ordre (mars 2024) (https://www.paysdelaloire.experts-comptables.fr/wp-content/uploads/2024/06/2024-reglementation-expert-comptable.pdf) : art. 163, les personnes « appelées par un client ou adhérent à remplacer un confrère ne peuvent accepter leur mission qu'après en avoir informé ce dernier », et « Le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » ; art. 168, elles informent le président du conseil régional de l'ordre « de tout litige contractuel qui les conduit à envisager de procéder à la rétention des travaux effectués faute de paiement des honoraires par le client ou adhérent ». Ces lectures confirment la décision ; la mention « à relire » est retirée des règles (« Cabinets d'expertise comptable », « Équipe et dossiers du cabinet ») ; une rédaction postérieure à mars 2024 reste à confirmer. »
 
 ## R183 · Qui répond des données du lien, et le secret des membres du cabinet
 
@@ -7108,7 +7108,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le modèle de lettre de mission porte, pour une mission de paie, les clauses de l'article 28, § 3.
 3. Le rappel du secret à la première connexion de chaque membre, après la double authentification ; « J'ai lu » au journal d'audit du cabinet ; la date sur la fiche du membre.
 4. À la fin du lien, l'accès aux données du client s'arrête aussitôt ; la paie que le cabinet tenait pour lui reste dans la société du client (règle existante).
-5. Règles : `equipe-du-cabinet.md` (« Dossiers du cabinet »), `connexion-et-securite.md` (« Double authentification »).
+5. Règles : « Équipe et dossiers du cabinet » (« Dossiers du cabinet »), « Connexion et sécurité des comptes » (« Double authentification »).
 6. Maquette : écran nouveau du rappel du secret (partie 2) ; fiche d'un membre (N13.1 de l'étude) ; pages légales (PC13.1 à PC13.3 de l'étude).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7128,13 +7128,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 18).**
 
 - **Ce que PILIQI fait, aussi :** « Les variables de paie ne portent que la nature d'une absence utile à la paie et ses dates, jamais un motif médical ni un certificat, sans champ libre de motif (RGPD, art. 5, § 1, c, et 9) ; PILIQI ne remet aucun bulletin aux salariés ; dans le cabinet, seuls le gestionnaire de paie et le signataire du dossier lisent les pièces de paie et les montants des salariés, le propriétaire du cabinet sans ces rôles n'en lisant que les totaux du mois et l'état des DSN ; les pièces de paie restent à la société à la fin du lien (R280, R285, R287). »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Paie », « Missions d'un dossier »). »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Paie », « Missions d'un dossier »). »
 - **Ce sur quoi repose la décision, aussi :** « RGPD, art. 5, 9 et 88, lus sur cnil.fr le 13/12/2026 ; référentiel de la CNIL « Gestion des ressources humaines » (publié le 2 avril 2026, mis à jour le 20 mai 2026), lu le 13/12/2026 (R280). »
 
 **Complément (partie 21).**
 
 - **Ce que PILIQI fait, aussi :** « Le numéro de sécurité sociale n'est que dans les fichiers de paie déposés : PILIQI ne le lit, ne l'extrait, ne l'affiche ni ne le cherche jamais ; l'export des pièces de paie d'un salarié nommé, préparé par le gestionnaire de paie ou le signataire du dossier, ou par l'expert-comptable déclaré sous le partage « paie », suit « Données personnelles » (R346). »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Paie »), `donnees-personnelles.md` (« Données protégées », « Lectures permises hors portée »). »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Paie »), « Données personnelles » (« Données protégées », « Lectures permises hors portée »). »
 
 ## R184 · Conservation de la vigilance anti-blanchiment : cinq ans après la fin de la relation, puis effacement
 
@@ -7156,7 +7156,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La date de fin de la relation, notée dans le dossier par le propriétaire ou le signataire, demandée à la fin d'un lien.
 2. L'effacement de la vigilance cinq ans après cette date, par une seule fonction journalisée ; les tables de la vigilance, en ajout seul, ne laissent passer qu'elle.
 3. Sans date notée, rien ne s'efface ; le cabinet, responsable de sa vigilance, la note.
-4. Règles : `equipe-du-cabinet.md` (« Dossiers du cabinet »), `caisse-et-clotures.md` (« Seules s'effacent »).
+4. Règles : « Équipe et dossiers du cabinet » (« Dossiers du cabinet »), « Caisse et clôtures » (« Seules s'effacent »).
 5. Maquette : la note de la fin de la mission dans la fiche du dossier (partie 16).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7189,7 +7189,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. L'interface du partenaire EDI parmi les fournisseurs externes.
 2. Le nom du partenaire sur les pages et documents cités.
-3. Règles : `inscription-et-verification.md` (fournisseurs externes), `declaration-de-tva.md` (« Déclaration de TVA (CA3) »).
+3. Règles : « Inscription et vérification de la société » (fournisseurs externes), « Déclaration de TVA » (« Déclaration de TVA (CA3) »).
 4. Maquette : page de la CA3 du dossier (partie 17), accord du client (partie 10), 099 (E13.1).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7213,7 +7213,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 24).**
 
 - **Ce que PILIQI fait, aussi :** « Le contrat entre l'éditeur et le partenaire EDI reste celui de l'éditeur ; son coût par déclaration se décide avec la formule et le prix de l'abonnement (Q24.1, ouverte) : la recommandation, le coût compris dans la formule, ne vaut que pour les images ; aucune facture de PILIQI n'a de ligne pour une déclaration tant que l'éditeur n'en a pas décidé. »
-- **Règles, aussi :** « `abonnements.md` (« Abonnement », « Formule »). »
+- **Règles, aussi :** « « Abonnements » (« Abonnement », « Formule »). »
 
 ## R200 · Les pièces nées du livre de police, lues par le comptable
 
@@ -7229,8 +7229,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le registre porte l'identité de qui vend ou dépose, avec « la nature, le numéro et la date de délivrance de la pièce d'identité produite » (code pénal, R. 321-3, 1°), et le prix d'achat et le mode de règlement de chaque objet ou, pour un dépôt, une estimation de sa valeur vénale (R. 321-5, 1°) ; ces données servent à identifier les objets et les personnes (art. 321-7), et aucun texte lu ne les ouvre à l'expert-comptable.
 - Les données doivent être « adéquates, pertinentes et limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées » (RGPD, art. 5, 1, c) : la comptabilité demande le prix, le mode et la date du règlement, et une pièce qui les justifie, pas le numéro d'une pièce d'identité.
 - « Les documents comptables et les pièces justificatives sont conservés pendant dix ans » (C. com., L. 123-22) : le bon de rachat et le contrat de dépôt sont les pièces justificatives d'un achat à un particulier, qui ne fait pas de facture (LP1).
-- L'identité du registre informatisé se garde dix ans « à compter de leur enregistrement dans le traitement » (code pénal, R. 321-6-1) : c'est la durée du registre, pas celle de la pièce comptable, que PILIQI compte depuis la clôture de l'exercice, comme sa comptabilité (règle du 12/12/2026, `caisse-et-clotures.md`).
-- Correction de l'étude : elle disait que le bon « s'efface avec » sa pièce d'achat ; aucune règle n'efface une pièce comptable (`caisse-et-clotures.md`, « Seules s'effacent »), et le bon, qui porte le nom et le domicile de la personne, s'efface donc seul, à son terme (RGPD, art. 5, 1, e).
+- L'identité du registre informatisé se garde dix ans « à compter de leur enregistrement dans le traitement » (code pénal, R. 321-6-1) : c'est la durée du registre, pas celle de la pièce comptable, que PILIQI compte depuis la clôture de l'exercice, comme sa comptabilité (règle du 12/12/2026, « Caisse et clôtures »).
+- Correction de l'étude : elle disait que le bon « s'efface avec » sa pièce d'achat ; aucune règle n'efface une pièce comptable (« Caisse et clôtures », « Seules s'effacent »), et le bon, qui porte le nom et le domicile de la personne, s'efface donc seul, à son terme (RGPD, art. 5, 1, e).
 
 **Ce que PILIQI fait**
 
@@ -7238,7 +7238,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le paiement d'un rachat et le règlement d'un déposant (montant, mode, date, référence et, en espèces, la caisse et sa clôture) se lisent sur leur pièce d'achat, sous la même case, et se suivent comme une pièce : « À traiter », « Question », « Traitée ».
 3. Le comptable est alerté quand le contrat de dépôt signé manque, comme pour le bon de rachat.
 4. Le bon et le contrat signés ont chacun leur propre empreinte, hors de la chaîne du livre ; ils restent joints à leur ligne et à leur pièce d'achat jusqu'à dix ans après la clôture de l'exercice de cette pièce, puis s'effacent seuls, par une seule fonction, inscrite au journal d'audit, la tâche planifiée filtrant par établissement ; l'effacement entre dans la liste fermée des effacements.
-5. Règles : `livre-de-police-et-occasion.md` (« L'identité du vendeur », « Le dépôt-vente »), `cabinets.md` (« Le cabinet hors des établissements de son client »), `isolation-cabinets.md`, `caisse-et-clotures.md` (« Conservation et effacements »).
+5. Règles : « Livre de police et objets d'occasion » (« L'identité du vendeur », « Le dépôt-vente »), « Cabinets d'expertise comptable » (« Le cabinet hors des établissements de son client »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Caisse et clôtures » (« Conservation et effacements »).
 6. Maquette : « Ventes et achats » du dossier (R14.1) et de l'espace de la société (N14.1) ; contrat de dépôt (partie 12).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7268,7 +7268,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - PILIQI traite les pièces de la société pour elle (R183) : le sous-traitant « ne traite les données à caractère personnel que sur instruction documentée du responsable du traitement » (RGPD, art. 28, 3, a) et, au terme de la prestation, « supprime toutes les données à caractère personnel ou les renvoie au responsable du traitement » et « détruit les copies existantes » (art. 28, 3, g). Retirer une case ou mettre fin au lien est une instruction nouvelle de la société.
 - Les données doivent être « limitées à ce qui est nécessaire au regard des finalités pour lesquelles elles sont traitées » (art. 5, 1, c) et conservées pas plus longtemps que nécessaire (art. 5, 1, e) ; par défaut, seules les données nécessaires sont traitées, y compris pour « leur accessibilité » (art. 25, 2) ; un ZIP prêt hors des droits n'a plus de finalité.
-- La règle dit déjà que l'accès s'arrête aussitôt à la fin du lien (`cabinets.md`) et que chacun ne reçoit que les documents qu'il peut voir (`emails-audit-fichiers.md`).
+- La règle dit déjà que l'accès s'arrête aussitôt à la fin du lien (« Cabinets d'expertise comptable ») et que chacun ne reçoit que les documents qu'il peut voir (« E-mails, journal d'audit, téléchargements, fichiers reçus »).
 
 **Ce que PILIQI fait**
 
@@ -7276,7 +7276,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Dans la transaction de la fin du lien ou de la déclaration, du retrait d'une case, d'une autorisation ou d'un établissement, et de la suspension ou du retrait du compte, les téléchargements prêts qu'elle touche passent « Expiré » et leur fichier s'efface ; la liste des téléchargements les montre « Expiré », sans lien.
 3. Le journal d'audit de la société inscrit la préparation et chaque téléchargement (qui, quand, quoi, jamais le contenu) ; le propriétaire retrouve ceux de son comptable par le filtre « Exports de mon expert-comptable ».
 4. L'export d'un journal se construit à la demande, par une requête filtrée et lue par lots ; son entrée au journal d'audit dit le lien ou la déclaration, l'auteur, le journal, les établissements, la période, le format et le nombre de lignes.
-5. Règles : `emails-audit-fichiers.md` (« Téléchargement des documents par période », « Exports »), `cabinets.md` (fin du lien), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »), `caisse-et-clotures.md` (« Seules s'effacent »), `paiements-et-avoirs.md` (jeton de la préparation).
+5. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Téléchargement des documents par période », « Exports »), « Cabinets d'expertise comptable » (fin du lien), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Liens entre cabinets et sociétés »), « Caisse et clôtures » (« Seules s'effacent »), « Paiements et avoirs, demandes répétées » (jeton de la préparation).
 6. Maquette : « Vos téléchargements » (214, 064 et la page de la société), journal d'audit du client (102, partie 13).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7302,13 +7302,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le suivi est le travail du comptable sur les pièces de la société : un cabinet qui arrive ne voit pas le travail d'un confrère, tenu au secret (ordonnance n° 45-2138, art. 21) et à un devoir de discrétion (décret n° 2012-432, art. 147).
 - Le successeur « ne [peut] accepter [sa] mission qu'après en avoir informé » son prédécesseur, et « le prédécesseur favorise, avec l'accord du client ou adhérent, la transmission du dossier » (décret n° 2012-432, art. 163) : la transmission est un geste du prédécesseur, avec l'accord du client, hors de PILIQI, jamais une copie automatique.
-- Au rattachement, la déclaration devient d'elle-même le lien du même expert-comptable (`cabinets.md`) : rien ne change de mains.
+- Au rattachement, la déclaration devient d'elle-même le lien du même expert-comptable (« Cabinets d'expertise comptable ») : rien ne change de mains.
 
 **Ce que PILIQI fait**
 
 1. Le suivi et les questions restent sur la ligne du lien ou de la déclaration ; le rattachement les garde, sans copie.
 2. Les pièces des exercices clos à la naissance d'un nouveau lien ou d'une nouvelle déclaration se lisent « Traitée », « Avant votre lien », sans ligne de suivi.
-3. Règles : `cabinets.md` (« Le cabinet hors des établissements de son client »), `isolation-cabinets.md` (rattachement), `developpement.md` (« Vitesse »).
+3. Règles : « Cabinets d'expertise comptable » (« Le cabinet hors des établissements de son client »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (rattachement), « Développement » (« Vitesse »).
 4. Maquette : « Suivi des pièces » (R14.1, N14.1) ; confirmations du rattachement, d'un nouveau lien et de la fin d'un lien (partie 13, E13.1 et E13.2).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7327,17 +7327,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude (13/12/2026).**
 - L'export d'un journal est un fichier de gestion : sa première ligne nomme les colonnes en français, et son nom dit le journal, la période et l'établissement (`ventes-2027-10-MTR.csv`), jamais celui d'un FEC.
-- Le FEC ne se produit que dans la comptabilité de la société, depuis ses écritures (`comptabilite.md`).
+- Le FEC ne se produit que dans la comptabilité de la société, depuis ses écritures (« Comptabilité de la société »).
 
 **Pourquoi**
 
 - Le FEC est la copie des fichiers des écritures comptables remise au début d'un contrôle (LPF, L. 47 A, I), nommée « SirenFECAAAAMMJJ » (A. 47 A-1, IX), dont la première ligne porte le nom des champs (BOI-CF-IOR-60-40-20) ; un journal de pièces n'est pas un fichier d'écritures.
-- L'export de gestion de la « Tenue hors de PILIQI » se fait déjà « sans le nom légal d'un FEC » (`comptabilite.md`).
+- L'export de gestion de la « Tenue hors de PILIQI » se fait déjà « sans le nom légal d'un FEC » (« Comptabilité de la société »).
 
 **Ce que PILIQI fait**
 
 1. Le nom et la première ligne de chaque export d'un journal, en CSV et en XLSX.
-2. Règles : `cabinets.md` (« Le cabinet hors des établissements de son client »).
+2. Règles : « Cabinets d'expertise comptable » (« Le cabinet hors des établissements de son client »).
 3. Maquette : bouton « Exporter » de chaque journal (R14.1, N14.1).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7378,7 +7378,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Du côté de la société, ses dépôts, les questions sur ses pièces et leurs réponses restent dans sa société ; les messages et les demandes du cabinet se lisent dans « Mon cabinet » tant que le lien est actif, puis par la copie figée de la fin du lien (R224).
 4. Les échanges de l'expert-comptable déclaré sont des données de la société : au retrait de la déclaration, le propriétaire les lit encore ; au rattachement, ils se copient dans le dossier du cabinet, la société gardant les siens, et les questions sur les pièces et les dépôts restent sur la ligne du lien (R202).
 5. Un dépôt retiré reste un état, jamais un effacement : son fichier se garde dix ans (Q15.5 de `etudes/partie-15.md`, option recommandée).
-6. Règles : `echanges-cabinet-client.md` (partie de `cabinets.md` mise à part le 13/12/2026), `equipe-du-cabinet.md` (« Dossiers du cabinet »), `isolation-cabinets.md` (« Liens entre cabinets et sociétés »).
+6. Règles : « Échanges entre le comptable et la société » (partie de « Cabinets d'expertise comptable » mise à part le 13/12/2026), « Équipe et dossiers du cabinet » (« Dossiers du cabinet »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Liens entre cabinets et sociétés »).
 7. Base : le fichier d'un dépôt ne se vide que par la fonction unique des effacements, au terme (C15.6) ; uuid de chaque table d'échange (M15.31).
 8. Maquette : « Échanges » du dossier (R15.1), messagerie (R15.3), « Mon cabinet » (E15.2 à E15.4), « Mon expert-comptable » (N15.4).
 
@@ -7420,7 +7420,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La marque « Paie », posée d'elle-même ou à la main, jamais retirée ; chaque pose s'inscrit au journal d'audit de la société qui tient l'échange, sous le jeton de son geste.
 2. Les listes, les nombres, l'« À faire » et les adresses de chaque échange « Paie » filtrés par les comptes qui lisent la paie, des deux côtés ; ses pièces jointes de même, dans « Documents » de « Mon cabinet » comme ailleurs.
 3. À la fin du lien, les échanges « Paie » vont dans une copie figée à part, lue par les seuls comptes de la société qui lisent la paie (R224).
-4. Règles : `echanges-cabinet-client.md`, `isolation-et-lectures.md` (dossier du cabinet), `isolation-cabinets.md` (« Mon cabinet »), `comptes-et-equipe.md` (« Mon cabinet »), `paiements-et-avoirs.md` (« Demandes répétées »).
+4. Règles : « Échanges entre le comptable et la société », « Isolation des sociétés et des établissements, lectures permises hors portée » (dossier du cabinet), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Mon cabinet »), « Comptes et équipe » (« Mon cabinet »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 5. Base : `nature` (`general` ou `paie`) de chaque fil, demande et question du dossier (M15.34).
 6. Maquette : « Échanges » du dossier (R15.1), messagerie (R15.3), « Messages » de « Mon cabinet » (E15.3), fenêtre « Nouvelle demande au client » (N15.2).
 
@@ -7438,7 +7438,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 18).**
 
 - **Ce que PILIQI fait, aussi :** « Les variables du mois se demandent et se reçoivent par un échange « Paie », sous forme de tableau par salarié (prime, heures supplémentaires, absences par nature et dates, entrée ou sortie), pour un établissement employeur que le lien ouvre, relancé comme toute demande ; du côté de la société, un compte qui a l'autorisation « Paie » ne le lit que pour les établissements de sa portée ; une variable envoyée par le cabinet après la fin du lien se refuse (N18.4 de `etudes/partie-18.md` ; R280, R287). »
-- **Règles, aussi :** « `missions-du-cabinet.md` (« Paie »), `comptes-et-equipe.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md`. »
+- **Règles, aussi :** « « Autres missions du cabinet » (« Paie »), « Comptes et équipe », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Paiements et avoirs, demandes répétées ». »
 
 ## R222 · Les fichiers joints aux échanges : taille, nombre, plusieurs pages
 
@@ -7462,7 +7462,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le navigateur refuse, avant l'envoi et sans appeler le serveur, un fichier de plus de 10 Mo (« Ce fichier pèse 14,2 Mo : 10 Mo au plus. Déposez-le en plusieurs fichiers, par exemple une page par fichier. ») et un onzième fichier (« Dix fichiers au plus par envoi. ») ; le serveur vérifie de nouveau et refuse de même, chaque refus au journal d'audit. La même limite vaut pour la pièce d'un achat, d'un avoir fournisseur et d'une charge, pour les documents joints et pour les documents d'une fiche de fournisseur (R321).
 2. Les autres refus disent leur raison : type, PDF dangereux, antivirus (« L'antivirus a trouvé un problème dans ce fichier : il n'a pas été envoyé. »), antivirus injoignable (« Le contrôle des fichiers est indisponible : réessayez dans quelques minutes. »).
 3. « Une seule pièce », case cochée d'office quand l'envoi ne contient que des photos, range les photos dans un PDF, dans l'ordre choisi, sans traitement de l'image.
-4. Règles : `emails-audit-fichiers.md` (« Fichiers reçus »).
+4. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »).
 5. Maquette : fenêtre « Répondre » (N15.3), « À faire » et « Documents » de « Mon cabinet » (E15.2, E15.4).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7480,7 +7480,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - **Pourquoi, aussi :** « Conseiller de « réduire le PDF » pousserait à recompresser une facture numérisée, alors que l'arrêté du 22/03/2017 n'admet qu'une compression sans perte et interdit tout traitement de l'image (LPF, A. 102 B-2, I). »
 - **Ce sur quoi repose la décision, aussi :** « BOI-CF-COM-10-10-30-20250903, § 110 à 130, relus le 13/12/2026, et LPF, A. 102 B-2, lu mot pour mot le même jour (étude de la partie 20) : la réserve sur la rédaction de ces paragraphes et de l'arrêté est levée. »
-- **Règles, aussi :** « `achats-et-stock.md` et `charges-et-tva.md` (pièces en plusieurs fichiers). »
+- **Règles, aussi :** « « Achats et stock » et « Charges et TVA » (pièces en plusieurs fichiers). »
 
 ## R223 · L'avis et la relance d'un échange
 
@@ -7494,13 +7494,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Un e-mail sort de PILIQI : les experts-comptables et leurs salariés sont « tenus au secret professionnel » (ordonnance n° 45-2138, art. 21), la révélation étant punie par l'article 226-13 du code pénal, et les données se traitent « de façon à garantir une sécurité appropriée » (RGPD, art. 5, § 1, f ; art. 32, § 1, b) : l'e-mail ne porte ni le texte de l'échange ni la pièce.
-- Pour un devis, l'éditeur a décidé qu'aucun rappel ne part de lui-même (`emails-audit-fichiers.md`) : le comptable décide de même de l'insistance.
+- Pour un devis, l'éditeur a décidé qu'aucun rappel ne part de lui-même (« E-mails, journal d'audit, téléchargements, fichiers reçus ») : le comptable décide de même de l'insistance.
 
 **Ce que PILIQI fait**
 
 1. L'avis de la cloche et l'e-mail s'enregistrent dans la transaction du geste qui crée l'échange ou le relance, sous son jeton ; l'e-mail ne part qu'une fois.
 2. « Relancer » grisé après une relance du jour (« Déjà relancé aujourd'hui : prochaine relance possible demain. »), le nombre et les dates des relances sur l'échange.
-3. Règles : `echanges-cabinet-client.md`, `emails-audit-fichiers.md` (« E-mails »), `paiements-et-avoirs.md` (« Demandes répétées »).
+3. Règles : « Échanges entre le comptable et la société », « E-mails, journal d'audit, téléchargements, fichiers reçus » (« E-mails »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 4. Maquette : « Échanges » du dossier (R15.1), « À faire » de « Mon cabinet » (E15.2), questions de votre comptable dans l'établissement (N15.5).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7533,7 +7533,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La copie, écrite dans la société cliente depuis son contexte, lue dans le cabinet filtrée par le dossier et le lien ; une seule par fin de lien, protégée par son unicité.
 2. Les pièces jointes du cabinet n'entrent dans la société que dans cette copie.
-3. Règles : `echanges-cabinet-client.md`, `isolation-cabinets.md` (« Liens entre cabinets et sociétés »), `paiements-et-avoirs.md` (« Demandes répétées »).
+3. Règles : « Échanges entre le comptable et la société », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » (« Liens entre cabinets et sociétés »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »).
 4. Maquette : « Documents » de « Mon cabinet » (E15.4) et, après la fin, la liste des documents de la société où se range le livrable remis (partie 13).
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -7571,7 +7571,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le brouillard s'enregistre sans pièce et dit « Pièce à indiquer » ; la validation la refuse sans elle, et la base aussi.
 3. La pièce interne se numérote sans trou par exercice, dans la transaction de la validation, sous le jeton de son geste ; elle s'édite en PDF avec son libellé et son calcul, et se garde dix ans.
 4. La documentation de la comptabilité dit les pièces internes et leur suite, valeur convenue du FEC.
-5. Règles : `comptabilite.md` (« Écritures »), `paiements-et-avoirs.md` (« Demandes répétées »), `caisse-et-clotures.md` (« Conservation »), `production-comptable-du-cabinet.md`.
+5. Règles : « Comptabilité de la société » (« Écritures »), « Paiements et avoirs, demandes répétées » (« Demandes répétées »), « Caisse et clôtures » (« Conservation »), « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7605,7 +7605,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. « Affecter une opération », dans la société et dans le dossier, a « Mettre en attente », motif obligatoire, sous son jeton ; `4711` n'est jamais proposé d'office.
 2. L'« À faire » compte les opérations en attente sur leur index partiel ; la clôture lit le solde de `4711` dans les soldes des comptes et refuse.
-3. Règles : `comptabilite.md` (« Banque »), `tableau-de-bord.md` (« À faire » de la comptabilité), `paiements-et-avoirs.md`, `production-comptable-du-cabinet.md`.
+3. Règles : « Comptabilité de la société » (« Banque »), « Vendeurs et tableau de bord » (« À faire » de la comptabilité), « Paiements et avoirs, demandes répétées », « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7643,7 +7643,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. « Lettrage » : lettrage à la main, propositions, lettrage partiel, délettrage, historique ; la file des lignes à lettrer donne les comptes à lettrer et la balance âgée sans lire les écritures.
 3. Le FEC remplit `EcritureLet` et `DateLet` depuis la table des lettrages.
 4. La clôture montre les états et les lignes non lettrées, et demande la confirmation écrite du cas sans état justifié, sous son jeton.
-5. Règles : `comptabilite.md` (« Banque »), `developpement.md` (« Vitesse »), `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` (relevé importé), `production-comptable-du-cabinet.md`.
+5. Règles : « Comptabilité de la société » (« Banque »), « Développement » (« Vitesse »), « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » (relevé importé), « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7662,11 +7662,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 23).**
 
 - **Ce que PILIQI fait, aussi :** « Le versement du prestataire de paiement en ligne se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde (`5118`), ses remboursements et ses contestations ; les frais retenus vont à la charge du prestataire, ou en attente en `4711`, motif « Frais du prestataire, facture attendue » ; le lettrage suit cette entrée (R383). »
-- **Règles, aussi :** « `integrations-et-paiement-en-ligne.md` (« Après le paiement »), `comptabilite.md` (« Banque »). »
+- **Règles, aussi :** « « Intégrations et paiement en ligne » (« Après le paiement »), « Comptabilité de la société » (« Banque »). »
 
 ## R243 · La facture reçue de matières premières s'importe en charge
 
-**Question.** Comment une facture reçue de matières premières ou d'approvisionnements, qui « reste une facture reçue […] puis à comptabiliser à l'étape 5 » (`facture-electronique.md`), entre-t-elle dans la comptabilité de la société, et sa TVA dans la CA3 (D4 de `etudes/partie-16.md`) ?
+**Question.** Comment une facture reçue de matières premières ou d'approvisionnements, qui « reste une facture reçue […] puis à comptabiliser à l'étape 5 » (« Facture électronique (SUPER PDP) »), entre-t-elle dans la comptabilité de la société, et sa TVA dans la CA3 (D4 de `etudes/partie-16.md`) ?
 
 **Décision de Claude (13/12/2026).**
 - Elle s'importe en charge, comme une facture de frais, d'un type « Matières premières et fournitures » (`601`) ou « Autres approvisionnements » (`602`), ajoutés à la liste des types de charge de PILIQI ; la TVA déductible va en `44566`, le fournisseur en `401` ; elle ne crée jamais de produit ni d'entrée en stock.
@@ -7680,14 +7680,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Après l'inventaire, « les comptes 31, 32 et 37 sont débités du montant du stock final par le crédit des comptes 6031, 6032 et 6037 » (PCG, art. 1213).
 - La taxe déductible est « celle qui figure sur les factures établies conformément aux dispositions de l'article 289 », la déduction se faisant « si les redevables sont en possession des factures » (CGI, art. 271, II, 1, a, et 2, a) : la charge validée, qui porte la facture, l'emporte dans la CA3 par `TvaDeLaPeriode`, ce qu'une écriture saisie ne ferait pas.
 - La facture reçue est la pièce de l'écriture et garde le lien de la piste d'audit (CGI, art. 289, VII, 1° ; BOFiP, BOI-TVA-DECLA-30-20-30-20, § 150).
-- Correction de l'étude : elle ne donnait que `31` et `6031` ; le PCG range les autres approvisionnements en `32` et `6032`. Elle citait l'article 271 du CGI par `charges-et-tva.md` sans le relire : il est lu mot pour mot dans l'édition en vigueur (loi n° 2026-103 du 19/02/2026, art. 100) ; `charges-et-tva.md` le dit « ancien CGI », mot laissé tel quel.
+- Correction de l'étude : elle ne donnait que `31` et `6031` ; le PCG range les autres approvisionnements en `32` et `6032`. Elle citait l'article 271 du CGI par « Charges et TVA » sans le relire : il est lu mot pour mot dans l'édition en vigueur (loi n° 2026-103 du 19/02/2026, art. 100) ; « Charges et TVA » le dit « ancien CGI », mot laissé tel quel.
 
 **Ce que PILIQI fait**
 
 1. Dans « Factures reçues » de l'établissement et dans « Pièces » du comptable, une facture de matières premières a « Importer en charge », comme une facture de frais.
 2. La liste des types de charge de PILIQI reçoit les deux types, avec leur compte.
 3. La charge validée donne son écriture générée au journal `CH`.
-4. Règles : `facture-electronique.md` et `achats-et-stock.md` (ligne ajoutée sous chacune des lignes de l'éditeur), `charges-et-tva.md` (types de charge), `comptabilite.md` (« Travaux d'inventaire »).
+4. Règles : « Facture électronique (SUPER PDP) » et « Achats et stock » (ligne ajoutée sous chacune des lignes de l'éditeur), « Charges et TVA » (types de charge), « Comptabilité de la société » (« Travaux d'inventaire »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7705,7 +7705,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Complément (partie 19).**
 
 - **Ce que PILIQI fait, aussi :** « Le vol de matières premières ou de biens de frais généraux, dont la TVA déduite se reverse aussi, n'a pas de fiche dans PILIQI : qui tient la comptabilité le régularise par une écriture saisie et le porte lui-même en ligne 15 de la CA3, PILIQI ne le calculant pas (M19.21 de l'étude de la partie 19). »
-- **Règles, aussi :** « `achats-et-stock.md` (« Limites »). »
+- **Règles, aussi :** « « Achats et stock » (« Limites »). »
 - **Ce sur quoi repose la décision, aussi :** « CGI, annexe II, édition de codes.droit.org (dernière modification du 29/07/2026), lue le 13/12/2026 : art. 207, VI (reversement de la taxe des marchandises disparues, avant le 25 du mois qui suit l'événement). »
 
 ## R244 · Brouillard, équilibre et validation d'une écriture saisie
@@ -7731,7 +7731,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Totaux et écart se calculent dans la page, sans appel au serveur ; « Valider » ne s'offre que si tout est rempli.
 2. La base contrôle à la validation l'équilibre, la pièce, les comptes, les auxiliaires et la période.
 3. Le brouillard montre son auteur et « Modifié par [nom] le JJ/MM », chaque changement inscrit au journal d'audit.
-4. Règles : `comptabilite.md` (« Écritures »), `production-comptable-du-cabinet.md`.
+4. Règles : « Comptabilité de la société » (« Écritures »), « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7766,7 +7766,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La page (137, R16.4) dit la phrase ci-dessus et ne promet aucun classement automatique (F16.10).
 2. Chaque classement est une proposition ; sa validation s'inscrit au journal d'audit du cabinet et à l'historique du dossier.
-3. Règles : `production-comptable-du-cabinet.md`.
+3. Règles : « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7797,7 +7797,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La fiche du dossier dit le régime du client et la forme de sa comptabilité (commerciale ou de trésorerie) ; le FEC prend le tableau qui en découle.
 2. Une écriture d'un dossier en comptabilité de trésorerie garde la date et le mode de son règlement.
-3. Règles : `production-comptable-du-cabinet.md`.
+3. Règles : « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7828,7 +7828,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. L'écriture d'une facture et celle de la clôture du jour rangent chaque ligne sur son compte de nature, lu de la ligne (article fabriqué, service d'un établissement « Chantiers », ligne « Sur place »).
 2. La table de passage de la liasse range `701` et `704` sur leurs cases.
-3. Règles : `comptabilite.md` (« Écritures générées »).
+3. Règles : « Comptabilité de la société » (« Écritures générées »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7857,7 +7857,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. La bande des mois du dossier et « Figer [mois] », comme dans la société (R94).
-2. Règles : `production-comptable-du-cabinet.md`.
+2. Règles : « Production comptable du cabinet ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7878,7 +7878,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Jusqu'à la date limite de substitution (troisième jour avant la date limite de dépôt), un nouveau dépôt de la même période remplace le précédent en entier, télérèglement compris, par le même circuit et avec un nouvel accord ; le précédent reste dans l'historique, marqué « Remplacé ».
 - Après cette date, la correction est une rectificative complète de la même période (toutes ses lignes, jamais le seul écart), liée à la CA3 qu'elle corrige, par le même circuit et avec un nouvel accord ; la base refuse une rectificative sans CA3 acceptée de la même période. Une rectificative qui baisse le montant dû ne rembourse pas aussitôt le paiement déjà fait : le service des impôts rembourse le trop-versé après l'avoir validée, ce que la page dit.
 - À l'accusé d'un remplacement ou d'une rectificative, la copie de la société devient celle-ci, les précédentes restant lisibles, marquées « Remplacée » ; la chaîne du crédit repart de la ligne 27 de la dernière acceptée. Une CA3 notée se corrige comme avant, par une nouvelle note avec un motif.
-- Seuil : une recette omise de bonne foi d'une période déclarée se régularise sur la CA3 en cours (`tva-exigible-et-regimes.md`, « Retard ») ; quand elle vient d'une CA3 initiale débitrice d'un exercice antérieur et que la TVA rectifiée pour cet exercice dépasse 4 000 € de droits, ou quand la société a obtenu, pour la période qui suit l'omission, le remboursement d'un crédit de TVA, la page propose la rectificative de la période, où le montant compte alors, jamais aussi sur la CA3 en cours.
+- Seuil : une recette omise de bonne foi d'une période déclarée se régularise sur la CA3 en cours (« TVA exigible et régimes de TVA », « Retard ») ; quand elle vient d'une CA3 initiale débitrice d'un exercice antérieur et que la TVA rectifiée pour cet exercice dépasse 4 000 € de droits, ou quand la société a obtenu, pour la période qui suit l'omission, le remboursement d'un crédit de TVA, la page propose la rectificative de la période, où le montant compte alors, jamais aussi sur la CA3 en cours.
 
 **Pourquoi**
 
@@ -7896,7 +7896,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. La copie de la société (`ca3_societe`) garde chaque version, la dernière acceptée valant ; aucune ne s'efface.
 5. Le message du seuil propose la rectificative ; le montant compte dans la rectificative ou sur la CA3 en cours, jamais dans les deux.
 6. Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet et à celui de la société.
-7. Règles : `declaration-de-tva.md` (« Rejet et correction »), `tva-exigible-et-regimes.md` (« Retard »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md`.
+7. Règles : « Déclaration de TVA » (« Rejet et correction »), « TVA exigible et régimes de TVA » (« Retard »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7937,7 +7937,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La fenêtre de l'accord sur la CA3 montre le montant dû, chaque compte par ses quatre derniers chiffres et le montant de chacun, et dit « La DGFiP prélèvera [montant] sur le compte •••• [4 chiffres] à l'échéance, par le mandat de prélèvement que votre société a signé avec sa banque. » ; sans compte : « Enregistrez d'abord le compte qui paiera la TVA. ».
 3. La tâche du partenaire EDI lit l'IBAN au moment de la télétransmission, depuis le contexte de la société ; le dossier ne garde que l'uuid du compte, ses quatre derniers chiffres et le montant.
 4. La ligne 32 de la page de la CA3 dit « Payée par télérèglement à l'échéance : •••• [4 chiffres] ».
-5. Règles : `declaration-de-tva.md` (« Paiement »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `paiements-et-avoirs.md`.
+5. Règles : « Déclaration de TVA » (« Paiement »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Comptes et équipe », « Connexion et sécurité des comptes », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -7971,11 +7971,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Le calendrier fiscal, table du site par millésime, écrite par l'éditeur et relue à chaque calendrier publié (`outillage.md`, « Référentiels du site »).
+1. Le calendrier fiscal, table du site par millésime, écrite par l'éditeur et relue à chaque calendrier publié (« Outillage », « Référentiels du site »).
 2. `echeances` se remplit à la création de chaque exercice d'un dossier ; l'échéancier du cabinet (R17.5) lit vingt jours de ses dossiers sur un index partiel des seules échéances à faire.
 3. « Impôts et taxes » et « Déclarations » de « Mon cabinet » lisent par le lien actif les échéances remises ; l'expert-comptable déclaré lit et note celles de la société dans « Impôts et taxes » (Q17.2 a).
 4. Exemples : exercice 2026 clos au 31/12/2026, liasse au 04/05/2027, 19/05/2027 en téléprocédure ; exercice 2027, 03/05/2028 et 18/05/2028, « à confirmer au calendrier fiscal 2028 ».
-5. Règles : `production-comptable-du-cabinet.md` (« Échéances d'un dossier »), `outillage.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptabilite.md` (« Trésorerie, impôts et taxes »), `cabinets.md`, `tableau-de-bord.md`, `developpement.md`.
+5. Règles : « Production comptable du cabinet » (« Échéances d'un dossier »), « Outillage », « Isolation des sociétés et des établissements, lectures permises hors portée », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Comptabilité de la société » (« Trésorerie, impôts et taxes »), « Cabinets d'expertise comptable », « Vendeurs et tableau de bord », « Développement ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8006,7 +8006,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le professionnel passe avec son client « un contrat écrit définissant leur mission et précisant les droits et obligations de chacune des parties » ; ce contrat « fait référence aux règles professionnelles » et, pouvant prendre la forme d'une lettre de mission, « fait état, le cas échéant, du mandat », dont l'étendue « est précisée dans la lettre de mission » ; le mandat implicite vise aussi « à choisir et à mandater un partenaire » en matière de télétransmission de déclarations fiscales (décret n° 2012-432, art. 151).
 - Le titre se suit « de la mention du tableau de la circonscription où ils sont inscrits » (ordonnance n° 45-2138, art. 18) ; les honoraires sont libres (décret n° 2012-432, art. 158) ; l'information du confrère : art. 163.
 - La norme de présentation des comptes demande que la lettre de mission dise la nature et l'objectif de la mission, les responsabilités de chacun, le référentiel comptable, la répartition des tâches et que la mission ne vise pas à déceler les fraudes (référentiel normatif de l'Ordre, édition 2022, NP 2300, § 8 et A4).
-- Du côté du client, seul le propriétaire lie, règle et termine le lien (`cabinets.md`) : il signe le contrat qui l'accompagne.
+- Du côté du client, seul le propriétaire lie, règle et termine le lien (« Cabinets d'expertise comptable ») : il signe le contrat qui l'accompagne.
 - Corrections de l'étude : la NP 2300 est lue dans son texte (édition 2022), et ses rubriques s'ajoutent au contenu ; l'art. 151 ne parle pas d'honoraires, qui reposent sur l'art. 158 ; les art. 150 et 152, abrogés, ne se citent pas.
 
 **Ce que PILIQI fait**
@@ -8015,7 +8015,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. `lettres_mission` reçoit l'uuid, l'état (brouillon, signée par le cabinet, signée, remplacée), la qualité figée du signataire, le partenaire EDI nommé, le mode de signature du client et la date de sa signature hors de PILIQI.
 3. N17.6 (signataire), N17.7 (client) ; « Lettre de mission non signée » sur le dossier et dans l'« À faire » du chef de mission, du signataire et du propriétaire du cabinet.
 4. Chaque signature porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet et, pour le client, à celui de la société.
-5. Règles : `equipe-du-cabinet.md` (« Lettre de mission »), `isolation-cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md`.
+5. Règles : « Équipe et dossiers du cabinet » (« Lettre de mission »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Comptes et équipe », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8045,9 +8045,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Le cabinet facture ses honoraires « avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique […]) » (`cabinets.md`, décision de l'éditeur) ; chaque nature de document a sa série par établissement et par année (`documents-de-vente.md`, « Numérotation » ; CGI, ann. II, art. 242 nonies A, I, 7° ; BOI-TVA-DECLA-30-20-20-10, § 90 et 100).
+- Le cabinet facture ses honoraires « avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique […]) » (« Cabinets d'expertise comptable », décision de l'éditeur) ; chaque nature de document a sa série par établissement et par année (« Documents de vente », « Numérotation » ; CGI, ann. II, art. 242 nonies A, I, 7° ; BOI-TVA-DECLA-30-20-20-10, § 90 et 100).
 - Les membres de l'Ordre font suivre leur titre « de la mention du tableau de la circonscription où ils sont inscrits » (ordonnance n° 45-2138, art. 18) ; l'assureur fait partie des mentions permises, « Outre les mentions obligatoires énumérées à l'article 18 de l'ordonnance » (décret n° 2012-432, art. 154, 4°) ; honoraires libres (art. 158) ; conciliation (art. 159) et rétention (art. 168) se règlent hors de PILIQI.
-- PILIQI ne fait aucune opération de banque (`comptabilite.md`, « Banque » ; `CLAUDE.md`, rappel sur les avoirs) : le prélèvement SEPA que prévoyait `cahier/1` (EF-M17-05) se fait hors de PILIQI (C17.7).
+- PILIQI ne fait aucune opération de banque (« Comptabilité de la société », « Banque » ; `CLAUDE.md`, rappel sur les avoirs) : le prélèvement SEPA que prévoyait `cahier/1` (EF-M17-05) se fait hors de PILIQI (C17.7).
 
 **Ce que PILIQI fait**
 
@@ -8055,7 +8055,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. `honoraires_a_facturer` (nouvelle table) ; la facture émise est une ligne de `factures` de l'établissement de facturation.
 3. L'identité du cabinet porte la mention du tableau sur ses factures, ses lettres de mission et ses livrables, dès que son inscription est vérifiée.
 4. L'onglet « Mission » lit les factures d'honoraires du client sur l'index (etablissement_id, client_id, date) et leur restant dû dans `totaux_a_encaisser`.
-5. Règles : `production-comptable-du-cabinet.md` (« Honoraires du cabinet »), `equipe-du-cabinet.md`, `cabinets.md`, `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md`.
+5. Règles : « Production comptable du cabinet » (« Honoraires du cabinet »), « Équipe et dossiers du cabinet », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Développement », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8074,7 +8074,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Comment le cabinet remet-il ses livrables de fin d'exercice, dans quel ordre, et que fait PILIQI du dépôt de la liasse et de l'approbation et du dépôt des comptes (D6 et Q17.4 de `etudes/partie-17.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Ordre : les comptes arrêtés (« Arrêter les comptes », `comptabilite.md`), la révision visée au niveau 3 par le signataire, l'attestation, signée par le signataire seul avec la double authentification et seulement avec une lettre de mission signée des deux côtés, puis la remise.
+- Ordre : les comptes arrêtés (« Arrêter les comptes », « Comptabilité de la société »), la révision visée au niveau 3 par le signataire, l'attestation, signée par le signataire seul avec la double authentification et seulement avec une lettre de mission signée des deux côtés, puis la remise.
 - « Remettre au client » (chef de mission ou signataire) copie dans la société chaque livrable choisi, son PDF et son empreinte, l'exercice, le nom de qui remet et la date ; le cabinet lit la date de la première ouverture par un compte de la société ; un livrable remis ne change plus, une correction étant un nouveau livrable qui remplace le précédent. « Publier » dans les règles se lit « Remettre au client » (C17.6).
 - En « Tenue par mon cabinet », les comptes annuels et la liasse remis deviennent ceux de la société, comme le FEC.
 - PILIQI ne dépose ni la liasse, ni la déclaration de résultats, ni les comptes au greffe : qui les dépose hors de PILIQI (cabinet lié, expert-comptable déclaré ou propriétaire) note « Déposée le JJ/MM/AAAA » avec l'accusé ou le récépissé ; la note marque l'échéance « faite » et arrête le rappel du propriétaire (option recommandée de Q17.4).
@@ -8085,15 +8085,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - « A la clôture de chaque exercice le conseil d'administration, le directoire ou les gérants dressent l'inventaire, les comptes annuels » (C. com., L. 232-1, I, rédaction de la loi n° 2025-391 du 30/04/2025) : la question reste à l'éditeur (R99, R173).
 - Approbation dans les six mois (L. 223-26, L. 225-100 ; L. 227-9 pour la SAS) ; dépôt dans le mois de l'approbation, deux mois par voie électronique (L. 232-21 à L. 232-23) ; confidentialité (L. 232-25).
-- PILIQI ne transmet jamais la liasse (`comptabilite.md`, « Liasse fiscale » ; R171) : ni elle, ni les déclarations de résultats, ni les comptes ne passent par le partenaire EDI de PILIQI, qui transmet la CA3 ; la note du dépôt garde la trace que demande l'échéance.
-- L'attestation ne se signe qu'après le visa (`cahier/1`, RG-M15-02) ; le signataire vise au niveau 3 et signe seul l'attestation (`equipe-du-cabinet.md`) ; un livrable remis se copie dans la société et lui reste (`cabinets.md`).
+- PILIQI ne transmet jamais la liasse (« Comptabilité de la société », « Liasse fiscale » ; R171) : ni elle, ni les déclarations de résultats, ni les comptes ne passent par le partenaire EDI de PILIQI, qui transmet la CA3 ; la note du dépôt garde la trace que demande l'échéance.
+- L'attestation ne se signe qu'après le visa (`cahier/1`, RG-M15-02) ; le signataire vise au niveau 3 et signe seul l'attestation (« Équipe et dossiers du cabinet ») ; un livrable remis se copie dans la société et lui reste (« Cabinets d'expertise comptable »).
 - Correction de l'étude : la NP 2300 est lue (référentiel de l'Ordre, édition 2022) ; elle règle la lettre de mission et le rapport de présentation, dont la forme reste au professionnel.
 
 **Ce que PILIQI fait**
 
 1. N17.3 : composer les livrables, signer l'attestation, « Remettre au client » ; N17.2 et N17.10 : noter le dépôt.
 2. `documents_remis` reçoit les natures `comptes_annuels` et `fec`, l'uuid, l'empreinte, l'exercice, le livrable remplacé et la date de première ouverture ; `declarations_fiscales` dit la remise au lieu de la publication.
-3. Règles : `production-comptable-du-cabinet.md` (« Livrables de fin d'exercice »), `comptabilite.md` (« Comptes annuels », « Liasse fiscale »), `tableau-de-bord.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md`, `emails-audit-fichiers.md`.
+3. Règles : « Production comptable du cabinet » (« Livrables de fin d'exercice »), « Comptabilité de la société » (« Comptes annuels », « Liasse fiscale »), « Vendeurs et tableau de bord », « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8126,14 +8126,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un moteur de paie demande chaque mois les taux, les plafonds, les conventions collectives et le cahier technique de la DSN ; une erreur touche le salaire et les droits d'une personne (Q18.1).
 - « L'employeur conserve un double des bulletins de paie des salariés ou les bulletins de paie remis aux salariés sous forme électronique pendant cinq ans » (C. trav., L. 3243-4) ; les pièces de l'assiette des cotisations se gardent « pendant une durée au moins égale à six ans » (code de la sécurité sociale, L. 243-16) ; les pièces justificatives de la comptabilité, dix ans (C. com., L. 123-22). Le référentiel de la CNIL range bulletins et DSN en archive intermédiaire pour ces mêmes cinq et six ans : PILIQI les garde dix ans, comme toute pièce de la société.
 - Les données de santé ne se traitent que dans les cas de l'art. 9, § 2, du RGPD, dont les obligations de l'employeur (b) ; la minimisation (art. 5, § 1, c) borne la variable à ce que la paie demande ; l'art. 88 laisse aux États les règles du traitement dans l'emploi.
-- La société est l'employeur ; chaque établissement est isolé : le comptable ne voit que les établissements que le lien ou la déclaration ouvre (`isolation-cabinets.md`).
+- La société est l'employeur ; chaque établissement est isolé : le comptable ne voit que les établissements que le lien ou la déclaration ouvre (« Isolation : lectures permises aux cabinets et entre cabinets et sociétés »).
 
 **Ce que PILIQI fait**
 
 1. N18.1 « Déposer les pièces de paie du mois » pour un établissement employeur ; E18.1, E18.3, N18.5 les montrent dans la société, filtrées par les établissements que le lecteur voit ; 222 perd « Calculer les bulletins » et « Publier ».
 2. Tables de la société : `pieces_paie`, `lignes_paie_mois` et `totaux_paie_mois` (une ligne par dépôt, établie dans sa transaction), chacune visant l'établissement employeur par (societe_id, etablissement_id), le lien par (societe_id, lien_id) et son auteur du cabinet par (cabinet_id, user_id) ; `bulletins_paie`, `lignes_bulletin`, `salaries`, `contrats_travail`, `parametres_paie` et `conventions_collectives` ne se créent pas.
 3. N18.4 : le tableau des variables, natures d'absence fermées, sans champ libre de motif.
-4. Règles : `missions-du-cabinet.md` (« Paie », « Où vivent la paie et la vie sociale »), `comptes-et-equipe.md`, `cabinets.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `developpement.md`, `caisse-et-clotures.md` (« Conservation et effacements »), `paiements-et-avoirs.md`.
+4. Règles : « Autres missions du cabinet » (« Paie », « Où vivent la paie et la vie sociale »), « Comptes et équipe », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Développement », « Caisse et clôtures » (« Conservation et effacements »), « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8167,14 +8167,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La DSN « est adressée chaque mois au plus tard aux dates mentionnées à l'article R. 243-6 » ; un délai qui « expire un jour férié ou non ouvré » est « prorogé jusqu'au jour ouvrable suivant » ; elle se fait chaque mois « même si aucune rémunération n'a été versée » jusqu'à la radiation (code de la sécurité sociale, R. 133-14, I, rédaction du décret n° 2026-425 du 30/05/2026).
 - Échéances : « le 5 de ce mois pour les employeurs dont l'effectif est d'au moins cinquante salariés et dont la paie est effectuée au cours du même mois que la période de travail ; le 15 de ce mois dans les autres cas » (R. 243-6, II).
 - La DSN établit pour chaque salarié les montants des rémunérations, des cotisations et des contributions (L. 133-5-3, I) ; le tiers déclarant est « choisi par l'employeur », et « la déclaration de la mission confiée au tiers déclarant est réputée accomplie lorsque celui-ci a effectué la déclaration » ; l'employeur « demeure responsable du paiement des pénalités et majorations » (R. 133-43, I et III).
-- Le dépôt par le cabinet se fait au titre du mandat du signataire (EQ8) ; la DSN touche la paie, que lisent le gestionnaire de paie et le signataire, non le chef de mission (`equipe-du-cabinet.md`).
+- Le dépôt par le cabinet se fait au titre du mandat du signataire (EQ8) ; la DSN touche la paie, que lisent le gestionnaire de paie et le signataire, non le chef de mission (« Équipe et dossiers du cabinet »).
 
 **Ce que PILIQI fait**
 
 1. N18.2 « Noter le dépôt de la DSN » ; R18.2, E18.1, N18.5 montrent l'état, par établissement employeur.
 2. Table de la société `dsn_societe` (établissement employeur, mois, échéance, état, date, compte rendu, motif du rejet, auteur, mandat du signataire) ; `echeances`, nature `dsn`, pour le dossier.
 3. Entrées de l'« À faire » : « DSN de [mois] à déposer avant le JJ/MM », « DSN de [mois] : l'échéance du JJ/MM est passée et aucun dépôt n'est noté. », « DSN de [mois] rejetée : [motif]. ».
-4. Règles : `missions-du-cabinet.md` (« DSN »), `tableau-de-bord.md`, `cabinets.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md`.
+4. Règles : « Autres missions du cabinet » (« DSN »), « Vendeurs et tableau de bord », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8215,7 +8215,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Sur la société : associés, associé unique oui ou non, dirigeant associé unique oui ou non, délai des statuts d'une société par actions simplifiée, consultation écrite prévue ; ces réglages se lisent par le cabinet lié sous le partage « juridique ».
 2. Table de la société `decisions_associes` (exercice, nature, date, forme, PDF, empreinte, affectation, auteur) ; `associes` devient une table de la société cliente.
 3. R18.3, R18.4, N18.3, N18.6, E18.2 ; le rappel de « Arrêter les comptes » et les entrées de l'« À faire ».
-4. Règles : `missions-du-cabinet.md` (« Approbation des comptes et décisions des associés »), `comptabilite.md` (« Comptes annuels »), `tableau-de-bord.md`, `isolation-cabinets.md`.
+4. Règles : « Autres missions du cabinet » (« Approbation des comptes et décisions des associés »), « Comptabilité de la société » (« Comptes annuels »), « Vendeurs et tableau de bord », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8254,7 +8254,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. N18.3 « Noter une distribution », E18.4, R18.3 ; tables de la société `distributions` et `lignes_distribution` (associé, montant, payé le, dispense, montants de la 2777 et sa pièce).
 2. `echeances` et l'« À faire » : natures `distribution`, `declaration_2777`, `ifu`.
-3. Règles : `missions-du-cabinet.md` (« Dividendes »), `tableau-de-bord.md`, `paiements-et-avoirs.md`, `isolation-cabinets.md`.
+3. Règles : « Autres missions du cabinet » (« Dividendes »), « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8287,14 +8287,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Acomptes « déterminés à partir des résultats du dernier exercice clos », payés au plus tard les 15 mars, 15 juin, 15 septembre et 15 décembre (art. 1668, 1) ; l'entreprise qui estime que les acomptes déjà versés égalent ou dépassent la cotisation totale « peut se dispenser de nouveaux versements d'acomptes » (art. 1668, 4 bis) ; au-delà de 250 millions d'euros de chiffre d'affaires, le dernier acompte se calcule sur l'impôt estimé (art. 1668, 1, a et b).
 - La doctrine admet la réduction : « L'entreprise informe l'administration de sa décision de réduire ou de se dispenser du paiement des acomptes en cochant la case « minoration » » du relevé n° 2571-SD ; « l'entreprise peut réduire le montant de ses acomptes ou s'abstenir de les verser » ; « il est admis que les entreprises peuvent limiter leurs versements » (BOI-IS-DECLA-20-10, § 400, 430 et 440). Correction de l'étude : l'acompte limité et la case « minoration » sont admis ; la feuille les propose.
 - Une insuffisance de versement supporte l'intérêt de retard et la majoration (CGI, art. 1727 et 1731) ; PILIQI n'en chiffre aucun.
-- PILIQI n'estime pas l'impôt de la société (`comptabilite.md`, « Trésorerie, impôts et taxes »).
+- PILIQI n'estime pas l'impôt de la société (« Comptabilité de la société », « Trésorerie, impôts et taxes »).
 
 **Ce que PILIQI fait**
 
 1. R18.1 : la feuille d'estimation, les trois cases du taux réduit, la dispense, l'acompte limité et la case « minoration », l'avertissement des art. 1727 et 1731, « Remettre au client ».
 2. Table `estimations_is` du dossier (exercice, résultat, réintégrations, déductions, conditions cochées, impôt, acomptes, solde, auteur, remise) ; copie dans la société à la remise, par une tâche de PILIQI.
 3. « Impôts et taxes » (083) lit la dernière estimation remise ou notée, avec son auteur et sa date.
-4. Règles : `missions-du-cabinet.md` (« Impôt sur les sociétés »), `comptabilite.md` (« Trésorerie, impôts et taxes »), `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md`.
+4. Règles : « Autres missions du cabinet » (« Impôt sur les sociétés »), « Comptabilité de la société » (« Trésorerie, impôts et taxes »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Développement », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8323,13 +8323,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - La lettre de mission définit la mission et fait état du mandat confié ; mandat présumé de l'expert-comptable auprès de l'administration fiscale et des organismes de sécurité sociale (ordonnance n° 45-2138, art. 22, que rappelle le code de la sécurité sociale, R. 133-43, II, 1°) ; mandat implicite (décret n° 2012-432, art. 151) ; paiement des dettes sous mandat spécial (art. 151-3). Correction de l'étude : R. 133-44 règle le retrait de la mission d'un tiers déclarant après une fraude, non le mandat.
 - L'art. 22 de l'ordonnance n° 45-2138 permet, sans en faire l'objet principal, « 1° […] tous travaux et études à caractère administratif ou technique, dans le domaine social et fiscal » et « 2° Donner des consultations, effectuer toutes études ou tous travaux d'ordre juridique, fiscal ou social […] mais seulement s'il s'agit d'entreprises dans lesquelles ils assurent des missions d'ordre comptable ou d'accompagnement déclaratif et administratif de caractère permanent ou habituel ou dans la mesure où lesdits consultations, études, travaux ou avis sont directement liés aux travaux comptables dont ils sont chargés » ; la délivrance de fonds n'y est permise que pour payer des dettes fiscales ou sociales sous mandat.
-- Les rôles partagent ce que le client accorde, sans l'étendre (`equipe-du-cabinet.md`).
+- Les rôles partagent ce que le client accorde, sans l'étendre (« Équipe et dossiers du cabinet »).
 
 **Ce que PILIQI fait**
 
 1. R18.1 à R18.3 : les trois conditions avant tout affichage ; les messages ci-dessus. La mission se lit dans `missions_dossier` (types `social`, `juridique`, `conseil`, `foyer_fiscal`), reliée à sa lettre de mission signée.
 2. Lettre de mission (N17.6) : la liste des missions porte paie, juridique, conseil ; l'avertissement de l'art. 22 à la signature.
-3. Règles : `missions-du-cabinet.md` (« Missions d'un dossier »), `cabinets.md`, `paiements-et-avoirs.md`.
+3. Règles : « Autres missions du cabinet » (« Missions d'un dossier »), « Cabinets d'expertise comptable », « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8354,14 +8354,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Les rôles d'un dossier foyer n'étaient désignés nulle part (`comptes-et-equipe.md` renvoie à « Cabinets d'expertise comptable », qui n'en désignait aucun) : la décision comble ce trou sans toucher la lecture du propriétaire du cabinet ni celle de la société.
+- Les rôles d'un dossier foyer n'étaient désignés nulle part (« Comptes et équipe » renvoie à « Cabinets d'expertise comptable », qui n'en désignait aucun) : la décision comble ce trou sans toucher la lecture du propriétaire du cabinet ni celle de la société.
 - Tiers de confiance : une lettre de mission précise l'autorisation de télétransmettre la déclaration de revenus (décret n° 2012-432, art. 151-2) ; l'expert-comptable assiste les personnes physiques dans leurs démarches déclaratives (ordonnance n° 45-2138, art. 2).
 - Un calcul d'impôt sur le revenu ou de patrimoine demande des barèmes de chaque année et des données que PILIQI ne tient pas (Q18.5).
 
 **Ce que PILIQI fait**
 
 1. Dossier foyer (N18.7), sans SIREN, son équipe, ses pièces, notes et échéances ; rien ne s'y lit de la société.
-2. Règles : `missions-du-cabinet.md` (« Foyer fiscal d'un dirigeant »), `paiements-et-avoirs.md`.
+2. Règles : « Autres missions du cabinet » (« Foyer fiscal d'un dirigeant »), « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8388,13 +8388,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - La société est l'employeur et la responsable de ses données de paie ; le cabinet les traite pour son compte : les garder dans la société évite une copie à la fin du lien et une double vérité.
 - Chaque établissement est strictement isolé ; un établissement employeur a son SIRET, et la paie d'un établissement ne doit pas se lire depuis un compte qui ne voit pas cet établissement (`CLAUDE.md`, « Produit »).
-- Le cabinet n'écrit dans aucune table d'un établissement du client (`developpement.md`) : les totaux du dépôt sont une ligne de la société, établie dans la transaction du dépôt.
+- Le cabinet n'écrit dans aucune table d'un établissement du client (« Développement ») : les totaux du dépôt sont une ligne de la société, établie dans la transaction du dépôt.
 
 **Ce que PILIQI fait**
 
 1. Les écrans de la paie (E18.1, E18.3, N18.1, N18.5) et l'« À faire » filtrent par les établissements employeurs que le lecteur voit ; un lien ou une déclaration qui n'ouvre pas un établissement n'en montre ni la paie ni l'existence.
 2. Tables de la société (`pieces_paie`, `lignes_paie_mois`, `totaux_paie_mois`, `dsn_societe`, `associes`, `decisions_associes`, `distributions`, `lignes_distribution`), avec uuid, clés composées et contrôle d'un seul auteur ; `estimations_is` reste une table du cabinet.
-3. Règles : `missions-du-cabinet.md` (« Où vivent la paie et la vie sociale »), `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `cabinets.md`, `developpement.md`.
+3. Règles : « Autres missions du cabinet » (« Où vivent la paie et la vie sociale »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Comptes et équipe », « Cabinets d'expertise comptable », « Développement ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8425,7 +8425,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. R18.1 : les notes de conseil et leur remise ; `documents_remis` reçoit les natures `estimation_is`, `decision_associes` et `note_conseil`.
 2. `echeances` reçoit les natures `taxe_salaires` et `emebi`, à côté de `declaration_2777` et `ifu` (R283).
-3. Règles : `missions-du-cabinet.md` (« Conseil, missions particulières et déclarations complémentaires »), `isolation-cabinets.md`.
+3. Règles : « Autres missions du cabinet » (« Conseil, missions particulières et déclarations complémentaires »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8465,7 +8465,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La TVA à reverser de chaque ligne et de la fiche se fige à la validation ; une erreur se corrige par une nouvelle fiche.
 3. `totaux_ajustements_stock_jour` compte, par jour, nature et motif, les quantités, la valeur HT et la TVA à reverser ; la CA3 et la démarque des douze derniers mois les lisent.
 4. Qui ne voit pas la valeur du stock ne voit ni le coût ni la TVA d'une fiche.
-5. Règles : `achats-et-stock.md` (« Comptage, casse et don », et le taux de TVA déduite d'une ligne d'inventaire d'ouverture), `declaration-de-tva.md` (ligne 15), `comptabilite.md` (écritures générées), `developpement.md` (« Vitesse »), `paiements-et-avoirs.md` (jetons).
+5. Règles : « Achats et stock » (« Comptage, casse et don », et le taux de TVA déduite d'une ligne d'inventaire d'ouverture), « Déclaration de TVA » (ligne 15), « Comptabilité de la société » (écritures générées), « Développement » (« Vitesse »), « Paiements et avoirs, demandes répétées » (jetons).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8509,7 +8509,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La fiche de casse « Don » (N19.4) : bénéficiaire, type, lignes, coût au coût moyen, attestation jointe, fichier reçu.
 2. L'« À faire » de l'établissement et celui de qui tient la comptabilité (E19.5).
 3. `totaux_ajustements_stock_jour` compte les dons à part ; un index partiel des dons sans attestation nourrit l'« À faire ».
-4. Règles : `achats-et-stock.md` (« Comptage, casse et don »), `tableau-de-bord.md` (« À faire »), `emails-audit-fichiers.md` (« Fichiers reçus »).
+4. Règles : « Achats et stock » (« Comptage, casse et don »), « Vendeurs et tableau de bord » (« À faire »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8550,7 +8550,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Liste, fiche et validation du comptage (N19.1 à N19.3), feuille imprimable (N19.5).
 2. `produits.dernier_comptage_le` et l'index des inventaires complets donnent le rappel et la phrase de l'état du stock sans relire les fiches.
 3. Une fiche ne s'ouvre qu'après la première entrée en stock : avant, l'inventaire d'ouverture tient le stock.
-4. Règles : `achats-et-stock.md` (« Comptage, casse et don », « État du stock à une date »), `tableau-de-bord.md`, `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Vitesse »).
+4. Règles : « Achats et stock » (« Comptage, casse et don », « État du stock à une date »), « Vendeurs et tableau de bord », « Caisse et clôtures » (« Conservation et effacements »), « Développement » (« Vitesse »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8587,7 +8587,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La fenêtre d'import (N4.7 de l'étude de la partie 4, complétée par N19.7) pour chaque nature, avec son modèle.
 2. `imports_fichiers` et `lignes_import_fichier` (établissement), `imports_fournisseurs` et `lignes_import_fournisseurs` (société) gardent le fichier, son empreinte, ses comptes, l'état de chaque ligne et l'état de l'import.
 3. Le dépôt, l'application et l'abandon portent chacun un jeton et s'inscrivent au journal d'audit, sans le contenu du fichier.
-4. Règles : `catalogue.md` (« Import »), `achats-et-stock.md` (« Import d'un inventaire d'ouverture »), `emails-audit-fichiers.md` (« Fichiers reçus »), `paiements-et-avoirs.md`, `developpement.md` (« Vitesse »).
+4. Règles : « Clients, produits, fournisseurs » (« Import »), « Achats et stock » (« Import d'un inventaire d'ouverture »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Paiements et avoirs, demandes répétées », « Développement » (« Vitesse »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8621,7 +8621,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. N19.7 : le choix de la source et le rappel, pour les clients seulement.
 2. `imports_fichiers.source_declaree`, `source_entreprise` et `fichier_efface_le` ; l'effacement par une tâche planifiée filtrée par établissement, ou par société pour les fournisseurs.
-3. Règles : `catalogue.md` (« Import »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Fichiers reçus ») ; page légale (PC19.3).
+3. Règles : « Clients, produits, fournisseurs » (« Import »), « Caisse et clôtures » (« Conservation et effacements »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus ») ; page légale (PC19.3).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8658,7 +8658,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. La valeur du stock se lit dans `totaux_stock_jour`, les produits à sortir sur l'index partiel de `produits` ; la sortie écrit un mouvement par produit, justifié par la période d'activité close pour cession, unique par établissement ; `periodes_activite.cession_terminee_le` marque la fin et `periodes_activite.valeur_stock_cede_ht` garde la valeur sortie.
 3. La valeur sortie ne se montre qu'au propriétaire ; le cabinet lié et l'expert-comptable déclaré la lisent par leur lecture du stock.
 4. Les livres restent dans la société : ses archives et le téléchargement des documents par période servent la mise à disposition de L. 141-2.
-5. Règles : `achats-et-stock.md` (« Cession d'un établissement », « Isolation du stock avancé »), `societe-et-etablissements.md`, `paiements-et-avoirs.md`, `developpement.md` (« Vitesse »).
+5. Règles : « Achats et stock » (« Cession d'un établissement », « Isolation du stock avancé »), « Société et établissements », « Paiements et avoirs, demandes répétées », « Développement » (« Vitesse »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8695,7 +8695,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La fiche de transfert, en sortie et en entrée (N19.4, N19.9), troisième nature de fiche, hors de la liste des motifs de casse.
 2. `fiches_stock.nature` reçoit `transfert`, avec son sens et la confirmation du territoire ; `mouvements_stock` reçoit `sortie_transfert` et `entree_transfert`.
-3. Règles : `achats-et-stock.md` (« Transfert entre établissements de la société », « Isolation du stock avancé »).
+3. Règles : « Achats et stock » (« Transfert entre établissements de la société », « Isolation du stock avancé »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8719,13 +8719,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - « Tout vendeur de produit ou tout prestataire de services informe le consommateur, par voie de marquage, d'étiquetage, d'affichage ou par tout autre procédé approprié, sur les prix et les conditions particulières de la vente […], selon des modalités fixées par arrêtés du ministre chargé de l'économie » (C. consom., L. 112-1) ; pour certains produits préemballés, le prix à l'unité de mesure s'indique aussi.
-- La vente au poids demande des quantités décimales, contraires à `ecrans.md`, et une balance soumise à la métrologie légale.
+- La vente au poids demande des quantités décimales, contraires à « Écrans », et une balance soumise à la métrologie légale.
 
 **Ce que PILIQI fait**
 
 1. « Imprimer des étiquettes » depuis « Produits » (N19.8).
 2. `produits.quantite_nette` et `produits.unite_mesure` servent au seul prix à l'unité de mesure ; `unites_produits` porte les unités de vente et leur code de la facture électronique.
-3. Règles : `catalogue.md` (« Étiquettes de prix », « Catégories et unités »), `societe-et-etablissements.md` (« Limites connues »).
+3. Règles : « Clients, produits, fournisseurs » (« Étiquettes de prix », « Catégories et unités »), « Société et établissements » (« Limites connues »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8751,7 +8751,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Une ligne du livre de police ne se modifie pas : un oubli ou une erreur se corrige par une mention datée, toujours visible sous la ligne (`livre-de-police-et-occasion.md`).
+- Une ligne du livre de police ne se modifie pas : un oubli ou une erreur se corrige par une mention datée, toujours visible sous la ligne (« Livre de police et objets d'occasion »).
 - Un objet volé ou détruit resté en stock fausserait l'inventaire (C. com., L. 123-12).
 - Un bien acquis sans TVA déduite n'a aucune taxe à reverser (CGI, ann. II, art. 207, VI).
 
@@ -8759,7 +8759,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La fiche de casse (N19.4) accepte la ligne d'un produit d'occasion, quantité 1.
 2. `lignes_fiche_stock_produit_suivi` refuse un objet d'occasion dans un comptage ou un transfert, jamais dans une casse.
-3. Règles : `livre-de-police-et-occasion.md` (« Le produit d'occasion »), `achats-et-stock.md` (« Comptage, casse et don »).
+3. Règles : « Livre de police et objets d'occasion » (« Le produit d'occasion »), « Achats et stock » (« Comptage, casse et don »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8790,7 +8790,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Rien de plus que la fiche de casse et ses raisons.
-2. Règles : `achats-et-stock.md` (« Limites »).
+2. Règles : « Achats et stock » (« Limites »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8807,7 +8807,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Un bon de commande, un bon de livraison, un procès-verbal de réception ou un échange avec le fournisseur, joints à une facture d'achat ou à un avoir fournisseur à côté de sa pièce, se gardent-ils comme elle, et peuvent-ils se retirer (D1 de `etudes/partie-20.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Un document joint à un achat ou à un avoir fournisseur, seul endroit où un document se joint à côté d'une pièce (Q20.1 a de `etudes/partie-20.md`), est un fichier reçu (`emails-audit-fichiers.md`, « Fichiers reçus ») : contrôlé avant d'être enregistré, gardé octet pour octet avec son empreinte SHA-256 et l'instant de sa réception, pendant dix ans.
+- Un document joint à un achat ou à un avoir fournisseur, seul endroit où un document se joint à côté d'une pièce (Q20.1 a de `etudes/partie-20.md`), est un fichier reçu (« E-mails, journal d'audit, téléchargements, fichiers reçus », « Fichiers reçus ») : contrôlé avant d'être enregistré, gardé octet pour octet avec son empreinte SHA-256 et l'instant de sa réception, pendant dix ans.
 - Il ne remplace jamais la pièce du fournisseur : l'achat sans pièce reste « pièce du fournisseur manquante » même avec un bon de livraison joint.
 - Dans un brouillon, un document joint se retire, gardé et marqué « Retiré » ; après la validation, il ne se retire plus, et un document ajouté ensuite s'ajoute sans rien remplacer.
 - Il se lit, se télécharge et entre dans le téléchargement des documents par période avec l'achat qu'il accompagne, pour les mêmes personnes, le cabinet lié et l'expert-comptable déclaré compris (Q20.8 a).
@@ -8826,7 +8826,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Bloc « Documents joints » sous la pièce, dans la saisie et la fiche d'un achat et d'un avoir fournisseur : « Ajouter un document » (fenêtre de dépôt commune), libellé choisi dans une liste (« Bon de commande », « Bon de livraison », « Procès-verbal de réception », « Échange avec le fournisseur », « Autre »), dix fichiers au plus par envoi.
 2. Champ « N° de votre bon de commande » (texte, 35 caractères au plus) sur l'achat.
 3. Retrait dans un brouillon gardé et marqué ; aucun retrait après la validation, la base le refusant.
-4. Règles : `achats-et-stock.md` (« Achats et stock », documents joints), `emails-audit-fichiers.md` (« Fichiers reçus », « Téléchargement des documents par période »), `isolation-cabinets.md` et `cabinets.md` (lecture et suivi par le comptable), `caisse-et-clotures.md` (« Conservation et effacements »).
+4. Règles : « Achats et stock » (« Achats et stock », documents joints), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus », « Téléchargement des documents par période »), « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » et « Cabinets d'expertise comptable » (lecture et suivi par le comptable), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8869,7 +8869,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Bloc de la pièce (N20.2) : fichiers dans leur ordre, l'original et sa copie d'affichage, l'empreinte, « Télécharger », « Télécharger l'original » (propriétaire), « Ajouter une page », « Ajouter une copie lisible », historique.
 3. Message de taille réécrit partout où il paraît, échanges compris (complément de R222).
 4. Page d'aide « Numériser vos factures papier » ; la page publique de la conservation la reprend.
-5. Règles : `achats-et-stock.md` (« Achats et stock », pièce en plusieurs fichiers), `charges-et-tva.md` (pièce d'une charge), `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »).
+5. Règles : « Achats et stock » (« Achats et stock », pièce en plusieurs fichiers), « Charges et TVA » (pièce d'une charge), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8906,7 +8906,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Fiche du fournisseur, dans l'établissement (072, E4.8) et dans l'espace de la société (N4.2) : « Contact » et « Fonction » ; liens « Appeler », « Écrire ».
 2. Tâche de nuit, filtrée par société : efface le nom et la fonction du contact des fiches archivées depuis trois ans, pose la date de l'effacement.
-3. Règles : `catalogue.md` (« Clients, produits, fournisseurs », contact d'un fournisseur), `caisse-et-clotures.md` (« Conservation et effacements »), `paiements-et-avoirs.md` (jetons et journal d'audit).
+3. Règles : « Clients, produits, fournisseurs » (« Clients, produits, fournisseurs », contact d'un fournisseur), « Caisse et clôtures » (« Conservation et effacements »), « Paiements et avoirs, demandes répétées » (jetons et journal d'audit).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8941,7 +8941,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Une facture électronique payable par virement porte l'identifiant du compte de paiement du vendeur (EN 16931, BR-61).
 - Depuis le 09/10/2025, la banque du payeur vérifie gratuitement, avant chaque virement SEPA, que le nom et l'IBAN saisis correspondent au titulaire du compte : pour une personne morale, sur la raison sociale ou le nom commercial, selon ce qu'a saisi le payeur, ou, si les deux banques le proposent, sur un identifiant comme le SIREN ; elle répond concordance, concordance partielle (avec le nom connu de la banque), absence de concordance, ou vérification impossible ; le payeur peut passer outre ; seule une personne morale peut y renoncer, pour ses virements groupés (règlement (UE) n° 260/2012, art. 5 quater, issu du règlement (UE) 2024/886).
 - La fraude au faux RIB passe par un message qui annonce un changement de coordonnées : la parade est de confirmer par un appel au numéro habituel.
-- Aucune donnée bancaire sensible n'entre dans les journaux (`developpement.md`, « Sécurité », décision).
+- Aucune donnée bancaire sensible n'entre dans les journaux (« Développement », « Sécurité », décision).
 - Le RIB reçu en fichier se garde dix ans comme tout fichier reçu ; l'historique des comptes se garde autant, au-delà de la prescription de cinq ans des obligations entre commerçants (C. com., L. 110-4).
 
 **Ce que PILIQI fait**
@@ -8949,7 +8949,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Bloc « Compte bancaire » de la fiche dans l'espace de la société (N20.3), avec ses fenêtres et son historique.
 2. Carte « Comptes bancaires à vérifier » (N20.4).
 3. Contrôle de la forme dans la base, de la clé par l'application avant le chiffrement, relecture de nuit de chaque clé par une tâche filtrée par société.
-4. Règles : `catalogue.md` (« Clients, produits, fournisseurs », compte bancaire d'un fournisseur), `developpement.md` (« Sécurité », « Vitesse »), `facture-electronique.md` (« Import d'une facture reçue »), `tableau-de-bord.md` (carte « Comptes bancaires à vérifier »), `isolation-et-lectures.md` (page « Fournisseurs »), `caisse-et-clotures.md` (« Conservation et effacements »).
+4. Règles : « Clients, produits, fournisseurs » (« Clients, produits, fournisseurs », compte bancaire d'un fournisseur), « Développement » (« Sécurité », « Vitesse »), « Facture électronique (SUPER PDP) » (« Import d'une facture reçue »), « Vendeurs et tableau de bord » (carte « Comptes bancaires à vérifier »), « Isolation des sociétés et des établissements, lectures permises hors portée » (page « Fournisseurs »), « Caisse et clôtures » (« Conservation et effacements »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -8978,18 +8978,18 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Toute pièce reçue est contrôlée avant d'être enregistrée, et chaque refus s'inscrit au journal d'audit (`emails-audit-fichiers.md`, « Fichiers reçus »).
+- Toute pièce reçue est contrôlée avant d'être enregistrée, et chaque refus s'inscrit au journal d'audit (« E-mails, journal d'audit, téléchargements, fichiers reçus », « Fichiers reçus »).
 - Un fichier dangereux gardé serait un risque pour tous ceux qui pourraient l'ouvrir plus tard ; un fichier refusé n'est la pièce de rien : la conservation de dix ans ne le vise pas.
 
 **Ce que PILIQI fait**
 
 1. Tables des envois en contrôle (`fichiers_en_controle` pour un établissement, `fichiers_en_controle_societe` pour la société), leurs lignes effacées après 30 jours.
 2. Effacement du fichier refusé dans la même tâche que le refus ; vérification de nuit qu'aucun fichier de la zone n'a plus d'une heure.
-3. Règles : `emails-audit-fichiers.md` (« Fichiers reçus »), `caisse-et-clotures.md` (« Conservation et effacements »), `developpement.md` (« Vitesse », « Sécurité »).
+3. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Caisse et clôtures » (« Conservation et effacements »), « Développement » (« Vitesse », « Sécurité »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Règles existantes de PILIQI : `emails-audit-fichiers.md` (« Fichiers reçus » : contrôle avant l'enregistrement, antivirus injoignable, refus au journal d'audit) ; `developpement.md` (« Sécurité »).
+- Règles existantes de PILIQI : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus » : contrôle avant l'enregistrement, antivirus injoignable, refus au journal d'audit) ; « Développement » (« Sécurité »).
 
 **Questions au professionnel**
 
@@ -9017,7 +9017,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Fenêtres « Enregistrer un compte », « Changer de compte », « Confirmer le compte » (N20.3) ; groupe « À confirmer » de la carte « Comptes bancaires à vérifier » (N20.4) ; e-mail au propriétaire (N20.6).
 2. La base refuse un second compte « À confirmer » ou en cours pour un même fournisseur, et toute confirmation par un autre compte que le propriétaire.
-3. Règles : `catalogue.md` (« Clients, produits, fournisseurs »), `connexion-et-securite.md` (« Double authentification »), `comptes-et-equipe.md` (« Gestes réservés au propriétaire »), `tableau-de-bord.md`, `isolation-et-lectures.md`, `paiements-et-avoirs.md` (jetons).
+3. Règles : « Clients, produits, fournisseurs », « Connexion et sécurité des comptes » (« Double authentification »), « Comptes et équipe » (« Gestes réservés au propriétaire »), « Vendeurs et tableau de bord », « Isolation des sociétés et des établissements, lectures permises hors portée », « Paiements et avoirs, demandes répétées » (jetons).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9046,7 +9046,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Page d'aide « Numériser vos factures papier » (R321), avec la phrase sur les autres documents de la piste d'audit.
-2. Règles : `emails-audit-fichiers.md` (« Fichiers reçus », page d'aide de la numérisation), `achats-et-stock.md` (documents joints).
+2. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus », page d'aide de la numérisation), « Achats et stock » (documents joints).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9094,7 +9094,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. L'« À faire » montre chaque demande ouverte. À huit jours de l'échéance, un e-mail prévient le propriétaire (EM21.1).
 5. La réponse en PDF dit ce qui a été fait, ce qui est gardé, pourquoi et jusqu'à quand ; elle rappelle la réclamation à la CNIL et le recours au juge.
 6. La fonction unique des effacements efface la demande et sa réponse cinq ans après la réponse, et l'export au septième jour.
-7. Règles : `donnees-personnelles.md` (« Demandes des personnes »), `caisse-et-clotures.md` (« Seules s'effacent »), `tableau-de-bord.md` (« Données personnelles, dans l'« À faire » »), `paiements-et-avoirs.md` (jetons).
+7. Règles : « Données personnelles » (« Demandes des personnes »), « Caisse et clôtures » (« Seules s'effacent »), « Vendeurs et tableau de bord » (« Données personnelles, dans l'« À faire » »), « Paiements et avoirs, demandes répétées » (jetons).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9133,7 +9133,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - La société prévient son cabinet lié ou son expert-comptable déclaré d'une rectification ou d'un effacement par un message. PILIQI le lui propose à la réponse.
 - Les autres personnes ont la même réponse : leurs données sont dans des documents que la loi garde, et l'export les montre.
   - Cela vaut pour le salarié, le voyageur, le locataire, le signataire d'un devis, le destinataire d'un ticket et le membre d'une équipe nommé sur un document.
-  - Pour le membre d'une équipe, son compte relève de l'éditeur (`comptes-et-equipe.md`, « Données personnelles »).
+  - Pour le membre d'une équipe, son compte relève de l'éditeur (« Comptes et équipe », « Données personnelles »).
 
 **Pourquoi**
 
@@ -9153,9 +9153,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. La fiche d'une demande propose, pour chaque fiche trouvée, les gestes de ses natures.
 2. « Limiter l'utilisation » et « Lever la limitation » sur la fiche d'un client.
-3. La fiche d'un entrepreneur individuel s'anonymise quand la société le confirme dans la fenêtre du geste, cette confirmation inscrite au journal d'audit et jamais sur la fiche, que la liste fermée de ses champs (`catalogue.md`, « Fiche d'un client », ligne qui porte une décision de l'éditeur) ne laisse pas compléter ; elle n'entre pas dans « Fiches à anonymiser », réservée aux particuliers. Le nom de contact d'un client professionnel s'efface seul, à son terme.
+3. La fiche d'un entrepreneur individuel s'anonymise quand la société le confirme dans la fenêtre du geste, cette confirmation inscrite au journal d'audit et jamais sur la fiche, que la liste fermée de ses champs (« Clients, produits, fournisseurs », « Fiche d'un client », ligne qui porte une décision de l'éditeur) ne laisse pas compléter ; elle n'entre pas dans « Fiches à anonymiser », réservée aux particuliers. Le nom de contact d'un client professionnel s'efface seul, à son terme.
 4. La réponse liste, par catégorie, ce qui est gardé et son texte de loi.
-5. Règles : `catalogue.md` (« Fiche d'un client »), `donnees-personnelles.md` (« Ce que fait chaque droit »), `caisse-et-clotures.md` (« Seules s'effacent »).
+5. Règles : « Clients, produits, fournisseurs » (« Fiche d'un client »), « Données personnelles » (« Ce que fait chaque droit »), « Caisse et clôtures » (« Seules s'effacent »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9179,7 +9179,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Que fait l'éditeur d'une demande qu'une personne lui adresse sur des données qu'une société tient dans PILIQI (D3 de `etudes/partie-21.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Pour les données dont il est responsable (comptes, connexion, double authentification, vérification, preuve des conditions), l'éditeur répond lui-même dans le mois (`comptes-et-equipe.md`, « Données personnelles » : « avec une réponse dans le mois »).
+- Pour les données dont il est responsable (comptes, connexion, double authentification, vérification, preuve des conditions), l'éditeur répond lui-même dans le mois (« Comptes et équipe », « Données personnelles » : « avec une réponse dans le mois »).
 - Pour les données d'une société, il transmet la demande à la société que la personne nomme, désignée par son SIREN ou sa dénomination exacte. Elle arrive dans son « À faire », et un e-mail prévient le propriétaire (EM21.3).
 - Il ne cherche jamais la personne dans les données d'une société, ni dans plusieurs.
 - Il répond à la personne : « Si cette entreprise utilise PILIQI, nous lui avons transmis votre demande : c'est elle qui vous répond. »
@@ -9193,7 +9193,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Une procédure de l'éditeur, « Transmettre une demande », dans son espace (partie 25) : SIREN ou dénomination, texte de la demande.
 2. La demande s'écrit dans l'« À faire » de la seule société désignée (IL21.6). La société la note ensuite comme toute demande (R340).
-3. Chaque transmission porte son jeton et s'inscrit au journal de l'éditeur. Règles : `donnees-personnelles.md` (« Demande reçue par l'éditeur », « Lectures permises hors portée ») ; `isolation-et-lectures.md` (renvoi).
+3. Chaque transmission porte son jeton et s'inscrit au journal de l'éditeur. Règles : « Données personnelles » (« Demande reçue par l'éditeur », « Lectures permises hors portée ») ; « Isolation des sociétés et des établissements, lectures permises hors portée » (renvoi).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9227,15 +9227,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le contrat peut reposer sur les clauses types de la Commission (art. 28, § 6 et 7 ; décision d'exécution (UE) 2021/915). Elles prévoient la notification des violations (clause 9), et la suppression ou le renvoi des données au choix du responsable à la fin (clause 10).
 - La CNIL déconseille de commencer une prestation avant ce contrat (guide du sous-traitant, 2017).
 - Un transfert hors de l'Union demande une décision d'adéquation ou des garanties (art. 44 à 46). Le cadre des États-Unis (décision du 10/07/2023) a été confirmé par le Tribunal (T-553/23, 03/09/2025), mais un pourvoi est pendant (C-703/25 P). Ne rien transférer évite ce risque.
-- L'accord formel qui désigne la plateforme agréée se signe par le représentant légal (`facture-electronique.md`).
-- Un service extérieur qui garderait des données hors de France se soumet d'abord à l'éditeur (`outillage.md`, hébergement, décision de Claude, à côté de la décision de l'éditeur qui héberge les données et les sauvegardes en France, chez Scaleway).
+- L'accord formel qui désigne la plateforme agréée se signe par le représentant légal (« Facture électronique (SUPER PDP) »).
+- Un service extérieur qui garderait des données hors de France se soumet d'abord à l'éditeur (« Outillage », hébergement, décision de Claude, à côté de la décision de l'éditeur qui héberge les données et les sauvegardes en France, chez Scaleway).
 
 **Ce que PILIQI fait**
 
 1. Le contrat (CG21.1 à CG21.6) et la page publique « Sous-traitants de PILIQI » (N21.10).
 2. L'annonce d'un changement : e-mail et « À faire », trente jours avant (EM21.3).
 3. La liste versionnée et datée, sans donnée d'une société (`sous_traitants_ulterieurs`).
-4. Règles : `donnees-personnelles.md` (« Contrat de sous-traitance ») ; `outillage.md` (hébergement), déjà en accord.
+4. Règles : « Données personnelles » (« Contrat de sous-traitance ») ; « Outillage » (hébergement), déjà en accord.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9274,7 +9274,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. « Registre des traitements » dans « Données personnelles » : un PDF daté (N21.5), préparé à la demande, sans donnée d'une personne (IL21.7 ; `donnees-personnelles.md`, « Registres »).
+1. « Registre des traitements » dans « Données personnelles » : un PDF daté (N21.5), préparé à la demande, sans donnée d'une personne (IL21.7 ; « Données personnelles », « Registres »).
 2. Ses durées sont celles des règles. Sa liste de sous-traitants est celle de R343.
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -9313,10 +9313,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. La procédure de l'éditeur (`developpement.md`, « Violation de données » ; partie 25) écrit l'avis de chaque société, une société à la fois (IL21.5).
+1. La procédure de l'éditeur (« Développement », « Violation de données » ; partie 25) écrit l'avis de chaque société, une société à la fois (IL21.5).
 2. « Violations signalées » (N21.7) : la liste des avis et de leurs étapes.
 3. La société notifie elle-même la CNIL quand elle le doit, par le téléservice de la CNIL.
-4. Règles : `donnees-personnelles.md` (« Violation, du côté de la société »), `developpement.md` (« Violation de données »).
+4. Règles : « Données personnelles » (« Violation, du côté de la société »), « Développement » (« Violation de données »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9344,17 +9344,17 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Le décret n° 2019-341 permet aux employeurs et à leurs tiers mandatés d'utiliser le NIR pour leurs déclarations sociales et leur paie (art. 2). La CNIL rappelle qu'il n'autorise pas tout traitement, que la minimisation s'applique, et qu'un prestataire agit sur instruction (« Le décret cadre NIR en questions »). Les États peuvent encadrer le numéro national (RGPD, art. 87).
-- Le référentiel de la CNIL sur les ressources humaines garde les bulletins de paie cinq ans à compter de leur remise et les données d'identification du salarié au plus cinq ans après son départ, sauf obligation contraire. PILIQI garde les pièces de paie dix ans, le journal de paie étant une pièce comptable (`caisse-et-clotures.md`, « Conservation et effacements » ; C. com., L. 123-22).
-- Le livre de police exige l'identité du vendeur et de qui consent pour un mineur (code pénal, R. 321-3 et R. 321-5). Il en interdit la copie au-delà de ce qui est demandé (`livre-de-police-et-occasion.md`).
+- Le référentiel de la CNIL sur les ressources humaines garde les bulletins de paie cinq ans à compter de leur remise et les données d'identification du salarié au plus cinq ans après son départ, sauf obligation contraire. PILIQI garde les pièces de paie dix ans, le journal de paie étant une pièce comptable (« Caisse et clôtures », « Conservation et effacements » ; C. com., L. 123-22).
+- Le livre de police exige l'identité du vendeur et de qui consent pour un mineur (code pénal, R. 321-3 et R. 321-5). Il en interdit la copie au-delà de ce qui est demandé (« Livre de police et objets d'occasion »).
 - L'article 45 de la loi n° 78-17 ne vise que le consentement d'un mineur à un service de la société de l'information qui lui est offert directement. PILIQI n'en offre aucun.
 - L'état de la taxe de séjour ne porte que des nombres de personnes et de nuitées (CGCT, L. 2333-34, III).
 
 **Ce que PILIQI fait**
 
-1. Aucune colonne, aucun index et aucun journal ne porte le NIR. Les fichiers de paie restent chiffrés au repos, chaque ouverture au journal d'audit (`emails-audit-fichiers.md`, « Journal d'audit »).
+1. Aucune colonne, aucun index et aucun journal ne porte le NIR. Les fichiers de paie restent chiffrés au repos, chaque ouverture au journal d'audit (« E-mails, journal d'audit, téléchargements, fichiers reçus », « Journal d'audit »).
 2. La recherche d'une personne (IL21.1) cherche par nom et adresse e-mail seulement.
 3. La politique de confidentialité le dit (PC21.8, PC21.9).
-4. Règles : `donnees-personnelles.md` (« Données protégées »), `missions-du-cabinet.md` (« Paie »).
+4. Règles : « Données personnelles » (« Données protégées »), « Autres missions du cabinet » (« Paie »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9382,14 +9382,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- « Seules s'effacent » (`caisse-et-clotures.md`, « Conservation et effacements ») interdit tout effacement absent de la liste.
+- « Seules s'effacent » (« Caisse et clôtures », « Conservation et effacements ») interdit tout effacement absent de la liste.
 - Les données ne se gardent pas au-delà de leur finalité (RGPD, art. 5, § 1, e).
 
 **Ce que PILIQI fait**
 
 1. La fonction unique des effacements (IL21.4) tient chaque ligne, une portée à la fois, au journal des tâches.
-2. Règles : `caisse-et-clotures.md` (« Seules s'effacent », et les lignes de la comptabilité et des fichiers des pièces, corrigées pour renvoyer à ces effacements), `emails-audit-fichiers.md` (« Fichiers reçus »).
-3. La suppression d'une charge non validée, que permet la règle de l'éditeur (`charges-et-tva.md`), et celle d'un brouillon d'achat ou d'avoir fournisseur effacent leurs fichiers dans la même transaction ; `cahier/2` (`pieces_de_charge`, `pieces_fournisseur`) le garde.
+2. Règles : « Caisse et clôtures » (« Seules s'effacent », et les lignes de la comptabilité et des fichiers des pièces, corrigées pour renvoyer à ces effacements), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »).
+3. La suppression d'une charge non validée, que permet la règle de l'éditeur (« Charges et TVA »), et celle d'un brouillon d'achat ou d'avoir fournisseur effacent leurs fichiers dans la même transaction ; `cahier/2` (`pieces_de_charge`, `pieces_fournisseur`) le garde.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9408,13 +9408,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Une fois une société résiliée, que voit-elle, qui choisit le sort de ses données, et que reste-t-il d'une société effacée (D9 de `etudes/partie-21.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- La société résiliée lit « Résiliée · conservation légale ». Son espace reste en lecture seule (`societe-et-etablissements.md`, décision de l'éditeur) ; les demandes des personnes s'y lisent, s'y notent et y reçoivent leur réponse, et l'instruction de départ s'y donne.
+- La société résiliée lit « Résiliée · conservation légale ». Son espace reste en lecture seule (« Société et établissements », décision de l'éditeur) ; les demandes des personnes s'y lisent, s'y notent et y reçoivent leur réponse, et l'instruction de départ s'y donne.
 - L'export complet prêt, le propriétaire choisit :
   - « Effacer maintenant », par la double authentification et le nom de la société retapé ;
   - ou « Garder jusqu'aux délais légaux ».
 
-  Sans choix, la donnée se garde jusqu'à son délai (`caisse-et-clotures.md`, « Seules s'effacent »).
-- La société effacée garde sa ligne et celles de ses établissements, jamais supprimées, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement, pour qu'aucun numéro ne soit redonné (`isolation-et-lectures.md`, « Pour un même SIREN » ; `societe-et-etablissements.md`, « Une société et un établissement ne se suppriment jamais »).
+  Sans choix, la donnée se garde jusqu'à son délai (« Caisse et clôtures », « Seules s'effacent »).
+- La société effacée garde sa ligne et celles de ses établissements, jamais supprimées, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement, pour qu'aucun numéro ne soit redonné (« Isolation des sociétés et des établissements, lectures permises hors portée », « Pour un même SIREN » ; « Société et établissements », « Une société et un établissement ne se suppriment jamais »).
 - L'attestation de départ se télécharge depuis l'e-mail qui l'annonce, par un lien désigné par son uuid, valable 30 jours (EM21.4).
 - Chaque choix s'inscrit au journal de l'éditeur, gardé avec ses propres pièces.
 
@@ -9422,13 +9422,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Au terme de la prestation, le sous-traitant supprime ou renvoie les données « selon le choix du responsable du traitement », sauf conservation exigée par la loi (RGPD, art. 28, § 3, g).
 - Les clauses types font certifier la suppression (décision d'exécution (UE) 2021/915, clause 10).
-- La réversibilité est déjà décidée (`outillage.md`, « Réversibilité »).
+- La réversibilité est déjà décidée (« Outillage », « Réversibilité »).
 
 **Ce que PILIQI fait**
 
 1. N21.8 : « Après votre départ », l'export complet et le choix.
 2. N21.9 : l'attestation de départ, en PDF. Pour chaque catégorie, elle dit ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand.
-3. Règles : `donnees-personnelles.md` (« Départ », « Société suspendue, résiliée ou révoquée »), `caisse-et-clotures.md` (dernière ligne de « Seules s'effacent »), `outillage.md` (« Réversibilité », renvoi).
+3. Règles : « Données personnelles » (« Départ », « Société suspendue, résiliée ou révoquée »), « Caisse et clôtures » (dernière ligne de « Seules s'effacent »), « Outillage » (« Réversibilité », renvoi).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9454,7 +9454,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- La paie se lit par le propriétaire « et par les comptes à qui il coche l'autorisation de société « Paie » », chacun pour les seuls établissements employeurs de sa portée (`comptes-et-equipe.md`, « Paie et foyer fiscal du dirigeant »). Sans cette page, l'administrateur d'une sélection coché « Paie » n'avait aucun écran pour lire ce que la règle lui donne.
+- La paie se lit par le propriétaire « et par les comptes à qui il coche l'autorisation de société « Paie » », chacun pour les seuls établissements employeurs de sa portée (« Comptes et équipe », « Paie et foyer fiscal du dirigeant »). Sans cette page, l'administrateur d'une sélection coché « Paie » n'avait aucun écran pour lire ce que la règle lui donne.
 - Ce sont des données de salariés : la page ne lui montre que les établissements employeurs de sa portée, jamais les autres.
 - L'option b de l'étude (la case « Paie » cochée seulement au propriétaire et à l'administrateur de tous les établissements) restreindrait la règle qui laisse le propriétaire cocher « Paie » à tout compte : elle n'est pas appliquée.
 
@@ -9463,7 +9463,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. « Rémunérations » (084, E21.3) : pour lui, les seuls établissements employeurs de sa portée ; le menu des finances ne lui montre que cette page.
 2. « Comptes et rôles » (101, E21.2) : la case « Paie » d'un administrateur d'une sélection dit ce qu'elle lui ouvre.
 3. Une requête filtrée par les établissements de sa portée, dans la société : la paie est une donnée de la société, sans lecture hors portée nouvelle.
-4. Règles : `comptes-et-equipe.md` (« Finances, TVA de la société et « Mon cabinet » » et sa ligne sur « Rémunérations »), `echanges-cabinet-client.md` (échanges « Paie »).
+4. Règles : « Comptes et équipe » (« Finances, TVA de la société et « Mon cabinet » » et sa ligne sur « Rémunérations »), « Échanges entre le comptable et la société » (échanges « Paie »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9488,7 +9488,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Les documents, registres et journaux se conservent dix ans, sans purge (`caisse-et-clotures.md`, « Conservation et effacements ») ; rien ne disait ce qui les suit.
+- Les documents, registres et journaux se conservent dix ans, sans purge (« Caisse et clôtures », « Conservation et effacements ») ; rien ne disait ce qui les suit.
 - Les données ne se gardent pas au-delà de leur finalité (RGPD, art. 5, § 1, e) ; la loi comptable demande dix ans (C. com., L. 123-22).
 - La société, responsable, décide de ses données ; elle peut avoir un litige en cours. Un effacement d'office lui ferait perdre une pièce ; une garde sans fin irait contre l'article 5.
 - Les lignes qui disent qu'une pièce ou un document « ne s'efface jamais » parlent des gestes des comptes ; l'effacement au départ d'une société figure déjà dans la liste fermée, à côté d'elles. Comme toute anonymisation et tout effacement, celui-ci ne supprime aucune ligne : il remplace des données (décision de l'éditeur).
@@ -9497,8 +9497,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Une carte de l'« À faire » de l'espace de la société (E21.1) et sa fenêtre de confirmation (N21.6).
 2. La ligne de la liste fermée (R347) ; la ligne de la comptabilité de « Conservation et effacements » et celle des fichiers reçus renvoient à cet effacement.
-3. Un index (societe_id, date de clôture) pour la tâche de nuit (`developpement.md`, « Vitesse »).
-4. Règles : `donnees-personnelles.md` (« Au bout des dix ans »), `caisse-et-clotures.md` (« Conservation et effacements »), `emails-audit-fichiers.md` (« Fichiers reçus »), `tableau-de-bord.md` (« Données personnelles, dans l'« À faire » »), `developpement.md` (« Vitesse »).
+3. Un index (societe_id, date de clôture) pour la tâche de nuit (« Développement », « Vitesse »).
+4. Règles : « Données personnelles » (« Au bout des dix ans »), « Caisse et clôtures » (« Conservation et effacements »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Fichiers reçus »), « Vendeurs et tableau de bord » (« Données personnelles, dans l'« À faire » »), « Développement » (« Vitesse »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9528,13 +9528,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Une facture de soins nominative peut révéler une prise en charge, donc une donnée de santé (RGPD, art. 9).
 - Héberger des données de santé pour le compte d'un tiers demande un hébergeur certifié (CSP, L. 1111-8) ; PILIQI ne l'est pas.
-- Les règles le disent déjà du relevé des recettes d'un BNC (`production-comptable-du-cabinet.md`) et laissent les feuilles de soins au logiciel agréé SESAM-Vitale (`societe-et-etablissements.md`).
+- Les règles le disent déjà du relevé des recettes d'un BNC (« Production comptable du cabinet ») et laissent les feuilles de soins au logiciel agréé SESAM-Vitale (« Société et établissements »).
 
 **Ce que PILIQI fait**
 
 1. Dans un établissement qui vend des soins, un document dont une ligne porte le motif d'exonération des soins refuse la fiche d'un client particulier, par une alerte claire, en français ; la vente se fait sans fiche nominative.
 2. L'aide de la fiche d'un client et de « Créer Facture » le dit.
-3. Règles : `donnees-personnelles.md` (« Données protégées »), `prix-et-tva.md` (motifs d'exonération).
+3. Règles : « Données personnelles » (« Données protégées »), « Prix et TVA des ventes » (motifs d'exonération).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9564,7 +9564,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. La politique de confidentialité (PC21.1) et le registre de l'éditeur nomment le délégué et son moyen de contact ; ses coordonnées se communiquent à la CNIL (art. 37, § 7).
-2. Règle : `donnees-personnelles.md` (dernière ligne de « Décisions de l'éditeur »).
+2. Règle : « Données personnelles » (dernière ligne de « Décisions de l'éditeur »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9595,8 +9595,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La page publique du lien montre la facture et mène, par un simple lien, à la page du prestataire : ni champ de paiement, ni choix de moyen, ni case de consentement ; elle seule charge Stripe.js, que demandent les conditions de Stripe Connect, sans aucun champ de carte.
 2. Le passage crée chez le prestataire, par l'accès que la société a donné à son compte (Stripe Connect), une page de paiement pour le restant dû ; le client y fait tout le reste.
 3. PILIQI ne reçoit du prestataire que l'état du paiement, son montant, ses dates, ses références et la famille du moyen.
-4. L'éditeur a un compte de plateforme Stripe Connect, qui ne reçoit jamais l'argent d'un paiement : Stripe y verse la seule commission de PILIQI, retenue sur chaque paiement réussi (`commission-paiement-en-ligne.md`).
-5. Règles : `integrations-et-paiement-en-ligne.md` (« Hors des services de paiement ») ; `paiements-et-avoirs.md` (« Paiement en ligne »).
+4. L'éditeur a un compte de plateforme Stripe Connect, qui ne reçoit jamais l'argent d'un paiement : Stripe y verse la seule commission de PILIQI, retenue sur chaque paiement réussi (« Commission du paiement en ligne »).
+5. Règles : « Intégrations et paiement en ligne » (« Hors des services de paiement ») ; « Paiements et avoirs, demandes répétées » (« Paiement en ligne »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9627,7 +9627,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - « Le règlement est réputé réalisé à la date à laquelle les fonds sont mis, par le client, à la disposition du bénéficiaire ou de son subrogé » (code de commerce, L. 441-9, I) ; dans l'acquisition, la somme est disponible pour le bénéficiaire dès qu'elle est créditée sur le compte du prestataire (ACPR, Forum Fintech 2025, diapositive 7, lue par l'étude). Le versement à la banque, plus tard et net des frais, n'est pas le paiement du client.
-- La règle ne propose que le restant dû (`paiements-et-avoirs.md`, « Paiement en ligne ») : un montant figé à la création du lien serait faux après un paiement au comptoir ou un avoir (C23.4).
+- La règle ne propose que le restant dû (« Paiements et avoirs, demandes répétées », « Paiement en ligne ») : un montant figé à la création du lien serait faux après un paiement au comptoir ou un avoir (C23.4).
 - Un lien est une adresse que n'importe qui peut ouvrir : il porte un secret, et sa ligne se désigne par un uuid public (protocole, point 2).
 
 **Ce que PILIQI fait**
@@ -9638,7 +9638,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. À la confirmation, le paiement s'enregistre par l'action de paiement de l'établissement, sans vendeur, en mode « Paiement en ligne », à la date de la confirmation au calendrier de l'établissement, sous le jeton qu'est l'identifiant de l'événement.
 5. « En attente » : la facture et la page le disent, le restant dû ne change pas, aucun autre passage ne s'ouvre ; refusé ou abandonné : le lien reste ouvert.
 6. La page du lien ne montre que le nom et l'adresse de l'établissement, le numéro, la date, l'échéance, le total et le restant dû de la facture.
-7. Règles : `integrations-et-paiement-en-ligne.md` (« Le lien de paiement », « Le passage et la confirmation ») ; `paiements-et-avoirs.md` ; `isolation-et-lectures.md` (« Unicités voulues dans tout le logiciel »).
+7. Règles : « Intégrations et paiement en ligne » (« Le lien de paiement », « Le passage et la confirmation ») ; « Paiements et avoirs, demandes répétées » ; « Isolation des sociétés et des établissements, lectures permises hors portée » (« Unicités voulues dans tout le logiciel »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9668,7 +9668,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - L'utilisateur signale une opération non autorisée « au plus tard dans les treize mois suivant la date de débit » (CMF, L. 133-24 ; directive (UE) 2015/2366, art. 71, § 1) ; la CNIL retient treize mois, quinze pour une carte à débit différé (délibération n° 2018-303, art. 4.2).
 - Un prélèvement SEPA se rembourse sans condition dans les délais de L. 133-25, huit semaines (CMF, L. 133-25-1) : il resterait révocable longtemps après sa confirmation, et suppose un mandat que PILIQI ne garde pas.
-- PILIQI ne fait aucune opération de banque et ne déclenche aucun remboursement (`paiements-et-avoirs.md`, décision de l'éditeur).
+- PILIQI ne fait aucune opération de banque et ne déclenche aucun remboursement (« Paiements et avoirs, demandes répétées », décision de l'éditeur).
 
 **Ce que PILIQI fait**
 
@@ -9676,7 +9676,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Sur une ligne « Paiement en ligne », « Contre-passer » ne se montre pas.
 3. Remboursement signalé : une ligne « à noter » sur la facture et dans l'« À faire » de qui peut noter un remboursement ; la note, préremplie (mode « Paiement en ligne », date, montant, référence), passe par l'avoir ; sans avoir : « Émettez d'abord l'avoir de cette facture, puis notez le remboursement. »
 4. Les notifications d'un compte coupé se lisent encore quinze mois (R385).
-5. Règles : `integrations-et-paiement-en-ligne.md` (« Après le paiement », « Le passage et la confirmation ») ; `paiements-et-avoirs.md`.
+5. Règles : « Intégrations et paiement en ligne » (« Après le paiement », « Le passage et la confirmation ») ; « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9698,13 +9698,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude (13/12/2026).**
 - Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité, ni indemnité forfaitaire, qui se facturent par une vente ordinaire.
-- Le versement du prestataire se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde ; les frais retenus vont à la charge du prestataire, ou en attente en `4711` ; la commission de PILIQI, retenue sur chaque paiement, a sa facture (`commission-paiement-en-ligne.md`).
+- Le versement du prestataire se propose, à l'affectation de l'opération de banque de même montant, contre les paiements en ligne qu'il solde ; les frais retenus vont à la charge du prestataire, ou en attente en `4711` ; la commission de PILIQI, retenue sur chaque paiement, a sa facture (« Commission du paiement en ligne »).
 
 **Pourquoi**
 
 - « Le bénéficiaire ne peut appliquer de frais pour l'utilisation d'un instrument de paiement donné » (CMF, L. 112-12 ; directive (UE) 2015/2366, art. 62, § 4).
 - Les pénalités de retard et l'indemnité forfaitaire de 40 € sont dues (code de commerce, L. 441-10, II, et D. 441-5), mais une facture émise ne change plus : un document qui la modifie fait référence à elle et porte les mentions d'une facture (CGI, art. 289, I, 5).
-- La remise du prestataire solde `5118` (`comptabilite.md`) ; les frais sont une charge, jamais déduits du paiement (`paiements-et-avoirs.md`).
+- La remise du prestataire solde `5118` (« Comptabilité de la société ») ; les frais sont une charge, jamais déduits du paiement (« Paiements et avoirs, demandes répétées »).
 
 **Ce que PILIQI fait**
 
@@ -9712,7 +9712,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. À la notification d'un versement, PILIQI garde sa référence, son net, ses paiements, ses remboursements, ses contestations et ses frais (`versements_prestataire`).
 3. Dans « Affecter une opération », l'opération de même montant se propose : `512` au débit du net ; `5118` au crédit des paiements, au débit des remboursements et des contestations ; les frais vers la charge du prestataire saisie par la société, sinon « Mettre en attente », motif « Frais du prestataire, facture attendue ».
 4. Exemple : 240,00 € de paiements, 3,60 € de frais, versement de 236,40 € : `512` 236,40 au débit ; `401` du prestataire 3,60 au débit ; `5118` 240,00 au crédit.
-5. Règles : `integrations-et-paiement-en-ligne.md` (« Après le paiement ») ; `comptabilite.md` (« Banque »).
+5. Règles : « Intégrations et paiement en ligne » (« Après le paiement ») ; « Comptabilité de la société » (« Banque »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9746,10 +9746,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Le client va à la page du prestataire par un lien, sans formulaire : `form-action` ne s'élargit pas (`ecrans.md`).
+1. Le client va à la page du prestataire par un lien, sans formulaire : `form-action` ne s'élargit pas (« Écrans »).
 2. PILIQI ne garde ni numéro de carte, même tronqué, ni nom du titulaire, ni IBAN, ni mandat.
 3. La liste des sous-traitants de PILIQI ne porte pas le prestataire ; la politique de confidentialité dit son rôle (PC23.1, PC23.2).
-4. Règles : `integrations-et-paiement-en-ligne.md` ; `donnees-personnelles.md` ; `emails-audit-fichiers.md` ; `caisse-et-clotures.md` (« Seules s'effacent »).
+4. Règles : « Intégrations et paiement en ligne » ; « Données personnelles » ; « E-mails, journal d'audit, téléchargements, fichiers reçus » ; « Caisse et clôtures » (« Seules s'effacent »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9776,9 +9776,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Un compte au nom d'une autre entreprise ferait encaisser par PILIQI pour un tiers (R380).
-- Un secret qui n'est pas gardé ne peut pas fuir : les clés de la plateforme sont des secrets de l'éditeur, jamais en base, dans le dépôt ni dans un journal (`developpement.md`, « Sécurité »).
+- Un secret qui n'est pas gardé ne peut pas fuir : les clés de la plateforme sont des secrets de l'éditeur, jamais en base, dans le dépôt ni dans un journal (« Développement », « Sécurité »).
 - Les contestations arrivent jusqu'à treize mois après le débit, quinze pour un débit différé (CMF, L. 133-24 ; CNIL, délibération n° 2018-303, art. 4.2).
-- L'argent de l'établissement ne va jamais vers un compte qu'un autre que le propriétaire a connecté ; la connexion est un droit de la société, comme la connexion de la plateforme agréée (`comptes-et-equipe.md`, « Gestes réservés au propriétaire »).
+- L'argent de l'établissement ne va jamais vers un compte qu'un autre que le propriétaire a connecté ; la connexion est un droit de la société, comme la connexion de la plateforme agréée (« Comptes et équipe », « Gestes réservés au propriétaire »).
 
 **Ce que PILIQI fait**
 
@@ -9786,7 +9786,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. États : à confirmer, à compléter chez Stripe, connecté, à reconnecter, en erreur, coupé, débranché, abandonné ; seul un compte connecté ouvre un lien ou un passage.
 3. Journal d'audit de la société : acceptation de la commission, connexion, confirmation, abandon, coupure, débranchement, reconnexion, création et retrait d'un lien ; alerte de sécurité au propriétaire à la connexion, à la coupure et au débranchement.
 4. Le cabinet lié et l'expert-comptable déclaré ne connectent, ne coupent ni ne voient aucun compte, ne créent ni ne retirent aucun lien.
-5. Règles : `integrations-et-paiement-en-ligne.md` ; `commission-paiement-en-ligne.md` ; `comptes-et-equipe.md` ; `connexion-et-securite.md` ; `developpement.md` (« Violation de données »).
+5. Règles : « Intégrations et paiement en ligne » ; « Commission du paiement en ligne » ; « Comptes et équipe » ; « Connexion et sécurité des comptes » ; « Développement » (« Violation de données »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9812,13 +9812,13 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - L'argent est sur le compte de l'établissement : il doit s'enregistrer en entier, et rien ne se perd.
 - PILIQI ne fait aucune opération de banque (décision de l'éditeur) : il ne demande jamais au prestataire de rembourser l'excédent (option c, écartée).
-- La règle « sur une facture, leur somme ne dépasse jamais le restant dû » (`paiements-et-avoirs.md`) reçoit cette seule exception, écrite sous elle.
+- La règle « sur une facture, leur somme ne dépasse jamais le restant dû » (« Paiements et avoirs, demandes répétées ») reçoit cette seule exception, écrite sous elle.
 
 **Ce que PILIQI fait**
 
 1. « À faire » du propriétaire et du responsable : « Trop-perçu de [montant] sur la facture [numéro] : remboursez-le chez votre prestataire puis notez-le, ou laissez-le en crédit. »
 2. Un litige gagné sur une facture soldée entre-temps suit la même règle.
-3. Règles : `integrations-et-paiement-en-ligne.md` (« Le passage et la confirmation ») ; `paiements-et-avoirs.md` (« Modes de règlement »).
+3. Règles : « Intégrations et paiement en ligne » (« Le passage et la confirmation ») ; « Paiements et avoirs, demandes répétées » (« Modes de règlement »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9841,18 +9841,18 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Une société suspendue, résiliée ou révoquée est en lecture seule, sans vente ni e-mail aux clients ; ses clôtures, ses statuts et son e-reporting continuent jusqu'au bout (`societe-et-etablissements.md`, décision de l'éditeur) : rien de neuf n'y entre, mais l'encaissement déjà fait chez le prestataire est une donnée de paiement de l'e-reporting et un statut de la facture.
+- Une société suspendue, résiliée ou révoquée est en lecture seule, sans vente ni e-mail aux clients ; ses clôtures, ses statuts et son e-reporting continuent jusqu'au bout (« Société et établissements », décision de l'éditeur) : rien de neuf n'y entre, mais l'encaissement déjà fait chez le prestataire est une donnée de paiement de l'e-reporting et un statut de la facture.
 - La page du lien d'un devis, dans le même cas, n'accepte plus que la rétractation.
 
 **Ce que PILIQI fait**
 
 1. Bandeau de N23.1 : « La société est suspendue : vos liens de paiement n'acceptent plus de paiement jusqu'à la levée. »
 2. Les e-mails de la partie vont à des comptes de la société, jamais aux clients : ils partent même d'une société en lecture seule.
-3. Règles : `integrations-et-paiement-en-ligne.md` (« Société suspendue, résiliée ou révoquée »).
+3. Règles : « Intégrations et paiement en ligne » (« Société suspendue, résiliée ou révoquée »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- `societe-et-etablissements.md`, lecture seule et obligations qui survivent (décision de l'éditeur) : si l'éditeur lit sa liste comme fermée aux paiements notifiés pendant la lecture seule, la deuxième puce de la décision reste à lui.
+- « Société et établissements », lecture seule et obligations qui survivent (décision de l'éditeur) : si l'éditeur lit sa liste comme fermée aux paiements notifiés pendant la lecture seule, la deuxième puce de la décision reste à lui.
 
 **Questions au professionnel**
 
@@ -9865,7 +9865,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Qui émet la facture d'abonnement d'une société, quand, sous quel numéro, avec quelles mentions et quelle échéance, et comment se corrige-t-elle (D1 de `etudes/partie-24.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur la formule et son prix (Q24.1), sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes trois ouvertes : rien ne se code avant (`outillage.md`, décision de l'éditeur) ; d'ici là, elle vaut pour les images.
+- Elle ne vaut qu'avec l'accord écrit de l'éditeur sur la formule et son prix (Q24.1), sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes trois ouvertes : rien ne se code avant (« Outillage », décision de l'éditeur) ; d'ici là, elle vaut pour les images.
 - L'éditeur émet, en son nom, une facture par société et par mois civil, le 1er du mois suivant à 7 h, heure de Paris, pour les jours comptés du mois écoulé ; une ligne par établissement compté ; une série propre à la société ; les mentions de l'article 242 nonies A et du code de commerce ; une échéance le 15 du mois de l'émission, jamais moins de quatorze jours calendaires après l'envoi de la facture. Elle ne change plus : une erreur se corrige par un avoir de PILIQI.
 
 **Pourquoi**
@@ -9879,14 +9879,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. La tâche du 1er du mois, à 7 h, heure de Paris (minuit est alors passé à Saint-Pierre-et-Miquelon et en Guadeloupe ; hors de 2 h à 3 h, `outillage.md`), émet, une société à la fois, la facture du mois écoulé de chaque société validée qui a au moins un jour compté ; une société sans jour compté ne reçoit rien (Q24.11 a : un cabinet aux liens actifs dont aucun établissement n'est ouvert reçoit une ligne « Espace du cabinet »).
+1. La tâche du 1er du mois, à 7 h, heure de Paris (minuit est alors passé à Saint-Pierre-et-Miquelon et en Guadeloupe ; hors de 2 h à 3 h, « Outillage »), émet, une société à la fois, la facture du mois écoulé de chaque société validée qui a au moins un jour compté ; une société sans jour compté ne reçoit rien (Q24.11 a : un cabinet aux liens actifs dont aucun établissement n'est ouvert reçoit une ligne « Espace du cabinet »).
 2. Chaque ligne : « Abonnement PILIQI · [nom de l'établissement] · [code] · du JJ/MM au JJ/MM · n jours sur N » ; montant HT = prix mensuel HT de la formule × jours comptés ÷ jours du mois, arrondi une fois au centime ; puis la TVA de R401 par taux ; total HT, TVA, TTC ; un jour sous deux formules compte à la formule de ce jour.
 3. La catégorie « Prestations de services » ; la période comme date de la prestation ; l'échéance « le 15/MM/AAAA, par [prélèvement SEPA | carte | virement] », reportée quand la facture part après le 1er ; « Pénalités de retard : 3 fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé. », comme les factures des sociétés (C24.10).
 4. Le numéro : le code de seize caractères de la série de la société, tiré au hasard à la première facture, puis un numéro continu dans la série (« K7Q2XD9M4PTH8WRC-000012 ») ; jamais une suite commune à toutes les sociétés.
 5. La facture est faite une seule fois, ligne par ligne, et jamais recalculée ; son PDF garde son empreinte SHA-256.
 6. Un avoir de PILIQI, émis par l'éditeur (partie 25), cite la facture qu'il corrige, porte ses lignes négatives aux mêmes taux et diminue le reste dû ; sur une facture payée, il laisse un crédit, imputé sur la facture suivante ou remboursé par l'éditeur à la demande de la société.
 7. Aucune facture pour une société non validée, ni pour un jour hors d'une période d'activité ; aucun jour compté pendant une suspension ni après une révocation.
-8. Règles : `abonnements.md` (« Factures de PILIQI »).
+8. Règles : « Abonnements » (« Factures de PILIQI »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9909,21 +9909,21 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de Claude (13/12/2026).**
 - Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
-- Chaque ligne d'une facture de PILIQI prend le territoire de l'établissement qu'elle compte, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de `documents-de-vente.md` pour une prestation à un professionnel établi dans un territoire tiers. La ligne « Espace du cabinet » prend le territoire du siège.
+- Chaque ligne d'une facture de PILIQI prend le territoire de l'établissement qu'elle compte, l'établissement étant celui auquel le service est fourni : 20 % en métropole et en Corse ; 8,5 % en Guadeloupe, en Martinique et à La Réunion, due par l'éditeur ; aucune TVA en Guyane, à Mayotte, à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, avec la mention de « Documents de vente » pour une prestation à un professionnel établi dans un territoire tiers. La ligne « Espace du cabinet » prend le territoire du siège.
 - L'éditeur ne prend pas l'option pour les débits : sa TVA est exigible à l'encaissement, et chaque paiement fait transmettre le statut « Encaissée » (Q24.13 de `etudes/partie-24.md`, option recommandée).
 
 **Pourquoi**
 
 - Le lieu d'une prestation à un assujetti est le lieu où il a le siège de son activité, sauf établissement stable auquel les services sont fournis (CGI, art. 259, 1°) ; chaque ligne dit à quel établissement le service est fourni.
-- Taux normal de 8,50 % en Guadeloupe, en Martinique et à La Réunion (CGI, art. 296, 1°, b) ; TVA « provisoirement pas applicable » en Guyane et à Mayotte (art. 294, 1) ; Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon sont hors des territoires de la TVA (`territoires-et-ventes-hors-de-france.md`).
-- Une prestation de services est exigible à l'encaissement, sauf option pour les débits (CGI, art. 269, 2, c), qui s'imprime alors (ann. II, art. 242 nonies A, I, 11° bis) ; sans option, le statut « Encaissée » se transmet (`facture-electronique.md`), ce que suit l'état « Encaissée » de chaque paiement de R403.
+- Taux normal de 8,50 % en Guadeloupe, en Martinique et à La Réunion (CGI, art. 296, 1°, b) ; TVA « provisoirement pas applicable » en Guyane et à Mayotte (art. 294, 1) ; Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon sont hors des territoires de la TVA (« Territoires et ventes hors de France »).
+- Une prestation de services est exigible à l'encaissement, sauf option pour les débits (CGI, art. 269, 2, c), qui s'imprime alors (ann. II, art. 242 nonies A, I, 11° bis) ; sans option, le statut « Encaissée » se transmet (« Facture électronique (SUPER PDP) »), ce que suit l'état « Encaissée » de chaque paiement de R403.
 
 **Ce que PILIQI fait**
 
 1. Le territoire de chaque ligne est celui de l'établissement compté, lu sur sa fiche à la fin du mois facturé ; le taux, dans la table des taux par territoire à la même date ; rien ne se recalcule après l'émission.
-2. Sous une ligne sans TVA, la mention de son territoire, dans la loi en vigueur à la date de la facture, celle du CIBS dès le 01/01/2027 (`outillage.md`) ; une société dont aucun établissement n'est dans un territoire de la TVA reçoit une facture sans TVA, en PDF (R402).
+2. Sous une ligne sans TVA, la mention de son territoire, dans la loi en vigueur à la date de la facture, celle du CIBS dès le 01/01/2027 (« Outillage ») ; une société dont aucun établissement n'est dans un territoire de la TVA reçoit une facture sans TVA, en PDF (R402).
 3. Chaque paiement d'une facture de PILIQI fait transmettre, par la plateforme de l'éditeur, le statut « Encaissée » à sa date.
-4. Règles : `abonnements.md` (« Factures de PILIQI »).
+4. Règles : « Abonnements » (« Factures de PILIQI »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -9951,8 +9951,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Les factures entre assujettis établis en France s'émettent, se transmettent et se reçoivent sous forme électronique, par une plateforme agréée (CGI, art. 289 bis, I) ; la réception est obligatoire depuis le 01/09/2026 (`facture-electronique.md`).
-- L'attribuer à un établissement mettrait sous les yeux de son responsable les lignes des autres établissements (`CLAUDE.md`, « Produit ») ; une charge de « Toute la société » n'est lue que par qui voit la société (`charges-et-tva.md`).
+- Les factures entre assujettis établis en France s'émettent, se transmettent et se reçoivent sous forme électronique, par une plateforme agréée (CGI, art. 289 bis, I) ; la réception est obligatoire depuis le 01/09/2026 (« Facture électronique (SUPER PDP) »).
+- L'attribuer à un établissement mettrait sous les yeux de son responsable les lignes des autres établissements (`CLAUDE.md`, « Produit ») ; une charge de « Toute la société » n'est lue que par qui voit la société (« Charges et TVA »).
 - Un changement de plateforme oblige l'ancienne à des services minimaux d'au moins un an (CGI, art. 289 bis, III ; ann. II, art. 242 nonies E ter et E quater, lus pour R84).
 
 **Ce que PILIQI fait**
@@ -9962,12 +9962,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. La société lit aussi ses factures de PILIQI dans « Factures de PILIQI », importées ou non.
 4. Une société hors des territoires de la TVA : son PDF dans « Factures de PILIQI » et un e-mail ; l'opération entre dans l'e-reporting de l'éditeur.
 5. À la résiliation, le propriétaire lit que la réception reste obligatoire et jusqu'à quand PILIQI reçoit ; les factures reçues s'ajoutent en lecture seule ; un e-mail mensuel le rappelle ; « Effacer maintenant » attend.
-6. Règles : `abonnements.md`, `facture-electronique.md` (« Importer en charge »), `donnees-personnelles.md` (« Départ »), `caisse-et-clotures.md` (« Seules s'effacent »).
+6. Règles : « Abonnements », « Facture électronique (SUPER PDP) » (« Importer en charge »), « Données personnelles » (« Départ »), « Caisse et clôtures » (« Seules s'effacent »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
 - CGI, art. 289 bis (I et III) : lu mot pour mot le 13/12/2026 dans l'édition de codes.droit.org du 21/11/2026.
-- impots.gouv.fr, « Je passe à la facturation électronique » : lu le 13/12/2026, en résumé de l'outil de lecture (réforme « effective depuis le 1er septembre 2026 ») ; le calendrier par taille reste celui de `facture-electronique.md`.
+- impots.gouv.fr, « Je passe à la facturation électronique » : lu le 13/12/2026, en résumé de l'outil de lecture (réforme « effective depuis le 1er septembre 2026 ») ; le calendrier par taille reste celui de « Facture électronique (SUPER PDP) ».
 - RGPD, art. 28, 3, g : l'effacement que demande le responsable du traitement « au terme de la prestation » ; la réception qui suit la résiliation en est la fin.
 
 **Questions au professionnel**
@@ -10001,7 +10001,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le jour de l'échéance, la tâche demande au prestataire le prélèvement ou le débit du reste dû ; le paiement s'enregistre à la notification de sa réussite, à la date où les fonds sont à la disposition de l'éditeur, l'identifiant de l'événement servant de jeton.
 4. Un retour ne supprime jamais le paiement ; la facture revient due, avec la date du retour.
 5. Un mandat révoqué ou caduc, une carte expirée : bandeau, « À faire » et e-mail.
-6. Règles : `abonnements.md` (« Paiement »), `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md`.
+6. Règles : « Abonnements » (« Paiement »), « Connexion et sécurité des comptes », « Comptes et équipe », « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10024,7 +10024,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Elle ne vaut qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes.
 - Une facture non payée à son échéance est en retard ; elle porte les pénalités et l'indemnité de 40 €, que PILIQI n'ajoute jamais d'office (Q24.7 a). Relance le lendemain et sept jours après ; mise en demeure le quinzième jour ; suspension pour impayé le trentième jour, jamais moins de huit jours après la mise en demeure, levée d'elle-même au paiement du reste dû ; après trois mois de suspension, résolution possible après une nouvelle mise en demeure (Q24.6 a). Q24.6 et Q24.7 de `etudes/partie-24.md`, options recommandées.
 - Sans faute de la société, l'éditeur ne met fin à un abonnement qu'avec un préavis écrit de six mois au moins.
-- Ni un impayé, ni une suspension, ni une limite de formule ne bloque ce qui survit à la lecture seule (`societe-et-etablissements.md`, décision de l'éditeur), ni la consultation, ni l'export, ni le départ, ni le paiement du reste dû ; la CA3 et les charges s'arrêtent, comme à toute suspension.
+- Ni un impayé, ni une suspension, ni une limite de formule ne bloque ce qui survit à la lecture seule (« Société et établissements », décision de l'éditeur), ni la consultation, ni l'export, ni le départ, ni le paiement du reste dû ; la CA3 et les charges s'arrêtent, comme à toute suspension.
 
 **Pourquoi**
 
@@ -10041,7 +10041,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. J+30, et au moins huit jours après la mise en demeure : suspension pour impayé, notifiée ; aucun jour compté pendant la suspension.
 5. Levée le jour même au paiement confirmé du reste dû ; une suspension décidée par l'éditeur ne se lève que par lui.
 6. Après trois mois : mise en demeure de résolution, puis résolution notifiée ; la société devient « Résiliée · conservation légale » ; la créance reste due.
-7. Règles : `abonnements.md` (« Impayé »), `tableau-de-bord.md`, `emails-audit-fichiers.md`.
+7. Règles : « Abonnements » (« Impayé »), « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10075,11 +10075,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. Les conditions générales gagnent une partie « Abonnement », versionnée comme le reste (`comptes-et-equipe.md`).
+1. Les conditions générales gagnent une partie « Abonnement », versionnée comme le reste (« Comptes et équipe »).
 2. Avant la validation, la page « Vérification » dit que rien n'est facturé ; la validation ouvre l'écran « Votre abonnement commence » ; l'e-mail de la validation en accuse réception, avec le prix et la version des conditions.
 3. « Résilier l'abonnement » : le propriétaire seul, la double authentification redemandée, le nom de la société retapé ; une résiliation à venir s'annule jusqu'à sa date ; puis le départ.
 4. « Réactiver l'abonnement » : une société résiliée et non effacée, ou suspendue pour impayé après paiement, le jour même ; une société révoquée ou effacée, jamais.
-5. Règles : `abonnements.md`, `cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`.
+5. Règles : « Abonnements », « Cabinets d'expertise comptable », « Comptes et équipe », « Connexion et sécurité des comptes ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10104,7 +10104,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Les documents comptables et les pièces justificatives se conservent dix ans (C. com., L. 123-22). Le livre des procédures fiscales en vigueur dit six ans (LPF, L. 102 B, I) ; la loi n° 2026-534 du 25/06/2026, art. 36, le porte à dix ans dans sa rédaction issue de l'ordonnance n° 2025-1247, pour les documents dont le délai expire après le 01/01/2027 : les deux textes ne se contredisent pas, et S11 est juste (C24.7).
-- Après « Effacer maintenant », PILIQI ne garde que ses propres pièces (`donnees-personnelles.md`, « Départ » ; S11).
+- Après « Effacer maintenant », PILIQI ne garde que ses propres pièces (« Données personnelles », « Départ » ; S11).
 - Les données de facturation qui sont des données personnelles se traitent pour exécuter le contrat et respecter une obligation légale (RGPD, art. 6, 1, b et c), l'éditeur en étant responsable.
 
 **Ce que PILIQI fait**
@@ -10112,7 +10112,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Les tables des factures de PILIQI, de leurs lignes, de leurs paiements, de leurs relances, des abonnements, des suspensions et des moyens de paiement de l'abonnement n'entrent dans la fonction unique des effacements qu'à leur terme de dix ans, une société à la fois.
 2. Après « Effacer maintenant », la ligne de la société garde son SIREN : les factures de PILIQI y restent attachées.
 3. La politique de confidentialité nomme ce traitement (PC24.1, PC24.2).
-4. Règles : `abonnements.md`, `caisse-et-clotures.md` (« Seules s'effacent »), `donnees-personnelles.md` (« Départ »).
+4. Règles : « Abonnements », « Caisse et clôtures » (« Seules s'effacent »), « Données personnelles » (« Départ »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10144,14 +10144,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Comptes : aucun compte d'une société ni d'un cabinet n'ouvre l'espace de l'éditeur (« Page introuvable. »), aucun opérateur une société ; l'identifiant d'un opérateur n'est unique que parmi les opérateurs, hors des unicités voulues dans tout le logiciel. Un compte naît d'une invitation valable 24 heures ; la personne choisit son mot de passe, met en service sa double authentification, accepte l'engagement de confidentialité et l'avis de journalisation, datés.
-2. Connexion : un seul message d'échec, « Identifiant, mot de passe ou code incorrect. » ; ni « Rester connecté », ni appareil de confiance, ni poste reconnu ; les essais manqués suivent le régime des comptes des sociétés (deux minutes d'attente après cinq essais, doublée à chaque série de cinq, au plus 25 essais par 24 heures, code compris ; `connexion-et-securite.md`), sans aucun poste exempté, et au plus 30 essais par quart d'heure et par adresse IP.
+2. Connexion : un seul message d'échec, « Identifiant, mot de passe ou code incorrect. » ; ni « Rester connecté », ni appareil de confiance, ni poste reconnu ; les essais manqués suivent le régime des comptes des sociétés (deux minutes d'attente après cinq essais, doublée à chaque série de cinq, au plus 25 essais par 24 heures, code compris ; « Connexion et sécurité des comptes »), sans aucun poste exempté, et au plus 30 essais par quart d'heure et par adresse IP.
 3. Session : la double authentification se redemande pour chaque geste grave et chaque approbation.
 4. Gestes à deux : révocation, correction d'un SIREN, libération d'un SIRET, annulation d'une cession, retrait d'un ticket Z non signé, changement légal de fin d'exercice, mise en demeure, suspension et levée par l'éditeur, décision d'une récupération ou d'un transfert forcé, ouverture pour un incident ou une réquisition, avoir de PILIQI, liste d'adresses IP, invitation, changement de rôle et désactivation d'un opérateur. L'action relit tout et refait chacun de ses contrôles à l'approbation ; un geste expiré ne se fait pas.
 5. Un seul opérateur actif : aucun geste à deux ne se fait ; il se prépare puis échoit au bout de 24 heures, l'écran disant « Un autre opérateur doit approuver ce geste. » ; les gestes d'un seul opérateur continuent. La seconde personne, hors du personnel de l'éditeur, agit par un contrat ou comme sous-traitant ultérieur inscrit à la liste (RGPD, art. 28, § 2 et § 4).
 6. Revue chaque trimestre ; compte sans connexion depuis 90 jours désactivé ; le dernier administrateur actif n'est jamais suspendu ni désactivé d'office ; mot de passe changé chaque année ; compte d'une personne qui part désactivé le jour même. Un opérateur qui perd son second facteur n'a aucun code de secours : une nouvelle invitation, geste à deux, remplace son compte, sinon la commande de secours.
 7. Premiers comptes : une commande du serveur, qui ne marche que tant qu'il y a moins de deux opérateurs actifs. En secours, quand un opérateur a perdu son second facteur et que son compte est celui du dernier administrateur actif ou que, sans lui, moins de deux opérateurs restent actifs, le geste à deux ne pouvant plus le remplacer, elle invite pour lui un compte nouveau au même rôle, l'ancien se désactivant quand le nouveau est accepté : l'espace ne se bloque jamais. Chaque usage au journal de l'éditeur, avec une alerte à chaque administrateur ; aucun semis.
 8. Chaque geste de l'éditeur porte son jeton unique, lié au contenu de la demande.
-9. Règles : `administration-de-l-editeur.md` (« Opérateurs », « Gestes à deux personnes »), `paiements-et-avoirs.md`.
+9. Règles : « Administration de l'éditeur » (« Opérateurs », « Gestes à deux personnes »), « Paiements et avoirs, demandes répétées ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10177,9 +10177,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - La CNIL recommande de tracer l'auteur, l'heure, la nature et la référence de chaque opération, de ranger les traces à part, d'en limiter l'accès et de les protéger (délibération n° 2021-122, § 6, 7, 12) ; de six mois à un an pour les traces en général (§ 8), jusqu'à trois ans dans les cas les plus courants (§ 19), et plus pour « une obligation légale de conserver des traces » ou une finalité propre, comme la preuve dans un contentieux ou la transparence envers les personnes (§ 20) ; jamais par la seule prescription pénale (§ 19).
-- Les dix ans des actes reposent sur le § 20 : un acte de l'éditeur touche des documents et une piste d'audit que la société garde dix ans (`cahier/1`, ENF-14 ; `caisse-et-clotures.md`, « Conservation et effacements »), et la société doit pouvoir prouver ce qu'on a fait de ses données (RGPD, art. 28, § 3, h). ENF-14 vise les modifications des données comptables et des paramètres, le § 8 les traces de connexion et de consultation : les deux ne se contredisent pas (C25.13).
+- Les dix ans des actes reposent sur le § 20 : un acte de l'éditeur touche des documents et une piste d'audit que la société garde dix ans (`cahier/1`, ENF-14 ; « Caisse et clôtures », « Conservation et effacements »), et la société doit pouvoir prouver ce qu'on a fait de ses données (RGPD, art. 28, § 3, h). ENF-14 vise les modifications des données comptables et des paramètres, le § 8 les traces de connexion et de consultation : les deux ne se contredisent pas (C25.13).
 - Une chaîne qui mêlerait des lignes de dix ans et d'un an se romprait à chaque effacement : chaque chaîne n'a qu'une durée et s'efface par sa ligne la plus ancienne.
-- `donnees-personnelles.md`, `paiements-et-avoirs.md` et `outillage.md` inscrivent déjà des actes à ce journal (C25.1) ; un acte sur un référentiel du site n'a pas de société.
+- « Données personnelles », « Paiements et avoirs, demandes répétées » et « Outillage » inscrivent déjà des actes à ce journal (C25.1) ; un acte sur un référentiel du site n'a pas de société.
 
 **Ce que PILIQI fait**
 
@@ -10188,7 +10188,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Chaque ligne porte son terme et s'efface à ce terme, la plus ancienne d'abord, par la fonction unique des effacements.
 4. Lecture : l'administrateur de l'éditeur lit tout ; l'opérateur lit les actes d'une société dans sa fiche ; personne ne modifie ni n'efface une ligne avant son terme.
 5. Au journal d'audit de la société : la catégorie du motif parmi « À la demande de votre société », « Erreur à corriger », « Sécurité », « Réquisition d'une autorité », « Décision de justice », « Impayé », « Fraude ou usage contraire aux conditions » ; la société qui veut la justification la demande à l'éditeur, qui la donne si aucune loi ne l'interdit ; un acte qui touche deux sociétés s'inscrit à chacune sans rien de l'autre.
-6. Règles : `administration-de-l-editeur.md` (« Journal de l'éditeur »), `emails-audit-fichiers.md` (« Journal d'audit »), `caisse-et-clotures.md` (« Seules s'effacent »).
+6. Règles : « Administration de l'éditeur » (« Journal de l'éditeur »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit »), « Caisse et clôtures » (« Seules s'effacent »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10217,7 +10217,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Le sous-traitant ne traite que sur instruction documentée du responsable, à moins d'y être tenu par le droit qui s'applique à lui ; il l'en informe alors avant, sauf si ce droit l'interdit pour des motifs importants d'intérêt public (RGPD, art. 28, § 3, a).
 - Une réquisition du procureur, de l'officier de police judiciaire ou du juge d'instruction oblige à remettre les informations, sans pouvoir opposer le secret professionnel sans motif légitime, l'abstention étant punie de 3 750 € d'amende (CPP, art. 60-1, 77-1-1, 99-3). Le secret de l'enquête lie « toute personne qui concourt à cette procédure » (CPP, art. 11) : les textes lus ne disent pas que la personne requise y concourt, ni ne lui imposent de se taire ; seule une interdiction expresse justifie donc de cacher l'ouverture au propriétaire.
 - L'administration fiscale a un droit de communication (LPF, L. 81) ; l'éditeur d'un logiciel de comptabilité, de gestion ou de caisse lui présente, sur sa demande, « tous codes, données, traitements ou documentation qui s'y rattachent » (LPF, L. 96 J) ; les livres d'une société se demandent à la société elle-même (LPF, L. 85) ; les données de connexion des prestataires du 1 et du 2 du I de l'article 6 de la LCEN ne se demandent qu'avec une autorisation préalable (LPF, L. 96 G), ce que PILIQI n'est sans doute pas (R425).
-- `developpement.md` (« Principes de sécurité ») veut un moyen explicite et audité ; la feuille de route (étape 13) veut l'accès aux données d'un établissement seulement explicite et audité : une ouverture de l'espace de la société ne montre donc aucun document d'un établissement (C25.10).
+- « Développement » (« Principes de sécurité ») veut un moyen explicite et audité ; la feuille de route (étape 13) veut l'accès aux données d'un établissement seulement explicite et audité : une ouverture de l'espace de la société ne montre donc aucun document d'un établissement (C25.10).
 
 **Ce que PILIQI fait**
 
@@ -10227,7 +10227,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 4. Jamais lus : empreintes de mot de passe, secrets de double authentification, jetons et codes, IBAN entier, pièces d'identité et justificatifs déposés par la société, données des salariés et des foyers fiscaux, messages entre la société et son cabinet, caisse personnelle d'un vendeur hors de ses totaux.
 5. Le propriétaire lit, dans « Assistance de PILIQI », chaque ouverture et la liste de ses pages lues, gardée trois ans ; son journal d'audit en porte le début, la fin et le nombre de pages lues.
 6. Le cabinet lié et l'expert-comptable déclaré ne voient aucune ouverture.
-7. Règles : `administration-de-l-editeur.md` (« Ouverture »), `developpement.md` (« Principes de sécurité »), `emails-audit-fichiers.md`.
+7. Règles : « Administration de l'éditeur » (« Ouverture »), « Développement » (« Principes de sécurité »), « E-mails, journal d'audit, téléchargements, fichiers reçus ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10254,8 +10254,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - La feuille de route (étape 13) l'impose : justificatif, code reçu par courrier recommandé à l'adresse officielle, délai d'opposition de 7 jours.
-- `connexion-et-securite.md` y renvoie : personne d'autre ne redonne l'accès du propriétaire ; un code juste ne connecte personne (`inscription-et-verification.md`).
-- `comptes-et-equipe.md` (« Transmission de la propriété », décision) ne laisse transmettre que le propriétaire : sans lui, seule une procédure de l'éditeur, plus forte, déplace la propriété, et elle garde les conditions de la transmission pour le compte qui la reçoit (C25.4).
+- « Connexion et sécurité des comptes » y renvoie : personne d'autre ne redonne l'accès du propriétaire ; un code juste ne connecte personne (« Inscription et vérification de la société »).
+- « Comptes et équipe » (« Transmission de la propriété », décision) ne laisse transmettre que le propriétaire : sans lui, seule une procédure de l'éditeur, plus forte, déplace la propriété, et elle garde les conditions de la transmission pour le compte qui la reçoit (C25.4).
 - Le recouvrement d'un accès ne doit pas être plus faible que l'authentification elle-même (ANSSI, PG-078, R30, à confirmer).
 
 **Ce que PILIQI fait**
@@ -10268,11 +10268,11 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 6. Décision par deux opérateurs : récupération, par un lien de confirmation valable 24 heures vers la nouvelle adresse, double authentification remise à zéro, appareils de confiance retirés, sessions fermées ; transfert forcé, par une proposition de la propriété liée à la procédure, sans demandeur de la société ; l'ancien propriétaire devient administrateur comme à une transmission ; le nouveau signe les attestations à la main.
 7. Une seule procédure en cours par société ; une transmission faite par le propriétaire pendant elle la clôt sans suite ; la décision refuse une société dont le propriétaire a changé depuis la demande.
 8. Chaque étape au journal de l'éditeur et au journal d'audit de la société.
-9. Règles : `administration-de-l-editeur.md` (« Récupération de l'accès du propriétaire et transfert forcé de la propriété »), `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md`.
+9. Règles : « Administration de l'éditeur » (« Récupération de l'accès du propriétaire et transfert forcé de la propriété »), « Comptes et équipe », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
-- Feuille de route, étape 13 ; `inscription-et-verification.md` (« Courrier recommandé ») ; `comptes-et-equipe.md` (« Transmission de la propriété »).
+- Feuille de route, étape 13 ; « Inscription et vérification de la société » (« Courrier recommandé ») ; « Comptes et équipe » (« Transmission de la propriété »).
 - ANSSI, PG-078, R30 : lu par l'étude seule ; à confirmer.
 - RGPD, art. 32 : lu le 13/12/2026 sur cnil.fr, en extraits de l'outil de lecture.
 
@@ -10280,7 +10280,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Un transfert forcé décidé sur un extrait Kbis et un courrier au représentant légal, sans opposition, engage-t-il l'éditeur si le titulaire évincé conteste ?
 - Faut-il garder les pièces plus de 30 jours après la décision, pour prouver la procédure en cas de litige ?
-- Faut-il refuser « Transmettre la propriété » pendant une procédure, ce que la liste des contrôles de la transmission (`comptes-et-equipe.md`, décision) ne prévoit pas, plutôt que de laisser la transmission clore la procédure ?
+- Faut-il refuser « Transmettre la propriété » pendant une procédure, ce que la liste des contrôles de la transmission (« Comptes et équipe », décision) ne prévoit pas, plutôt que de laisser la transmission clore la procédure ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -10296,7 +10296,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - « Une partie peut suspendre l'exécution de son obligation dès lors qu'il est manifeste que son cocontractant ne s'exécutera pas à l'échéance et que les conséquences de cette inexécution sont suffisamment graves pour elle. Cette suspension doit être notifiée dans les meilleurs délais. » (C. civ., art. 1220) ; l'exception d'inexécution suppose une inexécution « suffisamment grave » (art. 1219).
 - La feuille de route (étape 13) veut la suspension d'une société ou d'un établissement ; l'étape 12 met la suspension de l'abonnement au niveau de la société : la suspension d'un établissement par l'éditeur n'est pas celle de l'abonnement.
-- `societe-et-etablissements.md` (décision de l'éditeur) : lecture seule, obligations qui survivent, fermeture permise ; une réouverture ne lève jamais une suspension de l'éditeur.
+- « Société et établissements » (décision de l'éditeur) : lecture seule, obligations qui survivent, fermeture permise ; une réouverture ne lève jamais une suspension de l'éditeur.
 - La suspension pour impayé reste celle de R404 : motif l'impayé, levée d'elle-même au paiement, au niveau de la société ; les deux peuvent courir ensemble.
 
 **Ce que PILIQI fait**
@@ -10306,7 +10306,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Le cabinet lié et l'expert-comptable déclaré voient « Suspendue » pour une société suspendue, jamais le motif ni la mise en demeure.
 4. Levée par deux opérateurs, notifiée de même ; jamais par une réouverture ni par un paiement.
 5. Chaque geste au journal de l'éditeur et au journal d'audit de la société.
-6. Règles : `administration-de-l-editeur.md` (« Suspension par l'éditeur »), `abonnements.md`, `tableau-de-bord.md`.
+6. Règles : « Administration de l'éditeur » (« Suspension par l'éditeur »), « Abonnements », « Vendeurs et tableau de bord ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10331,7 +10331,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- « Chaque table de totaux est une table d'établissement » et « aucun écran ne lit plus que ce qu'il montre » (`developpement.md`, « Vitesse », décision de l'éditeur) : une table de nombres du site serait une table de totaux hors d'un établissement ; additionner, pour les seuls jours affichés, les nombres que `totaux_ventes_jour` porte déjà, sur un index qui les couvre, suit la règle comme la vue de la société additionne ses établissements (C25.12).
+- « Chaque table de totaux est une table d'établissement » et « aucun écran ne lit plus que ce qu'il montre » (« Développement », « Vitesse », décision de l'éditeur) : une table de nombres du site serait une table de totaux hors d'un établissement ; additionner, pour les seuls jours affichés, les nombres que `totaux_ventes_jour` porte déjà, sur un index qui les couvre, suit la règle comme la vue de la société additionne ses établissements (C25.12).
 - Les nombres sans valeur datée (comptes connectés un jour passé, comptes avec double authentification à une date passée) ne se montrent qu'au présent ; les tickets Z ne se comptent pas, un ticket Z manquant passant par les journaux du système.
 - Un sous-traitant qui détermine lui-même les finalités d'un traitement en devient responsable (RGPD, art. 28, § 10) : aucun nombre ne se lit ni ne se garde par société.
 - Les journaux du système se gardent de six mois à un an (CNIL, délibération n° 2021-122, § 8), sans donnée excessive (§ 18). Le décret n° 2021-1362, que citait le plan, ne vise que les fournisseurs d'accès et les hébergeurs du 1 et du 2 du I de l'article 6 de la LCEN, pour les seules données qu'ils collectent « lorsqu'elles assurent la mise en œuvre des services de communication au public en ligne » (art. 1 et 8) : PILIQI, qui ne met rien à la disposition du public, n'en relève pas, et l'année des journaux repose sur la CNIL seule (C25.8).
@@ -10341,7 +10341,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La page des statistiques, lue par l'administrateur de l'éditeur seul : sociétés inscrites, validées, suspendues, résiliées, révoquées ; cabinets ; établissements ouverts par territoire et par activité ; comptes actifs et, au présent, comptes avec double authentification ; documents émis par jour ; procédures, ouvertures et alertes de l'éditeur.
 2. Elle ne lit ni une table de documents, ni une table de totaux par client, vendeur ou produit, ni une ligne d'un vendeur de `totaux_ventes_jour`, seulement la somme de ses nombres par jour ; sa lecture s'inscrit au journal de l'éditeur.
 3. Les journaux du système : source, gravité, résumé sans donnée personnelle, détail technique sans corps de requête, adresse e-mail ni identifiant de connexion, lu le et par ; effacés un an après leur écriture par la fonction unique.
-4. Règles : `administration-de-l-editeur.md` (« Statistiques et journaux du système »), `developpement.md` (« Vitesse »), `caisse-et-clotures.md` (« Seules s'effacent »).
+4. Règles : « Administration de l'éditeur » (« Statistiques et journaux du système »), « Développement » (« Vitesse »), « Caisse et clôtures » (« Seules s'effacent »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10369,7 +10369,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - « L'attestation doit être individuelle, c'est-à-dire délivrée nominativement à l'assujetti à la TVA qui la produit » ; elle « doit être établie par l'éditeur du logiciel ou du système de caisse ou par son représentant légal lorsqu'il s'agit d'une société » (BOI-TVA-DECLA-30-10-30, § 370).
 - Elle nomme le logiciel, « y compris la version du logiciel concernée », et « la date à laquelle le logiciel ou système a été acquis par l'assujetti » (§ 375) ; elle reste valable pour les versions mineures si elle identifie « la racine de la dernière version majeure » et les subdivisions des versions mineures, et « toute nouvelle version majeure » en exige une nouvelle (§ 380).
 - Elle peut être délivrée « de manière dématérialisée (par exemple, par téléchargement en ligne d'une attestation à compléter par l'assujetti pour y mentionner notamment son identité complète) », conforme au modèle du BOI-LETTRE-000242 (§ 390) : PILIQI la complète de l'identité de la société qu'il connaît. Le tempérament du document présigné du § 370 vise « l'achat physique du logiciel » : PILIQI n'en a pas besoin.
-- `caisse-et-clotures.md` (« Attestation ») ; S17.
+- « Caisse et clôtures » (« Attestation ») ; S17.
 
 **Ce que PILIQI fait**
 
@@ -10377,7 +10377,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. À la validation d'une société, et à la création d'un établissement dans une société validée, PILIQI délivre l'attestation de chaque établissement, complétée de l'identification de la société, de la version majeure et de la date d'acquisition.
 3. À une nouvelle version majeure, chaque établissement ouvert reçoit la sienne le jour de sa mise en service ; l'ancienne reste téléchargeable.
 4. Le PDF et son empreinte se gardent dix ans ; l'opérateur n'y intervient que pour en redonner une copie ; « caisse sécurisée », jamais « certifiée ».
-5. Règles : `caisse-et-clotures.md` (« Attestation »), `administration-de-l-editeur.md`.
+5. Règles : « Caisse et clôtures » (« Attestation »), « Administration de l'éditeur ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10411,7 +10411,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Limites : les essais de connexion de R420 ; dix gestes graves par heure et par opérateur.
 4. Alertes à chaque administrateur de l'éditeur, par e-mail et dans l'espace : adresse IP nouvelle de la liste, cinq échecs de suite, rupture d'une chaîne du journal, plus de 50 pages lues en une heure pendant une ouverture, geste préparé hors des heures ouvrées.
 5. Aucun outil extérieur d'administration, de surveillance ou de statistiques tant que l'éditeur n'a pas répondu à Q25.7.
-6. Règles : `administration-de-l-editeur.md` (« Sécurité de l'espace »), `outillage.md`.
+6. Règles : « Administration de l'éditeur » (« Sécurité de l'espace »), « Outillage ».
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10437,7 +10437,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - Le code existant porte déjà les règles de chaque procédure ; un écran qui les recopierait divergerait.
-- `isolation-et-lectures.md` (« Unicités voulues dans tout le logiciel ») : une unicité voulue ne se révèle que dans les cas listés.
+- « Isolation des sociétés et des établissements, lectures permises hors portée » (« Unicités voulues dans tout le logiciel ») : une unicité voulue ne se révèle que dans les cas listés.
 - Les corrections « s'effectuent par des opérations de « plus » et de « moins » et non par modification directe des données d'origine enregistrées » (BOI-TVA-DECLA-30-10-30, § 90) ; le logiciel doit « empêcher leur suppression ou modification sans laisser de trace » (§ 130) et garantir « la restitution des données dans l'état de leur enregistrement d'origine » (§ 140).
 - Le responsable documente toute violation (RGPD, art. 33, § 5) ; le sous-traitant prévient le responsable « dans les meilleurs délais » (art. 33, § 2).
 
@@ -10450,7 +10450,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 5. Retrait d'un ticket Z non signé, par deux opérateurs : le journal des événements (JET 270 `ticket_z_non_signe`) garde, en plus du numéro, de la journée et du nombre de documents détachés, chaque total du ticket Z retiré, son grand total et son empreinte.
 6. Registre des violations de l'éditeur : nature, catégories et nombre approximatif de personnes et d'enregistrements, conséquences, mesures, dates (connue, CNIL prévenue, sociétés prévenues), motif d'un retard.
 7. Transmettre une demande d'une personne : l'écran ne montre que la société désignée par son SIREN ou sa dénomination exacte.
-8. Règles : `administration-de-l-editeur.md` (« Procédures à l'écran »), `caisse-et-clotures.md` (« Ticket Z »).
+8. Règles : « Administration de l'éditeur » (« Procédures à l'écran »), « Caisse et clôtures » (« Ticket Z »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10482,9 +10482,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 1. Niveau AA du WCAG 2.1 dans les trois espaces, l'espace de l'éditeur, les pages publiques, la démonstration, les pages ouvertes par un lien reçu par e-mail et les e-mails, contrôlé dans les tests en navigateur, en clair et en sombre.
 2. Aucune déclaration d'accessibilité, aucun schéma pluriannuel, aucun texte qui dise PILIQI « conforme » sans un audit.
-3. Pas de page publique « Accessibilité » : toute page nouvelle du site public attend le « oui » de l'éditeur sur sa liste d'idées (`nouveau-piliqi.md`) ; « Aide et contact » reçoit les signalements.
+3. Pas de page publique « Accessibilité » : toute page nouvelle du site public attend le « oui » de l'éditeur sur sa liste d'idées (« Le nouveau PILIQI : la maquette et le cahier ») ; « Aide et contact » reçoit les signalements.
 4. ENF-19 de `cahier/1` vise tous les écrans (C26.4 de l'étude levée).
-5. Règles : `ecrans.md` (« Tout se fait au clavier… » et ses deux compléments).
+5. Règles : « Écrans » (« Tout se fait au clavier… » et ses deux compléments).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10512,14 +10512,14 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - « Dans la désignation, l'offre, la présentation, le mode d'emploi ou d'utilisation, la description de l'étendue et des conditions de garantie d'un bien, d'un produit ou d'un service, ainsi que dans les factures et quittances, l'emploi de la langue française est obligatoire. » (loi n° 94-665 du 4 août 1994, art. 2, al. 1).
 - L'art. 5 de la même loi ne vise que les contrats d'une personne publique ou d'une personne privée chargée d'une mission de service public : il ne s'applique pas aux contrats de PILIQI.
-- `ecrans.md` veut des alertes claires, en français, jamais une erreur technique.
+- « Écrans » veut des alertes claires, en français, jamais une erreur technique.
 
 **Ce que PILIQI fait**
 
 1. Chaque texte nouveau entre au catalogue des messages, en français.
 2. Les mots étrangers gardés ont leur bulle ; la palette dit « Aller à un écran » ; la touche reste « Ctrl K ».
-3. Aucune décision ici sur une traduction placée à côté du français dans les documents d'une société qui vend hors de France (`territoires-et-ventes-hors-de-france.md`).
-4. Règles : `ecrans.md` (« Langue »).
+3. Aucune décision ici sur une traduction placée à côté du français dans les documents d'une société qui vend hors de France (« Territoires et ventes hors de France »).
+4. Règles : « Écrans » (« Langue »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10541,7 +10541,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - L'art. 82 de la loi n° 78-17 transpose la règle européenne : toute inscription ou lecture d'informations dans le terminal demande le consentement, hors les traceurs strictement nécessaires ; la CNIL range parmi les exemptés ceux de l'authentification et de sa sécurité, ceux qui gardent le choix de la personne sur les traceurs, le panier, la personnalisation de l'interface attendue par l'utilisateur, l'équilibrage de charge.
-- Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité se soumet d'abord à l'éditeur (`ecrans.md`, décision de Claude) : un thème gardé dans le compte n'en ajoute aucun.
+- Tout nouveau traceur qui ne sert ni la connexion ni sa sécurité se soumet d'abord à l'éditeur (« Écrans », décision de Claude) : un thème gardé dans le compte n'en ajoute aucun.
 - Filament 3.3 écrit, dans le navigateur, le thème et l'état replié des groupes du menu (vues `layout/base`, `theme-switcher`, `sidebar`, lues le 13/12/2026).
 
 **Ce que PILIQI fait**
@@ -10550,7 +10550,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 2. Le thème : `users.theme` (« comme l'appareil » au départ, puis clair ou sombre), changé par « Thème clair ou sombre » du menu du compte comme une préférence, sans jeton unique ; la page se dessine dans le thème du compte dès son chargement ; le sélecteur de Filament ne sert pas.
 3. La démonstration : son état vit dans la page ; un rechargement la remet à son départ ; son thème suit l'appareil.
 4. Aucune mesure d'audience.
-5. Règles : `ecrans.md` (« Chaque page publique… », compléments ; menu du compte), `demonstration.md` (« Tout se passe dans le navigateur du visiteur »).
+5. Règles : « Écrans » (« Chaque page publique… », compléments ; menu du compte), « Démonstration : la maquette, réservée aux sociétés inscrites » (« Tout se passe dans le navigateur du visiteur »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10565,7 +10565,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## R443 · Heure légale et heure répétée : les sources de la règle
 
-**Question.** Sur quoi repose la règle de l'heure répétée de `outillage.md`, et quels territoires changent d'heure (D4 de `etudes/partie-26.md`) ?
+**Question.** Sur quoi repose la règle de l'heure répétée de « Outillage », et quels territoires changent d'heure (D4 de `etudes/partie-26.md`) ?
 
 **Décision de Claude (13/12/2026).**
 - La règle ne change pas ; elle reçoit ses sources. L'heure d'été commence et finit à 1 heure du matin, temps universel, le dernier dimanche de mars et le dernier dimanche d'octobre ; elle ne vaut pas pour les territoires d'outre-mer ; Saint-Pierre-et-Miquelon change d'heure aux dates de l'Amérique du Nord. Les dates se lisent dans la base des fuseaux du serveur, jamais dans un tableau écrit à la main.
@@ -10577,10 +10577,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. `outillage.md`, « Heure répétée », tel quel, avec ses sources.
+1. « Outillage », « Heure répétée », tel quel, avec ses sources.
 2. Les territoires sans changement d'heure (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte, Saint-Martin, Saint-Barthélemy) n'ont jamais de mention.
-3. Le test sous faketime couvre Paris et les deux changements de Saint-Pierre-et-Miquelon (`outillage.md`).
-4. Règles : `outillage.md` (« Heure répétée », « Sources »).
+3. Le test sous faketime couvre Paris et les deux changements de Saint-Pierre-et-Miquelon (« Outillage »).
+4. Règles : « Outillage » (« Heure répétée », « Sources »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10602,7 +10602,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Les paquets ne se mettent pas à jour pendant le développement (`outillage.md`) : Filament 3.3.55, Livewire 3.8.10.
+- Les paquets ne se mettent pas à jour pendant le développement (« Outillage ») : Filament 3.3.55, Livewire 3.8.10.
 - Livewire 3.8.10 n'a aucune version sans évaluation (ni fichier, ni réglage `csp_safe`) : son Alpine évalue chaque expression par `new AsyncFunction` ; le réglage `csp_safe` n'existe qu'à partir de Livewire 4, dont la documentation prévient que l'Alpine sans évaluation limite toutes les expressions.
 - Filament 3.3.55 ne pose aucun nonce : ses vues portent des blocs `<script>` et `<style>` (gabarit de base, ressources) et une trentaine d'attributs `style` ; un nonce ne couvre jamais un attribut, et, en sa présence, `'unsafe-inline'` est ignoré dans `style-src` : seul `style-src-attr 'unsafe-inline'` laisse passer les attributs.
 - Le téléversement de Filament traite les images dans un travailleur créé d'un `blob:`.
@@ -10611,12 +10611,12 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Ce que PILIQI fait**
 
-1. La politique de `ecrans.md` (« En-têtes de sécurité »), testée sur une page de chaque espace, une page publique et un lien secret.
+1. La politique de « Écrans » (« En-têtes de sécurité »), testée sur une page de chaque espace, une page publique et un lien secret.
 2. Les blocs de Livewire reçoivent le nonce par son option ; ceux de Filament, par des vues publiées dans le dépôt, sans paquet nouveau ; la façon exacte se fixe au lot du code (L87).
 3. `'unsafe-eval'` sort dès que PILIQI passe à une version de Livewire qui s'en passe, à la mise à jour des paquets de L87.
 4. Les rapports de violation vont à PILIQI, au journal technique.
 5. L'espace de l'éditeur garde la même politique, sans aucune source de plus.
-6. Règles : `ecrans.md` (« En-têtes de sécurité »), `administration-de-l-editeur.md` (« Sécurité de l'espace »).
+6. Règles : « Écrans » (« En-têtes de sécurité »), « Administration de l'éditeur » (« Sécurité de l'espace »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10641,16 +10641,16 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Les informations sur un traitement se donnent à la collecte et restent atteignables (RGPD, art. 13, cité par l'étude, non relu).
 - Les mentions légales d'un service en ligne doivent être accessibles (loi n° 2004-575, art. 1-1 et 19 ; R26).
-- « Aide et contact » est déjà la page des droits des personnes et des alertes de sécurité (`comptes-et-equipe.md`, décision de l'éditeur ; `connexion-et-securite.md`).
-- Le profil exigé par `connexion-et-securite.md` (« Profil ») n'a aucune entrée dans la maquette.
-- Une page publique nouvelle attend le « oui » de l'éditeur sur sa liste d'idées (`nouveau-piliqi.md`) : « Informations légales » ne crée pas de page qui réunirait les textes ; il déplie les liens des pages qui existent.
+- « Aide et contact » est déjà la page des droits des personnes et des alertes de sécurité (« Comptes et équipe », décision de l'éditeur ; « Connexion et sécurité des comptes »).
+- Le profil exigé par « Connexion et sécurité des comptes » (« Profil ») n'a aucune entrée dans la maquette.
+- Une page publique nouvelle attend le « oui » de l'éditeur sur sa liste d'idées (« Le nouveau PILIQI : la maquette et le cahier ») : « Informations légales » ne crée pas de page qui réunirait les textes ; il déplie les liens des pages qui existent.
 
 **Ce que PILIQI fait**
 
 1. Menu du compte des trois espaces : ses entrées et leur ordre gardés ; « Votre profil », « Aide et contact » et « Informations légales » ajoutés à l'aspect du menu ; « Déconnexion » partout, l'espace de l'éditeur compris.
 2. Le lien « Aide » du pied des pages publiques, gardé tel quel (décision), ouvre la page « Aide et contact ».
 3. Aucun texte légal recopié dans l'application : un seul texte, celui des pages publiques.
-4. Règles : `ecrans.md` (menu du compte ; « Chaque page publique… », complément).
+4. Règles : « Écrans » (menu du compte ; « Chaque page publique… », complément).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10672,15 +10672,15 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - ENF-02 (`cahier/1`) interdit une maintenance planifiée en journée ouvrée et pendant la campagne de la liasse, et la place la nuit ou le week-end ; elle ne disait ni la plage ni l'annonce.
-- Chaque geste de l'éditeur porte son jeton unique et s'inscrit à son journal (`administration-de-l-editeur.md`) ; une maintenance ne touche aucune donnée d'une société et n'est pas un geste à deux.
-- La caisse garde son panier à l'écran quand la connexion se perd (`caisse-et-clotures.md`) : un geste refusé pendant la maintenance suit la même règle.
+- Chaque geste de l'éditeur porte son jeton unique et s'inscrit à son journal (« Administration de l'éditeur ») ; une maintenance ne touche aucune donnée d'une société et n'est pas un geste à deux.
+- La caisse garde son panier à l'écran quand la connexion se perd (« Caisse et clôtures ») : un geste refusé pendant la maintenance suit la même règle.
 
 **Ce que PILIQI fait**
 
 1. La table du site `maintenances`, sans donnée d'une société ni donnée personnelle ; ses lignes restent ; un décalage est une annulation suivie d'une nouvelle annonce.
 2. Refus : « Une maintenance s'annonce au moins 48 heures avant. » ; « Pas de maintenance en journée ouvrée (la nuit ou le week-end seulement), ni du 1er avril au 20 mai. »
 3. Bandeau à l'heure de Paris et, dans le panneau d'un établissement d'outre-mer, aussi à l'heure de son territoire ; caisse : « Maintenance dans 15 minutes : terminez la vente en cours. » ; page : « PILIQI est en maintenance jusqu'à HH:MM. »
-4. Règles : `administration-de-l-editeur.md` (« Maintenance »), `ecrans.md` (pages du serveur), `isolation-et-lectures.md` (« Produit », table du site qui n'est pas un référentiel) ; `cahier/2`, `maintenances` ; ENF-02 de `cahier/1` reste tel quel, la plage et l'annonce étant dans la règle.
+4. Règles : « Administration de l'éditeur » (« Maintenance »), « Écrans » (pages du serveur), « Isolation des sociétés et des établissements, lectures permises hors portée » (« Produit », table du site qui n'est pas un référentiel) ; `cahier/2`, `maintenances` ; ENF-02 de `cahier/1` reste tel quel, la plage et l'annonce étant dans la règle.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10697,18 +10697,18 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Quels codes EAN la démonstration peut-elle montrer sans désigner un vrai produit (Q26.4 de `etudes/partie-26.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Option a de Q26.4 : des numéros à circulation restreinte de GS1, au premier chiffre 2 (préfixes 20 à 29), chacun avec sa clé de contrôle juste ; `demonstration.md` ajoute « EAN » aux numéros vérifiés ; aucun numéro ne se tire au hasard.
+- Option a de Q26.4 : des numéros à circulation restreinte de GS1, au premier chiffre 2 (préfixes 20 à 29), chacun avec sa clé de contrôle juste ; « Démonstration : la maquette, réservée aux sociétés inscrites » ajoute « EAN » aux numéros vérifiés ; aucun numéro ne se tire au hasard.
 
 **Pourquoi**
 
-- Les codes de la maquette commencent par 37, préfixe que GS1 France donne aux entreprises françaises, et neuf sur dix ont une clé fausse (F26.3) : un code juste pourrait être celui d'un vrai produit, ce que `demonstration.md` interdit aux numéros d'entreprise et de compte.
+- Les codes de la maquette commencent par 37, préfixe que GS1 France donne aux entreprises françaises, et neuf sur dix ont une clé fausse (F26.3) : un code juste pourrait être celui d'un vrai produit, ce que « Démonstration : la maquette, réservée aux sociétés inscrites » interdit aux numéros d'entreprise et de compte.
 - GS1 réserve les préfixes 020 à 029 aux numéros à circulation restreinte d'une région, définis par chaque organisation nationale, et 040 à 049 à ceux d'une entreprise : aucun n'est donné à un produit du commerce ouvert.
 - La clé d'un EAN-13 : les douze premiers chiffres pesés de gauche à droite par 1 et 3, la clé complétant leur somme à la dizaine supérieure.
 
 **Ce que PILIQI fait**
 
 1. Chaque EAN des produits fictifs commence par 2 et a sa clé juste, vérifiée quand il entre dans la maquette.
-2. Règles : `demonstration.md` (« Données »).
+2. Règles : « Démonstration : la maquette, réservée aux sociétés inscrites » (« Données »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10722,7 +10722,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 ## Q2 · Catégorie E ou O d'une prestation à un professionnel établi hors de l'Union
 
-- Ce que PILIQI fait : catégorie O, « hors du champ de la TVA française », le lieu de la prestation étant hors de France (`facture-electronique.md`).
+- Ce que PILIQI fait : catégorie O, « hors du champ de la TVA française », le lieu de la prestation étant hors de France (« Facture électronique (SUPER PDP) »).
 - La règle BR-O-02 de la norme EN 16931 interdit le n° de TVA du vendeur (BT-31) dans une facture qui porte une ligne O (docs.peppol.eu, règle bloquante) ; cette facture part en PDF et dans l'e-reporting, jamais en facture électronique. À relire dans les spécifications externes et au bac à sable de SUPER PDP avant le lot qui le code.
 
 **Question au professionnel**
@@ -10746,7 +10746,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - Un entrepreneur individuel n'est pas une société : L. 237-2 et R. 237-1 ne le visent pas, mais R. 123-237, 4°, vise toute personne immatriculée ; pour lui, la liquidation est judiciaire (L. 640-2), le liquidateur agissant à la place du débiteur dessaisi (L. 641-9) : la mention dit « En liquidation judiciaire », et le nom du liquidateur reste facultatif.
 - Le locataire-gérant a la qualité de commerçant et en porte les obligations (L. 144-2) ; le contrat de location-gérance se publie (R. 144-1) et le gérant-mandataire s'immatricule (L. 146-1) ; aucun autre texte lu n'impose sur les documents une autre mention que celle de R. 123-237, 6°.
 - Le fonds donné en location-gérance ou en gérance-mandat est celui d'un établissement : la mention se règle par établissement et ne s'imprime que sur ses documents, sans rien dire des autres établissements.
-- Aucune règle de PILIQI ne les prévoyait (`documents-de-vente.md`, « Identité imprimée » ; `societe-et-etablissements.md`, « Identité et réglages communs »).
+- Aucune règle de PILIQI ne les prévoyait (« Documents de vente », « Identité imprimée » ; « Société et établissements », « Identité et réglages communs »).
 
 **Ce que PILIQI fait**
 
@@ -10755,7 +10755,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 3. Chaque document fige les mentions à son émission, avec le reste de l'identité, et ne les relit jamais ensuite.
 4. Chaque changement s'inscrit au journal d'audit (réglages de la société, paramètres des établissements).
 5. Rien d'autre ne change : une société en liquidation continue d'émettre ; PILIQI ne déduit la liquidation ni la location-gérance d'aucun registre ; un établissement fermé, en lecture seule, ou cédé, qui ne se rouvre jamais, ne change plus sa mention ; une société suspendue, résiliée ou révoquée n'émet plus rien.
-6. Règles : `documents-de-vente.md` (« Identité imprimée ») ; `cahier/2` : `societes.en_liquidation`, `societes.liquidateurs`, `etablissements.exploitation`.
+6. Règles : « Documents de vente » (« Identité imprimée ») ; `cahier/2` : `societes.en_liquidation`, `societes.liquidateurs`, `etablissements.exploitation`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10782,10 +10782,10 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Aucune règle ne disait que les connexions vont au journal d'audit, que la maquette montre (102, entrées « Connexion ») ; le profil a déjà son journal des connexions (`connexion-et-securite.md`, « Vos appareils et connexions », décision de l'éditeur), dont l'entrée reprend les faits.
+- Aucune règle ne disait que les connexions vont au journal d'audit, que la maquette montre (102, entrées « Connexion ») ; le profil a déjà son journal des connexions (« Connexion et sécurité des comptes », « Vos appareils et connexions », décision de l'éditeur), dont l'entrée reprend les faits.
 - « Les utilisateurs habilités à accéder au traitement doivent être informés de la mise en place du dispositif de journalisation, de la nature des données collectées et de la durée de conservation de ces dernières », par exemple « via des mentions d'information présentées au moment de l'authentification » (CNIL, délibération n° 2021-122 du 14/10/2021, § 13).
 - « Aucune information concernant personnellement un salarié ne peut être collectée par un dispositif qui n'a pas été porté préalablement à sa connaissance » (code du travail, L. 1222-4).
-- Le journal d'audit nomme l'auteur de chaque geste et ne se lit que par le propriétaire (`emails-audit-fichiers.md`, « Journal d'audit ») ; PC0d parlait du nom, de l'identifiant, du mot de passe et de l'adresse IP, pas du journal.
+- Le journal d'audit nomme l'auteur de chaque geste et ne se lit que par le propriétaire (« E-mails, journal d'audit, téléchargements, fichiers reçus », « Journal d'audit ») ; PC0d parlait du nom, de l'identifiant, du mot de passe et de l'adresse IP, pas du journal.
 - Le comité social et économique « est informé et consulté, préalablement à la décision de mise en œuvre dans l'entreprise, sur les moyens ou les techniques permettant un contrôle de l'activité des salariés » (L. 2312-38, al. 3) : c'est une obligation de la société employeur, que PILIQI ne remplit pas pour elle.
 
 **Ce que PILIQI fait**
@@ -10793,7 +10793,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. La page de connexion, hors panneau, inscrit chaque connexion d'un identifiant connu au journal de la seule société du compte, établissement vide, son adresse IP et son navigateur rangés à part ; l'entrée s'efface après un an (R463).
 2. PC0d, à la page du premier mot de passe (image `en-cours/images-module-2/M4-premier-mot-de-passe-*`), reçoit la phrase ci-dessus ; ses durées suivent la règle en vigueur (R463).
 3. La politique de confidentialité porte les mêmes durées (`cahier/9-site-public/pages-legales.md`, PC4).
-4. Règles : `comptes-et-equipe.md` (« Données personnelles », information courte) ; `emails-audit-fichiers.md` (« Journal d'audit », connexions) ; `cahier/2`, `journal_audit`.
+4. Règles : « Comptes et équipe » (« Données personnelles », information courte) ; « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Journal d'audit », connexions) ; `cahier/2`, `journal_audit`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10819,8 +10819,8 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Les données sont « adéquates, pertinentes et limitées à ce qui est nécessaire » et gardées « pendant une durée n'excédant pas celle nécessaire » à leur finalité (RGPD, art. 5, § 1, c et e) ; celles qui ne sont plus nécessaires s'effacent (art. 17, § 1, a).
 - Les données d'authentification se conservent « sans excéder la durée de vie du compte utilisateur » (CNIL, délibération n° 2025-019, § 3.7).
-- La réintégration d'un compte retiré suit les règles de la création de son rôle (`comptes-et-equipe.md`, « Suspension et retrait ») : l'identifiant pour premier mot de passe, pour une seule connexion, pour un administrateur ou un membre (`connexion-et-securite.md`, « Premier mot de passe ») ; un lien de 7 jours pour l'expert-comptable de la société ; un mot de passe choisi en présence du propriétaire pour un membre d'un cabinet, en présence du comptable pour un membre de son cabinet déclaré : l'ancienne empreinte ne sert jamais.
-- La récupération de l'accès et le transfert forcé ne visent que le propriétaire (`administration-de-l-editeur.md`, « Récupération de l'accès du propriétaire et transfert forcé de la propriété »), qui n'est jamais retiré ; un ancien propriétaire devenu administrateur, puis retiré, suit la règle commune.
+- La réintégration d'un compte retiré suit les règles de la création de son rôle (« Comptes et équipe », « Suspension et retrait ») : l'identifiant pour premier mot de passe, pour une seule connexion, pour un administrateur ou un membre (« Connexion et sécurité des comptes », « Premier mot de passe ») ; un lien de 7 jours pour l'expert-comptable de la société ; un mot de passe choisi en présence du propriétaire pour un membre d'un cabinet, en présence du comptable pour un membre de son cabinet déclaré : l'ancienne empreinte ne sert jamais.
+- La récupération de l'accès et le transfert forcé ne visent que le propriétaire (« Administration de l'éditeur », « Récupération de l'accès du propriétaire et transfert forcé de la propriété »), qui n'est jamais retiré ; un ancien propriétaire devenu administrateur, puis retiré, suit la règle commune.
 - R25 disait déjà que les données d'authentification ne se gardent pas au-delà de la vie du compte et que la réintégration n'a pas besoin de l'ancienne empreinte, mais gardait celle-ci cinq ans dans son tableau (C1.1) : la règle et R25 s'accordent désormais.
 
 **Ce que PILIQI fait**
@@ -10828,7 +10828,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Le retrait efface, dans la même transaction que le statut, l'empreinte du mot de passe, le jeton de la connexion gardée, la double authentification et ses codes de secours, les appareils de confiance et les sessions du compte ; la base refuse un compte retiré qui garde son empreinte ou ce jeton.
 2. La réintégration écrit le premier mot de passe que pose la création de ce rôle, dans la même écriture que le statut.
 3. L'adresse de contact s'efface cinq ans après le retrait, par la tâche quotidienne des effacements, filtrée par société.
-4. Règles : `emails-audit-fichiers.md` (« Compte retiré ») ; `cahier/2`, `users`.
+4. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« Compte retiré ») ; `cahier/2`, `users`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10851,7 +10851,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Pourquoi**
 
-- Le journal des accès gardait ses lignes « aussi longtemps que le journal d'audit » (`emails-audit-fichiers.md`, décision de Claude), qui a plusieurs durées (10 ans pour les opérations, 5 ans pour la gestion des accès, `caisse-et-clotures.md`, « Conservation et effacements ») : la règle ne disait pas laquelle (C1.3).
+- Le journal des accès gardait ses lignes « aussi longtemps que le journal d'audit » (« E-mails, journal d'audit, téléchargements, fichiers reçus », décision de Claude), qui a plusieurs durées (10 ans pour les opérations, 5 ans pour la gestion des accès, « Caisse et clôtures », « Conservation et effacements ») : la règle ne disait pas laquelle (C1.3).
 - La CNIL recommande de garder les traces de journalisation « pendant une durée comprise entre six mois et un an » (délibération n° 2021-122, § 8) ; une durée plus longue se justifie pour un contrôle interne, au plus trois ans « dans les cas les plus courants » (§ 19), jamais par la seule prescription pénale ; aucune obligation légale lue ne demande plus.
 - Les traces d'authentification se gardent de six à douze mois par défaut (délibération n° 2025-019, § 3.7).
 - L'adresse IP des connexions s'efface déjà après un an (décision de l'éditeur) : un seul effacement pour la ligne et son adresse ; la preuve d'un geste reste avec le geste, à sa propre durée.
@@ -10861,7 +10861,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 1. Chaque entrée « Connexion » porte une date d'expiration d'un an, dans une catégorie à part du journal d'audit, dont la chaîne se coupe par le début ; la tâche quotidienne des effacements l'efface, filtrée par société.
 2. « Vos appareils et connexions » montre les 20 dernières connexions gardées du compte ; la date de la connexion précédente (`users.derniere_connexion_le`) reste le temps du compte.
 3. La phrase de la première connexion (R461) et la politique de confidentialité disent « un an ».
-4. Règles : `emails-audit-fichiers.md` (« L'adresse IP et le navigateur »), `caisse-et-clotures.md` (« Seules s'effacent ») ; `cahier/2`, `journal_audit`.
+4. Règles : « E-mails, journal d'audit, téléchargements, fichiers reçus » (« L'adresse IP et le navigateur »), « Caisse et clôtures » (« Seules s'effacent ») ; `cahier/2`, `journal_audit`.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10880,9 +10880,9 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Quel compte du plan comptable général porte chaque type de charge de la liste de PILIQI, quel type prend une charge importée d'une facture reçue ou d'un justificatif, et que reprend le registre des achats d'un micro-entrepreneur en franchise en base (QW15-16, QW15-17, QW15-19 et QW15-20 de la page de revue W15) ?
 
 **Décision de Claude (20/12/2026).**
-- QW15-17, option a : 28 types, chacun avec son compte (`charges-et-tva.md`, « La liste de PILIQI compte ») ; « Véhicule de tourisme (achat, location, entretien) » est coupé en « Location d'un véhicule de tourisme » (`6135`) et « Entretien d'un véhicule de tourisme » (`6155`), l'achat passant par une ligne « Immobilisation » ; « Impôts et taxes » (`635`) s'ajoute.
-- QW15-16, option a : « Importer en charge » demande le type, prérempli (facture de PILIQI : « Abonnements et logiciels » ; sinon le type de la dernière charge validée du même fournisseur, parmi les charges que la personne voit ; sinon rien) (`facture-electronique.md`, « Importer en charge »).
-- QW15-20, option a : en franchise en base, le registre des achats reprend aussi toutes les autres charges validées et leurs avoirs (`emails-audit-fichiers.md`, « Le livre des recettes porte »).
+- QW15-17, option a : 28 types, chacun avec son compte (« Charges et TVA », « La liste de PILIQI compte ») ; « Véhicule de tourisme (achat, location, entretien) » est coupé en « Location d'un véhicule de tourisme » (`6135`) et « Entretien d'un véhicule de tourisme » (`6155`), l'achat passant par une ligne « Immobilisation » ; « Impôts et taxes » (`635`) s'ajoute.
+- QW15-16, option a : « Importer en charge » demande le type, prérempli (facture de PILIQI : « Abonnements et logiciels » ; sinon le type de la dernière charge validée du même fournisseur, parmi les charges que la personne voit ; sinon rien) (« Facture électronique (SUPER PDP) », « Importer en charge »).
+- QW15-20, option a : en franchise en base, le registre des achats reprend aussi toutes les autres charges validées et leurs avoirs (« E-mails, journal d'audit, téléchargements, fichiers reçus », « Le livre des recettes porte »).
 - QW15-19 reste ouverte : l'eau garde le mois de la pièce (décision de l'éditeur), alors que le BOFiP la traite comme l'électricité et le gaz, au mois de la fin de la période ou du paiement d'une mensualité.
 
 **Pourquoi**
@@ -10896,7 +10896,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Plan de comptes ANC 2026 et 2025, règlement ANC n° 2014-03 consolidé au 01/01/2026 : lus sur anc.gouv.fr le 20/12/2026.
 - BOI-TVA-BASE-20-40, § 40 à 80, et BOI-TVA-DECLA-40-10-20, § 290 : lus sur bofip.impots.gouv.fr le 20/12/2026.
-- CGI, art. 269 et 286, II, 1 ; code de commerce, L. 123-28 : vus par extraits seulement, Légifrance refusant la lecture automatique ; à relire au lot qui les code (`lois-a-relire.md`, S067).
+- CGI, art. 269 et 286, II, 1 ; code de commerce, L. 123-28 : vus par extraits seulement, Légifrance refusant la lecture automatique ; à relire au lot qui les code (« Lois à relire avant leur lot », S067).
 
 **Questions au professionnel**
 
@@ -10930,7 +10930,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 - BOI-TVA-DECLA-20-20-60-10 et BOI-TVA-DECLA-20-20-60-20, § 10 à 190 ; BOI-TVA-DECLA-30-10-15 ; BOI-TVA-DECLA-30-20-10-10, § 40 : lus sur bofip.impots.gouv.fr le 20/12/2026.
 - Fiches focus de l'inscription et de la déclaration au guichet unique, mises à jour du 06/11/2025, et page « Je m'inscris au service du guichet unique de TVA » : lues sur impots.gouv.fr le 20/12/2026.
 - Guide de l'OSS de la Commission européenne révisé au 01/01/2027 (juillet 2026), parties 3 à 5 et question 12 : lu sur vat-one-stop-shop.ec.europa.eu le 20/12/2026.
-- Règlement d'exécution (UE) n° 282/2011, art. 57 quinquies, 57 octies, 58, 61 et 63 quater : lus à travers le BOFiP seulement, EUR-Lex refusant la lecture automatique ; à relire au lot (`guichet-unique-oss.md`, « Lois à relire avant le lot »).
+- Règlement d'exécution (UE) n° 282/2011, art. 57 quinquies, 57 octies, 58, 61 et 63 quater : lus à travers le BOFiP seulement, EUR-Lex refusant la lecture automatique ; à relire au lot (« Guichet unique OSS », « Lois à relire avant le lot »).
 - CIBS L. 216-30, 2°, renvoie à « l'article L. 211-140 » (ventes à distance de biens importés) là où L. 211-139 (ventes à distance intra-européennes) semble visé : à relire.
 
 **Questions au professionnel**
@@ -10956,7 +10956,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 - Le taux est celui du pays de consommation au jour de l'exigibilité (directive 2006/112/CE, art. 93 et 94) ; la TEDB est la base commune que les pays remplissent et à laquelle le guide de l'OSS renvoie.
 - PILIQI ne range pas les produits dans les catégories de taux réduits de 27 pays : l'établissement, qui connaît ses produits, choisit ; le taux normal est le choix le plus sûr.
-- Garder le hors taxe suit la règle d'une vente exonérée (`prix-et-tva.md`, « Ventes exonérées et franchise ») : même calcul, même marge partout.
+- Garder le hors taxe suit la règle d'une vente exonérée (« Prix et TVA des ventes », « Ventes exonérées et franchise ») : même calcul, même marge partout.
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -10982,7 +10982,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Pourquoi**
 
 - La TVA du guichet est une dette envers le pays du client, payée par la DGFiP : elle relève des taxes collectées (`4457`), pas d'une créance (`4673`).
-- La notice de la CA3 (n° 50449#29) a une ligne pour ces ventes (E3), que nos règles laissaient vide (`declaration-de-tva.md`, « E3 reste vide »).
+- La notice de la CA3 (n° 50449#29) a une ligne pour ces ventes (E3), que nos règles laissaient vide (« Déclaration de TVA », « E3 reste vide »).
 
 **Ce sur quoi repose la décision (à confirmer)**
 
@@ -11040,289 +11040,289 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 
 | Code | Sujet | Décision | Règles | État |
 |---|---|---|---|---|
-| LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | `achats-et-stock.md`, `cabinets.md` | Réponse en attente |
-| LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | `achats-et-stock.md`, `prix-et-tva.md` | Réponse en attente |
-| LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | `achats-et-stock.md` | Réponse en attente |
-| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | `prix-et-tva.md`, `achats-et-stock.md`, `documents-de-vente.md` | Réponse en attente |
-| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | `outillage.md`, `caisse-et-clotures.md`, `equipe-du-cabinet.md` | Réponse en attente |
-| S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | `cabinets.md`, `isolation-et-lectures.md` | Réponse en attente |
-| S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | `prix-et-tva.md` | Réponse en attente |
-| S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | `documents-de-vente.md`, `outillage.md`, `societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Réponse en attente |
-| S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `societe-et-etablissements.md` | Réponse en attente |
-| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | `caisse-et-clotures.md` | Réponse en attente |
-| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | `charges-et-tva.md` | Réponse en attente |
-| S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | `tva-exigible-et-regimes.md`, `charges-et-tva.md`, `facture-electronique.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | `tva-exigible-et-regimes.md`, `documents-de-vente.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | `achats-et-stock.md` | Réponse en attente |
-| S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface dix ans après l'inscription, le jour anniversaire ; la ligne reste | `achats-et-stock.md`, `caisse-et-clotures.md` | Réponse en attente |
-| S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | `achats-et-stock.md`, `prix-et-tva.md` | Réponse en attente |
-| S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | `achats-et-stock.md`, `prix-et-tva.md` | Réponse en attente |
-| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | `achats-et-stock.md` | Réponse en attente |
-| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | `emails-audit-fichiers.md` | Réponse en attente |
-| D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | `caisse-et-clotures.md` | Réponse en attente |
-| D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | `facture-electronique.md`, `prix-et-tva.md` | Réponse en attente |
-| D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | `societe-et-etablissements.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | `prix-et-tva.md`, `catalogue.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | `prix-et-tva.md`, `emails-audit-fichiers.md`, `hebergement-chantiers-location.md` | Réponse en attente |
-| D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md`, `hebergement-chantiers-location.md` | Réponse en attente |
-| D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | `prix-et-tva.md` | Réponse en attente |
-| D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | `prix-et-tva.md`, `documents-de-vente.md`, `charges-et-tva.md` | Réponse en attente |
-| D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | `societe-et-etablissements.md`, `achats-et-stock.md` | Réponse en attente |
-| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `documents-de-vente.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `charges-et-tva.md`, `facture-electronique.md`, `outillage.md`, `tableau-de-bord.md` | Réponse en attente |
-| D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | `emails-audit-fichiers.md` | Réponse en attente |
-| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | `inscription-et-verification.md`, `societe-et-etablissements.md` | Réponse en attente |
-| D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | `societe-et-etablissements.md`, `cabinets.md` | Réponse en attente |
-| D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | `catalogue.md`, `societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `documents-de-vente.md` | Réponse en attente |
-| EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | `cabinets.md` | Réponse en attente |
-| EQ2 | Professionnel à accès partiel | Jamais signataire dans PILIQI | `cabinets.md` | Réponse en attente |
-| EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | `cabinets.md` | Réponse en attente |
-| EQ4 | Ratio de quinze comptables | Un avis au propriétaire, jamais un refus | `cabinets.md` | Réponse en attente |
-| EQ5 | Conservation anti-blanchiment | Dix ans pour le dossier de travail ; la vigilance cinq ans après la fin de la relation, puis effacée (R184) | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Réponse en attente |
-| EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | `cabinets.md`, `comptes-et-equipe.md` | Réponse en attente |
-| EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | `cabinets.md`, `comptes-et-equipe.md` | Réponse en attente |
-| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | `equipe-du-cabinet.md`, `declaration-de-tva.md` | Réponse en attente |
-| EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | `cabinets.md` | Réponse en attente |
-| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | `cabinets.md`, `connexion-et-securite.md` | Réponse en attente |
-| EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | `cabinets.md` | Réponse en attente |
-| EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | `equipe-du-cabinet.md`, `isolation-cabinets.md` | Réponse en attente |
-| EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | `cabinets.md` | Réponse en attente |
-| EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | `cabinets.md`, `isolation-et-lectures.md` | Réponse en attente |
-| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | `equipe-du-cabinet.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `echanges-cabinet-client.md` | Réponse en attente |
-| R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | `prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md`, `hebergement-chantiers-location.md` | Réponse en attente |
-| R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | `territoires-et-ventes-hors-de-france.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | `caisse-et-clotures.md` | Réponse en attente |
-| R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | `societe-et-etablissements.md`, `inscription-et-verification.md` | Réponse en attente |
-| R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | `comptes-et-equipe.md`, `ecrans.md` | Réponse en attente |
-| R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | `connexion-et-securite.md` | Réponse en attente |
-| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | `connexion-et-securite.md` | Réponse en attente |
-| R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | `connexion-et-securite.md`, `inscription-et-verification.md` | Réponse en attente |
-| R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | `documents-de-vente.md`, `paiements-et-avoirs.md`, `achats-et-stock.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | `achats-et-stock.md`, `prix-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | `facture-electronique.md` | Réponse en attente |
-| R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | `prix-et-tva-des-achats.md` | Réponse en attente |
-| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md` | Réponse en attente |
-| R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | `charges-et-tva.md` | Réponse en attente |
-| R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | `charges-et-tva.md`, `cabinets.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | `charges-et-tva.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | `inscription-et-verification.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | `comptes-et-equipe.md`, `connexion-et-securite.md`, `inscription-et-verification.md`, `ecrans.md` | Réponse en attente |
-| R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | `comptes-et-equipe.md`, `inscription-et-verification.md` | Réponse en attente |
-| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | `emails-audit-fichiers.md`, `inscription-et-verification.md`, `comptes-et-equipe.md`, `connexion-et-securite.md` | Réponse en attente |
-| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | `ecrans.md`, `connexion-et-securite.md` | Réponse en attente |
-| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | `connexion-et-securite.md`, `developpement.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | `connexion-et-securite.md` | Réponse en attente |
-| R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | `tva-exigible-et-regimes.md` | Réponse en attente |
-| R31 | Franchise perdue à une date passée | Deux déclarations (année en cours : date du dépassement ; année précédente : 1er janvier) ; documents émis depuis listés, jamais recalculés | `societe-et-etablissements.md` | Réponse en attente |
-| R32 | Option pour la TVA en franchise, retour à la franchise | Effet le premier jour du mois de la déclaration, engagement jusqu'au 31 décembre de l'année qui suit, retour après dénonciation ; retour après une perte quand l'année précédente est sous les plafonds | `societe-et-etablissements.md` | Réponse en attente |
-| R33 | Date de fin de l'exercice en cours | Gardée pour le premier exercice et l'exercice ouvert en 2026 ; régime et rythme choisis dès janvier 2027, première CA3 après la clôture | `caisse-et-clotures.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R34 | Versions des règles fiscales | Changements datés avec leurs textes ; application d'elle-même à la date ; version programmée annulable avant sa date ; loi rétroactive sans recalcul, documents listés | `developpement.md` ou `outillage.md`, `ecrans.md` | Réponse en attente |
-| R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | `developpement.md`, `cahier/2` | Réponse en attente |
-| R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | `societe-et-etablissements.md` | Réponse en attente |
-| R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | `charges-et-tva.md` | Réponse en attente |
-| R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | `connexion-et-securite.md`, `comptes-et-equipe.md`, `emails-audit-fichiers.md`, `ecrans.md` | Réponse en attente |
-| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | `cabinets.md`, `emails-audit-fichiers.md`, `inscription-et-verification.md` | Réponse en attente |
-| R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | `caisse-et-clotures.md` | Réponse en attente |
-| R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | `documents-de-vente.md`, `catalogue.md` | Réponse en attente |
-| R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | `catalogue.md`, `documents-de-vente.md`, `facture-electronique.md` | Réponse en attente |
-| R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | `catalogue.md`, `documents-de-vente.md` | Réponse en attente |
-| R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | `catalogue.md`, `prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`, `documents-de-vente.md` | Réponse en attente |
-| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | `catalogue.md` | Réponse en attente |
-| R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | `catalogue.md`, `facture-electronique.md`, `achats-et-stock.md` | Réponse en attente |
-| R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | `catalogue.md` | Réponse en attente |
-| R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | `catalogue.md` | Réponse en attente |
-| R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `prix-et-tva.md` | Réponse en attente |
-| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R52 | Valider une facture d'achat | Numéro et date du fournisseur exigés ; aide sur les mentions ; brouillon reçu refusé jamais validé, contesté pas tant qu'il l'est ; facture validée corrigée par un avoir | `achats-et-stock.md`, `facture-electronique.md` | Réponse en attente |
-| R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | `achats-et-stock.md`, `prix-et-tva-des-achats.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | `prix-et-tva.md`, `catalogue.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R55 | Facture d'achat en double | Refus dans l'établissement par la base sur le numéro sans la casse ; avertissement sur un numéro qui lui ressemble ; doublons entre établissements et avec une charge dans l'« À faire » de la société | `achats-et-stock.md`, `charges-et-tva.md`, `tableau-de-bord.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | `catalogue.md`, `prix-et-tva.md`, `documents-de-vente.md` | Réponse en attente |
-| R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `achats-et-stock.md` | Réponse en attente |
-| R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | `caisse-et-clotures.md`, `documents-de-vente.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | `catalogue.md`, `documents-de-vente.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | `paiements-et-avoirs.md` | Réponse en attente |
-| R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | `caisse-et-clotures.md` | Réponse en attente |
-| R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | `documents-de-vente.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R63 | Numéroter et émettre un devis | Numéro et date à la première émission, par e-mail ou « Émettre » ; numéro gardé ; brouillon « sans valeur d'offre » ; devis émis traité comme envoyé | `documents-de-vente.md` | Réponse en attente |
-| R64 | Mentions d'un devis à un particulier | Date ou délai d'exécution, validité, médiateur ; métiers à devis réglementé en limites connues | `documents-de-vente.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Réponse en attente |
-| R65 | Accepter un devis en ligne | Deux temps ; « Accepter le devis avec obligation de paiement » ; étapes, langue, conservation ; PDF dès la première visite | `documents-de-vente.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R66 | Se rétracter en ligne | « Renoncer au contrat ici » pendant le délai ; accusé de réception ; « Rétracté » ; rendre dans les quatorze jours ; exclusions de L. 221-28 | `documents-de-vente.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R67 | Devis signé hors de l'établissement | Case sur tout devis à un particulier ; aucun paiement avant la fin du septième jour, sauf urgence demandée | `documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R68 | Réponse notée par l'établissement | Forme, date, signataire, document signé ; caduque après la validité ; avertissement au-delà de 1 500 € | `documents-de-vente.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R69 | Retirer ou changer une offre | Permis avec avertissement et trace ; client informé ; devis accepté jamais changé seul | `documents-de-vente.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R70 | Envoi par e-mail | Accord tacite, case « Préfère recevoir ses factures sur papier » ; PDF, empreinte et avis de remise gardés ; aucun pistage | `emails-audit-fichiers.md`, `catalogue.md` | Réponse en attente |
-| R71 | Preuves d'exonération | Liste fermée par nature, une seule preuve de remplacement pour l'export ; déclaration de l'acquéreur au plus tard le 10 du mois qui suit, modèle prérempli ; état gardé à côté de la facture ; DAE en limite connue | `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R72 | Détaxe | Bordereau de plusieurs tickets sur trois jours ; avertissement à 100 € TTC ou moins ; visa au plus tard le dernier jour du troisième mois | `territoires-et-ventes-hors-de-france.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R73 | Ventes dans l'Union | Liste mensuelle par numéro de TVA du client, au mois d'exigibilité, avoirs compris, téléchargeable, jamais déposée ; lecture permise à qui voit la TVA de la société ; EMEBI en limite connue | `territoires-et-ventes-hors-de-france.md`, `charges-et-tva.md`, `isolation-et-lectures.md`, `societe-et-etablissements.md`, `tableau-de-bord.md` | Réponse en attente |
-| R74 | Taxe de séjour : qui la paie, taxes additionnelles, barème, nature | Domiciliés non assujettis ; taxes additionnelles du référentiel proposées par département et confirmées ; contrôle au barème de l'année ; dix natures ; part d'hébergement d'une formule | `hebergement-chantiers-location.md`, `catalogue.md`, `outillage.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R75 | État de la taxe de séjour et reversement | Contenu de L. 2333-34, III ; période du document émis ; avoir dans sa période ; dates de la délibération ; plateforme hors du montant ; départ sans paiement signalé au maire avec la demande au juge | `hebergement-chantiers-location.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R76 | Location meublée, chambre d'hôtes, meublé de tourisme | Taux de l'hébergement avec trois des quatre prestations (un séjour plus long garde ce taux), sinon exonérée ; taxe de séjour due ; numéro de déclaration | `hebergement-chantiers-location.md` | Réponse en attente |
-| R77 | Réservation non honorée | Prix de la prestation réservée, facture « Réservation non honorée » au taux de la prestation, sans taxe de séjour ; aucune arrhe | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R78 | Mention de certification des travaux | Modèles du BOFiP datés, au référentiel ; deux mentions pour deux taux ; acompte au taux réduit ; correction de bonne foi ; trois cas sans certification, chacun avec sa mention | `hebergement-chantiers-location.md`, `outillage.md` | Réponse en attente |
-| R79 | Attestation d'assurance décennale jointe | Attestations déposées par la société, désignées par établissement ; jointes aux devis et factures des travaux soumis ; refus sans attestation en vigueur | `hebergement-chantiers-location.md`, `isolation-et-lectures.md`, `catalogue.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Réponse en attente |
-| R80 | Chantier : avenants, réception, opposition | Avenant = devis rattaché ; réception avec ou sans réserves, échéance un an après ; opposition qui suspend ; caution, consignation | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | `hebergement-chantiers-location.md`, `paiements-et-avoirs.md`, `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R82 | E-reporting : période, rythme, échéances, total du SIREN | Clôture du jour source ; périodes du SIREN selon le régime daté (décade, mois, bimestre) ; échéances de 41 septies M et P ; total du SIREN dans l'espace de la société seulement ; rectification de toute la période | `facture-electronique.md`, `tva-exigible-et-regimes.md`, `isolation-et-lectures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R83 | Date de l'obligation d'émettre, connexion tardive, sanctions | Taille déclarée ; émission au 01/09/2026 ou au 01/09/2027 ; anticipation ; « À faire » ; sanctions dites, sans calcul | `facture-electronique.md`, `societe-et-etablissements.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | `facture-electronique.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R85 | Cycle de vie, rejet, refus | Statuts obligatoires suivis, facultatifs montrés ; ROUTAGE_ERR retransmise sans changement ; rejet 251 corrigé par la plateforme ; refus motivé et définitif, contestation | `facture-electronique.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | `facture-electronique.md` | Réponse en attente |
-| R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | `facture-electronique.md`, `outillage.md`, `territoires-et-ventes-hors-de-france.md` | Réponse en attente |
-| R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | `facture-electronique.md`, `hebergement-chantiers-location.md` | Réponse en attente |
-| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | `paiements-et-avoirs.md`, `tva-exigible-et-regimes.md`, `caisse-et-clotures.md`, `facture-electronique.md`, `documents-de-vente.md` | Réponse en attente |
-| R90 | Lignes de la CA3 que PILIQI remplit | Chaque montant sur la ligne de la notice en vigueur (cadre A, 08 à 32, TD), table datée relue à chaque notice ; lignes vides dites ; ligne 19 des immobilisations ; ligne 29 depuis l'annexe 3310 A saisie par le cabinet | `charges-et-tva.md` | Réponse en attente |
-| R91 | Avoirs, contre-passations, avoirs fournisseur et retards sur la CA3 | Avoir fournisseur, extourne et prorata en baisse en 15, prorata en hausse en 21 ; retards en 5B et en 21 (délai de l'art. 208), texte du cadre de correspondance ; avoirs et contre-passations des clients en B5, F8 et 21 | `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R92 | Nature de l'autoliquidation d'une charge | Quatre cas (A3, B2 et 17, B4, A2) ; un bien de l'Union est une acquisition intracommunautaire | `charges-et-tva.md` | Réponse en attente |
-| R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | `tableau-de-bord.md`, `charges-et-tva.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R94 | Écritures de la société | Ajout seul ; numérotées par journal et par exercice dans l'ordre de validation ; brouillard pour les saisies ; mois figé au plus tard le dernier jour du mois suivant ; opération tardive au premier jour ouvert avec sa date de survenance | `comptabilite.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md`, `tableau-de-bord.md` | Réponse en attente |
-| R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; aucun plan personnalisable (R170) | `comptabilite.md` | Réponse en attente |
-| R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4684` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | `comptabilite.md`, `developpement.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | `comptabilite.md`, `cabinets.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | `comptabilite.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | `comptabilite.md`, `tableau-de-bord.md` | Réponse en attente |
-| R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | `comptabilite.md` | Réponse en attente |
-| R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros | `comptabilite.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | `caisse-et-clotures.md` | Réponse en attente |
-| R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif | `comptabilite.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R104 | Personne morale, entrepreneur individuel, mesure de protection | Qualité de la personne qui vend ; représentant d'une personne morale et sa pièce ; identité de l'entrepreneur individuel ; mesure de protection facultative | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R105 | Vendeur mineur | Case obligatoire, jamais cochée d'avance ; consentement exprès du parent ou du tuteur, présent et identifié ; refus sinon ; vaut aussi pour un dépôt | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R106 | Échange, reprise, don | Nature de l'opération ; estimation hors achat et reprise ; reprise au prix convenu, mode « Reprise » qui règle une vente dans les sept jours ; don et échange à 0 € | `livre-de-police-et-occasion.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R107 | Numéro d'ordre apparent | Étiquette imprimée dans le navigateur, sans identité ni prix, son code-barres lu à la caisse | `livre-de-police-et-occasion.md`, `paiements-et-avoirs.md` | Sans objet |
-| R108 | Registre tenu dans PILIQI : intégrité, consultations, présentation | Empreintes chaînées, celle de l'identité à part ; consultations journalisées, gardées un an ; « Présenter le livre » avec la chaîne vérifiée | `livre-de-police-et-occasion.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R109 | Déménagement | « À faire » de la déclaration de R. 321-2 ; « Déclaration faite le … » et son récépissé ; rappel à l'ouverture d'un livre dans un autre établissement | `livre-de-police-et-occasion.md`, `societe-et-etablissements.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R110 | Achat pour la matière | Matière, poids, titre ; chèque barré ou virement au nom de la personne qui vend ; jamais sur la marge ; achats de métaux de l'année téléchargés | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R111 | Bien rénové, bien neuf | Case « Rénové ou transformé » qui passe l'objet au régime général ; avertissement sur « Neuf, jamais utilisé » | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R112 | Vente hors de France sur la marge | Ni vente à distance ni livraison intracommunautaire ; hors cumul et hors OSS ; export exonéré avec ses preuves ; pas de détaxe | `territoires-et-ventes-hors-de-france.md`, `prix-et-tva.md` | Réponse en attente |
-| R113 | Lot sur la marge d'un revendeur | Motif de l'absence de TVA ; mention de la marge exigée ; sinon acquisition intracommunautaire pour un fournisseur de l'Union | `livre-de-police-et-occasion.md` | Réponse en attente |
-| R114 | Chiffre d'affaires d'une ligne sur la marge | TTC moins la TVA de la marge, gardé ; totaux, marge brute, comptes ; prix entier dans la franchise ; chiffre d'affaires dans le seuil du rythme de la CA3 | `prix-et-tva.md`, `tableau-de-bord.md`, `comptabilite.md`, `developpement.md`, `tva-exigible-et-regimes.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R115 | Copie privée d'un objet d'occasion | Champ permis, vide par défaut ; dans le TTC et la marge ; redevable non dit ; barème de la décision n° 23 | `catalogue.md`, `prix-et-tva.md` | Réponse en attente |
-| R116 | Dépôt-vente | Contrat ; facture d'achat de la somme due à la vente, sans autre entrée au stock ; avoir ; règlement noté ; prolongation ; restitution numérotée ; échéance | `livre-de-police-et-occasion.md`, `prix-et-tva.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `comptabilite.md`, `developpement.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R117 | Globalisation | Réglage de toute la société ; période de la CA3 ; relevé par taux ; achats retirés à l'export et au régime général ; aucune restitution ; régularisation annuelle sur la variation du stock, dans les achats de l'année suivante ; sortie à relire | `prix-et-tva.md`, `isolation-et-lectures.md`, `developpement.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R118 | Limites connues de l'occasion | Registre des métaux précieux, or, blanchiment, véhicules, armes, manifestation, IMEI volés, certificat d'art ; avertissement à 10 000 € | `societe-et-etablissements.md` | Réponse en attente |
-| R119 | Monnaie et langue des documents de vente | L'euro seul, sans colonne `devise` ; le français seul, hors le modèle de déclaration de l'acquéreur | `territoires-et-ventes-hors-de-france.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R120 | Marchandise reçue avant la facture | Achat « Facture à recevoir » validé à la réception, au coût attendu, sans TVA ; facture notée ensuite, TVA à sa date, coût corrigé | `achats-et-stock.md`, `tva-exigible-et-regimes.md` | Réponse en attente |
-| R121 | Historique du prix de vente | Onglet « Prix » en ajout seul ; prix le plus bas des 30 derniers jours | `catalogue.md` | Réponse en attente |
-| R140 | Charge immobilisée | Case « Immobilisation » (et « Immeuble ») sur la ligne de charge, TVA en ligne 19 ; régularisation annuelle d'une société mixte rappelée sur la carte du prorata, jamais calculée | `charges-et-tva.md` | Réponse en attente |
-| R170 | Plan de comptes | PCG en vigueur, subdivisions de PILIQI et comptes auxiliaires seulement ; aucun compte propre à une société ; compte inconnu d'un bilan d'ouverture rangé sur un compte de PILIQI | `comptabilite.md` | Réponse en attente |
-| R171 | Transmission de la liasse | Jamais transmise par PILIQI ; voie de dépôt dite selon le régime (EFI ou EDI au simplifié, EDI au réel normal) | `comptabilite.md` | Réponse en attente |
-| R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | `comptabilite.md` | Réponse en attente |
-| R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | `comptabilite.md`, `cabinets.md`, `isolation-et-lectures.md`, `connexion-et-securite.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | `cabinets.md`, `comptabilite.md` | Réponse en attente |
-| R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | `declaration-de-tva.md`, `inscription-et-verification.md`, `equipe-du-cabinet.md` | Réponse en attente |
-| R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | `cabinets.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Réponse en attente |
-| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | `equipe-du-cabinet.md`, `connexion-et-securite.md` | Réponse en attente |
-| R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | `equipe-du-cabinet.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | `inscription-et-verification.md`, `declaration-de-tva.md` | Réponse en attente |
-| R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | `livre-de-police-et-occasion.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | `emails-audit-fichiers.md`, `cabinets.md`, `isolation-cabinets.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Réponse en attente |
-| R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | `cabinets.md` | Réponse en attente |
-| R220 | Échanges entre le comptable et la société : durée, et ce que chacun garde | Dix ans à compter de l'écriture, sans purge ; le cabinet garde sa production, la société ses dépôts, les questions sur ses pièces et ses échanges avec l'expert-comptable déclaré ; membre retiré sans lecture, nom gardé ; nouveau cabinet sans lecture du précédent | `echanges-cabinet-client.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Réponse en attente |
-| R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | `echanges-cabinet-client.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptes-et-equipe.md` | Réponse en attente |
-| R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | `emails-audit-fichiers.md` | Sans objet |
-| R223 | Avis et relance d'un échange | Cloche et e-mail sans texte ni pièce ; relance à la main, une par jour et par échange, jamais d'elle-même ; pour l'expert-comptable déclaré, avis de PILIQI dans les plafonds de la société | `echanges-cabinet-client.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | `echanges-cabinet-client.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R240 | Pièce de chaque écriture saisie | Validation refusée sans pièce : document de PILIQI, fichier reçu, opération bancaire ou pièce interne numérotée par exercice ; brouillard permis sans pièce | `comptabilite.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `production-comptable-du-cabinet.md` | Réponse en attente |
-| R241 | Compte d'attente `4711` | Mise en attente par un geste et un motif ; « À faire » après la fin du mois qui suit ; clôture refusée tant qu'il n'est pas soldé, de même dans un dossier | `comptabilite.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `production-comptable-du-cabinet.md` | Réponse en attente |
-| R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | `facture-electronique.md`, `achats-et-stock.md`, `charges-et-tva.md`, `comptabilite.md` | Réponse en attente |
-| R244 | Brouillard, équilibre, validation | Brouillard libre ; validation : deux lignes, équilibre au centime, comptes valides, auxiliaires, pièce, période ouverte ; brouillard d'un autre par qui peut valider | `comptabilite.md`, `production-comptable-du-cabinet.md` | Réponse en attente |
-| R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité de patient ; jamais la source du FEC | `production-comptable-du-cabinet.md` | Réponse en attente |
-| R246 | FEC d'un dossier du cabinet | Tableau de l'A. 47 A-1 selon le client : dix-huit champs, ou vingt et un (bénéfices agricoles) et vingt-deux (bénéfices non commerciaux) en comptabilité de trésorerie ; date et mode du règlement toujours remplis | `production-comptable-du-cabinet.md` | Réponse en attente |
-| R247 | Compte de nature des ventes | `701` articles fabriqués ou préparés, `704` services d'un établissement « Chantiers », `706` autres services, `707` marchandises | `comptabilite.md` | Réponse en attente |
-| R248 | Mois d'un dossier du cabinet | Figés pour toujours, comme ceux de la société ; aucune clôture provisoire ; verrou de travail réversible avant | `production-comptable-du-cabinet.md` | Réponse en attente |
-| R260 | CA3 rejetée, remplacée ou rectifiée | Rejetée : motif, accord à redonner, rien de copié, aucun délai de plus ; avant la date limite de substitution, nouveau dépôt qui remplace ; après, rectificative complète liée, nouvel accord, trop-versé remboursé par le service ; seuil de 4 000 € des omissions de recettes d'une CA3 débitrice d'un exercice antérieur | `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R261 | Paiement de la TVA due | Télérèglement joint à la CA3 télétransmise ; un à trois comptes de paiement des impôts de la société, enregistrés par le propriétaire, lus par leurs quatre derniers chiffres, choisis dans son accord ; prélèvement à l'échéance ; PILIQI ne déplace aucun fonds | `declaration-de-tva.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R262 | Échéances des déclarations | Calendrier fiscal, référentiel du site par millésime, date légale et date publiée, « à confirmer » ; à faire, faite, sans objet ; montants seulement déclarés ou remis ; « À faire » du chef de mission ; remise à la société | `production-comptable-du-cabinet.md`, `outillage.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptabilite.md`, `cabinets.md`, `tableau-de-bord.md`, `developpement.md` | Réponse en attente |
-| R263 | Lettre de mission | Contenu de l'art. 151 et de la NP 2300, versions figées, signataire puis propriétaire du client avec la double authentification, client hors de PILIQI en PDF ; sans elle, ni télétransmission ni attestation | `equipe-du-cabinet.md`, `isolation-cabinets.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md` | Réponse en attente |
-| R264 | Facture d'honoraires | Facture ordinaire de l'établissement de facturation, série « FAC » ; mention du tableau de l'Ordre ; « Honoraires à facturer » propose, un compte autorisé émet ; prélèvement hors de PILIQI, noté ; impayé relancé, rien de bloqué | `production-comptable-du-cabinet.md`, `equipe-du-cabinet.md`, `cabinets.md`, `isolation-cabinets.md`, `developpement.md` | Réponse en attente |
-| R265 | Livrables, approbation et dépôt | Arrêté, visa 3, attestation, « Remettre au client » copié dans la société et figé ; liasse et comptes déposés hors de PILIQI, dépôt noté avec son accusé ; rappel d'approbation et de dépôt depuis « Arrêter les comptes » ; Q17.7 ouverte | `production-comptable-du-cabinet.md`, `comptabilite.md`, `tableau-de-bord.md`, `equipe-du-cabinet.md`, `isolation-cabinets.md` | Réponse en attente |
-| R280 | Pièces de paie | Paie faite hors de PILIQI, aucun bulletin calculé ni remis ; pièces, montants des salariés et totaux du dépôt par mois et établissement employeur ; dépôt et lecture bornés aux établissements ouverts ; propriétaire du cabinet : totaux et état des DSN ; absence sans motif médical ; dix ans, cinq au moins pour le double, six pour la DSN | `missions-du-cabinet.md`, `comptes-et-equipe.md`, `cabinets.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `developpement.md`, `caisse-et-clotures.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R281 | DSN | Le 5 ou le 15, jour ouvrable suivant ; due même sans salaire ; à déposer, déposée, rejetée, par établissement employeur ; dépôt noté au titre du mandat du signataire ; « À faire » du gestionnaire de paie et du signataire ; les organismes prélèvent ; canal : Q18.2 ouverte | `missions-du-cabinet.md`, `tableau-de-bord.md`, `cabinets.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R282 | Approbation et décisions des associés | Six mois (SARL, SA, associé unique), statuts (autre SAS) ; dépôt des comptes signés qui vaut approbation ; consultation écrite si les statuts la prévoient ; ni registre ni signature dans PILIQI ; décision signée déposée ; avertissement le délai passé ; Q17.7 ouverte | `missions-du-cabinet.md`, `comptabilite.md`, `tableau-de-bord.md`, `isolation-cabinets.md` | Réponse en attente |
-| R283 | Dividendes, 2777, IFU | Réserve légale proposée ; décision, montant par associé, mise en paiement sous neuf mois ; 2777 au plus tard le 15 du mois qui suit, IFU au plus tard le 15/02 (ann. III, art. 49 D) ; montants notés, jamais calculés ; avertissement pour le dirigeant travailleur indépendant (L. 136-3, II, 2°) | `missions-du-cabinet.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md`, `isolation-cabinets.md` | Réponse en attente |
-| R284 | Estimation de l'impôt sur les sociétés | Travail du comptable ; taux réduit sur trois conditions cochées ; dispense, ou dernier acompte limité avec la case « minoration » (BOI-IS-DECLA-20-10), jamais à partir de 250 M€ ; avertissement des art. 1727 et 1731 ; remise lue sous « Impôts et taxes » | `missions-du-cabinet.md`, `comptabilite.md`, `isolation-cabinets.md`, `developpement.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R285 | Missions d'un dossier | Rôle, partage et lettre de mission ; propriétaire du cabinet : totaux seulement ; avertissement de l'art. 22, 2°, pour une mission juridique ou de conseil sans mission comptable ; paiement sous mandat noté, jamais fait | `missions-du-cabinet.md`, `cabinets.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R286 | Foyer fiscal dans le cabinet | Équipe du dossier foyer et propriétaire du cabinet, consultations tracées ; pièces, notes, échéances ; ni impôt calculé, ni inventaire du patrimoine, ni télétransmission ; Q18.4 ouverte | `missions-du-cabinet.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R287 | Paie et vie sociale dans la société, par établissement employeur | Lignes de la société cliente, gardées à la fin du lien ; travaux du cabinet remis en copie ; paie visant son établissement employeur ; cabinet, expert-comptable déclaré et autorisation « Paie » bornés aux établissements ouverts ou de la portée ; dépôt tardif refusé | `missions-du-cabinet.md`, `isolation-cabinets.md`, `isolation-et-lectures.md`, `comptes-et-equipe.md`, `cabinets.md`, `developpement.md` | Réponse en attente |
-| R288 | Conseil et déclarations complémentaires | Notes de conseil remises avec l'estimation ; attestation particulière comme un livrable ; secteurs particuliers hors du premier PILIQI, sauf la 2035 ; IFU, 2777, taxe sur les salaires, EMEBI : échéances notées, jamais préparées ni transmises | `missions-du-cabinet.md`, `isolation-cabinets.md` | Réponse en attente |
-| R300 | Casse, perte, vol, péremption, démarque inconnue | Fiche de casse à motif fermé ; TVA déduite moyenne reversée, sauf destruction justifiée, vol avec plainte, don admis, démarque inconnue d'un détaillant ; arrondie une fois à la validation ; ligne 15 de la CA3 ; `607` / `44574` au journal `AC` | `achats-et-stock.md`, `declaration-de-tva.md`, `comptabilite.md`, `developpement.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R301 | Don d'invendus | Motif « Don » ; sans reversement pour une association ou fondation reconnue d'utilité publique ou une banque alimentaire, sur attestation (ann. III, art. 84 B) ; « À faire » sans attestation ; coût au coût moyen pour la réduction d'impôt, jamais calculée | `achats-et-stock.md`, `tableau-de-bord.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R302 | Comptage et inventaire | Inventaire complet ou comptage partiel ; instant et auteur par ligne ; à plusieurs, sans écrasement ; sans la quantité du livre ; rappel à onze mois, urgent à douze ; état du stock daté ; dix ans | `achats-et-stock.md`, `tableau-de-bord.md`, `caisse-et-clotures.md`, `developpement.md` | Réponse en attente |
-| R303 | Import d'un fichier | CSV au modèle, 5 Mo, 20 000 lignes ; cellule lue comme du texte ; contrôle ligne par ligne, import partiel ; paquets de 500 en file d'attente ; inventaire d'ouverture en brouillon, jamais un produit ; articles fabriqués importés, menus exceptés | `catalogue.md`, `achats-et-stock.md`, `emails-audit-fichiers.md`, `paiements-et-avoirs.md`, `developpement.md` | Réponse en attente |
-| R304 | Données personnelles des fiches importées | Source déclarée ; rappel de l'article 14 du RGPD pour une autre entreprise ; origine gardée sur la fiche ; fichier effacé à trente jours, sauf l'inventaire d'ouverture appliqué | `catalogue.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R305 | Cession d'un établissement | Fenêtre : valeur, occasion, négatifs, dépôts, brouillons, phrases de TVA (E2), de publication, des salariés, de L. 141-2 et des délais ; « Cession en cours » par une tâche ; valeur remise au propriétaire, rien d'autre ; C19.12 ouverte (documents remis après la cession, phrase de la page TVA) | `achats-et-stock.md`, `societe-et-etablissements.md`, `paiements-et-avoirs.md`, `developpement.md` | Réponse en attente |
-| R306 | Transfert entre établissements | Deux fiches sans lien en base ; sortie au coût moyen sans TVA ; entrée par l'inventaire d'ouverture ou sur un produit déjà né ; même territoire confirmé ; aucun produit né d'un transfert | `achats-et-stock.md` | Réponse en attente |
-| R307 | Étiquettes de prix | Imprimées dans le navigateur, prix à l'unité de mesure avec une quantité nette ; quantités entières, aucune vente au poids ; arrêtés de 1987 et 1999 à relire | `catalogue.md`, `societe-et-etablissements.md` | Réponse en attente |
-| R308 | Objet d'occasion volé, perdu ou détruit | Sortie par une fiche de casse, mention datée au livre ; sans TVA à reverser s'il n'en a pas eu de déduite ; ni comptage ni transfert | `livre-de-police-et-occasion.md`, `achats-et-stock.md` | Réponse en attente |
-| R309 | Lots et dates limites | Aucun suivi ; péremption et rappel notés par la fiche de casse ; traçabilité à relire | `achats-et-stock.md` | Réponse en attente |
-| R320 | Documents joints à un achat | Fichiers reçus de la piste d'audit, gardés dix ans avec l'achat ; seulement sur un achat ou un avoir fournisseur ; jamais retirés après la validation ; jamais à la place de la pièce ; lus par le comptable avec l'achat ; n° du bon de commande | `achats-et-stock.md`, `emails-audit-fichiers.md`, `isolation-cabinets.md`, `cabinets.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R321 | Pièce en plusieurs fichiers, PDF signé, numérisation | Dix fichiers de 10 Mo dans leur ordre ; retrait gardé et marqué dans un brouillon ; copie lisible ajoutée, charge corrigée par « Corriger » ; signature gardée, jamais refusée ; format d'origine gardé ; page d'aide de la numérisation ; message de taille réécrit ; horodatage interne admis par le texte | `achats-et-stock.md`, `charges-et-tva.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R322 | Contact d'un fournisseur | Nom et fonction, sans liste ; intérêt légitime ; phrase d'information ; effacés trois ans après l'archivage ; changement journalisé sans sa valeur | `catalogue.md`, `caisse-et-clotures.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R323 | Compte bancaire d'un fournisseur | IBAN à clé contrôlée, chiffré, quatre derniers caractères, empreinte à clé de la société ; titulaire du RIB ; « PILIQI ne vérifie pas ce compte » ; « Comparer un IBAN » ; BT-84 comparé ; historique, IBAN effacé dix ans après ; vérification du bénéficiaire par la banque, règlement 2024/886 à confirmer | `catalogue.md`, `developpement.md`, `facture-electronique.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R324 | Fichier en contrôle, fichier refusé | Zone de contrôle lisible par personne ; accepté dans la transaction qui relit son document ; refusé effacé aussitôt, trace au journal d'audit ; antivirus muet deux minutes : refus ; lignes d'envoi effacées à 30 jours | `emails-audit-fichiers.md`, `caisse-et-clotures.md`, `developpement.md` | Sans objet |
-| R325 | Changement du compte d'un fournisseur | Double authentification et case d'appel ; « À confirmer » par le propriétaire quand un administrateur saisit, l'ancien compte en cours ; e-mail au propriétaire ; « Afficher l'IBAN » journalisé ; aucun fichier de virements | `catalogue.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `tableau-de-bord.md`, `isolation-et-lectures.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R326 | Document de la piste d'audit sur papier | Fichier gardé tel quel, PDF des photos sans signature ; l'aide ne dit jamais de jeter le papier d'un document de la piste d'audit autre qu'une facture (A. 102 B-1) | `emails-audit-fichiers.md`, `achats-et-stock.md` | Réponse en attente |
-| R340 | Demandes des personnes | Registre de la société dans « Données personnelles », échéance à un mois au même quantième, prolongation, réponse en PDF, aucune copie de pièce d'identité, effacées cinq ans après la réponse | `donnees-personnelles.md`, `caisse-et-clotures.md`, `tableau-de-bord.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R341 | Chaque droit | Export en CSV et PDF dans un ZIP ; rectification par un avoir ; anonymisation refusée tant qu'une facture est due, un devis envoyé sans réponse ou un brouillon ouvert ; limitation par motif ; entrepreneur individuel ; contact d'un client professionnel effacé à trois ans | `catalogue.md`, `donnees-personnelles.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R342 | Demande reçue par l'éditeur | Réponse de l'éditeur pour ses données ; transmission à la seule société désignée, sans recherche, avec une réponse qui ne dit pas si l'entreprise est sur PILIQI | `donnees-personnelles.md` | Réponse en attente |
-| R343 | Contrat de sous-traitance | Annexe des conditions générales ; clauses types 2021/915, clause 7.7 option 2 ; liste publique ; trente jours de préavis ; aucun sous-traitant hors de l'Union | `donnees-personnelles.md` | Réponse en attente |
-| R344 | Registres des traitements | Deux registres de l'éditeur ; registre prérempli de la société, en PDF, sans donnée d'une personne | `donnees-personnelles.md` | Réponse en attente |
-| R345 | Violation, du côté de la société | Avis en 24 heures, par étapes, gardé dans « Violations signalées » ; aucune autre société nommée ni comptée | `donnees-personnelles.md`, `developpement.md` | Réponse en attente |
-| R346 | Données protégées | NIR jamais lu ; aucune copie de pièce d'identité ; mineurs | `donnees-personnelles.md`, `missions-du-cabinet.md` | Réponse en attente |
-| R347 | Liste fermée des effacements | Cinq lignes nouvelles, dont les fichiers d'une charge ou d'un brouillon d'achat supprimés | `caisse-et-clotures.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R348 | Départ d'une société | « Résiliée · conservation légale », instruction du propriétaire, ligne de la société et de ses établissements gardée, attestation de départ | `donnees-personnelles.md`, `caisse-et-clotures.md`, `outillage.md` | Réponse en attente |
-| R349 | « Rémunérations » de l'administrateur d'une sélection | Ouverte à l'administrateur d'une sélection qui a « Paie », seule page des finances, pour ses établissements employeurs ; ni « Mon cabinet » ni les échanges « Paie » | `comptes-et-equipe.md`, `echanges-cabinet-client.md` | Réponse en attente |
-| R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | `donnees-personnelles.md`, `caisse-et-clotures.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md`, `developpement.md` | Réponse en attente |
-| R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | `donnees-personnelles.md` | Réponse en attente |
-| R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | `donnees-personnelles.md` | Réponse en attente |
-| R380 | Hors des services de paiement | L'argent au compte de l'établissement ; ordre et consentement sur la page du prestataire ; ni initiation, ni lecture de comptes, ni carte ; aucun agent | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R381 | Lien de paiement | Facture émise au restant dû positif ; un lien ouvert par facture, un an ; restant dû fixé au passage pour une heure ; enregistré à la confirmation ; attente et refus sans paiement ; uuid public et empreinte, sans unicité ; huitième jour après un devis signé hors de l'établissement | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R382 | Contestation, litige gagné, remboursement signalé, prélèvement | Contre-passation par PILIQI à toute date ; litige gagné, nouveau paiement ; remboursement signalé, note préparée ; aucun prélèvement SEPA (Q23.4 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md`, `tableau-de-bord.md` | Réponse en attente |
-| R383 | Frais et versement du prestataire | Aucun frais ni pénalité par le lien ; versement proposé contre `5118`, net en `512`, frais en charge ou en `4711` | `integrations-et-paiement-en-ligne.md`, `comptabilite.md` | Réponse en attente |
-| R384 | Données du paiement | Aucune carte, aucun IBAN, aucun script du prestataire ; notification gardée réduite, dix ans ou un an ; prestataire destinataire, hors de la liste des sous-traitants | `integrations-et-paiement-en-ligne.md`, `donnees-personnelles.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R385 | Compte Stripe de la société, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; nom lu et confirmé ; aucun secret gardé ; quinze mois de lecture après la coupure ; lien par qui peut encaisser, propriétaire compris | `integrations-et-paiement-en-ligne.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `caisse-et-clotures.md`, `developpement.md`, `donnees-personnelles.md` | Réponse en attente |
-| R386 | Trop-perçu d'un paiement en ligne | Enregistré en entier ; l'excédent s'impute sur les autres factures du client, puis reste à son crédit ; « À faire » (Q23.2 a) | `integrations-et-paiement-en-ligne.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R387 | Société en lecture seule, établissement fermé | Lien sans paiement jusqu'à la levée ; notifications des passages ouverts, contestations et litiges gagnés enregistrées ; remboursement signalé à la levée ; établissement fermé ou clôtures finales : notification gardée seulement (Q23.3 a) | `integrations-et-paiement-en-ligne.md` | Réponse en attente |
-| R400 | Factures de PILIQI | L'éditeur émet le 1er à 7 h, heure de Paris, une facture par société pour le mois écoulé ; une ligne par établissement compté, au jour près ; série par société au code tiré au hasard ; mentions de 242 nonies A et du code de commerce ; échéance le 15, quatorze jours au moins après l'envoi ; avoir | `abonnements.md` | Réponse en attente |
-| R401 | TVA de l'abonnement | Territoire de chaque établissement compté, ligne par ligne : 20 %, 8,5 % ou aucune TVA avec sa mention ; « Espace du cabinet » au territoire du siège ; pas d'option pour les débits, statut « Encaissée » transmis (Q24.13 a) | `abonnements.md` | Réponse en attente |
-| R402 | Facture électronique de PILIQI et sa réception | Dépôt sur la plateforme agréée de l'éditeur, à l'adresse SIREN ; import en charge de « Toute la société » depuis « À attribuer » ; réception en lecture seule après la résiliation, au plus un an (Q24.12 a) | `abonnements.md`, `facture-electronique.md`, `donnees-personnelles.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R403 | Paiement de l'abonnement | L'éditeur créancier, chez son prestataire : prélèvement SEPA de base ou carte, jamais un IBAN ni une carte dans PILIQI ; facture valant notification préalable ; retours ; propriétaire seul, double authentification, jamais d'un poste reconnu | `abonnements.md`, `connexion-et-securite.md`, `comptes-et-equipe.md`, `paiements-et-avoirs.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R404 | Retard, impayé, suspension | Relances J+1 et J+7, mise en demeure J+15, suspension J+30 levée au paiement, résolution après trois mois (Q24.6 a) ; pénalités imprimées, jamais ajoutées d'office (Q24.7 a) ; préavis de six mois ; ce qui n'est jamais bloqué | `abonnements.md`, `tableau-de-bord.md` | Réponse en attente |
-| R405 | Contrat d'abonnement en ligne | Début à la validation, sans essai ; durée indéterminée ; jour compté au calendrier du territoire ; « Espace du cabinet » ; chaque société paie le sien ; résiliation en ligne au jour choisi ; nouveau prix en nouvelle formule, trois mois avant (Q24.2, Q24.3, Q24.8 à Q24.11 a) | `abonnements.md`, `cabinets.md` | Réponse en attente |
-| R406 | Conservation des factures de PILIQI | Factures, avoirs, paiements, relances et références d'un moyen de paiement gardés dix ans, même après « Effacer maintenant » ; remis sur demande après l'effacement | `abonnements.md`, `caisse-et-clotures.md`, `donnees-personnelles.md` | Réponse en attente |
-| R420 | Opérateurs de l'éditeur | Comptes individuels à part, garde et sous-domaine propres ; double authentification sans SMS, clé de sécurité à la production (Q25.1 a) ; essais manqués comme les comptes des sociétés ; 15 minutes et 8 heures ; deux rôles ; deux personnes pour chaque geste grave, chacune dans sa session, toujours deux personnes (Q25.3 a) | `administration-de-l-editeur.md`, `paiements-et-avoirs.md` | Réponse en attente |
-| R421 | Journal de l'éditeur | Ajout seul, une chaîne par durée, vérifiée la nuit ; dix ans pour les actes, un an pour les connexions et l'adresse IP (Q25.5 a) ; à la société : nature, date, catégorie du motif, ce qui change, jamais l'opérateur ni la pièce | `administration-de-l-editeur.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R422 | Accès de l'éditeur aux données d'une société | Ouverture sur demande, pour un incident ou sur réquisition (fiscale comprise) ; espace de la société sans document d'un établissement, ou un établissement nommé ; lecture seule, 24 heures, chaque page inscrite, gardée trois ans ; réquisition cachée seulement sur interdiction expresse (Q25.4 a) ; fiche sans activité (Q25.9 a) | `administration-de-l-editeur.md`, `developpement.md`, `emails-audit-fichiers.md`, `tableau-de-bord.md` | Réponse en attente |
-| R423 | Récupération et transfert forcé | Demande rangée sans lire de société, mêmes réponses ; courrier au représentant légal ; code ; sept jours d'opposition ; deux opérateurs ; transfert accepté par le compte désigné comme une transmission (Q25.8 a) | `administration-de-l-editeur.md`, `comptes-et-equipe.md`, `connexion-et-securite.md`, `tableau-de-bord.md` | Réponse en attente |
-| R424 | Suspension par l'éditeur | Société ou établissement ; liste fermée de motifs ; mise en demeure de huit jours sauf urgence (Q25.6 a) ; notifiée le jour même ; levée par l'éditeur seul ; jours non comptés, l'abonnement restant suspendu au niveau de la société | `administration-de-l-editeur.md`, `abonnements.md`, `tableau-de-bord.md` | Réponse en attente |
-| R425 | Statistiques et journaux du système | Nombres du site lus pour les jours affichés dans `totaux_ventes_jour` et sur les index d'état, sans table du site ni société ; journaux du système sans donnée personnelle, un an (CNIL, § 8) ; le décret n° 2021-1362 ne vise pas PILIQI | `administration-de-l-editeur.md`, `developpement.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R426 | Attestation de l'éditeur | Par établissement et par version majeure ; modèle signé par le représentant légal de l'éditeur ; date de la validation ou de la création pour date d'acquisition ; délivrée d'elle-même | `caisse-et-clotures.md`, `administration-de-l-editeur.md` | Réponse en attente |
-| R427 | Sécurité de l'espace de l'éditeur ; NIS 2 | Sous-domaine, liste d'adresses IP (Q25.2 a), en-têtes, limites, alertes, sans service extérieur ; NIS 2 non applicable à une petite entreprise, loi française non adoptée au 13/12/2026 | `administration-de-l-editeur.md`, `outillage.md` | Réponse en attente |
-| R428 | Procédures de l'éditeur à l'écran | Mêmes actions et contrôles ; messages sans commande ; aucune société n'apprend l'autre ; ticket Z retiré gardé au journal des événements ; registre des violations | `administration-de-l-editeur.md`, `caisse-et-clotures.md`, `isolation-et-lectures.md` | Réponse en attente |
-| R440 | Accessibilité de PILIQI et des pages vues par les clients des sociétés | Aucune déclaration due (directive (UE) 2019/882, art. 47 de la loi n° 2005-102) ; niveau AA du WCAG 2.1 gardé sur tous les écrans ; la page d'une société pour ses clients est son service, hors une microentreprise ; jamais « conforme » sans audit | `ecrans.md` | Réponse en attente |
-| R441 | Langue | Tout PILIQI en français ; mots étrangers sans équivalent en usage, expliqués par une bulle ; aucun nom de code (loi n° 94-665, art. 2) | `ecrans.md` | Réponse en attente |
-| R442 | Ce que PILIQI garde dans le navigateur ; thème ; démonstration | Seulement des traceurs exemptés, tous listés ; thème gardé dans le compte ; état des groupes du menu non gardé ; la démonstration n'écrit rien (loi n° 78-17, art. 82 ; CNIL) | `ecrans.md`, `demonstration.md` | Réponse en attente |
-| R443 | Heure légale et heure répétée | Sources de la règle : directive 2000/84/CE, art. 2, 3 et 6 ; décret n° 2017-292 ; dates lues dans la base des fuseaux | `outillage.md` | Sans objet |
-| R444 | En-têtes de sécurité | Politique de contenu de PILIQI seul, nonce par page, `'unsafe-eval'` tant que Livewire 3.8 l'exige, `style-src-attr 'unsafe-inline'` pour les attributs de Filament 3.3 ; HSTS, `nosniff`, `X-Frame-Options`, référent, fonctions, COOP, `no-store` | `ecrans.md`, `administration-de-l-editeur.md` | Sans objet |
-| R445 | « Aide et contact » et « Informations légales » depuis chaque espace | Menu du compte des trois espaces : « Votre profil », « Aide et contact » (page publique, nouvel onglet), « Informations légales » (liens des pages du pied) ajoutés, rien retiré ; « Déconnexion » partout | `ecrans.md` | Sans objet |
-| R446 | Maintenances | Annonce 48 heures avant, la nuit ou le week-end, jamais du 1er avril au 20 mai ; bandeau, avertissement de la caisse, page sans geste ; intervention urgente au journal de l'éditeur ; table du site `maintenances` | `administration-de-l-editeur.md`, `ecrans.md`, `isolation-et-lectures.md` | Sans objet |
-| R447 | Codes EAN de la démonstration | Numéros à circulation restreinte de GS1 (premier chiffre 2), clé juste, aucun tiré au hasard | `demonstration.md` | Sans objet |
-| R460 | Mentions « Société en liquidation », « Locataire-gérant » et « Gérant-mandataire » | Case de la société avec le nom du ou des liquidateurs, choix de chaque établissement ; imprimés avec l'identité légale, l'établissement sur ses seuls documents, figés à l'émission (C. com., R. 123-237, 4° et 6°, L. 237-2, R. 237-1) | `documents-de-vente.md` | Réponse en attente |
-| R461 | Connexions au journal d'audit, et le dire à chaque personne | Chaque connexion d'un compte au journal d'audit de sa société, catégorie à part ; une phrase de plus dans PC0d : gestes et connexions au journal, lu par le propriétaire, durées (CNIL, délibération n° 2021-122, § 13 ; C. trav., L. 1222-4) | `comptes-et-equipe.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R462 | Mot de passe et double authentification d'un compte retiré | Effacés au retrait, avec les appareils de confiance et les sessions ; adresse de contact 5 ans ; réintégration par le premier mot de passe de la création du rôle (RGPD, art. 5 et 17 ; CNIL, délibération n° 2025-019, § 3.7) | `emails-audit-fichiers.md` | Réponse en attente |
-| R463 | Durée des lignes de connexion | Un an, au journal des connexions comme au journal d'audit ; gestion des accès 5 ans, opérations 10 ans (CNIL, délibération n° 2021-122, § 8 et 19) | `emails-audit-fichiers.md`, `caisse-et-clotures.md` | Réponse en attente |
-| R464 | Comptes des types de charge, type d'une charge importée, registre des achats en franchise | 28 types et leurs comptes du PCG 2025-2026 ; type demandé et prérempli à l'import ; en franchise en base, toutes les charges au registre des achats (PCG, art. 211-6, 611-2, 1221-60 à 1221-63 ; BOI-TVA-DECLA-40-10-20, § 290) | `charges-et-tva.md`, `facture-electronique.md`, `emails-audit-fichiers.md` | Réponse en attente |
-| R465 | Guichet unique OSS : inscription notée, déclaration préparée, dépôt et paiement notés | Inscription et fin notées par le propriétaire, avec leur date d'effet ; option de l'année de l'inscription et des deux suivantes, puis de deux ans en deux ans ; vente à distance refusée après la fin ; trimestre de l'exigibilité ; déclaration par pays, type et taux, corrections dans les trois ans ; dépôt et paiement notés ; registre ; « À faire » du retard (CIBS L. 214-8, L. 216-21 à L. 216-44, L. 217-3, L. 232-16 et L. 232-17 ; BOI-TVA-DECLA-20-20-60-20) | `guichet-unique-oss.md`, `territoires-et-ventes-hors-de-france.md`, `declaration-de-tva.md` | Réponse en attente |
-| R466 | Taux des autres pays de l'Union et prix d'une ligne à leur taux | Référentiel daté lu dans la TEDB ; taux normal d'office, choisi par l'établissement ; PU HT français gardé, PU TTC au taux du pays (directive 2006/112/CE, art. 93 et 94) | `guichet-unique-oss.md`, `outillage.md` | Réponse en attente |
-| R467 | Compte de la TVA due au guichet unique, CA3 et e-reporting | `44575` sous `4457` ; CA3 lignes E3, E2 et F8, TVA hors de la TVA de la période ; e-reporting des ventes aux particuliers (notice n° 50449#29 ; ancien CGI, art. 290) | `guichet-unique-oss.md`, `comptabilite.md`, `declaration-de-tva.md`, `facture-electronique.md` | Réponse en attente |
-| R468 | TVA d'une charge corrigée, relevé de la marge globale, ventes sur la marge au prorata | Annulée avec la correction, sur la déclaration en cours ; TVA d'un taux répartie entre territoires selon leurs ventes ; `707` à `44571` au dernier jour ; tout le chiffre d'affaires au prorata (BOI-TVA-DED-20-10-20, § 80) | `charges-et-tva.md`, `tva-sur-la-marge.md`, `prorata-et-credit-de-tva.md` | Réponse en attente |
+| LP1 | Le cabinet et le livre de police | Pas d'alerte à chaque rachat ni de confirmation par le cabinet : le rachat est une pièce du journal des achats, traitée dans « Suivi des pièces » | « Achats et stock », « Cabinets d'expertise comptable » | Réponse en attente |
+| LP2 | Le produit né du livre de police | Chaque objet racheté devient un produit en stock 1, né d'une facture d'achat créée par le livre ; lot d'un professionnel inscrit en une ou plusieurs fois | « Achats et stock », « Prix et TVA des ventes » | Réponse en attente |
+| LP3 | La copie de la pièce d'identité du vendeur | Aucune copie ni photo de la pièce, aucun complément après coup (voir S21) | « Achats et stock » | Réponse en attente |
+| S10 | TVA sur la marge des biens d'occasion | Marge objet par objet, taux du bien neuf, TVA arrondie une fois et enregistrée, aucune TVA sur le document du client ; colonnes de la ligne sur la marge dans le PDF | « Prix et TVA des ventes », « Achats et stock », « Documents de vente » | Réponse en attente |
+| S11 | Départ d'un cabinet ou d'une société | Export complet sous 30 jours, puis conservation en lecture seule ou effacement au choix du client ; PILIQI ne garde que ses pièces | « Outillage », « Caisse et clôtures », « Équipe et dossiers du cabinet » | Réponse en attente |
+| S12 | Le JET d'un établissement et le cabinet | L'événement 130 s'inscrit au journal des événements à l'ouverture et au retrait des pièces d'un établissement à un cabinet ou à un expert-comptable déclaré | « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| S13 | Taux de TVA par territoire | Liste datée par territoire, mise à jour à la date d'effet de chaque loi ; taux le plus bas en cas de cumul ; 0 % avec son fondement ; case « Livraison ou exécution en Corse » | « Prix et TVA des ventes » | Réponse en attente |
+| S14 | Les articles du CIBS dans les mentions | Le CIBS dans les mentions de toute facture émise dès le 01/01/2027, avec l'alinéa de chaque exonération ; le CGI n'est qu'une tolérance jusqu'au 30/06/2028 ; L. 211-7 seul dans les cinq territoires sans TVA ; livraison vers un autre territoire français : L. 112-5 et L. 213-14 | « Documents de vente », « Outillage », « Société et établissements », « Territoires et ventes hors de France » | Réponse en attente |
+| S15 | Fin du régime simplifié et exercice décalé | Aucune CA12 dans PILIQI ; un message de quatre dates pour l'exercice décalé de 2027 ; crédit de départ de la dernière CA12E | « TVA exigible et régimes de TVA », « Charges et TVA », « Société et établissements » | Réponse en attente |
+| S16 | Rythme de la CA3, seuils, arrondi | Rythme choisi sans valeur par défaut, passage d'office au mensuel signalé sans blocage, arrondi à l'euro sur la CA3 seulement, taxe de chaque ligne au plus haut de la taxe enregistrée et de la base × le taux ; débours hors de la CA3 | « TVA exigible et régimes de TVA », « Charges et TVA », « Société et établissements » | Réponse en attente |
+| S17 | Caisse sécurisée et attestation | Une attestation de l'éditeur par établissement ; « caisse sécurisée », jamais « certifiée » | « Caisse et clôtures » | Réponse en attente |
+| S18 | TVA non récupérable sur les charges | Pourcentages de TVA déductible par nature de ligne, deux lignes d'une même pièce pouvant avoir deux natures, corrigés par le comptable ; cadeaux cumulés par bénéficiaire, avec TVA collectée au dépassement | « Charges et TVA » | Réponse en attente |
+| S19 | TVA des prestations de services | Exigible à chaque encaissement, répartie en cumul sur les parts du document et gardée à chaque événement, restauration sur place comprise, sauf option pour les débits (réglage daté avec sa mention) ; minorée quand la contrepartie est rendue ; un montant d'une période déjà déclarée compte sur la déclaration en cours | « TVA exigible et régimes de TVA », « Charges et TVA », « Facture électronique (SUPER PDP) », « Prix et TVA des ventes », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| S20 | Acomptes reçus avant la facture | Tout acompte s'enregistre dans la caisse, avec sa TVA exigible à l'encaissement, répartie sur les parts du devis ; régularisation au mois de la facture finale ; avoir d'acompte ; paiement reçu avant tout document : un document fait après, jamais antidaté | « TVA exigible et régimes de TVA », « Documents de vente », « Prix et TVA des ventes », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| S21 | Rachat sans pièce d'identité | Pas de rachat sans pièce présentée, aucune copie ni photo de la pièce (remplace LP3) | « Achats et stock » | Réponse en attente |
+| S22 | Effacer l'identité du vendeur au bout de dix ans | L'identité s'efface dix ans après l'inscription, le jour anniversaire ; la ligne reste | « Achats et stock », « Caisse et clôtures » | Réponse en attente |
+| S23 | Dépôt-vente | Objet inscrit au livre, vendu au nom de l'établissement sur la marge, marge = prix − somme due au déposant | « Achats et stock », « Prix et TVA des ventes » | Réponse en attente |
+| S24 | Partage du prix d'un lot | Partage proposé au prorata des prix prévus, modifiable, figé à la validation ; lot hétérogène à la moitié du prix | « Achats et stock », « Prix et TVA des ventes » | Réponse en attente |
+| S25 | Plafond des espèces d'un lot | Aucune espèce pour un lot de plus de 1 000 € ; jamais d'espèces pour un achat de métaux | « Achats et stock » | Réponse en attente |
+| S26 | Garder l'original d'une pièce reçue | Original gardé octet pour octet 10 ans et accessible ; copie nettoyée pour l'affichage ; PDF de numérisation conforme | « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| D1 | Caisse sécurisée : qui y est tenu | Tout établissement a la caisse sécurisée, même quand la loi l'en dispense | « Caisse et clôtures » | Réponse en attente |
+| D2 | Facture électronique et e-reporting | Réception pour toutes les sociétés ; seules les opérations non exonérées par les articles 261 à 261 E sont transmises | « Facture électronique (SUPER PDP) », « Prix et TVA des ventes » | Réponse en attente |
+| D3 | Régimes de TVA | Réel normal, franchise sous ses plafonds, régime simplifié agricole, activité exonérée ; prorata de déduction calculé par PILIQI pour la société mixte, sur la TVA devenue exigible, arrondi par excès, prévisionnel la première année ; plafonds de la franchise comptés sur les seuls trois territoires de taxation | « Société et établissements », « Charges et TVA », « TVA exigible et régimes de TVA » | Réponse en attente |
+| D4 | Restauration | « Sur place » ou « À emporter » sur chaque vente, deux taux par article, taux de la Corse et des départements d'outre-mer ; sur place, une prestation de services ; menu partagé au prorata de ses composants | « Prix et TVA des ventes », « Clients, produits, fournisseurs », « TVA exigible et régimes de TVA » | Réponse en attente |
+| D5 | Hébergement | Nuitée au taux de l'hébergement du territoire, pension partagée en Corse, taxe de séjour à part hors TVA, proportionnelle nuit par nuit, avec son plafond, pour un hébergement non classé, fiche de police hors de PILIQI | « Prix et TVA des ventes », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Hébergement, chantiers et location » | Réponse en attente |
+| D6 | Bâtiment | Chantiers, situations, avoir qui ramène l'avancement, acomptes imputés dans l'ordre des situations, retenue de garantie de 5 % au plus, autoliquidation, case « Travaux dans un logement » et certification du client, assurance obligatoire | « Prix et TVA des ventes », « Documents de vente », « Charges et TVA », « Hébergement, chantiers et location » | Réponse en attente |
+| D7 | Ventes exonérées | Ligne exonérée avec son motif, listé par l'article du CIBS et déclaré par la société ; hors facture électronique | « Prix et TVA des ventes » | Réponse en attente |
+| D8 | Débours | Ligne « Débours » hors base de la TVA, hors chiffre d'affaires et hors de la CA3, avec sa pièce | « Prix et TVA des ventes », « Documents de vente », « Charges et TVA » | Réponse en attente |
+| D9 | Objets d'occasion | Livre de police, rachats, dépôt-vente et marge s'ouvrent par la case « Objets d'occasion » | « Société et établissements », « Achats et stock » | Réponse en attente |
+| D10 | Vente à distance dans l'Union | TVA française tant que 10 000 € HT ne sont dépassés ni l'année précédente ni l'année en cours, services électroniques compris, avertissement à 8 000 €, refus jusqu'à la fin de l'année qui suit un dépassement, case datée | « Territoires et ventes hors de France » | Réponse en attente |
+| D11 | Guyane, Mayotte et collectivités d'outre-mer | Les cinq territoires entrent sans TVA ; TGCA de Saint-Martin calculée comme la TVA, état arrondi à l'euro ; taxe de séjour de 5 % à Saint-Barthélemy et à Saint-Pierre-et-Miquelon ; régime de TVA exigé seulement dans un territoire de la TVA ; livraison vers un autre territoire français exonérée | « Prix et TVA des ventes », « Territoires et ventes hors de France », « Société et établissements », « Documents de vente », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Charges et TVA », « Facture électronique (SUPER PDP) », « Outillage », « Vendeurs et tableau de bord » | Réponse en attente |
+| D12 | Micro-entrepreneurs | PILIQI produit le livre des recettes et le registre des achats | « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| D13 | Formes juridiques et tailles | La forme ne change que les mentions d'identité ; personnes publiques administratives et assujetti unique refusés | « Inscription et vérification de la société », « Société et établissements » | Réponse en attente |
+| D14 | Codes d'activité : la NAF 2025 | PILIQI lit le code avec sa nomenclature ; les cabinets sont 69.20Y ou 69.20Z | « Société et établissements », « Cabinets d'expertise comptable » | Réponse en attente |
+| D15 | Agriculture | S'inscrit comme toute entreprise ; vend sa production en articles fabriqués ou préparés ; remboursement forfaitaire avec sa mention et la liste de ses encaissements | « Clients, produits, fournisseurs », « Société et établissements », « TVA exigible et régimes de TVA », « Documents de vente » | Réponse en attente |
+| EQ1 | Un seul signataire par dossier | Un seul signataire par dossier, responsable de la mission | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ2 | Professionnel à accès partiel | Jamais signataire dans PILIQI | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ3 | Dossier sans signataire | Il ne valide rien, ne signe rien et ne transmet rien | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ4 | Ratio de quinze comptables | Un avis au propriétaire, jamais un refus | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ5 | Conservation anti-blanchiment | Dix ans pour le dossier de travail ; la vigilance cinq ans après la fin de la relation, puis effacée (R184) | « Équipe et dossiers du cabinet », « Caisse et clôtures » | Réponse en attente |
+| EQ6 | Lecteur externe | Aucun ; le client transmet lui-même ses documents | « Cabinets d'expertise comptable », « Comptes et équipe » | Réponse en attente |
+| EQ7 | Propriétaire non inscrit | Admis ; il gère la structure et les liens, ne signe jamais | « Cabinets d'expertise comptable », « Comptes et équipe » | Réponse en attente |
+| EQ8 | Télétransmission et DSN | Toujours au titre du mandat du signataire ; rien ne part sans signataire valable | « Équipe et dossiers du cabinet », « Déclaration de TVA » | Réponse en attente |
+| EQ9 | Qualités admises comme signataire | Expert-comptable inscrit et salarié autorisé d'une AGC, vérifiés et en cours | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ10 | Forme de la signature | Signature électronique du signataire, double authentification, références du signataire et du cabinet, document figé | « Cabinets d'expertise comptable », « Connexion et sécurité des comptes » | Réponse en attente |
+| EQ11 | Stagiaire | Jamais signataire ; tout autre rôle, sous le signataire | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ12 | Identification avant la lettre de mission | La lettre de mission ne se signe qu'après l'identification et le niveau de risque | « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| EQ13 | Personne politiquement exposée ou pays listé | Accord du responsable du dispositif ou du propriétaire, au journal du dossier | « Cabinets d'expertise comptable » | Réponse en attente |
+| EQ14 | Déclaration de soupçon | Aucun champ, case ni statut dans PILIQI ; l'expert-comptable la fait lui-même | « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| EQ15 | Secret entre les membres | Un membre ne voit que les dossiers où il a un rôle ; données des salariés réservées à la paie et au signataire | « Équipe et dossiers du cabinet », « Isolation des sociétés et des établissements, lectures permises hors portée », « Connexion et sécurité des comptes », « Échanges entre le comptable et la société » | Réponse en attente |
+| R1 | Dépôt de garantie gardé | Indemnité pour un dommage, hors TVA, avec son reçu ; paiement taxable du mode « Dépôt de garantie » pour une facture due ; le reste rendu | « Prix et TVA des ventes », « Paiements et avoirs, demandes répétées », « Documents de vente », « Hébergement, chantiers et location » | Réponse en attente |
+| R2 | Détaxe : régularisation au visa | Au visa noté, la vente devient une exportation exonérée, régularisée sur la déclaration de la période du visa ; complétée par R15 et R18 | « Territoires et ventes hors de France », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R3 | Clôtures du mois et de l'exercice, grands totaux | Clôture signée de chaque mois et de chaque exercice ; grands totaux perpétuels, chacun à part | « Caisse et clôtures » | Réponse en attente |
+| R4 | CA3 déposées hors de PILIQI | Une société sans cabinet lié, un cabinet pour sa propre TVA compris, note chaque CA3 déposée, qui ancre la chaîne du crédit | « Charges et TVA », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R5 | Adresse d'un établissement en diffusion partielle | Voie et code postal obligatoires à la création et sur la fiche, le complément facultatif ; le recommandé part toujours à l'adresse officielle du siège ; sans adresse lisible, aucun courrier, et le dépôt de pièces s'ouvre aussitôt | « Société et établissements », « Inscription et vérification de la société » | Réponse en attente |
+| R6 | Inscription en ligne | Conditions générales et « Je déclare agir pour cette entreprise » non cochées et obligatoires, récapitulatif corrigeable, accusé de réception par e-mail, information sur les données, mentions légales en pied des pages publiques | « Comptes et équipe », « Écrans » | Réponse en attente |
+| R7 | Mot de passe et essais manqués | 8 caractères dont trois des quatre sortes, ou 15 caractères ; deux minutes après cinq essais manqués, doublées à chaque série, 25 essais par 24 heures au plus, jamais de blocage définitif | « Connexion et sécurité des comptes » | Réponse en attente |
+| R8 | Double authentification et appareil retenu | TOTP, dix codes de secours hachés ; obligatoire pour le propriétaire, les administrateurs et les comptes d'un cabinet, proposée aux autres ; mot de passe et code pour la gérer ; témoin de l'appareil retenu exempté de consentement, posé à la demande | « Connexion et sécurité des comptes » | Réponse en attente |
+| R9 | Réponse unique, liens et pièces déposées | Une seule réponse pour tout refus de connexion, de code ou de lien ; liens à usage unique (24 heures, 7 jours, 60 minutes) ; pièces limitées, chiffrées, effacées au plus tard 30 jours après leur dépôt | « Connexion et sécurité des comptes », « Inscription et vérification de la société » | Réponse en attente |
+| R10 | Ticket transformé en facture | Avoir d'annulation interne et facture identique, émise le jour du geste, datée du ticket pour l'opération, payée par l'avoir ; aussi pour un professionnel ; ni stock ni encaissement | « Documents de vente », « Paiements et avoirs, demandes répétées », « Achats et stock », « Caisse et clôtures » | Réponse en attente |
+| R11 | Preuve d'une livraison intracommunautaire | Deux éléments de deux parties indépendantes, de la société et du client ; « Établie par » obligatoire ; annulation tracée ; rappel sans blocage | « Territoires et ventes hors de France » | Réponse en attente |
+| R12 | Achats hors de France | TVA de l'acquisition autoliquidée à son exigibilité ; TVA d'importation recopiée de la douane ; frais d'approche dans le coût ; taux de change à source fermée | « Achats et stock », « Prix et TVA des ventes », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R13 | Circuit international | Facture électronique entre assujettis établis en France ; e-reporting international « out » et « in », jamais pour une importation | « Facture électronique (SUPER PDP) » | Réponse en attente |
+| R14 | Avoir d'un fournisseur sur une charge | Rattaché à la charge, montants de la note, déduction réduite au mois de la note ; note « nette de taxe » sans TVA | « Charges et TVA », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R15 | Détaxe : avoir sur un ticket qui porte un bordereau | Annuler puis refaire le bordereau dans PABLO ; après le visa, avoir sans TVA, base retirée des exportations | « Territoires et ventes hors de France » | Réponse en attente |
+| R16 | TVA d'un autre État membre facturée à tort | Ni déductible ni dans le coût ; liste « TVA étrangère à régulariser » ; TVA française de l'acquisition due et déductible | « Prix et TVA des achats » | Réponse en attente |
+| R17 | Paiement en ligne | Enregistré par PILIQI à la confirmation du prestataire, pour la somme entière, frais en charge ; argent directement à l'établissement | « Paiements et avoirs, demandes répétées », « Caisse et clôtures » | Réponse en attente |
+| R18 | Visa de détaxe pendant une suspension | Visa noté, régularisation au mois du visa, à reporter sur la déclaration faite hors de PILIQI | « Territoires et ventes hors de France », « Charges et TVA » | Réponse en attente |
+| R19 | TVA et clôture après la levée d'une suspension | Périodes non déclarées préparées de nouveau ou notées ; chaîne ancrée par la première période déclarée ou notée ; pas de clôture de l'exercice tant qu'une période manque | « Charges et TVA » | Réponse en attente |
+| R20 | CA3 du cabinet lié copiée dans la société | Copiée à l'accusé par PILIQI ; écriture de liquidation dans la société ; la copie lui reste à la fin du lien | « Charges et TVA », « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R21 | Remboursement refusé, accordé en partie ou imputé | Demande née de la ligne 26 ; décision en parts ; refus en la forme revenu sur la ligne 22 de la période désignée ; refus au fond en 6352 ; demande annulée quand la ligne 26 change | « Charges et TVA », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R22 | Date de création et bornes de la dernière CA12 | Date lue au répertoire Sirene ; CA12 de 2026 du 01/01 ou de la création à la fin de l'année ou à la veille du régime suivant ; CA12E sur l'exercice ouvert en 2026 | « Inscription et vérification de la société », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R23 | Données personnelles de l'inscription et de la connexion | L'éditeur est responsable du traitement des comptes, de la connexion, de la vérification et de la preuve des conditions, et sous-traitant pour l'activité de la société ; information courte là où les données sont obtenues ; art. 14 sur le courrier recommandé ; droits traités dans le mois ; « Télécharger mes données » dans le profil, en JSON et en PDF | « Comptes et équipe », « Connexion et sécurité des comptes », « Inscription et vérification de la société », « Écrans » | Réponse en attente |
+| R24 | Conditions générales : lecture, conservation, nouvelle version | Lien et PDF depuis la case ; versions et acceptations gardées ; nouvelle version acceptée par le propriétaire à sa connexion ; acceptation au code du courrier | « Comptes et équipe », « Inscription et vérification de la société » | Réponse en attente |
+| R25 | Durées de conservation du module 2 | Tableau des durées ; adresse IP 1 an, journal des connexions compris ; témoin `postes_connus` 1 an ; sessions selon le poste, « Rester connecté » 30 jours ; preuves de la vérification 5 ans après la fin de la relation ; pièces 30 jours au plus, hors des 10 ans des fichiers reçus | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Inscription et vérification de la société », « Comptes et équipe », « Connexion et sécurité des comptes » | Réponse en attente |
+| R26 | Pages publiques : mentions, témoins, langue, accessibilité | Mentions de la loi de 2004 (art. 1-1 et 19) ; page « Cookies et traceurs », aucun bandeau ; tout en français ; WCAG 2.1 AA sans déclaration obligatoire | « Écrans », « Connexion et sécurité des comptes » | Réponse en attente |
+| R27 | Violation de données et mots de passe compromis | Registre ; CNIL en 72 heures ; société prévenue ; personnes informées en cas de risque élevé ; nouveau mot de passe imposé | « Connexion et sécurité des comptes », « Développement », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R28 | Changement de l'adresse de connexion | Ancienne adresse prévenue avec un recours ; délai de 72 heures avant tout lien de renouvellement vers la nouvelle adresse | « Connexion et sécurité des comptes » | Réponse en attente |
+| R29 | Dates d'effet des réglages fiscaux datés | Chaque réglage prend la date que la loi lui donne, contrôlée selon son origine ; aucune date choisie ne touche un document émis ni une période déclarée ; les faits légaux datés en arrière font lister les documents émis depuis | « TVA exigible et régimes de TVA », « Territoires et ventes hors de France » | Réponse en attente |
+| R30 | Corriger une saisie erronée d'un réglage daté | Ligne d'annulation avec motif, tant qu'aucun document ni aucune déclaration n'a lu la ligne ; sinon un nouveau réglage daté | « TVA exigible et régimes de TVA » | Réponse en attente |
+| R31 | Franchise perdue à une date passée | Deux déclarations (année en cours : date du dépassement ; année précédente : 1er janvier) ; documents émis depuis listés, jamais recalculés | « Société et établissements » | Réponse en attente |
+| R32 | Option pour la TVA en franchise, retour à la franchise | Effet le premier jour du mois de la déclaration, engagement jusqu'au 31 décembre de l'année qui suit, retour après dénonciation ; retour après une perte quand l'année précédente est sous les plafonds | « Société et établissements » | Réponse en attente |
+| R33 | Date de fin de l'exercice en cours | Gardée pour le premier exercice et l'exercice ouvert en 2026 ; régime et rythme choisis dès janvier 2027, première CA3 après la clôture | « Caisse et clôtures », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R34 | Versions des règles fiscales | Changements datés avec leurs textes ; application d'elle-même à la date ; version programmée annulable avant sa date ; loi rétroactive sans recalcul, documents listés | « Développement » ou « Outillage », « Écrans » | Réponse en attente |
+| R35 | Seuils et montants légaux | Liste datée du site, lue au jour ou à l'année, jamais en dur | « Développement », `cahier/2` | Réponse en attente |
+| R36 | Assujetti unique daté | Entrée au 1er janvier et sortie datées, en ajout seul, au lieu d'une case | « Société et établissements » | Réponse en attente |
+| R37 | Échéance de la CA3 | Jour habituel saisi par la société, toujours « à vérifier dans l'espace professionnel » ; jamais un jour fixe | « Charges et TVA » | Réponse en attente |
+| R38 | Témoin du poste reconnu | Exempté de consentement, listé dans « Cookies et traceurs » ; 13 mois renouvelés à chaque connexion ; poste sans connexion depuis 13 mois retiré d'office ; ligne d'un poste retiré gardée 1 an | « Connexion et sécurité des comptes », « Comptes et équipe », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Écrans » | Réponse en attente |
+| R39 | Inscription d'un cabinet au tableau de l'Ordre | N° et conseil régional déclarés ; l'éditeur compare dénomination, SIREN et siège sur l'annuaire, sinon attestation du conseil régional ; copie, date, voie et décision gardées au journal d'audit ; la voie réelle à l'écran | « Cabinets d'expertise comptable », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Inscription et vérification de la société » | Réponse en attente |
+| R40 | Caisse sécurisée : cas où la loi ne l'exige pas | Dispenses de la loi, ventes toutes aux professionnels, tolérance bancaire du BOFiP (pas la loi), Guyane, Mayotte et les trois collectivités ; pas d'aperçu de l'e-reporting en Guyane et à Mayotte ; restitution des données au format de l'administration | « Caisse et clôtures » | Réponse en attente |
+| R41 | Identité, adresses et références du client | Nom et adresse exigés à l'émission d'une facture ; adresse de livraison et de facturation quand elles diffèrent ; n° de bon de commande ; tout figé | « Documents de vente », « Clients, produits, fournisseurs » | Réponse en attente |
+| R42 | Statut d'un client professionnel | Assujetti, non assujetti ou entité publique ; pour l'entité publique, SIRET, code service, n° d'engagement, date de livraison toujours imprimée, délai de la commande publique, encaissements de ses services dans l'e-reporting des paiements | « Clients, produits, fournisseurs », « Documents de vente », « Facture électronique (SUPER PDP) » | Réponse en attente |
+| R43 | VIES | Vérification d'office à l'émission, le jour même, par qui émet ; consultation complète gardée ; pas d'exonération sans réponse valide du jour ; XI pour les biens seulement ; EL pour la Grèce | « Territoires et ventes hors de France » | Réponse en attente |
+| R44 | Délai de paiement d'un professionnel | 60 jours au plus, ou 45 jours fin de mois ; libre pour un particulier ; délai de la commande publique pour une entité publique | « Clients, produits, fournisseurs », « Documents de vente » | Réponse en attente |
+| R45 | Lieu et nature des services | Catégorie du lieu sur la fiche ; cases « service électronique » et « prestation immatérielle » (art. 259 B, location exceptée) ; pas de TVA française pour un particulier établi hors de l'Union ; frais accessoires au taux des biens ou répartis | « Clients, produits, fournisseurs », « Prix et TVA des ventes », « Territoires et ventes hors de France », « Documents de vente » | Réponse en attente |
+| R46 | Données personnelles des clients | Société responsable, éditeur sous-traitant ; fiche limitée à ce qui sert à la vente ; « Notes » encadrées ; export des données d'un client, au journal d'audit | « Clients, produits, fournisseurs » | Réponse en attente |
+| R47 | Identifiants d'un fournisseur | SIREN exigé en France, SIRET facultatif ; facture reçue rattachée par SIRET, sinon par un SIREN sans ambiguïté ; SIREN figé sur la facture d'achat | « Clients, produits, fournisseurs », « Facture électronique (SUPER PDP) », « Achats et stock » | Réponse en attente |
+| R48 | Pays ou territoire | Liste qui nomme l'outre-mer et Monaco ; Corse au code postal | « Clients, produits, fournisseurs » | Réponse en attente |
+| R49 | SIREN de la société elle-même | Refusé sur une fiche de client et de fournisseur, comparé au seul SIREN de la société | « Clients, produits, fournisseurs » | Réponse en attente |
+| R50 | Coût d'entrée et méthode d'évaluation du stock | HT net (remises et escompte de la facture déduits) + frais d'approche et droits + TVA non récupérable ; coût moyen pondéré à chaque entrée, seule méthode ; stock négatif : coût de l'entrée | « Achats et stock », « Prix et TVA des achats », « Prix et TVA des ventes » | Réponse en attente |
+| R51 | Inventaire de fin d'exercice | État du stock valorisé à toute date, PDF et Excel ; comptage en partie 19 ; dépréciation par la comptabilité, jamais un mouvement | « Achats et stock », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R52 | Valider une facture d'achat | Numéro et date du fournisseur exigés ; aide sur les mentions ; brouillon reçu refusé jamais validé, contesté pas tant qu'il l'est ; facture validée corrigée par un avoir | « Achats et stock », « Facture électronique (SUPER PDP) » | Réponse en attente |
+| R53 | Avoir d'un fournisseur sur un achat | Stock au retour ; TVA au mois de la note ; « Note d'avoir à recevoir » ; avoir sans retour en attente de l'éditeur, non codé | « Achats et stock », « Prix et TVA des achats », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R54 | Revente à perte et barème | Jamais de prix arrondi sous le seuil ; cran suivant ; avertissement sur la fiche ; denrées et aliments pour animaux × 1,10 jusqu'au 15/04/2028 ; livre sans barème | « Prix et TVA des ventes », « Clients, produits, fournisseurs », « Société et établissements » | Réponse en attente |
+| R55 | Facture d'achat en double | Refus dans l'établissement par la base sur le numéro sans la casse ; avertissement sur un numéro qui lui ressemble ; doublons entre établissements et avec une charge dans l'« À faire » de la société | « Achats et stock », « Charges et TVA », « Vendeurs et tableau de bord », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R56 | Éco-contribution DEEE et copie privée | Montants sur la fiche, recopiés et figés sur la ligne, « dont » sous la ligne avec le montant unitaire, jamais réduits par une remise ; copie privée en pied de la facture d'un professionnel, avec sa notice et le remboursement | « Clients, produits, fournisseurs », « Prix et TVA des ventes », « Documents de vente » | Réponse en attente |
+| R57 | Payer une vente en espèces | Plus de 1 000 € TTC : aucune espèce, même en partie, paiements additionnés ; 10 000 € pour un client déclaré non résident ; refus, pas avertissement ; espèces jamais retirées des moyens acceptés | « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « Achats et stock » | Réponse en attente |
+| R58 | Remettre le ticket | À la demande, imprimé ou par e-mail avec l'accord du client ; d'office pour un bien sous garantie légale ou des services de 25 € TTC ou plus ; « Duplicata » après la première impression | « Caisse et clôtures », « Documents de vente », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R59 | Garantie légale de conformité | Case sur le produit ; mention dans le pied du ticket ou de la facture d'un particulier, lignes marquées ; même mention pour un objet d'occasion | « Clients, produits, fournisseurs », « Documents de vente », « Caisse et clôtures » | Réponse en attente |
+| R60 | Jour de réception d'un paiement, chèque impayé | Chèque : remise ou arrivée par la poste ; carte : opération ; virement : crédit du compte ; contre-passation avec motif, à la date du rejet | « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R61 | Titres-restaurant | Avertissement le dimanche et un jour férié ; produits admis dans l'aide, datée ; réforme non publiée, prise à sa date | « Caisse et clôtures » | Réponse en attente |
+| R62 | Séries de numérotation | Une série par nature, par établissement et par année, sans trou, PRÉFIXE-CODE-ANNÉE-NUMÉRO | « Documents de vente », « Caisse et clôtures » | Réponse en attente |
+| R63 | Numéroter et émettre un devis | Numéro et date à la première émission, par e-mail ou « Émettre » ; numéro gardé ; brouillon « sans valeur d'offre » ; devis émis traité comme envoyé | « Documents de vente » | Réponse en attente |
+| R64 | Mentions d'un devis à un particulier | Date ou délai d'exécution, validité, médiateur ; métiers à devis réglementé en limites connues | « Documents de vente », « Société et établissements », « Vendeurs et tableau de bord » | Réponse en attente |
+| R65 | Accepter un devis en ligne | Deux temps ; « Accepter le devis avec obligation de paiement » ; étapes, langue, conservation ; PDF dès la première visite | « Documents de vente », « Société et établissements » | Réponse en attente |
+| R66 | Se rétracter en ligne | « Renoncer au contrat ici » pendant le délai ; accusé de réception ; « Rétracté » ; rendre dans les quatorze jours ; exclusions de L. 221-28 | « Documents de vente », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R67 | Devis signé hors de l'établissement | Case sur tout devis à un particulier ; aucun paiement avant la fin du septième jour, sauf urgence demandée | « Documents de vente », « Paiements et avoirs, demandes répétées », « Société et établissements » | Réponse en attente |
+| R68 | Réponse notée par l'établissement | Forme, date, signataire, document signé ; caduque après la validité ; avertissement au-delà de 1 500 € | « Documents de vente », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R69 | Retirer ou changer une offre | Permis avec avertissement et trace ; client informé ; devis accepté jamais changé seul | « Documents de vente », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R70 | Envoi par e-mail | Accord tacite, case « Préfère recevoir ses factures sur papier » ; PDF, empreinte et avis de remise gardés ; aucun pistage | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Clients, produits, fournisseurs » | Réponse en attente |
+| R71 | Preuves d'exonération | Liste fermée par nature, une seule preuve de remplacement pour l'export ; déclaration de l'acquéreur au plus tard le 10 du mois qui suit, modèle prérempli ; état gardé à côté de la facture ; DAE en limite connue | « Territoires et ventes hors de France », « Société et établissements », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R72 | Détaxe | Bordereau de plusieurs tickets sur trois jours ; avertissement à 100 € TTC ou moins ; visa au plus tard le dernier jour du troisième mois | « Territoires et ventes hors de France », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R73 | Ventes dans l'Union | Liste mensuelle par numéro de TVA du client, au mois d'exigibilité, avoirs compris, téléchargeable, jamais déposée ; lecture permise à qui voit la TVA de la société ; EMEBI en limite connue | « Territoires et ventes hors de France », « Charges et TVA », « Isolation des sociétés et des établissements, lectures permises hors portée », « Société et établissements », « Vendeurs et tableau de bord » | Réponse en attente |
+| R74 | Taxe de séjour : qui la paie, taxes additionnelles, barème, nature | Domiciliés non assujettis ; taxes additionnelles du référentiel proposées par département et confirmées ; contrôle au barème de l'année ; dix natures ; part d'hébergement d'une formule | « Hébergement, chantiers et location », « Clients, produits, fournisseurs », « Outillage », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R75 | État de la taxe de séjour et reversement | Contenu de L. 2333-34, III ; période du document émis ; avoir dans sa période ; dates de la délibération ; plateforme hors du montant ; départ sans paiement signalé au maire avec la demande au juge | « Hébergement, chantiers et location », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R76 | Location meublée, chambre d'hôtes, meublé de tourisme | Taux de l'hébergement avec trois des quatre prestations (un séjour plus long garde ce taux), sinon exonérée ; taxe de séjour due ; numéro de déclaration | « Hébergement, chantiers et location » | Réponse en attente |
+| R77 | Réservation non honorée | Prix de la prestation réservée, facture « Réservation non honorée » au taux de la prestation, sans taxe de séjour ; aucune arrhe | « Hébergement, chantiers et location », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R78 | Mention de certification des travaux | Modèles du BOFiP datés, au référentiel ; deux mentions pour deux taux ; acompte au taux réduit ; correction de bonne foi ; trois cas sans certification, chacun avec sa mention | « Hébergement, chantiers et location », « Outillage » | Réponse en attente |
+| R79 | Attestation d'assurance décennale jointe | Attestations déposées par la société, désignées par établissement ; jointes aux devis et factures des travaux soumis ; refus sans attestation en vigueur | « Hébergement, chantiers et location », « Isolation des sociétés et des établissements, lectures permises hors portée », « Clients, produits, fournisseurs », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Vendeurs et tableau de bord » | Réponse en attente |
+| R80 | Chantier : avenants, réception, opposition | Avenant = devis rattaché ; réception avec ou sans réserves, échéance un an après ; opposition qui suspend ; caution, consignation | « Hébergement, chantiers et location », « Paiements et avoirs, demandes répétées », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R81 | Location : dépôt excessif, empreinte, moyen de transport | Excédent reçu comme acompte taxable ; empreinte jamais un dépôt ; location longue d'un moyen de transport hors de France et location avec option d'achat refusées, limites connues | « Hébergement, chantiers et location », « Paiements et avoirs, demandes répétées », « Territoires et ventes hors de France », « Société et établissements » | Réponse en attente |
+| R82 | E-reporting : période, rythme, échéances, total du SIREN | Clôture du jour source ; périodes du SIREN selon le régime daté (décade, mois, bimestre) ; échéances de 41 septies M et P ; total du SIREN dans l'espace de la société seulement ; rectification de toute la période | « Facture électronique (SUPER PDP) », « TVA exigible et régimes de TVA », « Isolation des sociétés et des établissements, lectures permises hors portée », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R83 | Date de l'obligation d'émettre, connexion tardive, sanctions | Taille déclarée ; émission au 01/09/2026 ou au 01/09/2027 ; anticipation ; « À faire » ; sanctions dites, sans calcul | « Facture électronique (SUPER PDP) », « Société et établissements », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R84 | Connexion, accord formel, annuaire, déconnexion | Propriétaire seul ; accord signé chez SUPER PDP par le représentant légal ou un mandataire ; numéro gardé ; adresse SIREN vers « À attribuer », SIREN_SIRET de chaque établissement ; retrait d'adresse ; déconnexion | « Facture électronique (SUPER PDP) », « Comptes et équipe », « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R85 | Cycle de vie, rejet, refus | Statuts obligatoires suivis, facultatifs montrés ; ROUTAGE_ERR retransmise sans changement ; rejet 251 corrigé par la plateforme ; refus motivé et définitif, contestation | « Facture électronique (SUPER PDP) », « Paiements et avoirs, demandes répétées », « Vendeurs et tableau de bord », « Isolation des sociétés et des établissements, lectures permises hors portée », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R86 | Données de paiement | Statut 212 à la date de réception du paiement, montant par taux ; agrégé par jour pour les particuliers ; contre-passation relue au bac à sable | « Facture électronique (SUPER PDP) » | Réponse en attente |
+| R87 | Codes | Types 380, 384, 386, 381, 503 ; TLB1, TPS1, TNT1, TMA1 ; VATEX-FR-AE, VATEX-FR-CGI261…, VATEX-FR-CNWVAT ; identifiant sans SIREN ; table des données de 41 septies D ; référentiels du site | « Facture électronique (SUPER PDP) », « Outillage », « Territoires et ventes hors de France » | Réponse en attente |
+| R88 | Acomptes, situations, retenue | 386 ; B4, S4, M4 ; 503 ; situation 380 au TTC entier ; retenue, numéro de situation et attestation en texte jusqu'au bac à sable | « Facture électronique (SUPER PDP) », « Hébergement, chantiers et location » | Réponse en attente |
+| R89 | Remboursement d'un avoir | Le vendeur coche « Avoir » ou « Remboursement » avec son mode ; PILIQI note seulement ; espèces au plus 1 000 € ; TVA minorée au jour du remboursement ; série « RR » | « Paiements et avoirs, demandes répétées », « TVA exigible et régimes de TVA », « Caisse et clôtures », « Facture électronique (SUPER PDP) », « Documents de vente » | Réponse en attente |
+| R90 | Lignes de la CA3 que PILIQI remplit | Chaque montant sur la ligne de la notice en vigueur (cadre A, 08 à 32, TD), table datée relue à chaque notice ; lignes vides dites ; ligne 19 des immobilisations ; ligne 29 depuis l'annexe 3310 A saisie par le cabinet | « Charges et TVA » | Réponse en attente |
+| R91 | Avoirs, contre-passations, avoirs fournisseur et retards sur la CA3 | Avoir fournisseur, extourne et prorata en baisse en 15, prorata en hausse en 21 ; retards en 5B et en 21 (délai de l'art. 208), texte du cadre de correspondance ; avoirs et contre-passations des clients en B5, F8 et 21 | « Charges et TVA », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R92 | Nature de l'autoliquidation d'une charge | Quatre cas (A3, B2 et 17, B4, A2) ; un bien de l'Union est une acquisition intracommunautaire | « Charges et TVA » | Réponse en attente |
+| R93 | Retard de dépôt ou de paiement de la CA3 | « À faire » après le jour de dépôt saisi ; intérêt de 0,20 % par mois et majoration de 10 % dits, jamais calculés ni notés | « Vendeurs et tableau de bord », « Charges et TVA », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R94 | Écritures de la société | Ajout seul ; numérotées par journal et par exercice dans l'ordre de validation ; brouillard pour les saisies ; mois figé au plus tard le dernier jour du mois suivant ; opération tardive au premier jour ouvert avec sa date de survenance | « Comptabilité de la société », « Paiements et avoirs, demandes répétées », « Isolation des sociétés et des établissements, lectures permises hors portée », « Vendeurs et tableau de bord » | Réponse en attente |
+| R95 | Écritures générées et leurs comptes | Une écriture par document ; tickets par clôture du jour ; PCG en vigueur et subdivisions de PILIQI en liste datée ; aucun plan personnalisable (R170) | « Comptabilité de la société » | Réponse en attente |
+| R96 | Remboursement noté d'un avoir | `411` contre `530`, `5115`, `5118`, ou `4684` par chèque ou virement ; à part des encaissements ; à rapprocher sauf en espèces ; relevé et livre des recettes | « Comptabilité de la société », « Développement », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R97 | FEC de la société | Dix-huit champs ; exercice clos seulement ; contrôle avant la remise ; description jointe ; gardé avec son empreinte ; produit par le propriétaire, l'expert-comptable déclaré ou le cabinet lié | « Comptabilité de la société », « Cabinets d'expertise comptable », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R98 | Documentation de la comptabilité | Rédigée et datée par PILIQI, une version par changement de règle | « Comptabilité de la société », « Caisse et clôtures » | Réponse en attente |
+| R99 | Comptes annuels | Catégorie proposée selon les seuils datés ; arrêtés dans PILIQI par qui tient la comptabilité ; dépôt et confidentialité rappelés, jamais faits | « Comptabilité de la société », « Vendeurs et tableau de bord » | Réponse en attente |
+| R100 | Liasse fiscale | Préparée depuis la balance ; jamais transmise par PILIQI (R171) | « Comptabilité de la société » | Réponse en attente |
+| R101 | Bilan d'ouverture | Import d'un FEC ou d'une balance, ou saisie ; à-nouveaux en premiers numéros | « Comptabilité de la société », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R102 | Conservation des documents comptables | Dix ans depuis la clôture ou, plus tard, le jour où le document est établi ; export complet | « Caisse et clôtures » | Réponse en attente |
+| R103 | Micro-entrepreneur | Ses livres ; registre des achats avec les charges d'achat ; remboursements en négatif | « Comptabilité de la société », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R104 | Personne morale, entrepreneur individuel, mesure de protection | Qualité de la personne qui vend ; représentant d'une personne morale et sa pièce ; identité de l'entrepreneur individuel ; mesure de protection facultative | « Livre de police et objets d'occasion », « Caisse et clôtures » | Réponse en attente |
+| R105 | Vendeur mineur | Case obligatoire, jamais cochée d'avance ; consentement exprès du parent ou du tuteur, présent et identifié ; refus sinon ; vaut aussi pour un dépôt | « Livre de police et objets d'occasion », « Caisse et clôtures » | Réponse en attente |
+| R106 | Échange, reprise, don | Nature de l'opération ; estimation hors achat et reprise ; reprise au prix convenu, mode « Reprise » qui règle une vente dans les sept jours ; don et échange à 0 € | « Livre de police et objets d'occasion », « Paiements et avoirs, demandes répétées », « Caisse et clôtures » | Réponse en attente |
+| R107 | Numéro d'ordre apparent | Étiquette imprimée dans le navigateur, sans identité ni prix, son code-barres lu à la caisse | « Livre de police et objets d'occasion », « Paiements et avoirs, demandes répétées » | Sans objet |
+| R108 | Registre tenu dans PILIQI : intégrité, consultations, présentation | Empreintes chaînées, celle de l'identité à part ; consultations journalisées, gardées un an ; « Présenter le livre » avec la chaîne vérifiée | « Livre de police et objets d'occasion », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R109 | Déménagement | « À faire » de la déclaration de R. 321-2 ; « Déclaration faite le … » et son récépissé ; rappel à l'ouverture d'un livre dans un autre établissement | « Livre de police et objets d'occasion », « Société et établissements », « Isolation des sociétés et des établissements, lectures permises hors portée », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R110 | Achat pour la matière | Matière, poids, titre ; chèque barré ou virement au nom de la personne qui vend ; jamais sur la marge ; achats de métaux de l'année téléchargés | « Livre de police et objets d'occasion », « Prix et TVA des ventes », « Société et établissements » | Réponse en attente |
+| R111 | Bien rénové, bien neuf | Case « Rénové ou transformé » qui passe l'objet au régime général ; avertissement sur « Neuf, jamais utilisé » | « Livre de police et objets d'occasion », « Prix et TVA des ventes », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R112 | Vente hors de France sur la marge | Ni vente à distance ni livraison intracommunautaire ; hors cumul et hors OSS ; export exonéré avec ses preuves ; pas de détaxe | « Territoires et ventes hors de France », « Prix et TVA des ventes » | Réponse en attente |
+| R113 | Lot sur la marge d'un revendeur | Motif de l'absence de TVA ; mention de la marge exigée ; sinon acquisition intracommunautaire pour un fournisseur de l'Union | « Livre de police et objets d'occasion » | Réponse en attente |
+| R114 | Chiffre d'affaires d'une ligne sur la marge | TTC moins la TVA de la marge, gardé ; totaux, marge brute, comptes ; prix entier dans la franchise ; chiffre d'affaires dans le seuil du rythme de la CA3 | « Prix et TVA des ventes », « Vendeurs et tableau de bord », « Comptabilité de la société », « Développement », « TVA exigible et régimes de TVA », « Société et établissements » | Réponse en attente |
+| R115 | Copie privée d'un objet d'occasion | Champ permis, vide par défaut ; dans le TTC et la marge ; redevable non dit ; barème de la décision n° 23 | « Clients, produits, fournisseurs », « Prix et TVA des ventes » | Réponse en attente |
+| R116 | Dépôt-vente | Contrat ; facture d'achat de la somme due à la vente, sans autre entrée au stock ; avoir ; règlement noté ; prolongation ; restitution numérotée ; échéance | « Livre de police et objets d'occasion », « Prix et TVA des ventes », « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « Comptabilité de la société », « Développement », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R117 | Globalisation | Réglage de toute la société ; période de la CA3 ; relevé par taux ; achats retirés à l'export et au régime général ; aucune restitution ; régularisation annuelle sur la variation du stock, dans les achats de l'année suivante ; sortie à relire | « Prix et TVA des ventes », « Isolation des sociétés et des établissements, lectures permises hors portée », « Développement », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R118 | Limites connues de l'occasion | Registre des métaux précieux, or, blanchiment, véhicules, armes, manifestation, IMEI volés, certificat d'art ; avertissement à 10 000 € | « Société et établissements » | Réponse en attente |
+| R119 | Monnaie et langue des documents de vente | L'euro seul, sans colonne `devise` ; le français seul, hors le modèle de déclaration de l'acquéreur | « Territoires et ventes hors de France », « Société et établissements » | Réponse en attente |
+| R120 | Marchandise reçue avant la facture | Achat « Facture à recevoir » validé à la réception, au coût attendu, sans TVA ; facture notée ensuite, TVA à sa date, coût corrigé | « Achats et stock », « TVA exigible et régimes de TVA » | Réponse en attente |
+| R121 | Historique du prix de vente | Onglet « Prix » en ajout seul ; prix le plus bas des 30 derniers jours | « Clients, produits, fournisseurs » | Réponse en attente |
+| R140 | Charge immobilisée | Case « Immobilisation » (et « Immeuble ») sur la ligne de charge, TVA en ligne 19 ; régularisation annuelle d'une société mixte rappelée sur la carte du prorata, jamais calculée | « Charges et TVA » | Réponse en attente |
+| R170 | Plan de comptes | PCG en vigueur, subdivisions de PILIQI et comptes auxiliaires seulement ; aucun compte propre à une société ; compte inconnu d'un bilan d'ouverture rangé sur un compte de PILIQI | « Comptabilité de la société » | Réponse en attente |
+| R171 | Transmission de la liasse | Jamais transmise par PILIQI ; voie de dépôt dite selon le régime (EFI ou EDI au simplifié, EDI au réel normal) | « Comptabilité de la société » | Réponse en attente |
+| R172 | Écriture du stock et grand livre | Stock initial annulé et stock final constaté au journal IN, sans extourne ; `6037` sans mouvement avant l'inventaire ; grand livre d'un compte sans mouvement | « Comptabilité de la société » | Réponse en attente |
+| R173 | Qui tient la comptabilité | Le propriétaire et l'expert-comptable, déclaré ou cabinet lié, aux mêmes droits, FEC compris ; double authentification pour la clôture et le FEC ; accès de la « Tenue par mon cabinet » exigés ; rôles du dossier | « Comptabilité de la société », « Cabinets d'expertise comptable », « Isolation des sociétés et des établissements, lectures permises hors portée », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R180 | Expert-comptable déclaré sans qualité vérifiée | Jamais présenté comme inscrit ; « Qualité non vérifiée par PILIQI. » ; ni signature, ni attestation, ni visa ; pied « Établi dans PILIQI par » sur les PDF des comptes annuels et de la liasse, jamais dans le FEC | « Cabinets d'expertise comptable », « Comptabilité de la société » | Réponse en attente |
+| R181 | Télétransmission d'un cabinet lié | Partenaire EDI nommé ; client informé au lien et à l'accord ; qualité vérifiée du signataire ; lettre de mission signée exigée ; aucun identifiant des impôts reçu ; administrateur suppléant noté pour mémoire | « Déclaration de TVA », « Inscription et vérification de la société », « Équipe et dossiers du cabinet » | Réponse en attente |
+| R182 | Changement de cabinet et fin de mission | Ce que chacun garde dit à la confirmation ; avis au cabinet quitté sans le suivant ; case de l'information du confrère dans la lettre de mission ; rien retenu pour un impayé | « Cabinets d'expertise comptable », « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R183 | Rôles RGPD du lien, secret des membres | PILIQI sous-traitant de chaque société ; cabinet responsable de sa production et de sa vigilance, sous-traitant pour la paie (clauses de l'art. 28 dans la lettre de mission) ; rappel du secret à la première connexion, « J'ai lu » au journal d'audit | « Équipe et dossiers du cabinet », « Connexion et sécurité des comptes » | Réponse en attente |
+| R184 | Conservation de la vigilance anti-blanchiment | Cinq ans après la fin de la relation ou le refus de la mission, notée dans le dossier, puis effacement par une seule fonction journalisée ; le reste du dossier dix ans | « Équipe et dossiers du cabinet », « Caisse et clôtures » | Réponse en attente |
+| R185 | Partenaire EDI de PILIQI | Partenaire EDI de la DGFiP choisi par l'éditeur, derrière une interface, nommé au client ; contrat et coût à l'étape 12 | « Inscription et vérification de la société », « Déclaration de TVA » | Réponse en attente |
+| R200 | Pièces nées du livre de police, lues par le comptable | Contrat de dépôt lu comme le bon de rachat, sans numéro de pièce ; paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », suivis ; bon et contrat gardés jusqu'à dix ans après la clôture de l'exercice de leur pièce d'achat, puis effacés seuls | « Livre de police et objets d'occasion », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Caisse et clôtures » | Réponse en attente |
+| R201 | Ce que le comptable emporte | Droits relus au clic ; tout retrait rend « Expiré » les téléchargements prêts et efface leur fichier ; chaque téléchargement au journal d'audit du client ; export construit à la demande, jamais gardé | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Caisse et clôtures » | Réponse en attente |
+| R202 | Suivi et questions quand le comptable change | Ils appartiennent à leur lien ou à leur déclaration ; le rattachement les garde ; un nouveau lien ou une nouvelle déclaration part de pièces « À traiter », hors exercices clos ; suivi d'un lien terminé illisible, questions gardées par la société | « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Développement » | Réponse en attente |
+| R203 | Export de « Ventes et achats », jamais un FEC | Première ligne des colonnes en français ; nom qui dit le journal, la période et l'établissement, jamais celui d'un FEC | « Cabinets d'expertise comptable » | Réponse en attente |
+| R220 | Échanges entre le comptable et la société : durée, et ce que chacun garde | Dix ans à compter de l'écriture, sans purge ; le cabinet garde sa production, la société ses dépôts, les questions sur ses pièces et ses échanges avec l'expert-comptable déclaré ; membre retiré sans lecture, nom gardé ; nouveau cabinet sans lecture du précédent | « Échanges entre le comptable et la société », « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R221 | Échanges qui touchent la paie | Marque « Paie », jamais retirée ; lecture par les seuls comptes qui lisent la paie, des deux côtés, écriture par le gestionnaire de paie et le signataire, et par le propriétaire de la société, jamais le propriétaire du cabinet à ce seul titre | « Échanges entre le comptable et la société », « Isolation des sociétés et des établissements, lectures permises hors portée », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Comptes et équipe » | Réponse en attente |
+| R222 | Fichiers joints aux échanges | 10 Mo par fichier, dix par envoi, refusés avant l'envoi puis par le serveur ; photos rangées en un PDF sans traitement, à côté des photos reçues ; facture papier selon la règle des fichiers reçus | « E-mails, journal d'audit, téléchargements, fichiers reçus » | Sans objet |
+| R223 | Avis et relance d'un échange | Cloche et e-mail sans texte ni pièce ; relance à la main, une par jour et par échange, jamais d'elle-même ; pour l'expert-comptable déclaré, avis de PILIQI dans les plafonds de la société | « Échanges entre le comptable et la société », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R224 | Ce que la société garde de ses échanges à la fin du lien | Copie figée des échanges, PDF rangé comme un livrable remis, gardé dix ans ; échanges « Paie » à part | « Échanges entre le comptable et la société », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R240 | Pièce de chaque écriture saisie | Validation refusée sans pièce : document de PILIQI, fichier reçu, opération bancaire ou pièce interne numérotée par exercice ; brouillard permis sans pièce | « Comptabilité de la société », « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « Production comptable du cabinet » | Réponse en attente |
+| R241 | Compte d'attente `4711` | Mise en attente par un geste et un motif ; « À faire » après la fin du mois qui suit ; clôture refusée tant qu'il n'est pas soldé, de même dans un dossier | « Comptabilité de la société », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées », « Production comptable du cabinet » | Réponse en attente |
+| R242 | Rapprochement bancaire et lettrage | Pratiques, pas obligations ; état de rapprochement par relevé, arrêté et expliqué ; lettrage en table à part, ajout seul, automatique pour les paiements reliés ; FEC `EcritureLet`, `DateLet` ; la clôture avertit et demande une confirmation écrite | « Comptabilité de la société », « Développement », « Paiements et avoirs, demandes répétées », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R243 | Facture reçue de matières premières | Importée en charge, types `601` et `602` ; jamais de produit ni de stock ; stock de clôture par écriture d'inventaire (`31`/`6031`, `32`/`6032`) | « Facture électronique (SUPER PDP) », « Achats et stock », « Charges et TVA », « Comptabilité de la société » | Réponse en attente |
+| R244 | Brouillard, équilibre, validation | Brouillard libre ; validation : deux lignes, équilibre au centime, comptes valides, auxiliaires, pièce, période ouverte ; brouillard d'un autre par qui peut valider | « Comptabilité de la société », « Production comptable du cabinet » | Réponse en attente |
+| R245 | « Recettes et dépenses » d'un dossier BNC | Outil du cabinet, jamais le livre-journal de l'art. 99 ; classements proposés ; aucune identité de patient ; jamais la source du FEC | « Production comptable du cabinet » | Réponse en attente |
+| R246 | FEC d'un dossier du cabinet | Tableau de l'A. 47 A-1 selon le client : dix-huit champs, ou vingt et un (bénéfices agricoles) et vingt-deux (bénéfices non commerciaux) en comptabilité de trésorerie ; date et mode du règlement toujours remplis | « Production comptable du cabinet » | Réponse en attente |
+| R247 | Compte de nature des ventes | `701` articles fabriqués ou préparés, `704` services d'un établissement « Chantiers », `706` autres services, `707` marchandises | « Comptabilité de la société » | Réponse en attente |
+| R248 | Mois d'un dossier du cabinet | Figés pour toujours, comme ceux de la société ; aucune clôture provisoire ; verrou de travail réversible avant | « Production comptable du cabinet » | Réponse en attente |
+| R260 | CA3 rejetée, remplacée ou rectifiée | Rejetée : motif, accord à redonner, rien de copié, aucun délai de plus ; avant la date limite de substitution, nouveau dépôt qui remplace ; après, rectificative complète liée, nouvel accord, trop-versé remboursé par le service ; seuil de 4 000 € des omissions de recettes d'une CA3 débitrice d'un exercice antérieur | « Déclaration de TVA », « TVA exigible et régimes de TVA », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R261 | Paiement de la TVA due | Télérèglement joint à la CA3 télétransmise ; un à trois comptes de paiement des impôts de la société, enregistrés par le propriétaire, lus par leurs quatre derniers chiffres, choisis dans son accord ; prélèvement à l'échéance ; PILIQI ne déplace aucun fonds | « Déclaration de TVA », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Comptes et équipe », « Connexion et sécurité des comptes », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R262 | Échéances des déclarations | Calendrier fiscal, référentiel du site par millésime, date légale et date publiée, « à confirmer » ; à faire, faite, sans objet ; montants seulement déclarés ou remis ; « À faire » du chef de mission ; remise à la société | « Production comptable du cabinet », « Outillage », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Comptabilité de la société », « Cabinets d'expertise comptable », « Vendeurs et tableau de bord », « Développement » | Réponse en attente |
+| R263 | Lettre de mission | Contenu de l'art. 151 et de la NP 2300, versions figées, signataire puis propriétaire du client avec la double authentification, client hors de PILIQI en PDF ; sans elle, ni télétransmission ni attestation | « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Comptes et équipe », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord » | Réponse en attente |
+| R264 | Facture d'honoraires | Facture ordinaire de l'établissement de facturation, série « FAC » ; mention du tableau de l'Ordre ; « Honoraires à facturer » propose, un compte autorisé émet ; prélèvement hors de PILIQI, noté ; impayé relancé, rien de bloqué | « Production comptable du cabinet », « Équipe et dossiers du cabinet », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Développement » | Réponse en attente |
+| R265 | Livrables, approbation et dépôt | Arrêté, visa 3, attestation, « Remettre au client » copié dans la société et figé ; liasse et comptes déposés hors de PILIQI, dépôt noté avec son accusé ; rappel d'approbation et de dépôt depuis « Arrêter les comptes » ; Q17.7 ouverte | « Production comptable du cabinet », « Comptabilité de la société », « Vendeurs et tableau de bord », « Équipe et dossiers du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R280 | Pièces de paie | Paie faite hors de PILIQI, aucun bulletin calculé ni remis ; pièces, montants des salariés et totaux du dépôt par mois et établissement employeur ; dépôt et lecture bornés aux établissements ouverts ; propriétaire du cabinet : totaux et état des DSN ; absence sans motif médical ; dix ans, cinq au moins pour le double, six pour la DSN | « Autres missions du cabinet », « Comptes et équipe », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Développement », « Caisse et clôtures », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R281 | DSN | Le 5 ou le 15, jour ouvrable suivant ; due même sans salaire ; à déposer, déposée, rejetée, par établissement employeur ; dépôt noté au titre du mandat du signataire ; « À faire » du gestionnaire de paie et du signataire ; les organismes prélèvent ; canal : Q18.2 ouverte | « Autres missions du cabinet », « Vendeurs et tableau de bord », « Cabinets d'expertise comptable », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R282 | Approbation et décisions des associés | Six mois (SARL, SA, associé unique), statuts (autre SAS) ; dépôt des comptes signés qui vaut approbation ; consultation écrite si les statuts la prévoient ; ni registre ni signature dans PILIQI ; décision signée déposée ; avertissement le délai passé ; Q17.7 ouverte | « Autres missions du cabinet », « Comptabilité de la société », « Vendeurs et tableau de bord », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R283 | Dividendes, 2777, IFU | Réserve légale proposée ; décision, montant par associé, mise en paiement sous neuf mois ; 2777 au plus tard le 15 du mois qui suit, IFU au plus tard le 15/02 (ann. III, art. 49 D) ; montants notés, jamais calculés ; avertissement pour le dirigeant travailleur indépendant (L. 136-3, II, 2°) | « Autres missions du cabinet », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R284 | Estimation de l'impôt sur les sociétés | Travail du comptable ; taux réduit sur trois conditions cochées ; dispense, ou dernier acompte limité avec la case « minoration » (BOI-IS-DECLA-20-10), jamais à partir de 250 M€ ; avertissement des art. 1727 et 1731 ; remise lue sous « Impôts et taxes » | « Autres missions du cabinet », « Comptabilité de la société », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Développement », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R285 | Missions d'un dossier | Rôle, partage et lettre de mission ; propriétaire du cabinet : totaux seulement ; avertissement de l'art. 22, 2°, pour une mission juridique ou de conseil sans mission comptable ; paiement sous mandat noté, jamais fait | « Autres missions du cabinet », « Cabinets d'expertise comptable », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R286 | Foyer fiscal dans le cabinet | Équipe du dossier foyer et propriétaire du cabinet, consultations tracées ; pièces, notes, échéances ; ni impôt calculé, ni inventaire du patrimoine, ni télétransmission ; Q18.4 ouverte | « Autres missions du cabinet », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R287 | Paie et vie sociale dans la société, par établissement employeur | Lignes de la société cliente, gardées à la fin du lien ; travaux du cabinet remis en copie ; paie visant son établissement employeur ; cabinet, expert-comptable déclaré et autorisation « Paie » bornés aux établissements ouverts ou de la portée ; dépôt tardif refusé | « Autres missions du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Isolation des sociétés et des établissements, lectures permises hors portée », « Comptes et équipe », « Cabinets d'expertise comptable », « Développement » | Réponse en attente |
+| R288 | Conseil et déclarations complémentaires | Notes de conseil remises avec l'estimation ; attestation particulière comme un livrable ; secteurs particuliers hors du premier PILIQI, sauf la 2035 ; IFU, 2777, taxe sur les salaires, EMEBI : échéances notées, jamais préparées ni transmises | « Autres missions du cabinet », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés » | Réponse en attente |
+| R300 | Casse, perte, vol, péremption, démarque inconnue | Fiche de casse à motif fermé ; TVA déduite moyenne reversée, sauf destruction justifiée, vol avec plainte, don admis, démarque inconnue d'un détaillant ; arrondie une fois à la validation ; ligne 15 de la CA3 ; `607` / `44574` au journal `AC` | « Achats et stock », « Déclaration de TVA », « Comptabilité de la société », « Développement », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R301 | Don d'invendus | Motif « Don » ; sans reversement pour une association ou fondation reconnue d'utilité publique ou une banque alimentaire, sur attestation (ann. III, art. 84 B) ; « À faire » sans attestation ; coût au coût moyen pour la réduction d'impôt, jamais calculée | « Achats et stock », « Vendeurs et tableau de bord », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R302 | Comptage et inventaire | Inventaire complet ou comptage partiel ; instant et auteur par ligne ; à plusieurs, sans écrasement ; sans la quantité du livre ; rappel à onze mois, urgent à douze ; état du stock daté ; dix ans | « Achats et stock », « Vendeurs et tableau de bord », « Caisse et clôtures », « Développement » | Réponse en attente |
+| R303 | Import d'un fichier | CSV au modèle, 5 Mo, 20 000 lignes ; cellule lue comme du texte ; contrôle ligne par ligne, import partiel ; paquets de 500 en file d'attente ; inventaire d'ouverture en brouillon, jamais un produit ; articles fabriqués importés, menus exceptés | « Clients, produits, fournisseurs », « Achats et stock », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Paiements et avoirs, demandes répétées », « Développement » | Réponse en attente |
+| R304 | Données personnelles des fiches importées | Source déclarée ; rappel de l'article 14 du RGPD pour une autre entreprise ; origine gardée sur la fiche ; fichier effacé à trente jours, sauf l'inventaire d'ouverture appliqué | « Clients, produits, fournisseurs », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R305 | Cession d'un établissement | Fenêtre : valeur, occasion, négatifs, dépôts, brouillons, phrases de TVA (E2), de publication, des salariés, de L. 141-2 et des délais ; « Cession en cours » par une tâche ; valeur remise au propriétaire, rien d'autre ; C19.12 ouverte (documents remis après la cession, phrase de la page TVA) | « Achats et stock », « Société et établissements », « Paiements et avoirs, demandes répétées », « Développement » | Réponse en attente |
+| R306 | Transfert entre établissements | Deux fiches sans lien en base ; sortie au coût moyen sans TVA ; entrée par l'inventaire d'ouverture ou sur un produit déjà né ; même territoire confirmé ; aucun produit né d'un transfert | « Achats et stock » | Réponse en attente |
+| R307 | Étiquettes de prix | Imprimées dans le navigateur, prix à l'unité de mesure avec une quantité nette ; quantités entières, aucune vente au poids ; arrêtés de 1987 et 1999 à relire | « Clients, produits, fournisseurs », « Société et établissements » | Réponse en attente |
+| R308 | Objet d'occasion volé, perdu ou détruit | Sortie par une fiche de casse, mention datée au livre ; sans TVA à reverser s'il n'en a pas eu de déduite ; ni comptage ni transfert | « Livre de police et objets d'occasion », « Achats et stock » | Réponse en attente |
+| R309 | Lots et dates limites | Aucun suivi ; péremption et rappel notés par la fiche de casse ; traçabilité à relire | « Achats et stock » | Réponse en attente |
+| R320 | Documents joints à un achat | Fichiers reçus de la piste d'audit, gardés dix ans avec l'achat ; seulement sur un achat ou un avoir fournisseur ; jamais retirés après la validation ; jamais à la place de la pièce ; lus par le comptable avec l'achat ; n° du bon de commande | « Achats et stock », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Isolation : lectures permises aux cabinets et entre cabinets et sociétés », « Cabinets d'expertise comptable », « Caisse et clôtures » | Réponse en attente |
+| R321 | Pièce en plusieurs fichiers, PDF signé, numérisation | Dix fichiers de 10 Mo dans leur ordre ; retrait gardé et marqué dans un brouillon ; copie lisible ajoutée, charge corrigée par « Corriger » ; signature gardée, jamais refusée ; format d'origine gardé ; page d'aide de la numérisation ; message de taille réécrit ; horodatage interne admis par le texte | « Achats et stock », « Charges et TVA », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures » | Réponse en attente |
+| R322 | Contact d'un fournisseur | Nom et fonction, sans liste ; intérêt légitime ; phrase d'information ; effacés trois ans après l'archivage ; changement journalisé sans sa valeur | « Clients, produits, fournisseurs », « Caisse et clôtures », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R323 | Compte bancaire d'un fournisseur | IBAN à clé contrôlée, chiffré, quatre derniers caractères, empreinte à clé de la société ; titulaire du RIB ; « PILIQI ne vérifie pas ce compte » ; « Comparer un IBAN » ; BT-84 comparé ; historique, IBAN effacé dix ans après ; vérification du bénéficiaire par la banque, règlement 2024/886 à confirmer | « Clients, produits, fournisseurs », « Développement », « Facture électronique (SUPER PDP) », « Vendeurs et tableau de bord », « Isolation des sociétés et des établissements, lectures permises hors portée », « Caisse et clôtures » | Réponse en attente |
+| R324 | Fichier en contrôle, fichier refusé | Zone de contrôle lisible par personne ; accepté dans la transaction qui relit son document ; refusé effacé aussitôt, trace au journal d'audit ; antivirus muet deux minutes : refus ; lignes d'envoi effacées à 30 jours | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures », « Développement » | Sans objet |
+| R325 | Changement du compte d'un fournisseur | Double authentification et case d'appel ; « À confirmer » par le propriétaire quand un administrateur saisit, l'ancien compte en cours ; e-mail au propriétaire ; « Afficher l'IBAN » journalisé ; aucun fichier de virements | « Clients, produits, fournisseurs », « Connexion et sécurité des comptes », « Comptes et équipe », « Vendeurs et tableau de bord », « Isolation des sociétés et des établissements, lectures permises hors portée », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R326 | Document de la piste d'audit sur papier | Fichier gardé tel quel, PDF des photos sans signature ; l'aide ne dit jamais de jeter le papier d'un document de la piste d'audit autre qu'une facture (A. 102 B-1) | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Achats et stock » | Réponse en attente |
+| R340 | Demandes des personnes | Registre de la société dans « Données personnelles », échéance à un mois au même quantième, prolongation, réponse en PDF, aucune copie de pièce d'identité, effacées cinq ans après la réponse | « Données personnelles », « Caisse et clôtures », « Vendeurs et tableau de bord », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R341 | Chaque droit | Export en CSV et PDF dans un ZIP ; rectification par un avoir ; anonymisation refusée tant qu'une facture est due, un devis envoyé sans réponse ou un brouillon ouvert ; limitation par motif ; entrepreneur individuel ; contact d'un client professionnel effacé à trois ans | « Clients, produits, fournisseurs », « Données personnelles », « Caisse et clôtures » | Réponse en attente |
+| R342 | Demande reçue par l'éditeur | Réponse de l'éditeur pour ses données ; transmission à la seule société désignée, sans recherche, avec une réponse qui ne dit pas si l'entreprise est sur PILIQI | « Données personnelles » | Réponse en attente |
+| R343 | Contrat de sous-traitance | Annexe des conditions générales ; clauses types 2021/915, clause 7.7 option 2 ; liste publique ; trente jours de préavis ; aucun sous-traitant hors de l'Union | « Données personnelles » | Réponse en attente |
+| R344 | Registres des traitements | Deux registres de l'éditeur ; registre prérempli de la société, en PDF, sans donnée d'une personne | « Données personnelles » | Réponse en attente |
+| R345 | Violation, du côté de la société | Avis en 24 heures, par étapes, gardé dans « Violations signalées » ; aucune autre société nommée ni comptée | « Données personnelles », « Développement » | Réponse en attente |
+| R346 | Données protégées | NIR jamais lu ; aucune copie de pièce d'identité ; mineurs | « Données personnelles », « Autres missions du cabinet » | Réponse en attente |
+| R347 | Liste fermée des effacements | Cinq lignes nouvelles, dont les fichiers d'une charge ou d'un brouillon d'achat supprimés | « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R348 | Départ d'une société | « Résiliée · conservation légale », instruction du propriétaire, ligne de la société et de ses établissements gardée, attestation de départ | « Données personnelles », « Caisse et clôtures », « Outillage » | Réponse en attente |
+| R349 | « Rémunérations » de l'administrateur d'une sélection | Ouverte à l'administrateur d'une sélection qui a « Paie », seule page des finances, pour ses établissements employeurs ; ni « Mon cabinet » ni les échanges « Paie » | « Comptes et équipe », « Échanges entre le comptable et la société » | Réponse en attente |
+| R350 | Au bout des dix ans | Effacement d'un exercice clos depuis dix ans, sur l'accord du propriétaire, proposé dans l'« À faire » | « Données personnelles », « Caisse et clôtures », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Vendeurs et tableau de bord », « Développement » | Réponse en attente |
+| R351 | Identité des patients | Jamais reçue : une vente exonérée pour des soins ne porte jamais la fiche d'un client particulier | « Données personnelles » | Réponse en attente |
+| R352 | Délégué à la protection des données | Désigné par l'éditeur, nommé dans la politique de confidentialité et au registre | « Données personnelles » | Réponse en attente |
+| R380 | Hors des services de paiement | L'argent au compte de l'établissement ; ordre et consentement sur la page du prestataire ; ni initiation, ni lecture de comptes, ni carte ; aucun agent | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R381 | Lien de paiement | Facture émise au restant dû positif ; un lien ouvert par facture, un an ; restant dû fixé au passage pour une heure ; enregistré à la confirmation ; attente et refus sans paiement ; uuid public et empreinte, sans unicité ; huitième jour après un devis signé hors de l'établissement | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R382 | Contestation, litige gagné, remboursement signalé, prélèvement | Contre-passation par PILIQI à toute date ; litige gagné, nouveau paiement ; remboursement signalé, note préparée ; aucun prélèvement SEPA (Q23.4 a) | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées », « Vendeurs et tableau de bord » | Réponse en attente |
+| R383 | Frais et versement du prestataire | Aucun frais ni pénalité par le lien ; versement proposé contre `5118`, net en `512`, frais en charge ou en `4711` | « Intégrations et paiement en ligne », « Comptabilité de la société » | Réponse en attente |
+| R384 | Données du paiement | Aucune carte, aucun IBAN, aucun script du prestataire ; notification gardée réduite, dix ans ou un an ; prestataire destinataire, hors de la liste des sous-traitants | « Intégrations et paiement en ligne », « Données personnelles », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures » | Réponse en attente |
+| R385 | Compte Stripe de la société, créateurs d'un lien | Propriétaire seul, double authentification, jamais d'un poste reconnu ; nom lu et confirmé ; aucun secret gardé ; quinze mois de lecture après la coupure ; lien par qui peut encaisser, propriétaire compris | « Intégrations et paiement en ligne », « Comptes et équipe », « Connexion et sécurité des comptes », « Caisse et clôtures », « Développement », « Données personnelles » | Réponse en attente |
+| R386 | Trop-perçu d'un paiement en ligne | Enregistré en entier ; l'excédent s'impute sur les autres factures du client, puis reste à son crédit ; « À faire » (Q23.2 a) | « Intégrations et paiement en ligne », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R387 | Société en lecture seule, établissement fermé | Lien sans paiement jusqu'à la levée ; notifications des passages ouverts, contestations et litiges gagnés enregistrées ; remboursement signalé à la levée ; établissement fermé ou clôtures finales : notification gardée seulement (Q23.3 a) | « Intégrations et paiement en ligne » | Réponse en attente |
+| R400 | Factures de PILIQI | L'éditeur émet le 1er à 7 h, heure de Paris, une facture par société pour le mois écoulé ; une ligne par établissement compté, au jour près ; série par société au code tiré au hasard ; mentions de 242 nonies A et du code de commerce ; échéance le 15, quatorze jours au moins après l'envoi ; avoir | « Abonnements » | Réponse en attente |
+| R401 | TVA de l'abonnement | Territoire de chaque établissement compté, ligne par ligne : 20 %, 8,5 % ou aucune TVA avec sa mention ; « Espace du cabinet » au territoire du siège ; pas d'option pour les débits, statut « Encaissée » transmis (Q24.13 a) | « Abonnements » | Réponse en attente |
+| R402 | Facture électronique de PILIQI et sa réception | Dépôt sur la plateforme agréée de l'éditeur, à l'adresse SIREN ; import en charge de « Toute la société » depuis « À attribuer » ; réception en lecture seule après la résiliation, au plus un an (Q24.12 a) | « Abonnements », « Facture électronique (SUPER PDP) », « Données personnelles », « Caisse et clôtures » | Réponse en attente |
+| R403 | Paiement de l'abonnement | L'éditeur créancier, chez son prestataire : prélèvement SEPA de base ou carte, jamais un IBAN ni une carte dans PILIQI ; facture valant notification préalable ; retours ; propriétaire seul, double authentification, jamais d'un poste reconnu | « Abonnements », « Connexion et sécurité des comptes », « Comptes et équipe », « Paiements et avoirs, demandes répétées », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R404 | Retard, impayé, suspension | Relances J+1 et J+7, mise en demeure J+15, suspension J+30 levée au paiement, résolution après trois mois (Q24.6 a) ; pénalités imprimées, jamais ajoutées d'office (Q24.7 a) ; préavis de six mois ; ce qui n'est jamais bloqué | « Abonnements », « Vendeurs et tableau de bord » | Réponse en attente |
+| R405 | Contrat d'abonnement en ligne | Début à la validation, sans essai ; durée indéterminée ; jour compté au calendrier du territoire ; « Espace du cabinet » ; chaque société paie le sien ; résiliation en ligne au jour choisi ; nouveau prix en nouvelle formule, trois mois avant (Q24.2, Q24.3, Q24.8 à Q24.11 a) | « Abonnements », « Cabinets d'expertise comptable » | Réponse en attente |
+| R406 | Conservation des factures de PILIQI | Factures, avoirs, paiements, relances et références d'un moyen de paiement gardés dix ans, même après « Effacer maintenant » ; remis sur demande après l'effacement | « Abonnements », « Caisse et clôtures », « Données personnelles » | Réponse en attente |
+| R420 | Opérateurs de l'éditeur | Comptes individuels à part, garde et sous-domaine propres ; double authentification sans SMS, clé de sécurité à la production (Q25.1 a) ; essais manqués comme les comptes des sociétés ; 15 minutes et 8 heures ; deux rôles ; deux personnes pour chaque geste grave, chacune dans sa session, toujours deux personnes (Q25.3 a) | « Administration de l'éditeur », « Paiements et avoirs, demandes répétées » | Réponse en attente |
+| R421 | Journal de l'éditeur | Ajout seul, une chaîne par durée, vérifiée la nuit ; dix ans pour les actes, un an pour les connexions et l'adresse IP (Q25.5 a) ; à la société : nature, date, catégorie du motif, ce qui change, jamais l'opérateur ni la pièce | « Administration de l'éditeur », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures » | Réponse en attente |
+| R422 | Accès de l'éditeur aux données d'une société | Ouverture sur demande, pour un incident ou sur réquisition (fiscale comprise) ; espace de la société sans document d'un établissement, ou un établissement nommé ; lecture seule, 24 heures, chaque page inscrite, gardée trois ans ; réquisition cachée seulement sur interdiction expresse (Q25.4 a) ; fiche sans activité (Q25.9 a) | « Administration de l'éditeur », « Développement », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Vendeurs et tableau de bord » | Réponse en attente |
+| R423 | Récupération et transfert forcé | Demande rangée sans lire de société, mêmes réponses ; courrier au représentant légal ; code ; sept jours d'opposition ; deux opérateurs ; transfert accepté par le compte désigné comme une transmission (Q25.8 a) | « Administration de l'éditeur », « Comptes et équipe », « Connexion et sécurité des comptes », « Vendeurs et tableau de bord » | Réponse en attente |
+| R424 | Suspension par l'éditeur | Société ou établissement ; liste fermée de motifs ; mise en demeure de huit jours sauf urgence (Q25.6 a) ; notifiée le jour même ; levée par l'éditeur seul ; jours non comptés, l'abonnement restant suspendu au niveau de la société | « Administration de l'éditeur », « Abonnements », « Vendeurs et tableau de bord » | Réponse en attente |
+| R425 | Statistiques et journaux du système | Nombres du site lus pour les jours affichés dans `totaux_ventes_jour` et sur les index d'état, sans table du site ni société ; journaux du système sans donnée personnelle, un an (CNIL, § 8) ; le décret n° 2021-1362 ne vise pas PILIQI | « Administration de l'éditeur », « Développement », « Caisse et clôtures » | Réponse en attente |
+| R426 | Attestation de l'éditeur | Par établissement et par version majeure ; modèle signé par le représentant légal de l'éditeur ; date de la validation ou de la création pour date d'acquisition ; délivrée d'elle-même | « Caisse et clôtures », « Administration de l'éditeur » | Réponse en attente |
+| R427 | Sécurité de l'espace de l'éditeur ; NIS 2 | Sous-domaine, liste d'adresses IP (Q25.2 a), en-têtes, limites, alertes, sans service extérieur ; NIS 2 non applicable à une petite entreprise, loi française non adoptée au 13/12/2026 | « Administration de l'éditeur », « Outillage » | Réponse en attente |
+| R428 | Procédures de l'éditeur à l'écran | Mêmes actions et contrôles ; messages sans commande ; aucune société n'apprend l'autre ; ticket Z retiré gardé au journal des événements ; registre des violations | « Administration de l'éditeur », « Caisse et clôtures », « Isolation des sociétés et des établissements, lectures permises hors portée » | Réponse en attente |
+| R440 | Accessibilité de PILIQI et des pages vues par les clients des sociétés | Aucune déclaration due (directive (UE) 2019/882, art. 47 de la loi n° 2005-102) ; niveau AA du WCAG 2.1 gardé sur tous les écrans ; la page d'une société pour ses clients est son service, hors une microentreprise ; jamais « conforme » sans audit | « Écrans » | Réponse en attente |
+| R441 | Langue | Tout PILIQI en français ; mots étrangers sans équivalent en usage, expliqués par une bulle ; aucun nom de code (loi n° 94-665, art. 2) | « Écrans » | Réponse en attente |
+| R442 | Ce que PILIQI garde dans le navigateur ; thème ; démonstration | Seulement des traceurs exemptés, tous listés ; thème gardé dans le compte ; état des groupes du menu non gardé ; la démonstration n'écrit rien (loi n° 78-17, art. 82 ; CNIL) | « Écrans », « Démonstration : la maquette, réservée aux sociétés inscrites » | Réponse en attente |
+| R443 | Heure légale et heure répétée | Sources de la règle : directive 2000/84/CE, art. 2, 3 et 6 ; décret n° 2017-292 ; dates lues dans la base des fuseaux | « Outillage » | Sans objet |
+| R444 | En-têtes de sécurité | Politique de contenu de PILIQI seul, nonce par page, `'unsafe-eval'` tant que Livewire 3.8 l'exige, `style-src-attr 'unsafe-inline'` pour les attributs de Filament 3.3 ; HSTS, `nosniff`, `X-Frame-Options`, référent, fonctions, COOP, `no-store` | « Écrans », « Administration de l'éditeur » | Sans objet |
+| R445 | « Aide et contact » et « Informations légales » depuis chaque espace | Menu du compte des trois espaces : « Votre profil », « Aide et contact » (page publique, nouvel onglet), « Informations légales » (liens des pages du pied) ajoutés, rien retiré ; « Déconnexion » partout | « Écrans » | Sans objet |
+| R446 | Maintenances | Annonce 48 heures avant, la nuit ou le week-end, jamais du 1er avril au 20 mai ; bandeau, avertissement de la caisse, page sans geste ; intervention urgente au journal de l'éditeur ; table du site `maintenances` | « Administration de l'éditeur », « Écrans », « Isolation des sociétés et des établissements, lectures permises hors portée » | Sans objet |
+| R447 | Codes EAN de la démonstration | Numéros à circulation restreinte de GS1 (premier chiffre 2), clé juste, aucun tiré au hasard | « Démonstration : la maquette, réservée aux sociétés inscrites » | Sans objet |
+| R460 | Mentions « Société en liquidation », « Locataire-gérant » et « Gérant-mandataire » | Case de la société avec le nom du ou des liquidateurs, choix de chaque établissement ; imprimés avec l'identité légale, l'établissement sur ses seuls documents, figés à l'émission (C. com., R. 123-237, 4° et 6°, L. 237-2, R. 237-1) | « Documents de vente » | Réponse en attente |
+| R461 | Connexions au journal d'audit, et le dire à chaque personne | Chaque connexion d'un compte au journal d'audit de sa société, catégorie à part ; une phrase de plus dans PC0d : gestes et connexions au journal, lu par le propriétaire, durées (CNIL, délibération n° 2021-122, § 13 ; C. trav., L. 1222-4) | « Comptes et équipe », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R462 | Mot de passe et double authentification d'un compte retiré | Effacés au retrait, avec les appareils de confiance et les sessions ; adresse de contact 5 ans ; réintégration par le premier mot de passe de la création du rôle (RGPD, art. 5 et 17 ; CNIL, délibération n° 2025-019, § 3.7) | « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R463 | Durée des lignes de connexion | Un an, au journal des connexions comme au journal d'audit ; gestion des accès 5 ans, opérations 10 ans (CNIL, délibération n° 2021-122, § 8 et 19) | « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures » | Réponse en attente |
+| R464 | Comptes des types de charge, type d'une charge importée, registre des achats en franchise | 28 types et leurs comptes du PCG 2025-2026 ; type demandé et prérempli à l'import ; en franchise en base, toutes les charges au registre des achats (PCG, art. 211-6, 611-2, 1221-60 à 1221-63 ; BOI-TVA-DECLA-40-10-20, § 290) | « Charges et TVA », « Facture électronique (SUPER PDP) », « E-mails, journal d'audit, téléchargements, fichiers reçus » | Réponse en attente |
+| R465 | Guichet unique OSS : inscription notée, déclaration préparée, dépôt et paiement notés | Inscription et fin notées par le propriétaire, avec leur date d'effet ; option de l'année de l'inscription et des deux suivantes, puis de deux ans en deux ans ; vente à distance refusée après la fin ; trimestre de l'exigibilité ; déclaration par pays, type et taux, corrections dans les trois ans ; dépôt et paiement notés ; registre ; « À faire » du retard (CIBS L. 214-8, L. 216-21 à L. 216-44, L. 217-3, L. 232-16 et L. 232-17 ; BOI-TVA-DECLA-20-20-60-20) | « Guichet unique OSS », « Territoires et ventes hors de France », « Déclaration de TVA » | Réponse en attente |
+| R466 | Taux des autres pays de l'Union et prix d'une ligne à leur taux | Référentiel daté lu dans la TEDB ; taux normal d'office, choisi par l'établissement ; PU HT français gardé, PU TTC au taux du pays (directive 2006/112/CE, art. 93 et 94) | « Guichet unique OSS », « Outillage » | Réponse en attente |
+| R467 | Compte de la TVA due au guichet unique, CA3 et e-reporting | `44575` sous `4457` ; CA3 lignes E3, E2 et F8, TVA hors de la TVA de la période ; e-reporting des ventes aux particuliers (notice n° 50449#29 ; ancien CGI, art. 290) | « Guichet unique OSS », « Comptabilité de la société », « Déclaration de TVA », « Facture électronique (SUPER PDP) » | Réponse en attente |
+| R468 | TVA d'une charge corrigée, relevé de la marge globale, ventes sur la marge au prorata | Annulée avec la correction, sur la déclaration en cours ; TVA d'un taux répartie entre territoires selon leurs ventes ; `707` à `44571` au dernier jour ; tout le chiffre d'affaires au prorata (BOI-TVA-DED-20-10-20, § 80) | « Charges et TVA », « TVA sur la marge », « Prorata et crédit de TVA » | Réponse en attente |

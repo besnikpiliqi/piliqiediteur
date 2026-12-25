@@ -4,7 +4,7 @@
 - Partie : societe/tva
 - Reprend : nouvelle
 - Rôle : les comptes bancaires de la société que la DGFiP prélève pour la TVA d'une déclaration télétransmise, trois au plus en service ; un changement crée un autre compte et retire l'ancien.
-- Règles : declaration-de-tva.md:46-49, isolation-cabinets.md:59,75, isolation-espace-de-la-societe.md:52, comptes-et-equipe.md:98, developpement.md:45, demandes-repetees.md:26, tables-de-la-base.md:89
+- Règles : DTV46-49, ISC59,75, ISS52, CEQ98, DEV45, DRE26, TAB89
 - Lecture : hors établissement
 - Droits : ajouter, modifier (retire_le, retire_par_id)
 - Formulaire : titulaire, bic

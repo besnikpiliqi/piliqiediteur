@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : les réglages de la paie ou les réglages juridiques de la société ; la dernière ligne d'un domaine vaut.
-- Règles : missions-du-cabinet.md:27,32,33,49, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Règles : MIS27,32,33,49, DRE27, TAB48-55
 - Lecture : hors établissement
 - Droits : ajout seul
 - Auteurs : regle_par

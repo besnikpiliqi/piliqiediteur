@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : la part d'un associé dans une distribution, son paiement et la déclaration 2777 déposée pour lui.
-- Règles : missions-du-cabinet.md:18,37-42,49, vitesse-et-tables-de-totaux.md:76, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Règles : MIS18,37-42,49, VIT76, DRE27, TAB48-55
 - Lecture : hors établissement
 - Droits : ajouter, modifier (dispense_demandee_le, paye_le, en_compte_courant, retenue_prelevement, retenue_prelevements_sociaux, declaration_2777_le, base_2777, prelevement_2777, prelevements_sociaux_2777, piece_2777_chemin, piece_2777_taille, piece_2777_empreinte, note_par_id, note_par_cabinet_id, lien_id, cabinet_id, note_par_nom, note_par_qualite)
 - Auteurs : note_par

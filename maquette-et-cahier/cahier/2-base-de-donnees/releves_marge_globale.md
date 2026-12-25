@@ -4,7 +4,7 @@
 - Partie : societe/tva
 - Reprend : nouvelle
 - Rôle : le relevé de la marge globale d'une période, une ligne par taux du bien neuf sous un même numéro, calculé une seule fois à la clôture de la période.
-- Règles : tva-sur-la-marge.md:37-45, tva-exigible-et-regimes.md:32,81, prix-et-tva.md:146, declaration-de-tva.md:59, demandes-repetees.md:21, isolation-espace-de-la-societe.md:44, isolation-et-lectures.md:40, vitesse-et-tables-de-totaux.md:95
+- Règles : TVM37-45, TEX32,81, PTV146, DTV59, DRE21, ISS44, ISO40, VIT95
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

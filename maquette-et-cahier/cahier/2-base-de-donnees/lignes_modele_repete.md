@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : ligne d'un modèle répété, au prix de la fiche ou au prix fixé.
-- Règles : documents-de-vente.md:117-118, documents-de-vente.md:121
+- Règles : DOC117-118, DOC121
 - Droits : ajouter, modifier, supprimer
 - Formulaire : produit_id, service_id, quantite, prix_unitaire_ttc, remise_pourcentage, remise_montant
 - Conservation : dix ans, sans effacement

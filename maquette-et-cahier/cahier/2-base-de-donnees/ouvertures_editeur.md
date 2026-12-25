@@ -4,7 +4,7 @@
 - Partie : editeur/ouvertures
 - Reprend : nouvelle
 - Rôle : un accès de l'éditeur, en lecture seule et pour 24 heures au plus, à l'espace d'une société (établissement vide) ou à un de ses établissements ; la fonction de la base qui le crée vérifie le propriétaire qui le demande, ou le geste à deux qui le décide ; la prise, la fermeture par l'opérateur, l'interdiction et les exports s'écrivent dans le contexte d'un geste de l'éditeur sur la société, jamais dans celui de l'ouverture, où rien ne s'écrit ; la fermeture à son terme, l'échéance d'une demande et la fin de l'interdiction, sans opérateur, passent par leur fonction de la base.
-- Règles : administration-de-l-editeur.md:30,35,40-46,60,90,94, isolation-et-lectures.md:81, tableau-de-bord.md:60, emails-audit-fichiers.md:50, tables-de-la-base.md:125,147,173,174, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM30,35,40-46,60,90,94, ISO81, TDB60, EAF50, TAB125,147,173,174, VIT96, CSE51
 - Lecture : société où `origine <> 'requisition' OR proprietaire_prevenu_le IS NOT NULL` — une réquisition reste cachée jusqu'à ce que le propriétaire soit prévenu ; la société la lit par sa fonction de la base, pour le propriétaire seul, sans l'opérateur, le geste ni la pièce ; la liste de l'éditeur, toutes sociétés réunies, se lit par la sienne
 - Droits : modifier (statut, operateur_id, ouverte_le, fin_au_plus_tard_le, finie_le, fermee_par, cachee_jusqu_au, interdiction_chemin, interdiction_empreinte, proprietaire_prevenu_le, exports)
 - Formulaire : motif

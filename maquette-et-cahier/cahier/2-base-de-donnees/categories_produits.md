@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : catégorie des produits, des articles fabriqués et des services de l'établissement, ou modèle qui regroupe les tailles et les couleurs d'un même produit.
-- Règles : catalogue.md:52,81
+- Règles : CAT52,81
 - Droits : ajouter, modifier (nom, archive_le)
 - Formulaire : nom
 - Conservation : jamais supprimée

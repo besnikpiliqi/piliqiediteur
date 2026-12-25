@@ -4,7 +4,7 @@
 - Partie : cabinet/mission
 - Reprend : nouvelle
 - Rôle : l'historique des établissements de facturation d'un dossier et de sa fiche client dans chacun, par lequel l'onglet « Mission » trouve toutes ses factures d'honoraires ; une ligne naît avec la fiche, ou avec sa reprise à un changement d'établissement.
-- Règles : equipe-du-cabinet.md:44,46,63-65,72, tables-de-la-base.md:53, tables-de-la-base-suite.md:20, isolation-et-lectures.md:49, demandes-repetees.md:23
+- Règles : EQC44,46,63-65,72, TAB53, TBS20, ISO49, DRE23
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

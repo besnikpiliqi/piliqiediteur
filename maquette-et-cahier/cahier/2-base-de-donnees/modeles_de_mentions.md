@@ -4,7 +4,7 @@
 - Partie : etablissement/chantiers
 - Reprend : nouvelle
 - Rôle : texte, mot pour mot, des mentions du taux réduit des travaux dans un logement ; le document copie le texte et sa référence.
-- Règles : outillage.md:53-57, hebergement-chantiers-location.md:70,81-89, isolation-et-lectures.md:53, tables-de-la-base.md:30
+- Règles : OUT53-57, HCL70,81-89, ISO53, TAB30
 - Droits : ajout seul
 - Formulaire : aucune — une migration ou une commande de l'éditeur écrit la table
 - Conservation : sans effacement

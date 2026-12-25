@@ -4,7 +4,7 @@
 - Partie : editeur/journal-de-l-editeur
 - Reprend : nouvelle
 - Rôle : une ligne du journal de l'éditeur, chaînée par durée de conservation ; hors de l'espace de l'éditeur (essai de connexion, code saisi, opposition, tâche de la nuit, commande du serveur), la fonction de la base faite pour lui l'écrit.
-- Règles : administration-de-l-editeur.md:27,29,35-39,46,69,73,78,81,92,94, tables-de-la-base.md:58,147,163,165,173, demandes-repetees.md:30, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM27,29,35-39,46,69,73,78,81,92,94, TAB58,147,163,165,173, DRE30, VIT96, CSE51
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : aucune ligne ne se supprime ; la fonction des effacements vide un acte après dix ans et une connexion après un an, avec le geste, l'ouverture ou la procédure dont elle inscrit la fin ; le rang et les deux empreintes restent

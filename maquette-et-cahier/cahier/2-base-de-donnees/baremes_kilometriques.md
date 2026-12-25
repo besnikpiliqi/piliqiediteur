@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : nouvelle
 - Rôle : le barème kilométrique publié, une ligne par type de véhicule, puissance et tranche de distance.
-- Règles : outillage.md:53-55,60, charges-et-tva.md:50,53, isolation-et-lectures.md:55, tables-de-la-base.md:30
+- Règles : OUT53-55,60, CHT50,53, ISO55, TAB30
 - Droits : ajout seul
 - Formulaire : aucune — une migration ou une commande de l'éditeur écrit la table
 - Conservation : sans effacement

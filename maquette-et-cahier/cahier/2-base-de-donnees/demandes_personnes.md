@@ -4,7 +4,7 @@
 - Partie : societe/donnees-personnelles
 - Reprend : nouvelle
 - Rôle : la demande d'une personne sur ses données, son échéance et sa réponse.
-- Règles : donnees-personnelles.md:18-26,31,33-36,58, tableau-de-bord.md:55, vitesse-et-tables-de-totaux.md:78,80, demandes-repetees.md:30, conservation-et-effacements.md:42
+- Règles : DPE18-26,31,33-36,58, TDB55, VIT78,80, DRE30, CSE42
 - Droits : ajouter, modifier (etat, natures, recue_le, prolongee_mois, prolongee_le, prolongee_motif, prolongee_par_id, prolongee_par_nom, donnees_gardees, etablissements_vises, notee_le, notee_par_id, notee_par_nom, repondue_le, repondue_par_id, repondue_par_nom, reponse_chemin, reponse_empreinte)
 - Formulaire : personne_nom, personne_email, natures, recue_le, canal, prolongee_mois, prolongee_motif, donnees_gardees
 - Conservation : la fonction des effacements vide la personne et la réponse cinq ans après celle-ci ; la ligne reste avec son état et ses dates

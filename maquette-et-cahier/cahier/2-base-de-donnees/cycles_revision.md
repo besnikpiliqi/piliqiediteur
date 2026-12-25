@@ -4,7 +4,7 @@
 - Partie : cabinet/methodes-du-cabinet
 - Reprend : nouvelle
 - Rôle : le réglage des cycles de révision du cabinet, une ligne par cycle et par version ; chaque changement réécrit tous les cycles dans une version de plus, que suit la révision d'un exercice.
-- Règles : methodes-du-cabinet.md:16-20,33,34,37, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET16-20,33,34,37, DRE27, VIT42
 - Droits : ajout seul
 - Formulaire : nom, rang, racines, diligences, actif
 - Conservation : dix ans, sans purge ; chaque version se garde

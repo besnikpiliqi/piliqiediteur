@@ -4,7 +4,7 @@
 - Partie : societe/impots-et-taxes
 - Reprend : nouvelle
 - Rôle : les dates limites de chaque déclaration, par millésime : la règle légale, la date publiée, sa source et sa date de lecture.
-- Règles : outillage.md:59, production-comptable-du-cabinet.md:31,34, guichet-unique-oss.md:59, facture-electronique.md:101-106, missions-du-cabinet.md:47
+- Règles : OUT59, PRO31,34, GUO59, FEL101-106, MIS47
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : contrat d'un dépôt inscrit au livre de police : ses conditions, figées et chaînées, puis l'état courant du dépôt, que tiennent la vente, l'avoir, le règlement, la restitution, la casse, le retour à l'établissement et la prolongation.
-- Règles : livre-de-police-et-occasion.md:20,27,76,79-87, achats-et-stock.md:61, tableau-de-bord.md:20, vitesse-et-tables-de-totaux.md:33,95
+- Règles : LDP20,27,76,79-87, ACS61, TDB20, VIT33,95
 - Droits : ajouter, modifier (date_fin, objets_en_depot, somme_due, somme_reglee, derniere_vente_le)
 - Formulaire : fin_convenue, a_la_fin, baisse_pourcentage
 - Conservation : dix ans, sans effacement

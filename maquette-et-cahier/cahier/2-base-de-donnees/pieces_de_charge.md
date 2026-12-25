@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : `database/migrations/2026_10_15_100004_create_pieces_de_charge_table.php`
 - Rôle : un fichier de la pièce d'une charge, reçu, fait par PILIQI ou lu dans la facture électronique reçue.
-- Règles : charges-et-tva.md:14,21,22,29,30,46,52, emails-audit-fichiers.md:83,90,93-99,101-103, place-des-documents.md:13-17, facture-electronique.md:45, conservation-et-effacements.md:21,46, vitesse-et-tables-de-totaux.md:66,67
+- Règles : CHT14,21,22,29,30,46,52, EAF83,90,93-99,101-103, PLD13-17, FEL45, CSE21,46, VIT66,67
 - Droits : ajouter, modifier (retire_le, retire_par_nom, remplace_par_id), supprimer
 - Formulaire : aucune — un fichier accepté par ses contrôles devient une ligne
 - Conservation : dix ans, sans effacement, retiré ou remplacé compris ; les lignes d'une charge qui n'est pas validée se suppriment avec elle, et leurs fichiers, hors un fichier qu'une autre charge porte encore

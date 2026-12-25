@@ -4,7 +4,7 @@
 - Partie : societe/facture-electronique
 - Reprend : `database/migrations/2026_10_02_100018_create_mandats_pdp_table.php`
 - Rôle : une connexion de la société à la plateforme agréée SUPER PDP, avec l'accord formel que celle-ci rend ; une reconnexion est une autre ligne.
-- Règles : facture-electronique.md:21-27,118,119, developpement.md:45, tables-de-la-base.md:58, demandes-repetees.md:18, emails-audit-fichiers.md:48
+- Règles : FEL21-27,118,119, DEV45, TAB58, DRE18, EAF48
 - Droits : ajouter, modifier (statut, entreprise_externe_id, jeton_acces_chiffre, jeton_renouvellement_chiffre, jeton_expire_le, accord_numero, accord_date, signataire_nom, signataire_qualite, adresses_accordees, active_le, deconnectee_le, deconnectee_par_id, deconnectee_par_nom)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement ; les jetons s'effacent à leur expiration, après la déconnexion

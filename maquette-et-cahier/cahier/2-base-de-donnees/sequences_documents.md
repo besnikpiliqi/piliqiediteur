@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : `database/migrations/2026_10_02_100017_create_sequences_documents_table.php`
 - Rôle : dernier numéro donné de chaque série de numérotation de l'établissement, année par année, sans trou.
-- Règles : documents-de-vente.md:27-37, devis.md:27, catalogue.md:70, achats-et-stock.md:75,104,113, livre-de-police-et-occasion.md:36,87, hebergement-chantiers-location.md:113, caisse-et-clotures.md:65, tables-de-la-base.md:46
+- Règles : DOC27-37, DVS27, CAT70, ACS75,104,113, LDP36,87, HCL113, CAC65, TAB46
 - Droits : ajouter, modifier (dernier_numero)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

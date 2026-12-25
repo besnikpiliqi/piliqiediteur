@@ -4,7 +4,7 @@
 - Partie : etablissement/equipe-de-l-etablissement
 - Reprend : `database/migrations/2026_10_02_100005_create_affectations_table.php`
 - Rôle : l'accès d'un compte à un établissement, ou à tous (établissement vide), avec le rôle d'un compte de membre ; ses cases sont dans autorisations_affectations.
-- Règles : tables-de-la-base.md:35, comptes-et-equipe.md:37, comptes-et-equipe.md:41, comptes-et-equipe.md:43, comptes-et-equipe.md:44, comptes-et-equipe.md:49, comptes-et-equipe.md:53, comptes-et-equipe.md:72, comptes-et-equipe.md:75, comptes-et-equipe.md:77
+- Règles : TAB35, CEQ37, CEQ41, CEQ43, CEQ44, CEQ49, CEQ53, CEQ72, CEQ75, CEQ77
 - Droits : ajouter, modifier (role, nomme_par_id, nomme_le, avant_la_nomination), supprimer
 - Formulaire : role
 - Conservation : supprimée au changement de portée d'un administrateur ou au changement de rôle ; celle d'un compte retiré reste ; chaque geste est au journal d'audit

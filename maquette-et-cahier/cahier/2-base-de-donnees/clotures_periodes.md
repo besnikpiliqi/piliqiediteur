@@ -4,7 +4,7 @@
 - Partie : etablissement/clotures-de-caisse
 - Reprend : nouvelle
 - Rôle : la clôture d'un mois ou d'un exercice de l'établissement, somme de ses clôtures du jour ; son détail par rubrique, par taux et par mode est dans `lignes_cloture`.
-- Règles : caisse-et-clotures.md:63-74,92-96,108-110, demandes-repetees.md:18, vitesse-et-tables-de-totaux.md:17, tables-de-la-base.md:91,94
+- Règles : CAC63-74,92-96,108-110, DRE18, VIT17, TAB91,94
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

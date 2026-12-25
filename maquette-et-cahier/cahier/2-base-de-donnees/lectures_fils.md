@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : jusqu'où un compte a lu un fil, une ligne par compte et par fil, écrite à l'ouverture du fil ; les fils non lus s'y comparent.
-- Règles : vitesse-et-tables-de-totaux.md:47, echanges-cabinet-client.md:25,27, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-cabinets.md:31, demandes-repetees.md:25
+- Règles : VIT47, ECH25,27, TBS27, TAB48-55, ISC31, DRE25
 - Lecture : liens terminés
 - Droits : ajouter, modifier (dernier_message_le, lu_le)
 - Formulaire : aucune

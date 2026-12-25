@@ -4,7 +4,7 @@
 - Partie : societe/cloture-de-l-exercice
 - Reprend : nouvelle
 - Rôle : les travaux d'inventaire d'un exercice, proposés par PILIQI ou saisis, puis validés par leur écriture, ou dits « Sans objet ».
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:30-33,40, comptabilite.md:19,21, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CCB30-33,40, CPT19,21, DRE20, TBS27
 - Droits : ajouter, modifier (objet, montant, statut, motif_sans_objet, ecriture_id, extourne_id, decide_le, decide_par_nom, lien_id, cabinet_id, decide_par_id, decide_par_cabinet_id)
 - Formulaire : sorte, stock_etablissement_id, objet, montant, motif_sans_objet
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

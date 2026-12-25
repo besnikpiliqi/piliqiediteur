@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : objet d'une inscription au livre de police, avec son numéro d'ordre, sa description, sa part du prix et, pour un dépôt, ses conditions de vente ; il ne change jamais et devient un produit d'occasion.
-- Règles : livre-de-police-et-occasion.md:20,29,30,36,38,39,42,61-65,72,82,84, catalogue.md:71, tva-sur-la-marge.md:35,36, vitesse-et-tables-de-totaux.md:95
+- Règles : LDP20,29,30,36,38,39,42,61-65,72,82,84, CAT71, TVM35,36, VIT95
 - Droits : ajout seul
 - Formulaire : description, etat, etat_precisions, imei, numero_serie, estimation, part_prix, matiere, poids, titre, prix_convenu_ttc, prix_minimum_ttc, somme_due_montant, somme_due_pourcentage
 - Conservation : dix ans, sans effacement

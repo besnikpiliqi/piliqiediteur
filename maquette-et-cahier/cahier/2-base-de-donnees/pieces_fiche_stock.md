@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : fichier reçu d'un établissement hors des achats et du livre de police : pièce d'une fiche de stock, d'une preuve d'opération, d'un bordereau de détaxe, d'un chantier, d'un engagement d'un client ou d'une certification, et logo de l'établissement.
-- Règles : emails-audit-fichiers.md:83-88,92,95-99, achats-et-stock.md:78,80, territoires-et-ventes-hors-de-france.md:96, hebergement-chantiers-location.md:80-90,97-100, documents-de-vente.md:63, demandes-repetees.md:28, conservation-et-effacements.md:20
+- Règles : EAF83-88,92,95-99, ACS78,80, TER96, HCL80-90,97-100, DOC63, DRE28, CSE20
 - Droits : ajouter, modifier (retire_le, retire_par_id), supprimer
 - Formulaire : nature
 - Conservation : dix ans, sans effacement ; celle d'un brouillon de fiche de stock se supprime avec lui

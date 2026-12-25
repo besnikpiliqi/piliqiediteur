@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : `database/migrations/2026_10_15_100001_create_types_de_charge_de_la_societe_table.php`
 - Rôle : un type de charge que la société ajoute, sous un type de PILIQI dont il reprend le compte, la nature proposée et la règle du mois.
-- Règles : charges-et-tva.md:31,32, demandes-repetees.md:29, isolation-cabinets.md:33
+- Règles : CHT31,32, DRE29, ISC33
 - Droits : ajouter, modifier (archive_le), supprimer
 - Formulaire : nom, type_piliqi
 - Conservation : dix ans avec les charges qui le portent ; un type qu'aucune charge ne porte se supprime

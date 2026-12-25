@@ -4,7 +4,7 @@
 - Partie : cabinet/conseil-et-is
 - Reprend : nouvelle
 - Rôle : l'attestation de présentation des comptes d'un exercice, ou une attestation particulière, que le signataire signe seul et que le cabinet remet au client, qui en reçoit la copie dans `documents_remis`.
-- Règles : production-comptable-du-cabinet.md:29,35-38, equipe-du-cabinet.md:28,70,72,77, missions-du-cabinet.md:48, methodes-du-cabinet.md:53,58, isolation-cabinets.md:30,69, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, place-des-documents.md:13,15, demandes-repetees.md:26
+- Règles : PRO29,35-38, EQC28,70,72,77, MIS48, MET53,58, ISC30,69, ISO49, TAB47,53, TBS16, PLD13,15, DRE26
 - Droits : ajouter, modifier (objet, texte, comptes_uuid, comptes_empreinte, lettre_mission_id, signee_le, signataire_id, signataire_nom, signataire_qualite, signataire_numero_ordre, signataire_conseil_regional, cabinet_denomination, cabinet_numero_ordre, cabinet_conseil_regional, pdf_depose, pdf_chemin, pdf_empreinte, pdf_taille, remise_le, remise_par_id, remise_par_nom)
 - Formulaire : nature, exercice_clos_le, objet, texte
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : etablissement/lien-de-paiement
 - Reprend : nouvelle
 - Rôle : lien public par lequel le client paie une facture en ligne, de sa création à sa fermeture ; une facture n'a qu'un lien ouvert.
-- Règles : integrations-et-paiement-en-ligne.md:28,33-37,39, vitesse-et-tables-de-totaux.md:86,88, isolation-et-lectures.md:98, demandes-repetees.md:31
+- Règles : IPL28,33-37,39, VIT86,88, ISO98, DRE31
 - Droits : ajouter, modifier (secret_chiffre, statut, ferme_le, retire_par_id, retire_par_nom)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

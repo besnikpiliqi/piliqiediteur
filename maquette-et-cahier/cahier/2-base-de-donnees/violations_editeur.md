@@ -4,7 +4,7 @@
 - Partie : editeur/violations-et-demandes
 - Reprend : nouvelle
 - Rôle : une violation de données au registre de l'éditeur ; chaque société touchée a sa ligne de `violations_signalees`, avec l'avis qu'elle a reçu et sa date, seule lue par elle.
-- Règles : administration-de-l-editeur.md:65,73,92,98, developpement.md:56, donnees-personnelles.md:41,42,62, tables-de-la-base.md:31
+- Règles : ADM65,73,92,98, DEV56, DPE41,42,62, TAB31
 - Droits : ajouter, modifier (faits, donnees_touchees, personnes_touchees, consequences, mesures, donnees_de_l_editeur, donnees_des_societes, cnil_avisee_le, personnes_avisees_le, motif_retard, close_le)
 - Formulaire : faits, donnees_touchees, personnes_touchees, consequences, mesures, connue_le, donnees_de_l_editeur, donnees_des_societes, cnil_avisee_le, personnes_avisees_le, motif_retard
 - Conservation : sans effacement

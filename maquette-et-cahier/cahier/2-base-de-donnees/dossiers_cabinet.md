@@ -4,7 +4,7 @@
 - Partie : cabinet/dossiers
 - Reprend : nouvelle
 - Rôle : le dossier d'un client dans son cabinet, un par SIREN, né dans la transaction du lien et gardé après sa fin.
-- Règles : equipe-du-cabinet.md:59-65,72,74, tables-de-la-base-suite.md:14,16-18,20,24, cabinets-suite.md:15,16,29,43,48,50, isolation-cabinets.md:19,33,39,40,77, vitesse-et-tables-de-totaux.md:40,41, conservation-et-effacements.md:34, demandes-repetees.md:25
+- Règles : EQC59-65,72,74, TBS14,16-18,20,24, CBS15,16,29,43,48,50, ISC19,33,39,40,77, VIT40,41, CSE34, DRE25
 - Droits : ajouter, modifier (siren, denomination, etat, lien_id, client_societe_id, etablissement_facturation_id, a_regler)
 - Formulaire : etablissement_facturation_id
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : un document que le comptable demande à la société, pour une pièce, une opération de banque ou une période ; les fichiers reçus sont dans `pieces_deposees`.
-- Règles : echanges-cabinet-client.md:17-27,29, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-et-lectures.md:46, isolation-cabinets.md:28,31,57,58,67,78, vitesse-et-tables-de-totaux.md:43,44,48, emails-audit-fichiers.md:33, demandes-repetees.md:25, missions-du-cabinet.md:23
+- Règles : ECH17-27,29, TBS27, TAB48-55, ISO46, ISC28,31,57,58,67,78, VIT43,44,48, EAF33, DRE25, MIS23
 - Lecture : liens terminés
 - Droits : ajouter, modifier (paie, statut, relancee_le, motif_sans_document, motif_redemande, repondue_le, repondue_par_id, repondue_par_nom, fermee_le)
 - Formulaire : objet, texte, paie, suivi_piece_id, operation_bancaire_id, periode_du, periode_au, echeance, motif_sans_document, motif_redemande

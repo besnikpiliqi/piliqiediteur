@@ -4,7 +4,7 @@
 - Partie : etablissement/tableau-de-bord
 - Reprend : nouvelle
 - Rôle : écart trouvé par le contrôle de la nuit dans un total de la société, et sa reprise, que dit pendant 30 jours la page qui montre ce total.
-- Règles : vitesse-et-tables-de-totaux.md:18-19
+- Règles : VIT18-19
 - Droits : ajouter, modifier (refait_le)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

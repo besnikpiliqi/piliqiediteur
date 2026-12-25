@@ -4,7 +4,7 @@
 - Partie : cabinet/conseil-et-is
 - Reprend : nouvelle
 - Rôle : la table datée des cases de chaque formulaire : son libellé, et ce qui la remplit, dont les comptes qu'elle range.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:14,20,21, declaration-de-tva.md:62, outillage.md:54-57
+- Règles : CCB14,20,21, DTV62, OUT54-57
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

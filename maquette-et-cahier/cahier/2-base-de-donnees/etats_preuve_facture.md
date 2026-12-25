@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : état des preuves d'une facture exonérée, à part de la facture, qui ne change plus.
-- Règles : territoires-et-ventes-hors-de-france.md:85-98
+- Règles : TER85-98
 - Droits : ajouter, modifier (etat, rappel_rouge_le, avoir_regularisation_id)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

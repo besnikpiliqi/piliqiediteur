@@ -4,7 +4,7 @@
 - Partie : societe/integrations
 - Reprend : nouvelle
 - Rôle : compte Stripe que la société connecte à PILIQI ; celui de la société, dont se servent ses établissements, ou celui d'un seul établissement quand la ligne en porte un.
-- Règles : integrations-et-paiement-en-ligne.md:23,25-29, vitesse-et-tables-de-totaux.md:84,87,88, isolation-et-lectures.md:91, tableau-de-bord.md:58
+- Règles : IPL23,25-29, VIT84,87,88, ISO91, TDB58
 - Droits : ajouter, modifier (nom_lu, statut, statut_le, statut_avant, confirmer_avant, confirme_le, coupe_le)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

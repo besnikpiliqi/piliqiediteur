@@ -4,7 +4,7 @@
 - Partie : acces/connexion
 - Reprend : `database/migrations/0001_01_01_000001_create_users_table.php`
 - Rôle : les sessions ouvertes : le compte, son appareil, le poste reconnu d'où il s'est connecté.
-- Règles : tables-de-la-base.md:32,44,65, connexion-et-securite.md:30,31,58,77,82, securite-du-code.md:37,38, conservation-et-effacements.md:51
+- Règles : TAB32,44,65, CNX30,31,58,77,82, SEC37,38, CSE51
 - Droits : ajouter, modifier, supprimer
 - Formulaire : aucune
 - Conservation : jusqu'à la déconnexion, à la fermeture ou à l'échéance de la session, puis supprimée

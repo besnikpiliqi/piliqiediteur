@@ -4,7 +4,7 @@
 - Partie : cabinet/identification-du-client
 - Reprend : nouvelle
 - Rôle : une relation d'affaires du cabinet avec le client d'un dossier, une par lien, née avec lui ; sa fin date la conservation de la vigilance.
-- Règles : tables-de-la-base-suite.md:19, equipe-du-cabinet.md:76, cabinets-suite.md:37,51, conservation-et-effacements.md:34
+- Règles : TBS19, EQC76, CBS37,51, CSE34
 - Droits : ajouter, modifier (lien_termine_le, issue, fin_le, choix_le, note_par_id, note_par_nom)
 - Formulaire : issue, fin_le
 - Conservation : cinq ans après la fin de la relation ou le refus de la mission, avec sa vigilance, puis supprimée par la fonction des effacements

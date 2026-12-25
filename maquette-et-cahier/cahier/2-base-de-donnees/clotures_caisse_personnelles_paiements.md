@@ -5,7 +5,7 @@
 - Partie : etablissement/les-caisses
 - Reprend : `database/migrations/2026_10_09_100001_create_clotures_caisse_personnelles_table.php`
 - Rôle : pièce d'une caisse personnelle, écrite dans la transaction de cette pièce : une vente ou un paiement de toute sorte ; chaque pièce n'est que dans une caisse.
-- Règles : caisse-et-clotures.md:28,40-44,119, paiements-et-avoirs.md:24,63,83, tableau-de-bord.md:15
+- Règles : CAC28,40-44,119, PAI24,63,83, TDB15
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

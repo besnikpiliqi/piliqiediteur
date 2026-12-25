@@ -4,7 +4,7 @@
 - Partie : etablissement/paiement-en-ligne
 - Reprend : nouvelle
 - Rôle : versement de Stripe à la banque de la société, avec ce qu'il porte, jusqu'à son rapprochement d'une opération de banque ; la ligne porte l'établissement quand le compte Stripe est le sien.
-- Règles : integrations-et-paiement-en-ligne.md:42,48, vitesse-et-tables-de-totaux.md:87, commission-paiement-en-ligne.md:31, comptabilite-cloture-banque-et-tresorerie.md:36,37, tableau-de-bord.md:58
+- Règles : IPL42,48, VIT87, COP31, CCB36,37, TDB58
 - Droits : ajouter, modifier (echoue_le, operation_bancaire_id)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

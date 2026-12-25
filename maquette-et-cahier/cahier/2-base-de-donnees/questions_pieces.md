@@ -4,7 +4,7 @@
 - Partie : cabinet/ventes-et-achats
 - Reprend : nouvelle
 - Rôle : une question du comptable à la société sur une pièce d'un établissement, et sa réponse ; les fichiers de la réponse sont dans `pieces_deposees`.
-- Règles : echanges-cabinet-client.md:17-20,23,24,26,27,29, cabinet-hors-des-etablissements.md:23,29,31,32,35,36, isolation-et-lectures.md:44-46, isolation-cabinets.md:31,78,83, tables-de-la-base.md:48-55, tables-de-la-base-suite.md:27, vitesse-et-tables-de-totaux.md:45, demandes-repetees.md:24
+- Règles : ECH17-20,23,24,26,27,29, CHE23,29,31,32,35,36, ISO44-46, ISC31,78,83, TAB48-55, TBS27, VIT45, DRE24
 - Lecture : liens terminés
 - Droits : ajouter, modifier (statut, relancee_le, reponse, repondue_le, repondue_par_id, repondue_par_nom, close_le)
 - Formulaire : texte, echeance, reponse

@@ -4,7 +4,7 @@
 - Partie : etablissement/caisse-securisee
 - Reprend : `database/migrations/2026_10_14_100002_create_enregistrements_fiscaux_table.php`
 - Rôle : une ligne du registre signé de l'établissement, numérotée et chaînée dans sa suite.
-- Règles : caisse-et-clotures.md:59,64,66,76-79,86-89,112,120, facture-electronique.md:25,35,116, administration-de-l-editeur.md:64, outillage.md:68, conservation-et-effacements.md:16, tables-de-la-base.md:58,163,165,173
+- Règles : CAC59,64,66,76-79,86-89,112,120, FEL25,35,116, ADM64, OUT68, CSE16, TAB58,163,165,173
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : aucune ligne ne se supprime ; après dix ans, sur l'accord du propriétaire, la fonction des effacements vide le contenu, le rang, les empreintes et la signature restant

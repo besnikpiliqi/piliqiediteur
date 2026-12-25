@@ -1,10 +1,10 @@
 # invitations_cabinet
 
 - Niveau : Cabinet
-- Partie : cabinet/invitations-et-demandes
+- Partie : cabinet/inviter-le-client
 - Reprend : `database/migrations/2026_10_02_100022_create_invitations_cabinet_table.php`
 - Rôle : une invitation d'un cabinet à une entreprise, ou une demande de lien entre un cabinet et une société, dans un sens ou dans l'autre ; la société y lit, y envoie, y retire et y répond par les seules fonctions de la base faites pour cela, filtrées par `client_societe_id`.
-- Règles : cabinets.md:31,32,41-49,52-57,73,77,96, cabinets-suite.md:27-30,48,52, isolation-cabinets.md:42,43,47,49,62,64,65,81, tables-de-la-base-suite.md:21,25, isolation-et-lectures.md:98, equipe-du-cabinet.md:60,63,71, vitesse-et-tables-de-totaux.md:40,41, conservation-et-effacements.md:30, demandes-repetees.md:25
+- Règles : CAB31,32,41-49,52-57,73,77,96, CBS27-30,48,52, ISC42,43,47,49,62,64,65,81, TBS21,25, ISO98, EQC60,63,71, VIT40,41, CSE30, DRE25
 - Droits : ajouter, modifier (client_societe_id, etat, expire_le, finie_le), supprimer
 - Formulaire : siren, email, etablissement_facturation_id, etablissements
 - Conservation : 48 heures après sa fin ; sept jours après un refus, ou après le retrait ou l'expiration d'une demande de lien ; puis supprimée par la tâche des effacements

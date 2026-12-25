@@ -4,7 +4,7 @@
 - Partie : editeur/societes
 - Reprend : nouvelle
 - Rôle : suspension d'une société, pour impayé ou par l'éditeur, ou d'un seul de ses établissements par l'éditeur, avec la mise en demeure qui la précède ; un jour suspendu ne se facture pas.
-- Règles : abonnements.md:27, abonnements.md:28, abonnements.md:31, abonnements.md:55, abonnements.md:68, abonnements.md:70, abonnements.md:72, abonnements.md:85, administration-de-l-editeur.md:30, administration-de-l-editeur.md:54-60, abonnements-formules.md:52, societe-et-etablissements.md:18-24, vitesse-et-tables-de-totaux.md:90, conservation-et-effacements.md:48
+- Règles : ABO27, ABO28, ABO31, ABO55, ABO68, ABO70, ABO72, ABO85, ADM30, ADM54-60, AFO52, SOC18-24, VIT90, CSE48
 - Droits : ajouter, modifier (debut_le, levee_le, motif_levee)
 - Formulaire : aucune
 - Conservation : dix ans après la fin de l'exercice de l'éditeur où elle est levée, même après « Effacer maintenant »

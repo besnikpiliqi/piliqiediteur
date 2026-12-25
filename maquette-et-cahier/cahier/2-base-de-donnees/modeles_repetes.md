@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : modèle d'une facture qui revient, qui prépare un brouillon à chaque date prévue.
-- Règles : documents-de-vente.md:116-121, tableau-de-bord.md:22
+- Règles : DOC116-121, TDB22
 - Droits : ajouter, modifier
 - Formulaire : client_id, rythme, jour_du_mois, premiere_date, fin_le, nombre_factures, periode, conditions_paiement, notes
 - Conservation : dix ans, sans effacement

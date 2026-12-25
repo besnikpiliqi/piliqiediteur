@@ -4,7 +4,7 @@
 - Partie : etablissement/avoirs-fournisseur
 - Reprend : `database/migrations/2026_10_07_100003_create_avoirs_fournisseur_table.php`
 - Rôle : avoir d'un fournisseur sur une facture d'achat validée : il sort du stock ce qui est retourné et baisse la TVA déductible au mois de la note d'avoir.
-- Règles : achats-et-stock.md:25,29-33,48-53,107,109, prix-et-tva-des-achats.md:22,24,25, livre-de-police-et-occasion.md:53,55,85, tva-exigible-et-regimes.md:21, tableau-de-bord.md:20, vitesse-et-tables-de-totaux.md:52,62
+- Règles : ACS25,29-33,48-53,107,109, PTA22,24,25, LDP53,55,85, TEX21, TDB20, VIT52,62
 - Droits : ajouter, modifier (statut, numero, date_retour, motif, note_a_recevoir, numero_fournisseur, date_note, total_ht, total_tva, tva_autoliquidee, total_ttc, tva_a_verifier, piece_manquante, emis_le, emis_par_id), supprimer
 - Formulaire : date_retour, motif, note_a_recevoir, numero_fournisseur, date_note
 - Conservation : dix ans, sans effacement ; un brouillon se supprime avec ses lignes et ses fichiers

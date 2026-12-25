@@ -4,7 +4,7 @@
 - Partie : societe/tva
 - Reprend : nouvelle
 - Rôle : ce que chaque événement encaisse ou déplace d'une facture, d'un ticket ou d'un acompte, par part et par taux, calculé une fois et gardé.
-- Règles : tva-exigible-et-regimes.md:36-51, regime-micro-et-reel.md:16, prorata-et-credit-de-tva.md:15, prix-et-tva.md:112-119, tva-sur-la-marge.md:21-24, territoires-et-ventes-hors-de-france.md:30-31, guichet-unique-oss.md:49, tables-de-la-base.md:50,54
+- Règles : TEX36-51, RMR16, PRR15, PTV112-119, TVM21-24, TER30-31, GUO49, TAB50,54
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : cabinet/foyer-fiscal
 - Reprend : nouvelle
 - Rôle : l'équipe du dossier d'un foyer fiscal : le rôle d'un compte du cabinet, une ligne par période ; un changement clôt la ligne et en ouvre une autre, et l'équipe du dossier de rattachement n'y entre pas.
-- Règles : missions-du-cabinet.md:46, equipe-du-cabinet.md:25-27,72,74, tables-de-la-base-suite.md:16, isolation-et-lectures.md:48, demandes-repetees.md:23
+- Règles : MIS46, EQC25-27,72,74, TBS16, ISO48, DRE23
 - Droits : ajouter, modifier (retire_le, retire_par_id, retire_par_nom)
 - Formulaire : role
 - Conservation : dix ans, sans purge, même après la fin du lien ou le retrait du membre ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

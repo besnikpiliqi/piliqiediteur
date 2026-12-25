@@ -4,7 +4,7 @@
 - Partie : etablissement/contrats-de-location
 - Reprend : nouvelle
 - Rôle : contrat de location d'un bien à un client, de son brouillon à sa clôture, avec le dépôt de garantie encore détenu.
-- Règles : hebergement-chantiers-location.md:102-115, documents-de-vente.md:32,121, paiements-et-avoirs.md:81-90, territoires-et-ventes-hors-de-france.md:59, tableau-de-bord.md:41
+- Règles : HCL102-115, DOC32,121, PAI81-90, TER59, TDB41
 - Droits : ajouter, modifier (client_id, service_id, objet, debut, fin, moyen_de_transport, prix_ttc, periodicite, depot_prevu, conditions_restitution, propose_le, numero, signe_le, signature, prochaine_echeance, clos_le, depot_detenu), supprimer
 - Formulaire : client_id, service_id, objet, debut, fin, moyen_de_transport, prix_ttc, periodicite, depot_prevu, conditions_restitution, signe_le, clos_le
 - Conservation : dix ans, sans effacement ; seul un brouillon se supprime

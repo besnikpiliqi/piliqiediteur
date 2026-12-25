@@ -4,7 +4,7 @@
 - Partie : etablissement/paiements
 - Reprend : `database/migrations/2026_10_04_100002_create_paiement_allocations_table.php`
 - Rôle : part d'un paiement ou d'un crédit d'avoir imputée sur une facture ou un ticket ; ce qui s'annule s'écrit par une ligne opposée.
-- Règles : paiements-et-avoirs.md:19-20,42,50,53,54,59,69-72, integrations-et-paiement-en-ligne.md:43, comptabilite.md:43
+- Règles : PAI19-20,42,50,53,54,59,69-72, IPL43, CPT43
 - Droits : ajout seul
 - Formulaire : facture_id, montant
 - Conservation : dix ans, sans effacement

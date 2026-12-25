@@ -4,7 +4,7 @@
 - Partie : etablissement/clotures-de-caisse
 - Reprend : `database/migrations/2026_10_03_000002_create_clotures_caisse_table.php`
 - Rôle : la clôture d'une journée, le ticket Z, avec ses totaux calculés une seule fois ; leur détail par rubrique, par taux et par mode est dans `lignes_cloture`.
-- Règles : caisse-et-clotures.md:46-62,65,68-79,82,108,110,119, conservation-et-effacements.md:50, administration-de-l-editeur.md:64, demandes-repetees.md:18, vitesse-et-tables-de-totaux.md:17,52, tables-de-la-base.md:91,94
+- Règles : CAC46-62,65,68-79,82,108,110,119, CSE50, ADM64, DRE18, VIT17,52, TAB91,94
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement, hors un ticket Z que la clôture de sa journée n'a pas produit, retiré avec ses lignes par la fonction de la base que deux opérateurs font agir

@@ -4,7 +4,7 @@
 - Partie : acces/inscription
 - Reprend : `database/migrations/2026_10_02_100000_create_demandes_inscription_table.php`
 - Rôle : une demande d'inscription d'une société qui attend que son lien soit suivi, avant toute société.
-- Règles : inscription-et-verification.md:19,31,40,64,68, connexion-et-securite.md:25,27,61,64, comptes-et-equipe.md:19,20,23, isolation-et-lectures.md:98, tables-de-la-base.md:65, emails-audit-fichiers.md:109, conservation-et-effacements.md:29
+- Règles : INS19,31,40,64,68, CNX25,27,61,64, CEQ19,20,23, ISO98, TAB65, EAF109, CSE29
 - Lecture : hors société
 - Droits : ajouter, modifier (consommee_le), supprimer
 - Formulaire : email, siren, type, password

@@ -4,7 +4,7 @@
 - Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : un exercice de la société, ses dates, qui le tient et sa clôture.
-- Règles : comptabilite.md:15-19,21, comptabilite-cloture-banque-et-tresorerie.md:29,40, caisse-et-clotures.md:91-96, regime-micro-et-reel.md:13,25-29,32-35, tva-exigible-et-regimes.md:90,96, declaration-de-tva.md:55, demandes-repetees.md:20, vitesse-et-tables-de-totaux.md:80, equipe-du-cabinet.md:29, methodes-du-cabinet.md:54, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CPT15-19,21, CCB29,40, CAC91-96, RMR13,25-29,32-35, TEX90,96, DTV55, DRE20, VIT80, EQC29, MET54, CSE18, TBS27
 - Droits : ajouter, modifier (fin, fin_confirmee_le, fin_confirmee_par_id, fin_confirmee_par_nom, tenue, etat, clos_le, clos_par_nom, donnees_effacees_le, lien_id, cabinet_id, clos_par_id, clos_par_cabinet_id)
 - Formulaire : fin, tenue
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

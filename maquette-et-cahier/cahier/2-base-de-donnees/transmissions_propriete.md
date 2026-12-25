@@ -4,7 +4,7 @@
 - Partie : societe/comptes
 - Reprend : `database/migrations/2026_10_02_100020_create_transmissions_propriete_table.php`
 - Rôle : une demande de transmission de la propriété, du propriétaire ou d'un transfert forcé de l'éditeur, et son issue.
-- Règles : tables-de-la-base.md:65, comptes-et-equipe.md:102, comptes-et-equipe.md:104, inscription-et-verification.md:49, comptes-et-equipe.md:106, comptes-et-equipe.md:107, comptes-et-equipe.md:108, connexion-et-securite.md:61, isolation-et-lectures.md:98, emails-audit-fichiers.md:112, administration-de-l-editeur.md:51,52
+- Règles : TAB65, CEQ102, CEQ104, INS49, CEQ106, CEQ107, CEQ108, CNX61, ISO98, EAF112, ADM51,52
 - Droits : ajouter, modifier (annulee_le, acceptee_le, jeton_hache)
 - Formulaire : destinataire_id, adresse
 - Conservation : sans effacement ; l'empreinte du lien se vide trente jours après son usage, son annulation ou sa fin

@@ -4,7 +4,7 @@
 - Partie : etablissement/paiements
 - Reprend : `database/migrations/2026_10_04_100003_create_lignes_recu_paiement_table.php`
 - Rôle : ligne imprimée d'un reçu : une facture réglée, avec ce qui en restait dû ce jour-là, ou, sur un reçu d'acompte, une part par nature, taux et régime avec sa TVA.
-- Règles : documents-de-vente.md:106,110,114, prix-et-tva.md:113-117, paiements-et-avoirs.md:42-46,54, hebergement-chantiers-location.md:109, tva-exigible-et-regimes.md:45, caisse-et-clotures.md:54
+- Règles : DOC106,110,114, PTV113-117, PAI42-46,54, HCL109, TEX45, CAC54
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

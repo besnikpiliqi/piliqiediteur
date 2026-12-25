@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : nouvelle
 - Rôle : fichier envoyé pour une charge, un échange avec le comptable, une fiche, la banque ou la comptabilité de la société, tenu hors de toute pièce, lisible par personne, jusqu'à la fin de ses contrôles, puis jusqu'à ce qu'il rejoigne sa pièce.
-- Règles : emails-audit-fichiers.md:83,85,89,90,93,94,98-103, charges-et-tva.md:14,22,29,30,51, place-des-documents.md:13-17, conservation-et-effacements.md:41, demandes-repetees.md:29, livre-de-police-et-occasion.md:16, vitesse-et-tables-de-totaux.md:67, emails-audit-fichiers.md:91, comptabilite-cloture-banque-et-tresorerie.md:24,35
+- Règles : EAF83,85,89,90,93,94,98-103, CHT14,22,29,30,51, PLD13-17, CSE41, DRE29, LDP16, VIT67, EAF91, CCB24,35
 - Droits : ajouter, modifier (charge_id, nom_fichier, format, empreinte, chemin, etat, raison_refus, termine_le, ecriture_id), supprimer
 - Formulaire : destination, nature, usage, une_seule_piece, facture_papier
 - Conservation : trente jours après la fin de ses contrôles, puis supprimée, avec le fichier accepté qui n'a rejoint aucune pièce

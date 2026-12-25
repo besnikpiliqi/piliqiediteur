@@ -5,7 +5,7 @@
 - Partie : cabinet/mon-temps
 - Reprend : nouvelle
 - Rôle : minutes saisies par un membre sur une mission d'un dossier un jour, tenues dans la transaction de chaque saisie, correction ou retrait d'un temps passé, et recomptées chaque nuit.
-- Règles : vitesse-et-tables-de-totaux.md:18,39,42, equipe-du-cabinet.md:43,45,46, tableau-de-bord.md:50, isolation-et-lectures.md:48,49
+- Règles : VIT18,39,42, EQC43,45,46, TDB50, ISO48,49
 - Droits : ajouter, modifier (minutes)
 - Formulaire : aucune
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

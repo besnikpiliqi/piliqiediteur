@@ -4,7 +4,7 @@
 - Partie : etablissement/sejours-en-cours
 - Reprend : nouvelle
 - Rôle : séjour d'un client dans un hébergement, de son arrivée au document qui le facture, sans valeur fiscale tant qu'il est en cours.
-- Règles : hebergement-chantiers-location.md:33,38-40,45,48,49,54-59, territoires-et-ventes-hors-de-france.md:39, caisse-et-clotures.md:57, demandes-repetees.md:17, activites-et-limites.md:52
+- Règles : HCL33,38-40,45,48,49,54-59, TER39, CAC57, DRE17, ACT52
 - Droits : ajouter, modifier (hebergement_id, client_id, chambre, arrivee_le, depart_prevu_le, personnes, plateforme, exoneration, total_provisoire, ferme_le, facture_id, hebergement_libelle, hebergement_adresse, numero_declaration, depart_sans_paiement_le)
 - Formulaire : hebergement_id, client_id, chambre, arrivee_le, depart_prevu_le, personnes, plateforme, exoneration
 - Conservation : dix ans, sans effacement

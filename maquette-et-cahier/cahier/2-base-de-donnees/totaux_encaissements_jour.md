@@ -5,7 +5,7 @@
 - Partie : etablissement/paiements
 - Reprend : nouvelle
 - Rôle : encaissements d'un établissement par jour, vendeur et mode, chaque sorte à part, tenus dans la transaction de chaque paiement, contre-passation, imputation d'un crédit, remboursement noté et geste d'un dépôt, et recomptés chaque nuit.
-- Règles : vitesse-et-tables-de-totaux.md:18,19,26,83, tableau-de-bord.md:27,28, paiements-et-avoirs.md:50,82
+- Règles : VIT18,19,26,83, TDB27,28, PAI50,82
 - Droits : ajouter, modifier (encaisse, contre_passe, credit_avoir_utilise, rembourse, depots_recus, depots_rendus, depots_gardes)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

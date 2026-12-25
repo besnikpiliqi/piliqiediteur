@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : `database/migrations/2026_10_03_100007_create_preuves_operation_table.php`
 - Rôle : preuve d'export ou de livraison d'une facture exonérée, ou annulation d'une preuve notée par erreur.
-- Règles : territoires-et-ventes-hors-de-france.md:80-98, demandes-repetees.md:14-33
+- Règles : TER80-98, DRE14-33
 - Droits : ajout seul
 - Formulaire : type, reference, date_document, etablie_par, motif
 - Conservation : dix ans, sans effacement

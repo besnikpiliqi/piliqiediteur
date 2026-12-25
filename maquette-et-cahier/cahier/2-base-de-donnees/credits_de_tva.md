@@ -4,7 +4,7 @@
 - Partie : societe/credit-de-tva-et-prorata
 - Reprend : `database/migrations/2026_10_15_100005_create_credits_de_tva_table.php`
 - Rôle : le crédit de TVA de départ, lu sur une déclaration que la société a déposée, d'où part la chaîne du report.
-- Règles : prorata-et-credit-de-tva.md:36-48, tva-exigible-et-regimes.md:95, demandes-repetees.md:19, tables-de-la-base-suite.md:27
+- Règles : PRR36-48, TEX95, DRE19, TBS27
 - Droits : ajouter, modifier (declaration, solde, saisi_le, saisi_comme, saisi_par_nom, verifie_le, verifie_par_nom, motif, lien_id, cabinet_id, saisi_par_id, saisi_par_cabinet_id)
 - Formulaire : declaration, periode_du, periode_au, solde, motif
 - Conservation : dix ans, sans effacement

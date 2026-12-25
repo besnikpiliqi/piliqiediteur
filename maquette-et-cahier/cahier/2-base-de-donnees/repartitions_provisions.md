@@ -4,7 +4,7 @@
 - Partie : cabinet/honoraires-a-facturer
 - Reprend : nouvelle
 - Rôle : la répartition d'une provision sur honoraires non imputée, notée une fois à la fin du lien entre ce que le cabinet rend et ce qu'il garde.
-- Règles : tables-de-la-base-suite.md:15,18,23,24, cabinets-suite.md:23,49,50,61, equipe-du-cabinet.md:72, production-comptable-du-cabinet.md:29, demandes-repetees.md:25
+- Règles : TBS15,18,23,24, CBS23,49,50,61, EQC72, PRO29, DRE25
 - Droits : ajout seul
 - Formulaire : part_rendue, part_gardee
 - Conservation : dix ans, avec la facture ou le reçu d'acompte

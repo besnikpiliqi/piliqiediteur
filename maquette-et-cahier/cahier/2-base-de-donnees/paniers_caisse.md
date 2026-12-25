@@ -4,7 +4,7 @@
 - Partie : etablissement/caisse
 - Reprend : `database/migrations/2026_10_14_100003_create_paniers_caisse_table.php`
 - Rôle : panier en cours d'un vendeur, ou panier et table mis en attente, qui ne réserve aucun stock et ne fige aucun prix.
-- Règles : caisse-et-clotures.md:27, caisse-et-clotures.md:31-34, demandes-repetees.md:14-16, tables-de-la-base.md:60, catalogue.md:83, hebergement-chantiers-location.md:31,45
+- Règles : CAC27, CAC31-34, DRE14-16, TAB60, CAT83, HCL31,45
 - Droits : ajouter, modifier, supprimer
 - Formulaire : client_id, nom, couverts, remise_fidelite, lignes
 - Conservation : supprimé à l'encaissement, à l'abandon ou à la clôture du jour

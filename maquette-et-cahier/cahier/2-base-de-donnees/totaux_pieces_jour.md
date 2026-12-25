@@ -5,7 +5,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : nouvelle
 - Rôle : nombre de pièces comptables d'un jour par nature, et de celles sans leur fichier, pour l'indicateur « À vérifier » du comptable ; tenus dans la transaction qui fait la pièce ou joint son fichier, et recomptés chaque nuit.
-- Règles : vitesse-et-tables-de-totaux.md:18,19,37,38, comptabilite.md:53, isolation-cabinets.md:23,71
+- Règles : VIT18,19,37,38, CPT53, ISC23,71
 - Droits : ajouter, modifier (nombre, sans_fichier)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

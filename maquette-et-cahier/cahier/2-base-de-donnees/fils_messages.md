@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : un fil de messages entre la société et son comptable, cabinet lié ou expert-comptable déclaré, un par sujet.
-- Règles : echanges-cabinet-client.md:16,17,19,21-24,27,29, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-cabinets.md:31,56-58,67,76,78, cabinets.md:67, vitesse-et-tables-de-totaux.md:43,47,48, demandes-repetees.md:25
+- Règles : ECH16,17,19,21-24,27,29, TBS27, TAB48-55, ISC31,56-58,67,76,78, CAB67, VIT43,47,48, DRE25
 - Lecture : liens terminés
 - Droits : ajouter, modifier (paie, cabinet_id, dernier_message_le, clos_le, clos_motif, clos_par_id, clos_par_cabinet_id, clos_par_nom)
 - Formulaire : sujet, paie

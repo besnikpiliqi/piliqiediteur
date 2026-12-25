@@ -4,7 +4,7 @@
 - Partie : cabinet/conseil-et-is
 - Reprend : nouvelle
 - Rôle : la plaquette d'un exercice, composée par l'équipe du dossier depuis les comptes arrêtés et l'attestation, « Projet » tant que celle-ci n'est pas signée, puis remise au client, qui en reçoit la copie dans `documents_remis`.
-- Règles : production-comptable-du-cabinet.md:35-38, equipe-du-cabinet.md:72,77, isolation-cabinets.md:30,69, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, demandes-repetees.md:26
+- Règles : PRO35-38, EQC72,77, ISC30,69, ISO49, TAB47,53, TBS16, DRE26
 - Droits : ajouter, modifier (attestation_id, detail, soldes, commentaires, pdf_chemin, pdf_empreinte, remise_le, remise_par_id, remise_par_nom)
 - Formulaire : exercice_clos_le, detail, soldes, commentaires
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

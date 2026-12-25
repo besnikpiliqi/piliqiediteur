@@ -4,7 +4,7 @@
 - Partie : etablissement/postes-reconnus
 - Reprend : `database/migrations/2026_10_02_200007_create_postes_reconnus_table.php`
 - Rôle : un navigateur reconnu d'un établissement, seul endroit où un compte s'ouvre avec son identifiant pour mot de passe.
-- Règles : tables-de-la-base.md:65, connexion-et-securite.md:30, connexion-et-securite.md:74, connexion-et-securite.md:75, connexion-et-securite.md:76, connexion-et-securite.md:77, connexion-et-securite.md:78, emails-audit-fichiers.md:118, isolation-et-lectures.md:98
+- Règles : TAB65, CNX30, CNX74, CNX75, CNX76, CNX77, CNX78, EAF118, ISO98
 - Droits : ajouter, modifier (derniere_connexion_le, retire_le, retire_par_id, retire_par_nom), supprimer
 - Formulaire : nom
 - Conservation : un an après son retrait, puis supprimé

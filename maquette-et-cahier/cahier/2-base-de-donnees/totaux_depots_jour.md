@@ -5,7 +5,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : mouvements et état du dépôt-vente d'un établissement pour un jour, tenus dans la transaction de chaque réception, vente, avoir, règlement, restitution, casse et retour d'un objet à l'établissement, et recomptés chaque nuit ; un jour sans ligne garde l'état du jour précédent.
-- Règles : vitesse-et-tables-de-totaux.md:18,19,33,95, livre-de-police-et-occasion.md:76,79-87
+- Règles : VIT18,19,33,95, LDP76,79-87
 - Droits : ajouter, modifier (recus, vendus, rendus, en_depot, estimation_en_depot, somme_due, somme_reglee)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/verification
 - Reprend : `database/migrations/2026_10_02_100011_create_verifications_societe_table.php`
 - Rôle : un contrôle de la société ou d'un de ses établissements dans un registre public, ou l'examen de ses pièces par l'éditeur, avec son résultat.
-- Règles : inscription-et-verification.md:20,23,25,33,41,53,54,56,58, cabinets.md:20,23, societe-et-etablissements.md:23, emails-audit-fichiers.md:110,111,115, conservation-et-effacements.md:33
+- Règles : INS20,23,25,33,41,53,54,56,58, CAB20,23, SOC23, EAF110,111,115, CSE33
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : cinq ans après la fin de la relation ou la clôture de l'inscription (`societes.verification_conservee_jusqu_au`), puis supprimée par la fonction des effacements

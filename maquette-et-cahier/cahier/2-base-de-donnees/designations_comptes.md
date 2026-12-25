@@ -4,7 +4,7 @@
 - Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : le compte que prennent, à partir d'une date, les écritures générées d'un compte de PILIQI.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:58-59,61, tables-de-la-base-suite.md:27
+- Règles : CCB58-59,61, TBS27
 - Droits : ajout seul
 - Formulaire : compte_id, effet_le
 - Conservation : dix ans, sans effacement

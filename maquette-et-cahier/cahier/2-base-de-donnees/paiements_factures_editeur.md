@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : chaque mouvement d'une facture ou d'un avoir de PILIQI : paiement, retour d'un paiement, crédit d'un avoir, ou excédent d'une facture payée en trop, imputé ou remboursé ; un avoir s'impute d'abord, dans la transaction qui l'émet, sur ce qui reste dû de la facture qu'il corrige ; un retour ne retire jamais le paiement.
-- Règles : abonnements.md:50, abonnements.md:52, abonnements.md:55, abonnements.md:58, abonnements.md:61, abonnements.md:62, abonnements.md:65, abonnements.md:85, commission-paiement-en-ligne.md:25, commission-paiement-en-ligne.md:30, demandes-repetees.md:32, vitesse-et-tables-de-totaux.md:92, conservation-et-effacements.md:48
+- Règles : ABO50, ABO52, ABO55, ABO58, ABO61, ABO62, ABO65, ABO85, COP25, COP30, DRE32, VIT92, CSE48
 - Droits : ajouter, modifier (encaissee_transmise_le)
 - Lecture : hors établissement
 - Formulaire : montant, jour, reference

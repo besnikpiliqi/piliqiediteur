@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : inscription au livre de police, au moment où la ligne se crée : achat, reprise, échange, don ou dépôt d'un à vingt objets, avec l'identité de la personne qui vend ou qui dépose ; elle ne change jamais, hors l'effacement de cette identité.
-- Règles : livre-de-police-et-occasion.md:18-22,25-37,41,42,43,45-50,54,58-65,82, conservation-et-effacements.md:35,36, vitesse-et-tables-de-totaux.md:95
+- Règles : LDP18-22,25-37,41,42,43,45-50,54,58-65,82, CSE35,36, VIT95
 - Droits : ajout seul
 - Formulaire : nature, premier_rachat_id, ligne_achat_id, vendeur_qualite, vendeur_denomination, vendeur_siege, vendeur_nom, vendeur_prenoms, vendeur_domicile, representant_qualite, piece_nature, piece_numero, piece_delivree_le, piece_autorite, majeur, consentant_nom, consentant_prenoms, consentant_qualite, consentant_piece_nature, consentant_piece_numero, consentant_piece_delivree_le, consentant_piece_autorite, mesure_protection, provenance, prix, estimation, lot_heterogene, mode_reglement, titulaire_compte
 - Conservation : dix ans, sans effacement ; l'identité s'efface dix ans après l'inscription, le jour anniversaire

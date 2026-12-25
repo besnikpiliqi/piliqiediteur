@@ -4,7 +4,7 @@
 - Partie : societe/guichet-unique-oss
 - Reprend : nouvelle
 - Rôle : les inscriptions de la société au guichet unique (OSS) qu'elle a notées, avec leur date d'effet et leur fin.
-- Règles : guichet-unique-oss.md:19-31,86, demandes-repetees.md:19, tables-de-la-base-suite.md:27
+- Règles : GUO19-31,86, DRE19, TBS27
 - Droits : ajouter, modifier (dernier_jour, fin_nature, fin_declaree_le, interdite_jusqu_au, fin_notee_le, fin_notee_par_id, fin_notee_par_nom, annulee_le, annulee_par_id, annulee_par_nom, motif_annulation)
 - Formulaire : demande_le, effet_le, dernier_jour, fin_nature, fin_declaree_le, motif_annulation
 - Conservation : dix ans, sans effacement

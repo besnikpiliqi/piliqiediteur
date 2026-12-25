@@ -4,7 +4,7 @@
 - Partie : societe/fournisseurs
 - Reprend : nouvelle
 - Rôle : comptes bancaires d'un fournisseur, celui en cours, celui à confirmer et ceux remplacés ou refusés, lus et écrits dans le seul espace de la société.
-- Règles : catalogue.md:102-105, developpement.md:45, conservation-et-effacements.md:40, tableau-de-bord.md:44, vitesse-et-tables-de-totaux.md:63,65,66, demandes-repetees.md:29
+- Règles : CAT102-105, DEV45, CSE40, TDB44, VIT63,65,66, DRE29
 - Lecture : hors établissement
 - Droits : ajouter, modifier (statut, decide_par_id, decide_le, motif_refus, fin_le)
 - Formulaire : titulaire, bic, motif_refus

@@ -4,7 +4,7 @@
 - Partie : societe/banque
 - Reprend : nouvelle
 - Rôle : un état de rapprochement arrêté d'un compte bancaire, à la date de fin d'un relevé.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:41-42,46, demandes-repetees.md:20, vitesse-et-tables-de-totaux.md:73, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CCB41-42,46, DRE20, VIT73, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : explication
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

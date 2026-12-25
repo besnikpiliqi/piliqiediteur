@@ -4,7 +4,7 @@
 - Partie : commun/demandes-repetees
 - Reprend : `database/migrations/2026_10_14_100005_create_actions_traitees_table.php`
 - Rôle : le jeton de chaque demande déjà enregistrée dans un établissement, pour rendre le même résultat quand elle se répète.
-- Règles : demandes-repetees.md:14-33,35,36, tables-de-la-base.md:65, conservation-et-effacements.md:25
+- Règles : DRE14-33,35,36, TAB65, CSE25
 - Droits : ajouter, supprimer
 - Auteurs : auteur facultatif
 - Formulaire : aucune

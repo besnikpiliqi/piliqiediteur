@@ -4,7 +4,7 @@
 - Partie : societe/verification
 - Reprend : `database/migrations/2026_10_02_100014_create_pieces_verification_table.php`
 - Rôle : un fichier déposé pour qu'un opérateur de l'éditeur examine une inscription qui n'a pas reçu son courrier.
-- Règles : inscription-et-verification.md:28,33,34,39,41, emails-audit-fichiers.md:83,90,95,101,103,110,113, conservation-et-effacements.md:24,33
+- Règles : INS28,33,34,39,41, EAF83,90,95,101,103,110,113, CSE24,33
 - Droits : ajouter, modifier (nom, chemin, effacee_le)
 - Formulaire : nature
 - Conservation : le fichier et son nom s'effacent dès la décision de l'éditeur, au plus tard trente jours après le dépôt ; la ligne se supprime par la fonction des effacements avec la vérification, au terme de `societes.verification_conservee_jusqu_au`

@@ -4,7 +4,7 @@
 - Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : présentation du livre de police à l'autorité, avec le PDF remis et le résultat du contrôle de sa chaîne ; écrite par une fonction de la base, même dans une société suspendue, un établissement fermé ou cédé et un livre clos.
-- Règles : livre-de-police-et-occasion.md:20,22,23, conservation-et-effacements.md:49, tables-de-la-base.md:162
+- Règles : LDP20,22,23, CSE49, TAB162
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : dix ans ; le PDF s'efface un an après la présentation, par une fonction de la base, son empreinte restant

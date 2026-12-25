@@ -4,7 +4,7 @@
 - Partie : societe/tva
 - Reprend : nouvelle
 - Rôle : totaux d'un mois des ventes dans l'Union, par liste et par numéro de TVA du client, tenus à chaque émission, pour la page « Ventes dans l'Union » de la société.
-- Règles : territoires-et-ventes-hors-de-france.md:115-118, isolation-espace-de-la-societe.md:38, vitesse-et-tables-de-totaux.md:18-19,24
+- Règles : TER115-118, ISS38, VIT18-19,24
 - Droits : ajouter, modifier (ht, regularisations)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

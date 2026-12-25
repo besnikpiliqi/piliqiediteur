@@ -4,7 +4,7 @@
 - Partie : etablissement/caisse-securisee
 - Reprend : nouvelle
 - Rôle : l'archive signée d'un exercice clos de la caisse.
-- Règles : caisse-et-clotures.md:66,67,109,110,120, conservation-et-effacements.md:16, outillage.md:76
+- Règles : CAC66,67,109,110,120, CSE16, OUT76
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

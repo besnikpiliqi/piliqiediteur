@@ -4,7 +4,7 @@
 - Partie : commun/outillage
 - Reprend : `database/migrations/0001_01_01_000003_create_jobs_table.php`
 - Rôle : les tâches de fond en échec, à relancer ou à comprendre.
-- Règles : tables-de-la-base.md:32,44,134, conservation-et-effacements.md:51
+- Règles : TAB32,44,134, CSE51
 - Droits : ajouter, modifier, supprimer
 - Formulaire : aucune
 - Conservation : trente jours après l'échec, puis supprimée par une tâche planifiée

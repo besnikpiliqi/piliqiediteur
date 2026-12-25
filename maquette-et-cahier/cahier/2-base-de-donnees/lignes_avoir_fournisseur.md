@@ -4,7 +4,7 @@
 - Partie : etablissement/avoirs-fournisseur
 - Reprend : `database/migrations/2026_10_07_100004_create_lignes_avoir_fournisseur_table.php`
 - Rôle : ce qu'un avoir fournisseur rend d'une ligne d'achat : une quantité, la part d'un lot pas encore inscrite au livre, ou un objet de ce lot ; la désignation, l'unité et le taux se lisent sur la ligne d'achat.
-- Règles : achats-et-stock.md:49-53,60, prix-et-tva-des-achats.md:24,25, livre-de-police-et-occasion.md:59
+- Règles : ACS49-53,60, PTA24,25, LDP59
 - Droits : ajouter, modifier (ordre, quantite, montant_ht, montant_tva, montant_ttc), supprimer
 - Formulaire : ligne_achat_id, objet_rachete_id, quantite, montant_ht, montant_tva
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui

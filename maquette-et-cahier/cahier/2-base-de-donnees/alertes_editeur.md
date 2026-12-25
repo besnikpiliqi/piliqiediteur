@@ -4,7 +4,7 @@
 - Partie : editeur/a-traiter
 - Reprend : nouvelle
 - Rôle : une alerte de l'éditeur, une par cas, ouverte jusqu'à « Marquer traitée » ; née hors de son espace, seule la fonction de la base faite pour elle l'écrit, et elle rend l'uuid de l'alerte de même nature et de même référence qui existe déjà, ouverte ou traitée.
-- Règles : administration-de-l-editeur.md:27,29,31,36,72,91, tables-de-la-base.md:31,147,159, developpement.md:31, ecrans.md:24, commission-paiement-en-ligne.md:30,33, caisse-et-clotures.md:64, inscription-et-verification.md:56,58, demandes-repetees.md:30, administration-de-l-editeur.md:38
+- Règles : ADM27,29,31,36,72,91, TAB31,147,159, DEV31, ECR24, COP30,33, CAC64, INS56,58, DRE30, ADM38
 - Droits : modifier (traitee_le, traitee_par_id)
 - Formulaire : aucune
 - Conservation : sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/banque
 - Reprend : nouvelle
 - Rôle : un compte bancaire de la société, dont elle importe les relevés, avec son compte du plan dès qu'une opération s'y affecte.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:34-35,42, comptabilite.md:59, isolation-espace-de-la-societe.md:51, isolation-cabinets.md:37, abonnements-formules.md:24, developpement.md:45, production-comptable-du-cabinet.md:27, tables-de-la-base-suite.md:27
+- Règles : CCB34-35,42, CPT59, ISS51, ISC37, AFO24, DEV45, PRO27, TBS27
 - Droits : ajouter, modifier (nom, banque, compte_id, ferme_le)
 - Formulaire : nom, banque, compte_id, ferme_le
 - Conservation : dix ans depuis la clôture du dernier exercice qui l'emploie

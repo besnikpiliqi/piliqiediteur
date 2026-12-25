@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : nouvelle
 - Rôle : un véhicule personnel d'un compte de la société, avec sa carte grise, pour ses indemnités kilométriques.
-- Règles : charges-et-tva.md:50-53, emails-audit-fichiers.md:89, place-des-documents.md:14, demandes-repetees.md:29
+- Règles : CHT50-53, EAF89, PLD14, DRE29
 - Droits : ajouter, modifier (type, puissance, electrique, immatriculation, carte_grise_nom, carte_grise_format, carte_grise_taille, carte_grise_empreinte, carte_grise_chemin, carte_grise_chemin_affichage, carte_grise_recue_le, retire_le)
 - Formulaire : type, puissance, electrique, immatriculation
 - Conservation : dix ans, sans effacement

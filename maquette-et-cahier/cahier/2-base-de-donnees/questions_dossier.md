@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : une question du comptable à la société sur son dossier, hors des pièces de « Ventes et achats », et sa réponse.
-- Règles : echanges-cabinet-client.md:17-25,27,29, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-cabinets.md:31,57,58,67,78, vitesse-et-tables-de-totaux.md:43,44, emails-audit-fichiers.md:33, demandes-repetees.md:25
+- Règles : ECH17-25,27,29, TBS27, TAB48-55, ISC31,57,58,67,78, VIT43,44, EAF33, DRE25
 - Lecture : liens terminés
 - Droits : ajouter, modifier (paie, statut, relancee_le, reponse, repondue_le, repondue_par_id, repondue_par_nom, close_le)
 - Formulaire : texte, paie, operation_bancaire_id, ecriture_id, echeance, reponse

@@ -4,7 +4,7 @@
 - Partie : societe/declaration-ca3
 - Reprend : nouvelle
 - Rôle : les déclarations de TVA de la société, une ligne par version d'une période, préparée puis télétransmise, ou déposée hors de PILIQI et notée ; la CA3, la déclaration annuelle du régime simplifié agricole et celle du guichet unique.
-- Règles : declaration-de-tva.md:27-55,66,68-72, emails-audit-fichiers.md:86, tva-exigible-et-regimes.md:15,67,81, prorata-et-credit-de-tva.md:26,32-34, guichet-unique-oss.md:57-70, isolation-cabinets.md:59,73-75, demandes-repetees.md:26, vitesse-et-tables-de-totaux.md:42, tables-de-la-base-suite.md:27
+- Règles : DTV27-55,66,68-72, EAF86, TEX15,67,81, PRR26,32-34, GUO57-70, ISC59,73-75, DRE26, VIT42, TBS27
 - Droits : ajouter, modifier (statut, depot, motif, ligne_22, ligne_26, ligne_27, montant_du, total_a_payer, numero_reference, envoyee_le, envoyee_par_nom, question, derniere_relance_le, accord_le, accord_par_id, accord_par_nom, telereglement_1_compte_id, telereglement_1_fin, telereglement_1_montant, telereglement_2_compte_id, telereglement_2_fin, telereglement_2_montant, telereglement_3_compte_id, telereglement_3_fin, telereglement_3_montant, transmise_le, partenaire_edi, mandat_nom, mandat_qualite, rejetee_le, motif_rejet, depose_le, piece_nom, piece_type, piece_taille, piece_empreinte, piece_chemin, piece_analysee_le, lien_id, cabinet_id, saisie_par_id, saisie_par_cabinet_id, saisie_par_nom)
 - Formulaire : periode_du, periode_au, motif, ligne_26, ligne_27, montant_du, numero_reference, depose_le, piece_nom, question, telereglement_1_compte_id, telereglement_1_montant, telereglement_2_compte_id, telereglement_2_montant, telereglement_3_compte_id, telereglement_3_montant
 - Conservation : dix ans, sans effacement ; chaque version d'une période se garde

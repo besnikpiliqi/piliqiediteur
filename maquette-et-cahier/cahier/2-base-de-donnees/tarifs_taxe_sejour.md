@@ -4,7 +4,7 @@
 - Partie : etablissement/taxe-de-sejour
 - Reprend : nouvelle
 - Rôle : tarif de la taxe de séjour au réel que l'établissement a confirmé pour une commune, une nature, une catégorie et une période, avec ses taxes additionnelles.
-- Règles : hebergement-chantiers-location.md:25-29, isolation-et-lectures.md:53, outillage.md:54
+- Règles : HCL25-29, ISO53, OUT54
 - Droits : ajouter, modifier (departementale_taux, departementale_du, idf_grands_projets_taux, idf_grands_projets_du, idf_mobilites_taux, idf_mobilites_du, lignes_nouvelles_taux, lignes_nouvelles_du, retire_le)
 - Formulaire : code_commune, nature, categorie, du, au, tarif, taux, plafond, departementale_taux, departementale_du, idf_grands_projets_taux, idf_grands_projets_du, idf_mobilites_taux, idf_mobilites_du, lignes_nouvelles_taux, lignes_nouvelles_du
 - Conservation : dix ans, sans effacement

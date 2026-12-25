@@ -4,7 +4,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : `database/migrations/2026_10_07_100002_create_lignes_achat_table.php`
 - Rôle : ligne d'une facture d'achat : produit suivi en stock, connu ou à créer à la validation, objet d'occasion du livre de police, lot d'occasion d'un professionnel, ou frais d'approche.
-- Règles : achats-et-stock.md:22,43-47,55,99-101,113, prix-et-tva-des-achats.md:15,16,18,20,21,23, livre-de-police-et-occasion.md:55-59,68, catalogue.md:49,52,81, tableau-de-bord.md:82
+- Règles : ACS22,43-47,55,99-101,113, PTA15,16,18,20,21,23, LDP55-59,68, CAT49,52,81, TDB82
 - Droits : ajouter, modifier (ordre, produit_id, ligne_commande_id, description, reference, nom, code_barres, taille, couleur, modele_id, categorie_id, unite_id, prix_vente_ttc, taux_tva_vente, denree_alimentaire, prix_impose, quantite, unite_nom, unite_code, prix_unitaire_ht, remise_pourcentage, taux_tva, montant_ht_monnaie, montant_ht, montant_tva, montant_ttc, part_escompte_ht, part_frais_ht, tva_non_recuperable, motif_sans_tva, mention_marge), supprimer
 - Formulaire : type, produit_id, ligne_commande_id, description, reference, nom, code_barres, taille, couleur, modele_id, categorie_id, unite_id, prix_vente_ttc, taux_tva_vente, denree_alimentaire, prix_impose, quantite, prix_unitaire_ht, remise_pourcentage, taux_tva, montant_ht, montant_tva, montant_ttc, motif_sans_tva, mention_marge
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui

@@ -4,7 +4,7 @@
 - Partie : commun/demandes-repetees
 - Reprend : nouvelle
 - Rôle : le jeton de chaque geste d'un opérateur de l'éditeur déjà enregistré, pour rendre le même résultat quand il se répète.
-- Règles : demandes-repetees.md:34-36, administration-de-l-editeur.md:31,35, conservation-et-effacements.md:25
+- Règles : DRE34-36, ADM31,35, CSE25
 - Droits : ajouter, supprimer
 - Formulaire : aucune
 - Conservation : trente jours, puis supprimé

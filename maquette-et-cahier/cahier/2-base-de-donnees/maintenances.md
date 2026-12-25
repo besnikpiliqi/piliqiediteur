@@ -4,7 +4,7 @@
 - Partie : editeur/maintenances
 - Reprend : nouvelle
 - Rôle : une maintenance annoncée par un administrateur de l'éditeur, ou une intervention urgente ; les trois espaces, les pages de connexion et les liens reçus par e-mail lisent le début et la fin de la prochaine, ou de celle en cours, par une fonction de la base ouverte sans contexte.
-- Règles : administration-de-l-editeur.md:76-81, isolation-et-lectures.md:56
+- Règles : ADM76-81, ISO56
 - Droits : ajouter, modifier (fin, annulee_le)
 - Formulaire : debut, fin, texte
 - Conservation : sans effacement

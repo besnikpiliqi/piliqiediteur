@@ -4,7 +4,7 @@
 - Partie : societe/lettrage
 - Reprend : nouvelle
 - Rôle : une ligne d'écriture réunie par un lettrage, avec le montant qu'il en solde.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:43-45, demandes-repetees.md:20, vitesse-et-tables-de-totaux.md:72, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CCB43-45, DRE20, VIT72, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

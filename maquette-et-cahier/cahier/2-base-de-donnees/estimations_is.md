@@ -4,7 +4,7 @@
 - Partie : societe/impots-et-taxes
 - Reprend : nouvelle
 - Rôle : l'estimation de l'impôt sur les sociétés et de ses acomptes que le comptable de la société prépare et enregistre pour un exercice.
-- Règles : missions-du-cabinet.md:43-45,48, comptabilite-cloture-banque-et-tresorerie.md:51,53, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:76, tables-de-la-base-suite.md:27
+- Règles : MIS43-45,48, CCB51,53, DRE27, VIT76, TBS27
 - Droits : ajouter, modifier (resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot, acomptes_verses, solde_le, proposition, dernier_acompte_limite, etat, enregistree_le, etablie_par_nom, lien_id, cabinet_id, etablie_par_id, etablie_par_cabinet_id)
 - Formulaire : exercice_id, resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, acomptes_verses
 - Conservation : dix ans, sans effacement

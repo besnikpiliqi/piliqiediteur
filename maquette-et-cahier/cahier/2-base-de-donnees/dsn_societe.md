@@ -4,7 +4,7 @@
 - Partie : societe/remunerations
 - Reprend : nouvelle
 - Rôle : la DSN d'un mois et d'un établissement employeur, son échéance et la note de son dépôt.
-- Règles : missions-du-cabinet.md:18,27-29,31, tableau-de-bord.md:52, vitesse-et-tables-de-totaux.md:76, cabinets.md:84, comptes-et-equipe.md:70,71, conservation-et-effacements.md:19, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Règles : MIS18,27-29,31, TDB52, VIT76, CAB84, CEQ70,71, CSE19, DRE27, TAB48-55
 - Lecture : hors établissement
 - Droits : ajouter, modifier (etat, depose_le, compte_rendu_id, motif_rejet, derniere, note_par_id, note_par_cabinet_id, lien_id, cabinet_id, note_par_nom, note_par_qualite, signataire_nom, signataire_qualite)
 - Auteurs : note_par facultatif

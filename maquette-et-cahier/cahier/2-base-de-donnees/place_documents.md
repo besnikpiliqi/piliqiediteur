@@ -4,7 +4,7 @@
 - Partie : societe/abonnement
 - Reprend : nouvelle
 - Rôle : place utilisée par les documents déposés d'une société, et état de ses deux alertes ; la ligne naît avec la société et ne se change que par trois fonctions de la base, qui ajoutent un envoi, retirent un fichier effacé ou réévaluent les seuils.
-- Règles : place-des-documents.md:12-18, place-des-documents.md:21-25, vitesse-et-tables-de-totaux.md:18, vitesse-et-tables-de-totaux.md:97, tables-de-la-base.md:226, isolation-cabinets.md:33, abonnements.md:98
+- Règles : PLD12-18, PLD21-25, VIT18, VIT97, TAB226, ISC33, ABO98
 - Droits : lecture seule
 - Lecture : hors établissement — la politique exige aussi que les établissements lisibles soient tous ceux de la société, et que le contexte ne soit pas posé par le geste d'un compte d'un cabinet
 - Formulaire : aucune

@@ -4,7 +4,7 @@
 - Partie : cabinet/foyer-fiscal
 - Reprend : nouvelle
 - Rôle : le dossier du foyer fiscal d'un dirigeant, rattaché au dossier d'un client lié ; ses pièces sont dans `pieces_dossier`, ses notes et ses échéances dans `echeances_foyer`, son équipe dans `membres_foyer`.
-- Règles : missions-du-cabinet.md:46,47, tables-de-la-base-suite.md:16,22, equipe-du-cabinet.md:72,74, isolation-cabinets.md:54, demandes-repetees.md:27, emails-audit-fichiers.md:41
+- Règles : MIS46,47, TBS16,22, EQC72,74, ISC54, DRE27, EAF41
 - Droits : ajouter, modifier (dossier_id, dirigeant)
 - Formulaire : dirigeant
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

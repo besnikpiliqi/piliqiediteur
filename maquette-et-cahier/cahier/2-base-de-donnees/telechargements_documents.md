@@ -4,7 +4,7 @@
 - Partie : etablissement/telecharger-les-documents
 - Reprend : `database/migrations/2026_10_14_100006_create_telechargements_documents_table.php`
 - Rôle : un fichier préparé en arrière-plan pour qui le demande : documents d'une période, ZIP du mois de « Ventes et achats » ou export du journal d'audit.
-- Règles : emails-audit-fichiers.md:40,55-75, conservation-et-effacements.md:27,28, demandes-repetees.md:24, tables-de-la-base.md:48-55,94
+- Règles : EAF40,55-75, CSE27,28, DRE24, TAB48-55,94
 - Droits : ajouter, modifier (statut, nombre_documents, chemin, taille, motif_echec, pret_le), supprimer
 - Auteurs : demande_par
 - Formulaire : du, au, types, origine, etat_des_charges, piece_manquante_seulement, format

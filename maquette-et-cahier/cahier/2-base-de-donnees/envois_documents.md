@@ -4,7 +4,7 @@
 - Partie : etablissement/relances
 - Reprend : `database/migrations/2026_10_13_100002_create_envois_documents_table.php`
 - Rôle : envoi par e-mail d'un document de l'établissement, d'une relance ou d'un rappel, avec son PDF joint et son état de remise.
-- Règles : emails-audit-fichiers.md:14-29, devis.md:42, devis.md:47, achats-et-stock.md:113, hebergement-chantiers-location.md:114, documents-de-vente.md:22-24, integrations-et-paiement-en-ligne.md:34
+- Règles : EAF14-29, DVS42, DVS47, ACS113, HCL114, DOC22-24, IPL34
 - Droits : ajouter, modifier (pdf_chemin, pdf_empreinte, statut, cause, tentatives, prochaine_tentative_le, identifiant_fournisseur, envoye_le)
 - Formulaire : destinataire, copie_cachee, objet, message
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : editeur/journaux-du-systeme
 - Reprend : nouvelle
 - Rôle : une ligne des journaux du système (vérification de la nuit, courriers, chaînes, tâches), écrite de partout par la seule fonction de la base faite pour elle, et lue par les administrateurs de l'éditeur.
-- Règles : administration-de-l-editeur.md:22,68-71,92, tables-de-la-base.md:31,147, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Règles : ADM22,68-71,92, TAB31,147, VIT96, CSE51
 - Droits : modifier (lu_le, lu_par_id)
 - Formulaire : aucune
 - Conservation : un an après son écriture, puis supprimée par la fonction des effacements

@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : chaque prix public de PILIQI, daté : le forfait avec ce qu'il comprend, son plafond et sa remise à l'année, chaque option, chaque fonction et la commission d'un paiement en ligne ; une ligne vaut de sa date jusqu'à la suivante du même article.
-- Règles : abonnements-formules.md:19, abonnements-formules.md:33, abonnements-formules.md:47, abonnements-formules.md:54, abonnements-formules.md:55, abonnements.md:24, abonnements.md:25, abonnements.md:82, abonnements.md:95, commission-paiement-en-ligne.md:22, commission-paiement-en-ligne.md:27, place-des-documents.md:20, tables-de-la-base.md:30, tables-de-la-base.md:226
+- Règles : AFO19, AFO33, AFO47, AFO54, AFO55, ABO24, ABO25, ABO82, ABO95, COP22, COP27, PLD20, TAB30, TAB226
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

@@ -4,7 +4,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : `database/migrations/2026_10_07_100007_create_taux_factures_achat_table.php`
 - Rôle : base et TVA de chaque taux d'une facture d'achat ou d'un avoir fournisseur, telles que les écrit la pièce.
-- Règles : prix-et-tva-des-achats.md:15-20,23-27, achats-et-stock.md:98,99,103, tva-exigible-et-regimes.md:20,34, declaration-de-tva.md:73, comptes-et-equipe.md:63
+- Règles : PTA15-20,23-27, ACS98,99,103, TEX20,34, DTV73, CEQ63
 - Droits : ajouter, modifier (base_ht, montant_tva, tva_proposee, tva_deductible, ecart_confirme_le, ecart_confirme_par_id), supprimer
 - Formulaire : taux_tva, base_ht, montant_tva
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui

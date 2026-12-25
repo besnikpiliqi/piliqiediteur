@@ -4,7 +4,7 @@
 - Partie : etablissement/clients
 - Reprend : nouvelle
 - Rôle : engagement qu'un client professionnel remet à l'établissement (comptabiliser en stock les biens achetés à Saint-Martin, ou attestation annuelle d'opérateur de travaux), et l'annulation d'un engagement noté par erreur.
-- Règles : catalogue.md:30, territoires-et-ventes-hors-de-france.md:24, hebergement-chantiers-location.md:90, prix-et-tva.md:64
+- Règles : CAT30, TER24, HCL90, PTV64
 - Droits : ajout seul
 - Formulaire : client_id, sorte, engage_le, annee, engagement_annule_id, motif_annulation
 - Conservation : dix ans, sans effacement

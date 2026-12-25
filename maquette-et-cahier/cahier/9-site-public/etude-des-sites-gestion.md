@@ -305,7 +305,7 @@ Chaque fiche suit le même ordre : à qui il parle ; accueil (titre, phrase, bou
 - **Sections** : promotion terminée le 30 novembre, encore affichée à la lecture ; accueil ; « Plus de 500 000 professionnels » et logos de clients ; **conformité à la loi anti-fraude à la TVA, avec une « attestation individuelle » de l'éditeur à obtenir sur demande** ; fonctions ; avis avec le nombre d'avis par source ; avantages ; API ; « support humain » ; appel final.
 - **Tarifs** : pas de prix sur l'accueil ; une formule gratuite pour les micro-entrepreneurs ; 30 jours d'essai « sans engagement, sans frais d'installation ni carte de crédit » ; « plusieurs entreprises sur un seul compte ».
 - **Facture électronique** : plateforme agréée (sur la liste officielle), incluse dans toutes les formules ; pas de dates.
-- **Clair** : l'attestation individuelle de l'éditeur, nommée comme telle (c'est aussi le mot juste pour PILIQI : `caisse-et-clotures.md`). **Pas clair** : promotion périmée laissée en haut de page ; « Conforme RGPD » sans contenu.
+- **Clair** : l'attestation individuelle de l'éditeur, nommée comme telle (c'est aussi le mot juste pour PILIQI : « Caisse et clôtures »). **Pas clair** : promotion périmée laissée en haut de page ; « Conforme RGPD » sans contenu.
 
 #### 25. Kolecto — kolecto.fr
 
@@ -539,57 +539,57 @@ Ce sont ses arguments les plus forts. Chacun porte sa règle d'origine. Le site 
 
 1. **Plusieurs établissements dans une seule société, chacun à part.** Chaque établissement a sa caisse, ses ventes, ses numéros (« FAC-LYON1-2026-000001 »), ses clients, ses produits, son équipe et ses réglages ; aucun écran d'un établissement ne laisse deviner les autres. Les fournisseurs, l'identité et les réglages fiscaux sont communs à la société.
    - Ailleurs : aucun site ne compte ni ne présente le travail par établissement ; Libeo parle de « multi-établissements » pour les seuls achats, VosFactures de « plusieurs entreprises sur un seul compte », Odoo réserve le « multi-sociétés » à sa formule la plus chère.
-   - Règles : `societe-et-etablissements.md` (« Établissements »), `CLAUDE.md` (« Produit »).
+   - Règles : « Société et établissements » (« Établissements »), `CLAUDE.md` (« Produit »).
 2. **Toutes les entreprises de France, avec ce que la loi demande pour leur activité.** Six cases par établissement (revente d'articles, objets d'occasion, restauration, hébergement, chantiers, location) ouvrent chacune ses obligations : livre de police, « Sur place » ou « À emporter », taxe de séjour, factures de situation et retenue de garantie, dépôts de garantie. Tout le reste (services, devis, factures, caisse, facture électronique) est dans chaque établissement, sans case.
    - Ailleurs : des pages « par métier » qui présentent le même produit avec d'autres photos ; aucun site ne dit ce qui change vraiment d'une activité à l'autre.
-   - Règle : `societe-et-etablissements.md` (« Activités de l'établissement »).
+   - Règle : « Société et établissements » (« Activités de l'établissement »).
 3. **La facture électronique de bout en bout, expliquée en français.** Émission vers la plateforme du client ; réception à l'adresse propre à chaque établissement : une facture reçue va d'elle-même au bon établissement quand son SIRET, son adresse électronique ou son code de routage le désignent avec certitude, sinon dans la liste « À attribuer » de la société, dont le propriétaire est alerté ; e-reporting des ventes aux particuliers à chaque clôture du jour, suivi jusqu'à l'accusé de réception, journées manquées rattrapées ; une transmission coupée par une panne reprend d'elle-même, sans jamais déposer deux fois la même facture ; la fiche de chaque clôture montre en français ce que l'e-reporting déclarera pour la journée. PILIQI est raccordé à SUPER PDP, plateforme agréée immatriculée le 22/12/2025.
    - Ailleurs : « conforme », « incluse », presque jamais un mot sur l'e-reporting ni sur ce qui est déclaré ; aucun ne montre à l'avance ce qui part à l'administration.
-   - Règles : `facture-electronique.md`, `caisse-et-clotures.md` (« Fiche d'une clôture »).
+   - Règles : « Facture électronique (SUPER PDP) », « Caisse et clôtures » (« Fiche d'une clôture »).
 4. **La caisse sécurisée dans chaque établissement, avec l'attestation de l'éditeur.** Clôture du jour, du mois et de l'exercice, ticket Z chaque jour, grands totaux jamais remis à zéro, journal des événements signé, archive signée de chaque exercice ; une attestation individuelle de l'éditeur par établissement, au modèle de l'administration ; même là où la loi en dispense.
    - Ailleurs : la caisse est un autre logiciel ; Evoliz cite une certification, VosFactures une attestation « sur demande ». PILIQI dit « caisse sécurisée », jamais « certifiée ».
-   - Règle : `caisse-et-clotures.md` (« Caisse et clôtures », « Attestation »).
+   - Règle : « Caisse et clôtures » (« Caisse et clôtures », « Attestation »).
 5. **Personne ne peut inscrire votre entreprise à votre place.** Un SIREN n'appartient qu'à une société dans PILIQI ; quand la société s'inscrit elle-même, seul le code d'une lettre recommandée, envoyée au représentant légal à l'adresse officielle du siège, la valide ; rien de réel ne part avant (ni facture, ni e-mail à un client).
    - Ailleurs : aucun logiciel de gestion ne présente la vérification de l'entreprise comme une protection ; seules les banques parlent de vérification d'identité, pour elles-mêmes.
-   - Règle : `inscription-et-verification.md` (« Vérification de la société », « Courrier recommandé », « Validation »).
+   - Règle : « Inscription et vérification de la société » (« Vérification de la société », « Courrier recommandé », « Validation »).
 6. **Une inscription qui lit votre entreprise pour vous.** Le SIREN, une adresse e-mail et un mot de passe suffisent ; PILIQI lit l'entreprise au répertoire Sirene et propose ses établissements actifs, avec leurs activités ; pendant que le courrier arrive, la société se configure (établissements, équipe, catalogue).
    - Ailleurs : un formulaire d'inscription, puis tout à saisir.
-   - Règles : `inscription-et-verification.md`, `societe-et-etablissements.md` (« Premier établissement »).
+   - Règles : « Inscription et vérification de la société », « Société et établissements » (« Premier établissement »).
 7. **La métropole, Corse comprise, et les huit territoires d'outre-mer qui ont un SIREN.** Guadeloupe, Martinique, La Réunion, Guyane, Mayotte, Saint-Martin avec sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon (les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, sans SIREN, ne s'inscrivent pas) ; chaque établissement vit à son heure (journée de caisse, date des documents, échéances, minuit local) ; les limites connues (octroi de mer non calculé) sont dites à la création de l'établissement.
    - Ailleurs : aucun site lu ne parle de l'outre-mer.
-   - Règles : `territoires-et-ventes-hors-de-france.md`, `caisse-et-clotures.md` (« Calendrier »), `societe-et-etablissements.md` (« Territoires », « Limites connues »).
+   - Règles : « Territoires et ventes hors de France », « Caisse et clôtures » (« Calendrier »), « Société et établissements » (« Territoires », « Limites connues »).
 8. **L'expert-comptable travaille avec vous sans jamais entrer dans vos établissements.** Le client coche ce que son cabinet voit (huit cases : factures, paiements, avoirs, clôtures de caisse, factures d'achat, avoirs fournisseur, charges, téléchargement) ; le cabinet lit les pièces, pose ses questions sur une pièce, marque ce qui est traité, prépare la déclaration de TVA, que le propriétaire accepte avec la double authentification avant son envoi.
    - Ailleurs : « Synchronisez avec votre expert-comptable », sans dire ce qu'il voit ; Inqom parle au cabinet, pas au client.
-   - Règles : `cabinets.md` (« Le cabinet hors des établissements de son client »), `charges-et-tva.md` (« Déclaration de TVA (CA3) »).
+   - Règles : « Cabinets d'expertise comptable » (« Le cabinet hors des établissements de son client »), « Charges et TVA » (« Déclaration de TVA (CA3) »).
 9. **Partir sans rien perdre.** À la demande de départ, l'export complet sous 30 jours, avec les archives signées de la caisse de chaque établissement et de quoi vérifier les signatures, puis une attestation de départ qui dit ce qui est effacé, ce qui est gardé, pourquoi et jusqu'à quand.
    - Ailleurs : « pas de verrouillage » (Odoo, Inqom), « résiliable en un clic » (Freebe), sans délai ni contenu promis.
-   - Règle : `outillage.md` (« Réversibilité »), `caisse-et-clotures.md` (« Conservation et effacements »).
+   - Règle : « Outillage » (« Réversibilité »), « Caisse et clôtures » (« Conservation et effacements »).
 10. **Des engagements chiffrés sur l'hébergement.** France ou Union européenne, pour les données comme pour les sauvegardes ; chiffrement en transit et au repos ; sauvegardes chiffrées sur un second site ; une heure de données perdues au plus, reprise en quatre heures au plus, restauration essayée chaque trimestre.
     - Ailleurs : « hébergé en France », sans aucun chiffre.
-    - Règle : `outillage.md` ; l'hébergeur reste à choisir par l'éditeur : le site le nomme une fois choisi.
+    - Règle : « Outillage » ; l'hébergeur reste à choisir par l'éditeur : le site le nomme une fois choisi.
 11. **Dix ans de conservation, même après le départ.** Documents, registres et journaux gardés dix ans, sans purge ; une société résiliée garde la consultation et les téléchargements, avec un bandeau qui le dit.
     - Ailleurs : « archivage légal », ou « sans limite de durée » sans rien sur les données personnelles.
-    - Règles : `caisse-et-clotures.md` (« Conservation et effacements »), `societe-et-etablissements.md` (lecture seule).
+    - Règles : « Caisse et clôtures » (« Conservation et effacements »), « Société et établissements » (lecture seule).
 12. **Chaque personne a son compte, et les comptes sont protégés.** Un identifiant personnel ; des droits par établissement ; des vendeurs sans adresse e-mail, dont le premier mot de passe, remis en main propre, ne sert que depuis un poste reconnu de l'établissement, jusqu'à ce qu'ils choisissent le leur ; la double authentification, obligatoire pour les cabinets ; des essais manqués qui font patienter sans bloquer pour de bon ; la date de la connexion précédente à chaque connexion ; un compte suspendu déconnecté partout.
     - Ailleurs : « double authentification » au mieux, dans une liste.
-    - Règles : `comptes-et-equipe.md` ; phrases déjà prêtes dans `pages-de-presentation.md` (module 2).
+    - Règles : « Comptes et équipe » ; phrases déjà prêtes dans `pages-de-presentation.md` (module 2).
 13. **Des calculs justes, une fois pour toutes.** Chaque vente se calcule une seule fois, ligne par ligne, en centimes ; une facture émise ne change plus jamais et se corrige par un avoir ; la facture explique son calcul dans une note.
     - Ailleurs : « factures conformes », sans dire comment.
-    - Règles : `prix-et-tva.md`, `documents-de-vente.md`, `CLAUDE.md` (« Rappels »).
+    - Règles : « Prix et TVA des ventes », « Documents de vente », `CLAUDE.md` (« Rappels »).
 14. **Les obligations suivies pour vous.** Plafonds de la franchise en base suivis toute l'année, avec une alerte avant le dépassement ; mentions des factures au CIBS ; livre des recettes et registre des achats du micro-entrepreneur produits d'eux-mêmes ; une liste « À faire » qui dit chaque jour ce qui attend.
     - Précisions : l'alerte de la franchise vient dès le premier plafond atteint dans l'année ; le registre des achats ne concerne que le micro-entrepreneur qui vend des marchandises ou de l'hébergement.
     - Ailleurs : des articles de blog sur ces obligations, pas l'outil qui les tient.
-    - Règles : `societe-et-etablissements.md` (« Plafonds de la franchise en base »), `documents-de-vente.md` (« Mentions de TVA »), `emails-audit-fichiers.md` (livre des recettes), `tableau-de-bord.md` (« À faire »).
+    - Règles : « Société et établissements » (« Plafonds de la franchise en base »), « Documents de vente » (« Mentions de TVA »), « E-mails, journal d'audit, téléchargements, fichiers reçus » (livre des recettes), « Vendeurs et tableau de bord » (« À faire »).
 15. **Des devis acceptés en ligne, dans les règles.** Le client lit le devis entier, l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse ; le particulier reçoit son droit de rétractation et le formulaire type ; le devis de dépannage à domicile porte ce que la loi exige.
     - Ailleurs : « signature électronique », souvent en option payante et comptée.
-    - Règle : `documents-de-vente.md` (« Réponse du client à un devis envoyé », « Devis de dépannage »).
+    - Règle : « Documents de vente » (« Réponse du client à un devis envoyé », « Devis de dépannage »).
 16. **Une démonstration ouverte à tous, qui n'envoie rien.** Un simple lien, sans inscription, sans compte, sans formulaire ; aucun traceur ; aucune donnée ne part du navigateur ; un sélecteur « Qui regarde » montre ce que voit chaque rôle, et un parcours guidé.
     - Ailleurs : rendez-vous commercial, e-mail demandé ou vidéo ; seul Zoho ouvre un compte de démonstration.
-    - Règle : `demonstration.md`.
+    - Règle : « Démonstration : la maquette, réservée aux sociétés inscrites ».
 
 ## 5. Recommandations pour le site de PILIQI
 
-Points numérotés, auxquels l'éditeur répond oui ou non, comme le veut `nouveau-piliqi.md` ; puis chaque page lui est montrée en image avant d'être créée. Les montants des abonnements se décident à l'étape 12 : les points qui en dépendent sont des questions.
+Points numérotés, auxquels l'éditeur répond oui ou non, comme le veut « Le nouveau PILIQI : la maquette et le cahier » ; puis chaque page lui est montrée en image avant d'être créée. Les montants des abonnements se décident à l'étape 12 : les points qui en dépendent sont des questions.
 
 ### Structure des pages
 
@@ -624,10 +624,10 @@ Points numérotés, auxquels l'éditeur répond oui ou non, comme le veut `nouve
 
 ### Abonnements
 
-- **R11.** Les prix s'affichent en public, sur l'accueil et sur la page « Abonnements », HT et TTC, par établissement et par mois (le seul point déjà fixé : l'abonnement compte les établissements, `societe-et-etablissements.md`), avec ce qui est compris à côté de chaque prix, comme Stripe et Evoliz. Montants, formules et nombre de comptes compris : questions de l'étape 12.
+- **R11.** Les prix s'affichent en public, sur l'accueil et sur la page « Abonnements », HT et TTC, par établissement et par mois (le seul point déjà fixé : l'abonnement compte les établissements, « Société et établissements »), avec ce qui est compris à côté de chaque prix, comme Stripe et Evoliz. Montants, formules et nombre de comptes compris : questions de l'étape 12.
 - **R12.** Un exemple chiffré sous la grille : « Une société de trois établissements paie… », et un calculateur qui ne fait que changer l'affichage (protocole, point 8).
 - **R13.** Écrire en clair ce qui est compris sans supplément, si l'éditeur le décide : la plateforme agréée, la caisse sécurisée, le courrier recommandé de vérification, l'export de départ (« aucun frais de départ », comme Stripe le dit). Question à l'éditeur pour chacun.
-- **R14.** Question à l'éditeur sur l'essai : la société se configure déjà gratuitement pendant que le courrier arrive (`inscription-et-verification.md`) ; l'abonnement commence-t-il à la validation ? Si oui, le site peut dire : « Configurez votre société gratuitement pendant que la lettre arrive. »
+- **R14.** Question à l'éditeur sur l'essai : la société se configure déjà gratuitement pendant que le courrier arrive (« Inscription et vérification de la société ») ; l'abonnement commence-t-il à la validation ? Si oui, le site peut dire : « Configurez votre société gratuitement pendant que la lettre arrive. »
 - **R15.** Jamais de prix « dès » qui suppose un engagement non dit, de quotas cachés, de prix différents d'une page à l'autre, ni de compte à rebours ; une promotion, s'il y en a, montre le prix normal à côté et sa date de fin, et disparaît le jour dit.
 
 ### Preuves honnêtes
@@ -641,11 +641,11 @@ Points numérotés, auxquels l'éditeur répond oui ou non, comme le veut `nouve
 
 - **R20.** Une page « Sécurité » au modèle de Pennylane (des principes, puis des preuves à télécharger), avec ce qu'aucun site ne donne : la perte de données maximale (une heure), le délai de reprise (quatre heures), la restauration essayée chaque trimestre, le second site des sauvegardes ; puis l'hébergeur nommé et son pays, une fois choisi par l'éditeur ; la double authentification, la date de la connexion précédente, les postes reconnus ; la séparation stricte des sociétés et des établissements ; le journal d'audit ; la conservation de dix ans ; la réversibilité.
 - **R21.** Une page « Conformité » qui range les obligations par sujet : caisse sécurisée et attestation (art. L. 216-40 du CIBS) ; facture électronique et e-reporting ; mentions des factures ; franchise en base ; outre-mer ; données personnelles (renvoi à la politique de confidentialité). Chaque phrase dit ce que PILIQI fait, et ce que la société fait elle-même (par exemple, déclarer la TVA hors de PILIQI dans les cas que disent les règles).
-- **R22.** Les limites connues dites franchement, comme le font les règles à la création d'un établissement (octroi de mer, feuilles de soins électroniques, taximètre…), et, sur la page d'inscription et dans la FAQ, les refus de l'inscription : entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, sans SIREN ; personnes morales de droit public soumises au droit administratif (commune, établissement public administratif) ; assujetti unique à la TVA et sociétés qui en sont membres, qui n'y font aucune opération réelle (`inscription-et-verification.md`, `societe-et-etablissements.md`). Une société qui les découvre après son inscription ne fait plus confiance au reste.
+- **R22.** Les limites connues dites franchement, comme le font les règles à la création d'un établissement (octroi de mer, feuilles de soins électroniques, taximètre…), et, sur la page d'inscription et dans la FAQ, les refus de l'inscription : entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, sans SIREN ; personnes morales de droit public soumises au droit administratif (commune, établissement public administratif) ; assujetti unique à la TVA et sociétés qui en sont membres, qui n'y font aucune opération réelle (« Inscription et vérification de la société », « Société et établissements »). Une société qui les découvre après son inscription ne fait plus confiance au reste.
 
 ### Démonstration
 
-- **R23.** « Voir la démonstration » partout où un visiteur hésite : sur l'accueil, sur chaque page d'activité (ouverte sur un établissement de cette activité), sur la page des cabinets ; sans inscription, sans e-mail, sans traceur (`demonstration.md`) ; c'est la meilleure démonstration du marché, à dire en une phrase : « Essayez sans rien donner : ni nom, ni adresse e-mail. »
+- **R23.** « Voir la démonstration » partout où un visiteur hésite : sur l'accueil, sur chaque page d'activité (ouverte sur un établissement de cette activité), sur la page des cabinets ; sans inscription, sans e-mail, sans traceur (« Démonstration : la maquette, réservée aux sociétés inscrites ») ; c'est la meilleure démonstration du marché, à dire en une phrase : « Essayez sans rien donner : ni nom, ni adresse e-mail. »
 - **R24.** En plus, si l'éditeur le veut, une vidéo de trois minutes au plus, tournée dans la démonstration, comme Indy, Dougs ou Kolecto.
 
 ### Tenue du site

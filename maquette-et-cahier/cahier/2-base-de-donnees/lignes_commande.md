@@ -4,7 +4,7 @@
 - Partie : etablissement/commandes-aux-fournisseurs
 - Reprend : nouvelle
 - Rôle : ligne d'une commande à un fournisseur : un produit suivi en stock ou un texte libre, sa quantité, son prix indicatif et ce que les achats validés en ont reçu.
-- Règles : achats-et-stock.md:113
+- Règles : ACS113
 - Droits : ajouter, modifier (ordre, produit_id, description, reference, quantite, prix_unitaire_ht, quantite_recue), supprimer
 - Formulaire : produit_id, description, reference, quantite, prix_unitaire_ht
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui

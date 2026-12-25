@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : unité de vente des produits et des articles fabriqués de l'établissement, avec son code de la facture électronique.
-- Règles : catalogue.md:81
+- Règles : CAT81
 - Droits : ajouter, modifier (nom, archive_le)
 - Formulaire : nom, code_unece
 - Conservation : jamais supprimée

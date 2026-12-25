@@ -4,7 +4,7 @@
 - Partie : etablissement/attestations-d-assurance
 - Reprend : nouvelle
 - Rôle : attestation de la société désignée comme couvrant cet établissement.
-- Règles : hebergement-chantiers-location.md:92,95, isolation-et-lectures.md:39, tableau-de-bord.md:40
+- Règles : HCL92,95, ISO39, TDB40
 - Droits : ajouter, modifier (retiree_le, retiree_par_id)
 - Formulaire : attestation_id
 - Conservation : dix ans, sans effacement

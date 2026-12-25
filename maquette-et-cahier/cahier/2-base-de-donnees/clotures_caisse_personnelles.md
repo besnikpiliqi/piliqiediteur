@@ -4,7 +4,7 @@
 - Partie : etablissement/les-caisses
 - Reprend : `database/migrations/2026_10_09_100001_create_clotures_caisse_personnelles_table.php`
 - Rôle : caisse d'un compte qui vend, de son ouverture à sa fermeture ; ses montants se calculent une seule fois, à la fermeture, depuis ses pièces, et font son relevé.
-- Règles : caisse-et-clotures.md:26,28,38-44,84,85, isolation-et-lectures.md:64,67, tableau-de-bord.md:15,27, paiements-et-avoirs.md:24,63,83, livre-de-police-et-occasion.md:54,86
+- Règles : CAC26,28,38-44,84,85, ISO64,67, TDB15,27, PAI24,63,83, LDP54,86
 - Droits : ajouter, modifier (fermee_le, mode_fermeture, fermee_par_id, fermee_par_nom, nombre_ventes, total_ttc, credit_avoir, reste_du, encaisse_especes, encaisse_carte_bancaire, encaisse_cheque, encaisse_virement, encaisse_titres_restaurant, encaisse_cheques_vacances, encaisse_reprise, encaisse_depot_garantie, rachats_especes, deposants_especes, depots_recus, depots_recus_especes, depots_rendus, depots_rendus_especes, indemnites, remboursements, remboursements_especes, detaxe, detaxe_especes, especes_comptees, note)
 - Formulaire : especes_comptees, note
 - Conservation : dix ans, sans effacement

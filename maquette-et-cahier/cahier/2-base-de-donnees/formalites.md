@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : une formalité faite sur le guichet unique, hors de PILIQI, notée avec son récépissé.
-- Règles : missions-du-cabinet.md:32,35,36, demandes-repetees.md:27, conservation-et-effacements.md:16, tables-de-la-base.md:48-55
+- Règles : MIS32,35,36, DRE27, CSE16, TAB48-55
 - Lecture : hors établissement
 - Droits : ajout seul
 - Auteurs : note_par

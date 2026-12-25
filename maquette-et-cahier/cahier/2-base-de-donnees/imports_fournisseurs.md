@@ -4,7 +4,7 @@
 - Partie : societe/fournisseurs
 - Reprend : nouvelle
 - Rôle : import d'un fichier de fournisseurs dans l'espace de la société, avec son état, ses comptes de lignes et son fichier.
-- Règles : catalogue.md:76-78, emails-audit-fichiers.md:92, conservation-et-effacements.md:26, demandes-repetees.md:22,28, vitesse-et-tables-de-totaux.md:60
+- Règles : CAT76-78, EAF92, CSE26, DRE22,28, VIT60
 - Droits : ajouter, modifier (statut, lignes_lues, lignes_traitees, lignes_pretes, lignes_a_verifier, lignes_refusees, lignes_appliquees, fini_le)
 - Formulaire : aucune
 - Conservation : la ligne reste ; son fichier s'efface trente jours après l'application ou l'abandon

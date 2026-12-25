@@ -4,7 +4,7 @@
 - Partie : etablissement/chantiers
 - Reprend : nouvelle
 - Rôle : chantier d'un client, né d'un devis accepté, avec sa retenue de garantie, sa réception et l'opposition sur la retenue.
-- Règles : hebergement-chantiers-location.md:66,69,75,76,95,97-100, demandes-repetees.md:17, paiements-et-avoirs.md:77-80, tableau-de-bord.md:39
+- Règles : HCL66,69,75,76,95,97-100, DRE17, PAI77-80, TDB39
 - Droits : ajouter, modifier (adresse, complement_adresse, code_postal, ville, ouvert_le, garantie, retenue_taux, caution_banque, caution_reference, consignataire, receptionne_le, reserves, reserves_levees_le, opposition_notifiee_le, opposition_motif, opposition_levee_le, solde_le)
 - Formulaire : devis_id, adresse, complement_adresse, code_postal, ville, ouvert_le, garantie, retenue_taux, caution_banque, caution_reference, consignataire, receptionne_le, reserves, reserves_levees_le, opposition_notifiee_le, opposition_motif, opposition_levee_le
 - Conservation : dix ans, sans effacement

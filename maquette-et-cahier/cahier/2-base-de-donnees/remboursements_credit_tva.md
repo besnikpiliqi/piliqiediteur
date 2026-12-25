@@ -4,7 +4,7 @@
 - Partie : societe/credit-de-tva-et-prorata
 - Reprend : nouvelle
 - Rôle : la demande de remboursement d'un crédit de TVA que porte la ligne 26 d'une déclaration, et la décision du service des impôts.
-- Règles : prorata-et-credit-de-tva.md:32-34, comptabilite.md:26,52, demandes-repetees.md:19, tables-de-la-base-suite.md:27
+- Règles : PRR32-34, CPT26,52, DRE19, TBS27
 - Droits : ajouter, modifier (etat, decidee_le, accorde, refuse_forme, refuse_fond, reprise_du, reprise_au, piece_nom, piece_type, piece_taille, piece_empreinte, piece_chemin, piece_analysee_le, annulee_le, decide_par_nom, lien_id, cabinet_id, decide_par_id, decide_par_cabinet_id)
 - Formulaire : decidee_le, accorde, refuse_forme, refuse_fond, reprise_du, reprise_au, piece_nom
 - Conservation : dix ans, sans effacement

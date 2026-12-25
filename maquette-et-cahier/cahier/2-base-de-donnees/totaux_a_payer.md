@@ -5,7 +5,7 @@
 - Partie : etablissement/factures-d-achat
 - Reprend : nouvelle
 - Rôle : total des achats à payer d'un établissement par jour d'échéance, tenu dans la transaction de chaque validation, avoir, affectation d'une opération de banque, paiement noté et son retrait, espèces ou reprise qui règlent le lot d'un professionnel et leur contre-passation, et recompté chaque nuit ; un achat payé n'y compte plus.
-- Règles : prix-et-tva-des-achats.md:22, vitesse-et-tables-de-totaux.md:18,19, comptabilite-cloture-banque-et-tresorerie.md:50, isolation-espace-de-la-societe.md:55
+- Règles : PTA22, VIT18,19, CCB50, ISS55
 - Droits : ajouter, modifier (nombre, restant_a_payer)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : produit compté ou sorti par une fiche de stock, avec sa quantité, puis l'écart, le coût et la TVA que fige la validation.
-- Règles : achats-et-stock.md:74-81, livre-de-police-et-occasion.md:77, vitesse-et-tables-de-totaux.md:56,57, conservation-et-effacements.md:20
+- Règles : ACS74-81, LDP77, VIT56,57, CSE20
 - Droits : ajouter, modifier (quantite_comptee, quantite_sortie, choix_non_compte, compte_le, compte_par_id, note, quantite_au_livre, ecart, cout_unitaire_ht, tva_deduite_unitaire, valeur_ht, tva_a_reverser), supprimer
 - Formulaire : produit_id, quantite_comptee, quantite_sortie, choix_non_compte, note
 - Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment

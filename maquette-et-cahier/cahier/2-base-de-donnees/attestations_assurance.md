@@ -4,7 +4,7 @@
 - Partie : etablissement/attestations-d-assurance
 - Reprend : nouvelle
 - Rôle : attestation d'assurance décennale déposée par la société, jointe aux devis et aux factures de travaux des établissements qu'elle couvre.
-- Règles : hebergement-chantiers-location.md:92-95, isolation-et-lectures.md:39, demandes-repetees.md:17, emails-audit-fichiers.md:84, place-des-documents.md:14, tableau-de-bord.md:40
+- Règles : HCL92-95, ISO39, DRE17, EAF84, PLD14, TDB40
 - Droits : ajouter, modifier (assureur, numero_contrat, valable_du, valable_au, activites_couvertes, couverture_geographique)
 - Formulaire : assureur, numero_contrat, valable_du, valable_au, activites_couvertes, couverture_geographique
 - Conservation : dix ans, sans effacement

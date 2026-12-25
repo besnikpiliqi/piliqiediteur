@@ -4,7 +4,7 @@
 - Partie : editeur/attestations
 - Reprend : nouvelle
 - Rôle : l'attestation individuelle de l'éditeur délivrée d'elle-même à un établissement pour une version majeure, et son volet 2 signé par la société ; la liste de l'éditeur, toutes sociétés réunies, se lit par sa fonction de la base.
-- Règles : caisse-et-clotures.md:114-118, administration-de-l-editeur.md:67,94, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:16,52
+- Règles : CAC114-118, ADM67,94, VIT96, CSE16,52
 - Droits : ajouter, modifier (volet_2_mode, volet_2_signe_le, volet_2_signe_par_id, volet_2_signe_par_nom, volet_2_chemin, volet_2_empreinte)
 - Formulaire : aucune
 - Conservation : sans effacement ; l'attestation délivrée est une pièce de PILIQI, gardée même après le départ de la société

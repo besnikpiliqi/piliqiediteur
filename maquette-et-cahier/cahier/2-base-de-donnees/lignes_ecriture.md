@@ -4,7 +4,7 @@
 - Partie : societe/ecritures
 - Reprend : nouvelle
 - Rôle : une ligne d'une écriture : son compte, son compte auxiliaire, son débit ou son crédit.
-- Règles : comptabilite.md:25-31,36,40,72, comptabilite-cloture-banque-et-tresorerie.md:57,61, vitesse-et-tables-de-totaux.md:69,73, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CPT25-31,36,40,72, CCB57,61, VIT69,73, CSE18, TBS27
 - Droits : ajouter, modifier (ordre, compte_id, tiers_id, libelle, debit, credit, date_ecriture, journal_id), supprimer
 - Formulaire : compte_id, tiers_id, libelle, debit, credit
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/ecritures
 - Reprend : nouvelle
 - Rôle : débit et crédit des lignes validées d'un jour, par compte, compte auxiliaire et journal ; écrits par une fonction de la base dans la transaction de chaque validation, et lus par le comptable par une fonction de la base.
-- Règles : vitesse-et-tables-de-totaux.md:18,38,68-70,74, comptabilite.md:35-36,67, comptabilite-cloture-banque-et-tresorerie.md:29,42
+- Règles : VIT18,38,68-70,74, CPT35-36,67, CCB29,42
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

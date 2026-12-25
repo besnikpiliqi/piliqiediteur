@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : série de numéros des factures et avoirs de PILIQI d'une société : son code tiré au hasard et son dernier numéro.
-- Règles : abonnements.md:47
+- Règles : ABO47
 - Droits : ajouter, modifier (dernier_numero)
 - Lecture : hors établissement
 - Formulaire : aucune

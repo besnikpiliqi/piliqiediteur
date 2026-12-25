@@ -4,7 +4,7 @@
 - Partie : etablissement/paiements
 - Reprend : `database/migrations/2026_10_04_100001_create_paiements_table.php`
 - Rôle : chaque somme reçue ou rendue par l'établissement, signée et chaînée : encaissement, remboursement noté, remboursement d'une détaxe, dépôt de garantie reçu, rendu ou gardé en indemnité, paiement d'un rachat, règlement d'un déposant ; une erreur se corrige par une contre-passation, ligne opposée liée à la première.
-- Règles : paiements-et-avoirs.md:14,16,17,20-24,27,31,42-47,53-57,59-66,80-90, caisse-et-clotures.md:41-44,46,58,59,119, integrations-et-paiement-en-ligne.md:41,43,45-47, livre-de-police-et-occasion.md:50-54,86, hebergement-chantiers-location.md:100-109, territoires-et-ventes-hors-de-france.md:103-109, vitesse-et-tables-de-totaux.md:26,83, comptabilite.md:43,45,53,54,56,61-64, isolation-espace-de-la-societe.md:53, comptabilite-cloture-banque-et-tresorerie.md:36,38
+- Règles : PAI14,16,17,20-24,27,31,42-47,53-57,59-66,80-90, CAC41-44,46,58,59,119, IPL41,43,45-47, LDP50-54,86, HCL100-109, TER103-109, VIT26,83, CPT43,45,53,54,56,61-64, ISS53, CCB36,38
 - Droits : ajouter, modifier (cloture_caisse_id, credit_restant, operation_bancaire_id)
 - Formulaire : client_id, mode, montant, recu_le, reference, notes, motif, motif_texte, non_resident, payeur
 - Conservation : dix ans, sans effacement

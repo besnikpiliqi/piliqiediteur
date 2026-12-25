@@ -4,7 +4,7 @@
 - Partie : etablissement/lien-du-devis
 - Reprend : `database/migrations/2026_10_14_100007_create_liens_des_devis_table.php`
 - Rôle : lien de réponse d'un envoi de devis ou de contrat de location, réponse du client en ligne ou notée par l'établissement, et rétractation, chacune écrite une seule fois.
-- Règles : devis.md:30, devis.md:38-49, devis.md:53-56, hebergement-chantiers-location.md:114, tables-de-la-base.md:46-62, emails-audit-fichiers.md:95-99, tableau-de-bord.md:20
+- Règles : DVS30, DVS38-49, DVS53-56, HCL114, TAB46-62, EAF95-99, TDB20
 - Droits : ajouter, modifier (retire_le, retire_par_id, retire_par_nom, retrait_cause, retrait_motif, reponse, repondue_le, date_reponse, forme, signataire, motif_refus, commencer_avant_delai, notee_par_id, notee_par_nom, reference_acceptation, empreinte_document, adresse_ip, navigateur, signe_nom, signe_type, signe_taille, signe_empreinte, signe_chemin, signe_analysee_le, retractation_recue_le, retractation_notee_le, retractation_nom, retractation_email, retractation_notee_par_id, retractation_notee_par_nom, retractation_piece_nom, retractation_piece_type, retractation_piece_taille, retractation_piece_empreinte, retractation_piece_chemin, retractation_piece_analysee_le)
 - Formulaire : forme, date_reponse, signataire, motif_refus, commencer_avant_delai, retrait_motif, retractation_recue_le, retractation_nom, retractation_email
 - Conservation : dix ans, sans effacement

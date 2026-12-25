@@ -4,7 +4,7 @@
 - Partie : societe/fichier-des-ecritures
 - Reprend : nouvelle
 - Rôle : un FEC produit pour un exercice clos, avec son fichier, sa description et le résultat de son contrôle.
-- Règles : comptabilite.md:71-76, production-comptable-du-cabinet.md:26, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : CPT71-76, PRO26, DRE20, CSE18, TBS27
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans depuis sa production, avec ses fichiers

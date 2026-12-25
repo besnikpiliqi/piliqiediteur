@@ -4,7 +4,7 @@
 - Partie : cabinet/mission
 - Reprend : nouvelle
 - Rôle : un honoraire que fixe une lettre de mission, hors taxe : forfait de chaque période, provision, temps passé, travail en plus ou honoraire lié à un résultat.
-- Règles : equipe-du-cabinet.md:67,68,72,77, production-comptable-du-cabinet.md:28,41, methodes-du-cabinet.md:60,61, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16
+- Règles : EQC67,68,72,77, PRO28,41, MET60,61, ISO49, TAB47, TBS16
 - Droits : ajouter, modifier (mission_id, montant_ht, taux_horaire, periodicite, facturation, conditions), supprimer
 - Formulaire : nature, mission_id, montant_ht, taux_horaire, periodicite, facturation, conditions
 - Conservation : avec sa lettre, dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

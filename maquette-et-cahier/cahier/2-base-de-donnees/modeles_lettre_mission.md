@@ -4,7 +4,7 @@
 - Partie : cabinet/methodes-du-cabinet
 - Reprend : nouvelle
 - Rôle : les modèles de lettres de mission du cabinet, une ligne par version ; « Préparer la lettre » en copie les textes dans la lettre, qui garde la version suivie.
-- Règles : methodes-du-cabinet.md:16-20,57-61, equipe-du-cabinet.md:67, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Règles : MET16-20,57-61, EQC67, DRE27, VIT42
 - Droits : ajout seul
 - Formulaire : nom, droits_obligations, deontologie, mandat, duree, honoraires, conditions_generales, missions, actif
 - Conservation : dix ans, sans purge ; chaque version se garde

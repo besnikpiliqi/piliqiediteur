@@ -4,7 +4,7 @@
 - Partie : etablissement/services
 - Reprend : `database/migrations/2026_10_02_200005_create_services_table.php`
 - Rôle : fiche d'un service vendu par l'établissement, avec son prix de référence, son taux et ce qui décide de sa TVA et de ses mentions.
-- Règles : catalogue.md:35,44-46,55-59,76,81, prix-et-tva.md:55,63,64,139, hebergement-chantiers-location.md:30,88, societe-et-etablissements.md:83
+- Règles : CAT35,44-46,55-59,76,81, PTV55,63,64,139, HCL30,88, SOC83
 - Droits : ajouter, modifier (nom, categorie_id, prix_ttc, taux_tva, unite_vente, propose_a_la_caisse, frais_accessoires, lieu_taxation, service_electronique, prestation_immaterielle, operation_metier, travaux_logement, travaux_decennale, reparation_entretien, formule, composants_noms, composants_prix_ttc, composants_taux, composant_hebergement)
 - Formulaire : nom, categorie_id, prix_ttc, taux_tva, unite_vente, propose_a_la_caisse, frais_accessoires, lieu_taxation, service_electronique, prestation_immaterielle, operation_metier, travaux_logement, travaux_decennale, reparation_entretien, formule, composants_noms, composants_prix_ttc, composants_taux, composant_hebergement
 - Conservation : jamais supprimé ni archivé

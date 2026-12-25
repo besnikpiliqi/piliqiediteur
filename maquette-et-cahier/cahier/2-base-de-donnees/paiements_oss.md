@@ -4,7 +4,7 @@
 - Partie : societe/guichet-unique-oss
 - Reprend : nouvelle
 - Rôle : chaque paiement noté d'une déclaration du guichet unique (OSS) ; une correction est une nouvelle note, qui remplace celle qu'elle désigne.
-- Règles : guichet-unique-oss.md:68-71,74,82,86,92, comptabilite-cloture-banque-et-tresorerie.md:36, tables-de-la-base-suite.md:27
+- Règles : GUO68-71,74,82,86,92, CCB36, TBS27
 - Droits : ajout seul
 - Formulaire : paye_le, montant, reference_virement, motif
 - Conservation : dix ans, sans effacement

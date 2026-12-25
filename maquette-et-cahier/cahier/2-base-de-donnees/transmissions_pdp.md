@@ -4,7 +4,7 @@
 - Partie : societe/facture-electronique
 - Reprend : `database/migrations/2026_10_03_100005_create_transmissions_pdp_table.php`
 - Rôle : un dépôt à la plateforme agréée (document, opération internationale, journée ou période d'e-reporting), dont l'uuid est la référence, ou une facture reçue d'elle.
-- Règles : facture-electronique.md:14,29-51,70-73,86,100-118,120-123, isolation-espace-de-la-societe.md:47, tableau-de-bord.md:44, vitesse-et-tables-de-totaux.md:64, demandes-repetees.md:18,29, achats-et-stock.md:48,101, conservation-et-effacements.md:16, tables-de-la-base.md:58,94, charges-et-tva.md:46
+- Règles : FEL14,29-51,70-73,86,100-118,120-123, ISS47, TDB44, VIT64, DRE18,29, ACS48,101, CSE16, TAB58,94, CHT46
 - Droits : ajouter, modifier (statut, statut_maj_le, motif_code, motif_texte, transmission_externe_id, format, chemin, taille, empreinte, periode_id, close_le, motif_classement, facture_achat_id, avoir_fournisseur_id, charge_id, compte_verifie_le, compte_verifie_par_id)
 - Formulaire : motif_code, motif_texte, motif_classement
 - Conservation : dix ans, sans effacement, même après la déconnexion

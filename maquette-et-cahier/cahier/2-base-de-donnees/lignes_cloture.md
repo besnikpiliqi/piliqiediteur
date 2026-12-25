@@ -4,7 +4,7 @@
 - Partie : etablissement/clotures-de-caisse
 - Reprend : nouvelle
 - Rôle : un montant d'une clôture du jour, du mois ou de l'exercice, par rubrique et par taux ou par mode, avec son grand total perpétuel.
-- Règles : caisse-et-clotures.md:49-60,62,63,66,68-74,78,79,119, conservation-et-effacements.md:16,50, vitesse-et-tables-de-totaux.md:17, tables-de-la-base.md:91,94
+- Règles : CAC49-60,62,63,66,68-74,78,79,119, CSE16,50, VIT17, TAB91,94
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement, hors les lignes d'un ticket Z retiré avec lui par la fonction de la base que deux opérateurs font agir

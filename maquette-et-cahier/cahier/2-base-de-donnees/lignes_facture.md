@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : `database/migrations/2026_10_03_100004_create_lignes_facture_table.php`
 - Rôle : ligne d'un ticket ou d'une facture, calculée une seule fois, en centimes, et reprise telle quelle par les avoirs, les totaux, les clôtures et la TVA.
-- Règles : documents-de-vente.md:66-77, documents-de-vente.md:108-114, documents-de-vente.md:132-144, prix-et-tva.md:51-94, prix-et-tva.md:112-141, tva-sur-la-marge.md:21-38, hebergement-chantiers-location.md:45-52, hebergement-chantiers-location.md:66-67, territoires-et-ventes-hors-de-france.md:21-33, territoires-et-ventes-hors-de-france.md:72, guichet-unique-oss.md:35-46, catalogue.md:56,57, societe-et-etablissements.md:80,83, regime-micro-et-reel.md:15, declaration-de-tva.md:63, production-comptable-du-cabinet.md:28,29, equipe-du-cabinet.md:46, tva-exigible-et-regimes.md:45
+- Règles : DOC66-77, DOC108-114, DOC132-144, PTV51-94, PTV112-141, TVM21-38, HCL45-52, HCL66-67, TER21-33, TER72, GUO35-46, CAT56,57, SOC80,83, RMR15, DTV63, PRO28,29, EQC46, TEX45
 - Droits : ajouter, modifier, supprimer
 - Formulaire : produit_id, service_id, nature, description, reference, quantite, prix_unitaire_ttc, taux_tva, motif_sans_tva, remise_pourcentage, remise_montant, regime_tva, consommation, travaux_logement, garantie_decennale, lieu_taxation, service_electronique, prestation_immaterielle, operation_metier, cession_investissement, logement_social, avancement_cumule
 - Conservation : dix ans, sans effacement

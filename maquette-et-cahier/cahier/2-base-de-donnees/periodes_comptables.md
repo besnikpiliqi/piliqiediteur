@@ -4,7 +4,7 @@
 - Partie : societe/ecritures
 - Reprend : nouvelle
 - Rôle : un mois d'un exercice verrouillé pour travail ou figé ; un mois sans ligne est ouvert.
-- Règles : comptabilite.md:33-34, production-comptable-du-cabinet.md:20, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CPT33-34, PRO20, DRE20, TBS27
 - Droits : ajouter, modifier (etat, change_le, change_par_nom, lien_id, cabinet_id, change_par_id, change_par_cabinet_id)
 - Formulaire : aucune
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

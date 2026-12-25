@@ -4,7 +4,7 @@
 - Partie : cabinet/mission
 - Reprend : nouvelle
 - Rôle : une lettre de mission d'un dossier, une ligne par version, que le signataire signe d'abord, puis le propriétaire du client ; la société la lit et la signe par les seules fonctions de la base faites pour cela, filtrées par `client_societe_id` et son lien actif.
-- Règles : equipe-du-cabinet.md:28,30,45,66-70,72,77, methodes-du-cabinet.md:19,57-61, isolation-cabinets.md:51,60,69, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16, declaration-de-tva.md:31, missions-du-cabinet.md:17, tableau-de-bord.md:50, demandes-repetees.md:26,27
+- Règles : EQC28,30,45,66-70,72,77, MET19,57-61, ISC51,60,69, TAB47,53, TBS16, DTV31, MIS17, TDB50, DRE26,27
 - Droits : ajouter, modifier (modele_id, droits_obligations, deontologie, mandat, duree, honoraires, conditions_generales, confrere, partenaire_edi, mandat_paiement, mediateur, prend_effet_le, duree_mois, tacite_reconduction, budget_minutes, signee_cabinet_le, signataire_id, signataire_nom, signataire_qualite, signataire_numero_ordre, signataire_conseil_regional, cabinet_denomination, cabinet_siren, cabinet_adresse, cabinet_numero_ordre, cabinet_conseil_regional, client_denomination, client_siren, client_adresse, envoyee_le, remplacee_le, pdf_chemin, pdf_empreinte)
 - Formulaire : modele_id, droits_obligations, deontologie, mandat, duree, honoraires, conditions_generales, confrere, mandat_paiement, mediateur, prend_effet_le, duree_mois, tacite_reconduction, budget_minutes
 - Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

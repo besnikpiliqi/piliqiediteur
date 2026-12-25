@@ -4,7 +4,7 @@
 - Partie : etablissement/paiement-en-ligne
 - Reprend : nouvelle
 - Rôle : passage d'un client sur la page de paiement de Stripe depuis un lien, avec ce qui s'y est payé, sa contestation et le versement qui le porte.
-- Règles : integrations-et-paiement-en-ligne.md:35,39,41-43,45-48, vitesse-et-tables-de-totaux.md:85-87, commission-paiement-en-ligne.md:21,22,29, tableau-de-bord.md:58
+- Règles : IPL35,39,41-43,45-48, VIT85-87, COP21,22,29, TDB58
 - Droits : ajouter, modifier (payment_intent, statut, recu_le, paiement_id, conteste_le, paiement_litige_id, versement_prestataire_id)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

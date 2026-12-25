@@ -4,7 +4,7 @@
 - Partie : societe/donnees-personnelles
 - Reprend : nouvelle
 - Rôle : une étape de l'avis d'une violation de données donné à la société, écrite par la fonction de la base des procédures de l'éditeur.
-- Règles : donnees-personnelles.md:41,42,62, vitesse-et-tables-de-totaux.md:81, tableau-de-bord.md:56, demandes-repetees.md:30
+- Règles : DPE41,42,62, VIT81, TDB56, DRE30
 - Lecture : hors établissement
 - Droits : modifier (lu_le, lu_par_id, lu_par_nom)
 - Formulaire : aucune

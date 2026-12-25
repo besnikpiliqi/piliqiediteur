@@ -4,7 +4,7 @@
 - Partie : editeur/connexion
 - Reprend : nouvelle
 - Rôle : les sessions ouvertes de l'espace de l'éditeur, à part de celles des sociétés.
-- Règles : tables-de-la-base.md:32,44, administration-de-l-editeur.md:21,24,26,27, conservation-et-effacements.md:51
+- Règles : TAB32,44, ADM21,24,26,27, CSE51
 - Droits : ajouter, modifier, supprimer
 - Formulaire : aucune
 - Conservation : jusqu'à la déconnexion, à la fermeture ou à l'échéance de la session (15 minutes sans geste, 8 heures après la connexion), puis supprimée

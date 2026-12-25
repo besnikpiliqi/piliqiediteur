@@ -4,7 +4,7 @@
 - Partie : societe/immobilisations
 - Reprend : nouvelle
 - Rôle : la dotation aux amortissements d'une immobilisation pour un exercice, proposée par PILIQI, puis validée ou corrigée.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:30,33, comptabilite.md:19, demandes-repetees.md:20, tables-de-la-base-suite.md:27
+- Règles : CCB30,33, CPT19, DRE20, TBS27
 - Droits : ajouter, modifier (jours, dotation, ecriture_id, validee_par_nom, lien_id, cabinet_id, validee_par_id, validee_par_cabinet_id), supprimer
 - Formulaire : dotation
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement

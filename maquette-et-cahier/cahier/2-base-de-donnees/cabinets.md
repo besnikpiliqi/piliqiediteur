@@ -4,7 +4,7 @@
 - Partie : cabinet/verification
 - Reprend : `database/migrations/2026_10_02_100021_create_cabinets_table.php`
 - Rôle : ce qu'une société de type cabinet a de plus qu'une autre : sa vérification à l'Ordre et son responsable du dispositif anti-blanchiment ; la ligne naît avec la société, par la fonction de la base qui la crée.
-- Règles : cabinets.md:20-23,30,31,33,34, equipe-du-cabinet.md:24, isolation-cabinets.md:46,47,51,81, cabinets-suite.md:47,48,50, emails-audit-fichiers.md:120, production-comptable-du-cabinet.md:29, comptes-et-equipe.md:96, tables-de-la-base.md:39, demandes-repetees.md:25
+- Règles : CAB20-23,30,31,33,34, EQC24, ISC46,47,51,81, CBS47,48,50, EAF120, PRO29, CEQ96, TAB39, DRE25
 - Droits : modifier (responsable_dispositif_id, activite_controlee_le, ordre_etat, ordre_numero, ordre_conseil_regional, ordre_declare_le, ordre_preuve_chemin, ordre_preuve_empreinte, ordre_voie, ordre_decide_le, ordre_reverifie_le, ordre_motif)
 - Formulaire : ordre_numero, ordre_conseil_regional
 - Conservation : jamais supprimé ; la preuve de la vérification, toute la relation puis cinq ans après sa fin, son fichier effacé par la fonction des effacements

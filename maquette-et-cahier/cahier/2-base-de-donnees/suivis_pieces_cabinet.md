@@ -4,7 +4,7 @@
 - Partie : cabinet/ventes-et-achats
 - Reprend : nouvelle
 - Rôle : l'état d'une pièce d'un établissement pour le comptable de la société, « À traiter », « Question » ou « Traitée », une ligne par pièce quel que soit le comptable ; une pièce sans ligne est « À traiter ».
-- Règles : cabinet-hors-des-etablissements.md:19,20,23,29-32,35, isolation-et-lectures.md:44-47, isolation-cabinets.md:34,71, tables-de-la-base.md:48-55, tables-de-la-base-suite.md:27, vitesse-et-tables-de-totaux.md:38,51, equipe-du-cabinet.md:36-40, demandes-repetees.md:24
+- Règles : CHE19,20,23,29-32,35, ISO44-47, ISC34,71, TAB48-55, TBS27, VIT38,51, EQC36-40, DRE24
 - Droits : ajouter, modifier (statut, retour, traitee_le, traitee_par_nom, lien_id, cabinet_id, traitee_par_id, traitee_par_cabinet_id)
 - Formulaire : statut
 - Conservation : dix ans, sans purge ; la fin d'un lien n'efface rien, le comptable suivant la reprend telle qu'elle est

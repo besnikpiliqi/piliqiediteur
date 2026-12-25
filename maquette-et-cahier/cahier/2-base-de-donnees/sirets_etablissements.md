@@ -4,7 +4,7 @@
 - Partie : societe/etablissements
 - Reprend : `database/migrations/2026_10_02_100003_create_sirets_magasins_table.php` (`sirets_magasins`)
 - Rôle : chaque SIRET réservé par un établissement d'une société validée, l'actuel et ceux d'avant un déménagement.
-- Règles : tables-de-la-base.md:59, societe-et-etablissements.md:28, societe-et-etablissements.md:105, inscription-et-verification.md:57, inscription-et-verification.md:60, isolation-et-lectures.md:91, administration-de-l-editeur.md:87
+- Règles : TAB59, SOC28, SOC105, INS57, INS60, ISO91, ADM87
 - Droits : ajouter, modifier (remplace_le, libere_le, motif_liberation)
 - Formulaire : aucune
 - Conservation : jamais supprimée

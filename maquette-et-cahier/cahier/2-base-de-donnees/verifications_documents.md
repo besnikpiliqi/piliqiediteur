@@ -4,7 +4,7 @@
 - Partie : societe/parametres-fiscaux
 - Reprend : nouvelle
 - Rôle : « C'est vérifié » sur les documents émis depuis la date d'effet passée d'un réglage fiscal ou d'une version des règles, que l'« À faire » listait.
-- Règles : tva-exigible-et-regimes.md:71, developpement.md:54, societe-et-etablissements.md:56
+- Règles : TEX71, DEV54, SOC56
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

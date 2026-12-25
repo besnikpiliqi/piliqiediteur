@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : nouvelle
 - Rôle : quantités, valeur HT et TVA à reverser des fiches de stock validées d'un jour, par nature et par motif, tenues dans la transaction de chaque validation et recomptées chaque nuit.
-- Règles : vitesse-et-tables-de-totaux.md:16,32, achats-et-stock.md:79
+- Règles : VIT16,32, ACS79
 - Droits : ajouter, modifier (quantite_sortie, quantite_entree, valeur_sortie_ht, valeur_entree_ht, tva_a_reverser)
 - Formulaire : aucune
 - Conservation : jamais supprimée

@@ -4,7 +4,7 @@
 - Partie : editeur/journal-de-l-editeur
 - Reprend : nouvelle
 - Rôle : la dernière ligne de chacune des deux chaînes du journal de l'éditeur, que verrouille le geste qui en ajoute une ; ses deux lignes naissent dans la migration qui crée la table.
-- Règles : administration-de-l-editeur.md:37,38, tables-de-la-base.md:163,165,173
+- Règles : ADM37,38, TAB163,165,173
 - Droits : modifier (sequence, empreinte)
 - Formulaire : aucune
 - Conservation : sans effacement

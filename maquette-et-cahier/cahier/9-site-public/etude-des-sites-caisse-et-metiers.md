@@ -1,6 +1,6 @@
 # Étude des sites publics des logiciels de caisse et des logiciels de métier
 
-Étude de Claude, lue le 09/12/2026. Document de travail pour le site public de PILIQI (`nouveau-piliqi.md` : le site se rédige depuis `cahier/9-site-public/`, chaque idée acceptée une à une par l'éditeur, puis son image). Rien de ce fichier ne va sur le site sans le oui de l'éditeur.
+Étude de Claude, lue le 09/12/2026. Document de travail pour le site public de PILIQI (« Le nouveau PILIQI : la maquette et le cahier » : le site se rédige depuis `cahier/9-site-public/`, chaque idée acceptée une à une par l'éditeur, puis son image). Rien de ce fichier ne va sur le site sans le oui de l'éditeur.
 
 Méthode : chaque site est lu dans ses pages publiques (accueil, puis tarifs, puis une page métier ou conformité quand elle compte). « Lu (page) » veut dire que la page elle-même a été lue ; « lu par recherche » veut dire que la page n'a pas pu être lue (refus du site, page tout en JavaScript) et que seuls les extraits des résultats de recherche ont servi. Les expressions entre guillemets sont des citations courtes. Les prix sont ceux affichés à la date de lecture, hors taxes sauf mention.
 
@@ -15,8 +15,8 @@ Sources lues le 09/12/2026 : BOFiP, actualité ACTU-2026-00073 du 25/03/2026 ; i
 - L'obligation vaut aussi pour une caisse en ligne. Elle vaut quel que soit le mode de règlement (espèces, chèque, carte, virement, prélèvement), d'après la page d'impots.gouv.fr.
 - Dispensés, d'après impots.gouv.fr : l'assujetti qui ne vend qu'à des professionnels ; la franchise en base, micro-entrepreneurs compris ; le remboursement forfaitaire agricole ; l'assujetti qui ne fait que des opérations exonérées. Le simple terminal de paiement n'est pas un système de caisse.
 - Amende : 7 500 € par logiciel ou système non conforme (art. 1770 duodecies du CGI), avec 60 jours pour se mettre en conformité, sous peine d'une nouvelle amende (economie.gouv.fr et cabinets d'avocats, lus par recherche ; le texte de l'article n'a pas été relu sur Légifrance).
-- Point pour l'éditeur : `caisse-et-clotures.md` range parmi les dispenses les « clients qui paient tous par un établissement de crédit ». La page d'impots.gouv.fr lue le 09/12/2026 ne cite pas cette dispense ; elle dit au contraire que l'obligation vaut quel que soit le mode de règlement. Cela ne change rien pour PILIQI, qui donne la caisse sécurisée à tout établissement, mais aucune aide ni page du site ne doit citer cette dispense avant une nouvelle lecture du BOFiP (BOI-TVA-DECLA-30-10-30).
-- Ce que PILIQI dit et ne dit pas (`caisse-et-clotures.md`, « Attestation ») : une attestation individuelle de l'éditeur par établissement, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité ; l'obligation se cite par l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) et la preuve par les art. 286, I, 3° bis et 1770 duodecies du CGI dans leur rédaction issue de la loi n° 2026-103 ; à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, jamais dire que la loi impose la caisse sécurisée.
+- Point pour l'éditeur : « Caisse et clôtures » range parmi les dispenses les « clients qui paient tous par un établissement de crédit ». La page d'impots.gouv.fr lue le 09/12/2026 ne cite pas cette dispense ; elle dit au contraire que l'obligation vaut quel que soit le mode de règlement. Cela ne change rien pour PILIQI, qui donne la caisse sécurisée à tout établissement, mais aucune aide ni page du site ne doit citer cette dispense avant une nouvelle lecture du BOFiP (BOI-TVA-DECLA-30-10-30).
+- Ce que PILIQI dit et ne dit pas (« Caisse et clôtures », « Attestation ») : une attestation individuelle de l'éditeur par établissement, conforme au modèle de l'administration ; PILIQI dit partout « caisse sécurisée », jamais « certifiée », faute de certificat d'un organisme accrédité ; l'obligation se cite par l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) et la preuve par les art. 286, I, 3° bis et 1770 duodecies du CGI dans leur rédaction issue de la loi n° 2026-103 ; à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, jamais dire que la loi impose la caisse sécurisée.
 
 Ce que les sites en disent (détail au point 1) : la plupart affichent « NF525 » ou « certifiée » comme un badge, sans expliquer ce que c'est ni ce que le commerçant doit garder. Plusieurs pages de conformité n'ont pas été mises à jour : la page de SumUp sur la caisse obligatoire (mise à jour le 21/05/2026) dit encore que « l'auto-certification des logiciels de caisse n'est plus acceptée », trois mois après son rétablissement. Personne n'explique en clair la différence entre certificat et attestation : c'est une place à prendre, à condition de ne jamais laisser croire à un certificat.
 
@@ -534,90 +534,90 @@ Chaque point porte sa règle d'origine. Le site ne promet que ce que PILIQI fait
 
 ### 4.1 Ce qu'aucun site lu ne dit, ou que PILIQI dit mieux, pour tous les métiers
 
-1. Une démonstration ouverte à tous, sans inscription, sans compte et sans formulaire, qui n'envoie rien à aucun serveur (`demonstration.md`). Aucun site lu de restauration ou d'hôtellerie ne montre un écran sans faire remplir un formulaire d'abord ; les sites qui ouvrent un compte gratuit demandent une adresse e-mail.
-2. Le lieu des données et la façon de les protéger : hébergement en France ou dans l'Union européenne, données et sauvegardes ; chiffrement en transit (TLS 1.2 au moins) et au repos (AES-256) ; sauvegardes chiffrées sur un second site ; perte d'une heure au plus, reprise en quatre heures au plus ; restauration testée chaque trimestre (`outillage.md`). Deux sites sur vingt-neuf disent seulement le pays. Ces chiffres ne s'écrivent qu'une fois l'hébergeur choisi par l'éditeur.
-3. La caisse sécurisée expliquée et non seulement affichée : pour chaque établissement, ticket Z chaque jour, même à zéro, clôtures du mois et de l'exercice signées, grands totaux jamais remis à zéro, archive signée de chaque exercice, conservation dix ans, attestation individuelle de l'éditeur par établissement, au modèle de l'administration (`caisse-et-clotures.md`). Aucun site lu ne dit ce que le commerçant doit garder.
-4. Rien n'est jamais compté deux fois après une coupure : chaque vente, paiement, avoir ou clôture porte un jeton unique ; une demande renvoyée après une réponse perdue rend le résultat déjà enregistré, sans doublon (`paiements-et-avoirs.md`, « Demandes répétées »). C'est une réponse vraie, mais partielle, à l'objection de la panne (voir 4.3).
-5. Des totaux justes au centime : chaque vente se calcule une seule fois, ligne par ligne, en centimes entiers, et plus rien d'enregistré ne se recalcule (`prix-et-tva.md`).
-6. Plusieurs établissements, chacun strictement à part : sa caisse, son stock, ses clients, ses numéros (code de l'établissement dans chaque numéro), son équipe ; la société les voit tous dans son espace (« Les caisses », tableau de bord « Tous mes établissements ») (`societe-et-etablissements.md`, `caisse-et-clotures.md`, `tableau-de-bord.md`).
-7. Une équipe sans adresse e-mail à fournir : chaque vendeur a son identifiant, sa caisse personnelle, son relevé « Fermer ma caisse » ; il ne voit que ses ventes, sauf autorisation (`comptes-et-equipe.md`, `tableau-de-bord.md`, `caisse-et-clotures.md`).
-8. Un tableau de bord qui dit quoi faire : « À faire » et « À surveiller », chaque ligne avec un nombre, une phrase et le bouton du geste ; « Aujourd'hui » (ventes, encaissé par mode, panier moyen, état des caisses) ; dix-neuf graphiques qui changent sans attendre le serveur (`tableau-de-bord.md`).
-9. Toute la France, outre-mer compris : taux de la Corse, de la Guadeloupe, de la Martinique et de La Réunion ; Guyane et Mayotte sans TVA ; Saint-Martin avec sa TGCA et son état ; Saint-Barthélemy et Saint-Pierre-et-Miquelon avec leur taxe de séjour de 5 % ; la journée de caisse à l'heure locale (une vente à 20 h en Martinique est du jour même) (`territoires-et-ventes-hors-de-france.md`, `caisse-et-clotures.md`). Aucun site lu n'en parle.
-10. Les régimes de TVA de chacun : franchise en base avec ses plafonds suivis et proratisés la première année ; remboursement forfaitaire agricole et régime simplifié agricole ; activité exonérée avec son motif sur chaque ligne ; pour un micro-entrepreneur, son livre des recettes et son registre des achats produits d'eux-mêmes (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `emails-audit-fichiers.md`).
-11. Le paiement à distance sans commission de PILIQI : le client paie la facture par un lien, l'argent va directement sur le compte de l'établissement chez son prestataire, et PILIQI ne prend rien sur les paiements (`paiements-et-avoirs.md`, « Paiement en ligne », étape 11 : à ne dire qu'une fois en production). Les sites des caisses liées à un moyen de paiement vivent au contraire d'un pourcentage sur chaque paiement.
-12. Les documents de toute une période en un geste : ventes, avoirs, achats, clôtures, encaissements, charges, en PDF dans un ZIP ou en tableur (`emails-audit-fichiers.md`) ; et, au départ d'une société, l'export complet de ses données (`caisse-et-clotures.md`, « Conservation et effacements »).
-13. Une société vérifiée par courrier recommandé, et un SIREN qui n'appartient qu'à elle (`inscription-et-verification.md`) : aucune vente, aucune facture, aucun paiement ne se fait avant que soit saisi le code envoyé par lettre recommandée au représentant légal, à l'adresse officielle du siège ; la seule autre voie est l'invitation acceptée d'un cabinet d'expertise comptable vérifié. Une inscription qui attend son code ne garde le SIREN que 30 jours au plus après son dernier courrier, et le titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN.
+1. Une démonstration ouverte à tous, sans inscription, sans compte et sans formulaire, qui n'envoie rien à aucun serveur (« Démonstration : la maquette, réservée aux sociétés inscrites »). Aucun site lu de restauration ou d'hôtellerie ne montre un écran sans faire remplir un formulaire d'abord ; les sites qui ouvrent un compte gratuit demandent une adresse e-mail.
+2. Le lieu des données et la façon de les protéger : hébergement en France ou dans l'Union européenne, données et sauvegardes ; chiffrement en transit (TLS 1.2 au moins) et au repos (AES-256) ; sauvegardes chiffrées sur un second site ; perte d'une heure au plus, reprise en quatre heures au plus ; restauration testée chaque trimestre (« Outillage »). Deux sites sur vingt-neuf disent seulement le pays. Ces chiffres ne s'écrivent qu'une fois l'hébergeur choisi par l'éditeur.
+3. La caisse sécurisée expliquée et non seulement affichée : pour chaque établissement, ticket Z chaque jour, même à zéro, clôtures du mois et de l'exercice signées, grands totaux jamais remis à zéro, archive signée de chaque exercice, conservation dix ans, attestation individuelle de l'éditeur par établissement, au modèle de l'administration (« Caisse et clôtures »). Aucun site lu ne dit ce que le commerçant doit garder.
+4. Rien n'est jamais compté deux fois après une coupure : chaque vente, paiement, avoir ou clôture porte un jeton unique ; une demande renvoyée après une réponse perdue rend le résultat déjà enregistré, sans doublon (« Paiements et avoirs, demandes répétées », « Demandes répétées »). C'est une réponse vraie, mais partielle, à l'objection de la panne (voir 4.3).
+5. Des totaux justes au centime : chaque vente se calcule une seule fois, ligne par ligne, en centimes entiers, et plus rien d'enregistré ne se recalcule (« Prix et TVA des ventes »).
+6. Plusieurs établissements, chacun strictement à part : sa caisse, son stock, ses clients, ses numéros (code de l'établissement dans chaque numéro), son équipe ; la société les voit tous dans son espace (« Les caisses », tableau de bord « Tous mes établissements ») (« Société et établissements », « Caisse et clôtures », « Vendeurs et tableau de bord »).
+7. Une équipe sans adresse e-mail à fournir : chaque vendeur a son identifiant, sa caisse personnelle, son relevé « Fermer ma caisse » ; il ne voit que ses ventes, sauf autorisation (« Comptes et équipe », « Vendeurs et tableau de bord », « Caisse et clôtures »).
+8. Un tableau de bord qui dit quoi faire : « À faire » et « À surveiller », chaque ligne avec un nombre, une phrase et le bouton du geste ; « Aujourd'hui » (ventes, encaissé par mode, panier moyen, état des caisses) ; dix-neuf graphiques qui changent sans attendre le serveur (« Vendeurs et tableau de bord »).
+9. Toute la France, outre-mer compris : taux de la Corse, de la Guadeloupe, de la Martinique et de La Réunion ; Guyane et Mayotte sans TVA ; Saint-Martin avec sa TGCA et son état ; Saint-Barthélemy et Saint-Pierre-et-Miquelon avec leur taxe de séjour de 5 % ; la journée de caisse à l'heure locale (une vente à 20 h en Martinique est du jour même) (« Territoires et ventes hors de France », « Caisse et clôtures »). Aucun site lu n'en parle.
+10. Les régimes de TVA de chacun : franchise en base avec ses plafonds suivis et proratisés la première année ; remboursement forfaitaire agricole et régime simplifié agricole ; activité exonérée avec son motif sur chaque ligne ; pour un micro-entrepreneur, son livre des recettes et son registre des achats produits d'eux-mêmes (« Société et établissements », « TVA exigible et régimes de TVA », « E-mails, journal d'audit, téléchargements, fichiers reçus »).
+11. Le paiement à distance sans commission de PILIQI : le client paie la facture par un lien, l'argent va directement sur le compte de l'établissement chez son prestataire, et PILIQI ne prend rien sur les paiements (« Paiements et avoirs, demandes répétées », « Paiement en ligne », étape 11 : à ne dire qu'une fois en production). Les sites des caisses liées à un moyen de paiement vivent au contraire d'un pourcentage sur chaque paiement.
+12. Les documents de toute une période en un geste : ventes, avoirs, achats, clôtures, encaissements, charges, en PDF dans un ZIP ou en tableur (« E-mails, journal d'audit, téléchargements, fichiers reçus ») ; et, au départ d'une société, l'export complet de ses données (« Caisse et clôtures », « Conservation et effacements »).
+13. Une société vérifiée par courrier recommandé, et un SIREN qui n'appartient qu'à elle (« Inscription et vérification de la société ») : aucune vente, aucune facture, aucun paiement ne se fait avant que soit saisi le code envoyé par lettre recommandée au représentant légal, à l'adresse officielle du siège ; la seule autre voie est l'invitation acceptée d'un cabinet d'expertise comptable vérifié. Une inscription qui attend son code ne garde le SIREN que 30 jours au plus après son dernier courrier, et le titulaire évincé obtient, par la procédure de l'éditeur, la révocation de la société qui a pris son SIREN.
 
 ### 4.2 Les arguments les plus forts, métier par métier
 
 Commerce (activité « Revente d'articles ») :
-- Le stock naît des factures d'achat, d'un inventaire d'ouverture ou du livre de police, jamais d'une saisie libre ; le coût moyen et le fournisseur suivent seuls ; la vérification de chaque nuit rapproche le stock de son grand livre (`achats-et-stock.md`).
-- Le prix de vente se calcule depuis le prix d'achat, avec un prix rond au choix (prix en 9, euro le plus proche, multiple de 5 €) et le bouton « Essayer le barème » qui montre le prix avant tout enregistrement (`prix-et-tva.md`).
-- Vendre au-delà du stock est réservé à qui en a le droit, avec un avertissement ; le stock à surveiller et l'écart des prix d'achat sont au tableau de bord (`achats-et-stock.md`, `tableau-de-bord.md`).
-- Douchette et code-barres ; un ticket payé se transforme en facture d'un geste ; détaxe des voyageurs suivie jusqu'au visa ; ventes à distance dans l'Union surveillées sous le seuil de 10 000 € (`documents-de-vente.md`, `territoires-et-ventes-hors-de-france.md`, `catalogue.md`).
+- Le stock naît des factures d'achat, d'un inventaire d'ouverture ou du livre de police, jamais d'une saisie libre ; le coût moyen et le fournisseur suivent seuls ; la vérification de chaque nuit rapproche le stock de son grand livre (« Achats et stock »).
+- Le prix de vente se calcule depuis le prix d'achat, avec un prix rond au choix (prix en 9, euro le plus proche, multiple de 5 €) et le bouton « Essayer le barème » qui montre le prix avant tout enregistrement (« Prix et TVA des ventes »).
+- Vendre au-delà du stock est réservé à qui en a le droit, avec un avertissement ; le stock à surveiller et l'écart des prix d'achat sont au tableau de bord (« Achats et stock », « Vendeurs et tableau de bord »).
+- Douchette et code-barres ; un ticket payé se transforme en facture d'un geste ; détaxe des voyageurs suivie jusqu'au visa ; ventes à distance dans l'Union surveillées sous le seuil de 10 000 € (« Documents de vente », « Territoires et ventes hors de France », « Clients, produits, fournisseurs »).
 
 Objets d'occasion (brocante, dépôt-vente, téléphonie, or) :
-- Le livre de police dans le logiciel : rachat inscrit le jour même, numéro d'ordre sans trou, bon de rachat imprimé prérempli et signé, mention datée pour corriger, jamais d'effacement (`achats-et-stock.md`).
-- PILIQI ne demande ni ne garde aucune copie de la pièce d'identité du vendeur, et efface son identité au lendemain du dixième anniversaire de la clôture de l'exercice (`achats-et-stock.md`, `caisse-et-clotures.md`).
-- Les garde-fous de la loi : IMEI contrôlé (15 chiffres, clé exacte) et unique en stock ; pas d'espèces au-delà de 1 000 € par rachat ; jamais d'espèces pour des métaux ; l'argent d'un rachat sort de la caisse ouverte, justifié (`achats-et-stock.md`).
-- La TVA sur la marge calculée objet par objet, un lot partagé au centime près entre ses objets ; aucun document du client ne montre la TVA de la marge (`prix-et-tva.md`, `documents-de-vente.md`).
+- Le livre de police dans le logiciel : rachat inscrit le jour même, numéro d'ordre sans trou, bon de rachat imprimé prérempli et signé, mention datée pour corriger, jamais d'effacement (« Achats et stock »).
+- PILIQI ne demande ni ne garde aucune copie de la pièce d'identité du vendeur, et efface son identité au lendemain du dixième anniversaire de la clôture de l'exercice (« Achats et stock », « Caisse et clôtures »).
+- Les garde-fous de la loi : IMEI contrôlé (15 chiffres, clé exacte) et unique en stock ; pas d'espèces au-delà de 1 000 € par rachat ; jamais d'espèces pour des métaux ; l'argent d'un rachat sort de la caisse ouverte, justifié (« Achats et stock »).
+- La TVA sur la marge calculée objet par objet, un lot partagé au centime près entre ses objets ; aucun document du client ne montre la TVA de la marge (« Prix et TVA des ventes », « Documents de vente »).
 - Aucun site lu ne présente un livre de police numérique pour la brocante ou la téléphonie : la place est libre.
 
 Restauration :
-- Deux taux par article, « Sur place » et « À emporter », proposés selon le territoire (métropole, Corse, Guadeloupe, Martinique, La Réunion), et le menu à prix unique partagé entre ses taux selon la méthode du BOFiP (`prix-et-tva.md`, `catalogue.md`).
-- Titres-restaurant et chèques-vacances encaissés, avec un avertissement au-delà du plafond du jour ; le ticket vaut la note due au client (`caisse-et-clotures.md`, `documents-de-vente.md`).
-- La TVA de la restauration sur place comptée au mois de l'encaissement, comme la loi le veut pour un service (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
+- Deux taux par article, « Sur place » et « À emporter », proposés selon le territoire (métropole, Corse, Guadeloupe, Martinique, La Réunion), et le menu à prix unique partagé entre ses taux selon la méthode du BOFiP (« Prix et TVA des ventes », « Clients, produits, fournisseurs »).
+- Titres-restaurant et chèques-vacances encaissés, avec un avertissement au-delà du plafond du jour ; le ticket vaut la note due au client (« Caisse et clôtures », « Documents de vente »).
+- La TVA de la restauration sur place comptée au mois de l'encaissement, comme la loi le veut pour un service (« Prix et TVA des ventes », « TVA exigible et régimes de TVA »).
 - Aucun site de restauration lu n'explique ces règles ; la plupart parlent de vitesse et de pourboires.
 
 Hébergement :
-- La taxe de séjour au réel calculée nuit par nuit, catégorie par catégorie, avec les taxes additionnelles et les exonérations, sur une ligne à part, hors chiffre d'affaires ; son état de chaque période et le suivi de son reversement (`prix-et-tva.md`).
-- La nuitée au bon taux du territoire, le petit-déjeuner et les repas au taux de la restauration (`prix-et-tva.md`).
-- Saint-Barthélemy et Saint-Pierre-et-Miquelon : taxe de séjour de 5 % et état du mois ; Saint-Martin : nuitée à la TGCA (`territoires-et-ventes-hors-de-france.md`).
+- La taxe de séjour au réel calculée nuit par nuit, catégorie par catégorie, avec les taxes additionnelles et les exonérations, sur une ligne à part, hors chiffre d'affaires ; son état de chaque période et le suivi de son reversement (« Prix et TVA des ventes »).
+- La nuitée au bon taux du territoire, le petit-déjeuner et les repas au taux de la restauration (« Prix et TVA des ventes »).
+- Saint-Barthélemy et Saint-Pierre-et-Miquelon : taxe de séjour de 5 % et état du mois ; Saint-Martin : nuitée à la TGCA (« Territoires et ventes hors de France »).
 - Un seul site d'hôtellerie lu cite la taxe de séjour, sans dire comment il la calcule.
 
 Bâtiment et artisanat (activité « Chantiers ») :
-- Factures de situation à l'avancement, ligne par ligne, retenue de garantie avec son échéance propre, jamais relancée avant (`prix-et-tva.md`, `documents-de-vente.md`, `paiements-et-avoirs.md`).
-- Le taux de 10 % ou de 5,5 % des travaux dans un logement seulement avec la mention du client, imprimée mot pour mot d'après le modèle du BOFiP ; l'autoliquidation de la sous-traitance (`prix-et-tva.md`, `documents-de-vente.md`).
-- Aucun devis ne part sans l'assurance professionnelle de l'entreprise ; le devis se signe en ligne (« Bon pour accord », cachet « Accepté en ligne »), avec le droit de rétractation du particulier ; les règles du devis de dépannage à domicile (arrêté du 24 janvier 2017) (`documents-de-vente.md`).
+- Factures de situation à l'avancement, ligne par ligne, retenue de garantie avec son échéance propre, jamais relancée avant (« Prix et TVA des ventes », « Documents de vente », « Paiements et avoirs, demandes répétées »).
+- Le taux de 10 % ou de 5,5 % des travaux dans un logement seulement avec la mention du client, imprimée mot pour mot d'après le modèle du BOFiP ; l'autoliquidation de la sous-traitance (« Prix et TVA des ventes », « Documents de vente »).
+- Aucun devis ne part sans l'assurance professionnelle de l'entreprise ; le devis se signe en ligne (« Bon pour accord », cachet « Accepté en ligne »), avec le droit de rétractation du particulier ; les règles du devis de dépannage à domicile (arrêté du 24 janvier 2017) (« Documents de vente »).
 - Aucun site du bâtiment lu ne cite l'attestation de TVA réduite ni l'autoliquidation ; un seul cite à la fois les situations et la retenue de garantie (Batappli), un autre les situations seules (Costructor).
 
 Location :
-- Contrats à durée, dépôts de garantie reçus et rendus hors chiffre d'affaires et hors TVA ; la part gardée l'est avec son motif : indemnité avec son reçu numéroté, ou paiement d'une facture restée due ; le reste se rend (`prix-et-tva.md`, `paiements-et-avoirs.md`, `documents-de-vente.md`).
-- Le relevé de chaque caisse compte les dépôts à part, sans les mêler aux ventes (`caisse-et-clotures.md`).
+- Contrats à durée, dépôts de garantie reçus et rendus hors chiffre d'affaires et hors TVA ; la part gardée l'est avec son motif : indemnité avec son reçu numéroté, ou paiement d'une facture restée due ; le reste se rend (« Prix et TVA des ventes », « Paiements et avoirs, demandes répétées », « Documents de vente »).
+- Le relevé de chaque caisse compte les dépôts à part, sans les mêler aux ventes (« Caisse et clôtures »).
 - Aucun site de location lu ne dit ce que devient une caution gardée, ni sa TVA.
 
 Services, professions libérales et santé :
-- Les lignes exonérées avec leur motif et l'article du CIBS imprimé ; la franchise de l'avocat, de l'auteur et de l'artiste-interprète avec ses plafonds propres ; les débours refacturés au centime, hors TVA (`prix-et-tva.md`, `societe-et-etablissements.md`).
+- Les lignes exonérées avec leur motif et l'article du CIBS imprimé ; la franchise de l'avocat, de l'auteur et de l'artiste-interprète avec ses plafonds propres ; les débours refacturés au centime, hors TVA (« Prix et TVA des ventes », « Société et établissements »).
 
 Agriculture :
-- Le remboursement forfaitaire agricole, avec la liste des encaissements qui fonde la compensation, et le régime simplifié agricole ; les articles fabriqués ou préparés (pain, panier de légumes) vendus sans stock (`tva-exigible-et-regimes.md`, `catalogue.md`). Le seul site agricole lu ne dit rien de la TVA agricole.
+- Le remboursement forfaitaire agricole, avec la liste des encaissements qui fonde la compensation, et le régime simplifié agricole ; les articles fabriqués ou préparés (pain, panier de légumes) vendus sans stock (« TVA exigible et régimes de TVA », « Clients, produits, fournisseurs »). Le seul site agricole lu ne dit rien de la TVA agricole.
 
 ### 4.3 Ce que ces logiciels font et que PILIQI ne fait pas (à ne jamais promettre)
 
 D'après les règles :
-- PILIQI ne pilote aucun terminal de paiement : la carte au comptoir se note comme mode, encaissée par le terminal de l'établissement (`paiements-et-avoirs.md`). Plusieurs sites lus vendent leur terminal de paiement avec la caisse (SumUp, Zettle, Square, Popina, Sunday).
-- Pas d'application à installer : PILIQI est le site ouvert sur un téléphone (`ecrans.md`).
-- Ni carte cadeau ni bon d'achat (`catalogue.md`).
-- Pas de mode d'entraînement de la caisse ; la démonstration publique le remplace (`caisse-et-clotures.md`, `demonstration.md`).
-- Rien n'est jamais remboursé : un retour donne un crédit ou un bon d'avoir (`paiements-et-avoirs.md`). Un commerçant habitué à rendre l'argent doit le lire avant de s'inscrire.
-- Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md`).
-- La fiche individuelle de police des clients étrangers d'un hébergement reste hors de PILIQI, « sur papier ou dans le logiciel de réservation » (`societe-et-etablissements.md`, limites connues).
-- Limites connues dites à l'inscription : feuilles de soins et tiers payant (SESAM-Vitale), taximètre, tabac, jeux, presse, timbres et titres de transport (à étudier), octroi de mer, guichet unique OSS au-delà de 10 000 € de ventes à distance, règles propres aux discothèques et à la billetterie, droits de douane à Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon (`societe-et-etablissements.md`, `territoires-et-ventes-hors-de-france.md`).
-- Pas de régime simplifié d'imposition (supprimé au 01/01/2027) ni de CA12 ; pas d'option de L. 223-15 ni de secteurs distincts (`tva-exigible-et-regimes.md`, `charges-et-tva.md`).
-- Le dépôt-vente, le registre des objets, la globalisation et l'option pour le régime général des objets d'occasion arrivent avec la partie 7 de la base : à ne pas promettre avant (`achats-et-stock.md`, `prix-et-tva.md`).
-- Ventes en euros seulement (`societe-et-etablissements.md`).
+- PILIQI ne pilote aucun terminal de paiement : la carte au comptoir se note comme mode, encaissée par le terminal de l'établissement (« Paiements et avoirs, demandes répétées »). Plusieurs sites lus vendent leur terminal de paiement avec la caisse (SumUp, Zettle, Square, Popina, Sunday).
+- Pas d'application à installer : PILIQI est le site ouvert sur un téléphone (« Écrans »).
+- Ni carte cadeau ni bon d'achat (« Clients, produits, fournisseurs »).
+- Pas de mode d'entraînement de la caisse ; la démonstration publique le remplace (« Caisse et clôtures », « Démonstration : la maquette, réservée aux sociétés inscrites »).
+- Rien n'est jamais remboursé : un retour donne un crédit ou un bon d'avoir (« Paiements et avoirs, demandes répétées »). Un commerçant habitué à rendre l'argent doit le lire avant de s'inscrire.
+- Aucun transfert de marchandises entre établissements (« Société et établissements »).
+- La fiche individuelle de police des clients étrangers d'un hébergement reste hors de PILIQI, « sur papier ou dans le logiciel de réservation » (« Société et établissements », limites connues).
+- Limites connues dites à l'inscription : feuilles de soins et tiers payant (SESAM-Vitale), taximètre, tabac, jeux, presse, timbres et titres de transport (à étudier), octroi de mer, guichet unique OSS au-delà de 10 000 € de ventes à distance, règles propres aux discothèques et à la billetterie, droits de douane à Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon (« Société et établissements », « Territoires et ventes hors de France »).
+- Pas de régime simplifié d'imposition (supprimé au 01/01/2027) ni de CA12 ; pas d'option de L. 223-15 ni de secteurs distincts (« TVA exigible et régimes de TVA », « Charges et TVA »).
+- Le dépôt-vente, le registre des objets, la globalisation et l'option pour le régime général des objets d'occasion arrivent avec la partie 7 de la base : à ne pas promettre avant (« Achats et stock », « Prix et TVA des ventes »).
+- Ventes en euros seulement (« Société et établissements »).
 
 Non tranché par les règles, question à l'éditeur (le site n'en dit rien tant qu'une règle ne le tranche pas) :
 - Q1. La vente quand internet coupe : aucune règle ne prévoit de caisse hors ligne. C'est l'objection la plus fréquente du commerçant et du restaurateur. D'ici une décision, le site ne promet rien et peut seulement dire ce qui est vrai : rien ne se perd ni ne compte deux fois quand la connexion revient (jetons des demandes répétées).
-- Q2. L'imprimante de tickets, le tiroir-caisse, l'afficheur client : seule la douchette est citée par les règles ; le PDF d'un ticket est une page A4 (`documents-de-vente.md`). Un commerçant demandera s'il peut imprimer un ticket de caisse sur papier thermique.
+- Q2. L'imprimante de tickets, le tiroir-caisse, l'afficheur client : seule la douchette est citée par les règles ; le PDF d'un ticket est une page A4 (« Documents de vente »). Un commerçant demandera s'il peut imprimer un ticket de caisse sur papier thermique.
 - Q3. Restauration : plan de salle, envoi en cuisine, commande à table, vente à emporter en ligne, réservation : aucune règle.
 - Q4. Location : calendrier des disponibilités, réservation en ligne : aucune règle (seuls les contrats à durée et les dépôts sont écrits).
 - Q5. Bâtiment : bibliothèque d'ouvrages et de prix, métré, planning des équipes : aucune règle.
-- Q6. Le prix de l'abonnement : seule l'unité est écrite (il compte les établissements, étape 12, `societe-et-etablissements.md`) ; montant, engagement, essai gratuit et frais de reprise sont à décider.
+- Q6. Le prix de l'abonnement : seule l'unité est écrite (il compte les établissements, étape 12, « Société et établissements ») ; montant, engagement, essai gratuit et frais de reprise sont à décider.
 - Q7. L'aide : canaux, horaires du soir et du week-end, délai de réponse : aucune règle.
 - Q8. La reprise depuis une autre caisse : l'inventaire d'ouverture, l'ancien livre de police papier et le crédit de TVA de départ sont écrits ; l'import du catalogue et des clients depuis un fichier ne l'est que pour la reprise d'une activité cédée (« saisit ou importe son catalogue ») : à préciser.
 - Q9. Les vendeurs et le matériel du comptoir : un poste partagé à la caisse se connecte par « postes reconnus » ; le changement rapide de vendeur sur un même poste (code court) n'est pas écrit.
-- Q10. La dispense de caisse sécurisée pour des clients qui paient tous par un établissement de crédit, que cite `caisse-et-clotures.md`, n'est pas citée par la page d'impots.gouv.fr lue le 09/12/2026 (voir point 0) : à relire avant toute aide qui la mentionne.
+- Q10. La dispense de caisse sécurisée pour des clients qui paient tous par un établissement de crédit, que cite « Caisse et clôtures », n'est pas citée par la page d'impots.gouv.fr lue le 09/12/2026 (voir point 0) : à relire avant toute aide qui la mentionne.
 - Q11. Hébergement : réservations, planning des chambres, lien avec les plateformes de réservation : aucune règle ne les prévoit. D'ici une décision, PILIQI ne se présente jamais comme un logiciel de gestion hôtelière complet ; il facture et encaisse le séjour.
 
 ## 5. Recommandations pour les pages « Pour qui »
@@ -645,7 +645,7 @@ Partout :
 6. deux boutons : « Essayer la démonstration », puis « Inscrire ma société ».
 - Raison : c'est l'ordre des pages lues qui convainquent (souci, preuve, action ; point 3.2) ; la limite dite avant l'inscription évite une société déçue.
 
-**R3. Le bouton principal ouvre la démonstration, sans formulaire** (`demonstration.md`), sur un établissement de ce métier : la démonstration en a de chaque activité.
+**R3. Le bouton principal ouvre la démonstration, sans formulaire** (« Démonstration : la maquette, réservée aux sociétés inscrites »), sur un établissement de ce métier : la démonstration en a de chaque activité.
 - Aucun site lu de restauration ou d'hôtellerie ne laisse voir un écran sans formulaire.
 - Question : un lien peut-il ouvrir la démonstration sur un établissement et un compte choisis, ou seulement sur son accueil ?
 
@@ -662,9 +662,9 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R7. Commerce (activité « Revente d'articles »)**
 - Titre : « Commerçants : votre caisse connaît votre stock et vos prix d'achat. »
 - Arguments :
-  1. Le stock entre par vos factures d'achat, ou par un inventaire d'ouverture : chaque produit garde son coût moyen et son fournisseur (`achats-et-stock.md`).
-  2. Le prix de vente se calcule depuis le prix d'achat, arrondi en 9 si vous le voulez ; « Essayer le barème » montre le prix avant tout enregistrement (`prix-et-tva.md`).
-  3. Chaque vendeur a son identifiant et sa caisse, sans adresse e-mail à fournir ; le ticket Z se fait chaque jour, même à zéro (`comptes-et-equipe.md`, `caisse-et-clotures.md`).
+  1. Le stock entre par vos factures d'achat, ou par un inventaire d'ouverture : chaque produit garde son coût moyen et son fournisseur (« Achats et stock »).
+  2. Le prix de vente se calcule depuis le prix d'achat, arrondi en 9 si vous le voulez ; « Essayer le barème » montre le prix avant tout enregistrement (« Prix et TVA des ventes »).
+  3. Chaque vendeur a son identifiant et sa caisse, sans adresse e-mail à fournir ; le ticket Z se fait chaque jour, même à zéro (« Comptes et équipe », « Caisse et clôtures »).
 - Écran : « Caisse » (004) et « Prix de vente » (026), de la maquette unique.
 - Question à lever : « Et si internet coupe pendant une vente ? »
   - Ce qui est vrai aujourd'hui : rien ne se perd ni ne compte deux fois quand la connexion revient (jetons des demandes répétées).
@@ -679,14 +679,14 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R8. Artisanat et bâtiment (activité « Chantiers »)**
 - Titre : « Artisans du bâtiment : du devis signé à la retenue de garantie. »
 - Arguments :
-  1. Les situations facturent l'avancement de chaque ligne, acomptes déduits ; la retenue de garantie a son échéance propre et n'est jamais relancée avant (`prix-et-tva.md`, `paiements-et-avoirs.md`). Exemple : devis de 20 000,00 € TTC à 10 %, situation à 60 % : 12 000,00 €, retenue 600,00 €, net à payer 11 400,00 €.
-  2. Le 10 % ou le 5,5 % d'un logement ne s'ouvre qu'avec la mention de votre client, imprimée d'après le modèle du BOFiP ; la sous-traitance porte « Autoliquidation » (`prix-et-tva.md`, `documents-de-vente.md`).
-  3. Votre client accepte le devis en ligne (« Bon pour accord ») ; un particulier reçoit son droit de rétractation ; aucun devis ne part sans votre assurance (`documents-de-vente.md`).
+  1. Les situations facturent l'avancement de chaque ligne, acomptes déduits ; la retenue de garantie a son échéance propre et n'est jamais relancée avant (« Prix et TVA des ventes », « Paiements et avoirs, demandes répétées »). Exemple : devis de 20 000,00 € TTC à 10 %, situation à 60 % : 12 000,00 €, retenue 600,00 €, net à payer 11 400,00 €.
+  2. Le 10 % ou le 5,5 % d'un logement ne s'ouvre qu'avec la mention de votre client, imprimée d'après le modèle du BOFiP ; la sous-traitance porte « Autoliquidation » (« Prix et TVA des ventes », « Documents de vente »).
+  3. Votre client accepte le devis en ligne (« Bon pour accord ») ; un particulier reçoit son droit de rétractation ; aucun devis ne part sans votre assurance (« Documents de vente »).
 - Écran :
   - « Créer Devis » (066) existe ;
   - le chantier, la situation et la retenue sont à dessiner (partie 8).
 - Question à lever : « Je fais mes devis chez le client, parfois sans réseau, avec ma bibliothèque de prix. »
-  - Réponse : le devis se fait sur le téléphone, dans le navigateur (`ecrans.md`).
+  - Réponse : le devis se fait sur le téléphone, dans le navigateur (« Écrans »).
   - Sans réseau (Q1) et bibliothèque d'ouvrages (Q5) : pas décidés, rien promis.
 - En une ligne, pour l'artisan sans chantier (boulanger, ébéniste) : ses articles fabriqués se vendent à leur prix, sans stock à tenir (idée 83).
 - Ne fait pas : métré, planning des équipes, bibliothèque de prix (non tranchés).
@@ -694,9 +694,9 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R9. Restauration**
 - Titre : « Cafés, restaurants, traiteurs : sur place ou à emporter, le bon taux sur chaque ligne. »
 - Arguments :
-  1. Chaque article a ses deux taux, proposés selon votre territoire : métropole, Corse, Guadeloupe, Martinique, La Réunion (`prix-et-tva.md`).
-  2. Le menu se partage selon la méthode du BOFiP : un menu à 25,00 € sur place donne 19,23 € à 10 % pour le plat et 5,77 € à 20 % pour le vin (`prix-et-tva.md`).
-  3. Les titres-restaurant et les chèques-vacances s'encaissent, avec un avertissement au-delà du plafond du jour ; chaque serveur a sa caisse, et le ticket Z se fait chaque jour (`caisse-et-clotures.md`, `paiements-et-avoirs.md`).
+  1. Chaque article a ses deux taux, proposés selon votre territoire : métropole, Corse, Guadeloupe, Martinique, La Réunion (« Prix et TVA des ventes »).
+  2. Le menu se partage selon la méthode du BOFiP : un menu à 25,00 € sur place donne 19,23 € à 10 % pour le plat et 5,77 € à 20 % pour le vin (« Prix et TVA des ventes »).
+  3. Les titres-restaurant et les chèques-vacances s'encaissent, avec un avertissement au-delà du plafond du jour ; chaque serveur a sa caisse, et le ticket Z se fait chaque jour (« Caisse et clôtures », « Paiements et avoirs, demandes répétées »).
 - Écran, à dessiner (partie 8) :
   - la caisse avec « Sur place / À emporter » ;
   - la fiche d'un article à deux taux ;
@@ -712,22 +712,22 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R10. Hébergement**
 - Titre : « Chambres d'hôtes, gîtes, petits hôtels : la taxe de séjour calculée nuit par nuit. »
 - Arguments :
-  1. La taxe de séjour au réel se calcule nuit par nuit, sans les personnes exonérées, sur une ligne à part. Exemple : deux adultes et un enfant, trois nuits, tarif de 0,90 € plus 10 % départemental, soit 5,94 € (`prix-et-tva.md`).
-  2. PILIQI établit l'état de chaque période (R. 2333-51) et suit son reversement (`prix-et-tva.md`).
-  3. La nuitée prend le taux de l'hébergement du territoire ; le petit-déjeuner et les repas, celui de la restauration. Saint-Barthélemy et Saint-Pierre-et-Miquelon ont leur taxe de 5 % et l'état du mois (`prix-et-tva.md`, `territoires-et-ventes-hors-de-france.md`).
+  1. La taxe de séjour au réel se calcule nuit par nuit, sans les personnes exonérées, sur une ligne à part. Exemple : deux adultes et un enfant, trois nuits, tarif de 0,90 € plus 10 % départemental, soit 5,94 € (« Prix et TVA des ventes »).
+  2. PILIQI établit l'état de chaque période (R. 2333-51) et suit son reversement (« Prix et TVA des ventes »).
+  3. La nuitée prend le taux de l'hébergement du territoire ; le petit-déjeuner et les repas, celui de la restauration. Saint-Barthélemy et Saint-Pierre-et-Miquelon ont leur taxe de 5 % et l'état du mois (« Prix et TVA des ventes », « Territoires et ventes hors de France »).
 - Écran, à dessiner (partie 8) : la facture d'un séjour avec sa ligne « Taxe de séjour », et l'état de la taxe.
 - Question à lever : « Et mes réservations, mon planning, les plateformes ? »
   - Réponse : aucune règle ne prévoit les réservations ni le planning (Q11) ; PILIQI facture et encaisse le séjour.
   - Les sommes versées par une plateforme arrivent par la banque et se retrouvent dans « Recettes ».
-  - La fiche de police des clients étrangers reste sur papier ou dans le logiciel de réservation (`societe-et-etablissements.md`).
+  - La fiche de police des clients étrangers reste sur papier ou dans le logiciel de réservation (« Société et établissements »).
 - Ne fait pas : la fiche de police ; ni réservation, ni planning, ni lien avec les plateformes tant que Q11 n'est pas tranchée.
 
 **R11. Location**
 - Titre : « Loueurs : vos dépôts de garantie à part de votre chiffre d'affaires. »
 - Arguments :
-  1. Les dépôts reçus et rendus restent hors chiffre d'affaires et hors TVA (`prix-et-tva.md`).
-  2. La part gardée l'est avec son motif (`prix-et-tva.md`, `paiements-et-avoirs.md`). Exemple : dépôt de 500,00 €, loyer impayé de 120,00 €, rayure réparée pour 80,00 €. Résultat : 120,00 € règlent la facture, 80,00 € d'indemnité sans TVA avec son reçu numéroté, 300,00 € rendus.
-  3. Les contrats sont à durée, et le relevé de chaque caisse compte les dépôts à part (`societe-et-etablissements.md`, `caisse-et-clotures.md`).
+  1. Les dépôts reçus et rendus restent hors chiffre d'affaires et hors TVA (« Prix et TVA des ventes »).
+  2. La part gardée l'est avec son motif (« Prix et TVA des ventes », « Paiements et avoirs, demandes répétées »). Exemple : dépôt de 500,00 €, loyer impayé de 120,00 €, rayure réparée pour 80,00 €. Résultat : 120,00 € règlent la facture, 80,00 € d'indemnité sans TVA avec son reçu numéroté, 300,00 € rendus.
+  3. Les contrats sont à durée, et le relevé de chaque caisse compte les dépôts à part (« Société et établissements », « Caisse et clôtures »).
 - Écran, à dessiner (partie 8) : le contrat de location, le dépôt reçu, le reçu d'indemnité.
 - Question à lever : « Et le calendrier des disponibilités, la réservation en ligne, l'empreinte de carte ? »
   - Réponse : les deux premiers ne sont pas décidés (Q4).
@@ -737,20 +737,20 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R12. Objets d'occasion**
 - Titre : « Brocante, téléphonie, bijouterie : votre livre de police tenu dans votre caisse. »
 - Arguments :
-  1. Le livre de police (`achats-et-stock.md`) :
+  1. Le livre de police (« Achats et stock ») :
      - le rachat s'inscrit le jour même, avec un numéro d'ordre sans trou ;
      - le bon de rachat est signé ;
      - une erreur se corrige par une mention datée, jamais par un effacement.
-  2. Les garde-fous de la loi (`achats-et-stock.md`, `caisse-et-clotures.md`) :
+  2. Les garde-fous de la loi (« Achats et stock », « Caisse et clôtures ») :
      - l'IMEI est contrôlé et unique en stock ;
      - les espèces sont refusées au-delà de 1 000 € par rachat, et toujours pour les métaux ;
      - l'identité du vendeur est notée, jamais copiée, et effacée après dix ans.
-  3. La TVA sur la marge se calcule objet par objet, et le client ne la voit pas. Exemple : acheté 120,00 €, vendu 180,00 € : 10,00 € de TVA, sur la marge seule (`prix-et-tva.md`).
+  3. La TVA sur la marge se calcule objet par objet, et le client ne la voit pas. Exemple : acheté 120,00 €, vendu 180,00 € : 10,00 € de TVA, sur la marge seule (« Prix et TVA des ventes »).
 - Écran :
   - « Livre de police » (021 et 077) et « TVA sur marge » (079), de la maquette unique ;
   - pas « Dépôt-vente » (078) avant la partie 7 de la base.
 - Question à lever : « J'ai déjà mon registre papier. »
-  - Réponse : l'ancien livre papier se note dans PILIQI, avec sa date de clôture et son lieu de rangement, au plus tard le jour où s'ouvre celui de PILIQI (`achats-et-stock.md`).
+  - Réponse : l'ancien livre papier se note dans PILIQI, avec sa date de clôture et son lieu de rangement, au plus tard le jour où s'ouvre celui de PILIQI (« Achats et stock »).
   - Seconde question, « Et les données de mes vendeurs ? » : aucune copie de pièce d'identité, et l'identité s'efface au bout de dix ans.
 - Ne fait pas, avant la partie 7 : dépôt-vente, registre des objets, globalisation.
 - Aucun site lu n'offre un livre de police pour tous les objets (fiche 28) : c'est la page où PILIQI est seul.
@@ -758,31 +758,31 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R13. Professions libérales et services, santé comprise**
 - Titre : « Consultants, professions libérales, soins : des factures justes, avec la bonne mention. »
 - Arguments :
-  1. Les plafonds de la franchise sont suivis, y compris ceux des avocats, des auteurs et des artistes-interprètes ; la vente qui les dépasserait est refusée avec un message clair (`societe-et-etablissements.md`).
-  2. Chaque ligne exonérée porte son motif et l'article du CIBS (soins, enseignement) (`prix-et-tva.md`).
-  3. Les débours se refacturent au centime, hors TVA et hors chiffre d'affaires (`prix-et-tva.md`).
+  1. Les plafonds de la franchise sont suivis, y compris ceux des avocats, des auteurs et des artistes-interprètes ; la vente qui les dépasserait est refusée avec un message clair (« Société et établissements »).
+  2. Chaque ligne exonérée porte son motif et l'article du CIBS (soins, enseignement) (« Prix et TVA des ventes »).
+  3. Les débours se refacturent au centime, hors TVA et hors chiffre d'affaires (« Prix et TVA des ventes »).
 - Écran : « Créer Facture » (067) et « Identité et paramètres fiscaux » (100).
 - Question à lever : « Je n'ai pas de commerce : une caisse, c'est trop pour moi. »
-  - Réponse : un établissement sans activité cochée n'a que les services, les devis, les factures, les paiements et sa caisse (`societe-et-etablissements.md`).
+  - Réponse : un établissement sans activité cochée n'a que les services, les devis, les factures, les paiements et sa caisse (« Société et établissements »).
   - En santé, « Et la carte Vitale ? » : elle reste dans le logiciel agréé SESAM-Vitale ; les sommes de l'Assurance maladie arrivent par la banque, où PILIQI les rapproche.
 - Ne fait pas : feuilles de soins et tiers payant, taximètre.
 
 **R14. Micro-entrepreneurs**
 - Titre : « Micro-entrepreneurs : votre livre des recettes se tient tout seul. »
 - Arguments :
-  1. Le livre des recettes et, si vous vendez des marchandises ou de l'hébergement, le registre des achats se font d'eux-mêmes (`emails-audit-fichiers.md`).
-  2. Les plafonds de la franchise sont suivis, et réduits la première année : pour un début le 1er juillet 2027, 93 500 € deviennent 47 134,25 € (`societe-et-etablissements.md`).
-  3. La caisse est sécurisée même si la loi vous en dispense : le jour où la franchise prend fin, votre caisse est déjà en règle (`caisse-et-clotures.md`).
+  1. Le livre des recettes et, si vous vendez des marchandises ou de l'hébergement, le registre des achats se font d'eux-mêmes (« E-mails, journal d'audit, téléchargements, fichiers reçus »).
+  2. Les plafonds de la franchise sont suivis, et réduits la première année : pour un début le 1er juillet 2027, 93 500 € deviennent 47 134,25 € (« Société et établissements »).
+  3. La caisse est sécurisée même si la loi vous en dispense : le jour où la franchise prend fin, votre caisse est déjà en règle (« Caisse et clôtures »).
 - Écran : « Télécharger les documents » (014) et le tableau de bord (001).
 - Question à lever : « Je ne connais rien à la TVA. »
-  - Réponse : en franchise, aucune TVA ne s'affiche, la mention de la loi s'imprime d'elle-même, et PILIQI prévient avant le plafond (`prix-et-tva.md`, `societe-et-etablissements.md`).
+  - Réponse : en franchise, aucune TVA ne s'affiche, la mention de la loi s'imprime d'elle-même, et PILIQI prévient avant le plafond (« Prix et TVA des ventes », « Société et établissements »).
 
 **R15. Agriculture**
 - Titre : « Vente à la ferme et sur les marchés : votre régime agricole de TVA respecté. »
 - Arguments :
-  1. Au remboursement forfaitaire, les ventes sont sans TVA, avec leur mention, et PILIQI donne la liste des encaissements qui fonde votre demande de remboursement (`tva-exigible-et-regimes.md`, `societe-et-etablissements.md`).
-  2. Au régime simplifié agricole, la page TVA montre la TVA de chaque mois (`tva-exigible-et-regimes.md`).
-  3. Panier de légumes, pain : ces articles fabriqués se vendent à leur prix, sans stock à tenir, et vos ventes sur les marchés sont celles de votre établissement (`catalogue.md`, `societe-et-etablissements.md`).
+  1. Au remboursement forfaitaire, les ventes sont sans TVA, avec leur mention, et PILIQI donne la liste des encaissements qui fonde votre demande de remboursement (« TVA exigible et régimes de TVA », « Société et établissements »).
+  2. Au régime simplifié agricole, la page TVA montre la TVA de chaque mois (« TVA exigible et régimes de TVA »).
+  3. Panier de légumes, pain : ces articles fabriqués se vendent à leur prix, sans stock à tenir, et vos ventes sur les marchés sont celles de votre établissement (« Clients, produits, fournisseurs », « Société et établissements »).
 - Écran : « Caisse » (004) ; la liste des encaissements du remboursement forfaitaire est à chercher dans la maquette, à dessiner sinon.
 - Question à lever : « Sur le marché, le réseau passe mal. »
   - C'est Q1, qui compte ici plus qu'ailleurs.
@@ -792,9 +792,9 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R16. Associations**
 - Titre : « Associations : buvette, boutique et prestations, avec une caisse en règle. »
 - Arguments :
-  1. Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene (`inscription-et-verification.md`).
-  2. Ses ventes exonérées portent leur motif, ou elle est en franchise ; sa buvette a sa caisse sécurisée (`prix-et-tva.md`, `caisse-et-clotures.md`).
-  3. Chaque bénévole a son identifiant et sa caisse, sans adresse e-mail à fournir (`comptes-et-equipe.md`).
+  1. Une association assujettie s'inscrit comme toute société ; absente du registre national des entreprises, elle reçoit son courrier à l'adresse du répertoire Sirene (« Inscription et vérification de la société »).
+  2. Ses ventes exonérées portent leur motif, ou elle est en franchise ; sa buvette a sa caisse sécurisée (« Prix et TVA des ventes », « Caisse et clôtures »).
+  3. Chaque bénévole a son identifiant et sa caisse, sans adresse e-mail à fournir (« Comptes et équipe »).
 - Écran : « Caisse » (004) et « Équipe de l'établissement » (023, redessiné et accepté au module 1).
 - Question à lever : « D'autres outils sont gratuits pour les associations. »
   - Réponse : PILIQI ne gère ni les adhésions, ni les dons, ni la billetterie ; c'est la caisse et la facturation d'une association qui vend.
@@ -803,9 +803,9 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
 **R17. Corse et outre-mer**
 - Titre : « Corse et outre-mer : vos taux, votre heure, vos taxes. »
 - Arguments :
-  1. Les taux du territoire sont proposés d'office : le territoire se lit au répertoire Sirene et se fixe au premier contrôle de l'établissement (`prix-et-tva.md`, `inscription-et-verification.md`).
-  2. La journée de caisse suit l'heure locale : « une vente faite à 20 h en Martinique est du jour même » (`caisse-et-clotures.md`).
-  3. Chaque territoire a ses règles (`territoires-et-ventes-hors-de-france.md`) :
+  1. Les taux du territoire sont proposés d'office : le territoire se lit au répertoire Sirene et se fixe au premier contrôle de l'établissement (« Prix et TVA des ventes », « Inscription et vérification de la société »).
+  2. La journée de caisse suit l'heure locale : « une vente faite à 20 h en Martinique est du jour même » (« Caisse et clôtures »).
+  3. Chaque territoire a ses règles (« Territoires et ventes hors de France ») :
      - Guyane et Mayotte : pas de TVA ;
      - Saint-Martin : la TGCA et son état ;
      - Saint-Barthélemy et Saint-Pierre-et-Miquelon : la taxe de séjour de 5 %.
@@ -815,16 +815,16 @@ Dans l'ordre de l'idée 74. Pour chaque page : son titre, ses trois arguments et
   - l'octroi de mer ;
   - les droits de douane ;
   - la transmission des déclarations des collectivités, que PILIQI prépare sans les envoyer.
-- Mot juste : à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, ne jamais écrire que la loi y impose la caisse sécurisée (`caisse-et-clotures.md`).
+- Mot juste : à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon, ne jamais écrire que la loi y impose la caisse sécurisée (« Caisse et clôtures »).
 
 **R18. Plusieurs établissements** (page à part, ou section « Plusieurs établissements » de « Ce que fait PILIQI », selon R1)
 - Titre : « Plusieurs établissements : chacun à part, tous sous vos yeux. »
 - Arguments :
-  1. Chaque établissement a sa caisse, son stock, ses clients et ses numéros, avec son code dans chacun (FAC-LYON1-2026-000001) (`societe-et-etablissements.md`).
-  2. L'espace de la société réunit « Les caisses » et le tableau de bord de tous les établissements (`caisse-et-clotures.md`, `tableau-de-bord.md`).
-  3. Chaque équipe ne voit que son établissement (`comptes-et-equipe.md`).
+  1. Chaque établissement a sa caisse, son stock, ses clients et ses numéros, avec son code dans chacun (FAC-LYON1-2026-000001) (« Société et établissements »).
+  2. L'espace de la société réunit « Les caisses » et le tableau de bord de tous les établissements (« Caisse et clôtures », « Vendeurs et tableau de bord »).
+  3. Chaque équipe ne voit que son établissement (« Comptes et équipe »).
 - Écran : « Établissements » (105, redessiné et accepté au module 1) et le tableau de bord de la société (075).
-- Question à lever : « Je veux passer du stock d'une boutique à l'autre. » Réponse : PILIQI ne transfère pas de marchandises entre établissements (`societe-et-etablissements.md`), et la page le dit.
+- Question à lever : « Je veux passer du stock d'une boutique à l'autre. » Réponse : PILIQI ne transfère pas de marchandises entre établissements (« Société et établissements »), et la page le dit.
 - Prix : l'abonnement compte les établissements (étape 12) ; la phrase de prix le dit, une fois décidée.
 
 **R19. Cabinets d'expertise comptable :** hors de cette étude. Leur page suit l'étude des sites de gestion (`etude-des-sites-gestion.md`) et les idées 104 à 117.
@@ -857,7 +857,7 @@ La partie 8 n'a aucun écran accepté. Avant les pages R8 à R11, et selon le ca
 - une heure de données perdues au plus, et la reprise en quatre heures au plus ;
 - la restauration testée chaque trimestre ;
 - l'export complet au départ.
-- Les chiffres s'écrivent une fois l'hébergeur choisi (`outillage.md`, `caisse-et-clotures.md`). Deux sites sur vingt-neuf le disent, et ils rassurent en une ligne (fiche 27).
+- Les chiffres s'écrivent une fois l'hébergeur choisi (« Outillage », « Caisse et clôtures »). Deux sites sur vingt-neuf le disent, et ils rassurent en une ligne (fiche 27).
 
 **R23. « Passer à PILIQI » :** une section qui dit ce qui se reprend :
 - le stock, par l'inventaire d'ouverture ;

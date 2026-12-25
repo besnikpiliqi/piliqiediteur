@@ -4,7 +4,7 @@
 - Partie : etablissement/factures
 - Reprend : nouvelle
 - Rôle : ventes d'un vendeur en un jour, avoirs déduits, écrites dans la transaction qui émet chaque ticket, facture et avoir.
-- Règles : vitesse-et-tables-de-totaux.md:18-23, vitesse-et-tables-de-totaux.md:94, vitesse-et-tables-de-totaux.md:96, administration-de-l-editeur.md:69, tableau-de-bord.md:14, tva-exigible-et-regimes.md:78-80
+- Règles : VIT18-23, VIT94, VIT96, ADM69, TDB14, TEX78-80
 - Droits : ajouter, modifier (ht, ttc, tickets, factures, avoirs, avoirs_ht, avoirs_ttc, particuliers_ht, professionnels_ht, articles_ht, services_ht, articles_suivis_ht, articles_suivis_cout)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

@@ -4,7 +4,7 @@
 - Partie : societe/charges
 - Reprend : nouvelle
 - Rôle : un trajet indemnisé d'un compte, avec son calcul fait une seule fois à la validation, ou ses kilomètres d'une année déjà indemnisés hors de PILIQI.
-- Règles : charges-et-tva.md:14,22,50,52-54, outillage.md:60, isolation-et-lectures.md:55, demandes-repetees.md:29, conservation-et-effacements.md:46
+- Règles : CHT14,22,50,52-54, OUT60, ISO55, DRE29, CSE46
 - Droits : ajouter, modifier (vehicule_id, annee, jour, depart, arrivee, motif, aller_retour, kilometres, immatriculation_cle, valide_le, kilometres_avant, montant_avant, montant_apres, bareme, extourne_le), supprimer
 - Formulaire : vehicule_id, annee, jour, depart, arrivee, motif, aller_retour, kilometres
 - Conservation : dix ans, sans effacement ; celui d'une charge qui n'est pas validée se supprime avec elle

@@ -4,7 +4,7 @@
 - Partie : editeur/connexion
 - Reprend : nouvelle
 - Rôle : une clé de sécurité FIDO2 d'un opérateur, second facteur de sa connexion ; à la connexion, avant tout opérateur de session, elle se lit et avance son compteur par la fonction de la base de la connexion.
-- Règles : administration-de-l-editeur.md:24-26, tables-de-la-base.md:31,143
+- Règles : ADM24-26, TAB31,143
 - Droits : ajouter, modifier (nom, compteur, retiree_le)
 - Formulaire : nom
 - Conservation : sans effacement ; une clé perdue se retire

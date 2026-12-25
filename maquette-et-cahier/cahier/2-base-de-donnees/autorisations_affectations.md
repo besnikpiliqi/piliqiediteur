@@ -4,7 +4,7 @@
 - Partie : etablissement/equipe-de-l-etablissement
 - Reprend : `database/migrations/2026_10_02_100006_create_autorisations_affectations_table.php`
 - Rôle : une ligne par case d'établissement cochée à une affectation ; décocher supprime la ligne.
-- Règles : tables-de-la-base.md:34, comptes-et-equipe.md:49, comptes-et-equipe.md:50, comptes-et-equipe.md:53, comptes-et-equipe.md:54, comptes-et-equipe.md:56, comptes-et-equipe.md:57, comptes-et-equipe.md:59, comptes-et-equipe.md:62, comptes-et-equipe.md:63, activites-et-limites.md:20
+- Règles : TAB34, CEQ49, CEQ50, CEQ53, CEQ54, CEQ56, CEQ57, CEQ59, CEQ62, CEQ63, ACT20
 - Droits : ajouter, supprimer
 - Formulaire : autorisation
 - Conservation : supprimée quand la case se décoche ou avec son affectation ; chaque geste est au journal d'audit

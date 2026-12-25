@@ -4,7 +4,7 @@
 - Partie : etablissement/sejours-en-cours
 - Reprend : nouvelle
 - Rôle : ligne de la note d'un séjour : des nuitées, une consommation, ou l'annulation d'une ligne.
-- Règles : hebergement-chantiers-location.md:29,31-33,51,55-57, caisse-et-clotures.md:87, prix-et-tva.md:62
+- Règles : HCL29,31-33,51,55-57, CAC87, PTV62
 - Droits : ajout seul
 - Formulaire : produit_id, service_id, description, quantite, prix_unitaire_ttc, taux_tva, consommation, premiere_nuit, personnes, mineurs, saisonniers, hebergement_urgence, loyer_sous_seuil, domicilies, motif_annulation
 - Conservation : dix ans, sans effacement

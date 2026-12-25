@@ -4,7 +4,7 @@
 - Partie : societe/etablissements
 - Reprend : `database/migrations/2026_10_02_100004_create_periodes_activite_table.php`
 - Rôle : chaque période où un établissement est ouvert, de sa création ou d'une réouverture à sa fermeture ; elle compte les établissements de l'abonnement et suit une cession.
-- Règles : tables-de-la-base.md:36, societe-et-etablissements.md:25, societe-et-etablissements.md:107, abonnements.md:28, abonnements.md:81, abonnements-formules.md:36, vitesse-et-tables-de-totaux.md:91, vitesse-et-tables-de-totaux.md:93, demandes-repetees.md:28
+- Règles : TAB36, SOC25, SOC107, ABO28, ABO81, AFO36, VIT91, VIT93, DRE28
 - Droits : ajouter, modifier (fin, motif_fin, fermee_par_id, fermee_par_nom, cession_terminee_le, valeur_stock_cede_ht)
 - Formulaire : aucune
 - Conservation : jamais supprimée

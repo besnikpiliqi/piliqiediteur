@@ -4,7 +4,7 @@
 - Partie : societe/cabinet-comptable
 - Reprend : `database/migrations/2026_10_02_100023_create_liens_cabinet_table.php`
 - Rôle : le lien d'une société avec son cabinet, ou sa déclaration d'un expert-comptable sans cabinet dans PILIQI ; au rattachement, la même ligne passe de la déclaration au lien.
-- Règles : tables-de-la-base.md:33,37,48-55, tables-de-la-base-suite.md:17,18,24, cabinets.md:35,41,42,59,61-63,68,70,73-78,87-95, cabinets-suite.md:35-39,43,48,50, isolation-et-lectures.md:44,46,48, isolation-cabinets.md:19,44,50,62,66,77,80,81, equipe-du-cabinet.md:78-86, demandes-repetees.md:25
+- Règles : TAB33,37,48-55, TBS17,18,24, CAB35,41,42,59,61-63,68,70,73-78,87-95, CBS35-39,43,48,50, ISO44,46,48, ISC19,44,50,62,66,77,80,81, EQC78-86, DRE25
 - Droits : ajouter, modifier (cabinet_id, etat, actif_le, tous_les_etablissements, comptable_id, membres_ouverts, compte_demande_le, termine_le, fin_du_cote)
 - Formulaire : siren_declare, tous_les_etablissements, membres_ouverts
 - Conservation : jamais supprimé : les échanges et la comptabilité de la société le visent

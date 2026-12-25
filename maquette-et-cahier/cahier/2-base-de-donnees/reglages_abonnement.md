@@ -4,7 +4,7 @@
 - Partie : societe/fonctions-et-options
 - Reprend : nouvelle
 - Rôle : paiement de l'abonnement, chaque mois ou à l'année, et nombre de factures en plus, en périodes datées ; un changement à venir est une ligne qui commence plus tard, et une ligne sans début est le choix fait avant la validation de la société.
-- Règles : abonnements-formules.md:33-35, abonnements-formules.md:42, abonnements-formules.md:43, abonnements-formules.md:48-51, abonnements-formules.md:55, abonnements.md:30, abonnements.md:81, abonnements.md:91, administration-de-l-editeur.md:32, tables-de-la-base.md:226, demandes-repetees.md:32
+- Règles : AFO33-35, AFO42, AFO43, AFO48-51, AFO55, ABO30, ABO81, ABO91, ADM32, TAB226, DRE32
 - Droits : ajouter, modifier (paiement, factures_en_plus, debut, fin), supprimer
 - Lecture : hors établissement
 - Formulaire : paiement, factures_en_plus

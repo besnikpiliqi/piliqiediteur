@@ -4,7 +4,7 @@
 - Partie : editeur/abonnements
 - Reprend : nouvelle
 - Rôle : chaque facture et chaque avoir que PILIQI émet à une société : premier mois ou année payés en s'abonnant, abonnement du mois ou de l'année, hausse en cours d'année, factures au-delà, commissions des paiements en ligne ; une pièce émise ne change plus et se corrige par un avoir.
-- Règles : inscription-et-verification.md:88-93, abonnements.md:42-55, abonnements.md:58-63, abonnements.md:68-70, abonnements.md:91-96, abonnements-formules.md:48-52, commission-paiement-en-ligne.md:23-25, commission-paiement-en-ligne.md:30, commission-paiement-en-ligne.md:36, administration-de-l-editeur.md:97, vitesse-et-tables-de-totaux.md:92, vitesse-et-tables-de-totaux.md:93, tables-de-la-base.md:91-93, conservation-et-effacements.md:48
+- Règles : INS88-93, ABO42-55, ABO58-63, ABO68-70, ABO91-96, AFO48-52, COP23-25, COP30, COP36, ADM97, VIT92, VIT93, TAB91-93, CSE48
 - Droits : ajouter, modifier (abonnement_id, du, au, reste_du, envoyee_le, debits_demandes, debit_refuse_le, pdf_chemin, pdf_empreinte, transmission, reference_plateforme, deposee_le, statut_plateforme, statut_plateforme_le)
 - Lecture : hors établissement
 - Formulaire : aucune

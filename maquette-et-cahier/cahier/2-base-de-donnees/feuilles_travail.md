@@ -4,7 +4,7 @@
 - Partie : cabinet/controles
 - Reprend : nouvelle
 - Rôle : ce que l'équipe écrit dans la révision d'un exercice, une ligne par geste, la dernière valant : seuil de signification de l'exercice, justification d'un compte, marque d'une diligence.
-- Règles : methodes-du-cabinet.md:39,40,44-46,51,53, isolation-et-lectures.md:44,46,49, tables-de-la-base.md:47,53,54, tables-de-la-base-suite.md:16, equipe-du-cabinet.md:72,74, demandes-repetees.md:27
+- Règles : MET39,40,44-46,51,53, ISO44,46,49, TAB47,53,54, TBS16, EQC72,74, DRE27
 - Droits : ajout seul
 - Formulaire : compte, texte, etat_rapprochement_uuid, balance_agee, controle_revision_id, diligence, etat, seuil
 - Conservation : dix ans, sans purge, même après la fin du lien

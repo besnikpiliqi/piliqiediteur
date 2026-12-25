@@ -4,7 +4,7 @@
 - Partie : societe/associes-et-dividendes
 - Reprend : nouvelle
 - Rôle : une décision signée, déposée en PDF, avec l'affectation du résultat qu'elle prend.
-- Règles : missions-du-cabinet.md:18,32,34,35,37,42,49, demandes-repetees.md:27, conservation-et-effacements.md:16, tables-de-la-base.md:48-55,91
+- Règles : MIS18,32,34,35,37,42,49, DRE27, CSE16, TAB48-55,91
 - Lecture : hors établissement
 - Droits : ajout seul
 - Auteurs : depose_par

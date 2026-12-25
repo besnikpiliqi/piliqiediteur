@@ -4,7 +4,7 @@
 - Partie : editeur/connexion
 - Reprend : nouvelle
 - Rôle : une adresse IP, ou une plage, d'où l'espace de l'éditeur s'ouvre ; toute autre adresse reçoit « Page introuvable. » ; avant toute session, la liste en vigueur se lit par sa fonction de la base, à chaque demande.
-- Règles : administration-de-l-editeur.md:29,30,72, tables-de-la-base.md:31, demandes-repetees.md:30
+- Règles : ADM29,30,72, TAB31, DRE30
 - Droits : ajouter, modifier (retiree_le, retrait_geste_id)
 - Formulaire : aucune — l'adresse et son libellé se saisissent dans `gestes_a_deux`
 - Conservation : sans effacement

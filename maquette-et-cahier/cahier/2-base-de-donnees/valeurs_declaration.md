@@ -4,7 +4,7 @@
 - Partie : societe/declaration-ca3
 - Reprend : nouvelle
 - Rôle : les lignes d'une déclaration de TVA, ou les cases des comptes annuels et de la liasse d'un exercice.
-- Règles : declaration-de-tva.md:38,56-72, guichet-unique-oss.md:54,60-65, comptabilite-cloture-banque-et-tresorerie.md:14,21, tables-de-la-base-suite.md:27
+- Règles : DTV38,56-72, GUO54,60-65, CCB14,21, TBS27
 - Droits : ajouter, modifier (valeur, texte, base, tva_enregistree, origine, saisie_manuelle), supprimer
 - Formulaire : valeur, texte
 - Conservation : dix ans, avec sa déclaration ou ses comptes, sans effacement

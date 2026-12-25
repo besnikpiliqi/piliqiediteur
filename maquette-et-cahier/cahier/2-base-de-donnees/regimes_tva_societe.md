@@ -4,7 +4,7 @@
 - Partie : societe/parametres-fiscaux
 - Reprend : nouvelle
 - Rôle : les réglages fiscaux datés de la société, une ligne par réglage et par date d'effet ; une saisie fausse s'annule par une ligne d'annulation.
-- Règles : tables-de-la-base.md:34, societe-et-etablissements.md:56, societe-et-etablissements.md:59, societe-et-etablissements.md:61, societe-et-etablissements.md:69, societe-et-etablissements.md:72, societe-et-etablissements.md:73, societe-et-etablissements.md:75, societe-et-etablissements.md:76, societe-et-etablissements.md:82, societe-et-etablissements.md:88, societe-et-etablissements.md:90, societe-et-etablissements.md:93, tva-exigible-et-regimes.md:60, tva-exigible-et-regimes.md:69, tva-exigible-et-regimes.md:70, tva-exigible-et-regimes.md:71, tva-exigible-et-regimes.md:73, tva-exigible-et-regimes.md:75, tva-exigible-et-regimes.md:90, tva-sur-la-marge.md:42, prix-et-tva.md:133, regime-micro-et-reel.md:25, territoires-et-ventes-hors-de-france.md:30,71, facture-electronique.md:17
+- Règles : TAB34, SOC56, SOC59, SOC61, SOC69, SOC72, SOC73, SOC75, SOC76, SOC82, SOC88, SOC90, SOC93, TEX60, TEX69, TEX70, TEX71, TEX73, TEX75, TEX90, TVM42, PTV133, RMR25, TER30,71, FEL17
 - Droits : ajout seul
 - Formulaire : reglage, objet, valeur, date_effet, raison, motif_annulation, piece_nom
 - Conservation : dix ans, sans effacement avant celui de la société

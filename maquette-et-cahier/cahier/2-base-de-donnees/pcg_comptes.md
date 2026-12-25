@@ -4,7 +4,7 @@
 - Partie : societe/grand-livre-et-balance
 - Reprend : nouvelle
 - Rôle : la liste datée des comptes de PILIQI : le plan comptable général et ses subdivisions de PILIQI.
-- Règles : comptabilite.md:40,65-70, comptabilite-cloture-banque-et-tresorerie.md:55-56, outillage.md:55
+- Règles : CPT40,65-70, CCB55-56, OUT55
 - Droits : lecture seule
 - Formulaire : aucune
 - Conservation : sans effacement

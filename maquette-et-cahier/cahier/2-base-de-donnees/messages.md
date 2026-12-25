@@ -4,7 +4,7 @@
 - Partie : cabinet/echanges
 - Reprend : nouvelle
 - Rôle : un message d'un fil, écrit par la société, par son comptable ou par PILIQI ; ses pièces jointes sont dans `pieces_deposees`.
-- Règles : echanges-cabinet-client.md:16,18-24,27,29, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-cabinets.md:31,57,58,67,76,78, cabinets.md:66,67, vitesse-et-tables-de-totaux.md:48, demandes-repetees.md:25
+- Règles : ECH16,18-24,27,29, TBS27, TAB48-55, ISC31,57,58,67,76,78, CAB66,67, VIT48, DRE25
 - Lecture : liens terminés
 - Droits : ajout seul
 - Formulaire : texte

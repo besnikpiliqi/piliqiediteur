@@ -4,7 +4,7 @@
 - Partie : etablissement/paiement-en-ligne
 - Reprend : nouvelle
 - Rôle : remboursement que la société a fait chez Stripe d'un paiement en ligne, signalé à PILIQI, qui prépare sa note sans rien enregistrer d'autre.
-- Règles : integrations-et-paiement-en-ligne.md:42,43,47, vitesse-et-tables-de-totaux.md:87, paiements-et-avoirs.md:61-64, tableau-de-bord.md:58
+- Règles : IPL42,43,47, VIT87, PAI61-64, TDB58
 - Droits : ajouter, modifier (echec_le, paiement_id)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

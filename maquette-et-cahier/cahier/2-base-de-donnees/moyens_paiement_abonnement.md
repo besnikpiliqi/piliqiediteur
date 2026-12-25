@@ -4,7 +4,7 @@
 - Partie : societe/abonnement
 - Reprend : nouvelle
 - Rôle : mandat de prélèvement ou carte que le propriétaire enregistre sur la page du prestataire pour payer les factures de PILIQI ; ni IBAN ni numéro de carte ne se garde.
-- Règles : abonnements.md:36, abonnements.md:55, abonnements.md:58, abonnements.md:59, abonnements.md:63, abonnements.md:64, abonnements.md:93, abonnements-formules.md:27, tables-de-la-base.md:226, vitesse-et-tables-de-totaux.md:92, tableau-de-bord.md:59, demandes-repetees.md:32, conservation-et-effacements.md:48
+- Règles : ABO36, ABO55, ABO58, ABO59, ABO63, ABO64, ABO93, AFO27, TAB226, VIT92, TDB59, DRE32, CSE48
 - Droits : ajouter, modifier (nature, reference_prestataire, rum, quatre_derniers, expiration_mois, statut, statut_le, retire_par_id)
 - Lecture : hors établissement
 - Formulaire : aucune

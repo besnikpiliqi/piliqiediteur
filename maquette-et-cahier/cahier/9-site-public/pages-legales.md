@@ -1,6 +1,6 @@
 # Pages légales du site public de PILIQI : notes
 
-Chaque étude de module note ici tout ce que les lois obligent PILIQI à dire aux personnes sur son module (RGPD, recommandations de la CNIL, mentions légales, contrat conclu en ligne), avec le texte à écrire, sa source et la règle ou la table d'où vient la donnée. Les pages Mentions légales, Politique de confidentialité, Conditions générales et Cookies et traceurs se rédigent depuis ce fichier, leur image acceptée par l'éditeur (décision de l'éditeur, `nouveau-piliqi.md`).
+Chaque étude de module note ici tout ce que les lois obligent PILIQI à dire aux personnes sur son module (RGPD, recommandations de la CNIL, mentions légales, contrat conclu en ligne), avec le texte à écrire, sa source et la règle ou la table d'où vient la donnée. Les pages Mentions légales, Politique de confidentialité, Conditions générales et Cookies et traceurs se rédigent depuis ce fichier, leur image acceptée par l'éditeur (décision de l'éditeur, « Le nouveau PILIQI : la maquette et le cahier »).
 
 Les crochets [ ] marquent ce que l'éditeur remplit (son identité, ses prestataires) ou une durée qui attend sa réponse. Un point « Conditionnel » ne s'écrit que si l'éditeur retient l'option dite.
 
@@ -23,27 +23,27 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **PC0 · A3, au-dessus de « Recevoir le lien d'inscription »**
 - Phrase : « Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur], est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l'adresse IP de votre demande pour créer votre compte, vérifier votre entreprise par courrier recommandé, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l'adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la politique de confidentialité. Contact : [adresse e-mail]. »
 - Source : RGPD, art. 13, § 1, a et c, § 2, a, b et d [S1] ; information par étapes admise par la CNIL (délibération n° 2025-019, § 3.9) [S3].
-- Vient de : `comptes-et-equipe.md` (« Inscription d'une société »), R10, R12 ; tables `demandes_inscription`, `acceptations_conditions`.
+- Vient de : « Comptes et équipe » (« Inscription d'une société »), R10, R12 ; tables `demandes_inscription`, `acceptations_conditions`.
 
 **PC0b · K1 et K4, pour la personne qui choisit son adresse avec le code du courrier**
 - Phrase : « Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur], est responsable de leur traitement. Il utilise votre adresse e-mail et votre mot de passe (gardé haché) pour créer votre compte de propriétaire et vous connecter. Il garde la preuve de la saisie du code et de votre acceptation des conditions. Ses bases : le contrat et son intérêt légitime. Durées, droits et réclamation à la CNIL : voir la politique de confidentialité. »
 - Source : RGPD, art. 13 [S1].
-- Vient de : `inscription-et-verification.md` (« Propriétaire »), R10, R11.
+- Vient de : « Inscription et vérification de la société » (« Propriétaire »), R10, R11.
 
 **PC0c · M3 et e-mail du lien de l'expert-comptable**
 - Phrase : « Vos données. Le propriétaire de [dénomination de la société] a donné à PILIQI votre nom et votre adresse professionnelle pour vous ouvrir un compte d'expert-comptable de la société. L'éditeur de PILIQI, [dénomination de l'éditeur], les utilise pour gérer votre accès et sa sécurité, sur la base de son intérêt légitime, le temps de votre compte puis 5 ans après son retrait. Vos droits et la réclamation à la CNIL : voir la politique de confidentialité. »
 - Source : RGPD, art. 14, § 1, d, § 2, f, et § 3, b [S1].
-- Vient de : `comptes-et-equipe.md` (« Premier mot de passe »), `cabinets.md`, R10, R12.
+- Vient de : « Comptes et équipe » (« Premier mot de passe »), « Cabinets d'expertise comptable », R10, R12.
 
 **PC0d · M4, première connexion d'un membre**
 - Phrase : « Vos données. [Dénomination de la société] a donné à PILIQI votre nom pour vous ouvrir ce compte. L'éditeur de PILIQI, [dénomination de l'éditeur], l'utilise avec votre identifiant, votre mot de passe (gardé haché) et l'adresse IP de vos connexions (gardée un an), pour gérer votre accès et sa sécurité. Vos gestes dans PILIQI et vos connexions s'inscrivent au journal d'audit de [dénomination de la société], que lit son propriétaire : vos gestes y restent jusqu'à dix ans, vos connexions un an. Votre nom reste attaché aux documents que vous faites, aussi longtemps que la loi oblige à les garder. Vos droits : voir la politique de confidentialité. »
 - Source : RGPD, art. 14, § 3, b [S1] ; CNIL, délibération n° 2021-122, § 13 ; code du travail, L. 1222-4 (phrase du journal d'audit, ajoutée le 14/12/2026, étude de la partie 1).
-- Vient de : `comptes-et-equipe.md` (« Premier mot de passe », « L'historique garde le nom… », information courte de la première connexion), `emails-audit-fichiers.md` (adresse IP, connexions au journal d'audit et leur durée), R10, R461, R463.
+- Vient de : « Comptes et équipe » (« Premier mot de passe », « L'historique garde le nom… », information courte de la première connexion), « E-mails, journal d'audit, téléchargements, fichiers reçus » (adresse IP, connexions au journal d'audit et leur durée), R10, R461, R463.
 
 **PC0e · P5, mise en service de la double authentification**
 - Phrase : « PILIQI garde le secret de votre application, chiffré, tant que la double authentification est en service, et vos codes de secours hachés. Seul le résultat de chaque vérification, réussie ou non, est noté, jamais le code. »
 - Source : CNIL, délibération n° 2025-019, § 3.7 et 3.9 [S3].
-- Vient de : `comptes-et-equipe.md` (« Double authentification »), R8, R12 ; tables `doubles_authentifications`, `codes_de_secours`.
+- Vient de : « Comptes et équipe » (« Double authentification »), R8, R12 ; tables `doubles_authentifications`, `codes_de_secours`.
 
 #### 9.1 Mentions légales
 
@@ -55,7 +55,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **ML2 · Le contact**
 - Phrase : « Pour nous joindre : [adresse e-mail], [numéro de téléphone]. »
 - Source : loi n° 2004-575, art. 1-1 et 19 [S6].
-- Vient de : `ecrans.md` (« l'éditeur du service s'y identifie avant toute inscription »).
+- Vient de : « Écrans » (« l'éditeur du service s'y identifie avant toute inscription »).
 
 **ML3 · Le directeur de la publication**
 - Phrase : « Directeur de la publication : [nom et prénom]. »
@@ -65,12 +65,12 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **ML4 · L'hébergeur**
 - Phrase : « PILIQI est hébergé en France par Scaleway SAS, société par actions simplifiée, 8 rue de la Ville-l'Évêque, 75008 Paris, RCS Paris 433 115 904, [numéro de téléphone]. »
 - Source : loi n° 2004-575, art. 1-1 [S6].
-- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »). Dénomination, forme, siège et immatriculation lus le 12/12/2026 dans les mentions légales de Scaleway (https://www.scaleway.com/fr/mentions-legales/, par un moteur de recherche : la page refuse la lecture automatique) ; le numéro de téléphone se relit sur cette page avant la mise en ligne, et toute l'identité avec lui.
+- Vient de : « Outillage » (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »). Dénomination, forme, siège et immatriculation lus le 12/12/2026 dans les mentions légales de Scaleway (https://www.scaleway.com/fr/mentions-legales/, par un moteur de recherche : la page refuse la lecture automatique) ; le numéro de téléphone se relit sur cette page avant la mise en ligne, et toute l'identité avec lui.
 
 **ML5 · Les autres pages**
 - Phrase : « Les conditions générales d'utilisation, la politique de confidentialité et la page « Cookies et traceurs » s'ouvrent depuis le pied de chaque page. »
 - Source : loi n° 78-17, art. 82, et information sur les données personnelles (fiche F37351) [S6].
-- Vient de : `ecrans.md` (« Chaque page publique… »), R13.
+- Vient de : « Écrans » (« Chaque page publique… »), R13.
 
 **ML6 · La langue**
 - Phrase : « PILIQI, ses pages et ses conditions sont en français. »
@@ -119,14 +119,14 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 | Adresse de contact facultative d'un membre | Le joindre | Intérêt légitime | Jusqu'à ce qu'il l'efface, ou 5 ans après le retrait du compte |
 
 - Source : RGPD, art. 5, § 1, c et e ; art. 6, § 1, b et f ; art. 13, § 1, c, et § 2, a [S1] ; CNIL, délibération n° 2025-019, § 3.2 et 3.7 [S3] ; CNIL, délibération n° 2021-122, § 8 et 19 (connexions).
-- Vient de : R10, R12, R462, R463 (lignes ajoutées ou complétées le 14/12/2026, étude de la partie 1) ; `comptes-et-equipe.md`, `inscription-et-verification.md`, `emails-audit-fichiers.md`, `caisse-et-clotures.md` (« Seules s'effacent ») ; tables `journal_audit`, `users`, `demandes_inscription`, `verifications_societe`, `codes_confirmation`, `pieces_verification`, `echanges_interfaces`, `acceptations_conditions`, `doubles_authentifications`, `codes_de_secours`, `appareils_retenus`, `postes_reconnus`.
+- Vient de : R10, R12, R462, R463 (lignes ajoutées ou complétées le 14/12/2026, étude de la partie 1) ; « Comptes et équipe », « Inscription et vérification de la société », « E-mails, journal d'audit, téléchargements, fichiers reçus », « Caisse et clôtures » (« Seules s'effacent ») ; tables `journal_audit`, `users`, `demandes_inscription`, `verifications_societe`, `codes_confirmation`, `pieces_verification`, `echanges_interfaces`, `acceptations_conditions`, `doubles_authentifications`, `codes_de_secours`, `appareils_retenus`, `postes_reconnus`.
 
 **PC5 · D'où viennent les données**
 - Phrase : « Certaines données ne viennent pas de vous :
   - le répertoire Sirene de l'INSEE et le registre national des entreprises de l'INPI, deux sources publiques, donnent l'identité de l'entreprise, le nom et la qualité de son représentant légal et l'adresse de son siège ;
   - votre société nous donne votre nom quand elle vous ouvre un compte, et le nom et l'adresse professionnelle de son expert-comptable quand elle lui en ouvre un. »
 - Source : RGPD, art. 14, § 1, d, et § 2, f [S1].
-- Vient de : `inscription-et-verification.md` (« Courrier recommandé »), `comptes-et-equipe.md`.
+- Vient de : « Inscription et vérification de la société » (« Courrier recommandé »), « Comptes et équipe ».
 
 **PC6 · Qui reçoit les données**
 - Phrase : « Vos données ne sont ni vendues ni louées. Les reçoivent, chacun pour sa part :
@@ -135,12 +135,12 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
   - La Poste, qui imprime, achemine et remet le courrier recommandé (nom et adresse du destinataire, contenu du courrier) ;
   - l'INSEE et l'INPI, que PILIQI interroge avec le SIREN saisi. »
 - Source : RGPD, art. 13, § 1, e [S1].
-- Vient de : `inscription-et-verification.md` (« Chaque fournisseur externe… est derrière une interface »), `outillage.md` (hébergeur et services extérieurs soumis à l'éditeur).
+- Vient de : « Inscription et vérification de la société » (« Chaque fournisseur externe… est derrière une interface »), « Outillage » (hébergeur et services extérieurs soumis à l'éditeur).
 
 **PC7 · Où sont les données**
 - Phrase : « PILIQI et ses sauvegardes sont hébergés en France, chez Scaleway. [Prestataire d'envoi des e-mails : son pays ; s'il est hors de l'Union européenne, les garanties qui encadrent le transfert et le moyen d'en obtenir une copie.] »
 - Source : RGPD, art. 13, § 1, f [S1].
-- Vient de : `outillage.md` (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »).
+- Vient de : « Outillage » (« hébergement en France, chez Scaleway (Scaleway SAS, Paris), pour les données comme pour les sauvegardes »).
 
 **PC8 · Ce qui est obligatoire**
 - Phrase : « Pour inscrire votre société, il faut :
@@ -150,12 +150,12 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 
   Sans eux, l'inscription n'est pas possible. L'adresse de contact d'un membre est facultative. »
 - Source : RGPD, art. 13, § 2, e [S1].
-- Vient de : `inscription-et-verification.md` (« Une société s'inscrit avec son SIREN… rien de plus »), `comptes-et-equipe.md`.
+- Vient de : « Inscription et vérification de la société » (« Une société s'inscrit avec son SIREN… rien de plus »), « Comptes et équipe ».
 
 **PC9 · Aucune décision automatisée sur une personne**
 - Phrase : « PILIQI refuse l'inscription de deux catégories d'entreprises, d'après leur catégorie juridique lue au répertoire Sirene : les personnes morales de droit public soumises au droit administratif, et les assujettis uniques à la TVA. Ce refus vise l'entreprise, jamais une personne : aucune décision fondée sur un traitement automatisé ne vous vise au sens de l'article 22 du RGPD. »
 - Source : RGPD, art. 13, § 2, f, et art. 22 [S1].
-- Vient de : `inscription-et-verification.md` (« Refus à l'inscription… »).
+- Vient de : « Inscription et vérification de la société » (« Refus à l'inscription… »).
 
 **PC10 · Vos droits**
 - Phrase : « Vous pouvez demander l'accès à vos données, leur rectification et leur effacement. Vous pouvez aussi demander la limitation de leur traitement, et vous opposer, pour des raisons tenant à votre situation, à un traitement fondé sur notre intérêt légitime. Vous pouvez enfin recevoir, dans un format lisible par une machine, les données que vous nous avez fournies pour le contrat. Écrivez à [adresse e-mail] ou à [adresse postale]. Nous répondons dans le mois ; si la demande est complexe ou si les demandes sont nombreuses, ce délai peut être prolongé de deux mois, et nous vous le disons dans le premier mois. »
@@ -165,7 +165,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **PC11 · Ce que l'effacement ne touche pas**
 - Phrase : « Certaines données ne peuvent pas être effacées tant que la loi oblige à les garder, par exemple les documents de vente et le journal de la caisse sécurisée, ni la preuve d'un contrat en cours. »
 - Source : RGPD, art. 6, § 1, c, et art. 17 (dont les exceptions de son § 3, à relire) [S1].
-- Vient de : R10 ; `caisse-et-clotures.md` (conservation de 10 ans).
+- Vient de : R10 ; « Caisse et clôtures » (conservation de 10 ans).
 
 **PC12 · La réclamation**
 - Phrase : « Vous pouvez adresser une réclamation à la CNIL, sur www.cnil.fr. »
@@ -181,13 +181,13 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
   Les échanges avec PILIQI sont chiffrés, les données le sont aussi sur ses serveurs, et les pièces déposées pour la vérification le sont à part. »
 - Source : RGPD, art. 32, § 1 [S1] ; CNIL, délibération n° 2022-100, § 37, 42 et 43 [S2] ; délibération n° 2025-019 [S3].
 - Vient de :
-  - `comptes-et-equipe.md` (« Les essais de connexion manqués… », « À chaque connexion… », « Double authentification », « Liens envoyés par e-mail », « Mot de passe choisi… ») ;
+  - « Comptes et équipe » (« Les essais de connexion manqués… », « À chaque connexion… », « Double authentification », « Liens envoyés par e-mail », « Mot de passe choisi… ») ;
   - R7 et son complément, R8, R9 ;
-  - `outillage.md` (« TLS 1.2 au moins en transit, AES-256 au repos ») ;
-  - `inscription-et-verification.md` (pièces chiffrées).
+  - « Outillage » (« TLS 1.2 au moins en transit, AES-256 au repos ») ;
+  - « Inscription et vérification de la société » (pièces chiffrées).
 - Si l'éditeur répond Q1 par a, remplacer « proposée à chaque compte » par « obligatoire pour le propriétaire et les administrateurs, proposée aux autres comptes ».
 - Si l'éditeur répond Q6 par a, ajouter après la première phrase : « Un mot de passe trop courant ou connu des fuites de données est refusé. »
-- Une fois la règle écrite dans `comptes-et-equipe.md`, ajouter : « Changer votre mot de passe ferme vos autres sessions. » Le code le fait déjà (`app/Domain/Tenancy/Actions/ChangerSonMotDePasseAction.php`), mais aucune règle ne le dit encore : rattacher à M16.
+- Une fois la règle écrite dans « Comptes et équipe », ajouter : « Changer votre mot de passe ferme vos autres sessions. » Le code le fait déjà (`app/Domain/Tenancy/Actions/ChangerSonMotDePasseAction.php`), mais aucune règle ne le dit encore : rattacher à M16.
 
 **PC14 · Appareils connectés et journal des connexions (Conditionnel : Q3, option a)**
 - Phrase : « Votre profil montre les appareils connectés à votre compte et vos 20 dernières connexions. Vous pouvez déconnecter un appareil, ou tous les autres. »
@@ -197,7 +197,7 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **PC15 · Alertes de sécurité (Conditionnel : Q4, option a)**
 - Phrase : « Un e-mail vous prévient d'une connexion depuis un appareil jamais vu, d'un mot de passe changé, d'une double authentification désactivée ou de nouveaux codes de secours. »
 - Source : RGPD, art. 32 [S1] ; CNIL, délibération n° 2022-100, § 55 (notification d'un changement de canal, déjà décidée) [S2].
-- Vient de : `comptes-et-equipe.md` (« l'ancienne est prévenue »).
+- Vient de : « Comptes et équipe » (« l'ancienne est prévenue »).
 
 **PC16 · Violation de données**
 - Phrase : « Si une violation de vos données présente un risque élevé pour vous, nous vous en informons dans les meilleurs délais. »
@@ -211,12 +211,12 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
   Ces données sont transmises à La Poste pour acheminer ce courrier. Elles sont gardées le temps de la relation puis 5 ans, ou 5 ans après la clôture d'une inscription non validée.
   Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, et adresser une réclamation à la CNIL. Écrivez à [adresse e-mail] ; la politique de confidentialité est sur [adresse du site]. »
 - Source : RGPD, art. 14, § 1, § 2 et § 3, b [S1].
-- Vient de : `inscription-et-verification.md` (« Courrier recommandé »), R10, R12 ; tables `verifications_societe`, `echanges_interfaces`.
+- Vient de : « Inscription et vérification de la société » (« Courrier recommandé »), R10, R12 ; tables `verifications_societe`, `echanges_interfaces`.
 
 **PC18 · Les comptes ouverts par la société**
 - Phrase : « Si votre société vous a ouvert un compte, elle nous a donné votre nom ; pour un expert-comptable de la société, aussi son adresse professionnelle. Nous les utilisons pour gérer votre accès et sa sécurité, et votre nom reste attaché aux documents que vous faites. »
 - Source : RGPD, art. 14, § 1, d, et § 2, f [S1].
-- Vient de : `comptes-et-equipe.md` (« Premier mot de passe », « L'historique garde le nom… »).
+- Vient de : « Comptes et équipe » (« Premier mot de passe », « L'historique garde le nom… »).
 
 #### 9.3 Conditions générales d'utilisation
 
@@ -228,12 +228,12 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
   4. vous confirmez : la société est créée, un e-mail en accuse réception, et un courrier recommandé part à son représentant légal, à l'adresse officielle du siège ;
   5. la saisie du code de ce courrier, valable 30 jours, valide la société. »
 - Source : Code civil, art. 1127-1, 1° (dérogeable entre professionnels, appliqué quand même), et art. 1127-2 [S8].
-- Vient de : `comptes-et-equipe.md` (« Inscription d'une société »), `inscription-et-verification.md`, R6.
+- Vient de : « Comptes et équipe » (« Inscription d'une société »), « Inscription et vérification de la société », R6.
 
 **CG2 · Corriger avant de confirmer**
 - Phrase : « Avant la création de la société, le récapitulatif vous permet de revoir et de corriger chaque donnée. »
 - Source : Code civil, art. 1127-1, 2°, et art. 1127-2 [S8].
-- Vient de : `comptes-et-equipe.md` (« Avant le bouton qui crée la société, un récapitulatif… »), R6.
+- Vient de : « Comptes et équipe » (« Avant le bouton qui crée la société, un récapitulatif… »), R6.
 
 **CG3 · Langue du contrat**
 - Phrase : « Le contrat est conclu en français. »
@@ -253,27 +253,27 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **CG6 · L'accusé de réception**
 - Phrase : « Aussitôt la société créée, un e-mail en accuse réception : société créée, courrier parti, lien de la page « Vérification », avec la version des conditions acceptée. »
 - Source : Code civil, art. 1127-2 [S8].
-- Vient de : `comptes-et-equipe.md` (« aussitôt après, un e-mail en accuse réception »), R6, R11.
+- Vient de : « Comptes et équipe » (« aussitôt après, un e-mail en accuse réception »), R6, R11.
 
 **CG7 · La déclaration**
 - Phrase : « En cochant « Je déclare agir pour cette entreprise », vous déclarez agir pour elle ; seule la saisie du code du courrier recommandé en fait la preuve. »
 - Source : —.
-- Vient de : `comptes-et-equipe.md` (« simple déclaration dont la preuve reste le courrier recommandé »).
+- Vient de : « Comptes et équipe » (« simple déclaration dont la preuve reste le courrier recommandé »).
 
 **CG8 · Avant la validation**
 - Phrase : « Avant la validation par le code du courrier, aucune opération commerciale réelle n'est possible : ni ticket, ni facture, ni avoir, ni paiement, ni devis numéroté, ni PDF d'un document, ni e-mail à un client, ni transmission. Votre société se configure. »
 - Source : —.
-- Vient de : `inscription-et-verification.md` (« Avant la validation… »).
+- Vient de : « Inscription et vérification de la société » (« Avant la validation… »).
 
 **CG9 · Le code saisi par une autre personne**
 - Phrase : « La personne qui saisit le code devient propriétaire. Si ce n'est pas la personne inscrite, tous les comptes créés avant sont retirés de la société. »
 - Source : —.
-- Vient de : `inscription-et-verification.md` (« Propriétaire »).
+- Vient de : « Inscription et vérification de la société » (« Propriétaire »).
 
 **CG10 · La clôture sans code**
 - Phrase : « Sans saisie du code dans les 30 jours qui suivent le dernier courrier, l'inscription est close et le SIREN libéré. L'adresse du propriétaire cesse alors d'être une adresse de connexion. »
 - Source : —.
-- Vient de : `inscription-et-verification.md` (« Clôture de l'inscription »).
+- Vient de : « Inscription et vérification de la société » (« Clôture de l'inscription »).
 
 **CG11 · Une nouvelle version**
 - Phrase : « Une nouvelle version de ces conditions est présentée au propriétaire à sa connexion ; tant qu'il ne l'a pas acceptée, la version précédente s'applique. [Ce que devient un refus : à écrire par l'éditeur.] »
@@ -288,14 +288,14 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 **CG13 · Les comptes de l'équipe**
 - Phrase : « Chaque personne a son propre compte et garde son mot de passe pour elle. Le premier mot de passe d'un compte créé par la société est son identifiant, remis en main propre : il ne sert que depuis un poste reconnu de l'établissement, jusqu'à ce que la personne choisisse le sien. L'expert-comptable de la société choisit le sien par un lien envoyé à son adresse professionnelle. »
 - Source : CNIL, délibération n° 2022-100, § 33 et 34 [S2].
-- Vient de : `comptes-et-equipe.md` (« Premier mot de passe »).
+- Vient de : « Comptes et équipe » (« Premier mot de passe »).
 
 #### 9.4 Cookies et traceurs
 
 **CT0 · Le principe**
 - Phrase : « PILIQI ne pose que des témoins nécessaires à la connexion et à sa sécurité. La loi les dispense de votre consentement : PILIQI n'affiche donc pas de bandeau. Il ne pose aucun témoin de mesure d'audience ni de publicité, et aucune de ses pages ne charge de contenu d'un autre site. »
 - Source : loi n° 78-17, art. 82 [S6] ; CNIL, lignes directrices (délibération n° 2020-091) et questions-réponses n° 16 à 18 [S4].
-- Vient de : R13 ; `ecrans.md` (pas de site tiers) ; `demonstration.md` (sans traceur).
+- Vient de : R13 ; « Écrans » (pas de site tiers) ; « Démonstration : la maquette, réservée aux sociétés inscrites » (sans traceur).
 
 **CT1 à CT6 · Les témoins, en tableau** (nom, à quoi il sert, durée, quand il est posé)
 
@@ -309,10 +309,10 @@ Notes de l'étude de complétude du module 2 (09/12/2026). Les questions Q1 à Q
 | CT6 | [nom du témoin de l'appareil de confiance] | Retient votre choix de ne plus saisir le code de la double authentification sur cet appareil | 30 jours | Seulement si vous cochez « Ne plus demander le code sur cet appareil pendant 30 jours » |
 
 - Source : loi n° 78-17, art. 82 [S6] ; CNIL, traceurs d'authentification et de sécurité de l'authentification exemptés, avec une information recommandée (questions-réponses n° 16 à 18) [S4].
-- Vient de : `comptes-et-equipe.md` (« Se souvenir de moi », « Ne plus demander le code… », postes reconnus) ; `app/Domain/Tenancy/Services/PostesConnus.php` (témoin `postes_connus`, un an) ; R8, R13 ; table `appareils_retenus`.
+- Vient de : « Comptes et équipe » (« Se souvenir de moi », « Ne plus demander le code… », postes reconnus) ; `app/Domain/Tenancy/Services/PostesConnus.php` (témoin `postes_connus`, un an) ; R8, R13 ; table `appareils_retenus`.
 - À noter :
   - le témoin « Rester connecté » de Laravel dure par défaut bien plus de 30 jours ; sa durée doit être fixée à celle que Q5 retient ;
   - `postes_reconnus` est posé par `Cookie::forever` (`app/Domain/Tenancy/Services/PostesReconnus.php`), soit 5 ans : une durée bornée, par exemple 13 mois renouvelés à chaque connexion, se dit mieux sur la page ;
   - les noms en `__Host-` sont ceux de la production (`config/session.php`) ;
-  - l'écran accepté dit « Rester connecté », la règle « Se souvenir de moi » (`comptes-et-equipe.md`) : c'est la même case, et la page reprend le mot de l'écran ;
-  - la démonstration, réservée aux sociétés inscrites, ne pose aucun témoin (`demonstration.md`).
+  - l'écran accepté dit « Rester connecté », la règle « Se souvenir de moi » (« Comptes et équipe ») : c'est la même case, et la page reprend le mot de l'écran ;
+  - la démonstration, réservée aux sociétés inscrites, ne pose aucun témoin (« Démonstration : la maquette, réservée aux sociétés inscrites »).

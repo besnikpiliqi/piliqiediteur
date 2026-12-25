@@ -4,7 +4,7 @@
 - Partie : societe/fournisseurs
 - Reprend : nouvelle
 - Rôle : ligne lue dans un fichier de fournisseurs, avec son contrôle et son choix dans l'aperçu.
-- Règles : catalogue.md:76-78, emails-audit-fichiers.md:92, conservation-et-effacements.md:26, vitesse-et-tables-de-totaux.md:60
+- Règles : CAT76-78, EAF92, CSE26, VIT60
 - Droits : ajouter, modifier (statut, choisie, raison)
 - Formulaire : choisie
 - Conservation : la ligne reste avec son rang et sa raison ; ses valeurs s'effacent avec le fichier, trente jours après la fin de l'import

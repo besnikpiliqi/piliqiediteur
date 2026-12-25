@@ -1,10 +1,10 @@
 # equipes_dossier
 
 - Niveau : Cabinet
-- Partie : cabinet/equipe
+- Partie : cabinet/membres-et-equipes
 - Reprend : `database/migrations/2026_10_02_100025_create_clients_confies_table.php` (`clients_confies`)
 - Rôle : les rôles d'un compte du cabinet dans un dossier, une ligne par période ; un changement clôt la ligne et en ouvre une autre. Le comptable déclaré et ses membres n'y sont pas : ce sont des comptes de la société.
-- Règles : equipe-du-cabinet.md:15,16,21,25-27,47,48,54,56,57,62,72,74, cabinets.md:38,40,65, isolation-et-lectures.md:49, vitesse-et-tables-de-totaux.md:40, demandes-repetees.md:25
+- Règles : EQC15,16,21,25-27,47,48,54,56,57,62,72,74, CAB38,40,65, ISO49, VIT40, DRE25
 - Droits : ajouter, modifier (retire_le, retire_par_id, retire_par_nom)
 - Formulaire : role, gestionnaire_paie, juriste
 - Conservation : dix ans, sans purge, même après la fin du lien ou le retrait du membre ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements

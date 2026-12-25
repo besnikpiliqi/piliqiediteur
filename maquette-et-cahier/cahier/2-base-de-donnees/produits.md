@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : `database/migrations/2026_10_02_200003_create_produits_table.php`
 - Rôle : fiche d'un produit acheté pour la revente, d'un article fabriqué ou préparé par l'entreprise, ou d'un objet d'occasion, avec son prix, son stock et son coût moyen.
-- Règles : catalogue.md:36-43,47-54,70-74,81, achats-et-stock.md:22,37-42,54-64,67,74-76,112, livre-de-police-et-occasion.md:72-77,84, prix-et-tva.md:23,29-37,52-60,66,134,139, societe-et-etablissements.md:83, vitesse-et-tables-de-totaux.md:57,59,60, tableau-de-bord.md:21,31
+- Règles : CAT36-43,47-54,70-74,81, ACS22,37-42,54-64,67,74-76,112, LDP72-77,84, PTV23,29-37,52-60,66,134,139, SOC83, VIT57,59,60, TDB21,31
 - Droits : ajouter, modifier (code_barres, nom, taille, couleur, categorie_id, modele_id, unite_id, quantite_nette, unite_mesure, fournisseur_id, prix_vente_ttc, prix_a_revoir, taux_tva, taux_tva_sur_place, menu, composants_noms, composants_prix_ttc, composants_taux, composants_taux_sur_place, eco_contribution, copie_privee, garantie_legale, denree_alimentaire, prix_impose, pain_ou_riz, premiere_necessite, operation_metier, regime_tva, renove_motif, en_depot, etat_registre, suivi_stock, seuil_alerte, cout_dernier_achat_ht, dernier_comptage_le, derniere_vente_le, archive_le)
 - Formulaire : reference, code_barres, nom, taille, couleur, categorie_id, modele_id, unite_id, quantite_nette, unite_mesure, prix_vente_ttc, taux_tva, taux_tva_sur_place, menu, composants_noms, composants_prix_ttc, composants_taux, composants_taux_sur_place, eco_contribution, copie_privee, garantie_legale, denree_alimentaire, prix_impose, pain_ou_riz, premiere_necessite, operation_metier, renove_motif, suivi_stock, seuil_alerte
 - Conservation : jamais supprimé

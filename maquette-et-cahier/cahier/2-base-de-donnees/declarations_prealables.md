@@ -4,7 +4,7 @@
 - Partie : societe/stock-et-occasions
 - Reprend : nouvelle
 - Rôle : déclaration préalable de la société à la préfecture, avec son récépissé, exigée avant d'ouvrir un premier livre de police ; un nouveau récépissé remplace l'ancien, qui reste dans l'historique.
-- Règles : livre-de-police-et-occasion.md:16,19,25, comptes-et-equipe.md:62, place-des-documents.md:14, emails-audit-fichiers.md:93
+- Règles : LDP16,19,25, CEQ62, PLD14, EAF93
 - Droits : ajouter, modifier (nom_fichier, format, taille, empreinte, chemin, chemin_affichage, remplacee_le)
 - Formulaire : numero_recepisse, date_recepisse, prefecture
 - Conservation : dix ans, sans effacement

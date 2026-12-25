@@ -4,7 +4,7 @@
 - Partie : societe/tenue-de-l-exercice
 - Reprend : nouvelle
 - Rôle : cumuls d'un jour des ventes et des recettes d'une entreprise individuelle, au régime micro comme au réel, que l'année civile additionne et compare aux plafonds du régime micro.
-- Règles : regime-micro-et-reel.md:14-20,33, tva-exigible-et-regimes.md:45, tva-sur-la-marge.md:30, vitesse-et-tables-de-totaux.md:16-19, developpement.md:55
+- Règles : RMR14-20,33, TEX45, TVM30, VIT16-19, DEV55
 - Droits : ajouter, modifier (ventes_ht, services_ht, meubles_ht, recettes_ht)
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

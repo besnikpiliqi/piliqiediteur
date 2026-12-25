@@ -4,7 +4,7 @@
 - Partie : etablissement/produits
 - Reprend : `database/migrations/2026_10_02_200004_create_mouvements_stock_table.php`
 - Rôle : grand livre du stock : chaque entrée, sortie ou correction de coût d'un produit, le document qui la justifie, et la quantité, la valeur et le coût moyen du produit après elle.
-- Règles : achats-et-stock.md:50,54-65,76,78,82-88,92,100,101, livre-de-police-et-occasion.md:72,73,83-87, isolation-cabinets.md:26, vitesse-et-tables-de-totaux.md:30,53,56
+- Règles : ACS50,54-65,76,78,82-88,92,100,101, LDP72,73,83-87, ISC26, VIT30,53,56
 - Droits : ajout seul
 - Formulaire : aucune
 - Conservation : dix ans, sans effacement

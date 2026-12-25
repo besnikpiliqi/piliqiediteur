@@ -4,7 +4,7 @@
 - Partie : etablissement/taxe-de-sejour
 - Reprend : nouvelle
 - Rôle : période de perception de la taxe de séjour au profit d'une commune, avec ses totaux par taxe, son état et son reversement.
-- Règles : hebergement-chantiers-location.md:34,44-49, territoires-et-ventes-hors-de-france.md:41, tableau-de-bord.md:38, demandes-repetees.md:17
+- Règles : HCL34,44-49, TER41, TDB38, DRE17
 - Droits : ajouter, modifier (reverser_avant, part_communale, departementale, idf_grands_projets, idf_mobilites, lignes_nouvelles, etabli_le, reverse_le, reverse_montant, reverse_reference, beneficiaire, interet_retard)
 - Formulaire : reverse_le, reverse_montant, reverse_reference, beneficiaire, interet_retard
 - Conservation : dix ans, sans effacement

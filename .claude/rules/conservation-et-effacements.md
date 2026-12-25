@@ -26,7 +26,7 @@ Suite de « Caisse et clôtures » (`caisse-et-clotures.md`), partagée le 19/12
       - le fichier d'un import (clients, services, articles fabriqués, fournisseurs, inventaire d'ouverture), trente jours après l'abandon ou l'application de l'import, hors celui d'un inventaire d'ouverture appliqué ; restent son nom, son empreinte, ses comptes et le rapport des refus sans le contenu des lignes ; la tâche planifiée qui efface filtre explicitement par établissement, ou par société pour un import de fournisseurs, et s'inscrit au journal des événements (RGPD, art. 5, 1, c et e) (décision de Claude) ;
       - les téléchargements des documents par période et leur fichier (7 jours après leur demande), ou plus tôt, dès qu'un retrait des droits de qui l'a préparé les rend caducs (voir « E-mails, journal d'audit, téléchargements, fichiers reçus ») (retrait : décision de Claude) ;
       - l'export du journal d'audit et son fichier, 7 jours après sa demande, ou plus tôt quand qui l'a préparé n'est plus propriétaire (décision de Claude) ;
-      - les demandes d'inscription non confirmées ;
+      - les demandes d'inscription non confirmées et, 30 jours après leur clôture, les essais gratuits jamais abonnés ;
       - les invitations d'un cabinet, acceptées ou non, 48 heures après leur fin, et 7 jours après pour une invitation refusée ; une demande de lien refusée, retirée ou expirée, 7 jours après sa fin (l'acceptation et le refus restent prouvés au journal d'audit) (demande de lien : décision de Claude, option recommandée) ;
       - les entrées d'audit de gestion des accès (après 5 ans) ;
       - les entrées d'audit de connexion (après 1 an) (décision de Claude, option recommandée) ;

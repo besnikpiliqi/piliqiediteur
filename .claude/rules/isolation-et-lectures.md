@@ -89,7 +89,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 Ces règles ont la priorité du protocole de rigueur.
 
 - Les unicités voulues dans tout le logiciel (SIREN, SIRET réservé, identifiant de connexion, adresse e-mail de connexion d'un propriétaire, identifiant d'un compte Stripe encore connecté à PILIQI) ne se révèlent à un tiers par aucun écran ni aucun message, hors les quatre exceptions suivantes :
-  - Le refus d'inscrire un SIREN déjà pris, qui ne dit rien d'autre.
+  - Le refus d'inscrire un SIREN déjà pris, à l'inscription ou à « S'abonner », qui ne dit rien d'autre.
   - À l'invitation d'un cabinet d'expertise comptable, le fait que le SIREN invité est déjà inscrit, appris par ce cabinet et par la personne qui reçoit le lien de sa demande de rattachement, sans rien d'autre de la société tant que son propriétaire n'a pas accepté.
   - À cette même invitation, quand ce SIREN est celui d'une société inscrite comme cabinet d'expertise comptable, à la place, le refus de l'inviter (« Ce SIREN ne peut pas être invité par votre cabinet. »), qui apprend au cabinet qui invite que ce SIREN est celui d'un cabinet inscrit, et rien d'autre (le code d'activité 69.20Y ou 69.20Z de toute entreprise est public au répertoire Sirene).
   - À la déclaration de l'expert-comptable d'une société, le seul fait que le SIREN déclaré est celui d'un cabinet vérifié, que la recherche des cabinets montre déjà, jamais celui d'un cabinet inscrit qui ne l'est pas.

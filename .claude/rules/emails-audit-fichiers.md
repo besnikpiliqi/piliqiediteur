@@ -107,7 +107,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Durées de conservation de l'inscription, de la vérification et de la connexion (décision de Claude ; RGPD, art. 5, § 1, e) : au bout de sa durée, chaque donnée s'efface, ou s'anonymise quand un document gardé par la loi la cite.
   - Demande d'inscription non suivie (adresse, données saisies, empreinte du mot de passe, adresse IP) : 30 jours après la fin de validité de son lien ; suivie : 30 jours après la création de la société.
-  - Inscription close sans validation (compte, adresse, empreinte du mot de passe, acceptation des conditions, courriers, avis de réception, réponses retenues des registres) : 5 ans après la clôture, l'identifiant restant réservé.
+  - Inscription close sans validation (compte, adresse, empreinte du mot de passe, acceptation des conditions, courriers, avis de réception, réponses retenues des registres) : 5 ans après la clôture, ou 30 jours pour un essai gratuit jamais abonné, l'identifiant restant réservé.
   - Société validée : preuves de la vérification (courrier, avis de réception, code saisi, par qui et quand) et acceptations des conditions, toute la relation puis 5 ans après sa fin.
   - Empreinte d'un code du courrier, lien envoyé par e-mail : jusqu'à son usage, son remplacement ou son expiration, puis 30 jours ; le journal d'audit garde l'événement.
   - Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éditeur, 30 jours au plus après le dépôt (décision de Claude, option recommandée).

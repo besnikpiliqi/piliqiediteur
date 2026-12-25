@@ -45,7 +45,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
 | Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
 | Activités de l'établissement et limites connues, suite de « Société et établissements » | `activites-et-limites.md` |
-| Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
+| Inscription et vérification de la société : essai gratuit de quatorze jours, courrier recommandé à l'abonnement, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
 | Cabinets d'expertise comptable et expert-comptable déclaré, PILIQI gratuit, sans condition ni limite, hors la commission de chaque paiement en ligne, ce que voit un cabinet (seules les fonctions qui lui servent, jamais de caisse) | `cabinets.md` |
 | Cabinets d'expertise comptable, suite : seulement ses clients liés et leur garde, invitation d'un client et sa page, causes, messages et effets de la fin d'un lien, départ d'un cabinet (« Quitter PILIQI »), tests | `cabinets-suite.md` |
 | Le cabinet hors des établissements de son client, suite de « Cabinets d'expertise comptable » | `cabinet-hors-des-etablissements.md` |

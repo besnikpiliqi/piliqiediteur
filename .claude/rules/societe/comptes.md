@@ -46,8 +46,8 @@ Comptes de la société : création, rôles, autorisations, suspension, retrait 
 | Annuler la transmission | T9 | Annule la proposition en attente. | `transmissions_propriete` | CEQ104 |
 | Renvoyer le lien | T9 | Renvoie à la même adresse un lien neuf, valable jusqu’à la même heure. | `transmissions_propriete` | CEQ104 |
 | Enregistrer (dirigeant non salarié) | E21.2 | Déclare qu’un compte est dirigeant non salarié, ou ne l’est plus : ses notes de frais vont au compte des dirigeants. | `users` | CPT49, CPT50 |
-| Réintégrer | E21.2 | Réintègre un compte retiré, dans la limite des comptes de l’abonnement. | `users` | CEQ75, CEQ86 |
-| Réactiver | E21.2 | Réactive un compte suspendu, dans la limite des comptes de l’abonnement. | `users` | CEQ86 |
+| Réintégrer | E21.2 | Réintègre un compte retiré, qui compte de nouveau dans l’abonnement. | `users` | CEQ75, CEQ86, AFO38 |
+| Réactiver | E21.2 | Réactive un compte suspendu. | `users` | CEQ86, AFO38 |
 
 ### Sans effet
 

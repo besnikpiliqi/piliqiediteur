@@ -11,7 +11,7 @@ paths:
 
 # Aide du logiciel
 
-La page « Aide et contact » de l’espace de la société et du panneau d’un établissement (N26.22) : comment se servir de PILIQI, page par page, avec les questions qu’un client se pose et leurs réponses, une recherche faite dans le navigateur et, au pied, « Écrire à l’éditeur ». L’aide publique, pour qui n’est pas encore inscrit ou ne peut plus entrer, est dans `site-public/aide` ; le menu du compte qui ouvre cette page, dans `commun/menu-du-compte`.
+La page « Aide et contact » de l’espace de la société et du panneau d’un établissement (N26.23) : comment se servir de PILIQI, page par page, avec les questions qu’un client se pose et leurs réponses, une recherche faite dans le navigateur et, au pied, « Écrire à l’éditeur ». L’aide publique, pour qui n’est pas encore inscrit ou ne peut plus entrer, est dans `site-public/aide` ; le menu du compte qui ouvre cette page, dans `commun/menu-du-compte`.
 
 ## Boutons qui l’ouvrent
 
@@ -27,14 +27,14 @@ La page « Aide et contact » de l’espace de la société et du panneau d’un
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| N26.22 | Attend l’écran | Que voulez-vous faire ? ; Questions fréquentes ; Vous étiez sur « … » ; une carte par page du menu ; les réponses d’une page ; les réponses d’une recherche ; Aucune réponse ; Vous ne trouvez pas ? |
+| N26.23 | Attend l’écran | Que voulez-vous faire ? ; Questions fréquentes ; Vous étiez sur « … » ; une carte par page du menu ; les réponses d’une page ; les réponses d’une recherche ; Aucune réponse ; Vous ne trouvez pas ? |
 
 ## Boutons qui ouvrent
 
-- « Un mot ou une question » (N26.22) : la recherche, sur place
-- « Voir les réponses », la carte d’une page, « Toutes les pages », une question (N26.22) : sur place
-- « Ouvrir « … » » (N26.22) : la page du logiciel dont parle la réponse
-- « Écrire à l’éditeur » (N26.22) : la messagerie de l’appareil
+- « Un mot ou une question » (N26.23) : la recherche, sur place
+- « Voir les réponses », la carte d’une page, « Toutes les pages », une question (N26.23) : sur place
+- « Ouvrir « … » » (N26.23) : la page du logiciel dont parle la réponse
+- « Écrire à l’éditeur » (N26.23) : la messagerie de l’appareil
 
 ## Tables
 

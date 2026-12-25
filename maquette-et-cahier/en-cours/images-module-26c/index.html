@@ -1,160 +1,25 @@
 <!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Défauts de fond · six pages</title>
-<style>
-:root{
-  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
-  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
-  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
-    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
-    --ombre:0 0 0 1px rgba(255,255,255,.08);
-  }
-}
-:root[data-theme="dark"]{
-  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
-  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
-  --ombre:0 0 0 1px rgba(255,255,255,.08);
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
-h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
-.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
-.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
-.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
-.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
-.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
-.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
-.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
-.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
-.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
-.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
-.espace--public{background:var(--trait);color:var(--texte)}
-.espace--societe{background:var(--accent-fond);color:var(--accent)}
-.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
-.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
-.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
-.ecran p a{color:var(--texte)}
-code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
-.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
-figure{margin:0;min-width:0}
-.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
-.cadre img{display:block;width:100%;height:auto}
-figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
-@media (max-width:760px){
-  .grille{grid-template-columns:minmax(0,1fr)}
-  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
-.sommaire__groupe a{display:none}
-.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
-.depart h4{margin:0 0 10px;font-size:15px}
-
-/* liens en sombre : bleu 300 au lieu du bleu du navigateur (#0000EE), sous le contraste AA sur le fond sombre (ecrans.md l. 64 ; passe C du plan V) */
-@media (prefers-color-scheme:dark){a{color:#93C5FD}}
-</style>
-</head>
-<body>
-<main class="page">
-  <h1>Défauts de fond · six pages corrigées</h1>
-  <p class="chapeau">6 pages, 24 images au facteur 2 (modes clair et sombre, 1&nbsp;280&nbsp;px et 390&nbsp;px), plus leurs 24 images « Tel qu’il est ». Les pages sont corrigées sur place dans le dossier de leur partie ; ce dossier garde une copie de chacune avec son avant. Le détail et les règles citées sont dans <code>LISEZMOI.md</code>.</p>
-  <ul class="sommaire">
-    <li class="sommaire__groupe">Corrections proposées</li>
-    <li><a href="#E18.3-remunerations-correction-acces">E18.3 · Rémunérations · correction de l’accès</a></li>
-    <li><a href="#E18.3-remunerations-atelier-morel">E18.3 · Rémunérations d’Atelier Morel</a></li>
-    <li><a href="#E18.3-remunerations-pieces-et-dsn">E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN</a></li>
-    <li><a href="#N20.2-piece-introuvable">N20.2 · Pièce d’un achat · page introuvable</a></li>
-    <li><a href="#N20.3-fournisseur-introuvable">N20.3 · Fiche d’un fournisseur · page introuvable</a></li>
-    <li><a href="#N21.3-demande-introuvable">N21.3 · Demande · page introuvable</a></li>
-  </ul>
-<h2 class="groupe">Corrections proposées</h2>
-  <p class="groupe__chapeau">Pages dont le fond ne suivait plus les règles : l’accès à « Rémunérations » (l. 66 de comptes-et-equipe.md) et la page « Page introuvable. » (ecrans.md l. 71). La ligne « Changé » ou « Correction proposée » de la bande cite la règle. Chaque page se compare à son image « Tel qu’il est ».</p>
-  <section class="ecran" id="E18.3-remunerations-correction-acces">
-    <div class="ecran__tete"><h3>E18.3 · Rémunérations · correction de l’accès</h3><span class="fichier">E18.3-remunerations-correction-acces</span></div>
-    <p>Le compte montré n’est plus S. Renaud, propriétaire, mais N. Bernard, administrateur de tous les établissements de SAS Atelier Morel (déjà montré en E24.2), sans l’autorisation « Paie » : son menu, celui de l’administrateur de F1.1, sans « Journal d’audit », sans « Rémunérations » ni « Paie » sous « Mon cabinet », pied « Administrateur ». Lignes « Correction proposée » et « Changé » de la bande réécrites d’après la règle exacte. La page de refus devient « Cette page n’est pas ouverte à votre compte. » (écran de l’espace courant que ce compte n’a pas, modèle de N21.1, titre « Rémunérations », sans cadre) au lieu de « Page introuvable. ». <a href="E18.3-remunerations-correction-acces.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="E18.3-remunerations-correction-acces-clair-1280.webp" alt="Rémunérations · correction de l’accès, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-correction-acces-sombre-1280.webp" alt="Rémunérations · correction de l’accès, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E18.3-remunerations-correction-acces-clair-390.webp" alt="Rémunérations · correction de l’accès, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-correction-acces-sombre-390.webp" alt="Rémunérations · correction de l’accès, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-E18.3-remunerations-correction-acces"><h4>Tel qu’il est <a href="depart-E18.3-remunerations-correction-acces.html">Ouvrir la page</a> <span class="fichier">depart-E18.3-remunerations-correction-acces</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E18.3-remunerations-correction-acces-clair-1280.webp" alt="Rémunérations · correction de l’accès, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-correction-acces-sombre-1280.webp" alt="Rémunérations · correction de l’accès, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E18.3-remunerations-correction-acces-clair-390.webp" alt="Rémunérations · correction de l’accès, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-correction-acces-sombre-390.webp" alt="Rémunérations · correction de l’accès, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="E18.3-remunerations-atelier-morel">
-    <div class="ecran__tete"><h3>E18.3 · Rémunérations d’Atelier Morel</h3><span class="fichier">E18.3-remunerations-atelier-morel</span></div>
-    <p>Seule la ligne « Ajout » de la bande sur l’accès à la page est réécrite d’après la règle (l’administrateur qui a aussi « Paie », de tous les établissements ou d’une sélection pour ses seuls établissements employeurs). L’écran ne change pas. <a href="E18.3-remunerations-atelier-morel.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="E18.3-remunerations-atelier-morel-clair-1280.webp" alt="Rémunérations d’Atelier Morel, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-atelier-morel-sombre-1280.webp" alt="Rémunérations d’Atelier Morel, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E18.3-remunerations-atelier-morel-clair-390.webp" alt="Rémunérations d’Atelier Morel, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-atelier-morel-sombre-390.webp" alt="Rémunérations d’Atelier Morel, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-E18.3-remunerations-atelier-morel"><h4>Tel qu’il est <a href="depart-E18.3-remunerations-atelier-morel.html">Ouvrir la page</a> <span class="fichier">depart-E18.3-remunerations-atelier-morel</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E18.3-remunerations-atelier-morel-clair-1280.webp" alt="Rémunérations d’Atelier Morel, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-atelier-morel-sombre-1280.webp" alt="Rémunérations d’Atelier Morel, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E18.3-remunerations-atelier-morel-clair-390.webp" alt="Rémunérations d’Atelier Morel, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-atelier-morel-sombre-390.webp" alt="Rémunérations d’Atelier Morel, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="E18.3-remunerations-pieces-et-dsn">
-    <div class="ecran__tete"><h3>E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN</h3><span class="fichier">E18.3-remunerations-pieces-et-dsn</span></div>
-    <p>Même ligne de bande réécrite. L’écran ne change pas. <a href="E18.3-remunerations-pieces-et-dsn.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="E18.3-remunerations-pieces-et-dsn-clair-1280.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-pieces-et-dsn-sombre-1280.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E18.3-remunerations-pieces-et-dsn-clair-390.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E18.3-remunerations-pieces-et-dsn-sombre-390.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-E18.3-remunerations-pieces-et-dsn"><h4>Tel qu’il est <a href="depart-E18.3-remunerations-pieces-et-dsn.html">Ouvrir la page</a> <span class="fichier">depart-E18.3-remunerations-pieces-et-dsn</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E18.3-remunerations-pieces-et-dsn-clair-1280.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-pieces-et-dsn-sombre-1280.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E18.3-remunerations-pieces-et-dsn-clair-390.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-E18.3-remunerations-pieces-et-dsn-sombre-390.webp" alt="Rémunérations de Troc Multimédia · pièces de paie et DSN, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="N20.2-piece-introuvable">
-    <div class="ecran__tete"><h3>N20.2 · Pièce d’un achat · page introuvable</h3><span class="fichier">N20.2-piece-introuvable</span></div>
-    <p>« Pièce introuvable dans cet établissement. » devient la page « Page introuvable. » du panneau d’un établissement, celle de N23.7 (mêmes titre, phrase et aspect). Bande : ligne « Changé » ajoutée, message retiré de la ligne « Ajout » ; citation de la ligne « IL20.1 » corrigée (l. 22 et ecrans.md l. 45 au lieu d’isolation-et-lectures.md l. 61). <a href="N20.2-piece-introuvable.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N20.2-piece-introuvable-clair-1280.webp" alt="Pièce d’un achat · page introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N20.2-piece-introuvable-sombre-1280.webp" alt="Pièce d’un achat · page introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N20.2-piece-introuvable-clair-390.webp" alt="Pièce d’un achat · page introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N20.2-piece-introuvable-sombre-390.webp" alt="Pièce d’un achat · page introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-N20.2-piece-introuvable"><h4>Tel qu’il est <a href="depart-N20.2-piece-introuvable.html">Ouvrir la page</a> <span class="fichier">depart-N20.2-piece-introuvable</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N20.2-piece-introuvable-clair-1280.webp" alt="Pièce d’un achat · page introuvable, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-N20.2-piece-introuvable-sombre-1280.webp" alt="Pièce d’un achat · page introuvable, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N20.2-piece-introuvable-clair-390.webp" alt="Pièce d’un achat · page introuvable, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-N20.2-piece-introuvable-sombre-390.webp" alt="Pièce d’un achat · page introuvable, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="N20.3-fournisseur-introuvable">
-    <div class="ecran__tete"><h3>N20.3 · Fiche d’un fournisseur · page introuvable</h3><span class="fichier">N20.3-fournisseur-introuvable</span></div>
-    <p>« Fournisseur introuvable dans la société. » devient la page « Page introuvable. » de l’espace de la société, nue (sans cadre), la même partout. Bande : ligne « Changé » ajoutée, message retiré de la ligne « Ajout » ; citation de la ligne « IL20.1 » corrigée (l. 22 et 26 au lieu de l. 61). <a href="N20.3-fournisseur-introuvable.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N20.3-fournisseur-introuvable-clair-1280.webp" alt="Fiche d’un fournisseur · page introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N20.3-fournisseur-introuvable-sombre-1280.webp" alt="Fiche d’un fournisseur · page introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N20.3-fournisseur-introuvable-clair-390.webp" alt="Fiche d’un fournisseur · page introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N20.3-fournisseur-introuvable-sombre-390.webp" alt="Fiche d’un fournisseur · page introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-N20.3-fournisseur-introuvable"><h4>Tel qu’il est <a href="depart-N20.3-fournisseur-introuvable.html">Ouvrir la page</a> <span class="fichier">depart-N20.3-fournisseur-introuvable</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N20.3-fournisseur-introuvable-clair-1280.webp" alt="Fiche d’un fournisseur · page introuvable, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-N20.3-fournisseur-introuvable-sombre-1280.webp" alt="Fiche d’un fournisseur · page introuvable, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N20.3-fournisseur-introuvable-clair-390.webp" alt="Fiche d’un fournisseur · page introuvable, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-N20.3-fournisseur-introuvable-sombre-390.webp" alt="Fiche d’un fournisseur · page introuvable, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="N21.3-demande-introuvable">
-    <div class="ecran__tete"><h3>N21.3 · Demande · page introuvable</h3><span class="fichier">N21.3-demande-introuvable</span></div>
-    <p>« Demande introuvable dans la société. » devient la page « Page introuvable. » de l’espace de la société, nue (sans cadre), la même partout. Bande : ligne « Changé » ajoutée, message retiré de la ligne « Ajout ». <a href="N21.3-demande-introuvable.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N21.3-demande-introuvable-clair-1280.webp" alt="Demande · page introuvable, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21.3-demande-introuvable-sombre-1280.webp" alt="Demande · page introuvable, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N21.3-demande-introuvable-clair-390.webp" alt="Demande · page introuvable, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21.3-demande-introuvable-sombre-390.webp" alt="Demande · page introuvable, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-N21.3-demande-introuvable"><h4>Tel qu’il est <a href="depart-N21.3-demande-introuvable.html">Ouvrir la page</a> <span class="fichier">depart-N21.3-demande-introuvable</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-N21.3-demande-introuvable-clair-1280.webp" alt="Demande · page introuvable, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class="cadre"><img src="depart-N21.3-demande-introuvable-sombre-1280.webp" alt="Demande · page introuvable, Tel qu’il est, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-N21.3-demande-introuvable-clair-390.webp" alt="Demande · page introuvable, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class="cadre"><img src="depart-N21.3-demande-introuvable-sombre-390.webp" alt="Demande · page introuvable, Tel qu’il est, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure></div></div>
-  </section>
-</main>
-</body>
-</html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Partie 26 (fin)</title>
+<style>:root{--f:#f7f8fc;--c:#fff;--t:#14163a;--d:#565a7d;--b:#dfe2f0;--a:#4f46e5}
+@media(prefers-color-scheme:dark){:root{--f:#0e1024;--c:#171a33;--t:#eceefb;--d:#a5a9cc;--b:#2b2f52;--a:#a5b4fc}}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:32px max(4vw,16px)}h1{font-size:32px;line-height:1.2;margin:0 0 4px}
+.chapeau,.fichier,figcaption{color:var(--d)}.fichier{font-size:13px;overflow-wrap:anywhere}.groupe{font-size:22px;margin:48px 0 12px}
+a{color:var(--a)}nav ul{columns:3 280px;padding:0;margin:20px 0 0;list-style:none;font-size:14px}nav li{break-inside:avoid;margin:0 0 6px}
+.ecran{background:var(--c);border:1px solid var(--b);border-radius:14px;padding:20px;margin:0 0 20px;scroll-margin-top:16px;content-visibility:auto;contain-intrinsic-size:auto 640px}
+.ecran__tete{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}h3{font-size:18px;margin:0}
+.ecran p{margin:6px 0 14px}.grille{display:grid;grid-template-columns:3fr 1fr;gap:16px;align-items:start}figure{margin:0;min-width:0}
+figcaption{font-size:13px;margin-bottom:4px}img{display:block;width:100%;height:auto;border:1px solid var(--b);border-radius:8px}
+.cadre{max-height:560px;overflow:auto;border-radius:8px}details{margin-top:14px}summary{cursor:pointer;color:var(--a)}details .grille{margin-top:12px}
+@media(max-width:640px){.grille{grid-template-columns:1fr}}</style></head>
+<body><main><h1>Partie 26 (fin)</h1>
+<p class="chapeau">6 écrans, avec des données fictives fixes.</p>
+<nav aria-label="Sommaire"><ul><li><a href="#g0">Écrans</a></li></ul></nav>
+<h2 class="groupe" id="g0">Écrans</h2>
+<section class="ecran" id="E18.3-remunerations-correction-acces"><div class="ecran__tete"><h3>E18.3 · Rémunérations · correction de l’accès</h3><span class="fichier">E18.3-remunerations-correction-acces</span></div><p><a href="E18.3-remunerations-correction-acces.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-correction-acces-clair-1280.webp" alt="E18.3 · Rémunérations · correction de l’accès, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-correction-acces-clair-390.webp" alt="E18.3 · Rémunérations · correction de l’accès, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-correction-acces-sombre-1280.webp" alt="E18.3 · Rémunérations · correction de l’accès, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-correction-acces-sombre-390.webp" alt="E18.3 · Rémunérations · correction de l’accès, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="E18.3-remunerations-atelier-morel"><div class="ecran__tete"><h3>E18.3 · Rémunérations d’Atelier Morel</h3><span class="fichier">E18.3-remunerations-atelier-morel</span></div><p><a href="E18.3-remunerations-atelier-morel.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-atelier-morel-clair-1280.webp" alt="E18.3 · Rémunérations d’Atelier Morel, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-atelier-morel-clair-390.webp" alt="E18.3 · Rémunérations d’Atelier Morel, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-atelier-morel-sombre-1280.webp" alt="E18.3 · Rémunérations d’Atelier Morel, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-atelier-morel-sombre-390.webp" alt="E18.3 · Rémunérations d’Atelier Morel, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="E18.3-remunerations-pieces-et-dsn"><div class="ecran__tete"><h3>E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN</h3><span class="fichier">E18.3-remunerations-pieces-et-dsn</span></div><p><a href="E18.3-remunerations-pieces-et-dsn.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-pieces-et-dsn-clair-1280.webp" alt="E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-pieces-et-dsn-clair-390.webp" alt="E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-pieces-et-dsn-sombre-1280.webp" alt="E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="E18.3-remunerations-pieces-et-dsn-sombre-390.webp" alt="E18.3 · Rémunérations de Troc Multimédia · pièces de paie et DSN, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N20.2-piece-introuvable"><div class="ecran__tete"><h3>N20.2 · Pièce d’un achat · page introuvable</h3><span class="fichier">N20.2-piece-introuvable</span></div><p><a href="N20.2-piece-introuvable.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N20.2-piece-introuvable-clair-1280.webp" alt="N20.2 · Pièce d’un achat · page introuvable, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N20.2-piece-introuvable-clair-390.webp" alt="N20.2 · Pièce d’un achat · page introuvable, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N20.2-piece-introuvable-sombre-1280.webp" alt="N20.2 · Pièce d’un achat · page introuvable, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N20.2-piece-introuvable-sombre-390.webp" alt="N20.2 · Pièce d’un achat · page introuvable, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N20.3-fournisseur-introuvable"><div class="ecran__tete"><h3>N20.3 · Fiche d’un fournisseur · page introuvable</h3><span class="fichier">N20.3-fournisseur-introuvable</span></div><p><a href="N20.3-fournisseur-introuvable.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N20.3-fournisseur-introuvable-clair-1280.webp" alt="N20.3 · Fiche d’un fournisseur · page introuvable, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N20.3-fournisseur-introuvable-clair-390.webp" alt="N20.3 · Fiche d’un fournisseur · page introuvable, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N20.3-fournisseur-introuvable-sombre-1280.webp" alt="N20.3 · Fiche d’un fournisseur · page introuvable, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N20.3-fournisseur-introuvable-sombre-390.webp" alt="N20.3 · Fiche d’un fournisseur · page introuvable, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N21.3-demande-introuvable"><div class="ecran__tete"><h3>N21.3 · Demande · page introuvable</h3><span class="fichier">N21.3-demande-introuvable</span></div><p><a href="N21.3-demande-introuvable.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21.3-demande-introuvable-clair-1280.webp" alt="N21.3 · Demande · page introuvable, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21.3-demande-introuvable-clair-390.webp" alt="N21.3 · Demande · page introuvable, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21.3-demande-introuvable-sombre-1280.webp" alt="N21.3 · Demande · page introuvable, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21.3-demande-introuvable-sombre-390.webp" alt="N21.3 · Demande · page introuvable, sombre, 390 px"></div></figure></div></details></section>
+</main></body></html>

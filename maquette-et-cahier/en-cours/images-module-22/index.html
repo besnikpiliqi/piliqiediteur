@@ -1,385 +1,54 @@
 <!doctype html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Partie 22 · images</title>
-<style>
-:root{
-  --fond:#F6F7F9;--surface:#FFFFFF;--texte:#111827;--texte-2:#4B5563;--trait:#E5E7EB;
-  --accent:#047857;--accent-fond:#ECFDF5;--indigo:#4338CA;--indigo-fond:#EEF2FF;
-  --ombre:0 1px 2px rgba(16,24,40,.06),0 0 0 1px rgba(16,24,40,.06);
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
-    --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
-    --ombre:0 0 0 1px rgba(255,255,255,.08);
-  }
-}
-:root[data-theme="dark"]{
-  --fond:#0B0F17;--surface:#131A26;--texte:#F3F4F6;--texte-2:#AEB6C2;--trait:#263042;
-  --accent:#6EE7B7;--accent-fond:rgba(16,185,129,.14);--indigo:#A5B4FC;--indigo-fond:rgba(99,102,241,.16);
-  --ombre:0 0 0 1px rgba(255,255,255,.08);
-}
-*{box-sizing:border-box}
-body{margin:0;background:var(--fond);color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.page{max-width:1320px;margin:0 auto;padding:32px 16px 64px}
-h1{margin:0 0 4px;font-size:28px;line-height:1.2;letter-spacing:-.02em}
-.chapeau{margin:0 0 20px;color:var(--texte-2);max-width:90ch}
-.sommaire{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px;padding:0;list-style:none}
-.sommaire a{display:inline-block;padding:6px 12px;border-radius:999px;background:var(--surface);box-shadow:var(--ombre);color:var(--texte);text-decoration:none;font-weight:600;font-size:14px}
-.sommaire__groupe{flex-basis:100%;margin-top:8px;font-size:13px;font-weight:700;color:var(--texte-2)}
-.groupe{margin:48px 0 6px;font-size:22px;letter-spacing:-.01em}
-.groupe__chapeau{margin:0 0 16px;color:var(--texte-2)}
-.ecran{margin:16px 0 32px;padding:20px;border-radius:18px;background:var(--surface);box-shadow:var(--ombre)}
-.ecran__tete{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 6px}
-.ecran h3{margin:0;font-size:19px;letter-spacing:-.01em}
-.espace{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600}
-.espace--public{background:var(--trait);color:var(--texte)}
-.espace--societe{background:var(--accent-fond);color:var(--accent)}
-.espace--etablissement{background:var(--indigo-fond);color:var(--indigo)}
-.fichier{font:600 12.5px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--texte-2)}
-.ecran p{margin:0 0 14px;color:var(--texte-2);max-width:90ch}
-.ecran p a{color:var(--texte)}
-code{font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
-.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.grille--telephone{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:14px}
-figure{margin:0;min-width:0}
-.cadre{border-radius:12px;overflow:hidden;box-shadow:var(--ombre);background:var(--fond)}
-.cadre img{display:block;width:100%;height:auto}
-figcaption{margin-top:6px;font-size:13px;color:var(--texte-2)}
-@media (max-width:760px){
-  .grille{grid-template-columns:minmax(0,1fr)}
-  .grille--telephone{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-.etiquette{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:600;background:var(--trait);color:var(--texte)}
-.sommaire__groupe a{display:none}
-.depart{margin-top:24px;padding-top:14px;border-top:2px dashed var(--trait)}
-.depart h4{margin:0 0 10px;font-size:15px}
-
-/* liens en sombre : bleu 300 au lieu du bleu du navigateur (#0000EE), sous le contraste AA sur le fond sombre (ecrans.md l. 64 ; passe C du plan V) */
-@media (prefers-color-scheme:dark){a{color:#93C5FD}}
-</style>
-</head>
-<body>
-<main class="page">
-  <h1>Partie 22 · suites de l’API publique non retenue et compléments de la partie 21</h1>
-  <p class="chapeau">18 pages, chacune en mode clair et sombre, à 1&nbsp;280&nbsp;px et à 390&nbsp;px (72 images, au facteur 2, plus 34 images « Tel qu’il est ») : 1 ajout à un écran existant, 13 corrections proposées et 4 compléments de la partie 21. L’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : les autres pages de cette partie sont retirées et restent dans le dossier, sans entrée ici, nommées dans <code>LISEZMOI.md</code>. Les notes qui valent pour toutes les pages sont dans <code>LISEZMOI.md</code>.</p>
-  <ul class="sommaire">
-    <li class="sommaire__groupe">Ajouts aux écrans existants</li>
-    <li><a href="#sec-E-E22.9">E22.9 · « À faire » d’un établissement</a></li>
-    <li class="sommaire__groupe">Corrections proposées</li>
-    <li><a href="#sec-C-F21b.1">F21b.1 · N18.4 : la bande</a></li>
-    <li><a href="#sec-C-F21b.2">F21b.2 · F15.7 : les bandes</a></li>
-    <li><a href="#sec-C-F21b.3">F21b.3 · Livre de police : phrase sur le cabinet</a></li>
-    <li><a href="#sec-C-F21b.4">F21b.4 · Stock et occasions : phrase sur le cabinet</a></li>
-    <li><a href="#sec-C-F22.1">F22.1 · Origine d’une facture d’achat reçue par la plateforme</a></li>
-    <li><a href="#sec-C-F22.2">F22.2 · Phrases du profil et du téléchargement</a></li>
-    <li class="sommaire__groupe">Compléments de la partie 21</li>
-    <li><a href="#sec-K-C21b.1">C21b.1 · « À faire » d’un établissement</a></li>
-    <li><a href="#sec-K-C21b.2">C21b.2 · Menu de l’administrateur d’une sélection</a></li>
-    <li><a href="#sec-K-C21b.3">C21b.3 · Conservation du cabinet</a></li>
-    <li><a href="#sec-K-C21b.4">C21b.4 · PDF « Attestation de départ »</a></li>
-  </ul>
-<h2 class="groupe">Ajouts aux écrans existants</h2>
-  <p class="groupe__chapeau">Écran existant, ou déjà complété par une partie précédente, gardé tel qu’il est ; seul ce qui s’ajoute est entouré d’un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu’il est ».</p>
-  <h3 id="sec-E-E22.9" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">E22.9 · « À faire » d’un établissement : les demandes nées de ses fiches et les fiches à anonymiser.</h3>
-  <section class="ecran" id="E22.9-tableau-de-bord-d-un-etablissement-a-faire">
-    <div class="ecran__tete"><h3>Tableau de bord d’un établissement : « À faire »</h3><span class="fichier">E22.9-tableau-de-bord-d-un-etablissement-a-faire</span></div>
-    <p>Le « À faire » d’un établissement : demandes nées de ses fiches, fiches à anonymiser. <a href="E22.9-tableau-de-bord-d-un-etablissement-a-faire.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-1280.webp" alt="Tableau de bord d’un établissement : « À faire », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-sombre-1280.webp" alt="Tableau de bord d’un établissement : « À faire », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-390.webp" alt="Tableau de bord d’un établissement : « À faire », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="E22.9-tableau-de-bord-d-un-etablissement-a-faire-sombre-390.webp" alt="Tableau de bord d’un établissement : « À faire », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire"><h4>Tel qu’il est <a href="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html">Ouvrir la page</a> <span class="fichier">depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-1280.webp" alt="Tableau de bord d’un établissement : « À faire », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire-clair-390.webp" alt="Tableau de bord d’un établissement : « À faire », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-<h2 class="groupe">Corrections proposées</h2>
-  <p class="groupe__chapeau">Écrans déjà dessinés ou de la maquette unique que la partie 21 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu’il est ».</p>
-  <h3 id="sec-C-F21b.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.1 · N18.4 : la bande : Un compte « Paie » n’ouvre pas « Mon cabinet » à tout compte.</h3>
-  <section class="ecran" id="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande">
-    <div class="ecran__tete"><h3>N18.4 : bande corrigée, compte « Paie » en lecture seule</h3><span class="fichier">F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande</span></div>
-    <p>Correction de la seule bande de N18.4 : « Paie » n’ouvre pas « Mon cabinet » à tout compte. <a href="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande"><h4>Tel qu’il est <a href="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-1280.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-390.webp" alt="N18.4 : bande corrigée, compte « Paie » en lecture seule, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-C-F21b.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.2 · F15.7 : les bandes : Le cas de l’administrateur d’une sélection qui a « Paie ».</h3>
-  <section class="ecran" id="F21b.2-F15.7-088-administrateur-bande">
-    <div class="ecran__tete"><h3>F15.7 vue d’ensemble · administrateur : bande précisée</h3><span class="fichier">F21b.2-F15.7-088-administrateur-bande</span></div>
-    <p>Précision de la seule bande de F15.7 (écran 088 « Vue d’ensemble ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-088-administrateur-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-clair-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-sombre-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-clair-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-088-administrateur-bande-sombre-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.2-F15.7-088-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-088-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-088-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-088-administrateur-bande-clair-1280.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-088-administrateur-bande-clair-390.webp" alt="F15.7 vue d’ensemble · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F21b.2-F15.7-089-administrateur-bande">
-    <div class="ecran__tete"><h3>F15.7 à faire · administrateur : bande précisée</h3><span class="fichier">F21b.2-F15.7-089-administrateur-bande</span></div>
-    <p>Précision de la seule bande de F15.7 (écran 089 « À faire ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-089-administrateur-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-clair-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-sombre-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-clair-390.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-089-administrateur-bande-sombre-390.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.2-F15.7-089-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-089-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-089-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-089-administrateur-bande-clair-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-089-administrateur-bande-clair-390.webp" alt="F15.7 à faire · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F21b.2-F15.7-090-administrateur-bande">
-    <div class="ecran__tete"><h3>F15.7 messages · administrateur : bande précisée</h3><span class="fichier">F21b.2-F15.7-090-administrateur-bande</span></div>
-    <p>Précision de la seule bande de F15.7 (écran 090 « Messages ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-090-administrateur-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-clair-1280.webp" alt="F15.7 messages · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-sombre-1280.webp" alt="F15.7 messages · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-clair-390.webp" alt="F15.7 messages · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-090-administrateur-bande-sombre-390.webp" alt="F15.7 messages · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.2-F15.7-090-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-090-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-090-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-090-administrateur-bande-clair-1280.webp" alt="F15.7 messages · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-090-administrateur-bande-clair-390.webp" alt="F15.7 messages · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F21b.2-F15.7-098-administrateur-bande">
-    <div class="ecran__tete"><h3>F15.7 miroir · administrateur : bande précisée</h3><span class="fichier">F21b.2-F15.7-098-administrateur-bande</span></div>
-    <p>Précision de la seule bande de F15.7 (écran 098 « Le dossier vu par le cabinet ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-098-administrateur-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-clair-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-sombre-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-clair-390.webp" alt="F15.7 miroir · administrateur : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-administrateur-bande-sombre-390.webp" alt="F15.7 miroir · administrateur : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.2-F15.7-098-administrateur-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-098-administrateur-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-098-administrateur-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-administrateur-bande-clair-1280.webp" alt="F15.7 miroir · administrateur : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-administrateur-bande-clair-390.webp" alt="F15.7 miroir · administrateur : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul">
-    <div class="ecran__tete"><h3>Contrôles du dossier vu par le cabinet · lecture seule</h3><span class="fichier">N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul</span></div>
-    <p>Onglet « Contrôles » du dossier 0427 vu par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel : les contrôles du dossier du cabinet, en lecture seule, avec la date de leur calcul <a href="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul-clair-1280.webp" alt="Contrôles du dossier vu par le cabinet · lecture seule, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul-sombre-1280.webp" alt="Contrôles du dossier vu par le cabinet · lecture seule, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul-clair-390.webp" alt="Contrôles du dossier vu par le cabinet · lecture seule, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul-sombre-390.webp" alt="Contrôles du dossier vu par le cabinet · lecture seule, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <section class="ecran" id="F21b.2-F15.7-098-echanges-lecture-seule-bande">
-    <div class="ecran__tete"><h3>F15.7 miroir · échanges : bande précisée</h3><span class="fichier">F21b.2-F15.7-098-echanges-lecture-seule-bande</span></div>
-    <p>Précision de la seule bande de F15.7 (écran 098, onglet « Échanges ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-098-echanges-lecture-seule-bande.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-1280.webp" alt="F15.7 miroir · échanges : bande précisée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-sombre-1280.webp" alt="F15.7 miroir · échanges : bande précisée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-390.webp" alt="F15.7 miroir · échanges : bande précisée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.2-F15.7-098-echanges-lecture-seule-bande-sombre-390.webp" alt="F15.7 miroir · échanges : bande précisée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande"><h4>Tel qu’il est <a href="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande.html">Ouvrir la page</a> <span class="fichier">depart-F21b.2-F15.7-098-echanges-lecture-seule-bande</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-1280.webp" alt="F15.7 miroir · échanges : bande précisée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.2-F15.7-098-echanges-lecture-seule-bande-clair-390.webp" alt="F15.7 miroir · échanges : bande précisée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-C-F21b.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.3 · Livre de police : phrase sur le cabinet : Le cabinet ne lit pas le livre.</h3>
-  <section class="ecran" id="F21b.3-livre-de-police-phrase-du-cabinet">
-    <div class="ecran__tete"><h3>Livre de police : la phrase sur le cabinet</h3><span class="fichier">F21b.3-livre-de-police-phrase-du-cabinet</span></div>
-    <p>Correction de la phrase qui dit que le cabinet rapproche le livre de police. <a href="F21b.3-livre-de-police-phrase-du-cabinet.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-clair-1280.webp" alt="Livre de police : la phrase sur le cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-1280.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-clair-390.webp" alt="Livre de police : la phrase sur le cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-390.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.3-livre-de-police-phrase-du-cabinet"><h4>Tel qu’il est <a href="depart-F21b.3-livre-de-police-phrase-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-F21b.3-livre-de-police-phrase-du-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.3-livre-de-police-phrase-du-cabinet-clair-1280.webp" alt="Livre de police : la phrase sur le cabinet, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.3-livre-de-police-phrase-du-cabinet-clair-390.webp" alt="Livre de police : la phrase sur le cabinet, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="N21b.3-cloture-livre-police-etablissement-confirmation">
-    <div class="ecran__tete"><h3>Clore le livre de police</h3><span class="fichier">N21b.3-cloture-livre-police-etablissement-confirmation</span></div>
-    <p>Confirmation de la clôture du livre de police de Lyon 3e · Guillotière, par le propriétaire : le livre ne reçoit plus de rachat, reste consultable, et ses lignes se gardent dix ans <a href="N21b.3-cloture-livre-police-etablissement-confirmation.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-clair-1280.webp" alt="Clore le livre de police, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-sombre-1280.webp" alt="Clore le livre de police, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-clair-390.webp" alt="Clore le livre de police, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-sombre-390.webp" alt="Clore le livre de police, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <section class="ecran" id="N21b.3-cloture-livre-police-etablissement-confirmation-apres">
-    <div class="ecran__tete"><h3>Livre de police clos</h3><span class="fichier">N21b.3-cloture-livre-police-etablissement-confirmation-apres</span></div>
-    <p>Livre de police de Lyon 3e · Guillotière après « Clore le livre » : « Clos le 03/12/2027 », sans « Nouveau rachat » ni « Clore », toujours consultable et présentable <a href="N21b.3-cloture-livre-police-etablissement-confirmation-apres.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-clair-1280.webp" alt="Livre de police clos, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-sombre-1280.webp" alt="Livre de police clos, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-clair-390.webp" alt="Livre de police clos, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-sombre-390.webp" alt="Livre de police clos, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <section class="ecran" id="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph">
-    <div class="ecran__tete"><h3>Récépissé de la déclaration préalable</h3><span class="fichier">N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph</span></div>
-    <p>Aperçu du récépissé de la déclaration préalable de SAS Lebrun Mobile, ouvert par « Voir le récépissé » : le fichier joint (PDF ou photo) se revoit et s’imprime, avec le numéro, la date et la préfecture saisis <a href="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-clair-1280.webp" alt="Récépissé de la déclaration préalable, mode clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-sombre-1280.webp" alt="Récépissé de la déclaration préalable, mode sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-clair-390.webp" alt="Récépissé de la déclaration préalable, mode clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-sombre-390.webp" alt="Récépissé de la déclaration préalable, mode sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <h3 id="sec-C-F21b.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F21b.4 · Stock et occasions : phrase sur le cabinet : Le cabinet ne voit pas les registres.</h3>
-  <section class="ecran" id="F21b.4-stock-et-occasions-phrase-du-cabinet">
-    <div class="ecran__tete"><h3>Stock et occasions : la phrase sur le cabinet</h3><span class="fichier">F21b.4-stock-et-occasions-phrase-du-cabinet</span></div>
-    <p>Correction de la phrase qui dit que le cabinet contrôle les registres d’occasion. <a href="F21b.4-stock-et-occasions-phrase-du-cabinet.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-390.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-390.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F21b.4-stock-et-occasions-phrase-du-cabinet"><h4>Tel qu’il est <a href="depart-F21b.4-stock-et-occasions-phrase-du-cabinet.html">Ouvrir la page</a> <span class="fichier">depart-F21b.4-stock-et-occasions-phrase-du-cabinet</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F21b.4-stock-et-occasions-phrase-du-cabinet-clair-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F21b.4-stock-et-occasions-phrase-du-cabinet-clair-390.webp" alt="Stock et occasions : la phrase sur le cabinet, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-C-F22.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F22.1 · Origine d’une facture d’achat reçue par la plateforme : « Récupérée par API » devient « Reçue par la plateforme agréée ».</h3>
-  <section class="ecran" id="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee">
-    <div class="ecran__tete"><h3>Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6)</h3><span class="fichier">F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee</span></div>
-    <p>Correction de l’origine d’une facture reçue par la plateforme agréée, sur l’écran E9.6 dessiné par Claude. <a href="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee"><h4>Tel qu’il est <a href="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F22.1-fiche-d-une-facture-d-achat-origine">
-    <div class="ecran__tete"><h3>Fiche d’une facture d’achat : origine corrigée</h3><span class="fichier">F22.1-fiche-d-une-facture-d-achat-origine</span></div>
-    <p>Correction de la ligne « Source » de la fiche d’une facture d’achat reçue par la plateforme. <a href="F22.1-fiche-d-une-facture-d-achat-origine.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-clair-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-clair-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F22.1-fiche-d-une-facture-d-achat-origine"><h4>Tel qu’il est <a href="depart-F22.1-fiche-d-une-facture-d-achat-origine.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-fiche-d-une-facture-d-achat-origine</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-fiche-d-une-facture-d-achat-origine-clair-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-fiche-d-une-facture-d-achat-origine-clair-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F22.1-liste-d-achats-de-l-etablissement-origine">
-    <div class="ecran__tete"><h3>Liste des factures d’achat de l’établissement : origine corrigée</h3><span class="fichier">F22.1-liste-d-achats-de-l-etablissement-origine</span></div>
-    <p>Correction de l’origine d’une facture d’achat reçue par la plateforme, sur la liste vivante de la maquette. <a href="F22.1-liste-d-achats-de-l-etablissement-origine.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F22.1-liste-d-achats-de-l-etablissement-origine"><h4>Tel qu’il est <a href="depart-F22.1-liste-d-achats-de-l-etablissement-origine.html">Ouvrir la page</a> <span class="fichier">depart-F22.1-liste-d-achats-de-l-etablissement-origine</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.1-liste-d-achats-de-l-etablissement-origine-clair-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.1-liste-d-achats-de-l-etablissement-origine-clair-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-C-F22.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">F22.2 · Phrases du profil et du téléchargement : Les jetons de l’API et les adresses de webhook sont retirés de ce que le fichier contient.</h3>
-  <section class="ecran" id="F22.2-P1-profil-vos-donnees-phrase">
-    <div class="ecran__tete"><h3>Votre profil : phrase de « Vos données »</h3><span class="fichier">F22.2-P1-profil-vos-donnees-phrase</span></div>
-    <p>Correction de la phrase de la carte « Vos données » du profil. <a href="F22.2-P1-profil-vos-donnees-phrase.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-clair-1280.webp" alt="Votre profil : phrase de « Vos données », clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-sombre-1280.webp" alt="Votre profil : phrase de « Vos données », sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-clair-390.webp" alt="Votre profil : phrase de « Vos données », clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.2-P1-profil-vos-donnees-phrase-sombre-390.webp" alt="Votre profil : phrase de « Vos données », sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F22.2-P1-profil-vos-donnees-phrase"><h4>Tel qu’il est <a href="depart-F22.2-P1-profil-vos-donnees-phrase.html">Ouvrir la page</a> <span class="fichier">depart-F22.2-P1-profil-vos-donnees-phrase</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.2-P1-profil-vos-donnees-phrase-clair-1280.webp" alt="Votre profil : phrase de « Vos données », Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.2-P1-profil-vos-donnees-phrase-clair-390.webp" alt="Votre profil : phrase de « Vos données », Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <section class="ecran" id="F22.2-P16-telecharger-mes-donnees-phrase">
-    <div class="ecran__tete"><h3>Télécharger mes données : phrase de la fenêtre</h3><span class="fichier">F22.2-P16-telecharger-mes-donnees-phrase</span></div>
-    <p>Correction de la phrase de la fenêtre « Télécharger mes données ». <a href="F22.2-P16-telecharger-mes-donnees-phrase.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-clair-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-clair-390.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-390.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-F22.2-P16-telecharger-mes-donnees-phrase"><h4>Tel qu’il est <a href="depart-F22.2-P16-telecharger-mes-donnees-phrase.html">Ouvrir la page</a> <span class="fichier">depart-F22.2-P16-telecharger-mes-donnees-phrase</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-F22.2-P16-telecharger-mes-donnees-phrase-clair-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-F22.2-P16-telecharger-mes-donnees-phrase-clair-390.webp" alt="Télécharger mes données : phrase de la fenêtre, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-<h2 class="groupe">Compléments de la partie 21</h2>
-  <p class="groupe__chapeau">Ce que la partie 21 n’a pas dessiné : le « À faire » d’un établissement, le menu de l’administrateur d’une sélection, la conservation du cabinet, l’attestation de départ « Garder jusqu’aux délais légaux ».</p>
-  <h3 id="sec-K-C21b.1" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.1 · « À faire » d’un établissement : Demandes nées d’une fiche et fiches à anonymiser, pour le responsable.</h3>
-  <section class="ecran" id="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser">
-    <div class="ecran__tete"><h3>Tableau de bord d’un établissement : demandes et fiches à anonymiser</h3><span class="fichier">C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser</span></div>
-    <p>Le « À faire » d’un établissement pour son responsable : demandes nées d’une de ses fiches, fiches à anonymiser. <a href="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser"><h4>Tel qu’il est <a href="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html">Ouvrir la page</a> <span class="fichier">depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-K-C21b.2" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.2 · Menu de l’administrateur d’une sélection : Ce qu’il ouvre, ce qui reste fermé.</h3>
-  <section class="ecran" id="C21b.2-menu-de-l-administrateur-d-une-selection">
-    <div class="ecran__tete"><h3>Menu de l’administrateur d’une sélection d’établissements</h3><span class="fichier">C21b.2-menu-de-l-administrateur-d-une-selection</span></div>
-    <p>Le menu de l’espace de la société pour l’administrateur d’une sélection : ce qu’il ouvre, ce qui reste fermé. <a href="C21b.2-menu-de-l-administrateur-d-une-selection.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-  </section>
-  <h3 id="sec-K-C21b.3" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.3 · Conservation du cabinet : La vigilance anti-blanchiment, cinq ans après la fin de la relation.</h3>
-  <section class="ecran" id="C21b.3-donnees-personnelles-du-cabinet-conservation">
-    <div class="ecran__tete"><h3>Données personnelles du cabinet : conservation</h3><span class="fichier">C21b.3-donnees-personnelles-du-cabinet-conservation</span></div>
-    <p>L’onglet « Conservation » du cabinet, avec la vigilance gardée cinq ans après la fin de la relation. <a href="C21b.3-donnees-personnelles-du-cabinet-conservation.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-1280.webp" alt="Données personnelles du cabinet : conservation, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-1280.webp" alt="Données personnelles du cabinet : conservation, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-390.webp" alt="Données personnelles du cabinet : conservation, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-390.webp" alt="Données personnelles du cabinet : conservation, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-C21b.3-donnees-personnelles-du-cabinet-conservation"><h4>Tel qu’il est <a href="depart-C21b.3-donnees-personnelles-du-cabinet-conservation.html">Ouvrir la page</a> <span class="fichier">depart-C21b.3-donnees-personnelles-du-cabinet-conservation</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.3-donnees-personnelles-du-cabinet-conservation-clair-1280.webp" alt="Données personnelles du cabinet : conservation, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.3-donnees-personnelles-du-cabinet-conservation-clair-390.webp" alt="Données personnelles du cabinet : conservation, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-  <h3 id="sec-K-C21b.4" style="margin:28px 0 0;font-size:16px;color:var(--texte-2)">C21b.4 · PDF « Attestation de départ » : « Garder jusqu’aux délais légaux » : un « Gardé jusqu’au » par catégorie.</h3>
-  <section class="ecran" id="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux">
-    <div class="ecran__tete"><h3>PDF « Attestation de départ » : garder jusqu’aux délais légaux</h3><span class="fichier">C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux</span></div>
-    <p>L’aperçu du PDF de l’attestation de départ quand la société choisit de garder ses données jusqu’aux délais légaux. <a href="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html">Ouvrir la page</a></p>
-    <div class="grille">
-      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 1280 px"></div><figcaption>Sombre · 1280 px</figcaption></figure>
-    </div>
-    <div class="grille grille--telephone">
-      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure>
-      <figure><div class="cadre"><img src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 390 px"></div><figcaption>Sombre · 390 px</figcaption></figure>
-    </div>
-    <div class="depart" id="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux"><h4>Tel qu’il est <a href="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html">Ouvrir la page</a> <span class="fichier">depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux</span></h4><div class="grille"><figure><div class="cadre"><img src="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, Tel qu’il est, clair, 1280 px"></div><figcaption>Clair · 1280 px</figcaption></figure></div><div class="grille grille--telephone"><figure><div class="cadre"><img src="depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, Tel qu’il est, clair, 390 px"></div><figcaption>Clair · 390 px</figcaption></figure></div></div>
-  </section>
-</main>
-</body>
-</html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Partie 22 · contrôles, livre de police et données personnelles</title>
+<style>:root{--f:#f7f8fc;--c:#fff;--t:#14163a;--d:#565a7d;--b:#dfe2f0;--a:#4f46e5}
+@media(prefers-color-scheme:dark){:root{--f:#0e1024;--c:#171a33;--t:#eceefb;--d:#a5a9cc;--b:#2b2f52;--a:#a5b4fc}}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1240px;margin:0 auto;padding:32px max(4vw,16px)}h1{font-size:32px;line-height:1.2;margin:0 0 4px}
+.chapeau,.fichier,figcaption{color:var(--d)}.fichier{font-size:13px;overflow-wrap:anywhere}.groupe{font-size:22px;margin:48px 0 12px}
+a{color:var(--a)}nav ul{columns:3 280px;padding:0;margin:20px 0 0;list-style:none;font-size:14px}nav li{break-inside:avoid;margin:0 0 6px}
+.ecran{background:var(--c);border:1px solid var(--b);border-radius:14px;padding:20px;margin:0 0 20px;scroll-margin-top:16px;content-visibility:auto;contain-intrinsic-size:auto 640px}
+.ecran__tete{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}h3{font-size:18px;margin:0}
+.ecran p{margin:6px 0 14px}.grille{display:grid;grid-template-columns:3fr 1fr;gap:16px;align-items:start}figure{margin:0;min-width:0}
+figcaption{font-size:13px;margin-bottom:4px}img{display:block;width:100%;height:auto;border:1px solid var(--b);border-radius:8px}
+.cadre{max-height:560px;overflow:auto;border-radius:8px}details{margin-top:14px}summary{cursor:pointer;color:var(--a)}details .grille{margin-top:12px}
+@media(max-width:640px){.grille{grid-template-columns:1fr}}</style></head>
+<body><main><h1>Partie 22 · contrôles, livre de police et données personnelles</h1>
+<p class="chapeau">17 écrans, avec des données fictives fixes.</p>
+<nav aria-label="Sommaire"><ul><li><a href="#sec-C-F21b.1">F21b.1 · N18.4</a></li>
+<li><a href="#sec-C-F21b.2">F21b.2 · F15.7</a></li>
+<li><a href="#sec-C-F21b.3">F21b.3 · Livre de police</a></li>
+<li><a href="#sec-C-F21b.4">F21b.4 · Stock et occasions</a></li>
+<li><a href="#sec-C-F22.1">F22.1 · Origine d’une facture d’achat reçue par la plateforme</a></li>
+<li><a href="#sec-C-F22.2">F22.2 · Phrases du profil et du téléchargement</a></li>
+<li><a href="#sec-K-C21b.1">C21b.1 · « À faire » d’un établissement</a></li>
+<li><a href="#sec-K-C21b.2">C21b.2 · Menu de l’administrateur d’une sélection</a></li>
+<li><a href="#sec-K-C21b.3">C21b.3 · Conservation du cabinet</a></li>
+<li><a href="#sec-K-C21b.4">C21b.4 · PDF « Attestation de départ »</a></li></ul></nav>
+<h3 class="groupe" id="sec-C-F21b.1">F21b.1 · N18.4</h3>
+<section class="ecran" id="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande"><div class="ecran__tete"><h3>Échanges · fil « Paie » en lecture seule</h3><span class="fichier">F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande</span></div><p>C. Perrin, administrateur de tous les établissements avec « Paie », lit le fil sans y écrire. <a href="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-1280.webp" alt="Échanges · fil « Paie » en lecture seule, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-clair-390.webp" alt="Échanges · fil « Paie » en lecture seule, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-1280.webp" alt="Échanges · fil « Paie » en lecture seule, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande-sombre-390.webp" alt="Échanges · fil « Paie » en lecture seule, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-C-F21b.2">F21b.2 · F15.7</h3>
+<section class="ecran" id="F21b.2-F15.7-089-administrateur-bande"><div class="ecran__tete"><h3>F15.7 à faire · administrateur : bande précisée</h3><span class="fichier">F21b.2-F15.7-089-administrateur-bande</span></div><p>Précision de la seule bande de F15.7 (écran 089 « À faire ») : le cas de l’administrateur d’une sélection qui a « Paie ». <a href="F21b.2-F15.7-089-administrateur-bande.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-089-administrateur-bande-clair-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-089-administrateur-bande-clair-390.webp" alt="F15.7 à faire · administrateur : bande précisée, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-089-administrateur-bande-sombre-1280.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-089-administrateur-bande-sombre-390.webp" alt="F15.7 à faire · administrateur : bande précisée, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="F21b.2-F15.7-090-administrateur-bande"><div class="ecran__tete"><h3>Échanges · administrateur de tous les établissements</h3><span class="fichier">F21b.2-F15.7-090-administrateur-bande</span></div><p>La société lit ses fils, demandes, questions et dépôts sur sa page « Échanges ». <a href="F21b.2-F15.7-090-administrateur-bande.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-090-administrateur-bande-clair-1280.webp" alt="Échanges · administrateur de tous les établissements, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-090-administrateur-bande-clair-390.webp" alt="Échanges · administrateur de tous les établissements, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-090-administrateur-bande-sombre-1280.webp" alt="Échanges · administrateur de tous les établissements, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.2-F15.7-090-administrateur-bande-sombre-390.webp" alt="Échanges · administrateur de tous les établissements, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-C-F21b.3">F21b.3 · Livre de police</h3>
+<section class="ecran" id="F21b.3-livre-de-police-phrase-du-cabinet"><div class="ecran__tete"><h3>Livre de police : la phrase sur le cabinet</h3><span class="fichier">F21b.3-livre-de-police-phrase-du-cabinet</span></div><p>Correction de la phrase qui dit que le cabinet rapproche le livre de police. <a href="F21b.3-livre-de-police-phrase-du-cabinet.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.3-livre-de-police-phrase-du-cabinet-clair-1280.webp" alt="Livre de police : la phrase sur le cabinet, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.3-livre-de-police-phrase-du-cabinet-clair-390.webp" alt="Livre de police : la phrase sur le cabinet, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-1280.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.3-livre-de-police-phrase-du-cabinet-sombre-390.webp" alt="Livre de police : la phrase sur le cabinet, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N21b.3-cloture-livre-police-etablissement-confirmation"><div class="ecran__tete"><h3>Clore le livre de police</h3><span class="fichier">N21b.3-cloture-livre-police-etablissement-confirmation</span></div><p>Confirmation de la clôture du livre de police de Lyon 3e · Guillotière, par le propriétaire : le livre ne reçoit plus de rachat, reste consultable, et ses lignes se gardent dix ans <a href="N21b.3-cloture-livre-police-etablissement-confirmation.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-clair-1280.webp" alt="Clore le livre de police, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-clair-390.webp" alt="Clore le livre de police, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-sombre-1280.webp" alt="Clore le livre de police, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-sombre-390.webp" alt="Clore le livre de police, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N21b.3-cloture-livre-police-etablissement-confirmation-apres"><div class="ecran__tete"><h3>Livre de police clos</h3><span class="fichier">N21b.3-cloture-livre-police-etablissement-confirmation-apres</span></div><p>Livre de police de Lyon 3e · Guillotière après « Clore le livre » : « Clos le 03/12/2027 », sans « Nouveau rachat » ni « Clore », toujours consultable et présentable <a href="N21b.3-cloture-livre-police-etablissement-confirmation-apres.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-clair-1280.webp" alt="Livre de police clos, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-clair-390.webp" alt="Livre de police clos, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-sombre-1280.webp" alt="Livre de police clos, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-cloture-livre-police-etablissement-confirmation-apres-sombre-390.webp" alt="Livre de police clos, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph"><div class="ecran__tete"><h3>Récépissé de la déclaration préalable</h3><span class="fichier">N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph</span></div><p>Aperçu du récépissé de la déclaration préalable de SAS Lebrun Mobile, ouvert par « Voir le récépissé » : le fichier joint (PDF ou photo) se revoit et s’imprime, avec le numéro, la date et la préfecture saisis <a href="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-clair-1280.webp" alt="Récépissé de la déclaration préalable, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-clair-390.webp" alt="Récépissé de la déclaration préalable, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-sombre-1280.webp" alt="Récépissé de la déclaration préalable, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph-sombre-390.webp" alt="Récépissé de la déclaration préalable, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-C-F21b.4">F21b.4 · Stock et occasions</h3>
+<section class="ecran" id="F21b.4-stock-et-occasions-phrase-du-cabinet"><div class="ecran__tete"><h3>Stock et occasions : la phrase sur le cabinet</h3><span class="fichier">F21b.4-stock-et-occasions-phrase-du-cabinet</span></div><p>Correction de la phrase qui dit que le cabinet contrôle les registres d’occasion. <a href="F21b.4-stock-et-occasions-phrase-du-cabinet.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.4-stock-et-occasions-phrase-du-cabinet-clair-390.webp" alt="Stock et occasions : la phrase sur le cabinet, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-1280.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F21b.4-stock-et-occasions-phrase-du-cabinet-sombre-390.webp" alt="Stock et occasions : la phrase sur le cabinet, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-C-F22.1">F22.1 · Origine d’une facture d’achat reçue par la plateforme</h3>
+<section class="ecran" id="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee"><div class="ecran__tete"><h3>Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6)</h3><span class="fichier">F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee</span></div><p>Correction de l’origine d’une facture reçue par la plateforme agréée, sur l’écran E9.6 dessiné par Claude. <a href="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-clair-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-1280.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee-sombre-390.webp" alt="Factures d’achat : origine « Reçue par la plateforme agréée » (E9.6), sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="F22.1-fiche-d-une-facture-d-achat-origine"><div class="ecran__tete"><h3>Fiche d’une facture d’achat : origine corrigée</h3><span class="fichier">F22.1-fiche-d-une-facture-d-achat-origine</span></div><p>Correction de la ligne « Source » de la fiche d’une facture d’achat reçue par la plateforme. <a href="F22.1-fiche-d-une-facture-d-achat-origine.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-fiche-d-une-facture-d-achat-origine-clair-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-fiche-d-une-facture-d-achat-origine-clair-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-1280.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-fiche-d-une-facture-d-achat-origine-sombre-390.webp" alt="Fiche d’une facture d’achat : origine corrigée, sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="F22.1-liste-d-achats-de-l-etablissement-origine"><div class="ecran__tete"><h3>Liste des factures d’achat de l’établissement : origine corrigée</h3><span class="fichier">F22.1-liste-d-achats-de-l-etablissement-origine</span></div><p><a href="F22.1-liste-d-achats-de-l-etablissement-origine.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-liste-d-achats-de-l-etablissement-origine-clair-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-1280.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.1-liste-d-achats-de-l-etablissement-origine-sombre-390.webp" alt="Liste des factures d’achat de l’établissement : origine corrigée, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-C-F22.2">F22.2 · Phrases du profil et du téléchargement</h3>
+<section class="ecran" id="F22.2-P1-profil-vos-donnees-phrase"><div class="ecran__tete"><h3>Votre profil : phrase de « Vos données »</h3><span class="fichier">F22.2-P1-profil-vos-donnees-phrase</span></div><p>Correction de la phrase de la carte « Vos données » du profil. <a href="F22.2-P1-profil-vos-donnees-phrase.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P1-profil-vos-donnees-phrase-clair-1280.webp" alt="Votre profil : phrase de « Vos données », clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P1-profil-vos-donnees-phrase-clair-390.webp" alt="Votre profil : phrase de « Vos données », clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P1-profil-vos-donnees-phrase-sombre-1280.webp" alt="Votre profil : phrase de « Vos données », sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P1-profil-vos-donnees-phrase-sombre-390.webp" alt="Votre profil : phrase de « Vos données », sombre, 390 px"></div></figure></div></details></section>
+<section class="ecran" id="F22.2-P16-telecharger-mes-donnees-phrase"><div class="ecran__tete"><h3>Télécharger mes données : phrase de la fenêtre</h3><span class="fichier">F22.2-P16-telecharger-mes-donnees-phrase</span></div><p>Correction de la phrase de la fenêtre « Télécharger mes données ». <a href="F22.2-P16-telecharger-mes-donnees-phrase.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P16-telecharger-mes-donnees-phrase-clair-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P16-telecharger-mes-donnees-phrase-clair-390.webp" alt="Télécharger mes données : phrase de la fenêtre, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-1280.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="F22.2-P16-telecharger-mes-donnees-phrase-sombre-390.webp" alt="Télécharger mes données : phrase de la fenêtre, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-K-C21b.1">C21b.1 · « À faire » d’un établissement</h3>
+<section class="ecran" id="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser"><div class="ecran__tete"><h3>Tableau de bord d’un établissement : demandes et fiches à anonymiser</h3><span class="fichier">C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser</span></div><p>Le « À faire » d’un établissement pour son responsable : demandes nées d’une de ses fiches, fiches à anonymiser. <a href="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-clair-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-1280.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser-sombre-390.webp" alt="Tableau de bord d’un établissement : demandes et fiches à anonymiser, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-K-C21b.2">C21b.2 · Menu de l’administrateur d’une sélection</h3>
+<section class="ecran" id="C21b.2-menu-de-l-administrateur-d-une-selection"><div class="ecran__tete"><h3>Menu de l’administrateur d’une sélection d’établissements</h3><span class="fichier">C21b.2-menu-de-l-administrateur-d-une-selection</span></div><p>Le menu de l’espace de la société pour l’administrateur d’une sélection : ce qu’il ouvre, ce qui reste fermé. <a href="C21b.2-menu-de-l-administrateur-d-une-selection.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.2-menu-de-l-administrateur-d-une-selection-clair-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-1280.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.2-menu-de-l-administrateur-d-une-selection-sombre-390.webp" alt="Menu de l’administrateur d’une sélection d’établissements, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-K-C21b.3">C21b.3 · Conservation du cabinet</h3>
+<section class="ecran" id="C21b.3-donnees-personnelles-du-cabinet-conservation"><div class="ecran__tete"><h3>Données personnelles du cabinet : conservation</h3><span class="fichier">C21b.3-donnees-personnelles-du-cabinet-conservation</span></div><p>L’onglet « Conservation » du cabinet, avec la vigilance gardée cinq ans après la fin de la relation. <a href="C21b.3-donnees-personnelles-du-cabinet-conservation.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-1280.webp" alt="Données personnelles du cabinet : conservation, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.3-donnees-personnelles-du-cabinet-conservation-clair-390.webp" alt="Données personnelles du cabinet : conservation, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-1280.webp" alt="Données personnelles du cabinet : conservation, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.3-donnees-personnelles-du-cabinet-conservation-sombre-390.webp" alt="Données personnelles du cabinet : conservation, sombre, 390 px"></div></figure></div></details></section>
+<h3 class="groupe" id="sec-K-C21b.4">C21b.4 · PDF « Attestation de départ »</h3>
+<section class="ecran" id="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux"><div class="ecran__tete"><h3>PDF « Attestation de départ » : garder jusqu’aux délais légaux</h3><span class="fichier">C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux</span></div><p>L’aperçu du PDF de l’attestation de départ quand la société choisit de garder ses données jusqu’aux délais légaux. <a href="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux.html">Ouvrir la page</a></p><div class="grille"><figure><figcaption>Clair · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 1280 px"></div></figure><figure><figcaption>Clair · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-clair-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, clair, 390 px"></div></figure></div><details><summary>En sombre</summary><div class="grille"><figure><figcaption>Sombre · 1280 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-1280.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 1280 px"></div></figure><figure><figcaption>Sombre · 390 px</figcaption><div class="cadre"><img loading="lazy" src="C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux-sombre-390.webp" alt="PDF « Attestation de départ » : garder jusqu’aux délais légaux, sombre, 390 px"></div></figure></div></details></section>
+</main></body></html>

@@ -16,7 +16,7 @@ Page d'arrivée de l'espace de la société : « À faire » de chaque compte (a
 ## Boutons qui l’ouvrent
 
 - « Tableau de bord » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chacun avec son « À faire » ; « Bonjour [nom] », rôle, À faire, chiffres clés et graphiques selon ses autorisations ; route `/societe/{uuid}`
-- « Administration de la société (menu du compte) » (entrée de menu) : Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, depuis le panneau d’un établissement : passage à l’espace de la société
+- « Administration de la société (menu du compte) » (entrée de menu) : propriétaire d’un cabinet, depuis l’espace du cabinet (ECR103) : passage à l’espace de la société
 - « Ouvrir l’administration de la société (bloc « Votre société » de l’accueil du cabinet) » (page hors menu) : Propriétaire d’un cabinet d’expertise comptable, pour la société de son cabinet
 - « Premières étapes » (page hors menu) : Propriétaire d’une société pas encore validée ou qui commence son abonnement
 

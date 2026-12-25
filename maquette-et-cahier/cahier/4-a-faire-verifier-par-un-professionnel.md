@@ -11337,7 +11337,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** Dans quel compte va la TVA d'une vente du guichet, et comment ces ventes paraissent-elles sur la CA3 et dans l'e-reporting (QW19-3) ?
 
 **Décision de Claude (20/12/2026).**
-- QW19-3, option a : un compte `44575` « TVA due au guichet unique (OSS) », sous `4457`, crédité à la vente, soldé par le paiement noté ; l'écart entre la TVA des documents et celle du portail en `658` ou `758`. Le compte `4673` reste aux TVA étrangères à récupérer. Gardée le 20/12/2026 : l'éditeur juge exagéré un sous-compte par pays, le détail par pays restant dans la déclaration et le registre. Précisée après la relecture TVA : le paiement noté n'a pas d'écriture, l'affectation de son opération de banque débite `44575` ; le total négatif d'un pays et un trop-payé vont en `4674` « Sommes à recevoir au titre du guichet unique (OSS) », sous `467` ; l'écriture du dépôt, au journal `TV`, porte l'écart en `658` ou `758`.
+- QW19-3, option a : un compte `44575` « TVA due au guichet unique (OSS) », sous `4457`, crédité à la vente, soldé par le paiement noté ; l'écart entre la TVA des documents et celle du portail en `658` ou `758`. Le compte `4673` reste aux TVA étrangères à récupérer. Le détail par pays reste dans la déclaration et le registre.Précisée après la relecture TVA : le paiement noté n'a pas d'écriture, l'affectation de son opération de banque débite `44575` ; le total négatif d'un pays et un trop-payé vont en `4674` « Sommes à recevoir au titre du guichet unique (OSS) », sous `467` ; l'écriture du dépôt, au journal `TV`, porte l'écart en `658` ou `758`.
 - CA3 : la base des ventes à distance du guichet en ligne E3, celle des services du guichet en ligne E2, les avoirs des unes et des autres en ligne F8, sans TVA ; la TVA du guichet n'entre jamais dans la TVA de la période (`TvaDeLaPeriode`), la TVA à payer, le report du crédit ni une carte de la TVA ; la TVA des achats se déduit sur la CA3 comme toujours.
 - E-reporting : les ventes du guichet entrent dans celui des ventes aux particuliers, dans la catégorie des opérations non soumises à la TVA en France (TNT1 a priori), relue avant le lot.
 
@@ -11354,8 +11354,35 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Questions au professionnel**
 
-- `44575` convient-il, ou un cabinet attend-il un sous-compte par pays ? Gardé le 20/12/2026 : un seul compte, sans sous-compte par pays (QW19-3) ; `4674` pour les sommes à recevoir du guichet convient-il ?
+- Un seul compte `44575`, sans sous-compte par pays (QW19-3), convient-il ; `4674` pour les sommes à recevoir du guichet convient-il ?
 - La ligne E2 est-elle bien celle des services électroniques déclarés au guichet (« mini-guichet ») dans la notice de 2027 ?
+
+**État.** Réponse d'un professionnel : en attente.
+
+## R468 · La TVA d'une charge corrigée, le relevé de la marge globale et les ventes sur la marge au prorata
+
+**Question.** Que devient la TVA collectée d'un cadeau, ou la régularisation d'un prorata, quand sa charge se corrige ; comment la TVA du relevé de la marge globale se répartit-elle et s'écrit-elle ; que compte une vente sur la marge dans le prorata de déduction ?
+
+**Décision de Claude (option recommandée).**
+- « Corriger » une charge annule aussi, sur la déclaration en cours, la TVA collectée d'un cadeau ou la régularisation du prorata définitif qui la visait ; la charge nouvelle se calcule comme toute charge.
+- La TVA d'un taux que deux territoires partagent se répartit entre eux selon leurs ventes sur la marge à ce taux, au centime, le reste au plus grand ; exemple : 100,00 € de TVA à 8,5 %, 6 000 € de ventes en Martinique et 3 000 € en Guadeloupe, donnent 66,67 € et 33,33 €.
+- Au dernier jour de la période, cette TVA s'écrit au débit de `707` et au crédit de `44571`.
+- Une vente sur la marge entre dans le prorata pour tout son chiffre d'affaires hors taxe, jamais pour sa seule marge.
+
+**Pourquoi**
+
+- Sans annulation, la même TVA se paierait deux fois.
+- La taxe globale se calcule par taux, pas par territoire, alors que la CA3 et les comptes suivent le territoire.
+
+**Ce sur quoi repose la décision (à confirmer)**
+
+- CGI, ann. II, art. 206, IV, 2, 9° ; BOI-TVA-DED-20-10-20, § 80 : « le chiffre d'affaires réalisé et non pas la seule base d'imposition à la taxe » (page lue le 25/12/2026).
+- BOI-TVA-SECT-90-20-20 : globalisation par taux.
+
+**Questions au professionnel**
+
+- L'annulation sur la déclaration en cours convient-elle, ou faut-il corriger celle du mois d'origine ?
+- La répartition entre territoires selon les ventes convient-elle ?
 
 **État.** Réponse d'un professionnel : en attente.
 
@@ -11668,3 +11695,4 @@ Chaque ligne est une entrée de ce fichier. « Réponse en attente » veut dire 
 | R465 | Guichet unique OSS : inscription notée, déclaration préparée, dépôt et paiement notés | Inscription et fin notées par le propriétaire, avec leur date d'effet ; option de l'année de l'inscription et des deux suivantes, puis de deux ans en deux ans ; vente à distance refusée après la fin ; trimestre de l'exigibilité ; déclaration par pays, type et taux, corrections dans les trois ans ; dépôt et paiement notés ; registre ; « À faire » du retard (CIBS L. 214-8, L. 216-21 à L. 216-44, L. 217-3, L. 232-16 et L. 232-17 ; BOI-TVA-DECLA-20-20-60-20) | `guichet-unique-oss.md`, `territoires-et-ventes-hors-de-france.md`, `declaration-de-tva.md` | Réponse en attente |
 | R466 | Taux des autres pays de l'Union et prix d'une ligne à leur taux | Référentiel daté lu dans la TEDB ; taux normal d'office, choisi par l'établissement ; PU HT français gardé, PU TTC au taux du pays (directive 2006/112/CE, art. 93 et 94) | `guichet-unique-oss.md`, `outillage.md` | Réponse en attente |
 | R467 | Compte de la TVA due au guichet unique, CA3 et e-reporting | `44575` sous `4457` ; CA3 lignes E3, E2 et F8, TVA hors de la TVA de la période ; e-reporting des ventes aux particuliers (notice n° 50449#29 ; ancien CGI, art. 290) | `guichet-unique-oss.md`, `comptabilite.md`, `declaration-de-tva.md`, `facture-electronique.md` | Réponse en attente |
+| R468 | TVA d'une charge corrigée, relevé de la marge globale, ventes sur la marge au prorata | Annulée avec la correction, sur la déclaration en cours ; TVA d'un taux répartie entre territoires selon leurs ventes ; `707` à `44571` au dernier jour ; tout le chiffre d'affaires au prorata (BOI-TVA-DED-20-10-20, § 80) | `charges-et-tva.md`, `tva-sur-la-marge.md`, `prorata-et-credit-de-tva.md` | Réponse en attente |

@@ -3,7 +3,7 @@
 - Niveau : Société
 - Partie : societe/charges
 - Reprend : nouvelle
-- Rôle : la TVA qu'une charge validée ajoute à la déclaration en cours : TVA collectée d'un cadeau déjà déduit, régularisation d'une ligne mixte au prorata définitif, ou annulation de l'une d'elles quand sa charge se corrige ; écrite par les fonctions de la base qui valident un cadeau et qui confirment un prorata, dans toute la société.
+- Rôle : la TVA qu'une charge validée ajoute à la déclaration en cours : TVA collectée d'un cadeau déjà déduit, régularisation d'une ligne mixte au prorata définitif, ou annulation de l'une d'elles quand sa charge se corrige ; écrite par les fonctions de la base qui valident un cadeau, confirment un prorata et corrigent une charge, dans toute la société.
 - Règles : charges-et-tva.md:71-74, prorata-et-credit-de-tva.md:18,21, declaration-de-tva.md:61,63, comptabilite.md:57,58, tva-exigible-et-regimes.md:31
 - Droits : lecture seule
 - Formulaire : aucune

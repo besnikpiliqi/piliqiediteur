@@ -3,8 +3,8 @@ paths:
   - "app/Domain/Cabinets/**"
   - "app/Filament/Cabinet/**"
   - "tests/Feature/Cabinets/**"
-  - "**/*{Echange,Message,Fil,DemandeDocument,QuestionDossier,PieceDeposee,MonCabinet,MonExpertComptable}*"
-  - "**/*{Echange,Message,Fil,DemandeDocument,QuestionDossier,PieceDeposee,MonCabinet,MonExpertComptable}*/**"
+  - "**/*{Echange,Message,Fil,DemandeDocument,QuestionDossier,PieceDeposee,MonExpertComptable}*"
+  - "**/*{Echange,Message,Fil,DemandeDocument,QuestionDossier,PieceDeposee,MonExpertComptable}*/**"
 ---
 # Échanges entre le comptable et la société
 

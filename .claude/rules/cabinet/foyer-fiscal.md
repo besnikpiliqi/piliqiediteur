@@ -32,8 +32,10 @@ Dossier du foyer fiscal d'un dirigeant, donnée du cabinet tenue à part des dos
 | Enregistrer les notes | N18.7 | Enregistre les notes du foyer. | `echeances_foyer` | MIS47 |
 | Déposer la pièce | N18.7 | Dépose la pièce au dossier du foyer. | `pieces_dossier`, `place_documents` | MIS47, PLD25 |
 | Rattacher | WC6 | Rattache le foyer à un autre dossier lié. | `foyers_fiscaux` | MIS46 |
-| Ajouter le foyer fiscal | N18.7 | Crée le foyer fiscal rattaché au dossier, ses membres et son équipe. | `foyers_fiscaux`, `membres_foyer`, `equipes_dossier` | MIS46 |
-| Retirer | N18.7 | Confirmé, retire un membre du cabinet de l’équipe du foyer. | `equipes_dossier` | MIS46 |
+| Ajouter le foyer fiscal | N18.7 | Crée le foyer fiscal rattaché au dossier, et son équipe. | `foyers_fiscaux`, `membres_foyer` | MIS46 |
+| Ajouter à l’équipe | N18.7 | Donne à un membre du cabinet son rôle dans le foyer. | `membres_foyer` | MIS46, EQC25 |
+| Enregistrer le rôle | N18.7 | Clôt le rôle du membre et lui donne le nouveau. | `membres_foyer` | MIS46, EQC25 |
+| Retirer | N18.7 | Confirmé, retire un membre du cabinet de l’équipe du foyer. | `membres_foyer` | MIS46 |
 
 ### Sans effet
 
@@ -46,10 +48,6 @@ Dossier du foyer fiscal d'un dirigeant, donnée du cabinet tenue à part des dos
 - Refuser la mission
 - Ajouter un membre
 - Changer le rôle
-
-## Tâches
-
-- `membres_foyer` : aucun bouton ne l’écrit : voir les points ouverts.
 
 ## Écrans
 

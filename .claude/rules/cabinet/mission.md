@@ -35,7 +35,7 @@ Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signat
 | Envoyer au client | N17.6 | Envoie au client la lettre signée par le signataire. | `lettres_mission` | EQC69 |
 | Envoyer la réponse | N15.2 | La société répond à la demande du cabinet, par un texte ou des fichiers. | `messages`, `demandes_documents`, `questions_dossier`, `pieces_deposees`, `fichiers_en_controle_societe`, `place_documents` | ECH17, ECH26 |
 | Je n’ai pas ce document | N15.2 | La société répond qu’elle n’a pas le document, avec un mot obligatoire. | `demandes_documents` | ECH17 |
-| Changer l’établissement | R17.4 | La fenêtre change l’établissement de facturation du dossier, pour ses factures suivantes seulement. | `dossiers_cabinet` | EQC63 |
+| Changer l’établissement | R17.4 | La fenêtre change l’établissement de facturation du dossier, pour ses factures suivantes seulement, et y crée ou y reprend sa fiche client. | `dossiers_cabinet`, `etablissements_facturation_dossier`, `clients` | EQC63, EQC64 |
 | Noter le paiement | R17.4 | Note un impôt ou une cotisation payé par le cabinet sous mandat spécial, avec sa pièce ; PILIQI ne paie rien. | `paiements_sous_mandat`, `pieces_dossier`, `place_documents` | MIS17, PLD25 |
 
 ### Sans effet
@@ -53,8 +53,7 @@ Mission du dossier d'un cabinet lié : lettre de mission et ses versions, signat
 
 ## Tâches
 
-- `etablissements_facturation_dossier` : écrite à la naissance de la fiche client du dossier (« Depuis un dossier », dans l’établissement de facturation) et à un changement d’établissement de facturation (voir les points ouverts).
-- `paiements_sous_mandat` : aucun bouton ne l’écrit : voir les points ouverts.
+- `etablissements_facturation_dossier` : écrite à la naissance de la fiche client du dossier (« Depuis un dossier », dans l’établissement de facturation) et à un changement d’établissement de facturation.
 
 ## Écrans
 

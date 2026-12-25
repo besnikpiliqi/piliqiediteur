@@ -34,7 +34,7 @@ Plateforme agréée de la société, réception des factures électroniques, ann
 | Déclarer | N9.1 | Enregistre la taille de l’entreprise, datée, qui fixe la date de l’obligation d’émettre. | `regimes_tva_societe` | SOC73 |
 | Reprendre l’accord formel | N9.1 | Avec le mot de passe, fait signer de nouveau l’accord formel chez SUPER PDP. | `connexions_pdp`, `echanges_interfaces` | CEQ97, FEL23 |
 | Attribuer | N9.5 | Confirmé, attribue la facture reçue à l’établissement choisi. | `transmissions_pdp`, `evenements_transmission_pdp`, `enregistrements_fiscaux`, `tetes_registre_fiscal`, `traces_evenements` | FEL32, FEL33, FEL35 |
-| Transmettre la rectification | N9.6 | Confirmé, transmet la rectification de toute la période d’e-reporting. | `transmissions_pdp`, `evenements_transmission_pdp`, `echanges_interfaces` | FEL108 |
+| Transmettre la rectification | N9.6 | Sur une période rejetée par la plateforme (TDB63) : confirmé, transmet la rectification de toute la période d’e-reporting. Les autres rectifications partent d’elles-mêmes. | `transmissions_pdp`, `evenements_transmission_pdp`, `echanges_interfaces` | FEL108 |
 | Transmettre 5 factures | N9.8 | Confirmé, transmet les factures émises avant la connexion. | `transmissions_pdp`, `evenements_transmission_pdp`, `echanges_interfaces` | FEL19, FEL122 |
 | Tout rattraper (9) | C9.3 | Confirmé, transmet les périodes d’e-reporting en retard. | `transmissions_pdp`, `evenements_transmission_pdp`, `echanges_interfaces` | FEL122 |
 

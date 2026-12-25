@@ -29,7 +29,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Pas de vente hors ligne (décision de Claude, option recommandée) : sans connexion, la caisse dit « Connexion perdue : la vente n'est pas encore enregistrée. Elle le sera dès le retour de la connexion. » ; le panier reste à l'écran, jamais gardé dans le navigateur au-delà de la page, et « Encaisser » se rejoue avec le même jeton, sans doublon ; la page de présentation dit qu'une connexion est nécessaire.
   - Pas de pourboire dans PILIQI : la caisse encaisse le montant de la vente ; un pourboire payé par carte se règle sur le terminal, hors de la vente, ce que l'aide dit (décision de Claude, option recommandée).
   - Tables d'un établissement « Restauration » (décision de Claude, option recommandée) :
-    - Une table est un panier mis en attente, nommé par son numéro ; plusieurs tables sont ouvertes à la fois, et tout vendeur de l'établissement en reprend une.
+    - Une table est un panier mis en attente, nommé par son numéro, avec son nombre de couverts, facultatif ; plusieurs tables sont ouvertes à la fois, et tout vendeur de l'établissement en reprend une.
     - « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit au journal des événements ; l'encaissement de la table émet le ticket.
     - À la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal des événements.
   - Calendrier :

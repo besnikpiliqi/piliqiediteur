@@ -14342,7 +14342,7 @@
    "question": "Que faire des périodes d’e-reporting en retard ?",
    "reponse": [
     "Une période regroupe les ventes aux particuliers et les encaissements déclarés à l’État. Elle est « En retard » quand la société s’est connectée après sa date d’obligation : envoyez-la depuis « À rattraper ». Les autres partent d’elles-mêmes.",
-    "Une période corrigée après envoi se rectifie avec « Transmettre la rectification »."
+    "Une journée corrigée après l’envoi se rectifie aussi d’elle-même. Si la plateforme rejette une période, « À faire » vous le dit : ouvrez cette période et confirmez « Transmettre la rectification »."
    ],
    "etapes": [
     "Ouvrez « Facture électronique », onglet « À rattraper ».",
@@ -14365,7 +14365,8 @@
     "FEL101",
     "FEL107",
     "FEL108",
-    "FEL122"
+    "FEL122",
+    "TDB63"
    ]
   },
   {

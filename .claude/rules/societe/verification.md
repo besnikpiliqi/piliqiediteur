@@ -19,6 +19,8 @@ paths:
   - "database/migrations/*_create_echanges_interfaces_table.php"
   - "database/migrations/*_create_pieces_verification_table.php"
   - "database/migrations/*_create_verifications_societe_table.php"
+  - "app/Http/Controllers/CodeDuCourrier*"
+  - "tests/Feature/Societe/PorteDeValidation*"
 ---
 
 # Vérification

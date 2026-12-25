@@ -6,6 +6,7 @@ paths:
   - "app/Domain/Tenancy/**/CessionEtablissement*"
   - "app/Http/Middleware/*LectureSeule*"
   - "tests/**/LectureSeule*"
+  - "tests/**/*{Fermeture,FermerEtRouvrir}*"
 ---
 
 # Lecture seule, fermeture et réouverture

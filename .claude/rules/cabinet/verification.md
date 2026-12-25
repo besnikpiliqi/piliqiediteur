@@ -7,6 +7,7 @@ paths:
   - "tests/Feature/Cabinets/Verification*"
   - "tests/Browser/Cabinet/Verification*"
   - "database/migrations/*_create_cabinets_table.php"
+  - "tests/Feature/Integrations/AnnuaireDeLOrdre*"
 ---
 
 # Vérification

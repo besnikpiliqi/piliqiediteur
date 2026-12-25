@@ -28,6 +28,9 @@ paths:
   - "database/migrations/*_create_types_de_charge_de_la_societe_table.php"
   - "database/migrations/*_create_types_de_charge_piliqi_table.php"
   - "database/migrations/*_create_vehicules_personnels_table.php"
+  - "app/Domain/Charges/**/*Charge*"
+  - "app/Domain/Charges/**/*{Comparaison,DeLEtat,ValideePar,ConfirmationRequise}*"
+  - "tests/Feature/Charges/**"
 ---
 
 # Charges : règles, suite
@@ -52,7 +55,7 @@ Suite de `societe/charges`.
     - [CHT91] Excel, trois feuilles (tableau, liste des charges, TVA par mois) : montants en vrais nombres, aucune formule, un texte qui commencerait comme une formule précédé d'une apostrophe.
     - [CHT92] Il se sert en pièce jointe et s'inscrit au journal d'audit de la société (période, vue, établissement, format, jamais son contenu).
     - [CHT93] Le droit est celui de voir la page, sans l'autorisation « télécharger les documents par période », puisqu'il ne contient aucun document.
-- [CHT94] Les charges, leur tableau, leurs exports, les notes de frais, les indemnités kilométriques et « Importer en charge » sont dans la fonction « Charges » (voir « Abonnements · forfait et fonctions ») ; le propriétaire valide tant qu'aucun comptable ne valide les charges de la société (ci-dessus, « Le propriétaire ne valide que quand ») ; avec « Votre comptable », un cabinet lié ou un expert-comptable déclaré qui a « Charges : voir, ajouter, saisir et valider » valide seul, sauf un cabinet lié qui n'est pas actif ou sans signataire valable, qui ne compte pas comme comptable qui valide (décision de Claude, option recommandée).
+- [CHT94] Les charges, leur tableau, leurs exports, les notes de frais, les indemnités kilométriques et « Importer en charge » sont dans la fonction « Charges » (voir « Abonnements, forfait et fonctions ») ; le propriétaire valide tant qu'aucun comptable ne valide les charges de la société (ci-dessus, « Le propriétaire ne valide que quand ») ; avec « Votre comptable », un cabinet lié ou un expert-comptable déclaré qui a « Charges : voir, ajouter, saisir et valider » valide seul, sauf un cabinet lié qui n'est pas actif ou sans signataire valable, qui ne compte pas comme comptable qui valide (décision de Claude, option recommandée).
 - [CHT95] Assurances (décision de Claude, option recommandée) : une prime d'assurance se propose sans TVA, les opérations d'assurance et de réassurance étant exonérées (CGI, art. 261 C, 2° ; BOI-TVA-CHAMP-30-10-70 ; article du CIBS relu au lot qui le code) ; la taxe sur les conventions d'assurance que porte la pièce (CGI, art. 991) n'est pas une TVA et reste dans le montant de la ligne. Une ligne sans TVA ou à 0 % n'est jamais « mixte » et n'entre dans aucune régularisation du prorata.
 
 ### Lois à relire avant leur lot · [LOI108] L34 · Charges
@@ -63,4 +66,4 @@ Suite de `societe/charges`.
 
 ### Facture électronique (SUPER PDP)
 
-- [FEL124] « Importer en charge » vient avec la fonction « Charges » (voir « Abonnements · forfait et fonctions ») ; sans elle, une facture reçue de frais se range, se lit et se télécharge, sans import.
+- [FEL124] « Importer en charge » vient avec la fonction « Charges » (voir « Abonnements, forfait et fonctions ») ; sans elle, une facture reçue de frais se range, se lit et se télécharge, sans import.

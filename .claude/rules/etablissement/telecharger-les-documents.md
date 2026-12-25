@@ -7,6 +7,7 @@ paths:
   - "app/Filament/Societe/**/*Telechargement*"
   - "app/Filament/Cabinet/**/*Telechargement*"
   - "database/migrations/*_create_telechargements_documents_table.php"
+  - "app/Http/Controllers/TelechargerLesDocuments*"
 ---
 
 # Télécharger les documents

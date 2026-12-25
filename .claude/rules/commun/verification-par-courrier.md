@@ -7,6 +7,7 @@ paths:
   - "app/Filament/Societe/**/CodeDuCourrier*"
   - "app/Filament/Cabinet/Pages/Verification*"
   - "tests/**/CodeDuCourrier*"
+  - "app/Http/Controllers/CodeDuCourrier*"
 ---
 
 # Vérification de la société par courrier

@@ -10,6 +10,7 @@ paths:
   - "app/Domain/Stock/**/EtatDuStock*"
   - "tests/**/Comptage*"
   - "tests/**/EtatDuStock*"
+  - "tests/Feature/Stock/**"
 ---
 
 # Stock des établissements

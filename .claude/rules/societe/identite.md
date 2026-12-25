@@ -12,6 +12,8 @@ paths:
   - "tests/Feature/Cabinets/Identite*"
   - "tests/Browser/Cabinet/IdentiteDuCabinet*"
   - "database/migrations/*_create_societes_table.php"
+  - "app/Policies/SocietePolicy.php"
+  - "tests/Feature/Societe/{AssujettiUnique,PanneauSociete,ResumeDeLaSociete,Societe}*"
 ---
 
 # Identité

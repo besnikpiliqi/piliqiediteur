@@ -5,6 +5,8 @@ paths:
   - "resources/css/**"
   - "public/css/**"
   - "tests/Browser/**"
+  - "tests/Feature/Filament/**"
+  - "app/Http/Responses/**"
 ---
 
 # Écrans et gestes

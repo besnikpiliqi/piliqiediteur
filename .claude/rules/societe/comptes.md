@@ -12,6 +12,9 @@ paths:
   - "database/migrations/*_create_autorisations_societe_table.php"
   - "database/migrations/*_create_transmissions_propriete_table.php"
   - "database/migrations/*_create_users_table.php"
+  - "app/Policies/MembrePolicy.php"
+  - "tests/Feature/Societe/{Administrateurs,ChangementDeRole,Membres,RenouvellementDAcces}*"
+  - "tests/Feature/Authorization/**"
 ---
 
 # Comptes

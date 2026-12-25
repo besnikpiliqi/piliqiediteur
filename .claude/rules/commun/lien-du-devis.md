@@ -29,6 +29,6 @@ Lien d’un devis envoyé et réponse du client (lien secret, lecture du devis, 
     - [DVS50] La conversion en facture reste un geste de l'établissement.
     - [DVS51] Le client ne paie jamais un devis en ligne : une fois le devis accepté, l'établissement le transforme lui-même en facture, puis le client reçoit le lien qui paie cette facture (voir « Paiements et avoirs, demandes répétées », « Paiement en ligne »).
 
-### Abonnements · forfait et fonctions
+### Abonnements, forfait et fonctions
 
 - [AFO25] « Lien ouvert le … » ne se fait ni dans le forfait ni dans une fonction : la page du lien d'un devis ne relève pas l'ouverture du lien pour le vendeur, PILIQI ne mesurant aucune ouverture (voir « E-mails, journal d'audit, téléchargements, fichiers reçus ») et un tel relevé demandant le consentement du client (loi n° 78-17, art. 82) ; QL16 ne se fait pas (décision de Claude, option recommandée).

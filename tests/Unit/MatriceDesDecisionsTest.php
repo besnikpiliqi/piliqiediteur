@@ -347,8 +347,8 @@ class MatriceDesDecisionsTest extends TestCase
 
     /**
      * Le titre de chaque puce des décisions de l'éditeur de toutes les
-     * consignes, fichier après fichier, et le thème de chaque groupe de
-     * règles des fichiers de parties.
+     * consignes, fichier après fichier, et celles des règles des fichiers de
+     * partie.
      *
      * @return list<string>
      */
@@ -356,20 +356,31 @@ class MatriceDesDecisionsTest extends TestCase
     {
         $consignes = array_values(self::consignes());
 
-        return array_values(array_unique(array_merge(...array_map(self::pucesDesDecisions(...), $consignes), ...array_map(self::themesDesRegles(...), $consignes))));
+        return array_values(array_unique(array_merge(...array_map(self::pucesDesDecisions(...), $consignes), ...array_map(self::titresDesRegles(...), $consignes))));
     }
 
     /**
-     * Le thème de chaque groupe de règles d'un fichier de partie
-     * (« ### Thème » ou « ### Thème · section »).
+     * Les titres des décisions d'un fichier de partie : le texte avant
+     * « : » de chaque puce de premier niveau, sans son numéro, dans les
+     * groupes « ### Thème » de « ## Règles ». Les groupes « ### Thème ·
+     * section » portent les autres sections du thème.
      *
      * @return list<string>
      */
-    private static function themesDesRegles(string $partie): array
+    private static function titresDesRegles(string $partie): array
     {
-        preg_match_all('/^### (.+?)(?: \(suite\))?(?: · .*)?$/mu', (string) strstr($partie, "\n## Règles\n"), $groupes);
+        $titres = [];
 
-        return $groupes[1];
+        foreach (explode("\n### ", (string) strstr($partie, "\n## Règles\n")) as $groupe) {
+            if (str_contains((string) strtok($groupe, "\n"), ' · ')) {
+                continue;
+            }
+
+            preg_match_all('/^- (?:\[[A-Z]{3}\d+\] )?(.+?)(?: \([A-Z]{3}\d+\))? :(?: |$)/mu', $groupe, $puces);
+            $titres = [...$titres, ...$puces[1]];
+        }
+
+        return $titres;
     }
 
     /**

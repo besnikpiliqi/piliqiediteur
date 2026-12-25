@@ -3,6 +3,9 @@ paths:
   - "app/Filament/Societe/**/Charges*"
   - "app/Filament/Societe/**/NotesDeFrais*"
   - "app/Filament/Societe/**/MesVehicules*"
+  - "app/Domain/Charges/**/*Charge*"
+  - "app/Domain/Charges/**/*{Comparaison,DeLEtat,ValideePar,ConfirmationRequise}*"
+  - "tests/Feature/Charges/**"
 ---
 
 # Charges : écrans

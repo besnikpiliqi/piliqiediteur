@@ -8,6 +8,7 @@ paths:
   - "**/*{Inscription,DemandeInscription,ConditionsGenerales,TypeActivite,Sirene}*"
   - "**/*{Inscription,DemandeInscription,ConditionsGenerales,TypeActivite,Sirene}*/**"
   - "database/migrations/*_create_demandes_inscription_table.php"
+  - "tests/Feature/Integrations/Inpi*"
 ---
 
 # Inscription d’une société

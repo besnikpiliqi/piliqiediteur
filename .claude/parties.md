@@ -8,7 +8,7 @@ Chaque partie a son fichier, `.claude/rules/<espace>/<partie>.md` : ses boutons 
 
 | Code | Thème | Où est l’essentiel de ses règles |
 | --- | --- | --- |
-| AFO | Abonnements · forfait et fonctions | `societe/fonctions-et-options`, `commun/fonctions-de-la-societe`, `site-public/conditions-generales`, `commun/lien-du-devis` |
+| AFO | Abonnements, forfait et fonctions | `societe/fonctions-et-options`, `commun/fonctions-de-la-societe`, `site-public/conditions-generales`, `commun/lien-du-devis` |
 | ABO | Abonnements | `societe/abonnement`, `societe/abonnement.regles-2`, `editeur/abonnements`, `site-public/abonnements` |
 | ACS | Achats et stock | `etablissement/factures-d-achat`, `commun/stock`, `etablissement/produits`, `etablissement/avoirs-fournisseur` et 6 autres |
 | ACT | Activités et limites connues | `societe/etablissements` |

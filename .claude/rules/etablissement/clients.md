@@ -9,6 +9,7 @@ paths:
   - "database/migrations/*_create_clients_table.php"
   - "database/migrations/*_create_consultations_vies_table.php"
   - "database/migrations/*_create_engagements_clients_table.php"
+  - "tests/Feature/Contacts/**"
 ---
 
 # Clients

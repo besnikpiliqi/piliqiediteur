@@ -93,7 +93,7 @@ Le forfait et les huit fonctions de la carte, leurs liens et leur plafond, les o
 
 ## Règles
 
-### Abonnements · forfait et fonctions
+### Abonnements, forfait et fonctions
 
 - [AFO19] Le forfait et les fonctions (décision de l'éditeur) : chaque société « Entreprise » a le forfait, 13 € HT par mois, avec 1 établissement, 1 compte en plus de celui du propriétaire et 50 factures par mois compris, et tout ce qui est « dans votre forfait », devis compris ; elle y ajoute, une à une, les fonctions qu'il lui faut, chacune à son prix HT par mois : « TVA en temps réel », 8 € ; « Charges », 8 € ; « Chiffres clés », 5 € ; « Trésorerie », 5 € ; « Stockage », 5 € ; « Devis en ligne », 8 € ; « Comptabilité », 15 € ; « Votre comptable », 15 € ; aucune n'est mise en avant ; le forfait et les fonctions ne coûtent jamais plus de 79 € HT par mois (ci-dessous, « Plafond »).
 - [AFO26] L'API n'est ni dans le forfait ni dans une fonction, l'éditeur ne la retenant pas ; le paiement d'une facture par un lien avec Stripe, par carte, Apple Pay et Google Pay compris, sur le compte Stripe de la société, est dans le forfait, sous le nom « Paiement par lien », sans case à cocher ; sa bulle « i » dit la commission de PILIQI sur chaque paiement en ligne, au prix lu au moment de l'affichage (voir « Intégrations et paiement en ligne » ; texte de la bulle : « Commission du paiement en ligne », « Annonce ») (décision de l'éditeur, précisée par Claude, option recommandée ; texte de la bulle : décision de Claude, option recommandée).

@@ -28,6 +28,9 @@ paths:
   - "database/migrations/*_create_types_de_charge_de_la_societe_table.php"
   - "database/migrations/*_create_types_de_charge_piliqi_table.php"
   - "database/migrations/*_create_vehicules_personnels_table.php"
+  - "app/Domain/Charges/**/*Charge*"
+  - "app/Domain/Charges/**/*{Comparaison,DeLEtat,ValideePar,ConfirmationRequise}*"
+  - "tests/Feature/Charges/**"
 ---
 
 # Charges
@@ -134,7 +137,7 @@ Charges de la société : ajout et circuit d'une charge, justificatif, validatio
 
 ### Charges et TVA
 
-- [CHT12] Charges et TVA : dans toute société qui a la fonction « Charges » (voir « Abonnements · forfait et fonctions »), un cabinet d'expertise comptable l'ayant d'office (décision de l'éditeur), une page « Charges » dans l'espace de la société, la même dans le dossier de chaque client, dans l'espace comptable, pour le cabinet lié comme pour l'expert-comptable déclaré, et « Charges de l'établissement » pour un responsable ; aucun compte d'un cabinet ni l'expert-comptable déclaré n'entre dans un établissement d'un client (décision de Claude, option recommandée). Dans l'espace de la société comme dans le dossier du comptable, la page « Charges » est le même écran, celui de la maquette unique (tuiles, filtres, « Ce qui est déjà saisi », charges du mois), seuls ses gestes suivant les droits de chacun ; un clic sur une case de « Ce qui est déjà saisi » ouvre la fenêtre des charges de ce type et de ce mois.
+- [CHT12] Charges et TVA : dans toute société qui a la fonction « Charges » (voir « Abonnements, forfait et fonctions »), un cabinet d'expertise comptable l'ayant d'office (décision de l'éditeur), une page « Charges » dans l'espace de la société, la même dans le dossier de chaque client, dans l'espace comptable, pour le cabinet lié comme pour l'expert-comptable déclaré, et « Charges de l'établissement » pour un responsable ; aucun compte d'un cabinet ni l'expert-comptable déclaré n'entre dans un établissement d'un client (décision de Claude, option recommandée). Dans l'espace de la société comme dans le dossier du comptable, la page « Charges » est le même écran, celui de la maquette unique (tuiles, filtres, « Ce qui est déjà saisi », charges du mois), seuls ses gestes suivant les droits de chacun ; un clic sur une case de « Ce qui est déjà saisi » ouvre la fenêtre des charges de ce type et de ce mois.
   - [CHT13] Données et droits
     - [CHT14] Les charges sont des données de la société (`BelongsToSociete`), de « Toute la société » ou d'un établissement (clé composée) ; l'établissement d'une charge non validée se change, pour qui peut écrire dans l'ancien et dans le nouveau, sauf celui d'un avoir et d'une charge née d'une facture électronique reçue (décision de Claude).
     - [CHT15] Une charge peut désigner un établissement fermé ou cédé pour ce qui se rapporte encore à lui (pièce d'avant sa fermeture ou sa cession, ou dépense qui en découle encore, comme le loyer jusqu'à la fin du bail) : elle se dépose et se valide dans l'espace de la société, jamais dans le panneau de l'établissement, qui reste en lecture seule.

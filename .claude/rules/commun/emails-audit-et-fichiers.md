@@ -13,6 +13,7 @@ paths:
   - "database/migrations/*_create_journal_audit_table.php"
   - "database/migrations/*_create_tetes_journal_audit_table.php"
   - "database/migrations/*_create_traces_audit_table.php"
+  - "tests/Feature/Courriels/**"
 ---
 
 # E-mails, journal d’audit, exports, téléchargements

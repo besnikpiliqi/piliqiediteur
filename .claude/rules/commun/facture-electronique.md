@@ -8,6 +8,7 @@ paths:
   - "app/Filament/Cabinet/**/Dossier/Pieces*"
   - "tests/**/FactureElectronique*"
   - "tests/**/EReporting*"
+  - "tests/Fixtures/SuperPdp/**"
 ---
 
 # Facture électronique (SUPER PDP)

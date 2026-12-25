@@ -15,6 +15,8 @@ paths:
   - "database/migrations/*_create_etablissements_table.php"
   - "database/migrations/*_create_periodes_activite_table.php"
   - "database/migrations/*_create_sirets_etablissements_table.php"
+  - "app/Policies/SocietePolicy.php"
+  - "tests/Feature/Societe/{CreerEtablissement,FermerEtRouvrir,Magasin}*"
 ---
 
 # Établissements
@@ -104,7 +106,7 @@ Se lit avec `societe/etablissements.ecrans`.
     - [ACT39] ventes hors de France, celles qui portent sur des biens dès qu'il vend des articles, achetés ou fabriqués ;
     - [ACT40] facture électronique et e-reporting ;
     - [ACT41] équipe, postes reconnus, téléchargements, archivage dix ans ;
-    - [ACT42] charges avec la fonction « Charges » (voir « Abonnements · forfait et fonctions ») ; paiement d'une facture par un lien avec Stripe, dans le forfait, avec la commission de PILIQI (voir « Commission du paiement en ligne »).
+    - [ACT42] charges avec la fonction « Charges » (voir « Abonnements, forfait et fonctions ») ; paiement d'une facture par un lien avec Stripe, dans le forfait, avec la commission de PILIQI (voir « Commission du paiement en ligne »).
   - [ACT43] Les autorisations d'établissement se rangent en deux familles, « articles » et « commune », portées par le référentiel en base, et les services ont les leurs ; la famille « articles » n'existe que dans un établissement qui a coché « Revente d'articles », et « Livre de police : inscrire un rachat » que dans un établissement qui a coché « Objets d'occasion » ; décocher l'une de ces cases retire, dans le même geste, les autorisations qui n'y ont plus d'objet, ce que la base garantit.
   - [ACT44] Un établissement qui n'a pas coché « Revente d'articles » n'a ni produits suivis en stock, ni stock, ni achats de marchandises, ni avoirs fournisseur, ni inventaire d'ouverture, ni barème, ni vente sans stock, ni écran des fournisseurs ; la base refuse ses produits suivis en stock, factures d'achat, avoirs fournisseur et inventaires d'ouverture.
 - [ACT46] Limites connues, dites à l'inscription ou à la création de l'établissement, d'après son code d'activité, ses activités ou son territoire :
@@ -151,7 +153,7 @@ Se lit avec `societe/etablissements.ecrans`.
     - [SOC51] Guyane et Mayotte entrent dans PILIQI : la TVA n'y existe pas (voir « Territoires et ventes hors de France ») ; la création de l'établissement dit que PILIQI ne calcule pas l'octroi de mer.
     - [SOC52] Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon entrent dans PILIQI : leurs entreprises ont un SIREN et leurs établissements un SIRET au répertoire Sirene ; la TVA n'y existe pas ; Saint-Martin a sa taxe générale sur le chiffre d'affaires (TGCA), Saint-Barthélemy et Saint-Pierre-et-Miquelon une taxe de séjour de 5 % (voir « Territoires et ventes hors de France ») ; l'euro y est la monnaie, comme partout dans PILIQI ; la création de l'établissement dit ses limites connues.
     - [SOC53] Les entreprises de Nouvelle-Calédonie, de Polynésie française et de Wallis-et-Futuna, qui n'ont pas de SIREN, ne s'inscrivent pas.
-  - [SOC54] L'abonnement (étape 12) compte les établissements de toute société « Entreprise » ; un cabinet d'expertise comptable, dont aucun établissement ne se compte, ne paie que la commission de ses paiements en ligne (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable »).
+  - [SOC54] L'abonnement (étape 12) compte les établissements de toute société « Entreprise » ; un cabinet d'expertise comptable, dont aucun établissement ne se compte, ne paie que la commission de ses paiements en ligne (voir « Abonnements, forfait et fonctions », « Un cabinet d'expertise comptable »).
     - [SOC55] Établissements comptés, factures de PILIQI, impayé, suspension, résiliation et réactivation : voir « Abonnements » (décision de Claude).
   - [SOC95] Établissements :
     - [SOC96] Chacun garde sa caisse, ses stocks, ses ventes, ses factures, ses clients, ses produits, son équipe, ses activités et ses paramètres locaux (coordonnées, références d'acheteur, barème, relances, échéance et mentions des factures) ; les fournisseurs sont ceux de la société (voir « Clients, produits, fournisseurs ») ; aucun n'a de privilège sur les autres, un établissement principal peut seulement être indiqué. L'établissement principal est une indication, un seul à la fois par société, ce que la base garantit, que le propriétaire ou l'administrateur autorisé change après une confirmation, l'écran disant « établissement principal », jamais « siège » : il ne change ni le siège lu au répertoire Sirene, ni le territoire du siège, ni l'établissement compris du forfait, et ne sert que là où une règle le nomme (livre de police, R. 321-2) ; un établissement cédé ne le devient pas ; chaque changement s'inscrit au journal d'audit de la société, avec l'ancien et le nouveau (décision de Claude, option recommandée).

@@ -2,6 +2,8 @@
 paths:
   - "app/Filament/Societe/**/Etablissements*"
   - "app/Filament/Societe/**/Coordonnees*"
+  - "app/Policies/SocietePolicy.php"
+  - "tests/Feature/Societe/{CreerEtablissement,FermerEtRouvrir,Magasin}*"
 ---
 
 # Établissements : écrans

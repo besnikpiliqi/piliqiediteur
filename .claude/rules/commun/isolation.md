@@ -13,6 +13,7 @@ paths:
   - "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*/**"
   - "app/Models/**"
   - "database/**"
+  - "app/Http/Middleware/**"
 ---
 
 # Isolation des sociétés et des établissements

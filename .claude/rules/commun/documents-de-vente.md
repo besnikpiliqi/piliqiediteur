@@ -6,6 +6,7 @@ paths:
   - "**/*{Sequence,Numerotation,Mention}*"
   - "**/*{Sequence,Numerotation,Mention}*/**"
   - "app/Domain/Facturation/**/*{FacturePdf,AvoirPdf,DevisPdf,RecuPaiementPdf,MiseEnPage,PiedDePage,Emetteur,FigeLeClient,FigeSonEmetteur,CopieClient,GardesDesDocumentsEmis,DocumentNumbering,TypeDocument,DocumentChiffre,DocumentTrouve,FactureEmise,AvoirEmis}*"
+  - "tests/**/*DocumentChiffre*"
 ---
 
 # Documents de vente

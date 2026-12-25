@@ -48,7 +48,7 @@ for t, s in textes.items():
     if not re.match(r'cahier/([28]|9-site-public/idees)', t):
         for m in FICHIER.finditer(corps):
             n = m[1].rsplit('/', 1)[-1]
-            if n not in connus and n != 'fichier': d.append(f'{t} : fichier de règles inconnu {m[1]}.md')
+            if n not in connus: d.append(f'{t} : fichier de règles inconnu {m[1]}.md')
         for m in LIGNE.finditer(corps): d.append(f'{t} : règle citée par sa ligne « {corps[max(0, m.start() - 40):m.end()]} »'.replace('\n', ' '))
     if t.startswith('.claude/rules/') and C and '\n## Tables\n' in corps:
         for x in re.findall(r'^- `([a-z0-9_]+)`', corps.split('\n## Tables\n')[1].split('\n## ')[0], re.M):

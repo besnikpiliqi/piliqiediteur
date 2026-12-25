@@ -308,7 +308,7 @@ L01 → L02 → L89 → L03 → L04 → L05 → L06 → L07 → L08 → L90 → 
 
 ### 3.2 Les tables de chaque lot
 
-`cahier/2` a une fiche par table : 294 tables, leurs colonnes, clés, unicités, contraintes, index, droits, politiques et déclencheurs, avec l'ordre de création de toute la base et les fonctions de la base (`cahier/2-base-de-donnees/0-index.md`). La base entière se crée sans erreur sur PostgreSQL 18 d'après ces fiches. Chaque table se crée dans un seul lot, par une seule migration, écrite d'après sa fiche. Une fiche prime sur ce qu'un lot de ce plan dit d'une table ; une règle prime sur la fiche.
+`cahier/2` a une fiche par table : 296 tables, leurs colonnes, clés, unicités, contraintes, index, droits, politiques et déclencheurs, avec l'ordre de création de toute la base et les fonctions de la base (`cahier/2-base-de-donnees/0-index.md`). La base entière se crée sans erreur sur PostgreSQL 18 d'après ces fiches. Chaque table se crée dans un seul lot, par une seule migration, écrite d'après sa fiche. Une fiche prime sur ce qu'un lot de ce plan dit d'une table ; une règle prime sur la fiche.
 
 Une clé vers une table d'un lot suivant, avec sa colonne, s'ajoute à la migration de création par ce lot-là (troisième colonne) ; les données de test se refont, la base repartant de zéro (`php artisan migrate:fresh`).
 
@@ -323,7 +323,7 @@ Une clé vers une table d'un lot suivant, avec sa colonne, s'ajoute à la migrat
 | L08 · E-mails, notifications, fichiers reçus et jetons | `actions_traitees`, `actions_traitees_societe`, `notifications` | L48 : `actions_traitees` → `liens_cabinet`, `actions_traitees_societe` → `liens_cabinet` |
 | L90 · Fonctions prises par la société et garde commune | `tarifs_abonnement`, `abonnements`, `fonctions_societe`, `reglages_abonnement` | — |
 | L09 · Inscription et vérification de la société | `codes_du_site`, `demandes_inscription`, `echanges_interfaces`, `verifications_societe`, `ecarts_sirene`, `pieces_verification`, `codes_confirmation` | L82 : `echanges_interfaces` → `comptes_paiement_en_ligne` ; L84 : `codes_confirmation` → `recuperations_propriete` |
-| L10 · Paramètres fiscaux et régime de TVA | `regimes_tva_societe` | — |
+| L10 · Paramètres fiscaux et régime de TVA | `regimes_tva_societe`, `verifications_documents` | — |
 | L11 · Établissements | `sirets_etablissements`, `periodes_activite` | — |
 | L12 · Équipe de la société | `transmissions_propriete` | L84 : `transmissions_propriete` → `recuperations_propriete` |
 | L91 · Tables de totaux et vérification de chaque nuit | `journaux_systeme`, `reprises_totaux`, `reprises_totaux_societe`, `totaux_ventes_taux_jour`, `totaux_ventes_jour` | L84 : `journaux_systeme` → `operateurs_editeur` |
@@ -364,7 +364,7 @@ Une clé vers une table d'un lot suivant, avec sa colonne, s'ajoute à la migrat
 | L52 · Messagerie et « Mon expert-comptable » | `fils_messages`, `lectures_fils`, `messages`, `demandes_documents`, `questions_dossier` | L102 : `questions_dossier` → `ecritures` ; L103 : `demandes_documents` → `operations_bancaires`, `questions_dossier` → `operations_bancaires` |
 | L102 · Comptabilité générale de la société | `comptes`, `designations_comptes`, `exercices`, `documentation_comptable`, `fec_generes`, `imports_ecritures`, `journaux`, `periodes_comptables`, `pieces_internes`, `tiers`, `lettrages`, `soldes_comptes_jour`, `lignes_a_lettrer`, `lignes_ecriture`, `lignes_lettrage`, `ecritures` | L103 : `journaux` → `comptes_bancaires_societe`, `ecritures` → `operations_bancaires` ; L56 : `ecritures` → `pieces_deposees` ; L71 : `ecritures` → `pieces_paie` ; L72 : `ecritures` → `decisions_associes` ; L78 : `ecritures` → `fiches_stock` |
 | L103 · Banque de la société et rapprochement des achats et de la banque | `comptes_bancaires_societe`, `releves_bancaires`, `rapprochements_bancaires`, `operations_bancaires` | L56 : `operations_bancaires` → `pieces_deposees` |
-| L104 · Clôture, inventaire et comptes annuels de la société | `comptes_annuels`, `estimations_is`, `bilans_ouverture`, `immobilisations`, `annuites_amortissement`, `travaux_inventaire` | — |
+| L104 · Clôture, inventaire et comptes annuels de la société | `comptes_annuels`, `controles_societe`, `estimations_is`, `bilans_ouverture`, `immobilisations`, `annuites_amortissement`, `travaux_inventaire` | — |
 | L105 · Régime micro et passage au réel | `totaux_micro_jour` | — |
 | L54 · Plan comptable, tiers et journaux (M02) | `pcg_comptes` | — |
 | L55 · Saisie des écritures (M04) | `modeles_ecriture`, `reglages_cabinet`, `regles_affectation` | — |

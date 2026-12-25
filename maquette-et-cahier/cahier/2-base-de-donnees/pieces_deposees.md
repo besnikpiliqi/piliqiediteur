@@ -6,8 +6,8 @@
 - Rôle : un fichier d'un échange entre la société et son comptable : joint à un message, à une réponse ou à une question, ou déposé hors d'une demande.
 - Règles : echanges-cabinet-client.md:17,20-29, place-des-documents.md:13-18, emails-audit-fichiers.md:83,95,99-103, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-et-lectures.md:46,48, isolation-cabinets.md:28,31,57,58,83, cabinets.md:63, vitesse-et-tables-de-totaux.md:46, demandes-repetees.md:25, conservation-et-effacements.md:44
 - Lecture : liens terminés où `num_nonnulls(message_id, demande_id, question_id, question_piece_id) = 1` — après la fin de son lien, un cabinet ne relit que les fichiers d'un échange
-- Droits : ajouter, modifier (utilisee_le, retiree_le, retiree_par_id, retiree_par_nom)
-- Formulaire : aucune — un fichier accepté par ses contrôles devient une ligne
+- Droits : ajouter, modifier (utilisee_le, motif_classement, retiree_le, retiree_par_id, retiree_par_nom)
+- Formulaire : motif_classement
 - Conservation : dix ans depuis son dépôt, retiré compris, puis effacé par la fonction unique des effacements
 - Auteurs : depose_par
 
@@ -30,7 +30,8 @@
 | chemin | texte(1,255) | non | — | original gardé octet pour octet dans le stockage objet |
 | chemin_affichage | texte(1,255) | oui | — | copie nettoyée d'une photo, en JPEG pour un HEIC ; vide pour un PDF |
 | depose_par_nom | texte(1,500) | non | — | nom de l'auteur à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
-| utilisee_le | instant | oui | — | première suite que le comptable lui donne, écrite dans la transaction de la charge, de la pièce interne, du rapprochement ou de l'écriture qui l'utilise |
+| utilisee_le | instant | oui | — | première suite que le comptable lui donne, écrite dans la transaction de la charge, de la pièce interne, du rapprochement ou de l'écriture qui l'utilise, ou de « Classer sans écriture » |
+| motif_classement | texte(1,1000) | oui | — | motif écrit de « Classer sans écriture » |
 | retiree_le | instant | oui | — | « Retirer », tant que le comptable n'en a rien fait |
 | retiree_par_id | → users | oui | — | propriétaire qui l'a retiré |
 | retiree_par_nom | texte(1,255) | oui | — | son nom à cet instant |
@@ -45,13 +46,14 @@
 - Contrôle : `pieces_deposees_taille_recue` : `sorte <> 'recu' OR taille <= 10485760` — 10 Mo au plus par fichier reçu
 - Contrôle : `pieces_deposees_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
 - Contrôle : `pieces_deposees_copie_d_une_image` : `(format = 'pdf') = (chemin_affichage IS NULL)` — une image a sa copie nettoyée
+- Contrôle : `pieces_deposees_classement_motive` : `motif_classement IS NULL OR (utilisee_le IS NOT NULL AND motif_classement ~ '\S')`
 - Contrôle : `pieces_deposees_retrait_avant_usage` : `num_nonnulls(retiree_le, retiree_par_id, retiree_par_nom) IN (0, 3) AND num_nonnulls(utilisee_le, retiree_le) <= 1` — un dépôt utilisé ne se retire plus
 - Index : (societe_id, lien_id, created_at, id) où `utilisee_le IS NULL AND retiree_le IS NULL AND sorte = 'recu'` — dépôts nouveaux du comptable
 - Index : (societe_id, created_at DESC, id DESC) — « Vos dépôts » de la société, et « Justificatifs » du dossier, par mois
 - Index : (societe_id, empreinte) — même fichier déjà reçu
 - Index : (societe_id, taille) où `compte_dans_la_place` — contrôle de chaque nuit de la place des documents, retirés compris
 - Figé : toujours : lien_id, cabinet_id, message_id, demande_id, question_id, question_piece_id, etablissement_id, sorte, facture_papier, compte_dans_la_place, envoi, ordre, nom_fichier, format, taille, empreinte, chemin, chemin_affichage, depose_par_id, depose_par_cabinet_id, depose_par_nom — un fichier reçu ne change jamais
-- Figé : quand `utilisee_le IS NOT NULL OR retiree_le IS NOT NULL` : utilisee_le, retiree_le, retiree_par_id, retiree_par_nom — ni l'usage ni le retrait ne se reprennent
+- Figé : quand `utilisee_le IS NOT NULL OR retiree_le IS NOT NULL` : utilisee_le, motif_classement, retiree_le, retiree_par_id, retiree_par_nom — ni l'usage ni le retrait ne se reprennent
 - Déclencheur : `pieces_deposees_20_auteur_permis` : refuse un fichier joint à un message ou à une question du dossier par un autre que son auteur, le propriétaire de la société pouvant aussi en joindre à sa réponse à la question ; une réponse à une demande et un dépôt hors d'une demande d'un autre que ce propriétaire ; et une réponse à la question d'une pièce d'un compte de la société qui ne voit pas cette pièce
 - Déclencheur : `pieces_deposees_20_echange_ouvert` : refuse un fichier hors d'un lien actif ou d'une déclaration en cours, relu sous verrou, ou joint à un échange clos, et tout geste du comptable sur un échange « Paie » sans le partage « paie »
 - Déclencheur : `pieces_deposees_20_retrait_du_proprietaire` : refuse le retrait par un autre que le propriétaire de la société, et celui d'un fichier joint à un message ou à une question

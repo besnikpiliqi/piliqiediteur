@@ -4,7 +4,7 @@
 - Partie : societe/cloture-de-l-exercice
 - Reprend : nouvelle
 - Rôle : les comptes annuels d'un exercice et sa liasse fiscale, leur catégorie, leur arrêté et leur PDF ; leurs cases sont dans `valeurs_declaration`.
-- Règles : comptabilite-cloture-banque-et-tresorerie.md:12-23, production-comptable-du-cabinet.md:35-39, comptabilite.md:19,21, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Règles : comptabilite-cloture-banque-et-tresorerie.md:12-23, production-comptable-du-cabinet.md:27,35-39, comptabilite.md:19,21, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
 - Droits : ajouter, modifier (categorie, effectif_moyen, statut, arrete_le, arrete_par_nom, arrete_par_qualite, pdf_chemin, pdf_empreinte, lien_id, cabinet_id, arrete_par_id, arrete_par_cabinet_id)
 - Formulaire : categorie, effectif_moyen
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement
@@ -33,4 +33,4 @@
 - Figé : toujours : exercice_id, sorte, millesime
 - Figé : quand `statut = 'arrete'` : categorie, effectif_moyen, statut, arrete_le, arrete_par_nom, arrete_par_qualite, lien_id, cabinet_id, arrete_par_id, arrete_par_cabinet_id — une correction passe par l'exercice suivant
 - Figé : quand `pdf_empreinte IS NOT NULL` : pdf_chemin, pdf_empreinte — le PDF archivé ne se remplace pas
-- Déclencheur : `comptes_annuels_20_dans_l_ordre` : refuse des comptes d'un exercice « Tenue hors de PILIQI » ou pas fini, un arrêté avec un travail d'inventaire encore proposé, une liasse avant l'arrêté des comptes de son exercice, et l'arrêté d'un compte qui ne tient pas la comptabilité de l'exercice ou dont le rôle n'arrête pas les comptes
+- Déclencheur : `comptes_annuels_20_dans_l_ordre` : refuse des comptes d'un exercice « Tenue hors de PILIQI » ou pas fini, un arrêté avec un travail d'inventaire encore proposé, une liasse avant l'arrêté des comptes de son exercice, hors la 2035 d'un exercice à la déclaration contrôlée, et l'arrêté d'un compte qui ne tient pas la comptabilité de l'exercice ou dont le rôle n'arrête pas les comptes

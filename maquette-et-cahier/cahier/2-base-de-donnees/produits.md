@@ -5,7 +5,7 @@
 - Reprend : `database/migrations/2026_10_02_200003_create_produits_table.php`
 - Rôle : fiche d'un produit acheté pour la revente, d'un article fabriqué ou préparé par l'entreprise, ou d'un objet d'occasion, avec son prix, son stock et son coût moyen.
 - Règles : catalogue.md:36-43,47-54,70-74,81, achats-et-stock.md:22,37-42,54-64,67,74-76,112, livre-de-police-et-occasion.md:72-77,84, prix-et-tva.md:23,29-37,52-60,66,134,139, societe-et-etablissements.md:83, vitesse-et-tables-de-totaux.md:57,59,60, tableau-de-bord.md:21,31
-- Droits : ajouter, modifier (code_barres, nom, taille, couleur, categorie_id, modele_id, unite_id, quantite_nette, unite_mesure, fournisseur_id, prix_vente_ttc, prix_a_revoir, taux_tva, taux_tva_sur_place, menu, composants_noms, composants_prix_ttc, composants_taux, composants_taux_sur_place, eco_contribution, copie_privee, garantie_legale, denree_alimentaire, prix_impose, pain_ou_riz, premiere_necessite, operation_metier, regime_tva, renove_motif, en_depot, suivi_stock, seuil_alerte, cout_dernier_achat_ht, dernier_comptage_le, derniere_vente_le, archive_le)
+- Droits : ajouter, modifier (code_barres, nom, taille, couleur, categorie_id, modele_id, unite_id, quantite_nette, unite_mesure, fournisseur_id, prix_vente_ttc, prix_a_revoir, taux_tva, taux_tva_sur_place, menu, composants_noms, composants_prix_ttc, composants_taux, composants_taux_sur_place, eco_contribution, copie_privee, garantie_legale, denree_alimentaire, prix_impose, pain_ou_riz, premiere_necessite, operation_metier, regime_tva, renove_motif, en_depot, etat_registre, suivi_stock, seuil_alerte, cout_dernier_achat_ht, dernier_comptage_le, derniere_vente_le, archive_le)
 - Formulaire : reference, code_barres, nom, taille, couleur, categorie_id, modele_id, unite_id, quantite_nette, unite_mesure, prix_vente_ttc, taux_tva, taux_tva_sur_place, menu, composants_noms, composants_prix_ttc, composants_taux, composants_taux_sur_place, eco_contribution, copie_privee, garantie_legale, denree_alimentaire, prix_impose, pain_ou_riz, premiere_necessite, operation_metier, renove_motif, suivi_stock, seuil_alerte
 - Conservation : jamais supprimé
 
@@ -48,6 +48,7 @@
 | renove_motif | texte(1,500) | oui | — | motif de « Rénové ou transformé : n'est plus un bien d'occasion » ; vide : la case est décochée |
 | objet_rachete_id | → objets_rachetes | oui | — | objet du livre de police dont le produit est né |
 | en_depot | booléen | non | false | objet en dépôt-vente, hors de la valeur du stock |
+| etat_registre | liste(en_atelier, reserve) | oui | — | état d'un objet d'occasion au registre des objets, sans effet sur le stock ; vide quand il est en vente |
 | suivi_stock | booléen | non | — | stock suivi : jamais pour un article fabriqué, toujours pour un objet d'occasion |
 | stock_quantite | entier | non | 0 | somme du grand livre du stock, écrite par ses seuls mouvements |
 | cout_moyen_ht | grand(0,99999999999999) | oui | — | coût moyen pondéré HT en dix-millièmes d'euro, écrit par les seuls mouvements ; le prix d'achat d'un objet d'occasion |

@@ -5,8 +5,8 @@
 - Reprend : `database/migrations/2026_10_03_100005_create_transmissions_pdp_table.php`
 - Rôle : un dépôt à la plateforme agréée (document, opération internationale, journée ou période d'e-reporting), dont l'uuid est la référence, ou une facture reçue d'elle.
 - Règles : facture-electronique.md:14,29-51,70-73,86,100-118,120-123, isolation-espace-de-la-societe.md:47, tableau-de-bord.md:44, vitesse-et-tables-de-totaux.md:64, demandes-repetees.md:18,29, achats-et-stock.md:48,101, conservation-et-effacements.md:16, tables-de-la-base.md:58,94, charges-et-tva.md:46
-- Droits : ajouter, modifier (statut, statut_maj_le, motif_code, motif_texte, transmission_externe_id, format, chemin, taille, empreinte, periode_id, close_le, facture_achat_id, avoir_fournisseur_id, charge_id, compte_verifie_le, compte_verifie_par_id)
-- Formulaire : motif_code, motif_texte
+- Droits : ajouter, modifier (statut, statut_maj_le, motif_code, motif_texte, transmission_externe_id, format, chemin, taille, empreinte, periode_id, close_le, motif_classement, facture_achat_id, avoir_fournisseur_id, charge_id, compte_verifie_le, compte_verifie_par_id)
+- Formulaire : motif_code, motif_texte, motif_classement
 - Conservation : dix ans, sans effacement, même après la déconnexion
 
 | Colonne | Type | Nul | Défaut | Sens |
@@ -32,7 +32,7 @@
 | chemin | texte(1,255) | oui | — | clé du fichier envoyé ou reçu, dans le stockage |
 | taille | grand(1,9223372036854775807) | oui | — | octets |
 | empreinte | texte(64,64) | oui | — | SHA-256 du fichier |
-| close_le | instant | oui | — | instant où le dépôt sort du suivi, repris par un autre ou son document annulé par un avoir interne |
+| close_le | instant | oui | — | instant où le dépôt sort du suivi, repris par un autre, son document annulé par un avoir interne, ou classé sans écriture |
 | type_recu | texte(3,3) | oui | — | code du type du document reçu |
 | numero | texte(1,100) | oui | — | numéro donné par le vendeur |
 | date_facture | jour | oui | — | date de la facture reçue |
@@ -50,6 +50,7 @@
 | compte_recu_different | booléen | non | false | le compte reçu diffère du compte en cours |
 | compte_verifie_le | instant | oui | — | instant de « Vérifié » |
 | compte_verifie_par_id | → users | oui | — | qui l'a vérifié |
+| motif_classement | texte(1,1000) | oui | — | motif écrit de « Classer sans écriture » d'une facture reçue par qui tient la comptabilité, avec `close_le` |
 
 - Clé : (societe_id, charge_id) → charges (societe_id, id)
 - Clé : (societe_id, etablissement_id, charge_id) → charges (societe_id, etablissement_id, id)
@@ -68,6 +69,7 @@
 - Contrôle : `transmissions_pdp_jours_de_l_e_reporting` : `num_nonnulls(flux, du, au) = CASE WHEN nature IN ('journee', 'periode') THEN 3 ELSE 0 END AND (nature = 'periode') = (echeance_le IS NOT NULL) AND (nature <> 'journee' OR du = au) AND (nature <> 'periode' OR (du <= au AND au < echeance_le)) AND (periode_id IS NULL OR nature = 'journee')`
 - Contrôle : `transmissions_pdp_facture_recue_entiere` : `num_nonnulls(type_recu, numero, date_facture, vendeur_nom, vendeur_siren, total_ht, total_tva, total_ttc, destinataire_adresse) = CASE WHEN nature = 'recue' THEN 9 ELSE 0 END AND (nature = 'recue' OR num_nonnulls(vendeur_siret, destinataire_siret, incertitude, rib_fournisseur_id, compte_recu_fin) = 0) AND (nature <> 'recue' OR (reprend_id IS NULL AND close_le IS NULL AND transmission_externe_id IS NOT NULL AND chemin IS NOT NULL))`
 - Contrôle : `transmissions_pdp_statut_de_sa_nature` : `CASE nature WHEN 'recue' THEN statut IN ('recue', 'en_litige', 'refusee') WHEN 'journee' THEN statut IN ('a_rattraper', 'en_preparation', 'envoyee', 'deposee', 'transmise', 'incident') WHEN 'periode' THEN statut IN ('a_rattraper', 'en_preparation', 'envoyee', 'deposee', 'rejetee', 'incident') ELSE statut NOT IN ('transmise', 'recue') END`
+- Contrôle : `transmissions_pdp_classement_motive` : `motif_classement IS NULL OR (nature = 'recue' AND close_le IS NOT NULL AND motif_classement ~ '\S')`
 - Contrôle : `transmissions_pdp_transmise_par_sa_periode` : `statut <> 'transmise' OR periode_id IS NOT NULL`
 - Contrôle : `transmissions_pdp_refus_motive` : `(statut NOT IN ('refusee', 'rejetee', 'refusee_conversion') OR motif_code IS NOT NULL) AND (motif_texte IS NULL OR motif_texte ~ '\S')`
 - Contrôle : `transmissions_pdp_fichier_entier` : `num_nonnulls(format, chemin, taille, empreinte) IN (0, 4) AND (empreinte IS NULL OR empreinte ~ '^[0-9a-f]{64}$')`

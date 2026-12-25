@@ -139,7 +139,7 @@ envois_documents	envois_documents_20_document_emis	refuse l'envoi d'un document 
 equipes_dossier	equipes_dossier_20_compte_du_cabinet	refuse un compte qui n'est ni le propriétaire ni un membre du cabinet, ou qui est retiré
 equipes_dossier	equipes_dossier_20_signataire_verifie	refuse un signataire dont la qualité d'expert-comptable inscrit ou de salarié autorisé n'est pas vérifiée et en cours
 equipes_dossier	equipes_dossier_20_dossier_lie	refuse de donner dans un dossier au lien terminé un autre rôle que la consultation, que reçoit l'ancien propriétaire à la transmission de la propriété
-estimations_is	estimations_is_20_du_seul_comptable	refuse une estimation écrite par un autre compte que le cabinet lié ou l'expert-comptable déclaré, et l'enregistrement, dans le cabinet, par un autre que le chef de mission ou le signataire
+estimations_is	estimations_is_20_de_qui_la_prepare	refuse une estimation écrite par un autre compte que le cabinet lié, l'expert-comptable déclaré ou, pour un exercice « Tenue dans PILIQI », le propriétaire de la société ; refuse l'enregistrement, dans le cabinet, par un autre que le chef de mission ou le signataire
 estimations_is	estimations_is_20_remplace_une_enregistree	refuse de remplacer une estimation au brouillon, ou une autre que la dernière de l'exercice ; refuse une société qui n'est pas soumise à l'impôt sur les sociétés
 etablissements	etablissements_20_siret_du_siren	refuse un SIRET qui ne commence pas par le SIREN de la société
 etablissements	etablissements_20_activites_hors_cabinet	refuse toute activité et tout moyen de paiement refusé dans une société de type cabinet

@@ -16027,8 +16027,8 @@
    "partie": "societe/impots-et-taxes",
    "question": "Où voir les dates de mes impôts et taxes ?",
    "reponse": [
-    "Ouvrez « Impôts et taxes » : vous y voyez les échéances de la société, notées par vous ou par votre comptable, et la dernière estimation de l’impôt sur les sociétés qu’il a enregistrée.",
-    "PILIQI n’estime ni cet impôt ni la cotisation foncière des entreprises."
+    "Ouvrez « Impôts et taxes ». PILIQI y met de lui-même les échéances de la société d’après ses régimes (TVA, acomptes et solde de l’impôt sur les sociétés, liasse, dépôt des comptes) ; vous et votre comptable pouvez en noter d’autres. La page montre aussi la dernière estimation de l’impôt sur les sociétés.",
+    "PILIQI n’estime pas la cotisation foncière des entreprises (CFE) : notez son montant d’après votre avis."
    ],
    "etapes": [],
    "mots": [
@@ -16043,7 +16043,42 @@
    "regles": [
     "CCB51",
     "CCB52",
-    "CCB53"
+    "CCB53",
+    "PRO31"
+   ]
+  },
+  {
+   "id": "calculer-impot-societes",
+   "espace": "societe",
+   "page": "impots-et-taxes",
+   "partie": "societe/impots-et-taxes",
+   "question": "Comment calculer mon impôt sur les sociétés ?",
+   "reponse": [
+    "PILIQI calcule l’impôt, le prochain acompte et le solde sur votre comptabilité. Il faut la fonction « Comptabilité » et un exercice tenu dans PILIQI. Si votre comptable tient l’exercice, c’est lui qui prépare ce calcul, et vous le lisez sur la même page.",
+    "C’est une estimation : PILIQI n’envoie rien aux impôts."
+   ],
+   "etapes": [
+    "Ouvrez « Impôts et taxes », puis « Estimer l’impôt ».",
+    "Vérifiez les montants proposés et cochez les conditions du taux réduit que la société remplit.",
+    "Choisissez « Enregistrer l’estimation »."
+   ],
+   "mots": [
+    "IS",
+    "estimation",
+    "acompte",
+    "solde",
+    "bénéfice",
+    "combien d’impôt"
+   ],
+   "boutons": [
+    "Enregistrer l’estimation"
+   ],
+   "fonction": "Comptabilité",
+   "regles": [
+    "CCB53",
+    "MIS43",
+    "MIS44",
+    "CPT19"
    ]
   },
   {
@@ -17957,7 +17992,7 @@
    "question": "Comment donner mes documents à un comptable qui n’est pas dans PILIQI ?",
    "reponse": [
     "Téléchargez la période et remettez-lui les fichiers : les documents en « PDF (ZIP) » et, pour un tableau à ouvrir dans un tableur, le « Récapitulatif (CSV) ».",
-    "Les écritures comptables s’obtiennent à part, plus bas sur la même page : le « Fichier des écritures » (FEC) d’un exercice clos, ou les écritures de gestion quand l’exercice n’est pas tenu dans PILIQI. Un code de la double authentification est demandé."
+    "Les écritures comptables s’obtiennent à part, plus bas sur la même page : le « Fichier des écritures » (FEC) d’un exercice clos, les « Écritures de l’exercice en cours », ou les écritures de gestion quand l’exercice n’est pas tenu dans PILIQI. Un code de la double authentification est demandé."
    ],
    "etapes": [],
    "mots": [
@@ -17972,7 +18007,8 @@
    "regles": [
     "AFO28",
     "EAF55",
-    "EAF60"
+    "EAF60",
+    "CPT74"
    ]
   },
   {
@@ -18258,7 +18294,8 @@
    "partie": "societe/cabinet-comptable",
    "question": "Pourquoi ne puis-je pas écrire à mon comptable ?",
    "reponse": [
-    "Seul le propriétaire écrit au comptable. Il faut aussi la fonction « Votre comptable » et un comptable désigné dans « Mon expert-comptable ». Un fil clos par le comptable ne reçoit plus de message : ouvrez-en un nouveau."
+    "Seul le propriétaire ouvre une discussion avec le comptable. Il faut aussi la fonction « Votre comptable » et un comptable désigné dans « Mon expert-comptable ». Un fil clos par le comptable ne reçoit plus de message : ouvrez-en un nouveau.",
+    "Quand votre comptable pose une question sur une pièce, chaque compte qui voit cette pièce peut lui répondre, sur sa fiche."
    ],
    "etapes": [],
    "mots": [
@@ -18273,7 +18310,8 @@
     "CEQ68",
     "AFO28",
     "ECH16",
-    "ECH19"
+    "ECH19",
+    "ECH26"
    ]
   }
  ],

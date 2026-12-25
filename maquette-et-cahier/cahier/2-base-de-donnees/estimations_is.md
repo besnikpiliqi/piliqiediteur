@@ -3,10 +3,10 @@
 - Niveau : Société
 - Partie : societe/impots-et-taxes
 - Reprend : nouvelle
-- Rôle : l'estimation de l'impôt sur les sociétés et de ses acomptes que le comptable de la société prépare et enregistre pour un exercice.
-- Règles : MIS43-45,48, CCB51,53, DRE27, VIT76, TBS27
-- Droits : ajouter, modifier (resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot, acomptes_verses, solde_le, proposition, dernier_acompte_limite, etat, enregistree_le, etablie_par_nom, lien_id, cabinet_id, etablie_par_id, etablie_par_cabinet_id)
-- Formulaire : exercice_id, resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, acomptes_verses
+- Rôle : l'estimation de l'impôt sur les sociétés et de ses acomptes préparée et enregistrée pour un exercice par le comptable de la société ou par le propriétaire qui tient sa comptabilité.
+- Règles : MIS43-45,48, CCB51,53, CPT19, DRE27, VIT76, TBS27
+- Droits : ajouter, modifier (resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot, impot_precedent, acomptes_verses, solde_le, proposition, dernier_acompte_limite, etat, enregistree_le, etablie_par_nom, lien_id, cabinet_id, etablie_par_id, etablie_par_cabinet_id)
+- Formulaire : exercice_id, resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot_precedent, acomptes_verses
 - Conservation : dix ans, sans effacement
 - Lecture : comptable
 - Auteurs : etablie_par
@@ -24,6 +24,7 @@
 | taux_reduit_detention | booléen | non | false | case cochée : capital détenu de manière continue pour 75 % au moins par des personnes physiques ou une société qui remplit les mêmes conditions |
 | ca_250_millions_au_moins | booléen | non | false | chiffre d'affaires d'au moins 250 millions d'euros |
 | impot | centimes(0,999999999999) | non | — | impôt estimé, aux taux de la table datée de l'exercice, le taux réduit seulement avec ses trois cases |
+| impot_precedent | centimes(0,999999999999) | oui | — | impôt du dernier exercice clos, lu au compte 695 ou saisi, dont chaque acompte est le quart ; vide pendant le premier exercice |
 | acomptes_verses | centimes(0,999999999999) | non | 0 | acomptes versés, lus dans la comptabilité ou notés |
 | solde | calculé centimes : `impot - acomptes_verses` | oui | — | solde estimé |
 | solde_le | jour | non | — | date du solde, lue au calendrier fiscal |
@@ -31,7 +32,7 @@
 | dernier_acompte_limite | centimes(0,999999999999) | oui | — | montant auquel se limite le dernier acompte, case « minoration » du relevé cochée |
 | etat | liste(brouillon, enregistree) | non | brouillon | enregistrée, elle se montre à la société et ne change plus |
 | enregistree_le | instant | oui | — | enregistrement |
-| etablie_par_nom | texte(1,500) | non | — | nom de qui l'a préparée, puis de qui l'a enregistrée, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
+| etablie_par_nom | texte(1,500) | non | — | nom de qui l'a préparée, puis de qui l'a enregistrée, à cet instant, suivi, pour un comptable, de son cabinet, ou de « expert-comptable déclaré par la société » |
 
 - Unique : (societe_id, remplace_id)
 - Unique : `estimations_is_un_brouillon_par_exercice` : (societe_id, exercice_id) où `etat = 'brouillon'`
@@ -43,5 +44,5 @@
 - Index : (societe_id, exercice_id, enregistree_le DESC) où `etat = 'enregistree'` — dernière estimation de « Impôts et taxes », et les précédentes
 - Figé : toujours : exercice_id, remplace_id
 - Figé : quand `etat = 'enregistree'` : toute la ligne — une estimation enregistrée ne change plus, une nouvelle la remplace
-- Déclencheur : `estimations_is_20_du_seul_comptable` : refuse une estimation écrite par un autre compte que le cabinet lié ou l'expert-comptable déclaré, et l'enregistrement, dans le cabinet, par un autre que le chef de mission ou le signataire
+- Déclencheur : `estimations_is_20_de_qui_la_prepare` : refuse une estimation écrite par un autre compte que le cabinet lié, l'expert-comptable déclaré ou, pour un exercice « Tenue dans PILIQI », le propriétaire de la société ; refuse l'enregistrement, dans le cabinet, par un autre que le chef de mission ou le signataire
 - Déclencheur : `estimations_is_20_remplace_une_enregistree` : refuse de remplacer une estimation au brouillon, ou une autre que la dernière de l'exercice ; refuse une société qui n'est pas soumise à l'impôt sur les sociétés

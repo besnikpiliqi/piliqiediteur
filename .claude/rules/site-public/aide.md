@@ -10,7 +10,7 @@ paths:
 
 # L’aide : questions et réponses
 
-Aide publique du site, pour qui n’est pas encore inscrit ou ne peut plus entrer dans son compte : les questions d’un visiteur et leurs réponses, par rubrique, avec une recherche faite dans le navigateur, sans appel au serveur ni traceur : SP14 (questions et réponses, recherche sans réponse, page introuvable), et deux pages pas à pas, SP15 « Émettre les factures répétées » et SP16 « Enregistrer un paiement reçu » (en-cours/site-public/). Comment se servir du logiciel est dans `commun/aide-du-logiciel`. Aucune table : les textes viennent de `cahier/9-site-public/questions-de-l-aide.json`. ECR42 et ECR43 sont dans `commun/ecrans-et-gestes`.
+Aide publique du site, pour qui n’est pas encore inscrit ou ne peut plus entrer dans son compte : les questions d’un visiteur et leurs réponses, par rubrique, avec une recherche faite dans le navigateur, sans appel au serveur ni traceur : SP14 (questions et réponses, recherche sans réponse, page introuvable ; en-cours/site-public/). Comment se servir du logiciel est dans `commun/aide-du-logiciel`. Aucune table : les textes viennent de `cahier/9-site-public/questions-de-l-aide.json`. ECR42 et ECR43 sont dans `commun/ecrans-et-gestes`.
 
 ## Boutons qui l’ouvrent
 
@@ -26,8 +26,6 @@ Aide publique du site, pour qui n’est pas encore inscrit ou ne peut plus entre
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
 | SP14 | `site-public/SP14-aide`, `site-public/SP14-aide-page-introuvable`, `site-public/SP14-aide-recherche-sans-reponse` | Une question ? La réponse est ici ; Découvrir PILIQI ; S’inscrire et commencer ; Prix et abonnement ; Entrer dans votre compte ; Votre métier ; La caisse ; Paiement par lien ; Facture électronique ; TVA et comptabilité ; Votre comptable ; Vos données ; Vous ne trouvez pas ? ; Cette page d’aide n’existe pas |
-| SP15 | `site-public/SP15-aide-emettre-les-factures-repetees` | Émettre les factures répétées ; Pas à pas ; Créez le modèle répété ; Choisissez la période de la prestation ; Relisez le brouillon ; Émettez depuis « À émettre » ; Suspendre, arrêter, revoir ; Dans c… |
-| SP16 | `site-public/SP16-aide-enregistrer-un-paiement-recu` | Enregistrer un paiement reçu ; Pas à pas ; Choisissez le mode ; Indiquez la date de réception ; Restez dans les bornes ; Imputez le paiement ; La date, les espèces, les corrections ; Dans cette page |
 
 ## Tables
 

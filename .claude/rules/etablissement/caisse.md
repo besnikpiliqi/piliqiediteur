@@ -66,7 +66,7 @@ Vente au comptoir (route `caisse`) : panier, ticket, encaissement, ventes en att
 | N12.6 | `images-module-12/N12.6-caisse-apres-abandon-vente` | Caisse ; Client ; Produits et services ; Règlement |
 | N19.14 | `images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse`, `images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche`, `images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock` | Caisse ; Client ; Produits et services ; Règlement |
 | N26.2 | `images-module-26/N26.2-maintenance-caisse-15-minutes`, `images-module-26/N26.2-maintenance-caisse-pendant` | Caisse ; Client ; Produits et services ; Règlement |
-| N6.11 | `images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen`, `images-module-06/N6.11-ventes-en-attente`, `images-module-06/N6.11-ventes-en-attente-repris-ailleurs` | Enregistrer un paiement reçu ; Du paiement reçu à son enregistrement ; Choisissez le mode ; Indiquez la date de réception ; Restez dans les bornes ; Imputez le paiement ; La date, les espèces, les co… |
+| N6.11 | `images-module-06/N6.11-ventes-en-attente`, `images-module-06/N6.11-ventes-en-attente-repris-ailleurs` | Caisse ; Client ; Produits et services ; Règlement ; Ventes en attente |
 | N6.12 | `images-module-06/N6.12-ticket-80-mm`, `images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin` | Caisse ; Client ; Produits et services ; Règlement |
 | N6.16 | `images-module-06/N6.16-remise-de-fidelite-appliquee`, `images-module-06/N6.16-remise-de-fidelite-proposee`, `images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil`, `images-module-06/N6.16-remise-de-fidelite-proposee-vendeur` | Caisse ; Client ; Produits et services ; Règlement |
 | N6.2 | `images-module-06/N6.2-retrouver-un-ticket`, `images-module-06/N6.2-retrouver-un-ticket-aucun`, `images-module-06/N6.2-retrouver-un-ticket-plusieurs`, `images-module-06/N6.2-retrouver-un-ticket-transforme`, `images-module-06/N6.2-retrouver-un-ticket-trouve` | Caisse ; Client ; Produits et services ; Règlement |
@@ -79,13 +79,10 @@ Vente au comptoir (route `caisse`) : panier, ticket, encaissement, ventes en att
 
 - « Client comptoir » (C8.7)
 - « Chercher un client » (C8.7)
-- « Retour d’un ticket » (E12.6) : N6.2 · Retrouver un ticket
 - « En savoir plus : TVA % » (E12.6)
-- « Retrouver un ticket » (E6.1) : N6.2 · Retrouver un ticket
+- « Retrouver un ticket » (E6.1, E12.6) : N6.2 · Retrouver un ticket
 - « Mme Sophie Le Goff » (E8.1)
 - « Tables (3) » (E8.1) : N8.12 · Caisse
-- « Aller au contenu » (N6.11)
-- « Menu » (N6.11)
 - « Lucas Bernard » (N6.16)
 - « Inès Garnier » (N6.16)
 - « Nouvelle table » (N8.12) : N8.12 · Caisse

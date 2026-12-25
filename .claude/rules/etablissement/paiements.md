@@ -82,7 +82,7 @@ Paiements de l’établissement (route `paiements`) : liste et fiche d’un paie
 
 ## Mène à
 
-- `etablissement/caisse` : « En savoir plus »
+- `commun/aide-du-logiciel` : « En savoir plus » (la date d’un paiement reçu, nouvel onglet)
 - `etablissement/devis` : « Créer le devis »
 - `etablissement/factures` : « FAC-MTR-2027-000394 », « TK-MTR-2027-008192 », « Voir la facture »
 

@@ -27,7 +27,7 @@ La page « Aide et contact » de l’espace de la société et du panneau d’un
 
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
-| N26.23 | Attend l’écran | Que voulez-vous faire ? ; Questions fréquentes ; Vous étiez sur « … » ; une carte par page du menu ; les réponses d’une page ; les réponses d’une recherche ; Aucune réponse ; Vous ne trouvez pas ? |
+| N26.23 | `images-module-1d/images-module-26-N26.23-aide-etablissement`, `images-module-1d/images-module-26-N26.23-aide-etablissement-reponses-d-une-page`, `images-module-1d/images-module-26-N26.23-aide-etablissement-reponse-date-d-un-paiement`, `images-module-1d/images-module-26-N26.23-aide-etablissement-recherche`, `images-module-1d/images-module-26-N26.23-aide-etablissement-sans-reponse`, `images-module-1d/images-module-26-N26.23-aide-etablissement-vendeur`, `images-module-1d/images-module-26-N26.23-aide-societe`, `images-module-1d/images-module-26-N26.23-aide-societe-recherche` | Que voulez-vous faire ? ; Questions fréquentes ; Vous étiez sur « … » ; une carte par page du menu ; les réponses d’une page ; les réponses d’une recherche ; Aucune réponse ; Vous ne trouvez pas ? |
 
 ## Boutons qui ouvrent
 

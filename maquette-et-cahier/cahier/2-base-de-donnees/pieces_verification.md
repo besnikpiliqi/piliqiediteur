@@ -1,58 +1,30 @@
-# `pieces_verification`
+# pieces_verification
 
-- Partie : [2 · Vérification de la société et journal d'audit](partie-02-verification-et-audit.md)
 - Niveau : Société
-- Nom dans le code existant : `pieces_verification`
-- Migration existante : `database/migrations/2026_10_02_100014_create_pieces_verification_table.php`
-- État : existe
-- Ce qui change : —
+- Partie : societe/verification
+- Reprend : `database/migrations/2026_10_02_100014_create_pieces_verification_table.php`
+- Rôle : un fichier déposé pour qu'un opérateur de l'éditeur examine une inscription qui n'a pas reçu son courrier.
+- Règles : inscription-et-verification.md:28,33,34,39,41, emails-audit-fichiers.md:83,90,95,101,103,110,113, conservation-et-effacements.md:24,33
+- Droits : ajouter, modifier (nom, chemin, effacee_le)
+- Formulaire : nature
+- Conservation : le fichier et son nom s'effacent dès la décision de l'éditeur, au plus tard trente jours après le dépôt ; la ligne se supprime par la fonction des effacements avec la vérification, au terme de `societes.verification_conservee_jusqu_au`
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| depot | petit(1,2) | non | — | premier dépôt, ou le seul nouveau dépôt permis |
+| nature | liste(extrait, piece_identite) | non | — | extrait Kbis ou du registre national de moins de trois mois, ou pièce d'identité du représentant légal |
+| nom | texte(1,255) | oui | — | nom du fichier, réécrit avec l'extension de son type ; vidé avec lui |
+| format | liste(pdf, jpeg, png) | non | — | type lu dans le contenu du fichier |
+| taille | entier(1,10485760) | non | — | taille en octets, 10 Mo au plus |
+| chemin | texte(1,255) | oui | — | clé tirée au hasard du fichier chiffré dans le stockage ; vidée avec lui |
+| empreinte | texte(64,64) | non | — | empreinte SHA-256 du fichier reçu |
+| deposee_par_id | → users | non | — | propriétaire qui l'a déposée |
+| deposee_par_nom | texte(1,255) | non | — | son nom à cet instant |
+| effacee_le | instant | oui | — | effacement du fichier |
 
-- Ancien nom : `pieces_verification`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : PieceVerification · BelongsToSociete
-- État : existe
-- Étude : à revoir après l'étude des points de loi S10 à S26
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — |  |
-| `type` | varchar(30) | non | — |  |
-| `nom` | varchar(255) | non | — |  |
-| `type_mime` | varchar(30) | non | — |  |
-| `taille` | integer | non | — |  |
-| `chemin` | varchar(255) | oui | — |  |
-| `empreinte` | char(64) | non | — |  |
-| `analysee_le` | timestamptz | non | — |  |
-| `bloquee_le` | timestamptz | oui | — |  |
-| `menace` | varchar(255) | oui | — |  |
-| `deposee_par` | bigint | non | — |  |
-| `deposee_par_nom` | varchar(255) | non | — |  |
-| `deposee_le` | timestamptz | non | — |  |
-| `effacee_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : aucune autre que la clé primaire
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, deposee_par) → users (societe_id, id)
-- Contraintes : 
-  - `pieces_verification_taille_au_moins_0` : `taille >= 0`
-- Déclencheurs : 
-  - `pieces_verification_sans_suppression_delete`
-  - `pieces_verification_sans_suppression_truncate`
-- S26 : garder l'original tel qu'il est reçu, à côté de la copie nettoyée, est à revoir après l'étude des points de loi.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'pieces_verification' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_verification'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from pieces_verification t join users u on u.id = t.deposee_par where u.societe_id <> t.societe_id;
-```
+- Contrôle : `pieces_verification_fichier_ou_efface` : `(effacee_le IS NULL AND num_nonnulls(nom, chemin) = 2) OR (effacee_le IS NOT NULL AND num_nonnulls(nom, chemin) = 0)` — un fichier gardé, ou plus rien de lui
+- Index : (societe_id, depot, created_at, id) — page « Vérification » : pièces déposées
+- Index : (created_at) où `effacee_le IS NULL` — file « À traiter » de l'éditeur, rappel au vingtième jour et effacement au trentième
+- Figé : toujours : depot, nature, format, taille, empreinte, deposee_par_id, deposee_par_nom — une pièce déposée ne change plus
+- Figé : quand `effacee_le IS NOT NULL` : toute la ligne — un fichier effacé ne revient pas
+- Déclencheur : `pieces_verification_20_inscription_en_attente` : refuse une pièce dans une société déjà validée ou une inscription close, et un second dépôt tant qu'un fichier du premier est gardé

@@ -1,120 +1,122 @@
-# `factures_achat`
+# factures_achat
 
-- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
 - Niveau : Établissement
-- Nom dans le code existant : `factures_achat`
-- Migration existante : `database/migrations/2026_10_07_100001_create_factures_achat_table.php`
-- État : à changer
-- Ce qui change : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6) ; étude de la partie 20 : n° du bon de commande de la société, index partiel des achats sans pièce (D1, M20.40)
-- Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Partie : etablissement/factures-d-achat
+- Reprend : `database/migrations/2026_10_07_100001_create_factures_achat_table.php`
+- Rôle : facture d'achat de marchandises de l'établissement, saisie, importée d'une facture reçue, ou née du livre de police ou d'un dépôt vendu ; sa validation entre le stock ; la facture d'un transporteur ou d'un transitaire s'y rattache à celle des marchandises.
+- Règles : achats-et-stock.md:21-36,42,47,96-112, prix-et-tva-des-achats.md:15-27, livre-de-police-et-occasion.md:26,55,57,84, tva-exigible-et-regimes.md:20, facture-electronique.md:39-42, tableau-de-bord.md:20,43, isolation-espace-de-la-societe.md:55, vitesse-et-tables-de-totaux.md:52,62, comptabilite-cloture-banque-et-tresorerie.md:38,50
+- Droits : ajouter, modifier (statut, fournisseur_id, fournisseur_nom, fournisseur_siren, fournisseur_siret, fournisseur_numero_tva, fournisseur_adresse, fournisseur_complement_adresse, fournisseur_code_postal, fournisseur_ville, fournisseur_pays, frais_de_facture_achat_id, numero, numero_fournisseur, numero_bon_commande, date_facture, a_recevoir, bon_livraison_numero, bon_livraison_date, nature_achat, motif_autoliquidation, date_livraison, devise, taux_change, source_taux_change, total_ttc_monnaie, declaration_douane_numero, declaration_douane_date, droits_douane, tva_etrangere, regularisation_tva_etrangere, regularisation_motif, regularisee_le, regularisee_par_id, escompte_ht, total_ht, total_tva, tva_autoliquidee, total_ttc, tva_a_verifier, piece_manquante, date_echeance, restant_a_payer, payee_le, paiement_note_mode, paiement_note_par_id, doublon_verifie_le, doublon_verifie_par_id, valide_le, valide_par_id), supprimer
+- Formulaire : fournisseur_id, frais_de_facture_achat_id, numero_fournisseur, numero_bon_commande, date_facture, a_recevoir, bon_livraison_numero, bon_livraison_date, nature_achat, motif_autoliquidation, date_livraison, devise, taux_change, total_ttc_monnaie, declaration_douane_numero, declaration_douane_date, droits_douane, tva_etrangere, regularisation_tva_etrangere, regularisation_motif, escompte_ht, date_echeance, payee_le, paiement_note_mode
+- Conservation : dix ans, sans effacement ; un brouillon se supprime avec ses lignes et ses fichiers
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| source | liste(manuelle, facture_recue, livre_de_police, depot_vente) | non | manuelle | saisie à la main, importée d'une facture reçue, « Créée par le livre de police » ou « Créée par le dépôt-vente » |
+| statut | liste(brouillon, validee) | non | brouillon | état ; une facture du livre ou du dépôt-vente naît brouillon, reçoit ses lignes et se valide dans la même transaction |
+| fournisseur_id | → fournisseurs | oui | — | fournisseur de la société ; vide pour une facture du livre de police ou du dépôt-vente, et sur un brouillon importé dont le fournisseur n'est pas encore choisi |
+| fournisseur_nom | texte(1,255) | oui | — | nom figé à la validation ; nom de la personne qui vend ou qui dépose, écrit sur la pièce, pour une facture du livre ou du dépôt-vente |
+| fournisseur_siren | texte(9,9) | oui | — | SIREN figé à la validation |
+| fournisseur_siret | texte(14,14) | oui | — | SIRET figé à la validation |
+| fournisseur_numero_tva | texte(4,14) | oui | — | n° de TVA figé à la validation |
+| fournisseur_adresse | texte(1,255) | oui | — | adresse figée à la validation |
+| fournisseur_complement_adresse | texte(1,255) | oui | — | complément figé à la validation |
+| fournisseur_code_postal | texte(1,10) | oui | — | code postal figé à la validation |
+| fournisseur_ville | texte(1,100) | oui | — | ville figée à la validation |
+| fournisseur_pays | texte(2,2) | oui | — | pays figé à la validation |
+| rachat_id | → rachats | oui | — | rachat à un particulier, ou dépôt, dont la facture est née |
+| vente_id | → factures | oui | — | ticket ou facture qui a vendu l'objet déposé |
+| frais_de_facture_achat_id | → factures_achat | oui | — | achat de marchandises dont cette facture d'un transporteur ou d'un transitaire porte les frais d'approche |
+| numero | texte(1,40) | oui | — | numéro de la série des factures d'achat, donné à la validation |
+| numero_fournisseur | texte(1,60) | oui | — | numéro de la facture du fournisseur, tel que saisi ; les numéros d'ordre du livre, « premier à dernier » pour un lot, pour une facture du livre ou du dépôt-vente |
+| numero_fournisseur_cle | calculé texte : `lower(btrim(numero_fournisseur))` | oui | — | numéro comparé sans la casse ni les espaces de tête et de fin, qui refuse un doublon |
+| numero_fournisseur_compact | compacte(numero_fournisseur) | oui | — | numéro sans espace, tiret, point ni barre, qui avertit d'une ressemblance |
+| numero_bon_commande | texte(1,35) | oui | — | numéro du bon de commande de la société |
+| date_facture | jour | oui | — | date de la facture du fournisseur, jamais à venir ; jour du rachat ou de la vente pour une facture du livre ou du dépôt-vente |
+| a_recevoir | booléen | non | false | « Facture à recevoir » : validée sur le bon de livraison, aux prix attendus, sans TVA à déduire |
+| bon_livraison_numero | texte(1,60) | oui | — | numéro du bon de livraison |
+| bon_livraison_date | jour | oui | — | date du bon de livraison |
+| date_piece | calculé jour : `coalesce(date_facture, bon_livraison_date)` | oui | — | date de l'achat dans les listes et les journaux |
+| nature_achat | liste(france, acquisition_intracommunautaire, importation, autoliquidation) | non | france | achat en France ou à Monaco ; biens expédiés d'un autre État membre ; importation ; autre TVA autoliquidée, saisie à la main |
+| motif_autoliquidation | texte(1,500) | oui | — | motif d'une TVA autoliquidée saisie à la main |
+| date_livraison | jour | oui | — | livraison d'une acquisition intracommunautaire |
+| jour_tva | calculé jour : `CASE nature_achat WHEN 'importation' THEN declaration_douane_date WHEN 'acquisition_intracommunautaire' THEN least(date_facture, (date_trunc('month', date_livraison::timestamp) + interval '1 month 14 days')::date) ELSE date_facture END` | oui | — | jour où la TVA devient déductible ou exigible : date de la facture ; pour une acquisition, au plus tard le 15 du mois qui suit la livraison ; pour une importation, la déclaration en douane |
+| devise | texte(3,3) | non | EUR | monnaie de la facture |
+| taux_change | grand(1,999999999999999) | oui | — | unités de la monnaie pour un euro, en cent-millionièmes ; vide en euros |
+| source_taux_change | liste(banque_centrale_europeenne, arrete, douane) | oui | — | taux publié par la Banque centrale européenne, taux de l'arrêté du CIBS, ou taux de la déclaration en douane |
+| total_ttc_monnaie | centimes(0,99999999999) | oui | — | total que demande la facture, dans sa monnaie ; vide en euros |
+| declaration_douane_numero | texte(1,40) | oui | — | numéro de la déclaration en douane |
+| declaration_douane_date | jour | oui | — | date de la déclaration en douane |
+| droits_douane | centimes(0,99999999999) | oui | — | droits recopiés de la déclaration, répartis dans le coût des lignes |
+| tva_etrangere | centimes(0,99999999999) | non | 0 | TVA d'un autre État membre écrite sur la facture : ni déductible, ni dans le coût |
+| regularisation_tva_etrangere | liste(facture_rectificative, remboursement, autre) | oui | — | comment cette TVA est régularisée ; vide tant qu'elle reste à régulariser |
+| regularisation_motif | texte(1,500) | oui | — | motif d'une régularisation « autre » |
+| regularisee_le | instant | oui | — | instant où la régularisation est notée |
+| regularisee_par_id | → users | oui | — | compte qui l'a notée |
+| escompte_ht | centimes(0,99999999999) | non | 0 | « Escompte déduit sur la facture », réparti entre les lignes |
+| total_ht | centimes(0,99999999999) | non | 0 | total HT en euros, escompte déduit |
+| total_tva | centimes(0,99999999999) | non | 0 | TVA française écrite sur la facture |
+| tva_autoliquidee | centimes(0,99999999999) | non | 0 | TVA due par la société : calculée pour une acquisition, recopiée de la déclaration en douane, ou saisie |
+| total_ttc | centimes(0,99999999999) | non | 0 | total que demande la facture, en euros |
+| tva_a_verifier | booléen | non | false | montants acceptés au-delà de la tolérance |
+| piece_manquante | booléen | non | false | « Pièce du fournisseur manquante », posée à la validation et levée par la première pièce ; pour une facture du livre ou du dépôt-vente, bon de rachat ou contrat signé manquant, que montrent le livre et le comptable, jamais l'« À faire » |
+| date_echeance | jour | oui | — | échéance écrite sur la facture |
+| restant_a_payer | centimes(0,99999999999) | non | 0 | total demandé moins les avoirs fournisseur, les opérations de banque affectées et, pour le lot d'un professionnel, les espèces et la reprise réglées au livre de police ; un paiement noté ne le change pas |
+| payee_le | jour | oui | — | jour du paiement noté, ou du règlement au livre de police ou de l'opération de banque qui solde l'achat |
+| paiement_note_mode | liste(virement, prelevement, cheque, carte_bancaire) | oui | — | mode donné par « Noter le paiement » ; vide pour un achat soldé par la banque ou au livre de police |
+| paiement_note_par_id | → users | oui | — | compte qui a noté le paiement |
+| doublon_verifie_le | instant | oui | — | « C'est vérifié » : la carte « Achats à vérifier » ne montre plus de paire avec cet achat |
+| doublon_verifie_par_id | → users | oui | — | compte qui l'a vérifié |
+| cree_par_id | → users | non | — | compte qui a créé la facture |
+| valide_le | instant | oui | — | instant de la validation |
+| valide_par_id | → users | oui | — | compte qui a validé |
 
-- Ancien nom : `factures_achat`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : FactureAchat · BelongsToEtablissement
-- État : à changer : totaux en centimes, escompte en centièmes de point ; la facture du livre naît validée, sans fournisseur, avec son rachat (S48, S85) ; nouvelle garde d'auteur ; nature de l'achat, date de la livraison, taux de change et sa source, déclaration en douane et coût provisoire, TVA étrangère et sa régularisation (G6) ; étude de la partie 20 : n° du bon de commande de la société, index partiel des achats sans pièce (D1, M20.40)
-- Étude : à revoir après l'étude des types d'activité
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — |  |
-| `societe_id` | bigint | non | — |  |
-| `fournisseur_id` | bigint | oui | — | fournisseur de la société ; vide seulement pour une facture née du livre de police |
-| `fournisseur_nom` | varchar(150) | oui | — |  |
-| `fournisseur_siret` | varchar(14) | oui | — |  |
-| `fournisseur_numero_tva` | varchar(20) | oui | — |  |
-| `fournisseur_adresse` | varchar(255) | oui | — |  |
-| `fournisseur_complement_adresse` | varchar(255) | oui | — |  |
-| `fournisseur_code_postal` | varchar(10) | oui | — |  |
-| `fournisseur_ville` | varchar(100) | oui | — |  |
-| `fournisseur_pays` | varchar(2) | oui | — |  |
-| `vendeur_nom` | varchar(150) | oui | — | pour une facture née du livre : le nom du vendeur particulier, écrit sur la pièce |
-| `rachat_id` | bigint | oui | — | rachat d'un particulier dont la facture est née |
-| `cree_par` | bigint | oui | — |  |
-| `cree_par_nom` | varchar(255) | oui | — |  |
-| `source` | varchar(20) | non | manuelle |  |
-| `numero` | varchar(40) | oui | — |  |
-| `numero_fournisseur` | varchar(60) | oui | — |  |
-| `numero_bon_commande` | varchar(35) | oui | — | « N° de votre bon de commande », facultatif, quand la société en a établi un (R320) |
-| `statut` | varchar(20) | non | brouillon |  |
-| `date_facture` | date | oui | — |  |
-| `date_validation` | timestamptz | oui | — |  |
-| `rang_validation` | bigint | oui | — |  |
-| `repere_grand_livre` | bigint | oui | — |  |
-| `devise` | varchar(3) | non | EUR | monnaie de la facture, saisie dans sa monnaie (G6) |
-| `nature_achat` | varchar(40) | non | france | `france` ; `acquisition_intracommunautaire` (fournisseur d'un autre État membre qui livre des biens transportés vers la France, saisie hors taxe, TVA française calculée par PILIQI et autoliquidée) ; `importation` (TVA et droits recopiés de la déclaration en douane) ; `fournisseur_non_etabli` (service acheté à un fournisseur non établi en France, TVA autoliquidée) (G6, `achats-et-stock.md`, « Achats hors de France ») |
-| `date_livraison` | date | oui | — | date de la livraison d'une acquisition intracommunautaire, exigée à la validation : la TVA est exigible à la date de la facture, au plus tard le 15 du mois qui suit la livraison (G6) |
-| `taux_change` | bigint | oui | — | unités de la monnaie de la facture pour un euro, en cent-millionièmes (huit décimales, 108 762 500 = 1,08762500) ; jamais libre, il vient de sa source ; vide en euros ; une monnaie sans taux bloque la validation (G6) |
-| `source_taux_change` | varchar(20) | oui | — | `bce` (dernier taux publié par la Banque centrale européenne au jour où la TVA devient exigible, jusqu'au 31/12/2026), `arrete_cibs` (taux de l'arrêté prévu par l'art. L. 213-77 du CIBS, dès le 01/01/2027), `douane` (taux de la déclaration en douane d'une importation) (G6) |
-| `declaration_douane_numero` | varchar(40) | oui | — | numéro de la déclaration en douane d'une importation, recopié (G6) |
-| `declaration_douane_date` | date | oui | — | date de la déclaration : le mois de la TVA d'importation, autoliquidée, due et déductible (G6) |
-| `droits_douane` | bigint | oui | — | centimes ; droits de la déclaration, recopiés, jamais recalculés ; ils entrent dans le coût du stock (G6) |
-| `tva_importation` | bigint | oui | — | centimes ; TVA de la déclaration, recopiée, jamais recalculée (G6) |
-| `cout_provisoire` | boolean | non | false | importation validée avant sa déclaration : son coût est provisoire et l'achat est dans la liste « Dédouanement à compléter » jusqu'à la saisie de la déclaration (G6) |
-| `tva_etrangere` | bigint | oui | — | centimes ; TVA d'un autre État membre écrite sur la facture d'une acquisition, recopiée : ni déductible ni dans le coût du stock ; l'achat est dans la liste « TVA étrangère à régulariser » tant que sa régularisation n'est pas notée (`prix-et-tva.md`, décision du 12/10/2026) |
-| `regularisation_tva_etrangere` | varchar(30) | oui | — | `facture_rectificative` (reçue), `remboursement` (obtenu) ou `autre` (avec un motif) : la régularisation notée de la TVA étrangère |
-| `regularisation_tva_etrangere_motif` | text | oui | — | motif d'une régularisation `autre`, obligatoire pour elle |
-| `notes` | text | oui | — |  |
-| `total_ht` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `total_tva` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `total_ttc` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `tva_a_verifier` | boolean | non | false |  |
-| `piece_manquante` | boolean | non | false |  |
-| `escompte_pourcentage` | smallint | non | 0 | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (etablissement_id, numero)
-  - (etablissement_id, rang_validation)
-  - (etablissement_id, id)
-  - (rachat_id)
-- Clés étrangères : 
-  - (societe_id, cree_par) → users (societe_id, id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, fournisseur_id) → fournisseurs (societe_id, id)
-  - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
-- Contraintes : 
-  - `factures_achat_identite_du_fournisseur` : `(statut <> 'validee' AND fournisseur_nom IS NULL AND fournisseur_siret IS NULL AND fournisseur_numero_tva IS NULL AND fournisseur_adresse IS NULL AND fournisseur_complement_adresse IS NULL AND fournisseur_code_postal IS NULL AND fournisseur_ville IS NULL AND fournisseur_pays IS NULL) OR (statut = 'validee' AND fournisseur_nom IS NOT NULL AND fournisseur_pays IS NOT NULL)`
-  - `factures_achat_bon_de_commande_ecrit` : `numero_bon_commande IS NULL OR numero_bon_commande ~ '\S'`
-  - `factures_achat_source_connue` : `source IN ('manuelle', 'api', 'livre_de_police')`
-  - `factures_achat_nee_du_livre` : `(source = 'livre_de_police') = (rachat_id IS NOT NULL) AND (source = 'livre_de_police') = (fournisseur_id IS NULL) AND (vendeur_nom IS NULL OR source = 'livre_de_police')`
-  - `factures_achat_nature_connue` : `nature_achat IN ('france', 'acquisition_intracommunautaire', 'importation', 'fournisseur_non_etabli') AND (source <> 'livre_de_police' OR nature_achat = 'france')`
-  - `factures_achat_date_de_livraison` : `nature_achat <> 'acquisition_intracommunautaire' OR statut <> 'validee' OR date_livraison IS NOT NULL`
-  - `factures_achat_taux_de_change` : `(devise = 'EUR' AND taux_change IS NULL AND source_taux_change IS NULL) OR (devise <> 'EUR' AND statut <> 'validee' AND taux_change IS NULL AND source_taux_change IS NULL) OR (devise <> 'EUR' AND taux_change > 0 AND source_taux_change IN ('bce', 'arrete_cibs', 'douane') AND (source_taux_change = 'douane') = (nature_achat = 'importation'))`
-  - `factures_achat_declaration_douane` : `(declaration_douane_numero IS NULL AND declaration_douane_date IS NULL AND droits_douane IS NULL AND tva_importation IS NULL) OR (nature_achat = 'importation' AND declaration_douane_numero ~ '\S' AND declaration_douane_date IS NOT NULL AND droits_douane >= 0 AND tva_importation >= 0)`
-  - `factures_achat_cout_provisoire` : `cout_provisoire = (statut = 'validee' AND nature_achat = 'importation' AND declaration_douane_numero IS NULL)`
-  - `factures_achat_tva_etrangere` : `tva_etrangere IS NULL OR (nature_achat = 'acquisition_intracommunautaire' AND tva_etrangere > 0)`
-  - `factures_achat_regularisation_tva_etrangere` : `(regularisation_tva_etrangere IS NULL AND regularisation_tva_etrangere_motif IS NULL) OR (tva_etrangere IS NOT NULL AND statut = 'validee' AND regularisation_tva_etrangere IN ('facture_rectificative', 'remboursement') AND regularisation_tva_etrangere_motif IS NULL) OR (tva_etrangere IS NOT NULL AND statut = 'validee' AND regularisation_tva_etrangere = 'autre' AND regularisation_tva_etrangere_motif ~ '\S')`
-- Déclencheurs : 
-  - `factures_achat_fournisseur_fige`
-  - `factures_achat_repere_grand_livre_figee`
-  - `factures_achat_seulement_avec_des_articles`
-  - `factures_achat_auteur_de_l_etablissement`
-  - `factures_achat_complements_apres_validation`
-- Index : index partiel (etablissement_id, date_facture) où piece_manquante, pour l'« À faire » des achats sans pièce du fournisseur, posé à la validation sans pièce et levé dans la transaction qui joint la pièce (`developpement.md`, « Pièces et fournisseurs »).
-- Décision du 7 décembre 2026 : factures_achat_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
-- factures_achat_complements_apres_validation (G6) : sur une facture validée, seuls s'écrivent, une fois chacun, la déclaration en douane d'une importation (ses quatre colonnes ensemble, qui passent `cout_provisoire` à faux) et la régularisation de sa TVA étrangère (avec son motif pour `autre`) ; toute autre écriture de ces colonnes est refusée. La déclaration saisie corrige le coût du stock par un mouvement qu'elle justifie, sauf après un avoir fournisseur sur cet achat (`mouvements_stock`, L18).
-- En franchise en base, une acquisition intracommunautaire de marchandises et une importation sont refusées, avec un message qui dit de les traiter hors de PILIQI ; au remboursement forfaitaire agricole et en activité exonérée, leur TVA n'est ni calculée ni déclarée par PILIQI (G6) ; le geste `achat.valider` le tient selon le régime de TVA de la société (module 5).
-- Une facture visée par un rachat ne se modifie plus ; une correction au livre crée une mention de correction qui corrige le coût et justifie le mouvement de stock (S47).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'factures_achat' where not exists (select 1 from pg_constraint c where c.conrelid = 'factures_achat'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Compte cité
-select t.id from factures_achat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from factures_achat t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from factures_achat t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from factures_achat t join fournisseurs r on r.id = t.fournisseur_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from factures_achat t join rachats r on r.id = t.rachat_id where r.etablissement_id <> t.etablissement_id;
-```
+- Unique : (etablissement_id, numero)
+- Unique : `factures_achat_un_numero_par_fournisseur` : (etablissement_id, fournisseur_id, numero_fournisseur_cle) où `statut = 'validee'`
+- Unique : `factures_achat_une_par_rachat_et_vente` : (etablissement_id, rachat_id, vente_id) nuls égaux où `rachat_id IS NOT NULL`
+- Contrôle : `factures_achat_source_liee` : `(source IN ('livre_de_police', 'depot_vente')) = (rachat_id IS NOT NULL) AND (source = 'depot_vente') = (vente_id IS NOT NULL) AND (rachat_id IS NULL OR num_nonnulls(fournisseur_id, frais_de_facture_achat_id) = 0)`
+- Contrôle : `factures_achat_du_livre_sans_tva` : `rachat_id IS NULL OR (NOT a_recevoir AND NOT tva_a_verifier AND nature_achat = 'france' AND devise = 'EUR' AND escompte_ht = 0 AND total_tva = 0)` — une facture du livre ou du dépôt-vente n'a pas de TVA
+- Contrôle : `factures_achat_validation_complete` : `num_nonnulls(numero, valide_le, valide_par_id, fournisseur_nom) = CASE WHEN statut = 'validee' THEN 4 ELSE 0 END`
+- Contrôle : `factures_achat_fournisseur_fige` : `CASE WHEN statut = 'validee' AND rachat_id IS NULL THEN fournisseur_id IS NOT NULL AND fournisseur_pays IS NOT NULL ELSE num_nonnulls(fournisseur_siren, fournisseur_siret, fournisseur_numero_tva, fournisseur_adresse, fournisseur_complement_adresse, fournisseur_code_postal, fournisseur_ville, fournisseur_pays) = 0 END` — un brouillon lit la fiche ; une facture du livre ne porte que le nom de la personne
+- Contrôle : `factures_achat_identifiants_forme` : `(fournisseur_siren IS NULL OR fournisseur_siren ~ '^[0-9]{9}$') AND (fournisseur_siret IS NULL OR fournisseur_siret ~ '^[0-9]{14}$') AND (fournisseur_pays IS NULL OR fournisseur_pays ~ '^[A-Z]{2}$') AND devise ~ '^[A-Z]{3}$'`
+- Contrôle : `factures_achat_numero_et_date_exiges` : `CASE WHEN a_recevoir THEN num_nonnulls(numero_fournisseur, date_facture) = 0 AND (statut = 'brouillon' OR num_nonnulls(bon_livraison_numero, bon_livraison_date) = 2) ELSE statut = 'brouillon' OR (num_nonnulls(numero_fournisseur, date_facture) = 2 AND numero_fournisseur ~ '\S') END` — un achat se valide sur le numéro et la date de la facture, ou du bon de livraison
+- Contrôle : `factures_achat_frais_d_un_autre_achat` : `frais_de_facture_achat_id IS NULL OR frais_de_facture_achat_id <> id`
+- Contrôle : `factures_achat_livraison_d_une_acquisition` : `CASE WHEN nature_achat = 'acquisition_intracommunautaire' THEN statut = 'brouillon' OR date_livraison IS NOT NULL ELSE date_livraison IS NULL AND tva_etrangere = 0 END`
+- Contrôle : `factures_achat_tva_de_sa_nature` : `CASE WHEN nature_achat = 'france' THEN tva_autoliquidee = 0 ELSE total_tva = 0 END` — une TVA est facturée ou autoliquidée
+- Contrôle : `factures_achat_autoliquidation_motivee` : `(motif_autoliquidation IS NULL OR nature_achat = 'autoliquidation') AND (statut = 'brouillon' OR nature_achat <> 'autoliquidation' OR (motif_autoliquidation IS NOT NULL AND motif_autoliquidation ~ '\S'))`
+- Contrôle : `factures_achat_declaration_en_douane` : `num_nonnulls(declaration_douane_numero, declaration_douane_date, droits_douane) IN (0, 3) AND (nature_achat = 'importation' OR declaration_douane_date IS NULL) AND (nature_achat <> 'importation' OR declaration_douane_date IS NOT NULL OR tva_autoliquidee = 0)` — sans déclaration, une importation validée a un coût provisoire et aucune TVA
+- Contrôle : `factures_achat_monnaie` : `(taux_change IS NULL) = (source_taux_change IS NULL) AND CASE WHEN devise = 'EUR' THEN num_nonnulls(taux_change, total_ttc_monnaie) = 0 ELSE statut = 'brouillon' OR num_nonnulls(taux_change, total_ttc_monnaie) = 2 END AND (source_taux_change IS NULL OR (source_taux_change = 'douane') = (nature_achat = 'importation'))` — une monnaie sans taux ne se valide pas
+- Contrôle : `factures_achat_tva_etrangere_regularisee` : `num_nonnulls(regularisation_tva_etrangere, regularisee_le, regularisee_par_id) IN (0, 3) AND (regularisee_le IS NULL OR (statut = 'validee' AND tva_etrangere > 0)) AND (regularisation_motif IS NOT NULL) = (regularisation_tva_etrangere IS NOT DISTINCT FROM 'autre')`
+- Contrôle : `factures_achat_total_demande` : `total_ttc = total_ht + total_tva + tva_etrangere`
+- Contrôle : `factures_achat_restant_a_payer` : `restant_a_payer <= total_ttc AND (statut = 'validee' OR (restant_a_payer = 0 AND payee_le IS NULL)) AND (rachat_id IS NULL OR (restant_a_payer = 0 AND num_nonnulls(date_echeance, payee_le) = 0))` — une facture du livre ou du dépôt-vente se paie par le livre
+- Contrôle : `factures_achat_payee` : `(paiement_note_mode IS NULL) = (paiement_note_par_id IS NULL) AND (paiement_note_mode IS NULL OR payee_le IS NOT NULL) AND (payee_le IS NULL OR paiement_note_mode IS NOT NULL OR restant_a_payer = 0)`
+- Contrôle : `factures_achat_doublon_verifie` : `(doublon_verifie_le IS NULL) = (doublon_verifie_par_id IS NULL) AND (doublon_verifie_le IS NULL OR statut = 'validee')`
+- Index : (etablissement_id, date_piece DESC, id DESC) — liste des factures d'achat, filtre « Période », journal des achats d'un mois et contrôle de chaque nuit des totaux du jour
+- Index : (etablissement_id, statut, date_piece DESC, id DESC) — liste, filtre « État »
+- Index : (etablissement_id, fournisseur_id, date_piece DESC, id DESC) — liste, filtre « Fournisseur »
+- Index : (etablissement_id, total_ttc, id) — liste, tri par montant
+- Index : (etablissement_id, numero) trigrammes — recherche par numéro
+- Index : (etablissement_id, numero_fournisseur_cle) trigrammes — recherche par numéro du fournisseur
+- Index : (etablissement_id, fournisseur_nom) trigrammes — recherche par nom du fournisseur, de la personne qui vend ou qui dépose
+- Index : (etablissement_id, created_at, id) où `statut = 'brouillon'` — brouillons à valider et leur compteur, « À faire »
+- Index : (etablissement_id, valide_le, id) où `statut = 'validee'` — achats validés d'une période, écart des prix d'achat, et dernier achat validé d'un produit
+- Index : (etablissement_id, date_piece, id) où `piece_manquante` — « Pièce du fournisseur manquante », filtre, « À faire » hors les factures du livre et du dépôt-vente, et pièces sans fichier du comptable
+- Index : (etablissement_id, bon_livraison_date, id) où `a_recevoir AND statut = 'validee'` — « Facture à recevoir », filtre, et « À faire » trente jours après la réception
+- Index : (etablissement_id, valide_le, id) où `nature_achat = 'importation' AND statut = 'validee' AND declaration_douane_date IS NULL` — liste « Dédouanement à compléter »
+- Index : (etablissement_id, date_facture, id) où `tva_etrangere > 0 AND statut = 'validee' AND regularisee_le IS NULL` — liste « TVA étrangère à régulariser »
+- Index : (etablissement_id, date_echeance, id) où `restant_a_payer > 0 AND payee_le IS NULL` — achats à payer, par échéance
+- Index : (societe_id, restant_a_payer, id) où `restant_a_payer > 0` — achats proposés contre une opération de banque, paiements notés compris
+- Index : `factures_achat_ressemblance` : (societe_id, fournisseur_id, numero_fournisseur_compact) où `numero_fournisseur IS NOT NULL` — avertissement à l'enregistrement d'un brouillon, dans son établissement, et paires de la carte « Achats à vérifier »
+- Index : (societe_id, fournisseur_id, etablissement_id, valide_le DESC) où `statut = 'validee'` — page « Fournisseurs » : dernier achat validé d'un fournisseur, établissement par établissement
+- Index : (societe_id, jour_tva, id) où `statut = 'validee' AND jour_tva IS NOT NULL` — TVA d'une période
+- Figé : toujours : source, rachat_id, vente_id, cree_par_id — l'origine d'une facture ne change pas
+- Figé : quand `statut = 'validee'` : statut, numero, valide_le, valide_par_id, fournisseur_id, fournisseur_nom, fournisseur_siren, fournisseur_siret, fournisseur_numero_tva, fournisseur_adresse, fournisseur_complement_adresse, fournisseur_code_postal, fournisseur_ville, fournisseur_pays, bon_livraison_numero, bon_livraison_date — un achat validé garde son numéro et l'identité de son fournisseur, et ne se supprime pas
+- Figé : quand `statut = 'validee' AND NOT a_recevoir` : a_recevoir — la facture d'un achat se note une seule fois
+- Figé : quand `declaration_douane_date IS NOT NULL AND statut = 'validee'` : declaration_douane_numero, declaration_douane_date, droits_douane — la déclaration en douane se saisit une seule fois
+- Figé : quand `regularisee_le IS NOT NULL` : regularisation_tva_etrangere, regularisation_motif, regularisee_le, regularisee_par_id
+- Déclencheur : `factures_achat_20_etablissement_qui_revend` : refuse une facture d'achat dans un établissement sans « Revente d'articles »
+- Déclencheur : `factures_achat_20_facture_recue_conforme` : refuse de changer les totaux d'un achat que désigne une facture électronique reçue, et de le valider quand elle est refusée ou contestée
+- Déclencheur : `factures_achat_20_validation_permise` : refuse de valider un achat sans ligne, dont un fichier est encore en contrôle, dont une date est à venir, ou, en franchise en base, une acquisition intracommunautaire ou une importation
+- Déclencheur : `factures_achat_20_frais_rattaches` : refuse des frais d'approche rattachés à un achat qui porte lui-même des frais, qui vient du livre de police ou du dépôt-vente, ou qu'un avoir fournisseur vise
+- Déclencheur : `factures_achat_20_correction_permise` : refuse tout changement des montants, des dates, de la nature et des numéros d'un achat validé qu'un avoir fournisseur ou un rachat vise, ou qui n'est pas saisi à la main, hors la facture reçue d'un achat « Facture à recevoir » et la TVA et les droits d'une déclaration en douane
+- Déclencheur : `factures_achat_20_paiement_confirme` : refuse de retirer un paiement noté qu'une opération de banque a confirmé
+- Déclencheur : `factures_achat_90_totaux_des_lignes` : différé à la fin de la transaction, refuse un achat validé dont les totaux ne sont pas les sommes de ses lignes et de ses taux, et une facture du livre ou du dépôt-vente restée en brouillon

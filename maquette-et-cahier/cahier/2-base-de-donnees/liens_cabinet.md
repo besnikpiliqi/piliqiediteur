@@ -1,85 +1,47 @@
-# `liens_cabinet`
+# liens_cabinet
 
-- Partie : [3 · Cabinet, dossiers et lien avec le client](partie-03-cabinet-et-dossiers.md)
-- Niveau : Lien (société cliente)
-- Nom dans le code existant : `liens_cabinet`
-- Migration existante : `database/migrations/2026_10_02_100023_create_liens_cabinet_table.php`
-- État : à changer
-- Ce qui change : étude de la partie 23 (C23.2) : le lien porte l'uuid public de sa ligne et un secret ; `jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel
+- Niveau : Racine
+- Partie : societe/cabinet-comptable
+- Reprend : `database/migrations/2026_10_02_100023_create_liens_cabinet_table.php`
+- Rôle : le lien d'une société avec son cabinet, ou sa déclaration d'un expert-comptable sans cabinet dans PILIQI ; au rattachement, la même ligne passe de la déclaration au lien.
+- Règles : tables-de-la-base.md:33,37,48-55, tables-de-la-base-suite.md:17,18,24, cabinets.md:35,41,42,59,61-63,68,70,73-78,87-95, cabinets-suite.md:35-39,43,48,50, isolation-et-lectures.md:44,46,48, isolation-cabinets.md:19,44,50,62,66,77,80,81, equipe-du-cabinet.md:78-86, demandes-repetees.md:25
+- Droits : ajouter, modifier (cabinet_id, etat, actif_le, tous_les_etablissements, comptable_id, membres_ouverts, compte_demande_le, termine_le, fin_du_cote)
+- Formulaire : siren_declare, tous_les_etablissements, membres_ouverts
+- Conservation : jamais supprimé : les échanges et la comptabilité de la société le visent
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| cabinet_id | → societes | oui | — | société du cabinet lié ; vide pour une déclaration |
+| origine | liste(invitation, demande_du_cabinet, demande_de_la_societe, declaration) | non | — | d'où naît la ligne ; une déclaration rattachée garde la sienne |
+| siren_declare | texte(9,9) | oui | — | SIREN du cabinet déclaré par la société, sans unicité hors d'elle |
+| denomination_declaree | texte(1,255) | oui | — | dénomination lue au répertoire Sirene le jour de la déclaration ; vide quand il ne la diffuse pas |
+| etat | liste(declare, actif, termine) | non | — | déclaration en cours, lien actif, ou lien ou déclaration terminé |
+| actif_le | instant | oui | — | naissance du lien, ou rattachement de la déclaration |
+| tous_les_etablissements | booléen | non | true | « Tous les établissements, présents et futurs » ; sinon, la sélection de `etablissements_cabinet` |
+| comptable_id | → users | oui | — | comptable de la déclaration, un seul à la fois, compte de la société |
+| membres_ouverts | petit(0,999) | non | 0 | nombre de comptes que le propriétaire ouvre aux membres du comptable déclaré, qui n'y compte pas lui-même |
+| compte_demande_le | instant | oui | — | « Demander un compte » du comptable déclaré, qui attend la réponse du propriétaire |
+| termine_le | instant | oui | — | fin du lien ou de la déclaration |
+| fin_du_cote | liste(client, cabinet, sans_initiative) | oui | — | du côté de qui la fin s'est décidée, seule part de sa cause que les deux sociétés lisent ; ni le refus de la mission ni le lien d'un autre cabinet ne s'y disent |
 
-- Ancien nom : `liens_cabinet`
-- Niveau : Lien (société cliente) · portée `SOCIETE`
-- Modèle et scope : LienCabinet · BelongsToSociete (la société cliente)
-- État : à changer : uuid public du lien, empreinte sans unicité (C23.2)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : uuid public que porte le lien de la demande de rattachement (`<uuid>.<secret>`) ; désigne la ligne |
-| `societe_id` | bigint | non | — |  |
-| `cabinet_id` | bigint | oui | — |  |
-| `siren_cabinet` | char(9) | oui | — |  |
-| `denomination_cabinet` | varchar(255) | oui | — |  |
-| `origine` | varchar(30) | non | — |  |
-| `etat` | varchar(30) | non | — |  |
-| `demande_par` | bigint | oui | — |  |
-| `demande_par_nom` | varchar(255) | oui | — |  |
-| `demande_le` | timestamptz | non | — |  |
-| `expire_le` | timestamptz | oui | — |  |
-| `jeton_hache` | char(64) | oui | — | secret : SHA-256 du secret du lien, en hexadécimal, comparée en temps constant ; sans unicité (C23.2) |
-| `repondu_par` | bigint | oui | — |  |
-| `repondu_par_nom` | varchar(255) | oui | — |  |
-| `repondu_le` | timestamptz | oui | — |  |
-| `actif_depuis` | timestamptz | oui | — |  |
-| `tous_les_etablissements` | boolean | non | true |  |
-| `termine_par` | bigint | oui | — |  |
-| `termine_par_nom` | varchar(255) | oui | — |  |
-| `termine_le` | timestamptz | oui | — |  |
-| `motif_fin` | varchar(30) | oui | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (uuid)
-  - (societe_id, id)
-  - (cabinet_id, id)
-  - liens_cabinet_un_cabinet_par_client : (societe_id) où etat IN ('actif', 'declare')
-  - liens_cabinet_une_demande_par_paire : (societe_id, cabinet_id) où etat IN ('demande_par_le_cabinet', 'demande_par_le_client')
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - cabinet_id → societes (id)
-  - demande_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
-  - repondu_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
-  - termine_par → users (id) ; clé simple : le compte de la société cliente ou du cabinet, selon le côté qui agit ; gardée par `liens_cabinet_comptes_des_deux_societes`
-- Contraintes : aucune
-- Déclencheurs : 
-  - `liens_cabinet_declaration_sans_compte_ouvert`
-  - `liens_cabinet_sans_suppression_delete`
-  - `liens_cabinet_sans_suppression_truncate`
-  - `liens_cabinet_tous_les_etablissements_ou_une_selection_liens`
-  - `liens_entre_un_cabinet_et_un_client`
-  - `liens_cabinet_comptes_des_deux_societes`
-- liens_cabinet_comptes_des_deux_societes : refuse un compte (demande_par, repondu_par, termine_par) qui n'est ni de la société cliente (societe_id) ni du cabinet (cabinet_id) du lien.
-- cabinet_id vise la société du cabinet (SOCIETES_VISEES) ; unique (cabinet_id, id) rend possibles les clés (cabinet_id, lien_id) des tables du cabinet.
-- Un lien actif ou une déclaration n'ouvre aucun écran d'établissement : il ouvre la lecture des pièces que cochent les huit cases, dans les établissements ouverts (tous_les_etablissements ou etablissements_cabinet).
-
-- Aucune unicité sur `jeton_hache` (C23.2 de l'étude de la partie 23, comme C22.2) : l'uuid public, tiré au hasard, désigne la ligne comme tout uuid (RG-BD-06) ; le secret se compare à son empreinte en temps constant ; un lien inconnu, faux, expiré ou d'une autre société reçoit la même réponse.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'liens_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'liens_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Société visée
-select t.id from liens_cabinet t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
--- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.demande_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
--- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.repondu_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
--- Compte cité
-select t.id from liens_cabinet t join users u on u.id = t.termine_par where u.societe_id is distinct from t.societe_id and u.societe_id is distinct from t.cabinet_id;
-```
+- Unique : `liens_cabinet_un_seul_en_cours` : (societe_id) où `etat IN ('declare', 'actif')`
+- Unique : (societe_id, id, cabinet_id)
+- Unique : (cabinet_id, id, societe_id)
+- Clé : (societe_id, id, comptable_id) → users (societe_id, lien_id, id)
+- Contrôle : `liens_cabinet_pas_soi_meme` : `cabinet_id IS NULL OR cabinet_id <> societe_id` — un cabinet n'est jamais son propre client
+- Contrôle : `liens_cabinet_declaration_a_son_siren` : `(origine = 'declaration') = (siren_declare IS NOT NULL) AND (origine = 'declaration' OR (denomination_declaree IS NULL AND comptable_id IS NULL))` — le SIREN déclaré, sa dénomination et le comptable sont ceux d'une déclaration
+- Contrôle : `liens_cabinet_siren_forme` : `siren_declare IS NULL OR siren_declare ~ '^[0-9]{9}$'` — neuf chiffres
+- Contrôle : `liens_cabinet_cabinet_de_l_etat` : `CASE etat WHEN 'declare' THEN origine = 'declaration' AND cabinet_id IS NULL AND actif_le IS NULL WHEN 'actif' THEN cabinet_id IS NOT NULL AND actif_le IS NOT NULL ELSE (cabinet_id IS NULL) = (actif_le IS NULL) AND (cabinet_id IS NOT NULL OR origine = 'declaration') END` — un lien a son cabinet et sa date, une déclaration n'en a pas
+- Contrôle : `liens_cabinet_membres_d_une_declaration` : `etat = 'declare' OR (membres_ouverts = 0 AND compte_demande_le IS NULL)` — le nombre de membres revient à 0 au rattachement et à la fin
+- Contrôle : `liens_cabinet_fin_entiere` : `(etat = 'termine') = (termine_le IS NOT NULL) AND (termine_le IS NULL) = (fin_du_cote IS NULL)` — une fin a sa date et son côté
+- Index : (cabinet_id, etat, actif_le DESC, id) — liste des liens du cabinet, et ses liens actifs que lit le contexte
+- Index : (siren_declare) où `etat = 'declare'` — déclarations à rattacher quand un cabinet de ce SIREN devient vérifié et actif, et chaque heure
+- Index : (societe_id, created_at DESC, id DESC) — « Mon expert-comptable », liens et déclarations de la société
+- Figé : toujours : origine, siren_declare, denomination_declaree — la naissance ne se réécrit pas
+- Figé : quand `cabinet_id IS NOT NULL` : cabinet_id, actif_le — un lien ne change jamais de cabinet
+- Figé : quand `etat = 'termine'` : toute la ligne — un lien ou une déclaration finis ne revivent jamais
+- Déclencheur : `liens_cabinet_20_parties_permises` : refuse, par une fonction de la base faite pour cela, un cabinet qui n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, date de son départ comprise, et, à la naissance, une société cliente qui n'est pas une entreprise validée, n'a pas « Votre comptable » ou est résiliée, close ou révoquée
+- Déclencheur : `liens_cabinet_20_etats_dans_l_ordre` : refuse tout autre passage que de la déclaration au lien, et de l'un ou de l'autre à la fin
+- Déclencheur : `liens_cabinet_20_membres_non_retires` : refuse un nombre de membres ouverts inférieur à celui des membres non retirés de la déclaration, le comptable à part
+- Déclencheur : `liens_cabinet_90_comptable_en_place` : en fin de transaction, refuse une déclaration en cours sans comptable non retiré, et un compte de la déclaration non retiré après son rattachement ou sa fin
+- Déclencheur : `liens_cabinet_90_selection_et_banque` : en fin de transaction, refuse une sélection sans aucun établissement, et le partage « banque en lecture seule » avec une sélection

@@ -1,81 +1,41 @@
-# `lignes_facture_editeur`
+# lignes_facture_editeur
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
-- Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 24 : une ligne par établissement compté, ou la ligne « Espace du cabinet », avec ses jours comptés, son prix, son territoire, son taux ou sa mention ; ne se crée qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes (D1, D2, Q24.9 a, Q24.11 a, M24.42 ; C24.2 : le territoire de chaque établissement au lieu du seul siège)
+- Niveau : Société et établissement
+- Partie : editeur/abonnements
+- Reprend : nouvelle
+- Rôle : lignes d'une facture ou d'un avoir de PILIQI, calculées une seule fois ; la TVA d'un taux est la somme de celles de ses lignes.
+- Règles : abonnements.md:30, abonnements.md:45, abonnements.md:46, abonnements.md:51, abonnements.md:55, abonnements-formules.md:36, abonnements-formules.md:48, abonnements-formules.md:51, abonnements-formules.md:54, commission-paiement-en-ligne.md:23-25, commission-paiement-en-ligne.md:30, tables-de-la-base.md:91-93, isolation-et-lectures.md:42
+- Droits : ajout seul
+- Formulaire : aucune
+- Conservation : avec sa facture
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| facture_editeur_id | → factures_editeur | non | — | facture ou avoir de la ligne |
+| rang | entier(1,999999) | non | — | place de la ligne |
+| objet | liste(forfait, fonction, plafond, etablissement, comptes, factures_en_plus, factures_au_dela, remise_annee, commission) | non | — | ce que la ligne facture ; le plafond et la remise de l'année se déduisent |
+| fonction | liste(tva_en_temps_reel, charges, chiffres_cles, tresorerie, stockage, devis_en_ligne, comptabilite, votre_comptable) | oui | — | fonction d'une ligne « fonction » |
+| etablissement_nom | texte(1,150) | oui | — | nom, à l'émission, de l'établissement en plus, ou de l'établissement compris pour le forfait |
+| etablissement_code | texte(2,10) | oui | — | son code à l'émission |
+| commission_id | → commissions_paiement_en_ligne | oui | — | commission de la ligne, qui en garde la date, l'établissement, la référence du paiement et la somme retenue |
+| du | jour | oui | — | premier jour compté |
+| au | jour | oui | — | dernier jour compté |
+| jours_comptes | entier(1,999999999) | oui | — | jours comptés ; pour les comptes, les jours de tous les comptes en plus |
+| jours_periode | petit(28,366) | oui | — | jours du mois, ou de l'année payée |
+| quantite | entier(1,999999999) | non | 1 | nombre de comptes ou de factures ; un pour toute autre ligne |
+| prix_unitaire_ht | grand(0,999999999990000) | non | — | prix unitaire HT en millionièmes d'euro, sans signe ; pour une commission, la somme retenue ÷ (1 + taux) |
+| montant_ht | centimes(-99999999999,99999999999) | non | — | HT de la ligne, arrondi une fois ; négatif pour le plafond et la remise, et de signe opposé sur un avoir ; pour une commission, différence de deux cumuls du HT de son taux, que le calcul tire de la somme retenue de toutes ses lignes |
+| territoire | liste(metropole, corse, guadeloupe, martinique, reunion, guyane, mayotte, saint_martin, saint_barthelemy, saint_pierre_et_miquelon) | non | — | territoire de l'établissement en plus ou de celui du paiement ; du siège pour toute autre ligne |
+| taux | taux(0,2000) | non | — | taux de TVA de ce territoire |
+| montant_tva | centimes(-99999999999,99999999999) | non | — | TVA de la ligne, arrondie une fois ; pour une commission, la somme retenue, ou remboursée, moins son HT, de sorte que les lignes d'un taux font ensemble sa TVA |
+| mention_sans_tva | texte(1,500) | oui | — | mention imprimée d'une ligne sans TVA |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : LigneFactureEditeur · BelongsToSociete
-- État : nouvelle
-- Source : `abonnements.md`, « Abonnement » (jour compté), « Factures de PILIQI » (lignes, TVA) ; `cahier/4`, R400 et R401 ; étude de la partie 24 (D1, D2, Q24.9 a, Q24.11 a, M24.42)
-- Rôle : Les lignes d'une facture ou d'un avoir de PILIQI, calculées une seule fois, ligne par ligne.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société de la facture |
-| `facture_editeur_id` | bigint | non | — | la facture ou l'avoir |
-| `position` | smallint | non | — | rang de la ligne dans la pièce |
-| `objet` | varchar(20) | non | — | etablissement ou espace_cabinet |
-| `etablissement_id` | bigint | oui | — | établissement compté ; nul pour la ligne « Espace du cabinet » |
-| `etablissement_nom` | varchar(150) | oui | — | nom de l'établissement, figé |
-| `etablissement_code` | varchar(10) | oui | — | code de l'établissement, figé |
-| `formule_id` | bigint | non | — | version de la formule appliquée à ces jours |
-| `du` | date | non | — | premier jour de la ligne, au calendrier du territoire |
-| `au` | date | non | — | dernier jour de la ligne |
-| `jours_comptes` | smallint | non | — | jours comptés de la ligne |
-| `jours_du_mois` | smallint | non | — | jours du mois facturé |
-| `prix_mensuel_ht` | bigint | non | — | centimes : prix de la version, figé |
-| `montant_ht` | bigint | non | — | centimes : prix × jours comptés ÷ jours du mois, arrondi une fois ; négatif sur un avoir |
-| `territoire` | varchar(30) | non | — | territoire de l'établissement à la fin du mois facturé ; celui du siège pour « Espace du cabinet » |
-| `taux_tva` | smallint | non | — | centièmes de point (2000, 850 ou 0), lu dans `taux_tva_territoires` à la fin du mois facturé |
-| `montant_tva` | bigint | non | — | centimes : TVA de la ligne, arrondie une fois |
-| `mention_tva` | varchar(300) | oui | — | mention d'une ligne sans TVA, dans la loi en vigueur à l'émission |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (facture_editeur_id, position)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, facture_editeur_id) → factures_editeur (societe_id, id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - formule_id → formules_abonnement (id)
-- Contraintes : 
-  - `lignes_facture_editeur_objet_connu` : `objet IN ('etablissement', 'espace_cabinet') AND (objet = 'etablissement') = (etablissement_id IS NOT NULL AND etablissement_nom IS NOT NULL AND etablissement_code IS NOT NULL)`
-  - `lignes_facture_editeur_jours` : `du <= au AND jours_du_mois BETWEEN 28 AND 31 AND jours_comptes BETWEEN 1 AND jours_du_mois AND jours_comptes <= au - du + 1`
-  - `lignes_facture_editeur_taux_et_mention` : `taux_tva >= 0 AND (taux_tva = 0) = (mention_tva IS NOT NULL)`
-  - `lignes_facture_editeur_prix_positif` : `prix_mensuel_ht > 0`
-- Déclencheurs : 
-  - `lignes_facture_editeur_effacement_avec_sa_piece_delete`
-  - `lignes_facture_editeur_effacement_avec_sa_piece_truncate`
-  - `lignes_facture_editeur_figees`
-  - `lignes_facture_editeur_dans_sa_transaction`
-- Ce que font ses déclencheurs : 
-  - `lignes_facture_editeur_effacement_avec_sa_piece_delete` : laisse effacer une ligne seulement avec sa pièce, quand la `conservee_jusqu_au` de sa pièce est passée ; refuse toute autre suppression.
-  - `lignes_facture_editeur_effacement_avec_sa_piece_truncate` : refuse tout `TRUNCATE`.
-  - `lignes_facture_editeur_figees` : refuse toute modification.
-  - `lignes_facture_editeur_dans_sa_transaction` : refuse une ligne ajoutée hors de la transaction qui émet sa pièce, une ligne « Espace du cabinet » d'une société qui n'est pas un cabinet, et une ligne d'avoir dont l'établissement n'est pas sur la facture corrigée.
-- Index : (societe_id, facture_editeur_id) pour le PDF et le détail d'une pièce ; aucun écran ne lit les lignes d'une autre pièce.
-- La ligne ne se montre qu'à qui voit toute la société : aucun écran d'un établissement ne la lit (`abonnements.md`, « Qui voit quoi »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lignes_facture_editeur' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_facture_editeur'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Facture dans la société de la ligne
-select t.id from lignes_facture_editeur t join factures_editeur r on r.id = t.facture_editeur_id where r.societe_id <> t.societe_id;
--- Établissement dans la société de la ligne
-select t.id from lignes_facture_editeur t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
--- Établissement compté hors de toute période d'activité de la ligne
-select t.id from lignes_facture_editeur t join factures_editeur f on f.id = t.facture_editeur_id where f.nature = 'facture' and t.etablissement_id is not null and not exists (select 1 from periodes_activite p where p.societe_id = t.societe_id and p.etablissement_id = t.etablissement_id and p.debut < (t.au + 2)::timestamptz and (p.fin is null or p.fin >= (t.du - 1)::timestamptz));
-```
+- Unique : (societe_id, facture_editeur_id, rang)
+- Unique : (societe_id, facture_editeur_id, commission_id)
+- Contrôle : `lignes_facture_editeur_fonction_nommee` : `(objet = 'fonction') = (fonction IS NOT NULL)`
+- Contrôle : `lignes_facture_editeur_etablissement` : `(objet IN ('forfait', 'etablissement', 'commission')) = (etablissement_id IS NOT NULL) AND (objet IN ('forfait', 'etablissement')) = (etablissement_nom IS NOT NULL) AND (etablissement_nom IS NULL) = (etablissement_code IS NULL)` — l'établissement est nommé tel qu'à l'émission
+- Contrôle : `lignes_facture_editeur_commission` : `(objet = 'commission') = (commission_id IS NOT NULL)`
+- Contrôle : `lignes_facture_editeur_jours` : `num_nonnulls(du, au, jours_comptes, jours_periode) IN (0, 4) AND (du IS NULL OR (du <= au AND (jours_comptes <= jours_periode OR objet = 'comptes'))) AND (du IS NOT NULL OR objet NOT IN ('forfait', 'fonction', 'etablissement', 'comptes')) AND (du IS NULL OR objet <> 'commission')` — un prix par mois se paie par jours comptés
+- Contrôle : `lignes_facture_editeur_quantite` : `quantite = 1 OR objet IN ('comptes', 'factures_en_plus', 'factures_au_dela')`
+- Contrôle : `lignes_facture_editeur_tva` : `(taux = 0) = (mention_sans_tva IS NOT NULL) AND (taux > 0 OR montant_tva = 0) AND sign(montant_ht) * sign(montant_tva) >= 0` — une ligne sans TVA dit pourquoi, et la TVA a le signe du HT
+- Déclencheur : `lignes_facture_editeur_20_avec_sa_facture` : refuse une ligne ajoutée après la transaction qui émet sa facture, sur une facture, un montant négatif hors du plafond et de la remise de l'année, qui ne sont jamais positifs, et sur un avoir l'inverse, et une ligne de commission hors d'une facture de commissions, d'une autre facture que celle que porte la commission, ou, sur un avoir, d'une commission absente de la facture corrigée

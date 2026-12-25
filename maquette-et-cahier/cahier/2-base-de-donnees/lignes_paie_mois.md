@@ -1,63 +1,28 @@
-# `lignes_paie_mois`
+# lignes_paie_mois
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : les montants de chaque salarié repris du journal de paie d'un dépôt, ligne de la société (D1, Q18.1, option recommandée ; C18.6)
+- Niveau : Société et établissement
+- Partie : societe/remunerations
+- Reprend : nouvelle
+- Rôle : les montants d'un salarié dans un dépôt de paie, repris du journal de paie.
+- Règles : missions-du-cabinet.md:20,24-26, vitesse-et-tables-de-totaux.md:75, donnees-personnelles.md:44, conservation-et-effacements.md:19
+- Lecture : hors établissement
+- Droits : ajout seul
+- Formulaire : salarie_nom, poste, brut, cotisations_salariales, prelevement_source, net
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| depot_id | → totaux_paie_mois | non | — | dépôt |
+| mois | jour | non | — | mois du dépôt |
+| salarie_nom | texte(1,255) | non | — | nom et prénoms du salarié |
+| poste | texte(1,150) | oui | — | poste |
+| brut | centimes(0,99999999999999) | non | — | brut |
+| cotisations_salariales | centimes(0,99999999999999) | non | — | cotisations salariales |
+| prelevement_source | centimes(0,99999999999999) | non | — | prélèvement à la source |
+| net | centimes(0,99999999999999) | non | — | net versé |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : LignePaieMois · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D1, Q18.1, C18.6) ; `missions-du-cabinet.md`, « Paie »
-- Rôle : Les montants d'un salarié dans un dépôt du journal de paie, repris du journal : données personnelles des salariés, lues comme la paie ; une ligne ne change plus, un nouveau dépôt du mois apportant les siennes.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société qui tient le dépôt |
-| `depot_id` | bigint | non | — | dépôt de `totaux_paie_mois` |
-| `etablissement_id` | bigint | oui | — | établissement employeur du dépôt ; vide pour un dossier non lié |
-| `siret` | varchar(14) | non | — | SIRET du dépôt |
-| `mois` | char(7) | non | — | mois du dépôt, AAAA-MM |
-| `salarie_nom` | varchar(255) | non | — | nom et prénoms du salarié, repris du journal de paie |
-| `poste` | varchar(150) | oui | — |  |
-| `brut` | bigint | non | — | centimes |
-| `cotisations_salariales` | bigint | non | — | centimes |
-| `prelevement_source` | bigint | non | — | centimes |
-| `net` | bigint | non | — | centimes |
-| `created_at` | timestamptz | non | — | instant du dépôt |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, depot_id, siret, mois) → totaux_paie_mois (societe_id, id, siret, mois)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : 
-  - `lignes_paie_mois_montants_positifs` : `brut >= 0 AND cotisations_salariales >= 0 AND prelevement_source >= 0 AND net >= 0`
-- Déclencheurs : 
-  - `lignes_paie_mois_ajout_seul_update`
-  - `lignes_paie_mois_ajout_seul_delete`
-  - `lignes_paie_mois_ajout_seul_truncate`
-- Index : (societe_id, etablissement_id, mois) et (societe_id, depot_id), pour le tableau par salarié du dépôt en vigueur du mois affiché (`developpement.md`, « Paie et vie sociale de la société »).
-- Chaque ouverture des montants d'un salarié s'inscrit au journal d'audit de la société (`missions-du-cabinet.md`, « Paie »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lignes_paie_mois' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_paie_mois'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from lignes_paie_mois t join totaux_paie_mois r on r.id = t.depot_id where r.societe_id <> t.societe_id or r.etablissement_id is distinct from t.etablissement_id;
--- Référence entre lignes
-select t.id from lignes_paie_mois t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Clé : (societe_id, etablissement_id, mois, depot_id) → totaux_paie_mois (societe_id, etablissement_id, mois, id)
+- Contrôle : `lignes_paie_mois_d_un_employeur` : `etablissement_id IS NOT NULL`
+- Contrôle : `lignes_paie_mois_salarie_nomme` : `salarie_nom ~ '\S'`
+- Index : (societe_id, etablissement_id, mois, depot_id, id) — « Rémunérations », tableau par salarié du mois
+- Déclencheur : `lignes_paie_mois_20_avec_son_depot` : refuse une ligne ajoutée après la transaction où son dépôt est né

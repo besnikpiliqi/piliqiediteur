@@ -1,65 +1,28 @@
-# `paiements_sous_mandat`
+# paiements_sous_mandat
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : le paiement de cotisations ou d'impôt que le cabinet fait hors de PILIQI sous le mandat spécial de la lettre de mission, noté dans le dossier (D6 ; C18.6)
+- Niveau : Cabinet
+- Partie : cabinet/mission
+- Reprend : nouvelle
+- Rôle : la note d'un paiement de cotisations ou d'impôt que le cabinet a fait hors de PILIQI au nom du client, sous le mandat spécial de sa lettre de mission.
+- Règles : missions-du-cabinet.md:17, equipe-du-cabinet.md:67,72,77, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16, demandes-repetees.md:27
+- Droits : ajout seul
+- Formulaire : paye_le, montant, nature, organisme, piece_dossier_id
+- Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| dossier_id | → dossiers_cabinet | non | — | dossier |
+| lettre_mission_id | → lettres_mission | non | — | lettre signée des deux côtés qui porte le mandat spécial |
+| nature | liste(cotisations, impot) | non | — | dette payée |
+| paye_le | jour | non | — | date du paiement |
+| montant | centimes(1,99999999999999) | non | — | montant payé |
+| organisme | texte(1,255) | non | — | organisme payé |
+| piece_dossier_id | → pieces_dossier | non | — | pièce du paiement |
+| note_par_id | → users | non | — | qui l'a noté |
+| note_par_nom | texte(1,255) | non | — | son nom à cet instant |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : PaiementSousMandat · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D6, C18.6) ; `missions-du-cabinet.md`, « Missions d'un dossier » ; décret n° 2012-432, art. 151-3
-- Rôle : Un paiement d'une dette fiscale ou sociale du client que le cabinet a fait hors de PILIQI sous mandat spécial, noté avec sa pièce ; PILIQI ne paie rien.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `lettre_mission_id` | bigint | non | — | lettre de mission signée qui porte le mandat spécial |
-| `paye_le` | date | non | — |  |
-| `montant` | bigint | non | — | centimes |
-| `organisme` | varchar(150) | non | — |  |
-| `objet` | varchar(150) | non | — | cotisations, impôt et période |
-| `piece_chemin` | varchar(255) | non | — |  |
-| `piece_empreinte` | char(64) | non | — |  |
-| `note_par` | bigint | non | — | compte du cabinet |
-| `note_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, lettre_mission_id) → lettres_mission (societe_id, id)
-  - (societe_id, note_par) → users (societe_id, id)
-- Contraintes : 
-  - `paiements_sous_mandat_montant_positif` : `montant > 0`
-- Déclencheurs : 
-  - `paiements_sous_mandat_ajout_seul_update`
-  - `paiements_sous_mandat_ajout_seul_delete`
-  - `paiements_sous_mandat_ajout_seul_truncate`
-- Index : (societe_id, dossier_id, paye_le).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'paiements_sous_mandat' where not exists (select 1 from pg_constraint c where c.conrelid = 'paiements_sous_mandat'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from paiements_sous_mandat t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from paiements_sous_mandat t join lettres_mission r on r.id = t.lettre_mission_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from paiements_sous_mandat t join users r on r.id = t.note_par where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, piece_dossier_id)
+- Clé : (societe_id, dossier_id, lettre_mission_id) → lettres_mission (societe_id, dossier_id, id)
+- Clé : (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id)
+- Index : (societe_id, dossier_id, paye_le DESC, id DESC) — onglet « Mission », paiements faits sous mandat
+- Déclencheur : `paiements_sous_mandat_20_mandat_en_vigueur` : refuse une lettre sans mandat spécial, non signée des deux côtés ou remplacée, une pièce d'une autre nature, un auteur sans rôle dans le dossier ou à la consultation, et un dossier au lien terminé

@@ -1,75 +1,42 @@
-# `journal_audit`
+# journal_audit
 
-- Partie : [2 · Vérification de la société et journal d'audit](partie-02-verification-et-audit.md)
-- Niveau : Société
-- Nom dans le code existant : `journal_audit`
-- Migration existante : `database/migrations/2026_10_02_100008_create_journal_audit_table.php`
-- État : à changer
-- Ce qui change : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02) ; étude de la partie 1 (Q1.2 a, M1.14) : entrées « Connexion » dans une catégorie à part, effacées après un an ; index (societe_id, created_at)
-- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Niveau : Société et établissement
+- Partie : commun/emails-audit-et-fichiers
+- Reprend : `database/migrations/2026_10_02_100008_create_journal_audit_table.php`
+- Rôle : une entrée du journal d'audit d'une société ou d'un cabinet, chaînée par établissement ou par société et par catégorie.
+- Règles : emails-audit-fichiers.md:38-52,79,106,111,112, connexion-et-securite.md:16,43,50,58, administration-de-l-editeur.md:39,44, comptes-et-equipe.md:23, equipe-du-cabinet.md:53,54, cabinets.md:50,66, achats-et-stock.md:66, tables-de-la-base.md:58,94,163,165,173, vitesse-et-tables-de-totaux.md:41, conservation-et-effacements.md:16,31,32,33,44
+- Droits : ajout seul
+- Auteurs : auteur facultatif
+- Formulaire : aucune
+- Conservation : aucune ligne ne se supprime ; la fonction des effacements vide une entrée d'accès après cinq ans, une connexion après un an, une vérification cinq ans après la fin de la relation, une opération après dix ans sur l'accord du propriétaire ; le rang et les deux empreintes restent
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| categorie | liste(operations, acces, connexions, verification) | non | — | opérations et réglages ; comptes, rôles et accès ; connexions ; vérification de la société et acceptations des conditions générales |
+| sequence | grand(1,9223372036854775807) | non | — | rang de l'entrée dans sa chaîne |
+| origine | liste(compte, editeur, systeme, autre_societe, lien) | non | — | un compte de la société ou de son cabinet, l'éditeur, une tâche de PILIQI, l'autre société d'un lien, ou une personne sans compte par un lien reçu |
+| auteur_libelle | texte(1,300) | oui | — | auteur tel qu'il s'affiche : nom à cet instant, suivi de son cabinet, ou « L'éditeur » ; vide une fois l'entrée vidée |
+| action | texte(1,60) | non | — | ce qui a été fait ; une connexion refusée a son action |
+| dossier_id | → dossiers_cabinet | oui | — | au journal d'un cabinet, dossier que le geste touche |
+| cible_uuid | uuid | oui | — | ligne touchée, dont l'action dit la table |
+| cible_libelle | texte(1,255) | oui | — | son nom ou son numéro à cet instant, sans donnée personnelle inutile |
+| motif_de_l_editeur | liste(demande_societe, erreur, securite, requisition, justice, impaye, fraude) | oui | — | catégorie du motif d'un acte de l'éditeur |
+| anciennes_valeurs | json | oui | — | valeurs avant ; références json : etablissement et portee[] → etablissements, compte → users, chacune par son uuid |
+| nouvelles_valeurs | json | oui | — | valeurs après, et précisions du geste ; références json : etablissement et portee[] → etablissements, compte → users, poste → postes_reconnus, chacune par son uuid ; pour une connexion, le nom de l'appareil et ce qui la rend sûre (poste reconnu ou appareil de confiance) |
+| cle_id | texte(1,40) | non | — | nom de la clé HMAC qui a calculé les deux empreintes ; la clé reste hors de la base |
+| empreinte_contenu | texte(64,64) | non | — | HMAC-SHA256 du contenu de l'entrée |
+| empreinte | texte(64,64) | non | — | HMAC-SHA256 de l'empreinte de l'entrée d'avant et de l'empreinte du contenu |
+| videe_le | instant | oui | — | instant où la fonction des effacements a vidé l'entrée |
 
-- Ancien nom : `journal_audit`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : EntreeAudit · BelongsToSociete
-- État : à changer : l'unicité (societe_id, id), que vise traces_audit (RG-BD-02) ; étude de la partie 1 (Q1.2 a, M1.14) : entrées « Connexion » dans une catégorie à part, effacées après un an ; index (societe_id, created_at)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique |
-| `societe_id` | bigint | non | — |  |
-| `etablissement_id` | bigint | oui | — |  |
-| `categorie` | varchar(30) | non | — |  |
-| `sequence` | bigint | non | — |  |
-| `origine` | varchar(20) | non | — |  |
-| `auteur_id` | bigint | oui | — |  |
-| `auteur_libelle` | varchar(255) | oui | — |  |
-| `action` | varchar(60) | non | — |  |
-| `cible_type` | varchar(60) | oui | — | nom de NomsPolymorphes |
-| `cible_id` | bigint | oui | — |  |
-| `anciennes_valeurs` | json | oui | — | références json : `etablissement` → `etablissements`, `portee[]` → `etablissements` ; ne cite une ligne que par son uuid, sous une de ces clés (`portee` : « tous » ou la liste des établissements d'un administrateur) |
-| `nouvelles_valeurs` | json | oui | — | références json : `etablissement` → `etablissements`, `portee[]` → `etablissements` ; ne cite une ligne que par son uuid, sous une de ces clés (`portee` : « tous » ou la liste des établissements d'un administrateur) |
-| `justification` | text | oui | — |  |
-| `operateur` | json | oui | — |  |
-| `cle_id` | varchar(40) | non | — |  |
-| `empreinte` | char(64) | non | — |  |
-| `expire_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | non | — |  |
-
-- Unicités : 
-  - (uuid)
-  - (societe_id, id)
-  - journal_audit_sequence_etablissement : (etablissement_id, categorie, sequence) où etablissement_id IS NOT NULL
-  - journal_audit_sequence_societe : (societe_id, categorie, sequence) où etablissement_id IS NULL
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - auteur_id → users (id) ; clé simple : un compte du cabinet lié écrit au journal du client ; gardée par `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `journal_audit_effacement_apres_expiration_delete`
-  - `journal_audit_effacement_apres_expiration_truncate`
-  - `journal_audit_effacement_apres_expiration_update`
-  - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet`
-- Ce que font ses déclencheurs :
-  - `journal_audit_effacement_apres_expiration_delete` : laisse effacer une entrée dont expire_le est passée et, sans expire_le, une entrée de la catégorie verification dont la société, révoquée ou résiliée (statut revoquee ou resiliee), a passé sa date verification_conservee_jusqu_au ; refuse toute autre suppression.
-  - `journal_audit_auteur_de_la_societe_ou_de_son_cabinet` : à l'insertion, refuse un auteur (auteur_id) qui n'est ni un compte de la société de l'entrée ni un compte d'un cabinet que liens_cabinet lie à cette société ; un auteur vide (l'éditeur, un traitement) passe, un compte absent est refusé par la clé auteur_id. Une entrée ne se modifie jamais (journal_audit_effacement_apres_expiration_update).
-- auteur_id peut être un compte du cabinet lié ou de l'expert-comptable déclaré : un export CSV de « Ventes et achats » s'écrit au journal du client (cahier, partie 4). C'est pourquoi sa clé vers users reste simple : une clé composée (societe_id, auteur_id) refuserait le compte du cabinet, d'une autre société. Le déclencheur journal_audit_auteur_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » le vérifie chaque nuit.
-- S111 ajoute des catégories, pas de colonne : écritures comptables, livre de police, consultations des données des salariés et des foyers fiscaux, valeur avant et après d'un paramètre.
-- Étude de la partie 1 (Q1.2 a) : chaque connexion d'un compte, réussie ou non, s'inscrit au journal de sa société, établissement vide, action « Connexion », dans une catégorie à part (connexions), avec `expire_le` posé un an après `created_at` ; son adresse IP et son navigateur vont dans traces_audit, qui expirent de même. Sa chaîne n'a que des entrées d'un an : la tâche des effacements la coupe par le début, la vérification reprenant à la première entrée gardée (tetes_journal_audit, reprise_sequence et reprise_empreinte), sans trou au milieu d'une autre chaîne. La page de connexion, hors panneau, n'écrit que dans la société du compte ; un identifiant inconnu n'écrit rien. Les autres catégories gardent leur durée (`caisse-et-clotures.md`, « Seules s'effacent »).
-- Index : (societe_id, created_at), pour « Journal d'audit » (102), les entrées de la période choisie, et pour le journal d'audit du cabinet sur une période bornée ; partiel (societe_id, expire_le) où expire_le IS NOT NULL, pour les effacements (étude de la partie 1, M1.14 ; `developpement.md`, « Vitesse »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'journal_audit' where not exists (select 1 from pg_constraint c where c.conrelid = 'journal_audit'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from journal_audit t join users u on u.id = t.auteur_id where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
--- Établissement dans la société de la ligne
-select t.id from journal_audit t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : `journal_audit_rang` : (societe_id, etablissement_id, categorie, sequence) nuls égaux
+- Contrôle : `journal_audit_contenu_ou_videe` : `(videe_le IS NULL AND auteur_libelle IS NOT NULL) OR (videe_le IS NOT NULL AND num_nonnulls(auteur_libelle, auteur_id, auteur_cabinet_id, cible_uuid, cible_libelle, anciennes_valeurs, nouvelles_valeurs) = 0)` — une entrée entière, ou vidée
+- Contrôle : `journal_audit_auteur_de_son_origine` : `videe_le IS NOT NULL OR (origine = 'compte') = (num_nonnulls(auteur_id, auteur_cabinet_id) = 1)` — seul un geste d'un compte nomme un compte
+- Contrôle : `journal_audit_motif_du_seul_editeur` : `motif_de_l_editeur IS NULL OR origine = 'editeur'` — un motif vient de l'éditeur
+- Contrôle : `journal_audit_connexion_de_la_societe` : `categorie <> 'connexions' OR (etablissement_id IS NULL AND origine = 'compte' AND auteur_cabinet_id IS NULL)` — une connexion s'inscrit à la société du compte
+- Contrôle : `journal_audit_valeurs_objets` : `(anciennes_valeurs IS NULL OR jsonb_typeof(anciennes_valeurs) = 'object') AND (nouvelles_valeurs IS NULL OR jsonb_typeof(nouvelles_valeurs) = 'object')` — des clés et des valeurs
+- Index : (societe_id, created_at DESC, id DESC) — page « Journal d'audit » de la société et du cabinet, entrées de la période, et son export
+- Index : (societe_id, dossier_id, created_at DESC, id DESC) où `dossier_id IS NOT NULL` — « Journal des dossiers » du cabinet, filtre par dossier
+- Index : (societe_id, auteur_id, created_at DESC, id DESC) où `categorie = 'connexions'` — « Vos appareils et connexions » : vingt dernières connexions du compte, lues par sa fonction
+- Index : (societe_id, cible_uuid) où `cible_uuid IS NOT NULL` — contrôle de chaque nuit : achat validé sans trace au journal
+- Index : (societe_id, categorie, created_at) où `videe_le IS NULL AND categorie <> 'operations'` — fonction des effacements : entrées arrivées à leur terme
+- Déclencheur : `journal_audit_20_suite_de_sa_chaine` : refuse une entrée dont le rang ne suit pas celui de la tête de sa chaîne (`tetes_journal_audit`), verrouillée par la même transaction

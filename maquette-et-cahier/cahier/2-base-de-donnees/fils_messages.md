@@ -1,79 +1,40 @@
-# `fils_messages`
+# fils_messages
 
-- Partie : [14 · Échanges entre le cabinet et le client lié (M18)](partie-14-echanges-cabinet-client.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M18-10 ; S163 ; étude de la partie 15 : uuid, lien, nature « Paie », auteur par clé composée, dernier message (M15.31, M15.32, M15.34, D2)
+- Niveau : Lien
+- Partie : cabinet/echanges
+- Reprend : nouvelle
+- Rôle : un fil de messages entre la société et son comptable, cabinet lié ou expert-comptable déclaré, un par sujet.
+- Règles : echanges-cabinet-client.md:16,17,19,21-24,27,29, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-cabinets.md:31,56-58,67,76,78, cabinets.md:67, vitesse-et-tables-de-totaux.md:43,47,48, demandes-repetees.md:25
+- Lecture : liens terminés
+- Droits : ajouter, modifier (paie, cabinet_id, dernier_message_le, clos_le, clos_motif, clos_par_id, clos_par_cabinet_id, clos_par_nom)
+- Formulaire : sujet, paie
+- Conservation : dix ans depuis son dernier message, puis effacé par la fonction unique des effacements
+- Auteurs : ouvert_par facultatif
+- Auteurs : clos_par facultatif
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| sujet | texte(1,200) | non | — | sujet du fil |
+| sujet_cle | clé(sujet) | non | — | sujet sans casse ni accents |
+| paie | booléen | non | false | marque « Paie », qui ne s'enlève jamais |
+| origine | liste(compte, piliqi) | non | compte | ouvert par un compte, ou par PILIQI pour signaler un réglage fiscal |
+| ouvert_par_nom | texte(1,500) | oui | — | nom de l'auteur à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » ; vide pour PILIQI |
+| dernier_message_le | instant | non | — | instant du dernier message |
+| clos_le | instant | oui | — | clôture du fil |
+| clos_motif | liste(par_le_comptable, lien_termine) | oui | — | clos par le comptable, ou « Close, lien terminé » |
+| clos_par_nom | texte(1,500) | oui | — | nom de qui l'a clos, comme pour l'auteur |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : FilMessages · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M18-10 ; S163 ; étude de la partie 15 (M15.31, M15.32, M15.34, D2)
-- Rôle : Un fil de messages du dossier, un par sujet.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique ; désigne le fil dans les écrans |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `client_societe_id` | bigint | non | — | pont vers la société cliente |
-| `lien_id` | bigint | non | — | lien du dossier à l'ouverture du fil |
-| `sujet` | varchar(200) | non | — |  |
-| `nature` | varchar(10) | non | general | general ou paie ; « Paie » ne se retire jamais (D2 de l'étude de la partie 15) |
-| `ouvert_par_type` | varchar(10) | non | — | cabinet, client ou piliqi (message d'un réglage fiscal) |
-| `ouvert_par` | bigint | oui | — | compte du cabinet |
-| `ouvert_par_client` | bigint | oui | — | compte de la société cliente |
-| `ouvert_par_nom` | varchar(255) | oui | — | nom du compte, figé ; vide pour PILIQI |
-| `dernier_message_le` | timestamptz | non | — | instant du dernier message, pour trier et compter les fils non lus |
-| `clos_le` | timestamptz | oui | — |  |
-| `clos_par` | bigint | oui | — | compte du cabinet |
-| `clos_par_nom` | varchar(255) | oui | — | nom du compte, figé |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (client_societe_id, lien_id) → liens_cabinet (societe_id, id)
-  - (societe_id, lien_id) → liens_cabinet (cabinet_id, id)
-  - (societe_id, ouvert_par) → users (societe_id, id)
-  - (client_societe_id, ouvert_par_client) → users (societe_id, id)
-  - (societe_id, clos_par) → users (societe_id, id)
-- Contraintes : 
-  - `fils_messages_nature_connue` : `nature IN ('general', 'paie')`
-  - `fils_messages_un_auteur_de_son_cote` : `ouvert_par_type IN ('cabinet', 'client', 'piliqi') AND (ouvert_par_type = 'cabinet') = (ouvert_par IS NOT NULL) AND (ouvert_par_type = 'client') = (ouvert_par_client IS NOT NULL) AND (ouvert_par_type = 'piliqi') = (ouvert_par_nom IS NULL)`
-  - `fils_messages_clos_entier` : `(clos_le IS NULL) = (clos_par IS NULL) AND (clos_le IS NULL) = (clos_par_nom IS NULL)`
-- Déclencheurs : 
-  - `fils_messages_paie_jamais_retiree`
-- fils_messages_paie_jamais_retiree : refuse le passage de nature de paie à general.
-- Un compte du cabinet ou de la société cliente du lien ouvre le fil, visé par sa clé composée, la base exigeant exactement un auteur, ou PILIQI pour le message d'un réglage fiscal (étude de la partie 15, C15.5, M15.32) ; la clé simple `ouvert_par` et sa garde `fils_messages_ouvert_par_le_cabinet_ou_le_client_lie` disparaissent.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'fils_messages' where not exists (select 1 from pg_constraint c where c.conrelid = 'fils_messages'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from fils_messages t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from fils_messages t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.client_societe_id;
--- Référence entre lignes
-select t.id from fils_messages t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
--- Compte cité
-select t.id from fils_messages t join users r on r.id = t.ouvert_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from fils_messages t join users r on r.id = t.ouvert_par_client where r.societe_id is distinct from t.client_societe_id;
--- Compte cité
-select t.id from fils_messages t join users r on r.id = t.clos_par where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, id, lien_id)
+- Contrôle : `fils_messages_sujet_ecrit` : `sujet ~ '\S'` — jamais des espaces seuls
+- Contrôle : `fils_messages_auteur_de_l_origine` : `(origine = 'compte') = (num_nonnulls(ouvert_par_id, ouvert_par_cabinet_id) = 1) AND (origine = 'compte') = (ouvert_par_nom IS NOT NULL)` — un fil de PILIQI n'a pas d'auteur
+- Contrôle : `fils_messages_cabinet_d_un_auteur` : `(cabinet_id IS NOT NULL) = (num_nonnulls(ouvert_par_cabinet_id, clos_par_cabinet_id) > 0)` — le cabinet n'est nommé que pour un geste d'un de ses comptes
+- Contrôle : `fils_messages_cloture_entiere` : `(clos_le IS NULL) = (clos_motif IS NULL) AND (clos_motif IS NOT DISTINCT FROM 'par_le_comptable') = (num_nonnulls(clos_par_id, clos_par_cabinet_id) = 1) AND (clos_motif IS NOT DISTINCT FROM 'par_le_comptable') = (clos_par_nom IS NOT NULL)` — une clôture a sa date, son motif et son auteur ; celle de la fin du lien n'en a pas
+- Index : (societe_id, dernier_message_le DESC, id DESC) où `clos_le IS NULL` — fils ouverts, et fils non lus comparés à `lectures_fils`
+- Index : (societe_id, lien_id, dernier_message_le DESC, id DESC) — « Échanges » de la société et du dossier, fils d'un lien terminé
+- Index : (societe_id, dernier_message_le DESC, id DESC) — « Échanges », tous les fils
+- Index : (societe_id, sujet_cle) trigrammes — recherche dans les sujets
+- Figé : toujours : lien_id, sujet, origine, ouvert_par_id, ouvert_par_cabinet_id, ouvert_par_nom — un fil garde son sujet et son auteur
+- Figé : quand `paie` : paie — la marque « Paie » ne s'enlève jamais
+- Figé : quand `clos_le IS NOT NULL` : dernier_message_le, clos_le, clos_motif, clos_par_id, clos_par_cabinet_id, clos_par_nom — un fil clos ne se rouvre pas ; un nouveau fil reprend le sujet
+- Déclencheur : `fils_messages_20_lien_en_cours` : refuse d'ouvrir un fil ou de le clore par un compte hors d'un lien actif ou d'une déclaration en cours, relu sous verrou
+- Déclencheur : `fils_messages_20_auteur_permis` : refuse un auteur de la société autre que son propriétaire et l'expert-comptable déclaré, une clôture par la société, et tout geste du comptable sur un fil « Paie » sans le partage « paie »

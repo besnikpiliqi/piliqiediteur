@@ -1,71 +1,57 @@
-# `avoirs_fournisseur`
+# avoirs_fournisseur
 
-- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
 - Niveau : Établissement
-- Nom dans le code existant : `avoirs_fournisseur`
-- Migration existante : `database/migrations/2026_10_07_100003_create_avoirs_fournisseur_table.php`
-- État : à changer
-- Ce qui change : totaux en centimes ; nouvelle garde d'auteur ; étude de la partie 20 : index partiel des avoirs sans pièce (M20.40)
-- Voir aussi : [Du livre au stock : facture d'achat, lot et produit](partie-08-livre-de-police.md) ; [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Partie : etablissement/avoirs-fournisseur
+- Reprend : `database/migrations/2026_10_07_100003_create_avoirs_fournisseur_table.php`
+- Rôle : avoir d'un fournisseur sur une facture d'achat validée : il sort du stock ce qui est retourné et baisse la TVA déductible au mois de la note d'avoir.
+- Règles : achats-et-stock.md:25,29-33,48-53,107,109, prix-et-tva-des-achats.md:22,24,25, livre-de-police-et-occasion.md:53,55,85, tva-exigible-et-regimes.md:21, tableau-de-bord.md:20, vitesse-et-tables-de-totaux.md:52,62
+- Droits : ajouter, modifier (statut, numero, date_retour, motif, note_a_recevoir, numero_fournisseur, date_note, total_ht, total_tva, tva_autoliquidee, total_ttc, tva_a_verifier, piece_manquante, emis_le, emis_par_id), supprimer
+- Formulaire : date_retour, motif, note_a_recevoir, numero_fournisseur, date_note
+- Conservation : dix ans, sans effacement ; un brouillon se supprime avec ses lignes et ses fichiers
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| facture_achat_id | → factures_achat | non | — | facture d'achat validée, dont il reprend l'identité du fournisseur |
+| source | liste(manuel, facture_recue, depot_vente) | non | manuel | saisi à la main, reçu par la plateforme agréée, ou « Créé par le dépôt-vente » |
+| avoir_id | → avoirs | oui | — | avoir du client qui annule la vente d'un objet déposé, dont la somme due s'annule |
+| statut | liste(brouillon, emis) | non | brouillon | état ; un avoir du dépôt-vente naît brouillon, reçoit ses lignes et s'émet dans la même transaction |
+| numero | texte(1,40) | oui | — | numéro de la série des avoirs fournisseur, donné à l'émission |
+| date_retour | jour | non | — | jour du retour, jamais à venir, qui date son mouvement de stock |
+| motif | texte(1,500) | oui | — | motif du retour |
+| note_a_recevoir | booléen | non | false | « Note d'avoir à recevoir » : le stock est sorti, aucune TVA ne baisse encore |
+| numero_fournisseur | texte(1,60) | oui | — | numéro de la note d'avoir du fournisseur, tel que saisi ; son absence avertit sans refuser |
+| numero_fournisseur_cle | calculé texte : `lower(btrim(numero_fournisseur))` | oui | — | numéro comparé sans la casse ni les espaces de tête et de fin |
+| date_note | jour | oui | — | date de la note d'avoir, jamais à venir ; mois de sa TVA |
+| total_ht | centimes(0,99999999999) | non | 0 | HT rendu |
+| total_tva | centimes(0,99999999999) | non | 0 | TVA facturée rendue |
+| tva_autoliquidee | centimes(0,99999999999) | non | 0 | TVA autoliquidée qui se réduit avec lui |
+| total_ttc | centimes(0,99999999999) | non | 0 | total rendu, qui baisse le restant à payer de l'achat |
+| tva_a_verifier | booléen | non | false | montants acceptés au-delà de la tolérance |
+| piece_manquante | booléen | non | false | « Pièce du fournisseur manquante », posée à l'émission et levée par la première pièce |
+| cree_par_id | → users | non | — | compte qui a créé l'avoir |
+| emis_le | instant | oui | — | instant de l'émission |
+| emis_par_id | → users | oui | — | compte qui l'a émis |
 
-- Ancien nom : `avoirs_fournisseur`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : AvoirFournisseur · BelongsToEtablissement
-- État : à changer : totaux en centimes ; nouvelle garde d'auteur ; étude de la partie 20 : index partiel des avoirs sans pièce (M20.40)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — |  |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
-| `facture_achat_id` | bigint | non | — |  |
-| `cree_par` | bigint | oui | — |  |
-| `cree_par_nom` | varchar(255) | oui | — |  |
-| `source` | varchar(20) | non | manuelle |  |
-| `numero` | varchar(40) | oui | — |  |
-| `numero_fournisseur` | varchar(60) | oui | — |  |
-| `statut` | varchar(20) | non | brouillon |  |
-| `date_emission` | timestamptz | oui | — |  |
-| `devise` | varchar(3) | non | EUR |  |
-| `motif` | text | oui | — |  |
-| `total_ht` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `total_tva` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `total_ttc` | bigint | non | 0 | centimes ; était decimal(12,2) |
-| `tva_a_verifier` | boolean | non | false |  |
-| `piece_manquante` | boolean | non | false |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (etablissement_id, numero)
-  - (etablissement_id, id)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, cree_par) → users (societe_id, id)
-  - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `avoirs_fournisseur_seulement_avec_des_articles`
-  - `avoirs_fournisseur_auteur_de_l_etablissement`
-- Index : index partiel (etablissement_id, date_emission) où piece_manquante, pour l'« À faire » des avoirs sans pièce du fournisseur, posé à la validation sans pièce et levé dans la transaction qui joint la pièce (`developpement.md`, « Pièces et fournisseurs »).
-- Décision du 7 décembre 2026 : avoirs_fournisseur_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
-- Un avoir sur une ligne de lot rend la part pas encore inscrite, sans mouvement, ou un objet inscrit désigné, avec une sortie de stock et une mention au livre (S150).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'avoirs_fournisseur' where not exists (select 1 from pg_constraint c where c.conrelid = 'avoirs_fournisseur'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Compte cité
-select t.id from avoirs_fournisseur t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from avoirs_fournisseur t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from avoirs_fournisseur t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from avoirs_fournisseur t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : (etablissement_id, numero)
+- Unique : `avoirs_fournisseur_un_numero_par_achat` : (etablissement_id, facture_achat_id, numero_fournisseur_cle) où `statut = 'emis'`
+- Unique : `avoirs_fournisseur_un_par_avoir_du_client` : (etablissement_id, avoir_id, facture_achat_id)
+- Contrôle : `avoirs_fournisseur_source_liee` : `(source = 'depot_vente') = (avoir_id IS NOT NULL)`
+- Contrôle : `avoirs_fournisseur_emission_complete` : `num_nonnulls(numero, emis_le, emis_par_id) = CASE WHEN statut = 'emis' THEN 3 ELSE 0 END`
+- Contrôle : `avoirs_fournisseur_note_recue` : `CASE WHEN note_a_recevoir THEN num_nonnulls(numero_fournisseur, date_note) = 0 ELSE statut = 'brouillon' OR date_note IS NOT NULL END`
+- Contrôle : `avoirs_fournisseur_ne_du_depot_vente` : `source <> 'depot_vente' OR (NOT note_a_recevoir AND NOT piece_manquante AND total_tva = 0)`
+- Contrôle : `avoirs_fournisseur_total_rendu` : `total_ttc = total_ht + total_tva AND (total_tva = 0 OR tva_autoliquidee = 0)`
+- Index : (etablissement_id, date_retour DESC, id DESC) — liste des avoirs fournisseur, filtre « Période », journal des achats d'un mois et contrôle de chaque nuit des totaux du jour
+- Index : (etablissement_id, statut, date_retour DESC, id DESC) — liste, filtre « État »
+- Index : (etablissement_id, numero) trigrammes — recherche par numéro
+- Index : (etablissement_id, numero_fournisseur_cle) trigrammes — recherche par numéro de la note d'avoir
+- Index : (etablissement_id, created_at, id) où `statut = 'brouillon'` — brouillons à émettre et leur compteur, « À faire »
+- Index : (etablissement_id, date_retour, id) où `piece_manquante` — « Pièce du fournisseur manquante », filtre et « À faire »
+- Index : (etablissement_id, date_retour, id) où `note_a_recevoir AND statut = 'emis'` — « Note d'avoir à recevoir », filtre de la liste
+- Index : (societe_id, date_note, id) où `statut = 'emis' AND date_note IS NOT NULL` — TVA d'une période
+- Figé : toujours : facture_achat_id, source, avoir_id, cree_par_id
+- Figé : quand `statut = 'emis'` : statut, numero, date_retour, motif, emis_le, emis_par_id — un avoir émis ne change plus et ne se supprime pas
+- Figé : quand `statut = 'emis' AND NOT note_a_recevoir` : note_a_recevoir, date_note, total_ht, total_tva, tva_autoliquidee, total_ttc, tva_a_verifier — la note d'avoir se note une seule fois
+- Figé : quand `statut = 'emis' AND numero_fournisseur IS NOT NULL` : numero_fournisseur
+- Déclencheur : `avoirs_fournisseur_20_achat_retournable` : refuse un avoir sur un achat en brouillon ou créé par le livre de police, et un avoir né du dépôt-vente hors d'une facture du dépôt-vente ou une fois le déposant réglé
+- Déclencheur : `avoirs_fournisseur_20_emission_permise` : refuse d'émettre un avoir sans ligne, dont un fichier est encore en contrôle, dont une date est à venir ou dont le retour précède l'achat
+- Déclencheur : `avoirs_fournisseur_90_totaux_des_lignes` : différé à la fin de la transaction, refuse un avoir émis dont les totaux ne sont pas les sommes de ses lignes et de ses taux, et un avoir du dépôt-vente resté en brouillon

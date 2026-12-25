@@ -1,78 +1,48 @@
-# `telechargements_documents`
+# telechargements_documents
 
-- Partie : [12 · Tableau de bord, téléchargements, notifications](partie-12-tableau-de-bord-et-notifications.md)
 - Niveau : Société
-- Nom dans le code existant : `telechargements_documents`
-- Migration existante : `database/migrations/2026_10_14_100006_create_telechargements_documents_table.php`
-- État : à changer
-- Ce qui change : un téléchargement demandé par le cabinet lié ou l'expert-comptable déclaré vise son lien et passe par la case « téléchargement par période » ; origine ventes_et_achats pour le ZIP du mois (S59)
-- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Partie : etablissement/telecharger-les-documents
+- Reprend : `database/migrations/2026_10_14_100006_create_telechargements_documents_table.php`
+- Rôle : un fichier préparé en arrière-plan pour qui le demande : documents d'une période, ZIP du mois de « Ventes et achats » ou export du journal d'audit.
+- Règles : emails-audit-fichiers.md:40,55-75, conservation-et-effacements.md:27,28, demandes-repetees.md:24, tables-de-la-base.md:48-55,94
+- Droits : ajouter, modifier (statut, nombre_documents, chemin, taille, motif_echec, pret_le), supprimer
+- Auteurs : demande_par
+- Formulaire : du, au, types, origine, etat_des_charges, piece_manquante_seulement, format
+- Conservation : sept jours après la demande, puis supprimé avec son fichier
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| demande_par_nom | texte(1,255) | non | — | nom de qui le demande, à cet instant |
+| nature | liste(documents, mois_ventes_achats, journal_audit) | non | documents | ce que contient le fichier |
+| espace | liste(etablissement, societe, comptable) | non | — | espace d'où il est demandé |
+| etablissements | liste de uuid | non | — | établissements dont il prend les documents ; vide pour les seules charges de « Toute la société » et le journal d'audit de la société |
+| charges_de_la_societe | booléen | non | false | avec les charges de « Toute la société » |
+| du | jour | non | — | premier jour |
+| au | jour | non | — | dernier jour |
+| types | liste de texte | non | — | types cochés, ou catégories du journal d'audit |
+| origine | liste(toutes, plateforme, saisie) | oui | — | origine des factures d'achat et des avoirs fournisseurs |
+| etat_des_charges | liste(validees, toutes) | oui | — | charges validées seulement, ou toutes |
+| piece_manquante_seulement | booléen | non | false | seules les charges sans pièce |
+| documents | liste de uuid | oui | — | documents cochés un à un ; vide quand tous le sont |
+| format | liste(zip, csv, xlsx) | non | — | PDF et originaux dans un ZIP, ou récapitulatif |
+| statut | liste(en_preparation, pret, echec, expire) | non | en_preparation | état ; « expire » aussi dès qu'un droit de qui l'a demandé est retiré |
+| nombre_documents | entier(0,1000000) | oui | — | documents du fichier |
+| chemin | texte(1,255) | oui | — | clé du fichier dans le stockage ; vide une fois expiré |
+| taille | grand(1,9223372036854775807) | oui | — | octets |
+| motif_echec | texte(1,255) | oui | — | cause de l'échec |
+| pret_le | instant | oui | — | instant où il a été prêt |
+| expire_le | instant | non | — | sept jours après la demande |
 
-- Ancien nom : `telechargements_documents`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : TelechargementDeDocuments · BelongsToSociete
-- État : à changer : un téléchargement demandé par le cabinet lié ou l'expert-comptable déclaré vise son lien et passe par la case « téléchargement par période » ; origine ventes_et_achats pour le ZIP du mois (S59)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique |
-| `societe_id` | bigint | non | — |  |
-| `demande_par` | bigint | non | — |  |
-| `demande_par_nom` | varchar(255) | non | — |  |
-| `lien_id` | bigint | oui | — | lien du cabinet ou déclaration de l'expert-comptable qui le demande |
-| `etablissements` | json | non | — |  |
-| `charges_de_la_societe` | boolean | non | — |  |
-| `toutes_les_charges` | boolean | non | — |  |
-| `du` | date | non | — |  |
-| `au` | date | non | — |  |
-| `types` | json | non | — |  |
-| `origine` | varchar(20) | non | — |  |
-| `piece_manquante_seulement` | boolean | non | — |  |
-| `format` | varchar(10) | non | — |  |
-| `selection` | json | non | — |  |
-| `pieces` | json | oui | — |  |
-| `pieces_de_charge` | json | oui | — |  |
-| `statut` | varchar(20) | non | — |  |
-| `nombre_documents` | integer | oui | — |  |
-| `chemin` | varchar(255) | oui | — |  |
-| `taille` | bigint | oui | — |  |
-| `motif_echec` | varchar(255) | oui | — |  |
-| `prepare_le` | timestamptz | oui | — |  |
-| `expire_le` | timestamptz | non | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - demande_par → users (id) ; clé simple : un compte du cabinet lié demande les pièces des huit cases ; gardée par `telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet`
-  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
-- Contraintes : 
-  - `telechargements_documents_nombre_documents_au_moins_0` : `nombre_documents >= 0`
-  - `telechargements_documents_taille_au_moins_0` : `taille >= 0`
-- Déclencheurs : 
-  - `telechargements_documents_par_la_case_du_lien`
-  - `telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet`
-- telechargements_documents_demandeur_de_la_societe_ou_de_son_cabinet : refuse un compte (demande_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
-- telechargements_documents_par_la_case_du_lien : un compte du cabinet ou un expert-comptable déclaré ne demande qu'avec un lien actif, la case cochée et des établissements ouverts au lien ; il ne reçoit que les pièces des huit cases.
-- La liste etablissements (json) est contrôlée par « Références polymorphes » : chaque établissement est de la société de la ligne.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'telechargements_documents' where not exists (select 1 from pg_constraint c where c.conrelid = 'telechargements_documents'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from telechargements_documents t join users u on u.id = t.demande_par where u.societe_id <> t.societe_id and not exists (select 1 from liens_cabinet l where l.societe_id = t.societe_id and l.cabinet_id = u.societe_id);
--- Référence entre lignes
-select t.id from telechargements_documents t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
--- Références polymorphes
--- telechargements_documents.etablissements
-select t.id from telechargements_documents t cross join lateral jsonb_array_elements_text(t.etablissements::jsonb) as e(valeur) left join etablissements m on m.id = e.valeur::bigint where m.societe_id is distinct from t.societe_id;
-```
+- Contrôle : `telechargements_documents_periode` : `du <= au`
+- Contrôle : `telechargements_documents_contenu_choisi` : `cardinality(types) >= 1 AND (documents IS NULL OR cardinality(documents) >= 1) AND (nature = 'journal_audit' OR charges_de_la_societe OR cardinality(etablissements) >= 1)`
+- Contrôle : `telechargements_documents_dans_un_etablissement` : `espace <> 'etablissement' OR (cardinality(etablissements) = 1 AND NOT charges_de_la_societe AND nature = 'documents')` — jamais les charges de « Toute la société » dans un établissement
+- Contrôle : `telechargements_documents_journal_du_proprietaire` : `nature <> 'journal_audit' OR (espace = 'societe' AND demande_par_cabinet_id IS NULL AND format IN ('csv', 'xlsx') AND NOT charges_de_la_societe AND documents IS NULL)`
+- Contrôle : `telechargements_documents_etat_entier` : `(statut = 'pret') = (chemin IS NOT NULL) AND (chemin IS NULL) = (taille IS NULL) AND (statut <> 'pret' OR (pret_le IS NOT NULL AND nombre_documents IS NOT NULL)) AND (statut = 'echec') = (motif_echec IS NOT NULL)`
+- Contrôle : `telechargements_documents_sept_jours` : `expire_le > created_at AND expire_le <= created_at + interval '7 days'`
+- Index : (societe_id, demande_par_id, created_at DESC, id DESC) — « Vos téléchargements » d'un compte de la société ; dans un établissement, ses seules demandes d'espace « etablissement » pour cet établissement
+- Index : (cabinet_id, demande_par_cabinet_id, created_at DESC, id DESC) où `cabinet_id IS NOT NULL` — « Vos téléchargements » d'un compte du cabinet, lus par une fonction de la base
+- Index : (societe_id, expire_le) — tâche qui supprime les téléchargements expirés et leur fichier
+- Index : (societe_id, lien_id) où `statut IN ('en_preparation', 'pret') AND lien_id IS NOT NULL` — téléchargements que rend caducs le retrait d'un droit du comptable
+- Figé : toujours : demande_par_nom, nature, espace, etablissements, charges_de_la_societe, du, au, types, origine, etat_des_charges, piece_manquante_seulement, documents, format, expire_le
+- Déclencheur : `telechargements_documents_20_etats_suivis` : refuse un retour d'un téléchargement échoué ou expiré, et sa suppression avant sept jours
+- Déclencheur : `telechargements_documents_20_portee_du_demandeur` : refuse un établissement ou un type hors de ce que voit qui demande, et un journal d'audit demandé par un autre compte que le propriétaire

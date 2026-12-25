@@ -1,64 +1,37 @@
-# `pieces_paie`
+# pieces_paie
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : les pièces de paie d'un dépôt (bulletins, journal de paie, fichier de la DSN et son compte rendu), lignes de la société (D1, Q18.1, option recommandée ; C18.6)
+- Niveau : Société et établissement
+- Partie : societe/remunerations
+- Reprend : nouvelle
+- Rôle : un fichier de paie d'un mois et d'un établissement employeur : bulletin, journal de paie, fichier de la DSN ou son compte rendu.
+- Règles : missions-du-cabinet.md:20-22,24-26,28,29, vitesse-et-tables-de-totaux.md:76,79, donnees-personnelles.md:28,44,60, conservation-et-effacements.md:19, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Lecture : hors établissement
+- Droits : ajout seul
+- Auteurs : depose_par
+- Formulaire : nature, salarie_nom
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| depot_id | → totaux_paie_mois | oui | — | dépôt de paie ; vide pour une pièce de la DSN jointe à part |
+| mois | jour | non | — | premier jour du mois de la paie |
+| nature | liste(bulletin, journal_paie, fichier_dsn, compte_rendu_dsn) | non | — | nature de la pièce |
+| salarie_nom | texte(1,255) | oui | — | salarié d'un bulletin ; vide quand un seul fichier les réunit |
+| salarie_cle | clé(salarie_nom) | oui | — | son nom, sans casse ni accents |
+| nom_fichier | texte(1,255) | non | — | nom du fichier reçu |
+| chemin | texte(1,255) | non | — | clé du fichier dans le stockage |
+| taille | grand(1,9223372036854775807) | non | — | octets |
+| empreinte | texte(64,64) | non | — | SHA-256 du fichier |
+| depose_par_nom | texte(1,255) | non | — | auteur du dépôt, son nom à cet instant |
+| depose_par_qualite | liste(proprietaire, expert_comptable, gestionnaire_paie, signataire) | non | — | sa qualité |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : PiecePaie · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D1, Q18.1, C18.6) ; `missions-du-cabinet.md`, « Paie » ; `caisse-et-clotures.md`, « Conservation et effacements »
-- Rôle : Une pièce d'un dépôt de paie : un bulletin en PDF, le journal de paie, le fichier de la DSN ou son compte rendu ; gardée dix ans, jamais moins de cinq ans pour le double d'un bulletin.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société qui tient le dépôt |
-| `depot_id` | bigint | non | — | dépôt de `totaux_paie_mois` |
-| `etablissement_id` | bigint | oui | — | établissement employeur du dépôt ; vide pour un dossier non lié |
-| `siret` | varchar(14) | non | — | SIRET du dépôt |
-| `mois` | char(7) | non | — | mois du dépôt, AAAA-MM |
-| `nature` | varchar(20) | non | — | bulletin, journal_paie, fichier_dsn ou compte_rendu_dsn |
-| `salarie_nom` | varchar(255) | oui | — | pour un bulletin : nom et prénoms du salarié |
-| `chemin` | varchar(255) | non | — | fichier dans la société qui tient le dépôt |
-| `taille` | bigint | non | — |  |
-| `empreinte` | char(64) | non | — |  |
-| `created_at` | timestamptz | non | — | instant du dépôt |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-  - pieces_paie_un_journal : (depot_id) où nature = 'journal_paie'
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, depot_id, siret, mois) → totaux_paie_mois (societe_id, id, siret, mois)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : 
-  - `pieces_paie_nature_connue` : `nature IN ('bulletin', 'journal_paie', 'fichier_dsn', 'compte_rendu_dsn')`
-  - `pieces_paie_bulletin_nominatif` : `(nature = 'bulletin') = (salarie_nom IS NOT NULL)`
-- Déclencheurs : 
-  - `pieces_paie_ajout_seul_update`
-  - `pieces_paie_ajout_seul_delete`
-  - `pieces_paie_ajout_seul_truncate`
-- Index : (societe_id, etablissement_id, mois, nature), vingt pièces par page (`developpement.md`, « Paie et vie sociale de la société »).
-- Chaque ouverture d'un bulletin s'inscrit au journal d'audit de la société ; une pièce de paie remise comme un livrable se lit par le propriétaire et les seuls comptes qui ont l'autorisation « Paie » et l'accès à tous les établissements (`isolation-cabinets.md`).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'pieces_paie' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_paie'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from pieces_paie t join totaux_paie_mois r on r.id = t.depot_id where r.societe_id <> t.societe_id or r.etablissement_id is distinct from t.etablissement_id;
--- Référence entre lignes
-select t.id from pieces_paie t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : `pieces_paie_un_journal_par_depot` : (societe_id, depot_id) où `nature = 'journal_paie'`
+- Clé : (societe_id, etablissement_id, mois, depot_id) → totaux_paie_mois (societe_id, etablissement_id, mois, id)
+- Contrôle : `pieces_paie_d_un_employeur` : `etablissement_id IS NOT NULL`
+- Contrôle : `pieces_paie_premier_du_mois` : `extract(day from mois) = 1`
+- Contrôle : `pieces_paie_de_sa_nature` : `(depot_id IS NOT NULL OR nature IN ('fichier_dsn', 'compte_rendu_dsn')) AND (salarie_nom IS NULL OR (nature = 'bulletin' AND salarie_nom ~ '\S'))`
+- Contrôle : `pieces_paie_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `pieces_paie_qualite_de_l_auteur` : `(depose_par_cabinet_id IS NOT NULL) = (depose_par_qualite IN ('gestionnaire_paie', 'signataire'))` — le propriétaire et l'expert-comptable déclaré écrivent par un compte de la société, les autres par le lien
+- Index : (societe_id, etablissement_id, mois, nature, id) — « Rémunérations », pièces du mois, vingt par page
+- Index : (societe_id, etablissement_id, salarie_cle, mois) où `salarie_nom IS NOT NULL` — « Pièces d'un salarié » et recherche d'une personne
+- Déclencheur : `pieces_paie_20_auteur_permis` : refuse un dépôt d'un comptable hors d'un lien actif ou d'une déclaration en cours qui a le partage « paie » et ouvre l'établissement

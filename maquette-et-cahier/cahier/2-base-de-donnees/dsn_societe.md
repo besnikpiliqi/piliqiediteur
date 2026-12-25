@@ -1,104 +1,40 @@
-# `dsn_societe`
+# dsn_societe
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : la DSN d'un mois et d'un établissement employeur, son échéance, son état et son dépôt noté, ligne de la société ; remplace `declarations_sociales` (D2, Q18.3, option recommandée ; C18.6) ; le canal de la DSN reste ouvert (Q18.2)
+- Niveau : Société et établissement
+- Partie : societe/remunerations
+- Reprend : nouvelle
+- Rôle : la DSN d'un mois et d'un établissement employeur, son échéance et la note de son dépôt.
+- Règles : missions-du-cabinet.md:18,27-29,31, tableau-de-bord.md:52, vitesse-et-tables-de-totaux.md:76, cabinets.md:84, comptes-et-equipe.md:70,71, conservation-et-effacements.md:19, demandes-repetees.md:27, tables-de-la-base.md:48-55
+- Lecture : hors établissement
+- Droits : ajouter, modifier (etat, depose_le, compte_rendu_id, motif_rejet, derniere, note_par_id, note_par_cabinet_id, lien_id, cabinet_id, note_par_nom, note_par_qualite, signataire_nom, signataire_qualite)
+- Auteurs : note_par facultatif
+- Formulaire : depose_le, etat, motif_rejet, derniere
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| mois | jour | non | — | premier jour du mois déclaré |
+| due_le | jour | non | — | échéance, le 5 ou le 15 du mois suivant d'après les réglages de la paie, ou le jour ouvrable d'après |
+| etat | liste(a_deposer, deposee, rejetee) | non | a_deposer | à déposer, déposée ou rejetée ; une DSN rejetée est de nouveau à déposer |
+| depose_le | jour | oui | — | date du dernier dépôt, fait hors de PILIQI |
+| compte_rendu_id | → pieces_paie | oui | — | son compte rendu |
+| motif_rejet | texte(1,1000) | oui | — | motif du rejet |
+| derniere | booléen | non | false | compte de l'employeur radié : aucune DSN ne suit |
+| note_par_nom | texte(1,255) | oui | — | auteur de la dernière note, son nom à cet instant |
+| note_par_qualite | liste(proprietaire, expert_comptable, gestionnaire_paie, signataire) | oui | — | sa qualité |
+| signataire_nom | texte(1,255) | oui | — | signataire du cabinet au titre du mandat duquel la note est faite |
+| signataire_qualite | texte(1,150) | oui | — | sa qualité |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : DsnSociete · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D2, Q18.3, C18.6) ; `missions-du-cabinet.md`, « DSN » ; `tableau-de-bord.md`, « Autres missions, dans l'« À faire » »
-- Rôle : La DSN d'un mois pour un établissement employeur : son échéance, « à déposer », « déposée » ou « rejetée », et le dépôt fait hors de PILIQI, noté avec sa date et son compte rendu ; aucune DSN ne part de PILIQI tant que l'éditeur n'en a pas choisi le canal.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société qui tient la ligne : la société cliente, ou la société du cabinet pour un dossier non lié |
-| `dossier_id` | bigint | oui | — | dossier non lié du cabinet, quand la ligne est au cabinet ; vide pour une ligne de la société cliente |
-| `etablissement_id` | bigint | oui | — | établissement employeur de la société cliente ; vide pour un dossier non lié |
-| `siret` | varchar(14) | non | — | SIRET de l'établissement employeur, figé |
-| `mois` | char(7) | non | — | mois déclaré, AAAA-MM |
-| `effectif_50_au_moins` | boolean | non | — | réglage de la société à la création de la ligne, figé : effectif d'au moins cinquante salariés |
-| `paie_dans_le_mois` | boolean | non | — | réglage de la société à la création de la ligne, figé : paie versée dans le mois du travail |
-| `due_le` | date | non | — | le 5 ou le 15 du mois suivant, reporté au jour ouvrable suivant (code de la sécurité sociale, R. 133-14 et R. 243-6) |
-| `etat` | varchar(12) | non | a_deposer | a_deposer, deposee ou rejetee |
-| `derniere` | boolean | non | false | compte de l'employeur radié, noté : aucune DSN ne suit |
-| `depose_le` | date | oui | — | date du dépôt fait hors de PILIQI |
-| `compte_rendu_chemin` | varchar(255) | oui | — | compte rendu du dépôt, en pièce |
-| `compte_rendu_empreinte` | char(64) | oui | — |  |
-| `motif_rejet` | text | oui | — | motif d'une DSN rejetée |
-| `au_titre_de` | varchar(255) | oui | — | pour une note d'un membre du cabinet : nom et qualité du signataire au titre du mandat duquel le dépôt est noté, figés |
-| `cabinet_id` | bigint | oui | — | société du cabinet lié, quand un de ses membres écrit par le lien |
-| `lien_id` | bigint | oui | — | lien entre le cabinet et la société cliente, quand un membre du cabinet écrit |
-| `saisi_par` | bigint | oui | — | compte de la société qui tient la ligne : propriétaire ou expert-comptable déclaré de la société cliente, ou membre du cabinet pour un dossier non lié |
-| `membre_id` | bigint | oui | — | membre du cabinet lié qui écrit par le lien actif |
-| `auteur_nom` | varchar(255) | oui | — | nom de l'auteur, figé |
-| `auteur_qualite` | varchar(20) | oui | — | proprietaire, expert_comptable, gestionnaire_paie ou signataire ; vide tant que rien n'est noté |
-| `created_at` | timestamptz | non | — | création, par une tâche de PILIQI |
-| `updated_at` | timestamptz | oui | — | dernière note |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-  - dsn_societe_une_par_mois : (societe_id, siret, mois)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
-  - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)
-  - (societe_id, saisi_par) → users (societe_id, id)
-  - (cabinet_id, membre_id) → users (societe_id, id)
-  - cabinet_id → societes (id)
-- Contraintes : 
-  - `dsn_societe_mois_lisible` : `mois ~ '^[0-9]{4}-(0[1-9]|1[0-2])$'`
-  - `dsn_societe_siret_lisible` : `siret ~ '^[0-9]{14}$'`
-  - `dsn_societe_dossier_non_lie` : `(dossier_id IS NULL) = (etablissement_id IS NOT NULL)`
-  - `dsn_societe_etat_connu` : `etat IN ('a_deposer', 'deposee', 'rejetee')`
-  - `dsn_societe_depot_entier` : `etat = 'a_deposer' OR (depose_le IS NOT NULL AND compte_rendu_chemin IS NOT NULL AND compte_rendu_empreinte IS NOT NULL AND auteur_nom IS NOT NULL)`
-  - `dsn_societe_rejet_motive` : `etat <> 'rejetee' OR motif_rejet IS NOT NULL`
-  - `dsn_societe_mandat_du_signataire` : `membre_id IS NULL OR au_titre_de IS NOT NULL`
-  - `dsn_societe_un_auteur` : `(saisi_par IS NULL OR membre_id IS NULL) AND (membre_id IS NULL) = (lien_id IS NULL) AND (lien_id IS NULL) = (cabinet_id IS NULL) AND (dossier_id IS NULL OR lien_id IS NULL)`
-  - `dsn_societe_qualite_connue` : `(auteur_nom IS NULL) = (auteur_qualite IS NULL) AND (auteur_nom IS NULL OR saisi_par IS NOT NULL OR membre_id IS NOT NULL) AND (auteur_qualite IS NULL OR (auteur_qualite IN ('proprietaire', 'expert_comptable', 'gestionnaire_paie', 'signataire') AND (dossier_id IS NOT NULL OR (membre_id IS NOT NULL) = (auteur_qualite IN ('gestionnaire_paie', 'signataire')))))`
-- Déclencheurs : 
-  - `dsn_societe_etats_permis`
-  - `dsn_societe_sans_suppression_delete`
-  - `dsn_societe_sans_suppression_truncate`
-  - `dsn_societe_d_un_lien_actif`
-- Ce que font ses déclencheurs :
-  - `dsn_societe_etats_permis` : refuse tout passage d'état autre que a_deposer vers deposee, deposee vers rejetee et rejetee vers a_deposer, et tout changement de l'établissement, du SIRET, du mois, des deux réglages figés et de l'échéance ; une note d'un membre du cabinet refuse un dossier sans signataire valable.
-  - `dsn_societe_d_un_lien_actif` : refuse une note par un membre du cabinet quand son lien n'est pas actif, ou quand le partage « paie » n'est pas accordé ; refuse aussi une ligne d'un établissement que le lien n'ouvre pas.
-- Index : (societe_id, etablissement_id, mois), pour les DSN des douze derniers mois ; index partiel (societe_id, due_le) où etat <> 'deposee', pour l'« À faire » (`developpement.md`, « Paie et vie sociale de la société »).
-- Une tâche de PILIQI crée « à déposer », le premier jour de chaque mois, la DSN du mois écoulé de chaque établissement employeur qui avait une DSN le mois d'avant, sauf la dernière ; elle filtre explicitement par société. Le premier dépôt de pièces de paie d'un établissement crée sa première DSN, dans sa transaction.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'dsn_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'dsn_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from dsn_societe t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Société visée
-select t.id from dsn_societe t join societes r on r.id = t.societe_id where t.dossier_id is not null and r.type_activite <> 'cabinet';
--- Référence entre lignes
-select t.id from dsn_societe t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id or r.siret <> t.siret;
--- Référence entre lignes
-select t.id from dsn_societe t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from dsn_societe t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
--- Compte cité
-select t.id from dsn_societe t join users r on r.id = t.saisi_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from dsn_societe t join users r on r.id = t.membre_id where r.societe_id <> t.cabinet_id;
--- Société visée
-select t.id from dsn_societe t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
-```
+- Unique : `dsn_societe_une_par_mois` : (societe_id, etablissement_id, mois)
+- Clé : (societe_id, etablissement_id, mois, compte_rendu_id) → pieces_paie (societe_id, etablissement_id, mois, id)
+- Contrôle : `dsn_societe_d_un_employeur` : `etablissement_id IS NOT NULL`
+- Contrôle : `dsn_societe_premier_du_mois` : `extract(day from mois) = 1`
+- Contrôle : `dsn_societe_echeance_du_mois_suivant` : `due_le BETWEEN (mois + interval '1 month')::date + 4 AND (mois + interval '1 month')::date + 24`
+- Contrôle : `dsn_societe_note_entiere` : `num_nonnulls(depose_le, compte_rendu_id, note_par_nom, note_par_qualite) = CASE etat WHEN 'a_deposer' THEN 0 ELSE 4 END AND (note_par_nom IS NOT NULL) = (num_nonnulls(note_par_id, note_par_cabinet_id) = 1)`
+- Contrôle : `dsn_societe_rejet_motive` : `(etat = 'rejetee') = (motif_rejet IS NOT NULL) AND (motif_rejet IS NULL OR motif_rejet ~ '\S')`
+- Contrôle : `dsn_societe_mandat_du_signataire` : `num_nonnulls(signataire_nom, signataire_qualite) = CASE WHEN note_par_cabinet_id IS NULL THEN 0 ELSE 2 END` — le cabinet note au titre du mandat de son signataire
+- Contrôle : `dsn_societe_qualite_de_l_auteur` : `note_par_qualite IS NULL OR (note_par_cabinet_id IS NOT NULL) = (note_par_qualite IN ('gestionnaire_paie', 'signataire'))`
+- Index : (societe_id, due_le) où `etat <> 'deposee'` — « À faire », DSN à déposer, passée ou rejetée
+- Figé : toujours : mois, due_le
+- Déclencheur : `dsn_societe_20_etats_suivis` : refuse un retour à « à déposer », le rejet d'une DSN déjà rejetée, et un compte rendu qui n'en est pas un
+- Déclencheur : `dsn_societe_20_auteur_permis` : refuse une note d'un comptable hors d'un lien actif ou d'une déclaration en cours qui a le partage « paie » et ouvre l'établissement, et d'un cabinet sans signataire valable au dossier

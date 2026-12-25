@@ -1,67 +1,42 @@
-# `remboursements_credit_tva`
+# remboursements_credit_tva
 
-- Partie : [10 · Charges et TVA](partie-10-charges-et-tva.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : S100 ; EF-M08-14
+- Partie : societe/credit-de-tva-et-prorata
+- Reprend : nouvelle
+- Rôle : la demande de remboursement d'un crédit de TVA que porte la ligne 26 d'une déclaration, et la décision du service des impôts.
+- Règles : prorata-et-credit-de-tva.md:32-34, comptabilite.md:26,52, demandes-repetees.md:19, tables-de-la-base-suite.md:27
+- Droits : ajouter, modifier (etat, decidee_le, accorde, refuse_forme, refuse_fond, reprise_du, reprise_au, annulee_le, decide_par_nom, lien_id, cabinet_id, decide_par_id, decide_par_cabinet_id)
+- Formulaire : decidee_le, accorde, refuse_forme, refuse_fond, reprise_du, reprise_au
+- Conservation : dix ans, sans effacement
+- Lecture : comptable
+- Auteurs : decide_par facultatif
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| declaration_id | → declarations_fiscales | non | — | déclaration dont la ligne 26 porte la demande |
+| periode_du | jour | non | — | premier jour de sa période |
+| periode_au | jour | non | — | dernier jour de sa période |
+| montant | centimes(1,999999999999) | non | — | remboursement demandé, sorti de la chaîne du report |
+| demandee_le | jour | non | — | date de dépôt de la déclaration |
+| etat | liste(demandee, accordee, refusee, annulee) | non | demandee | accordée en tout ou en partie, refusée en entier, ou annulée quand la ligne 26 de la période change |
+| decidee_le | jour | oui | — | date de la décision du service des impôts |
+| accorde | centimes(0,999999999999) | oui | — | part accordée, imputée sur une dette fiscale comprise |
+| refuse_forme | centimes(0,999999999999) | oui | — | part refusée pour irrecevabilité en la forme, qui revient au crédit à reporter |
+| refuse_fond | centimes(0,999999999999) | oui | — | part refusée au fond, qui ne revient pas |
+| reprise_du | jour | oui | — | premier jour de la période dont la CA3 reprend la part refusée en la forme |
+| reprise_au | jour | oui | — | dernier jour de cette période |
+| annulee_le | instant | oui | — | annulation de la demande, sa décision gardée |
+| decide_par_nom | texte(1,500) | oui | — | nom de qui a noté la décision, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : RemboursementCreditTva · BelongsToSociete
-- État : nouvelle
-- Source : S100 ; EF-M08-14
-- Rôle : Une demande de remboursement d'un crédit de TVA (ligne 26), qui sort son montant de la chaîne du report.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société de la ligne |
-| `cadence` | varchar(15) | non | — | mensuelle ou trimestrielle |
-| `periode` | char(7) | non | — | période de la déclaration qui la porte, AAAA-MM |
-| `montant` | bigint | non | — | centimes demandés |
-| `etat` | varchar(15) | non | demandee | demandee, accordee ou refusee |
-| `demandee_le` | date | non | — |  |
-| `decidee_le` | date | oui | — |  |
-| `saisi_par` | bigint | non | — | compte auteur |
-| `saisi_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `saisi_comme` | varchar(20) | non | — | proprietaire, cabinet ou expert_comptable |
-| `motif` | text | oui | — |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (societe_id, cadence, periode)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - saisi_par → users (id) ; clé simple : le compte du cabinet lié saisit la demande ; gardée par `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`
-- Contraintes : 
-  - `remboursements_credit_tva_cadence_connue` : `cadence IN ('mensuelle', 'trimestrielle')`
-  - `remboursements_credit_tva_periode_lisible` : `periode ~ '^[0-9]{4}-(0[1-9]|1[0-2])$'`
-  - `remboursements_credit_tva_montant_positif` : `montant > 0`
-  - `remboursements_credit_tva_etat_connu` : `etat IN ('demandee', 'accordee', 'refusee')`
-  - `remboursements_credit_tva_decision_datee` : `(etat = 'demandee') = (decidee_le IS NULL)`
-- Déclencheurs : 
-  - `remboursements_credit_tva_d_une_societe_au_reel`
-  - `remboursements_credit_tva_sans_suppression_delete`
-  - `remboursements_credit_tva_sans_suppression_truncate`
-  - `remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet`
-- remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet : refuse un compte (saisi_par) qui n'est ni un compte de la société de la ligne ni un compte d'un cabinet que liens_cabinet lie à cette société.
-- La clé vers users est simple (saisi_par → users (id)) pour admettre le compte du cabinet lié ; le déclencheur remboursements_credit_tva_compte_de_la_societe_ou_de_son_cabinet refuse à l'écriture tout autre compte, et « Comptes cités » vérifie chaque nuit qu'il est de la société ou de son cabinet lié.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'remboursements_credit_tva' where not exists (select 1 from pg_constraint c where c.conrelid = 'remboursements_credit_tva'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from remboursements_credit_tva t join users r on r.id = t.saisi_par where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, declaration_id)
+- Unique : `remboursements_credit_tva_une_par_periode` : (societe_id, periode_du, periode_au) où `etat <> 'annulee'`
+- Clé : (societe_id, declaration_id, periode_du, periode_au) → declarations_fiscales (societe_id, id, periode_du, periode_au)
+- Contrôle : `remboursements_credit_tva_decision_entiere` : `num_nonnulls(decidee_le, accorde, refuse_forme, refuse_fond, decide_par_nom) IN (0, 5) AND (decidee_le IS NULL) = (num_nonnulls(decide_par_id, decide_par_cabinet_id) = 0) AND (decidee_le IS NULL OR (accorde + refuse_forme + refuse_fond = montant AND decidee_le >= demandee_le))` — les parts font la demande
+- Contrôle : `remboursements_credit_tva_etat_de_la_decision` : `CASE etat WHEN 'demandee' THEN decidee_le IS NULL WHEN 'accordee' THEN COALESCE(accorde, 0) > 0 WHEN 'refusee' THEN decidee_le IS NOT NULL AND accorde = 0 ELSE true END`
+- Contrôle : `remboursements_credit_tva_annulation_datee` : `(etat = 'annulee') = (annulee_le IS NOT NULL)`
+- Contrôle : `remboursements_credit_tva_periode_de_reprise` : `(reprise_du IS NULL) = (reprise_au IS NULL) AND (reprise_du IS NOT NULL) = (COALESCE(refuse_forme, 0) > 0) AND (reprise_du IS NULL OR (reprise_du > periode_au AND reprise_au > reprise_du))` — une part refusée en la forme dit la période qui la reprend
+- Figé : toujours : declaration_id, periode_du, periode_au, montant, demandee_le
+- Figé : quand `decidee_le IS NOT NULL` : decidee_le, accorde, refuse_forme, refuse_fond, reprise_du, reprise_au, decide_par_nom, lien_id, cabinet_id, decide_par_id, decide_par_cabinet_id — une décision notée ne change plus
+- Figé : quand `etat = 'annulee'` : toute la ligne
+- Déclencheur : `remboursements_credit_tva_20_nee_de_la_ligne_26` : refuse une demande dont la déclaration n'est ni acceptée ni notée, ou dont le montant n'est pas la ligne 26 ; annule la demande quand la déclaration en vigueur de sa période porte une autre ligne 26
+- Déclencheur : `remboursements_credit_tva_20_reprise_permise` : refuse une période de reprise dont la déclaration est déposée sans comprendre la part refusée, et une décision d'un compte qui ne voit pas la TVA de la société

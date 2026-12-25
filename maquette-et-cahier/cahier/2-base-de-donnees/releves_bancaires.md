@@ -1,71 +1,35 @@
-# `releves_bancaires`
+# releves_bancaires
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M05-02 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45), relevé déjà importé refusé (D3)
+- Niveau : Société
+- Partie : societe/banque
+- Reprend : nouvelle
+- Rôle : un relevé importé d'un compte bancaire, avec son fichier ; un relevé importé pour « Recettes et dépenses » ne nourrit ni la banque ni le rapprochement.
+- Règles : comptabilite-cloture-banque-et-tresorerie.md:35,42, production-comptable-du-cabinet.md:27, emails-audit-fichiers.md:91,101, place-des-documents.md:14, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Droits : ajout seul
+- Formulaire : compte_bancaire_id, nom_fichier
+- Conservation : dix ans depuis la clôture de l'exercice, avec son fichier
+- Lecture : comptable
+- Auteurs : importe_par
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| compte_bancaire_id | → comptes_bancaires_societe | non | — | compte bancaire |
+| usage | liste(banque, recettes_et_depenses) | non | banque | banque de la société, ou seul outil « Recettes et dépenses » du comptable |
+| format | liste(camt053, ofx, cfonb120, csv) | non | — | format lu dans son contenu |
+| periode_du | jour | non | — | premier jour |
+| periode_au | jour | non | — | dernier jour |
+| solde_debut | centimes(-99999999999999,99999999999999) | oui | — | solde au premier jour, positif quand la banque doit à la société ; vide quand le fichier n'en donne pas |
+| solde_fin | centimes(-99999999999999,99999999999999) | oui | — | solde au dernier jour, de même signe ; vide quand le fichier n'en donne pas |
+| nombre_operations | entier(0,99999) | non | — | opérations du fichier |
+| nom_fichier | texte(1,255) | non | — | nom du fichier reçu, nettoyé |
+| taille | entier(1,10485760) | non | — | taille en octets ; elle ne compte pas dans la place des documents |
+| empreinte | texte(64,64) | non | — | empreinte SHA-256 du fichier |
+| chemin | texte(1,255) | non | — | fichier gardé dans le stockage objet, clé tirée au hasard dans l'espace de la société |
+| analysee_le | instant | non | — | contrôle antivirus qui n'a rien trouvé, avant l'enregistrement |
+| importe_par_nom | texte(1,500) | non | — | nom de qui l'importe, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : ReleveBancaire · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M05-02 ; étude de la partie 16 (M16.44, M16.45)
-- Rôle : Un relevé importé pour un compte du dossier dont la société ne partage pas les relevés.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique ; désigne le relevé dans les écrans |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `compte_bancaire_dossier_id` | bigint | non | — |  |
-| `format` | varchar(10) | non | — | cfonb120, camt053, ofx, csv |
-| `periode_du` | date | non | — |  |
-| `periode_au` | date | non | — |  |
-| `solde_debut` | bigint | non | — | centimes |
-| `solde_fin` | bigint | non | — | centimes |
-| `nom` | varchar(255) | non | — | nom du fichier reçu |
-| `type_mime` | varchar(30) | non | — | type contrôlé |
-| `taille` | integer | non | — | octets |
-| `empreinte` | char(64) | non | — | SHA-256 du fichier |
-| `chemin` | varchar(255) | oui | — | emplacement privé ; vide une fois effacé |
-| `analysee_le` | timestamptz | oui | — | analyse antivirus |
-| `bloquee_le` | timestamptz | oui | — | fichier bloqué par l'analyse |
-| `menace` | varchar(255) | oui | — | menace trouvée |
-| `importe_par` | bigint | non | — | compte auteur |
-| `importe_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (societe_id, dossier_id, id)
-  - (uuid)
-  - (societe_id, dossier_id, compte_bancaire_dossier_id, empreinte) : un relevé déjà importé est refusé
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, importe_par) → users (societe_id, id)
-  - (societe_id, dossier_id, compte_bancaire_dossier_id) → comptes_bancaires_dossier (societe_id, dossier_id, id)
-- Contraintes : 
-  - `releves_bancaires_dans_l_ordre` : `periode_du <= periode_au`
-  - `releves_bancaires_taille_au_moins_0` : `taille >= 0`
-- Déclencheurs : aucun
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'releves_bancaires' where not exists (select 1 from pg_constraint c where c.conrelid = 'releves_bancaires'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from releves_bancaires t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from releves_bancaires t join users r on r.id = t.importe_par where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from releves_bancaires t join comptes_bancaires_dossier r on r.id = t.compte_bancaire_dossier_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
-```
+- Unique : (societe_id, compte_bancaire_id, usage, empreinte)
+- Contrôle : `releves_bancaires_dates_dans_l_ordre` : `periode_du <= periode_au`
+- Contrôle : `releves_bancaires_empreinte_lisible` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Index : (societe_id, compte_bancaire_id, periode_au DESC, id DESC) — relevés d'un compte, solde au dernier relevé, et jours qu'aucun relevé ne couvre
+- Déclencheur : `releves_bancaires_20_usage_permis` : refuse un relevé de la banque importé par un autre que le propriétaire ou un administrateur de tous les établissements, un relevé de « Recettes et dépenses » importé par un autre que le comptable ou hors du régime de la déclaration contrôlée, et un relevé d'un compte fermé avant son premier jour

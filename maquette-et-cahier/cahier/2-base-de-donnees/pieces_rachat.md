@@ -1,75 +1,37 @@
-# `pieces_rachat`
+# pieces_rachat
 
-- Partie : [8 · Livre de police](partie-08-livre-de-police.md)
 - Niveau : Établissement
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : Cahier, section 4.7 et partie 4 du 6 décembre 2026 ; S21, S22, S114
+- Partie : etablissement/livre-de-police
+- Reprend : nouvelle
+- Rôle : fichier joint à une ligne du livre de police (photo d'un objet, bon de rachat, contrat de dépôt ou restitution signés) ou au livre (récépissé de la déclaration d'un déménagement) ; jamais une copie de pièce d'identité.
+- Règles : livre-de-police-et-occasion.md:24,34,40,41,49,82,83,87, achats-et-stock.md:26, conservation-et-effacements.md:37, place-des-documents.md:14, emails-audit-fichiers.md:93,97
+- Droits : ajout seul
+- Formulaire : nature, objet_rachete_id, declaree_le
+- Conservation : dix ans ; le fichier d'un bon de rachat et d'un contrat de dépôt s'efface seul dix ans après la clôture de l'exercice de sa pièce d'achat, la ligne restant
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nature | liste(photo_objet, bon_signe, contrat_depot, restitution_signee, declaration_demenagement) | non | — | ce qu'est le fichier |
+| rachat_id | → rachats | oui | — | ligne du livre ; vide pour une pièce du livre |
+| livre_id | → livres_police | oui | — | livre dont le changement de SIRET a été déclaré |
+| mention_id | → mentions_rachat | oui | — | mention qui joint le fichier après l'inscription, ou restitution qu'il signe |
+| objet_rachete_id | → objets_rachetes | oui | — | objet d'une photo |
+| declaree_le | jour | oui | — | « Déclaration faite le … », pour un déménagement |
+| nom_fichier | texte(1,255) | non | — | nom du fichier reçu, réécrit avec l'extension de son type |
+| format | liste(pdf, jpeg, png, heic) | non | — | type lu dans le contenu de l'original |
+| taille | grand(1,10485760) | non | — | taille de l'original en octets ; elle ne compte pas dans la place des documents |
+| empreinte | texte(64) | non | — | empreinte SHA-256 de l'original, hors de la chaîne du livre |
+| chemin | texte(1,255) | oui | — | original gardé octet pour octet dans le stockage objet ; vide une fois effacé |
+| chemin_affichage | texte(1,255) | oui | — | copie nettoyée d'une photo ; vide pour un PDF ou une fois effacée |
+| depose_par_id | → users | non | — | compte qui a joint le fichier |
+| efface_le | instant | oui | — | effacement du fichier |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : PieceRachat · BelongsToEtablissement
-- État : nouvelle
-- Source : Cahier, section 4.7 et partie 4 du 6 décembre 2026 ; S21, S22, S114
-- Étude : à revoir après l'étude des points de loi S10 à S26
-- Rôle : Une pièce d'un rachat : photo de l'objet, bon signé ou copie de la pièce d'identité.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — | établissement de la ligne |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
-| `rachat_id` | bigint | non | — |  |
-| `nature` | varchar(20) | non | — | photo_objet, bon_signe ou piece_identite |
-| `mention_id` | bigint | oui | — | mention qui l'ajoute après le rachat |
-| `nom` | varchar(255) | non | — | nom du fichier reçu |
-| `type_mime` | varchar(30) | non | — | type contrôlé |
-| `taille` | integer | non | — | octets |
-| `empreinte` | char(64) | non | — | SHA-256 du fichier |
-| `chemin` | varchar(255) | oui | — | emplacement privé ; vide une fois effacé |
-| `analysee_le` | timestamptz | oui | — | analyse antivirus |
-| `bloquee_le` | timestamptz | oui | — | fichier bloqué par l'analyse |
-| `menace` | varchar(255) | oui | — | menace trouvée |
-| `effacee_le` | timestamptz | oui | — | copie de la pièce d'identité effacée au bout de dix ans (S22) |
-| `ajoutee_par` | bigint | non | — | compte auteur |
-| `ajoutee_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (etablissement_id, id)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (etablissement_id, rachat_id) → rachats (etablissement_id, id)
-  - (etablissement_id, mention_id) → mentions_rachat (etablissement_id, id)
-  - (societe_id, ajoutee_par) → users (societe_id, id)
-- Contraintes : 
-  - `pieces_rachat_nature_connue` : `nature IN ('photo_objet', 'bon_signe', 'piece_identite')`
-  - `pieces_rachat_taille_au_moins_0` : `taille >= 0`
-- Déclencheurs : 
-  - `pieces_rachat_jamais_modifiees`
-  - `pieces_rachat_effacement_apres_dix_ans`
-  - `pieces_rachat_complement_par_une_mention`
-- pieces_rachat_complement_par_une_mention : une copie de la pièce d'identité jointe après coup vise sa mention.
-- S22 et S26 sont à revoir après l'étude des points de loi.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'pieces_rachat' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_rachat'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from pieces_rachat t join rachats r on r.id = t.rachat_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from pieces_rachat t join mentions_rachat r on r.id = t.mention_id where r.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from pieces_rachat t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from pieces_rachat t join affectations a on a.user_id = t.ajoutee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from pieces_rachat t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Clé : (etablissement_id, rachat_id, mention_id) → mentions_rachat (etablissement_id, rachat_id, id)
+- Clé : (etablissement_id, rachat_id, objet_rachete_id) → objets_rachetes (etablissement_id, rachat_id, id)
+- Contrôle : `pieces_rachat_ligne_ou_livre` : `num_nonnulls(rachat_id, livre_id) = 1 AND (nature = 'declaration_demenagement') = (livre_id IS NOT NULL) AND (livre_id IS NULL) = (declaree_le IS NULL)`
+- Contrôle : `pieces_rachat_mention_et_objet` : `(nature <> 'restitution_signee' OR mention_id IS NOT NULL) AND (objet_rachete_id IS NULL OR nature = 'photo_objet') AND (livre_id IS NULL OR mention_id IS NULL)`
+- Contrôle : `pieces_rachat_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `pieces_rachat_fichier_garde_ou_efface` : `CASE WHEN efface_le IS NULL THEN chemin IS NOT NULL AND (format = 'pdf') = (chemin_affichage IS NULL) ELSE num_nonnulls(chemin, chemin_affichage) = 0 AND nature IN ('bon_signe', 'contrat_depot') END`
+- Index : (etablissement_id, rachat_id, nature, id) où `rachat_id IS NOT NULL` — fichiers d'une ligne du livre, et lignes sans bon signé, « Bon manquant »
+- Index : (etablissement_id, created_at) où `efface_le IS NULL AND nature IN ('bon_signe', 'contrat_depot')` — tâche qui efface les bons et les contrats au terme de leur conservation
+- Déclencheur : `pieces_rachat_20_piece_de_sa_nature` : refuse un contrat ou une restitution hors d'un dépôt, un bon de rachat sur un dépôt, et un fichier ajouté après l'inscription sans sa mention, hors une photo

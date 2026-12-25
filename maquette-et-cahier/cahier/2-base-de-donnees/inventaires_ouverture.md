@@ -1,65 +1,32 @@
-# `inventaires_ouverture`
+# inventaires_ouverture
 
-- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
 - Niveau : Établissement
-- Nom dans le code existant : `inventaires_ouverture`
-- Migration existante : `database/migrations/2026_10_07_100005_create_inventaires_ouverture_table.php`
-- État : à changer
-- Ce qui change : valeur en centimes ; nouvelle garde d'auteur
-- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Partie : etablissement/inventaire-d-ouverture
+- Reprend : `database/migrations/2026_10_07_100005_create_inventaires_ouverture_table.php`
+- Rôle : stock existant au démarrage d'un établissement, avec son coût, sans TVA ni fournisseur ; sa validation crée ses produits et entre leur stock.
+- Règles : achats-et-stock.md:22,37-41, conservation-et-effacements.md:20, vitesse-et-tables-de-totaux.md:62
+- Droits : ajouter, modifier (statut, numero, valeur_ht, valide_le, valide_par_id), supprimer
+- Formulaire : aucune
+- Conservation : dix ans, sans effacement, avec le fichier qui l'a importé ; un brouillon se supprime avec ses lignes
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| import_fichier_id | → imports_fichiers | oui | — | import qui a créé ce brouillon |
+| statut | liste(brouillon, valide) | non | brouillon | état |
+| numero | texte(1,40) | oui | — | numéro de la série des inventaires d'ouverture, donné à la validation |
+| valeur_ht | centimes(0,99999999999999) | non | 0 | somme des valeurs de ses lignes |
+| cree_par_id | → users | non | — | compte qui l'a saisi ou importé |
+| valide_le | instant | oui | — | instant de la validation |
+| valide_par_id | → users | oui | — | compte qui a validé |
 
-- Ancien nom : `inventaires_ouverture`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : InventaireOuverture · BelongsToEtablissement
-- État : à changer : valeur en centimes ; nouvelle garde d'auteur
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — |  |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
-| `cree_par` | bigint | oui | — |  |
-| `cree_par_nom` | varchar(255) | oui | — |  |
-| `valide_par` | bigint | oui | — |  |
-| `valide_par_nom` | varchar(255) | oui | — |  |
-| `numero` | varchar(40) | oui | — |  |
-| `statut` | varchar(20) | non | brouillon |  |
-| `date_validation` | timestamptz | oui | — |  |
-| `notes` | text | oui | — |  |
-| `valeur_ht` | bigint | non | 0 | centimes ; était decimal(14,2) |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (etablissement_id, numero)
-  - (etablissement_id, id)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, cree_par) → users (societe_id, id)
-  - (societe_id, valide_par) → users (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `inventaires_ouverture_seulement_avec_des_articles`
-  - `inventaires_ouverture_auteur_de_l_etablissement`
-- Décision du 7 décembre 2026 : inventaires_ouverture_auteur_de_l_etablissement refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un collaborateur d'un cabinet ou un expert-comptable déclaré ; elle remplace etablissements_ouverts_a_l_expert_comptable, qui laissait un comptable écrire dans un établissement ouvert.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'inventaires_ouverture' where not exists (select 1 from pg_constraint c where c.conrelid = 'inventaires_ouverture'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Compte cité
-select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.cree_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from inventaires_ouverture t join affectations a on a.user_id = t.cree_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from inventaires_ouverture t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.valide_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from inventaires_ouverture t join affectations a on a.user_id = t.valide_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from inventaires_ouverture t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : (etablissement_id, numero)
+- Unique : (etablissement_id, import_fichier_id)
+- Contrôle : `inventaires_ouverture_validation_complete` : `num_nonnulls(numero, valide_le, valide_par_id) = CASE WHEN statut = 'valide' THEN 3 ELSE 0 END`
+- Index : (etablissement_id, created_at DESC, id DESC) — liste des inventaires d'ouverture
+- Index : (etablissement_id, created_at, id) où `statut = 'brouillon'` — brouillons à valider et leur compteur, « À faire »
+- Figé : toujours : import_fichier_id, cree_par_id
+- Figé : quand `statut = 'valide'` : toute la ligne — un inventaire validé ne change plus et ne se supprime pas
+- Déclencheur : `inventaires_ouverture_20_etablissement_qui_revend` : refuse un inventaire d'ouverture dans un établissement sans « Revente d'articles »
+- Déclencheur : `inventaires_ouverture_20_avant_la_premiere_vente` : refuse de créer ou de valider un inventaire après la première vente d'un produit suivi en stock de l'établissement
+- Déclencheur : `inventaires_ouverture_20_import_applique` : refuse un import d'une autre nature qu'un inventaire d'ouverture
+- Déclencheur : `inventaires_ouverture_90_valeur_des_lignes` : différé à la fin de la transaction, refuse un inventaire validé sans ligne, dont une ligne n'a pas son produit ou dont la valeur n'est pas la somme de ses lignes

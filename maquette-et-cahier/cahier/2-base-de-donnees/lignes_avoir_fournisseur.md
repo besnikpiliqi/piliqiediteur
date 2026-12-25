@@ -1,64 +1,30 @@
-# `lignes_avoir_fournisseur`
+# lignes_avoir_fournisseur
 
-- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
 - Niveau : Établissement
-- Nom dans le code existant : `lignes_avoir_fournisseur`
-- Migration existante : `database/migrations/2026_10_07_100004_create_lignes_avoir_fournisseur_table.php`
-- État : à changer
-- Ce qui change : montants en centimes, taux et remise en centièmes de point ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35)
+- Partie : etablissement/avoirs-fournisseur
+- Reprend : `database/migrations/2026_10_07_100004_create_lignes_avoir_fournisseur_table.php`
+- Rôle : ce qu'un avoir fournisseur rend d'une ligne d'achat : une quantité, la part d'un lot pas encore inscrite au livre, ou un objet de ce lot ; la désignation, l'unité et le taux se lisent sur la ligne d'achat.
+- Règles : achats-et-stock.md:49-53,60, prix-et-tva-des-achats.md:24,25, livre-de-police-et-occasion.md:59
+- Droits : ajouter, modifier (ordre, quantite, montant_ht, montant_tva, montant_ttc), supprimer
+- Formulaire : ligne_achat_id, objet_rachete_id, quantite, montant_ht, montant_tva
+- Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment avec lui
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| avoir_fournisseur_id | → avoirs_fournisseur | non | — | avoir fournisseur |
+| ordre | petit(1,32000) | non | — | rang dans l'avoir |
+| ligne_achat_id | → lignes_achat | non | — | ligne de la facture d'achat |
+| objet_rachete_id | → objets_rachetes | oui | — | objet inscrit au livre que l'avoir rend, sur une ligne « Lot d'occasion » |
+| quantite | entier(1,999999) | oui | — | quantité retournée ; vide pour la part d'un lot pas encore inscrite et pour des frais |
+| montant_ht | centimes(0,99999999999) | non | — | HT rendu |
+| montant_tva | centimes(0,99999999999) | non | — | TVA rendue |
+| montant_ttc | centimes(0,99999999999) | non | — | TTC rendu |
 
-- Ancien nom : `lignes_avoir_fournisseur`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : LigneAvoirFournisseur · BelongsToEtablissement
-- État : à changer : montants en centimes, taux et remise en centièmes de point ; étude de la partie 19 : nom et code de l'unité recopiés du produit, figés (M19.35)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — |  |
-| `avoir_fournisseur_id` | bigint | non | — |  |
-| `ligne_achat_id` | bigint | non | — |  |
-| `produit_id` | bigint | non | — |  |
-| `description` | varchar(255) | non | — |  |
-| `reference` | varchar(60) | oui | — |  |
-| `quantite` | integer | non | — |  |
-| `unite_nom` | varchar(50) | oui | — | nom de l'unité du produit, recopié à l'enregistrement de la ligne, figé ; vide : « unité » |
-| `unite_code` | varchar(3) | oui | — | code de l'unité (BT-130 de la facture électronique), recopié du produit à l'enregistrement de la ligne, figé ; vide : C62 (« unité »), le code d'une ligne de service ou de débours |
-| `prix_unitaire_ht` | bigint | non | — | millionièmes d'euro, précision à trancher (voir « Écarts sans décision ») ; était decimal(18,6) |
-| `taux_tva` | smallint | non | — | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
-| `remise_pourcentage` | smallint | non | 0 | centièmes de point (2000 = 20 %) ; était decimal(5,2) |
-| `montant_ht_saisi` | bigint | oui | — | centimes ; était decimal(12,2) |
-| `montant_ht` | bigint | non | — | centimes ; était decimal(12,2) |
-| `montant_tva` | bigint | non | — | centimes ; était decimal(12,2) |
-| `montant_ttc` | bigint | non | — | centimes ; était decimal(12,2) |
-| `ordre` | smallint | non | 0 |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : aucune autre que la clé primaire
-- Clés étrangères : 
-  - etablissement_id → etablissements (id)
-  - (etablissement_id, avoir_fournisseur_id) → avoirs_fournisseur (etablissement_id, id) ; en cascade
-  - (etablissement_id, ligne_achat_id) → lignes_achat (etablissement_id, id)
-  - (etablissement_id, produit_id) → produits (etablissement_id, id)
-- Contraintes : 
-  - `lignes_avoir_fournisseur_quantite_au_moins_1` : `quantite >= 1`
-  - `lignes_avoir_fournisseur_unite_code_lisible` : `unite_code IS NULL OR unite_code IN ('C62', 'H87', 'PR', 'SET', 'DZN', 'XBX', 'XPK', 'XBO', 'XRO', 'XSA')`
-- Déclencheurs : aucun
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lignes_avoir_fournisseur' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_avoir_fournisseur'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from lignes_avoir_fournisseur t join avoirs_fournisseur r on r.id = t.avoir_fournisseur_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from lignes_avoir_fournisseur t join lignes_achat r on r.id = t.ligne_achat_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from lignes_avoir_fournisseur t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
-```
+- Unique : `lignes_avoir_fournisseur_une_par_ligne` : (etablissement_id, avoir_fournisseur_id, ligne_achat_id, objet_rachete_id) nuls égaux
+- Contrôle : `lignes_avoir_fournisseur_ttc` : `montant_ttc = montant_ht + montant_tva`
+- Contrôle : `lignes_avoir_fournisseur_objet_unique` : `objet_rachete_id IS NULL OR quantite IS NOT DISTINCT FROM 1`
+- Figé : toujours : avoir_fournisseur_id, ligne_achat_id, objet_rachete_id
+- Déclencheur : `lignes_avoir_fournisseur_20_avoir_modifiable` : refuse d'ajouter ou de supprimer une ligne d'un avoir émis, et d'en changer une, hors les montants d'une note d'avoir à recevoir
+- Déclencheur : `lignes_avoir_fournisseur_20_plafond_du_retour` : refuse une ligne d'un autre achat que celui de l'avoir, un retour au-delà de ce qui reste retournable et en stock, au-delà du reste à inscrire d'un lot, et un objet d'un autre lot, vendu ou déjà rendu, sous le verrou de la ligne d'achat
+- Déclencheur : `lignes_avoir_fournisseur_20_quantite_de_son_type` : refuse une ligne de produit ou d'objet sans quantité, et une quantité sur des frais ou sur la part d'un lot pas encore inscrite
+- Déclencheur : `lignes_avoir_fournisseur_90_totaux_de_l_avoir` : différé à la fin de la transaction, refuse un avoir émis dont les totaux ne sont pas les sommes de ses lignes

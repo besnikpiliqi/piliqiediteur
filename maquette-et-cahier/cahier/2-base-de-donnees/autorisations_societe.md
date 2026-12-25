@@ -1,47 +1,22 @@
-# `autorisations_societe`
+# autorisations_societe
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
 - Niveau : Société
-- Nom dans le code existant : `autorisations_societe`
-- Migration existante : `database/migrations/2026_10_02_100007_create_autorisations_societe_table.php`
-- État : existe
-- Ce qui change : —
-- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Partie : societe/comptes
+- Reprend : `database/migrations/2026_10_02_100007_create_autorisations_societe_table.php`
+- Rôle : une ligne par autorisation de société cochée à un administrateur ; décocher supprime la ligne.
+- Règles : tables-de-la-base.md:34, comptes-et-equipe.md:37, comptes-et-equipe.md:41, comptes-et-equipe.md:45, comptes-et-equipe.md:46, activites-et-limites.md:43
+- Droits : ajouter, supprimer
+- Formulaire : autorisation
+- Conservation : supprimée quand la case se décoche ; chaque geste est au journal d'audit
+- Sans uuid
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| user_id | → users | non | — | administrateur qui a la case |
+| espace | liste(societe) | non | societe | espace du référentiel, toujours celui de la société |
+| autorisation | texte(1,60) | non | — | clé de la case dans le référentiel |
 
-- Ancien nom : `autorisations_societe`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : aucun : lue par User, société explicite
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `societe_id` | bigint | non | — |  |
-| `user_id` | bigint | non | — |  |
-| `autorisation` | varchar(60) | non | — |  |
-
-- Unicités :
-  - clé primaire (user_id, autorisation)
-- Clés étrangères :
-  - societe_id → societes (id)
-  - (societe_id, user_id) → users (societe_id, id)
-  - autorisation → referentiel_autorisations_societe (cle)
-- Contraintes : aucune
-- Déclencheurs :
-  - `autorisations_societe_administrateur_seul`
-  - `autorisations_societe_parametres_avec_tous`
-- Ce que font ses déclencheurs :
-  - `autorisations_societe_administrateur_seul` : refuse une autorisation de société pour un compte qui n'est pas administrateur.
-  - `autorisations_societe_parametres_avec_tous` : refuse societe.parametres.gerer pour un compte qui n'a pas d'affectation à tous les établissements (affectation sans établissement) ; affectations_portee_de_l_administrateur refuse de retirer cette affectation à qui la garde.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'autorisations_societe' where not exists (select 1 from pg_constraint c where c.conrelid = 'autorisations_societe'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.user_id, t.autorisation from autorisations_societe t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, user_id, autorisation)
+- Clé : (espace, autorisation) → referentiel_autorisations_etablissement (espace, cle)
+- Déclencheur : `autorisations_societe_20_administrateur_seul` : refuse une autorisation de société à un compte qui n'est pas administrateur
+- Déclencheur : `autorisations_societe_20_acces_a_tous` : refuse « Paramètres de la société » à un administrateur qui n'a pas l'accès à tous les établissements

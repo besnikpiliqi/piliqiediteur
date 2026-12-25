@@ -1,81 +1,57 @@
-# `pieces_deposees`
+# pieces_deposees
 
-- Partie : [14 · Échanges entre le cabinet et le client lié (M18)](partie-14-echanges-cabinet-client.md)
-- Niveau : Lien (société cliente)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M18-05 ; EF-M18-13 ; RG-M18-06 ; RG-LI-03, RG-LI-05, RG-LI-10 ; S114 ; étude de la partie 15 : uuid, envoi de plusieurs fichiers, copie de travail des photos, retrait, première suite du comptable, aucun effacement avant le terme (M15.31, M15.38, Q15.5, C15.6, D3)
+- Niveau : Lien
+- Partie : cabinet/echanges
+- Reprend : nouvelle
+- Rôle : un fichier d'un échange entre la société et son comptable : joint à un message, à une réponse ou à une question, ou déposé hors d'une demande.
+- Règles : echanges-cabinet-client.md:17,20-29, place-des-documents.md:13-18, emails-audit-fichiers.md:83,95,99-103, tables-de-la-base-suite.md:27, tables-de-la-base.md:48-55, isolation-et-lectures.md:46,48, isolation-cabinets.md:28,31,57,58,83, cabinets.md:63, vitesse-et-tables-de-totaux.md:46, demandes-repetees.md:25, conservation-et-effacements.md:44
+- Lecture : liens terminés où `num_nonnulls(message_id, demande_id, question_id, question_piece_id) = 1` — après la fin de son lien, un cabinet ne relit que les fichiers d'un échange
+- Droits : ajouter, modifier (utilisee_le, retiree_le, retiree_par_id, retiree_par_nom)
+- Formulaire : aucune — un fichier accepté par ses contrôles devient une ligne
+- Conservation : dix ans depuis son dépôt, retiré compris, puis effacé par la fonction unique des effacements
+- Auteurs : depose_par
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| message_id | → messages | oui | — | message auquel il se joint |
+| demande_id | → demandes_documents | oui | — | demande de documents à laquelle il répond |
+| question_id | → questions_dossier | oui | — | question du dossier à laquelle il se joint ou répond |
+| question_piece_id | → questions_pieces | oui | — | question sur une pièce à laquelle il répond |
+| etablissement_id | → etablissements | oui | — | établissement que vise le justificatif, ou celui de la pièce pour une réponse à sa question ; vide pour toute la société |
+| sorte | liste(recu, pdf_des_photos) | non | recu | fichier reçu, ou PDF que PILIQI fait des photos d'un envoi « Une seule pièce » |
+| facture_papier | booléen | non | false | « C'est une facture papier », pour le PDF des photos |
+| compte_dans_la_place | booléen | non | — | compte dans la place des documents de la société, fixé à la réception |
+| envoi | uuid | non | — | fichiers d'un même envoi, dix au plus |
+| ordre | petit(0,10) | non | — | rang dans l'envoi ; 0 pour le PDF des photos |
+| nom_fichier | texte(1,255) | non | — | nom du fichier reçu, réécrit avec l'extension de son type |
+| format | liste(pdf, jpeg, png, heic) | non | — | type lu dans le contenu de l'original |
+| taille | grand(1,99999999999) | non | — | taille de l'original, en octets |
+| empreinte | texte(64) | non | — | empreinte SHA-256 de l'original |
+| chemin | texte(1,255) | non | — | original gardé octet pour octet dans le stockage objet |
+| chemin_affichage | texte(1,255) | oui | — | copie nettoyée d'une photo, en JPEG pour un HEIC ; vide pour un PDF |
+| depose_par_nom | texte(1,500) | non | — | nom de l'auteur à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
+| utilisee_le | instant | oui | — | première suite que le comptable lui donne, écrite dans la transaction de la charge, de la pièce interne, du rapprochement ou de l'écriture qui l'utilise |
+| retiree_le | instant | oui | — | « Retirer », tant que le comptable n'en a rien fait |
+| retiree_par_id | → users | oui | — | propriétaire qui l'a retiré |
+| retiree_par_nom | texte(1,255) | oui | — | son nom à cet instant |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Lien (société cliente) · portée `SOCIETE`
-- Modèle et scope : PieceDeposee · BelongsToSociete (société cliente)
-- État : nouvelle
-- Source : EF-M18-05 ; EF-M18-13 ; RG-M18-06 ; RG-LI-03, RG-LI-05, RG-LI-10 ; S114 ; étude de la partie 15 (M15.31, M15.38, Q15.5, C15.6, D3)
-- Étude : à revoir après l'étude des points de loi S10 à S26
-- Rôle : Un justificatif déposé par le client pour son cabinet ou son expert-comptable déclaré, enregistré une fois, dans sa société.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique ; désigne le dépôt dans les écrans |
-| `societe_id` | bigint | non | — | société cliente |
-| `lien_id` | bigint | oui | — | lien ou déclaration de l'expert-comptable (`liens_cabinet` à l'état `declare`) au moment du dépôt |
-| `envoi` | uuid | non | — | regroupe les fichiers d'un même envoi (message, réponse, dépôt), dix au plus |
-| `ordre` | smallint | non | 1 | rang du fichier dans l'envoi ; 0 pour la copie de travail |
-| `nature` | varchar(30) | non | — | justificatif, piece_demandee, variable_paie, reponse |
-| `nom` | varchar(255) | non | — | nom du fichier reçu |
-| `type_mime` | varchar(30) | non | — | type contrôlé |
-| `taille` | integer | non | — | octets ; 10 Mo au plus pour un fichier reçu (D3 de l'étude de la partie 15) |
-| `empreinte` | char(64) | non | — | SHA-256 du fichier |
-| `chemin` | varchar(255) | oui | — | emplacement privé ; ne se vide qu'au terme de dix ans, par la fonction unique des effacements |
-| `copie_de_travail` | boolean | non | false | PDF des photos d'un envoi marquées « Une seule pièce », rangé à côté d'elles |
-| `facture_papier` | boolean | non | false | case « C'est une facture papier » : la copie de travail porte l'empreinte et l'horodatage de la photo de facture papier |
-| `analysee_le` | timestamptz | oui | — | analyse antivirus |
-| `bloquee_le` | timestamptz | oui | — | fichier bloqué par l'analyse |
-| `menace` | varchar(255) | oui | — | menace trouvée |
-| `deposee_par` | bigint | non | — | compte du client |
-| `deposee_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `utilisee_le` | timestamptz | oui | — | première suite que le comptable lui donne (comptabilisée, rapprochée, jointe à une écriture) |
-| `retiree_le` | timestamptz | oui | — | « Retirer », tant que le comptable n'en a rien fait |
-| `retiree_par` | bigint | oui | — | compte du client |
-| `retiree_par_nom` | varchar(255) | oui | — | nom du compte, figé |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-  - (envoi, ordre)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
-  - (societe_id, deposee_par) → users (societe_id, id)
-  - (societe_id, retiree_par) → users (societe_id, id)
-- Contraintes : 
-  - `pieces_deposees_taille_au_moins_0` : `taille >= 0`
-  - `pieces_deposees_ordre_de_l_envoi` : `ordre BETWEEN 0 AND 10 AND (ordre = 0) = copie_de_travail`
-  - `pieces_deposees_retrait_entier` : `(retiree_le IS NULL) = (retiree_par IS NULL) AND (retiree_par IS NULL) = (retiree_par_nom IS NULL)`
-- Déclencheurs : 
-  - `pieces_deposees_jamais_modifiees`
-  - `pieces_deposees_aucun_effacement_avant_le_terme`
-  - `pieces_deposees_retrait_avant_usage`
-- pieces_deposees_jamais_modifiees : refuse tout changement, hors `utilisee_le`, `retiree_le`, `retiree_par` et `retiree_par_nom`, posés une fois, et `chemin`, vidé par la fonction unique des effacements.
-- pieces_deposees_aucun_effacement_avant_le_terme : refuse la suppression d'une ligne et un `chemin` vidé avant dix ans après `created_at`, hors la fonction unique des effacements ; un retrait est un état, jamais un effacement (étude de la partie 15, Q15.5, C15.6). Il remplace `pieces_deposees_gardee_une_fois_comptabilisee`, qui laissait effacer un dépôt pas encore comptabilisé.
-- pieces_deposees_retrait_avant_usage : refuse `retiree_le` quand `utilisee_le` est posé, et `utilisee_le` sur un dépôt retiré.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'pieces_deposees' where not exists (select 1 from pg_constraint c where c.conrelid = 'pieces_deposees'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from pieces_deposees t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from pieces_deposees t join users r on r.id = t.deposee_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from pieces_deposees t join users r on r.id = t.retiree_par where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, envoi, ordre)
+- Clé : (societe_id, lien_id, demande_id) → demandes_documents (societe_id, lien_id, id)
+- Clé : (societe_id, etablissement_id, question_piece_id) → questions_pieces (societe_id, etablissement_id, id)
+- Contrôle : `pieces_deposees_un_echange_au_plus` : `num_nonnulls(message_id, demande_id, question_id, question_piece_id) <= 1` — un seul échange, ou un dépôt hors d'une demande
+- Contrôle : `pieces_deposees_etablissement_de_la_piece` : `question_piece_id IS NULL OR etablissement_id IS NOT NULL` — la réponse à la question d'une pièce se lit et s'écrit dans l'établissement de cette pièce
+- Contrôle : `pieces_deposees_cabinet_de_l_auteur` : `(cabinet_id IS NOT NULL) = (depose_par_cabinet_id IS NOT NULL) AND (cabinet_id IS NULL OR num_nonnulls(message_id, question_id) = 1)` — un compte du cabinet ne joint qu'à un message ou à une question
+- Contrôle : `pieces_deposees_faite_par_piliqi` : `(sorte = 'pdf_des_photos') = (ordre = 0) AND (sorte = 'recu' OR (format = 'pdf' AND NOT compte_dans_la_place)) AND (NOT facture_papier OR sorte = 'pdf_des_photos')` — ce que PILIQI fait ne compte jamais dans la place
+- Contrôle : `pieces_deposees_taille_recue` : `sorte <> 'recu' OR taille <= 10485760` — 10 Mo au plus par fichier reçu
+- Contrôle : `pieces_deposees_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `pieces_deposees_copie_d_une_image` : `(format = 'pdf') = (chemin_affichage IS NULL)` — une image a sa copie nettoyée
+- Contrôle : `pieces_deposees_retrait_avant_usage` : `num_nonnulls(retiree_le, retiree_par_id, retiree_par_nom) IN (0, 3) AND num_nonnulls(utilisee_le, retiree_le) <= 1` — un dépôt utilisé ne se retire plus
+- Index : (societe_id, lien_id, created_at, id) où `utilisee_le IS NULL AND retiree_le IS NULL AND sorte = 'recu'` — dépôts nouveaux du comptable
+- Index : (societe_id, created_at DESC, id DESC) — « Vos dépôts » de la société, et « Justificatifs » du dossier, par mois
+- Index : (societe_id, empreinte) — même fichier déjà reçu
+- Index : (societe_id, taille) où `compte_dans_la_place` — contrôle de chaque nuit de la place des documents, retirés compris
+- Figé : toujours : lien_id, cabinet_id, message_id, demande_id, question_id, question_piece_id, etablissement_id, sorte, facture_papier, compte_dans_la_place, envoi, ordre, nom_fichier, format, taille, empreinte, chemin, chemin_affichage, depose_par_id, depose_par_cabinet_id, depose_par_nom — un fichier reçu ne change jamais
+- Figé : quand `utilisee_le IS NOT NULL OR retiree_le IS NOT NULL` : utilisee_le, retiree_le, retiree_par_id, retiree_par_nom — ni l'usage ni le retrait ne se reprennent
+- Déclencheur : `pieces_deposees_20_auteur_permis` : refuse un fichier joint à un message ou à une question du dossier par un autre que son auteur, le propriétaire de la société pouvant aussi en joindre à sa réponse à la question ; une réponse à une demande et un dépôt hors d'une demande d'un autre que ce propriétaire ; et une réponse à la question d'une pièce d'un compte de la société qui ne voit pas cette pièce
+- Déclencheur : `pieces_deposees_20_echange_ouvert` : refuse un fichier hors d'un lien actif ou d'une déclaration en cours, relu sous verrou, ou joint à un échange clos, et tout geste du comptable sur un échange « Paie » sans le partage « paie »
+- Déclencheur : `pieces_deposees_20_retrait_du_proprietaire` : refuse le retrait par un autre que le propriétaire de la société, et celui d'un fichier joint à un message ou à une question

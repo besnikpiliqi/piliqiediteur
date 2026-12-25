@@ -1,28 +1,19 @@
-# `cache`
+# cache
 
-- Partie : [17 · Tables techniques](partie-17-tables-techniques.md)
 - Niveau : Technique
-- Nom dans le code existant : `cache`
-- Migration existante : `database/migrations/0001_01_01_000002_create_cache_table.php`
-- État : existe
-- Ce qui change : —
+- Partie : commun/outillage
+- Reprend : `database/migrations/0001_01_01_000002_create_cache_table.php`
+- Rôle : le cache de Laravel : une valeur gardée jusqu'à son échéance, limites de tentatives comprises.
+- Règles : tables-de-la-base.md:32,44, developpement.md:43, conservation-et-effacements.md:51
+- Droits : ajouter, modifier, supprimer
+- Formulaire : aucune
+- Conservation : jusqu'à l'échéance de la ligne, puis supprimée par une tâche planifiée
+- Clé primaire : key
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| key | texte(1,255) | non | — | clé de la valeur ; celle d'une donnée d'une société ou d'un établissement porte sa société et son établissement |
+| value | texte(0,10000000) | non | — | valeur que Laravel a mise en texte |
+| expiration | grand(0,9223372036854775807) | non | — | échéance, en secondes depuis 1970, UTC |
 
-- Ancien nom : `cache`
-- Niveau : Technique · portée `TECHNIQUE`
-- Modèle et scope : aucun
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `key` | varchar(255) | non | — | clé primaire |
-| `value` | text | non | — |  |
-| `expiration` | bigint | non | — |  |
-
-- Unicités : 
-  - clé primaire (key)
-- Clés étrangères : aucune
-- Contraintes : aucune
-- Déclencheurs : aucun
-- Étude de la partie 22, si l'API est acceptée (Q22.1, ouverte) : les compteurs des limites de l'API (par jeton, par établissement, par société) et ceux du plafond contre les abus (par adresse IP) y vivent, chaque clé préfixée par sa portée (`api:jeton:<uuid>`, `api:etablissement:<uuid>`, `api:societe:<uuid>`, `api:ip:<adresse>`), jamais une table de la base ; aucun compteur ne se lit depuis une autre portée, et aucun en-tête ne montre à un jeton d'un établissement un compte de toute la société (C22.7).
+- Index : (expiration) — tâche planifiée qui supprime les lignes échues

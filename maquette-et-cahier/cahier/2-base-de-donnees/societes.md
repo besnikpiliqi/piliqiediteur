@@ -1,92 +1,83 @@
-# `societes`
+# societes
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
 - Niveau : Racine
-- Nom dans le code existant : `societes`
-- Migration existante : `database/migrations/0001_01_00_000000_create_societes_table.php`
-- État : à changer
-- Ce qui change : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene ; étude de la partie 21 : état des données après le départ, instruction de départ (D9, M21.22, M21.44) ; étude de la partie 24 : `statut` passe à `suspendue` et revient à `active` par `suspensions_societe` ; « Effacer maintenant » attend la fin de la réception des factures qui suit la résiliation (D3, D5, Q24.12 a) ; étude de la partie 1 (D1.1) : `en_liquidation` et `liquidateurs`, imprimés avec l'identité légale et figés à l'émission
+- Partie : societe/identite
+- Reprend : `database/migrations/0001_01_00_000000_create_societes_table.php`
+- Rôle : une ligne par inscription d'un SIREN, entreprise ou cabinet d'expertise comptable ; toutes les données d'une société s'y rattachent.
+- Règles : tables-de-la-base.md:33, tables-de-la-base.md:144, societe-et-etablissements.md:36, societe-et-etablissements.md:65, societe-et-etablissements.md:67, societe-et-etablissements.md:72, societe-et-etablissements.md:75, societe-et-etablissements.md:99, societe-et-etablissements.md:101, inscription-et-verification.md:18, inscription-et-verification.md:48, inscription-et-verification.md:60, inscription-et-verification.md:64, inscription-et-verification.md:68, documents-de-vente.md:56, charges-et-tva.md:26, donnees-personnelles.md:49, donnees-personnelles.md:50, emails-audit-fichiers.md:111, vitesse-et-tables-de-totaux.md:96, declaration-de-tva.md:34
+- Droits : modifier (code_activite, nomenclature_activite, raison_sociale, forme_juridique, forme_juridique_autre, societe_commerciale, categorie_juridique_insee, capital_social, capital_variable, en_liquidation, liquidateurs, immatriculation, numero_tva, numero_tgca, debut_activite_le, siege_adresse, siege_complement_adresse, siege_code_postal, siege_ville, representant_legal, mediateur_nom, mediateur_site, assurance_assureur, assurance_adresse, assurance_contrat, assurance_couverture, mois_fin_exercice, types_de_charge_habituels, statut, validee_le, close_le, motif_cloture, verification_conservee_jusqu_au, export_complet_livre_le, instruction_depart, instruction_depart_le, instruction_depart_par_id, instruction_depart_par_nom, jour_depot_ca3)
+- Formulaire : jour_depot_ca3, raison_sociale, forme_juridique, forme_juridique_autre, societe_commerciale, capital_social, capital_variable, en_liquidation, liquidateurs, immatriculation, numero_tva, numero_tgca, siege_adresse, siege_complement_adresse, siege_code_postal, siege_ville, representant_legal, mediateur_nom, mediateur_site, assurance_assureur, assurance_adresse, assurance_contrat, assurance_couverture, mois_fin_exercice
+- Conservation : jamais supprimée ; effacée, la ligne garde son SIREN, son type, son statut et ses dates, tout le reste se vide
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| siren | texte(9,9) | non | — | numéro SIREN ; seule la procédure de l'éditeur corrige un SIREN erroné ou usurpé |
+| type | liste(entreprise, cabinet) | non | — | entreprise, ou cabinet d'expertise comptable ; choisi à l'inscription, définitif |
+| statut | liste(active, suspendue, resiliee, revoquee) | non | active | état de la société ; la lecture seule vient de tout état autre que active |
+| code_activite | texte(1,6) | oui | — | code d'activité de l'entreprise, tel que le répertoire Sirene le donne |
+| nomenclature_activite | liste(naf_rev2, naf_2025) | oui | — | nomenclature de ce code |
+| raison_sociale | texte(1,200) | oui | — | dénomination, ou nom de l'entrepreneur individuel |
+| raison_sociale_cle | clé(raison_sociale) | oui | — | dénomination sans casse ni accents, pour la recherche |
+| forme_juridique | liste(sarl, eurl, sas, sasu, sa, sca, se, snc, scs, sel, scp, scm, sci, gie, cooperative, association, indivision, epic, entrepreneur_individuel, autre) | oui | — | forme juridique ; elle ne change que les mentions d'identité des documents |
+| forme_juridique_autre | texte(1,100) | oui | — | nom de la forme, quand elle est « autre » |
+| societe_commerciale | booléen | oui | — | une forme « autre » est-elle une société commerciale, dont les documents portent le capital |
+| categorie_juridique_insee | texte(4,4) | oui | — | catégorie juridique que donne le répertoire Sirene |
+| capital_social | centimes(0,99999999999999) | oui | — | capital social |
+| capital_variable | booléen | non | false | capital variable, imprimé après le capital |
+| en_liquidation | booléen | non | false | mention « Société en liquidation », ou « En liquidation judiciaire » pour un entrepreneur individuel, imprimée après la dénomination |
+| liquidateurs | texte(1,300) | oui | — | nom du ou des liquidateurs, imprimé après la mention |
+| immatriculation | texte(1,100) | oui | — | registre et ville d'immatriculation |
+| numero_tva | texte(13,13) | oui | — | numéro de TVA intracommunautaire |
+| numero_tgca | texte(1,30) | oui | — | numéro d'identification TGCA, exigé avant la première vente d'un établissement de Saint-Martin |
+| debut_activite_le | jour | oui | — | jour du début d'activité que donne le répertoire Sirene ; il ramène à l'année les plafonds de la première année |
+| siege_adresse | texte(1,255) | oui | — | voie du siège, ou de l'entreprise pour un entrepreneur individuel |
+| siege_complement_adresse | texte(1,255) | oui | — | complément de cette adresse |
+| siege_code_postal | texte(1,10) | oui | — | code postal du siège |
+| siege_ville | texte(1,100) | oui | — | ville du siège |
+| representant_legal | texte(1,255) | oui | — | nom du représentant légal |
+| mediateur_nom | texte(1,200) | oui | — | médiateur de la consommation, imprimé au pied d'un devis à un particulier |
+| mediateur_site | texte(1,255) | oui | — | adresse du site du médiateur |
+| assurance_assureur | texte(1,200) | oui | — | assureur de l'assurance professionnelle |
+| assurance_adresse | texte(1,300) | oui | — | adresse de l'assureur |
+| assurance_contrat | texte(1,100) | oui | — | numéro du contrat |
+| assurance_couverture | texte(1,200) | oui | — | couverture géographique |
+| mois_fin_exercice | petit(1,12) | non | 12 | mois de fin d'exercice ; après la première vente, seule la procédure de l'éditeur le change |
+| types_de_charge_habituels | json | non | '["loyer","electricite"]'::jsonb | clés des types de charge de PILIQI que la société coche « habituels » |
+| jour_depot_ca3 | petit(1,31) | oui | — | jour habituel de dépôt de la CA3, que la société lit dans son espace professionnel et saisit si elle le veut |
+| validee_le | instant | oui | — | instant de la validation, qui ouvre les opérations commerciales |
+| close_le | instant | oui | — | instant de la clôture d'une inscription jamais validée, qui libère le SIREN |
+| motif_cloture | liste(delai_expire, refus, type_errone) | oui | — | raison de cette clôture |
+| verification_conservee_jusqu_au | instant | oui | — | terme de garde des preuves de la vérification, cinq ans après la fin de la relation |
+| export_complet_livre_le | instant | oui | — | livraison de l'export complet de la société qui part |
+| instruction_depart | liste(effacer_maintenant, garder_jusqu_aux_delais) | oui | — | choix du propriétaire après l'export complet ; vide vaut la garde jusqu'aux délais légaux |
+| instruction_depart_le | instant | oui | — | instant de ce choix |
+| instruction_depart_par_id | → users | oui | — | propriétaire qui a choisi |
+| instruction_depart_par_nom | texte(1,255) | oui | — | son nom à cet instant |
+| effacee_le | instant | oui | — | instant de l'effacement des données de la société, posé par la fonction unique des effacements |
 
-- Ancien nom : `societes`
-- Niveau : Racine · portée `RACINE`
-- Modèle et scope : Societe, sans scope (racine)
-- État : à changer : capital_social en centimes ; regime_tva et option_debits_tva passent dans regimes_tva_societe, datés (S101) ; type_activite prend deux valeurs, entreprise et cabinet ; code d'activité et sa nomenclature, lus au répertoire Sirene ; étude de la partie 21 (D9, M21.22, M21.44) ; étude de la partie 24 (D3, D5, Q24.12 a) ; étude de la partie 1 (D1.1) : `en_liquidation` et `liquidateurs`, imprimés avec l'identité légale et figés à l'émission
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique |
-| `siren` | varchar(9) | non | — |  |
-| `type_activite` | varchar(20) | non | — | entreprise ou cabinet (cabinet d'expertise comptable), choisi à l'inscription, définitif |
-| `code_activite` | varchar(6) | oui | — | code d'activité de la société, tel que le répertoire Sirene le donne |
-| `nomenclature_activite` | varchar(10) | oui | — | nomenclature du code : naf_rev2 (NAF rév. 2) ou naf_2025 (NAF 2025) |
-| `raison_sociale` | varchar(200) | oui | — |  |
-| `forme_juridique` | varchar(30) | oui | — |  |
-| `forme_juridique_autre` | varchar(100) | oui | — |  |
-| `societe_commerciale` | boolean | oui | — |  |
-| `categorie_juridique_insee` | varchar(4) | oui | — |  |
-| `capital_social` | bigint | oui | — | centimes ; était decimal(14,2) |
-| `capital_variable` | boolean | non | false |  |
-| `en_liquidation` | boolean | non | false | « Société en liquidation » (« En liquidation judiciaire » pour un entrepreneur individuel), cochée par qui règle l'identité ; imprimée juste après la raison sociale, figée à l'émission (`documents-de-vente.md`, « Identité imprimée ») |
-| `liquidateurs` | varchar(300) | oui | — | nom du ou des liquidateurs, exigé par le geste pour une société en liquidation (code de commerce, R. 237-1), facultatif pour un entrepreneur individuel ; imprimé après la mention, figé à l'émission |
-| `immatriculation` | varchar(100) | oui | — |  |
-| `numero_tva` | varchar(20) | oui | — |  |
-| `siege_adresse` | varchar(255) | oui | — |  |
-| `siege_complement_adresse` | varchar(255) | oui | — |  |
-| `siege_code_postal` | varchar(10) | oui | — |  |
-| `siege_ville` | varchar(100) | oui | — |  |
-| `representant_legal` | varchar(255) | oui | — |  |
-| `assurance_assureur` | varchar(200) | oui | — |  |
-| `assurance_adresse` | varchar(300) | oui | — |  |
-| `assurance_contrat` | varchar(100) | oui | — |  |
-| `assurance_couverture` | varchar(200) | oui | — |  |
-| `mois_fin_exercice` | smallint | non | 12 |  |
-| `types_de_charge_habituels` | jsonb | non | ["loyer","electricite"] |  |
-| `membre_assujetti_unique` | boolean | non | false |  |
-| `statut` | varchar(20) | non | active |  |
-| `validee_le` | timestamptz | oui | — |  |
-| `close_le` | timestamptz | oui | — |  |
-| `motif_cloture` | varchar(30) | oui | — |  |
-| `verification_conservee_jusqu_au` | timestamptz | oui | — |  |
-| `etat_donnees` | varchar(25) | non | active | active, conservation_legale (résiliée, export complet livré, données gardées jusqu'à leurs délais), effacee ; étude de la partie 21 (D9) |
-| `export_complet_livre_le` | timestamptz | oui | — | instant de la livraison de l'export complet de la société qui part |
-| `instruction_depart` | varchar(25) | oui | — | effacer_maintenant (instruction écrite) ou garder_jusqu_aux_delais, choisie par le propriétaire après l'export complet ; nulle vaut la garde jusqu'aux délais |
-| `instruction_depart_le` | timestamptz | oui | — | instant du choix |
-| `instruction_depart_par` | bigint | oui | — | propriétaire qui a choisi, par la double authentification et le nom de la société retapé |
-| `instruction_depart_par_nom` | varchar(255) | oui | — | nom du compte, figé |
-| `effacee_le` | timestamptz | oui | — | instant où les données de la société sont effacées ; restent sa ligne et celles de ses établissements (SIREN, SIRET, codes d'établissement, dates) |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités :
-  - (uuid)
-  - societes_siren_unique : (siren) où close_le IS NULL AND statut <> 'revoquee'
-- Clés étrangères : 
-  - (id, instruction_depart_par) → users (societe_id, id)
-- Contraintes :
-  - `societes_types_de_charge_habituels_liste` : `jsonb_typeof(types_de_charge_habituels) = 'array'`
-  - `societes_code_activite_et_nomenclature` : `num_nonnulls(code_activite, nomenclature_activite) <> 1 AND (nomenclature_activite IS NULL OR nomenclature_activite IN ('naf_rev2', 'naf_2025'))`
-  - `societes_statut_connu` : `statut IN ('active', 'suspendue', 'resiliee', 'revoquee')`
-  - `societes_liquidateurs_en_liquidation` : `liquidateurs IS NULL OR (en_liquidation AND liquidateurs ~ '\S')`
-  - `societes_etat_donnees_connu` : `etat_donnees IN ('active', 'conservation_legale', 'effacee') AND (etat_donnees = 'active' OR statut IN ('resiliee', 'revoquee')) AND (etat_donnees = 'active') = (export_complet_livre_le IS NULL OR statut NOT IN ('resiliee', 'revoquee')) AND (etat_donnees = 'effacee') = (effacee_le IS NOT NULL)`
-  - `societes_instruction_depart_complete` : `(instruction_depart IS NULL OR instruction_depart IN ('effacer_maintenant', 'garder_jusqu_aux_delais')) AND (instruction_depart IS NULL) = (instruction_depart_le IS NULL) AND (instruction_depart IS NULL) = (instruction_depart_par IS NULL) AND (instruction_depart_par IS NULL) = (instruction_depart_par_nom IS NULL) AND (instruction_depart IS NULL OR export_complet_livre_le IS NOT NULL)`
-- Déclencheurs :
-  - `societes_sans_suppression_delete`
-  - `societes_sans_suppression_truncate`
-  - `societes_type_d_activite_connu_et_fixe`
-  - `societes_verification_conservee_jusqu_au_figee`
-  - `societes_etat_donnees_dans_l_ordre`
-  - `societes_effacement_apres_reception`
-- Ce que font ses déclencheurs :
-  - `societes_type_d_activite_connu_et_fixe` : refuse un type hors de cette liste (entreprise, cabinet) et tout changement du type, d'aucun type vers aucun autre.
-  - `societes_verification_conservee_jusqu_au_figee` : la date ne se pose que sur une société révoquée ou résiliée (statut revoquee ou resiliee), puis ne change ni ne s'efface plus.
-  - `societes_etat_donnees_dans_l_ordre` : refuse tout retour en arrière (active, puis conservation_legale, puis effacee) ; refuse un second choix de l'instruction de départ une fois « effacer_maintenant » choisi, et tout changement de `export_complet_livre_le` et de `effacee_le` une fois posés ; une société effacée garde sa ligne, vidée de tout sauf le SIREN, `type_activite`, `statut` et ses dates.
-  - `societes_effacement_apres_reception` : refuse de poser `effacee_le` sur l'instruction « effacer_maintenant » tant que le dernier abonnement de la société, fini par résiliation ou résolution, n'a ni `autre_plateforme_le` posée ni `reception_jusqu_au` passée (`abonnements`) ; la connexion à la plateforme agréée se coupe d'abord (étude de la partie 24, Q24.12 a).
-- societes_siren_unique est l'unicité « SIREN » de la liste fermée (RG-BD-06) : une inscription close ou une société révoquée libère son SIREN.
-- Le code d'activité ne bloque que le cabinet d'expertise comptable (69.20Y ou 69.20Z), que l'inscription contrôle avant tout courrier (module 2), jamais la base : une revérification au répertoire Sirene le met à jour sans rien bloquer.
-- Les gardes garde_regime_tva_* lisent le régime en vigueur à la date de l'opération dans regimes_tva_societe, plus dans societes.
-- Étude de la partie 21 : l'état `conservation_legale` se lit dans le bandeau « Résiliée · conservation légale » ; « Effacer maintenant » pose l'instruction et fait effacer les données par la fonction unique des effacements, une portée à la fois ; sans choix, chaque donnée s'efface au terme de son délai (`caisse-et-clotures.md`, « Seules s'effacent » ; `donnees-personnelles.md`, « Départ »). La ligne de la société et celles de ses établissements ne se suppriment jamais, pour qu'aucun SIRET ni code d'établissement ne soit redonné (`isolation-et-lectures.md`).
-- Étude de la partie 24 : `statut` passe de `active` à `suspendue` au début d'une suspension et revient à `active` à la levée de la dernière, par le déclencheur `suspensions_societe_statut_de_la_societe`, jamais par un autre geste ; la ligne effacée garde son SIREN, auquel restent attachées les factures et avoirs de PILIQI, que l'éditeur garde dix ans (`factures_editeur`).
-- Étude de la partie 1 (D1.1) : `en_liquidation` et `liquidateurs` se règlent avec l'identité, par le propriétaire ou un administrateur qui a la case « Paramètres de la société », chaque changement au journal d'audit ; décocher la case efface les liquidateurs dans la même écriture ; le geste exige les liquidateurs pour toute forme autre qu'entrepreneur individuel, la base ne connaissant pas les valeurs de `forme_juridique`. La mention entre dans l'identité figée de chaque document, comme le reste de l'identité (pour un devis, `emetteur_fige`), et n'est jamais relue après l'émission ; PILIQI ne la déduit d'aucun registre.
+- Unique : `societes_siren_unique` : (siren) où `close_le IS NULL AND statut <> 'revoquee' AND effacee_le IS NULL`
+- Clé : (id, instruction_depart_par_id) → users (societe_id, id)
+- Contrôle : `societes_siren_forme` : `siren ~ '^[0-9]{9}$'` — neuf chiffres
+- Contrôle : `societes_code_activite_et_nomenclature` : `(code_activite IS NULL) = (nomenclature_activite IS NULL)` — un code va avec sa nomenclature
+- Contrôle : `societes_forme_autre_nommee` : `forme_juridique_autre IS NULL OR forme_juridique = 'autre'` — le nom libre ne sert qu'à la forme « autre »
+- Contrôle : `societes_commerciale_d_une_forme_autre` : `societe_commerciale IS NULL OR forme_juridique = 'autre'` — les autres formes le disent d'elles-mêmes
+- Contrôle : `societes_liquidateurs_en_liquidation` : `liquidateurs IS NULL OR en_liquidation` — pas de liquidateur sans liquidation
+- Contrôle : `societes_numero_tva_forme` : `numero_tva IS NULL OR numero_tva ~ '^FR[0-9A-Z]{2}[0-9]{9}$'` — numéro français
+- Contrôle : `societes_mediateur_entier` : `mediateur_site IS NULL OR mediateur_nom IS NOT NULL` — un site va avec un nom
+- Contrôle : `societes_types_de_charge_habituels_liste` : `jsonb_typeof(types_de_charge_habituels) = 'array'` — une liste de clés
+- Contrôle : `societes_cloture_entiere` : `(close_le IS NULL) = (motif_cloture IS NULL) AND (close_le IS NULL OR validee_le IS NULL)` — seule une inscription jamais validée se clôt, avec sa raison
+- Contrôle : `societes_depart_apres_la_fin` : `(export_complet_livre_le IS NULL AND effacee_le IS NULL AND verification_conservee_jusqu_au IS NULL) OR statut IN ('resiliee', 'revoquee')` — l'export complet, l'effacement et le terme de garde n'existent qu'après la fin de la relation
+- Contrôle : `societes_instruction_depart_entiere` : `num_nonnulls(instruction_depart, instruction_depart_le, instruction_depart_par_id, instruction_depart_par_nom) IN (0, 4) AND (instruction_depart IS NULL OR export_complet_livre_le IS NOT NULL)` — le choix a son auteur et suit l'export complet
+- Contrôle : `societes_effacee_apres_l_export` : `effacee_le IS NULL OR export_complet_livre_le IS NOT NULL` — rien ne s'efface avant l'export complet
+- Index : (siren, id) — recherche de l'éditeur et contrôle d'un code d'établissement déjà porté sous un SIREN, inscriptions closes, révoquées et effacées comprises
+- Index : `societes_raison_sociale_trgm_idx` : (raison_sociale_cle) trigrammes — recherche d'une société par sa dénomination, espace de l'éditeur
+- Index : (statut) — nombre de sociétés par état, statistiques de l'éditeur
+- Index : (created_at, id) où `validee_le IS NULL AND close_le IS NULL` — tâche qui clôt les inscriptions sans code au bout de trente jours
+- Figé : toujours : type — le type d'activité est définitif
+- Figé : quand `validee_le IS NOT NULL` : validee_le — une validation ne se reprend pas
+- Figé : quand `close_le IS NOT NULL` : close_le, motif_cloture, validee_le — une inscription close ne se rouvre pas
+- Figé : quand `instruction_depart = 'effacer_maintenant'` : instruction_depart, instruction_depart_le, instruction_depart_par_id, instruction_depart_par_nom, export_complet_livre_le — l'instruction d'effacer est définitive
+- Figé : quand `effacee_le IS NOT NULL` : toute la ligne — une société effacée ne se remplit plus
+- Déclencheur : `societes_20_mois_fin_exercice` : refuse le changement de mois_fin_exercice dès qu'un établissement de la société a une vente, hors la procédure de l'éditeur qui écrit sa ligne de changements_fin_exercice dans la même transaction
+- Déclencheur : `societes_20_statut_dans_l_ordre` : refuse la sortie du statut revoquee, et celle du statut resiliee vers un autre que active (réactivation) ou revoquee, ou vers active une fois l'instruction « effacer_maintenant » donnée ; refuse tout changement du terme de garde et de l'instant de l'export complet une fois posés, hors leur vidage par la réactivation
+- Déclencheur : `societes_20_effacement_apres_reception` : refuse de poser effacee_le sur l'instruction « effacer_maintenant » tant que la réception des factures qui suit la résiliation n'est pas finie (abonnements) ou que la connexion à la plateforme agréée n'est pas coupée (connexions_pdp)

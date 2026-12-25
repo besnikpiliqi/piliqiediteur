@@ -1,71 +1,35 @@
-# `lignes_ecriture`
+# lignes_ecriture
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M04-01 à EF-M04-12 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45)
+- Niveau : Société
+- Partie : societe/ecritures
+- Reprend : nouvelle
+- Rôle : une ligne d'une écriture : son compte, son compte auxiliaire, son débit ou son crédit.
+- Règles : comptabilite.md:25-31,36,40,72, comptabilite-cloture-banque-et-tresorerie.md:57,61, vitesse-et-tables-de-totaux.md:69,73, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Droits : ajouter, modifier (ordre, compte_id, tiers_id, libelle, debit, credit, date_ecriture, journal_id), supprimer
+- Formulaire : compte_id, tiers_id, libelle, debit, credit
+- Conservation : dix ans depuis la clôture de l'exercice, sans effacement
+- Lecture : comptable
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| ecriture_id | → ecritures | non | — | écriture |
+| ordre | entier(1,99999) | non | — | rang dans l'écriture |
+| compte_id | → comptes | non | — | compte |
+| tiers_id | → tiers | oui | — | compte auxiliaire, sur chaque ligne d'un compte de tiers |
+| libelle | texte(1,255) | oui | — | libellé propre à la ligne ; vide : celui de l'écriture |
+| debit | centimes(0,99999999999999) | non | 0 | débit |
+| credit | centimes(0,99999999999999) | non | 0 | crédit |
+| date_ecriture | jour | oui | — | date de l'écriture, écrite à sa validation ; vide au brouillard, qui n'entre dans aucun état |
+| journal_id | grand | oui | — | journal de l'écriture, écrit de même |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : LigneEcriture · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M04-01 à EF-M04-12 ; étude de la partie 16 (M16.44, M16.45)
-- Rôle : Une ligne d'écriture, au débit ou au crédit.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique ; désigne la ligne dans les écrans |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `ecriture_id` | bigint | non | — |  |
-| `compte_id` | bigint | non | — |  |
-| `tiers_id` | bigint | oui | — |  |
-| `libelle` | varchar(255) | oui | — |  |
-| `debit` | bigint | non | 0 | centimes |
-| `credit` | bigint | non | 0 | centimes |
-| `montant_devise` | bigint | oui | — | centimes de la devise |
-| `code_devise` | char(3) | oui | — | ISO 4217 |
-| `cours` | bigint | oui | — | millionièmes |
-| `code_tva` | varchar(10) | oui | — |  |
-| `analytique` | jsonb | oui | — | ventilation par axe et section |
-| `echeance` | date | oui | — |  |
-| `ordre` | smallint | non | 0 |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (societe_id, dossier_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, dossier_id, ecriture_id) → ecritures (societe_id, dossier_id, id)
-  - (societe_id, dossier_id, compte_id) → comptes_dossier (societe_id, dossier_id, id)
-  - (societe_id, dossier_id, tiers_id) → tiers_dossier (societe_id, dossier_id, id)
-- Contraintes : 
-  - `lignes_ecriture_un_sens` : `debit >= 0 AND credit >= 0 AND (debit = 0 OR credit = 0)`
-- Déclencheurs : 
-  - `lignes_ecriture_d_une_ecriture_en_brouillard`
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lignes_ecriture' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_ecriture'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from lignes_ecriture t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from lignes_ecriture t join ecritures r on r.id = t.ecriture_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from lignes_ecriture t join comptes_dossier r on r.id = t.compte_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from lignes_ecriture t join tiers_dossier r on r.id = t.tiers_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
-```
+- Unique : (societe_id, ecriture_id, date_ecriture, journal_id, ordre) nuls égaux
+- Clé : (societe_id, ecriture_id) → ecritures (societe_id, id)
+- Clé : (societe_id, ecriture_id, date_ecriture, journal_id) → ecritures (societe_id, id, date_ecriture, journal_id)
+- Contrôle : `lignes_ecriture_d_un_seul_cote` : `debit = 0 OR credit = 0`
+- Contrôle : `lignes_ecriture_validee_entiere` : `(date_ecriture IS NULL) = (journal_id IS NULL) AND (date_ecriture IS NULL OR debit + credit > 0)`
+- Index : (societe_id, compte_id, date_ecriture, id) — grand livre d'un compte par pages de 50, et lignes d'un compte de banque absentes d'un relevé
+- Index : (societe_id, tiers_id, compte_id, date_ecriture, id) — grand livre d'un compte auxiliaire
+- Figé : toujours : ecriture_id
+- Figé : quand `date_ecriture IS NOT NULL` : toute la ligne — une ligne validée ne change plus
+- Déclencheur : `lignes_ecriture_20_compte_permis` : refuse, hors les à-nouveaux et les extournes, un compte archivé ou hors de la liste en vigueur, et, à la validation, un compte auxiliaire absent d'un compte de tiers ou présent sur un autre compte
+- Déclencheur : `lignes_ecriture_90_equilibre` : à la fin de la transaction, refuse des lignes dont le nombre, le débit et le crédit ne sont pas ceux de leur écriture, ce qui interdit toute ligne ajoutée à une écriture validée ; refuse une ligne sans date d'une écriture validée, et une ligne datée d'un brouillard

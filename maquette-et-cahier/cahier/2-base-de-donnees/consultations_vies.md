@@ -1,60 +1,30 @@
-# `consultations_vies`
+# consultations_vies
 
-- Partie : [5 · Clients, produits, services, fournisseurs](partie-05-clients-produits-fournisseurs.md)
 - Niveau : Établissement
-- Nom dans le code existant : `consultations_vies`
-- Migration existante : `database/migrations/2026_10_02_200006_create_consultations_vies_table.php`
-- État : existe
-- Ce qui change : —
+- Partie : etablissement/clients
+- Reprend : `database/migrations/2026_10_02_200006_create_consultations_vies_table.php`
+- Rôle : chaque interrogation de VIES sur le n° de TVA d'un client, preuve d'une facture exonérée émise le même jour.
+- Règles : territoires-et-ventes-hors-de-france.md:48-55
+- Droits : ajout seul
+- Formulaire : client_id
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| client_id | → clients | non | — | client dont le n° est interrogé |
+| pays | texte(2) | non | — | préfixe du n° : EL pour la Grèce, XI pour l'Irlande du Nord |
+| numero_tva | texte(2,12) | non | — | n° interrogé, sans son préfixe |
+| demandeur_numero_tva | texte(4,14) | oui | — | n° de TVA de la société, envoyé comme demandeur ; vide si elle n'en a pas |
+| etat | liste(valide, invalide, indisponible, erreur) | non | — | réponse de VIES |
+| numero_consultation | texte(1,64) | oui | — | n° de consultation que VIES rend à un demandeur |
+| nom | texte(1,255) | oui | — | nom renvoyé ; vide : non communiqué |
+| adresse | texte(1,1000) | oui | — | adresse renvoyée ; vide : non communiquée |
+| reponse | texte(1,20000) | oui | — | réponse brute de VIES ; vide quand le service n'a rien rendu |
+| consultee_le | instant | non | — | instant de la consultation |
+| auteur_id | → users | non | — | compte qui a demandé la vérification ou émis la facture |
 
-- Ancien nom : `consultations_vies`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : ConsultationVies · BelongsToEtablissement
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `etablissement_id` | bigint | non | — |  |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
-| `client_id` | bigint | non | — |  |
-| `numero_tva` | varchar(20) | non | — |  |
-| `valide` | boolean | non | — |  |
-| `nom` | varchar(255) | oui | — |  |
-| `adresse` | text | oui | — |  |
-| `identifiant_consultation` | varchar(64) | oui | — |  |
-| `consultee_le` | timestamptz | non | — |  |
-| `consultee_par` | bigint | oui | — |  |
-| `consultee_par_nom` | varchar(255) | oui | — |  |
-| `reponse` | text | non | — |  |
-
-- Unicités : 
-  - (etablissement_id, id)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, consultee_par) → users (societe_id, id)
-  - (etablissement_id, client_id) → clients (etablissement_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `consultations_vies_ajout_seul_delete`
-  - `consultations_vies_ajout_seul_truncate`
-  - `consultations_vies_ajout_seul_update`
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'consultations_vies' where not exists (select 1 from pg_constraint c where c.conrelid = 'consultations_vies'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Compte cité
-select t.id from consultations_vies t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.consultee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from consultations_vies t join affectations a on a.user_id = t.consultee_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from consultations_vies t join clients r on r.id = t.client_id where r.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from consultations_vies t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Contrôle : `consultations_vies_numero_forme` : `pays ~ '^[A-Z]{2}$' AND pays <> 'GR' AND numero_tva ~ '^[0-9A-Z+*]+$'`
+- Contrôle : `consultations_vies_reponse_gardee` : `etat NOT IN ('valide', 'invalide') OR reponse IS NOT NULL` — une réponse de VIES se garde en entier
+- Contrôle : `consultations_vies_numero_d_un_demandeur` : `numero_consultation IS NULL OR demandeur_numero_tva IS NOT NULL`
+- Index : (etablissement_id, pays, numero_tva, consultee_le DESC) où `etat = 'valide'` — consultation « valide » du jour d'un même n°, à l'émission d'une facture
+- Index : (etablissement_id, client_id, consultee_le DESC, id DESC) — onglet « VIES » de la fiche du client

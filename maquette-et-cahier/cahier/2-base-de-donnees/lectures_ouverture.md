@@ -1,57 +1,23 @@
-# `lectures_ouverture`
+# lectures_ouverture
 
-- Partie : [2 · Vérification de la société et journal d'audit](partie-02-verification-et-audit.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 25 : chaque page lue pendant une ouverture de l'éditeur, l'objet désigné par son uuid, en ajout seul, effacée trois ans après sa lecture ; ne se crée qu'avec la réponse de l'éditeur sur les outils extérieurs de son espace (Q25.7, ouverte) (D3, Q25.5, M25.41)
+- Partie : editeur/ouvertures
+- Reprend : nouvelle
+- Rôle : une page lue par l'éditeur pendant une ouverture ; la société où écrire étant vide pendant l'ouverture, seule la fonction de la base faite pour elle l'écrit, avant de montrer la page.
+- Règles : administration-de-l-editeur.md:38,42-44,72, tables-de-la-base.md:125,174, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Lecture : société où `EXISTS (SELECT 1 FROM ouvertures_editeur o WHERE o.societe_id = lectures_ouverture.societe_id AND o.id = lectures_ouverture.ouverture_id)` — la société ne lit que les pages d'une ouverture qu'elle peut lire, par la même fonction de la base, pour le propriétaire seul
+- Droits : lecture seule
+- Formulaire : aucune
+- Conservation : trois ans après la lecture, puis supprimée par la fonction des effacements
+- Sans uuid
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| ouverture_id | → ouvertures_editeur | non | — | ouverture pendant laquelle la page est lue |
+| page | texte(1,255) | non | — | page lue, par son nom à l'écran, sans aucune donnée lue |
+| objet_uuid | uuid | oui | — | uuid de l'objet que la page montre ; vide pour une liste |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : LectureOuverture · BelongsToSociete
-- État : nouvelle
-- Source : `administration-de-l-editeur.md`, « Ouverture », « Journal de l'éditeur » ; `caisse-et-clotures.md`, « Seules s'effacent » ; `cahier/4`, R421 et R422 ; étude de la partie 25 (D3, Q25.5)
-- Rôle : Une page lue par l'opérateur pendant une ouverture : la page, l'objet qu'elle montre, désigné par son uuid, et l'instant.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société de l'ouverture |
-| `ouverture_id` | bigint | non | — | ouverture pendant laquelle la page est lue |
-| `page` | varchar(100) | non | — | page lue, par son nom à l'écran |
-| `objet` | varchar(40) | oui | — | sorte de l'objet que montre la page (document, fiche, écriture) |
-| `objet_uuid` | uuid | oui | — | uuid de l'objet ; jamais son identifiant interne |
-| `lue_le` | timestamptz | non | — | instant de la lecture |
-| `expire_le` | timestamptz | non | — | trois ans après la lecture |
-
-- Unicités : 
-  - (societe_id, id)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, ouverture_id) → ouvertures_editeur (societe_id, id)
-- Contraintes : 
-  - `lectures_ouverture_trois_ans` : `expire_le = lue_le + interval '3 years'`
-  - `lectures_ouverture_objet_complet` : `(objet IS NULL) = (objet_uuid IS NULL)`
-- Déclencheurs : 
-  - `lectures_ouverture_effacement_apres_expiration_delete`
-  - `lectures_ouverture_effacement_apres_expiration_update`
-  - `lectures_ouverture_effacement_apres_expiration_truncate`
-  - `lectures_ouverture_pendant_l_ouverture`
-- Ce que font ses déclencheurs : 
-  - `lectures_ouverture_pendant_l_ouverture` : à l'insertion, refuse une lecture si son ouverture n'est pas ouverte ou si `lue_le` passe son terme, et avance `nombre_pages` de l'ouverture dans la même transaction.
-- Index : (societe_id, ouverture_id, lue_le) pour la liste des pages lues ; (expire_le) pour l'effacement (`developpement.md`, « Vitesse », « Espace de l'éditeur »).
-- Plus de 50 pages lues en une heure pendant une ouverture alertent chaque administrateur de l'éditeur.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lectures_ouverture' where not exists (select 1 from pg_constraint c where c.conrelid = 'lectures_ouverture'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Ouverture dans la société de la ligne
-select t.id from lectures_ouverture t join ouvertures_editeur r on r.id = t.ouverture_id where r.societe_id <> t.societe_id;
-```
+- Index : (societe_id, ouverture_id, created_at, id) — pages lues d'une ouverture, leur nombre au journal d'audit, et alerte au-delà de cinquante en une heure
+- Index : (created_at) — fonction des effacements, trois ans après la lecture
+- Figé : toujours : ouverture_id, page, objet_uuid — une lecture inscrite ne change pas
+- Déclencheur : `lectures_ouverture_20_pendant_l_ouverture` : refuse une lecture hors d'une ouverture ouverte, après sa fin annoncée, ou par un autre opérateur que celui qui l'a prise

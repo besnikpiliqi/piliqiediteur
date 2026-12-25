@@ -1,30 +1,21 @@
-# `jobs`
+# jobs
 
-- Partie : [17 · Tables techniques](partie-17-tables-techniques.md)
 - Niveau : Technique
-- Nom dans le code existant : `jobs`
-- Migration existante : `database/migrations/0001_01_01_000003_create_jobs_table.php`
-- État : existe
-- Ce qui change : —
+- Partie : commun/outillage
+- Reprend : `database/migrations/0001_01_01_000003_create_jobs_table.php`
+- Rôle : les tâches de fond en attente ou en cours.
+- Règles : tables-de-la-base.md:32,44,134, developpement.md:43
+- Droits : ajouter, modifier, supprimer
+- Formulaire : aucune
+- Conservation : jusqu'à la fin de la tâche ; en échec, elle passe dans `failed_jobs`
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| queue | texte(1,255) | non | — | file de la tâche |
+| payload | texte(1,10000000) | non | — | charge de la tâche : sa classe, ses données et le contexte où elle écrit (société, établissement et compte), par des `id` et des uuid seulement, sans aucune donnée d'une personne |
+| attempts | petit(0,32767) | non | — | nombre d'essais déjà faits |
+| reserved_at | grand(0,9223372036854775807) | oui | — | prise par un travailleur, en secondes depuis 1970, UTC ; vide en attente |
+| available_at | grand(0,9223372036854775807) | non | — | instant à partir duquel elle part, écrit de même |
+| created_at | grand(0,9223372036854775807) | non | — | mise en file, écrite de même |
 
-- Ancien nom : `jobs`
-- Niveau : Technique · portée `TECHNIQUE`
-- Modèle et scope : aucun
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `queue` | varchar(255) | non | — |  |
-| `payload` | text | non | — |  |
-| `attempts` | smallint | non | — |  |
-| `reserved_at` | integer | oui | — |  |
-| `available_at` | integer | non | — |  |
-| `created_at` | integer | non | — |  |
-
-- Unicités : aucune autre que la clé primaire
-- Clés étrangères : aucune
-- Contraintes : aucune
-- Déclencheurs : aucun
+- Index : (queue, id) — travailleur qui prend la plus ancienne tâche de sa file, et nombre des tâches en attente

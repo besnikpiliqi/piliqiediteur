@@ -1,55 +1,41 @@
-# `regles_affectation`
+# regles_affectation
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M03-05 ; EF-M05-03, EF-M05-04, EF-M05-05
+- Niveau : Cabinet
+- Partie : cabinet/methodes-du-cabinet
+- Reprend : nouvelle
+- Rôle : les règles qui proposent le compte d'une opération de banque, celles du cabinet et celles d'un dossier, une ligne par version ; la proposition se calcule à la lecture, sans être gardée.
+- Règles : methodes-du-cabinet.md:16-21,27-31, equipe-du-cabinet.md:52, isolation-et-lectures.md:44,46,49, tables-de-la-base.md:53,54, tables-de-la-base-suite.md:16, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:42
+- Droits : ajout seul
+- Formulaire : nom, rang, sens, textes, montant_min, montant_max, compte, tiers_uuid, libelle, actif
+- Conservation : dix ans, sans purge ; chaque version se garde
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| dossier_id | → dossiers_cabinet | oui | — | dossier de la règle ; vide pour une règle du cabinet |
+| methode | uuid | non | — | la règle, la même d'une version à l'autre |
+| version | entier(1,1000000) | non | — | rang de la version ; la plus haute est en vigueur |
+| actif | booléen | non | true | une règle désactivée ne propose plus |
+| nom | texte(1,100) | non | — | nom de la règle |
+| rang | entier(1,1000000) | non | — | rang parmi les règles du cabinet, ou du dossier, dont les règles passent avant |
+| sens | liste(debit, credit) | non | — | sens de l'opération |
+| textes | liste de texte | non | — | un à trois textes que contient le libellé de l'opération |
+| montant_min | centimes(0,999999999999999) | oui | — | montant le plus bas, sans signe ; vide sans condition de montant |
+| montant_max | centimes(0,999999999999999) | oui | — | montant le plus haut ; égal au plus bas pour un montant exact |
+| compte | texte(1,12) | non | — | compte proposé, au plan standard |
+| tiers_uuid | uuid | oui | — | compte auxiliaire proposé, ligne de la société cliente ; dans une règle d'un dossier seulement |
+| lien_id | → liens_cabinet | oui | — | lien par lequel ce compte auxiliaire se lit |
+| client_societe_id | → societes | oui | — | société cliente de ce lien |
+| libelle | texte(1,100) | oui | — | libellé proposé ; vide, celui de l'opération |
+| reglee_par_id | → users | non | — | propriétaire du cabinet, ou chef de mission ou signataire du dossier |
+| reglee_par_nom | texte(1,255) | non | — | son nom à cet instant |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : RegleAffectation · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M03-05 ; EF-M05-03, EF-M05-04, EF-M05-05
-- Rôle : Une règle d'affectation, du dossier ou du cabinet.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | oui | — | vide : règle commune du cabinet |
-| `conditions` | jsonb | non | — | libellé, montant, tiers, récurrence |
-| `actions` | jsonb | non | — | compte, tiers, TVA, libellé |
-| `active` | boolean | non | false |  |
-| `testee_le` | timestamptz | oui | — |  |
-| `cree_par` | bigint | non | — | compte auteur |
-| `cree_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, cree_par) → users (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : aucun
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'regles_affectation' where not exists (select 1 from pg_constraint c where c.conrelid = 'regles_affectation'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from regles_affectation t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from regles_affectation t join users r on r.id = t.cree_par where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from regles_affectation t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, methode, version)
+- Clé : (societe_id, lien_id, client_societe_id) → liens_cabinet (cabinet_id, id, societe_id)
+- Contrôle : `regles_affectation_un_a_trois_textes` : `cardinality(textes) BETWEEN 1 AND 3`
+- Contrôle : `regles_affectation_montants` : `(montant_min IS NULL) = (montant_max IS NULL) AND (montant_min IS NULL OR montant_min <= montant_max)`
+- Contrôle : `regles_affectation_tiers_du_client` : `num_nonnulls(tiers_uuid, lien_id, client_societe_id) IN (0, 3) AND (tiers_uuid IS NULL OR dossier_id IS NOT NULL)`
+- Index : (societe_id, actif, methode, version DESC) — « Méthodes du cabinet », dernière version de chaque règle
+- Index : (societe_id, dossier_id, methode, version DESC) — « Règles du dossier », et règles que lit la page « Banque » d'un dossier
+- Déclencheur : `regles_affectation_20_condition_et_compte` : refuse un texte de moins de 2 ou de plus de 60 caractères, un compte de tiers dans une règle du cabinet, ou sans compte auxiliaire dans une règle d'un dossier, et un compte de TVA
+- Déclencheur : `regles_affectation_20_version_et_auteur` : refuse une version qui ne suit pas la dernière ou qui change de dossier, une règle du cabinet d'un autre que son propriétaire, et une règle d'un dossier d'un autre que son chef de mission ou son signataire, ou dans un dossier au lien terminé
+- Déclencheur : `regles_affectation_90_un_seul_rang` : différé à la fin de la transaction, refuse deux règles actives au même rang dans le cabinet, ou dans un dossier

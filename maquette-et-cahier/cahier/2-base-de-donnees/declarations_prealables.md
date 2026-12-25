@@ -1,56 +1,33 @@
-# `declarations_prealables`
+# declarations_prealables
 
-- Partie : [8 · Livre de police](partie-08-livre-de-police.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : Cahier, section 4.7 et partie 4 du 6 décembre 2026 ; code pénal, art. R. 321-1
+- Partie : societe/stock-et-occasions
+- Reprend : nouvelle
+- Rôle : déclaration préalable de la société à la préfecture, avec son récépissé, exigée avant d'ouvrir un premier livre de police ; un nouveau récépissé remplace l'ancien, qui reste dans l'historique.
+- Règles : livre-de-police-et-occasion.md:16,19,25, comptes-et-equipe.md:62, place-des-documents.md:14, emails-audit-fichiers.md:93
+- Droits : ajouter, modifier (nom_fichier, format, taille, empreinte, chemin, chemin_affichage, remplacee_le)
+- Formulaire : numero_recepisse, date_recepisse, prefecture
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| numero_recepisse | texte(1,60) | non | — | numéro du récépissé |
+| date_recepisse | jour | non | — | date du récépissé, jamais à venir |
+| prefecture | texte(1,150) | non | — | préfecture ou sous-préfecture |
+| nom_fichier | texte(1,255) | oui | — | nom du fichier reçu, réécrit avec l'extension de son type ; vide tant que le récépissé n'est pas joint |
+| format | liste(pdf, jpeg, png, heic) | oui | — | type lu dans le contenu de l'original |
+| taille | grand(1,10485760) | oui | — | taille de l'original en octets ; elle ne compte pas dans la place des documents |
+| empreinte | texte(64) | oui | — | empreinte SHA-256 de l'original |
+| chemin | texte(1,255) | oui | — | original gardé octet pour octet dans le stockage objet |
+| chemin_affichage | texte(1,255) | oui | — | copie nettoyée d'une photo ; vide pour un PDF |
+| saisie_par_id | → users | non | — | compte qui l'a saisie |
+| remplacee_le | instant | oui | — | instant où un nouveau récépissé la remplace ; vide : en vigueur |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : DeclarationPrealable · BelongsToSociete
-- État : nouvelle
-- Source : Cahier, section 4.7 et partie 4 du 6 décembre 2026 ; code pénal, art. R. 321-1
-- Rôle : Le récépissé de la déclaration de l'activité à la préfecture ; l'ancienne reste quand une nouvelle la remplace.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société de la ligne |
-| `numero_recepisse` | varchar(50) | non | — | numéro du récépissé |
-| `date_recepisse` | date | non | — |  |
-| `prefecture` | varchar(150) | non | — | préfecture ou sous-préfecture |
-| `remplacee_par` | bigint | oui | — | déclaration qui la remplace |
-| `saisie_par` | bigint | non | — | propriétaire ou administrateur de toute la société |
-| `saisie_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - declarations_prealables_une_en_cours : (societe_id) où remplacee_par IS NULL
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, remplacee_par) → declarations_prealables (societe_id, id)
-  - (societe_id, saisie_par) → users (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `declarations_prealables_sans_suppression_delete`
-  - `declarations_prealables_sans_suppression_truncate`
-  - `declarations_prealables_seule_la_remplacante`
-- declarations_prealables_seule_la_remplacante : seule remplacee_par se pose, une fois ; aucune autre colonne ne change.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'declarations_prealables' where not exists (select 1 from pg_constraint c where c.conrelid = 'declarations_prealables'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from declarations_prealables t join declarations_prealables r on r.id = t.remplacee_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from declarations_prealables t join users r on r.id = t.saisie_par where r.societe_id <> t.societe_id;
-```
+- Unique : `declarations_prealables_une_en_vigueur` : (societe_id) où `remplacee_le IS NULL`
+- Contrôle : `declarations_prealables_fichier_entier` : `num_nonnulls(nom_fichier, format, taille, empreinte, chemin) IN (0, 5) AND CASE WHEN format IS NULL THEN chemin_affichage IS NULL ELSE (format = 'pdf') = (chemin_affichage IS NULL) END`
+- Contrôle : `declarations_prealables_empreinte_forme` : `empreinte IS NULL OR empreinte ~ '^[0-9a-f]{64}$'`
+- Index : (societe_id, created_at DESC, id DESC) — historique des récépissés
+- Figé : toujours : numero_recepisse, date_recepisse, prefecture, saisie_par_id
+- Figé : quand `chemin IS NOT NULL` : nom_fichier, format, taille, empreinte, chemin, chemin_affichage — le fichier se joint une seule fois
+- Figé : quand `remplacee_le IS NOT NULL` : remplacee_le
+- Déclencheur : `declarations_prealables_20_societe_d_occasion` : refuse une déclaration dans une société dont aucun établissement n'a coché « Objets d'occasion », et une date à venir

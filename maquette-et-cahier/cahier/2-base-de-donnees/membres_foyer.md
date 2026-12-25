@@ -1,54 +1,32 @@
-# `membres_foyer`
+# membres_foyer
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M22-01 ; étude de la partie 18 : uuid (C18.6)
+- Niveau : Cabinet
+- Partie : cabinet/foyer-fiscal
+- Reprend : nouvelle
+- Rôle : l'équipe du dossier d'un foyer fiscal : le rôle d'un compte du cabinet, une ligne par période ; un changement clôt la ligne et en ouvre une autre, et l'équipe du dossier de rattachement n'y entre pas.
+- Règles : missions-du-cabinet.md:46, equipe-du-cabinet.md:25-27,72,74, tables-de-la-base-suite.md:16, isolation-et-lectures.md:48, demandes-repetees.md:23
+- Droits : ajouter, modifier (retire_le, retire_par_id, retire_par_nom)
+- Formulaire : role
+- Conservation : dix ans, sans purge, même après la fin du lien ou le retrait du membre ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| foyer_id | → foyers_fiscaux | non | — | foyer fiscal |
+| user_id | → users | non | — | propriétaire ou membre du cabinet |
+| role | liste(signataire, chef_de_mission, collaborateur_comptable, assistant, consultation) | non | — | rôle dans ce foyer, un seul par personne |
+| confie_par_id | → users | non | — | propriétaire qui a donné ce rôle |
+| confie_par_nom | texte(1,255) | non | — | son nom à cet instant |
+| retire_le | instant | oui | — | fin de ce rôle : changement, retrait du foyer, du compte ou de la qualité |
+| retire_par_id | → users | oui | — | propriétaire qui l'a retiré ; vide quand PILIQI le retire avec la qualité |
+| retire_par_nom | texte(1,255) | oui | — | son nom à cet instant |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : MembreFoyer · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M22-01
-- Rôle : Un membre du foyer fiscal.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `foyer_id` | bigint | non | — |  |
-| `nom` | varchar(150) | non | — |  |
-| `prenoms` | varchar(150) | non | — |  |
-| `lien_parente` | varchar(20) | non | — |  |
-| `date_naissance` | date | non | — |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, foyer_id) → foyers_fiscaux (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : aucun
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'membres_foyer' where not exists (select 1 from pg_constraint c where c.conrelid = 'membres_foyer'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from membres_foyer t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from membres_foyer t join foyers_fiscaux r on r.id = t.foyer_id where r.societe_id <> t.societe_id;
-```
+- Unique : `membres_foyer_un_role_par_compte` : (societe_id, foyer_id, user_id) où `retire_le IS NULL`
+- Unique : `membres_foyer_un_signataire` : (societe_id, foyer_id) où `role = 'signataire' AND retire_le IS NULL`
+- Unique : `membres_foyer_un_chef_de_mission` : (societe_id, foyer_id) où `role = 'chef_de_mission' AND retire_le IS NULL`
+- Contrôle : `membres_foyer_retrait_signe` : `(retire_par_id IS NULL) = (retire_par_nom IS NULL) AND (retire_par_id IS NULL OR retire_le IS NOT NULL)`
+- Index : (societe_id, user_id, foyer_id) où `retire_le IS NULL` — foyers que lit un membre
+- Index : (societe_id, foyer_id, id DESC) — équipe d'un foyer et son historique
+- Figé : toujours : foyer_id, user_id, role, confie_par_id, confie_par_nom — un rôle donné ne se réécrit pas
+- Figé : quand `retire_le IS NOT NULL` : toute la ligne — une période finie ne se rouvre pas
+- Déclencheur : `membres_foyer_20_compte_du_cabinet` : refuse un compte qui n'est ni le propriétaire ni un membre du cabinet, ou qui est retiré, et un signataire dont la qualité n'est pas vérifiée et en cours
+- Déclencheur : `membres_foyer_20_dossier_lie` : refuse de donner un rôle autre que la consultation quand le dossier de rattachement est au lien terminé

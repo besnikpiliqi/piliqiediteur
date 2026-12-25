@@ -1,112 +1,74 @@
-# `factures_editeur`
+# factures_editeur
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 24 : les factures et avoirs que l'éditeur adresse à une société, émis le 1er du mois pour le mois écoulé, numérotés dans sa série, leur client figé, leur échéance, leur reste dû et leur transmission par la plateforme de l'éditeur ; gardés dix ans, même après « Effacer maintenant » ; ne se crée qu'avec l'accord de l'éditeur sur Q24.1, Q24.4 et Q24.5, ouvertes (D1, D2, D3, D7, Q24.13 a, M24.41, M24.42 ; `factures_editeur` du plan, corrigée : taux et territoire ligne par ligne, pénalités à trois fois le taux d'intérêt légal)
+- Partie : editeur/abonnements
+- Reprend : nouvelle
+- Rôle : chaque facture et chaque avoir que PILIQI émet à une société : abonnement du mois ou de l'année, hausse en cours d'année, factures au-delà, commissions des paiements en ligne ; une pièce émise ne change plus et se corrige par un avoir.
+- Règles : abonnements.md:42-55, abonnements.md:58-63, abonnements.md:68-70, abonnements.md:91-96, abonnements-formules.md:48-52, commission-paiement-en-ligne.md:23-25, commission-paiement-en-ligne.md:30, commission-paiement-en-ligne.md:36, administration-de-l-editeur.md:97, vitesse-et-tables-de-totaux.md:92, vitesse-et-tables-de-totaux.md:93, tables-de-la-base.md:91-93, conservation-et-effacements.md:48
+- Droits : ajouter, modifier (reste_du, envoyee_le, debits_demandes, debit_refuse_le, pdf_chemin, pdf_empreinte, transmission, reference_plateforme, deposee_le, statut_plateforme, statut_plateforme_le)
+- Lecture : hors établissement
+- Formulaire : aucune
+- Conservation : dix ans après la fin de l'exercice de l'éditeur où elle est émise, même après « Effacer maintenant »
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| abonnement_id | → abonnements | non | — | abonnement qu'elle facture ; pour les commissions, le dernier de la société |
+| sorte | liste(mois, annee, hausse, au_dela, commissions, commissions_complement, avoir, avoir_commissions) | non | — | abonnement du mois, de l'année payée d'avance, hausse en cours d'année, factures au-delà du nombre de l'année, commissions du mois, commissions trouvées après leur facture, avoir, avoir de commissions que l'éditeur a remboursées |
+| facture_corrigee_id | → factures_editeur | oui | — | facture que corrige un avoir |
+| suspension_id | → suspensions_societe | oui | — | suspension sans faute dont un avoir rend les jours payés à l'année |
+| numero | texte(23,30) | non | — | code de la série de la société, tiret, numéro d'au moins six chiffres |
+| emise_le | jour | non | — | jour de l'émission, au calendrier de Paris |
+| du | jour | oui | — | premier jour de la période facturée ; vide pour un avoir, qui a celle de sa facture |
+| au | jour | oui | — | dernier jour de cette période |
+| client_denomination | texte(1,200) | non | — | dénomination de la société à l'émission |
+| client_siren | texte(9,9) | non | — | son SIREN |
+| client_adresse | texte(1,255) | non | — | voie de son siège |
+| client_complement_adresse | texte(1,255) | oui | — | complément de cette adresse |
+| client_code_postal | texte(1,10) | non | — | code postal du siège |
+| client_ville | texte(1,100) | non | — | ville du siège |
+| client_numero_tva | texte(13,13) | oui | — | son numéro de TVA intracommunautaire |
+| total_ht | centimes(-99999999999,99999999999) | non | — | somme des HT de ses lignes, négative pour un avoir |
+| total_tva | centimes(-99999999999,99999999999) | non | — | somme des TVA de ses lignes |
+| total_ttc | calculé centimes : `total_ht + total_tva` | non | — | TTC ; pour les commissions, ce que Stripe a retenu |
+| echeance_le | jour | oui | — | échéance d'une facture, jour du prélèvement ou du débit ; pour les commissions, jour de la dernière retenue ; vide pour un avoir |
+| moyen_paiement_id | → moyens_paiement_abonnement | oui | — | moyen actif à l'émission, imprimé masqué ; vide : la société règle par virement ou par « Régler maintenant » |
+| envoyee_le | instant | oui | — | envoi de l'e-mail qui porte la facture et vaut notification du prélèvement |
+| reste_du | centimes(-99999999999,99999999999) | non | — | reste à payer d'une facture, négatif de l'excédent encore à imputer ou à rembourser quand un paiement confirmé dépasse ce qui restait dû, ou crédit d'un avoir ni imputé ni remboursé ; écrit dans la transaction de chaque mouvement de paiements_factures_editeur |
+| debits_demandes | petit(0,2) | non | 0 | débits demandés au prestataire : un à l'échéance, un second sept jours après pour une carte refusée |
+| debit_refuse_le | instant | oui | — | refus du dernier débit demandé, dit par la notification signée |
+| pdf_chemin | texte(1,255) | oui | — | PDF dans le stockage de l'éditeur, fait à l'émission |
+| pdf_empreinte | texte(64,64) | oui | — | empreinte SHA-256 de ce PDF |
+| transmission | liste(a_deposer, deposee, rejetee, pdf_seul) | non | a_deposer | dépôt sur la plateforme agréée de l'éditeur ; PDF seul pour une société sans établissement dans un territoire de la TVA |
+| reference_plateforme | texte(1,100) | oui | — | référence du dépôt |
+| deposee_le | instant | oui | — | instant du dépôt |
+| statut_plateforme | texte(1,60) | oui | — | dernier statut reçu de la plateforme |
+| statut_plateforme_le | instant | oui | — | instant de ce statut |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : FactureEditeur · BelongsToSociete
-- État : nouvelle
-- Source : `abonnements.md`, « Factures de PILIQI », « Paiement », « Impayé » ; `caisse-et-clotures.md`, « Seules s'effacent » ; `cahier/4`, R400 à R402 et R406 ; étude de la partie 24 (D1, D2, D3, D7, Q24.13 a, M24.41, M24.42)
-- Rôle : Chaque facture et chaque avoir de PILIQI adressés à une société : pièces de l'éditeur, faites une seule fois et jamais recalculées ; la société les lit dans « Factures de PILIQI ».
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : désigne la pièce dans « Factures de PILIQI », son PDF, « Régler maintenant » et chaque notification du prestataire |
-| `societe_id` | bigint | non | — | société destinataire |
-| `nature` | varchar(10) | non | — | facture ou avoir |
-| `facture_corrigee_id` | bigint | oui | — | pour un avoir : la facture qu'il corrige |
-| `numero_dans_la_serie` | integer | non | — | numéro continu dans la série de la société |
-| `numero` | varchar(30) | non | — | numéro imprimé : code de la série, tiret, numéro sur six chiffres au moins (« K7Q2XD9M4PTH8WRC-000012 ») |
-| `mois` | date | non | — | premier jour du mois civil facturé ; pour un avoir, celui de la facture corrigée |
-| `emise_le` | timestamptz | non | — | instant de l'émission |
-| `client_denomination` | varchar(255) | non | — | dénomination de la société, figée à l'émission |
-| `client_siren` | char(9) | non | — | SIREN de la société, figé |
-| `client_adresse` | text | non | — | adresse de facturation (siège), figée |
-| `client_numero_tva` | varchar(20) | oui | — | numéro de TVA intracommunautaire de la société, figé, s'il existe |
-| `total_ht` | bigint | non | — | centimes : somme des lignes, négative pour un avoir |
-| `total_tva` | bigint | non | — | centimes : somme de la TVA des lignes |
-| `total_ttc` | bigint | non | — | centimes : total HT plus TVA |
-| `echeance_le` | date | oui | — | pour une facture : le 15 du mois de l'émission, reporté pour garder quatorze jours calendaires après l'envoi |
-| `moyen_prevu` | varchar(20) | oui | — | pour une facture : prelevement_sepa, carte ou virement, d'après le moyen actif à l'émission |
-| `moyen_paiement_id` | bigint | oui | — | le moyen actif à l'émission, imprimé masqué |
-| `envoyee_le` | timestamptz | oui | — | instant de l'envoi de l'e-mail qui porte la facture et vaut notification préalable |
-| `reste_du` | bigint | non | — | centimes : pour une facture, ce qui reste à payer ; pour un avoir, le crédit non encore imputé ni remboursé ; écrit dans la transaction de chaque paiement, retour, avoir ou imputation, jamais recompté |
-| `pdf_chemin` | varchar(255) | non | — | chemin du PDF dans le stockage de l'éditeur |
-| `pdf_empreinte` | char(64) | non | — | empreinte SHA-256 du PDF |
-| `transmission` | varchar(20) | non | 'a_deposer' | a_deposer, deposee, rejetee ou pdf_seul (société dont aucun établissement n'est dans un territoire de la TVA) |
-| `reference_plateforme` | varchar(100) | oui | — | référence du dépôt sur la plateforme agréée de l'éditeur |
-| `deposee_le` | timestamptz | oui | — | instant du dépôt |
-| `statut_plateforme` | varchar(30) | oui | — | dernier statut du cycle de vie reçu de la plateforme |
-| `statut_plateforme_le` | timestamptz | oui | — | instant de ce statut |
-| `conservee_jusqu_au` | date | non | — | dix ans après la fin de l'exercice de l'éditeur où la pièce est née |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-| `updated_at` | timestamptz | oui | — | instant de la dernière modification |
-
-- Unicités : 
-  - (uuid)
-  - (societe_id, id)
-  - (societe_id, numero_dans_la_serie)
-  - factures_editeur_une_par_mois : (societe_id, mois) où nature = 'facture'
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, facture_corrigee_id) → factures_editeur (societe_id, id)
-  - (societe_id, moyen_paiement_id) → moyens_paiement_abonnement (societe_id, id)
-- Contraintes : 
-  - `factures_editeur_nature_connue` : `nature IN ('facture', 'avoir')`
-  - `factures_editeur_avoir_cite_sa_facture` : `(nature = 'avoir') = (facture_corrigee_id IS NOT NULL)`
-  - `factures_editeur_totaux_justes` : `total_ttc = total_ht + total_tva AND ((nature = 'facture' AND total_ht > 0 AND total_tva >= 0) OR (nature = 'avoir' AND total_ht < 0 AND total_tva <= 0))`
-  - `factures_editeur_reste_du_borne` : `reste_du >= 0 AND reste_du <= abs(total_ttc)`
-  - `factures_editeur_echeance_d_une_facture` : `(nature = 'facture') = (echeance_le IS NOT NULL) AND (nature = 'facture') = (moyen_prevu IS NOT NULL) AND (echeance_le IS NULL OR echeance_le <= (emise_le AT TIME ZONE 'Europe/Paris')::date + 60)`
-  - `factures_editeur_moyen_connu` : `moyen_prevu IS NULL OR moyen_prevu IN ('prelevement_sepa', 'carte', 'virement')`
-  - `factures_editeur_mois_premier_jour` : `extract(day from mois) = 1`
-  - `factures_editeur_numero_lisible` : `numero ~ '^[2-9A-HJ-NP-Z]{16}-[0-9]{6,}$' AND numero_dans_la_serie > 0`
-  - `factures_editeur_siren_lisible` : `client_siren ~ '^[0-9]{9}$'`
-  - `factures_editeur_transmission_connue` : `transmission IN ('a_deposer', 'deposee', 'rejetee', 'pdf_seul') AND (transmission = 'deposee') = (deposee_le IS NOT NULL AND reference_plateforme IS NOT NULL)`
-  - `factures_editeur_empreinte_lisible` : `pdf_empreinte ~ '^[0-9a-f]{64}$'`
-- Déclencheurs : 
-  - `factures_editeur_effacement_apres_expiration_delete`
-  - `factures_editeur_effacement_apres_expiration_truncate`
-  - `factures_editeur_emise_figee`
-  - `factures_editeur_numero_continu`
-  - `factures_editeur_reste_du_par_ses_mouvements`
-  - `factures_editeur_totaux_par_ses_lignes`
-  - `factures_editeur_societe_validee`
-- Ce que font ses déclencheurs : 
-  - `factures_editeur_effacement_apres_expiration_delete` : laisse effacer une pièce dont `conservee_jusqu_au` est passée, avec ses lignes, ses paiements et ses relances, par la fonction unique des effacements, une société à la fois ; refuse toute autre suppression, même après « Effacer maintenant ».
-  - `factures_editeur_effacement_apres_expiration_truncate` : refuse tout `TRUNCATE`.
-  - `factures_editeur_emise_figee` : après l'insertion, refuse toute modification, sauf `reste_du`, `envoyee_le` (posée une fois), les colonnes de la transmission et `updated_at` ; une facture émise ne change jamais, elle se corrige par un avoir.
-  - `factures_editeur_numero_continu` : à l'insertion, verrouille la série de la société, refuse un `numero_dans_la_serie` qui n'est pas son `dernier_numero + 1` ou un `numero` qui n'est pas son code suivi de ce numéro, et écrit le nouveau dernier numéro dans la même transaction.
-  - `factures_editeur_reste_du_par_ses_mouvements` : différé à la fin de la transaction, refuse un `reste_du` qui n'est pas, pour une facture, le total TTC moins ses paiements et ses imputations, plus ses retours, moins les avoirs qui la corrigent, et, pour un avoir, son montant moins ce qui en est imputé ou remboursé.
-  - `factures_editeur_totaux_par_ses_lignes` : différé à la fin de la transaction qui l'émet, refuse une pièce sans ligne ou dont les totaux ne sont pas la somme de ses lignes.
-  - `factures_editeur_societe_validee` : refuse une facture d'une société jamais validée, un avoir dont la facture corrigée n'est pas une facture de la même société, et un avoir qui porterait le reste dû de sa facture sous zéro sans laisser son excédent en crédit.
-- Index : (societe_id, emise_le) pour « Factures de PILIQI », 25 par page ; partiel (societe_id) des seules pièces dont `reste_du` n'est pas nul, pour le reste dû, le bandeau et l'« À faire » ; partiel (echeance_le) des seules factures dont `reste_du` n'est pas nul, pour la tâche quotidienne des relances (`developpement.md`, « Abonnements »).
-- La pièce n'est ni un document de vente de la société ni une pièce de sa caisse : aucune séquence d'un établissement, aucun journal d'un établissement ne la voit ; la société la reçoit aussi dans « À attribuer » par la plateforme et l'importe en charge de « Toute la société » (`facture-electronique.md`).
-- Dans « À attribuer », la facture de PILIQI reçue par la plateforme ne se montre et ne s'importe que par le propriétaire et l'administrateur qui a accès à tous les établissements ; importée en charge de « Toute la société », sa pièce ne se lit que par qui voit tous les établissements, le cabinet lié et l'expert-comptable déclaré compris (`abonnements.md`, « Qui voit quoi »).
-- Les mentions qui ne sont pas des colonnes (identité et numéro de TVA de l'éditeur, catégorie « Prestations de services », pénalités à trois fois le taux d'intérêt légal, indemnité de 40 €, absence d'escompte, RUM et identifiant créancier SEPA) s'impriment au PDF d'après les réglages de l'éditeur en vigueur à l'émission, et le PDF est gardé avec son empreinte.
-- Chaque paiement fait transmettre, par la plateforme de l'éditeur, le statut « Encaissée » de la facture (`paiements_factures_editeur`, `encaissee_transmise_le`) ; le dépôt et chaque statut reçu s'inscrivent au journal des interfaces de la société (interface `pdp_editeur`).
-- Pièces de l'éditeur : elles survivent à « Effacer maintenant » et à l'effacement de la société, qui garde sa ligne et son SIREN ; le client figé suffit au PDF (`caisse-et-clotures.md`, « Seules s'effacent » ; `donnees-personnelles.md`, « Départ »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'factures_editeur' where not exists (select 1 from pg_constraint c where c.conrelid = 'factures_editeur'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Facture corrigée dans la société de la ligne
-select t.id from factures_editeur t join factures_editeur r on r.id = t.facture_corrigee_id where r.societe_id <> t.societe_id or r.nature <> 'facture';
--- Moyen de paiement dans la société de la ligne
-select t.id from factures_editeur t join moyens_paiement_abonnement r on r.id = t.moyen_paiement_id where r.societe_id <> t.societe_id;
--- SIREN figé d'une autre entreprise
-select t.id from factures_editeur t join societes s on s.id = t.societe_id where t.client_siren <> s.siren;
--- Facture d'une société jamais validée
-select t.id from factures_editeur t join societes s on s.id = t.societe_id where s.validee_le is null;
-```
+- Unique : (societe_id, numero)
+- Unique : `factures_editeur_une_par_periode` : (societe_id, sorte, du) où `sorte IN ('mois', 'annee', 'au_dela', 'commissions')`
+- Unique : `factures_editeur_un_avoir_par_suspension` : (societe_id, suspension_id, facture_corrigee_id) où `suspension_id IS NOT NULL`
+- Contrôle : `factures_editeur_avoir_de_sa_facture` : `(facture_corrigee_id IS NOT NULL) = (sorte IN ('avoir', 'avoir_commissions')) AND (suspension_id IS NULL OR sorte = 'avoir')` — un avoir cite sa facture
+- Contrôle : `factures_editeur_periode` : `CASE WHEN sorte IN ('avoir', 'avoir_commissions') THEN num_nonnulls(du, au) = 0 WHEN sorte = 'annee' THEN num_nonnulls(du, au) = 2 AND au - du BETWEEN 364 AND 365 WHEN sorte = 'hausse' THEN num_nonnulls(du, au) = 2 AND au >= du ELSE num_nonnulls(du, au) = 2 AND extract(day FROM du) = 1 AND au = (du + interval '1 month' - interval '1 day')::date END` — un mois civil entier, une année, ou les jours qui en restent
+- Contrôle : `factures_editeur_numero_forme` : `numero ~ '^[2-9A-HJ-NP-Z]{16}-[0-9]{6,}$'`
+- Contrôle : `factures_editeur_siren_forme` : `client_siren ~ '^[0-9]{9}$'`
+- Contrôle : `factures_editeur_signe` : `CASE WHEN sorte IN ('avoir', 'avoir_commissions') THEN total_ht <= 0 AND total_tva <= 0 AND total_ht + total_tva < 0 ELSE total_ht >= 0 AND total_tva >= 0 END` — seul un avoir est négatif
+- Contrôle : `factures_editeur_reste_du_borne` : `reste_du <= abs(total_ht + total_tva) AND (reste_du >= 0 OR sorte IN ('mois', 'annee', 'hausse', 'au_dela')) AND (reste_du = 0 OR sorte NOT IN ('commissions', 'commissions_complement', 'avoir_commissions'))` — les commissions naissent payées, leur avoir déjà remboursé
+- Contrôle : `factures_editeur_echeance` : `CASE WHEN sorte IN ('avoir', 'avoir_commissions') THEN echeance_le IS NULL WHEN sorte IN ('commissions', 'commissions_complement') THEN echeance_le IS NOT NULL AND echeance_le <= emise_le ELSE echeance_le IS NOT NULL AND echeance_le BETWEEN emise_le + 14 AND emise_le + 60 END` — quatorze jours au moins, soixante au plus
+- Contrôle : `factures_editeur_debit` : `(debits_demandes = 0 AND moyen_paiement_id IS NULL OR sorte IN ('mois', 'annee', 'hausse', 'au_dela')) AND (debit_refuse_le IS NULL OR debits_demandes > 0)` — seule une facture d'abonnement se prélève
+- Contrôle : `factures_editeur_pdf_entier` : `(pdf_chemin IS NULL) = (pdf_empreinte IS NULL) AND (pdf_empreinte IS NULL OR pdf_empreinte ~ '^[0-9a-f]{64}$')` — un PDF a son empreinte
+- Contrôle : `factures_editeur_transmission_coherente` : `CASE transmission WHEN 'deposee' THEN num_nonnulls(reference_plateforme, deposee_le) = 2 WHEN 'pdf_seul' THEN num_nonnulls(reference_plateforme, deposee_le, statut_plateforme) = 0 ELSE true END AND (statut_plateforme IS NULL) = (statut_plateforme_le IS NULL)` — un dépôt a sa référence
+- Index : (societe_id, emise_le DESC, id DESC) — « Factures de PILIQI » d'une société, 25 par page
+- Index : (societe_id) où `reste_du > 0` — reste dû, crédit à imputer, bandeau et « À faire »
+- Index : (echeance_le) où `reste_du > 0 AND echeance_le IS NOT NULL` — tâche quotidienne des débits, des relances et de la suspension pour impayé
+- Index : (au) où `sorte = 'annee'` — tâche qui renouvelle une année payée et l'annonce un mois avant
+- Index : (emise_le DESC, id DESC) — « Factures de PILIQI » de l'espace de l'éditeur
+- Index : (id) où `transmission IN ('a_deposer', 'rejetee')` — tâche du dépôt sur la plateforme et pièces rejetées
+- Index : (uuid) — facture que nomme une notification du prestataire, lue par sa fonction avant tout contexte
+- Figé : toujours : abonnement_id, sorte, facture_corrigee_id, suspension_id, numero, emise_le, du, au, client_denomination, client_siren, client_adresse, client_complement_adresse, client_code_postal, client_ville, client_numero_tva, total_ht, total_tva, echeance_le, moyen_paiement_id — une pièce émise ne change plus
+- Figé : quand `envoyee_le IS NOT NULL` : envoyee_le
+- Figé : quand `pdf_empreinte IS NOT NULL` : pdf_chemin, pdf_empreinte — le PDF ne se remplace pas
+- Déclencheur : `factures_editeur_20_numero_de_sa_serie` : refuse un numéro qui n'est pas le code de la série de la société suivi de son dernier numéro
+- Déclencheur : `factures_editeur_20_societe_facturable` : refuse une facture à une société jamais validée, et à un cabinet toute autre pièce que ses commissions et leurs avoirs
+- Déclencheur : `factures_editeur_20_avoir_dans_sa_facture` : refuse un avoir d'un avoir, un avoir de commissions d'une autre facture que celles des commissions et l'inverse, et des avoirs qui dépassent ensemble, à un taux, ce que leur facture porte
+- Déclencheur : `factures_editeur_20_totaux_de_ses_lignes` : différé à la fin de la transaction, refuse une pièce sans ligne, ou dont les totaux ne sont pas la somme de ses lignes
+- Déclencheur : `factures_editeur_20_reste_du_juste` : différé à la fin de la transaction, refuse un reste dû qui n'est pas le total de la facture moins ses paiements et les crédits imputés sur elle, plus ses retours et ce qui est imputé ailleurs ou remboursé de son excédent, et un crédit qui n'est pas le total de l'avoir moins ce qui en est imputé et remboursé

@@ -1,60 +1,33 @@
-# `transmissions_propriete`
+# transmissions_propriete
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
 - Niveau : Société
-- Nom dans le code existant : `transmissions_propriete`
-- Migration existante : `database/migrations/2026_10_02_100020_create_transmissions_propriete_table.php`
-- État : à changer
-- Ce qui change : étude de la partie 23 (C23.2) : le lien porte l'uuid public de sa ligne et un secret ; `jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel ; étude de la partie 25 : `demandee_par` devient facultatif et `recuperation_id` cite le transfert forcé qui l'a créée, l'une des deux exactement (D4, Q25.8, M25.41)
+- Partie : societe/comptes
+- Reprend : `database/migrations/2026_10_02_100020_create_transmissions_propriete_table.php`
+- Rôle : une demande de transmission de la propriété, du propriétaire ou d'un transfert forcé de l'éditeur, et son issue.
+- Règles : tables-de-la-base.md:65, comptes-et-equipe.md:102, comptes-et-equipe.md:104, inscription-et-verification.md:49, comptes-et-equipe.md:106, comptes-et-equipe.md:107, comptes-et-equipe.md:108, connexion-et-securite.md:61, isolation-et-lectures.md:98, emails-audit-fichiers.md:112, administration-de-l-editeur.md:51,52
+- Droits : ajouter, modifier (annulee_le, acceptee_le, jeton_hache)
+- Formulaire : destinataire_id, adresse
+- Conservation : sans effacement ; l'empreinte du lien se vide trente jours après son usage, son annulation ou sa fin
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| demandee_par_id | → users | oui | — | propriétaire qui transmet ; vide pour un transfert forcé |
+| recuperation_id | → recuperations_propriete | oui | — | transfert forcé décidé par l'éditeur, qui a créé cette transmission |
+| destinataire_id | → users | non | — | compte qui devient propriétaire en acceptant |
+| adresse | texte(3,255) | non | — | adresse où part le lien, qui devient l'adresse de connexion du nouveau propriétaire |
+| jeton_hache | texte(64,64) | oui | — | secret : empreinte SHA-256 du lien, comparée en temps constant, sans unicité |
+| expire_le | instant | non | — | fin du lien : 24 heures après son envoi, sept jours pour le compte nouveau d'un transfert forcé |
+| annulee_le | instant | oui | — | annulation par le propriétaire, par une nouvelle demande ou par la clôture de l'inscription |
+| acceptee_le | instant | oui | — | acceptation : la propriété passe à cet instant |
 
-- Ancien nom : `transmissions_propriete`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : TransmissionPropriete · BelongsToSociete
-- État : à changer : uuid public du lien, empreinte sans unicité (C23.2) ; demandée par le propriétaire ou née d'un transfert forcé (étude de la partie 25)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : uuid public que porte le lien de la transmission (`<uuid>.<secret>`) ; désigne la ligne |
-| `societe_id` | bigint | non | — |  |
-| `demandee_par` | bigint | oui | — | propriétaire qui la demande ; vide pour une transmission née d'un transfert forcé |
-| `recuperation_id` | bigint | oui | — | transfert forcé qui l'a créée, décidé par deux opérateurs de l'éditeur |
-| `destinataire_id` | bigint | non | — |  |
-| `adresse` | varchar(255) | non | — |  |
-| `jeton_hache` | char(64) | non | — | secret : SHA-256 du secret du lien, en hexadécimal, comparée en temps constant ; sans unicité (C23.2) |
-| `expire_le` | timestamptz | non | — |  |
-| `annulee_le` | timestamptz | oui | — |  |
-| `acceptee_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, demandee_par) → users (societe_id, id)
-  - (societe_id, destinataire_id) → users (societe_id, id)
-  - (societe_id, recuperation_id) → recuperations_propriete (societe_id, id)
-- Contraintes : 
-  - `transmissions_propriete_une_origine` : `(demandee_par IS NULL) <> (recuperation_id IS NULL)`
-- Déclencheurs : aucun
-
-- Aucune unicité sur `jeton_hache` (C23.2 de l'étude de la partie 23, comme C22.2) : l'uuid public, tiré au hasard, désigne la ligne comme tout uuid (RG-BD-06) ; le secret se compare à son empreinte en temps constant ; un lien inconnu, faux, expiré ou d'une autre société reçoit la même réponse.
-- Étude de la partie 25 : une transmission née d'un transfert forcé s'accepte comme les autres, par le compte qu'elle vise, avec son propre mot de passe, différent de son identifiant, sa double authentification en service et son adresse contrôlée par le message unique de `comptes-et-equipe.md` ; l'ancien propriétaire devient administrateur.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'transmissions_propriete' where not exists (select 1 from pg_constraint c where c.conrelid = 'transmissions_propriete'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from transmissions_propriete t join users r on r.id = t.demandee_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from transmissions_propriete t join users r on r.id = t.destinataire_id where r.societe_id <> t.societe_id;
--- Transfert forcé dans la société de la ligne
-select t.id from transmissions_propriete t join recuperations_propriete r on r.id = t.recuperation_id where r.societe_id <> t.societe_id;
-```
+- Unique : `transmissions_propriete_une_en_cours` : (societe_id) où `annulee_le IS NULL AND acceptee_le IS NULL`
+- Contrôle : `transmissions_propriete_une_origine` : `num_nonnulls(demandee_par_id, recuperation_id) = 1` — le propriétaire, ou l'éditeur
+- Contrôle : `transmissions_propriete_une_issue` : `num_nonnulls(annulee_le, acceptee_le) <= 1` — annulée ou acceptée
+- Contrôle : `transmissions_propriete_acceptee_a_temps` : `acceptee_le IS NULL OR acceptee_le <= expire_le` — un lien fini ne sert plus
+- Contrôle : `transmissions_propriete_vers_un_autre` : `demandee_par_id IS NULL OR demandee_par_id <> destinataire_id` — jamais à soi-même
+- Contrôle : `transmissions_propriete_adresse_en_minuscules` : `adresse = lower(adresse) AND adresse !~ '\s'` — comme toute adresse
+- Index : (uuid) — transmission désignée par son lien, lue par sa fonction avant tout contexte
+- Index : (societe_id, expire_le) où `jeton_hache IS NOT NULL` — tâche qui vide les empreintes trente jours après leur terme
+- Figé : toujours : demandee_par_id, recuperation_id, destinataire_id, adresse, expire_le — une demande ne se réécrit pas
+- Figé : quand `annulee_le IS NOT NULL OR acceptee_le IS NOT NULL` : annulee_le, acceptee_le — une issue est définitive
+- Déclencheur : `transmissions_propriete_20_destinataire` : refuse un destinataire qui n'est pas un administrateur actif de la société, compte nouveau d'un transfert forcé compris, ou, dans un cabinet, un membre actif, et toute demande d'une inscription close

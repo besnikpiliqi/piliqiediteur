@@ -1,51 +1,29 @@
-# `sirets_etablissements`
+# sirets_etablissements
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
-- Niveau : Société
-- Nom dans le code existant : `sirets_magasins`
-- Migration existante : `database/migrations/2026_10_02_100003_create_sirets_magasins_table.php`
-- État : existe
-- Ce qui change : Renommage seul.
+- Niveau : Société et établissement
+- Partie : societe/etablissements
+- Reprend : `database/migrations/2026_10_02_100003_create_sirets_magasins_table.php` (`sirets_magasins`)
+- Rôle : chaque SIRET réservé par un établissement d'une société validée, l'actuel et ceux d'avant un déménagement.
+- Règles : tables-de-la-base.md:59, societe-et-etablissements.md:28, societe-et-etablissements.md:105, inscription-et-verification.md:57, inscription-et-verification.md:60, isolation-et-lectures.md:91, administration-de-l-editeur.md:87
+- Droits : ajouter, modifier (remplace_le, libere_le, motif_liberation)
+- Formulaire : aucune
+- Conservation : jamais supprimée
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| siret | texte(14,14) | non | — | SIRET réservé, unique dans tout le logiciel tant qu'il n'est pas libéré |
+| reserve_le | instant | non | — | validation de la société, création de l'établissement ou déménagement |
+| remplace_le | instant | oui | — | déménagement qui a donné un autre SIRET à l'établissement ; celui-ci reste réservé |
+| libere_le | instant | oui | — | libération par l'éditeur, ou à la révocation ou à l'effacement de la société |
+| motif_liberation | liste(saisi_par_erreur, usurpe, territoire_mal_lu, societe_revoquee, societe_effacee) | oui | — | raison de la libération |
 
-- Ancien nom : `sirets_magasins`
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : SiretEtablissement, sans scope (lu par la vérification des SIRET)
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — |  |
-| `etablissement_id` | bigint | non | — |  |
-| `siret` | varchar(14) | non | — |  |
-| `reserve_le` | timestamptz | non | — |  |
-| `retire_le` | timestamptz | oui | — |  |
-| `libere_le` | timestamptz | oui | — |  |
-| `motif_liberation` | varchar(200) | oui | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - sirets_etablissements_siret_reserve : (siret) où libere_le IS NULL
-  - sirets_etablissements_un_actuel : (etablissement_id) où retire_le IS NULL AND libere_le IS NULL
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `sirets_etablissements_sans_suppression_delete`
-  - `sirets_etablissements_sans_suppression_truncate`
-- sirets_etablissements_siret_reserve est l'unicité « SIRET réservé » de la liste fermée.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'sirets_etablissements' where not exists (select 1 from pg_constraint c where c.conrelid = 'sirets_etablissements'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Établissement dans la société de la ligne
-select t.id from sirets_etablissements t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : `sirets_etablissements_siret_reserve` : (siret) où `libere_le IS NULL`
+- Unique : `sirets_etablissements_un_actuel` : (societe_id, etablissement_id) où `remplace_le IS NULL AND libere_le IS NULL`
+- Contrôle : `sirets_etablissements_d_un_etablissement` : `etablissement_id IS NOT NULL` — un SIRET a toujours son établissement
+- Contrôle : `sirets_etablissements_siret_forme` : `siret ~ '^[0-9]{14}$'` — quatorze chiffres
+- Contrôle : `sirets_etablissements_dans_l_ordre` : `(remplace_le IS NULL OR remplace_le >= reserve_le) AND (libere_le IS NULL OR libere_le >= reserve_le)` — rien ne précède la réservation
+- Contrôle : `sirets_etablissements_liberation_motivee` : `(libere_le IS NULL) = (motif_liberation IS NULL)` — une libération a sa raison
+- Figé : toujours : siret, reserve_le — un SIRET réservé ne se réécrit pas
+- Figé : quand `remplace_le IS NOT NULL` : remplace_le — un remplacement ne se reprend pas
+- Figé : quand `libere_le IS NOT NULL` : toute la ligne — une libération est définitive
+- Déclencheur : `sirets_etablissements_20_siret_actuel` : refuse, à l'ajout, un SIRET autre que celui que porte l'établissement

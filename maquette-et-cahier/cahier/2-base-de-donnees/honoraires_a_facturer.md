@@ -1,97 +1,49 @@
-# `honoraires_a_facturer`
+# honoraires_a_facturer
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : TA, partie 7.3 ; EF-M17-05 ; étude de la partie 17 : « Honoraires à facturer », table du cabinet et non du lien (D5, Q17.6, option recommandée, C17.9)
+- Niveau : Cabinet
+- Partie : cabinet/honoraires-a-facturer
+- Reprend : nouvelle
+- Rôle : une ligne d'« Honoraires à facturer » : ce qu'une lettre signée des deux côtés permet de facturer pour une période, ou ce qu'« Ajouter des honoraires » y met ; la facture ou le reçu d'acompte qui la reprend la vise.
+- Règles : production-comptable-du-cabinet.md:28,29,41,42, equipe-du-cabinet.md:43,46,68,72,77, cabinets-suite.md:20, demandes-repetees.md:26, vitesse-et-tables-de-totaux.md:42, isolation-et-lectures.md:49, tables-de-la-base.md:47,53, tables-de-la-base-suite.md:16
+- Droits : ajouter, modifier (etat, motif, minutes, montant_ht)
+- Formulaire : mission_id, nature, periode_du, periode_au, objet, montant_ht, piece_dossier_id, motif
+- Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| dossier_id | → dossiers_cabinet | non | — | dossier |
+| lettre_mission_id | → lettres_mission | non | — | lettre signée des deux côtés qui la fonde |
+| mission_id | → missions_dossier | oui | — | mission de cette lettre ; vide : toutes ses missions |
+| nature | liste(forfait, provision, temps, travail_en_plus, resultat) | non | — | nature de l'honoraire, dite par la ligne de la facture |
+| periode_du | jour | non | — | premier jour de la période facturée ; date d'une provision ou d'un travail |
+| periode_au | jour | non | — | dernier jour |
+| objet | texte(1,500) | oui | — | travail en plus, ou résultat obtenu |
+| taux_horaire | centimes(1,99999999) | oui | — | temps passé : taux de la lettre |
+| minutes | entier(1,10000000) | oui | — | temps passé : minutes confirmées, lues dans les saisies de la période ; vide « À préciser » |
+| montant_ht | centimes(1,99999999999) | oui | — | montant hors taxe ; vide « À préciser » |
+| etat | liste(a_emettre, a_preciser, mise_de_cote, emise, close) | non | a_emettre | à émettre, « À préciser » pour un temps passé, « Mises de côté », émise, ou « Close » à la fin du lien |
+| motif | texte(1,500) | oui | — | motif de « Mettre de côté » |
+| piece_dossier_id | → pieces_dossier | oui | — | accord écrit du client, avec sa date, pour un travail en plus ou un résultat |
+| ajoutee_par_id | → users | oui | — | qui l'a saisie par « Ajouter des honoraires » ; vide : proposée par PILIQI |
+| ajoutee_par_nom | texte(1,255) | oui | — | son nom à cet instant |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : HonoraireAFacturer · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : TA, partie 7.3 ; EF-M17-05 ; étude de la partie 17 (D5, Q17.6, C17.9) ; `production-comptable-du-cabinet.md`, « Honoraires du cabinet »
-- Rôle : Une ligne d'honoraires que PILIQI propose depuis une lettre de mission signée (forfait d'une période, temps passé d'une mission au temps, honoraires complémentaires saisis), qu'un compte autorisé à vendre émet en facture dans l'établissement de facturation du dossier, ou met de côté ; rien ne s'émet seul.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `lettre_mission_id` | bigint | non | — | lettre de mission signée qui la fonde |
-| `mission_id` | bigint | oui | — | mission de la lettre |
-| `honoraire_id` | bigint | oui | — | honoraires convenus de la mission |
-| `etablissement_id` | bigint | non | — | établissement de facturation du dossier au moment de la proposition |
-| `nature` | varchar(15) | non | — | forfait, abonnement, temps ou complementaire |
-| `periode_du` | date | non | — |  |
-| `periode_au` | date | non | — |  |
-| `libelle` | varchar(255) | non | — | libellé proposé pour la ligne de la facture |
-| `minutes` | integer | oui | — | temps valorisé, pour une ligne au temps |
-| `montant_ht` | bigint | non | — | centimes |
-| `etat` | varchar(12) | non | a_emettre | a_emettre, emise ou mise_de_cote |
-| `facture_id` | bigint | oui | — | facture émise dans l'établissement de facturation |
-| `emise_le` | timestamptz | oui | — |  |
-| `motif` | varchar(255) | oui | — | motif de la mise de côté |
-| `traitee_par` | bigint | oui | — | compte qui émet ou met de côté |
-| `traitee_par_nom` | varchar(255) | oui | — | nom du compte, figé |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-  - honoraires_a_facturer_une_par_periode : (societe_id, lettre_mission_id, mission_id, nature, periode_du) où nature <> 'complementaire'
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, lettre_mission_id) → lettres_mission (societe_id, id)
-  - (societe_id, mission_id) → missions_dossier (societe_id, id)
-  - (societe_id, honoraire_id) → honoraires_dossier (societe_id, id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (etablissement_id, facture_id) → factures (etablissement_id, id)
-  - (societe_id, traitee_par) → users (societe_id, id)
-- Contraintes : 
-  - `honoraires_a_facturer_nature_connue` : `nature IN ('forfait', 'abonnement', 'temps', 'complementaire')`
-  - `honoraires_a_facturer_etat_connu` : `etat IN ('a_emettre', 'emise', 'mise_de_cote')`
-  - `honoraires_a_facturer_dans_l_ordre` : `periode_du <= periode_au`
-  - `honoraires_a_facturer_montant_positif` : `montant_ht > 0`
-  - `honoraires_a_facturer_temps_compte` : `(nature = 'temps') = (minutes IS NOT NULL AND minutes > 0)`
-  - `honoraires_a_facturer_emise_liee` : `(etat = 'emise') = (facture_id IS NOT NULL AND emise_le IS NOT NULL)`
-  - `honoraires_a_facturer_mise_de_cote_motivee` : `(etat = 'mise_de_cote') = (motif IS NOT NULL)`
-  - `honoraires_a_facturer_traitee_entiere` : `(etat = 'a_emettre') = (traitee_par IS NULL) AND (traitee_par IS NULL) = (traitee_par_nom IS NULL)`
-- Déclencheurs : 
-  - `honoraires_a_facturer_d_une_lettre_signee`
-  - `honoraires_a_facturer_traitee_figee`
-  - `honoraires_a_facturer_sans_suppression_delete`
-  - `honoraires_a_facturer_sans_suppression_truncate`
-- honoraires_a_facturer_d_une_lettre_signee : refuse une ligne dont la lettre de mission n'est pas signée des deux côtés (dans PILIQI, ou par le client hors de PILIQI), ou n'est pas du même dossier.
-- honoraires_a_facturer_traitee_figee : une ligne émise ou mise de côté ne change plus ; la facture émise est une facture ordinaire de l'établissement, sous le jeton de son émission.
-- L'unicité honoraires_a_facturer_une_par_periode tient une mission vide pour une même valeur (NULLS NOT DISTINCT) : une ligne par lettre, mission, nature et période.
-- Index partiel (societe_id, dossier_id, periode_du) où etat = 'a_emettre', pour la file des lignes à émettre (`developpement.md`, « Vitesse »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'honoraires_a_facturer' where not exists (select 1 from pg_constraint c where c.conrelid = 'honoraires_a_facturer'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join lettres_mission r on r.id = t.lettre_mission_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join missions_dossier r on r.id = t.mission_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join honoraires_dossier r on r.id = t.honoraire_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from honoraires_a_facturer t join factures r on r.id = t.facture_id where r.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from honoraires_a_facturer t join users r on r.id = t.traitee_par where r.societe_id <> t.societe_id;
-```
+- Unique : `honoraires_a_facturer_une_par_periode` : (societe_id, lettre_mission_id, mission_id, nature, periode_du) nuls égaux où `nature IN ('forfait', 'provision', 'temps')`
+- Clé : (societe_id, dossier_id, lettre_mission_id) → lettres_mission (societe_id, dossier_id, id)
+- Clé : (societe_id, dossier_id, lettre_mission_id, mission_id) → missions_dossier (societe_id, dossier_id, lettre_mission_id, id)
+- Clé : (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id)
+- Contrôle : `honoraires_a_facturer_periode` : `periode_du <= periode_au`
+- Contrôle : `honoraires_a_facturer_temps_au_taux` : `CASE WHEN nature = 'temps' THEN taux_horaire IS NOT NULL AND num_nonnulls(minutes, montant_ht) IN (0, 2) AND (minutes IS NULL OR montant_ht = (minutes::bigint * taux_horaire + 30) / 60) ELSE num_nonnulls(taux_horaire, minutes) = 0 AND montant_ht IS NOT NULL END` — heures × taux, arrondi une fois au centime, un demi-centime au supérieur
+- Contrôle : `honoraires_a_facturer_montant_de_l_etat` : `(etat <> 'a_preciser' OR (nature = 'temps' AND montant_ht IS NULL)) AND (etat NOT IN ('a_emettre', 'emise') OR montant_ht IS NOT NULL)` — seul un temps passé se précise
+- Contrôle : `honoraires_a_facturer_motif` : `CASE etat WHEN 'mise_de_cote' THEN motif IS NOT NULL WHEN 'close' THEN true ELSE motif IS NULL END`
+- Contrôle : `honoraires_a_facturer_accord_ecrit` : `num_nonnulls(objet, piece_dossier_id, ajoutee_par_id, ajoutee_par_nom) = CASE WHEN nature IN ('travail_en_plus', 'resultat') THEN 4 ELSE 0 END` — ce qui se saisit a son objet, son accord écrit et son auteur
+- Contrôle : `honoraires_a_facturer_resultat_d_une_mission` : `nature <> 'resultat' OR mission_id IS NOT NULL`
+- Index : (societe_id, dossier_id, periode_du, id) où `etat IN ('a_emettre', 'a_preciser')` — lignes à émettre d'un dossier
+- Index : (societe_id, etat, periode_du, id) où `etat IN ('a_emettre', 'a_preciser', 'mise_de_cote')` — « Honoraires à facturer », ses onglets et leur nombre
+- Figé : toujours : dossier_id, lettre_mission_id, mission_id, nature, periode_du, periode_au, objet, taux_horaire, piece_dossier_id, ajoutee_par_id, ajoutee_par_nom
+- Figé : quand `nature <> 'temps'` : montant_ht
+- Figé : quand `etat IN ('emise', 'close')` : toute la ligne
+- Déclencheur : `honoraires_a_facturer_20_de_la_lettre` : refuse une lettre qui n'est pas signée des deux côtés, un forfait, une provision, un temps ou un résultat que la lettre ne prévoit pas, un montant, un taux ou une période qui n'est pas le sien, une période qui commence à la prise d'effet de la lettre suivante signée des deux côtés ou après, et une pièce qui n'est pas un accord d'honoraires
+- Déclencheur : `honoraires_a_facturer_20_resultat_permis` : refuse un honoraire lié à un résultat sur une mission autre que juridique ou de conseil
+- Déclencheur : `honoraires_a_facturer_20_auteur_permis` : refuse une saisie d'un autre que le propriétaire du cabinet, le signataire ou le chef de mission du dossier
+- Déclencheur : `honoraires_a_facturer_20_etats_dans_l_ordre` : refuse « Émise » sans la facture ou le reçu d'acompte émis qui la reprend dans la même transaction, « Close » hors de la fin du lien, et des minutes qui ne sont pas la somme des temps de la période à l'émission, que la même transaction y rattache
+- Déclencheur : `honoraires_a_facturer_20_dossier_lie` : au lien terminé, refuse toute écriture autre que le passage « Close »

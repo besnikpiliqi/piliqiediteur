@@ -1,74 +1,29 @@
-# `lettrages`
+# lettrages
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M06-01 à EF-M06-06 ; EF-M06-10 ; RG-M06-02 ; étude de la partie 16 : clé au dossier (M16.44), uuid (M16.45), ajout seul, délettrage en ligne nouvelle, lettrage de PILIQI (D3)
+- Niveau : Société
+- Partie : societe/lettrage
+- Reprend : nouvelle
+- Rôle : un lettrage de lignes d'un même compte et d'un même compte auxiliaire, ou le délettrage qui l'annule.
+- Règles : comptabilite-cloture-banque-et-tresorerie.md:43-45, demandes-repetees.md:20, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
+- Droits : ajout seul
+- Formulaire : aucune
+- Conservation : dix ans depuis la clôture de l'exercice, sans effacement
+- Lecture : comptable
+- Auteurs : auteur facultatif
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nature | liste(total, partiel, annulation) | non | — | total : chaque ligne est soldée ; partiel : une ligne garde un restant ; annulation : délettrage |
+| compte_id | → comptes | non | — | compte |
+| tiers_id | → tiers | oui | — | compte auxiliaire |
+| code | texte(1,6) | oui | — | `EcritureLet`, en majuscules pour un lettrage total, en minuscules pour un partiel, jamais repris dans le même compte auxiliaire ; vide pour une annulation |
+| annule_lettrage_id | → lettrages | oui | — | lettrage que l'annulation défait |
+| auteur_nom | texte(1,500) | non | — | nom de qui lettre ou délettre, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » ; « PILIQI » pour un lettrage qui se fait de lui-même |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : Lettrage · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M06-01 à EF-M06-06 ; EF-M06-10 ; RG-M06-02 ; étude de la partie 16 (M16.44, M16.45)
-- Rôle : Un lettrage d'un compte, ou le délettrage qui l'annule, en ajout seul.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique ; désigne le lettrage dans les écrans |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `compte_id` | bigint | non | — |  |
-| `tiers_id` | bigint | oui | — | compte auxiliaire de toutes les lignes lettrées |
-| `code` | varchar(4) | non | — | A, B, puis AA ; minuscules pour un lettrage partiel |
-| `partiel` | boolean | non | false |  |
-| `nature` | varchar(10) | non | lettrage | lettrage ou delettrage |
-| `annule_lettrage_id` | bigint | oui | — | délettrage : le lettrage qu'il annule |
-| `lettre_le` | timestamptz | non | — | instant du lettrage ou du délettrage, `DateLet` du FEC |
-| `lettre_par` | bigint | oui | — | compte auteur ; vide pour un lettrage de PILIQI |
-| `lettre_par_nom` | varchar(255) | non | — | nom du compte, figé, ou « PILIQI » |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (societe_id, dossier_id, id)
-  - (uuid)
-  - lettrages_un_delettrage : (annule_lettrage_id) où annule_lettrage_id IS NOT NULL
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, lettre_par) → users (societe_id, id)
-  - (societe_id, dossier_id, annule_lettrage_id) → lettrages (societe_id, dossier_id, id)
-  - (societe_id, dossier_id, compte_id) → comptes_dossier (societe_id, dossier_id, id)
-  - (societe_id, dossier_id, tiers_id) → tiers_dossier (societe_id, dossier_id, id)
-- Contraintes : 
-  - `lettrages_nature_connue` : `nature IN ('lettrage', 'delettrage')`
-  - `lettrages_delettrage_vise` : `(nature = 'delettrage') = (annule_lettrage_id IS NOT NULL)`
-- Déclencheurs : 
-  - `lettrages_ajout_seul_update`
-  - `lettrages_ajout_seul_delete`
-  - `lettrages_ajout_seul_truncate`
-  - `lettrages_code_libre` : un code ne resert qu'après le délettrage du lettrage qui le portait
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lettrages' where not exists (select 1 from pg_constraint c where c.conrelid = 'lettrages'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from lettrages t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from lettrages t join users r on r.id = t.lettre_par where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from lettrages t join lettrages r on r.id = t.annule_lettrage_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from lettrages t join comptes_dossier r on r.id = t.compte_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Référence entre lignes
-select t.id from lettrages t join tiers_dossier r on r.id = t.tiers_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
-```
+- Unique : `lettrages_un_code` : (societe_id, compte_id, tiers_id, code) nuls égaux où `code IS NOT NULL`
+- Unique : (societe_id, annule_lettrage_id)
+- Contrôle : `lettrages_code_de_sa_nature` : `CASE nature WHEN 'total' THEN code IS NOT NULL AND code ~ '^[A-Z]+$' WHEN 'partiel' THEN code IS NOT NULL AND code ~ '^[a-z]+$' ELSE code IS NULL END`
+- Contrôle : `lettrages_annulation_liee` : `(nature = 'annulation') = (annule_lettrage_id IS NOT NULL)`
+- Index : (societe_id, compte_id, tiers_id, id DESC) — lignes lettrées d'un compte, page « Lettrage »
+- Déclencheur : `lettrages_20_annulation_conforme` : refuse d'annuler une annulation, et une annulation d'un autre compte que son lettrage
+- Déclencheur : `lettrages_90_equilibre` : à la fin de la transaction, refuse un lettrage de moins de deux lignes, dont la somme n'est pas nulle, total quand une de ses lignes garde un restant, ou partiel quand aucune n'en garde

@@ -1,90 +1,47 @@
-# `estimations_is`
+# estimations_is
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : l'estimation de l'impôt sur les sociétés et de ses acomptes, travail du cabinet, remise en copie (D5, Q18.6, option recommandée ; C18.6)
+- Niveau : Société
+- Partie : societe/impots-et-taxes
+- Reprend : nouvelle
+- Rôle : l'estimation de l'impôt sur les sociétés et de ses acomptes que le comptable de la société prépare et enregistre pour un exercice.
+- Règles : missions-du-cabinet.md:43-45,48, comptabilite-cloture-banque-et-tresorerie.md:51,53, demandes-repetees.md:27, vitesse-et-tables-de-totaux.md:76, tables-de-la-base-suite.md:27
+- Droits : ajouter, modifier (resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot, acomptes_verses, solde_le, proposition, dernier_acompte_limite, etat, enregistree_le, etablie_par_nom, lien_id, cabinet_id, etablie_par_id, etablie_par_cabinet_id)
+- Formulaire : exercice_id, resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, acomptes_verses
+- Conservation : dix ans, sans effacement
+- Lecture : comptable
+- Auteurs : etablie_par
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| exercice_id | → exercices | non | — | exercice estimé |
+| remplace_id | → estimations_is | oui | — | estimation enregistrée que celle-ci remplace, qui reste lisible |
+| resultat | centimes(-999999999999,999999999999) | non | — | résultat comptable, lu dans la comptabilité ou saisi |
+| resultat_saisi | booléen | non | false | résultat saisi, la comptabilité n'étant pas tenue dans PILIQI |
+| reintegrations | centimes(0,999999999999) | non | 0 | réintégrations saisies |
+| deductions | centimes(0,999999999999) | non | 0 | déductions saisies |
+| taux_reduit_ca | booléen | non | false | case cochée : chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros, celui du groupe pour une société détenue par une société |
+| taux_reduit_capital_libere | booléen | non | false | case cochée : capital entièrement libéré |
+| taux_reduit_detention | booléen | non | false | case cochée : capital détenu de manière continue pour 75 % au moins par des personnes physiques ou une société qui remplit les mêmes conditions |
+| ca_250_millions_au_moins | booléen | non | false | chiffre d'affaires d'au moins 250 millions d'euros |
+| impot | centimes(0,999999999999) | non | — | impôt estimé, aux taux de la table datée de l'exercice, le taux réduit seulement avec ses trois cases |
+| acomptes_verses | centimes(0,999999999999) | non | 0 | acomptes versés, lus dans la comptabilité ou notés |
+| solde | calculé centimes : `impot - acomptes_verses` | oui | — | solde estimé |
+| solde_le | jour | non | — | date du solde, lue au calendrier fiscal |
+| proposition | liste(aucune, dispense, limitation) | non | aucune | ne pas verser les acomptes suivants, ou limiter le dernier |
+| dernier_acompte_limite | centimes(0,999999999999) | oui | — | montant auquel se limite le dernier acompte, case « minoration » du relevé cochée |
+| etat | liste(brouillon, enregistree) | non | brouillon | enregistrée, elle se montre à la société et ne change plus |
+| enregistree_le | instant | oui | — | enregistrement |
+| etablie_par_nom | texte(1,500) | non | — | nom de qui l'a préparée, puis de qui l'a enregistrée, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : EstimationIs · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D5, Q18.6, C18.6) ; `missions-du-cabinet.md`, « Impôt sur les sociétés » ; BOI-IS-DECLA-20-10, § 400 à 450
-- Rôle : Une estimation de l'impôt sur les sociétés d'un exercice d'un dossier et de ses acomptes, préparée par le collaborateur comptable ou le chef de mission ; une estimation remise ne change plus, une nouvelle la remplace.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `exercice` | date | non | — | date de clôture de l'exercice estimé |
-| `resultat` | bigint | non | — | centimes : résultat comptable, lu dans les soldes ou saisi |
-| `resultat_saisi` | boolean | non | false | résultat saisi, la comptabilité n'étant pas tenue dans PILIQI |
-| `reintegrations` | bigint | non | 0 | centimes |
-| `deductions` | bigint | non | 0 | centimes |
-| `taux_reduit_ca` | boolean | non | false | case cochée : chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros |
-| `taux_reduit_capital_libere` | boolean | non | false | case cochée : capital entièrement libéré |
-| `taux_reduit_detention` | boolean | non | false | case cochée : capital détenu de manière continue pour 75 % au moins par des personnes physiques ou une société qui remplit les mêmes conditions |
-| `ca_250_millions_au_moins` | boolean | non | false | chiffre d'affaires d'au moins 250 millions d'euros : aucune proposition sur les acomptes |
-| `impot` | bigint | non | — | centimes : impôt estimé, aux taux de la table datée de l'exercice |
-| `acomptes_verses` | bigint | non | 0 | centimes : lus dans la comptabilité ou notés |
-| `solde` | bigint | non | — | centimes : impôt estimé moins acomptes versés |
-| `solde_le` | date | non | — | date du solde |
-| `proposition` | varchar(12) | non | 'aucune' | aucune, dispense ou limitation |
-| `dernier_acompte_limite` | bigint | oui | — | centimes : pour une limitation, impôt estimé moins acomptes versés, la case « minoration » du relevé d'acompte cochée |
-| `etat` | varchar(12) | non | brouillon | brouillon, enregistree ou remise |
-| `remplace_id` | bigint | oui | — | estimation remise que celle-ci remplace, qui reste lisible |
-| `chemin` | varchar(255) | oui | — | PDF remis |
-| `empreinte` | char(64) | oui | — |  |
-| `prepare_par` | bigint | non | — | collaborateur comptable ou chef de mission |
-| `prepare_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `remis_par` | bigint | oui | — | chef de mission ou signataire |
-| `remis_par_nom` | varchar(255) | oui | — | nom du compte, figé |
-| `remise_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, remplace_id) → estimations_is (societe_id, id)
-  - (societe_id, prepare_par) → users (societe_id, id)
-  - (societe_id, remis_par) → users (societe_id, id)
-- Contraintes : 
-  - `estimations_is_proposition_connue` : `proposition IN ('aucune', 'dispense', 'limitation') AND (proposition = 'limitation') = (dernier_acompte_limite IS NOT NULL)`
-  - `estimations_is_jamais_au_dela_de_250_millions` : `proposition = 'aucune' OR NOT ca_250_millions_au_moins`
-  - `estimations_is_etat_connu` : `etat IN ('brouillon', 'enregistree', 'remise')`
-  - `estimations_is_remise_entiere` : `(etat = 'remise') = (remis_par IS NOT NULL AND remis_par_nom IS NOT NULL AND remise_le IS NOT NULL AND chemin IS NOT NULL AND empreinte IS NOT NULL)`
-- Déclencheurs : 
-  - `estimations_is_figee_a_la_remise`
-  - `estimations_is_sans_suppression_delete`
-  - `estimations_is_sans_suppression_truncate`
-- Ce que font ses déclencheurs :
-  - `estimations_is_figee_a_la_remise` : une estimation remise ne change plus ; une estimation qui en remplace une autre la cite, et celle-ci doit être remise.
-- Index : (societe_id, dossier_id, exercice) (`developpement.md`, « Paie et vie sociale de la société »).
-- « Remettre au client » copie l'estimation dans `estimations_is_societe` et son PDF dans `documents_remis`, depuis le contexte de la société cliente, par une tâche de PILIQI (`isolation-cabinets.md`).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'estimations_is' where not exists (select 1 from pg_constraint c where c.conrelid = 'estimations_is'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from estimations_is t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from estimations_is t join estimations_is r on r.id = t.remplace_id where r.societe_id <> t.societe_id or r.dossier_id <> t.dossier_id;
--- Compte cité
-select t.id from estimations_is t join users r on r.id = t.prepare_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from estimations_is t join users r on r.id = t.remis_par where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, remplace_id)
+- Unique : `estimations_is_un_brouillon_par_exercice` : (societe_id, exercice_id) où `etat = 'brouillon'`
+- Unique : `estimations_is_une_premiere_par_exercice` : (societe_id, exercice_id) où `remplace_id IS NULL`
+- Clé : (societe_id, remplace_id, exercice_id) → estimations_is (societe_id, id, exercice_id)
+- Contrôle : `estimations_is_enregistrement_date` : `(etat = 'enregistree') = (enregistree_le IS NOT NULL)`
+- Contrôle : `estimations_is_grande_entreprise_sans_proposition` : `proposition = 'aucune' OR NOT ca_250_millions_au_moins` — à 250 millions d'euros de chiffre d'affaires, la feuille ne propose rien
+- Contrôle : `estimations_is_proposition_fondee` : `CASE proposition WHEN 'dispense' THEN acomptes_verses >= impot AND dernier_acompte_limite IS NULL WHEN 'limitation' THEN acomptes_verses < impot AND dernier_acompte_limite IS NOT NULL AND dernier_acompte_limite = impot - acomptes_verses ELSE dernier_acompte_limite IS NULL END`
+- Index : (societe_id, exercice_id, enregistree_le DESC) où `etat = 'enregistree'` — dernière estimation de « Impôts et taxes », et les précédentes
+- Figé : toujours : exercice_id, remplace_id
+- Figé : quand `etat = 'enregistree'` : toute la ligne — une estimation enregistrée ne change plus, une nouvelle la remplace
+- Déclencheur : `estimations_is_20_du_seul_comptable` : refuse une estimation écrite par un autre compte que le cabinet lié ou l'expert-comptable déclaré, et l'enregistrement, dans le cabinet, par un autre que le chef de mission ou le signataire
+- Déclencheur : `estimations_is_20_remplace_une_enregistree` : refuse de remplacer une estimation au brouillon, ou une autre que la dernière de l'exercice ; refuse une société qui n'est pas soumise à l'impôt sur les sociétés

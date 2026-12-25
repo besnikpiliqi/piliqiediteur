@@ -1,93 +1,48 @@
-# `decisions_associes`
+# decisions_associes
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 18 : la décision signée des associés, déposée en PDF avec sa date, sa forme et l'affectation du résultat, ligne de la société ; PILIQI ne tient pas les registres (D3, Q18.3, option recommandée ; C18.6)
+- Partie : societe/associes-et-dividendes
+- Reprend : nouvelle
+- Rôle : une décision signée, déposée en PDF, avec l'affectation du résultat qu'elle prend.
+- Règles : missions-du-cabinet.md:18,32,34,35,37,42,49, demandes-repetees.md:27, conservation-et-effacements.md:16, tables-de-la-base.md:48-55,91
+- Lecture : hors établissement
+- Droits : ajout seul
+- Auteurs : depose_par
+- Formulaire : nature, objet, exercice, forme, decidee_le, resultat, reserve_legale, reserves_statutaires, autres_reserves, report_a_nouveau, dividendes, preleve_reserves, preleve_report, couverture_acomptes
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nature | liste(approbation_comptes, distribution, acompte_sur_dividende, autre) | non | — | approbation des comptes, distribution prise à part, acompte sur dividende ou autre décision |
+| objet | texte(1,255) | oui | — | objet d'une autre décision |
+| exercice | jour | oui | — | date de clôture de l'exercice approuvé, distribué ou, pour un acompte, dont le dividende est anticipé |
+| forme | liste(assemblee, consultation_ecrite, acte_unanime, associe_unique, dirigeants) | non | — | assemblée, consultation écrite, acte signé de tous, décision de l'associé unique, ou décision du gérant, du conseil d'administration ou du directoire |
+| decidee_le | jour | non | — | date de la décision |
+| resultat | centimes(-99999999999999,99999999999999) | oui | — | bénéfice affecté, ou perte en négatif |
+| reserve_legale | centimes(0,99999999999999) | oui | — | dotation à la réserve légale |
+| reserves_statutaires | centimes(0,99999999999999) | oui | — | dotation aux réserves statutaires |
+| autres_reserves | centimes(0,99999999999999) | oui | — | dotation aux autres réserves |
+| report_a_nouveau | centimes(-99999999999999,99999999999999) | oui | — | somme portée au report à nouveau, une perte en négatif |
+| dividendes | centimes(0,99999999999999) | oui | — | dividendes votés |
+| preleve_reserves | centimes(0,99999999999999) | oui | — | somme prise sur les réserves |
+| preleve_report | centimes(0,99999999999999) | oui | — | somme prise sur le report à nouveau |
+| couverture_acomptes | texte(1,1000) | oui | — | façon dont la décision couvre les acomptes versés au-delà du dividende voté |
+| remplace_id | → decisions_associes | oui | — | décision déposée que celle-ci corrige, qui reste lisible |
+| chemin | texte(1,255) | non | — | clé du PDF signé dans le stockage |
+| taille | grand(1,9223372036854775807) | non | — | octets |
+| empreinte | texte(64,64) | non | — | SHA-256 du PDF |
+| depose_par_nom | texte(1,255) | non | — | auteur du dépôt, son nom à cet instant |
+| depose_par_qualite | liste(proprietaire, expert_comptable, juriste, signataire) | non | — | sa qualité |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : DecisionAssocies · BelongsToSociete
-- État : nouvelle
-- Source : étude de la partie 18 (D3, D4, Q18.3, C18.6) ; `missions-du-cabinet.md`, « Approbation des comptes et décisions des associés »
-- Rôle : Une décision des associés signée hors de PILIQI (procès-verbal, décision de l'associé unique, acte), déposée en PDF sous « Juridique » ; une correction est un nouveau dépôt qui cite celui qu'il remplace.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société qui tient la ligne : la société cliente, ou la société du cabinet pour un dossier non lié |
-| `dossier_id` | bigint | oui | — | dossier non lié du cabinet, quand la ligne est au cabinet ; vide pour une ligne de la société cliente |
-| `exercice` | date | oui | — | date de clôture de l'exercice dont les comptes sont approuvés ; vide pour une autre décision |
-| `nature` | varchar(25) | non | — | approbation_comptes ou autre |
-| `forme` | varchar(30) | non | — | assemblee, consultation_ecrite, acte_unanime ou decision_associe_unique |
-| `decidee_le` | date | non | — |  |
-| `affectation` | jsonb | oui | — | pour une approbation : affectation du résultat, montants en centimes (réserve légale, autres réserves, report à nouveau, dividendes) |
-| `remplace_id` | bigint | oui | — | décision déposée que celle-ci corrige, qui reste lisible |
-| `chemin` | varchar(255) | non | — | PDF signé |
-| `taille` | bigint | non | — |  |
-| `empreinte` | char(64) | non | — |  |
-| `cabinet_id` | bigint | oui | — | société du cabinet lié, quand un de ses membres écrit par le lien |
-| `lien_id` | bigint | oui | — | lien entre le cabinet et la société cliente, quand un membre du cabinet écrit |
-| `saisi_par` | bigint | oui | — | compte de la société qui tient la ligne : propriétaire ou expert-comptable déclaré de la société cliente, ou membre du cabinet pour un dossier non lié |
-| `membre_id` | bigint | oui | — | membre du cabinet lié qui écrit par le lien actif |
-| `auteur_nom` | varchar(255) | non | — | nom de l'auteur, figé |
-| `auteur_qualite` | varchar(20) | non | — | proprietaire, expert_comptable, juriste ou signataire |
-| `created_at` | timestamptz | non | — | instant du dépôt |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, remplace_id) → decisions_associes (societe_id, id)
-  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
-  - (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id)
-  - (societe_id, saisi_par) → users (societe_id, id)
-  - (cabinet_id, membre_id) → users (societe_id, id)
-  - cabinet_id → societes (id)
-- Contraintes : 
-  - `decisions_associes_nature_connue` : `nature IN ('approbation_comptes', 'autre')`
-  - `decisions_associes_forme_connue` : `forme IN ('assemblee', 'consultation_ecrite', 'acte_unanime', 'decision_associe_unique')`
-  - `decisions_associes_approbation_entiere` : `(nature = 'approbation_comptes') = (exercice IS NOT NULL) AND (affectation IS NULL OR nature = 'approbation_comptes')`
-  - `decisions_associes_un_auteur` : `(saisi_par IS NULL OR membre_id IS NULL) AND (membre_id IS NULL) = (lien_id IS NULL) AND (lien_id IS NULL) = (cabinet_id IS NULL) AND (dossier_id IS NULL OR lien_id IS NULL)`
-  - `decisions_associes_qualite_connue` : `(saisi_par IS NOT NULL OR membre_id IS NOT NULL) AND auteur_qualite IN ('proprietaire', 'expert_comptable', 'juriste', 'signataire') AND (dossier_id IS NOT NULL OR (membre_id IS NOT NULL) = (auteur_qualite IN ('juriste', 'signataire')))`
-- Déclencheurs : 
-  - `decisions_associes_ajout_seul_update`
-  - `decisions_associes_ajout_seul_delete`
-  - `decisions_associes_ajout_seul_truncate`
-  - `decisions_associes_d_un_lien_actif`
-- Ce que font ses déclencheurs :
-  - `decisions_associes_d_un_lien_actif` : refuse un dépôt par un membre du cabinet quand son lien n'est pas actif, ou quand le partage « juridique » n'est pas accordé ; refuse aussi une ligne d'un établissement que le lien n'ouvre pas.
-- Index : (societe_id, exercice), pour le rappel d'approbation et la liste de « Juridique ».
-- La consultation écrite et l'acte de tous les associés ne se proposent que si le réglage juridique en vigueur les dit prévus par les statuts ; le projet que prépare le cabinet reste sa production, remis en copie dans `documents_remis` (nature decision_associes).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'decisions_associes' where not exists (select 1 from pg_constraint c where c.conrelid = 'decisions_associes'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from decisions_associes t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Société visée
-select t.id from decisions_associes t join societes r on r.id = t.societe_id where t.dossier_id is not null and r.type_activite <> 'cabinet';
--- Référence entre lignes
-select t.id from decisions_associes t join decisions_associes r on r.id = t.remplace_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from decisions_associes t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from decisions_associes t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.cabinet_id;
--- Compte cité
-select t.id from decisions_associes t join users r on r.id = t.saisi_par where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from decisions_associes t join users r on r.id = t.membre_id where r.societe_id <> t.cabinet_id;
--- Société visée
-select t.id from decisions_associes t join societes r on r.id = t.cabinet_id where r.type_activite <> 'cabinet';
-```
+- Unique : (societe_id, remplace_id)
+- Contrôle : `decisions_associes_exercice_de_sa_nature` : `(nature = 'autre') = (objet IS NOT NULL) AND (nature = 'autre' OR exercice IS NOT NULL) AND (nature <> 'approbation_comptes' OR decidee_le > exercice)`
+- Contrôle : `decisions_associes_forme_de_sa_nature` : `forme <> 'dirigeants' OR nature IN ('acompte_sur_dividende', 'autre')` — les dirigeants ne décident que d'un acompte ou d'une décision qui leur revient
+- Contrôle : `decisions_associes_affectation_entiere` : `num_nonnulls(resultat, reserve_legale, reserves_statutaires, autres_reserves, report_a_nouveau, dividendes, preleve_reserves, preleve_report) = CASE WHEN nature IN ('approbation_comptes', 'distribution') THEN 8 ELSE 0 END`
+- Contrôle : `decisions_associes_affectation_juste` : `resultat IS NULL OR resultat + preleve_reserves + preleve_report = reserve_legale + reserves_statutaires + autres_reserves + report_a_nouveau + dividendes`
+- Contrôle : `decisions_associes_distribution_seule` : `nature <> 'distribution' OR (resultat = 0 AND dividendes > 0)`
+- Contrôle : `decisions_associes_couverture_d_une_approbation` : `couverture_acomptes IS NULL OR (nature = 'approbation_comptes' AND couverture_acomptes ~ '\S')`
+- Contrôle : `decisions_associes_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `decisions_associes_qualite_de_l_auteur` : `(depose_par_cabinet_id IS NOT NULL) = (depose_par_qualite IN ('juriste', 'signataire'))` — le propriétaire et l'expert-comptable déclaré écrivent par un compte de la société, les autres par le lien
+- Index : (societe_id, exercice, id DESC) — rappel de l'approbation des comptes et écriture d'affectation
+- Index : (societe_id, decidee_le DESC, id DESC) — page « Associés et dividendes », décisions déposées
+- Déclencheur : `decisions_associes_20_auteur_permis` : refuse un dépôt d'un comptable hors d'un lien actif ou d'une déclaration en cours qui a le partage « juridique »

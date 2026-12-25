@@ -1,80 +1,51 @@
-# `journal_editeur`
+# journal_editeur
 
-- Partie : [2 · Vérification de la société et journal d'audit](partie-02-verification-et-audit.md)
-- Niveau : Site (globale)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 25 : le journal de l'éditeur, en ajout seul, une chaîne HMAC par durée de conservation (dix ans pour les actes, un an pour les connexions des opérateurs et leurs adresses IP), qui cite au plus une société et un établissement par leur clé ; ne se crée qu'avec la réponse de l'éditeur sur les outils extérieurs de son espace (Q25.7, ouverte) (D2, Q25.5, F25.4, M25.41)
+- Niveau : Éditeur
+- Partie : editeur/journal-de-l-editeur
+- Reprend : nouvelle
+- Rôle : une ligne du journal de l'éditeur, chaînée par durée de conservation ; hors de l'espace de l'éditeur (essai de connexion, code saisi, opposition, tâche de la nuit, commande du serveur), la fonction de la base faite pour lui l'écrit.
+- Règles : administration-de-l-editeur.md:27,29,35-39,46,69,73,78,81,92,94, tables-de-la-base.md:58,147,163,165,173, demandes-repetees.md:30, vitesse-et-tables-de-totaux.md:96, conservation-et-effacements.md:51
+- Droits : ajout seul
+- Formulaire : aucune
+- Conservation : aucune ligne ne se supprime ; la fonction des effacements vide un acte après dix ans et une connexion après un an, avec le geste, l'ouverture ou la procédure dont elle inscrit la fin ; le rang et les deux empreintes restent
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nature | liste(acte, connexion) | non | — | acte sur une société, une personne ou un référentiel, gardé dix ans ; connexion, échec ou session d'un opérateur, gardés un an ; chaque nature a sa chaîne |
+| sequence | grand(1,9223372036854775807) | non | — | rang de la ligne dans sa chaîne |
+| action | texte(1,60) | non | — | ce qui a été fait |
+| operateur_id | → operateurs_editeur | oui | — | opérateur qui agit ou qui a préparé ; vide pour une tâche, une commande du serveur ou un identifiant inconnu |
+| second_operateur_id | → operateurs_editeur | oui | — | opérateur qui a approuvé ou refusé |
+| geste_id | → gestes_a_deux | oui | — | geste à deux dont la ligne inscrit la préparation ou la fin |
+| societe_id | → societes | oui | — | société visée ; un acte qui en touche deux a une ligne pour chacune |
+| etablissement_id | → etablissements | oui | — | établissement visé, de cette société |
+| categorie_motif | liste(demande_societe, erreur, securite, requisition, justice, impaye, fraude) | oui | — | catégorie du motif, seule écrite au journal d'audit de la société |
+| justification | texte(1,2000) | oui | — | justification entière, ou motif d'une intervention urgente, jamais envoyés à la société |
+| piece_chemin | texte(1,255) | oui | — | clé tirée au hasard de la pièce chiffrée dans le stockage |
+| piece_empreinte | texte(64,64) | oui | — | empreinte SHA-256 de cette pièce |
+| details | json | oui | — | ce qui change, avant et après ; références json : compte → users, operateur → operateurs_editeur, ouverture → ouvertures_editeur, demande → demandes_recuperation, recuperation → recuperations_propriete, violation → violations_editeur, maintenance → maintenances, facture → factures_editeur, chacune par son uuid ; pour une connexion, le nom de l'appareil |
+| resultat | liste(fait, refuse) | non | — | fait, ou refusé avec son motif |
+| motif_refus | texte(1,500) | oui | — | motif d'un refus |
+| identifiant_saisi | texte(1,60) | oui | — | identifiant saisi à une connexion refusée |
+| adresse_ip | texte(2,45) | oui | — | adresse IP d'une connexion, d'un échec ou d'une session, seules lignes qui la gardent |
+| cle_id | texte(1,40) | non | — | nom de la clé HMAC qui a calculé les deux empreintes ; la clé reste hors de la base |
+| empreinte_contenu | texte(64,64) | non | — | HMAC-SHA256 du contenu de la ligne |
+| empreinte | texte(64,64) | non | — | HMAC-SHA256 de l'empreinte de la ligne d'avant et de l'empreinte du contenu |
+| videe_le | instant | oui | — | instant où la fonction des effacements a vidé la ligne |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Site (globale) · portée `GLOBALE`
-- Modèle et scope : EntreeJournalEditeur, sans scope : table de l'éditeur, d'aucune société ; une société n'y lit rien, son journal d'audit recevant à part ce qu'elle peut savoir
-- État : nouvelle
-- Source : `administration-de-l-editeur.md`, « Journal de l'éditeur » ; `caisse-et-clotures.md`, « Seules s'effacent » ; `cahier/4`, R421 ; étude de la partie 25 (D2, Q25.5, F25.4, M25.41)
-- Rôle : Chaque acte de l'éditeur (résultat fait ou refusé) et chaque connexion, échec ou session d'un opérateur, chaînés par nature et effacés à leur terme, la plus ancienne ligne d'abord.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : désigne la ligne dans le journal de l'éditeur |
-| `nature` | varchar(20) | non | — | acte (gardé dix ans) ou connexion (gardée un an) ; chaque nature a sa chaîne |
-| `sequence` | bigint | non | — | rang de la ligne dans la chaîne de sa nature |
-| `action` | varchar(60) | non | — | action de l'éditeur, ou connexion, echec_connexion, fin_de_session |
-| `operateur_id` | bigint | oui | — | opérateur qui agit ; vide pour une tâche ou la commande du serveur |
-| `second_operateur_id` | bigint | oui | — | opérateur qui a approuvé un geste à deux |
-| `geste_id` | bigint | oui | — | geste à deux dont la ligne inscrit la fin |
-| `societe_id` | bigint | oui | — | société visée |
-| `etablissement_id` | bigint | oui | — | établissement visé, de cette société |
-| `categorie_motif` | varchar(30) | oui | — | catégorie montrée à la société : demande_societe, erreur, securite, requisition, justice, impaye ou fraude |
-| `justification` | text | oui | — | justification entière, jamais montrée à la société |
-| `piece_chemin` | varchar(255) | oui | — | clé tirée au hasard de la pièce chiffrée |
-| `details` | jsonb | oui | — | références json : `compte` → `users`, `ouverture` → `ouvertures_editeur`, `recuperation` → `recuperations_propriete` ; ce qui change, avant et après, chaque ligne citée par son uuid |
-| `resultat` | varchar(10) | non | — | fait ou refuse |
-| `motif_refus` | varchar(255) | oui | — | motif d'un acte refusé |
-| `adresse_ip` | varchar(45) | oui | — | adresse IP d'une connexion, d'un échec ou d'une session, seules lignes qui la gardent |
-| `navigateur` | varchar(255) | oui | — | navigateur d'une connexion |
-| `cle_id` | varchar(40) | non | — | clé HMAC qui a signé la ligne |
-| `empreinte` | char(64) | non | — | HMAC-SHA256 du contenu de la ligne et de l'empreinte de la précédente de sa chaîne |
-| `expire_le` | timestamptz | non | — | terme de la ligne : dix ans après un acte, un an après une connexion |
-| `created_at` | timestamptz | non | — | instant de l'acte ou de la connexion |
-
-- Unicités : 
-  - (uuid)
-  - journal_editeur_sequence : (nature, sequence)
-- Clés étrangères : 
-  - operateur_id → operateurs_editeur (id)
-  - second_operateur_id → operateurs_editeur (id)
-  - geste_id → gestes_a_deux (id)
-  - societe_id → societes (id)
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-- Contraintes : 
-  - `journal_editeur_nature_connue` : `(nature = 'acte' AND expire_le = created_at + interval '10 years') OR (nature = 'connexion' AND expire_le = created_at + interval '1 year' AND societe_id IS NULL AND geste_id IS NULL)`
-  - `journal_editeur_adresse_des_seules_connexions` : `nature = 'connexion' OR (adresse_ip IS NULL AND navigateur IS NULL)`
-  - `journal_editeur_resultat_connu` : `resultat IN ('fait', 'refuse') AND (resultat = 'refuse') = (motif_refus IS NOT NULL)`
-  - `journal_editeur_deux_operateurs` : `second_operateur_id IS NULL OR (operateur_id IS NOT NULL AND second_operateur_id <> operateur_id)`
-  - `journal_editeur_etablissement_de_la_societe` : `etablissement_id IS NULL OR societe_id IS NOT NULL`
-  - `journal_editeur_categorie_connue` : `categorie_motif IS NULL OR categorie_motif IN ('demande_societe', 'erreur', 'securite', 'requisition', 'justice', 'impaye', 'fraude')`
-- Déclencheurs : 
-  - `journal_editeur_effacement_apres_expiration_delete`
-  - `journal_editeur_effacement_apres_expiration_update`
-  - `journal_editeur_effacement_apres_expiration_truncate`
-  - `journal_editeur_dans_l_ordre_de_sa_chaine`
-- Ce que font ses déclencheurs : 
-  - `journal_editeur_effacement_apres_expiration_delete` : laisse effacer, par la fonction unique des effacements, une ligne dont `expire_le` est passée et qui est la plus ancienne de sa chaîne, la tête de la chaîne gardant son empreinte ; refuse toute autre suppression (`caisse-et-clotures.md`, « Seules s'effacent »).
-  - `journal_editeur_dans_l_ordre_de_sa_chaine` : à l'insertion, refuse une ligne dont `sequence` ne suit pas celle de la tête de sa nature (`tetes_journal_editeur`), que la même transaction avance ; une ligne ne se modifie jamais (`journal_editeur_effacement_apres_expiration_update`).
-- Index : (created_at) pour le journal, 50 lignes par page ; (societe_id, created_at), partiel aux lignes qui citent une société, pour la fiche d'une société ; (operateur_id, created_at) pour le filtre par opérateur (`developpement.md`, « Vitesse », « Espace de l'éditeur »).
-- La chaîne se vérifie chaque nuit, ligne par ligne, depuis la première ligne gardée et l'empreinte qui la précédait, que garde sa tête ; une rupture alerte chaque administrateur de l'éditeur.
-- Chaque acte sur une société s'inscrit aussi à son journal d'audit, auteur « L'éditeur », avec sa nature, sa date, sa catégorie de motif et ce qui change, jamais le nom de l'opérateur, la justification entière ni la pièce ; un acte qui touche deux sociétés s'inscrit à chacune sans rien de l'autre.
-- Une table de l'éditeur peut citer une société : sa clé `societe_id` vise la société, et l'établissement suit par la clé composée (societe_id, etablissement_id) ; la ligne n'en devient pas une table de la société, qui ne la lit jamais.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Établissement dans la société de la ligne
-select t.id from journal_editeur t join etablissements r on r.id = t.etablissement_id where r.societe_id is distinct from t.societe_id;
-```
+- Unique : `journal_editeur_rang` : (nature, sequence)
+- Contrôle : `journal_editeur_entiere_ou_videe` : `videe_le IS NULL OR num_nonnulls(operateur_id, second_operateur_id, geste_id, societe_id, etablissement_id, categorie_motif, justification, piece_chemin, piece_empreinte, details, motif_refus, identifiant_saisi, adresse_ip) = 0` — une ligne entière, ou vidée
+- Contrôle : `journal_editeur_connexion_a_part` : `CASE nature WHEN 'connexion' THEN num_nonnulls(second_operateur_id, geste_id, societe_id, etablissement_id, categorie_motif, justification, piece_chemin) = 0 ELSE num_nonnulls(identifiant_saisi, adresse_ip) = 0 END` — seules les connexions gardent une adresse IP
+- Contrôle : `journal_editeur_refus_motive` : `videe_le IS NOT NULL OR (resultat = 'refuse') = (motif_refus IS NOT NULL)` — un refus a son motif
+- Contrôle : `journal_editeur_deux_personnes` : `second_operateur_id IS NULL OR (operateur_id IS NOT NULL AND second_operateur_id <> operateur_id)`
+- Contrôle : `journal_editeur_etablissement_de_sa_societe` : `etablissement_id IS NULL OR societe_id IS NOT NULL`
+- Contrôle : `journal_editeur_piece_entiere` : `(piece_chemin IS NULL) = (piece_empreinte IS NULL)`
+- Contrôle : `journal_editeur_details_objet` : `details IS NULL OR jsonb_typeof(details) = 'object'` — des clés et des valeurs
+- Index : (created_at DESC, id DESC) — page « Journal de l'éditeur », cinquante par page, filtre « Période »
+- Index : (operateur_id, created_at DESC, id DESC) où `operateur_id IS NOT NULL` — filtre « Opérateur »
+- Index : (second_operateur_id, created_at DESC, id DESC) où `second_operateur_id IS NOT NULL` — filtre « Opérateur », gestes qu'il a décidés
+- Index : (operateur_id, created_at DESC) où `nature = 'connexion'` — vingt dernières connexions de son profil
+- Index : (action, created_at DESC, id DESC) — filtre « Action »
+- Index : (societe_id, created_at DESC, id DESC) où `societe_id IS NOT NULL` — filtre « Société » et fiche d'une société
+- Index : (nature, created_at) où `videe_le IS NULL` — fonction des effacements : lignes arrivées à leur terme
+- Déclencheur : `journal_editeur_20_suite_de_sa_chaine` : refuse une ligne dont le rang ne suit pas celui de la tête de sa chaîne (`tetes_journal_editeur`), verrouillée par la même transaction

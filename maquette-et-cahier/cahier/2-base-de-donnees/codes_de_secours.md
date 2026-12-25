@@ -1,47 +1,24 @@
-# `codes_de_secours`
+# codes_de_secours
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
 - Niveau : Société
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : S79
+- Partie : acces/connexion
+- Reprend : nouvelle
+- Rôle : un des dix codes à usage unique qui remplacent l'application d'authentification d'un compte.
+- Règles : connexion-et-securite.md:33,36,37,38, emails-audit-fichiers.md:117,122, conservation-et-effacements.md:45
+- Droits : ajouter, modifier (en_service, utilise_le), supprimer
+- Formulaire : aucune
+- Conservation : jusqu'au lot suivant, à la désactivation ou à la remise à zéro de la double authentification, ou au retrait du compte, puis supprimé
+- Sans uuid
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| user_id | → users | non | — | compte du code |
+| rang | petit(1,10) | non | — | rang du code dans son lot de dix |
+| code_hache | texte(1,255) | non | — | secret : empreinte argon2id du code, avec son propre sel |
+| en_service | booléen | non | false | le lot sert après « Terminer » ; jusque-là, le lot d'avant reste en service |
+| utilise_le | instant | oui | — | usage du code, qui ne sert qu'une fois |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Société · portée `SOCIETE`
-- Modèle et scope : CodeDeSecours · BelongsToSociete
-- État : nouvelle
-- Source : S79
-- Rôle : Les codes de secours de la double authentification, hachés, chacun utilisable une fois.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société de la ligne |
-| `user_id` | bigint | non | — | compte du code |
-| `empreinte` | char(64) | non | — | code haché |
-| `utilise_le` | timestamptz | oui | — | vide tant qu'il n'a pas servi |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-
-- Unicités : 
-  - (societe_id, id)
-  - (user_id, empreinte)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, user_id) → users (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : 
-  - `codes_de_secours_utilise_le_figee`
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'codes_de_secours' where not exists (select 1 from pg_constraint c where c.conrelid = 'codes_de_secours'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Compte cité
-select t.id from codes_de_secours t join users r on r.id = t.user_id where r.societe_id <> t.societe_id;
-```
+- Unique : `codes_de_secours_dix_par_lot` : (societe_id, user_id, en_service, rang)
+- Contrôle : `codes_de_secours_usage_en_service` : `utilise_le IS NULL OR en_service` — un code ne sert qu'une fois son lot en service
+- Figé : toujours : user_id, rang, code_hache — un code ne se réécrit pas
+- Déclencheur : `codes_de_secours_20_usage_unique` : refuse de changer ou de vider l'instant d'usage d'un code déjà utilisé, et de remettre hors service un lot en service

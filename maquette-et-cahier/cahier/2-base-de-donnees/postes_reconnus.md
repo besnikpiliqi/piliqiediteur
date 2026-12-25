@@ -1,61 +1,31 @@
-# `postes_reconnus`
+# postes_reconnus
 
-- Partie : [6 · Caisse et ventes](partie-06-caisse-et-ventes.md)
 - Niveau : Établissement
-- Nom dans le code existant : `postes_reconnus`
-- Migration existante : `database/migrations/2026_10_02_200007_create_postes_reconnus_table.php`
-- État : à changer
-- Ce qui change : étude de la partie 23 (C23.2) : le témoin porte l'uuid public de sa ligne et un secret ; `jeton_hache` garde l'empreinte SHA-256 du secret, comparée en temps constant, sans unicité dans tout le logiciel
+- Partie : etablissement/postes-reconnus
+- Reprend : `database/migrations/2026_10_02_200007_create_postes_reconnus_table.php`
+- Rôle : un navigateur reconnu d'un établissement, seul endroit où un compte s'ouvre avec son identifiant pour mot de passe.
+- Règles : tables-de-la-base.md:65, connexion-et-securite.md:30, connexion-et-securite.md:74, connexion-et-securite.md:75, connexion-et-securite.md:76, connexion-et-securite.md:77, connexion-et-securite.md:78, emails-audit-fichiers.md:118, isolation-et-lectures.md:98
+- Droits : ajouter, modifier (derniere_connexion_le, retire_le, retire_par_id, retire_par_nom), supprimer
+- Formulaire : nom
+- Conservation : un an après son retrait, puis supprimé
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nom | texte(1,100) | non | — | nom donné au poste |
+| jeton_hache | texte(64,64) | non | — | secret : empreinte SHA-256 du témoin gardé par le navigateur, comparée en temps constant, sans unicité |
+| derniere_connexion_le | instant | non | — | dernière connexion réussie depuis ce poste ; l'instant de sa reconnaissance au départ |
+| reconnu_par_id | → users | non | — | compte qui l'a reconnu |
+| reconnu_par_nom | texte(1,255) | non | — | son nom à cet instant |
+| retire_le | instant | oui | — | retrait, à la main ou d'office après treize mois sans connexion |
+| retire_par_id | → users | oui | — | compte qui l'a retiré ; vide pour un retrait d'office |
+| retire_par_nom | texte(1,255) | oui | — | son nom à cet instant |
 
-- Ancien nom : `postes_reconnus`
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : PosteReconnu · BelongsToEtablissement
-- État : à changer : uuid public du témoin, empreinte sans unicité (C23.2)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : uuid public que porte le témoin du poste (`<uuid>.<secret>`) ; désigne la ligne |
-| `etablissement_id` | bigint | non | — |  |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie chaque compte cité à cette société |
-| `nom` | varchar(100) | non | — |  |
-| `jeton_hache` | char(64) | non | — | secret : SHA-256 du secret du témoin, en hexadécimal, comparée en temps constant ; sans unicité (C23.2) |
-| `reconnu_par` | bigint | non | — |  |
-| `reconnu_par_nom` | varchar(255) | non | — |  |
-| `retire_par` | bigint | oui | — |  |
-| `retire_par_nom` | varchar(255) | oui | — |  |
-| `retire_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | oui | — |  |
-| `updated_at` | timestamptz | oui | — |  |
-
-- Unicités : 
-  - (uuid)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, reconnu_par) → users (societe_id, id)
-  - (societe_id, retire_par) → users (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : aucun
-
-- Aucune unicité sur `jeton_hache` (C23.2 de l'étude de la partie 23, comme C22.2) : l'uuid public, tiré au hasard, désigne la ligne comme tout uuid (RG-BD-06) ; le secret se compare à son empreinte en temps constant ; un témoin inconnu, faux, retiré ou d'une autre société reçoit la même réponse.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'postes_reconnus' where not exists (select 1 from pg_constraint c where c.conrelid = 'postes_reconnus'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Compte cité
-select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.reconnu_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from postes_reconnus t join affectations a on a.user_id = t.reconnu_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from postes_reconnus t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.retire_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from postes_reconnus t join affectations a on a.user_id = t.retire_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Établissement dans la société de la ligne
-select t.id from postes_reconnus t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Contrôle : `postes_reconnus_nom_ecrit` : `nom ~ '\S'` — jamais des espaces seuls
+- Contrôle : `postes_reconnus_retrait_entier` : `(retire_par_id IS NULL) = (retire_par_nom IS NULL) AND (retire_par_id IS NULL OR retire_le IS NOT NULL)` — un auteur va avec son nom et un retrait
+- Index : (etablissement_id, created_at DESC, id DESC) — page « Postes reconnus »
+- Index : (uuid) — poste désigné par le témoin du navigateur, lu par sa fonction avant tout contexte
+- Index : (societe_id, derniere_connexion_le) où `retire_le IS NULL` — tâche qui retire d'office un poste sans connexion depuis treize mois
+- Index : (societe_id, retire_le) où `retire_le IS NOT NULL` — tâche qui supprime un poste retiré depuis un an
+- Figé : toujours : nom, jeton_hache, reconnu_par_id, reconnu_par_nom — un poste reconnu ne change plus
+- Déclencheur : `postes_reconnus_20_retrait_definitif` : refuse de changer un poste retiré
+- Déclencheur : `postes_reconnus_20_suppression_au_terme` : refuse la suppression d'un poste qui n'est pas retiré depuis un an

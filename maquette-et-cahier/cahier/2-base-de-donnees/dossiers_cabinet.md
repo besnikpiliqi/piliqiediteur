@@ -1,91 +1,36 @@
-# `dossiers_cabinet`
+# dossiers_cabinet
 
-- Partie : [3 · Cabinet, dossiers et lien avec le client](partie-03-cabinet-et-dossiers.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : S71 (dossiers par SIREN, liés ou non) ; S126 (états du dossier) ; S74 (coordonnées) ; EF-M01-01, EF-M01-13, EF-M22-01, EF-M24-01
+- Niveau : Cabinet
+- Partie : cabinet/dossiers
+- Reprend : nouvelle
+- Rôle : le dossier d'un client dans son cabinet, un par SIREN, né dans la transaction du lien et gardé après sa fin.
+- Règles : equipe-du-cabinet.md:59-65,72,74, tables-de-la-base-suite.md:14,16-18,20,24, cabinets-suite.md:15,16,29,43,48,50, isolation-cabinets.md:19,33,39,40,77, vitesse-et-tables-de-totaux.md:40,41, conservation-et-effacements.md:34, demandes-repetees.md:25
+- Droits : ajouter, modifier (siren, denomination, etat, lien_id, client_societe_id, etablissement_facturation_id, a_regler)
+- Formulaire : etablissement_facturation_id
+- Conservation : dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| siren | texte(9,9) | non | — | SIREN du client ; tant que le dossier est lié, il suit celui de la société |
+| denomination | texte(1,255) | non | — | dénomination du client à la naissance du lien, relue avec son identité légale |
+| denomination_cle | clé(denomination) | non | — | dénomination sans casse ni accents |
+| etat | liste(lie, lien_termine) | non | lie | lié, ou au lien terminé |
+| lien_id | → liens_cabinet | non | — | lien du dossier, ou son dernier lien |
+| client_societe_id | → societes | non | — | société cliente de ce lien |
+| etablissement_facturation_id | → etablissements | non | — | établissement du cabinet où se font la fiche client et les factures d'honoraires |
+| a_regler | centimes(0,999999999999) | non | 0 | provisions et crédits qui restent à régler depuis la fin du lien ; dossier lié : parts rendues notées qui attendent leur avoir d'acompte |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : DossierCabinet · BelongsToSociete
-- État : nouvelle
-- Source : S71 (dossiers par SIREN, liés ou non) ; S126 (états du dossier) ; S74 (coordonnées) ; EF-M01-01, EF-M01-13, EF-M22-01, EF-M24-01
-- Rôle : Le dossier d'un client dans le cabinet : une entreprise par son SIREN, ou le foyer fiscal d'un dirigeant (M22).
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | identifiant des adresses |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `nature` | varchar(20) | non | — | entreprise ou foyer_fiscal |
-| `siren` | char(9) | oui | — | vide pour un foyer fiscal |
-| `denomination` | varchar(200) | non | — | raison sociale, ou nom du foyer |
-| `forme_juridique` | varchar(30) | oui | — |  |
-| `code_ape` | varchar(6) | oui | — |  |
-| `date_creation` | date | oui | — |  |
-| `adresse` | varchar(255) | oui | — |  |
-| `complement_adresse` | varchar(255) | oui | — |  |
-| `code_postal` | varchar(10) | oui | — |  |
-| `ville` | varchar(100) | oui | — |  |
-| `email` | varchar(150) | oui | — | saisi par le cabinet, ce que les registres ne donnent pas (S74) |
-| `telephone` | varchar(30) | oui | — | idem |
-| `referentiel` | varchar(20) | non | pcg | pcg, bnc, sci, lmnp, associations ou agricole (EF-M24-01) |
-| `categorie_comptable` | varchar(10) | oui | — | micro, petite, moyenne ou grande (EF-M01-05) |
-| `etat` | varchar(20) | non | non_lie | non_lie, invitation_en_cours, lie ou lien_termine (S126) |
-| `lien_id` | bigint | oui | — | lien avec la société cliente, une fois lié |
-| `dossier_entreprise_id` | bigint | oui | — | pour un foyer fiscal : le dossier de l'entreprise du dirigeant |
-| `etablissement_facturation_id` | bigint | non | — | établissement du cabinet où se font la fiche client et les factures d'honoraires du dossier |
-| `fin_relation_le` | date | oui | — | fin de la relation avec le client ou refus de la mission, notée par le propriétaire ou le signataire ; part des cinq ans de la vigilance |
-| `archive_le` | timestamptz | oui | — | fin de mission, après l'export complet (EF-M01-13) |
-| `cree_par` | bigint | non | — | compte du cabinet qui l'a créé |
-| `cree_par_nom` | varchar(255) | non | — | nom du compte, figé |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - dossiers_cabinet_siren : (societe_id, siren) où siren IS NOT NULL
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, lien_id) → liens_cabinet (cabinet_id, id)
-  - (societe_id, dossier_entreprise_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, etablissement_facturation_id) → etablissements (societe_id, id)
-  - (societe_id, cree_par) → users (societe_id, id)
-- Contraintes : 
-  - `dossiers_cabinet_nature_connue` : `nature IN ('entreprise', 'foyer_fiscal')`
-  - `dossiers_cabinet_siren_d_une_entreprise` : `(nature = 'foyer_fiscal') = (siren IS NULL)`
-  - `dossiers_cabinet_etat_connu` : `etat IN ('non_lie', 'invitation_en_cours', 'lie', 'lien_termine')`
-  - `dossiers_cabinet_lien_d_un_dossier_lie` : `(etat IN ('lie', 'lien_termine')) = (lien_id IS NOT NULL)`
-  - `dossiers_cabinet_referentiel_connu` : `referentiel IN ('pcg', 'bnc', 'sci', 'lmnp', 'associations', 'agricole')`
-- Déclencheurs : 
-  - `dossiers_cabinet_d_un_cabinet`
-  - `dossiers_cabinet_sans_suppression_delete`
-  - `dossiers_cabinet_sans_suppression_truncate`
-- Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel (S71, S122).
-- Créer un dossier ne lit jamais les sociétés inscrites ; seul le geste « Inviter sur PILIQI » apprend que le SIREN est inscrit (S126).
-- dossiers_cabinet_d_un_cabinet : la société de la ligne est de type cabinet.
-- L'établissement de facturation se choisit à la création du dossier, proposé d'office quand le cabinet n'en a qu'un ; son changement vaut pour les factures suivantes (`equipe-du-cabinet.md`).
-- Index : (societe_id, etat, denomination), pour la liste par pages de 50, et (societe_id, etablissement_facturation_id) pour son filtre (`developpement.md`, « Vitesse »).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'dossiers_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'dossiers_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from dossiers_cabinet t join liens_cabinet r on r.id = t.lien_id where r.cabinet_id <> t.societe_id;
--- Référence entre lignes
-select t.id from dossiers_cabinet t join dossiers_cabinet r on r.id = t.dossier_entreprise_id where r.societe_id <> t.societe_id;
--- Compte cité
-select t.id from dossiers_cabinet t join users r on r.id = t.cree_par where r.societe_id <> t.societe_id;
--- Lien et pont
--- dossiers_cabinet : le lien du dossier est un lien de ce cabinet
-select t.id from dossiers_cabinet t join liens_cabinet l on l.id = t.lien_id where l.cabinet_id <> t.societe_id;
-```
+- Unique : (societe_id, siren)
+- Unique : (societe_id, lien_id)
+- Clé : (societe_id, lien_id, client_societe_id) → liens_cabinet (cabinet_id, id, societe_id)
+- Contrôle : `dossiers_cabinet_siren_forme` : `siren ~ '^[0-9]{9}$'` — neuf chiffres
+- Contrôle : `dossiers_cabinet_denomination_ecrite` : `denomination ~ '\S'` — jamais des espaces seuls
+- Contrôle : `dossiers_cabinet_pas_le_cabinet` : `client_societe_id <> societe_id` — le cabinet n'est pas son propre client
+- Index : (societe_id, etat, denomination_cle, id) — liste des dossiers, cinquante par page, et leur nombre par état
+- Index : (societe_id, etablissement_facturation_id, etat, denomination_cle, id) — liste filtrée par établissement de facturation, et dossiers que touche la fermeture d'un établissement
+- Index : (societe_id, denomination_cle) trigrammes — recherche d'un dossier par son nom
+- Index : (societe_id) où `a_regler > 0` — « À faire » : provision ou crédit qui reste à régler depuis la fin du lien
+- Déclencheur : `dossiers_cabinet_20_etat_du_lien` : refuse un dossier lié dont le lien n'est pas actif, un dossier au lien terminé dont le lien est actif, et tout changement de lien autre que la reliaison d'un dossier au lien terminé à un lien actif d'une société du même SIREN
+- Déclencheur : `dossiers_cabinet_20_lien_termine` : au lien terminé, refuse tout changement autre que la reliaison et le montant à régler
+- Déclencheur : `dossiers_cabinet_20_siren_du_client` : refuse un SIREN qui n'est pas celui de la société du lien actif, et celui du cabinet lui-même
+- Déclencheur : `dossiers_cabinet_20_etablissement_ouvert` : refuse de choisir un établissement de facturation fermé, sauf, au rattachement d'une déclaration, le dernier fermé d'un cabinet sans établissement ouvert

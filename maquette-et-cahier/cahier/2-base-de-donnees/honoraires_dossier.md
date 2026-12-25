@@ -1,54 +1,30 @@
-# `honoraires_dossier`
+# honoraires_dossier
 
-- Partie : [13 · Production comptable du cabinet (M01 à M17)](partie-13-production-comptable-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M17-05 ; EF-M17-06
+- Niveau : Cabinet
+- Partie : cabinet/mission
+- Reprend : nouvelle
+- Rôle : un honoraire que fixe une lettre de mission, hors taxe : forfait de chaque période, provision, temps passé, travail en plus ou honoraire lié à un résultat.
+- Règles : equipe-du-cabinet.md:67,68,72,77, production-comptable-du-cabinet.md:28,41, methodes-du-cabinet.md:60,61, isolation-et-lectures.md:49, tables-de-la-base.md:47, tables-de-la-base-suite.md:16
+- Droits : ajouter, modifier (mission_id, montant_ht, taux_horaire, periodicite, facturation, conditions), supprimer
+- Formulaire : nature, mission_id, montant_ht, taux_horaire, periodicite, facturation, conditions
+- Conservation : avec sa lettre, dix ans, sans purge, même après la fin du lien ; « Effacer maintenant » d'un cabinet parti l'efface par la fonction des effacements
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| dossier_id | → dossiers_cabinet | non | — | dossier |
+| lettre_mission_id | → lettres_mission | non | — | lettre qui le porte |
+| mission_id | → missions_dossier | oui | — | mission de cette lettre ; vide : toutes ses missions |
+| nature | liste(forfait, provision, temps, travail_en_plus, resultat) | non | — | nature de l'honoraire |
+| montant_ht | centimes(1,99999999999) | oui | — | montant hors taxe de chaque période du forfait, ou de la provision |
+| taux_horaire | centimes(1,99999999) | oui | — | taux horaire hors taxe |
+| periodicite | liste(mois, trimestre, annee) | oui | — | période du forfait, ou du temps à facturer |
+| facturation | liste(debut, fin) | oui | — | forfait facturé au début ou à la fin de chaque période |
+| conditions | texte(1,2000) | oui | — | ce qui se convient pour un travail en plus, ou le résultat fixé d'avance |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : HonorairesDossier · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M17-05 ; EF-M17-06
-- Rôle : Les honoraires convenus d'une mission.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `mission_id` | bigint | oui | — |  |
-| `mode` | varchar(15) | non | — | forfait, abonnement, temps |
-| `montant` | bigint | non | — | centimes |
-| `periodicite` | varchar(15) | oui | — |  |
-| `debut` | date | non | — |  |
-| `fin` | date | oui | — |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, mission_id) → missions_dossier (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : aucun
-- Les factures d'honoraires ne sont pas ici : elles s'émettent dans l'établissement de facturation du dossier (`dossiers_cabinet.etablissement_facturation_id`), avec le moteur de toute vente de PILIQI et sa plateforme agréée (`cabinets.md`, « Établissement et honoraires », décision du 08/12/2026 ; `equipe-du-cabinet.md`, établissement de facturation).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'honoraires_dossier' where not exists (select 1 from pg_constraint c where c.conrelid = 'honoraires_dossier'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from honoraires_dossier t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from honoraires_dossier t join missions_dossier r on r.id = t.mission_id where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, lettre_mission_id, mission_id, nature) nuls égaux
+- Clé : (societe_id, dossier_id, lettre_mission_id) → lettres_mission (societe_id, dossier_id, id)
+- Clé : (societe_id, dossier_id, lettre_mission_id, mission_id) → missions_dossier (societe_id, dossier_id, lettre_mission_id, id)
+- Contrôle : `honoraires_dossier_de_sa_nature` : `CASE nature WHEN 'forfait' THEN num_nonnulls(montant_ht, periodicite, facturation) = 3 AND taux_horaire IS NULL WHEN 'provision' THEN montant_ht IS NOT NULL AND num_nonnulls(taux_horaire, periodicite, facturation) = 0 WHEN 'temps' THEN num_nonnulls(taux_horaire, periodicite) = 2 AND num_nonnulls(montant_ht, facturation) = 0 WHEN 'travail_en_plus' THEN conditions IS NOT NULL AND num_nonnulls(montant_ht, periodicite, facturation) = 0 ELSE num_nonnulls(conditions, mission_id) = 2 AND num_nonnulls(montant_ht, taux_horaire, periodicite, facturation) = 0 END` — un honoraire lié à un résultat dit sa mission et le résultat fixé d'avance
+- Figé : toujours : dossier_id, lettre_mission_id, nature
+- Déclencheur : `honoraires_dossier_20_lettre_en_preparation` : refuse d'ajouter, de changer ou de supprimer un honoraire d'une lettre que le cabinet a signée, ou d'un dossier au lien terminé
+- Déclencheur : `honoraires_dossier_20_resultat_permis` : refuse un honoraire lié à un résultat sur une mission autre que juridique ou de conseil

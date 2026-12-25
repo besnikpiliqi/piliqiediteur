@@ -1,91 +1,53 @@
-# `fichiers_en_controle`
+# fichiers_en_controle
 
-- Partie : [2 · Vérification de la société et journal d'audit](partie-02-verification-et-audit.md)
 - Niveau : Établissement
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 20 : l'envoi d'un fichier de la pièce ou d'un document joint d'un achat ou d'un avoir fournisseur, de son dépôt à la fin de ses contrôles, le fichier refusé effacé aussitôt, la ligne effacée après 30 jours (D5, M20.43, M20.48)
+- Partie : etablissement/factures-d-achat
+- Reprend : nouvelle
+- Rôle : fichier envoyé dans un établissement, tenu hors de toute pièce, lisible par personne, jusqu'à la fin de ses contrôles, puis jusqu'à ce qu'il rejoigne sa pièce.
+- Règles : emails-audit-fichiers.md:83,85,90,93,94,99-103, achats-et-stock.md:30,31, place-des-documents.md:13-17, conservation-et-effacements.md:41, demandes-repetees.md:29, vitesse-et-tables-de-totaux.md:67, achats-et-stock.md:75, conservation-et-effacements.md:46
+- Droits : ajouter, modifier (nom_fichier, format, empreinte, chemin, etat, raison_refus, termine_le, facture_achat_id, avoir_fournisseur_id, fiche_stock_id), supprimer
+- Formulaire : destination, libelle, nature_piece, objet_rachete_id, une_seule_piece, facture_papier
+- Conservation : trente jours après la fin de ses contrôles, puis supprimée, avec le fichier accepté qui n'a rejoint aucune pièce
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| destination | liste(piece_achat, document_joint, piece_rachat, piece_livre, autre) | non | — | où il se range une fois accepté : pièce ou document joint d'un achat ou d'un avoir fournisseur, bon, contrat ou photo du livre de police, récépissé de ce livre, ou toute autre pièce reçue de l'établissement ; les deux premières seules comptent dans la place des documents |
+| facture_achat_id | → factures_achat | oui | — | facture d'achat déjà enregistrée qui l'attend ; se vide quand ce brouillon se supprime |
+| avoir_fournisseur_id | → avoirs_fournisseur | oui | — | avoir fournisseur déjà enregistré qui l'attend ; se vide de même |
+| rachat_id | → rachats | oui | — | rachat ou dépôt déjà inscrit qui l'attend |
+| nature_piece | liste(photo_objet, bon_signe, contrat_depot, restitution_signee) | oui | — | ce qu'est une pièce d'une ligne du livre de police |
+| objet_rachete_id | → objets_rachetes | oui | — | objet d'une photo, sur un rachat déjà inscrit |
+| mention_rachat_id | → mentions_rachat | oui | — | restitution que signe le fichier |
+| fiche_stock_id | → fiches_stock | oui | — | fiche de stock déjà enregistrée qui l'attend ; se vide de même |
+| libelle | liste(bon_de_commande, bon_de_livraison, proces_verbal_reception, echange_fournisseur) | oui | — | ce qu'est un document joint |
+| envoi | uuid | non | — | fichiers d'un même envoi |
+| ordre | petit(1,10) | non | — | rang dans l'envoi, dix fichiers au plus |
+| une_seule_piece | booléen | non | false | « Une seule pièce » : les photos de l'envoi se rangent aussi dans un PDF |
+| facture_papier | booléen | non | false | « C'est une facture papier » |
+| nom_fichier | texte(1,255) | non | — | nom du fichier reçu, réécrit sans caractère invisible |
+| taille | grand(1,10485760) | non | — | taille mesurée par le serveur, en octets |
+| format | liste(pdf, jpeg, png, heic) | oui | — | type lu dans le contenu |
+| empreinte | texte(64) | oui | — | empreinte SHA-256, calculée par le contrôle |
+| chemin | texte(1,255) | oui | — | fichier dans le compartiment sans verrou ; vide une fois refusé, ou rangé dans sa pièce |
+| etat | liste(en_controle, accepte, refuse) | non | en_controle | état |
+| raison_refus | liste(type, taille, nombre, pdf_dangereux, antivirus, controle_indisponible, heic_non_converti, fichier_en_double) | oui | — | raison du refus |
+| termine_le | instant | oui | — | instant de l'acceptation ou du refus |
+| depose_par_id | → users | non | — | compte qui a envoyé le fichier, seul à suivre son envoi |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : FichierEnControle · BelongsToEtablissement
-- État : nouvelle
-- Source : étude de la partie 20 (D5, M20.43, M20.48) ; `emails-audit-fichiers.md`, « Fichiers reçus » ; `caisse-et-clotures.md`, « Conservation et effacements » ; `cahier/4`, R324
-- Rôle : Un fichier envoyé dans un établissement, en attente de ses contrôles (type lu dans son contenu, antivirus, conversion d'un HEIC, contrôle d'un PDF, empreinte) dans une zone hors de toute pièce, lisible par personne ; accepté, il devient une ligne de `pieces_fournisseur` ; refusé, son fichier s'efface aussitôt.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : l'écran de dépôt suit son envoi par lui |
-| `etablissement_id` | bigint | non | — | établissement du document visé |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) |
-| `facture_achat_id` | bigint | oui | — | facture d'achat visée, relue dans l'établissement à l'acceptation |
-| `avoir_fournisseur_id` | bigint | oui | — | avoir fournisseur visé, relu de même |
-| `role` | varchar(20) | non | — | piece ou document_joint, comme dans `pieces_fournisseur` |
-| `libelle` | varchar(30) | oui | — | libellé d'un document joint |
-| `envoi` | uuid | non | — | les fichiers d'un même envoi, dix au plus |
-| `ordre` | smallint | non | — | rang du fichier dans l'envoi |
-| `facture_papier` | boolean | non | false | case « C'est une facture papier » |
-| `copie_lisible` | boolean | non | false | page oubliée ou copie lisible d'un document validé |
-| `nom` | varchar(255) | non | — | nom réécrit, sans caractère invisible |
-| `taille` | integer | non | — | taille en octets |
-| `empreinte` | char(64) | oui | — | empreinte SHA-256, calculée par le contrôle |
-| `chemin_zone` | varchar(255) | oui | — | clé tirée au hasard du fichier dans la zone de contrôle ; vidée à l'acceptation (le fichier rejoint l'espace de la société) comme au refus (le fichier s'efface) |
-| `etat` | varchar(20) | non | en_controle | en_controle, accepte ou refuse |
-| `raison_refus` | varchar(40) | oui | — | type, taille, nombre, pdf_dangereux, antivirus, controle_indisponible, heic_non_converti ou fichier_en_double |
-| `piece_fournisseur_id` | bigint | oui | — | fichier de la pièce né de l'acceptation |
-| `jeton` | char(64) | non | — | secret : empreinte du jeton de la demande, liée à son contenu |
-| `ajoutee_par` | bigint | non | — | compte qui a envoyé le fichier |
-| `ajoutee_par_nom` | varchar(255) | non | — | nom du compte, figé au moment de l'acte |
-| `envoye_le` | timestamptz | non | — | instant de l'arrivée dans la zone de contrôle (UTC) |
-| `termine_le` | timestamptz | oui | — | instant de l'acceptation ou du refus |
-
-- Unicités : 
-  - (uuid)
-  - (etablissement_id, id)
-  - (envoi, ordre)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (societe_id, ajoutee_par) → users (societe_id, id)
-  - (etablissement_id, facture_achat_id) → factures_achat (etablissement_id, id)
-  - (etablissement_id, avoir_fournisseur_id) → avoirs_fournisseur (etablissement_id, id)
-  - (etablissement_id, piece_fournisseur_id) → pieces_fournisseur (etablissement_id, id)
-- Contraintes : 
-  - `fichiers_en_controle_un_seul_document` : `(facture_achat_id IS NULL) <> (avoir_fournisseur_id IS NULL)`
-  - `fichiers_en_controle_etat_connu` : `etat IN ('en_controle', 'accepte', 'refuse') AND (etat = 'en_controle') = (termine_le IS NULL) AND (etat = 'accepte') = (piece_fournisseur_id IS NOT NULL) AND (etat = 'refuse') = (raison_refus IS NOT NULL) AND (etat = 'en_controle' OR chemin_zone IS NULL)`
-  - `fichiers_en_controle_role_connu` : `role IN ('piece', 'document_joint') AND (role = 'document_joint') = (libelle IS NOT NULL)`
-  - `fichiers_en_controle_ordre_de_l_envoi` : `ordre BETWEEN 1 AND 10`
-- Déclencheurs : 
-  - `fichiers_en_controle_auteur_de_l_etablissement`
-  - `fichiers_en_controle_etat_une_fois`
-  - `fichiers_en_controle_effaces_apres_30_jours`
-- Ce que font ses déclencheurs : 
-  - `fichiers_en_controle_auteur_de_l_etablissement` : refuse un auteur qui n'est pas un compte de la société de l'établissement, ou qui est un compte d'un cabinet ou un expert-comptable déclaré, comme `pieces_fournisseur_auteur_de_l_etablissement`.
-  - `fichiers_en_controle_etat_une_fois` : seul passe, une fois, « en_controle » à « accepte » ou à « refuse », avec ses colonnes ; rien d'autre ne change.
-  - `fichiers_en_controle_effaces_apres_30_jours` : refuse la suppression d'une ligne en contrôle ou terminée depuis moins de 30 jours ; la fonction unique des effacements les efface ensuite (`caisse-et-clotures.md`, « Conservation et effacements »).
-- Index : partiel (envoye_le) où etat = 'en_controle', pour la vérification de nuit qu'aucun fichier n'attend plus d'une heure ; l'écran de dépôt relit ses seuls envois sur (uuid), pour leur seul auteur, pas plus d'une fois toutes les deux secondes (`developpement.md`, « Pièces et fournisseurs »).
-- Le fichier en contrôle n'est lisible par personne, ni téléchargeable ; un antivirus muet deux minutes refuse l'envoi ; le refus s'inscrit au journal d'audit de la société (nom réécrit, taille, empreinte, raison, auteur, instant), jamais le fichier. Un document ne se valide pas tant qu'un de ses fichiers est en contrôle. Rien ne s'envoie dans une société suspendue, résiliée ou révoquée.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'fichiers_en_controle' where not exists (select 1 from pg_constraint c where c.conrelid = 'fichiers_en_controle'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from fichiers_en_controle t join factures_achat r on r.id = t.facture_achat_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from fichiers_en_controle t join avoirs_fournisseur r on r.id = t.avoir_fournisseur_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from fichiers_en_controle t join pieces_fournisseur r on r.id = t.piece_fournisseur_id where r.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from fichiers_en_controle t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.ajoutee_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Établissement dans la société de la ligne
-select t.id from fichiers_en_controle t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
--- Aucun fichier n'attend ses contrôles plus d'une heure
-select t.id from fichiers_en_controle t where t.etat = 'en_controle' and t.envoye_le < now() - interval '1 hour';
-```
+- Unique : (etablissement_id, envoi, ordre)
+- Clé : (etablissement_id, rachat_id, objet_rachete_id) → objets_rachetes (etablissement_id, rachat_id, id)
+- Clé : (etablissement_id, rachat_id, mention_rachat_id) → mentions_rachat (etablissement_id, rachat_id, id)
+- Contrôle : `fichiers_en_controle_document_de_sa_destination` : `num_nonnulls(facture_achat_id, avoir_fournisseur_id, rachat_id, fiche_stock_id) <= 1 AND CASE WHEN destination IN ('piece_achat', 'document_joint') THEN num_nonnulls(rachat_id, fiche_stock_id) = 0 WHEN destination = 'piece_rachat' THEN num_nonnulls(facture_achat_id, avoir_fournisseur_id, fiche_stock_id) = 0 WHEN destination = 'piece_livre' THEN num_nonnulls(facture_achat_id, avoir_fournisseur_id, rachat_id, fiche_stock_id) = 0 ELSE num_nonnulls(facture_achat_id, avoir_fournisseur_id, rachat_id) = 0 END`
+- Contrôle : `fichiers_en_controle_piece_du_livre` : `(destination = 'piece_rachat') = (nature_piece IS NOT NULL) AND (objet_rachete_id IS NULL OR (rachat_id IS NOT NULL AND nature_piece IS NOT DISTINCT FROM 'photo_objet')) AND (mention_rachat_id IS NOT NULL) = (nature_piece IS NOT DISTINCT FROM 'restitution_signee') AND (mention_rachat_id IS NULL OR rachat_id IS NOT NULL)`
+- Contrôle : `fichiers_en_controle_libelle_d_un_document_joint` : `(destination = 'document_joint') = (libelle IS NOT NULL)`
+- Contrôle : `fichiers_en_controle_facture_papier` : `NOT facture_papier OR (une_seule_piece AND destination = 'piece_achat')`
+- Contrôle : `fichiers_en_controle_empreinte_forme` : `empreinte IS NULL OR empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `fichiers_en_controle_fin_des_controles` : `(etat = 'en_controle') = (termine_le IS NULL) AND (etat = 'refuse') = (raison_refus IS NOT NULL) AND CASE etat WHEN 'en_controle' THEN chemin IS NOT NULL WHEN 'refuse' THEN chemin IS NULL ELSE num_nonnulls(format, empreinte) = 2 END`
+- Index : (created_at, id) où `etat = 'en_controle'` — tâche qui refuse un fichier sans réponse de l'antivirus au bout de deux minutes
+- Index : (etablissement_id, termine_le) où `termine_le IS NOT NULL` — tâche qui supprime les envois terminés depuis trente jours
+- Index : (societe_id, taille) où `chemin IS NOT NULL AND destination IN ('piece_achat', 'document_joint')` — contrôle de chaque nuit de la place des documents
+- Figé : toujours : destination, rachat_id, nature_piece, objet_rachete_id, mention_rachat_id, libelle, envoi, ordre, une_seule_piece, facture_papier, taille, depose_par_id
+- Déclencheur : `fichiers_en_controle_20_fini_une_seule_fois` : refuse de changer le nom, le type, l'empreinte, l'état, la raison ou l'instant de fin d'un contrôle fini
+- Déclencheur : `fichiers_en_controle_20_document_ouvert` : refuse un fichier pour un document qui n'en reçoit plus
+- Déclencheur : `fichiers_en_controle_20_se_vide_une_fois` : refuse de changer le chemin d'un fichier, ou la facture d'achat, l'avoir ou la fiche de stock qui l'attend, autrement qu'en les vidant
+- Déclencheur : `fichiers_en_controle_20_suppression_au_terme` : refuse de supprimer un envoi en contrôle, ou terminé depuis moins de trente jours

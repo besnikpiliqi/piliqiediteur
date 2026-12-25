@@ -1,46 +1,23 @@
-# `autorisations_affectations`
+# autorisations_affectations
 
-- Partie : [1 · Socle : sociétés, établissements, comptes](partie-01-socle.md)
-- Niveau : Dérivée
-- Nom dans le code existant : `autorisations_affectations`
-- Migration existante : `database/migrations/2026_10_02_100006_create_autorisations_affectations_table.php`
-- État : à changer
-- Ce qui change : ses lignes ne s'effacent plus en cascade avec leur affectation (écart 4, RG-BD-07)
-- Voir aussi : [Revue des tables qui ouvraient les établissements au cabinet et à l'expert-comptable](partie-03-cabinet-et-dossiers.md)
+- Niveau : Société et établissement
+- Partie : etablissement/equipe-de-l-etablissement
+- Reprend : `database/migrations/2026_10_02_100006_create_autorisations_affectations_table.php`
+- Rôle : une ligne par case d'établissement cochée à une affectation ; décocher supprime la ligne.
+- Règles : tables-de-la-base.md:34, comptes-et-equipe.md:49, comptes-et-equipe.md:50, comptes-et-equipe.md:53, comptes-et-equipe.md:54, comptes-et-equipe.md:56, comptes-et-equipe.md:57, comptes-et-equipe.md:59, comptes-et-equipe.md:62, comptes-et-equipe.md:63, activites-et-limites.md:20
+- Droits : ajouter, supprimer
+- Formulaire : autorisation
+- Conservation : supprimée quand la case se décoche ou avec son affectation ; chaque geste est au journal d'audit
+- Sans uuid
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| affectation_id | → affectations | non | — | affectation qui a la case |
+| espace | liste(etablissement) | non | etablissement | espace du référentiel, toujours celui des établissements |
+| autorisation | texte(1,60) | non | — | clé de la case dans le référentiel |
 
-- Ancien nom : `autorisations_affectations`
-- Niveau : Dérivée · portée `DERIVEE`
-- Modèle et scope : aucun : lue par Affectation
-- État : à changer : ses lignes ne s'effacent plus en cascade avec leur affectation (écart 4, RG-BD-07)
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `affectation_id` | bigint | non | — |  |
-| `autorisation` | varchar(60) | non | — |  |
-
-- Unicités :
-  - clé primaire (affectation_id, autorisation)
-- Clés étrangères :
-  - affectation_id → affectations (id)
-  - autorisation → referentiel_autorisations_etablissement (cle)
-- Contraintes : aucune
-- Déclencheurs :
-  - `autorisations_affectations_sans_responsable`
-  - `autorisations_d_articles_seulement_avec_des_articles`
-- Ce que font ses déclencheurs :
-  - `autorisations_affectations_sans_responsable` : refuse sur l'affectation d'un responsable toute case autre que documents.telecharger, tableau_de_bord.graphiques et charges.ajouter, que le propriétaire coche seul ; tableau_de_bord.graphiques et charges.ajouter sur l'affectation d'un vendeur ou d'un observateur ; charges.notes_de_frais sur celle d'un observateur.
-  - `autorisations_d_articles_seulement_avec_des_articles` : une autorisation de la famille articles n'existe que dans un établissement qui coche « Revente d'articles » : refusée sur l'affectation d'un établissement qui ne la coche pas, et sur une affectation à tous les établissements quand aucun établissement de la société ne la coche ; livre_police.inscrire de même avec « Objets d'occasion ».
-- Toute action qui supprime une affectation supprime d'abord ses autorisations, puis l'affectation, dans la même transaction (écart 4).
-- Concurrence : chaque garde prend en partage (FOR SHARE) la ligne de l'affectation qu'elle lit, et celle des articles l'établissement dont l'activité permet la case ; un changement de rôle ou une activité décochée attend donc la fin de l'écriture de la case, puis la voit.
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Tables dérivées et racine
--- autorisations_affectations : son affectation porte la société
-select a.affectation_id from autorisations_affectations a left join affectations f on f.id = a.affectation_id where f.id is null;
-```
+- Unique : (societe_id, affectation_id, autorisation)
+- Clé : (espace, autorisation) → referentiel_autorisations_etablissement (espace, cle)
+- Déclencheur : `autorisations_affectations_20_portee_de_l_affectation` : refuse une case dont l'établissement, ou son absence, n'est pas celui de son affectation
+- Déclencheur : `autorisations_affectations_20_cases_du_role` : refuse à un responsable toute case autre que le téléchargement des documents, les graphiques du tableau de bord et « Charges : ajouter », à un vendeur ou un observateur les graphiques et « Charges : ajouter », et à un observateur les notes de frais
+- Déclencheur : `autorisations_affectations_20_cases_de_l_activite` : refuse une case de la famille « articles » là où aucun établissement de l'affectation ne coche « Revente d'articles », et l'inscription au livre de police là où aucun ne coche « Objets d'occasion »

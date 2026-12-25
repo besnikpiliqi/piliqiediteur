@@ -1,27 +1,19 @@
-# `cache_locks`
+# cache_locks
 
-- Partie : [17 · Tables techniques](partie-17-tables-techniques.md)
 - Niveau : Technique
-- Nom dans le code existant : `cache_locks`
-- Migration existante : `database/migrations/0001_01_01_000002_create_cache_table.php`
-- État : existe
-- Ce qui change : —
+- Partie : commun/outillage
+- Reprend : `database/migrations/0001_01_01_000002_create_cache_table.php`
+- Rôle : les verrous de Laravel : une tâche ou un geste qui ne court qu'une fois à la fois.
+- Règles : tables-de-la-base.md:32,44, developpement.md:43, conservation-et-effacements.md:51
+- Droits : ajouter, modifier, supprimer
+- Formulaire : aucune
+- Conservation : jusqu'à la fin du verrou, ou à son échéance, puis supprimée par une tâche planifiée
+- Clé primaire : key
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| key | texte(1,255) | non | — | clé du verrou ; celle d'une société ou d'un établissement porte sa société et son établissement |
+| owner | texte(1,255) | non | — | jeton de qui tient le verrou, seul à le rendre |
+| expiration | grand(0,9223372036854775807) | non | — | échéance, en secondes depuis 1970, UTC |
 
-- Ancien nom : `cache_locks`
-- Niveau : Technique · portée `TECHNIQUE`
-- Modèle et scope : aucun
-- État : existe
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `key` | varchar(255) | non | — | clé primaire |
-| `owner` | varchar(255) | non | — |  |
-| `expiration` | bigint | non | — |  |
-
-- Unicités : 
-  - clé primaire (key)
-- Clés étrangères : aucune
-- Contraintes : aucune
-- Déclencheurs : aucun
+- Index : (expiration) — tâche planifiée qui supprime les verrous échus

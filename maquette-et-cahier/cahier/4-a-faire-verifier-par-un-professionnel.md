@@ -8005,7 +8005,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. Le calendrier fiscal, table du site par millésime, écrite par l'éditeur et relue à chaque calendrier publié (`outillage.md`, « Référentiels du site »).
-2. `echeances_dossier` se remplit à la création de chaque exercice d'un dossier ; l'échéancier du cabinet (R17.5) lit vingt jours de ses dossiers sur un index partiel des seules échéances à faire.
+2. `echeances` se remplit à la création de chaque exercice d'un dossier ; l'échéancier du cabinet (R17.5) lit vingt jours de ses dossiers sur un index partiel des seules échéances à faire.
 3. « Impôts et taxes » et « Déclarations » de « Mon cabinet » lisent par le lien actif les échéances remises ; l'expert-comptable déclaré lit et note celles de la société dans « Impôts et taxes » (Q17.2 a).
 4. Exemples : exercice 2026 clos au 31/12/2026, liasse au 04/05/2027, 19/05/2027 en téléprocédure ; exercice 2027, 03/05/2028 et 18/05/2028, « à confirmer au calendrier fiscal 2028 ».
 5. Règles : `production-comptable-du-cabinet.md` (« Échéances d'un dossier »), `outillage.md`, `isolation-et-lectures.md`, `isolation-cabinets.md`, `comptabilite.md` (« Trésorerie, impôts et taxes »), `cabinets.md`, `tableau-de-bord.md`, `developpement.md`.
@@ -8205,7 +8205,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. N18.2 « Noter le dépôt de la DSN » ; R18.2, E18.1, N18.5 montrent l'état, par établissement employeur.
-2. Table de la société `dsn_societe` (établissement employeur, mois, échéance, état, date, compte rendu, motif du rejet, auteur, mandat du signataire) ; `echeances_dossier`, nature `dsn`, pour le dossier.
+2. Table de la société `dsn_societe` (établissement employeur, mois, échéance, état, date, compte rendu, motif du rejet, auteur, mandat du signataire) ; `echeances`, nature `dsn`, pour le dossier.
 3. Entrées de l'« À faire » : « DSN de [mois] à déposer avant le JJ/MM », « DSN de [mois] : l'échéance du JJ/MM est passée et aucun dépôt n'est noté. », « DSN de [mois] rejetée : [motif]. ».
 4. Règles : `missions-du-cabinet.md` (« DSN »), `tableau-de-bord.md`, `cabinets.md`, `isolation-cabinets.md`, `paiements-et-avoirs.md`.
 
@@ -8286,7 +8286,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. N18.3 « Noter une distribution », E18.4, R18.3 ; tables de la société `distributions` et `lignes_distribution` (associé, montant, payé le, dispense, montants de la 2777 et sa pièce).
-2. `echeances_dossier` et l'« À faire » : natures `distribution`, `declaration_2777`, `ifu`.
+2. `echeances` et l'« À faire » : natures `distribution`, `declaration_2777`, `ifu`.
 3. Règles : `missions-du-cabinet.md` (« Dividendes »), `tableau-de-bord.md`, `paiements-et-avoirs.md`, `isolation-cabinets.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**
@@ -8457,7 +8457,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Ce que PILIQI fait**
 
 1. R18.1 : les notes de conseil et leur remise ; `documents_remis` reçoit les natures `estimation_is`, `decision_associes` et `note_conseil`.
-2. `echeances_dossier` reçoit les natures `taxe_salaires` et `emebi`, à côté de `declaration_2777` et `ifu` (R283).
+2. `echeances` reçoit les natures `taxe_salaires` et `emebi`, à côté de `declaration_2777` et `ifu` (R283).
 3. Règles : `missions-du-cabinet.md` (« Conseil, missions particulières et déclarations complémentaires »), `isolation-cabinets.md`.
 
 **Ce sur quoi repose la décision (à confirmer)**

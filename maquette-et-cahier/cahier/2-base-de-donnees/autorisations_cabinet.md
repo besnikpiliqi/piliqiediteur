@@ -1,42 +1,21 @@
-# `autorisations_cabinet`
+# autorisations_cabinet
 
-- Partie : [3 · Cabinet, dossiers et lien avec le client](partie-03-cabinet-et-dossiers.md)
-- Niveau : Lien (société cliente)
-- Nom dans le code existant : `autorisations_cabinet`
-- Migration existante : `database/migrations/2026_10_02_100024_create_autorisations_cabinet_table.php`
-- État : à changer
-- Ce qui change : la clé autorisation vise referentiel_autorisations_cabinet (huit clés) ; les gardes des paires et des autorisations permises disparaissent, la clé étrangère refuse toute autre valeur
+- Niveau : Lien
+- Partie : societe/cabinet-comptable
+- Reprend : `database/migrations/2026_10_02_100024_create_autorisations_cabinet_table.php`
+- Rôle : une ligne par case ou par partage que la société accorde à son comptable, cabinet lié ou expert-comptable déclaré ; décocher supprime la ligne.
+- Règles : cabinet-hors-des-etablissements.md:16,28,32,37,38, cabinets.md:58-65,89,91, tables-de-la-base.md:37, isolation-et-lectures.md:44,51, isolation-cabinets.md:20,28,29, demandes-repetees.md:25
+- Droits : ajouter, supprimer
+- Formulaire : autorisation
+- Conservation : supprimée quand la case se décoche ; celles d'un lien fini restent avec lui ; chaque geste est au journal d'audit
+- Sans uuid
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| sorte | liste(cabinet, partage) | non | — | une des huit cases, ou un partage du dossier |
+| autorisation | texte(1,60) | non | — | clé de la case ou du partage dans le référentiel |
 
-- Ancien nom : `autorisations_cabinet`
-- Niveau : Lien (société cliente) · portée `SOCIETE`
-- Modèle et scope : aucun : lue par LienCabinet, société explicite
-- État : à changer : la clé autorisation vise referentiel_autorisations_cabinet (huit clés) ; les gardes des paires et des autorisations permises disparaissent, la clé étrangère refuse toute autre valeur
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `societe_id` | bigint | non | — |  |
-| `lien_id` | bigint | non | — |  |
-| `autorisation` | varchar(60) | non | — |  |
-
-- Unicités : 
-  - clé primaire (lien_id, autorisation)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, lien_id) → liens_cabinet (societe_id, id)
-  - autorisation → referentiel_autorisations_cabinet (cle)
-- Contraintes : aucune
-- Déclencheurs : aucun
-- Toutes cochées par défaut sauf le téléchargement par période (S70) ; le propriétaire seul les règle (S129).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'autorisations_cabinet' where not exists (select 1 from pg_constraint c where c.conrelid = 'autorisations_cabinet'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.lien_id, t.autorisation from autorisations_cabinet t join liens_cabinet r on r.id = t.lien_id where r.societe_id <> t.societe_id;
-```
+- Unique : (societe_id, lien_id, sorte, autorisation)
+- Clé : (sorte, autorisation) → referentiel_autorisations_etablissement (espace, cle)
+- Déclencheur : `autorisations_cabinet_20_lien_en_cours` : refuse de cocher ou de décocher hors d'un lien actif ou d'une déclaration en cours, relu sous verrou
+- Déclencheur : `autorisations_cabinet_20_banque_de_tous` : refuse le partage « banque en lecture seule » quand le lien n'ouvre pas tous les établissements

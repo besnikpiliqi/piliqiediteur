@@ -1,101 +1,41 @@
-# `lignes_fiche_stock`
+# lignes_fiche_stock
 
-- Partie : [7 · Achats et stock](partie-07-achats-et-stock.md)
 - Niveau : Établissement
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : étude de la partie 19 : la ligne d'une fiche de comptage, de casse ou de transfert, désignée par son uuid, avec l'instant, l'auteur et la note de chaque comptage (D1, D3 ; Q19.2 et Q19.3, options recommandées ; M19.42, M19.50)
+- Partie : etablissement/produits
+- Reprend : nouvelle
+- Rôle : produit compté ou sorti par une fiche de stock, avec sa quantité, puis l'écart, le coût et la TVA que fige la validation.
+- Règles : achats-et-stock.md:74-81, livre-de-police-et-occasion.md:77, vitesse-et-tables-de-totaux.md:56,57, conservation-et-effacements.md:20
+- Droits : ajouter, modifier (quantite_comptee, quantite_sortie, choix_non_compte, compte_le, compte_par_id, note, quantite_au_livre, ecart, cout_unitaire_ht, tva_deduite_unitaire, valeur_ht, tva_a_reverser), supprimer
+- Formulaire : produit_id, quantite_comptee, quantite_sortie, choix_non_compte, note
+- Conservation : dix ans, sans effacement ; celles d'un brouillon se suppriment
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| fiche_stock_id | → fiches_stock | non | — | fiche de la ligne |
+| produit_id | → produits | non | — | produit suivi en stock |
+| quantite_comptee | entier(0,999999999) | oui | — | comptage : somme des ajouts de tous ceux qui comptent |
+| quantite_sortie | entier(1,999999999) | oui | — | casse : unités sorties |
+| choix_non_compte | liste(compter_a_zero, garder_livre) | oui | — | produit non compté d'un inventaire complet : « Compter à 0 » ou « Garder la quantité du livre » |
+| compte_le | instant | oui | — | dernière saisie de la quantité comptée : la quantité du livre se lit à cet instant |
+| compte_par_id | → users | oui | — | compte de cette saisie |
+| note | texte(1,500) | oui | — | explication de l'écart |
+| quantite_au_livre | entier | oui | — | stock du grand livre à l'instant de la ligne, figé à la validation |
+| ecart | entier | oui | — | unités entrées, ou sorties en négatif, figé à la validation |
+| cout_unitaire_ht | grand(0,99999999999999) | oui | — | coût moyen du produit en dix-millièmes d'euro, figé à la validation ; 0 sans coût moyen |
+| tva_deduite_unitaire | grand(0,99999999999999) | oui | — | TVA déduite moyenne de l'unité en dix-millièmes d'euro, figée à la validation |
+| valeur_ht | centimes(-99999999999999,99999999999999) | oui | — | écart × coût moyen, arrondi au centime une fois, à la validation |
+| tva_a_reverser | centimes(0,99999999999999) | oui | — | unités sorties × TVA déduite moyenne, arrondi une fois, à la validation ; 0 quand la fiche n'a rien à reverser |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Établissement · portée `ETABLISSEMENT`
-- Modèle et scope : LigneFicheStock · BelongsToEtablissement
-- État : nouvelle
-- Source : étude de la partie 19 (D1, D3, Q19.2, Q19.3, M19.42, M19.50) ; `achats-et-stock.md`, « Comptage, casse et don » ; `cahier/4`, R300, R302, R306 et R308
-- Rôle : Une ligne d'une fiche de stock : un produit suivi en stock, sa quantité comptée, sortie ou entrée, l'instant et l'auteur de sa dernière saisie et, figés à la validation, la quantité du grand livre, l'écart, le coût moyen, la valeur HT et la TVA à reverser.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — | unique : désigne la ligne hors de la base (écran de comptage, ajout, note) |
-| `etablissement_id` | bigint | non | — | établissement de la ligne |
-| `societe_id` | bigint | non | — | société de son établissement, que tient la clé (societe_id, etablissement_id) : elle lie le compte qui compte à cette société |
-| `fiche_stock_id` | bigint | non | — | fiche de la ligne |
-| `produit_id` | bigint | non | — | produit suivi en stock |
-| `position` | smallint | non | — | rang de la ligne dans la fiche |
-| `quantite_comptee` | integer | oui | — | pour un comptage : quantité comptée, somme des ajouts de tous ceux qui comptent |
-| `quantite_mouvement` | integer | oui | — | pour une casse ou un transfert : quantité qui sort, ou qui entre pour un transfert en entrée |
-| `choix_non_compte` | varchar(20) | oui | — | pour un produit non compté d'un inventaire complet : compter_a_zero (« Compter à 0 ») ou garder_livre (« Garder la quantité du livre »), choisi à la validation |
-| `compte_le` | timestamptz | oui | — | instant de la dernière saisie de la ligne : la quantité du livre se lit à cet instant |
-| `compte_par` | bigint | oui | — | compte de la dernière saisie |
-| `compte_par_nom` | varchar(255) | oui | — | nom du compte, figé au moment de l'acte |
-| `note` | text | oui | — | explication de l'écart, exigée à la validation au-delà de 10 % de la quantité du livre ou de 50 € au coût moyen |
-| `quantite_au_livre` | integer | oui | — | stock du grand livre à l'instant de la ligne, figé à la validation |
-| `ecart` | integer | oui | — | figé à la validation : comptée moins au livre (0 pour garder_livre), moins la quantité d'une casse ou d'un transfert en sortie, plus celle d'un transfert en entrée |
-| `cout_unitaire_ht` | bigint | oui | — | dix-millièmes d'euro : coût moyen pondéré à la validation (S149), ou coût de l'unité recopié du bon pour un transfert en entrée |
-| `tva_deduite_unitaire` | bigint | oui | — | dix-millièmes d'euro : TVA déduite moyenne de l'unité, tenue comme le coût moyen, sur les mêmes mouvements, dans le même ordre et avec le même arrondi (entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; entrée d'un transfert : celle de son bon ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde) |
-| `valeur_ht` | bigint | oui | — | centimes : écart × coût moyen, arrondi au centime une fois, à la validation ; à 0 € pour un surplus d'un produit sans coût moyen |
-| `tva_a_reverser` | bigint | oui | — | centimes : unités sorties × tva_deduite_unitaire, arrondi au centime une fois, à la validation, jamais recalculé ; 0 quand la fiche n'a rien à reverser |
-| `created_at` | timestamptz | non | — | instant de l'inscription |
-| `updated_at` | timestamptz | oui | — | instant de la dernière modification |
-
-- Unicités : 
-  - (uuid)
-  - (etablissement_id, id)
-  - (fiche_stock_id, produit_id)
-  - (fiche_stock_id, position)
-- Clés étrangères : 
-  - (societe_id, etablissement_id) → etablissements (societe_id, id)
-  - (etablissement_id, fiche_stock_id) → fiches_stock (etablissement_id, id)
-  - (etablissement_id, produit_id) → produits (etablissement_id, id)
-  - (societe_id, compte_par) → users (societe_id, id)
-- Contraintes : 
-  - `lignes_fiche_stock_une_quantite` : `num_nonnulls(quantite_comptee, quantite_mouvement) = 1 OR (choix_non_compte = 'garder_livre' AND quantite_comptee IS NULL AND quantite_mouvement IS NULL)`
-  - `lignes_fiche_stock_comptee_positive` : `quantite_comptee IS NULL OR quantite_comptee >= 0`
-  - `lignes_fiche_stock_mouvement_positif` : `quantite_mouvement IS NULL OR quantite_mouvement > 0`
-  - `lignes_fiche_stock_choix_connu` : `choix_non_compte IS NULL OR choix_non_compte IN ('compter_a_zero', 'garder_livre')`
-  - `lignes_fiche_stock_compte_a_zero` : `choix_non_compte IS DISTINCT FROM 'compter_a_zero' OR quantite_comptee = 0`
-  - `lignes_fiche_stock_saisie_datee` : `(compte_le IS NULL) = (compte_par IS NULL)`
-  - `lignes_fiche_stock_tva_positive` : `tva_a_reverser IS NULL OR tva_a_reverser >= 0`
-  - `lignes_fiche_stock_tva_avec_sa_base` : `(tva_a_reverser IS NULL) = (tva_deduite_unitaire IS NULL) AND (tva_deduite_unitaire IS NULL OR tva_deduite_unitaire >= 0)`
-  - `lignes_fiche_stock_figee_ensemble` : `(ecart IS NULL) = (valeur_ht IS NULL) AND (ecart IS NULL) = (quantite_au_livre IS NULL) AND (ecart IS NULL) = (tva_a_reverser IS NULL)`
-- Déclencheurs : 
-  - `lignes_fiche_stock_de_sa_fiche_ouverte`
-  - `lignes_fiche_stock_produit_suivi`
-  - `lignes_fiche_stock_quantite_selon_la_nature`
-  - `lignes_fiche_stock_compteur_autorise`
-  - `lignes_fiche_stock_sortie_dans_le_stock`
-  - `lignes_fiche_stock_note_d_un_grand_ecart`
-- Ce que font ses déclencheurs : 
-  - `lignes_fiche_stock_de_sa_fiche_ouverte` : refuse l'ajout, la modification et la suppression d'une ligne d'une fiche validée ; seule la validation pose, une fois et dans sa transaction, choix_non_compte, quantite_au_livre, ecart, cout_unitaire_ht, tva_deduite_unitaire, valeur_ht et tva_a_reverser.
-  - `lignes_fiche_stock_produit_suivi` : refuse un produit qui n'est pas suivi en stock ; refuse un objet d'occasion (produit né du livre de police) dans un comptage ou un transfert, et l'accepte dans une casse pour une quantité de 1 (Q19.3).
-  - `lignes_fiche_stock_quantite_selon_la_nature` : refuse quantite_comptee ou choix_non_compte sur une casse ou un transfert, quantite_mouvement sur un comptage, et choix_non_compte hors d'un inventaire complet.
-  - `lignes_fiche_stock_compteur_autorise` : refuse un compte_par qui n'est pas un compte de la société de l'établissement, qui est un compte d'un cabinet ou un expert-comptable déclaré, ou qui n'est ni le propriétaire, ni un responsable de l'établissement, ni un compte à qui « ajuster le stock » (produit.ajuster_stock) est cochée dans cet établissement.
-  - `lignes_fiche_stock_sortie_dans_le_stock` : refuse, à la validation, une ligne de casse ou de transfert en sortie dont la quantité dépasse le stock du livre à cet instant.
-  - `lignes_fiche_stock_note_d_un_grand_ecart` : refuse, à la validation, une ligne de comptage sans note dont l'écart dépasse 10 % de la quantité du livre ou 50 € au coût moyen.
-- Plusieurs comptes comptent la même fiche en même temps : un ajout écrit quantite_comptee = quantite_comptee + n, compte_le et compte_par dans une seule requête, jamais la valeur lue par l'écran, chacun avec son jeton (`paiements-et-avoirs.md`) ; une lecture de code-barres ajoute une unité.
-- Qui ne voit pas la valeur du stock (produit.voir_valeur_stock) ne lit ni cout_unitaire_ht, ni tva_deduite_unitaire, ni valeur_ht, ni tva_a_reverser ; qui compte une fiche où masquer_livre est vrai ne lit ni quantite_au_livre ni ecart.
-- La quantité du livre à l'instant d'une ligne se lit dans la quantité gardée après le dernier mouvement du produit à cet instant (`developpement.md`, « Vitesse ») : la partie 19 ne se code qu'après la partie 5 qui la garde (M5.43, M19.46).
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'lignes_fiche_stock' where not exists (select 1 from pg_constraint c where c.conrelid = 'lignes_fiche_stock'::regclass and c.contype = 'f' and c.confrelid = 'etablissements'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from lignes_fiche_stock t join fiches_stock r on r.id = t.fiche_stock_id where r.etablissement_id <> t.etablissement_id;
--- Référence entre lignes
-select t.id from lignes_fiche_stock t join produits r on r.id = t.produit_id where r.etablissement_id <> t.etablissement_id;
--- Compte cité
-select t.id from lignes_fiche_stock t join etablissements e on e.id = t.etablissement_id join users u on u.id = t.compte_par where u.societe_id <> e.societe_id or u.role_societe = 'expert_comptable';
--- Compte cité : un membre l'est de cet établissement
-select t.id from lignes_fiche_stock t join affectations a on a.user_id = t.compte_par and a.role is not null where a.etablissement_id <> t.etablissement_id;
--- Objet d'occasion hors d'une casse (Q19.3)
-select t.id from lignes_fiche_stock t join fiches_stock f on f.id = t.fiche_stock_id join produits p on p.id = t.produit_id where p.objet_rachete_id is not null and f.nature <> 'casse';
--- Établissement dans la société de la ligne
-select t.id from lignes_fiche_stock t join etablissements r on r.id = t.etablissement_id where r.societe_id <> t.societe_id;
-```
+- Unique : (etablissement_id, fiche_stock_id, produit_id)
+- Contrôle : `lignes_fiche_stock_une_quantite` : `CASE WHEN choix_non_compte IS NOT DISTINCT FROM 'garder_livre' THEN num_nonnulls(quantite_comptee, quantite_sortie) = 0 ELSE num_nonnulls(quantite_comptee, quantite_sortie) = 1 END`
+- Contrôle : `lignes_fiche_stock_compte_a_zero` : `choix_non_compte IS DISTINCT FROM 'compter_a_zero' OR (quantite_comptee IS NOT NULL AND quantite_comptee = 0)`
+- Contrôle : `lignes_fiche_stock_saisie_signee` : `num_nonnulls(compte_le, compte_par_id) = CASE WHEN quantite_comptee IS NOT NULL THEN 2 ELSE 0 END`
+- Contrôle : `lignes_fiche_stock_figee_ensemble` : `num_nonnulls(quantite_au_livre, ecart, cout_unitaire_ht, tva_deduite_unitaire, valeur_ht, tva_a_reverser) IN (0, 6)`
+- Contrôle : `lignes_fiche_stock_ecart_juste` : `ecart IS NULL OR ecart = coalesce(-quantite_sortie, quantite_comptee - quantite_au_livre, 0)`
+- Contrôle : `lignes_fiche_stock_sortie_dans_le_stock` : `quantite_sortie IS NULL OR quantite_au_livre IS NULL OR quantite_sortie <= quantite_au_livre` — une casse ne sort jamais plus que le stock du livre
+- Contrôle : `lignes_fiche_stock_grand_ecart_note` : `ecart IS NULL OR quantite_comptee IS NULL OR (note IS NOT NULL AND note ~ '\S') OR (abs(ecart::bigint) * 10 <= abs(quantite_au_livre::bigint) AND abs(valeur_ht) <= 5000)` — un écart de plus de 10 % ou de 50 € a sa note
+- Contrôle : `lignes_fiche_stock_tva_d_une_sortie` : `ecart IS NULL OR ecart < 0 OR tva_a_reverser = 0`
+- Figé : toujours : fiche_stock_id, produit_id — un autre produit est une autre ligne
+- Figé : quand `ecart IS NOT NULL` : toute la ligne — une ligne validée ne change plus
+- Déclencheur : `lignes_fiche_stock_20_de_son_brouillon` : la fiche verrouillée en partage, refuse d'ajouter, de changer ou de supprimer la ligne d'une fiche validée, une quantité comptée sur une casse, une quantité sortie sur un comptage, et un choix de produit non compté hors d'un inventaire complet
+- Déclencheur : `lignes_fiche_stock_20_produit_suivi` : refuse un produit dont le stock n'est pas suivi, et un objet d'occasion dans un comptage

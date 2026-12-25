@@ -1,54 +1,32 @@
-# `formalites`
+# formalites
 
-- Partie : [15 · Autres missions du cabinet (M19 à M25)](partie-15-autres-missions-du-cabinet.md)
-- Niveau : Cabinet (société du cabinet)
-- Nom dans le code existant : aucun (nouvelle table)
-- Migration existante : aucune (nouvelle table)
-- État : nouvelle
-- Ce qui change : EF-M20-07 ; EF-M16-05 ; étude de la partie 18 : uuid ; la formalité se fait sur le guichet unique, hors de PILIQI, et se note avec son récépissé (D3, C18.6)
+- Niveau : Société
+- Partie : societe/associes-et-dividendes
+- Reprend : nouvelle
+- Rôle : une formalité faite sur le guichet unique, hors de PILIQI, notée avec son récépissé.
+- Règles : missions-du-cabinet.md:32,35,36, demandes-repetees.md:27, conservation-et-effacements.md:16, tables-de-la-base.md:48-55
+- Lecture : hors établissement
+- Droits : ajout seul
+- Auteurs : note_par
+- Formulaire : nature, objet, exercice, faite_le, reference
+- Conservation : dix ans, sans effacement
 
-## Description
+| Colonne | Type | Nul | Défaut | Sens |
+|---|---|---|---|---|
+| nature | liste(depot_comptes, beneficiaires_effectifs, modification) | non | — | dépôt des comptes, bénéficiaires effectifs ou modification |
+| objet | texte(1,255) | oui | — | ce qui est modifié |
+| exercice | jour | oui | — | date de clôture de l'exercice dont les comptes sont déposés |
+| faite_le | jour | non | — | date du dépôt |
+| reference | texte(1,100) | oui | — | référence du guichet |
+| chemin | texte(1,255) | non | — | clé du récépissé dans le stockage |
+| taille | grand(1,9223372036854775807) | non | — | octets |
+| empreinte | texte(64,64) | non | — | son SHA-256 |
+| note_par_nom | texte(1,255) | non | — | auteur de la note, son nom à cet instant |
+| note_par_qualite | liste(proprietaire, expert_comptable, juriste, signataire) | non | — | sa qualité |
 
-- Ancien nom : aucun (nouvelle table)
-- Niveau : Cabinet (société du cabinet) · portée `SOCIETE`
-- Modèle et scope : Formalite · BelongsToSociete (société du cabinet)
-- État : nouvelle
-- Source : EF-M20-07 ; EF-M16-05
-- Rôle : Une formalité au guichet unique.
-
-| Colonne | Type | Nul | Défaut | Rôle |
-| --- | --- | --- | --- | --- |
-| `id` | bigint identité | non | — | clé primaire |
-| `uuid` | uuid | non | — |  |
-| `societe_id` | bigint | non | — | société du cabinet |
-| `dossier_id` | bigint | non | — | dossier du cabinet |
-| `operation_id` | bigint | non | — |  |
-| `guichet` | varchar(30) | non | guichet_unique |  |
-| `reference` | varchar(100) | oui | — |  |
-| `statut` | varchar(15) | non | preparee | preparee, transmise, validee, rejetee, kbis_a_jour |
-| `transmise_le` | timestamptz | oui | — |  |
-| `created_at` | timestamptz | oui | — | création |
-| `updated_at` | timestamptz | oui | — | dernière modification |
-
-- Unicités : 
-  - (societe_id, id)
-  - (uuid)
-- Clés étrangères : 
-  - societe_id → societes (id)
-  - (societe_id, dossier_id) → dossiers_cabinet (societe_id, id)
-  - (societe_id, operation_id) → operations_juridiques (societe_id, id)
-- Contraintes : aucune
-- Déclencheurs : aucun
-
-## Contrôle de la nuit
-
-Requêtes de `app:verifier-isolation` pour cette table ; chacune doit rendre zéro ligne.
-
-```sql
--- Clé de sa portée
-select 'formalites' where not exists (select 1 from pg_constraint c where c.conrelid = 'formalites'::regclass and c.contype = 'f' and c.confrelid = 'societes'::regclass and c.convalidated);
--- Référence entre lignes
-select t.id from formalites t join dossiers_cabinet r on r.id = t.dossier_id where r.societe_id <> t.societe_id;
--- Référence entre lignes
-select t.id from formalites t join operations_juridiques r on r.id = t.operation_id where r.societe_id <> t.societe_id;
-```
+- Contrôle : `formalites_de_sa_nature` : `(nature = 'depot_comptes') = (exercice IS NOT NULL) AND (nature = 'modification') = (objet IS NOT NULL) AND (exercice IS NULL OR faite_le > exercice)`
+- Contrôle : `formalites_empreinte_forme` : `empreinte ~ '^[0-9a-f]{64}$'`
+- Contrôle : `formalites_qualite_de_l_auteur` : `(note_par_cabinet_id IS NOT NULL) = (note_par_qualite IN ('juriste', 'signataire'))` — le propriétaire et l'expert-comptable déclaré écrivent par un compte de la société, les autres par le lien
+- Index : (societe_id, faite_le DESC, id DESC) — formalités de « Associés et dividendes » et de « Juridique »
+- Index : (societe_id, exercice) où `nature = 'depot_comptes'` — dépôt des comptes qui vaut approbation pour l'associé unique dirigeant
+- Déclencheur : `formalites_20_auteur_permis` : refuse une note d'un comptable hors d'un lien actif ou d'une déclaration en cours qui a le partage « juridique »

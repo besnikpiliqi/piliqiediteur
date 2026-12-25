@@ -5266,7 +5266,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
    - franchise en base et remboursement forfaitaire agricole : par bimestre civil (janvier et février, mars et avril…), entre le 25 et le 30 du mois qui suit ;
    - en février, l'échéance du 30 est le dernier jour du mois ; une activité exonérée de TVA n'a pas de période.
 3. Un changement de régime en cours de période se relit sur le bac à sable de SUPER PDP avant d'être codé.
-4. Total du SIREN : la période, son total, son échéance, son état (300, 301) et le motif d'un rejet ne se lisent que dans l'espace de la société, par qui y voit la TVA de la société, l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements ; un établissement ne montre que ses journées, « Déposée », puis « Transmise » quand leur période est acceptée, jamais un total du SIREN, un rejet ni son motif. L'étude faisait passer la journée à « À corriger » au rejet de sa période : ce rejet peut venir d'un autre établissement, et la règle ne l'écrit pas.
+4. Total du SIREN : la période, son total, son échéance, son état (300, 301) et le motif d'un rejet ne se lisent que dans l'espace de la société, par qui y voit la TVA de la société, et dans l'espace comptable, par l'expert-comptable déclaré seulement si sa déclaration couvre tous les établissements ; un établissement ne montre que ses journées, « Déposée », puis « Transmise » quand leur période est acceptée, jamais un total du SIREN, un rejet ni son motif. L'étude faisait passer la journée à « À corriger » au rejet de sa période : ce rejet peut venir d'un autre établissement, et la règle ne l'écrit pas.
 5. Une journée close ou rattrapée après la transmission de sa période, ou une régularisation qui change une journée transmise, fait transmettre une rectification (RE) de toute la période du SIREN, qui relit les totaux figés de chaque jour sans rien recalculer ; les journées déjà « Transmise » le restent.
 6. Qui forme la transmission du SIREN depuis les journées déposées, SUPER PDP ou PILIQI, se relit sur le bac à sable ; quand c'est PILIQI, la tâche qui la forme lit les totaux du jour de tous les établissements de la société depuis le contexte de la société, filtrée par elle (lecture écrite dans `isolation-et-lectures.md`).
 7. Trois jours avant l'échéance d'une période non acceptée, l'« À faire » de l'espace de la société le dit à qui y voit la TVA de la société, en rouge dès le lendemain de l'échéance, avec le rappel de la sanction (R83). La rectification demandée dans l'espace de la société porte son jeton de demande répétée ; la transmission par la tâche planifiée est protégée par l'unicité de son numéro de transmission par société et par période.
@@ -6958,7 +6958,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Décision de l'éditeur (12/12/2026).**
 - Tiennent la comptabilité le propriétaire et l'expert-comptable de la société : saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer et produire le FEC, avec la double authentification pour la clôture et le FEC ; l'administrateur de tous les établissements la lit ; avec un expert-comptable qui la tient, les entrées de l'« À faire » de la comptabilité vont à lui, et le propriétaire les a dans « À surveiller » (Q11.2, réponse a).
-- Le cabinet lié et l'expert-comptable déclaré ont les mêmes droits, FEC compris ; seule change la place : le cabinet lié travaille depuis l'espace de son cabinet, dans le dossier de ce client, l'expert-comptable déclaré dans l'espace de la société.
+- Le cabinet lié et l'expert-comptable déclaré ont les mêmes droits, FEC compris ; tous deux travaillent dans le même espace comptable, dans le dossier de ce client, jamais dans l'espace de la société.
 - L'option de la double authentification reste dans les deux cas.
 
 **Décision de Claude.**
@@ -6997,7 +6997,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 
 **Complément (partie 16).**
 
-- **Ce que PILIQI fait, aussi :** « En « Tenue dans PILIQI », chaque geste de la tenue se fait sur les mêmes lignes de la comptabilité de la société, par le cabinet lié depuis le dossier et par l'expert-comptable déclaré depuis l'espace de la société, qui ont l'un et l'autre la page « Pièces », réduite aux pièces qui attendent un geste (Q16.3, option recommandée) ; le brouillard d'un autre se modifie par qui peut le valider, jamais par l'assistant (R244). »
+- **Ce que PILIQI fait, aussi :** « En « Tenue dans PILIQI », chaque geste de la tenue se fait sur les mêmes lignes de la comptabilité de la société, par le cabinet lié comme par l'expert-comptable déclaré depuis le dossier, dans l'espace comptable, qui ont l'un et l'autre la page « Pièces », réduite aux pièces qui attendent un geste (Q16.3, option recommandée) ; le brouillard d'un autre se modifie par qui peut le valider, jamais par l'assistant (R244). »
 - **Règles, aussi :** « `cabinets.md` (pages de l'expert-comptable déclaré). »
 
 ## R180 · L'expert-comptable déclaré : les mêmes droits, sans qualité vérifiée
@@ -7007,7 +7007,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Décision de Claude (13/12/2026).**
 - PILIQI ne présente jamais une personne déclarée comme inscrite au tableau de l'Ordre : ni « expert-comptable inscrit », ni n° d'inscription, ni conseil régional ; pour le propriétaire de la société, son nom est suivi de « Qualité non vérifiée par PILIQI. ».
 - Elle ne signe, n'atteste ni ne vise rien : les gestes qui demandent un signataire vérifié (lettre de mission, attestation, visa, télétransmission) n'existent qu'avec un cabinet lié (règle du 13/12/2026, `cabinets.md`).
-- Les comptes annuels et la liasse préparés dans l'espace de la société, par le propriétaire ou l'expert-comptable déclaré, ne portent ni bloc de signature, ni attestation de présentation, ni visa ; le pied de leurs PDF dit « Établi dans PILIQI par [nom], [qualité dans PILIQI], le JJ/MM/AAAA ». Le FEC garde son format, sans mention ajoutée, son auteur inscrit au journal d'audit de la société.
+- Les comptes annuels et la liasse préparés par le propriétaire, dans l'espace de la société, ou par l'expert-comptable déclaré, dans l'espace comptable, ne portent ni bloc de signature, ni attestation de présentation, ni visa ; le pied de leurs PDF dit « Établi dans PILIQI par [nom], [qualité dans PILIQI], le JJ/MM/AAAA ». Le FEC garde son format, sans mention ajoutée, son auteur inscrit au journal d'audit de la société.
 
 **Pourquoi**
 
@@ -8411,7 +8411,7 @@ Chaque point porte une décision de Claude, que PILIQI applique sans attendre. Q
 **Question.** La paie et la vie sociale d'une société cliente sont-elles des lignes de la société ou du cabinet, et qui les voit d'un établissement à l'autre (Q18.3, IL18.1 et M18.52 de `etudes/partie-18.md`) ?
 
 **Décision de Claude (13/12/2026).**
-- Les faits de la société (pièces de paie, montants de chaque salarié, totaux des dépôts, DSN et leurs états, associés, décisions des associés, distributions et leurs 2777) sont des lignes de la société cliente ; le propriétaire, l'expert-comptable déclaré dans l'espace de la société et, par le lien actif, le cabinet lié sous les partages « paie » et « juridique » les déposent et les notent ; la société les garde à la fin du lien ou de la déclaration, leurs auteurs nommés (option recommandée de Q18.3).
+- Les faits de la société (pièces de paie, montants de chaque salarié, totaux des dépôts, DSN et leurs états, associés, décisions des associés, distributions et leurs 2777) sont des lignes de la société cliente ; le propriétaire, l'expert-comptable déclaré et, par le lien actif, le cabinet lié sous les partages « paie » et « juridique » les déposent et les notent ; la société les garde à la fin du lien ou de la déclaration, leurs auteurs nommés (option recommandée de Q18.3).
 - Les travaux du cabinet (estimations de l'impôt sur les sociétés, projets d'actes, notes de conseil) sont sa production, remise en copie par une tâche de PILIQI ; pour un dossier non lié, la paie et la vie sociale sont des données du cabinet, avec les mêmes gestes, sans remise.
 - Chaque ligne de paie vise son établissement employeur par (societe_id, etablissement_id), le lien par (societe_id, lien_id) et son auteur du cabinet par (cabinet_id, user_id), jamais une table d'un établissement ; le cabinet lié et l'expert-comptable déclaré ne lisent et ne déposent la paie que des établissements que le lien ou la déclaration ouvre.
 - L'autorisation « Paie » d'un compte de la société ne vaut que pour les établissements employeurs de sa portée ; « Rémunérations » et les pièces de paie ne s'ouvrent qu'au propriétaire et à l'administrateur de tous les établissements qui a aussi « Paie ».

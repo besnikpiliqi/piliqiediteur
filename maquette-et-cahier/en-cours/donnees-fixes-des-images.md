@@ -345,3 +345,11 @@ Chiffres ajoutés (tuiles du modèle), calculés avec ceux que la page montre d�
 
 - `images-module-13/R13.1-accueil-proprietaire-etapes-depliees` : sous « Inviter vos clients », la ligne « 6 dossiers liés » reprend le nombre du filtre « Liés » de la liste des dossiers de la même page (6) ; aucune autre donnée nouvelle. Les étapes « Créer vos membres et déclarer vos experts-comptables » et « Composer l’équipe de chaque dossier » restent sans ligne de détail, la page n’ayant pas de chiffre pour elles.
 - Dossier 0388 (Dr A. K., médecin) : « Fin d’exercice » est « Décembre » sur `images-module-13/R13.1-accueil-cabinet-non-actif` (et sa copie) ; sur les pages 1, 3, 9, 13 et 15 de l’accueil du cabinet (et leurs copies), le dossier est « Demande reçue » et « Fin d’exercice » y est « — ». Pour 0719 (Boulangerie des Quais) et 0731 (Café Rivoli), « Fin d’exercice » et « Lié depuis » restent « — » : aucune page ne donne ces valeurs.
+
+## Invitations et demandes du cabinet
+
+Les mêmes lignes sur chaque page de Cabinet Exemple au 03/12/2027 :
+
+- Demande reçue : Dr A. K., médecin, SIREN 003 344 553, le 01/12/2027, expire le 08/12/2027.
+- Invitations envoyées : SARL Boulangerie des Quais, SIREN 004 981 270, « Envoyée » le 28/11/2027 ; SARL Fleurs du Parc, SIREN 006 482 194, « En attente » depuis le 15/11/2027 ; Garage Dubois, SIREN 003 506 474, « Non activée », envoyée le 29/11/2027 ; Atelier du Port, SIREN 004 021 184, « Refusée » le 27/11/2027 ; Atelier Berthier, SIREN 001 929 116, « Close », envoyée le 12/11/2027 ; Garage Lemoine, SIREN 005 273 412, « Expirée » le 20/11/2027.
+- Demande de rattachement envoyée : SIREN 009 245 630, le 30/11/2027, sans aucun nom avant la naissance du lien.

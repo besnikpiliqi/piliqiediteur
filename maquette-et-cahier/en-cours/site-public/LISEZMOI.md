@@ -16,8 +16,6 @@ Pages HTML complètes, styles dans la page, polices et images servies par le sit
 | Aide et contact | `SP10-aide-et-contact.html` |
 | Avec votre comptable | `SP13-avec-votre-comptable.html` |
 | Aide, recherche sans réponse, page introuvable | `SP14-aide.html`, `SP14-aide-recherche-sans-reponse.html`, `SP14-aide-page-introuvable.html` |
-| Aide : émettre les factures répétées | `SP15-aide-emettre-les-factures-repetees.html` |
-| Aide : enregistrer un paiement reçu | `SP16-aide-enregistrer-un-paiement-recu.html` |
 | Mentions légales, Politique de confidentialité, Conditions générales, Cookies et traceurs | `N9` à `N12`, dans `images-module-2b/` |
 
 - Captures à côté de chaque page : `<page>-clair-1280`, `-clair-390`, `-sombre-1280`, `-sombre-390` (`.webp`), en morceaux `-1`, `-2` au-delà de 16 000 px.

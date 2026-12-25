@@ -2657,6 +2657,56 @@
    ]
   },
   {
+   "id": "periode-facture-repetee",
+   "espace": "etablissement",
+   "page": "factures",
+   "partie": "etablissement/factures",
+   "question": "Facture répétée : quelle période choisir ?",
+   "reponse": [
+    "« À échoir » : la période commence à la date prévue, vous facturez d’avance. « Échue » : elle finit la veille, vous facturez après.",
+    "La facture imprime ses deux dates."
+   ],
+   "etapes": [],
+   "mots": [
+    "abonnement",
+    "entretien",
+    "loyer",
+    "mensuel",
+    "prestation"
+   ],
+   "boutons": [],
+   "fonction": null,
+   "regles": [
+    "DOC117"
+   ]
+  },
+  {
+   "id": "modele-repete-a-revoir",
+   "espace": "etablissement",
+   "page": "factures",
+   "partie": "etablissement/factures",
+   "question": "« Modèle répété à revoir » : que faire ?",
+   "reponse": [
+    "Ce modèle ne prépare plus de brouillon : son client est archivé, un de ses articles n’est plus en vente, ou la personne qui l’a créé ne peut plus émettre de facture.",
+    "Un brouillon que vous supprimez, lui, ne se prépare plus : refaites cette facture à la main."
+   ],
+   "etapes": [
+    "Ouvrez « Factures », puis « Modèles répétés » et le modèle.",
+    "Changez le client ou l’article en cause, puis « Enregistrer »."
+   ],
+   "mots": [
+    "abonnement bloqué",
+    "facture pas préparée",
+    "client archivé"
+   ],
+   "boutons": [],
+   "fonction": null,
+   "regles": [
+    "DOC119",
+    "DOC120"
+   ]
+  },
+  {
    "id": "emporter-tout-de-suite-ou-conserver",
    "espace": "etablissement",
    "page": "services",

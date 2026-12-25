@@ -3,7 +3,7 @@
 - Niveau : Société
 - Partie : societe/verification
 - Reprend : `database/migrations/2026_10_02_100013_create_codes_confirmation_table.php`
-- Rôle : un courrier recommandé et son code à usage unique, pour vérifier la société ou pour une procédure de l'éditeur.
+- Rôle : un courrier recommandé et son code à usage unique, pour vérifier la société, qui le demande en s'abonnant, ou pour une procédure de l'éditeur.
 - Règles : inscription-et-verification.md:25-31,33,35,37,39,43,59, connexion-et-securite.md:27,37, isolation-et-lectures.md:70, administration-de-l-editeur.md:49,50, emails-audit-fichiers.md:110,111,112, conservation-et-effacements.md:33,51
 - Lecture : société où `motif = 'verification'` — le courrier d'une libération nomme l'entreprise dont le SIREN ou le SIRET a été pris, que la société n'apprend jamais ; celui d'une récupération part au représentant légal sans que la société le sache, qui apprend la procédure, son code saisi, par `recuperations_propriete` ; sans opérateur dans le contexte, ces lignes ne s'écrivent que par `saisir_le_code_d_une_procedure`, `suivre_un_courrier` et `clore_une_recuperation`
 - Droits : ajouter, modifier (code_hache, voie, reference_envoi, envoye_le, expire_le, remis_le, retourne_le, utilise_le, saisi_par_id, saisi_par_nom, procedure_faite_le, annule_le)

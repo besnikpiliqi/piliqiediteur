@@ -11,9 +11,9 @@
 
 | Colonne | Type | Nul | Défaut | Sens |
 |---|---|---|---|---|
-| sens | liste(invitation, demande_du_cabinet, demande_de_la_societe) | non | — | invitation d'un SIREN libre, demande du cabinet à une société inscrite, ou demande d'une société au cabinet |
+| sens | liste(invitation, demande_du_cabinet, demande_de_la_societe) | non | — | invitation d'un SIREN qu'aucune société n'a pris, demande du cabinet à une société inscrite, ou demande d'une société au cabinet |
 | siren | texte(9,9) | non | — | SIREN invité, ou celui de la société qui demande |
-| client_societe_id | → societes | oui | — | société inscrite sous ce SIREN ; vide tant que l'invitation n'est pas acceptée |
+| client_societe_id | → societes | oui | — | société qui a pris ce SIREN ; vide tant que l'invitation n'est pas acceptée |
 | email | texte(3,255) | oui | — | adresse où part le lien ; vide pour une demande de la société |
 | jeton_hache | texte(64) | oui | — | secret : empreinte SHA-256 du jeton du lien, sans unicité |
 | etablissement_facturation_id | → etablissements | oui | — | établissement du cabinet du futur dossier ; pour une demande de la société, le propriétaire du cabinet le choisit en l'acceptant |
@@ -36,7 +36,7 @@
 - Contrôle : `invitations_cabinet_fin_datee` : `(etat IN ('ouverte', 'en_attente')) = (finie_le IS NULL) AND (etat <> 'ouverte' OR expire_le IS NOT NULL) AND (etat <> 'en_attente' OR expire_le IS NULL)` — seule l'invitation « En attente » n'expire pas
 - Index : (societe_id, etat, expire_le, id) — liste des invitations et demandes du cabinet, leur nombre par état, et liste de « Quitter PILIQI »
 - Index : (client_societe_id, etat, id) où `client_societe_id IS NOT NULL` — invitation et demandes d'une société, lues par elle
-- Index : (siren) où `etat = 'ouverte' AND sens = 'invitation'` — invitations rendues caduques quand ce SIREN s'inscrit
+- Index : (siren) où `etat = 'ouverte' AND sens = 'invitation'` — invitations rendues caduques quand une société prend ce SIREN
 - Index : (uuid) — invitation ou demande que désigne son lien, avant toute société
 - Index : (expire_le) où `etat = 'ouverte'` — tâche de chaque heure qui fait expirer
 - Index : (finie_le) où `finie_le IS NOT NULL` — tâche des effacements
@@ -44,6 +44,6 @@
 - Index : (societe_id, created_at) — au plus cinquante envois sur 24 heures glissantes
 - Figé : toujours : sens, siren, email, jeton_hache, etablissement_facturation_id, etablissements, auteur_id, auteur_client_id, auteur_nom — un envoi ne se corrige pas : il se retire et un autre part
 - Déclencheur : `invitations_cabinet_20_etats_dans_l_ordre` : refuse de sortir d'un état fini, et tout passage vers « En attente » autre que depuis une invitation ouverte
-- Déclencheur : `invitations_cabinet_20_parties_permises` : refuse, par une fonction de la base faite pour cela, un envoi ou une acceptation d'un cabinet qui n'est pas vérifié et actif, et un envoi au SIREN d'un cabinet inscrit ou à une société résiliée, close ou révoquée
+- Déclencheur : `invitations_cabinet_20_parties_permises` : refuse, par une fonction de la base faite pour cela, un envoi ou une acceptation d'un cabinet qui n'est pas vérifié et actif, et un envoi au SIREN pris par un cabinet ou à une société résiliée, close ou révoquée
 - Déclencheur : `invitations_cabinet_20_nombre_et_delai` : refuse le cinquante et unième envoi du cabinet en 24 heures, et un nouvel envoi à la même partie moins de 7 × 24 heures après un refus, ou après le retrait ou l'expiration d'une demande
 - Déclencheur : `invitations_cabinet_20_effacement_au_terme` : refuse de supprimer une ligne en cours ou avant le terme de sa conservation

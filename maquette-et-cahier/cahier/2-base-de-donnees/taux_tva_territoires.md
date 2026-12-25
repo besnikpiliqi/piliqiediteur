@@ -5,7 +5,7 @@
 - Reprend : nouvelle
 - Rôle : les taux de TVA de chaque territoire et de chaque pays de l'Union, et les taux de la TGCA de Saint-Martin, avec leurs dates.
 - Règles : tables-de-la-base.md:30, prix-et-tva.md:40, prix-et-tva.md:43, prix-et-tva.md:44, prix-et-tva.md:45, territoires-et-ventes-hors-de-france.md:21, guichet-unique-oss.md:34, guichet-unique-oss.md:35, guichet-unique-oss.md:36, outillage.md:55
-- Droits : lecture seule
+- Droits : ajout seul
 - Formulaire : aucune
 - Conservation : sans effacement
 - Sans uuid

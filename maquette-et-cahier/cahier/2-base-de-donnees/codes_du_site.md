@@ -5,7 +5,7 @@
 - Reprend : nouvelle
 - Rôle : les codes publics que PILIQI lit : codes d'activité des deux nomenclatures, codes de la facture électronique et de l'e-reporting.
 - Règles : tables-de-la-base.md:30, outillage.md:49, outillage.md:50, outillage.md:51, outillage.md:54, outillage.md:55, outillage.md:58, facture-electronique.md:90, activites-et-limites.md:18, activites-et-limites.md:46, activites-et-limites.md:56, inscription-et-verification.md:67
-- Droits : lecture seule
+- Droits : ajout seul
 - Formulaire : aucune
 - Conservation : sans effacement
 - Sans uuid

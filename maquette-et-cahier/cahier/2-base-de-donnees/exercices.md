@@ -5,7 +5,7 @@
 - Reprend : nouvelle
 - Rôle : un exercice de la société, ses dates, qui le tient et sa clôture.
 - Règles : comptabilite.md:15-19,21, comptabilite-cloture-banque-et-tresorerie.md:29,40, caisse-et-clotures.md:91-96, regime-micro-et-reel.md:13,25-29,32-35, tva-exigible-et-regimes.md:90,96, declaration-de-tva.md:55, demandes-repetees.md:20, vitesse-et-tables-de-totaux.md:80, equipe-du-cabinet.md:29, methodes-du-cabinet.md:54, conservation-et-effacements.md:18, tables-de-la-base-suite.md:27
-- Droits : ajouter, modifier (fin, fin_confirmee_le, fin_confirmee_par_id, fin_confirmee_par_nom, tenue, etat, clos_le, clos_par_nom, lien_id, cabinet_id, clos_par_id, clos_par_cabinet_id)
+- Droits : ajouter, modifier (fin, fin_confirmee_le, fin_confirmee_par_id, fin_confirmee_par_nom, tenue, etat, clos_le, clos_par_nom, donnees_effacees_le, lien_id, cabinet_id, clos_par_id, clos_par_cabinet_id)
 - Formulaire : fin, tenue
 - Conservation : dix ans depuis la clôture de l'exercice, sans effacement
 - Lecture : comptable
@@ -22,15 +22,18 @@
 | etat | liste(ouvert, clos, sans_objet) | non | ouvert | sans objet : exercice déjà ouvert d'une année revenue au régime micro |
 | clos_le | instant | oui | — | clôture définitive |
 | clos_par_nom | texte(1,500) | oui | — | nom de qui a clôturé, à cet instant, suivi de son cabinet, ou de « expert-comptable déclaré par la société » |
+| donnees_effacees_le | instant | oui | — | données dont le terme est passé effacées, sur l'accord du propriétaire, dix ans après sa fin ; un exercice gardé se repropose chaque année |
 
 - Contrôle : `exercices_dates_dans_l_ordre` : `debut <= fin`
 - Contrôle : `exercices_fin_confirmee_entiere` : `num_nonnulls(fin_confirmee_le, fin_confirmee_par_id, fin_confirmee_par_nom) IN (0, 3)`
 - Contrôle : `exercices_cloture_entiere` : `(etat = 'clos') = (clos_le IS NOT NULL) AND (clos_le IS NULL) = (clos_par_nom IS NULL) AND (clos_le IS NULL) = (num_nonnulls(clos_par_id, clos_par_cabinet_id) = 0)` — une clôture a sa date et son auteur
+- Contrôle : `exercices_effacement_apres_dix_ans` : `donnees_effacees_le IS NULL OR (donnees_effacees_le AT TIME ZONE 'UTC')::date >= (fin + interval '10 years')::date`
 - Contrôle : `exercices_cloture_tenue_dans_piliqi` : `etat <> 'clos' OR tenue <> 'hors_de_piliqi'` — un exercice tenu hors de PILIQI ne s'y clôture pas
 - Sans chevauchement : (societe_id) de debut à fin où `etat <> 'sans_objet'` — un jour appartient à un seul exercice
 - Index : (societe_id, fin DESC, id DESC) — liste des exercices, exercice d'une date, et exercices clos depuis dix ans
 - Figé : toujours : debut — un exercice garde son premier jour
-- Figé : quand `etat <> 'ouvert'` : toute la ligne — un exercice clos ou sans objet ne change plus et ne se rouvre pas
+- Figé : quand `etat <> 'ouvert'` : fin, fin_confirmee_le, fin_confirmee_par_id, fin_confirmee_par_nom, tenue, etat, clos_le, clos_par_nom, lien_id, cabinet_id, clos_par_id, clos_par_cabinet_id — un exercice clos ou sans objet ne change plus et ne se rouvre pas
+- Figé : quand `donnees_effacees_le IS NOT NULL` : donnees_effacees_le — l'effacement se note une seule fois
 - Déclencheur : `exercices_20_suite_sans_trou` : refuse un exercice qui ne commence pas le lendemain du précédent, hors le premier exercice et celui qui suit une année au régime micro
 - Déclencheur : `exercices_20_fin_permise` : refuse de changer la date de fin après la première vente d'un établissement de la société, hors la confirmation de l'exercice ouvert en 2026, la procédure de l'éditeur avec sa ligne de `changements_fin_exercice`, et le retour au régime micro, qui le finit le 31 décembre ; refuse une fin d'avant la dernière clôture d'exercice de la caisse
 - Déclencheur : `exercices_20_tenue_permise` : refuse « Tenue dans PILIQI » et « Tenue par mon expert-comptable » sans la fonction « Comptabilité » ou au régime micro, et « Tenue par mon expert-comptable » sans un cabinet lié ou un expert-comptable déclaré qui a les accès voulus, ou dans un cabinet

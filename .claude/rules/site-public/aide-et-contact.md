@@ -15,7 +15,7 @@ Page publique « Aide et contact » (SP10 : en-cours/site-public/SP10-aide-et-co
 ## Boutons qui l’ouvrent
 
 - « Aide et contact (pied du site public, lien « Aide » des pages de connexion et des e-mails) » (page publique) : visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
-- « Aide et contact (menu du compte des trois espaces, nouvel onglet ; chaque « Contacter l’éditeur ») » (entrée de menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
+- « Aide et contact (menu du compte de l’espace du cabinet, nouvel onglet ; chaque « Contacter l’éditeur ») » (entrée de menu) : propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet
 - « Faire la demande (formulaire de la récupération ou du transfert) » (page hors menu) : visiteur, propriétaire, représentant légal
 
 ## Boutons qui enregistrent
@@ -36,7 +36,7 @@ Page publique « Aide et contact » (SP10 : en-cours/site-public/SP10-aide-et-co
 | --- | --- | --- |
 | E25.5 | `images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire` | Demander la récupération ou le transfert ; Votre demande ; Après l’envoi ; Ce qui se passe ensuite ; Dans cette page ; Pages légales |
 | N13 | `images-module-2b/N13-aide-et-contact` | Aide et contact ; Les cas les plus fréquents ; Nous écrire |
-| SP10 | `site-public/SP10-aide-et-contact` | Une question ? Une personne vous répond ; Par e-mail ; Par courrier ; L’aide, geste par geste ; Les réponses, avant de nous écrire ; Commencez par 14 jours gratuits |
+| SP10 | `site-public/SP10-aide-et-contact` | Une question ? Une personne vous répond ; Par e-mail ; Par courrier ; L’aide, tout de suite ; Les réponses, avant de nous écrire ; Commencez par 14 jours gratuits |
 
 ## Boutons qui ouvrent
 

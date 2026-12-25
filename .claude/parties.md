@@ -34,7 +34,7 @@ Chaque partie a son fichier, `.claude/rules/<espace>/<partie>.md` : ses boutons 
 | DOC | Documents de vente | `commun/documents-de-vente`, `etablissement/factures`, `etablissement/devis`, `etablissement/chantiers` |
 | DPE | Données personnelles | `societe/donnees-personnelles`, `site-public/sous-traitance`, `editeur/violations-et-demandes`, `site-public/politique-de-confidentialite` |
 | ECH | Échanges entre le comptable et la société | `cabinet/echanges` |
-| ECR | Écrans | `commun/ecrans-et-gestes` |
+| ECR | Écrans | `commun/ecrans-et-gestes`, `commun/aide-du-logiciel`, `site-public/aide` |
 | EAF | E-mails, journal d'audit, téléchargements, fichiers reçus | `commun/emails-audit-et-fichiers`, `commun/fichiers-recus-et-place`, `etablissement/telecharger-les-documents`, `commun/conservation` et 4 autres |
 | EQC | Équipe et dossiers du cabinet | `commun/equipe-du-cabinet`, `commun/dossiers-du-cabinet`, `cabinet/membres-et-equipes` |
 | FEL | Facture électronique (SUPER PDP) | `commun/facture-electronique`, `societe/charges.regles-2` |
@@ -208,7 +208,7 @@ Chaque partie a son fichier, `.claude/rules/<espace>/<partie>.md` : ses boutons 
 
 - `site-public/abonnements` · Abonnements
 - `site-public/accueil` · Accueil
-- `site-public/aide` · L’aide, geste par geste
+- `site-public/aide` · L’aide : questions et réponses
 - `site-public/aide-et-contact` · Aide et contact
 - `site-public/avec-votre-comptable` · Avec votre comptable
 - `site-public/cabinets` · Cabinets d’expertise comptable

@@ -1,0 +1,61 @@
+---
+paths:
+  - "resources/aide/**"
+  - "app/Filament/Pages/Aide/**"
+  - "app/Domain/Aide/**"
+  - "tests/Feature/AideDuLogiciel/**"
+  - "tests/Browser/AideDuLogiciel/**"
+  - "**/*AideDuLogiciel*"
+  - "**/*AideDuLogiciel*/**"
+---
+
+# Aide du logiciel
+
+La page « Aide et contact » de l’espace de la société et du panneau d’un établissement (N26.22) : comment se servir de PILIQI, page par page, avec les questions qu’un client se pose et leurs réponses, une recherche faite dans le navigateur et, au pied, « Écrire à l’éditeur ». L’aide publique, pour qui n’est pas encore inscrit ou ne peut plus entrer, est dans `site-public/aide` ; le menu du compte qui ouvre cette page, dans `commun/menu-du-compte`.
+
+## Boutons qui l’ouvrent
+
+- « Aide et contact » (menu du compte, nouvel onglet) : propriétaire, administrateur, responsable, vendeur, observateur
+- « En savoir plus » (bulle d’un écran, nouvel onglet) : propriétaire, administrateur, responsable, vendeur, observateur
+
+## Boutons qui enregistrent
+
+| Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
+| --- | --- | --- | --- | --- |
+
+## Écrans
+
+| Écran | Pages de la maquette | Ce qu’il montre |
+| --- | --- | --- |
+| N26.22 | Attend l’écran | Que voulez-vous faire ? ; Questions fréquentes ; Vous étiez sur « … » ; une carte par page du menu ; les réponses d’une page ; les réponses d’une recherche ; Aucune réponse ; Vous ne trouvez pas ? |
+
+## Boutons qui ouvrent
+
+- « Un mot ou une question » (N26.22) : la recherche, sur place
+- « Voir les réponses », la carte d’une page, « Toutes les pages », une question (N26.22) : sur place
+- « Ouvrir « … » » (N26.22) : la page du logiciel dont parle la réponse
+- « Écrire à l’éditeur » (N26.22) : la messagerie de l’appareil
+
+## Tables
+
+- Aucune à elle : rien de ce qui est cherché ou lu ne s’enregistre.
+
+## Lot
+
+- L108
+
+## Fichiers communs
+
+- `commun/isolation`, `commun/ecrans-et-gestes`, `commun/coquille-des-ecrans`, `commun/menu-du-compte`, `commun/fonctions-de-la-societe`, `commun/vitesse-et-tables-de-totaux`, `commun/developpement-et-securite`, `commun/organisation`
+
+## Règles
+
+### Écrans · L'aide du logiciel
+
+- [ECR112] « Aide et contact » du menu du compte ouvre l'aide du logiciel dans un nouvel onglet, la page en cours et sa saisie restant ouvertes ; elle montre d'abord les questions de la page d'où l'on vient (décision de Claude, option recommandée).
+- [ECR113] L'aide est rangée comme le menu : une carte par page, montrée seulement si cette page est au menu du compte (rôle, autorisations, activités de l'établissement, fonctions de la société), et « Connexion et mot de passe » et « Votre profil » pour tous ; une page sans entrée de menu suit la garde de la page qui l'ouvre. Le serveur n'envoie que les questions de ces cartes, et la recherche ne lit qu'elles (décision de Claude, option recommandée).
+- [ECR114] Dans le panneau d'un établissement, l'aide ne montre que les questions de l'établissement : aucune ne parle d'un autre établissement ni d'une page de la société, aucun lien n'y mène.
+- [ECR115] Une réponse dit d'abord ce qu'il en est, puis quoi faire, en étapes numérotées s'il le faut, en 95 mots au plus, avec les noms exacts des menus et des boutons ; elle dit l'autorisation ou la fonction qu'il faut. Elle ne dit jamais une protection interne de PILIQI, un accès de l'éditeur ni un point que l'éditeur n'a pas tranché (décision de l'éditeur).
+- [ECR116] La recherche suit ECR108. Sans réponse, elle le dit et propose « Toutes les pages » ; « Écrire à l'éditeur » (ECR76) reste au pied de l'aide, où une personne répond.
+- [ECR117] Les textes ont une seule source, `cahier/10-aide-du-logiciel/questions.json`, que le code reprend telle quelle : chaque réponse y porte sa page, les boutons qu'elle explique et les numéros des règles qui la prouvent, jamais affichés. Chaque bouton qui enregistre a une réponse qui l'explique, ou la raison écrite de son absence ; une règle ou un bouton qui change fait réécrire, dans le même travail, chaque réponse qui le porte, et un écran nouveau apporte les siennes (décision de Claude, option recommandée).
+- [ECR118] Chaque réponse a sa propre adresse, qui ne change jamais et l'ouvre : le « En savoir plus » d'une bulle ou un e-mail y mène ; « Ouvrir « … » » mène de la réponse à la page dont elle parle (décision de Claude, option recommandée).

@@ -27,7 +27,7 @@ DEPOT="${PILIQI_DEPOT:-/home/user/piliqiediteur}"
 MAQUETTE="${PILIQI_MAQUETTE:-$NOTES/../maquette}"
 MESSAGE="${1:-Sauvegarde des notes et du travail en cours}"
 LIMITE=$((5 * 1024 * 1024))
-PIED=$'\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01K3593fBCSfG8EcbWrZryb6'
+PIED=$'\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01K3593fBCSfG8EcbWrZryb6'
 ECHECS=0
 
 pousser() {

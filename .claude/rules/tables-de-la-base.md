@@ -35,7 +35,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
   - Société et établissement : table de la société dont une ligne peut viser un de ses établissements (`etablissement_id` nul pour toute la société), tenu par (societe_id, etablissement_id) → etablissements (societe_id, id) ; elle se lit dans les seuls établissements lisibles, ses lignes sans établissement seulement dans l'espace de la société, et s'écrit dans les établissements où écrire ;
   - Établissement : `etablissement_id` et `societe_id` jamais nuls, tenus par la clé (societe_id, etablissement_id) → etablissements (societe_id, id) ; modèle `BelongsToEtablissement`, filtré par `EtablissementScope` ;
   - Lien : table de la société cliente, avec son `societe_id` et `lien_id`, et `cabinet_id` quand le cabinet y écrit ;
-  - Lien et établissement : la même, avec `etablissement_id`, lue seulement dans les établissements que le lien ou la déclaration ouvre ;
+  - Lien et établissement : la même, avec `etablissement_id`, lue et écrite seulement dans les établissements que le lien ou la déclaration ouvre ;
   - Cabinet : table de société dont la société est le cabinet ; elle porte `type_societe`, fixé à 'cabinet' par une contrainte nommée, et la clé (societe_id, type_societe) → societes (id, type), vers l'unicité (id, type) de `societes`, qui refuse sa ligne dans une société qui n'est pas un cabinet ; un déclencheur nommé de `societes` refuse tout changement de `type` (`cabinets.md`).
 - Aucune table n'est sans portée : une table de lignes porte sa société, et son établissement pour une donnée d'un établissement, avec sa sécurité au niveau des lignes.
 
@@ -169,7 +169,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
 - La tâche unique des effacements (`donnees-personnelles.md`) efface dans une table en ajout seul ou figée par une fonction de la base faite pour cette table (décision de Claude) :
   - `SECURITY DEFINER`, propriété du rôle des migrations, `SET search_path = pg_catalog, public, pg_temp`, des noms qualifiés, le droit de l'exécuter donné au seul rôle de PILIQI ;
   - elle vérifie elle-même l'échéance et le contexte, et n'efface que ce que la liste permet, par des politiques du rôle des migrations limitées au contexte : `FOR SELECT` et `FOR UPDATE` pour vider une ligne, `FOR SELECT` et `FOR DELETE` pour la supprimer ;
-  - aucune autre fonction du rôle des migrations n'a de politique de modification ou de suppression sur une table figée ou en ajout seul ;
+  - aucune autre fonction du rôle des migrations n'a de politique de modification ou de suppression sur une table figée en entier ou en ajout seul, hors celle qui change l'établissement d'une charge non validée avec ses lignes, ses pièces, son trajet et ses envois ;
   - dans une table chaînée, chaque ligne garde à part l'empreinte de son contenu, et son empreinte de chaîne couvre l'empreinte de chaîne de la ligne d'avant et cette empreinte de contenu ; un effacement remplace le contenu sans toucher au rang ni aux deux empreintes ; la chaîne se vérifie sur toutes les lignes, le contenu sur les lignes non effacées ; aucune ligne d'une table chaînée ne se supprime.
 - Un geste de l'éditeur sur une société (procédure `editeur:*`, récupération, transfert forcé, suspension) pose le contexte de cette société, une à la fois, avec tous ses établissements lisibles et où écrire, et n'écrit que les tables que sa fiche nomme ; une ouverture pose le contexte de la société avec ses établissements lisibles et aucun où écrire (décision de Claude).
 

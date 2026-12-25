@@ -4,6 +4,7 @@ Contrôle les fichiers des parties (.claude/rules/<espace>/<partie>.md) : 0 déf
 - chaque règle porte un numéro, une seule fois dans tout .claude/rules ; aucune puce de « ## Règles » n'en est privée, hors une ligne mère citée ;
 - chaque numéro cité (règles, CLAUDE.md, feuille de route, index, cahier) existe ; chaque code est dans .claude/parties.md ;
 - chaque partie, chaque table et chaque suite citée existe ; chaque fichier de règles cité par son nom existe, et aucune règle n'est citée par son numéro de ligne ;
+- chaque réponse de l'aide (cahier/9-site-public/questions-de-l-aide.json) porte les numéros des règles qui la prouvent, et ils existent ;
 - chaque fichier a ses `paths`, un seul titre, et reste sous 40 000 caractères ; chaque partie est dans l'index (.claude/parties.md), chaque commun dans CLAUDE.md."""
 import glob, os, re, sys
 D = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else '.') + '/'; C = os.path.abspath(sys.argv[2]) + '/' if len(sys.argv) > 2 else None
@@ -53,4 +54,11 @@ for t, s in textes.items():
     if t.startswith('.claude/rules/') and C and '\n## Tables\n' in corps:
         for x in re.findall(r'^- `([a-z0-9_]+)`', corps.split('\n## Tables\n')[1].split('\n## ')[0], re.M):
             if x not in tables: d.append(f'{t} : table sans fiche {x}')
+AIDE = (C or '') + '9-site-public/questions-de-l-aide.json'
+if C and os.path.exists(AIDE):
+    import json
+    for x in json.load(open(AIDE, encoding='utf-8'))['questions']:
+        for k in x['regles']:
+            if k not in ids: d.append(f'réponse de l’aide « {x["id"]} » : {k} n’existe pas')
+        if not x['regles']: d.append(f'réponse de l’aide « {x["id"]} » : aucune règle')
 d = sorted(set(d)); print('\n'.join(d[:60])); print(f'{len(F)} fichiers, {len(ids)} règles numérotées, {len(textes)} textes lus, {len(d)} défaut(s)'); sys.exit(bool(d))

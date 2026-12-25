@@ -347,7 +347,7 @@ var liste=[].map.call(aide.querySelectorAll('details'),function(d,i){return{d:d,
 function va(cles,m){var c=m.length>5?m.slice(0,6):m.length<5?m:m.replace(/[sx]$/,'').replace(/e[rz]$/,'e'),v=0;cles.forEach(function(x){if(x==m||x.replace(/[sx]$/,'')==c)v=2;else if(!v&&m.length>2&&x.indexOf(c)==0)v=1});return v}
 function range(){liste.forEach(function(x){x.p.appendChild(x.d)})}
 function cherche(){
- var dit=champ.value.trim(),tous=mots(dit),m=tous.filter(function(x){return vides.indexOf(' '+x+' ')<0&&(x.length>1||x=='z')});if(!m.length)m=tous.filter(function(x){return x.length>2&&vides.indexOf(' '+x+' ')<0});
+ var dit=champ.value.trim(),tous=mots(dit),m=tous.filter(function(x){return vides.indexOf(' '+x+' ')<0&&(x.length>1||x=='z')});if(!m.length&&tous.indexOf('avoir')>=0)m=['avoir'];
  range();etat.hidden=!m.length;aide.classList.toggle('cherche',!!m.length);if(!m.length){liste.forEach(function(x){x.d.open=false});return}
  var t=liste.map(function(x){var n=0,s=0;m.forEach(function(w){var v=Math.max(va(x.q,w)*4,va(x.m,w)*3,va(x.r,w));if(v){n++;s+=v}});return{x:x,n:n,s:s}}).filter(function(o){return o.n*2>=m.length&&o.n>0});
  var haut=t.reduce(function(a,o){return Math.max(a,o.n)},0),b=t.filter(function(o){return o.n==haut});if(b.length<3)b=b.concat(t.filter(function(o){return o.n==haut-1&&o.n>0}));

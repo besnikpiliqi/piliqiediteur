@@ -487,7 +487,7 @@
    "id": "prix",
    "rubrique": "abonnement",
    "q": "Que coûte PILIQI ?",
-   "html": "<p>Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT ensemble. Vos établissements, comptes et factures en plus se comptent à part. Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe.</p><p><a href=\"SP8-abonnements.html\">Calculer mon abonnement</a></p>",
+   "html": "<p>Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT ensemble. Vos établissements, comptes et factures en plus se comptent à part. Chaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.</p><p><a href=\"SP8-abonnements.html\">Calculer mon abonnement</a></p>",
    "regles": [
     "AFO19",
     "AFO33",
@@ -1416,7 +1416,7 @@
    "rubrique": "paiement",
    "q": "Que coûte un paiement par un lien ?",
    "r": [
-    "Chaque paiement réussi par un lien coûte 0,22 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+    "Chaque paiement réussi par un lien coûte 0,20 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
     "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
    ],
    "pas": [],
@@ -1707,7 +1707,7 @@
    "rubrique": "tva",
    "q": "Puis-je tenir ma comptabilité sans comptable ?",
    "r": [
-    "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent ensuite hors de PILIQI.",
+    "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements, et calcule votre impôt sur les sociétés ; vous saisissez les autres écritures et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent ensuite hors de PILIQI.",
     "Une entreprise individuelle au régime micro en est dispensée : ses livres sont dans le forfait."
    ],
    "pas": [],

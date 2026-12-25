@@ -4521,7 +4521,7 @@
    "partie": "etablissement/paiement-en-ligne",
    "question": "Que coûte un paiement par un lien ?",
    "reponse": [
-    "Chaque paiement réussi par un lien coûte 0,22 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+    "Chaque paiement réussi par un lien coûte 0,20 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
     "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
    ],
    "etapes": [],
@@ -9571,12 +9571,14 @@
    "partie": "societe/tableau-de-bord",
    "question": "Comment ranger mes graphiques ?",
    "reponse": [
-    "Avec la fonction « Chiffres clés », vous choisissez vos graphiques et leur ordre sur le « Tableau de bord ». Le choix reste gardé dans votre compte."
+    "Avec la fonction « Chiffres clés », vous choisissez vos graphiques et leur ordre sur le « Tableau de bord ». Votre choix est gardé pour votre compte.",
+    "Touchez une barre pour voir son détail : une année ou un trimestre par mois, un mois par jours. « Revenir » ramène au graphique."
    ],
    "etapes": [
-    "Ajoutez-en un avec « Ajouter un graphique ».",
-    "Déplacez-le avec « Monter » ou « Descendre ».",
-    "Ôtez-le avec sa croix « Retirer »."
+    "Pour en ajouter un, ouvrez « Ajouter un graphique ».",
+    "Pour changer l’ordre, touchez « Monter » ou « Descendre » ; pour en enlever un, sa croix « Retirer ».",
+    "Pour voir par trimestre ou par année, changez « Découper par ».",
+    "Pour comparer deux années, choisissez « Écart en % sur un an » ; pour suivre le mouvement général, cochez « Ajouter la tendance »."
    ],
    "mots": [
     "organiser",
@@ -9593,6 +9595,10 @@
    "fonction": "Chiffres clés",
    "regles": [
     "TDB79",
+    "TDB92",
+    "TDB93",
+    "TDB94",
+    "TDB96",
     "AFO24"
    ]
   },
@@ -16340,7 +16346,8 @@
    "partie": "societe/cloture-de-l-exercice",
    "question": "Comment préparer ma liasse fiscale ?",
    "reponse": [
-    "Elle se prépare après l’arrêté des comptes ; complétez les cases que PILIQI ne sait pas remplir. PILIQI ne l’envoie jamais : au régime simplifié, déposez-la dans votre espace professionnel ou par un partenaire EDI (un intermédiaire) ; au réel normal, par ce partenaire seulement. Il faut la fonction « Comptabilité »."
+    "Elle se prépare après l’arrêté des comptes ; vous complétez les cases que PILIQI ne sait pas remplir. Il faut la fonction « Comptabilité ».",
+    "PILIQI ne l’envoie jamais aux impôts. Au régime simplifié, vous la déposez dans votre espace professionnel ou par un partenaire EDI (un intermédiaire agréé). Au réel normal, elle passe seulement par ce partenaire, votre expert-comptable par exemple."
    ],
    "etapes": [
     "Dans « Comptes annuels et liasse », choisissez « Préparer la liasse ».",

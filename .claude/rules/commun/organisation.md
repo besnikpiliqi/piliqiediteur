@@ -69,6 +69,7 @@ Façon de mener le projet (agents, CI, commits, questions, notes, sauvegardes, c
 - [ORG66] Une question à l'éditeur n'emploie aucune formulation ambiguë : elle nomme la situation exacte qu'elle vise (un compte créé mais jamais activé n'est pas un compte qui ne s'est jamais connecté).
 - [ORG67] Chaque compte rendu d'un lot poussé, et chaque message qui annonce un changement que l'éditeur peut essayer, se termine par « À faire sur votre PC » : les commandes dans l'ordre et chaque réglage du fichier `.env` à ajouter, changer ou retirer (son nom, sa valeur quand elle n'est pas secrète, sinon où l'obtenir ; jamais une valeur secrète dans la conversation, le dépôt ou les notes), ou « rien ».
   - [ORG68] Tant que le code n'a pas commencé, un changement de la maquette, republié au même lien, n'y demande « rien ». Ce que l'éditeur change, Claude le met à jour lui-même, sans qu'on le lui demande, partout où il se voit : règles, tables et plan, écrans, dossiers d'écrans, site public et ses images, maquette cliquable ; puis il lui dit à chaque fois ce qui a changé et à quels endroits, avec le numéro des écrans (décision de l'éditeur).
+  - [ORG69] Ce que l'éditeur dit, dans la conversation ou en commentaire d'une page, de ce qu'un client peut ou ne peut pas faire est une décision : Claude l'écrit dans les règles, marquée « (décision de l'éditeur) », puis accorde les écrans, le site et les deux aides (décision de l'éditeur).
 
 ### Le nouveau PILIQI : la maquette et le cahier · [NOU10] La maquette, le cahier et le code
 

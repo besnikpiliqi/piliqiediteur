@@ -2,7 +2,7 @@
 
 - Niveau : Établissement
 - Sans uuid
-- Partie : societe/stock-et-occasions
+- Partie : etablissement/livre-de-police
 - Reprend : nouvelle
 - Rôle : mouvements et état du dépôt-vente d'un établissement pour un jour, tenus dans la transaction de chaque réception, vente, avoir, règlement, restitution, casse et retour d'un objet à l'établissement, et recomptés chaque nuit ; un jour sans ligne garde l'état du jour précédent.
 - Règles : vitesse-et-tables-de-totaux.md:18,19,33,95, livre-de-police-et-occasion.md:76,79-87

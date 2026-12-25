@@ -11,7 +11,7 @@ paths:
 
 # Impôts et taxes
 
-Page « Impôts et taxes » : échéances notées par la société ou remises par le cabinet, dépôts notés, quatrième acompte, dernière estimation de l'impôt sur les sociétés remise ; le bloc « Trésorerie, impôts et taxes » est dans commun/tresorerie-et-impots.
+Page « Impôts et taxes » : échéances notées par la société ou remises par le cabinet, dépôts notés, quatrième acompte, estimation de l'impôt sur les sociétés, préparée par le propriétaire qui tient sa comptabilité ou par le comptable ; le bloc « Trésorerie, impôts et taxes » est dans commun/tresorerie-et-impots.
 
 ## Boutons qui l’ouvrent
 
@@ -22,10 +22,13 @@ Page « Impôts et taxes » : échéances notées par la société ou remises pa
 | Bouton | Écrans | Ce qu’il fait | Tables écrites | Règles |
 | --- | --- | --- | --- | --- |
 | Enregistrer le dépôt | N17.10 | Note sur l’échéance le dépôt fait hors de PILIQI, avec son accusé : elle devient « faite ». | `echeances`, `fichiers_en_controle_societe` | CCB23, PRO39 |
-| Noter l’échéance | E10.5 | Ajoute, avec la double authentification, une échéance suivie par la société, avec son titre, sa date et sa pièce. | `echeances`, `fichiers_en_controle_societe` | CCB52 |
+| Enregistrer l’estimation | N10.12 | Enregistre l’estimation de l’impôt sur les sociétés et de ses acomptes, préparée par le propriétaire pour un exercice « Tenue dans PILIQI ». | `estimations_is` | CCB53, MIS43, MIS44 |
+| Noter l’échéance | E10.5 | Ajoute, avec la double authentification, une échéance suivie par la société, avec son titre, sa date, son montant s’il est connu et sa pièce. | `echeances`, `fichiers_en_controle_societe` | CCB52 |
 
 ### Sans effet
 
+- Estimer l’impôt
+- Préparer une nouvelle estimation
 - Noter une échéance
 - Noter un dépôt
 
@@ -47,7 +50,7 @@ Page « Impôts et taxes » : échéances notées par la société ou remises pa
 
 - `calendrier_fiscal` : les dates limites de chaque déclaration, par millésime : la règle légale, la date publiée, sa source et sa date de lecture.
 - `echeances` : les échéances fiscales et juridiques de la société, à faire, faites ou sans objet, avec le dépôt noté et son accusé.
-- `estimations_is` : l'estimation de l'impôt sur les sociétés et de ses acomptes que le comptable de la société prépare et enregistre pour un exercice.
+- `estimations_is` : l'estimation de l'impôt sur les sociétés et de ses acomptes préparée et enregistrée pour un exercice par le comptable de la société ou par le propriétaire qui tient sa comptabilité.
 
 ## Lot
 

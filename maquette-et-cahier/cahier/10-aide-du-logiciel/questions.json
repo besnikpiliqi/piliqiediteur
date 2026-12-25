@@ -97,7 +97,8 @@
    "etapes": [
     "Pour changer l’ordre, touchez « Monter » ou « Descendre ».",
     "Pour enlever une carte, touchez « Retirer » (la croix).",
-    "Pour la présentation, choisissez « Barres » ou « Lignes ».",
+    "Pour la présentation, choisissez « Barres », « Lignes » ou « Écart en % sur un an », et cochez « Ajouter la tendance » si vous la voulez.",
+    "Pour voir par trimestre ou par année, changez « Découper par ».",
     "Pour en ajouter une, ouvrez « Ajouter un graphique »."
    ],
    "mots": [
@@ -119,6 +120,36 @@
     "TDB84",
     "TDB88",
     "CEQ56"
+   ]
+  },
+  {
+   "id": "voir-detail-graphique",
+   "espace": "etablissement",
+   "page": "tableau-de-bord",
+   "partie": "etablissement/tableau-de-bord",
+   "question": "Comment voir le détail d’un mois, comparer les années ou les vendeurs ?",
+   "reponse": [
+    "Touchez une barre : une année ou un trimestre s’ouvre par mois, un mois par jours ; touchez un jour pour ouvrir ses documents. « Revenir » ramène au graphique.",
+    "« Découper par » montre vos ventes par mois, par trimestre ou par année, sur dix ans au plus. « Comparer avec l’année précédente » et « Cumul depuis le début de l’année » s’ajoutent par mois et par trimestre. « Ventes par vendeur » montre le chiffre d’affaires de chaque vendeur."
+   ],
+   "etapes": [],
+   "mots": [
+    "trimestre",
+    "année",
+    "cumul",
+    "évolution",
+    "vendeur",
+    "tendance",
+    "jour par jour"
+   ],
+   "boutons": [],
+   "fonction": "Chiffres clés",
+   "regles": [
+    "TDB92",
+    "TDB93",
+    "TDB94",
+    "TDB95",
+    "TDB96"
    ]
   },
   {
@@ -6122,7 +6153,7 @@
    "question": "Comment acheter dans un autre pays d’Europe ou hors d’Europe ?",
    "reponse": [
     "Dans l’Union européenne, choisissez « Acquisition UE » : saisissez la facture hors taxe et la date de livraison ; si vous êtes redevable de la TVA, PILIQI calcule la TVA française. Hors de l’Union, choisissez « Importation » avec un coût provisoire, puis « Enregistrer la déclaration » de douane : une fois enregistrée, elle ne se modifie plus.",
-    "Si la facture porte la TVA d’un autre pays, validez, puis « Noter la régularisation » quand elle arrive. En franchise en base, ces deux achats sont refusés."
+    "Si la facture porte la TVA d’un autre pays, validez, puis « Noter la régularisation » quand elle arrive. En franchise en base, la TVA payée entre dans le coût, sans rien à régulariser ; si vous devez de la TVA française, vous la déclarez vous-même."
    ],
    "etapes": [],
    "mots": [

@@ -1071,7 +1071,7 @@ La table `migrations`, que crée Laravel, est aussi dans `cahier/2`.
     - monnaie : taux à huit décimales et sa source, jamais libre (Banque centrale européenne jusqu'au 31/12/2026, arrêté de l'art. L. 213-77 du CIBS dès le 01/01/2027, de part et d'autre de la date ; taux de la déclaration pour une importation) ; montants convertis une fois en centimes à la validation ; une monnaie sans taux bloque la validation ;
     - TVA étrangère : recopiée, ni déductible ni dans le coût ; « TVA étrangère à régulariser » jusqu'à sa régularisation notée, avec un motif pour « autre » ;
     - TVA autoliquidée saisie à la main : seulement avec l'autorisation « Achats : saisir la TVA à la main » et un motif, inscrite au journal d'audit ; jamais pour un compte d'un cabinet ni pour l'expert-comptable déclaré ;
-    - franchise en base : une acquisition de marchandises et une importation refusées, avec le message qui dit de les traiter hors de PILIQI ; remboursement forfaitaire agricole et activité exonérée : aucune TVA calculée ni déclarée, la phrase grise ;
+    - franchise en base, remboursement forfaitaire agricole et activité exonérée : une acquisition et une importation s'enregistrent ; la TVA d'un autre pays et celle payée à la douane dans le coût du stock, sans rien dans « TVA étrangère à régulariser » ; aucune TVA calculée ni déclarée, la phrase grise ;
     - isolation : une facture de frais ne vise jamais l'achat d'un autre établissement ni le fournisseur d'une autre société (clés composées) ;
     - concurrence : deux saisies de la même déclaration, ou deux rattachements de la même facture de frais, n'en gardent qu'un ;
   - isolation : un produit, un achat, un mouvement d'un établissement n'existent pas pour un autre ; un fournisseur d'une autre société est refusé par la clé composée ;
@@ -1558,7 +1558,7 @@ La table `migrations`, que crée Laravel, est aussi dans `cahier/2`.
 
 #### L29 · Tableau de bord de l'établissement
 
-- **But** : le tableau de bord de chaque établissement, son « À faire », son « À surveiller », ses chiffres clés et ses dix-neuf graphiques.
+- **But** : le tableau de bord de chaque établissement, son « À faire », son « À surveiller », ses chiffres clés et ses vingt graphiques.
 - **Dépend de** : L19, L24, L25, L27.
 - **Entrée** : les fiches de ses tables (3.2).
 - **Code existant** (`cahier/8-reprise-du-code-existant/` : `app-domain-caisse-charges-tableau.md`, `app-domain-facturation.md`, `app-domain-tenancy.md`, `app-filament.md`, `database.md`, `resources-public-lang.md`, `tests-browser.md`, `tests-feature-2.md`, `tests-unit-et-appuis.md`) : le lot part du code existant, ligne par ligne comme `cahier/8` le dit.
@@ -1569,13 +1569,13 @@ La table `migrations`, que crée Laravel, est aussi dans `cahier/2`.
   - tests : 33 fichiers de tests existants (28 gardés avec toutes leurs assertions, 5 adaptés comme le dit leur ligne, jamais affaiblis), décrits méthode par méthode dans `cahier/7-tests-de-piliqi/tests-existants/` ;
   - ajoute les tests de la liste du lot que les tests existants ne portent pas et tout ce que le lot décrit sans ligne dans `cahier/8`.
 - **Écrans** : 001, 028 et 040 « Tableau de bord » (`{"v":"m","t":"dash"}`), vus par `hperrin`, `tgirard`, `mjoseph`.
-- **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les dix-neuf graphiques (S153) ; « Voir les chiffres » se lit à l'écran, sans export (« Vendeurs et tableau de bord », « Rapports exportables », S260).
+- **Ce que le lot écrit** : au-dessus, les nouveautés de la maquette (Aujourd'hui avec le TTC en premier, raccourcis, dernières ventes, stock à surveiller) ; puis les quatre chiffres clés du mois, les filtres, « À faire » et « À surveiller » avec toutes leurs entrées, les vingt graphiques (S153) ; « Voir les chiffres » se lit à l'écran, sans export (« Vendeurs et tableau de bord », « Rapports exportables », S260).
 - **Règles appliquées** : « Vendeurs et tableau de bord » en entier ; « Isolation, suite : lectures permises dans l'espace de la société », « Chiffres clés et graphiques du tableau de bord » ; S93 ; S153 ; S155 ; Q3 (ni le cabinet ni l'expert-comptable déclaré ne voient de graphiques).
 - **Calculs** : chiffre d'affaires net des avoirs, en HT avec le TTC à côté, par somme des montants enregistrés en centimes.
 - **Tests** :
   - chaque entrée de « À faire » et de « À surveiller », pour chaque rôle ; un clic mène à la fiche ou à la liste filtrée exacte ;
   - le propriétaire n'a les ventes qu'à surveiller ; le vendeur voit « Mes ventes » ;
-  - graphiques : visibles seulement avec la case « voir les graphiques » ; choisir un mois, déplier, replier, ouvrir « Voir les chiffres », changer de forme : zéro requête ; changer la période ou l'établissement : appel au serveur, qui retient le choix du compte (protocole, point 8) et que le compte rendu du lot nomme ; changer l'ordre ou retirer un graphique : préférence retenue ;
+  - graphiques : visibles seulement avec la case « voir les graphiques » ; choisir un mois, déplier, replier, ouvrir « Voir les chiffres », changer de forme, de période, de découpage, d'établissement ou de comparaison, cumuler, ajouter la tendance, cliquer sur une barre puis « Revenir » : zéro requête, la préférence s'enregistrant en arrière-plan ; par trimestre et par année, exercice décalé compris ; années vides du début cachées, une année vide au milieu à 0 ; dix années au plus ; écart « – » quand l'année précédente vaut 0 ; tendance sans point pour les deux premières périodes ; « Ventes par vendeur » d'un établissement dont la personne ne voit pas tous les documents absentes ; cartes du départ d'une société, d'un établissement et de la démonstration ; changer l'ordre ou retirer un graphique : préférence retenue ;
   - « Voir les chiffres » : aucun bouton d'export, et aucune route qui exporte un graphique, en CSV, en XLSX ou autrement, vérifié sur la liste des routes (« Vendeurs et tableau de bord », « Rapports exportables », S260) ;
   - isolation : aucun chiffre d'un autre établissement ; montants agrégés seulement là où la lecture permise le dit ;
   - navigateur : chaque geste de 001, 028, 040.
@@ -1849,7 +1849,7 @@ La table `migrations`, que crée Laravel, est aussi dans `cahier/2`.
   - export des listes : mêmes requêtes que l'écran, formules désamorcées ;
   - « Voir les chiffres » des graphiques de la société : aucun bouton ni aucune route d'export (S260) ;
   - isolation : aucun chiffre d'une autre société ;
-  - navigateur : chaque geste de 075, 086, 087, 082 ; choisir un mois, déplier : zéro requête.
+  - navigateur : chaque geste de 075, 086, 087, 082 ; choisir un mois, déplier, découper par mois, trimestre ou année, cumuler, comparer, « Écart en % sur un an », « Ajouter la tendance », ouvrir le détail d'une barre et « Revenir » : zéro requête.
 - **Types d'activité (TA)** : 086 « Ventes » et 087 « Achats et dépenses » deviennent un résumé de tous les établissements de la portée du compte, chaque ligne menant au document dans son établissement ; les recettes arrivées par la banque sans document PILIQI restent dans « Recettes » ; `jmorel`, `srenaud` et `drak` ont chacun leur établissement (TA, partie 4). Écrans « 086 et 087 en résumé des établissements, et ces trois comptes avec leurs établissements (TA, partie 7.1) » : 086 et 087 sont dessinés (`images-module-10/` (N10.6) ; `images-module-06/` (E6.12) ; `images-module-05/` (E5.13) ; `images-module-09/` (E9.7) ; `images-module-15/` (E15.2) ; `images-module-18/` (E18.4) ; `images-module-24/` (N24.1) ; `images-module-2/` (L1)) ; les comptes de démonstration `jmorel`, `srenaud` et `drak` ne changent pas le code : le panneau de chaque établissement montre ce que ses activités ouvrent, comme pour tout compte.
 - **Partage avec les autres lots** : aucun rapport des graphiques ne s'exporte (décision de l'éditeur) ; S112 (listes en XLSX) reste ici ; la « Trésorerie » se code ici sans le solde de la banque ni « Semaines à venir », que L103 ajoute.
 - **Fait** : CI verte.

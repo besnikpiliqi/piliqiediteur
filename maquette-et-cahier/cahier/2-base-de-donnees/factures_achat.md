@@ -46,15 +46,15 @@
 | total_ttc_monnaie | centimes(0,99999999999) | oui | — | total que demande la facture, dans sa monnaie ; vide en euros |
 | declaration_douane_numero | texte(1,40) | oui | — | numéro de la déclaration en douane |
 | declaration_douane_date | jour | oui | — | date de la déclaration en douane |
-| droits_douane | centimes(0,99999999999) | oui | — | droits recopiés de la déclaration, répartis dans le coût des lignes |
-| tva_etrangere | centimes(0,99999999999) | non | 0 | TVA d'un autre État membre écrite sur la facture : ni déductible, ni dans le coût |
+| droits_douane | centimes(0,99999999999) | oui | — | droits recopiés de la déclaration, et TVA payée à la douane quand elle ne se déduit pas, répartis dans le coût des lignes |
+| tva_etrangere | centimes(0,99999999999) | non | 0 | TVA d'un autre État membre écrite sur la facture, à régulariser : ni déductible, ni dans le coût ; 0 dans un régime où aucune TVA ne se déduit, où elle est la TVA de la facture |
 | regularisation_tva_etrangere | liste(facture_rectificative, remboursement, autre) | oui | — | comment cette TVA est régularisée ; vide tant qu'elle reste à régulariser |
 | regularisation_motif | texte(1,500) | oui | — | motif d'une régularisation « autre » |
 | regularisee_le | instant | oui | — | instant où la régularisation est notée |
 | regularisee_par_id | → users | oui | — | compte qui l'a notée |
 | escompte_ht | centimes(0,99999999999) | non | 0 | « Escompte déduit sur la facture », réparti entre les lignes |
 | total_ht | centimes(0,99999999999) | non | 0 | total HT en euros, escompte déduit |
-| total_tva | centimes(0,99999999999) | non | 0 | TVA française écrite sur la facture |
+| total_tva | centimes(0,99999999999) | non | 0 | TVA écrite sur la facture, hors celle d'un autre pays à régulariser |
 | tva_autoliquidee | centimes(0,99999999999) | non | 0 | TVA due par la société : calculée pour une acquisition, recopiée de la déclaration en douane, ou saisie |
 | total_ttc | centimes(0,99999999999) | non | 0 | total que demande la facture, en euros |
 | tva_a_verifier | booléen | non | false | montants acceptés au-delà de la tolérance |
@@ -115,7 +115,7 @@
 - Figé : quand `regularisee_le IS NOT NULL` : regularisation_tva_etrangere, regularisation_motif, regularisee_le, regularisee_par_id
 - Déclencheur : `factures_achat_20_etablissement_qui_revend` : refuse une facture d'achat dans un établissement sans « Revente d'articles »
 - Déclencheur : `factures_achat_20_facture_recue_conforme` : refuse de changer les totaux d'un achat que désigne une facture électronique reçue, et de le valider quand elle est refusée ou contestée
-- Déclencheur : `factures_achat_20_validation_permise` : refuse de valider un achat sans ligne, dont un fichier est encore en contrôle, dont une date est à venir, ou, en franchise en base, une acquisition intracommunautaire ou une importation
+- Déclencheur : `factures_achat_20_validation_permise` : refuse de valider un achat sans ligne, dont un fichier est encore en contrôle, ou dont une date est à venir
 - Déclencheur : `factures_achat_20_frais_rattaches` : refuse des frais d'approche rattachés à un achat qui porte lui-même des frais, qui vient du livre de police ou du dépôt-vente, ou qu'un avoir fournisseur vise
 - Déclencheur : `factures_achat_20_correction_permise` : refuse tout changement des montants, des dates, de la nature et des numéros d'un achat validé qu'un avoir fournisseur ou un rachat vise, ou qui n'est pas saisi à la main, hors la facture reçue d'un achat « Facture à recevoir » et la TVA et les droits d'une déclaration en douane
 - Déclencheur : `factures_achat_20_paiement_confirme` : refuse de retirer un paiement noté qu'une opération de banque a confirmé

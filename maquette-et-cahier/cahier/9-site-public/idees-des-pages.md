@@ -644,7 +644,7 @@ Ce qu'un visiteur pourrait croire, mais que PILIQI ne fait pas d'après ses règ
 - **Fiche individuelle de police** des clients étrangers d'un hôtel : hors de PILIQI. **Discothèques et billetterie** : leurs règles propres ne sont pas tenues (« Société et établissements »).
 - **Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon** : ni droits de douane ou de quai, ni vente livrée droits acquittés, ni service électronique vendu à un particulier d'un territoire de la TVA (« Société et établissements »). À Saint-Martin, le PDF n'est pas l'original de la facture (« Documents de vente »).
 - **Plan de salle, envoi en cuisine, commande à table, réservation de tables, planning des chambres, lien avec les plateformes de réservation, calendrier de location, bibliothèque d'ouvrages, métré, planning des équipes** : aucune règle ; rien avant vos réponses aux idées 75, 77, 79 et 72.
-- **Dépôt-vente, registre des objets, globalisation de la marge** : ils se construisent avec la partie 7 de la base de données (« Achats et stock », « Prix et TVA des ventes ») ; le site n'en parle pas avant.
+- **Dépôt-vente** : le site le dit avec l'activité d'occasion (SP5).
 - **Cotisations, dons et reçus fiscaux d'une association** : aucune règle.
 - **Paie et DSN pour une société sans cabinet** : ce sont des missions du cabinet (« Cabinets d'expertise comptable »).
 - **Une société membre d'un assujetti unique** ne peut rien vendre (« Société et établissements »).
@@ -655,7 +655,7 @@ Ce qu'un visiteur pourrait croire, mais que PILIQI ne fait pas d'après ses règ
 - **Vente sans connexion** : aucune règle ; jamais « hors ligne », « fonctionne sans internet » ni « rien ne se perd » ; le site dit seulement qu'une demande renvoyée ne compte jamais deux fois (idées 23 et 24).
 - **Changement rapide de vendeur par un code court** : aucune règle (idée 39).
 - **Application à installer** : non, c'est le site, sur téléphone aussi (« Écrans »).
-- **Cartes cadeaux, bons d'achat** : jamais ; le seul bon est le bon d'avoir d'un retour (« Clients, produits, fournisseurs »). **Remboursement** : jamais, un retour donne un avoir (« Paiements et avoirs, demandes répétées »). Aucune règle ne parle de fidélité.
+- **Cartes cadeaux, bons d'achat** : jamais ; le seul bon est le bon d'avoir d'un retour (« Clients, produits, fournisseurs »). **Remboursement** : jamais, un retour donne un avoir (« Paiements et avoirs, demandes répétées »). **Remise de fidélité** : comprise dans le forfait, le site la dit dans « Vendre ».
 - **Transfert de marchandises entre établissements** : aucun (« Société et établissements »).
 - **Boutique en ligne** : PILIQI n'est pas un site marchand ; une boutique en ligne enregistre ses ventes comme tout établissement (« Territoires et ventes hors de France »).
 

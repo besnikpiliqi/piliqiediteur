@@ -113,7 +113,7 @@
    "rubrique": "decouvrir",
    "q": "Quel matériel me faut-il ?",
    "r": [
-    "Un ordinateur, une tablette ou un téléphone avec un navigateur et une connexion Internet. Aucune application ne s’installe.",
+    "Un ordinateur, une tablette ou un téléphone avec un navigateur et une connexion Internet. PILIQI s’ouvre dans le navigateur, sans rien à installer ; pour la double authentification, il vous faut une application de codes sur votre téléphone.",
     "Le ticket de 80 mm s’imprime depuis votre navigateur, et une douchette (lecteur de code-barres) peut ajouter les articles. La carte bancaire se paie sur votre propre terminal."
    ],
    "pas": [],
@@ -690,7 +690,7 @@
    "id": "micro-entrepreneur",
    "rubrique": "abonnement",
    "q": "Je suis micro-entrepreneur : que me faut-il ?",
-   "html": "<p>Le forfait tient déjà votre livre des recettes et, si vous vendez des marchandises, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vous ne déclarez pas de TVA.</p>",
+   "html": "<p>Le forfait tient déjà votre livre des recettes et, si vous vendez des marchandises, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p>",
    "regles": [
     "RMR12",
     "EAF63",
@@ -726,7 +726,7 @@
    "q": "Combien de documents puis-je déposer ?",
    "r": [
     "1 Go est compris pour les pièces que vous déposez. Les documents faits par PILIQI et les factures électroniques reçues ne comptent pas.",
-    "Quand la place est pleine, rien ne s’efface, mais une nouvelle pièce d’achat ou de charge est refusée. La fonction « Stockage » retire cette limite."
+    "Quand la place est pleine, rien ne s’efface, mais un nouveau dépôt de votre société est refusé, jamais celui de votre comptable. La fonction « Stockage » retire cette limite."
    ],
    "pas": [],
    "mots": [
@@ -1112,7 +1112,7 @@
    "q": "PILIQI gère-t-il mes contrats de location ?",
    "r": [
     "Oui, dans un établissement « Location ». Le contrat réunit le bien, la durée, le prix, les loyers et le dépôt de garantie. À chaque échéance, PILIQI prépare la facture du loyer ; vous l’émettez.",
-    "Il ne fait ni calendrier des disponibilités ni réservation en ligne."
+    "Il ne fait ni calendrier des disponibilités ni réservation en ligne, et ne gère pas le bail d’habitation (dépôt plafonné, quittances, révision du loyer)."
    ],
    "pas": [],
    "mots": [
@@ -1140,7 +1140,8 @@
    "rubrique": "metiers",
    "q": "Je vends de l’occasion : PILIQI tient-il le livre de police ?",
    "r": [
-    "Oui, dans un établissement « Objets d’occasion ». Chaque rachat s’inscrit le jour même, avec l’identité du vendeur et son bon signé, et chaque objet reçoit son numéro, sans trou. Avant le premier rachat, vous saisissez le récépissé de votre déclaration à la préfecture."
+    "Oui, dans un établissement « Objets d’occasion ». Chaque rachat s’inscrit le jour même, avec l’identité du vendeur et son bon signé, et chaque objet reçoit son numéro, sans trou. Avant le premier rachat, vous saisissez le récépissé de votre déclaration à la préfecture.",
+    "Le dépôt-vente aussi : le contrat de dépôt se signe, et PILIQI calcule à la vente ce que vous devez au déposant."
    ],
    "pas": [],
    "mots": [
@@ -1762,7 +1763,7 @@
    "rubrique": "comptable",
    "q": "Mon comptable doit-il déjà être dans PILIQI ?",
    "r": [
-    "Non. Vous le déclarez avec son nom, son adresse e-mail et le SIREN de son cabinet. Il a les mêmes écrans qu’un cabinet lié. Seule la télétransmission de la TVA demande un cabinet lié.",
+    "Non. Vous le déclarez avec son nom, son adresse e-mail et le SIREN de son cabinet. Il a les mêmes écrans qu’un cabinet lié. La télétransmission de la TVA, la lettre de mission, les attestations signées et ses honoraires dans PILIQI demandent un cabinet lié.",
     "Le jour où son cabinet est vérifié dans PILIQI, le lien se fait de lui-même."
    ],
    "pas": [],
@@ -1856,7 +1857,7 @@
    ],
    "pas": [
     "Inscrivez-vous avec le type « Cabinet d’expertise comptable ».",
-    "Validez le cabinet par le courrier recommandé et faites vérifier votre inscription à l’Ordre.",
+    "Cliquez sur « Demander le courrier », saisissez son code, puis faites vérifier votre inscription à l’Ordre.",
     "Invitez un client avec son SIREN et son adresse e-mail."
    ],
    "mots": [

@@ -55,7 +55,7 @@
 | signaler_le_prochain_mot_de_passe | booléen | non | false | prévenir le propriétaire du prochain mot de passe choisi, après un accès qu'il n'a pas redonné lui-même |
 | cartes_montrees_jusqu_au | instant | oui | — | notifications déjà montrées en carte à ce compte |
 | theme | liste(comme_l_appareil, clair, sombre) | non | comme_l_appareil | thème des écrans |
-| graphiques_societe | json | oui | — | graphiques du tableau de bord de la société : liste, ordre, type et filtres ; vide pour le modèle de départ |
+| graphiques_societe | json | oui | — | graphiques du tableau de bord de la société : liste, ordre, type, tendance et filtres (période, découpage, comparaison, cumul) ; vide pour les cartes de départ (TDB97) |
 | graphiques_etablissement | json | oui | — | les mêmes réglages dans le panneau des établissements |
 | dirigeant_non_salarie | booléen | non | false | dirigeant non salarié : ses notes de frais vont au compte 4682 |
 

@@ -11,7 +11,7 @@ Suite de « Développement » (`developpement.md`). Décisions de l'éditeur sur
 
 ## Le plan de chaque table
 
-- Chaque table est décrite en entier dans le fichier de sa partie (`organisation-du-travail.md`, « Plan de PILIQI par partie ») : comment la créer, ses colonnes, ses clés, ses unicités, ses contraintes, ses index, sa sécurité et ses droits. Le code la crée telle quelle, sans rien inventer.
+- Chaque table est décrite en entier dans sa fiche (`cahier/2-base-de-donnees/`) : comment la créer, ses colonnes, ses clés, ses unicités, ses contraintes, ses index, sa sécurité et ses droits. Le code la crée telle quelle, sans rien inventer.
 - Le plan part des tables qui existent déjà dans PILIQI : les migrations du code (`database/migrations`) et les tables du cahier de la base (`cahier/2`). Chacune y est gardée, changée (ce qui change est dit), nouvelle (sa source est citée) ou retirée (pourquoi). Là où une table du cahier contredit ces règles, la règle prime (`nouveau-piliqi.md`).
 - La fiche de création d'une table dit, dans cet ordre (précisée par Claude) :
   - son nom, son niveau, sa partie propriétaire, la migration existante qu'elle reprend ou « nouvelle », et son rang de création ;

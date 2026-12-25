@@ -35,7 +35,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
 
 - Répartition des encaissements : une seule, gardée à chaque événement, pour la TVA exigible, sa base HT, la CA3, la TGCA de Saint-Martin, les acomptes et l'e-reporting des paiements.
   - La TVA exigible d'un encaissement se calcule une fois, à son enregistrement, et se garde ; tout se compte en centimes, chaque arrondi au centime le plus proche (un demi-centime exact au centime supérieur).
-  - Parts d'un document, dans cet ordre : chaque taux de services au régime général, par taux croissant ; les lignes sur la marge, par taux croissant ; chaque taux de biens au régime général, par taux croissant ; les lignes sans TVA ; les débours ; la taxe de séjour.
+  - Parts d'un document, dans cet ordre : chaque taux de services au régime général, par taux croissant ; les lignes sur la marge, par taux croissant ; chaque taux de biens au régime général, par taux croissant ; les lignes sans TVA, les services puis les biens, dans chacun ceux qui ouvrent droit à déduction avant les autres, pour le prorata (décision de Claude, option recommandée) ; les débours ; la taxe de séjour.
     - Pour chaque part k : P(k), son TTC, et V(k), sa TVA (pour une ligne sur la marge, la TVA de sa marge), avoirs du document déduits en entier, imputés ou laissés en crédit, et acomptes déduits ; T est la somme des P(k).
     - E est le cumul des paiements du document, contre-passations déduites, et des crédits d'avoirs d'autres documents qui l'ont réglé ; E' est le plus petit de E et de T.
   - Après chaque événement (paiement, contre-passation, avoir, utilisation d'un crédit) :

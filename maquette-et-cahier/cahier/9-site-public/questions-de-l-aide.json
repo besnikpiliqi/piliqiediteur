@@ -1386,7 +1386,8 @@
    "rubrique": "paiement",
    "q": "Mon client peut-il payer sa facture en ligne ?",
    "r": [
-    "Oui, par carte, Apple Pay ou Google Pay. Vous connectez votre compte Stripe, le prestataire de paiement, puis le lien part avec la facture par e-mail. Sur place, votre client peut scanner un QR code. L’argent va sur votre compte Stripe."
+    "Oui, par carte, Apple Pay ou Google Pay. Vous connectez votre compte Stripe, le prestataire de paiement, puis le lien part avec la facture par e-mail. Sur place, votre client peut aussi scanner le QR code de sa facture. L’argent va sur votre compte Stripe.",
+    "Le lien se crée sur une facture, jamais à la caisse : au comptoir, votre client paie sur place."
    ],
    "pas": [],
    "mots": [

@@ -2631,6 +2631,32 @@
    ]
   },
   {
+   "id": "caisse-payer-par-lien",
+   "espace": "etablissement",
+   "page": "caisse",
+   "partie": "etablissement/caisse",
+   "question": "Un client peut-il payer par un lien à la caisse ?",
+   "reponse": [
+    "Non. À la caisse, le client paie sur place : en espèces, par carte sur votre terminal, ou par un autre moyen que vous acceptez.",
+    "Le lien de paiement se crée seulement sur une facture. Pour être payé à distance, faites la facture dans « Factures », puis créez son lien ou envoyez-le par e-mail."
+   ],
+   "etapes": [],
+   "mots": [
+    "Stripe",
+    "QR code",
+    "à distance",
+    "paiement en ligne",
+    "Apple Pay",
+    "Google Pay"
+   ],
+   "boutons": [],
+   "fonction": null,
+   "regles": [
+    "PAI16",
+    "IPL33"
+   ]
+  },
+  {
    "id": "emporter-tout-de-suite-ou-conserver",
    "espace": "etablissement",
    "page": "services",

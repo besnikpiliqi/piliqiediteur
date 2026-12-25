@@ -1260,8 +1260,8 @@
     "page": "Sécurité et données",
     "section": "Qui y accède",
     "type": "Contenu",
-    "texte": "Chaque société est isolée des autres, et l'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé.",
-    "source": "`isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») ; `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).",
+    "texte": "Chaque établissement est isolé des autres : une équipe ne voit que le sien, et vous, propriétaire, vous les voyez tous.",
+    "source": "`isolation-et-lectures.md` (« dans une société chaque établissement est strictement isolé »).",
     "conditionnelle": null,
     "options": []
   },

@@ -470,8 +470,8 @@ D'après les deux études, ce que PILIQI fait et que les autres sites ne disent 
 
 ### Qui y accède
 
-**103. Contenu.** « Chaque société est isolée des autres, et l'éditeur n'accède aux données de votre société que par un moyen prévu pour cela et tracé. »
-- Source : `isolation-et-lectures.md` (« Chaque société est strictement isolée des autres ») ; `developpement.md` (« l'éditeur n'accède aux données métier d'une société que par un moyen explicite et audité »).
+**103. Contenu.** « Chaque établissement est isolé des autres : une équipe ne voit que le sien, et vous, propriétaire, vous les voyez tous. »
+- Source : `isolation-et-lectures.md` (« dans une société chaque établissement est strictement isolé »).
 
 **104. Contenu.** « La double authentification se met en service avec l'application de votre choix et dix codes de secours, et se redemande toujours pour l'accord sur une déclaration de TVA, le lien avec un cabinet ou une signature. »
 - Source : `comptes-et-equipe.md` (« Double authentification : par une application d'authentification ») et (« avec dix codes de secours à usage unique ») et (« le code se redemande toujours là où la double authentification est exigée pour un geste (signature, accord sur une déclaration de TVA, lien avec un cabinet) »).

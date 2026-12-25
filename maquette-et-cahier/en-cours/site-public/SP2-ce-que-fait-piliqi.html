@@ -143,6 +143,22 @@ a{color:var(--lien)}a:focus-visible,summary:focus-visible{outline:3px solid var(
 @media (prefers-reduced-motion:no-preference){.scene .ecran,.ticket,.tel{animation:monte .7s cubic-bezier(.2,.8,.2,1) both}.ticket{animation-delay:.12s}.tel{animation-delay:.2s}@keyframes monte{from{translate:0 34px}}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 sup{font-size:.62em;line-height:0;vertical-align:.5em}
+.assistance{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(30px,5vw,76px);align-items:center}.assistance .fil{margin:0;padding:clamp(22px,3vw,40px);border-radius:28px;background:#4f46e5}.assistance .compris{list-style:none;padding:0;margin:24px 0;display:grid;gap:11px}.assistance .compris li{display:flex;gap:11px;color:var(--encre);font-weight:540}.assistance .compris svg{flex:none;width:21px;height:21px;margin-top:3px;color:var(--lien)}.assistance .fleche{color:var(--lien)}@media (min-width:1001px){.assistance{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}.assistance .fil{order:-1}}
+/* Prix de vente : la facture validée donne le prix de chaque article */
+.zero{background:var(--bleu);color:#eef0ff;overflow:hidden}.zero .cadre{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(30px,4.6vw,68px);align-items:center}.zero .cadre>*{min-width:0}
+.zero h2{color:#fff;font-size:clamp(38px,4.3vw,55px);line-height:1.02;letter-spacing:-.035em}.zero h2 span{display:block;color:var(--soleil)}
+.zero .chapeau{color:#fff}.zero .fleche{color:#fff;margin-top:26px}
+.zero .points{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:13px}.zero .points li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:0 12px}.zero .points svg{width:22px;height:22px;margin-top:3px;color:var(--soleil)}.zero .points b{color:#fff;font-weight:680}.zero .points span{text-wrap:pretty}
+.bon{background:#fff;color:#55537a;border-radius:26px;box-shadow:0 34px 70px -26px rgb(20 16 80/.6);padding:clamp(18px,2.2vw,30px)}
+.bon .bon-tete{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#15133b;font:740 20px/1.25 var(--titre)}.bon .bon-tete span{flex:none;border-radius:99px;padding:5px 12px;background:#e0e7ff;color:#3730a3;font:650 13.5px/1.4 system-ui;font-family:Inter,system-ui,sans-serif}
+.bon ul{list-style:none;margin:14px 0 0;padding:0}.bon li{display:grid;grid-template-columns:minmax(0,1fr) 78px 84px 112px;gap:12px;align-items:center;padding:13px 0;border-top:1px solid #e6e8fb;font-size:15.5px;line-height:1.35;font-variant-numeric:tabular-nums}.bon li>*{min-width:0}
+.bon li>span{text-align:right;white-space:nowrap}.bon .noms{border-top:0;padding:0 0 9px;font-size:13.5px;color:#55537a}.bon .noms b{color:#55537a;font-weight:500}
+.bon li b{color:#15133b;font-weight:640}.bon mark{background:var(--soleil);color:#15133b;border-radius:6px;padding:1px 6px;margin-left:-3px}
+.bon li strong{justify-self:end;white-space:nowrap;border-radius:11px;background:#4f46e5;color:#fff;font:760 18px/1 var(--titre);padding:10px 12px}
+.bon .noms strong{background:none;color:#15133b;font:650 13.5px/1.35 system-ui;font-family:Inter,system-ui,sans-serif;padding:0 12px 0 0}
+.bon .pied-bon{margin-top:6px;padding-top:15px;border-top:3px solid #4f46e5;font-size:15px;line-height:1.5}.bon .pied-bon b{color:#15133b}
+@media (max-width:1000px){.zero .cadre{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.bon .noms{display:none}.bon ul{border-top:1px solid #e6e8fb}.bon li:nth-child(2){border-top:0}.bon li{grid-template-columns:auto minmax(0,1fr) auto;gap:8px 8px}.bon li b{grid-column:1/-1}.bon li>span{text-align:left;align-self:center}.bon li>span:nth-of-type(1)::before{content:"Acheté "}}
 
 /* Pages intérieures : à la suite des styles de l'accueil */
 .haut.page{padding-bottom:clamp(56px,6vw,88px);background:var(--bleu)}.haut.page::before{right:-460px;top:-640px}
@@ -284,11 +300,11 @@ sup{font-size:.62em;line-height:0;vertical-align:.5em}
 <div class="titre-section"><h2>Acheter, et le stock se remplit</h2><p>Une facture de marchandises reçue par la plateforme agréée entre dans PILIQI d’un geste. Vous vérifiez, vous validez, le stock suit.</p></div>
 <div class="passage">
 <div class="feuille" id="recue"><span class="puce vide">Reçue</span><h3>La facture arrive</h3><div class="rang"><b>Distrimobile France</b><em>550,00 €</em></div><p>Le fournisseur est reconnu par son SIRET, ses totaux sont repris tels quels.</p></div>
-<div class="feuille" id="achat"><span class="puce or">À vérifier</span><h3>Vous validez l’achat</h3><div class="rang"><b>Chargeur USB-C 20 W</b><em>100 × 5,50 €</em></div><p>Les produits que vous n’aviez pas encore se créent d’eux-mêmes, et leur prix de vente se propose.</p></div>
+<div class="feuille" id="achat"><span class="puce or">À vérifier</span><h3>Vous validez l’achat</h3><div class="rang"><b>Chargeur USB-C 20 W</b><em>100 × 5,50 €</em></div><p>Les produits que vous n’aviez pas encore se créent d’eux-mêmes, avec leur prix de vente.</p></div>
 <div class="feuille" id="stock"><span class="puce">Validé</span><h3>Le stock suit</h3><span class="plus">+ 100</span><p>Il bouge ensuite à chaque vente et à chaque retour, et chaque mouvement désigne son document.</p></div>
 </div>
 <div class="grille g3">
-<article class="carte"><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-percent"/></svg></div><h3>Le bon prix de vente</h3><p>Il se calcule depuis le coût d’achat et votre barème, et s’arrondit comme vous voulez : prix en 9, euro rond, multiple de 5 €. Sous le prix d’achat, la caisse vous prévient.</p></article>
+<article class="carte"><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-percent"/></svg></div><h3>Le bon prix de vente</h3><p>Dès la validation, chaque nouvel article a le sien : coût d’achat, votre bénéfice, TVA, puis l’arrondi que vous voulez. Aucune fiche à ouvrir. Sous le prix d’achat, la caisse vous prévient.</p></article>
 <article class="carte"><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camion"/></svg></div><h3>La marchandise avant la facture</h3><p>Validez la réception : le stock entre au coût attendu, et la facture s’y joint à son arrivée. Un achat se saisit aussi à la main, avec sa pièce en PDF ou en photo.</p></article>
 <article class="carte"><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-question"/></svg></div><h3>Les pièges, signalés</h3><p>Une même facture saisie deux fois se signale. Un compte bancaire changé s’affiche à vérifier, et seul le propriétaire le confirme.</p></article>
 <article class="carte"><div class="rond"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-loupe"/></svg></div><h3>L’état du stock à toute date</h3><p>Un comptage ou une casse se note avec son motif. L’état à la fin de l’exercice se donne en PDF et en Excel.</p></article>

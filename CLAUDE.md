@@ -54,7 +54,7 @@ Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (
 | Méthodes du cabinet, suite de « Équipe et dossiers du cabinet » : modèles d'écritures, règles d'affectation du cabinet et des dossiers, réglage des cycles de révision et seuils, seuil de signification, feuille maîtresse et visas, modèles de lettres de mission | `methodes-du-cabinet.md` |
 | Échanges entre le comptable et la société : tables communes au cabinet lié et à l'expert-comptable déclaré, messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, conservation, lecture après la fin | `echanges-cabinet-client.md` |
 | Production comptable du cabinet : comptabilité de la société tenue par son comptable, « Tenue par mon expert-comptable », FEC, recettes et dépenses d'un BNC, honoraires du cabinet, échéances de la société, livrables de fin d'exercice | `production-comptable-du-cabinet.md` |
-| Démonstration publique : la maquette | `demonstration.md` |
+| Démonstration : la maquette, ouverte aux seules sociétés inscrites, chacune celle de son type | `demonstration.md` |
 | Clients, produits, fournisseurs | `catalogue.md` |
 | Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |
 | Devis : états, envoi et lien, réponse du client, rétractation, devis de dépannage, devis signé hors de l'établissement, transformation | `devis.md` |

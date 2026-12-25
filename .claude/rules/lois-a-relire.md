@@ -186,7 +186,7 @@ paths:
 
 - **S167** · Directive (UE) 2022/2555 (NIS 2), art. 2 et 3 (EUR-Lex), et loi relative à la résilience des infrastructures critiques et au renforcement de la cybersécurité, adoptée le 15/12/2026, au JO dès sa promulgation : entités visées, seuil des petites entreprises, désignation. Règle : `administration-de-l-editeur.md`, « NIS 2 ne s'applique pas ». Aussi L87. La loi se lit dès sa promulgation, comme la règle le dit.
 
-### L88 · Mise en ligne et démonstration publique
+### L88 · Mise en ligne et démonstration
 
 - **S276** (source non officielle) · Loi n° 2004-575 du 21/06/2004, art. 1-1 et 19, dans leur version en vigueur (l'art. 1-1 viendrait de la loi n° 2024-449) : mentions légales du site. Règle : `ecrans.md`, « Les mentions légales donnent les mentions ».
 

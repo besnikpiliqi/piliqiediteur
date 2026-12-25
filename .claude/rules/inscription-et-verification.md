@@ -90,4 +90,4 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
     - Le premier mois va du jour de la validation à la veille du même quantième du mois suivant et suit les règles de l'année payée, sans ses 15 % de moins (hausse, retrait, jours payés et non servis) ; les jours d'après se paient sur la facture de leur mois civil.
     - Une carte paie aussitôt ; un prélèvement réussit quand la banque l'a réglé, quelques jours après : jusque-là, la page dit « Paiement en cours : votre courrier part dès qu'il est reçu. », l'espace reste ouvert et « S'abonner » ne se montre plus. Un paiement refusé ne prend pas le SIREN et n'envoie rien ; la société recommence.
     - Un paiement dont le SIREN vient d'être pris par une autre société est rendu aussitôt en entier, sans facture, avec le refus du SIREN déjà pris.
-    - Une inscription close faute de code rend en entier le premier paiement, par un avoir, sur le moyen qui l'a payé.
+    - Une inscription close faute de code, ou refusée par l'éditeur, rend en entier le premier paiement, par un avoir, sur le moyen qui l'a payé.

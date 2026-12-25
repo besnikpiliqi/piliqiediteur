@@ -488,7 +488,7 @@ D'après les deux études, ce que PILIQI fait et que les autres sites ne disent 
 **108. Contenu, conditionnelle (Q4 de la partie 2).** « Une connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail. »
 - Source : `etudes/partie-02.md`, Q4, option a (« connexion depuis un appareil jamais vu (hors postes reconnus) »).
 
-**109. Contenu.** « Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, et prévient l'éditeur au moindre écart. »
+**109. Contenu.** « Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, afin que rien ne soit cassé. »
 - Source : `emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. ») ; `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).
 
 ### Combien de temps

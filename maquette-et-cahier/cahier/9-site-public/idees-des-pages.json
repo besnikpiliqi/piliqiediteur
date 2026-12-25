@@ -1320,7 +1320,7 @@
     "page": "Sécurité et données",
     "section": "Qui y accède",
     "type": "Contenu",
-    "texte": "Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, et prévient l'éditeur au moindre écart.",
+    "texte": "Les opérations importantes s'inscrivent à un journal d'audit chaîné et protégé, que seul le propriétaire consulte ; chaque nuit, PILIQI vérifie chaque total et chaque stock, afin que rien ne soit cassé.",
     "source": "`emails-audit-fichiers.md` (« Il est en ajout seul, chaîné par établissement et par société et protégé contre toute modification, consultable par le propriétaire seul. ») ; `developpement.md` (« La vérification d'intégrité de chaque nuit compare chaque total à ses documents ; un écart prévient l'éditeur. ») ; `achats-et-stock.md` (« La vérification d'intégrité de chaque nuit rapproche le stock »).",
     "conditionnelle": null,
     "options": []

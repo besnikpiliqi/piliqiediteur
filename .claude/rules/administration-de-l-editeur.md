@@ -78,7 +78,7 @@ Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle dé
   - Chaque annonce ou annulation porte son jeton unique et s'inscrit au journal de l'éditeur, dix ans ; la table des maintenances est une table du site, sans donnée d'une société ni donnée personnelle, et ses lignes restent.
   - Pendant les 48 heures qui précèdent, un bandeau d'information le dit dans les trois espaces et sur les pages de connexion, à l'heure de Paris, et dans le panneau d'un établissement d'outre-mer, aussi à l'heure de son territoire, nommée (voir « Outillage », « Heure des territoires ») ; dans les 15 minutes qui précèdent, la caisse dit « Maintenance dans 15 minutes : terminez la vente en cours. », sans rien bloquer.
   - Pendant la maintenance, toute page des trois espaces, des pages de connexion et des liens reçus par e-mail affiche « PILIQI est en maintenance jusqu'à HH:MM. », sans aucun geste ; un geste envoyé d'une page déjà ouverte n'enregistre rien, et la caisse le prend comme une perte de la connexion, son panier restant à l'écran (voir « Caisse et clôtures »).
-  - Une intervention urgente (faille, panne) se fait sans délai ni plage, avec la même page ; elle s'inscrit au journal de l'éditeur avec son motif.
+  - Une intervention urgente (faille, panne) se fait sans délai ni plage, avec la même page ; elle s'inscrit au journal de l'éditeur avec son motif. « Terminer maintenant » avance la fin d'une maintenance en cours (décision de Claude).
 
 ## Lectures permises hors portée
 

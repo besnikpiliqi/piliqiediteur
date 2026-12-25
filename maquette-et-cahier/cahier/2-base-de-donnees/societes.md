@@ -45,7 +45,7 @@
 | types_de_charge_habituels | json | non | '["loyer","electricite"]'::jsonb | clés des types de charge de PILIQI que la société coche « habituels » |
 | jour_depot_ca3 | petit(1,31) | oui | — | jour habituel de dépôt de la CA3, que la société lit dans son espace professionnel et saisit si elle le veut |
 | essai_fini_le | jour | oui | — | dernier jour de l'essai gratuit, le quatorzième après la création, au calendrier du siège ; vide pour une société née de l'invitation d'un cabinet |
-| siren_pris_le | instant | oui | — | instant où la société prend son SIREN : son abonnement, la demande du courrier par un cabinet, ou l'acceptation de l'invitation d'un cabinet ; vide pendant l'essai |
+| siren_pris_le | instant | oui | — | instant où la société prend son SIREN : son premier paiement réussi, la demande du courrier par un cabinet, ou l'acceptation de l'invitation d'un cabinet ; vide pendant l'essai |
 | validee_le | instant | oui | — | instant de la validation, qui ouvre les opérations commerciales |
 | close_le | instant | oui | — | instant de la clôture d'une inscription jamais validée, qui libère le SIREN |
 | motif_cloture | liste(delai_expire, depart, refus, type_errone) | oui | — | raison de cette clôture |

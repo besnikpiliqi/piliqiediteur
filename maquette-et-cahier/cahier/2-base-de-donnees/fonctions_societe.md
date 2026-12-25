@@ -32,6 +32,7 @@
 - Figé : quand `retrait_prevu_le <= now()` : retrait_prevu_le, retrait_demande_le, retiree_par_id — un retrait arrivé ne s'annule plus
 - Figé : quand `fin IS NOT NULL` : toute la ligne
 - Déclencheur : `fonctions_societe_20_jamais_un_cabinet` : refuse toute fonction à une société de type cabinet
+- Déclencheur : `fonctions_societe_20_choix_payes` : refuse d'ajouter, de changer ou de retirer un choix sans début, hors ce début, quand le premier paiement de la société est en cours ou reçu
 - Déclencheur : `fonctions_societe_20_apres_validation` : refuse un début dans une société non validée, ou avant sa validation
 - Déclencheur : `fonctions_societe_20_sert_a_la_societe` : refuse le choix ou le début d'une fonction qui ne sert pas à la société ce jour-là : « Comptabilité » d'une entreprise individuelle au régime micro, « TVA en temps réel » sans TVA à déclarer ou sans établissement dans un territoire de la TVA
 - Déclencheur : `fonctions_societe_20_charges_avec_ses_liees` : différé à la fin de la transaction, refuse « TVA en temps réel » ou « Comptabilité » prise sans « Charges », et « Charges » retirée avant elles

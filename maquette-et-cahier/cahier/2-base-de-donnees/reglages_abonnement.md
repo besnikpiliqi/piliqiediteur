@@ -26,5 +26,6 @@
 - Figé : quand `debut <= now()` : paiement, factures_en_plus, debut, choisi_par_id — un réglage commencé reste écrit, un changement est une autre ligne
 - Figé : quand `fin <= now()` : toute la ligne
 - Déclencheur : `reglages_abonnement_20_jamais_un_cabinet` : refuse tout réglage à une société de type cabinet, qui ne paie que ses commissions
+- Déclencheur : `reglages_abonnement_20_choix_payes` : refuse d'ajouter, de changer ou de retirer un choix sans début, hors ce début, quand le premier paiement de la société est en cours ou reçu
 - Déclencheur : `reglages_abonnement_20_apres_validation` : refuse un début dans une société non validée, ou avant sa validation
 - Déclencheur : `reglages_abonnement_20_baisse_a_son_terme` : refuse une baisse du nombre de factures, un passage à l'année ou un retour au mois qui prend effet ailleurs qu'au premier instant d'un mois ou, à l'année, d'une année payée, hors la réactivation et le début d'un forfait propre

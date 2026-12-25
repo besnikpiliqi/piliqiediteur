@@ -17,7 +17,7 @@
 | rum | texte(1,35) | oui | — | référence unique du mandat |
 | quatre_derniers | texte(4,4) | oui | — | quatre derniers caractères de l'IBAN ou de la carte, seule partie montrée |
 | expiration_mois | jour | oui | — | premier jour du mois d'expiration d'une carte |
-| statut | liste(en_attente, actif, expire, refuse, revoque, caduc, retire) | non | en_attente | état ; seul un moyen actif paie |
+| statut | liste(en_attente, actif, expire, refuse, revoque, caduc, retire) | non | en_attente | état ; seul un moyen actif paie ; actif dans une société qui n'a pas encore pris son SIREN, il dit un premier paiement en cours, et refusé, que ce paiement a échoué |
 | statut_le | instant | non | — | instant du dernier changement d'état |
 | ajoute_par_id | → users | non | — | propriétaire qui l'ajoute |
 | retire_par_id | → users | oui | — | propriétaire qui le retire ou le remplace |

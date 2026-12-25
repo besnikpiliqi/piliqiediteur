@@ -44,7 +44,7 @@ Comptes de l’établissement (route `equipe`) : vendeurs et observateurs, leurs
 | Écran | Pages de la maquette | Ce qu’il montre |
 | --- | --- | --- |
 | B | `images-module-1/B-autorisations-observateur`, `images-module-1/B-autorisations-vendeur`, `images-module-1/B-autorisations-vendeur-occasion`, `images-module-1/B-equipe` | Équipe de l’établissement ; M. Joseph ; D. Roux ; A. Vidal ; T. Girard ; E. Caron |
-| C12 | `images-module-1d/images-module-24-C12-autorisations-hors-abonnement` | Ãquipe de lâÃ©tablissement |
+| C12 | `images-module-1d/images-module-24-C12-autorisations-hors-abonnement` | Équipe de l’établissement |
 | N1 | `images-module-1/N1-creer-compte-dans-etablissement-role-identifiant`, `images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres`, `images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir`, `images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres`, `images-module-1/N1-reactiver-compte-suspendu-confirmation`, `images-module-1/N1-reactiver-compte-suspendu-confirmation-apres`, `images-module-1/N1-retirer-compte-societe-confirmation`, `images-module-1/N1-retirer-compte-societe-confirmation-apres`, `images-module-1/N1-suspendre-compte-etablissement-confirmation`, `images-module-1/N1-suspendre-compte-etablissement-confirmation-apres` | Équipe de l’établissement ; M. Joseph ; D. Roux ; A. Vidal ; L. Marchand ; T. Girard ; E. Caron |
 | N1.3 | `images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal`, `images-module-1b/N1.3-equipe-redonner-l-acces` | Équipe de l’établissement ; M. Joseph ; D. Roux ; A. Vidal |
 | WC2 | `images-module-1d/images-module-26-WC2-equipe-de-l-etablissement-du-cabinet` | Équipe de l’établissement |
